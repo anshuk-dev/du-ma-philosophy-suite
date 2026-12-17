@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'If love must be learned like an art through discipline and knowledge, does it not become coldly calculated rather than heartfelt?',
           counterReply:
             'Fromm replies that mastery in any art frees spontaneous feeling from egoistic clumsiness; discipline removes narcissistic distraction so genuine warmth and *respicere* can flow naturally.',
+          simpleSummaryHi:
+            'Fromm कहते हैं कि आत्म-चेतन इंसान को अकेलेपन (existential separateness) से भारी बेचैनी होती है, जिसे मिटाने के लिए वह अक्सर नकल (conformity), नशे या sadomasochistic symbiosis जैसे नकली रास्तों में फंस जाता है जो आज़ादी खत्म कर देते हैं। सच्चा प्यार अपने आप हो जाने वाला कोई भाग्य नहीं, बल्कि देने की सक्रिय कला है जिसमें care, responsibility, **respect (*respicere*)**, और objective knowledge शामिल हैं। इस आपत्ति पर कि प्यार को कला की तरह सीखने से वह ठंडा या हिसाब-किताब वाला बन जाएगा, Fromm कहते हैं कि किसी भी कला में महारत अहंकार की भद्देपन को हटाकर असली गर्माहट को आज़ाद करती है।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Given high rates of relational conflict and selfishness, isn’t philosophical defense of love’s possibility merely wishful thinking?',
           counterReply:
             'O’Dwyer concedes love’s rarity and vulnerability—calling it a *possibility*, not an inevitability—while showing that even recognizing relational failure presupposes a coherent ideal of authentic mutuality.',
+          simpleSummaryHi:
+            'O’Dwyer दिखाते हैं कि आज का समाज दो सिरों के बीच फंसा है: एक तरफ narcissism और cynicism जो सच्चे प्यार को असंभव स्वार्थ बताते हैं, और दूसरी तरफ सस्ती sentimentality जो प्यार को बिना किसी जोखिम या कमज़ोरी (vulnerability) वाली आसान भावना मान लेती है। इसके बीच इंसान में empathy, आत्म-चिंतन और एक आज़ाद दूसरे इंसान के सामने खुलने का साहस मौजूद है। अगर कोई कहे कि रिश्तों की इतनी असफलताओं के बीच यह सिर्फ मीठा सपना है, तो O’Dwyer साफ मानते हैं कि प्यार आसान या तयशुदा नहीं है—यह एक नाज़ुक पर हासिल की जा सकने वाली **possibility** है।',
         },
       ],
       technicalLexicon: [
@@ -191,6 +195,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Awareness of being torn away from nature and other beings as an isolated self.',
           technicalMeaning:
             'The fundamental human predicament of self-aware aloneness, finitude, and powerlessness that generates intense anxiety and drives the quest for interpersonal union.',
+          simpleMeaningHi:
+            '**Existential Separateness** इंसान का वह बुनियादी एहसास है कि वह प्रकृति और दूसरों से कटा हुआ एक अकेला और सीमित जीव है। यही अकेलेपन की घबराहट इंसान को किसी से जुड़ने की तलाश में ले जाती है।',
           contrastTerm: 'Mature Productive Union',
           sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
         },
@@ -200,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Living together in mutual psychological dependency.',
           technicalMeaning:
             'An immature pseudo-solution to isolation taking either a passive **masochistic** form (submission/self-erasure) or an active **sadistic** form (domination/swallowing the other), destroying independence in both cases.',
+          simpleMeaningHi:
+            '**Symbiotic Union** अकेलेपन से बचने का कच्चा और नकली तरीका है—या तो खुद को मिटाकर झुक जाना (masochistic) या दूसरे पर कब्ज़ा करना (sadistic)। इसमें दोनों की आज़ादी खत्म हो जाती है, जबकि mature love में दो एक होकर भी दो बने रहते हैं।',
           contrastTerm: 'Mature Love (“two become one yet remain two”)',
           sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
         },
@@ -209,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Latin respicere: “to look at” or regard attentively.',
           technicalMeaning:
             'The active ability to perceive a person as they truly are, recognizing their unique individuality and wanting them to unfold for their own sake rather than for one’s own utility.',
+          simpleMeaningHi:
+            '**Respect (*Respicere*)** लैटिन शब्द से आया है जिसका मतलब है किसी को ध्यान से वैसा ही देखना जैसा वह सच में है। इसमें साथी को अपने फायदे के लिए बदलने के बजाय उसकी अपनी बढ़त और अनोखेपन को चाहना शामिल है।',
           contrastTerm: 'Possessive Exploitation / Narcissistic Projection',
           sourceAnchor: 'Erich Fromm (2013), Ch. 1; O’Dwyer (2009), Chs. 1–2',
         },
@@ -219,6 +229,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Direct, unmediated “I-to-You” address.',
           technicalMeaning:
             'A relational mode of whole-being presence, mutuality, and openness to the other as an irreducible subject—contrasted with **I–It (Ich–Es)**, which categorizes, measures, and uses the other as an object.',
+          simpleMeaningHi:
+            'Buber का **I–Thou (*Ich–Du*)** वह सीधा और खुला रिश्ता है जिसमें हम सामने वाले को एक आज़ाद इंसान के रूप में मिलते हैं। यह **I–It (*Ich–Es*)** के उलट है, जहां दूसरे को सिर्फ एक चीज़ या साधन मानकर तौला और इस्तेमाल किया जाता है।',
           contrastTerm: 'I–It (Ich–Es)',
           sourceAnchor: 'Martin Buber (1923/1970), I and Thou (Suggested Reading); Unit 1 Topic 4',
         },
@@ -334,6 +346,8 @@ const suite: CourseStudySuite = {
             'Does Diotima’s ladder reduce individual romantic partners to disposable instruments on the way to abstract Beauty Itself?',
           counterReply:
             'Geier (2002) notes that Platonic erōs—especially as amplified in the Phaedrus—deepens how lovers honor the divine spark within each other’s souls, rather than promoting cynical exploitation, though the tension between universal Form and individual beloved remains genuine.',
+          simpleSummaryHi:
+            'Geier के प्लेटो-पाठ में हर इच्छा (*erōs*) उसी चीज़ को चाहती है जिसकी उसे कमी है या जिसे वह हमेशा के लिए बचाए रखना चाहती है—जबकि देवता पहले से पूर्ण हैं और एकदम अज्ञानी लोगों को अपनी कमी का एहसास ही नहीं होता। *Penia* (कमी) और *Poros* (जुगत/चतुराई) की संतान होने से **erōs** बीच का एक **daimōn** है, जो नश्वर इंसान को सुंदरता की सीढ़ी से ऊपर ज्ञान की ओर ले जाता है। इस आपत्ति पर कि क्या Diotima की सीढ़ी प्रेमी को सिर्फ इस्तेमाल की सीढ़ी बना देती है, Geier (*Phaedrus* का हवाला देकर) कहते हैं कि यह प्रेमियों को एक-दूसरे की आत्मा में मौजूद दिव्य चमक का और गहरा सम्मान करना सिखाती है।',
         },
         {
           id: 'u2_a2',
@@ -353,6 +367,8 @@ const suite: CourseStudySuite = {
             'Does valuing a partner for mirrors of one’s own traits collapse romantic love into disguised narcissism?',
           counterReply:
             'Branden distinguishes **narcissistic projection** (seeking a sycophant or clone) from **psychological visibility** (being recognized by a genuinely independent mind whose distinct reality and values you deeply respect).',
+          simpleSummaryHi:
+            'Branden कहते हैं कि romantic love किसी दूसरे इंसान के चरित्र, जीवंतता और मूल्यों के प्रति गहरा मानसिक व शारीरिक जवाब (value-response) है। चूंकि हमारी चेतना बाहर से खुद को नहीं देख सकती, इसलिए एक आज़ाद और सम्मानित साथी की आंखों में खुद को समझा जाना हमें **psychological visibility** देता है—और यह सिर्फ तभी टिकता है जब इंसान में स्वस्थ **self-esteem** हो। जब आलोचक इसे छुपा हुआ narcissism कहते हैं, तो Branden साफ फर्क करते हैं: narcissism चापलूस या अपनी नकल ढूंढता है, जबकि visibility एक सच्चे और स्वतंत्र दिमाग की ईमानदार पहचान चाहती है।',
         },
       ],
       technicalLexicon: [
@@ -363,6 +379,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Passionate longing, ardent desire, or romantic love.',
           technicalMeaning:
             'In Plato’s *Symposium* and *Phaedrus*, the soul’s restless, daemonic striving born of lack (*Penia*) and ingenuity (*Poros*) toward beauty, immortality, and truth (*auto to kalon*).',
+          simpleMeaningHi:
+            'प्लेटो के *Symposium* और *Phaedrus* में **Erōs** आत्मा की वह बेचैन और सृजनात्मक तड़प है जो कमी (*Penia*) और जुगत (*Poros*) से जन्मती है और हमें सुंदरता, अमरता व सत्य (*auto to kalon*) की ओर खींचती है।',
           contrastTerm: 'Complacent Possession / Brute Appetite',
           sourceAnchor: 'Alfred Geier (2002), Ch. 1',
         },
@@ -373,6 +391,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Intermediate spirit or mediating power between gods and mortals.',
           technicalMeaning:
             'Diotima’s ontological status for *Erōs* in the *Symposium*: neither immortal perfection nor blind animal deficiency, enabling communication between human finitude and eternal Beauty.',
+          simpleMeaningHi:
+            '**Daimōn** देवताओं और नश्वर इंसानों के बीच का मध्यस्थ है। Diotima के मुताबिक *Erōs* न तो खुद में पूर्ण देवता है और न ही कोरा अज्ञान, बल्कि इंसानी सीमा को शाश्वत सुंदरता से जोड़ने वाला सेतु है।',
           contrastTerm: 'Self-Sufficient God (Agathon’s view)',
           sourceAnchor: 'Alfred Geier (2002), Ch. 1',
         },
@@ -382,6 +402,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Seeing one’s inner character reflected openly in another person’s response.',
           technicalMeaning:
             'The exhilarating interpersonal experience in which an autonomous partner’s perception, empathy, and admiration objectify one’s authentic values and sense of life.',
+          simpleMeaningHi:
+            '**Psychological Visibility** (Branden) वह रोमांचक अनुभव है जब कोई स्वतंत्र और सम्मानित साथी हमारे असली मूल्यों, चरित्र और जीवन-दृष्टि को सही तरह से समझकर हमें वापस आईना दिखाता है। यह अंधे infatuation से अलग है।',
           contrastTerm: 'Blind Infatuation / Narcissistic Projection',
           sourceAnchor: 'Nathaniel Branden (2008), Chs. 2–3',
         },
@@ -392,6 +414,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Emotion tied to human flourishing.',
           technicalMeaning:
             'Martha Nussbaum’s account of emotions (including love and grief) as intelligent, value-laden judgments about external people and things beyond our full control that matter deeply to our flourishing.',
+          simpleMeaningHi:
+            'Martha Nussbaum के अनुसार **Eudaimonistic Emotion** (जैसे प्यार या शोक) कोई अंधा आवेग नहीं, बल्कि समझदारी भरा मूल्य-निर्णय है जो उन बाहरी लोगों और चीज़ों से जुड़ा है जो हमारी भलाई के लिए बेहद ज़रूरी हैं पर हमारे पूरे काबू में नहीं।',
           contrastTerm: 'Blind Non-Cognitive Impulse',
           sourceAnchor: 'Martha C. Nussbaum (2001), Upheavals of Thought (Suggested Reading)',
         },
@@ -507,6 +531,8 @@ const suite: CourseStudySuite = {
             'Does insisting on ongoing consent and revocability undermine the unconditional reliability required for deep marital trust?',
           counterReply:
             'Halwani maintains that trust grounded in a partner’s **autonomous integrity and active care** is morally superior to compliance coerced by irrevocable legal or social traps.',
+          simpleSummaryHi:
+            'Halwani का तर्क है कि प्रेम या शादी में बंधे साथी भी स्वतंत्र moral persons होते हैं जिनके अपने जीवन-लक्ष्य और agency होती है। इसलिए कोई भी इच्छा या वादा अगर लगातार चलने वाली सहमति (ongoing consent) को कुचल दे या एक साथी को दूसरे की संपत्ति बना दे, तो वह नैतिक रूप से गलत है। इस आपत्ति पर कि रिश्ता तोड़ने के हक और ongoing consent से शादी का अटूट भरोसा कमज़ोर होगा, Halwani जवाब देते हैं कि मजबूरी या ताले से बंधी वफादारी से कहीं बेहतर वह भरोसा है जो एक आज़ाद इंसान की सक्रिय देखभाल और ईमानदारी से आता है।',
         },
         {
           id: 'u3_a2',
@@ -526,6 +552,8 @@ const suite: CourseStudySuite = {
             'If Buddhism treats marriage as non-sacramental and permits divorce, does it trivialize marital loyalty?',
           counterReply:
             'Dhammananda points out that Buddhism explicitly condemns marital infidelity and contempt (*Sigālovāda Sutta*), demanding patience, forgiveness, and shared *sīla* first—treating separation strictly as a humane last resort.',
+          simpleSummaryHi:
+            'Dhammananda बताते हैं कि बौद्ध धर्म में कोई सृष्टिकर्ता ईश्वर नहीं है जो शादी को न टूटने वाला धार्मिक संस्कार (sacrament) बनाए; शादी एक सांसारिक नैतिक साझेदारी है। *Sigālovāda Sutta* के अनुसार इसका आधार आपसी सम्मान, वफादारी, बराबरी और **mettā** है—इसलिए जब न सुलझने वाला झगड़ा लगातार दुख (*dukkha*) पैदा करे, तो शांतिपूर्ण अलगाव नैतिक रूप से जायज़ है। अगर कोई कहे कि इससे शादी की वफादारी हल्की पड़ जाएगी, तो Dhammananda याद दिलाते हैं कि बौद्ध धर्म बेवफाई और अनादर की कड़ी निंदा करता है और धैर्य व माफी को बढ़ावा देता है—तलाक सिर्फ आखिरी मानवीय रास्ता है।',
         },
       ],
       technicalLexicon: [
@@ -535,6 +563,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-governance and capacity for intentional, reasoned action.',
           technicalMeaning:
             'A person’s moral authority over their own body, desires, consent, and commitments—requiring that romantic and marital bonds treat both partners as self-directing ends rather than owned property.',
+          simpleMeaningHi:
+            '**Moral Autonomy & Agency** का मतलब है अपने शरीर, इच्छाओं, सहमति और वादों पर खुद का नैतिक अधिकार। प्रेम या शादी में इसका तकाज़ा है कि दोनों साथी एक-दूसरे को संपत्ति नहीं, बल्कि स्वतंत्र व्यक्ति मानें।',
           contrastTerm: 'Paternalistic Possession / Coerced Compliance',
           sourceAnchor: 'Raja Halwani (2010), Ch. 3 (pp. 60–88)',
         },
@@ -545,6 +575,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Unconditional friendliness or loving-kindness.',
           technicalMeaning:
             'The first of the four *Brahmavihāras*: non-possessive goodwill desiring the true wellbeing and peace of one’s spouse and all beings without clinging attachment (*taṇhā*).',
+          simpleMeaningHi:
+            '**Mettā** (चार *Brahmavihāras* में से पहला) बिना किसी कब्ज़े या चिपकन (*taṇhā*) वाली सच्ची मैत्री और शुभकामना है, जो अपने जीवनसाथी और सब जीवों की शांति व भलाई चाहती है।',
           contrastTerm: 'Possessive Craving (Taṇhā) / Jealousy',
           sourceAnchor: 'Ven. K. Sri Dhammananda (2013)',
         },
@@ -554,6 +586,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The Buddha’s discourse to the young householder Sigāla.',
           technicalMeaning:
             'The ethical code of **five mutual duties** between husband and wife (respect, non-contempt, fidelity, shared domestic authority/stewardship, hospitality, and diligent care) grounding lay domestic harmony.',
+          simpleMeaningHi:
+            '**Sigālovāda Sutta Reciprocity** बुद्ध द्वारा गृहस्थ Sigāla को बताए गए पति-पत्नी के **पांच आपसी कर्तव्य** हैं (सम्मान, अनादर न करना, वफादारी, घर की साझा ज़िम्मेदारी और देखभाल), जो एकतरफा पितृसत्ता के उलट बराबरी की गृहस्थी बनाते हैं।',
           contrastTerm: 'Unilateral Patriarchal Subjugation',
           sourceAnchor: 'Ven. K. Sri Dhammananda (2013)',
         },
@@ -563,6 +597,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A constraint arising from the structure of one’s own loving will.',
           technicalMeaning:
             'Harry Frankfurt’s concept explaining how wholehearted caring binds a lover so that abandoning the beloved’s good is *volitionally unthinkable*—not through external coercion, but through self-constituting devotion.',
+          simpleMeaningHi:
+            'Harry Frankfurt की **Volitional Necessity** वह अंदरूनी बंधन है जो पूरे दिल से किसी की परवाह करने से खुद हमारे भीतर पैदा होता है—जहां प्रेमी का अहित करना बाहरी कानून के डर से नहीं, बल्कि अपनी ही इच्छा की बनावट के कारण असंभव लगता है।',
           contrastTerm: 'External Legal Coercion / Fickle Impulse',
           sourceAnchor: 'Harry G. Frankfurt (2004), The Reasons of Love (Suggested Reading)',
         },
@@ -678,6 +714,8 @@ const suite: CourseStudySuite = {
             'Does Beauvoir reject romantic devotion and erotic surrender altogether as incompatible with female liberation?',
           counterReply:
             'No: Beauvoir explicitly defends **authentic love**—including mutual erotic generosity—once women possess genuine economic and existential freedom so that love is freely given rather than desperate self-erasure.',
+          simpleSummaryHi:
+            'Beauvoir दिखाती हैं कि पितृसत्तात्मक समाज में पुरुषों को बाहरी दुनिया में transcendence के मौके मिलते हैं जबकि महिलाओं को immanence (घर-सीमितता) में बांध दिया जाता है। इसलिए “the woman in love” अपनी आज़ादी छोड़कर किसी साधारण पुरुष को भगवान बना लेती है (**bad faith**), और जब वह इंसान भगवान जैसा साबित नहीं होता तो रिश्ते में चिपचिपाहट, गुस्सा और मोहभंग पैदा होता है। इस सवाल पर कि क्या Beauvoir रोमांटिक प्यार को पूरी तरह खारिज करती हैं, जवाब है नहीं—वे बराबरी और आर्थिक-अस्तित्वगत आज़ादी के बाद दो स्वतंत्र व्यक्तियों के बीच **authentic love** का पूरा समर्थन करती हैं।',
         },
         {
           id: 'u4_a2',
@@ -697,6 +735,8 @@ const suite: CourseStudySuite = {
             'Can lovers speak meaningfully of “we” and shared life goals if they reject joint identity?',
           counterReply:
             'Merino distinguishes **ontological fusion** (erasing separate selves) from **cooperative agency** (two distinct autonomous partners freely coordinating shared plans, values, and mutual care).',
+          simpleSummaryHi:
+            'Merino, Aristophanes और Robert Nozick के **“We” joint-identity (merger) model** पर दोहरा हमला करती हैं। पहला, जब दो लोग एक ही “We” में घुल जाते हैं तो निजी सीमाएं धुंधली होती हैं और अक्सर कम ताकतवर साथी की autonomy दब जाती है; दूसरा, सच्चे त्याग और परवाह के लिए ज़रूरी है कि सामने कोई *दूसरा अलग व्यक्ति* हो—एक ही “We” के भीतर किया गया त्याग बस खुद के भीतर बंटवारा रह जाता है। जब पूछा जाता है कि क्या प्रेमी “हम” कहकर साझा लक्ष्य नहीं रख सकते, तो Merino **ontological fusion** (अस्तित्व मिला देना) को **cooperative agency** (दो अलग आज़ाद साथियों का सहयोग) से अलग करती हैं।',
         },
       ],
       technicalLexicon: [
@@ -707,6 +747,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-deceptive flight from one’s own freedom.',
           technicalMeaning:
             'The woman in love’s attempt under patriarchy to escape the burden of forging her own transcendence by surrendering agency to a mortal partner idolized as a god—inevitably breeding resentment and disillusionment.',
+          simpleMeaningHi:
+            'Beauvoir के अनुसार प्यार में **Bad Faith (*Mauvaise Foi*)** तब होता है जब पितृसत्ता में फंसी महिला अपनी आज़ादी गढ़ने की ज़िम्मेदारी से भागकर किसी नश्वर पुरुष को भगवान बना लेती है—जिसका अंत गुस्से और मोहभंग में होता है।',
           contrastTerm: 'Authentic Reciprocal Love Between Free Subjects',
           sourceAnchor: 'Simone de Beauvoir (1949), The Second Sex, Pt. VI Ch. 2',
         },
@@ -716,6 +758,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Two lovers fusing into a single composite entity “We”.',
           technicalMeaning:
             'The view—criticized by Noël Merino (`2004`)—that romantic love unifies two selves into one pooled identity and autonomy, which paradoxically threatens individual freedom and undermines genuine altruism.',
+          simpleMeaningHi:
+            '**Joint Identity (“We” Merger)** वह विचार है (जिसकी Noël Merino आलोचना करती हैं) कि प्रेमी मिलकर एक ही “We” बन जाते हैं। Merino के अनुसार यह एक तरफ व्यक्तिगत आज़ादी को खतरे में डालता है और दूसरी तरफ सच्चे त्याग को बेमतलब बना देता है।',
           contrastTerm: 'Cooperative Partnership of Distinct Autonomous Selves',
           sourceAnchor: 'Noël Merino (2004), JSP 35(1): 123–132',
         },
@@ -725,6 +769,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Institutional presumption that exclusive pair-bonding is the sole legitimate form of love and care.',
           technicalMeaning:
             'The socio-political regime privileging exclusive monogamous couples while privatizing unpaid emotional and domestic care labor onto women—interrogated by European non-monogamous bonding.',
+          simpleMeaningHi:
+            '**Mononormativity & Care Economy** वह सामाजिक व्यवस्था है जो सिर्फ एकनिष्ठ जोड़े (monogamous couple) को ही वैध मानती है और घर व भावनाओं की बिना पैसे वाली देखभाल का बोझ चुपचाप महिलाओं पर डाल देती है।',
           contrastTerm: 'Egalitarian / Collective Non-Monogamous Care',
           sourceAnchor: 'Adriana García-Andrade (2018), Ch. 7',
         },
@@ -734,6 +780,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Idealized romance packaged through consumer markets and leisure rituals.',
           technicalMeaning:
             'Eva Illouz’s analysis of how modern capitalism sells “romantic utopia” via purchasable goods, travel, and media imagery while structuring intimate choices along market and class lines.',
+          simpleMeaningHi:
+            'Eva Illouz का **Commodified Romantic Utopia** बताता है कि आधुनिक पूंजीवाद कैसे तोहफों, घूमने-फिरने और मीडिया की तस्वीरों के ज़रिए रोमांस को एक बिकने वाले पैकेज में बदल देता है और निजी पसंद को वर्ग (class) व बाज़ार से जोड़ता है।',
           contrastTerm: 'Decommodified Solidarity and Care',
           sourceAnchor: 'Eva Illouz (1997), Consuming the Romantic Utopia (Suggested Reading)',
         },
@@ -752,17 +800,26 @@ const suite: CourseStudySuite = {
         topic: 'Love as Disciplined Art vs. Being Loved (Fromm 2013, Ch. 1)',
         sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
         stem: 'According to **Erich Fromm (`2013, Ch. 1`)**, what is the primary mistake modern individuals make when they think about love?',
+        stemHi: '**Erich Fromm (`2013, Ch. 1`)** के अनुसार, आधुनिक इंसान प्यार के बारे में सोचते वक्त सबसे बड़ी गलती क्या करते हैं?',
         options: [
           'They view love primarily as the problem of *how to be loved* (making oneself attractive on a personality market) rather than *how to love* as a disciplined faculty.',
           'They treat love too seriously as a demanding craft requiring theory and long practice rather than trusting spontaneous emotion.',
           'They value objective knowledge of the beloved far more highly than sexual attraction or emotional warmth.',
           'They insist that loving one’s neighbor and loving a romantic partner belong to entirely unrelated human capacities.',
         ],
+        optionsHi: [
+          'वे प्यार को *कैसे प्यार किया जाए* (एक अनुशासित क्षमता) के बजाय *कैसे प्यार पाया जाए* (personality market में खुद को आकर्षक बनाने) की समस्या समझ लेते हैं।',
+          'वे प्यार को सहज भावना पर भरोसा करने के बजाय सिद्धांत और लंबे अभ्यास वाली बहुत कठिन कला मान लेते हैं।',
+          'वे प्रेमी के objective knowledge को शारीरिक आकर्षण या भावनात्मक गर्माहट से कहीं ज़्यादा महत्व देते हैं।',
+          'वे ज़ोर देते हैं कि पड़ोसी से प्यार और रोमांटिक साथी से प्यार का आपस में कोई संबंध नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Chapter 1 of *The Art of Loving*, Fromm identifies three errors: (1) confusing *how to love* with *how to be loved*, (2) assuming love is finding the right *object* rather than developing a *faculty*, and (3) mistaking the initial excitement of “falling in love” for permanent “standing in love.”',
         teachingTakeaway:
           'For **Fromm (`Ch. 1`)**, love is an active character **faculty/art** (*how to love*), not passive market attractiveness (*how to be loved*).',
+        explanationHi:
+          'सही विकल्प (A) है। Fromm *The Art of Loving* (Ch. 1) में बताते हैं कि लोग तीन बड़ी गलतियां करते हैं: प्यार करने की कला के बजाय “प्यार पाने” के पीछे भागना, इसे सही *object* ढूंढने का खेल समझना, और शुरुआती “falling in love” को स्थायी प्यार मान लेना।',
         distractorAnalysis: {
           1: {
             trapName: 'Exact Inversion of Fromm’s Thesis',
@@ -789,17 +846,26 @@ const suite: CourseStudySuite = {
         topic: 'Fromm’s Four Elements of Love & Existential Separateness (Fromm 2013, Ch. 1)',
         sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
         stem: 'Consider the following statements regarding **Erich Fromm’s (`2013, Ch. 1`)** analysis of love and existential separateness:\n**I.** Masochistic submission and sadistic domination are both **symbiotic pseudo-solutions** to separateness that destroy individual integrity.\n**II.** The Latin root of **respect (*respicere*)** means feeling fearful deference toward a partner’s superior status.\n**III.** Mature love resolves human separateness by achieving union while keeping two selves intact (*“two become one and yet remain two”*).\n\nWhich of the statements given above is/are **correct**?',
+        stemHi: '**Erich Fromm (`2013, Ch. 1`)** के प्यार और existential separateness के विश्लेषण पर इन कथनों को जांचें:\n**I.** Masochistic submission और sadistic domination दोनों अकेलेपन के **symbiotic नकली हल** हैं जो व्यक्तिगत अखंडता (integrity) को नष्ट करते हैं।\n**II.** **Respect (*respicere*)** के लैटिन मूल का अर्थ अपने साथी के ऊंचे दर्जे के प्रति डर भरा झुकाव है।\n**III.** Mature love दो अलग व्यक्तियों को कायम रखते हुए जुड़ाव पाकर इंसानी अकेलेपन को सुलझाता है (*“दो एक बन जाते हैं और फिर भी दो बने रहते हैं”*)।\nकौन-से कथन **सही** हैं?',
         options: [
           'I only',
           'I and III only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I सही है',
+          'सिर्फ I और III सही हैं',
+          'सिर्फ II और III सही हैं',
+          'I, II और III तीनों सही हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** and **III** accurately express Fromm (`Ch. 1`): both sadism and masochism are symbiotic unions lacking integrity, whereas mature love preserves individuality within union. Statement **II** is false: *respicere* means “to look at” and perceive the beloved as they authentically are, *not* fearful awe or submission.',
         teachingTakeaway:
           '**Fromm’s *respicere*** = clear-sighted care for the other’s independent unfolding, **never** fearful deference.',
+        explanationHi:
+          'सही विकल्प (B) है। कथन I और III Fromm के विचारों को बिल्कुल ठीक रखते हैं। कथन II गलत है क्योंकि *respicere* का मतलब डर नहीं, बल्कि दूसरे को साफ निगाह से देखना और उसकी आज़ाद बढ़त को चाहना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recall Omission',
@@ -826,17 +892,26 @@ const suite: CourseStudySuite = {
         topic: 'Love as Fragile Possibility vs. Sentimentality (O’Dwyer 2009, Chs. 1–2)',
         sourceAnchor: 'Kevin O’Dwyer (2009), The Possibility of Love, Chs. 1–2',
         stem: '**Assertion [A]:** According to **Kevin O’Dwyer (`2009, Chs. 1–2`)**, authentic love must be defended simultaneously against **cynical skepticism** and **romantic sentimentality**.\n**Reason [R]:** Cynicism denies that humans can transcend narcissistic self-interest, whereas sentimentality reduces love to effortless feeling that evades the real vulnerability required to encounter an autonomous other.\n\nChoose the **correct** option:',
+        stemHi: '**Assertion [A]:** **Kevin O’Dwyer (`2009, Chs. 1–2`)** के अनुसार, सच्चे प्यार को एक साथ **cynical skepticism** और **romantic sentimentality** दोनों से बचाना ज़रूरी है।\n**Reason [R]:** Cynicism मानता है कि इंसान स्वार्थ से ऊपर उठ ही नहीं सकता, जबकि sentimentality प्यार को बिना मेहनत की आसान भावना बना देती है जो एक आज़ाद इंसान के सामने खुलने के असली जोखिम से भागती है।\n**सही** विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही वजह नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सही वजह है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In Chapters 1–2 of *The Possibility of Love*, O’Dwyer treats love as a real yet fragile existential achievement threatened from two sides: *cynical reductionism* (treating all affection as covert egoism) and *shallow sentimentality* (evading effort, conflict, and real alterity). `[R]` directly explains `[A]`.',
         teachingTakeaway:
           '**O’Dwyer (`2009`)** charts a middle path for love’s **possibility**: neither **cynical impossibility** nor **effortless sentimentality**.',
+        explanationHi:
+          'सही विकल्प (C) है। O’Dwyer (2009) प्यार को एक असली पर नाज़ुक उपलब्धि मानते हैं जिसे दो तरफ से खतरा है: cynics इसे असंभव स्वार्थ कहते हैं और sentimentalists इसे बिना कमज़ोरी व जोखिम वाला सस्ता एहसास बना देते हैं। इसलिए [R], [A] की सीधी व्याख्या है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Disconnect Trap',
@@ -863,17 +938,26 @@ const suite: CourseStudySuite = {
         topic: 'Autonomous Subjecthood & Buber’s I–Thou Encounter (Buber 1923/1970; Unit 1 Topic 4)',
         sourceAnchor: 'Martin Buber (1923/1970), I and Thou; Fromm (2013), Ch. 1; O’Dwyer (2009), Chs. 1–2',
         stem: 'How does **Martin Buber’s (`1923/1970`)** distinction in *I and Thou* illuminate Unit 1’s theme **“Other in love as an autonomous subject”** alongside **Fromm** and **O’Dwyer**?',
+        stemHi: '**Martin Buber (`1923/1970`)** का *I and Thou* में किया गया फर्क, **Fromm** और **O’Dwyer** के साथ Unit 1 के विषय **“Other in love as an autonomous subject”** को कैसे स्पष्ट करता है?',
         options: [
           'It argues that authentic love permanently eliminates the *I* so that only a single undifferentiated cosmic consciousness survives.',
           'It proves that treating a romantic partner as an object of empirical measurement (*I–It*) is superior to emotional vulnerability.',
           'It holds that genuine love belongs strictly to solitary contemplation and disappears whenever two persons speak directly.',
           'It distinguishes possessive, utilitarian relating (*I–It*) from mutual whole-being encounter (*I–Thou*), where the beloved is addressed as an irreducible free subject rather than used as a thing.',
         ],
+        optionsHi: [
+          'यह कहता है कि सच्चा प्यार *I* को हमेशा के लिए मिटा देता है ताकि केवल एक अविभाजित ब्रह्मांडीय चेतना बचे।',
+          'यह साबित करता है कि रोमांटिक साथी को मापने लायक वस्तु (*I–It*) मानना भावनात्मक कमज़ोरी से बेहतर है।',
+          'यह मानता है कि सच्चा प्यार सिर्फ अकेले चिंतन में रहता है और दो लोगों के सीधे बोलने पर गायब हो जाता है।',
+          'यह कब्ज़े वाले और उपयोगितावादी रिश्ते (*I–It*) को पूरे अस्तित्व की आपसी भेंट (*I–Thou*) से अलग करता है, जहां प्रेमी को चीज़ की तरह इस्तेमाल नहीं बल्कि एक आज़ाद व्यक्ति के रूप में संबोधित किया जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'For Buber, ***I–It* (*Ich–Es*)** treats others as classified objects or instruments, whereas ***I–Thou* (*Ich–Du*)** meets the other in present mutuality without reducing their autonomy—harmonizing deeply with Fromm’s *respicere* and O’Dwyer’s anti-narcissism.',
         teachingTakeaway:
           '**Buber’s *I–Thou*** safeguards the beloved as an **autonomous subject**, resisting both **instrumental objectification (*I–It*)** and **ego-erasing fusion**.',
+        explanationHi:
+          'सही विकल्प (D) है। Buber का ***I–It*** दूसरे को एक वस्तु या साधन बना देता है, जबकि ***I–Thou*** दूसरे की स्वतंत्र शख्सियत का पूरा सम्मान करता है—जो Fromm के *respicere* और O’Dwyer के autonomous other से पूरी तरह मेल खाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mystical Absorption Confusion',
@@ -900,17 +984,26 @@ const suite: CourseStudySuite = {
         topic: 'Diagnostic Structure of Fromm’s Productive vs. Symbiotic Love (Fromm 2013, Ch. 1)',
         sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
         stem: 'Let `U(x, y)` mean *x overcomes separateness with y*, `I(x)` mean *x preserves individual integrity/freedom*, and `R(x, y)` mean *x perceives y through respicere (respect)*. Which formal condition captures **Fromm’s (`2013, Ch. 1`)** necessary demarcation between **mature love** and **symbiotic union**?',
+        stemHi: 'मान लीजिए `U(x, y)` का मतलब है *x और y अकेलेपन से उबरकर जुड़ते हैं*, `I(x)` का मतलब है *x अपनी व्यक्तिगत आज़ादी/अखंडता बचाए रखता है*, और `R(x, y)` का मतलब है *x, y को respicere (respect) से देखता है*। कौन-सी औपचारिक शर्त **Fromm (`2013, Ch. 1`)** के **mature love** और **symbiotic union** के बीच के फर्क को सही दिखाती है?',
         options: [
           'MatureLove(x, y) → (U(x, y) ∧ I(x) ∧ I(y) ∧ R(x, y)); whereas SymbioticUnion(x, y) → (U(x, y) ∧ ¬(I(x) ∧ I(y)))',
           'MatureLove(x, y) → (U(x, y) ∧ ¬I(x) ∧ ¬I(y)); whereas SymbioticUnion(x, y) → (I(x) ∧ I(y))',
           'MatureLove(x, y) ↔ ¬U(x, y); whereas SymbioticUnion(x, y) → R(x, y)',
           'MatureLove(x, y) → (R(x, y) ∧ ¬U(x, y)); whereas SymbioticUnion(x, y) → (I(x) ∧ R(x, y))',
         ],
+        optionsHi: [
+          '`MatureLove(x, y) → (U(x, y) ∧ I(x) ∧ I(y) ∧ R(x, y))` (जुड़ाव के साथ दोनों की आज़ादी व respect); जबकि `SymbioticUnion(x, y) → (U(x, y) ∧ ¬(I(x) ∧ I(y)))` (जुड़ाव तो है पर दोनों की आज़ादी नहीं बचती)',
+          '`MatureLove(x, y) → (U(x, y) ∧ ¬I(x) ∧ ¬I(y))` (आज़ादी खत्म); जबकि `SymbioticUnion(x, y) → (I(x) ∧ I(y))` (दोनों की आज़ादी बचती है)',
+          '`MatureLove(x, y) ↔ ¬U(x, y)` (कोई जुड़ाव नहीं); जबकि `SymbioticUnion(x, y) → R(x, y)` (respect रहता है)',
+          '`MatureLove(x, y) → (R(x, y) ∧ ¬U(x, y))` (बिना जुड़ाव का respect); जबकि `SymbioticUnion(x, y) → (I(x) ∧ R(x, y))` (आज़ादी और respect दोनों)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A captures Fromm’s paradox cleanly: both mature love and symbiosis seek union `U(x, y)` to overcome separateness, but **mature love** preserves both partners’ integrity `I(x) ∧ I(y)` and respect `R(x, y)`, whereas **symbiotic union** (sadistic or masochistic) violates at least one partner’s integrity `¬(I(x) ∧ I(y))`.',
         teachingTakeaway:
           '**Union without Integrity** = **Symbiosis**; **Union with Integrity + *Respicere*** = **Mature Love**.',
+        explanationHi:
+          'सही विकल्प (A) है। Fromm के अनुसार जुड़ाव `U(x, y)` तो mature love और symbiosis दोनों में होता है, लेकिन असली फर्क यह है कि **mature love** में दोनों की अखंडता `I(x) ∧ I(y)` और respect `R(x, y)` सलामत रहते हैं, जबकि **symbiotic union** में आज़ादी कुचल दी जाती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Swapped Integrity Predicate',
@@ -939,17 +1032,26 @@ const suite: CourseStudySuite = {
         topic: 'Platonic Erōs as Intermediate Daimōn (Geier 2002, Ch. 1)',
         sourceAnchor: 'Alfred Geier (2002), Plato’s Erotic Thought: The Tree of the Unknown, Ch. 1',
         stem: 'In **Alfred Geier’s (`2002, Ch. 1`)** reading of Plato’s *Symposium*, why does Socrates reject **Agathon’s** claim that *Erōs* is a supremely beautiful, self-sufficient god?',
+        stemHi: 'प्लेटो के *Symposium* पर **Alfred Geier (`2002, Ch. 1`)** के पाठ में, सुकरात **Agathon** के इस दावे को क्यों खारिज करते हैं कि *Erōs* एक परम सुंदर और आत्मनिर्भर देवता है?',
         options: [
           'Because Socrates regards *erōs* as a purely animal biological drive beneath divine concern.',
           'Because desire (*erōs*) implies *lacking* what one seeks to attain or preserve; born of *Penia* (Lack) and *Poros* (Resourcefulness), *erōs* is an intermediate *daimōn*, not a perfected god.',
           'Because Socrates accepts Aristophanes’ view that *erōs* is merely the punishment inflicted by Zeus on split four-legged beings.',
           'Because true beauty is an illusion fabricated by poets and cannot be loved by wise souls.',
         ],
+        optionsHi: [
+          'क्योंकि सुकरात *erōs* को केवल एक पशु-स्तरीय जैविक आवेग मानते हैं जो दैवीय स्तर से नीचे है।',
+          'क्योंकि इच्छा (*erōs*) का मतलब है किसी चीज़ की *कमी* महसूस करना या उसे बचाए रखने की चाह; *Penia* (कमी) और *Poros* (चतुराई) की संतान होने से *erōs* एक पूर्ण देवता नहीं बल्कि मध्यस्थ *daimōn* है।',
+          'क्योंकि सुकरात Aristophanes की यह बात मान लेते हैं कि *erōs* सिर्फ Zeus द्वारा चार पैरों वाले जीवों को काटने की सज़ा है।',
+          'क्योंकि सच्ची सुंदरता कवियों का रचा भ्रम है और बुद्धिमान आत्माएं उससे प्रेम नहीं कर सकतीं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Socrates (guided by Diotima) refutes Agathon by showing that *erōs* desires beauty and goodness precisely because it *lacks* guaranteed possession of them. Born of *Penia* and *Poros*, *Erōs* is a mediating *daimōn* connecting mortal longing with divine wisdom.',
         teachingTakeaway:
           'Remember the triad in **Geier (`2002, Ch. 1`)**: ***Penia* (Lack) + *Poros* (Resourcefulness) → *Daimōn*** (*not* a self-sufficient god).',
+        explanationHi:
+          'सही विकल्प (B) है। Diotima की शिक्षा के ज़रिए सुकरात Agathon को गलत साबित करते हैं: जो पहले से पूर्ण है वह किसी चीज़ की तड़प नहीं रखता। *Penia* और *Poros* से जन्मा *Erōs* एक बीच का **daimōn** है जो इंसान को सुंदरता और ज्ञान की ओर बढ़ाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Reductionist Appetite Error',
@@ -976,17 +1078,26 @@ const suite: CourseStudySuite = {
         topic: 'Psychological Visibility & Self-Esteem (Branden 2008, Chs. 2–3)',
         sourceAnchor: 'Nathaniel Branden (2008), The Psychology of Romantic Love, Chs. 2–3',
         stem: 'What does **Nathaniel Branden (`2008, Chs. 2–3`)** mean by **“psychological visibility”** in romantic love?',
+        stemHi: '**Nathaniel Branden (`2008, Chs. 2–3`)** romantic love में **“psychological visibility”** से क्या मतलब रखते हैं?',
         options: [
           'Ensuring both partners maintain total transparency by surrendering all personal privacy and independent opinions.',
           'Projecting an idealized heroic fantasy onto a stranger regardless of their actual character traits.',
           'Experiencing one’s own core values, character, and sense of life reflected objectively and affirmatively through the understanding of a respected autonomous partner.',
           'Prioritizing physical attractiveness over emotional or intellectual compatibility in choosing a spouse.',
         ],
+        optionsHi: [
+          'दोनों साथियों द्वारा अपनी सारी निजी आज़ादी और अलग राय छोड़कर पूरी तरह पारदर्शी बन जाना।',
+          'किसी अजनबी के असली चरित्र को देखे बिना उस पर एक काल्पनिक हीरो की छवि थोप देना।',
+          'किसी सम्मानित और आज़ाद साथी की समझ के ज़रिए अपने खुद के मूल्यों, चरित्र और जीवन-दृष्टि को सही और सकारात्मक रूप से झलकते हुए महसूस करना।',
+          'जीवनसाथी चुनते समय भावनात्मक या बौद्धिक तालमेल से ऊपर सिर्फ शारीरिक आकर्षण को रखना।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Branden explains that because consciousness cannot see itself directly from outside, encountering another mind that perceives, understands, and values our deepest traits gives us **psychological visibility**—turning romantic love into a profound celebration of mutual self-esteem.',
         teachingTakeaway:
           '**Psychological visibility (`Branden`)** = seeing your real inner self affirmed by an **independent, respected consciousness** (*mirroring authenticity, not fantasy*).',
+        explanationHi:
+          'सही विकल्प (C) है। Branden कहते हैं कि हमारी चेतना खुद को बाहर से नहीं देख सकती—इसलिए जब कोई स्वतंत्र और सम्मानित साथी हमारे असली चरित्र को समझकर उसकी कद्र करता है, तो हमें **psychological visibility** मिलती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Boundary-Erasure Trap',
@@ -1013,17 +1124,26 @@ const suite: CourseStudySuite = {
         topic: 'Self-Esteem vs. Neurotic Dependency (Branden 2008, Chs. 2–3)',
         sourceAnchor: 'Nathaniel Branden (2008), The Psychology of Romantic Love, Chs. 2–3',
         stem: '**Assertion [A]:** According to **Branden (`2008, Chs. 2–3`)**, sustainable romantic love presupposes **healthy self-esteem** rather than self-abnegation.\n**Reason [R]:** A person who doubts their own worthiness cannot trust a partner’s genuine affection and tends to use the relationship as a desperate remedy for inner emptiness rather than a value-response.\n\nChoose the **correct** option:',
+        stemHi: '**Assertion [A]:** **Branden (`2008, Chs. 2–3`)** के अनुसार, टिकाऊ romantic love के लिए खुद को मिटाने के बजाय **स्वस्थ self-esteem** पहली शर्त है।\n**Reason [R]:** जिस व्यक्ति को अपनी खुद की कीमत पर शक होता है, वह साथी के सच्चे प्यार पर भरोसा नहीं कर पाता और रिश्ते को value-response के बजाय अपने अंदरूनी खालीपन की दवा बना लेता है।\n**सही** विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is false, but [R] is true.',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही वजह नहीं है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सही वजह है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Branden argues that romantic love is a **value-response** between confident persons: someone lacking self-esteem feels undeserving of love and substitutes clinging dependency for mutual admiration. `[R]` directly explains why `[A]` holds.',
         teachingTakeaway:
           'In **Branden (`2008`)**, **self-esteem** is not selfish arrogance; it is the indispensable soil for **authentic value-response**.',
+        explanationHi:
+          'सही विकल्प (D) है। Branden के लिए self-esteem घमंड नहीं बल्कि सच्चे **value-response** की ज़मीन है। आत्म-सम्मान की कमी वाले लोग खुद को प्यार के काबिल नहीं मानते और रिश्ते में चिपकन पैदा कर लेते हैं—इसलिए [R] सीधे [A] की वजह बताता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Causal Bridge Trap',
@@ -1050,17 +1170,26 @@ const suite: CourseStudySuite = {
         topic: 'Cognitive Emotions & Volitional Care (Nussbaum 2001; Frankfurt 2004)',
         sourceAnchor: 'Martha C. Nussbaum (2001); Harry G. Frankfurt (2004) — Unit 2 Suggested Readings',
         stem: 'Evaluate the following statements comparing Suggested Readings **Martha Nussbaum (`2001`)** and **Harry Frankfurt (`2004`)** on romantic love:\n**I.** **Nussbaum (`2001`)** holds that emotions such as love are intelligent **value-judgments** registering things vital to our flourishing (**eudaimonism**) beyond our complete control.\n**II.** **Frankfurt (`2004`)** argues that love is a **disinterested volitional caring** that *creates* reasons for the lover rather than merely tracking an objective checklist of merits.\n**III.** Both Nussbaum and Frankfurt agree that Plato’s **Ladder of Love** completely succeeds without ever risking detachment from fragile mortal individuals.\n\nWhich statement(s) is/are **correct**?',
+        stemHi: 'Suggested Readings **Martha Nussbaum (`2001`)** और **Harry Frankfurt (`2004`)** की तुलना करने वाले इन कथनों को जांचें:\n**I.** **Nussbaum (`2001`)** मानती हैं कि प्यार जैसी भावनाएं समझदारी भरे **मूल्य-निर्णय (value-judgments)** हैं जो हमारी भलाई (**eudaimonism**) के लिए ज़रूरी उन चीज़ों को दर्ज करती हैं जो हमारे पूरे नियंत्रण में नहीं।\n**II.** **Frankfurt (`2004`)** का तर्क है कि प्यार एक **निःस्वार्थ volitional caring** है जो सिर्फ गुणों की सूची गिनने के बजाय प्रेमी के लिए खुद नए कारण *पैदा* करता है।\n**III.** Nussbaum और Frankfurt दोनों सहमत हैं कि प्लेटो की **Ladder of Love** बिना किसी खतरे के पूरी तरह सफल रहती है और कभी नश्वर व्यक्तियों से दूरी नहीं बनाती।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I और II सही हैं',
+          'सिर्फ II और III सही हैं',
+          'सिर्फ I सही है',
+          'I, II और III तीनों सही हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**I** correctly summarizes Nussbaum’s cognitive-eudaimonistic theory in *Upheavals of Thought*; **II** correctly summarizes Frankfurt’s volitional account in *The Reasons of Love*. **III** is false: Nussbaum specifically critiques Plato’s ascent in the *Symposium* for fleeing mortal bodily particularity and tragic vulnerability.',
         teachingTakeaway:
           '**Nussbaum (`2001`)** = *cognitive judgment + mortal vulnerability*; **Frankfurt (`2004`)** = *disinterested volitional caring creating reasons*.',
+        explanationHi:
+          'सही विकल्प (A) है। कथन I Nussbaum की *Upheavals of Thought* और कथन II Frankfurt की *The Reasons of Love* को बिल्कुल सही रखते हैं। कथन III गलत है क्योंकि Nussbaum खास तौर पर प्लेटो की सीढ़ी की आलोचना करती हैं कि यह हमें असल नाज़ुक इंसानों से दूर कर सकती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Platonic Uncritical Acceptance Trap',
@@ -1087,17 +1216,26 @@ const suite: CourseStudySuite = {
         topic: 'Geier vs. Branden on the Object & Direction of Romantic Love',
         sourceAnchor: 'Alfred Geier (2002), Ch. 1; Nathaniel Branden (2008), Chs. 2–3',
         stem: 'Which contrast most accurately captures the fundamental philosophical divergence between **Geier’s Plato (`2002, Ch. 1`)** and **Branden (`2008, Chs. 2–3`)** on the ultimate aim of romantic love?',
+        stemHi: 'Romantic love के अंतिम लक्ष्य को लेकर **Geier के Plato (`2002, Ch. 1`)** और **Branden (`2008, Chs. 2–3`)** के बीच बुनियादी दार्शनिक फर्क कौन-सा विकल्प सही बताता है?',
         options: [
           'Plato views romantic love as strictly hostile to reason, whereas Branden defines love as a cold calculation devoid of sexual desire.',
           'Plato directs *erōs* upward as a restless longing through earthly beauty toward transcendent Beauty Itself (*auto to kalon*) and the unknown, whereas Branden anchors romantic love squarely in an embodied earthly partner’s concrete character and sexual-spiritual visibility.',
           'Plato defends marriage as a secular Buddhist contract, whereas Branden endorses the Nozickian “We” fusion model.',
           'Plato equates love with passive *I–It* observation, whereas Branden calls love an impossible illusion.',
         ],
+        optionsHi: [
+          'प्लेटो romantic love को तर्क का कट्टर दुश्मन मानते हैं, जबकि Branden प्यार को यौन इच्छा से रहित ठंडा हिसाब मानते हैं।',
+          'प्लेटो *erōs* को सांसारिक सुंदरता से ऊपर उठाकर परम सुंदरता (*auto to kalon*) और अज्ञात की ओर ले जाते हैं, जबकि Branden romantic love को सीधे एक जीते-जागते सांसारिक साथी के ठोस चरित्र और शारीरिक-आत्मिक visibility में टिकाते हैं।',
+          'प्लेटो शादी का बचाव एक धर्मनिरपेक्ष बौद्ध अनुबंध के रूप में करते हैं, जबकि Branden Nozick के “We” fusion मॉडल का समर्थन करते हैं।',
+          'प्लेटो प्यार को निष्क्रिय *I–It* अवलोकन मानते हैं, जबकि Branden इसे एक असंभव भ्रम कहते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Option B states the exact Unit 2 structural contrast: Geier’s Plato treats earthly attraction as an upward daemonic doorway toward transcendent Beauty and philosophical mystery, whereas Branden rejects mind–body hierarchy and anchors romance in concrete earthly individuality and embodied passion.',
         teachingTakeaway:
           '**Plato/Geier** = *vertical ascent* toward **Beauty Itself & mystery**; **Branden** = *horizontal embodied encounter* with a **concrete individual**.',
+        explanationHi:
+          'सही विकल्प (B) है। Unit 2 का असली फर्क यही है: Geier का Plato ऊपर की ओर जाने वाली (vertical) यात्रा दिखाता है जो परम सुंदरता और रहस्य तक जाती है, जबकि Branden मन-शरीर के बंटवारे को नकारकर ज़मीन पर एक ठोस इंसान से गहरे मिलन (horizontal encounter) को केंद्र में रखते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Double Caricature Trap',
@@ -1126,17 +1264,26 @@ const suite: CourseStudySuite = {
         topic: 'Desire, Consent, Autonomy, and Personhood (Halwani 2010, Ch. 3)',
         sourceAnchor: 'Raja Halwani (2010), Philosophy of Love, Sex, and Marriage, Ch. 3 (pp. 60–88)',
         stem: 'In **Raja Halwani’s (`2010, Ch. 3, pp. 60–88`)** analysis of intimate relationships and marriage, why are **ongoing consent** and **respect for personhood/agency** morally indispensable even inside committed love?',
+        stemHi: '**Raja Halwani (`2010, Ch. 3, pp. 60–88`)** के अंतरंग रिश्तों और शादी के विश्लेषण में, गहरे वादे के बाद भी **ongoing consent** और **personhood/agency का सम्मान** नैतिक रूप से क्यों ज़रूरी रहते हैं?',
         options: [
           'Because intense erotic desire automatically cancels moral responsibility once two partners live together.',
           'Because marriage legally transfers ownership of each spouse’s bodily autonomy to the state.',
           'Because romantic desire and past promises never extinguish a partner’s moral status as a self-directing agent; ethical intimacy requires voluntary, uncoerced ongoing agreement rather than possessive control.',
           'Because moral agency applies only to public political contracts and has no bearing on personal affection.',
         ],
+        optionsHi: [
+          'क्योंकि दो लोगों के साथ रहने लगते ही तीव्र यौन इच्छा अपने आप नैतिक ज़िम्मेदारी को रद्द कर देती है।',
+          'क्योंकि शादी कानूनन दोनों जीवनसाथियों के शरीर की आज़ादी राज्य को सौंप देती है।',
+          'क्योंकि रोमांटिक इच्छा या पुराने वादे कभी किसी साथी का स्वतंत्र व्यक्ति (self-directing agent) होने का दर्जा खत्म नहीं करते; नैतिक अंतरंगता के लिए कब्ज़े के बजाय लगातार स्वैच्छिक सहमति ज़रूरी है।',
+          'क्योंकि moral agency केवल सार्वजनिक राजनीतिक समझौतों पर लागू होती है, निजी स्नेह पर नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Halwani (`Ch. 3, pp. 60–88`) examines desire, consent, commitment, autonomy, personhood, and agency to show that valid commitment never erases personhood or ongoing consent. Ethical intimacy treats partners as self-governing moral agents, not instruments of desire.',
         teachingTakeaway:
           'In **Halwani (`Ch. 3`)**, **commitment** harmonizes with **autonomy and ongoing consent**—it never abolishes them.',
+        explanationHi:
+          'सही विकल्प (C) है। Halwani (`Ch. 3`) साफ दिखाते हैं कि शादी या commitment का मतलब दूसरे की आज़ादी या सहमति का अधिकार खत्म करना नहीं है। नैतिक रिश्ता हमेशा दोनों साथियों को स्वतंत्र moral agents मानकर चलता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Passion-Immunity Myth',
@@ -1163,17 +1310,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddhist Perspective on Marriage (Dhammananda 2013)',
         sourceAnchor: 'Ven. K. Sri Dhammananda (2013), “A Happy Married Life: A Buddhist Perspective”',
         stem: 'According to **Ven. K. Sri Dhammananda (`2013`)**, what is the **Buddhism’s core philosophical stance** on the nature of marriage and divorce?',
+        stemHi: '**Ven. K. Sri Dhammananda (`2013`)** के अनुसार, शादी और तलाक पर **बौद्ध धर्म का मुख्य दार्शनिक रुख** क्या है?',
         options: [
           'Marriage is a divinely instituted sacrament witnessed by monks, making divorce morally impossible under all circumstances.',
           'Marriage is spiritually inferior to lay celibacy to such a degree that Buddhist scriptures forbid lay domestic duties.',
           'Marriage exists solely for biological procreation, without any ethical concern for mutual kindness or friendship.',
           'Marriage is a secular, non-sacramental ethical partnership sustained by *mettā* and reciprocal *Sigālovāda Sutta* duties, wherein compassionate separation remains permissible if irreconcilable suffering persists.',
         ],
+        optionsHi: [
+          'शादी भिक्षुओं के सामने ईश्वर द्वारा बनाया गया संस्कार है, इसलिए किसी भी हाल में तलाक नैतिक रूप से असंभव है।',
+          'शादी ब्रह्मचर्य से इतनी नीची है कि बौद्ध ग्रंथ गृहस्थों के पारिवारिक कर्तव्यों को ही मना कर देते हैं।',
+          'शादी केवल संतान पैदा करने के लिए है और इसका आपसी मित्रता या दया से कोई मतलब नहीं।',
+          'शादी एक धर्मनिरपेक्ष, गैर-संस्कारात्मक नैतिक साझेदारी है जो *mettā* और *Sigālovāda Sutta* के आपसी कर्तव्यों पर टिकती है, और न सुलझने वाले दुख की स्थिति में शांतिपूर्ण अलगाव जायज़ है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Dhammananda (`2013`) stresses that Buddhism views marriage as a **worldly human institution** (not a divine sacrament), guided by *mettā*, shared moral virtues (*sīla, cāga, paññā*), and the *Sigālovāda Sutta*’s five reciprocal duties—while allowing humane divorce if harmony irreversibly fails.',
         teachingTakeaway:
           '**Buddhist Marriage (`Dhammananda`)** = **Non-sacramental ethical partnership** + ***Mettā*** + ***Sigālovāda* reciprocity** + **Humane exit option**.',
+        explanationHi:
+          'सही विकल्प (D) है। Dhammananda (2013) ज़ोर देकर कहते हैं कि बौद्ध धर्म शादी को कोई ईश्वरीय अटूट बंधन नहीं, बल्कि सांसारिक नैतिक साझेदारी मानता है—जहां *mettā* और आपसी कर्तव्य सबसे ऊपर हैं, और तालमेल पूरी तरह टूटने पर मानवीय अलगाव की गुंजाइश है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sacramental Projection Trap',
@@ -1200,17 +1356,26 @@ const suite: CourseStudySuite = {
         topic: 'Sigālovāda Sutta Reciprocal Duties & Mettā (Dhammananda 2013)',
         sourceAnchor: 'Ven. K. Sri Dhammananda (2013)',
         stem: 'Consider the following statements about **Dhammananda’s (`2013`)** exposition of Buddhist marital ethics:\n**I.** In the ***Sigālovāda Sutta***, a husband’s five duties include courtesy, non-contempt, faithfulness, sharing domestic authority, and giving thoughtful gifts.\n**II.** A wife’s reciprocal duties include orderly stewardship, hospitality to both families’ kin, faithfulness, careful protection of resources, and diligence.\n**III.** ***Mettā*** (loving-kindness) is identical to possessive craving (*taṇhā*) because deep love naturally demands anxious control over one’s spouse.\n\nWhich of the statements given above is/are **correct**?',
+        stemHi: 'बौद्ध वैवाहिक नैतिकता पर **Dhammananda (`2013`)** की व्याख्या के इन कथनों को परखें:\n**I.** ***Sigālovāda Sutta*** में पति के पांच कर्तव्यों में शिष्टाचार, अनादर न करना, वफादारी, घर की ज़िम्मेदारी साझा करना और प्रेम से उपहार देना शामिल हैं।\n**II.** पत्नी के आपसी कर्तव्यों में घर की सुव्यवस्था, दोनों परिवारों के रिश्तेदारों का आदर-सत्कार, वफादारी, संसाधनों की देखभाल और परिश्रम शामिल हैं।\n**III.** ***Mettā*** (मैत्री) बिल्कुल कब्ज़े वाली लालसा (*taṇhā*) जैसी ही है क्योंकि गहरा प्यार अपने आप जीवनसाथी पर चिंतित नियंत्रण की मांग करता है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I और II सही हैं',
+          'सिर्फ II और III सही हैं',
+          'सिर्फ I सही है',
+          'I, II और III तीनों सही हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I** and **II** accurately reproduce the five reciprocal husband–wife obligations from the *Sigālovāda Sutta* cited by Dhammananda (`2013`). Statement **III** is false: Buddhism sharply opposes ***mettā*** (non-possessive goodwill) to ***taṇhā*** (possessive craving/clinging).',
         teachingTakeaway:
           '***Mettā*** heals marriage by replacing **possessive craving (*taṇhā*)** with **non-clinging goodwill and reciprocal respect**.',
+        explanationHi:
+          'सही विकल्प (A) है। कथन I और II *Sigālovāda Sutta* के पांच-पांच आपसी कर्तव्यों को सही दोहराते हैं। कथन III गलत है क्योंकि बौद्ध धर्म ***mettā*** (निःस्वार्थ सद्भावना) को ***taṇhā*** (कब्ज़े वाली तृष्णा) का सीधा उल्टा मानता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Mettā–Taṇhā Conflation Trap',
@@ -1237,17 +1402,26 @@ const suite: CourseStudySuite = {
         topic: 'Autonomy, Promises, and Volitional Commitment (Halwani 2010, Ch. 3; Frankfurt 2004)',
         sourceAnchor: 'Raja Halwani (2010), Ch. 3 (pp. 60–88); Harry Frankfurt (2004)',
         stem: '**Assertion [A]:** Free marital **commitment** does not inherently contradict **moral autonomy**, provided partners preserve ongoing agency and non-coercive exit rights.\n**Reason [R]:** Autonomous persons can bind their future actions through voluntary promises and wholehearted caring (*Frankfurt’s volitional necessity*), whereas coerced permanence violates personhood.\n\nChoose the **correct** option:',
+        stemHi: '**Assertion [A]:** आज़ाद वैवाहिक **commitment**, **moral autonomy** का विरोध नहीं करता, बशर्ते दोनों साथी लगातार agency और बिना दबाव के बाहर निकलने का हक बचाए रखें।\n**Reason [R]:** स्वतंत्र व्यक्ति अपने स्वैच्छिक वादों और पूरे दिल की परवाह (*Frankfurt की volitional necessity*) से अपने भविष्य के काम खुद तय कर सकते हैं, जबकि थोपा हुआ स्थायी बंधन personhood का उल्लंघन है।\n**सही** विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही वजह नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सही वजह है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Bridging Halwani (`Ch. 3`) and Frankfurt (`2004`), autonomous agency is not whimsical rootlessness; agents exercise autonomy precisely by forming binding commitments and volitional devotion—so long as coercion and rights-waivers are excluded. `[R]` directly explains `[A]`.',
         teachingTakeaway:
           '**Autonomy ≠ anti-commitment**: free agents express agency *through* chosen promises and volitional caring, **not** forced permanence.',
+        explanationHi:
+          'सही विकल्प (B) है। Halwani (`Ch. 3`) और Frankfurt (`2004`) दोनों को जोड़कर देखें तो autonomy का मतलब आवारापन या वादों से भागना नहीं है—स्वतंत्र इंसान खुद चुनकर वादे निभाते हैं, बस उनमें जबरदस्ती नहीं होनी चाहिए। इसलिए [R] सीधे [A] को समझाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanation Hesitation Trap',
@@ -1274,17 +1448,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparative Necessary Conditions for Ethical Marriage (Halwani Ch. 3 & Dhammananda)',
         sourceAnchor: 'Halwani (2010), Ch. 3 (pp. 60–88); Dhammananda (2013)',
         stem: 'Let `M(a, b)` denote an **ethically valid marriage** between *a* and *b*, `C(a, b)` denote **ongoing uncoerced consent & agency**, `S(a, b)` denote **external divine sacramentality**, and `W(a, b)` denote **reciprocal goodwill / mettā and non-exploitation**. Which logical relation is jointly endorsed by **Halwani (`2010, Ch. 3`)** and **Dhammananda (`2013`)**?',
+        stemHi: 'मान लीजिए `M(a, b)` का अर्थ है *a और b के बीच नैतिक रूप से वैध शादी*, `C(a, b)` का अर्थ है *लगातार बिना दबाव की सहमति और agency*, `S(a, b)` का अर्थ है *बाहरी ईश्वरीय संस्कार होना*, और `W(a, b)` का अर्थ है *आपसी सद्भावना / mettā और शोषण-मुक्ति*। **Halwani (`2010, Ch. 3`)** और **Dhammananda (`2013`)** मिलकर कौन-सा तार्किक संबंध मानते हैं?',
         options: [
           'M(a, b) → S(a, b) ∧ ¬C(a, b)',
           'S(a, b) → □M(a, b), regardless of W(a, b)',
           'M(a, b) → (C(a, b) ∧ W(a, b)) ∧ ¬(M(a, b) → S(a, b))',
           'M(a, b) ↔ S(a, b)',
         ],
+        optionsHi: [
+          '`M(a, b) → S(a, b) ∧ ¬C(a, b)` (ईश्वरीय संस्कार ज़रूरी है और सहमति की ज़रूरत नहीं)',
+          '`S(a, b) → □M(a, b)` (ईश्वरीय संस्कार से ही शादी पक्का वैध है, चाहे `W(a, b)` हो या न हो)',
+          '`M(a, b) → (C(a, b) ∧ W(a, b)) ∧ ¬(M(a, b) → S(a, b))` (वैध शादी के लिए सहमति और सद्भावना ज़रूरी है, लेकिन ईश्वरीय संस्कार ज़रूरी नहीं)',
+          '`M(a, b) ↔ S(a, b)` (वैध शादी और ईश्वरीय संस्कार एक ही चीज़ हैं)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both Halwani (`Ch. 3`) and Dhammananda (`2013`) require voluntary consent/agency `C(a, b)` and non-exploitative goodwill `W(a, b)` for ethical marriage, while **rejecting** the claim that divine sacramentality `S(a, b)` is necessary (`¬(M → S)`).',
         teachingTakeaway:
           'Unit 3 consensus: **Consent + Reciprocal Goodwill** are necessary; **Divine Sacramentality** is **not** necessary.',
+        explanationHi:
+          'सही विकल्प (C) है। Halwani और Dhammananda दोनों इस बात पर सहमत हैं कि एक अच्छी शादी के लिए स्वैच्छिक सहमति `C(a, b)` और आपसी सद्भावना `W(a, b)` अनिवार्य हैं, जबकि किसी ईश्वरीय संस्कार `S(a, b)` का होना आवश्यक शर्त नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sacramental Coercion Formula',
@@ -1313,17 +1496,26 @@ const suite: CourseStudySuite = {
         topic: '“The Woman in Love” and Patriarchal Bad Faith (de Beauvoir 1949)',
         sourceAnchor: 'Simone de Beauvoir (1949), The Second Sex, Pt. VI Ch. 2',
         stem: 'In *“The Woman in Love”* (`The Second Sex, Pt. VI Ch. 2`), why does **Simone de Beauvoir (`1949`)** argue that conventional feminine romantic devotion ends in **bad faith (*mauvaise foi*) and disillusionment**?',
+        stemHi: '*“The Woman in Love”* (`The Second Sex, Pt. VI Ch. 2`) में **Simone de Beauvoir (`1949`)** क्यों कहती हैं कि पारंपरिक स्त्री-सुलभ रोमांटिक समर्पण **bad faith (*mauvaise foi*) और मोहभंग** में खत्म होता है?',
         options: [
           'Because women are biologically incapable of rational thought when experiencing sexual desire.',
           'Because romantic love itself is inherently oppressive and must be abolished in favor of total celibacy.',
           'Because men are naturally incapable of feeling emotional attachment toward independent partners.',
           'Because patriarchal exclusion from worldly *transcendence* pressures the woman to abdicate her freedom and idolize a mortal man as an absolute god—an impossible role that inevitably breeds anxiety and resentment.',
         ],
+        optionsHi: [
+          'क्योंकि यौन इच्छा होने पर महिलाएं जैविक रूप से तर्कपूर्ण सोच नहीं रख पातीं।',
+          'क्योंकि रोमांटिक प्यार खुद स्वाभाविक रूप से दमनकारी है और इसे पूरी तरह ब्रह्मचर्य के लिए खत्म कर देना चाहिए।',
+          'क्योंकि पुरुष स्वाभाविक रूप से स्वतंत्र साथियों के प्रति भावनात्मक लगाव रखने में असमर्थ होते हैं।',
+          'क्योंकि बाहरी दुनिया के *transcendence* से पितृसत्तात्मक बहिष्कार महिला पर दबाव डालता है कि वह अपनी आज़ादी छोड़कर किसी नश्वर पुरुष को भगवान मान ले—एक असंभव भूमिका जो अंततः बेचैनी और गुस्सा पैदा करती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Beauvoir diagnoses **structural asymmetry**: confined to *immanence*, “the woman in love” seeks vicarious salvation by turning a finite partner into a deity, abdicating her own freedom in *bad faith*. When he proves merely human, disillusionment and clinging tyranny follow—whereas emancipated equals can achieve **authentic love**.',
         teachingTakeaway:
           '**Beauvoir (`1949`)** condemns **patriarchal idolatrous surrender** (*immanence/bad faith*), **not** reciprocal love between free subjects.',
+        explanationHi:
+          'सही विकल्प (D) है। Beauvoir यहां जैविक नहीं बल्कि संरचनात्मक असमानता दिखाती हैं: *immanence* में कैद महिला किसी आम पुरुष को देवता बनाकर अपने जीवन का अर्थ खोजना चाहती है, जो *bad faith* है और जिसका टूटना तय है। वे दो आज़ाद लोगों के आपसी प्यार के खिलाफ नहीं हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Biological Essentialism Trap',
@@ -1350,17 +1542,26 @@ const suite: CourseStudySuite = {
         topic: 'Critique of the “We” Joint-Identity Model (Merino 2004)',
         sourceAnchor: 'Noël Merino (2004), “The Problem with ‘We’”, JSP 35(1): 123–132',
         stem: 'Which pair of philosophical objections summarizes **Noël Merino’s (`2004`)** critique of **Robert Nozick’s “We” joint-identity (merger) model** of romantic love?',
+        stemHi: '**Robert Nozick के “We” joint-identity (merger) model** पर **Noël Merino (`2004`)** के कौन-से दो दार्शनिक ऐतराज़ सटीक हैं?',
         options: [
           'Literal “We” fusion **(1) threatens individual autonomy** (masking unequal compromise) and **(2) renders genuine interpersonal care and self-sacrifice incoherent** by erasing distinct selves.',
           'Literal “We” fusion **(1) encourages non-monogamous polyamory** and **(2) undermines capitalist consumer romance**.',
           'Literal “We” fusion **(1) relies too heavily on Buddhist *mettā*** and **(2) prevents couples from sharing household chores**.',
           'Literal “We” fusion **(1) ignores physical beauty** and **(2) rejects all moral responsibility toward strangers**.',
         ],
+        optionsHi: [
+          'असली “We” विलय **(1) व्यक्तिगत autonomy को खतरे में डालता है** (असमान समझौतों को छुपाकर) और **(2) अलग-अलग व्यक्तियों को मिटाकर सच्ची आपसी परवाह व त्याग को बेमतलब बना देता है**।',
+          'असली “We” विलय **(1) गैर-एकनिष्ठ polyamory को बढ़ावा देता है** और **(2) पूंजीवादी consumer romance को कमज़ोर करता है**।',
+          'असली “We” विलय **(1) बौद्ध *mettā* पर बहुत ज़्यादा निर्भर है** और **(2) जोड़ों को घर के काम बांटने से रोकता है**।',
+          'असली “We” विलय **(1) शारीरिक सुंदरता को अनदेखा करता है** और **(2) अजनबियों के प्रति हर नैतिक ज़िम्मेदारी को नकारता है**।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Merino (`2004, pp. 123–132`) targets two core flaws in the Aristophanes/Nozick merger model: pooling autonomy blurs power asymmetries (threatening the less powerful partner’s agency), and fusing two selves into one “We” makes sacrificing *for another distinct person* conceptually collapse into internal self-care.',
         teachingTakeaway:
           '**Merino’s Two Weapons**: *(1)* **Autonomy erasure** + *(2)* **Incoherence of altruistic sacrifice** → replace merger with **cooperative partnership**.',
+        explanationHi:
+          'सही विकल्प (A) है। Merino (2004) Nozick के merger मॉडल की दो बड़ी खामियां दिखाती हैं: पहला, इसमें कम ताकतवर साथी की autonomy दब जाती है; दूसरा, अगर दो लोग एक ही “We” बन जाएं तो किसी दूसरे के लिए त्याग करना तार्किक रूप से असंभव हो जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Unit 4 Cross-Thinker Swap',
@@ -1387,17 +1588,26 @@ const suite: CourseStudySuite = {
         topic: 'Non-Monogamous Bonding & Capitalist Care Economy (García-Andrade 2018; Illouz 1997)',
         sourceAnchor: 'Adriana García-Andrade (2018), Ch. 7; Eva Illouz (1997)',
         stem: 'Evaluate the following claims synthesizing **Adriana García-Andrade (`2018, Ch. 7`)** and **Eva Illouz (`1997`)**:\n**I.** **García-Andrade** analyzes how **mononormativity** privileges exclusive couples while privatizing gendered care labor—and shows how European **non-monogamous bonding** can denaturalize possessive ownership.\n**II.** **García-Andrade** argues that every non-monogamous relationship is *automatically* anti-capitalist and feminist regardless of class or care division.\n**III.** **Illouz (`1997`)** demonstrates how modern capitalism constructs a **“romantic utopia”** mediated by consumer commodities, leisure markets, and class distinctions.\n\nWhich statement(s) is/are **correct**?',
+        stemHi: '**Adriana García-Andrade (`2018, Ch. 7`)** और **Eva Illouz (`1997`)** को जोड़ने वाले इन दावों को जांचें:\n**I.** **García-Andrade** विश्लेषण करती हैं कि कैसे **mononormativity** केवल एकनिष्ठ जोड़ों को विशेषाधिकार देती है और लैंगिक care labor को निजी घर तक सीमित करती है—और यूरोपीय **non-monogamous bonding** मालिकाना हक को चुनौती दे सकती है।\n**II.** **García-Andrade** का तर्क है कि हर non-monogamous रिश्ता वर्ग या काम के बंटवारे की परवाह किए बिना *अपने आप* पूंजीवाद-विरोधी और नारीवादी होता है।\n**III.** **Illouz (`1997`)** दिखाती हैं कि आधुनिक पूंजीवाद कैसे उपभोक्ता वस्तुओं, leisure markets और वर्ग भेद के ज़रिए एक **“romantic utopia”** गढ़ता है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I only',
           'I and III only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I सही है',
+          'सिर्फ I और III सही हैं',
+          'सिर्फ II और III सही हैं',
+          'I, II और III तीनों सही हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**I** and **III** accurately state García-Andrade’s (`2018, Ch. 7`) and Illouz’s (`1997`) analyses. **II** is false: García-Andrade explicitly warns against naive celebration, showing that non-monogamous bonding becomes politically transformative *only* when contesting patriarchal care norms rather than mimicking neoliberal consumer choice.',
         teachingTakeaway:
           '**García-Andrade (`2018`)** + **Illouz (`1997`)**: **Non-monogamy** challenges mononormativity *only* when resisting **consumer individualism** and **unequal care labor**.',
+        explanationHi:
+          'सही विकल्प (B) है। कथन I और III García-Andrade और Illouz के विचारों को सही रखते हैं। कथन II गलत है क्योंकि García-Andrade साफ चेतावनी देती हैं कि non-monogamy तभी बदलाव लाती है जब वह असमान care labor और उपभोक्तावादी व्यक्तिवाद को चुनौती दे, वरना वह पुराने विशेषाधिकार ही दोहरा सकती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Illouz Omission Trap',
@@ -1424,17 +1634,26 @@ const suite: CourseStudySuite = {
         topic: 'Merino’s Alternative vs. Beauvoir’s Authentic Love (Unit 4 Synthesis)',
         sourceAnchor: 'Simone de Beauvoir (1949); Noël Merino (2004)',
         stem: '**Assertion [A]:** **Noël Merino’s (`2004`)** rejection of the “We” joint-identity model aligns closely with **Simone de Beauvoir’s (`1949`)** ideal of authentic love.\n**Reason [R]:** Both thinkers insist that genuine romantic partnership requires preserving **two autonomous, distinct subjects** rather than dissolving one self (or both selves) into a merged or idolatrous entity.\n\nChoose the **correct** option:',
+        stemHi: '**Assertion [A]:** **Noël Merino (`2004`)** द्वारा “We” joint-identity मॉडल को खारिज करना, **Simone de Beauvoir (`1949`)** के सच्चे प्यार (authentic love) के आदर्श से गहराई से मेल खाता है।\n**Reason [R]:** दोनों विचारक इस बात पर ज़ोर देती हैं कि सच्ची रोमांटिक साझेदारी के लिए एक या दोनों व्यक्तियों को किसी विलय या पूजा-भाव में मिटाने के बजाय **दो आज़ाद और अलग व्यक्तियों (autonomous subjects)** को बनाए रखना ज़रूरी है।\n**सही** विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही वजह नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सही वजह है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Although Beauvoir writes in existential phenomenology (`1949`) and Merino writes in analytic social philosophy (`2004`), both expose how erasing distinct agency—whether through patriarchal idolatry or Nozickian “We” fusion—corrupts love. `[R]` explains `[A]` precisely.',
         teachingTakeaway:
           '**Beauvoir (`1949`) + Merino (`2004`) + Buber + Fromm**: across traditions, authentic love preserves **two distinct autonomous selves**.',
+        explanationHi:
+          'सही विकल्प (C) है। भले ही Beauvoir existential phenomenology (1949) और Merino analytic social philosophy (2004) से आती हों, दोनों एक ही बात पर पहुंचती हैं: अलग-अलग आज़ाद व्यक्तियों को मिटाने से (चाहे पितृसत्तात्मक भक्ति से या “We” fusion से) प्यार खराब होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Methodological Separation Trap',
@@ -1461,17 +1680,26 @@ const suite: CourseStudySuite = {
         topic: 'Merino’s Paradox of Altruistic Sacrifice Under Identity Fusion (Merino 2004)',
         sourceAnchor: 'Noël Merino (2004), JSP 35(1): 123–132',
         stem: 'In **Merino’s (`2004`)** formal critique of Nozick’s “We,” let `Altruism(x, y)` require `x ≠ y` (distinctness of giver and beneficiary) alongside `x` acting for `y`’s good at cost to `x`. Why does strict **Joint Identity (`W = x ∪ y`, absorbing `x` and `y` into one unified agent `W`)** entail `¬Altruism(x, y)`?',
+        stemHi: 'Nozick के “We” पर **Merino (`2004`)** की औपचारिक आलोचना में, मान लें कि `Altruism(x, y)` के लिए `x ≠ y` (देने वाला और पाने वाला दो अलग व्यक्ति हों) और `x` द्वारा अपने नुकसान पर `y` की भलाई करना ज़रूरी है। तो सख्त **Joint Identity (`W = x ∪ y`, जिसमें `x` और `y` एक ही एजेंट `W` में मिल जाते हैं)** से `¬Altruism(x, y)` क्यों निकलता है?',
         options: [
           'Because under Joint Identity, romantic partners refuse to cooperate on shared domestic tasks.',
           'Because under Joint Identity, neither partner can feel emotional desire toward beauty.',
           'Because under Joint Identity, women automatically achieve economic independence without structural reform.',
           'Because if `x` and `y` collapse into one super-agent `W`, then `x ≠ y` fails at the level of unified agency—turning `x`’s sacrifice for `y` into `W` reallocating goods within itself rather than caring for a distinct other.',
         ],
+        optionsHi: [
+          'क्योंकि Joint Identity में प्रेमी घर के साझा कामों में सहयोग करने से मना कर देते हैं।',
+          'क्योंकि Joint Identity में कोई भी साथी सुंदरता के प्रति भावनात्मक इच्छा नहीं रख सकता।',
+          'क्योंकि Joint Identity में महिलाएं बिना किसी सामाजिक सुधार के अपने आप आर्थिक रूप से आज़ाद हो जाती हैं।',
+          'क्योंकि अगर `x` और `y` एक ही बड़े एजेंट `W` में घुल जाते हैं, तो एकीकृत agency के स्तर पर `x ≠ y` खत्म हो जाता है—जिससे `y` के लिए `x` का त्याग किसी अलग व्यक्ति की परवाह नहीं, बल्कि `W` का अपने ही भीतर संसाधन बांटना बन जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D captures Merino’s exact logical insight (`pp. 123–132`): genuine interpersonal caring and sacrifice presuppose two distinct persons (`x ≠ y`). Literal identity merger collapses interpersonal generosity into intra-agential self-interest.',
         teachingTakeaway:
           '**Merino’s Formal Core**: `Altruism(x, y) ⇒ (x ≠ y)`; strict **“We” merger (`x ≡ y` inside `W`)** destroys `x ≠ y`!',
+        explanationHi:
+          'सही विकल्प (D) है। यही Merino का सटीक तार्किक वार है: सच्चे त्याग और परवाह के लिए `x ≠ y` ज़रूरी है। अगर दोनों मिलकर एक ही super-agent `W` बन जाएं, तो दूसरे के लिए कुछ छोड़ना महज़ अपनी एक जेब से दूसरी जेब में पैसा रखने जैसा (intra-agential self-interest) रह जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Empirical Task Confusion',
@@ -1499,6 +1727,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Art, Isolation & Autonomous Encounter',
         instruction: 'Match each **Unit 1 Thinker / Term** in Column A with its **Core Philosophical Concept** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 1 विचारक / शब्द** को Column B के उसके **मुख्य दार्शनिक विचार** से मिलाएं।',
         columnAHeader: 'Thinker / Term',
         columnBHeader: 'Core Concept / Distinction',
         pairs: [
@@ -1507,24 +1737,32 @@ const suite: CourseStudySuite = {
             left: 'Erich Fromm (2013, Ch. 1)',
             right: 'Love as an active art of care, responsibility, respect (*respicere*), and knowledge overcoming separateness',
             rationale: 'Fromm rejects passive “falling in love” and personality-market barter in favor of disciplined active giving.',
+            rationaleHi:
+              '**Erich Fromm (2013, Ch. 1)** प्यार को passive “falling in love” नहीं, बल्कि care, responsibility, respect (*respicere*) और knowledge की एक सक्रिय कला मानते हैं।',
           },
           {
             id: 'u1_p2',
             left: 'Kevin O’Dwyer (2009, Chs. 1–2)',
             right: 'Love as a fragile existential possibility contested by narcissism, cynicism, and cheap sentimentality',
             rationale: 'O’Dwyer’s interdisciplinary analysis defends love’s real possibility against both despair and effortless sentimentality.',
+            rationaleHi:
+              '**Kevin O’Dwyer (2009, Chs. 1–2)** प्यार को एक नाज़ुक अस्तित्वगत संभावना (fragile existential possibility) के रूप में देखते हैं जो cynicism और सस्ती sentimentality के बीच खड़ी है।',
           },
           {
             id: 'u1_p3',
             left: 'Symbiotic Union (Fromm)',
             right: 'Masochistic submission or sadistic domination that escapes isolation by sacrificing integrity',
             rationale: 'Both passive and active symbiosis fail because they destroy freedom and distinct selfhood.',
+            rationaleHi:
+              'Fromm के अनुसार **Symbiotic Union** (masochistic झुकना या sadistic कब्ज़ा) अकेलेपन से भागने के लिए व्यक्तिगत अखंडता की बलि चढ़ा देता है।',
           },
           {
             id: 'u1_p4',
             left: 'Martin Buber (*I and Thou*)',
             right: 'Encountering the beloved as an irreducible *Thou* rather than using them as an *It*',
             rationale: 'Buber’s *I–Thou* relation grounds Unit 1 Topic 4 (“Other in love as an autonomous subject”).',
+            rationaleHi:
+              '**Martin Buber (*I and Thou*)** प्रेमी को इस्तेमाल की चीज़ (*It*) के बजाय एक स्वतंत्र व्यक्ति (*Thou*) के रूप में मिलने की बात करते हैं।',
           },
         ],
       },
@@ -1534,6 +1772,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Classical Erōs & Psychology of Romantic Love',
         instruction: 'Match each **Unit 2 Thinker / Concept** in Column A with its **Primary Philosophical Account** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 2 विचारक / concept** को Column B की उसकी **मुख्य दार्शनिक व्याख्या** से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Philosophical Account',
         pairs: [
@@ -1542,24 +1782,32 @@ const suite: CourseStudySuite = {
             left: 'Alfred Geier (2002, Ch. 1)',
             right: 'Platonic *erōs* as a mediating *daimōn* (*Penia* + *Poros*) drawn toward beauty and *the unknown*',
             rationale: 'Geier recovers Plato’s *erōs* as restless lack-plus-ingenuity ascending toward wisdom without erasing mystery.',
+            rationaleHi:
+              '**Alfred Geier (2002, Ch. 1)** प्लेटो के *erōs* को *Penia* और *Poros* से जन्मे मध्यस्थ *daimōn* के रूप में पढ़ते हैं जो सुंदरता और अज्ञात की ओर खींचता है।',
           },
           {
             id: 'u2_p2',
             left: 'Nathaniel Branden (2008, Chs. 2–3)',
             right: 'Romantic love as a value-response rooted in self-esteem and mutual psychological visibility',
             rationale: 'Branden explains romantic passion as seeing one’s deepest values mirrored accurately by a respected autonomous partner.',
+            rationaleHi:
+              '**Nathaniel Branden (2008, Chs. 2–3)** romantic love को self-esteem और आपसी psychological visibility पर टिके value-response के रूप में समझाते हैं।',
           },
           {
             id: 'u2_p3',
             left: 'Martha Nussbaum (2001)',
             right: 'Cognitive-eudaimonistic theory of emotions as intelligent appraisals of vulnerable human goods',
             rationale: 'Nussbaum’s Suggested Reading bridges rational appraisal with mortal vulnerability in romantic love.',
+            rationaleHi:
+              '**Martha Nussbaum (2001)** का cognitive-eudaimonistic सिद्धांत भावनाओं को उन नाज़ुक मानवीय मूल्यों का समझदारी भरा मूल्यांकन मानता है जो हमारे पूरे काबू में नहीं।',
           },
           {
             id: 'u2_p4',
             left: 'Harry Frankfurt (2004)',
             right: 'Love as disinterested volitional caring that creates reasons rather than merely tracking merits',
             rationale: 'Frankfurt’s *The Reasons of Love* contrasts volitional devotion with purely merit-based appraisal.',
+            rationaleHi:
+              '**Harry Frankfurt (2004)** प्यार को ऐसी निःस्वार्थ volitional caring मानते हैं जो सिर्फ गुण गिनने के बजाय खुद प्रेमी के लिए नए कारण बनाती है।',
           },
         ],
       },
@@ -1569,6 +1817,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Agency, Consent & Buddhist Marriage Ethics',
         instruction: 'Match each **Unit 3 Concept / Source** in Column A with its **Ethical Function** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 3 concept / स्रोत** को Column B की उसकी **नैतिक भूमिका** से मिलाएं।',
         columnAHeader: 'Concept / Source',
         columnBHeader: 'Ethical Function in Marriage',
         pairs: [
@@ -1577,24 +1827,32 @@ const suite: CourseStudySuite = {
             left: 'Raja Halwani (2010, Ch. 3, pp. 60–88)',
             right: 'Desire and commitment constrained by ongoing consent, personhood, autonomy, and moral agency',
             rationale: 'Halwani Ch. 3 ensures marital/sexual intimacy honors both partners as self-directing moral agents.',
+            rationaleHi:
+              '**Raja Halwani (2010, Ch. 3)** इच्छा और commitment को लगातार चलने वाली सहमति, personhood, autonomy और moral agency के दायरे में रखते हैं।',
           },
           {
             id: 'u3_p2',
             left: 'Ven. K. Sri Dhammananda (2013)',
             right: 'Non-sacramental secular marital partnership where humane separation is permissible if harmony fails',
             rationale: 'Buddhism treats marriage as a worldly ethical contract rather than an unbreakable divine sacrament.',
+            rationaleHi:
+              '**Ven. K. Sri Dhammananda (2013)** बौद्ध शादी को एक गैर-संस्कारात्मक सांसारिक साझेदारी बताते हैं जहां तालमेल टूटने पर मानवीय अलगाव जायज़ है।',
           },
           {
             id: 'u3_p3',
             left: '*Mettā* (Loving-Kindness)',
             right: 'Non-possessive goodwill wishing the spouse’s peace and growth without jealous clinging (*taṇhā*)',
             rationale: 'Dhammananda makes *mettā* the emotional antidote to possessive marital conflict.',
+            rationaleHi:
+              '***Mettā*** ईर्ष्या या कब्ज़े (*taṇhā*) के बिना जीवनसाथी की शांति और बढ़त चाहने वाली निःस्वार्थ सद्भावना है।',
           },
           {
             id: 'u3_p4',
             left: '*Sigālovāda Sutta* Duties',
             right: 'Five reciprocal husband–wife obligations including respect, non-contempt, fidelity, and shared authority',
             rationale: 'Canonical Pāli blueprint cited by Dhammananda for equitable domestic harmony.',
+            rationaleHi:
+              '***Sigālovāda Sutta* Duties** पति-पत्नी के बीच सम्मान, अनादर न करने, वफादारी और साझा अधिकार के पांच आपसी कर्तव्य तय करते हैं।',
           },
         ],
       },
@@ -1604,6 +1862,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Feminism, “We” Thinking & Socio-Political Intimacy',
         instruction: 'Match each **Unit 4 Thinker** in Column A with their **Signature Thesis** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 4 विचारक** को Column B के उसके **प्रमुख सिद्धांत** से मिलाएं।',
         columnAHeader: 'Thinker',
         columnBHeader: 'Signature Thesis',
         pairs: [
@@ -1612,24 +1872,32 @@ const suite: CourseStudySuite = {
             left: 'Simone de Beauvoir (1949, Pt. VI Ch. 2)',
             right: 'Critiques “the woman in love” for bad-faith idolatrous surrender under immanence; defends reciprocal love among equals',
             rationale: 'Beauvoir diagnoses patriarchal asymmetry while affirming authentic love between two free transcendences.',
+            rationaleHi:
+              '**Simone de Beauvoir (1949)** immanence में फंसी “the woman in love” के bad-faith समर्पण की आलोचना करती हैं और दो आज़ाद साथियों के आपसी प्यार का बचाव करती हैं।',
           },
           {
             id: 'u4_p2',
             left: 'Noël Merino (2004, *JSP* 35:1)',
             right: 'Refutes Nozick’s “We” merger model for eroding autonomy and making altruistic sacrifice incoherent',
             rationale: 'Merino replaces joint-identity fusion with cooperative partnership among distinct autonomous selves.',
+            rationaleHi:
+              '**Noël Merino (2004)** Nozick के “We” विलय मॉडल को इसलिए खारिज करती हैं क्योंकि यह autonomy को घटाता है और सच्चे त्याग को बेमतलब बनाता है।',
           },
           {
             id: 'u4_p3',
             left: 'Adriana García-Andrade (2018, Ch. 7)',
             right: 'Examines mononormativity, gendered care economies, and European non-monogamous bonding',
             rationale: 'García-Andrade evaluates when non-monogamy challenges structural care inequality vs. reproducing privilege.',
+            rationaleHi:
+              '**Adriana García-Andrade (2018, Ch. 7)** mononormativity, लैंगिक care economy और यूरोपीय non-monogamous रिश्तों की जांच करती हैं।',
           },
           {
             id: 'u4_p4',
             left: 'Eva Illouz (1997)',
             right: 'Analyzes capitalism’s “romantic utopia” and the commodification of intimate longing',
             rationale: 'Suggested Reading illuminating how consumer markets and class scripts structure modern romance.',
+            rationaleHi:
+              '**Eva Illouz (1997)** दिखाती हैं कि पूंजीवाद कैसे “romantic utopia” और बाज़ार की चीज़ों के ज़रिए हमारे निजी रोमांटिक सपनों को आकार देता है।',
           },
         ],
       },
@@ -1645,6 +1913,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Erich Fromm’s (`2013, Ch. 1`)** distinction between **love as a disciplined art** and **passive “falling in love”**, identifying his **four active elements** and his diagnosis of **existential separateness**.',
+        questionHi:
+          '**Erich Fromm (`2013, Ch. 1`)** के **प्यार एक अनुशासित कला (disciplined art)** और **निष्क्रिय “falling in love”** के फर्क को समझाइए, साथ ही उनके **चार सक्रिय तत्वों** और **existential separateness** के निदान की पहचान करें।',
         keyTermsToInclude: [
           'Existential separateness',
           'Loving vs. Being loved (personality market)',
@@ -1658,6 +1928,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 1 of *The Art of Loving* (`2013`), **Erich Fromm** grounds the philosophy of love in **existential separateness**: self-conscious human beings experience profound anxiety over aloneness and seek union. Immature escapes—herd conformity, brief orgiastic trance, and **symbiotic union** (passive masochistic submission or active sadistic domination)—fail because they erase either individual freedom or genuine connection.\n\nMost modern individuals further sabotage love through three illusions: confusing *how to love* with **how to be loved** (polishing appeal on a **personality market**), reducing love to finding the right *object* rather than developing a *faculty*, and mistaking the sudden thrill of **“falling in love”** for enduring **“standing in love.”**\n\nIn contrast, Fromm defines mature love as a **disciplined art of active giving** where *“two beings become one and yet remain two.”* Every authentic form of love unites four interdependent elements: **(1) Care** (active concern for the beloved’s life and growth); **(2) Responsibility** (voluntary responsiveness to another’s needs); **(3) Respect (*respicere*)** (seeing the other objectively so they unfold according to their own autonomous nature); and **(4) Knowledge** (penetrating ego-illusions to know the beloved in truth).',
+        simpleAnswerHi:
+          'Fromm (2013, Ch. 1) प्यार की जड़ **existential separateness** में देखते हैं: आत्म-चेतन इंसान को अकेलेपन की गहरी बेचैनी होती है और वह जुड़ाव ढूंढता है। इससे बचने के कच्चे रास्ते—जैसे भीड़ की नकल (conformity), नशा, या **symbiotic union** (खुद को मिटाने वाला masochism या कब्ज़ा करने वाला sadism)—इसलिए फेल होते हैं क्योंकि वे व्यक्ति की आज़ादी खत्म कर देते हैं। आधुनिक उपभोक्ता समाज एक और गलती करता है: वह प्यार को “प्यार करने की कला” के बजाय personality market में “प्यार पाने” और अचानक “falling in love” होने का खेल मान लेता है। इसके उलट Fromm के अनुसार **mature love** एक सक्रिय कला है (जिसमें सिद्धांत और अभ्यास दोनों चाहिए) जो दो लोगों को जोड़ते हुए भी उनकी अलग पहचान बचाए रखती है, और इसके चार ज़रूरी स्तंभ हैं: **care** (परवाह), **responsibility** (स्वेच्छा से जवाबदेह होना), **respect (*respicere*)** (दूसरे को वैसा ही देखकर उसकी आज़ाद बढ़त चाहना), और **knowledge** (गहरी वस्तुनिष्ठ समझ)।',
         examinerNote:
           'Keep focus tight on **Fromm Ch. 1**: hit *separateness*, *symbiotic vs. mature union*, *personality market*, and all **four elements** clearly.',
         sourceAnchor: 'Erich Fromm (2013), The Art of Loving, Ch. 1',
@@ -1670,6 +1942,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'How do **Kevin O’Dwyer (`2009, Chs. 1–2`)** and **Erich Fromm (`2013, Ch. 1`)** defend love as a **real existential possibility** that honors the **beloved as an autonomous subject**, and how does **Martin Buber’s *I and Thou*** deepen this insight?',
+        questionHi:
+          '**Kevin O’Dwyer (`2009, Chs. 1–2`)** और **Erich Fromm (`2013, Ch. 1`)** प्यार को एक ऐसी **असली existential possibility** के रूप में कैसे बचाते हैं जो **प्रेमी को एक autonomous subject** के रूप में सम्मान देती है, और **Martin Buber का *I and Thou*** इस समझ को कैसे गहरा करता है?',
         keyTermsToInclude: [
           'Love as fragile possibility (O’Dwyer 2009)',
           'Critique of cynicism, narcissism & sentimentality',
@@ -1685,6 +1959,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1 of GE 10 investigates whether human beings can truly overcome **existential isolation** without falsifying either themselves or their beloved. Reading **Erich Fromm (`2013, Ch. 1`)** alongside **Kevin O’Dwyer (`2009, Chs. 1–2`)** and Suggested Reading **Martin Buber (`1923/1970`)** yields a rich, unified answer: love is neither automatic sentiment nor impossible egoism, but an **arduous existential possibility** grounded in honoring the **beloved as an autonomous subject**.\n\n**1. O’Dwyer (`2009, Chs. 1–2`): Defending Love’s Fragile Possibility**\nO’Dwyer notes that modern culture oscillates between two opposite distortions of love. On one pole stands **cynical skepticism**, which reduces all intimacy to disguised narcissism, evolutionary drive, or power play. On the opposite pole stands **popular sentimentality**, which treats love as effortless, conflict-free euphoria. Drawing across philosophy and psychology, O’Dwyer argues that both distortions evade **vulnerability**: genuine love is a *fragile yet real human possibility* that demands emotional courage, empathy, and openness to another person’s irreducible **alterity** (otherness).\n\n**2. Fromm (`2013, Ch. 1`): Active Discipline and *Respicere***\nFromm explains *how* that possibility becomes durable practice. Left undisciplined, fear of isolation pushes people into **symbiotic union**—trying either to swallow a partner (sadistic control) or dissolve into them (masochistic submission). Authentic love escapes symbiosis through **respect (*respicere*)** and **objective knowledge**: rather than molding the partner into an accessory for one’s ego, the lover wills that the beloved *grow and unfold according to their own inner nature*.\n\n**3. Buber (`I and Thou`): The Metaphysics of Autonomous Encounter**\n**Martin Buber** supplies the exact relational grammar behind Fromm’s *respicere* and O’Dwyer’s alterity. Whenever I measure, categorize, or use a partner to cure my loneliness or boost social prestige, I inhabit the ***I–It* (*Ich–Es*)** attitude—turning a person into a controllable thing. Only when I step into unguarded presence, addressing the partner directly without reducing them to an object of utility, does an ***I–Thou* (*Ich–Du*)** encounter awaken in *“the between”* (*das Zwischen*).\n\n**4. Critical Synthesis**\nTogether, **Fromm, O’Dwyer, and Buber** prove that overcoming isolation and respecting autonomy are not opposites. *I–It* control leaves the lover isolated inside an echo chamber of ego; true **mutuality** arises solely when two intact, autonomous subjects risk open presence—sustaining love as a disciplined art and living possibility.',
+        simpleAnswerHi:
+          'Unit 1 का बड़ा सवाल यह है कि इंसान अकेलेपन से बाहर कैसे निकले बिना खुद को या अपने साथी को झूठा बनाए। **O’Dwyer (`2009, Chs. 1–2`)** प्यार को दो चरम विचारों के बीच एक मुश्किल लेकिन सच्ची **possibility** के तौर पर रखते हैं: एक तरफ cynical egoism जो हर प्यार को छुपा स्वार्थ कहता है, और दूसरी तरफ सस्ती sentimentality जो बिना किसी vulnerability और मेहनत के प्यार पाना चाहती है। **Fromm (`2013, Ch. 1`)** इसे आगे बढ़ाकर दिखाते हैं कि *respicere* (respect) और objective knowledge प्यार को symbiotic कब्ज़े में बदलने से रोकते हैं और साथी की स्वतंत्र बढ़त की रक्षा करते हैं। आखिर में **Martin Buber का *I and Thou*** इसे दार्शनिक गहराई देता है: हमें साथी को नापने-तौलने या इस्तेमाल की चीज़ (*I–It*) मानने से हटकर एक पूरे, स्वतंत्र इंसान (*I–Thou*) के रूप में मिलना होगा—तभी प्यार सच में एक autonomous subject का सम्मान बन पाता है।',
         examinerNote:
           'Strong 10-mark scripts explicitly weave **O’Dwyer (Chs. 1–2)**, **Fromm (Ch. 1)**, and **Buber (*I–Thou* vs. *I–It*)** around Topic 4 (*Other in love as an autonomous subject*).',
         sourceAnchor: 'Fromm (2013), Ch. 1; O’Dwyer (2009), Chs. 1–2; Buber (1923/1970)',
@@ -1699,6 +1975,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Alfred Geier’s (`2002, Ch. 1`)** interpretation of **Platonic *erōs*** as an intermediate *daimōn*, explaining the roles of ***Penia*, *Poros*, and the Ladder of Beauty**.',
+        questionHi:
+          '**Alfred Geier (`2002, Ch. 1`)** की **Platonic *erōs*** की एक मध्यस्थ *daimōn* के रूप में व्याख्या का सार लिखें, और ***Penia*, *Poros*, तथा Ladder of Beauty** की भूमिका समझाएं।',
         keyTermsToInclude: [
           'Erōs as lack (endeia)',
           'Penia (Poverty) & Poros (Resourcefulness)',
@@ -1712,6 +1990,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 1 of *Plato’s Erotic Thought: The Tree of the Unknown* (`2002`), **Alfred Geier** shows that Platonic ***erōs*** (*Symposium* and *Phaedrus*) is the finite soul’s restless longing for beauty, goodness, and truth. Socrates first refutes the poet **Agathon**, proving that desire (*erōs*) inherently aims at what one **lacks** or seeks to secure enduringly; therefore *Erōs* cannot be a self-sufficient, perfected god.\n\nFollowing Diotima’s myth, *Erōs* is born of **Poverty (*Penia*)** and **Resourcefulness (*Poros*)**. Consequently, *erōs* is a **great *daimōn***—an active intermediary bridging human ignorance and divine wisdom, propelling lovers toward **birth in beauty** (*tokos en kalō*). Guided upward along Diotima’s **Ladder of Love**, the lover ascends from attraction to *one beautiful body* → *all beautiful bodies* → *beauty of souls* → *laws and institutions* → *sciences* → direct contemplation of **Beauty Itself (*auto to kalon*)**. For **Geier**, this ascent does not turn love into cold arithmetic; rather, *erōs* preserves humble wonder before **“the unknown,”** uniting philosophical reason with passionate aspiration.',
+        simpleAnswerHi:
+          'Geier (2002, Ch. 1) *Symposium* और *Phaedrus* के सहारे दिखाते हैं कि प्लेटो का **erōs** नश्वर आत्मा की सुंदरता, अच्छाई और सत्य के लिए बेचैन तड़प है। सुकरात पहले कवि **Agathon** की इस बात को काटते हैं कि *Erōs* एक परम सुंदर व पूर्ण देवता है—क्योंकि हर इच्छा उसी चीज़ को चाहती है जिसकी उसे *कमी* है। Diotima की कथा के अनुसार *Erōs* **Penia** (कमी) और **Poros** (चतुराई/जुगत) की संतान है, इसलिए वह देवताओं और इंसानों के बीच का एक मध्यस्थ **daimōn** है। यही *daimōn* हमें **Ladder of Beauty** पर एक सुंदर शरीर से सभी सुंदर शरीरों, फिर आत्माओं, कानूनों, ज्ञान और अंत में परम सुंदरता (*auto to kalon*) तक ले जाता है—और Geier खास तौर पर दिखाते हैं कि यह यात्रा अज्ञात (the unknown) के प्रति दार्शनिक विस्मय को जीवित रखती है।',
         examinerNote:
           'Mention *Agathon’s refutation*, *Penia + Poros = daimōn*, and the upward rungs to *auto to kalon*.',
         sourceAnchor: 'Alfred Geier (2002), Plato’s Erotic Thought: The Tree of the Unknown, Ch. 1',
@@ -1724,6 +2004,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically compare **Plato’s theory of *erōs*** (`Geier 2002, Ch. 1`) and **Nathaniel Branden’s psychology of romantic love** (`2008, Chs. 2–3`), assessing both accounts in light of **Martha Nussbaum (`2001`)** on emotional vulnerability and **Harry Frankfurt (`2004`)** on the reasons of love.',
+        questionHi:
+          '**प्लेटो के *erōs* के सिद्धांत** (`Geier 2002, Ch. 1`) और **Nathaniel Branden के romantic love के मनोविज्ञान** (`2008, Chs. 2–3`) की आलोचनात्मक तुलना करें, और **Martha Nussbaum (`2001`)** (emotional vulnerability) तथा **Harry Frankfurt (`2004`)** (reasons of love) के संदर्भ में दोनों का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Daemonic lack (Penia/Poros) & Ladder of Beauty (Geier 2002)',
           'Vlastos / Particularity objection',
@@ -1740,6 +2022,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Is Romantic Love Blind Impulse, Transcendent Ascent, or Grounded Recognition?**\nPopular culture routinely portrays romantic love as an irrational fever opposed to philosophy and self-knowledge. Unit 2’s Essential Readings—**Alfred Geier (`2002, Ch. 1`)** and **Nathaniel Branden (`2008, Chs. 2–3`)**—alongside Suggested Readings **Martha Nussbaum (`2001`)** and **Harry Frankfurt (`2004`)** dismantle that cliché from complementary angles, forcing a decisive philosophical debate over *what* we love and *why*.\n\n**2. Alfred Geier (`2002, Ch. 1`): Platonic *Erōs*, Lack, and the Unknown**\nIn *Plato’s Erotic Thought*, **Geier** recovers *erōs* in the *Symposium* and *Phaedrus* as the soul’s restless longing for the good and the beautiful. Born of **Poverty (*Penia*)** and **Resourcefulness (*Poros*)**, *erōs* is neither a complacent god nor brute animal itch, but an intermediate ***daimōn***. Driven by awareness of lack (*endeia*), the lover ascends Diotima’s **Ladder of Beauty**: from *one attractive body* to *all bodily beauty*, onward to *noble souls*, *civic laws*, *knowledge*, and finally **Beauty Itself (*auto to kalon*)**. Crucially, Geier stresses that Platonic *erōs* keeps philosophical reason alive with humility before **“the tree of the unknown”**—never collapsing the beloved or truth into finished possession.\n\nYet Plato’s vertical ascent faces a classic objection (articulated sharply by Gregory Vlastos and revisited by **Nussbaum**): if individual beloveds serve primarily as rungs leading toward an immutable impersonal Form, does Platonic *erōs* truly love the **unique, imperfect person** for their own sake?\n\n**3. Nathaniel Branden (`2008, Chs. 2–3`): Self-Esteem, Value-Response, and Visibility**\n**Branden** turns Plato’s vertical arrow horizontally back to concrete earthly individuality. Romantic love, for Branden, is an intensely personal spiritual-emotional-sexual **value-response** celebrating another human being’s character, vitality, and core values. Two psychological mechanisms anchor his account:\n- **Self-Esteem:** Only an individual confident in their competence and worthiness of joy can admire another authentically; low self-esteem breeds neurotic neediness and distrust.\n- **Mutual Psychological Visibility:** Because human consciousness cannot view itself objectively from outside, encountering an autonomous partner who deeply perceives and delights in our true traits provides exhilarating self-realization (*“seeing oneself in a living mirror”*).\nUnlike Plato’s sublimation beyond the body, Branden insists **sexual passion** is the natural, healthy celebration of spiritual and characterological admiration.\n\n**4. Testing Geier and Branden Against Nussbaum (`2001`) and Frankfurt (`2004`)**\nIntegrating the syllabus’s Suggested Readings exposes deep tensions in *both* Geier’s Plato and Branden:\n- **Nussbaum’s (`2001`, *Upheavals of Thought*) Critique of Platonic Immunity:** Nussbaum defends emotions as intelligent **eudaimonistic judgments** registering people crucial to our flourishing who lie *beyond our control*. Examining Plato’s *Symposium*, Nussbaum warns that ascending away from mortal bodies toward eternal Beauty risks fleeing **vulnerability, imperfection, and grief**—whereas mature love embraces fragile, irreplaceable mortals *as* mortal.\n- **Frankfurt’s (`2004`, *The Reasons of Love*) Challenge to Merit-Appraisal:** Branden’s strict **value-response** model risks sounding overly meritocratic: if I love my partner strictly *because* they display admired virtues and mirror my values, what anchors love during depression, aging, or dementia? **Frankfurt** counters that genuine love is a **disinterested volitional caring**—an orientation of the will that *makes* the beloved’s flourishing our reason for acting, rather than merely issuing a reward for a high moral scorecard.\n\n**5. Critical Synthesis**\nNeither **Plato/Geier** nor **Branden** falls prey to blind romanticism, yet each needs the corrective supplied by **Nussbaum** and **Frankfurt**. Plato’s **daemonic aspiration** captures how love stretches us beyond smug self-enclosure; Branden’s **visibility and self-esteem** explain why earthly passion affirms real character rather than neurotic fantasy; **Nussbaum** keeps love anchored in mortal compassion; and **Frankfurt** explains why steadfast devotion survives when admired traits falter. Together, Unit 2 reveals mature romantic love as **clear-eyed valuation united with wholehearted, vulnerable care for a concrete other**.',
+        simpleAnswerHi:
+          'आम सोच प्यार को एक अंधा पागलपन मानती है, लेकिन Unit 2 के चारों विचारक इसे समझ, मूल्य और चुनाव से जोड़ते हैं। **Geier (`2002, Ch. 1`)** के अनुसार प्लेटो का *erōs* (*Penia* + *Poros* से जन्मा *daimōn*) ऊपर की ओर जाने वाली यात्रा है, जो सांसारिक आकर्षण को सीढ़ी बनाकर परम सुंदरता (*auto to kalon*) और दार्शनिक रहस्य की ओर ले जाती है। इसके ठीक उलट **Branden (`2008, Chs. 2–3`)** मन-शरीर के ऊंच-नीच को नकारकर romantic love को सीधे ज़मीन पर टिकाते हैं: यह एक जीते-जागते साथी के चरित्र के प्रति **value-response** है, जो स्वस्थ **self-esteem** और आपसी **psychological visibility** से फलता-फूलता है। Suggested Readings यहां अहम आलोचनाएं लाती हैं: **Nussbaum (`2001`)** चेताती हैं कि प्लेटो की सीढ़ी हमें नश्वर और नाज़ुक असली इंसान से काटकर अमूर्त Form की तरफ खींच सकती है, जबकि प्यार की असली गहराई उसकी eudaimonistic vulnerability में है; वहीं **Frankfurt (`2004`)** Branden जैसे गुण-आधारित (merit-based) मॉडल को चुनौती देते हुए कहते हैं कि प्यार केवल अच्छे गुणों का इनाम नहीं, बल्कि एक निःस्वार्थ **volitional caring** है जो खुद नए कारण पैदा करता है। संक्षेप में, ये चारों मिलकर प्यार को अंधे आवेग से बचाते हैं और दिखाते हैं कि ऊंची आकांक्षा, ठोस व्यक्ति का सम्मान और नाज़ुक प्रतिबद्धता सब एक साथ संतुलन मांगते हैं।',
         examinerNote:
           'Top-band 20-mark essays explicitly integrate **Geier (2002)**, **Branden (2008)**, **Nussbaum (2001)**, and **Frankfurt (2004)** around the **Form vs. concrete person** and **merit-appraisal vs. volitional caring** debates.',
         sourceAnchor: 'Geier (2002), Ch. 1; Branden (2008), Chs. 2–3; Nussbaum (2001); Frankfurt (2004)',
@@ -1754,6 +2038,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Ven. K. Sri Dhammananda’s (`2013`)** Buddhist view of marriage, showing how it replaces **sacramental permanence** with ***mettā* and *Sigālovāda Sutta* reciprocity**.',
+        questionHi:
+          '**Ven. K. Sri Dhammananda (`2013`)** के बौद्ध विवाह दृष्टिकोण को समझाइए, और दिखाइए कि यह **sacramental permanence** की जगह ***mettā* और *Sigālovāda Sutta* reciprocity** को कैसे रखता है।',
         keyTermsToInclude: [
           'Non-sacramental secular partnership',
           'Mettā (loving-kindness) & Sīla',
@@ -1767,6 +2053,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“A Happy Married Life: A Buddhist Perspective”* (`2013`), **Ven. K. Sri Dhammananda** explains that Buddhism regards marriage **not as an indissoluble religious sacrament** ordained by a creator god, but as a **secular ethical partnership**. Although monks may chant *paritta* blessings for the couple’s peace, they do not solemnize divine bonds; marriage’s worth rests on daily kindness, honesty, and mutual respect.\n\nDrawing on the Buddha’s ***Sigālovāda Sutta***, Dhammananda outlines **five reciprocal obligations** anchoring domestic harmony: a **husband** honors his wife with *courtesy, non-contempt, fidelity, shared domestic authority, and thoughtful gifts*; a **wife** reciprocates with *orderly household management, hospitality to kin, fidelity, careful protection of resources, and cheerful diligence*. Together, spouses cultivate ***mettā*** (non-possessive loving-kindness), patience, and shared moral values (*sīla, cāga, paññā*) rather than jealous ownership. Where irreconcilable conflict permanently destroys peace despite sincere effort, Buddhism rejects cruel bondage and permits **compassionate separation/divorce**.',
+        simpleAnswerHi:
+          'Dhammananda (2013) स्पष्ट करते हैं कि बौद्ध धर्म शादी को किसी सृष्टिकर्ता ईश्वर द्वारा बनाया गया अटूट धार्मिक संस्कार (**sacrament**) नहीं मानता, बल्कि इसे एक धर्मनिरपेक्ष, मानवीय नैतिक साझेदारी मानता है (भिक्षु केवल मंगल कामना के लिए *paritta* पाठ कर सकते हैं, दिव्य बंधन नहीं बांधते)। शादी की मजबूती ***Sigālovāda Sutta*** में बताए गए पति-पत्नी के पांच-पांच आपसी कर्तव्यों पर टिकती है—जैसे सम्मान, अनादर न करना, वफादारी, घर की साझा ज़िम्मेदारी, अतिथि-सत्कार और परिश्रम। इस रिश्ते का भावनात्मक केंद्र ***mettā*** (निःस्वार्थ मैत्री) है जो कब्ज़े वाली लालसा (*taṇhā*) को हटाती है। चूंकि शादी का मकसद आपसी शांति और दुख घटना है, इसलिए यदि न सुलझने वाला टकराव लगातार पीड़ा (*dukkha*) पैदा करे, तो बौद्ध नैतिकता सम्मानजनक और मानवीय तलाक की अनुमति देती है।',
         examinerNote:
           'Ensure accurate summary of **non-sacramental status**, ***Sigālovāda* reciprocity**, ***mettā***, and **humane divorce**.',
         sourceAnchor: 'Ven. K. Sri Dhammananda (2013), “A Happy Married Life: A Buddhist Perspective”',
@@ -1779,6 +2067,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Raja Halwani’s (`2010, Ch. 3, pp. 60–88`)** account of **desire, consent, commitment, autonomy, personhood, and agency**, and evaluate how it converges with **Dhammananda’s (`2013`)** Buddhist ethics of marriage.',
+        questionHi:
+          '**Raja Halwani (`2010, Ch. 3, pp. 60–88`)** के **desire, consent, commitment, autonomy, personhood, और agency** के विश्लेषण को समझाएं, और मूल्यांकन करें कि यह **Dhammananda (`2013`)** की बौद्ध वैवाहिक नैतिकता से कहां मिलता है।',
         keyTermsToInclude: [
           'Desire vs. Objectification (Halwani Ch. 3)',
           'Ongoing informed consent',
@@ -1793,6 +2083,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 3 brings western analytic ethics and Buddhist lay philosophy into fruitful dialogue on what makes marriage morally legitimate. Across **Raja Halwani (`2010, Ch. 3, pp. 60–88`)** and **Ven. K. Sri Dhammananda (`2013`)**, both traditions reject the view of marriage as possessive ownership, anchoring intimacy instead in **free agency and mutual care**.\n\n**1. Halwani (`2010, Ch. 3, pp. 60–88`): Desire, Consent, Personhood, and Agency**\nIn Chapter 3, Halwani dissects the core moral concepts underlying intimate bonds. First, **erotic and romantic desire** are intentional attitudes toward another human being; unregulated by respect, desire collapses into **objectification**—treating a partner solely as a tool for gratification. Second, **ongoing informed consent** acts as an indispensable moral guardrail: entering a relationship or marriage never confers permanent entitlement over a spouse’s body or life choices. Third, respecting **personhood and moral agency** prohibits coercion, deception, and paternalism. Crucially, Halwani resolves the apparent tension between **autonomy** and **commitment**: autonomous agents *can* freely bind themselves through shared promises and lifelong projects, provided commitments remain voluntary, respectful of self-direction, and paired with legitimate exit rights if abuse or breakdown occurs.\n\n**2. Dhammananda (`2013`): Non-Sacramental Partnership and *Mettā***\nDhammananda reaches strikingly parallel conclusions from Pāli Buddhist ethics. Because Buddhism rejects divine marital sacraments, marriage stands or falls on ethical conduct: ***mettā*** (non-possessive loving-kindness), *sīla* (moral integrity), and the ***Sigālovāda Sutta***’s reciprocal rules prohibiting contempt and unilateral domination. Like Halwani, Dhammananda endorses **compassionate divorce** whenever irreconcilable suffering replaces mutual flourishing.\n\n**3. Comparative Evaluation**\nWhere **Halwani** articulates marriage’s guardrails through **rights-respecting autonomy, consent, and personhood**, **Dhammananda** focuses on transforming inward motivation—uprooting **jealous craving (*taṇhā*)** via ***mettā***. Together, they establish a rigorous Unit 3 synthesis: **ethical marriage requires both institutional respect for autonomous agency (`Halwani`) and compassionate, non-possessive goodwill (`Dhammananda`)**.',
+        simpleAnswerHi:
+          'Unit 3 पश्चिमी analytic ethics और बौद्ध गृहस्थ दर्शन को एक साथ लाता है। **Halwani (`2010, Ch. 3`)** दिखाते हैं कि यौन इच्छा और रोमांटिक वादे तभी नैतिक होते हैं जब वे दोनों साथियों की **personhood, autonomy और moral agency** का सम्मान करें—इसलिए शादी के भीतर भी **ongoing consent** अनिवार्य है और कोई भी वादा एक साथी को दूसरे की संपत्ति नहीं बना सकता। इसी तरह **Dhammananda (`2013`)** बौद्ध दृष्टिकोण से शादी को एक गैर-संस्कारात्मक साझेदारी बताते हैं जो *mettā*, अनादर न करने और *Sigālovāda Sutta* के आपसी कर्तव्यों से चलती है। दोनों परंपराएं इस बात पर मजबूती से मिलती हैं कि शादी मालिकाना हक नहीं है, सहमति और बाहर निकलने का मानवीय रास्ता (exit right) ज़रूरी है, और नैतिकता रोज़ के व्यवहार में दिखनी चाहिए—फर्क बस इतना है कि Halwani आधुनिक अधिकारों व agency की भाषा इस्तेमाल करते हैं, जबकि Dhammananda *mettā* और *dukkha*-निवारण के करुणामय ढांचे से यही बात कहते हैं।',
         examinerNote:
           'Keep Halwani strictly grounded in **Ch. 3 (`pp. 60–88`)** topics (`desire, consent, commitment, autonomy, personhood, agency`) and build an explicit comparative bridge to **Dhammananda (`2013`)**.',
         sourceAnchor: 'Raja Halwani (2010), Ch. 3 (pp. 60–88); Ven. K. Sri Dhammananda (2013)',
@@ -1807,6 +2099,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Noël Merino’s (`2004`)** two main objections to the **“We” joint-identity model** of romantic love, and state her constructive alternative.',
+        questionHi:
+          'Romantic love के **“We” joint-identity model** पर **Noël Merino (`2004`)** के दो मुख्य ऐतराज़ समझाइए, और उनका सकारात्मक विकल्प बताइए।',
         keyTermsToInclude: [
           'Nozickian “We” / Joint-identity merger',
           'Autonomy erasure & unequal compromise',
@@ -1820,6 +2114,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”* (`Journal of Social Philosophy 35(1): 123–132, 2004`), **Noël Merino** challenges the influential romantic ideal—formalized by **Robert Nozick** following Plato’s Aristophanes—that lovers merge into a **single unified “We”**.\n\nMerino exposes **two fatal flaws** in joint-identity fusion: **(1) Threat to Individual Autonomy:** Merging distinct wills and desires into one “We” blurs personal boundaries and obscures conflict; under unequal power or gender norms, the subordinate partner is routinely pressured to silence personal projects for the sake of “what We want.” **(2) Paradox of Care and Sacrifice:** Authentic romantic generosity requires caring for and occasionally sacrificing *for another distinct human being*. If two lovers literally fuse into a single composite agent `W`, sacrificing for one’s partner collapses conceptually into internal self-maintenance, destroying true interpersonal altruism.\n\nRejecting ontological merger, Merino defends **cooperative romantic partnership**: partners coordinate shared projects and deep intimacy while remaining **two distinct, autonomous individuals**.',
+        simpleAnswerHi:
+          'Merino (2004) उस मशहूर विचार को चुनौती देती हैं (जो Aristophanes और Robert Nozick से आया है) कि प्रेमी मिलकर एक ही साझा पहचान **“We”** बन जाते हैं। वे इस विलय (merger) मॉडल में दो बड़ी खामियां दिखाती हैं: **(1) व्यक्तिगत Autonomy पर खतरा:** जब दो लोगों की पहचान और फैसले एक ही “We” में घुल जाते हैं, तो निजी सीमाएं मिटती हैं और असल दुनिया में अक्सर कम ताकतवर साथी को ही अपनी आज़ादी और लक्ष्य छोड़ने पड़ते हैं; **(2) Altruistic Sacrifice का तार्किक अंत:** सच्ची परवाह और त्याग के लिए ज़रूरी है कि आप किसी *दूसरे अलग व्यक्ति* (`x ≠ y`) की भलाई करें, लेकिन एक ही “We” के अंदर किया गया त्याग बस खुद के भीतर बंटवारा रह जाता है। इसके विकल्प के तौर पर Merino **cooperative romantic partnership** सुझाती हैं, जहां दो अलग और स्वतंत्र व्यक्ति अपनी-अपनी पहचान बचाए रखते हुए स्वेच्छा से साझा लक्ष्य बुनते हैं।',
         examinerNote:
           'State both arguments cleanly and specify Merino’s **cooperative distinct-selves** alternative so she is not misread as anti-cooperation.',
         sourceAnchor: 'Noël Merino (2004), Journal of Social Philosophy 35(1): 123–132',
@@ -1832,6 +2128,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **feminist and socio-political critiques of romantic love, “We” identity, and monogamy** in Unit 4, synthesizing **Simone de Beauvoir (`1949`)**, **Noël Merino (`2004`)**, **Adriana García-Andrade (`2018, Ch. 7`)**, and **Eva Illouz (`1997`)**.',
+        questionHi:
+          'Unit 4 में **romantic love, “We” identity, और monogamy की नारीवादी व सामाजिक-राजनीतिक आलोचनाओं** का मूल्यांकन करें—**Simone de Beauvoir (`1949`)**, **Noël Merino (`2004`)**, **Adriana García-Andrade (`2018, Ch. 7`)**, और **Eva Illouz (`1997`)** को एक साथ जोड़ते हुए।',
         keyTermsToInclude: [
           'Patriarchal immanence & bad faith (Beauvoir 1949)',
           'Authentic love between free subjects',
@@ -1848,6 +2146,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Politics of “Private” Love**\nEveryday ideology isolates romantic love from politics, treating passion as pure private feeling. Unit 4 dismantles this illusion across existential feminism, analytic social philosophy, feminist sociology, and cultural critique. Synthesizing **Simone de Beauvoir (`1949`)**, **Noël Merino (`2004`)**, **Adriana García-Andrade (`2018`)**, and Suggested Reading **Eva Illouz (`1997`)** reveals how conventional ideals of **self-sacrificial devotion, “We” identity fusion, and compulsory monogamy** reproduce gendered hierarchy and capitalist privatized care—while pointing toward freer relational possibilities.\n\n**2. Simone de Beauvoir (`1949`): Bad Faith and Authentic Love**\nIn *The Second Sex* (`Pt. VI Ch. 2: “The Woman in Love”`), **Beauvoir** demonstrates that love carries drastically unequal existential stakes under patriarchy. Men retain external worldly projects (**transcendence**), whereas women restricted to domestic **immanence** are socialized to treat love as their ultimate salvation. Consequently, “the woman in love” abdicates her freedom in **bad faith (*mauvaise foi*)**, idolizing a mortal man as an infallible deity. Because no finite partner can sustain divine worship without tyranny or collapse, idolatrous love breeds anxious clinging, jealousy, and bitter disillusionment. Crucially, Beauvoir does **not** reject love: once women possess economic and existential autonomy, **authentic love** becomes possible as mutual generosity between **two free subjects**.\n\n**3. Noël Merino (`2004`): Dismantling “We” Fusion**\nWhere Beauvoir diagnoses self-erasure existentially, **Noël Merino** (`JSP 35(1): 123–132`) attacks its analytical counterpart: **Robert Nozick’s “We” joint-identity model** (`rooted in Aristophanes’ split halves`). Treating lovers as fusing into one composite “We” fails on two counts: *(a)* **erosion of autonomy**, since pooled desires obscure genuine disagreements and pressure less powerful partners into silent self-suppression; and *(b)* **incoherence of sacrifice**, because acting generously *for a distinct beloved* loses meaning if both selves merge into one enlarged agent. Replacing fusion with **cooperative partnership**, Merino insists authentic intimacy preserves **two intact, autonomous selves**—echoing **Beauvoir’s** free equals (as well as **Fromm’s** *“two yet remain two”* and **Buber’s** *I–Thou*).\n\n**4. Adriana García-Andrade (`2018, Ch. 7`) & Eva Illouz (`1997`): Mononormativity, Care, and Capitalist Utopia**\nMoving beyond the dyad altogether, **García-Andrade** (`Ch. 7`) and **Illouz** (`1997`) expose the **socio-political economy** surrounding romance:\n- **Commodified Romantic Utopia (`Illouz 1997`):** Capitalism markets romance through purchasable leisure rituals—candlelit dinners, exotic getaways, consumer symbols—creating class-stratified ideals of “perfect love” that obscure structural inequality.\n- **Mononormativity and Care Labor (`García-Andrade 2018`):** Compulsory nuclear monogamy concentrates legal privilege in exclusive couples while privatizing unpaid domestic and emotional care onto women. Studying **non-monogamous bonding in Europe** (`polyamorous and collective care arrangements`), García-Andrade shows how consensual non-monogamy can denaturalize jealous ownership and distribute care beyond isolated pairs.\n- **Critical Caution:** Importantly, García-Andrade refuses romanticizing non-monogamy as *automatically* emancipatory. Stripped of feminist solidarity and economic justice, multiple partners can simply mirror **neoliberal consumer choice** (`echoing Illouz`) while leaving gendered emotional labor intact.\n\n**5. Critical Evaluation and Synthesis**\nReading these four thinkers together exposes a vital dialectical tension: **Beauvoir** and **Merino** protect individual **autonomy** inside pair-bonding against bad-faith fusion, yet individualistic autonomy alone can leave **capitalist care privatization** (`García-Andrade, Illouz`) untouched. Conversely, alternative **non-monogamous bonding** achieves real feminist liberation *only* when anchored in **Merino-style transparent agency** and **Beauvoirian mutual recognition**, rather than consumer whim. Unit 4 thus culminates in a demanding normative horizon: **authentic love neither dissolves the self into an unequal “We,” nor commodifies intimacy, nor cages care inside compulsory monogamy—it builds egalitarian solidarity among free, cooperative persons**.',
+        simpleAnswerHi:
+          'आम विचारधारा प्यार को राजनीति से कटा हुआ निजी एहसास मानती है, लेकिन Unit 4 के चारों विचारक दिखाते हैं कि निजी रोमांटिक स्क्रिप्ट्स असल में गहरे सत्ता-संबंधों और बाज़ार से जुड़ी हैं। **Simone de Beauvoir (`1949`)** दिखाती हैं कि पितृसत्ता में *immanence* तक सीमित “the woman in love” *bad faith* में अपनी आज़ादी छोड़कर किसी साधारण पुरुष को भगवान बना लेती है—जिसका हल प्यार छोड़ना नहीं, बल्कि दो आर्थिक व अस्तित्वगत रूप से आज़ाद साथियों के बीच बराबरी का प्रेम है। **Noël Merino (`2004`)** analytic नज़िए से Nozick के “We” विलय मॉडल को काटती हैं क्योंकि यह autonomy छीनता है और सच्चे त्याग को बेमतलब बनाता है, और इसकी जगह दो अलग व्यक्तियों की cooperative partnership रखती हैं। आगे **Adriana García-Andrade (`2018, Ch. 7`)** बताती हैं कि **mononormativity** बिना पैसे वाले care labor को निजी घरों और महिलाओं पर थोपती है, और यूरोपीय non-monogamy तभी बदलावकारी है जब वह इस care असमानता और उपभोक्तावाद को तोड़े। साथ में **Eva Illouz (`1997`)** उजागर करती हैं कि पूंजीवाद कैसे “romantic utopia” को खरीदी जाने वाली चीज़ों और class scripts में बदल देता है। कुल मिलाकर, सच्चे और आज़ाद प्यार के लिए हमें व्यक्तिगत स्वायत्तता (`Beauvoir, Merino`) के साथ-साथ देखभाल और बाज़ार के सामाजिक ढांचे (`García-Andrade, Illouz`) दोनों को बदलना होगा।',
         examinerNote:
           'Distinguished 20-mark scripts explicitly synthesize **Beauvoir (`1949`)**, **Merino (`2004`)**, **García-Andrade (`2018, Ch. 7`)**, and **Illouz (`1997`)**, preserving García-Andrade’s nuanced distinction between **emancipatory care redistribution** and **neoliberal consumer non-monogamy**.',
         sourceAnchor: 'de Beauvoir (1949), Pt. VI Ch. 2; Merino (2004); García-Andrade (2018), Ch. 7; Illouz (1997)',

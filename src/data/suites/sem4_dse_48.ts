@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             'Kevalādvaitins object that attributing creative will (icchā / vimarśa) and real manifestation (ābhāsa) to the Absolute subjects Brahman to change, desire, and imperfection.',
           counterReply:
             'Pratyabhijñā responds that perfection (`pūrṇatā`) means absolute autonomy—including the freedom to manifest limitation playfully (`līlā`) without ever being altered or diminished by its own appearances.',
+          simpleSummaryHi:
+            'असल बात यह है कि सच्ची Consciousness में सिर्फ रोशनी (`prakāśa`) काफी नहीं, बल्कि खुद को जानने और आज़ादी से रचने की ताकत (`vimarśa / svātantrya`) भी होनी चाहिए। अगर Paramaśiva के पास पूरी svātantrya है, तो उन्हें Sāṃkhya की Prakṛti जैसे किसी दूसरे बाहरी पदार्थ की ज़रूरत नहीं—जैसे एक साफ आईने में पूरा शहर दिखता है बिना आईने को तोड़े, वैसे ही यह दुनिया free Universal Consciousness की असली रचना (`ābhāsa`) है। Kevalādvaitins कहते हैं कि इससे Brahman बदल जाएगा, पर Pratyabhijñā का जवाब है कि सच्ची पूर्णता (`pūrṇatā`) का मतलब ही यह आज़ादी है कि वह खेल-खेल (`līlā`) में सीमाएँ दिखा सके बिना अपने असली रूप को खोए।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'Nyāya and Mīmāṃsā realists argue that if we are already Paramaśiva, no spiritual discipline (sādhana) or scripture would ever be needed, and error could never occur.',
           counterReply:
             'Kaśmīra Śaivism replies with the “forgotten necklace / royal recognition” analogy: a king disguised as a beggar is already royal, yet still needs someone’s clarifying cue (`gurupāya`) to recognize his own status and drop false grief.',
+          simpleSummaryHi:
+            'Śiva Sūtras के तीनों chapters एक सीधा सफर दिखाते हैं: असली Reality एक अकेली Self-Consciousness (`Caitanyam ātmā`, ŚS 1.1) है, और बंधन किसी बाहरी जेल से नहीं बल्कि बंटे हुए विचारों (`Jñānaṃ bandhaḥ`, ŚS 1.2) और तीन malas की खुद की सिकुड़न (`saṅkoca`) से आता है। चूँकि यह सिकुड़न Consciousness ने खुद ओढ़ी है, इसलिए इसे उलटकर खुद को पहचानने (`Pratyabhijñā`) से इसी शरीर में आज़ादी (`jīvanmukti`) मिल सकती है। Nyāya और Mīmāṃsā वाले पूछते हैं कि अगर हम पहले से Paramaśiva हैं तो साधना की क्या ज़रूरत—जवाब है कि भिखारी के वेश में छिपे राजा को भी याद दिलाने की ज़रूरत होती है, जैसे गले में पड़ा भूला हुआ हार याद आते ही मिल जाता है।',
         },
       ],
       technicalLexicon: [
@@ -213,6 +217,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Pratyabhijñā)',
           literalMeaning: 'Luminosity (`prakāśa`) and self-reflective awareness/assertion (`vimarśa`)',
           technicalMeaning: 'The two inseparable aspects of Paramaśiva: pure light of consciousness (`prakāśa`) united with its dynamic, free self-comprehension and creative potency (`vimarśa`).',
+          simpleMeaningHi:
+            'Paramaśiva के दो आपस में जुड़े पहलू: शुद्ध चेतना की रोशनी (`prakāśa`) और खुद को पहचानने व आज़ादी से रचने की जीवंत ताकत (`vimarśa`), जो इसे जड़ पदार्थ (`jaḍa`) से अलग बनाती है।',
           contrastTerm: 'Jaḍa (inert, non-reflexive matter)',
           sourceAnchor: 'Jaideva Singh (2008), Pratyabhijñāhṛdayam, pp. 24–42',
         },
@@ -222,6 +228,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism',
           literalMeaning: 'Doctrine of shining forth / manifestation',
           technicalMeaning: 'Metaphysical thesis that all 36 tattvas and empirical objects are real, luminous projections appearing within Universal Consciousness like reflections inside a limitless mirror.',
+          simpleMeaningHi:
+            'यह सिद्धांत कि 36 tattvas और पूरी दुनिया Universal Consciousness के अंदर असली चमकदार प्रतिबिंबों की तरह दिखती है, जैसे बड़े आईने में शहर—न कि Śaṅkara के Vivartavāda की तरह भ्रम या Sāṃkhya के Pariṇāmavāda की तरह बदलाव।',
           contrastTerm: 'Vivartavāda (illusory appearance in Śaṅkara Advaita) / Pariṇāmavāda',
           sourceAnchor: 'J. C. Chatterji (1914), Kashmir Shaivism; Jaideva Singh (2008)',
         },
@@ -231,6 +239,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Śiva Sūtras Ch. 1 & 3)',
           literalMeaning: 'Impurity, stain, or limiting veil',
           technicalMeaning: 'The threefold limitation binding Paramaśiva into the empirical jīva: āṇava-mala (sense of finite smallness), māyīya-mala (perception of fragmented duality), and kārma-mala (accumulated action-traces).',
+          simpleMeaningHi:
+            'वे तीन पर्दे या सीमाएँ जो अनंत Paramaśiva को छोटे jīva में सिकोड़ देती हैं: छोटापन महसूस करना (`āṇava-mala`), भेद-भाव देखना (`māyīya-mala`), और कर्मों के निशान (`kārma-mala`), जो पूर्ण आज़ादी (`pūrṇatā / svātantrya`) के उलट हैं।',
           contrastTerm: 'Pūrṇatā / Svātantrya (uncontracted fullness)',
           sourceAnchor: 'Vishnutirtha (1996), Śiva Śūtras, pp. 1–34; Chatterji (1914)',
         },
@@ -240,6 +250,8 @@ const suite: CourseStudySuite = {
           tradition: 'Trika / Pratyabhijñā School',
           literalMeaning: 'Re-cognition (coming to know again face-to-face)',
           technicalMeaning: 'The transformative intuition whereby the contracted individual (`paśu`) recognizes that its own awareness has always been identical with Supreme Śiva.',
+          simpleMeaningHi:
+            'वह सीधी पहचान जिसमें बंधा हुआ जीव (`paśu`) फिर से जान लेता है कि उसकी अपनी चेतना हमेशा से ही Supreme Śiva है—जो बंटे हुए द्वैत ज्ञान (`bheda-jñāna`) को खत्म कर देती है।',
           contrastTerm: 'Bheda-jñāna (dualistic fragmented cognition)',
           sourceAnchor: 'Jaideva Singh (2008), Pratyabhijñāhṛdayam, pp. 24–42',
         },
@@ -377,6 +389,8 @@ const suite: CourseStudySuite = {
             'Strict Kevalādvaitins object that making Śiva dependent on Śakti introduces duality or makes the Absolute dependent on a second potency.',
           counterReply:
             'Śrī Vidyā replies that Śakti is not a second entity alongside Śiva, just as burning power is not a second thing beside fire; v. 1 exposes the absurdity of reifying static prakāśa without dynamic vimarśa.',
+          simpleSummaryHi:
+            'Saundarya Laharī के पहले श्लोक का साफ तर्क है कि Śiva तभी सृष्टि रचने में समर्थ (`śakta`) होते हैं जब वे Śakti से जुड़े हों; अगर गतिशील Śakti को अलग कर दिया जाए, तो सबसे बड़ा Absolute हिल भी नहीं सकता (`na khalu kuśalaḥ spanditum api`)। चूँकि दुनिया की रचना, कृपा और मुक्ति सच में हो रही हैं, इसलिए Śiva और Śakti हमेशा एक-दूसरे से जुड़े और एक (`abhinna`) हैं। Kevalādvaitins कहते हैं कि इससे द्वैत (duality) आ जाएगा, पर Śrī Vidyā का जवाब है कि Śakti कोई दूसरी चीज़ नहीं—जैसे आग और उसकी जलाने की ताकत दो अलग चीज़ें नहीं होतीं।',
         },
         {
           id: 'u2_a2',
@@ -396,6 +410,8 @@ const suite: CourseStudySuite = {
             'Realists argue that if the world is projected within Consciousness like an image in a mirror, rocks and pain would vanish whenever we stop thinking about them.',
           counterReply:
             'Tripurā Rahasya replies that the cosmos is projected by Universal Cosmic Consciousness (Mahā-Saṃvit), not by the puny private ego (`jīva`); hence objective regularity persists stably inside Universal Consciousness even while individual egos come and go.',
+          simpleSummaryHi:
+            'Tripurā Rahasya समझाता है कि दुनिया की हर चीज़ Pure Consciousness (`Saṃvit / Tripurā`) के अंदर ही दिखती है, ठीक वैसे ही जैसे एक साफ आईने में शहर दिखाई देता है बिना आईने में कोई बदलाव आए। इसलिए आँख बंद करके कर्मकांड करने या साँस रोकने भर से मन की गांठ नहीं खुलती—असली मुक्ति के लिए समझदारी भरा विचार (`vicāra`) चाहिए जो दिखा दे कि सब कुछ Tripurā Consciousness का आज़ाद खेल है। Realists पूछते हैं कि अगर दुनिया आईने के चित्र जैसी है तो हमारे न सोचने पर पत्थर या दर्द गायब क्यों नहीं होते—जवाब है कि दुनिया छोटे ego (`jīva`) के नहीं, बल्कि Universal Cosmic Consciousness (`Mahā-Saṃvit`) के अंदर बनी है।',
         },
       ],
       technicalLexicon: [
@@ -405,6 +421,8 @@ const suite: CourseStudySuite = {
           tradition: 'Śāktism',
           literalMeaning: 'Auspicious Wisdom / Supreme Knowledge of Śrī',
           technicalMeaning: 'Philosophical and tantric tradition centering on Goddess Lalitā Tripurasundarī as non-dual Pure Consciousness (`Saṃvit`), integrating *Śiva-Śakti* metaphysics, *Pañcadaśī* mantra, and *Śrīcakra* worship.',
+          simpleMeaningHi:
+            'वह दार्शनिक और तांत्रिक परंपरा जो देवी Lalitā Tripurasundarī को एकमात्र Pure Consciousness (`Saṃvit`) मानती है और Śiva-Śakti दर्शन, Pañcadaśī mantra तथा Śrīcakra साधना को जोड़ती है।',
           contrastTerm: 'Dualistic ritualism or world-denying asceticism',
           sourceAnchor: 'Subrahmanya Sastri (1957), pp. 1–25; Ramanananda Saraswati (1992), pp. 1–55',
         },
@@ -414,6 +432,8 @@ const suite: CourseStudySuite = {
           tradition: 'Śāktism & Kaśmīra Śaivism',
           literalMeaning: 'The coiled or spiral feminine power',
           technicalMeaning: 'Cosmic Consciousness-Force (`Cit-śakti`) resting in latent potential at the base *Mūlādhāra cakra*, awakening to ascend *Suṣumnā* toward union with Śiva at *Sahasrāra*.',
+          simpleMeaningHi:
+            'ब्रह्मांड की चेतन-शक्ति (`Cit-śakti`) जो आधार Mūlādhāra cakra में कुंडली मारकर सोई रहती है और जागने पर Suṣumnā से ऊपर उठकर Sahasrāra में Śiva से मिलती है—यह जड़ Prakṛti नहीं है।',
           contrastTerm: 'Prakṛti-jaḍa (inert unconscious matter)',
           sourceAnchor: 'Arthur Avalon (1965), Kularnava Tantra, pp. 33–55; Avalon (1919)',
         },
@@ -423,6 +443,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism & Śāktism',
           literalMeaning: 'Descent of divine Power/Grace',
           technicalMeaning: 'Unconditioned bestowal of Paramaśiva’s or Devī’s grace (`anugraha`) awakening innate spiritual longing and dissolving *āṇava-mala*, categorized by intensity across the *upāyas*.',
+          simpleMeaningHi:
+            'Paramaśiva या Devī की बिना शर्त कृपा (`anugraha`) का उतरना जो भीतर सच्ची आध्यात्मिक प्यास जगाता है और āṇava-mala को गलाता है; यह साधारण karma-phala से अलग है।',
           contrastTerm: 'Mechanical karma-phala (ordinary action-reward)',
           sourceAnchor: 'Arthur Avalon (1965), pp. 33–55; R. S. Mishra (1999)',
         },
@@ -432,6 +454,8 @@ const suite: CourseStudySuite = {
           tradition: 'Śrī Vidyā Lineages',
           literalMeaning: 'Kula-embodied lineage vs. equalized/interiorized covenant',
           technicalMeaning: 'Two major Śākta strands: *Kaula* transmutes sensory existence (*bhoga* → *yoga*) via external-symbolic and energetic rites; *Samaya* emphasizes purely internal subtle-body meditation in the upper *cakras* (*Ājñā–Sahasrāra*).',
+          simpleMeaningHi:
+            'Śākta परंपरा के दो मुख्य रास्ते: Kaula बाहरी-प्रतीकात्मक साधना से भोग (`bhoga`) को ही योग (`yoga`) में बदलता है, जबकि Samaya केवल भीतर के ऊपरी cakras में मानसिक ध्यान पर ज़ोर देता है।',
           contrastTerm: 'Vaidika external orthodoxy',
           sourceAnchor: 'Arthur Avalon (1965), pp. 33–55; Subrahmanya Sastri (1957)',
         },
@@ -558,6 +582,8 @@ const suite: CourseStudySuite = {
             'Pure non-dualists object that any prescribed method (upāya) implies a gap between means and end, turning unconditioned Reality into a manufactured result of effort.',
           counterReply:
             'Abhinavagupta concedes that upāya cannot “produce” Śiva—hence Anupāya sits at the summit; upāya functions solely like wiping dust off a mirror (`removing contraction`) rather than manufacturing light.',
+          simpleSummaryHi:
+            'Abhinavagupta के Tantrāloka का तर्क यह है कि मंज़िल तो एक ही है—Paramaśiva—लेकिन साधकों के मन पर mala की सिकुड़न और Śaktipāta (कृपा) की मात्रा अलग-अलग होती है। इसलिए हर किसी को अपने स्तर के हिसाब से तरीका (`upāya`) चाहिए: शरीर-साँस-कर्म से जुड़ा Āṇavopāya (`kriyā`), साफ ज्ञान से जुड़ा Śāktopāya (`jñāna`), और बिना विचारों की सीधी इच्छा से जुड़ा Śāmbhavopāya (`icchā`), जो आखिर में एक ही मंज़िल पर मिलते हैं। शुद्ध non-dualists कहते हैं कि किसी भी method से Reality बनाई हुई चीज़ बन जाएगी, पर Abhinavagupta साफ कहते हैं कि upāya Śiva को पैदा नहीं करता—यह सिर्फ आईने से धूल पोंछता है, और सबसे ऊपर Anupāya बैठता है।',
         },
         {
           id: 'u3_a2',
@@ -577,6 +603,8 @@ const suite: CourseStudySuite = {
             'A Buddhist logician responds that continuous identity is merely a conceptual superimposition (kalpanā) over causally linked discrete moments (`santāna`), so no permanent Śiva-substrate is needed.',
           counterReply:
             'Spanda Kārikās reply that a series of strictly perishing moments cannot apprehend its own causal series (`who binds moment t₁ to t₂ as "one stream"?`); recognizing a stream already presupposes a non-momentary luminous witness (`spanda-tattva`).',
+          simpleSummaryHi:
+            'Spanda Kārikās दो छोरों के बीच का रास्ता दिखाते हैं: अगर Ultimate Consciousness बिल्कुल जड़ और बिना हलचल (`niṣpanda`) की होती तो दुनिया कभी बनती ही नहीं, और अगर वह बौद्ध kṣaṇabhaṅgavāda की तरह टूटे-फूटे पलों का ढेर होती तो स्मृति और अनुभव की एकता नहीं टिकती। जागने, सपने, गहरी नींद और दो विचारों के बीच के खाली अंतर (`sandhi`) को देखने पर एक जीवंत, लगातार धड़कती हुई जागरूकता (`Spanda`) मिलती है। जब बौद्ध तर्कशास्त्री कहते हैं कि निरंतरता बस मन की कल्पना (`kalpanā`) है, तो Spanda दर्शन पूछता है कि हर पल मर जाने वाले विचार खुद अपनी कड़ी (`t₁ से t₂`) को एक धारा के रूप में कैसे जोड़कर देख सकते हैं।',
         },
       ],
       technicalLexicon: [
@@ -586,6 +614,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Tantrāloka)',
           literalMeaning: 'The means pertaining to Śambhu (Śiva)',
           technicalMeaning: 'Highest active contemplative path operating through pure Sovereign Will (`icchā-śakti`) without conceptual constructs (`nirvikalpa`), yielding immediate recognition of the cosmos within the Self.',
+          simpleMeaningHi:
+            'सबसे ऊँचा सक्रिय ध्यान-मार्ग जो बिना किसी विचार (`nirvikalpa`) के सीधे आज़ाद इच्छा-शक्ति (`icchā-śakti`) से Self में पूरे ब्रह्मांड को पहचान लेता है; यह Āṇavopāya से ऊँचा है।',
           contrastTerm: 'Āṇavopāya (kriyā / bheda-based means)',
           sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         },
@@ -595,6 +625,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Tantrāloka)',
           literalMeaning: 'The means pertaining to Śakti',
           technicalMeaning: 'Middle contemplative path operating via pure Knowledge (`jñāna-śakti`), using refined non-dual conceptualizations (`śuddha-vikalpa` / `sattarka`) and *mantra*-awareness to erase dualistic illusion.',
+          simpleMeaningHi:
+            'बीच का ध्यान-मार्ग जो ज्ञान-शक्ति (`jñāna-śakti`) से चलता है और शुद्ध अद्वैत विचार (`śuddha-vikalpa / sattarka`) व mantra-बोध से साधारण द्वैत विचारों (`aśuddha-vikalpa`) को मिटाता है।',
           contrastTerm: 'Aśuddha-vikalpa (ordinary dualistic thought)',
           sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         },
@@ -604,6 +636,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Tantrāloka)',
           literalMeaning: 'The means pertaining to the finite individual (`aṇu`)',
           technicalMeaning: 'Foundational contemplative path operating through Action (`kriyā-śakti`), harnessing *buddhi*, *prāṇa* (breath), *mantra*-syllables, and *sthāna-kalpanā* (bodily/external supports) to dissolve finite contraction.',
+          simpleMeaningHi:
+            'शुरुआती ध्यान-मार्ग जो सीमित जीव (`aṇu`) के लिए क्रिया-शक्ति (`kriyā-śakti`) से चलता है—इसमें buddhi, साँस (`prāṇa`), mantra और बाहरी-भीतरी ठिकानों (`sthāna`) का सहारा लिया जाता है।',
           contrastTerm: 'Anupāya (the pathless path of supreme grace)',
           sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         },
@@ -613,6 +647,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism (Spanda School)',
           literalMeaning: 'Subtle throb, pulse, or creative vibration',
           technicalMeaning: 'Non-spatial spiritual dynamism of Paramaśiva oscillating between manifestation (`unmeṣa`) and withdrawal (`nimeṣa`), intuited in the gap (`sandhi`) between mental states.',
+          simpleMeaningHi:
+            'Paramaśiva की बिना जगह वाली सूक्ष्म रचनात्मक धड़कन जो खुलने (`unmeṣa`) और सिमटने (`nimeṣa`) के बीच चलती है और दो विचारों के खाली अंतर (`sandhi`) में पकड़ी जाती है।',
           contrastTerm: 'Niṣpanda / Jaḍa (inert motionlessness) & Kṣaṇabhaṅga (fragmented flux)',
           sourceAnchor: 'Jaideva Singh (2014), Spanda Kārikās, pp. 119–139',
         },
@@ -981,6 +1017,8 @@ const suite: CourseStudySuite = {
             'Classical Pātañjala Yoga argues that unless mental modifications are strictly arrested (citta-vṛtti-nirodha), sensory objects inevitably pull consciousness outward into attachment.',
           counterReply:
             'Tripurā Rahasya (`pp. 150–185`) replies that sensory objects bind only so long as they are believed to be independent of the Self; once recognized in Turya as Consciousness itself, perception no longer disturbs samādhi.',
+          simpleSummaryHi:
+            'Tantrāloka और Tripurā Rahasya की योगिक psychology कहती है कि हमारे मन के विचार (`vṛttis`), इंद्रियाँ और prāṇa किसी पराए दुश्मन पदार्थ से नहीं, बल्कि खुद Citi-śakti से निकलते हैं। इसलिए ज़बरदस्ती मन को दबाने (`haṭha-nirodha`) से अहंकार और द्वैत बचा रहता है; असली रास्ता है Turya की खुली साक्षी-चेतना में अनुभवों को समझना और तीनों granthis को भेदना ताकि खुली आँखों से Sahaja-Samādhi (`jīvanmukti`) मिले। Pātañjala Yoga वाले कहते हैं कि बिना vṛtti रोके इंद्रियाँ भटकाएँगी, लेकिन Tripurā Rahasya जवाब देता है कि चीज़ें तभी बाँधती हैं जब उन्हें Self से अलग माना जाए—अपना ही रूप पहचान लेने पर वे बाधा नहीं रहतीं।',
         },
         {
           id: 'u4_a2',
@@ -1000,6 +1038,8 @@ const suite: CourseStudySuite = {
             'Advaitic abstractionists argue that visualizing 9 rings of Yoginīs introduces multiplicity and sensory imagination, contradicting Nirguṇa non-duality.',
           counterReply:
             'Saundarya Laharī (`Sastri 1957`) responds that each Yoginī-ring is explicitly dissolved into the next subtler ring until all 9 merge into the undivided Bindu (`Mahātripurasundarī`), proving multiplicity serves as the ladder to non-duality.',
+          simpleSummaryHi:
+            'Śrīcakra कोई बाहरी जादुई ताबीज़ नहीं, बल्कि ब्रह्मांड और मन का एक सटीक नक्शा है: जैसे सृष्टि बीच के Bindu से बाहर 9 āvaraṇas और 43/44 Śiva–Śakti त्रिकोणों में फैलती है (`sṛṣṭi-krama`), वैसे ही बाहर के Bhūpura से अंदर Bindu की ओर ध्यान ले जाने (`saṃhāra-krama`) पर विषय और देखने वाले का फर्क मिट जाता है। Alexis Sanderson (1991) दिखाते हैं कि Śrīvidyā ने Kaula की non-dual शक्ति को Śrīcakra के संतुलित ढाँचे में ढालकर बाहरी अतिवाद के बिना गहरा अनुभव बचाए रखा। जब Advaita वाले कहते हैं कि 9 घेरों की Yoginīs की कल्पना से अनेकता आ जाएगी, तो Saundarya Laharī जवाब देता है कि ध्यान में हर बाहरी घेरे को अंदर के सूक्ष्म घेरे में गलाते हुए आखिर में सब एक Bindu में विलीन हो जाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -1009,6 +1049,8 @@ const suite: CourseStudySuite = {
           tradition: 'Śrī Vidyā Śāktism',
           literalMeaning: 'Auspicious Wheel of Nine Enclosures',
           technicalMeaning: 'Primary geometric yantra composed of 4 upward Śiva triangles and 5 downward Śakti triangles (`43/44` total triangles) arranged in 9 concentric enclosures from *Trailokyamohana Bhūpura* to *Sarvānandamaya Bindu*.',
+          simpleMeaningHi:
+            'मुख्य ज्यामितीय yantra जिसमें 4 ऊपर की ओर Śiva त्रिकोण और 5 नीचे की ओर Śakti त्रिकोण (कुल 43/44 त्रिकोण) 9 घेरों में सजे हैं—बाहर Trailokyamohana Bhūpura से बीच के Sarvānandamaya Bindu तक।',
           contrastTerm: 'Unstructured space / dualistic cosmos',
           sourceAnchor: 'Subrahmanya Sastri (1957), Soundarya Lahari, pp. 40–160',
         },
@@ -1018,6 +1060,8 @@ const suite: CourseStudySuite = {
           tradition: 'Śākta Kuṇḍalinī Yoga',
           literalMeaning: 'Piercing of the three psychic knots',
           technicalMeaning: 'Dissolution of the three subtle obstructions blocking *Kuṇḍalinī*’s ascent along *Suṣumnā*: *Brahmā-granthi* (base/attachment), *Viṣṇu-granthi* (heart/preservation), and *Rudra-granthi* (brow/ego-intellect).',
+          simpleMeaningHi:
+            'Suṣumnā में Kuṇḍalinī के ऊपर चढ़ने में बाधा डालने वाली तीन सूक्ष्म गांठों का टूटना: Brahmā-granthi (आधार/मोह), Viṣṇu-granthi (हृदय/बचाव), और Rudra-granthi (भौंह/अहंकार-बुद्धि)।',
           contrastTerm: 'Bound cyclic flow in Iḍā and Piṅgalā',
           sourceAnchor: 'Arthur Avalon (1919), The Serpent Power, pp. xxiii–xlvii & 90–295',
         },
@@ -1027,6 +1071,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kaśmīra Śaivism & Tripurā Rahasya',
           literalMeaning: 'The Fourth Dimension & Spontaneous Natural Absorption',
           technicalMeaning: 'Unconditioned witness-consciousness saturating waking, dreaming, and deep sleep (`unmīlana`), yielding open-eyed liberation-in-life (`jīvanmukti`) rather than inert trance.',
+          simpleMeaningHi:
+            'चौथी साक्षी-चेतना (`Turya`) जो जागने, सपने और गहरी नींद सब में फैली रहती है और जड़ समाधि (`jaḍa-samādhi`) के बजाय खुली आँखों वाली सहज मुक्ति (`jīvanmukti / unmīlana`) देती है।',
           contrastTerm: 'Jaḍa-samādhi (blank stupor) / Nimīlana-only withdrawal',
           sourceAnchor: 'Ramanananda Saraswati (1992), Tripurā Rahasya, pp. 150–185; Kaviraj (1938)',
         },
@@ -1036,6 +1082,8 @@ const suite: CourseStudySuite = {
           tradition: 'Historical Tantra Studies (Sanderson 1991)',
           literalMeaning: 'Outer Ascetic Path vs. Path of Mantras',
           technicalMeaning: 'Alexis Sanderson’s foundational classification separating early world-renouncing Śaiva ascetics (`Atimārga`) from initiatory Tantric traditions (`Mantramārga`) encompassing dualistic *Śaiva Siddhānta* and non-dual *Trika / Kaula / Śrīvidyā*.',
+          simpleMeaningHi:
+            'Alexis Sanderson का अहम बंटवारा: Atimārga शुरुआती त्यागी Śaiva संन्यासियों का मार्ग था, जबकि Mantramārga दीक्षा वाली तांत्रिक परंपरा है जिसमें द्वैत Śaiva Siddhānta और अद्वैत Trika/Śākta दोनों आते हैं।',
           contrastTerm: 'Vedic Smārta orthodoxy',
           sourceAnchor: 'Alexis Sanderson (1991), “Śaivism and the Tantric Traditions”, pp. 688–695',
         },
@@ -1054,17 +1102,26 @@ const suite: CourseStudySuite = {
         topic: 'Śiva Sūtras Ch. 1: Caitanyam Ātmā',
         sourceAnchor: 'Swami Vishnutirtha (1996), Śiva Śūtras, Ch. 1 (pp. 1–12); Jaideva Singh (2008)',
         stem: 'How does the opening aphorism of Vasugupta’s *Śiva Sūtras* (`1.1: Caitanyam ātmā`) define the relationship between Consciousness and the Self?',
+        stemHi: 'Vasugupta के Śiva Sūtras का पहला सूत्र (`1.1: Caitanyam ātmā`) Consciousness और Self के रिश्ते को कैसे परिभाषित करता है?',
         options: [
           'Pure, dynamic, self-luminous Consciousness itself constitutes the Self, rather than being an accidental quality of an inert substance.',
           'Consciousness is an emergent epiphenomenon produced temporarily when the physical elements (`mahābhūtas`) combine in the body.',
           'The Self (`ātman`) is an intrinsically unconscious (`jaḍa`) substance that acquires cognition only upon contact with *manas* and sense objects.',
           'Individual consciousness is completely extinguished upon liberation, leaving only an unconditioned void (`śūnya`) devoid of awareness.',
         ],
+        optionsHi: [
+          'शुद्ध, जीवंत और खुद चमकने वाली Consciousness ही असली Self है, न कि किसी जड़ पदार्थ का बाहरी गुण।',
+          'Consciousness शरीर में पंचमहाभूतों (`mahābhūtas`) के मिलने से थोड़ी देर के लिए पैदा होने वाला बाहरी असर है।',
+          'Self (`ātman`) असल में एक बेहोश (`jaḍa`) पदार्थ है जिसे ज्ञान सिर्फ manas और इंद्रियों के संपर्क से मिलता है।',
+          'मुक्ति में व्यक्तिगत चेतना पूरी तरह बुझ जाती है और सिर्फ बिना जागरूकता वाला शून्य (`śūnya`) बचता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '*Śiva Sūtra* 1.1 (`Caitanyam ātmā`) establishes Kaśmīra Śaivism’s foundational non-dual idealism: the Self is not an inert substrate possessing consciousness as an attribute, but living, autonomous Consciousness (`cit-śakti`, uniting *prakāśa* and *vimarśa*) itself.',
         teachingTakeaway:
           'Kaśmīra Śaivism rejects both materialist emergence and *Nyāya-Vaiśeṣika*’s substance-attribute view of an intrinsically unconscious *ātman*: **Consciousness IS Being**.',
+        explanationHi:
+          'Śiva Sūtra 1.1 (`Caitanyam ātmā`) Kaśmīra Śaivism का बुनियादी सच रखता है कि Self कोई बेहोश डिब्बा नहीं जिसमें चेतना बाद में जुड़े, बल्कि जीवंत और आज़ाद Consciousness (`cit-śakti`) ही Self है। यही बात इसे भौतिकवाद और Nyāya-Vaiśeṣika दोनों से अलग करती है: यहाँ Consciousness ही Being है।',
         distractorAnalysis: {
           1: {
             trapName: 'Cārvāka Materialist Reduction',
@@ -1091,17 +1148,26 @@ const suite: CourseStudySuite = {
         topic: 'Pratyabhijñāhṛdayam: Prakāśa, Vimarśa & Svātantrya',
         sourceAnchor: 'Jaideva Singh (2008), Pratyabhijñāhṛdayam, pp. 24–42; J. C. Chatterji (1914)',
         stem: 'In **Pratyabhijñā** metaphysics (*Pratyabhijñāhṛdayam*, Jaideva Singh 2008), why must **Paramaśiva** possess **vimarśa** in addition to **prakāśa**?',
+        stemHi: 'Pratyabhijñā दर्शन (Pratyabhijñāhṛdayam, Jaideva Singh 2008) में Paramaśiva के पास prakāśa के साथ vimarśa होना क्यों ज़रूरी है?',
         options: [
           'Because *prakāśa* alone belongs to physical matter (`Prakṛti`), whereas *vimarśa* belongs solely to individual *jīvas*.',
           'Because *prakāśa* (bare luminosity) without *vimarśa* (self-reflective awareness and creative freedom) would be passive and insentient like a crystal mirror.',
           'Because *vimarśa* is the dualistic *māyā* principle external to Śiva that generates cosmic illusion independently.',
           'Because *prakāśa* operates only during deep sleep (`suṣupti`), while *vimarśa* operates only during waking reasoning (`tarka`).',
         ],
+        optionsHi: [
+          'क्योंकि अकेला prakāśa भौतिक Prakṛti का है, जबकि vimarśa केवल छोटे jīvas के पास होता है।',
+          'क्योंकि बिना vimarśa (खुद को जानने की चेतना और आज़ादी) के अकेला prakāśa एक क्रिस्टल आईने की तरह निष्क्रिय और जड़ हो जाएगा।',
+          'क्योंकि vimarśa Śiva के बाहर मौजूद एक द्वैत māyā है जो अलग से भ्रम रचती है।',
+          'क्योंकि prakāśa सिर्फ गहरी नींद (`suṣupti`) में काम करता है और vimarśa केवल जागने के तर्क (`tarka`) में।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *Pratyabhijñā* (`Jaideva Singh 2008, pp. 24–42`), *prakāśa* is the light that makes manifestation possible, while *vimarśa* is Consciousness’s living self-comprehension (`aham-pratyavamarśa`) and sovereign power (`svātantrya`) to manifest, sustain, and reabsorb the cosmos. Without *vimarśa*, *prakāśa* would resemble an inert mirror (`jaḍa`) incapable of self-knowing or creation.',
         teachingTakeaway:
           '**Prakāśa + Vimarśa = Śiva + Śakti**: Luminosity (`prakāśa`) without Reflexive Freedom (`vimarśa`) is dead light.',
+        explanationHi:
+          'Pratyabhijñā के मुताबिक prakāśa वह रोशनी है जिससे चीज़ें दिखती हैं, लेकिन vimarśa वह जीवंत स्व-बोध (`aham-pratyavamarśa`) और आज़ादी (`svātantrya`) है जिससे Consciousness खुद को जानती और रचती है। बिना vimarśa के prakāśa मुर्दा रोशनी जैसा होगा; इसलिए Prakāśa + Vimarśa ही Śiva + Śakti है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sāṃkhya Dualist Split',
@@ -1128,17 +1194,26 @@ const suite: CourseStudySuite = {
         topic: 'Śiva Sūtras Ch. 2 & 3: Cittaṃ Mantraḥ vs. Ātmā Cittam',
         sourceAnchor: 'Swami Vishnutirtha (1996), Śiva Śūtras, Ch. 2 & 3 (pp. 13–34)',
         stem: 'Consider the following Assertion and Reason regarding *Śiva Sūtras* Chapters 2 and 3:\n**Assertion [A]:** In *Śiva Sūtra* 2.1 (`Cittaṃ mantraḥ`), the mind itself becomes *mantra*, whereas in *Śiva Sūtra* 3.1 (`Ātmā cittam`), the individual self is identified with the contracted *citta*.\n**Reason [R]:** Chapter 2 shows how mind saturated with non-dual *parā-vāk* illuminates innate knowledge (`Śāktopāya`), while Chapter 3 diagnoses how universal awareness contracts into the finite *aṇu* bound by *malas* (`Āṇavopāya`).',
+        stemHi: 'Śiva Sūtras के Chapters 2 और 3 के बारे में इन Assertion [A] और Reason [R] को जांचें:\n**Assertion [A]:** Śiva Sūtra 2.1 (`Cittaṃ mantraḥ`) में मन खुद mantra बन जाता है, जबकि Śiva Sūtra 3.1 (`Ātmā cittam`) में व्यक्तिगत आत्म को सिकुड़े हुए citta से जोड़ा गया है।\n**Reason [R]:** Chapter 2 दिखाता है कि अद्वैत parā-vāk से भरा मन भीतर के ज्ञान (`Śāktopāya`) को चमकाता है, जबकि Chapter 3 बताता है कि कैसे व्यापक चेतना malas में बंधकर सीमित aṇu (`Āṇavopāya`) बन जाती है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false because Chapter 3 rejects all practices involving the finite mind.',
           'Both [A] and [R] are true, and [R] is the exact philosophical explanation of [A].',
           '[A] is false, because *Śiva Sūtras* identifies *citta* solely with physical breath (*prāṇa*), never with *mantra* or *ātmā*.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Chapter 3 सीमित मन वाले सभी अभ्यासों को खारिज करता है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक दार्शनिक व्याख्या है।',
+          '[A] गलत है, क्योंकि Śiva Sūtras में citta को सिर्फ शारीरिक साँस (`prāṇa`) कहा गया है, mantra या ātmā नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both [A] and [R] are completely accurate: *Śiva Sūtras* Ch. 2 (`Cittaṃ mantraḥ`) elevates *citta* turned inward toward supreme Reality into living *mantra* (*manana-trāṇa-dharmā*, emerging innate knowledge), whereas Ch. 3 (`Ātmā cittam`) shifts perspective to the contracted empirical self (`aṇu / saṃsārin`) identified with the dualistic *citta* (`buddhi-ahaṅkāra-manas`) awaiting transformation via *Āṇavopāya*.',
         teachingTakeaway:
           'Track the exact arc of *Śiva Sūtras*: **1.1 (`Caitanyam ātmā`) → 2.1 (`Cittaṃ mantraḥ`) → 3.1 (`Ātmā cittam`)**.',
+        explanationHi:
+          'दोनों [A] और [R] पूरी तरह सही हैं और [R] बिल्कुल साफ बताता है कि दोनों सूत्रों में citta की भूमिका क्यों बदलती है। Chapter 2 में भीतर मुड़ा हुआ citta ज्ञान-शक्ति से mantra बन जाता है, जबकि Chapter 3 में यही citta malas से सिकुड़े जीव की हालत दिखाता है—यही 1.1 → 2.1 → 3.1 का सीधा सफर है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected-Explanation Trap',
@@ -1165,17 +1240,26 @@ const suite: CourseStudySuite = {
         topic: '36 Tattvas & The Three Malas (Chatterji 1914; Singh 2008)',
         sourceAnchor: 'J. C. Chatterji (1914), Kashmir Shaivism; Jaideva Singh (2008), pp. 24–42',
         stem: 'Which of the following statements accurately represent the Kaśmīra Śaiva doctrine of the **36 *Tattvas*** and the **Three *Malas***?\nI. The 5 *Śuddha Tattvas* (*Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā*) belong to the Pure Order prior to *Māyā*’s dualizing contraction.\nII. *Māyā* and the five *kañcukas* (*kalā, vidyā, rāga, kāla, niyati*) veil universal fullness into the finite *Puruṣa*.\nIII. The 24 *Aśuddha Tattvas* (from *Prakṛti* to *pṛthivī*) are derived ultimately from an eternal, uncreated *Prakṛti* completely independent of *Paramaśiva*.\nIV. *Āṇava-mala* is the root sense of finite incompleteness, while *Māyīya-mala* produces the perception of radical object-subject separation.',
+        stemHi: 'Kaśmīra Śaivism के 36 Tattvas और तीन Malas के सिद्धांत के बारे में कौन-से कथन सही हैं?\nI. 5 Śuddha Tattvas (Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā) Māyā की द्वैत सिकुड़न से पहले के शुद्ध स्तर में आते हैं।\nII. Māyā और पाँच kañcukas (kalā, vidyā, rāga, kāla, niyati) व्यापक पूर्णता को ढककर सीमित Puruṣa बनाते हैं।\nIII. 24 Aśuddha Tattvas (Prakṛti से pṛthivī तक) एक ऐसी अनादि, स्वतंत्र Prakṛti से निकलते हैं जिसका Paramaśiva से कोई संबंध नहीं।\nIV. Āṇava-mala सीमित अधूरेपन का मूल भाव है, जबकि Māyīya-mala देखने वाले और चीज़ के बीच कट्टर भेद पैदा करता है।',
         options: [
           'I and III only',
           'II and III only',
           'I, III, and IV only',
           'I, II, and IV only',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I, III और IV',
+          'केवल I, II और IV',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I, II, and IV accurately summarize **J. C. Chatterji (1914)** and **Jaideva Singh (2008)**: the 36 *tattvas* comprise 5 Pure (*Śuddha*), 7 Pure-Impure (*Māyā* + 5 *kañcukas* + *Puruṣa*), and 24 Impure (*Aśuddha*) principles, while *Āṇava, Māyīya*, and *Kārma malas* constitute the threefold contraction. Statement III is false because Kaśmīra Śaivism rejects Sāṃkhya’s independent eternal *Prakṛti*—deriving *Prakṛti* itself from *Śiva* via *Māyā*.',
         teachingTakeaway:
           'Kaśmīra Śaivism incorporates Sāṃkhya’s 24 *tattvas* **inside** its non-dual architecture—adding 12 higher principles (`Māyā–Kañcukas–Puruṣa` + `5 Śuddha Tattvas`) to abolish Sāṃkhya’s *Puruṣa–Prakṛti* dualism.',
+        explanationHi:
+          'कथन I, II और IV, J. C. Chatterji (1914) और Jaideva Singh (2008) के मुताबिक एकदम सही हैं: 36 tattvas में 5 शुद्ध, 7 शुद्ध-अशुद्ध (Māyā + 5 kañcukas + Puruṣa) और 24 अशुद्ध तत्व होते हैं। कथन III गलत है क्योंकि Kaśmīra Śaivism Sāṃkhya के 24 तत्वों को Paramaśiva से स्वतंत्र नहीं बल्कि उसी के अद्वैत ढाँचे के भीतर शामिल करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sāṃkhya Independence Trap',
@@ -1202,17 +1286,26 @@ const suite: CourseStudySuite = {
         topic: 'Svātantryavāda vs. Vivartavāda & Pariṇāmavāda',
         sourceAnchor: 'Jaideva Singh (2008), Pratyabhijñāhṛdayam, pp. 24–42; Chatterji (1914)',
         stem: 'Let `R(x)` mean “`x` is a real, non-illusory manifestation of Consciousness,” `C(x)` mean “`x` alters or diminishes the essence of Consciousness,” and `F` denote *Paramaśiva’s* autonomous *svātantrya*. Which formal schema captures **Kaśmīra Śaiva *Ābhāsavāda*** as opposed to *Śaṅkara’s Vivartavāda* and *Sāṃkhya Pariṇāmavāda*?',
+        stemHi: 'मान लीजिए `R(x)` का अर्थ है “x Consciousness की असली, गैर-भ्रामक अभिव्यक्ति है”, `C(x)` का अर्थ है “x Consciousness के सार को बदलता या घटाता है”, और `F` Paramaśiva की आज़ाद svātantrya है। कौन-सा सूत्र Śaṅkara के Vivartavāda और Sāṃkhya के Pariṇāmavāda के मुकाबले Kaśmīra Śaiva Ābhāsavāda को सही दिखाता है?',
         options: [
           '∃x [R(x) ∧ ¬C(x)] grounded in F (`manifestation is real without mutating or dividing Paramaśiva`)',
           '∀x [R(x) → C(x)] (`real manifestation necessarily mutates the underlying cause, as milk turns into curd`)',
           '∀x [¬C(x) → ¬R(x)] (`if Ultimate Reality remains immutable, all world-appearances must be ontologically unreal illusions`)',
           '¬◇∃x R(x) ∧ ¬F (`no real manifestation is possible because Reality lacks creative freedom`)',
         ],
+        optionsHi: [
+          '∃x [R(x) ∧ ¬C(x)] जो F पर टिका है (अभिव्यक्ति असली है बिना Paramaśiva को बदले या बाँटे)',
+          '∀x [R(x) → C(x)] (असली अभिव्यक्ति से मूल कारण ज़रूर बदलता है, जैसे दूध से दही)',
+          '∀x [¬C(x) → ¬R(x)] (अगर Ultimate Reality नहीं बदलती, तो दुनिया के सारे रूप सिर्फ झूठा भ्रम होंगे)',
+          '¬◇∃x R(x) ∧ ¬F (कोई असली अभिव्यक्ति संभव नहीं क्योंकि Reality में रचने की आज़ादी नहीं है)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A captures *Ābhāsavāda* cleanly: through *svātantrya* (`F`), real cosmic appearances exist (`R(x)`) **without** causing real alteration or partition (`¬C(x)`) in *Paramaśiva*—unlike *Pariṇāmavāda* (Option B: real effect mutates the cause like milk → curd) or *Vivartavāda* (Option C: preserving immutability forces declaring appearances unreal/illusory).',
         teachingTakeaway:
           '*Ābhāsavāda* solves the classical Indian causal dilemma (`change vs. illusion`) by decoupling **reality of manifestation (`R`)** from **ontological mutation of the source (`C`)** via *svātantrya* (`F`).',
+        explanationHi:
+          'Option A साफ तौर पर Ābhāsavāda को दिखाता है: svātantrya (`F`) के ज़रिए दुनिया की असली अभिव्यक्ति (`R(x)`) होती है लेकिन इससे Paramaśiva के स्वभाव में कोई बदलाव या बँटवारा (`¬C(x)`) नहीं आता। इस तरह यह Pariṇāmavāda (बदलाव) और Vivartavāda (भ्रम) दोनों की उलझन सुलझा देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Pariṇāmavāda Schema',
@@ -1241,17 +1334,26 @@ const suite: CourseStudySuite = {
         topic: 'Saundarya Laharī v. 1: Primacy of Śiva–Śakti Union',
         sourceAnchor: 'S. Subrahmanya Sastri (1957), Soundarya Lahari, pp. 1–25',
         stem: 'What philosophical thesis is asserted in the famous opening verse of *Saundarya Laharī* (`Śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavitum...`)?',
+        stemHi: 'Saundarya Laharī के प्रसिद्ध पहले श्लोक (`Śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavitum...`) में कौन-सा दार्शनिक सिद्धांत रखा गया है?',
         options: [
           'Śiva creates the universe effortlessly on His own, and later produces Śakti purely as an illusion to delude mortals.',
           'Only when united with Śakti is Śiva empowered to manifest the universe; apart from Her, He is unable even to stir (`na khalu kuśalaḥ spanditum api`).',
           'Śakti is a transient material potency belonging to *Prakṛti* that disappears entirely once Śiva enters liberation.',
           'Worship of Śakti belongs strictly to beginner-level dualists, whereas advanced knowers discard Śakti to worship Śiva alone.',
         ],
+        optionsHi: [
+          'Śiva अकेले ही बिना मेहनत दुनिया रचते हैं और बाद में मनुष्यों को बहकाने के लिए Śakti को भ्रम की तरह बनाते हैं।',
+          'Śiva केवल Śakti से जुड़ने पर ही दुनिया रचने में समर्थ होते हैं; उनके बिना वे हिलने (`spanditum`) तक में सक्षम नहीं।',
+          'Śakti Prakṛti की एक अस्थायी भौतिक ताकत है जो Śiva के मुक्त होते ही खत्म हो जाती है।',
+          'Śakti की पूजा केवल शुरुआती द्वैत साधकों के लिए है, जबकि ऊँचे ज्ञानी Śakti को छोड़कर सिर्फ Śiva को पूजते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '*Saundarya Laharī* v. 1 (**Subrahmanya Sastri 1957, pp. 1–25**) inaugurates *Śrī Vidyā* metaphysics by proclaiming the absolute inseparability of *Śiva* and *Śakti* and the dynamic primacy of *Śakti*: without *Śakti*, *Śiva* lacks even the capacity to stir (`spanditum`), demonstrating that dynamic Consciousness-Power is co-ultimate with Being.',
         teachingTakeaway:
           '**Śiva + Śakti = Creative Potency**: *Saundarya Laharī* v. 1 anchors Śāktism’s core non-duality of static support and dynamic power.',
+        explanationHi:
+          'Saundarya Laharī का पहला श्लोक (Subrahmanya Sastri 1957) Śrī Vidyā की नींव रखता है कि Śiva और Śakti पूरी तरह एक हैं और गतिशील Śakti की भूमिका सबसे अहम है। बिना Śakti के Śiva में हिलने तक की सामर्थ्य नहीं होती—यानी Śiva + Śakti ही रचनात्मक शक्ति हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Illusionist Subordination Trap',
@@ -1278,17 +1380,26 @@ const suite: CourseStudySuite = {
         topic: 'Nāḍīs, Cakras, Kuṇḍalinī & Śaktipāta',
         sourceAnchor: 'Arthur Avalon (1965), Kularnava Tantra, pp. 33–55; Subrahmanya Sastri (1957)',
         stem: 'In Śākta subtle-body philosophy, what happens functionally when **Śaktipāta** awakens **Kuṇḍalinī** to ascend from *Mūlādhāra* toward *Sahasrāra*?',
+        stemHi: 'Śākta सूक्ष्म-शरीर (subtle-body) दर्शन में, जब Śaktipāta से Kuṇḍalinī जागकर Mūlādhāra से Sahasrāra की ओर उठती है, तो असल में क्या होता है?',
         options: [
           'The gross physical spinal cord dissolves anatomically into the bloodstream while the mind enters dreamless sleep.',
           'Vital currents are diverted permanently out of *Suṣumnā* into the alternating *Iḍā* and *Piṅgalā* channels to prolong bodily desire.',
           'Polarized currents of *Iḍā* and *Piṅgalā* unify into the central *Suṣumnā nāḍī*, dissolving contracted dualistic consciousness through the *cakras* into *Śiva–Śakti* union.',
           'The individual soul leaves the *cakras* permanently so that *bhoga* (worldly experience) becomes sinful and impossible.',
         ],
+        optionsHi: [
+          'रीढ़ की हड्डी शारीरिक रूप से खून में घुल जाती है और मन बिना सपनों की नींद में चला जाता है।',
+          'प्राण की धाराएँ हमेशा के लिए Suṣumnā से निकलकर Iḍā और Piṅgalā में चली जाती हैं ताकि शारीरिक इच्छाएँ बढ़ें।',
+          'Iḍā और Piṅgalā की बंटी हुई धाराएँ बीच की Suṣumnā nāḍī में एक हो जाती हैं, और सिकुड़ी द्वैत चेतना cakras से होते हुए Śiva–Śakti के मिलन में घुल जाती है।',
+          'जीवात्मा हमेशा के लिए cakras छोड़ देती है ताकि सांसारिक अनुभव (`bhoga`) पाप और असंभव बन जाए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In subtle-body theory (*Kulārṇava Tantra*, **Avalon 1965, pp. 33–55**; *Saundarya Laharī*, **Sastri 1957, pp. 1–25**), ordinary dualistic experience runs through polarized lunar (*Iḍā*) and solar (*Piṅgalā*) channels. Awakened by grace (*śaktipāta*), *Kuṇḍalinī* enters the central *Suṣumnā*, piercing the *cakras* to reunite *Śakti* with *Śiva* at *Sahasrāra*.',
         teachingTakeaway:
           '**Iḍā + Piṅgalā → Suṣumnā**: Subtle-body *yoga* is the experiential reversal of fragmented polarity back into unified non-dual awareness.',
+        explanationHi:
+          'Kulārṇava Tantra और Saundarya Laharī के अनुसार साधारण द्वैत जीवन में प्राण चाँद (`Iḍā`) और सूरज (`Piṅgalā`) की दो बंटी धाराओं में बहता है। Śaktipāta से Kuṇḍalinī जागने पर ये दोनों बीच की Suṣumnā में मिल जाती हैं और cakras के रास्ते अद्वैत Śiva–Śakti एकता का अनुभव होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Gross-Anatomy Reduction',
@@ -1315,17 +1426,26 @@ const suite: CourseStudySuite = {
         topic: 'Kulārṇava Tantra: Mantra–Yantra–Mudrā & Critique of Empty Ritual',
         sourceAnchor: 'Arthur Avalon (1965), Kularnava Tantra, pp. 33–55',
         stem: 'Evaluate the Assertion and Reason regarding **Kulārṇava Tantra (`Avalon 1965, pp. 33–55`)**:\n**Assertion [A]:** *Kulārṇava Tantra* emphasizes *Mantra, Yantra, Mudrā,* and *Dīkṣā* as central disciplines of *Śrī Vidyā / Kaula* practice, yet sharply condemns mechanical externalism.\n**Reason [R]:** Without awakened *tattva-jñāna* and inner *bhāva*, external ritual acts and un-awakened mantra repetition are barren—compared to a donkey carrying sandalwood without knowing its fragrance.',
+        stemHi: 'Kulārṇava Tantra (Avalon 1965, pp. 33–55) के बारे में इन Assertion [A] और Reason [R] को जांचें:\n**Assertion [A]:** Kulārṇava Tantra Śrī Vidyā / Kaula साधना में Mantra, Yantra, Mudrā और Dīkṣā को केंद्र में रखता है, फिर भी यांत्रिक बाहरी कर्मकांड की कड़ी आलोचना करता है।\n**Reason [R]:** जागे हुए tattva-jñāna और भीतरी bhāva के बिना बाहरी पूजा और बेहोशी में मंत्र जपना बेकार है—उस गधे की तरह जो चंदन ढोता है पर उसकी खुशबू नहीं जानता।',
         options: [
           '[A] is true, but [R] is false because *Kulārṇava Tantra* holds that mechanical syllable repetition automatically grants liberation even without awareness.',
           'Both [A] and [R] are false because *Kulārṇava Tantra* rejects *Mantra, Yantra,* and *Mudrā* altogether as Vedic superstitions.',
           'Both [A] and [R] are true, but [R] contradicts [A] by denying any value to *Dīkṣā*.',
           'Both [A] and [R] are true, and [R] accurately explains [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Kulārṇava Tantra कहता है कि बिना समझे अक्षर दोहराने से ही मुक्ति मिल जाती है।',
+          '[A] और [R] दोनों गलत हैं क्योंकि Kulārṇava Tantra Mantra, Yantra और Mudrā को वैदिक अंधविश्वास मानकर छोड़ देता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] Dīkṣā का महत्व नकार कर [A] का विरोध करता है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '*Kulārṇava Tantra* (**Avalon 1965, pp. 33–55**) pairs deep reverence for *Guru-dīkṣā* and *Mantra–Yantra–Mudrā* science with a fierce philosophical critique of thoughtless external ritualism: without non-dual knowledge (*jñāna*) and *śaktipāta*, rites are mere bodily labor (like a beast carrying fragrant sandalwood without perceiving its scent).',
         teachingTakeaway:
           '**Tantric Internalization**: *Mantra* (sonic), *Yantra* (geometric), and *Mudrā* (somatic) work *only* as conscious instruments of *jñāna*, never as blind magic.',
+        explanationHi:
+          'Kulārṇava Tantra एक तरफ Guru-dīkṣā और Mantra–Yantra–Mudrā को गहरा सम्मान देता है, तो दूसरी तरफ बिना ज्ञान और चेतना वाले बाहरी दिखावे पर तीखा हमला करता है। साफ बात यह है कि Mantra, Yantra और Mudrā तभी काम करते हैं जब उनके पीछे जागा हुआ jñāna हो, वरना वे अंधा जादू बन जाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanical Mīmāṃsā Trap',
@@ -1352,17 +1472,26 @@ const suite: CourseStudySuite = {
         topic: 'Tripurā Rahasya & Śrī Vidyā Lineages / Aesthetics',
         sourceAnchor: 'Ramanananda Saraswati (1992), Tripurā Rahasya, pp. 1–55; Subrahmanya Sastri (1957)',
         stem: 'Which statements accurately characterize **Tripurā Rahasya** (`Ramanananda Saraswati 1992`) and **Śrī Vidyā’s cultural-philosophical influence**?\nI. In *Tripurā Rahasya* (*Jñāna Khaṇḍa*), Dattātreya instructs Paraśurāma that **Tripurā** is non-dual Pure Consciousness (`Saṃvit`) projecting the cosmos autonomously (`svātantrya`) like a city in a mirror.\nII. *Tripurā Rahasya* prioritizes rational philosophical inquiry (`vicāra`) over blind imitation of rites or hearsay.\nIII. *Śrī Vidyā* remained strictly hostile to music, dance, and Sanskrit poetry because aesthetic beauty was viewed as *tāmasic* distraction.\nIV. Regional *Śrī Vidyā* traditions encompass *Kaula* and *Samaya* approaches as well as *Kādi* and *Hādi* mantra lineages.',
+        stemHi: 'Tripurā Rahasya (Ramanananda Saraswati 1992) और Śrī Vidyā के सांस्कृतिक-दार्शनिक प्रभाव के बारे में कौन-से कथन सही हैं?\nI. Tripurā Rahasya (Jñāna Khaṇḍa) में Dattātreya, Paraśurāma को सिखाते हैं कि Tripurā एकमात्र Pure Consciousness (`Saṃvit`) है जो आईने में शहर की तरह आज़ादी (`svātantrya`) से ब्रह्मांड दिखाती है।\nII. Tripurā Rahasya अंधे कर्मकांड या सुनी-सुनाई बातों से ऊपर तर्कसंगत दार्शनिक विचार (`vicāra`) को रखता है।\nIII. Śrī Vidyā संगीत, नृत्य और संस्कृत कविता का कट्टर विरोधी था क्योंकि सुंदरता को tāmasic भटकाव माना गया।\nIV. क्षेत्रीय Śrī Vidyā परंपराओं में Kaula और Samaya मार्गों के साथ Kādi और Hādi मंत्र-परंपराएँ भी शामिल हैं।',
         options: [
           'I, II, and IV only',
           'I and III only',
           'II, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II और IV',
+          'केवल I और III',
+          'केवल II, III और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and IV accurately reflect *Tripurā Rahasya* (**Ramanananda Saraswati 1992, pp. 1–55**) and *Śrī Vidyā* historiography: Dattātreya teaches Paraśurāma non-dual *Saṃvit* (`svātantrya` mirror analogy) anchored in *vicāra*, while lineages divide across *Kaula/Samaya* and *Kādi/Hādi*. Statement III is blatantly false: Śāktism’s theology of *Saundarya* and *Nāda-Brahman* deeply nourished classical Indian music, dance, and poetry.',
         teachingTakeaway:
           '*Tripurā Rahasya* unites **Śākta non-dualism (`Svātantrya`)** with **Advaitic inquiry (`Vicāra`)**, while *Śrī Vidyā* celebrated aesthetic beauty (*Saundarya*) as the radiance of *Śakti*.',
+        explanationHi:
+          'कथन I, II और IV एकदम सही हैं: Tripurā Rahasya Śākta non-dualism (`svātantrya`) को गहरे विचार (`vicāra`) के साथ जोड़ता है, और Śrī Vidyā में Kaula/Samaya तथा Kādi/Hādi धाराएँ मिलती हैं। कथन III गलत है क्योंकि Śrī Vidyā ने कला, संगीत और सौंदर्य (`Saundarya`) को देवी की चमक मानकर खूब बढ़ावा दिया।',
         distractorAnalysis: {
           1: {
             trapName: 'Ascetic Anti-Aesthetic Error',
@@ -1389,17 +1518,26 @@ const suite: CourseStudySuite = {
         topic: 'Modal-Relational Structure of Tripurā Rahasya Mirror-Svātantrya',
         sourceAnchor: 'Ramanananda Saraswati (1992), Tripurā Rahasya, pp. 1–55',
         stem: 'Let `W` denote cosmic appearance, `S` denote Universal *Saṃvit* (*Tripurā*), `D(x, y)` denote “`x` depends ontologically on `y`,” and `M(y)` denote “`y` undergoes material alteration (`vikāra`).” Which formula formalizes *Tripurā Rahasya*’s asymmetrical mirror-projection thesis (*svātantrya*)?',
+        stemHi: 'मान लीजिए `W` ब्रह्मांड की अभिव्यक्ति है, `S` Universal Saṃvit (Tripurā) है, `D(x, y)` का मतलब है “x अस्तित्व के लिए y पर निर्भर है”, और `M(y)` का मतलब है “y में भौतिक बदलाव (`vikāra`) होता है”। कौन-सा सूत्र Tripurā Rahasya के एकतरफा आईने वाले सिद्धांत (`svātantrya`) को सही दिखाता है?',
         options: [
           'D(W, S) ∧ D(S, W) ∧ M(S) (`world and Consciousness are mutually dependent and mutually changing`)',
           'D(W, S) ∧ ¬D(S, W) ∧ ¬M(S) (`the world depends completely on Saṃvit, while Saṃvit remains independent and unaltered`)',
           '¬D(W, S) ∧ ¬D(S, W) (`world and Saṃvit are two independent eternal substances like Prakṛti and Puruṣa`)',
           'D(S, W) ∧ ¬D(W, S) (`Consciousness emerges from and depends upon the physical world`)',
         ],
+        optionsHi: [
+          'D(W, S) ∧ D(S, W) ∧ M(S) (दुनिया और Consciousness एक-दूसरे पर निर्भर हैं और दोनों बदलते हैं)',
+          'D(W, S) ∧ ¬D(S, W) ∧ ¬M(S) (दुनिया पूरी तरह Saṃvit पर निर्भर है, जबकि Saṃvit स्वतंत्र और बिना बदलाव के रहता है)',
+          '¬D(W, S) ∧ ¬D(S, W) (दुनिया और Saṃvit, Prakṛti और Puruṣa की तरह दो अलग अनादि पदार्थ हैं)',
+          'D(S, W) ∧ ¬D(W, S) (Consciousness भौतिक दुनिया से निकलती है और उसी पर निर्भर है)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Option B formalizes the non-dual mirror relationship in *Tripurā Rahasya* (**Saraswati 1992, pp. 1–55**) and *Saundarya Laharī*: reflections (`W`) depend entirely on the mirror of Consciousness (`D(W, S)`), whereas Consciousness (`S`) neither depends on reflections (`¬D(S, W)`) nor is stained or mutated by displaying them (`¬M(S)`).',
         teachingTakeaway:
           '**Asymmetrical Non-Dualism**: The cosmos is wholly inside and dependent on *Tripurā-Saṃvit*, while *Saṃvit* remains sovereign (`svatantra`) and unstained.',
+        explanationHi:
+          'Option B Tripurā Rahasya के आईने वाले उदाहरण को बिल्कुल सटीक पकड़ता है: प्रतिबिंब (`W`) पूरी तरह आईने (`Saṃvit`) पर टिका होता है (`D(W, S)`), लेकिन आईना प्रतिबिंब पर निर्भर नहीं (`¬D(S, W)`) और न ही उससे बदलता है (`¬M(S)`)। यही असमान अद्वैत (`asymmetrical non-dualism`) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Symmetrical Pantheistic Trap',
@@ -1428,17 +1566,26 @@ const suite: CourseStudySuite = {
         topic: 'Abhinavagupta’s Three Upāyas: Faculty Alignment',
         sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         stem: 'In **Abhinavagupta’s *Tantrāloka*** (`R. S. Mishra 1999`), how do **Śāmbhavopāya**, **Śāktopāya**, and **Āṇavopāya** align respectively with the three powers (`śaktis`) and mental modes?',
+        stemHi: 'Abhinavagupta के Tantrāloka (R. S. Mishra 1999) में Śāmbhavopāya, Śāktopāya और Āṇavopāya तीनों शक्तियों (`śaktis`) और मानसिक तरीकों से कैसे जुड़ते हैं?',
         options: [
           'Śāmbhavopāya → *Kriyā* (breath & external ritual); Śāktopāya → *Icchā* (thought-free will); Āṇavopāya → *Jñāna* (purified thought).',
           'Śāmbhavopāya → *Jñāna* (mantra reasoning); Śāktopāya → *Kriyā* (posture & breath); Āṇavopāya → *Icchā* (effortless flash).',
           'Śāmbhavopāya → *Icchā* (`nirvikalpa` flash of pure will); Śāktopāya → *Jñāna* (`śuddha-vikalpa` / purified discernment); Āṇavopāya → *Kriyā* (breath, *buddhi*, *mantra*, & physical supports).',
           'All three *upāyas* rely exclusively on physical *prāṇāyāma* and external image-worship, differing only by caste eligibility.',
         ],
+        optionsHi: [
+          'Śāmbhavopāya → Kriyā (साँस व बाहरी पूजा); Śāktopāya → Icchā (बिना विचार इच्छा); Āṇavopāya → Jñāna (शुद्ध विचार)।',
+          'Śāmbhavopāya → Jñāna (मंत्र तर्क); Śāktopāya → Kriyā (आसन व साँस); Āṇavopāya → Icchā (सीधी झलक)।',
+          'Śāmbhavopāya → Icchā (nirvikalpa शुद्ध इच्छा की झलक); Śāktopāya → Jñāna (śuddha-vikalpa / शुद्ध विवेक); Āṇavopāya → Kriyā (साँस, buddhi, mantra और शारीरिक सहारे)।',
+          'तीनों upāyas केवल शारीरिक prāṇāyāma और बाहरी मूर्ति-पूजा पर टिके हैं और सिर्फ जाति के आधार पर अलग हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Tantrāloka* (**R. S. Mishra 1999, pp. 22–210**), **Śāmbhavopāya** operates via sovereign Will (`icchā`, *nirvikalpa* / concept-free), **Śāktopāya** operates via Knowledge (`jñāna`, refining thought into *śuddha-vikalpa / sattarka*), and **Āṇavopāya** operates via Action (`kriyā`, utilizing *buddhi*, *prāṇa*, *mantra*, and *sthāna*).',
         teachingTakeaway:
           'Lock in the triad: **Śāmbhava = *Icchā* (`nirvikalpa`)**, **Śākta = *Jñāna* (`śuddha-vikalpa`)**, **Āṇava = *Kriyā* (`prāṇa/sthāna`)**.',
+        explanationHi:
+          'Tantrāloka में तीनों मार्गों का सीधा नक्शा है: Śāmbhavopāya शुद्ध इच्छा (`icchā`, बिना विचार `nirvikalpa`) से, Śāktopāya शुद्ध ज्ञान (`jñāna`, `śuddha-vikalpa / sattarka`) से, और Āṇavopāya क्रिया (`kriyā`, साँस, बुद्धि, मंत्र और स्थानों के सहारे) से काम करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Three-Way Cyclic Permutation',
@@ -1465,17 +1612,26 @@ const suite: CourseStudySuite = {
         topic: 'Spanda Kārikās: Unmeṣa, Nimeṣa & Sandhi',
         sourceAnchor: 'Jaideva Singh (trans.) (2014), Spanda Kārikās, pp. 119–139',
         stem: 'According to the ***Spanda Kārikās* (`Jaideva Singh 2014, pp. 119–139`)**, what is **Spanda**, and where can an aspirant directly apprehend it in daily psychological experience?',
+        stemHi: 'Spanda Kārikās (Jaideva Singh 2014, pp. 119–139) के अनुसार Spanda क्या है, और साधक इसे रोज़मर्रा के मानसिक अनुभव में सीधे कहाँ पकड़ सकता है?',
         options: [
           'A purely physical electromagnetic wave measurable inside neural synapses; apprehended only during surgical anesthesia.',
           'A temporary agitation caused by *kārma-mala* that must be permanently annihilated to enter an inert *niṣpanda* void.',
           'The cyclic migration of the soul between heaven and hell after death, apprehended only through Vedic funeral rites.',
           'The non-spatial divine creative pulsation of *Paramaśiva* (`unmeṣa ↔ nimeṣa`), directly intuited in the silent junction (`sandhi`) between two thoughts, breaths, or intense emotional states.',
         ],
+        optionsHi: [
+          'दिमाग के न्यूरॉन्स में मापी जाने वाली एक शुद्ध भौतिक विद्युत-चुंबकीय तरंग, जो सिर्फ सर्जरी की बेहोशी में दिखती है।',
+          'kārma-mala से पैदा होने वाली एक अस्थायी बेचैनी जिसे हमेशा के लिए मिटाकर जड़ niṣpanda शून्य में जाना है।',
+          'मृत्यु के बाद आत्मा का स्वर्ग और नर्क के बीच आना-जाना, जो सिर्फ वैदिक श्राद्ध कर्म से पता चलता है।',
+          'Paramaśiva की बिना जगह वाली दिव्य रचनात्मक धड़कन (`unmeṣa ↔ nimeṣa`), जिसे दो विचारों, साँसों या तीव्र भावनाओं के बीच के शांत अंतर (`sandhi`) में सीधे महसूस किया जा सकता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *Spanda Kārikās* (**Jaideva Singh 2014, pp. 119–139**), *Spanda* is the non-spatial spiritual dynamism of *Śiva* oscillating effortlessly as cosmic expansion (*unmeṣa*) and contraction (*nimeṣa*). Because *Spanda* never ceases even inside waking, dream, or deep sleep, the aspirant catches it directly in the **gap (`sandhi`)** between thoughts or at moments of sudden wonder, intense joy, or shock when discursive ego-chatter momentarily halts.',
         teachingTakeaway:
           '**Catch the *Sandhi***: *Spanda* is not physical motion in space, nor blank stasis—it is the living creative pulse shining right between states.',
+        explanationHi:
+          'Spanda Kārikās बताता है कि Spanda कोई शारीरिक कंपन नहीं, बल्कि Śiva की सूक्ष्म आध्यात्मिक धड़कन है जो खुलने (`unmeṣa`) और सिमटने (`nimeṣa`) के रूप में चलती रहती है। इसे पकड़ने का सीधा तरीका है दो विचारों या गहरी भावनाओं के बीच के मौन जोड़ (`sandhi`) पर ध्यान टिकाना।',
         distractorAnalysis: {
           0: {
             trapName: 'Biophysical Scientism Trap',
@@ -1502,17 +1658,26 @@ const suite: CourseStudySuite = {
         topic: 'Śāktopāya: Role of Śuddha-Vikalpa and Sattarka',
         sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         stem: 'Assess the Assertion and Reason regarding **Śāktopāya** (`R. S. Mishra 1999`):\n**Assertion [A]:** Although *Śiva Sūtra* 1.2 warns that conceptual knowledge binds (`Jñānaṃ bandhaḥ`), **Śāktopāya** deliberately employs conceptual thought (`vikalpa`) as a means of liberation.\n**Reason [R]:** By cultivating **purified thought (`śuddha-vikalpa`)** and right philosophical discernment (`sattarka`)—such as “Everything is solely *Paramaśiva*”—*Śāktopāya* uses a pure concept like a thorn to extract impure dualistic concepts (`aśuddha-vikalpa`), until thought itself dissolves into *Śāmbhava* immediacy.',
+        stemHi: 'Śāktopāya (R. S. Mishra 1999) के बारे में इन Assertion [A] और Reason [R] को परखें:\n**Assertion [A]:** हालाँकि Śiva Sūtra 1.2 चेतावनी देता है कि वैचारिक ज्ञान बाँधता है (`Jñānaṃ bandhaḥ`), फिर भी Śāktopāya जानबूझकर विचार (`vikalpa`) को मुक्ति के साधन की तरह इस्तेमाल करता है।\n**Reason [R]:** शुद्ध विचार (`śuddha-vikalpa`) और सही दार्शनिक विवेक (`sattarka`)—जैसे “सब कुछ सिर्फ Paramaśiva है”—को बढ़ाकर Śāktopāya एक काँटे से दूसरा काँटा निकालने की तरह अशुद्ध द्वैत विचारों (`aśuddha-vikalpa`) को खत्म करता है, जब तक विचार खुद Śāmbhava अनुभव में न घुल जाए।',
         options: [
           'Both [A] and [R] are true, and [R] is the exact explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false because *Śāktopāya* rejects *sattarka* in favor of blind faith.',
           '[A] is false because *Śāktopāya* prohibits any use of thought or *mantra* contemplation.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Śāktopāya sattarka को छोड़कर अंधविश्वास अपनाता है।',
+          '[A] गलत है क्योंकि Śāktopāya किसी भी विचार या mantra चिंतन पर पूरी रोक लगाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both [A] and [R] are true, and [R] resolves the apparent paradox cleanly: ordinary fragmented thought (`aśuddha-vikalpa`) binds the *aṇu*, whereas **śuddha-vikalpa** and **sattarka** in *Śāktopāya* (**Mishra 1999, pp. 22–210**) systematically erase dualistic boundaries until pure intuition overflows concepts altogether into *Śāmbhavopāya*.',
         teachingTakeaway:
           '**Thorn Removing Thorn**: *Śāktopāya* harnesses *śuddha-vikalpa* and *sattarka* so thought self-transcends into thoughtless recognition.',
+        explanationHi:
+          'दोनों [A] और [R] सही हैं और [R] इस विरोधाभास को बड़ी आसानी से सुलझा देता है। साधारण बंटे हुए विचार (`aśuddha-vikalpa`) बंधन लाते हैं, लेकिन Śāktopāya में शुद्ध अद्वैत विचार (`śuddha-vikalpa`) और sattarka काँटे से काँटा निकालने का काम करके मन को बिना विचारों की सीधी पहचान तक पहुँचा देते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Severed-Link Hesitation',
@@ -1539,17 +1704,26 @@ const suite: CourseStudySuite = {
         topic: 'Anupāya & Hierarchy of the Four Upāyas (Tantrāloka)',
         sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
         stem: 'Which of the following statements accurately capture **Abhinavagupta’s taxonomy of *Upāyas*** in *Tantrāloka* (`R. S. Mishra 1999`)?\nI. Beyond the three active means (*Śāmbhava, Śākta, Āṇava*) stands **Anupāya (`Ānandopāya`)**, the “pathless path” where supreme *śaktipāta* triggers instant recognition without deliberate method.\nII. *Āṇavopāya* includes contemplation of *prāṇa* (*uccāra*), *buddhi* (*dhyāna*), *varṇa* (*mantra*), and *sthāna* (outer/inner spatial loci).\nIII. Every *upāya* is strictly sealed off from the others, so an *Āṇavopāya* practitioner attains a lower, dualistic heaven rather than *Paramaśiva*.\nIV. All lower *upāyas* ultimately flow into *Śāmbhava* and *Anupāya*, just as rivers flow into one ocean.',
+        stemHi: 'Tantrāloka (R. S. Mishra 1999) में Abhinavagupta के Upāyas के वर्गीकरण के बारे में कौन-से कथन सही हैं?\nI. तीन सक्रिय मार्गों (Śāmbhava, Śākta, Āṇava) के पार Anupāya (`Ānandopāya`) है—“बिना मार्ग का मार्ग” जहाँ तीव्र śaktipāta से बिना प्रयास सीधी पहचान हो जाती है।\nII. Āṇavopāya में prāṇa (`uccāra`), buddhi (`dhyāna`), varṇa (`mantra`) और बाहरी-भीतरी स्थानों (`sthāna`) का ध्यान शामिल है।\nIII. हर upāya दूसरे से पूरी तरह कटा है, इसलिए Āṇavopāya का साधक Paramaśiva के बजाय कोई निचला द्वैत स्वर्ग पाता है।\nIV. सभी निचले upāyas आखिर में Śāmbhava और Anupāya में मिल जाते हैं, जैसे नदियाँ एक समुद्र में मिलती हैं।',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II और IV',
+          'केवल II और III',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I, II, and IV capture Abhinavagupta’s doctrine faithfully (**Mishra 1999, pp. 22–210**): *Anupāya* crowns the hierarchy (`4th/0th upāya`), *Āṇavopāya* encompasses *buddhi/prāṇa/varṇa/sthāna*, and all paths converge into *Śāmbhava* and *Anupāya*. Statement III is false: *Tantrāloka* insists all authentic *upāyas* culminate in the **exact same undivided liberation (`Paramaśiva`)**, differing solely in the seeker’s initial point of entry.',
         teachingTakeaway:
           '**Multiple Doors, One Hall**: *Āṇava → Śākta → Śāmbhava → Anupāya* differ by *śaktipāta* readiness, never by offering inferior “second-class” goals.',
+        explanationHi:
+          'कथन I, II और IV Abhinavagupta के सिद्धांत को सही दिखाते हैं: Anupāya सबसे ऊपर है, Āṇavopāya में buddhi/prāṇa/varṇa/sthāna आते हैं, और सारे मार्ग एक ही मंज़िल में मिलते हैं। कथन III गलत है क्योंकि कोई भी upāya छोटा या दोयम दर्जे का फल नहीं देता—दरवाज़े अलग हैं, पर कमरा एक ही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Caste/Goal-Stratification Trap',
@@ -1576,17 +1750,26 @@ const suite: CourseStudySuite = {
         topic: 'Spanda Polemic Against Buddhist Kṣaṇabhaṅgavāda (Momentariness)',
         sourceAnchor: 'Jaideva Singh (2014), Spanda Kārikās, pp. 119–139',
         stem: 'Let `M(t₁, t₂)` denote “Moment `t₁` perishes completely before moment `t₂` arises” (`strict Buddhist kṣaṇabhaṅga`), `S(x)` denote “`x` apprehends a temporal transition (`unmeṣa → nimeṣa`) or cross-temporal recognition (`pratyabhijñā`),” and `U` denote an unbroken *Spanda-witness*. Which deductive critique expresses the ***Spanda Kārikās* argument against pure momentariness**?',
+        stemHi: 'मान लीजिए `M(t₁, t₂)` का अर्थ है “पल t₁, पल t₂ के आने से पहले पूरी तरह नष्ट हो जाता है” (बौद्ध kṣaṇabhaṅga), `S(x)` का अर्थ है “x समय के बदलाव (`unmeṣa → nimeṣa`) या पहचान (`pratyabhijñā`) को जानता है”, और `U` एक अखंड Spanda-साक्षी है। कौन-सा तर्क Spanda Kārikās के क्षणभंगवाद के खिलाफ खंडन को सही दिखाता है?',
         options: [
           '∀x [M(t₁, t₂) → S(x)] (`total perishing of each moment automatically produces unified recognition`)',
           '¬∃x S(x) ∧ ¬U (`neither temporal transition nor any enduring witness exists anywhere`)',
           '[∀t M(t₁, t₂) → ¬∃x S(x)] ∧ ∃x S(x) ⊢ ∃U (`if strict perishing precludes trans-temporal synthesis, yet synthesis/recognition undeniably occurs, an unbroken Spanda-witness U must exist`)',
           'U → ∀t M(t₁, t₂) (`an eternal witness implies moments have zero continuity`)',
         ],
+        optionsHi: [
+          '∀x [M(t₁, t₂) → S(x)] (हर पल के पूरी तरह खत्म होने से अपने आप एकीकृत पहचान बनती है)',
+          '¬∃x S(x) ∧ ¬U (न समय का बदलाव होता है और न कोई टिकने वाला साक्षी कहीं मौजूद है)',
+          '[∀t M(t₁, t₂) → ¬∃x S(x)] ∧ ∃x S(x) ⊢ ∃U (अगर पलों का पूरा नाश समय जोड़ने की पहचान को असंभव बनाता है, पर पहचान सच में होती है, तो अखंड Spanda-साक्षी U ज़रूर मौजूद है)',
+          'U → ∀t M(t₁, t₂) (शाश्वत साक्षी का मतलब है कि पलों में कोई निरंतरता नहीं होती)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option C formalizes the transcendental argument of *Spanda Kārikās* (**Jaideva Singh 2014, pp. 119–139**): a strictly disconnected series of momentary cognitions (`∀t M(t₁, t₂)`) cannot account for the experienced unity of memory, transition across states (*jāgrat–svapna–suṣupti*), or *pratyabhijñā* (`¬∃x S(x)`). Because such trans-temporal synthesis undeniably occurs (`∃x S(x)`), *Modus Tollens* proves an unbroken yet dynamic *Spanda-substrate* (`∃U`) must underlie the moments.',
         teachingTakeaway:
           '**Unity Across Pulsation**: Without an enduring *Spanda-witness*, you could never even notice two moments pulsing as a sequence!',
+        explanationHi:
+          'Option C Spanda Kārikās के मुख्य तर्क को साफ दिखाता है: अगर हर पल पूरी तरह मिट जाए, तो कोई भी अनुभव दो पलों के बीच के बदलाव या स्मृति को जोड़ नहीं पाएगा। चूँकि यह जुड़ाव और पहचान (`S(x)`) साफ अनुभव होती है, इसलिए एक अखंड Spanda-साक्षी (`U`) होना ही चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Self-Synthesizing Dust Error',
@@ -1615,17 +1798,26 @@ const suite: CourseStudySuite = {
         topic: 'Geometry of Śrīcakra (Saundarya Laharī)',
         sourceAnchor: 'S. Subrahmanya Sastri (1957), Soundarya Lahari, pp. 40–160',
         stem: 'Which exact geometric configuration forms the interlocking core of the **Śrīcakra** (`Saundarya Laharī`, Subrahmanya Sastri 1957, pp. 40–160)?',
+        stemHi: 'Śrīcakra (Saundarya Laharī, Subrahmanya Sastri 1957, pp. 40–160) के आपस में गुथे हुए मुख्य हिस्से की सटीक ज्यामितीय बनावट क्या है?',
         options: [
           '5 upward-pointing *Śiva* triangles interlocking with 4 downward-pointing *Śakti* triangles around an outer square.',
           '6 upward-pointing *Śiva* triangles interlocking with 6 downward-pointing *Śakti* triangles forming 36 squares.',
           '3 upward triangles representing *Brahmā, Viṣṇu, Rudra* inside a single 12-petalled lotus.',
           '4 upward-pointing *Śiva* triangles (`śrīkaṇṭhas`) interlocking with 5 downward-pointing *Śakti* triangles (`śivayuvatis`), generating 43 triangles (44 including the central *Bindu*).',
         ],
+        optionsHi: [
+          'बाहरी वर्ग के अंदर 5 ऊपर की ओर Śiva त्रिकोण और 4 नीचे की ओर Śakti त्रिकोण आपस में गुथे हुए।',
+          '6 ऊपर की ओर Śiva त्रिकोण और 6 नीचे की ओर Śakti त्रिकोण मिलकर 36 वर्ग बनाते हुए।',
+          'एक 12-पंखुड़ी वाले कमल के अंदर Brahmā, Viṣṇu और Rudra के 3 ऊपर की ओर त्रिकोण।',
+          '4 ऊपर की ओर Śiva त्रिकोण (`śrīkaṇṭhas`) और 5 नीचे की ओर Śakti त्रिकोण (`śivayuvatis`) आपस में गुथे हुए, जिनसे 43 त्रिकोण (बीच के Bindu को मिलाकर 44) बनते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '*Saundarya Laharī* (`v. 11`, **Subrahmanya Sastri 1957, pp. 40–160**) specifies the classic *Śrīcakra* core: **4 upward *Śiva* triangles (*śrīkaṇṭhas*)** and **5 downward *Śakti* triangles (*śivayuvatis*)**—9 *mūla-trikoṇas* whose intersections generate **43 triangles** (`central triangle + 8 + 10 + 10 + 14`) surrounding the central **Bindu** (44th), enclosed by 8- and 16-petalled lotuses, 3 circles, and the 3-lined *Bhūpura* square.',
         teachingTakeaway:
           'Never invert the numbers: **4 Śiva (up) + 5 Śakti (down) = 9 primary triangles → 43/44 total triangles**!',
+        explanationHi:
+          'Saundarya Laharī (श्लोक 11) के अनुसार Śrīcakra के केंद्र में 4 ऊपर की ओर Śiva त्रिकोण (`śrīkaṇṭhas`) और 5 नीचे की ओर Śakti त्रिकोण (`śivayuvatis`) होते हैं। इन 9 मूल त्रिकोणों के काटने से कुल 43 त्रिकोण (और Bindu को जोड़कर 44) बनते हैं—इन संख्याओं को कभी उल्टा न करें!',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed 5-Śiva / 4-Śakti Trap',
@@ -1652,17 +1844,26 @@ const suite: CourseStudySuite = {
         topic: 'The 9 Āvaraṇas (Enclosures) of Śrīcakra',
         sourceAnchor: 'S. Subrahmanya Sastri (1957), Soundarya Lahari, pp. 40–160',
         stem: 'Moving from the outermost enclosure inward (`Saṃhāra-krama`) in **Navāvaraṇa Pūjā**, which sequence correctly traces the **1st, 2nd, 3rd, 8th, and 9th *āvaraṇas*** of the *Śrīcakra*?',
+        stemHi: 'Navāvaraṇa Pūjā में बाहर से अंदर की ओर (`Saṃhāra-krama`) चलते हुए कौन-सा क्रम Śrīcakra के 1st, 2nd, 3rd, 8th और 9th āvaraṇas को सही दिखाता है?',
         options: [
           '1st: *Trailokyamohana* (*Bhūpura*) → 2nd: *Sarvāśāparipūraka* (16 petals) → 3rd: *Sarvasaṅkṣobhaṇa* (8 petals) → ... → 8th: *Sarvasiddhiprada* (central triangle) → 9th: *Sarvānandamaya* (central *Bindu*).',
           '1st: *Sarvānandamaya* (*Bindu*) → 2nd: *Sarvasiddhiprada* (central triangle) → 3rd: *Sarvarogahara* (8-angled) → ... → 8th: *Sarvāśāparipūraka* (16 petals) → 9th: *Trailokyamohana* (*Bhūpura*).',
           '1st: *Trailokyamohana* (16 petals) → 2nd: *Sarvāśāparipūraka* (*Bhūpura*) → 3rd: *Sarvarakṣākara* (10-angled) → ... → 8th: *Sarvasaṅkṣobhaṇa* (8 petals) → 9th: *Sarvasiddhiprada* (*Bindu*).',
           '1st: *Sarvasiddhiprada* (*Bhūpura*) → 2nd: *Sarvasaubhāgyadāyaka* (14-angled) → ... → 8th: *Sarvānandamaya* (8 petals) → 9th: *Trailokyamohana* (*Bindu*).',
         ],
+        optionsHi: [
+          '1st: Trailokyamohana (Bhūpura) → 2nd: Sarvāśāparipūraka (16 पंखुड़ियाँ) → 3rd: Sarvasaṅkṣobhaṇa (8 पंखुड़ियाँ) → ... → 8th: Sarvasiddhiprada (केंद्रीय त्रिकोण) → 9th: Sarvānandamaya (केंद्रीय Bindu)।',
+          '1st: Sarvānandamaya (Bindu) → 2nd: Sarvasiddhiprada (केंद्रीय त्रिकोण) → 3rd: Sarvarogahara (8-कोण) → ... → 8th: Sarvāśāparipūraka (16 पंखुड़ियाँ) → 9th: Trailokyamohana (Bhūpura)।',
+          '1st: Trailokyamohana (16 पंखुड़ियाँ) → 2nd: Sarvāśāparipūraka (Bhūpura) → 3rd: Sarvarakṣākara (10-कोण) → ... → 8th: Sarvasaṅkṣobhaṇa (8 पंखुड़ियाँ) → 9th: Sarvasiddhiprada (Bindu)।',
+          '1st: Sarvasiddhiprada (Bhūpura) → 2nd: Sarvasaubhāgyadāyaka (14-कोण) → ... → 8th: Sarvānandamaya (8 पंखुड़ियाँ) → 9th: Trailokyamohana (Bindu)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A traces the exact inward *Saṃhāra-krama* sequence of the 9 *āvaraṇas* (**Subrahmanya Sastri 1957, pp. 40–160**): starting at the outer *Bhūpura* (**1. *Trailokyamohana*** — *Prakaṭa Yoginīs*), entering the 16-petalled lotus (**2. *Sarvāśāparipūraka*** — *Gupta*), 8-petalled lotus (**3. *Sarvasaṅkṣobhaṇa*** — *Guptatara*), passing through 14-, 10-, 10-, and 8-angled rings (4–7) to the central inverted triangle (**8. *Sarvasiddhiprada*** — *Atirahasya*), and culminating in the central *Bindu* (**9. *Sarvānandamaya*** — seat of *Mahātripurasundarī* and *Kāmeśvara Śiva*).',
         teachingTakeaway:
           '**Outer Square → Central Bliss**: *Trailokyamohana* (`1st`, *Bhūpura*) opens the outer world-gate; *Sarvānandamaya* (`9th`, *Bindu*) crowns pure non-dual Bliss.',
+        explanationHi:
+          'Option A बाहर से अंदर (`Saṃhāra-krama`) के 9 āvaraṇas का एकदम सही रास्ता दिखाता है: बाहरी चौकोर Bhūpura (`1st: Trailokyamohana`) से शुरू होकर 16-दल कमल (`2nd`), 8-दल कमल (`3rd`) से होते हुए केंद्रीय त्रिकोण (`8th: Sarvasiddhiprada`) और अंत में शुद्ध आनंद के केंद्र Bindu (`9th: Sarvānandamaya`) तक।',
         distractorAnalysis: {
           1: {
             trapName: 'Sṛṣṭi-Krama Directional Reversal',
@@ -1689,17 +1890,26 @@ const suite: CourseStudySuite = {
         topic: 'Yogic Psychology: Kuṇḍalinī, Granthi-Bheda & Sahaja-Samādhi',
         sourceAnchor: 'Arthur Avalon (1919), The Serpent Power, pp. xxiii–xlvii & 90–295; Ramanananda Saraswati (1992), pp. 150–185; Kaviraj (1938)',
         stem: 'Evaluate the Assertion and Reason on **Yogic Psychology in Kaśmīra Śaivism and Śāktism**:\n**Assertion [A]:** Both *Tantrāloka* (`Kaviraj 1938`) and *Tripurā Rahasya* (`pp. 150–185`) hold that supreme yogic realization (`jīvanmukti / sahaja-samādhi`) surpasses blank catatonic trance (`jaḍa-samādhi`).\n**Reason [R]:** Once *Kuṇḍalinī* pierces the three *granthis* (`Brahmā, Viṣṇu, Rudra`, *Avalon 1919*) and witness-consciousness stabilizes in *Turya*, the yogin perceives even waking sensory activity as luminous *Cit-Śakti* (`unmīlana-samādhi`) rather than needing to shut out the world.',
+        stemHi: 'Kaśmīra Śaivism और Śāktism की Yogic Psychology पर इन Assertion [A] और Reason [R] को जांचें:\n**Assertion [A]:** Tantrāloka (Kaviraj 1938) और Tripurā Rahasya (pp. 150–185) दोनों मानते हैं कि सबसे ऊँची योगिक सिद्धि (`jīvanmukti / sahaja-samādhi`) जड़ या सुन्न समाधि (`jaḍa-samādhi`) से कहीं ऊपर है।\n**Reason [R]:** जब Kuṇḍalinī तीनों granthis (Brahmā, Viṣṇu, Rudra; Avalon 1919) को भेद देती है और साक्षी-चेतना Turya में स्थिर हो जाती है, तो योगी दुनिया को बंद किए बिना जागती अवस्था की इंद्रिय-क्रियाओं को भी चमकती Cit-Śakti (`unmīlana-samādhi`) की तरह देखता है।',
         options: [
           'Both [A] and [R] are true, but [R] is unrelated to [A].',
           'Both [A] and [R] are true, and [R] accurately explains [A].',
           '[A] is true, but [R] is false because *The Serpent Power* limits *Kuṇḍalinī* solely to unconscious trance without waking awareness.',
           '[A] is false because *Tripurā Rahasya* defines liberation strictly as permanent physical unconsciousness.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R] का [A] से कोई संबंध नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि The Serpent Power में Kuṇḍalinī को केवल बेहोशी की समाधि तक सीमित रखा गया है।',
+          '[A] गलत है क्योंकि Tripurā Rahasya मुक्ति को सिर्फ स्थायी शारीरिक बेहोशी मानता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are completely accurate: *Tripurā Rahasya* (`pp. 150–185`) and *Tantrāloka* (`Kaviraj 1938, pp. 200–391`) distinguish lifeless blank trance (*jaḍa-samādhi*) from open-eyed **sahaja / unmīlana samādhi** grounded in *Turya*, while **Avalon’s *The Serpent Power* (`1919`)** traces how *Kuṇḍalinī* pierces *Brahmā, Viṣṇu,* and *Rudra granthis* into unified consciousness.',
         teachingTakeaway:
           '**Unmīlana > Jaḍa**: Tantric yogic psychology crowns open-eyed integration of *Turya* with the world, never escapist blankness.',
+        explanationHi:
+          'दोनों [A] और [R] पूरी तरह सही हैं और [R] ठीक समझाता है कि तांत्रिक योग सुन्न पड़े रहने (`jaḍa-samādhi`) को मंज़िल क्यों नहीं मानता। जब granthis खुलती हैं और Turya स्थिर होता है, तो खुली आँखों से जीते हुए भी सारा अनुभव Cit-Śakti के रूप में चमकता है (`unmīlana / sahaja-samādhi`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected-Mechanism Trap',
@@ -1726,17 +1936,26 @@ const suite: CourseStudySuite = {
         topic: 'Alexis Sanderson (1991): Atimārga, Mantramārga & Śākta Non-Dualism',
         sourceAnchor: 'Alexis Sanderson (1991), “Śaivism and the Tantric Traditions”, pp. 688–695',
         stem: 'According to **Alexis Sanderson’s (1991)** *“Śaivism and the Tantric Traditions”* (`pp. 688–695`), which statements accurately map the historical-philosophical development of Śaivism and Śāktism?\nI. **Atimārga** (`e.g., Pāśupatas`) was strictly ascetic and aimed solely at *mokṣa*, whereas **Mantramārga** initiated both ascetics and householders seeking *bhukti* (worldly/supernatural powers) as well as *mukti*.\nII. Early *Śaiva Siddhānta* within the *Mantramārga* was rigorously **dualistic (`dvaita`)**, viewing *mala* as a quasi-material impurity removed solely by ritual *dīkṣā*.\nIII. Non-dual Kaśmīra Śaivism (**Trika / Pratyabhijñā**) arose by integrating **Śākta–Kaula** traditions that rejected orthodox purity/impurity dualism in favor of unified blissful consciousness.\nIV. **Śrīvidyā** completely abandoned non-dual *Śakti* theology and reverted to dualistic *Śaiva Siddhānta*.',
+        stemHi: 'Alexis Sanderson (1991) के लेख “Śaivism and the Tantric Traditions” (pp. 688–695) के अनुसार कौन-से कथन Śaivism और Śāktism के ऐतिहासिक-दार्शनिक विकास को सही दिखाते हैं?\nI. Atimārga (जैसे Pāśupatas) पूरी तरह संन्यासी मार्ग था जिसका लक्ष्य केवल mokṣa था, जबकि Mantramārga में संन्यासी और गृहस्थ दोनों को दीक्षा मिलती थी जो bhukti (लौकिक/सिद्धि) और mukti दोनों चाहते थे।\nII. Mantramārga के भीतर शुरुआती Śaiva Siddhānta कट्टर द्वैत (`dvaita`) था, जो mala को लगभग भौतिक मैल मानता था जो सिर्फ दीक्षा-कर्म से हटता है।\nIII. अद्वैत Kaśmīra Śaivism (Trika / Pratyabhijñā) उन Śākta–Kaula परंपराओं को जोड़कर विकसित हुआ जिन्होंने शुद्ध-अशुद्ध के रूढ़िवादी भेद को एक आनंदमय चेतना में बदल दिया।\nIV. Śrīvidyā ने अद्वैत Śakti दर्शन को पूरी तरह छोड़ दिया और वापस द्वैत Śaiva Siddhānta में लौट गई।',
         options: [
           'I and IV only',
           'II and IV only',
           'I, II, and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल II और IV',
+          'केवल I, II और III',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I, II, and III reproduce **Sanderson’s (1991, pp. 688–695)** foundational taxonomy: *Atimārga* vs. *Mantramārga*, dualistic *Śaiva Siddhānta* vs. non-dual Śākta-oriented *Krama/Trika/Kaula*, and *Abhinavagupta’s* philosophical integration of *Kaula* non-duality. Statement IV is false: Sanderson shows that *Śrīvidyā* preserved *Kaula* non-dual *Śakti* metaphysics while sublimating fierce cremation-ground symbolism into the refined auspicious aesthetics of *Tripurasundarī* and *Śrīcakra*.',
         teachingTakeaway:
           '**Sanderson’s Map**: *Śaiva Siddhānta* = Dualist ritualism; *Trika / Kaula / Śrīvidyā* = Śākta-infused Non-Dualism (`sublimating purity taboos into unified consciousness`).',
+        explanationHi:
+          'कथन I, II और III Sanderson (1991) के बुनियादी नक्शे को बिल्कुल सही दिखाते हैं: Atimārga बनाम Mantramārga, द्वैत Śaiva Siddhānta बनाम Śākta-रंग वाले अद्वैत Trika/Kaula। कथन IV गलत है क्योंकि Śrīvidyā अद्वैत Śakti परंपरा का ही एक सौम्य और व्यवस्थित रूप है, द्वैत में वापसी नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Śrīvidyā-Siddhānta Confusion',
@@ -1763,17 +1982,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit Capstone: Synthesis of Kaśmīra Śaivism & Śāktism',
         sourceAnchor: 'Full DSE 48 Synthesis: Units 1–4 (`Vishnutirtha, Singh, Sastri, Avalon, Mishra, Kaviraj, Sanderson`)',
         stem: 'Which overarching synthesis accurately connects all four units of **DSE 48 (`Kaśmīra Śaivism and Śāktism`)**?',
+        stemHi: 'कौन-सा समग्र सार DSE 48 (Kaśmīra Śaivism and Śāktism) की चारों इकाइयों (Units 1–4) को सही ढंग से जोड़ता है?',
         options: [
           'Unit 1 defends material atomism; Unit 2 reduces *Śakti* to Vedic fire-sacrifice; Unit 3 rejects all meditation; Unit 4 proves *Śrīcakra* is strictly dualistic.',
           'Unit 1 proves Consciousness is passive and static; Unit 2 teaches *Śiva* needs no *Śakti*; Unit 3 replaces *Spanda* with Buddhist flux; Unit 4 endorses *jaḍa-samādhi*.',
           'All four units agree that liberation requires permanent abandonment of the body, senses, music, and speech through strict dualistic *Pātañjala nirodha*.',
           'Non-dual Consciousness (`Prakāśa–Vimarśa / Tripurā`) manifests the 36 *tattvas* via creative pulsation (`Spanda / Śakti`), contracts into the bound *aṇu*, and returns to embodied *jīvanmukti* through graded *upāyas*, *Mantra–Yantra–Mudrā*, *Kuṇḍalinī* ascent, and *Śrīcakra* interiorization.',
         ],
+        optionsHi: [
+          'Unit 1 भौतिक परमाणुवाद बचाता है; Unit 2 Śakti को वैदिक यज्ञ मानता है; Unit 3 ध्यान खारिज करता है; Unit 4 Śrīcakra को द्वैत सिद्ध करता है।',
+          'Unit 1 चेतना को निष्क्रिय मानता है; Unit 2 सिखाता है कि Śiva को Śakti की ज़रूरत नहीं; Unit 3 Spanda की जगह बौद्ध क्षणभंगवाद रखता है; Unit 4 jaḍa-samādhi का समर्थन करता है।',
+          'चारों Units मानते हैं कि मुक्ति के लिए शरीर, इंद्रियों, संगीत और वाणी को द्वैत Pātañjala nirodha से हमेशा के लिए छोड़ना होगा।',
+          'अद्वैत Consciousness (`Prakāśa–Vimarśa / Tripurā`) अपनी रचनात्मक धड़कन (`Spanda / Śakti`) से 36 tattvas प्रकट करती है, बंधे हुए aṇu में सिकुड़ती है, और graded upāyas, Mantra–Yantra–Mudrā, Kuṇḍalinī आरोहण तथा Śrīcakra ध्यान के ज़रिए शरीर में ही jīvanmukti तक लौटती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D captures the complete philosophical arc of DSE 48: from **Unit 1** (*Caitanyam ātmā*, *Prakāśa–Vimarśa*, 36 *tattvas*) and **Unit 2** (*Śiva–Śakti*, *Śrī Vidyā*, subtle body, *Kuṇḍalinī*, *Mantra–Yantra–Mudrā*, arts) through **Unit 3** (*Śāmbhava/Śākta/Āṇava upāyas* and *Spanda*) to **Unit 4** (integrative yogic psychology, *Śrīcakra*’s 9 *āvaraṇas*, and *Sanderson’s* historical typology).',
         teachingTakeaway:
           '**One Unified Arc**: Non-dual *Cit-Śakti* expands as cosmos (`Sṛṣṭi / Unmeṣa`) and awakens back to itself (`Pratyabhijñā / Saṃhāra`) right inside embodied experience.',
+        explanationHi:
+          'Option D पूरे DSE 48 कोर्स के एकीकृत सफर को साफ समेटता है: Unit 1–2 की अद्वैत Cit-Śakti और 36 tattvas की सृष्टि (`unmeṣa`), और फिर Unit 3–4 के upāyas, Spanda, Kuṇḍalinī व Śrīcakra के ज़रिए शरीर में रहते हुए ही आत्म-पहचान (`Pratyabhijñā / jīvanmukti`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Four-Unit Inversion',
@@ -1801,6 +2029,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Śiva Sūtras, Pratyabhijñāhṛdayam & the 36 Tattvas',
         instruction: 'Match each Unit 1 Sanskrit concept or sūtra cleanly with its exact philosophical meaning.',
+        instructionHi:
+          'Unit 1 के हर संस्कृत सिद्धांत या सूत्र को उसके सही दार्शनिक अर्थ से मिलाइए।',
         columnAHeader: 'Term / Sūtra',
         columnBHeader: 'Philosophical Significance',
         pairs: [
@@ -1809,30 +2039,40 @@ const suite: CourseStudySuite = {
             left: 'Caitanyam ātmā (ŚS 1.1)',
             right: 'Defines the ultimate Self as living, autonomous Consciousness rather than an inert substance',
             rationale: 'Refutes Nyāya accidentalism and establishes non-dual Śaiva idealism.',
+            rationaleHi:
+              'Caitanyam ātmā (ŚS 1.1) साफ बताता है कि असली Self कोई जड़ पदार्थ नहीं बल्कि जीवंत, आज़ाद Consciousness है—इससे Nyāya का मत खंडित होता है।',
           },
           {
             id: 'p2',
             left: 'Prakāśa & Vimarśa',
             right: 'Pure self-luminosity united with dynamic, self-reflective awareness and creative freedom',
             rationale: 'Distinguishes Paramaśiva from a passive crystal mirror or static Nirguṇa abstraction.',
+            rationaleHi:
+              'Prakāśa और Vimarśa मिलकर शुद्ध रोशनी और आज़ाद स्व-बोध दिखाते हैं, जो Paramaśiva को निष्क्रिय आईने या शांत Nirguṇa से अलग करते हैं।',
           },
           {
             id: 'p3',
             left: 'Cittaṃ mantraḥ (ŚS 2.1)',
             right: 'Identifies true mantra with the mind turned inward upon non-dual parā-vāk awareness',
             rationale: 'Grounds Ch. 2’s emergence of innate wisdom beyond mechanical syllable chanting.',
+            rationaleHi:
+              'Cittaṃ mantraḥ (ŚS 2.1) में भीतर parā-vāk की ओर मुड़ा हुआ मन ही सच्चा mantra बन जाता है, न कि सिर्फ यांत्रिक अक्षर दोहराना।',
           },
           {
             id: 'p4',
             left: 'Ātmā cittam & 3 Malas (ŚS 3.1)',
             right: 'Diagnoses the empirical jīva as universal Consciousness contracted by āṇava, māyīya, and kārma veils',
             rationale: 'Frames Ch. 3’s transformation of the finite individual back into Pratyabhijñā.',
+            rationaleHi:
+              'Ātmā cittam और 3 Malas (ŚS 3.1) समझाते हैं कि सीमित जीव असल में āṇava, māyīya और kārma पर्दों से सिकुड़ी हुई व्यापक चेतना ही है।',
           },
           {
             id: 'p5',
             left: 'Ābhāsavāda (Singh 2008; Chatterji 1914)',
             right: 'Holds the 36 tattvas appear as real luminous projections within free Consciousness like images in a mirror',
             rationale: 'Avoids both Sāṃkhya dualism and Śaṅkara’s illusory vivarta.',
+            rationaleHi:
+              'Ābhāsavāda कहता है कि 36 tattvas आईने के चित्रों की तरह आज़ाद चेतना में असली चमकदार रूप हैं—यह Sāṃkhya द्वैत और Śaṅkara के भ्रम दोनों से बचता है।',
           },
         ],
       },
@@ -1842,6 +2082,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Śāktism (Śrī Vidyā), Subtle Body & Tantric Science',
         instruction: 'Match each Unit 2 Śākta principle or text accurately with its core philosophical doctrine.',
+        instructionHi:
+          'Unit 2 के हर Śākta सिद्धांत या ग्रंथ को उसके मुख्य दार्शनिक अर्थ से मिलाइए।',
         columnAHeader: 'Text / Concept',
         columnBHeader: 'Core Doctrine',
         pairs: [
@@ -1850,30 +2092,40 @@ const suite: CourseStudySuite = {
             left: 'Saundarya Laharī v. 1 (Sastri 1957)',
             right: 'Declares Śiva becomes creatively potent only when united with Śakti; without Her He cannot stir',
             rationale: 'Establishes Śiva–Śakti inseparability and dynamic Śakti primacy in Śrī Vidyā.',
+            rationaleHi:
+              'Saundarya Laharī का पहला श्लोक कहता है कि Śiva केवल Śakti से जुड़ने पर ही रच सकते हैं; उनके बिना वे हिल भी नहीं सकते।',
           },
           {
             id: 'p2',
             left: 'Tripurā Rahasya (Saraswati 1992)',
             right: 'Expounds Tripurā as non-dual Saṃvit projecting cosmos via Svātantrya, prioritizing vicāra inquiry',
             rationale: 'Synthesizes Śākta non-dualism with philosophical discernment over blind ritual.',
+            rationaleHi:
+              'Tripurā Rahasya Tripurā को अद्वैत Saṃvit मानता है जो Svātantrya से सृष्टि रचती है और अंधे कर्मकांड से ऊपर vicāra को रखता है।',
           },
           {
             id: 'p3',
             left: 'Kulārṇava Tantra (Avalon 1965)',
             right: 'Harmonizes bhoga and yoga while warning external rites without jñāna resemble donkeys carrying sandalwood',
             rationale: 'Champions awakened Kaula realization and Guru-mediated śaktipāta.',
+            rationaleHi:
+              'Kulārṇava Tantra bhoga और yoga को जोड़ता है और चेतावनी देता है कि बिना ज्ञान के बाहरी कर्मकांड चंदन ढोने वाले गधे जैसे हैं।',
           },
           {
             id: 'p4',
             left: 'Iḍā, Piṅgalā & Suṣumnā',
             right: 'Polarized lunar-solar subtle channels converging into the central axis when Kuṇḍalinī awakens',
             rationale: 'Maps psychosomatic duality dissolving into unified Sahasrāra realization.',
+            rationaleHi:
+              'Iḍā, Piṅgalā और Suṣumnā में बंटी चाँद-सूरज की धाराएँ Kuṇḍalinī जागने पर बीच की नाड़ी में मिलकर द्वैत मिटा देती हैं।',
           },
           {
             id: 'p5',
             left: 'Mantra, Yantra & Mudrā',
             right: 'Triadic science aligning sonic vibration (Vāk), geometric cosmos (Śrīcakra), and somatic-energetic seal',
             rationale: 'Engages speech, gaze, and body simultaneously as instruments of Devī-consciousness.',
+            rationaleHi:
+              'Mantra, Yantra और Mudrā एक साथ ध्वनि (`Vāk`), ज्यामितीय नक्शे (`Śrīcakra`) और शारीरिक मुद्रा से साधक को देवी-चेतना से जोड़ते हैं।',
           },
         ],
       },
@@ -1883,6 +2135,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Methods of Kaśmīra Śaivism (Upāyas & Spanda)',
         instruction: 'Match each Unit 3 contemplative method or principle cleanly with its operational character.',
+        instructionHi:
+          'Unit 3 के हर ध्यान-मार्ग या सिद्धांत को उसके काम करने के तरीके से सही मिलाइए।',
         columnAHeader: 'Method / Principle',
         columnBHeader: 'Operational Character',
         pairs: [
@@ -1891,30 +2145,40 @@ const suite: CourseStudySuite = {
             left: 'Śāmbhavopāya (Icchā-upāya)',
             right: 'Nirvikalpa plunge via pure Will into undivided Paramaśiva without conceptual mediation',
             rationale: 'Corresponds to Śiva Sūtras Ch. 1 and intense śaktipāta.',
+            rationaleHi:
+              'Śāmbhavopāya शुद्ध इच्छा (`Icchā`) के ज़रिए बिना विचारों (`nirvikalpa`) के सीधे Paramaśiva में डूबने का रास्ता है, जो ŚS Ch. 1 से जुड़ता है।',
           },
           {
             id: 'p2',
             left: 'Śāktopāya (Jñāna-upāya)',
             right: 'Refines dualistic thoughts using śuddha-vikalpa and sattarka until concepts self-transcend',
             rationale: 'Corresponds to Śiva Sūtras Ch. 2 (`Cittaṃ mantraḥ`).',
+            rationaleHi:
+              'Śāktopāya ज्ञान (`Jñāna`) के ज़रिए śuddha-vikalpa और sattarka से द्वैत विचारों को साफ करता है, जो ŚS Ch. 2 (`Cittaṃ mantraḥ`) से मेल खाता है।',
           },
           {
             id: 'p3',
             left: 'Āṇavopāya (Kriyā-upāya)',
             right: 'Uses buddhi, prāṇa (uccāra), audible mantra, and sthāna supports to dissolve finite contraction',
             rationale: 'Corresponds to Śiva Sūtras Ch. 3 (`Ātmā cittam`) for mild śaktipāta.',
+            rationaleHi:
+              'Āṇavopāya क्रिया (`Kriyā`) पर टिका है और buddhi, prāṇa (`uccāra`), mantra व sthāna के सहारे सीमित सिकुड़न तोड़ता है (ŚS Ch. 3)।',
           },
           {
             id: 'p4',
             left: 'Anupāya (Ānandopāya)',
             right: 'The “pathless path” where supreme grace awakens instant recognition upon a single word of the Guru',
             rationale: 'Crowns Abhinavagupta’s hierarchy where even minimal intentional effort vanishes.',
+            rationaleHi:
+              'Anupāya “बिना मार्ग का मार्ग” है जहाँ गुरु के एक शब्द और परम कृपा से तुरंत पहचान हो जाती है और प्रयास की ज़रूरत ही खत्म हो जाती है।',
           },
           {
             id: 'p5',
             left: 'Spanda & Sandhi (Jaideva Singh 2014)',
             right: 'Non-spatial divine throb (`unmeṣa ↔ nimeṣa`) directly glimpsed in the gap between mental states',
             rationale: 'Rebuts both inert monism and fragmented Buddhist momentariness.',
+            rationaleHi:
+              'Spanda और Sandhi Paramaśiva की उस दिव्य धड़कन (`unmeṣa ↔ nimeṣa`) को दिखाते हैं जो दो मानसिक अवस्थाओं के बीच के अंतर में पकड़ में आती है।',
           },
         ],
       },
@@ -1924,6 +2188,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Yogic Psychology, Śrīcakra & Sanderson’s Typology',
         instruction: 'Match each Unit 4 meditative, geometric, or historical category accurately with its exact meaning.',
+        instructionHi:
+          'Unit 4 की हर योगिक, ज्यामितीय या ऐतिहासिक श्रेणी को उसके सही अर्थ से मिलाइए।',
         columnAHeader: 'Category / Scholar',
         columnBHeader: 'Exact Analytical Content',
         pairs: [
@@ -1932,30 +2198,40 @@ const suite: CourseStudySuite = {
             left: 'Brahmā, Viṣṇu & Rudra Granthis',
             right: 'Three subtle psychic knots pierced by ascending Kuṇḍalinī across the cakras (Avalon 1919)',
             rationale: 'Dissolves material, emotional, and subtle egoic fixations en route to Sahasrāra.',
+            rationaleHi:
+              'Brahmā, Viṣṇu और Rudra Granthis वे तीन सूक्ष्म गांठें हैं जिन्हें ऊपर उठती Kuṇḍalinī भेदकर मोह, बचाव और अहंकार को गलाती है।',
           },
           {
             id: 'p2',
             left: 'Sahaja / Unmīlana Samādhi',
             right: 'Open-eyed Turya awareness permeating waking action (`jīvanmukti`), surpassing blank jaḍa-samādhi',
             rationale: 'Central psychological culmination of Tantrāloka and Tripurā Rahasya (pp. 150–185).',
+            rationaleHi:
+              'Sahaja / Unmīlana Samādhi खुली आँखों वाली Turya चेतना है जो जागते कामकाज में भी बनी रहती है और सुन्न jaḍa-samādhi से ऊपर है।',
           },
           {
             id: 'p3',
             left: 'Trailokyamohana to Sarvānandamaya',
             right: 'Nine concentric Śrīcakra enclosures moving inward from outer Bhūpura square to central Bindu',
             rationale: 'Maps cosmic dissolution (`saṃhāra-krama`) across 43/44 interlocking triangles.',
+            rationaleHi:
+              'Trailokyamohana से Sarvānandamaya तक Śrīcakra के 9 घेरे बाहर के Bhūpura से अंदर के Bindu की ओर ध्यान की यात्रा दिखाते हैं।',
           },
           {
             id: 'p4',
             left: 'Atimārga vs. Mantramārga',
             right: 'Sanderson’s (1991) distinction between early ascetic Śaivism and initiatory Tantric traditions',
             rationale: 'Explains how Tantric traditions integrated bhukti alongside mukti.',
+            rationaleHi:
+              'Atimārga बनाम Mantramārga Sanderson (1991) का वह फर्क है जो शुरुआती त्यागी संन्यासियों को दीक्षा वाली तांत्रिक परंपरा से अलग करता है।',
           },
           {
             id: 'p5',
             left: 'Śaiva Siddhānta vs. Trika / Śrīvidyā',
             right: 'Contrasts dualistic ritualism (`dvaita`) against Śākta-infused non-dualism sublimating purity taboos',
             rationale: 'Corrects the common error of assuming all Śaiva Tantra is non-dual.',
+            rationaleHi:
+              'Śaiva Siddhānta बनाम Trika/Śrīvidyā द्वैत कर्मकांड (`dvaita`) और Śākta-प्रभावित अद्वैत चेतना के बीच का साफ फर्क दिखाता है।',
           },
         ],
       },
@@ -1970,6 +2246,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the significance of **prakāśa** and **vimarśa** in **Kaśmīra Śaiva** metaphysics (`Pratyabhijñāhṛdayam`, Jaideva Singh 2008), showing how they anchor the opening aphorism of the ***Śiva Sūtras* (`1.1: Caitanyam ātmā`)**.',
+        questionHi:
+          'Kaśmīra Śaiva दर्शन (Pratyabhijñāhṛdayam, Jaideva Singh 2008) में **prakāśa** और **vimarśa** का महत्व समझाइए, और दिखाइए कि वे Śiva Sūtras के पहले सूत्र (`1.1: Caitanyam ātmā`) की नींव कैसे बनते हैं।',
         keyTermsToInclude: [
           'Caitanyam ātmā (Śiva Sūtras 1.1)',
           'Prakāśa (luminosity) & Vimarśa (self-reflective freedom)',
@@ -1984,6 +2262,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the opening aphorism of Vasugupta’s *Śiva Sūtras* (`1.1: Caitanyam ātmā`, **Swami Vishnutirtha 1996, pp. 1–12**), Kaśmīra Śaivism announces its foundational thesis: ultimate Selfhood is not an unconscious substance (`jaḍa`) acquiring knowledge contingently as in *Nyāya-Vaiśeṣika*, but living, self-luminous Consciousness (*caitanya*) itself.\n\nIn *Pratyabhijñāhṛdayam* (**Jaideva Singh 2008, pp. 24–42**), Kṣemarāja unpacks this *caitanya* through two inseparable dimensions: **prakāśa** and **vimarśa**. *Prakāśa* is pure, unconditioned luminosity—the light by which anything can appear at all. Yet *prakāśa* alone would resemble a passive diamond or crystal reflecting objects without knowing itself. Therefore, Supreme Consciousness (**Paramaśiva**) necessarily possesses **vimarśa**: dynamic, pre-verbal self-reflective awareness (`aham-pratyavamarśa`) and sovereign creative freedom (**svātantrya**). Uniting *prakāśa* and *vimarśa* explains *Pratyabhijñāhṛdayam* Sūtra 1 (`Citiḥ svatantrā viśvasiddhihetuḥ`): free Consciousness projects the entire cosmos on its own screen (**ābhāsavāda**) without external matter or inexplicable *māyā*, turning cosmic multiplicity into the playful expression of the Self.',
+        simpleAnswerHi:
+          'अपने उत्तर की शुरुआत Vasugupta के पहले सूत्र **Caitanyam ātmā** (ŚS 1.1) से करें: Kaśmīra Śaivism में Self कोई बेहोश पदार्थ (`jaḍa`) नहीं जिस पर ज्ञान बाहर से चिपके (जैसा Nyāya मानता है), बल्कि जीवंत, खुद चमकने वाली Consciousness ही Self है। फिर Pratyabhijñāhṛdayam के आधार पर दोनों पहलुओं को साफ अलग करें: **Prakāśa** वह शुद्ध रोशनी है जिसमें हर चीज़ प्रकट होती है, जबकि **Vimarśa** उसकी खुद को जानने की चेतना (`aham-pratyavamarśa`) और रचने की आज़ाद ताकत (`svātantrya`) है। ज़रूर बताएँ कि बिना vimarśa के अकेला prakāśa एक क्रिस्टल या जड़ आईने जैसा होगा जो चीज़ें तो दिखाता है पर खुद को नहीं जानता। आखिर में जोड़ें कि यही Prakāśa–Vimarśa की एकता (Śiva–Śakti) ŚS 1.1 की Consciousness को जीवंत और रचनात्मक बनाती है।',
         examinerNote:
           'Award full credit for crisp explanation of *Prakāśa* vs. *Vimarśa*, the crystal/mirror contrast, and direct grounding in *ŚS 1.1* and *Pratyabhijñāhṛdayam*.',
         sourceAnchor: 'Swami Vishnutirtha (1996), Śiva Śūtras, pp. 1–12; Jaideva Singh (2008), Pratyabhijñāhṛdayam, pp. 24–42',
@@ -1996,6 +2276,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine the philosophical progression across the three chapters of the ***Śiva Sūtras*** (**Vishnutirtha 1996**)—Universal Consciousness, the Emergence of Innate Knowledge, and the Transformations of the Individual—in light of the **36 *tattvas***, the **three *malas***, and **Pratyabhijñā** self-recognition (**J. C. Chatterji 1914**; **Jaideva Singh 2008**).',
+        questionHi:
+          'Śiva Sūtras (Vishnutirtha 1996) के तीनों chapters—Universal Consciousness, Emergence of Innate Knowledge, और Transformations of the Individual—के दार्शनिक क्रम की जाँच कीजिए, और इसे 36 tattvas, तीन malas और Pratyabhijñā (Chatterji 1914; Jaideva Singh 2008) से जोड़िए।',
         keyTermsToInclude: [
           'Caitanyam ātmā (Ch. 1) & Udyamo bhairavaḥ',
           'Cittaṃ mantraḥ (Ch. 2) & Śuddha Vidyā',
@@ -2012,6 +2294,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Architecture of the *Śiva Sūtras*:** Revealed to Vasugupta and commented upon by Kṣemarāja, the *Śiva Sūtras* (**Swami Vishnutirtha 1996, pp. 1–34**) do not present three disconnected essays; they articulate a single spiral movement of **Universal Consciousness** descending into finite individuality and re-ascending to **Self-Recognition (`Pratyabhijñā`)** (**Jaideva Singh 2008, pp. 24–42**; **J. C. Chatterji 1914, p. 156**).\n\n**2. Chapter 1 — Universal Consciousness (`Śāmbhavopāya`):** Chapter 1 opens with the radical declaration **`Caitanyam ātmā` (`ŚS 1.1`)**: Consciousness itself is the Self, uniting *prakāśa* (luminosity) and *vimarśa* (reflexive creative freedom, *svātantrya*). Why, then, do beings suffer bondage? Aphorism 1.2 answers **`Jñānaṃ bandhaḥ`**: limited, dualistic conceptual knowledge—forgetting one’s universal freedom and identifying exclusively with a fragmented body-mind—creates bondage. Liberation occurs not by manufacturing a new soul, but through **`Udyamo bhairavaḥ` (`ŚS 1.5`)**: the spontaneous flash of unconditioned awareness shattering duality and revealing the cosmos as luminous appearance (**ābhāsa**) within *Paramaśiva*.\n\n**3. How the Infinite Contracts (`36 Tattvas` & `3 Malas`):** Drawing on **J. C. Chatterji (1914)** and **Jaideva Singh (2008)**, Kaśmīra Śaivism explains finite existence without abandoning non-duality by mapping **36 *tattvas*** across three orders:\n- **5 *Śuddha* (Pure) *Tattvas*** (*Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā*): Consciousness differentiates “I” (*aham*) and “This” (*idam*) playfully without forgetting their unity.\n- **7 *Śuddhāśuddha* (Mixed) *Tattvas***: Through *Śiva*’s own power of self-concealment (**Māyā**), five limiting jackets (**five *kañcukas***: limited agency *kalā*, limited knowledge *vidyā*, attachment *rāga*, temporal succession *kāla*, and spatial/causal restriction *niyati*) shrink infinite awareness into the finite subject (**Puruṣa**).\n- **24 *Aśuddha* (Impure) *Tattvas***: *Prakṛti*, *buddhi, ahaṅkāra, manas*, the ten senses, five *tanmātras*, and five gross elements (*mahābhūtas*).\nThis contraction manifests as **three *malas***: **āṇava-mala** (innate sense of finite smallness), **māyīya-mala** (perception of objects as alien and separate), and **kārma-mala** (accumulated volitional traces).\n\n**4. Chapter 2 — The Emergence of Innate Knowledge (`Śāktopāya`):** Where immediate thought-free intuition (`Ch. 1`) proves too elusive, Chapter 2 introduces **`Cittaṃ mantraḥ` (`ŚS 2.1`)**. Here *mantra* is rescued from mechanical repetition: when the restless mind turns inward upon supreme *parā-vāk* (`Vidyāśarīrasattā`), purified thought (`śuddha-vikalpa`) awakens innate wisdom under **`Gurur upāyaḥ` (`ŚS 2.6`)**, transforming phonetic energies (*mātṛkā*) from bonds of conceptual division into gateways of freedom.\n\n**5. Chapter 3 — Transformations of the Individual (`Āṇavopāya`):** Chapter 3 opens with a striking grammatical reversal: **`Ātmā cittam` (`ŚS 3.1`)**. Whereas 1.1 equated the true Self with universal *caitanya*, 3.1 diagnoses the contracted empirical soul (*aṇu*) as nothing other than *citta*—the mind conditioned by *malas* and *vāsanās*. Yet transformation remains accessible inside embodied life: by disciplining *buddhi*, *prāṇa*, and sensory experience across waking (`jāgrat`), dreaming (`svapna`), and deep sleep (`suṣupti`), the practitioner stabilizes the fourth witness-dimension (**turya**), transforming external experience into **`lokānandaḥ samādhisukham`**—the bliss of seeing the entire world as Śiva’s own radiance.\n\n**6. Comparative Evaluation:** Against **Sāṃkhya**, Kaśmīra Śaivism resolves the interaction problem between *Puruṣa* and *Prakṛti* by deriving both from *Paramaśiva* via *Māyā*. Against **Śaṅkara’s Kevalādvaita**, *Ābhāsavāda* avoids treating the universe as an inexplicable illusion (*anirvacanīya māyā*): the world is real as an autonomous manifestation of *Cit-Śakti*, making embodied life (`jīvanmukti`) an arena of recognition rather than mere error.',
+        simpleAnswerHi:
+          'इस 20-mark उत्तर को एक पूरे सफर की तरह सजाएँ: परिचय में बताएँ कि Śiva Sūtras के तीन chapters अलग-अलग निबंध नहीं, बल्कि Universal Consciousness के सिकुड़कर जीव बनने और फिर **Pratyabhijñā** (आत्म-पहचान) से लौटने की एक पूरी कहानी हैं। पहले हिस्से में Ch. 1 (`Caitanyam ātmā`, `Jñānaṃ bandhaḥ`, `Udyamo bhairavaḥ`) को Prakāśa–Vimarśa और Śāmbhavopāya से समझाएँ। दूसरे हिस्से में Chatterji (1914) के अनुसार 36 tattvas (5 Śuddha, 7 Śuddha-Aśuddha जिनमें Māyā + 5 kañcukas + Puruṣa हैं, और 24 Aśuddha) तथा तीन malas (`āṇava, māyīya, kārma`) का सटीक ब्योरा दें। तीसरे हिस्से में Ch. 2 (`Cittaṃ mantraḥ`, Śāktopāya) और Ch. 3 (`Ātmā cittam`, Āṇavopāya) का विकास दिखाएँ, और आखिर में तुलना करें कि कैसे **Ābhāsavāda** Sāṃkhya के द्वैत और Śaṅkara के भ्रम (`vivarta`) दोनों से बेहतर समाधान देता है।',
         examinerNote:
           'Top-tier essays systematically track the exact aphoristic transitions (`1.1 → 1.2 → 1.5 → 2.1 → 3.1`), enumerate all 36 *tattvas* and 3 *malas* accurately, and compare *Ābhāsavāda* against *Sāṃkhya* and *Śaṅkara*.',
         sourceAnchor: 'Swami Vishnutirtha (1996), pp. 1–34; J. C. Chatterji (1914), p. 156; Jaideva Singh (2008), pp. 24–42',
@@ -2024,6 +2308,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze the roles of **Kuṇḍalinī**, **Śaktipāta**, and **Mantra–Yantra–Mudrā** science in **Śrī Vidyā Śāktism** (`Kulārṇava Tantra`, Arthur Avalon 1965; `Saundarya Laharī`, Subrahmanya Sastri 1957).',
+        questionHi:
+          'Śrī Vidyā Śāktism (Kulārṇava Tantra, Arthur Avalon 1965; Saundarya Laharī, Subrahmanya Sastri 1957) में **Kuṇḍalinī**, **Śaktipāta**, और **Mantra–Yantra–Mudrā** विज्ञान की भूमिका समझाइए।',
         keyTermsToInclude: [
           'Kuṇḍalinī & Suṣumnā Nāḍī',
           'Śaktipāta (Guru-mediated Grace)',
@@ -2038,6 +2324,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Śrī Vidyā Śāktism** (**Subrahmanya Sastri 1957, pp. 1–25**; **Arthur Avalon 1965, pp. 33–55**), the human body serves as a living microcosm through which non-dual **Devī-consciousness** is directly realized. **Kuṇḍalinī** is not physical electricity, but universal *Citi-śakti* resting in coiled potential at the base *Mūlādhāra cakra*. Its awakening depends decisively on **Śaktipāta**—the descent of divine grace (mediated through an illumined *Guru* and *dīkṣā* in *Kulārṇava Tantra*)—which draws polarized currents from *Iḍā* and *Piṅgalā* into the central *Suṣumnā nāḍī* toward union with Śiva at *Sahasrāra*.\n\nTo stabilize this subtle ascent across sensory life, Śāktism integrates the triadic science of **Mantra, Yantra, and Mudrā**: **Mantra** (e.g., *Pañcadaśī*) manifests *Devī*’s sonic vibration (*Parā Vāk*); **Yantra** (supremely *Śrīcakra*) maps Her cosmic symmetry visually; and **Mudrā** seals *prāṇic* leaks in gesture and posture. Crucially, *Kulārṇava Tantra* (`Avalon 1965`) insists that without inner non-dual *jñāna*, external rites and chants are futile—comparing blind ritualists to donkeys carrying sandalwood without knowing its scent.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत इस बात से करें कि Śrī Vidyā में मानव शरीर पूरे ब्रह्मांड का छोटा रूप (microcosm) है। पहले **Kuṇḍalinī** को समझाएँ कि यह कोई भौतिक बिजली नहीं बल्कि Mūlādhāra में सोई हुई Cit-śakti है, जो **Śaktipāta** (बिना शर्त दिव्य कृपा) से जागकर Iḍā–Piṅgalā को समेटते हुए Suṣumnā से Sahasrāra तक उठती है। इसके बाद तीनों साधनों को साफ परिभाषित करें: **Mantra** देवी का ध्वनि-रूप (`Vāk`) है, **Yantra** (विशेषकर Śrīcakra) उनका ज्यामितीय रूप है, और **Mudrā** शरीर-ऊर्जा की मुद्रा है जो साधक को चेतना में स्थिर करती है। अंत में Kulārṇava Tantra (Avalon 1965) की अहम चेतावनी ज़रूर लिखें कि बिना जागे हुए ज्ञान (`jñāna`) और भीतरी भाव के ये कर्मकांड बेकार हैं—चंदन ढोने वाले गधे की तरह।',
         examinerNote:
           'Ensure clear linkage between **Śaktipāta → Kuṇḍalinī ascent in Suṣumnā**, the **triadic definitions (`Mantra, Yantra, Mudrā`)**, and *Kulārṇava Tantra*’s **anti-formalism**.',
         sourceAnchor: 'Arthur Avalon (1965), Kularnava Tantra, pp. 33–55; S. Subrahmanya Sastri (1957), Soundarya Lahari, pp. 1–25',
@@ -2050,6 +2338,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine the philosophical foundations of **Śrī Vidyā Śāktism** across ***Saundarya Laharī*** (`Sastri 1957`), ***Kulārṇava Tantra*** (`Avalon 1965`), and ***Tripurā Rahasya*** (`Ramanananda Saraswati 1992`), highlighting its lineages (`Kaula/Samaya`) and its influence on classical Indian aesthetics.',
+        questionHi:
+          'Saundarya Laharī (Sastri 1957), Kulārṇava Tantra (Avalon 1965), और Tripurā Rahasya (Ramanananda Saraswati 1992) के आधार पर Śrī Vidyā Śāktism की दार्शनिक नींव, उसकी परंपराओं (`Kaula/Samaya`) और भारतीय सौंदर्यशास्त्र पर उसके असर की जाँच कीजिए।',
         keyTermsToInclude: [
           'Śiva–Śakti Inseparability (Saundarya Laharī v. 1)',
           'Tripurā as Svātantrya-Saṃvit & Vicāra (Tripurā Rahasya)',
@@ -2064,6 +2354,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 2 of DSE 48 reveals **Śāktism (`Śrī Vidyā`)** not as peripheral superstition, but as a rigorous non-dual philosophy celebrating dynamic Consciousness (**Cit-Śakti**).\n\n**1. Non-Dual *Śiva–Śakti* Metaphysics:** *Saundarya Laharī* v. 1 (**Subrahmanya Sastri 1957, pp. 1–25**) declares that Śiva acquires creative efficacy *only* when united with Śakti; without Her, He cannot even stir (`na khalu kuśalaḥ spanditum api`). Complementing this poetic axiom, the *Tripurā Rahasya* (**Ramanananda Saraswati 1992, pp. 1–55**), framed as Dattātreya’s instruction to Paraśurāma, defines **Tripurā** as genderless, boundless Pure Consciousness (**Saṃvit**) projecting the cosmos autonomously (**svātantrya**) like a reflection inside a mirror—urging rational inquiry (**vicāra**) above mechanical ritualism.\n\n**2. Lineages & Subtle-Body Praxis (`Kaula vs. Samaya`):** Across Kaśmīra and South India, *Śrī Vidyā* diverged into **Kaula** and **Samaya** strands (plus *Kādi* and *Hādi* mantra lineages). *Kulārṇava Tantra* (**Avalon 1965, pp. 33–55**) champions *Kaulācāra*, where worldly enjoyment (*bhoga*) awakened by *guru-dīkṣā* and *śaktipāta* transmutes directly into *yoga* (`bhogo yogāyate`), even as it mocks empty external rites. By contrast, *Samaya* emphasizes purely internal subtle-body meditation along *Suṣumnā* and the upper *cakras* (*Ājñā–Sahasrāra*), harmonizing Tantric *Kuṇḍalinī* yoga with *Vedāntic* purity.\n\n**3. Aesthetic Transformation (`Music, Dance & Poetry`):** Because *Śrī Vidyā* equates Supreme *Śakti* with **Nāda-Brahman** (*Parā Vāk* vibrating into music and speech) and luminous **Saundarya** (Beauty), it deeply enriched classical Indian arts. *Śrī Vidyā* theology informed classical rāga–tāla aesthetics (exemplified in sacred *Navāvaraṇa* compositions), *mudrā*-structured classical dance as cosmic *yantra* in motion, and Tantric *kāvya*—proving that in Śāktism, aesthetic rapture (*ānanda*) is a direct doorway into non-dual Consciousness.',
+        simpleAnswerHi:
+          'इस 10-mark उत्तर को तीन साफ हिस्सों में बाँटें। पहले हिस्से में तीनों मूल ग्रंथों से अद्वैत दर्शन दिखाएँ: Saundarya Laharī v. 1 बताता है कि Śiva बिना Śakti के हिल भी नहीं सकते, और Tripurā Rahasya (Dattātreya–Paraśurāma संवाद) Tripurā को अद्वैत Saṃvit मानकर आईने वाले `svātantrya` सिद्धांत और दार्शनिक विचार (`vicāra`) पर ज़ोर देता है। दूसरे हिस्से में **Kaula** (Kulārṇava Tantra—जहाँ bhoga ही yoga बनता है और खोखले कर्मकांड का विरोध है) तथा **Samaya** (ऊपरी cakras में भीतरी मानसिक ध्यान) के साथ Kādi/Hādi परंपराओं का फर्क बताएँ। तीसरे हिस्से में जोड़ें कि Nāda-Brahman, Mātṛkā और Saundarya की दृष्टि ने शास्त्रीय भारतीय संगीत, नृत्य (`mudrās`) और संस्कृत काव्य को गहरा आकार दिया।',
         examinerNote:
           'Credit accurate synthesis of all three primary Unit 2 readings (*Saundarya Laharī*, *Kulārṇava Tantra*, *Tripurā Rahasya*), clean lineage distinctions, and concrete aesthetic connections.',
         sourceAnchor: 'S. Subrahmanya Sastri (1957), pp. 1–25; Arthur Avalon (1965), pp. 33–55; Ramanananda Saraswati (1992), pp. 1–55',
@@ -2076,6 +2368,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the concept of **Spanda** in the ***Spanda Kārikās* (`Jaideva Singh 2014`)** and show why it rejects both inert static monism and Buddhist momentariness (*kṣaṇabhaṅgavāda*).',
+        questionHi:
+          'Spanda Kārikās (Jaideva Singh 2014) में **Spanda** का अर्थ समझाइए और दिखाइए कि यह जड़ स्थिर एकत्व और बौद्ध क्षणभंगवाद (`kṣaṇabhaṅgavāda`) दोनों को क्यों खारिज करता है।',
         keyTermsToInclude: [
           'Spanda (non-spatial divine pulsation)',
           'Unmeṣa & Nimeṣa (cosmic unfolding/infolding)',
@@ -2090,6 +2384,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the ***Spanda Kārikās*** (**Jaideva Singh 2014, pp. 119–139**), **Spanda** (literally “subtle throb or pulsation”) denotes the dynamic, non-spatial vitality of Supreme Consciousness (**Paramaśiva**), whose sovereign freedom (**svātantrya**) manifests as cosmic opening (**unmeṣa**) and closing (**nimeṣa**). Crucially, *Spanda* is not physical motion inside space and time—it is the spiritual source of space and time themselves. Experientially, an aspirant grasps *Spanda* directly by resting attentively in the silent junction (**sandhi**) between two thoughts, breaths, or moments of sudden wonder or shock when ego-chatter stalls.\n\nPhilosophically, *Spanda* refutes two rival extremes simultaneously. Against **inert static monism** (*niṣpanda*), *Spanda* shows that an utterly motionless, power-less Absolute could never account for intentionality or world-manifestation. Against **Buddhist momentariness (*kṣaṇabhaṅgavāda*)**, *Spanda Kārikās* argue that a strictly disconnected stream of perishing instants could never explain memory, cross-state continuity across waking, dreaming, and deep sleep, or Self-Recognition (*pratyabhijñā*)—which demand one unbroken yet dynamically pulsing witness.',
+        simpleAnswerHi:
+          'सबसे पहले **Spanda** को साफ परिभाषित करें: यह जगह में होने वाला कोई शारीरिक कंपन नहीं, बल्कि Paramaśiva की सूक्ष्म, बिना जगह वाली रचनात्मक धड़कन है जो ब्रह्मांड के खुलने (`unmeṣa`) और सिमटने (`nimeṣa`) के रूप में चलती है। फिर इसका सीधा अभ्यास बताएँ कि साधक दो विचारों, साँसों या तीव्र भावनाओं के बीच के शांत जोड़ (`sandhi`) में Spanda को सीधे पकड़ सकता है। इसके बाद दोहरा खंडन लिखें: एक तरफ यह जड़, निष्क्रिय (`niṣpanda`) एकत्व को नकारता है क्योंकि मुर्दा स्थिरता से दुनिया नहीं बन सकती; दूसरी तरफ यह बौद्ध क्षणभंगवाद (`kṣaṇabhaṅgavāda`) को भी खारिज करता है क्योंकि हर पल मिट जाने वाले टुकड़े स्मृति और समय के जुड़ाव को नहीं समझा सकते।',
         examinerNote:
           'Reward precise separation of *Spanda* from physical vibration, clear mention of *unmeṣa/nimeṣa/sandhi*, and crisp engagement with the Buddhist critique.',
         sourceAnchor: 'Jaideva Singh (trans.) (2014), Spanda Kārikās: The Divine Creative Pulsation, pp. 119–139',
@@ -2102,6 +2398,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Śāmbhavopāya**, **Śāktopāya**, and **Āṇavopāya** in **Abhinavagupta’s *Tantrāloka*** (**R. S. Mishra 1999**), explaining their relation to **Anupāya**, **śaktipāta**, and the three chapters of the ***Śiva Sūtras***.',
+        questionHi:
+          'Abhinavagupta के Tantrāloka (R. S. Mishra 1999) में **Śāmbhavopāya**, **Śāktopāya**, और **Āṇavopāya** की तुलना कीजिए, और Anupāya, śaktipāta तथा Śiva Sūtras के तीन chapters से उनका संबंध बताइए।',
         keyTermsToInclude: [
           'Śāmbhavopāya (Icchā / Nirvikalpa)',
           'Śāktopāya (Jñāna / Śuddha-vikalpa & Sattarka)',
@@ -2116,6 +2414,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Tantrāloka* (**R. S. Mishra 1999, pp. 22–210**), **Abhinavagupta** systematizes Kaśmīra Śaivism’s contemplative methods into three active **upāyas** (“means of approach”) crowned by **Anupāya** (“no-means”). Rather than ranking aspirants by caste or producing inferior heavenly rewards, the *upāyas* respond compassionately to differing intensities of **śaktipāta** (grace) and individual contraction (**malas**), mapping directly onto the three chapters of the *Śiva Sūtras*.\n\n**1. Śāmbhavopāya (`Icchā-upāya` — *Śiva Sūtras* Ch. 1):** Suited to intense *śaktipāta*, *Śāmbhavopāya* operates through pure Sovereign Will without discursive thought (**nirvikalpa**). Instead of meditating on sequential ideas, the aspirant plunges instantly—during sudden wonder or awareness-gaps (*unmeṣa*)—into undivided *Paramaśiva*, seeing the entire cosmos reflected within the Self. Above this lies only **Anupāya (`ānandopāya`)**, where even minimal intentional effort vanishes upon a single word from an illumined *Guru*.\n\n**2. Śāktopāya (`Jñāna-upāya` — *Śiva Sūtras* Ch. 2):** For seekers with medium *śaktipāta* still entangled in dualistic concepts (*aśuddha-vikalpa*), *Śāktopāya* deploys **purified thought (`śuddha-vikalpa`)**, right non-dual reasoning (**sattarka**), and inner mantra-awareness (`Cittaṃ mantraḥ`). Like one thorn extracting another, refined non-dual affirmations erode dualistic boundaries until conceptuality itself ripens into *Śāmbhava* immediacy.\n\n**3. Āṇavopāya (`Kriyā-upāya` — *Śiva Sūtras* Ch. 3):** When *āṇava-mala* and bodily restlessness dominate (`mild śaktipāta`), *Āṇavopāya* transforms the contracted individual (*Ātmā cittam*) from the periphery inward through four tangible supports: **dhyāna/buddhi** (contemplation), **prāṇa/uccāra** (subtle breath awareness in *suṣumnā*), **varṇa/mantra** (audible-mental syllable resonance), and **sthāna-kalpanā** (fixing gaze on bodily centers or external symbols). Crucially, Abhinavagupta insists all three *upāyas* converge into one ocean: *Āṇava* purifies into *Śākta*, *Śākta* matures into *Śāmbhava*, and all culminate in undivided *Paramaśiva*.',
+        simpleAnswerHi:
+          'परिचय में साफ करें कि Abhinavagupta के **upāyas** जाति या ऊँच-नीच के आधार पर नहीं, बल्कि साधक के भीतर mala की सिकुड़न और **śaktipāta** (कृपा) की गहराई के हिसाब से बने करुणामय मार्ग हैं। फिर तीनों सक्रिय मार्गों की सटीक तुलना करें: **Śāmbhavopāya** शुद्ध इच्छा (`icchā`, बिना विचार `nirvikalpa`, ŚS Ch. 1) से, **Śāktopāya** ज्ञान (`jñāna`, `śuddha-vikalpa` और `sattarka`, ŚS Ch. 2) से, और **Āṇavopāya** क्रिया (`kriyā`, buddhi, prāṇa, mantra और sthāna, ŚS Ch. 3) से काम करता है। आखिर में शिखर पर बैठे **Anupāya (`ānandopāya`)** को समझाएँ जहाँ बिना किसी तरीके के तुरंत पहचान हो जाती है, और दिखाएँ कि सारे निचले मार्ग एक ही मंज़िल (Śāmbhava/Anupāya) में नदियों की तरह जा मिलते हैं।',
         examinerNote:
           'Verify accurate three-way mapping (`Śāmbhava–Icchā–Ch. 1`, `Śākta–Jñāna–Ch. 2`, `Āṇava–Kriyā–Ch. 3`) plus clear explanation of *Anupāya* and upward convergence.',
         sourceAnchor: 'R. S. Mishra (1999), Essentials of Tantrāloka, pp. 22–210',
@@ -2128,6 +2428,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Describe the **geometry and cosmological symbolism of the *Śrīcakra***, enumerating its **9 *āvaraṇas* (enclosures)** from outer *Bhūpura* to central *Bindu* (`Saundarya Laharī`, Subrahmanya Sastri 1957).',
+        questionHi:
+          'Śrīcakra की ज्यामिति और ब्रह्मांडीय प्रतीकवाद का वर्णन कीजिए, और बाहरी Bhūpura से बीच के Bindu तक इसके 9 āvaraṇas (घेरों) को क्रम से बताइए (Saundarya Laharī, Subrahmanya Sastri 1957)।',
         keyTermsToInclude: [
           '4 Śiva Triangles + 5 Śakti Triangles (43/44 total)',
           'Sṛṣṭi-krama vs. Saṃhāra-krama',
@@ -2142,6 +2444,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Śrī Vidyā* (`Saundarya Laharī`, **S. Subrahmanya Sastri 1957, pp. 40–160**), the **Śrīcakra** is the supreme geometric blueprint uniting macrocosmic emanation and inner yogic meditation. Its interlocking core comprises **4 upward-pointing *Śiva* triangles (`śrīkaṇṭhas`)** and **5 downward-pointing *Śakti* triangles (`śivayuvatis`)**, generating **43 triangles** around the central **Bindu** (44th), ringed by an 8-petalled lotus, a 16-petalled lotus, three circles, and the outer 3-lined square (**Bhūpura**).\n\nRead from periphery to center (**Saṃhāra-krama**, meditative return), the **9 *āvaraṇas* (enclosures)** unfold sequentially: **(1) *Trailokyamohana*** (*Bhūpura* — *Prakaṭa Yoginīs*), **(2) *Sarvāśāparipūraka*** (16 petals — *Gupta*), **(3) *Sarvasaṅkṣobhaṇa*** (8 petals — *Guptatara*), **(4) *Sarvasaubhāgyadāyaka*** (14-angled — *Sampradāya*), **(5) *Sarvārthasādhaka*** (outer 10-angled — *Kulottīrṇa*), **(6) *Sarvarakṣākara*** (inner 10-angled — *Nigarbha*), **(7) *Sarvarogahara*** (8-angled — *Rahasya*), **(8) *Sarvasiddhiprada*** (central triangle — *Atirahasya*), and **(9) *Sarvānandamaya*** (central **Bindu** — seat of *Mahātripurasundarī* and *Kāmeśvara Śiva*). Rather than polytheistic clutter, each *Yoginī* ring represents a sensory or cognitive layer reabsorbed into undivided Bliss.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत Śrīcakra की सटीक ज्यामिति से करें: इसके केंद्र में **4 ऊपर की ओर Śiva त्रिकोण (`śrīkaṇṭhas`)** और **5 नीचे की ओर Śakti त्रिकोण (`śivayuvatis`)** आपस में गुथे होते हैं, जिनसे कुल 43 त्रिकोण (और बीच के Bindu को मिलाकर 44) बनते हैं। इसके बाद बाहर से अंदर की ओर (`Saṃhāra-krama`) सभी 9 āvaraṇas के नाम क्रम से लिखें: 1. Trailokyamohana (Bhūpura), 2. Sarvāśāparipūraka (16 दल), 3. Sarvasaṅkṣobhaṇa (8 दल), 4. Sarvasaubhāgyadāyaka (14 कोण), 5. Sarvārthasādhaka (बाहरी 10 कोण), 6. Sarvarakṣākara (भीतरी 10 कोण), 7. Sarvarogahara (8 कोण), 8. Sarvasiddhiprada (केंद्रीय त्रिकोण), और 9. Sarvānandamaya (केंद्रीय Bindu)। अंत में इसका दार्शनिक अर्थ जोड़ें: अंदर से बाहर सृष्टि (`Sṛṣṭi-krama`) है और बाहर से अंदर ध्यान द्वारा इंद्रियों व मन को अद्वैत आनंद में समेटना (`Saṃhāra-krama`) है।',
         examinerNote:
           'Verify exact **4 Śiva + 5 Śakti** counts and accurate naming/sequencing of the **9 *āvaraṇas***.',
         sourceAnchor: 'S. Subrahmanya Sastri (1957), Soundarya Lahari, pp. 40–160',
@@ -2154,6 +2458,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 4’s Methods of Śāktism** by evaluating **(a) Meditation and Yogic Psychology** (`Tantrāloka` via Kaviraj 1938; `Tripurā Rahasya` pp. 150–185; `Avalon 1919`), **(b) *Śrīcakra* Cosmology and Geometry** (`Saundarya Laharī`), and **(c) Alexis Sanderson’s (1991) historical-philosophical typology** of Śaiva and Śākta Tantric traditions.',
+        questionHi:
+          'Unit 4 की Methods of Śāktism का समग्र मूल्यांकन कीजिए: (a) Meditation और Yogic Psychology (Tantrāloka / Kaviraj 1938; Tripurā Rahasya pp. 150–185; Avalon 1919), (b) Śrīcakra Cosmology और Geometry (Saundarya Laharī), और (c) Alexis Sanderson (1991) का Śaiva-Śākta तांत्रिक परंपराओं का ऐतिहासिक-दार्शनिक वर्गीकरण।',
         keyTermsToInclude: [
           'Kuṇḍalinī & Three Granthis (Brahmā, Viṣṇu, Rudra — Avalon 1919)',
           'Turya & Sahaja / Unmīlana Samādhi vs. Jaḍa-Samādhi',
@@ -2170,6 +2476,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Convergence of Method, Symbol, and History:** Unit 4 of **DSE 48** brings Kaśmīra Śaivism and Śāktism to full methodological maturity by uniting three lenses: **inner yogic psychology**, **geometric cosmology (*Śrīcakra*)**, and **critical historical typology (*Alexis Sanderson 1991*)**. Together, they demonstrate that Tantric non-dualism is neither arbitrary mysticism nor dualistic magic, but an integrated phenomenology of embodied liberation (**jīvanmukti**).\n\n**2. Meditation & Yogic Psychology (`Kaviraj 1938`, `Tripurā Rahasya`, `Avalon 1919`):** Classical Pātañjala Yoga often models liberation on arresting mental fluctuations (`citta-vṛtti-nirodha`) to isolate *Puruṣa* from *Prakṛti*. By contrast, **Abhinavagupta’s *Tantrāloka*** (**Kaviraj 1938, pp. 200–391**) and ***Tripurā Rahasya*** (**Saraswati 1992, pp. 150–185**) diagnose violent repression (`haṭha-nirodha`) as counterproductive: suppressing thoughts leaves ego-duality intact and drives *vāsanās* underground.\n\nInstead, Tantric yogic psychology pursues **integrative sublimation**:\n- **Subtle-Body *Laya* (`The Serpent Power`, Avalon 1919, pp. xxiii–xlvii & 90–295):** As *Kuṇḍalinī* ascends *Suṣumnā* from *Mūlādhāra* to *Ājñā*, it dissolves each gross elemental *tattva* into its subtler ground and pierces the **three psychic knots (`granthis`)**—**Brahmā-granthi** (material attachment), **Viṣṇu-granthi** (emotional ego-clinging), and **Rudra-granthi** (subtle intellectual pride)—before uniting with *Paramaśiva* in *Sahasrāra*.\n- **Open-Eyed *Sahaja-Samādhi* (`Tripurā Rahasya`, pp. 150–185):** *Tripurā Rahasya* warns against mistaking blank catatonic trance (**jaḍa-samādhi** or closed-eye *nimīlana*) for liberation. Authentic realization stabilizes **Turya**—unconditioned witness-awareness saturating waking, dreaming, and deep sleep—so that ordinary perception becomes **unmīlana / sahaja-samādhi** (*sāmarasya*, blissful non-dual equanimity).\n\n**3. *Śrīcakra*: Cosmology, Geometry & the 9 *Āvaraṇas* (`Sastri 1957, pp. 40–160`):** What *Kuṇḍalinī* accomplishes energetically in the subtle spine, **Śrīcakra** maps geometrically in sacred space. Built from **4 upward *Śiva* triangles (*śrīkaṇṭhas*)** intersecting **5 downward *Śakti* triangles (*śivayuvatis*)** to form **43 triangles** around a central **Bindu** (44th), enclosed by 8- and 16-petalled lotuses, three circles, and the 3-lined *Bhūpura*, *Śrīcakra* works bidirectionally: **Sṛṣṭi-krama** traces cosmic emanation from *Bindu* outward, while **Saṃhāra-krama** (`Navāvaraṇa Pūjā`) guides the meditator inward across **9 concentric enclosures**:\n1. *Trailokyamohana* (outer *Bhūpura* square — *Prakaṭa Yoginīs*)\n2. *Sarvāśāparipūraka* (16-petalled lotus — *Gupta*)\n3. *Sarvasaṅkṣobhaṇa* (8-petalled lotus — *Guptatara*)\n4. *Sarvasaubhāgyadāyaka* (14-angled ring — *Sampradāya*)\n5. *Sarvārthasādhaka* (outer 10-angled ring — *Kulottīrṇa*)\n6. *Sarvarakṣākara* (inner 10-angled ring — *Nigarbha*)\n7. *Sarvarogahara* (8-angled ring — *Rahasya*)\n8. *Sarvasiddhiprada* (central inverted triangle — *Atirahasya*)\n9. *Sarvānandamaya* (central **Bindu**, union of *Mahātripurasundarī* and *Kāmeśvara Śiva*).\nFar from polytheism, each *Yoginī* enclosure personifies sensory and cognitive functions systematically reabsorbed into non-dual Bliss.\n\n**4. Alexis Sanderson’s (1991) Historical-Philosophical Typology (`pp. 688–695`):** Finally, **Sanderson (1991)** anchors these doctrines in rigorous historical context, preventing naive conflation of all Tantric schools:\n- **Atimārga vs. Mantramārga:** Early ascetic *Atimārga* (`Pāśupatas`) sought *mokṣa* alone through extreme world-renunciation, whereas *Mantramārga* opened Tantric *dīkṣā* to both householders and ascetics seeking *bhukti* and *mukti*.\n- **Dualistic *Śaiva Siddhānta* vs. Non-Dual *Trika / Kaula*:** Crucially, Sanderson proves that early *Śaiva Siddhānta* was rigorously **dualist (`dvaita`)**, treating *mala* as real material dirt removable solely by ritual. Non-dual Kaśmīra Śaivism (**Trika**, codified in Abhinavagupta’s *Tantrāloka*) triumphed philosophically by absorbing **Śākta–Kaula** traditions that collapsed orthodox purity/impurity oppositions into unified aesthetic consciousness (*ekarasatā*).\n- **Sublimation into *Śrīvidyā*:** Sanderson shows how **Śrīvidyā** preserved *Kaula*’s non-dual *Śakti*-primacy and *Śrīcakra* core while replacing fierce cremation-ground iconography with the auspicious, royal aesthetics of *Tripurasundarī*—allowing Śākta non-dualism to permeate Pan-Indian philosophy, subtle-body yoga, and classical arts.\n\n**5. Conclusion:** Synthesizing **Avalon**, **Kaviraj**, **Sastri**, **Tripurā Rahasya**, and **Sanderson** reveals Unit 4’s enduring achievement: *Śrīcakra* geometry, *Kuṇḍalinī* subtle-body integration, and *Pratyabhijñā* psychology are mutually reinforcing expressions of a single **Śākta–Śaiva non-dualism** where dynamic *Śakti* transforms embodiment itself into freedom.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध को तीन मजबूत स्तंभों में जोड़कर लिखें ताकि दिखे कि तांत्रिक अद्वैतवाद में मनोविज्ञान, प्रतीकवाद और इतिहास साथ चलते हैं। पहले स्तंभ (Yogic Psychology) में Avalon (1919) से Kuṇḍalinī आरोहण और तीनों granthis (`Brahmā, Viṣṇu, Rudra`) के भेदन को समझाएँ, और Kaviraj व Tripurā Rahasya के आधार पर दिखाएँ कि खुली आँखों वाली **Turya / Sahaja-Samādhi (`unmīlana`)** सुन्न **jaḍa-samādhi** से श्रेष्ठ क्यों है। दूसरे स्तंभ (Śrīcakra) में 4 Śiva + 5 Śakti त्रिकोणों की सटीक ज्यामिति, सभी 9 āvaraṇas का क्रम, और Sṛṣṭi बनाम Saṃhāra ध्यान की भूमिका रखें। तीसरे स्तंभ में Sanderson (1991) का ऐतिहासिक नक्शा समझाएँ: Atimārga बनाम Mantramārga, द्वैत Śaiva Siddhānta बनाम Śākta-Kaula से उपजा अद्वैत Trika, और Śrīvidyā द्वारा Kaula शक्ति का सुंदर संयोजन—और निष्कर्ष में दिखाएँ कि इतिहास और जीवंत योगिक अनुभव एक-दूसरे को पूरा करते हैं।',
         examinerNote:
           'Distinction-grade essays weave all three pillars seamlessly: **exact *granthi* + *Turya/Sahaja-samādhi* analysis**, **accurate *4+5 Śrīcakra* geometry and all 9 *āvaraṇas***, and **Sanderson’s precise distinction between *Atimārga*, dualistic *Śaiva Siddhānta*, and non-dual *Trika/Kaula/Śrīvidyā***.',
         sourceAnchor: 'Kaviraj (1938), Tantrāloka, pp. 200–391; Sastri (1957), pp. 40–160; Saraswati (1992), pp. 150–185; Sanderson (1991), pp. 688–695; Avalon (1919), pp. xxiii–xlvii & 90–295',

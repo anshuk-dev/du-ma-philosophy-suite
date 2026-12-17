@@ -191,6 +191,8 @@ const suite: CourseStudySuite = {
             'Ernst Mayr objects that adaptive hypotheses are only heuristic starting points (`"adaptationist method"`), and good biologists abandon them when falsified without ignoring constraints.',
           counterReply:
             'Gould & Lewontin reply that in actual scientific practice, failing to formulate and test positive non-adaptive null models (`like Bauplan geometry or allometry`) turns adaptive heuristics into unfalsifiable just-so storytelling.',
+          simpleSummaryHi:
+            'Gould और Lewontin (1979) का तर्क है कि कठोर Adaptationist Programme जीव को अलग-अलग टुकड़ों में बाँटकर हर हिस्से को natural selection का सबसे बेहतरीन डिज़ाइन मान लेता है, जबकि कई गुण केवल समग्र शारीरिक ढाँचे (`Bauplan`), विकास या ज्यामिति के स्वाभाविक उप-उत्पाद (**spandrels**) होते हैं। इसके अलावा, एक adaptive कहानी गलत निकलने पर hyper-adaptationists बिना गैर-adaptive कारणों की जाँच किए तुरंत दूसरी कहानी गढ़ लेते हैं — इसलिए विकासवादी जीवविज्ञान को **explanatory pluralism** अपनाना चाहिए। जब Ernst Mayr कहते हैं कि adaptive कल्पना सिर्फ़ एक शुरुआती method है जिसे गलत होने पर छोड़ दिया जाता है, तो Gould & Lewontin जवाब देते हैं कि असल अभ्यास में विकासवादी सीमाओं और drift के ठोस null models न बनाने से यह तरीका अचूक कहानीबाज़ी बन जाता है।',
         },
         {
           id: 'u1_a2',
@@ -210,6 +212,8 @@ const suite: CourseStudySuite = {
             'Creationists or anti-selectionists might argue that if an eye is too improbable under drift, perhaps random mutations plus selection also fail without intelligent design—or conversely, neutralists cite Motoo Kimura’s finding that drift dominates molecular evolution.',
           counterReply:
             'Sober shows that Kimura’s neutral theory applies to selectively neutral nucleotide variation (`where fitness differences are zero`), not complex macroscopic organs; meanwhile, "Intelligent Design" lacks testable auxiliary assumptions needed to define a well-formed likelihood `P(E | ID)`, leaving natural selection as the overwhelmingly best-supported scientific model.',
+          simpleSummaryHi:
+            'Sober (2005) का **Likelihood Asymmetry** तर्क कहता है कि Law of Likelihood के अनुसार सबूत E उस परिकल्पना को ज़्यादा सहारा देता है जिसके तहत E की संभावना अधिक हो (`P(E | H1) > P(E | H2)`)। आँख जैसे जटिल बहु-भाग वाले अंग के लिए अनेक हिस्सों का आपसी तालमेल ज़रूरी है, जिसे बिना दिशा वाला **genetic drift** लगभग शून्य संभावना देता है, जबकि **natural selection** इसे संचयी रूप से बहुत संभव बनाता है — इसलिए जटिल adaptive अंगों के लिए pure drift चयन का गंभीर विकल्प नहीं है। जब पूछा जाता है कि क्या Kimura का neutral theory drift को बड़ा नहीं बनाता, तो Sober स्पष्ट करते हैं कि neutral theory चयन-रहित आणविक बदलावों पर लागू होती है, जटिल कार्यात्मक अंगों पर नहीं।',
         },
       ],
       technicalLexicon: [
@@ -219,6 +223,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The triangular architectural space left between a rounded arch and a rectangular frame or dome pendentive (from Old French *espandre*, to expand).',
           technicalMeaning:
             'A phenotypic feature arising inevitably as a structural, developmental, or geometric byproduct of selection on other traits—not initially built by direct selection for its current use, though potentially co-opted later.',
+          simpleMeaningHi:
+            'गुंबद और मेहराब के जोड़ से अपने आप बनने वाली तिकोनी जगह की तरह, ऐसा जैविक गुण जो दूसरे गुणों पर चयन के ढाँचागत या विकासात्मक उप-उत्पाद के रूप में बनता है और बाद में किसी नए काम के लिए इस्तेमाल (co-opt) हो सकता है।',
           contrastTerm: 'Direct Adaptation',
           sourceAnchor: 'Gould & Lewontin (1979), pp. 581–585',
         },
@@ -228,6 +234,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Named after Voltaire’s Dr. Pangloss in *Candide*, who insisted everything exists for the best possible purpose ("noses were made for spectacles").',
           technicalMeaning:
             'The uncritical assumption that every trait of an organism is optimally designed by natural selection for its current utility, coupled with ad hoc storytelling whenever one adaptive explanation fails.',
+          simpleMeaningHi:
+            'Voltaire के डॉ. Pangloss के नाम पर वह अंधी धारणा कि जीव का हर एक गुण natural selection द्वारा वर्तमान उपयोग के लिए सर्वोत्तम ढंग से बनाया गया है, और एक कहानी फेल होने पर तुरंत दूसरी मनगढ़ंत कहानी गढ़ ली जाती है।',
           contrastTerm: 'Evolutionary Pluralism',
           sourceAnchor: 'Gould & Lewontin (1979), pp. 584–589',
         },
@@ -237,6 +245,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Adaptationist constraint (`_A`) vs. Developmentalist constraint (`_D`).',
           technicalMeaning:
             '`Constraint_A` treats developmental rules negatively as barriers limiting adaptive optimality; `Constraint_D` treats embryological dynamics positively as generative structural laws restricting and channeling possible organic forms (`morphospace`).',
+          simpleMeaningHi:
+            '`Constraint_A` (adaptationist अर्थ) विकास को नकारात्मक बाधा मानता है जो चयन को पूर्णता तक पहुँचने से रोकती है, जबकि `Constraint_D` (developmentalist अर्थ) भ्रूण-विकास के नियमों को सकारात्मक संरचनात्मक नियम मानता है जो संभावित जैविक रूपों को आकार देते हैं।',
           contrastTerm: 'Unconstrained Isotropy of Variation',
           sourceAnchor: 'Amundson (1998), pp. 91–116',
         },
@@ -246,6 +256,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Unbiased stochastic fluctuation ("drifting") of gene frequencies across generations.',
           technicalMeaning:
             'Random sampling error in finite populations causing allele or trait frequencies to fluctuate independently of fitness differences; potent for neutral traits and small populations, but probabilistically implausible for assembling complex adaptive organs.',
+          simpleMeaningHi:
+            'सीमित आबादी में केवल संयोग के कारण पीढ़ी-दर-पीढ़ी gene frequencies में होने वाला बिना दिशा का उतार-चढ़ाव; यह तटस्थ गुणों में असरदार है पर जटिल बहु-भाग वाले अंग बनाने के लिए बेहद असंभव है।',
           contrastTerm: 'Natural Selection',
           sourceAnchor: 'Sober (2005), pp. 125–154',
         },
@@ -378,6 +390,8 @@ const suite: CourseStudySuite = {
             'Critics cite recurring increases in complexity within specific clades (e.g., mammalian encephalization or predator-prey arms races) as evidence of genuinely driven directional trends rather than mere passive diffusion.',
           counterReply:
             'Gould concedes that localized driven trends can occur in particular subclades, but maintains that across life as a whole—where bacteria remain the modal peak and parasites routinely lose complexity—no universal drive toward progress exists.',
+          simpleSummaryHi:
+            'Gould (1998) का **"Left Wall"** तर्क कहता है कि विकास में "प्रगति" की जाँच कुछ चुनिंदा जटिल प्रजातियों को देखकर नहीं बल्कि सभी जीवों के पूरे वितरण (**full-house**) को देखकर करनी चाहिए। जीवन कोशिकीय सरलता की न्यूनतम दीवार (`Left Wall`, जैसे बैक्टीरिया) के पास शुरू हुआ, इसलिए भले ही जटिलता बढ़ने और घटने की संभावना बिल्कुल बराबर हो (कोई अंदरूनी प्रगति-बल न हो), फिर भी बाईं दीवार से टकराकर विविधता केवल दाईं तरफ़ (ज़्यादा जटिलता की पूँछ में) फैलती है। जब आलोचक स्तनधारियों में बढ़ते दिमाग़ या arms races को दिशात्मक प्रगति का सबूत कहते हैं, तो Gould जवाब देते हैं कि कुछ छोटे समूहों में स्थानीय रुझान हो सकते हैं, पर पूरे जीवन-जगत में बैक्टीरिया आज भी सबसे प्रमुख (mode) बने हुए हैं।',
         },
         {
           id: 'u2_a2',
@@ -397,6 +411,8 @@ const suite: CourseStudySuite = {
             'Hardline genetic determinists object that species-typical behaviors look "innate" because they reliably appear even without postnatal training (`implying genetic pre-specification`).',
           counterReply:
             'Gottlieb demonstrates that seemingly "innate" traits rely on subtle, non-obvious prenatal or species-typical environmental inputs (`like self-produced embryonic calls inside the egg`), proving developmental reliability stems from a conserved total developmental manifold rather than isolated genes.',
+          simpleSummaryHi:
+            'Gottlieb (2007) का तर्क है कि **Predetermined Epigenesis** विकास में केवल एक-तरफ़ा मार्ग (`Genes → Structure → Function`) मानता है, लेकिन अनुभवात्मक शोध (जैसे अंडे में बत्तख के चूज़े की अपनी आवाज़ से माँ की पुकार पहचानने की पसंद बनना) दिखाता है कि अनुभव और व्यवहार भी neural और genetic गतिविधि को बदलते हैं। चूँकि प्रजाति-विशिष्ट लक्षण चारों स्तरों (`Genetic ↔ Neural ↔ Behavior ↔ Environment`) के दो-तरफ़ा सह-कार्य पर निर्भर करते हैं, इसलिए विकास को **Probabilistic Epigenesis** के रूप में समझना ज़रूरी है। जब genetic determinists कहते हैं कि जन्म के बाद बिना प्रशिक्षण के दिखने वाले व्यवहार तो "जन्मजात" होंगे, तो Gottlieb जवाब देते हैं कि वे जन्म-पूर्व सूक्ष्म और स्थिर पर्यावरणीय संकेतों से सह-निर्मित होते हैं।',
         },
       ],
       technicalLexicon: [
@@ -406,6 +422,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Measurable, value-neutral asymmetry in evolutionary distributions over time.',
           technicalMeaning:
             'Replacing subjective notions of "progress" with statistical tracking of changes in a clade’s full-house variance, mode, and skewness (`distinguishing passive boundary diffusion from active driven trends`).',
+          simpleMeaningHi:
+            'व्यक्तिपरक "प्रगति" की जगह किसी पूरे जीव-समूह के वितरण (variance, mode, skewness) में समय के साथ आने वाले मापने योग्य और मूल्य-तटस्थ सांख्यिकीय बदलावों का अध्ययन।',
           contrastTerm: 'Evolutionary Progress (Teleological Escalator)',
           sourceAnchor: 'Gould (1998), pp. 650–668',
         },
@@ -415,6 +433,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A hard lower boundary blocking random movement to the left.',
           technicalMeaning:
             'The minimal structural complexity needed for self-replicating life (`prokaryotes`); because life starts near this wall, unbiased random diversification expands complexity rightward only by increasing variance, without any upward force.',
+          simpleMeaningHi:
+            'आत्म-प्रजनन करने वाले जीवन की न्यूनतम जटिलता की सीमा (जैसे बैक्टीरिया); चूँकि जीवन इसी बाईं दीवार के पास शुरू हुआ, इसलिए बिना किसी प्रगति-बल के भी केवल random विस्तार से जटिलता की दाईं पूँछ फैलती जाती है।',
           contrastTerm: 'Driven Trend',
           sourceAnchor: 'Gould (1998), pp. 655–664',
         },
@@ -424,6 +444,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Emergence of organic form through context-dependent, non-deterministic interactions.',
           technicalMeaning:
             'A developmental framework positing completely bidirectional causal coaction across four levels (`Genetic Activity ↔ Neural Activity ↔ Behavior ↔ Environment`), making developmental outcomes probabilistic rather than genetically pre-scripted.',
+          simpleMeaningHi:
+            'Gottlieb का विकास मॉडल जिसमें चारों स्तरों (`Genetic Activity ↔ Neural Activity ↔ Behavior ↔ Environment`) के बीच पूरी तरह दो-तरफ़ा सह-क्रिया होती है, जिससे परिणाम तयशुदा नहीं बल्कि संभाव्य होते हैं।',
           contrastTerm: 'Predetermined Epigenesis',
           sourceAnchor: 'Gottlieb (2007), pp. 1–11',
         },
@@ -433,6 +455,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Development unfolding along a pre-established unidirectional genetic track.',
           technicalMeaning:
             'The view that causal influence runs strictly bottom-up (`Genes → Structure → Function`), reducing environment and experience to mere permissive triggers or disruptions that cannot modify genetic activity.',
+          simpleMeaningHi:
+            'यह पुरानी धारणा कि विकास में कारण केवल नीचे से ऊपर एक ही दिशा में (`Genes → Structure → Function`) चलते हैं और वातावरण या व्यवहार genetic गतिविधि को नहीं बदल सकते।',
           contrastTerm: 'Probabilistic Epigenesis',
           sourceAnchor: 'Gottlieb (2007), pp. 1–3',
         },
@@ -576,6 +600,8 @@ const suite: CourseStudySuite = {
             'Teleosemantic realists (`e.g., Nicholas Shea, Maynard Smith`) argue that the genetic code is genuinely arbitrary (`no chemical necessity links codon to amino acid`) and evolved *for* carrying developmental phenotypes—making biological information literally real, not a fiction.',
           counterReply:
             'Levy replies that while codon arbitrariness explains why the "text/code" prop fits molecular biology unusually well (`high causal specificity`), semantic notions of "instruction", "meaning", and "error" remain stretched anthropomorphic metaphors when applied to mindless biochemical reactions.',
+          simpleSummaryHi:
+            'Levy (2011) का **fictionalist** तर्क कहता है कि जीवविज्ञान में "genetic code" और "DNA instructions" जैसी भाषा बेहद उपयोगी है, पर इसके शाब्दिक यथार्थवादी (literal realist) सिद्धांत विफल हो जाते हैं क्योंकि Shannon जानकारी गैर-genetic कारणों पर भी लागू होती है (**Parity**) और teleosemantics में भी समस्याएँ हैं। Kendall Walton के **prop-oriented make-believe** ढाँचे के ज़रिए Levy बताते हैं कि यह भाषा शाब्दिक रूप से काल्पनिक होते हुए भी DNA की सूक्ष्म **causal specificity** को समझने के लिए अमूल्य औज़ार है। जब teleosemantic realists कहते हैं कि codon और amino acid का संबंध मनमाना (arbitrary) है इसलिए यह सचमुच का कोड है, तो Levy जवाब देते हैं कि arbitrariness यह बताता है कि "कोड" का prop इतना कारगर क्यों है, न कि अणु सचमुच अर्थपूर्ण संदेश पढ़ते हैं।',
         },
         {
           id: 'u3_a2',
@@ -595,6 +621,8 @@ const suite: CourseStudySuite = {
             'Evolutionary theorists (`like Godfrey-Smith`) reply that host germ-line bottlenecks (`single-cell zygotes`) preserve evolutionary individuality of the host lineage even when physiological symbiosis is ubiquitous.',
           counterReply:
             'Gilbert, Sapp & Tauber acknowledge germ-line bottlenecks as one evolutionary filter, yet argue that vertical symbiont transmission (`e.g., Buchnera`) and obligate developmental co-construction (`sympoiesis`) ensure that neither functional organisms nor many selected traits exist apart from the holobiont.',
+          simpleSummaryHi:
+            'Gilbert, Sapp और Tauber (2012) का तर्क है कि पारंपरिक जीवविज्ञान बहुकोशिकीय जीवों को छह कसौटियों (anatomical, developmental, physiological, genetic, evolutionary, immunological) पर स्वायत्त व्यक्ति मानता है, पर symbiosis का शोध दिखाता है कि हमारे अंगों का निर्माण, पाचन और विकास सूक्ष्मजीवों के साथ मिलकर (**holobiont / sympoiesis**) होता है। यहाँ तक कि हमारा immune system केवल बाहरी तत्वों को मारने वाली दीवार नहीं बल्कि मित्र सूक्ष्मजीवों के साथ संतुलन बनाने वाला पारिस्थितिक मध्यस्थ है, इसलिए क्लासिकी अर्थ में "हम कभी अकेले व्यक्ति रहे ही नहीं"। जब Godfrey-Smith जैसे विचारक single-cell zygote (germ-line bottleneck) को व्यक्तित्व का आधार बताते हैं, तो वे जवाब देते हैं कि ऊर्ध्वाधर सूक्ष्मजीव संचरण और हर पीढ़ी में भरोसेमंद सह-विकास क्लासिकी सीमा को फिर भी तोड़ देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -604,6 +632,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Treating DNA "codes" and "messages" as useful make-believe rather than literal truths.',
           technicalMeaning:
             'Drawing on Kendall Walton’s prop-oriented make-believe, Levy argues biological information talk is literally false (`molecules do not literally intend or encode messages`) yet epistemically vital for tracking linear causal specificity.',
+          simpleMeaningHi:
+            'Kendall Walton के prop-oriented make-believe पर आधारित Levy का सिद्धांत कि DNA को "कोड" या "संदेश" कहना शाब्दिक रूप से काल्पनिक होते हुए भी आणविक कारण-संबंध समझने के लिए अत्यंत उपयोगी है।',
           contrastTerm: 'Teleosemantic Informational Realism',
           sourceAnchor: 'Levy (2011), pp. 640–657',
         },
@@ -613,6 +643,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Equal conceptual footing across different causal contributors to development.',
           technicalMeaning:
             'The thesis that under causal or Shannon definitions of information, non-genetic developmental resources (`cytoplasm, epigenetic marks, environmental cues`) play the same fundamental kind of informational/causal role as DNA sequences.',
+          simpleMeaningHi:
+            'Griffiths का सिद्धांत कि causal या Shannon जानकारी की परिभाषा के तहत गैर-genetic विकास संसाधन (`cytoplasm, epigenetic marks, पर्यावरण`) भी DNA के बराबर की मौलिक कारण-सूचनात्मक स्थिति रखते हैं।',
           contrastTerm: 'Genetic Determinism / Master-Molecule Privilege',
           sourceAnchor: 'Griffiths (2002), pp. 252–271',
         },
@@ -622,6 +654,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Treating the whole interacting matrix of development—not genes alone—as the primary system.',
           technicalMeaning:
             'A framework rejecting the innate/acquired dichotomy and identifying the unit of inheritance and evolution as the entire transgenerational cycle of genetic, cellular, epigenetic, and ecological resources.',
+          simpleMeaningHi:
+            'वह दृष्टिकोण जो "innate बनाम acquired" के विभाजन को छोड़कर वंशानुक्रम और विकास की इकाई केवल genes को नहीं, बल्कि genetic, कोशिकीय, epigenetic और पारिस्थितिक संसाधनों के पूरे चक्र को मानता है।',
           contrastTerm: 'Gene-Centrism',
           sourceAnchor: 'Griffiths (2002), pp. 262–268',
         },
@@ -631,6 +665,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Holobiont = "whole living unit" (Greek *holos* + *bion*); Sympoiesis = "making-together."',
           technicalMeaning:
             'A multicellular host plus its persistent community of microbial symbionts co-developing (`sympoiesis`) and co-evolving as an integrated anatomical, physiological, genetic, and immunological consortium.',
+          simpleMeaningHi:
+            '**Holobiont** का मतलब है बहुकोशिकीय मेज़बान और उसके स्थायी सूक्ष्मजीवों का एकीकृत समूह, जो मिलकर विकसित (**sympoiesis**) और सह-विकसित होते हैं — यह क्लासिकी अकेले व्यक्ति की धारणा का विपरीत है।',
           contrastTerm: 'Autonomous Classical Individual / Autopoiesis',
           sourceAnchor: 'Gilbert, Sapp & Tauber (2012), pp. 325–341',
         },
@@ -774,6 +810,8 @@ const suite: CourseStudySuite = {
             'Psychological egoists argue that because natural selection operates as an optimization filter favoring fitness-maximizing traits, any evolved helping motive must fundamentally reduce to covert self-interest.',
           counterReply:
             'Wilson replies that natural selection acts on behavioral fitness outcomes, not on the philosophical purity of internal desires; indeed, genuine empathetic desires (`Altruism_P`) often serve as faster, more reliable proximate engines for successful cooperation than selfish calculation.',
+          simpleSummaryHi:
+            'David Sloan Wilson (1998) का तर्क है कि **evolutionary altruism (`Altruism_E`)** पूरी तरह प्रजनन सफलता (relative fitness) के हिसाब से परिभाषित है, जबकि **psychological altruism (`Altruism_P`)** व्यक्ति की अंदरूनी मंशा (दूसरों की भलाई की सच्ची इच्छा) से परिभाषित है। चूँकि ये दोनों तार्किक रूप से स्वतंत्र क्षेत्र हैं, इसलिए यह दिखना कि कोई सहयोगी व्यवहार लंबे समय में fitness बढ़ाता है (`Selfishness_E`), कतई यह साबित नहीं करता कि मदद करने वाला इंसान मन से स्वार्थी (`Selfishness_P`) है। जब psychological egoists कहते हैं कि natural selection केवल fitness बढ़ाने वाले गुण चुनता है इसलिए हर मदद के पीछे स्वार्थ होगा, तो Wilson जवाब देते हैं कि चयन व्यवहार के नतीजे पर काम करता है — और सच्ची सहानुभूति (`Altruism_P`) अक्सर सहयोग पैदा करने का सबसे भरोसेमंद तंत्र होती है।',
         },
         {
           id: 'u4_a2',
@@ -793,6 +831,8 @@ const suite: CourseStudySuite = {
             'Critics argue that identifying DLPFC and TPJ activity reduces moral responsibility and normative justice to mechanistic brain activity (`eliminative neuro-reductionism`).',
           counterReply:
             'Buckholtz & Marois emphasize that mapping proximate neural mechanisms explains how humans implement culpability assessments and proportionate sanctions, without erasing the social normativity or moral reasoning enacted by those circuits.',
+          simpleSummaryHi:
+            'Buckholtz और Marois (2012) का तर्क है कि बड़े पैमाने पर मानवीय सहयोग **third-party punishment** (खुद पीड़ित न होने पर भी नियम तोड़ने वाले को दंड देना) पर टिका है, और `fMRI` व `TMS` अध्ययन दिखाते हैं कि इसके लिए दिमाग़ के दो नेटवर्क जुड़ते हैं: नुकसान और इरादे का आकलन करने वाला नेटवर्क (`amygdala/insula` + `TPJ/mPFC`) और उचित दंड तय करने वाला **DLPFC** (cognitive control)। इनमें से कोई भी हिस्सा केवल कानूनी न्याय के लिए अलग से नहीं बना, बल्कि पुराने domain-general circuits को नए सामाजिक काम के लिए co-opt किया गया है। जब आलोचक इसे नैतिकता को मस्तिष्क के यांत्रिक काम तक घटाने वाला (eliminative reductionism) कहते हैं, तो वे स्पष्ट करते हैं कि neural तंत्र समझाना यह बताता है कि हम दोष और न्याय को लागू कैसे करते हैं, न कि न्याय के नैतिक मूल्य को खत्म करता है।',
         },
       ],
       technicalLexicon: [
@@ -802,6 +842,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sanctioning a wrongdoer even when you yourself were not the victim.',
           technicalMeaning:
             'Punishing a norm violator at a personal cost despite having suffered no direct harm from the transgression—a key mechanism sustaining large-scale cooperation among unrelated humans.',
+          simpleMeaningHi:
+            'किसी नियम तोड़ने वाले को अपनी व्यक्तिगत लागत उठाकर दंड देना, भले ही आप स्वयं उस अपराध के शिकार न रहे हों — यह गैर-रिश्तेदार इंसानों के बीच बड़े सामाजिक सहयोग की नींव है।',
           contrastTerm: 'Second-Party Retaliation',
           sourceAnchor: 'Buckholtz & Marois (2012), pp. 655–657',
         },
@@ -811,6 +853,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dorsolateral prefrontal cortex integrating social intent and harm signals.',
           technicalMeaning:
             'The neurocognitive architecture wherein amygdala/insula (`harm salience`) and TPJ/mPFC (`intentionality/culpability`) feed into the DLPFC (`cognitive control`) to select proportionate norm-enforcing sanctions.',
+          simpleMeaningHi:
+            'दिमाग़ की वह दो-चरणीय व्यवस्था जिसमें `amygdala/insula` (नुकसान की गंभीरता) और `TPJ/mPFC` (अपराधी का इरादा/दोष) से मिले संकेतों को **DLPFC** (cognitive control) मिलाकर उचित दंड तय करता है।',
           contrastTerm: 'Single-Module "Justice Organ"',
           sourceAnchor: 'Buckholtz & Marois (2012), pp. 657–660',
         },
@@ -820,6 +864,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fitness-costly helping measured strictly by reproductive currency.',
           technicalMeaning:
             'Behavior that lowers the actor’s relative reproductive fitness while raising the recipient’s fitness, regardless of whether the actor possesses conscious motives or feelings.',
+          simpleMeaningHi:
+            'ऐसा व्यवहार जो करने वाले की सापेक्ष प्रजनन सफलता (fitness) घटाता है और दूसरे की बढ़ाता है — चाहे करने वाले के मन में कोई सचेत भावना या इरादा हो या न हो।',
           contrastTerm: 'Evolutionary Selfishness (Selfishness_E)',
           sourceAnchor: 'Wilson (1998), pp. 479–484',
         },
@@ -829,6 +875,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Helping motivated intrinsically by concern for another’s well-being.',
           technicalMeaning:
             'Acting from an ultimate proximate desire to benefit another person for their own sake—logically independent of whether the act increases or decreases the actor’s evolutionary fitness.',
+          simpleMeaningHi:
+            'दूसरों की भलाई के लिए सच्ची अंदरूनी इच्छा से मदद करना — यह तार्किक रूप से इस बात से स्वतंत्र है कि उस काम से मदद करने वाले की evolutionary fitness बढ़ती है या घटती है।',
           contrastTerm: 'Psychological Egoism / Selfishness_P',
           sourceAnchor: 'Wilson (1998), pp. 480–488',
         },
@@ -849,17 +897,26 @@ const suite: CourseStudySuite = {
         topic: 'Gould & Lewontin (1979): Architectural Spandrels & Secondary Utilization',
         sourceAnchor: 'Gould & Lewontin (1979), pp. 581–585',
         stem: 'In **Gould & Lewontin’s (1979)** architectural metaphor of the **spandrels of San Marco**, what fundamental mistake does the **Panglossian adaptationist** commit when looking at a useful trait?',
+        stemHi: '**Gould और Lewontin (1979)** के **San Marco के spandrels** वाले स्थापत्य रूपक में, किसी उपयोगी गुण को देखकर **Panglossian adaptationist** कौन-सी बुनियादी भूल करता है?',
         options: [
           'Conflating current functional utility (secondary co-optation) with direct evolutionary origin by natural selection, while overlooking structural or developmental constraints (`Bauplan`).',
           'Denying that organisms possess any adaptive features shaped by natural selection over evolutionary time.',
           'Claiming that architectural structures in cathedrals evolve strictly by Mendelian genetic drift.',
           'Assuming that pleiotropy and allometry always optimize every phenotypic dimension independently.',
         ],
+        optionsHi: [
+          'वर्तमान कार्यात्मक उपयोगिता (बाद में नए काम में आने) को सीधे natural selection से हुई उत्पत्ति मान लेना, और संरचनात्मक या विकासात्मक सीमाओं (`Bauplan`) की अनदेखी करना।',
+          'इस बात से इनकार करना कि जीवों में natural selection से बने कोई भी adaptive गुण होते हैं।',
+          'यह दावा करना कि गिरजाघरों की स्थापत्य संरचनाएँ केवल Mendelian genetic drift से विकसित होती हैं।',
+          'यह मान लेना कि pleiotropy और allometry हमेशा हर शारीरिक हिस्से को स्वतंत्र रूप से सर्वोत्तम बनाते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Spandrels arise as inevitable geometric byproducts of mounting a dome on rounded arches; only *afterward* are they co-opted for decoration. Likewise, **Panglossian adaptationism** mistakes **current utility** for **initial selective origin** and ignores structural/developmental constraints.',
         teachingTakeaway:
           '**Spandrel ≠ Useless Junk:** A spandrel can be magnificently useful today (`secondary utilization / exaptation`) without having originated by direct natural selection for that role.',
+        explanationHi:
+          'Spandrels गुंबद को मेहराबों पर टिकाने के ज्यामितीय उप-उत्पाद होते हैं जिन्हें *बाद में* सजावट के लिए इस्तेमाल किया गया। ठीक वैसे ही **Panglossian adaptationism** किसी गुण की वर्तमान उपयोगिता को उसकी मूल चयनात्मक उत्पत्ति समझ बैठने की गलती करता है — इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Selectionist Straw Man',
@@ -886,17 +943,26 @@ const suite: CourseStudySuite = {
         topic: 'Amundson (1998): Constraint_A vs. Constraint_D',
         sourceAnchor: 'Amundson (1998), pp. 91–116',
         stem: 'According to **Ron Amundson (1998)**, why do adaptationists and developmental biologists talk past each other when debating “developmental constraints”?',
+        stemHi: '**Ron Amundson (1998)** के अनुसार, "developmental constraints" पर बहस करते समय adaptationists और developmental biologists एक-दूसरे की बात क्यों नहीं समझ पाते?',
         options: [
           'Because developmentalists deny that mutations occur, whereas adaptationists rely exclusively on chromosomal inversions.',
           'Because adaptationists mean **Constraint_A** (negative limits preventing selection from reaching adaptive optimality), whereas developmentalists mean **Constraint_D** (generative embryological laws structuring possible organic forms in morphospace).',
           'Because **Constraint_A** applies solely to invertebrates while **Constraint_D** applies strictly to vertebrates.',
           'Because adaptationists believe constraints determine morphology completely while developmentalists assume isotropic, unconstrained variation.',
         ],
+        optionsHi: [
+          'क्योंकि developmentalists mutations के अस्तित्व को नकारते हैं, जबकि adaptationists केवल chromosomal inversions पर निर्भर रहते हैं।',
+          'क्योंकि adaptationists का आशय **Constraint_A** (चयन को adaptive पूर्णता तक पहुँचने से रोकने वाली नकारात्मक बाधा) से होता है, जबकि developmentalists का आशय **Constraint_D** (संभावित जैविक रूपों को दिशा देने वाले सकारात्मक भ्रूण-विकास नियम) से होता है।',
+          'क्योंकि **Constraint_A** केवल अकशेरुकी (invertebrates) पर और **Constraint_D** केवल कशेरुकी (vertebrates) जीवों पर लागू होता है।',
+          'क्योंकि adaptationists मानते हैं कि सीमाएँ पूरी संरचना तय करती हैं जबकि developmentalists बिना सीमा की विविधता मानते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Amundson (1998)** proves the debate suffers from conceptual equivocation: **Constraint_A** views development negatively as a brake **on adaptation**, whereas **Constraint_D** views developmental rules positively as generative laws **on form** (`morphospace & homology`).',
         teachingTakeaway:
           'Keep the subscripts sharp: **`_A` = on Adaptation** (optimality barrier); **`_D` = on Development/Form** (generative embryological architecture).',
+        explanationHi:
+          '**Amundson (1998)** दिखाते हैं कि दोनों पक्ष एक ही शब्द के दो अलग अर्थ लेते हैं: **Constraint_A** अनुकूलन पर नकारात्मक रोक है, जबकि **Constraint_D** जैविक रूप बनाने वाले सकारात्मक विकासात्मक नियम हैं। इसलिए दूसरा विकल्प बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Fabricated Genetic Dispute',
@@ -923,17 +989,26 @@ const suite: CourseStudySuite = {
         topic: 'Sober (2005): Selection vs. Drift Likelihood Comparison',
         sourceAnchor: 'Sober (2005), pp. 125–154',
         stem: 'Consider **Assertion [A]** and **Reason [R]** regarding **Elliott Sober (2005)**:\n- **[A]:** Pure genetic drift is not a serious alternative to natural selection as an explanation for complex adaptive traits like the vertebrate camera eye.\n- **[R]:** Under the Law of Likelihood, multi-component functional coordination requires cumulative fitness-biased retention (`P(Complex Trait | Selection) ≫ P(Complex Trait | Drift)`), whereas unbiased drift assigns negligible probability to coordinated multi-part assembly.',
+        stemHi: '**Elliott Sober (2005)** के संबंध में **Assertion [A]** और **Reason [R]** पर विचार कीजिए:\n- **[A]:** कशेरुकी आँख जैसे जटिल adaptive गुणों की व्याख्या के लिए pure genetic drift natural selection का गंभीर विकल्प नहीं है।\n- **[R]:** Law of Likelihood के तहत, बहु-भाग वाले कार्यात्मक समन्वय के लिए संचयी fitness-आधारित चयन ज़रूरी है (`P(Complex Trait | Selection) ≫ P(Complex Trait | Drift)`), जबकि बिना दिशा वाला drift ऐसे समन्वित निर्माण को नगण्य संभावना देता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false because Sober holds that genetic drift never occurs in natural populations.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, because Sober concludes genetic drift explains complex eyes just as well as natural selection.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Sober मानते हैं कि प्राकृतिक आबादी में genetic drift कभी नहीं होता।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, क्योंकि Sober निष्कर्ष निकालते हैं कि genetic drift जटिल आँखों को natural selection जितना ही अच्छा समझाता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both [A] and [R] are true and directly connected: **Sober (2005)** uses comparative **Likelihoodism** (`P(E | Selection) ≫ P(E | Drift)`) to show why unbiased sampling error cannot plausibly assemble complex, multi-part adaptive organs—without denying drift’s importance for neutral alleles.',
         teachingTakeaway:
           '**Sober (2005)** defeats drift for **complex adaptive traits** via **likelihood asymmetry**, not by denying drift’s existence at neutral loci.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] सीधे [A] की तार्किक वजह बताता है: Sober (2005) तुलनात्मक Likelihood (`P(E | Selection) ≫ P(E | Drift)`) से दिखाते हैं कि drift तटस्थ जगहों पर भले काम करे, पर जटिल बहु-भाग वाले अंगों के लिए वह चयन का विकल्प नहीं बन सकता। इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Decoupling Trap',
@@ -960,17 +1035,26 @@ const suite: CourseStudySuite = {
         topic: 'Diagnostic Logic of Adaptationist vs. Pluralist Explanation',
         sourceAnchor: 'Gould & Lewontin (1979); Amundson (1998); Sober (2005)',
         stem: 'Let `U(x)` = “Trait `x` currently performs useful function `F`”, `S(x)` = “Trait `x` originated via direct natural selection for `F`”, and `C(x)` = “Trait `x` is a complex multi-part adaptive organ”. Which formal conjunction accurately expresses the combined **Unit 1** consensus across **Gould & Lewontin (1979)** and **Sober (2005)**?',
+        stemHi: 'मान लीजिए `U(x)` = "गुण `x` वर्तमान में उपयोगी कार्य `F` करता है", `S(x)` = "गुण `x` की उत्पत्ति सीधे `F` के लिए natural selection से हुई", और `C(x)` = "गुण `x` एक जटिल बहु-भाग वाला adaptive अंग है"। **Gould & Lewontin (1979)** और **Sober (2005)** के संयुक्त **Unit 1** निष्कर्ष को कौन-सा तार्किक कथन सही दर्शाता है?',
         options: [
           '∀x [U(x) → S(x)] ∧ ∀x [C(x) → ¬S(x)]',
           '∀x [¬S(x)] ∧ ∀x [C(x) → Drift(x)]',
           '∀x [U(x) ↔ S(x)] ∧ ∃x [C(x) ∧ (P(x | Drift) > P(x | Selection))]',
           '¬∀x [U(x) → S(x)] ∧ ∀x [C(x) → (P(x | Selection) ≫ P(x | Drift))]',
         ],
+        optionsHi: [
+          '∀x [U(x) → S(x)] ∧ ∀x [C(x) → ¬S(x)] (विपरीत नियम)',
+          '∀x [¬S(x)] ∧ ∀x [C(x) → Drift(x)] (चयन का पूर्ण खंडन)',
+          '∀x [U(x) ↔ S(x)] ∧ ∃x [C(x) ∧ (P(x | Drift) > P(x | Selection))] (गलत पक्ष)',
+          '¬∀x [U(x) → S(x)] ∧ ∀x [C(x) → (P(x | Selection) ≫ P(x | Drift))] (सटीक Unit 1 समन्वय)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Gould & Lewontin reject the Panglossian inference from current utility to selective origin (`¬∀x [U(x) → S(x)]`, since spandrels exist), while Sober establishes that for genuinely complex multi-part adaptive organs `C(x)`, selection vastly out-likelihoods drift (`P(x | Selection) ≫ P(x | Drift)`).',
         teachingTakeaway:
           '**Unit 1 Synthesis Logic:** Utility alone **does not entail** direct selective origin (`Gould & Lewontin`), yet **complex multi-part functional organs** overwhelmingly favor **Selection over Drift** (`Sober`).',
+        explanationHi:
+          'Gould & Lewontin इस Panglossian नियम को खारिज करते हैं कि हर उपयोगी चीज़ सीधे चयन से बनी (`¬∀x [U(x) → S(x)]`, क्योंकि spandrels होते हैं), जबकि Sober साबित करते हैं कि जटिल बहु-भाग वाले अंगों के लिए चयन की संभावना drift से कहीं अधिक है। इसलिए चौथा विकल्प बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Double Paradox Error',
@@ -997,17 +1081,26 @@ const suite: CourseStudySuite = {
         topic: 'Non-Adaptive Alternatives & Pluralism in Unit 1',
         sourceAnchor: 'Gould & Lewontin (1979), pp. 589–594; Amundson (1998)',
         stem: 'Which of the following are legitimate non-adaptationist or constraint-based factors emphasized by **Gould & Lewontin (1979)** and **Amundson (1998)**?\nI. **Allometric scaling and pleiotropic linkage** producing correlated traits without direct selection on each part.\nII. **Phyletic heritage and Bauplan constraints** channeling viable developmental pathways (`Constraint_D`).\nIII. **Genetic drift** in small or isolated populations fixing non-adaptive variants.\nIV. **Conscious organismal foresight** directing mutations toward future environmental needs.',
+        stemHi: '**Gould & Lewontin (1979)** और **Amundson (1998)** द्वारा रेखांकित सही non-adaptationist या constraint-आधारित कारक इनमें से कौन-से हैं?\nI. **Allometric scaling और pleiotropic linkage** जो हर हिस्से पर सीधे चयन के बिना जुड़े हुए गुण पैदा करते हैं।\nII. **Phyletic heritage और Bauplan constraints** जो व्यवहार्य विकास मार्गों को दिशा देते हैं (`Constraint_D`)।\nIII. छोटी या अलग-थलग आबादी में **genetic drift** जो गैर-adaptive रूपों को स्थिर कर देता है।\nIV. **जीव की सचेत दूरदर्शिता** जो mutations को भविष्य की ज़रूरतों की तरफ़ मोड़ती है।',
         options: [
           'I, II, and III only',
           'I and IV only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II, और III',
+          'केवल I और IV',
+          'केवल II और IV',
+          'I, II, III, और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and III accurately capture the pluralistic mechanisms in Gould & Lewontin (1979) and Amundson (1998). Statement IV invokes teleological Lamarckian/orthogenetic foresight, which modern evolutionary biology—including developmentalists—explicitly rejects.',
         teachingTakeaway:
           'Developmental constraints (`Constraint_D`), allometry, pleiotropy, and drift are **material-causal evolutionary mechanisms**, never mystical foresight.',
+        explanationHi:
+          'कथन I, II और III Gould & Lewontin (1979) और Amundson (1998) के बहुलवादी भौतिक-जैविक तंत्रों को ठीक से दर्शाते हैं। कथन IV सचेत दूरदर्शिता की रहस्यमयी Lamarckian धारणा है जिसे आधुनिक जीवविज्ञान खारिज करता है, इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Lamarckian Teleology Confusion',
@@ -1038,17 +1131,26 @@ const suite: CourseStudySuite = {
         topic: 'Gould (1998): Left Wall & Passive Evolutionary Trends',
         sourceAnchor: 'Gould (1998), pp. 650–668',
         stem: 'In **Stephen Jay Gould’s (1998)** “Drunkard’s Walk” model, why does maximum biological complexity increase over geological time even when evolution lacks any intrinsic drive toward progress?',
+        stemHi: '**Stephen Jay Gould (1998)** के "Drunkard’s Walk" मॉडल में, विकास के भीतर प्रगति की कोई आंतरिक प्रेरणा न होने पर भी समय के साथ अधिकतम जैविक जटिलता क्यों बढ़ती दिखती है?',
         options: [
           'Because natural selection invariably eliminates prokaryotic bacteria whenever multicellular animals appear.',
           'Because life began near a lower boundary of minimal cellular complexity (**the Left Wall**), so unbiased random diversification (`passive trend`) expands variance rightward into the open tail while the bacterial mode remains dominant.',
           'Because all eukaryotic mutations are inherently biased toward increasing brain size (`driven trend`).',
           'Because Gould defines “progress” as the teleological ascent of consciousness along the *scala naturae*.',
         ],
+        optionsHi: [
+          'क्योंकि जब भी बहुकोशिकीय जीव आते हैं तो natural selection हमेशा prokaryotic बैक्टीरिया को मिटा देता है।',
+          'क्योंकि जीवन न्यूनतम कोशिकीय जटिलता की निचली दीवार (**the Left Wall**) के पास शुरू हुआ, इसलिए बिना झुकाव वाला random फैलाव (`passive trend`) दाईं ओर की पूँछ में विविधता बढ़ाता है जबकि बैक्टीरिया का बहुमत (mode) बना रहता है।',
+          'क्योंकि सभी eukaryotic mutations स्वाभाविक रूप से दिमाग़ का आकार बढ़ाने की ओर झुके होते हैं (`driven trend`)।',
+          'क्योंकि Gould "प्रगति" को *scala naturae* पर चेतना की उद्देश्यपूर्ण चढ़ाई के रूप में परिभाषित करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Gould shows that when a clade originates next to a **Left Wall** (`minimal complexity needed for cellular life`), symmetric random variation (`passive diffusion`) cannot cross below the wall and therefore skews variance **rightward**, raising the *maximum* complexity without any internal progressive force.',
         teachingTakeaway:
           '**Left Wall + Passive Diffusion = Expanding Right Tail**—while bacteria remain the persistent modal peak of life!',
+        explanationHi:
+          'Gould दिखाते हैं कि जब जीवन **Left Wall** के ठीक बगल से शुरू होता है, तो बिना किसी प्रगति-बल के भी random प्रसार बाईं दीवार के पार नहीं जा सकता और दाईं ओर फैलकर अधिकतम जटिलता बढ़ाता है, जबकि बैक्टीरिया प्रमुख बने रहते हैं। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Progressivist Displacement Myth',
@@ -1075,17 +1177,26 @@ const suite: CourseStudySuite = {
         topic: 'Gottlieb (2007): Probabilistic Epigenesis & Coaction',
         sourceAnchor: 'Gottlieb (2007), pp. 1–11',
         stem: 'Evaluate **Assertion [A]** and **Reason [R]** under **Gilbert Gottlieb’s (2007)** framework:\n- **[A]:** Even seemingly “instinctive” species-typical preferences (such as mallard ducklings recognizing maternal calls) are outcomes of **probabilistic epigenesis** rather than **predetermined epigenesis**.\n- **[R]:** In Gottlieb’s developmental model, causal arrows run strictly unidirectionally from DNA to neural maturation, meaning prenatal sensory experience can only damage but never co-construct species-typical preferences.',
+        stemHi: '**Gilbert Gottlieb (2007)** के ढाँचे के अंतर्गत **Assertion [A]** और **Reason [R]** का मूल्यांकन कीजिए:\n- **[A]:** ऊपर से "जन्मजात" दिखने वाली प्रजाति-विशिष्ट पसंद (जैसे मल्लार्ड बत्तख के चूज़ों द्वारा माँ की पुकार पहचानना) भी **predetermined epigenesis** के बजाय **probabilistic epigenesis** का परिणाम होती है।\n- **[R]:** Gottlieb के विकास मॉडल में कारण केवल एक दिशा में DNA से neural परिपक्वता तक चलते हैं, यानी जन्म-पूर्व संवेदी अनुभव इन पसंदों को केवल नुकसान पहुँचा सकता है, सह-निर्माण नहीं कर सकता।',
         options: [
           'Both [A] and [R] are true, and [R] explains [A].',
           'Both [A] and [R] are false.',
           '[A] is true, but [R] is false (because [R] describes *predetermined* epigenesis, whereas Gottlieb’s experiments show bidirectional coaction where embryonic vocalization co-constructs the preference).',
           '[A] is false, because Gottlieb proved duckling maternal-call preference is 100% hardwired regardless of embryonic auditory experience.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की व्याख्या करता है।',
+          '[A] और [R] दोनों गलत हैं।',
+          '[A] सही है, लेकिन [R] गलत है (क्योंकि [R] *predetermined* epigenesis का वर्णन करता है, जबकि Gottlieb के प्रयोग दिखाते हैं कि दो-तरफ़ा सह-क्रिया में भ्रूण की अपनी आवाज़ इस पसंद का सह-निर्माण करती है)।',
+          '[A] गलत है, क्योंकि Gottlieb ने साबित किया कि चूज़े की पसंद भ्रूण के श्रव्य अनुभव के बिना भी 100% hardwired होती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[A] accurately states **Gottlieb’s (2007)** conclusion, whereas [R] falsely defines **Predetermined Epigenesis** (`unidirectional DNA → neural maturation`). Gottlieb’s duckling muting experiments showed that **prenatal self-vocalization** co-constructs postnatal auditory preference via **bidirectional coaction**.',
         teachingTakeaway:
           '**Predetermined** = `Genes → Structure → Function` (one-way); **Probabilistic** = `Genes ↔ Neural ↔ Behavior ↔ Environment` (bidirectional).',
+        explanationHi:
+          '[A] बिल्कुल सही है, पर [R] असल में **Predetermined Epigenesis** (एक-तरफ़ा मार्ग) को बताता है जिसका Gottlieb ने खंडन किया। बत्तख के चूज़ों के प्रयोगों ने दिखाया कि अंडे में अपनी ही आवाज़ सुनने से उनकी श्रव्य पसंद सह-निर्मित होती है, इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dogma Mix-Up',
@@ -1112,17 +1223,26 @@ const suite: CourseStudySuite = {
         topic: 'Gould (1998): Full-House Distribution & Skewness',
         sourceAnchor: 'Gould (1998), pp. 650–668',
         stem: 'According to **Gould (1998)**, what methodological error prevents biologists from diagnosing macroevolutionary directionality accurately when they focus on narratives like “the evolution of the horse” or “the rise of mammalian brain size”?',
+        stemHi: '**Gould (1998)** के अनुसार, "घोड़े का विकास" या "स्तनधारियों में बढ़ते दिमाग़" जैसी कहानियों पर ध्यान केंद्रित करते समय जीवविज्ञानी किस पद्धतिगत भूल के कारण macroevolutionary दिशा को गलत समझ बैठते हैं?',
         options: [
           'Using statistical variance instead of teleological metaphysics.',
           'Measuring prokaryotic metabolism instead of vertebrate fossils.',
           'Assuming that all evolutionary trends must be passive rather than driven.',
           'Tracking only an unrepresentative extreme right-tail lineage (“exemplar” bias) rather than analyzing changes in the **full-house distribution** (`mode, median, mean, and variance`) of the entire clade.',
         ],
+        optionsHi: [
+          'उद्देश्यपूर्ण तत्वमीमांसा के बजाय सांख्यिकीय variance का उपयोग करना।',
+          'कशेरुकी जीवाश्मों के बजाय prokaryotic उपापचय को मापना।',
+          'यह मान लेना कि सभी विकासवादी रुझान driven के बजाय passive ही होने चाहिए।',
+          'पूरे जीव-समूह के **full-house वितरण** (`mode, median, mean, और variance`) में बदलाव देखने के बजाय केवल एक प्रतिनिधि-रहित चरम दाईं-पूँछ वाले वंश ("exemplar" bias) पर नज़र टिकाना।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Gould (1998)** insists on the **“full-house” methodological rule**: cherry-picking a single extreme outlier (`like Hyracotherium → Equus` or the smartest primate) mistakes tail-stretching (`increased variance`) for a genuine shift of the whole system’s central tendency (`mode/mean`).',
         teachingTakeaway:
           'Never judge an evolutionary trend by its **extreme right tail alone**—inspect the **full-house distribution**!',
+        explanationHi:
+          '**Gould (1998)** के **"full-house"** नियम के अनुसार किसी एक चरम उदाहरण (जैसे सबसे बड़े दिमाग़ वाले जीव) को चुनकर पूरे जीवन के इतिहास को देखना variance के विस्तार को प्रगति समझ लेने की भारी भूल है। इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Methodological Reversal',
@@ -1149,17 +1269,26 @@ const suite: CourseStudySuite = {
         topic: 'Bidirectional Coaction & Behavioral Neophenogenesis (Gottlieb 2007)',
         sourceAnchor: 'Gottlieb (2007), pp. 1–11',
         stem: 'Which claims accurately characterize **Gilbert Gottlieb’s (2007)** **Probabilistic Epigenesis**?\nI. Changes in organismal **behavior and environment** can alter **neural activity and genetic expression** within an individual’s development.\nII. Species-typical development looks reliable across generations because organisms inherit a conserved **total developmental manifold** (`genes + reliable prenatal/ecological/social inputs`), not genes alone.\nIII. **Behavioral neophenotypes** (novel habits arising via developmental plasticity) can precede and guide subsequent genetic evolution.\nIV. **Probabilistic epigenesis** implies development is purely random and unconstrained by biological structure.',
+        stemHi: '**Gilbert Gottlieb (2007)** के **Probabilistic Epigenesis** को इनमें से कौन-से दावे सही ढंग से व्यक्त करते हैं?\nI. जीव के **व्यवहार और वातावरण** में बदलाव किसी व्यक्ति के विकास के दौरान **neural activity और genetic expression** को बदल सकते हैं।\nII. प्रजाति-विशिष्ट विकास पीढ़ी-दर-पीढ़ी विश्वसनीय इसलिए दिखता है क्योंकि जीव केवल genes नहीं बल्कि एक संरक्षित **संपूर्ण developmental manifold** (`genes + विश्वसनीय जन्म-पूर्व/पर्यावरणीय/सामाजिक संकेत`) विरासत में पाते हैं।\nIII. **Behavioral neophenotypes** (विकास की लचीलता से उभरी नई आदतें) बाद के genetic विकास से पहले आकर उसे दिशा दे सकती हैं।\nIV. **Probabilistic epigenesis** का अर्थ है कि विकास पूरी तरह अराजक है और जैविक संरचना से बँधा नहीं होता।',
         options: [
           'I, II, and III only',
           'I and IV only',
           'II, III, and IV only',
           'I and II only',
         ],
+        optionsHi: [
+          'केवल I, II, और III',
+          'केवल I और IV',
+          'केवल II, III, और IV',
+          'केवल I और II',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and III faithfully express Gottlieb’s (2007) bidirectional model, developmental manifold account of reliability, and evolutionary role of behavioral plasticity. Statement IV commits the classic error of reading “probabilistic” as “chaotic/unconstrained” rather than *contingent on structured multi-level coactions*.',
         teachingTakeaway:
           '**“Probabilistic” ≠ “Chaotic”:** In Gottlieb (2007), outcomes are highly structured yet contingent on multi-level coactions across `Genetic ↔ Neural ↔ Behavior ↔ Environment`.',
+        explanationHi:
+          'कथन I, II और III Gottlieb (2007) के दो-तरफ़ा मॉडल, developmental manifold और behavioral plasticity की सही व्याख्या हैं। कथन IV "probabilistic" को गलती से "अराजक/बिना नियम" समझ बैठता है, इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anarchy Misreading of “Probabilistic”',
@@ -1186,17 +1315,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Causality in Predetermined vs. Probabilistic Epigenesis',
         sourceAnchor: 'Gottlieb (2007), Figure/Framework Comparison',
         stem: 'Let `G` = Genetic Activity, `N` = Neural Activity, `B` = Behavior, and `E` = Environment. Which causal schema formally distinguishes **Gottlieb’s Probabilistic Epigenesis** (`PE`) from **Predetermined Epigenesis** (`PrE`)?',
+        stemHi: 'मान लीजिए `G` = Genetic Activity, `N` = Neural Activity, `B` = Behavior, और `E` = Environment है। कौन-सा कारण-ढाँचा **Gottlieb के Probabilistic Epigenesis (`PE`)** को **Predetermined Epigenesis (`PrE`)** से साफ अलग करता है?',
         options: [
           'PrE: (G ↔ N ↔ B ↔ E)  |  PE: (G → N → B → E)',
           'PrE: (G → Structure/N → Function/B)  |  PE: (G ↔ N ↔ B ↔ E)',
           'PrE: (E → B → N → G)  |  PE: (G → E only)',
           'PrE: (G ∧ ¬E)  |  PE: (E ∧ ¬G)',
         ],
+        optionsHi: [
+          'PrE: (G ↔ N ↔ B ↔ E) | PE: (G → N → B → E) (उलटा क्रम)',
+          'PrE: (G → Structure/N → Function/B) | PE: (G ↔ N ↔ B ↔ E) (एक-तरफ़ा बनाम दो-तरफ़ा)',
+          'PrE: (E → B → N → G) | PE: (केवल G → E) (अधूरा क्रम)',
+          'PrE: (G ∧ ¬E) | PE: (E ∧ ¬G) (गलत विभाजन)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Predetermined Epigenesis posits strictly **unidirectional** upward causation (`G → Structure/N → Function/B`), whereas Gottlieb’s Probabilistic Epigenesis models **bidirectional coaction** across all four levels (`G ↔ N ↔ B ↔ E`).',
         teachingTakeaway:
           'Single arrows (`→`) = **Predetermined** dogma; Double arrows (`↔`) = **Probabilistic** coaction!',
+        explanationHi:
+          'Predetermined Epigenesis केवल एक-तरफ़ा ऊपर की ओर तीर (`→`) मानता है (`G → Structure/N → Function/B`), जबकि Gottlieb का Probabilistic Epigenesis चारों स्तरों के बीच दो-तरफ़ा सह-क्रिया (`↔`) दिखाता है। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Swapped Models Trap',
@@ -1227,17 +1365,26 @@ const suite: CourseStudySuite = {
         topic: 'Levy (2011): Fictionalism About Biological Information',
         sourceAnchor: 'Levy (2011), pp. 640–657',
         stem: 'In **Arnon Levy’s (2011)** *"Information in Biology: A Fictionalist Account,"* what is the status of claims like “DNA carries genetic instructions read by the ribosome”?',
+        stemHi: '**Arnon Levy (2011)** के लेख *"Information in Biology: A Fictionalist Account"* में "DNA आनुवंशिक निर्देश रखता है जिन्हें ribosome पढ़ता है" जैसे दावों की क्या स्थिति है?',
         options: [
           'They are literally true because nucleotides possess conscious intentionality.',
           'They are scientifically worthless metaphors that molecular biologists must completely eliminate from textbooks.',
           'They function as **Waltonian prop-oriented make-believe**: literally non-literal/false (`molecules do not literally encode semantic messages`), yet epistemically indispensable for tracking real causal specificity.',
           'They prove that environmental factors carry zero Shannon information about phenotypes.',
         ],
+        optionsHi: [
+          'वे शाब्दिक रूप से सच हैं क्योंकि nucleotides में सचेत इरादा होता है।',
+          'वे वैज्ञानिक रूप से बेकार रूपक हैं जिन्हें आणविक जीवविज्ञानियों को पाठ्यपुस्तकों से पूरी तरह हटा देना चाहिए।',
+          'वे **Waltonian prop-oriented make-believe** की तरह काम करते हैं: शाब्दिक रूप से गैर-शाब्दिक/काल्पनिक (अणु सचमुच अर्थपूर्ण संदेश नहीं लिखते), फिर भी वास्तविक causal specificity को समझने के लिए ज्ञान की दृष्टि से अनिवार्य।',
+          'वे साबित करते हैं कि पर्यावरणीय कारकों में phenotypes के बारे में कोई Shannon जानकारी नहीं होती।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Levy (2011)** adopts **Kendall Walton’s prop-oriented make-believe**: informational idioms in biology are literally false/fictional (`failing strict semantic realism`), yet serve as powerful cognitive props guiding real causal explanation (`tracking linear causal specificity`).',
         teachingTakeaway:
           '**Levy (2011):** **Fictionalism ≠ Eliminativism**—keep the “genetic information” prop for its epistemic utility without believing molecules literally read semantic texts!',
+        explanationHi:
+          '**Levy (2011)** Kendall Walton का **prop-oriented make-believe** अपनाते हैं: जीवविज्ञान में जानकारी की भाषा शाब्दिक अर्थ में सच नहीं है, पर यह एक अत्यंत कारगर संज्ञानात्मक prop है जिसे हटाया नहीं जाना चाहिए (**Fictionalism ≠ Eliminativism**)। इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Intentional Realism',
@@ -1264,17 +1411,26 @@ const suite: CourseStudySuite = {
         topic: 'Griffiths (2002): Causal Parity Thesis & Genetic Determinism',
         sourceAnchor: 'Griffiths (2002), pp. 252–271',
         stem: 'What does **Paul E. Griffiths’s (2002)** **Parity Thesis** establish against molecular genetic determinism?',
+        stemHi: '**Paul E. Griffiths (2002)** का **Parity Thesis** आणविक genetic determinism के खिलाफ क्या स्थापित करता है?',
         options: [
           'That DNA and soil nutrients always exert numerically equal 50/50 statistical effects on every biological trait.',
           'That the Central Dogma (`DNA → RNA → Protein`) is chemically false in all bacteria.',
           'That environmental variation cannot be studied scientifically alongside genetics.',
           'That under Shannon/causal definitions of information, non-genetic developmental resources (`cytoplasm, chromatin marks, ecological cues`) hold the same *kind* of causal-informational status as DNA sequences.',
         ],
+        optionsHi: [
+          'कि DNA और मिट्टी के पोषक तत्व हर जैविक गुण पर हमेशा संख्यात्मक रूप से 50/50 बराबर असर डालते हैं।',
+          'कि Central Dogma (`DNA → RNA → Protein`) सभी बैक्टीरिया में रासायनिक रूप से गलत है।',
+          'कि पर्यावरणीय भिन्नता का आनुवंशिकी के साथ वैज्ञानिक अध्ययन नहीं किया जा सकता।',
+          'कि Shannon/causal जानकारी की परिभाषा के तहत गैर-genetic विकास संसाधन (`cytoplasm, chromatin marks, पर्यावरणीय संकेत`) DNA अनुक्रमों जैसी ही मूलभूत कारण-सूचनात्मक स्थिति रखते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Griffiths (2002)** shows that **causal/Shannon information** depends on holding background channel conditions fixed—so just as DNA carries information about traits given cellular machinery, cellular/environmental factors carry information given DNA (**symmetry/parity**).',
         teachingTakeaway:
           '**Parity = Conceptual Symmetry (`same kind of causal/informational status`)**, NOT “every variable always has identical quantitative effect size.”',
+        explanationHi:
+          'Griffiths (2002) दिखाते हैं कि पृष्ठभूमि शर्तें स्थिर रखने पर जैसे DNA लक्षणों की जानकारी देता है, वैसे ही कोशिकीय और पर्यावरणीय कारक भी देते हैं। यानी **Parity** का मतलब एक ही *प्रकार* की सैद्धांतिक स्थिति है, न कि 50/50 संख्यात्मक असर — इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: '50/50 Quantitative Caricature',
@@ -1301,17 +1457,26 @@ const suite: CourseStudySuite = {
         topic: 'Gilbert, Sapp & Tauber (2012): Six Criteria & Holobiont Individuality',
         sourceAnchor: 'Gilbert, Sapp & Tauber (2012), pp. 325–341',
         stem: 'According to **Gilbert, Sapp & Tauber (2012)** (*“We Have Never Been Individuals”*), which of the following support their **symbiotic holobiont** model?\nI. **Developmental sympoiesis:** Essential host organs (e.g., squid light organs via *Vibrio fischeri*, mammalian gut vasculature) fail to develop normally without microbial colonization.\nII. **Ecological immunology:** The immune system functions as a mediator managing peaceful co-existence with mutualistic microbes rather than solely a military wall destroying all “non-self.”\nIII. **Hologenomic & physiological integration:** Host nutrition, metabolism, and selective fitness operate across composite host-plus-microbiome consortia.\nIV. **Absolute germ-line isolation:** Microbial symbionts play zero role in evolutionary selection because only sterile host nuclei matter.',
+        stemHi: '**Gilbert, Sapp & Tauber (2012)** (*"We Have Never Been Individuals"*) के अनुसार, इनमें से कौन-से बिंदु उनके **symbiotic holobiont** मॉडल का समर्थन करते हैं?\nI. **Developmental sympoiesis:** ज़रूरी मेज़बान अंग (जैसे *Vibrio fischeri* के बिना स्क्विड का light organ, या स्तनधारियों की आँत की रक्त वाहिकाएँ) सूक्ष्मजीवों के बिना सामान्य रूप से विकसित नहीं हो पाते।\nII. **Ecological immunology:** Immune system केवल हर "गैर-स्व" को नष्ट करने वाली सैन्य दीवार नहीं, बल्कि लाभकारी सूक्ष्मजीवों के साथ शांतिपूर्ण सह-अस्तित्व संभालने वाला मध्यस्थ है।\nIII. **Hologenomic व शारीरिक एकीकरण:** मेज़बान का पोषण, उपापचय और चयनात्मक fitness मिले-जुले मेज़बान-प्लस-माइक्रोबायोम समूह पर काम करते हैं।\nIV. **पूर्ण germ-line अलगाव:** विकासवादी चयन में सूक्ष्मजीवों की कोई भूमिका नहीं होती क्योंकि केवल कीटाणुरहित मेज़बान नाभिक ही मायने रखते हैं।',
         options: [
           'I, II, and III only',
           'I and IV only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II, और III',
+          'केवल I और IV',
+          'केवल II और IV',
+          'I, II, III, और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and III capture Gilbert, Sapp & Tauber’s core critique across anatomical, developmental (`sympoiesis`), physiological, genetic (`hologenome`), evolutionary, and immunological individuality. Statement IV directly contradicts their evolutionary holobiont thesis.',
         teachingTakeaway:
           '**Holobiont Manifesto (`2012`):** Classical individuality breaks down across **all six biological criteria**—making organisms **co-developing, co-evolving symbiotic ecosystems (`sympoiesis`)**.',
+        explanationHi:
+          'कथन I, II और III छहों जैविक कसौटियों पर holobiont मॉडल के मुख्य स्तंभ हैं। कथन IV सीधे उनके सिद्धांत के विपरीत है क्योंकि वे सूक्ष्मजीवों के सह-विकास और चयन में भूमिका को रेखांकित करते हैं — इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Reductionist Germ-Line Smuggle',
@@ -1338,17 +1503,26 @@ const suite: CourseStudySuite = {
         topic: 'Levy (2011) vs. Griffiths (2002) on Molecular Specificity',
         sourceAnchor: 'Levy (2011), pp. 645–655; Griffiths (2002), pp. 256–265',
         stem: 'Evaluate **Assertion [A]** and **Reason [R]** comparing **Arnon Levy (2011)** and **Paul Griffiths (2002)**:\n- **[A]:** While **Griffiths** uses the **Parity Thesis** to challenge privileged genetic information talk, **Levy** argues that calling DNA “informational” remains uniquely fruitful as a scientific fiction.\n- **[R]:** According to **Levy**, DNA sequences exhibit high **linear causal specificity** (`fine-grained nucleotide substitutions predictably alter amino-acid sequence`), making the non-literal “code/text” fiction a uniquely effective prop even if literal semantic realism fails.',
+        stemHi: '**Arnon Levy (2011)** और **Paul Griffiths (2002)** की तुलना करते हुए **Assertion [A]** और **Reason [R]** का मूल्यांकन कीजिए:\n- **[A]:** जहाँ **Griffiths** **Parity Thesis** का उपयोग विशेषाधिकार प्राप्त genetic जानकारी की भाषा को चुनौती देने के लिए करते हैं, वहीं **Levy** तर्क देते हैं कि DNA को "informational" कहना एक वैज्ञानिक कल्पना (fiction) के रूप में अनूठे ढंग से उपयोगी बना रहता है।\n- **[R]:** **Levy** के अनुसार DNA अनुक्रम उच्च **linear causal specificity** दिखाते हैं (सूक्ष्म nucleotide बदलाव अनुमानित रूप से amino-acid क्रम बदलते हैं), जिससे शाब्दिक यथार्थवाद विफल होने पर भी गैर-शाब्दिक "कोड/टेक्स्ट" कल्पना एक अनोखे कारगर prop के रूप में काम करती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the exact explanation of [A].',
           '[A] is true, but [R] is false because Levy denies DNA plays any specific causal role in protein synthesis.',
           '[A] is false, because Levy defends strict teleosemantic realism indistinguishable from Maynard Smith.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Levy इनकार करते हैं कि प्रोटीन निर्माण में DNA की कोई विशिष्ट कारण भूमिका है।',
+          '[A] गलत है, क्योंकि Levy Maynard Smith की तरह कठोर teleosemantic यथार्थवाद का समर्थन करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are true and linked: **Levy (2011)** agrees with **Griffiths’s** skepticism toward *literal* semantic information in DNA, yet explains *why* biologists productively retain the fiction—DNA’s high **linear causal specificity** makes the “code/text” prop uniquely illuminating.',
         teachingTakeaway:
           'Compare **Unit 3** positions cleanly: **Teleosemantics (`Maynard Smith/Shea`)** = *Literal Realism*; **Griffiths (`2002`)** = *Causal Parity / Skepticism of Gene Privilege*; **Levy (`2011`)** = *Fictionalism grounded in Causal Specificity*.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] ठीक कारण बताता है कि Levy शाब्दिक यथार्थवाद को खारिज करते हुए भी DNA की "कोड" भाषा को क्यों बनाए रखते हैं — क्योंकि DNA में उच्च **linear causal specificity** होती है। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Split Trap',
@@ -1375,17 +1549,26 @@ const suite: CourseStudySuite = {
         topic: 'Diagnostic Inference Across Unit 3 (Parity & Holobiont Critique)',
         sourceAnchor: 'Griffiths (2002); Gilbert, Sapp & Tauber (2012)',
         stem: 'Let `I_S(x)` = “Resource `x` carries Shannon/causal covariance with phenotype `P` given stable background”, `D(x)` = “`x` is a non-genetic developmental resource (`e.g., chromatin mark, symbiont signal`)”, and `Indiv_6(o)` = “Organism `o` satisfies all six classical criteria of microbe-independent individuality”. Which formal conclusion captures **Griffiths (2002)** + **Gilbert, Sapp & Tauber (2012)**?',
+        stemHi: 'मान लीजिए `I_S(x)` = "स्थिर पृष्ठभूमि में संसाधन `x` लक्षण `P` के साथ Shannon/causal सह-संबंध रखता है", `D(x)` = "`x` एक गैर-genetic विकास संसाधन है (जैसे chromatin mark, सूक्ष्मजीव संकेत)", और `Indiv_6(o)` = "जीव `o` सूक्ष्मजीव-स्वतंत्र व्यक्तित्व की सभी छह क्लासिकी कसौटियाँ पूरी करता है"। **Griffiths (2002)** और **Gilbert, Sapp & Tauber (2012)** का संयुक्त तार्किक निष्कर्ष कौन-सा है?',
         options: [
           '∀x [I_S(x) → DNA(x)] ∧ ∀o [Indiv_6(o)]',
           '∃x [D(x) ∧ ¬I_S(x)] ∧ ∀o [Indiv_6(o) ↔ ImmuneExclusion(o)]',
           '∃x [D(x) ∧ I_S(x)] ∧ ∀o [Holobiont(o) → ¬Indiv_6(o)]',
           '∀x [DNA(x) → ¬I_S(x)] ∧ ∃o [Indiv_6(o) ∧ Sympoiesis(o)]',
         ],
+        optionsHi: [
+          '∀x [I_S(x) → DNA(x)] ∧ ∀o [Indiv_6(o)] (DNA एकाधिकार और क्लासिकी व्यक्तित्व)',
+          '∃x [D(x) ∧ ¬I_S(x)] ∧ ∀o [Indiv_6(o) ↔ ImmuneExclusion(o)] (असंगत जोड़ा)',
+          '∃x [D(x) ∧ I_S(x)] ∧ ∀o [Holobiont(o) → ¬Indiv_6(o)] (Parity और Holobiont निष्कर्ष)',
+          '∀x [DNA(x) → ¬I_S(x)] ∧ ∃o [Indiv_6(o) ∧ Sympoiesis(o)] (विरोधाभासी कथन)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Under **Griffiths’s Parity Thesis**, non-genetic developmental resources carry causal/Shannon information (`∃x [D(x) ∧ I_S(x)]`), and under **Gilbert, Sapp & Tauber**, holobiont co-development and ecological immunity entail that multicellular organisms fail classical microbe-independent six-criteria individuality (`Holobiont(o) → ¬Indiv_6(o)`).',
         teachingTakeaway:
           '**Unit 3 Formal Core:** Non-genetic resources share causal-informational standing (`Griffiths`), and **holobiont sympoiesis** dissolves classical autonomous individuality (`Gilbert, Sapp & Tauber`).',
+        explanationHi:
+          'Griffiths के Parity Thesis के तहत गैर-genetic संसाधन भी causal/Shannon जानकारी रखते हैं (`∃x [D(x) ∧ I_S(x)]`), और Gilbert, Sapp & Tauber के अनुसार holobiont सह-विकास क्लासिकी छह-कसौटी व्यक्तित्व को भंग कर देता है (`∀o [Holobiont(o) → ¬Indiv_6(o)]`)। इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Genetic Determinism + Classical Individuality',
@@ -1416,17 +1599,26 @@ const suite: CourseStudySuite = {
         topic: 'Wilson (1998): Evolutionary vs. Psychological Altruism',
         sourceAnchor: 'Wilson (1998), pp. 479–488',
         stem: 'According to **David Sloan Wilson (1998)**, why does demonstrating that a helpful behavior increases the actor’s long-term reproductive fitness (`Evolutionary Selfishness`) fail to prove that the actor is **psychologically selfish**?',
+        stemHi: '**David Sloan Wilson (1998)** के अनुसार, यह दिखा देना कि कोई मददगार व्यवहार करने वाले की दीर्घकालिक प्रजनन सफलता बढ़ाता है (`Evolutionary Selfishness`), इस बात को साबित क्यों नहीं करता कि वह व्यक्ति **मनोवैज्ञानिक रूप से स्वार्थी** है?',
         options: [
           'Because evolutionary theory forbids any animal from experiencing psychological feelings.',
           'Because psychological selfishness always lowers reproductive fitness in human societies.',
           'Because **Evolutionary Altruism (`_E`)** applies strictly to humans, whereas **Psychological Altruism (`_P`)** applies only to insects.',
           'Because `_E` definitions track **relative fitness consequences** whereas `_P` definitions track **proximate internal motives**—making the two logically independent (`genuine empathy can evolve precisely because it reliably produces fitness-enhancing cooperation`).',
         ],
+        optionsHi: [
+          'क्योंकि विकासवादी सिद्धांत किसी भी जानवर में मनोवैज्ञानिक भावनाओं के होने पर रोक लगाता है।',
+          'क्योंकि मानव समाजों में मनोवैज्ञानिक स्वार्थ हमेशा प्रजनन सफलता को घटाता है।',
+          'क्योंकि **Evolutionary Altruism (`_E`)** केवल इंसानों पर और **Psychological Altruism (`_P`)** केवल कीड़ों पर लागू होता है।',
+          'क्योंकि `_E` परिभाषाएँ **सापेक्ष fitness परिणामों** को देखती हैं जबकि `_P` परिभाषाएँ **तात्कालिक अंदरूनी मंशा** को — जिससे दोनों तार्किक रूप से स्वतंत्र हैं (सच्ची सहानुभूति ठीक इसलिए विकसित हो सकती है क्योंकि वह विश्वसनीय रूप से fitness बढ़ाने वाला सहयोग पैदा करती है)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Wilson (1998)** proves `_E` (`fitness outcomes`) and `_P` (`proximate motives`) belong to orthogonal analytical domains (`2×2 matrix`): genuine empathy (`Altruism_P`) frequently serves as an efficient proximate mechanism generating cooperative fitness gains (`Selfishness_E` / mutualism).',
         teachingTakeaway:
           '**Never conflate `_E` and `_P`!** “Selfish genes” (`fitness accounting`) never entail cynical psychological egoism (`proximate caring`).',
+        explanationHi:
+          'Wilson (1998) अपने 2×2 ढाँचे से दिखाते हैं कि `_E` (fitness नतीजा) और `_P` (अंदरूनी मंशा) दो अलग धुरी हैं। सच्ची सहानुभूति (`Altruism_P`) एक बेहतरीन proximate तरीका हो सकता है जो लंबे समय में सहयोगी साथी और fitness लाभ (`Selfishness_E`) दिलाए — इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Behaviorist Denial',
@@ -1453,17 +1645,26 @@ const suite: CourseStudySuite = {
         topic: 'Buckholtz & Marois (2012): Neural Architecture of Third-Party Punishment',
         sourceAnchor: 'Buckholtz & Marois (2012), pp. 655–661',
         stem: 'In **Buckholtz & Marois’s (2012)** neurocognitive model of modern justice and third-party norm enforcement, what distinct functional division of labor links the **amygdala/TPJ/mPFC** with the **dorsolateral prefrontal cortex (`DLPFC`)**?',
+        stemHi: 'आधुनिक न्याय और third-party नियम-पालन के **Buckholtz & Marois (2012)** के neurocognitive मॉडल में **amygdala/TPJ/mPFC** और **dorsolateral prefrontal cortex (`DLPFC`)** के बीच काम का क्या विभाजन है?',
         options: [
           'Amygdala/insula and mentalizing circuits (`TPJ/mPFC`) evaluate harm salience and perpetrator culpability/intent, while the **DLPFC** integrates those signals via cognitive control to select proportionate punishment.',
           'The **DLPFC** generates blind emotional rage (`affective salience`), while the **amygdala** performs abstract statutory calculation.',
           'Both systems operate exclusively as a single, evolutionarily recent “justice module” absent in non-human primates.',
           'The **TPJ** blocks all punishment impulses whenever a third party observes unfairness.',
         ],
+        optionsHi: [
+          'Amygdala/insula और mentalizing नेटवर्क (`TPJ/mPFC`) नुकसान की गंभीरता और अपराधी के इरादे/दोष का मूल्यांकन करते हैं, जबकि **DLPFC** उन संकेतों को cognitive control से मिलाकर उचित दंड तय करता है।',
+          '**DLPFC** अंधा भावनात्मक गुस्सा पैदा करता है, जबकि **amygdala** अमूर्त कानूनी गणना करता है।',
+          'दोनों तंत्र केवल एक नए "justice module" के रूप में काम करते हैं जो गैर-मानव प्राइमेट्स में बिल्कुल नहीं होता।',
+          'जब भी कोई तीसरा पक्ष अन्याय देखता है तो **TPJ** दंड देने की हर इच्छा को रोक देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Buckholtz & Marois (2012)** synthesize `fMRI` and `TMS` evidence showing **harm/mentalizing circuits (`amygdala, insula, TPJ, mPFC`)** evaluate harm and intentional culpability, while the **DLPFC** performs executive integration (`cognitive control`) to determine appropriate sanctioning.',
         teachingTakeaway:
           '**Two-Stage Neural Justice:** `Amygdala/Insula` (`harm salience`) + `TPJ/mPFC` (`intent/culpability`) → **`DLPFC`** (`cognitive-control punishment calibration`).',
+        explanationHi:
+          '**Buckholtz & Marois (2012)** `fMRI` और `TMS` के आधार पर दो-चरणीय न्याय नेटवर्क दिखाते हैं: पहले `amygdala/insula` (नुकसान) और `TPJ/mPFC` (इरादा/दोष) मूल्यांकन करते हैं, और फिर **DLPFC** executive नियंत्रण द्वारा संतुलित दंड निर्धारित करता है। इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Reversed Neuroanatomy Trap',
@@ -1490,17 +1691,26 @@ const suite: CourseStudySuite = {
         topic: 'Co-optation (`Exaptation`) in Neural Norm Enforcement',
         sourceAnchor: 'Buckholtz & Marois (2012); Gould & Lewontin (1979) bridge',
         stem: 'Assess **Assertion [A]** and **Reason [R]** bridging **Unit 4** (`Buckholtz & Marois 2012`) and **Unit 1** (`Gould & Lewontin 1979`):\n- **[A]:** Buckholtz & Marois’s account of human third-party justice avoids naive Panglossian hyper-adaptationism.\n- **[R]:** Rather than claiming natural selection built a dedicated, isolated “courtroom-justice brain module” from scratch, they show human norm enforcement co-opted pre-existing, domain-general circuits for valuation, social mentalizing, and executive cognitive control (`DLPFC`).',
+        stemHi: '**Unit 4** (`Buckholtz & Marois 2012`) और **Unit 1** (`Gould & Lewontin 1979`) को जोड़ने वाले **Assertion [A]** और **Reason [R]** का मूल्यांकन कीजिए:\n- **[A]:** मानव third-party न्याय पर Buckholtz & Marois का विवरण सरल Panglossian hyper-adaptationism से बचता है।\n- **[R]:** यह दावा करने के बजाय कि natural selection ने शुरू से ही एक अलग-थलग "अदालती न्याय वाला brain module" बनाया, वे दिखाते हैं कि मानवीय नियम-पालन ने पहले से मौजूद, domain-general मूल्यांकन, सामाजिक mentalizing और executive cognitive control (`DLPFC`) नेटवर्कों को co-opt किया।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the exact explanation of [A].',
           '[A] is false, because Buckholtz & Marois argue legal punishment relies on a single-gene reflex.',
           '[A] is true, but [R] is false because the DLPFC serves zero domain-general cognitive-control functions outside criminal trials.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या है।',
+          '[A] गलत है, क्योंकि Buckholtz & Marois तर्क देते हैं कि कानूनी दंड केवल एक-gene के reflex पर टिका है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि आपराधिक मुकदमों के बाहर DLPFC का कोई domain-general cognitive-control काम नहीं होता।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are true and directly connected: by grounding third-party punishment in the **co-optation (`exaptation`) of domain-general neural networks**, Buckholtz & Marois illustrate evolutionary pluralism rather than simplistic single-trait adaptive storytelling.',
         teachingTakeaway:
           '**Cross-Unit Bridge (`Unit 1 → Unit 4`):** Just as spandrels get co-opted (`Gould & Lewontin`), ancient domain-general brain networks get co-opted for **modern norm enforcement (`Buckholtz & Marois`)**!',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] सीधे [A] को समझाता है: जैसे Gould & Lewontin के spandrels नए काम के लिए co-opt होते हैं, वैसे ही पुराने domain-general neural नेटवर्क आधुनिक न्याय और third-party दंड के लिए co-opt हुए हैं। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Bridge Blindness',
@@ -1527,17 +1737,26 @@ const suite: CourseStudySuite = {
         topic: 'Wilson’s (1998) 2×2 Altruism Matrix & Philosophical Implications',
         sourceAnchor: 'Wilson (1998), pp. 479–488',
         stem: 'Using **David Sloan Wilson’s (1998)** 2×2 framework separating **Evolutionary (`_E`)** and **Psychological (`_P`)** definitions, which pairings are **logically coherent and biologically realistic**?\nI. **`Altruism_E` + `Altruism_P`:** An empathetic individual incurs a real lifetime fitness cost to rescue an unrelated comrade.\nII. **`Altruism_E` + `Selfishness_P`:** An organism lowers its own reproductive fitness to benefit another solely due to a selfish desire for social praise or avoidance of personal guilt.\nIII. **`Selfishness_E` + `Altruism_P`:** A person helps others out of genuine, non-instrumental compassion (`Altruism_P`) and consequently earns cooperative partners that raise her net reproductive fitness (`Selfishness_E`).\nIV. **`Altruism_E` → `Altruism_P` by logical entailment:** Any bacterium displaying fitness-costly behavior must experience conscious empathy.',
+        stemHi: '**Evolutionary (`_E`)** और **Psychological (`_P`)** परिभाषाओं को अलग करने वाले **David Sloan Wilson (1998)** के 2×2 ढाँचे में, कौन-से जोड़े **तार्किक रूप से सुसंगत और जैविक रूप से यथार्थवादी** हैं?\nI. **`Altruism_E` + `Altruism_P`:** एक सहानुभूतिशील व्यक्ति किसी गैर-रिश्तेदार साथी को बचाने में वास्तविक जीवन भर की fitness कीमत चुकाता है।\nII. **`Altruism_E` + `Selfishness_P`:** कोई जीव केवल सामाजिक प्रशंसा पाने या अपराधबोध से बचने की स्वार्थी इच्छा से अपनी प्रजनन क्षमता घटाकर दूसरे की मदद करता है।\nIII. **`Selfishness_E` + `Altruism_P`:** कोई व्यक्ति सच्ची, निस्वार्थ करुणा (`Altruism_P`) से दूसरों की मदद करता है और इसके परिणामस्वरूप अच्छे सहयोगी पाकर अपनी कुल fitness (`Selfishness_E`) बढ़ा लेता है।\nIV. **तार्किक अनिवार्यता से `Altruism_E` → `Altruism_P`:** fitness की कीमत चुकाने वाला कोई भी बैक्टीरिया सचेत सहानुभूति महसूस करता होगा।',
         options: [
           'I and II only',
           'I, III, and IV only',
           'I, II, and III only',
           'II and IV only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I, III, और IV',
+          'केवल I, II, और III',
+          'केवल II और IV',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I, II, and III illustrate three valid cells of Wilson’s 2×2 matrix (`confirming logical independence between _E and _P`). Statement IV is false because fitness-costly evolutionary altruism (`_E`) does not logically entail psychological consciousness or empathy (`_P`).',
         teachingTakeaway:
           '**Wilson’s 2×2 Matrix:** All four cells (`A_E/A_P`, `A_E/S_P`, `S_E/A_P`, `S_E/S_P`) are **logically coherent**—neither domain entails the other!',
+        explanationHi:
+          'कथन I, II और III Wilson के 2×2 मैट्रिक्स के तीन वैध खाने दिखाते हैं जो `_E` और `_P` की तार्किक स्वतंत्रता साबित करते हैं। कथन IV गलत है क्योंकि fitness-costly व्यवहार (जैसे बैक्टीरिया में) के लिए सचेत सहानुभूति होना कतई ज़रूरी नहीं है — इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rejects Cell III (`Selfishness_E + Altruism_P`)',
@@ -1564,17 +1783,26 @@ const suite: CourseStudySuite = {
         topic: 'Refuting the Sociobiological Cynicism Fallacy (`Wilson 1998`)',
         sourceAnchor: 'Wilson (1998), pp. 479–488',
         stem: 'Let `F_+(x)` = “Trait `x` yields net fitness advantage (`Selfishness_E`)”, `S_P(x)` = “Trait `x` relies on psychologically selfish motives (`Selfishness_P`)”, and `A_P(x)` = “Trait `x` relies on genuinely altruistic motives (`Altruism_P`)”. Identify the exact **equivocation fallacy** committed by cynical evolutionary reductionists and **Wilson’s formal refutation**:',
+        stemHi: 'मान लीजिए `F_+(x)` = "गुण `x` कुल fitness लाभ देता है (`Selfishness_E`)", `S_P(x)` = "गुण `x` मनोवैज्ञानिक रूप से स्वार्थी मंशा (`Selfishness_P`) पर टिका है", और `A_P(x)` = "गुण `x` सच्ची परोपकारी मंशा (`Altruism_P`) पर टिका है"। निराशावादी evolutionary reductionists की **equivocation fallacy** और **Wilson के तार्किक खंडन** की सही पहचान कीजिए:',
         options: [
           'Cynic: ∀x [A_P(x) → F_+(x)]; Wilson: ∃x [F_+(x) ∧ S_P(x)]',
           'Cynic: ∀x [S_P(x) → ¬A_P(x)]; Wilson: ∀x [A_P(x) ↔ F_+(x)]',
           'Cynic: ∀x [¬F_+(x)]; Wilson: ∀x [S_P(x) → F_+(x)]',
           'Cynic assumes ∀x [F_+(x) → S_P(x)] (confusing `_E` with `_P`); Wilson proves ∃x [F_+(x) ∧ A_P(x)] (`reconciling fitness success with genuine psychological altruism`).',
         ],
+        optionsHi: [
+          'Cynic: ∀x [A_P(x) → F_+(x)]; Wilson: ∃x [F_+(x) ∧ S_P(x)] (गलत रूप)',
+          'Cynic: ∀x [S_P(x) → ¬A_P(x)]; Wilson: ∀x [A_P(x) ↔ F_+(x)] (गलत समतुल्यता)',
+          'Cynic: ∀x [¬F_+(x)]; Wilson: ∀x [S_P(x) → F_+(x)] (असंगत)',
+          'Cynic मानता है ∀x [F_+(x) → S_P(x)] (`_E` और `_P` को उलझाकर); Wilson साबित करते हैं ∃x [F_+(x) ∧ A_P(x)] (fitness सफलता और सच्ची psychological altruism का मेल)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Cynical reductionism illicitly infers from evolutionary fitness success (`Selfishness_E`, `F_+`) that all evolved motives must be psychologically selfish (`S_P`). Wilson refutes this by proving `∃x [F_+(x) ∧ A_P(x)]`: genuine `Altruism_P` can thrive under selection whenever cooperative trust yields net fitness gains.',
         teachingTakeaway:
           '**Formal Anti-Cynicism Rule:** `F_+(x)` (`Selfishness_E`) **does NOT imply** `S_P(x)` (`Selfishness_P`)—selection can favor **authentic `Altruism_P`**!',
+        explanationHi:
+          'निराशावादी reductionism गलती से यह मान लेता है कि जो भी गुण fitness बढ़ाता है (`F_+`) उसकी अंदरूनी मंशा स्वार्थी (`S_P`) ही होगी। Wilson इस भ्रम को `∃x [F_+(x) ∧ A_P(x)]` दिखाकर तोड़ते हैं कि सच्ची सहानुभूति भी fitness लाभ दे सकती है — इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Cynic Premise',
@@ -1605,6 +1833,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Adaptationism, Constraints & Drift Match',
         instruction: 'Match each **Unit 1 concept or thinker** on the left with its **precise philosophical diagnostic thesis** on the right.',
+        instructionHi:
+          'बाईं ओर के हर **Unit 1 concept या विचारक** को दाईं ओर उसके **सटीक दार्शनिक सिद्धांत** से मिलाइए।',
         columnAHeader: 'Thinker / Concept (Unit 1)',
         columnBHeader: 'Analytical Characterization',
         pairs: [
@@ -1613,24 +1843,32 @@ const suite: CourseStudySuite = {
             left: 'Spandrels of San Marco (`Gould & Lewontin 1979`)',
             right: 'Structural or developmental byproducts of an integrated *Bauplan* that may be secondarily co-opted for utility without originating via direct selection.',
             rationale: 'Distinguishes architectural/developmental origin from current functional utility (`against Panglossian adaptationism`).',
+            rationaleHi:
+              'Gould & Lewontin (1979) के **Spandrels of San Marco** Panglossian adaptationism के खिलाफ किसी गुण की संरचनात्मक उत्पत्ति और उसके बाद के उपयोग को अलग करते हैं।',
           },
           {
             id: 'm1_p2',
             left: 'Constraint_A (`Amundson 1998`)',
             right: 'Adaptationist sense of constraint: negative limitations (`pleiotropy, lag`) blocking natural selection from reaching optimal adaptive peaks.',
             rationale: 'Amundson contrasts this negative “constraint on adaptation” directly with developmentalism’s positive `Constraint_D`.',
+            rationaleHi:
+              'Amundson (1998) का **Constraint_A** adaptationist दृष्टिकोण की उस नकारात्मक सीमा को दर्शाता है जो चयन को सर्वोत्तम स्तर पर पहुँचने से रोकती है।',
           },
           {
             id: 'm1_p3',
             left: 'Constraint_D (`Amundson 1998`)',
             right: 'Developmentalist sense of constraint: generative embryological rules structuring morphospace and channeling viable organic form.',
             rationale: 'Explains homology and discrete variation patterns positively rather than merely noting deficits in optimality.',
+            rationaleHi:
+              'Amundson (1998) का **Constraint_D** विकासवादी जीवविज्ञान का सकारात्मक दृष्टिकोण है जो भ्रूण-विकास के नियमों को जैविक रूप गढ़ने वाले कारण मानता है।',
           },
           {
             id: 'm1_p4',
             left: 'Likelihood Asymmetry (`Sober 2005`)',
             right: 'Comparative model testing showing `P(Complex Adaptive Trait | Selection) ≫ P(Complex Adaptive Trait | Drift)`, making pure drift implausible for multi-part organs.',
             rationale: 'Refutes pure drift for complex adaptive traits (`like the camera eye`) via probability ratio without denying drift at neutral sites.',
+            rationaleHi:
+              'Sober (2005) का **Likelihood Asymmetry** दिखाता है कि जटिल बहु-भाग वाले अंगों के लिए चयन की संभावना drift से कहीं ज़्यादा होती है, बिना तटस्थ जगहों पर drift को नकारे।',
           },
         ],
       },
@@ -1640,6 +1878,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Progress, Directionality & Epigenesis Match',
         instruction: 'Match each **Unit 2 concept** with its exact theoretical role in **Gould (1998)** and **Gottlieb (2007)**.',
+        instructionHi:
+          'हर **Unit 2 concept** को **Gould (1998)** और **Gottlieb (2007)** में उसकी सटीक सैद्धांतिक भूमिका से मिलाइए।',
         columnAHeader: 'Unit 2 Concept',
         columnBHeader: 'Theoretical Mechanism / Definition',
         pairs: [
@@ -1648,24 +1888,32 @@ const suite: CourseStudySuite = {
             left: 'Operational Directionality (`Gould 1998`)',
             right: 'Value-neutral measurement of changes across a clade’s **full-house distribution** (`mode, median, variance, skewness`), replacing subjective “progress.”',
             rationale: 'Eliminates anthropomorphic ladder metaphors in favor of testable population/clade statistics.',
+            rationaleHi:
+              'Gould (1998) का **Operational Directionality** मानव-केंद्रित सीढ़ी जैसे "प्रगति" रूपकों को हटाकर पूरे समूह के सांख्यिकीय वितरण को मापता है।',
           },
           {
             id: 'm2_p2',
             left: 'Left Wall / Passive Trend (`Gould 1998`)',
             right: 'Minimum boundary of cellular life (`prokaryotes`) causing unbiased diversification (“Drunkard’s Walk”) to expand the complex right tail solely via increasing variance.',
             rationale: 'Explains why maximum complexity rises over time while bacteria remain the persistent mode—without an intrinsic progress drive.',
+            rationaleHi:
+              '**Left Wall / Passive Trend** समझाता है कि बिना किसी प्रगति-बल के भी बैक्टीरिया की निचली दीवार के कारण जटिलता की दाईं पूँछ केवल बढ़ते variance से फैलती है।',
           },
           {
             id: 'm2_p3',
             left: 'Predetermined Epigenesis (`Gottlieb 2007`)',
             right: 'Unidirectional causal model (`Genes → Structure → Function/Behavior`) denying that behavior or environment can regulate genetic activity.',
             rationale: 'Represents the classical genetic-blueprint dogma critiqued by Gottlieb’s empirical embryological work.',
+            rationaleHi:
+              '**Predetermined Epigenesis** वह पुराना एक-तरफ़ा genetic-blueprint सिद्धांत है जिसकी आलोचना Gottlieb ने अपने भ्रूण प्रयोगों से की।',
           },
           {
             id: 'm2_p4',
             left: 'Probabilistic Epigenesis (`Gottlieb 2007`)',
             right: 'Metatheory of completely bidirectional coaction (`Genetic ↔ Neural ↔ Behavior ↔ Environment`), exemplified by duckling prenatal vocalizations shaping auditory preference.',
             rationale: 'Demonstrates that species-typical outcomes are reliable yet contingent on multi-level developmental manifolds.',
+            rationaleHi:
+              'Gottlieb (2007) का **Probabilistic Epigenesis** चारों स्तरों में दो-तरफ़ा सह-क्रिया को दिखाता है, जिसका प्रसिद्ध उदाहरण बत्तख के चूज़े की जन्म-पूर्व आवाज़ है।',
           },
         ],
       },
@@ -1675,6 +1923,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Biological Information, DST & Holobiont Match',
         instruction: 'Match each **Unit 3 concept or individuality criterion** with its exact account in **Levy (2011)**, **Griffiths (2002)**, and **Gilbert, Sapp & Tauber (2012)**.',
+        instructionHi:
+          'हर **Unit 3 concept या individuality कसौटी** को **Levy (2011)**, **Griffiths (2002)** और **Gilbert, Sapp & Tauber (2012)** में उसके सही विवरण से मिलाइए।',
         columnAHeader: 'Unit 3 Concept / Criterion',
         columnBHeader: 'Philosophical & Empirical Anchor',
         pairs: [
@@ -1683,30 +1933,40 @@ const suite: CourseStudySuite = {
             left: 'Prop-Oriented Make-Believe (`Levy 2011`)',
             right: 'Waltonian fictionalism treating DNA “code/instruction” language as literally metaphorical yet epistemically vital for tracking linear causal specificity.',
             rationale: 'Reconciles skepticism about literal molecular semantics with scientific retention of informational vocabulary.',
+            rationaleHi:
+              'Levy (2011) का **Prop-Oriented Make-Believe** शाब्दिक molecular अर्थ पर संदेह और जानकारी की भाषा की वैज्ञानिक उपयोगिता के बीच संतुलन बनाता है।',
           },
           {
             id: 'm3_p2',
             left: 'Parity Thesis (`Griffiths 2002`)',
             right: 'Claim that non-genetic developmental resources (`cytoplasm, chromatin, environment`) share the same fundamental causal/Shannon informational status as DNA.',
             rationale: 'Directly challenges master-molecule genetic determinism without claiming every cause has equal numerical weight.',
+            rationaleHi:
+              'Griffiths (2002) का **Parity Thesis** DNA के एकमात्र मालिक होने की धारणा को तोड़ता है और गैर-genetic संसाधनों को समान कारण-सूचनात्मक दर्जा देता है।',
           },
           {
             id: 'm3_p3',
             left: 'Developmental Systems Theory / DST (`Griffiths 2002`)',
             right: 'Framework locating inheritance and development in the entire transgenerational matrix of genetic, cellular, epigenetic, and ecological resources.',
             rationale: 'Replaces the innate/acquired dichotomy and accounts for alternative splicing and epigenetic context.',
+            rationaleHi:
+              '**Developmental Systems Theory (DST)** वंशानुक्रम को केवल genes तक सीमित न रखकर पूरे पारिस्थितिक और कोशिकीय चक्र में देखती है।',
           },
           {
             id: 'm3_p4',
             left: 'Developmental Sympoiesis (`Gilbert, Sapp & Tauber 2012`)',
             right: 'Co-development of host anatomy with microbial signals (e.g., *Vibrio fischeri* triggering light-organ morphogenesis in the squid *Euprymna scolopes*).',
             rationale: 'Refutes classical developmental individuality by proving microbes help build normal animal organs.',
+            rationaleHi:
+              '**Developmental Sympoiesis** (Gilbert, Sapp & Tauber 2012) स्क्विड के light organ जैसे उदाहरणों से दिखाती है कि सूक्ष्मजीव सामान्य अंग बनाने में साझेदार होते हैं।',
           },
           {
             id: 'm3_p5',
             left: 'Ecological Immunology (`Tauber 2012`)',
             right: 'View of the immune system as a dynamic mediator cultivating beneficial symbionts and managing co-existence rather than solely attacking “non-self.”',
             rationale: 'Replaces military self/non-self borders with relational holobiont regulation.',
+            rationaleHi:
+              'Tauber (2012) की **Ecological Immunology** सैन्य "स्व बनाम गैर-स्व" सीमा के बजाय immune system को सहजीवी संतुलन के मध्यस्थ के रूप में देखती है।',
           },
         ],
       },
@@ -1716,6 +1976,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 4: Neural Norm Enforcement & Altruism Definitions Match',
         instruction: 'Match each **Unit 4 neural structure or altruism concept** with its exact functional characterization in **Buckholtz & Marois (2012)** and **Wilson (1998)**.',
+        instructionHi:
+          'हर **Unit 4 मस्तिष्क संरचना या altruism concept** को **Buckholtz & Marois (2012)** और **Wilson (1998)** में उसके सटीक कार्य से मिलाइए।',
         columnAHeader: 'Concept / Brain Network (Unit 4)',
         columnBHeader: 'Functional / Conceptual Role',
         pairs: [
@@ -1724,24 +1986,32 @@ const suite: CourseStudySuite = {
             left: 'Amygdala & Anterior Insula (`Buckholtz & Marois 2012`)',
             right: 'Affective-salience network registering emotional resonance and severity of norm-violating harm or unfairness.',
             rationale: 'Supplies motivational/harm signals before executive calibration in the prefrontal cortex.',
+            rationaleHi:
+              '**Amygdala और Anterior Insula** नियम तोड़ने से हुए नुकसान की भावनात्मक गंभीरता दर्ज करके आगे के executive निर्णय के लिए संकेत भेजते हैं।',
           },
           {
             id: 'm4_p2',
             left: 'TPJ & mPFC (`Buckholtz & Marois 2012`)',
             right: 'Mentalizing / Theory-of-Mind network assessing perpetrator intentionality and moral culpability (`malice vs. accident`).',
             rationale: 'Essential for culpability-sensitive legal-style judgments in third-party punishment.',
+            rationaleHi:
+              '**TPJ और mPFC** mentalizing (Theory of Mind) नेटवर्क हैं जो तय करते हैं कि गलती जानबूझकर हुई या अनजाने में (culpability)।',
           },
           {
             id: 'm4_p3',
             left: 'DLPFC (`Buckholtz & Marois 2012`)',
             right: 'Executive cognitive-control hub integrating harm and intent signals to calibrate proportionate third-party punishment.',
             rationale: 'Co-opted domain-general control circuit translating moral evaluation into rule-governed sanction.',
+            rationaleHi:
+              '**DLPFC** एक co-opted domain-general cognitive-control केंद्र है जो नुकसान और इरादे के संकेतों को मिलाकर उचित third-party दंड तय करता है।',
           },
           {
             id: 'm4_p4',
             left: 'Altruism_E vs. Altruism_P (`Wilson 1998`)',
             right: 'Orthogonal distinction between relative fitness cost (`_E`) and proximate caring desire (`_P`), proving fitness gain never implies psychological egoism.',
             rationale: 'Resolves the sociobiological equivocation fallacy via Wilson’s 2×2 conceptual matrix.',
+            rationaleHi:
+              'Wilson (1998) का **Altruism_E बनाम Altruism_P** अंतर अपने 2×2 मैट्रिक्स से sociobiology की उस भ्रांति को सुलझाता है जो fitness लाभ को मनोवैज्ञानिक स्वार्थ समझ लेती है।',
           },
         ],
       },
@@ -1759,6 +2029,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Gould & Lewontin’s (1979)** metaphor of the **Spandrels of San Marco** and distinguish **Amundson’s (1998)** **Constraint_A** from **Constraint_D**.',
+        questionHi:
+          '**Gould & Lewontin (1979)** के **Spandrels of San Marco** रूपक को समझाइए और **Amundson (1998)** के **Constraint_A** तथा **Constraint_D** के बीच अंतर स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Architectural Spandrel (Geometric Byproduct)',
           'Panglossian Paradigm & Atomization',
@@ -1771,6 +2043,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Spandrels of San Marco and the Panglossian Paradigm"* (`1979`), **Gould & Lewontin** challenge hyper-adaptationist biology by pointing to the triangular **spandrels** beneath the domes of Venice’s St. Mark’s Basilica. Spandrels were never designed specifically to hold mosaics of the Evangelists; they are inevitable **geometric byproducts** of mounting a circular dome onto four rounded arches, only **secondarily co-opted** for artistic display. Analogously, the **Panglossian adaptationist programme** atomizes organisms into isolated traits, invents unfalsifiable adaptive "just-so" stories when earlier hypotheses fail, and conflates **current utility** with **historical selective origin**—ignoring structural **Bauplan constraints**, pleiotropy, allometry, and genetic drift.\n\n**Ron Amundson (1998)** sharpens this developmental challenge by diagnosing a terminological equivocation between two concepts of constraint. Adaptationists use **Constraint_A** (*constraints on adaptation*): negative limits (such as genetic correlations or developmental lag) that prevent natural selection from reaching optimal peaks. Developmentalists, conversely, use **Constraint_D** (*constraints on organic form*): the positive, generative laws of embryological systems that channel variation into structured, viable morphologies (`morphospace`). Recognizing **Constraint_D** reveals that development does not merely slow selection down—it actively explains the architecture of organic form.',
+        simpleAnswerHi:
+          'पहले वेनिस के सेंट मार्क गिरजाघर के **spandrels** का उदाहरण दीजिए: ये गुंबद को मेहराबों पर रखने से अपने आप बने ज्यामितीय उप-उत्पाद थे, जिन्हें बाद में मोज़ेक से सजाया गया। **Gould & Lewontin (1979)** इससे दिखाते हैं कि **Panglossian adaptationism** वर्तमान उपयोगिता को मूल चयनात्मक उत्पत्ति समझ लेने की भूल करता है और समग्र शारीरिक ढाँचे (`Bauplan`) की अनदेखी करता है। फिर **Amundson (1998)** का अंतर स्पष्ट कीजिए: adaptationists **Constraint_A** (अनुकूलन को सर्वोत्तम बनने से रोकने वाली नकारात्मक बाधा) की बात करते हैं, जबकि developmentalists **Constraint_D** (संभावित जैविक रूपों को दिशा देने वाले सकारात्मक भ्रूण-विकास नियम) की बात करते हैं — इसी अर्थ-भेद से दोनों के बीच संवाद टूटता है।',
         examinerNote:
           'Award full credit for explicitly distinguishing **origin vs. current utility** in Gould & Lewontin and accurately separating **Constraint_A (on adaptation)** from **Constraint_D (generative rules of form)**.',
         sourceAnchor: 'Gould & Lewontin (1979), pp. 581–598; Amundson (1998), pp. 91–116',
@@ -1783,6 +2057,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Can **genetic drift** serve as a serious alternative to **natural selection** in explaining **complex adaptive traits**? Critically examine **Elliott Sober’s (2005)** likelihood argument alongside **Gould & Lewontin’s (1979)** pluralism.',
+        questionHi:
+          'क्या **genetic drift** **जटिल adaptive गुणों** की व्याख्या में **natural selection** का गंभीर विकल्प हो सकता है? **Gould & Lewontin (1979)** के बहुलवाद के साथ **Elliott Sober (2005)** के likelihood तर्क का आलोचनात्मक परीक्षण कीजिए।',
         keyTermsToInclude: [
           'Genetic Drift (Unbiased Random Sampling Error)',
           'Complex Adaptive Traits (Multi-Part Coordination)',
@@ -1798,6 +2074,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'A central tension in **Unit 1** asks how far anti-adaptationist critiques push evolutionary explanation: if natural selection is not the sole cause of every organic feature (`Gould & Lewontin 1979`), can **genetic drift** seriously rival natural selection as an explanation for **complex adaptive traits** like the vertebrate eye or intricate mimicry? In *"Is Drift a Serious Alternative to Natural Selection as an Explanation of Complex Adaptive Traits?"* (`2005`), **Elliott Sober** delivers a decisive negative verdict grounded in comparative **likelihood reasoning**, without lapsing into Panglossian dogma.\n\n**1. Selection vs. Drift Under the Law of Likelihood:** Natural selection introduces a **systematic directional bias** whenever heritable variants differ in reproductive fitness. By contrast, pure **genetic drift** models trait evolution as an **unbiased random walk** caused by finite-population sampling error (`strongest when effective population size N_e is small and selection coefficient s ≈ 0`). Sober invokes the **Law of Likelihood**: an observation `E` supports hypothesis `H1` over `H2` to the degree that `P(E | H1) > P(E | H2)`. When `E` is a **complex adaptive trait**—consisting of numerous mutually calibrated components (`lens, retina, iris, optic nerve`) functioning together—evolving and fixing each coordinated adjustment by blind random sampling has an astronomically tiny probability `P(E | Drift)`. Cumulative natural selection, by contrast, preserves fitness-enhancing increments step by step, making `P(E | Selection) ≫ P(E | Drift)`.\n\n**2. Addressing Neutralism and Creationist Misinterpretations:** Sober carefully guards his thesis against two common misreadings. First, acknowledging that **Motoo Kimura’s neutral theory** assigns drift a dominant role at **synonymous molecular DNA sites** (`where fitness differences vanish`) does not rescue drift as an explanation for **macroscopic complex adaptive phenotypes**. Second, rejecting drift does *not* aid anti-evolutionary "Intelligent Design" arguments: likelihood comparisons only evaluate well-specified models carrying testable auxiliary predictions (`unlike unconstrained appeals to an inscrutable designer`).\n\n**3. Reconciling Sober with Gould & Lewontin (1979):** Crucially, Sober’s argument does **not** resurrect **Panglossian adaptationism**. Gould & Lewontin attacked the uncritical assumption that *every* trait—including architectural spandrels, allometric correlations, or neutral variants—must be a direct adaptation. Sober explicitly restricts his likelihood victory to **complex multi-part adaptive traits**. Thus, **Unit 1** achieves a disciplined **evolutionary pluralism**: developmental constraints (`Amundson’s Constraint_D`), spandrels, and genetic drift remain indispensable for explaining organic form and neutral divergence, while natural selection remains uniquely indispensable for assembling complex functional complexity.',
+        simpleAnswerHi:
+          'पहले natural selection (व्यवस्थित fitness-आधारित चयन) और genetic drift (सीमित आबादी में बिना दिशा का संयोग) का फर्क बताइए। फिर **Elliott Sober (2005)** का **Law of Likelihood** (`P(E | Selection) ≫ P(E | Drift)`) स्पष्ट कीजिए: आँख जैसे जटिल बहु-भाग वाले अंग के लिए अनेक हिस्सों का तालमेल ज़रूरी है, जिसकी संभावना pure drift के तहत लगभग शून्य है। इसके बाद ज़रूरी बारीकियाँ जोड़िए कि Kimura का neutral theory चयन-रहित आणविक बदलावों में drift को स्वीकार करता है, पर जटिल अंगों के लिए नहीं। अंत में **Gould & Lewontin (1979)** के साथ समन्वय दिखाइए: pluralism का अर्थ हर जगह चयन को नकारना नहीं है — spandrels और drift अपनी जगह महत्वपूर्ण हैं, पर जटिल बहु-भाग वाले adaptive अंगों के लिए natural selection ही मुख्य व्याख्या बना रहता है।',
         examinerNote:
           'Strong answers articulate the **Law of Likelihood** explicitly, separate **molecular neutrality (`Kimura`)** from **multi-part complex organs**, and synthesize **Sober (2005)** cleanly with **Gould & Lewontin (1979)**.',
         sourceAnchor: 'Sober (2005), pp. 125–154; Gould & Lewontin (1979), pp. 581–598',
@@ -1810,6 +2088,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Stephen Jay Gould (1998)** replace the idea of evolutionary **“progress”** with an operational notion of **directionality**? Illustrate using his **“Left Wall”** and **“Full House”** concepts.',
+        questionHi:
+          '**Stephen Jay Gould (1998)** विकासवादी **"प्रगति"** के विचार को **directionality** की व्यावहारिक (operational) धारणा से कैसे बदलते हैं? उनके **"Left Wall"** और **"Full House"** विचारों से समझाइए।',
         keyTermsToInclude: [
           'Operational Directionality vs. Teleological Progress',
           'Full-House Distribution (Mode, Mean, Variance, Skewness)',
@@ -1823,6 +2103,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"On Replacing the Idea of Progress with an Operational Notion of Directionality"* (`1998`), **Stephen Jay Gould** argues that evolutionary "progress" is an anthropomorphic value judgment driven by **extreme-tail bias**—cherry-picking the single most complex lineage (`e.g., bacteria → worms → humans`) while ignoring the vast majority of life. To make macroevolutionary trends scientifically testable, Gould proposes replacing "progress" with **operational directionality**, measured across the **“full-house” statistical distribution** (`mode, median, mean, variance, and skewness`) of an entire clade.\n\nThis statistical lens reveals the crucial distinction between **driven trends** (where an active directional bias shifts the *entire* distribution, including its minimum and mode, upward) and **passive trends** (where symmetry breaks purely via boundary constraints). In his **“Drunkard’s Walk”** analogy, a drunkard staggers with unbiased 50/50 random steps beside a solid tavern wall (**the Left Wall**). Because life originated right next to the **Left Wall of minimal biochemical complexity** (`bacteria`), lineages cannot simplify below that floor and still live; passive random diversification therefore expands variance **rightward**, creating an impressive tail of multicellular complexity while **bacteria remain life’s unbroken modal peak**—explaining apparent upward directionality without any cosmic law of progress.',
+        simpleAnswerHi:
+          'पहले बताइए कि Gould (1998) के अनुसार विकासवादी "प्रगति" एक व्यक्तिपरक और मानव-केंद्रित धारणा है जो **extreme-tail bias** (केवल सबसे जटिल जीवों को चुनकर पूरे इतिहास को पढ़ना) से पैदा होती है। फिर उनकी **operational directionality** समझाइए, जो किसी एक उदाहरण के बजाय पूरे समूह के **full-house वितरण** (`mode, median, variance`) में बदलाव नापती है। इसके बाद **Left Wall** (बैक्टीरिया जैसी न्यूनतम कोशिकीय सीमा) और **Drunkard’s Walk** का उदाहरण दीजिए कि बिना किसी प्रगति-बल (`driven trend`) के भी केवल **passive diffusion** से विविधता दाईं ओर फैलती है — जिससे अधिकतम जटिलता बढ़ती दिखती है जबकि बैक्टीरिया आज भी जीवन का मुख्य शिखर (mode) बने रहते हैं।',
         examinerNote:
           'Must accurately contrast **driven vs. passive trends**, state the **full-house rule**, and clearly explain the **Left Wall** mechanism.',
         sourceAnchor: 'Gould (1998), pp. 650–668',
@@ -1835,6 +2117,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate how **Stephen Jay Gould (1998)** and **Gilbert Gottlieb (2007)** dismantle **unidirectional biological destiny** across both **macroevolution** (`progress`) and **individual development** (`predetermined epigenesis`). Assess major objections from **driven-trend adaptationists** and **genetic determinists**.',
+        questionHi:
+          'आलोचनात्मक मूल्यांकन कीजिए कि **Stephen Jay Gould (1998)** और **Gilbert Gottlieb (2007)** किस तरह **macroevolution** (`प्रगति`) और **व्यक्तिगत विकास** (`predetermined epigenesis`) दोनों स्तरों पर **एक-तरफ़ा जैविक नियति** को तोड़ते हैं। **Driven-trend adaptationists** और **genetic determinists** की प्रमुख आपत्तियों का आकलन कीजिए।',
         keyTermsToInclude: [
           'Operational Directionality & Full-House Statistics (Gould 1998)',
           'Left Wall Passive Diffusion vs. Driven Trends',
@@ -1852,6 +2136,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Dismantling the Twin Myths of Biological Destiny:** Twentieth-century popular biology inherited two deeply appealing, teleological narratives: at the **macroevolutionary scale**, an upward escalator of **“progress”** marching inevitably toward complex brains; and at the **ontogenetic scale**, a unidirectional genetic script (**“predetermined epigenesis”**) in which DNA unfolds a pre-formed organism largely insulated from experience. **Unit 2** dismantles both forms of unidirectional destiny through **Stephen Jay Gould’s (1998)** operational analysis of evolutionary directionality and **Gilbert Gottlieb’s (2007)** metatheory of **probabilistic epigenesis**.\n\n**2. Macroevolutionary Contingency: Gould (1998) on Operational Directionality:** In *"On Replacing the Idea of Progress with an Operational Notion of Directionality,"* Gould exposes the fatal methodological flaw behind evolutionary progress narratives: **extreme-tail bias**. When commentators trace complexity from single-celled prokaryotes to vertebrates and hominids, they track a tiny outlier on the extreme right fringe of life’s morphospace while ignoring the central tendency of the biosphere. Gould demands replacing subjective "progress" with **operational directionality** grounded in **full-house distribution statistics**—tracking changes in **mode, median, mean, variance, and skewness** across an entire clade.\n\nThis statistical tool cleanly separates **driven trends** (`an active directional bias pushing most subclades upward simultaneously`) from **passive trends** (`unbiased diffusion bounded by an asymmetric wall`). Through his **Drunkard’s Walk** model, Gould notes that life originated immediately adjacent to a **Left Wall**—the minimum biochemical threshold required for self-replicating cellular organization (`prokaryotes`). Because organisms cannot simplify much below that threshold and survive, unbiased random diversification over geological time can expand variance **only toward the right**. Maximum complexity rises dramatically in the right tail, yet the **bacterial mode remains unmoved** after 3.5 billion years, proving right-tail growth requires no intrinsic cosmic force favoring complexity.\n\n**3. Ontogenetic Plasticity: Gottlieb (2007) on Probabilistic Epigenesis:** Turning from deep geological time to individual lifespans, **Gilbert Gottlieb (2007)** confronts the parallel dogma of **Predetermined Epigenesis**, which models development strictly unidirectionally: `Genetic Activity → Structural Maturation → Function/Behavior`. On this deterministic picture, environment and behavior may trigger or damage maturation, but never alter genetic activity or construct species-typical organization.\n\nGottlieb replaces this linear arrow with **Probabilistic Epigenesis**, a metatheoretical framework positing **completely bidirectional coactions** across four levels: **`Genetic Activity ↔ Neural Activity ↔ Behavior ↔ Environment (physical, social, cultural)`**. His classic experiments on **mallard ducklings** vividly falsify unidirectional instinct theory: newly hatched ducklings reliably prefer their species’ maternal assembly call—a preference long assumed to be purely hardwired in DNA. Yet when Gottlieb surgically muted duckling embryos *before hatching*, depriving them of hearing their own embryonic vocalizations inside the egg, that "innate" auditory preference failed to crystallize normally. Normal behavior thus depends **probabilistically** on subtle, non-obvious embryonic experiences co-acting with neural and genetic machinery. Furthermore, because behavioral shifts can alter neural wiring and gene expression (`epigenetic coaction`) within a single lifetime, **behavioral neophenogenesis** enables plastic behavioral innovations to pioneer novel selective environments and guide subsequent genetic evolution.\n\n**4. Critical Objections and Counter-Replies:** Two formidable objections challenge this Unit 2 synthesis:\n- **Objection A (`Driven-Trend / Arms-Race Critique of Gould`):** Evolutionary ecologists and convergence theorists (`e.g., predator-prey arms-race models or Simon Conway Morris`) argue that selective competition creates genuinely **driven trends** toward greater sensory acuity, speed, or encephalization across independent lineages—not mere passive diffusion. **Gould’s Reply:** Localized arms races can indeed generate *domain-specific driven trends* within particular subclades, yet across life’s full house (`where parasites routinely evolve simpler anatomy, mass extinctions indiscriminately prune complex clades, and prokaryotes dominate biomass and diversity`), localized trends never add up to a universal law of evolutionary progress.\n- **Objection B (`Hardline Genetic-Program Objection to Gottlieb`):** Classical gene-centrists object that if development lacked pre-specified genetic programming, members of a species would not reliably develop uniform bodies and instincts across generations. **Gottlieb’s Reply:** Cross-generational reliability does not require unidirectional DNA blueprints; it arises because parents reliably bequeath an entire **developmental manifold**—both genes *and* reliable uterine, cytoplasmic, chemical, maternal, and ecological environments (`such as embryonic vocalization or conserved care patterns`).\n\n**5. Synthesis Across DSE 59:** Together, **Gould (1998)** and **Gottlieb (2007)** forge an anti-teleological, relational philosophy of biology. Rejecting predetermined genetic scripts connects directly back to **Amundson’s (1998) generative Constraint_D** (`Unit 1`) and leads straight into **Unit 3**: dismantling DNA’s solitary sovereignty (**Griffiths’s Parity Thesis & DST**, **Levy’s Fictionalism**) and revealing organisms as co-developing **symbiotic holobionts** (**Gilbert, Sapp & Tauber 2012**). Neither evolution nor development follows a pre-written script—yet both remain rigorously intelligible through statistical structure and multi-level causal coaction.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध के परिचय में जैविक नियति के दो जुड़वाँ मिथकों को रखिए: विकास-इतिहास में "प्रगति की सीढ़ी" और व्यक्तिगत विकास में "एक-तरफ़ा genetic स्क्रिप्ट"। पहले भाग में **Gould (1998)** के **full-house**, **Left Wall**, और **passive बनाम driven trends** को विस्तार से लिखिए। दूसरे भाग में **Gottlieb (2007)** के **Probabilistic Epigenesis** (`Genetic ↔ Neural ↔ Behavior ↔ Environment`) और बत्तख के चूज़े की जन्म-पूर्व आवाज़ के प्रयोग से **Predetermined Epigenesis** का खंडन कीजिए। तीसरे भाग में प्रमुख आपत्तियों (जैसे arms races से driven complexity और जन्म के बाद बिना सीखे दिखने वाले "जन्मजात" व्यवहार) और उन पर Gould व Gottlieb के जवाबों का मूल्यांकन कीजिए। अंत में दिखाइए कि कैसे Unit 2 का यह विश्लेषण Unit 1 के `Constraint_D` और Unit 3 के DST/Parity विचारों से जुड़कर एक गैर-नियतिवादी जीव-दर्शन खड़ा करता है।',
         examinerNote:
           '20-mark distinction answers explicitly bridge **macroevolution (`Gould: full-house, Left Wall, passive vs. driven`)** with **ontogeny (`Gottlieb: bidirectional coaction, duckling studies, developmental manifold`)**, rigorously answer both objections, and link smoothly to **Units 1 and 3**.',
         sourceAnchor: 'Gould (1998), pp. 650–668; Gottlieb (2007), pp. 1–11',
@@ -1864,6 +2150,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Arnon Levy’s (2011)** **fictionalist account** of biological information, showing how it differs from both **teleosemantic realism** and **eliminativism**.',
+        questionHi:
+          '**Arnon Levy (2011)** के जैविक जानकारी के **fictionalist विवरण** को समझाइए, और दिखाइए कि यह **teleosemantic realism** और **eliminativism** दोनों से कैसे अलग है।',
         keyTermsToInclude: [
           'Prop-Oriented Make-Believe (Kendall Walton)',
           'Linear Causal Specificity',
@@ -1877,6 +2165,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Information in Biology: A Fictionalist Account"* (`2011`), **Arnon Levy** addresses why molecular biologists rely heavily on informational idioms (`"genetic code," "blueprint," "transcription instructions"`) even though literal philosophical defenses fail. Purely **causal/Shannon information** applies symmetrically to non-genetic causes like temperature or cytoplasm (`the Parity problem`), while **teleosemantic realism** (`Maynard Smith, Shea`) struggles to explain why evolved arbitrary molecular cascades qualify as literal *semantic messages* rather than ordinary selected causal mechanisms.\n\nDrawing on **Kendall Walton’s prop-oriented make-believe**, Levy defends **fictionalism**: informational statements about DNA are **literally false** (`molecules do not intend, read, or represent`), yet **scientifically valuable as cognitive props** that capture real structural properties—specifically DNA’s high **linear causal specificity** (`fine-grained nucleotide changes map systematically to amino-acid sequences`). Unlike **teleosemantic realists**, Levy rejects literal semantic ontology in chemistry; unlike **eliminativists**, he refuses to purge informational metaphors from biology, defending their indispensable heuristic power once philosophers recognize their non-literal, prop-oriented status.',
+        simpleAnswerHi:
+          'पहले बताइए कि जीवविज्ञान में "genetic code" और "instructions" जैसी भाषा के शाब्दिक यथार्थवादी बचाव क्यों अटकते हैं — Shannon जानकारी पर **Parity** लागू होती है और teleosemantics में भी कठिन सीमाएँ आती हैं। फिर **Levy (2011)** का **Waltonian prop-oriented make-believe (fictionalism)** समझाइए: DNA को संदेश या कोड कहना शाब्दिक अर्थ में सच नहीं है (अणु इरादे से संदेश नहीं लिखते), पर DNA की उच्च **linear causal specificity** को पकड़ने के लिए यह एक अमूल्य संज्ञानात्मक औज़ार (prop) है। अंत में तीन-तरफ़ा अंतर साफ कीजिए: **teleosemantic realism** इसे शाब्दिक सत्य मानता है, **eliminativism** इसे पूरी तरह हटाना चाहता है, जबकि Levy का **fictionalism** इसे बिना शाब्दिक भ्रम के वैज्ञानिक उपयोगिता के लिए बचाए रखता है।',
         examinerNote:
           'Check for clear three-way contrast (**Teleosemantic Realism vs. Fictionalism vs. Eliminativism**) plus explicit mention of **Waltonian make-believe** and **causal specificity**.',
         sourceAnchor: 'Levy (2011), pp. 640–657',
@@ -1889,6 +2179,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'How do **Paul Griffiths’s (2002)** **Parity Thesis / Developmental Systems Theory (`DST`)** and **Gilbert, Sapp & Tauber’s (2012)** **symbiotic holobiont** model dismantle **genetic determinism** and **classical biological individuality**?',
+        questionHi:
+          '**Paul Griffiths (2002)** का **Parity Thesis / Developmental Systems Theory (`DST`)** और **Gilbert, Sapp & Tauber (2012)** का **symbiotic holobiont** मॉडल किस तरह **genetic determinism** और **क्लासिकी जैविक व्यक्तित्व (individuality)** को ध्वस्त करते हैं?',
         keyTermsToInclude: [
           'Causal/Shannon Information & Parity Thesis (Griffiths 2002)',
           'Alternative Splicing & Epigenetic Regulation',
@@ -1903,6 +2195,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**Unit 3** moves systematically from questioning DNA’s metaphorical privilege (`Levy 2011`) to dismantling **genetic determinism** (`Griffiths 2002`) and **autonomous organismal individuality** (`Gilbert, Sapp & Tauber 2012`). Together, these accounts replace gene-centered atomism with relational co-development and co-evolution.\n\n**1. Griffiths (2002): Causal Parity and Developmental Systems Theory (`DST`):** Molecular gene-centrism treats DNA as the sovereign master program directing ontogeny via the Central Dogma. **Paul Griffiths** refutes this using two moves. First, under any scientifically coherent **causal/Shannon definition of information** (`covariation relative to fixed channel conditions`), **the Parity Thesis** holds: non-genetic developmental factors (`cytoplasmic gradients, chromatin marks, parental care, ecological cues`) carry the exact same *kind* of informational status as DNA sequences. Parity does not claim every cause exerts numerically equal influence (`answering the causal-specificity objection`), only that genetic privilege cannot rest on mystical "semantic blueprints." Second, eukaryotic molecular biology itself—through **alternative splicing, RNA editing, and epigenetic chromatin remodeling**—proves one DNA sequence underdetermines phenotypic outcomes. **DST** therefore discards the innate/acquired binary and treats the entire **transgenerational developmental matrix** as the true unit of inheritance.\n\n**2. Gilbert, Sapp & Tauber (2012): The Symbiotic Holobiont Critique:** Extending developmental entanglement across species boundaries, **Gilbert, Sapp & Tauber** audit **six traditional criteria of biological individuality** and find all six broken by obligate symbiosis:\n- *Anatomical & Physiological:* Animals are multi-species ecosystems whose digestion, vitamin synthesis, and metabolism rely on resident microbiomes.\n- *Developmental (`Sympoiesis`):* Normal organs require microbial co-construction (`e.g., Vibrio fischeri triggering light-organ morphogenesis in the squid Euprymna scolopes; gut microbes shaping mammalian intestinal capillaries`).\n- *Genetic & Evolutionary:* Organisms carry a composite **hologenome**, and selection acts on co-evolving host-symbiont consortia (`holobionts`), complicating pure host germ-line bottleneck accounts.\n- *Immunological (`Self vs. No-Self`):* Rejecting the traditional military metaphor of immunity purging all "non-self," **Tauber’s ecological immunology** shows the immune system actively negotiates peaceful co-existence with mutualistic microbes.\n\n**Conclusion:** Together, **Griffiths** and **Gilbert, Sapp & Tauber** demonstrate that neither a solitary gene nor a microbe-free individual exists in nature: living forms persist only through **distributed developmental systems (`DST`) and symbiotic co-existence (`sympoiesis`)**.',
+        simpleAnswerHi:
+          'पहले **Griffiths (2002)** को रखिए: वे Shannon/causal जानकारी के आधार पर **Parity Thesis** देते हैं कि गैर-genetic विकास संसाधन (`cytoplasm, chromatin, पर्यावरण`) भी DNA के समान मूलभूत कारण-सूचनात्मक दर्जा रखते हैं (ध्यान रहे, इसका मतलब 50/50 संख्यात्मक असर नहीं है), और **DST** के तहत पूरा पारिस्थितिक-कोशिकीय चक्र वंशानुक्रम की इकाई है। फिर **Gilbert, Sapp & Tauber (2012)** की छह क्लासिकी कसौटियाँ (`anatomical, developmental, physiological, genetic, evolutionary, immunological`) समझाइए और ठोस उदाहरण दीजिए — जैसे स्क्विड *Euprymna scolopes* का light organ (*Vibrio fischeri* के बिना नहीं बनता) और **ecological immunology**। अंत में DNA की causal specificity और germ-line bottleneck की आपत्तियों को जोड़ते हुए दिखाइए कि दोनों विचारक atomism से हटकर सह-विकास (`sympoiesis`) का नया मॉडल देते हैं।',
         examinerNote:
           'Ensure accurate exposition of **Parity Thesis** (`not 50/50 magnitude!`), **DST**, and the **six individuality criteria** plus concrete examples (*Euprymna scolopes* / mammalian gut).',
         sourceAnchor: 'Griffiths (2002), pp. 252–271; Gilbert, Sapp & Tauber (2012), pp. 325–341',
@@ -1915,6 +2209,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **David Sloan Wilson’s (1998)** distinction between **evolutionary** and **psychological** definitions of altruism and selfishness, and show how it refutes cynical sociobiological egoism.',
+        questionHi:
+          '**David Sloan Wilson (1998)** के altruism और selfishness की **evolutionary** तथा **psychological** परिभाषाओं के अंतर को समझाइए, और दिखाइए कि यह निराशावादी sociobiological egoism को कैसे खारिज करता है।',
         keyTermsToInclude: [
           'Evolutionary Altruism (Altruism_E — Fitness Consequences)',
           'Psychological Altruism (Altruism_P — Proximate Motives)',
@@ -1928,6 +2224,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"On the Relationship Between Evolutionary and Psychological Definitions of Altruism and Selfishness"* (`1998`), **David Sloan Wilson** untangles a pervasive confusion in evolutionary psychology. **Evolutionary altruism (`Altruism_E`)** is defined strictly by **relative reproductive fitness consequences**: an act that decreases the actor’s fitness while increasing the recipient’s fitness (`independent of mental states`, applicable even to insects or microbes). **Psychological altruism (`Altruism_P`)**, by contrast, is defined strictly by **proximate motivational states**: acting with the ultimate desire to help another for their own sake (`independent of downstream fitness payoffs`).\n\nWilson proves these two concepts are **logically independent** across a **2×2 matrix**. An evolutionarily altruistic act can spring from selfish motives (`e.g., dying for glory` = `Altruism_E + Selfishness_P`), while genuinely empathetic caring (`Altruism_P`) frequently yields net reproductive advantages through mutualism, reputation, or reciprocal trust (`Selfishness_E + Altruism_P`). Consequently, cynical sociobiologists who argue *"because natural selection favors fitness-enhancing traits, all human kindness reduces to covert selfishness"* commit an **equivocation fallacy** between `_E` and `_P`—in fact, selection frequently builds authentic psychological altruism precisely because genuine empathy sustains cooperation more reliably than calculating egoism.',
+        simpleAnswerHi:
+          'सबसे पहले दोनों परिभाषाओं को साफ अलग कीजिए: **Altruism_E** का संबंध केवल सापेक्ष प्रजनन सफलता (fitness की कीमत उठाकर दूसरे की fitness बढ़ाना) से है, जबकि **Altruism_P** का संबंध दूसरों की भलाई की सच्ची अंदरूनी इच्छा (proximate motive) से है। इसके बाद Wilson के **2×2 मैट्रिक्स** से कम से कम दो मिश्रित खाने दिखाइए — जैसे `Altruism_E + Selfishness_P` (प्रशंसा के लोभ में अपनी fitness खोना) और सबसे महत्वपूर्ण `Selfishness_E + Altruism_P` (सच्ची करुणा से मदद करके सहयोगी साथी और fitness लाभ पाना)। अंत में इस **equivocation fallacy** को उजागर कीजिए कि जो व्यवहार विकास में fitness बढ़ाता है (`Selfishness_E`), उसकी अंदरूनी मंशा स्वार्थी (`Selfishness_P`) होना ज़रूरी नहीं है — यही निराशावादी egoism का खंडन है।',
         examinerNote:
           'Look for crisp definitions of `_E` vs. `_P`, at least two mixed cells of the **2×2 matrix** (especially `Selfishness_E + Altruism_P`), and clear identification of the **equivocation fallacy**.',
         sourceAnchor: 'Wilson (1998), pp. 479–488',
@@ -1940,6 +2238,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Buckholtz & Marois (2012)** and **David Sloan Wilson (1998)** to evaluate how biology explains **human cooperation, social norms, and altruism**—and trace how **DSE 59’s broader critiques (`Units 1–3`: anti-Panglossianism, probabilistic epigenesis, and holobiont/DST anti-determinism)** safeguard ethics against crude **biological reductionism**.',
+        questionHi:
+          '**Buckholtz & Marois (2012)** और **David Sloan Wilson (1998)** का आलोचनात्मक समन्वय करते हुए मूल्यांकन कीजिए कि जीवविज्ञान **मानवीय सहयोग, सामाजिक नियमों और altruism** की व्याख्या कैसे करता है — और दिखाइए कि **DSE 59 की व्यापक आलोचनाएँ (`Units 1–3`: anti-Panglossianism, probabilistic epigenesis, और holobiont/DST anti-determinism)** नैतिकता को कच्चे **biological reductionism** से कैसे बचाती हैं।',
         keyTermsToInclude: [
           'Third-Party / Altruistic Punishment (Buckholtz & Marois 2012)',
           'Amygdala/Insula, TPJ/mPFC & DLPFC Integration',
@@ -1957,6 +2257,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Evolutionary Puzzle of Human Sociality and the Reductionism Threat:** How do genetically unrelated humans sustain vast societies governed by impartial **social norms**, costly **third-party justice**, and authentic **moral altruism**? Popular evolutionary discourse often traps thinkers in a false dichotomy: either human goodness is a supernatural mystery outside biology, or biology unmasks morality as a cynical illusion engineered by "selfish genes." **Unit 4** of **DU DSE 59** dismantles that false dilemma by combining **Buckholtz & Marois’s (2012)** neurocognitive architecture of norm enforcement with **David Sloan Wilson’s (1998)** conceptual separation of evolutionary and psychological altruism—and anchoring both in the anti-reductionist insights built across **Units 1–3**.\n\n**2. Proximate Neural Machinery of Modern Justice (`Buckholtz & Marois 2012`):** Unlike most animals, humans routinely incur personal costs to punish norm violators even when unaffected as **third parties**. Synthesizing behavioral games (`Ultimatum Game`, `Third-Party Punishment`), `fMRI`, and `TMS` studies, **Buckholtz & Marois** map a **two-stage neurocognitive architecture** underlying norm enforcement:\n- **Harm Evaluation and Mentalizing (`Assessment Network`):** The **amygdala and anterior insula** encode affective salience and negative reaction to harm or unfairness, while the **temporoparietal junction (`TPJ`) and medial prefrontal cortex (`mPFC`)** perform Theory-of-Mind mentalizing—evaluating perpetrator **intentionality and culpability** (`distinguishing deliberate malice from blameless accident`).\n- **Executive Decision Integration (`DLPFC`):** Signals of harm severity and mental-state blameworthiness converge in the **dorsolateral prefrontal cortex (`DLPFC`)**, which exerts **cognitive control** to select and calibrate proportionate punishment—often overriding narrow self-interested payoff calculation.\n\nCrucially, Buckholtz & Marois reject naive modularity: humans did not evolve a dedicated "courtroom-justice organ." Instead, cultural evolution **co-opted ancient domain-general circuits** (`valuation, social inference, executive inhibition`), turning primate cognitive hardware into the neural substrate for modern legal justice.\n\n**3. Separating Fitness Accounting from Moral Motivation (`Wilson 1998`):** Even with neural circuits mapped, cynical reductionists argue that if norm enforcement and helping evolved because they raised individual or group survival, human motives must secretly remain egoistic. **David Sloan Wilson (1998)** exposes this as a textbook **equivocation fallacy** between two logically independent concepts:\n- **Evolutionary Altruism (`Altruism_E`)** measures **relative reproductive fitness outcomes** (`cost to actor, benefit to recipient`).\n- **Psychological Altruism (`Altruism_P`)** measures **proximate internal desires** (`valuing another’s welfare as an ultimate end`).\n\nAcross Wilson’s **2×2 matrix**, all four pairings hold logically: blind reflexes can be evolutionarily altruistic (`Altruism_E + Selfishness_P`), while genuine compassion (`Altruism_P`) can yield net fitness rewards via reliable trust and mutualistic cooperation (`Selfishness_E + Altruism_P`). Indeed, natural selection frequently favors authentic empathetic emotions and sincere moral indignation (`proximate Altruism_P`) precisely because heartfelt commitment builds more credible, resilient social alliances than calculating egoism!\n\n**4. Full-Course Synthesis: How Units 1–3 Protect Ethics from Biological Determinism:** Viewing Unit 4 through the lens of **Units 1–3** immunizes evolutionary studies of human behavior against crude genetic reductionism:\n- **Unit 1 (`Gould & Lewontin 1979`, `Amundson 1998`, `Sober 2005`):** Just as Sober proves complex functional organs point to selection while Gould & Lewontin warn against inventing isolated Panglossian "genes for everything," Buckholtz & Marois show human justice relies on **co-opted domain-general circuits** shaped by structural constraints (`Constraint_D`), not rigid genetic determinism.\n- **Unit 2 (`Gould 1998`, `Gottlieb 2007`):** Evolution exhibits no teleological progress (`Gould`), and human moral psychology never unrolls from a **predetermined genetic blueprint**. Under **Gottlieb’s probabilistic epigenesis** (`Genetic ↔ Neural ↔ Behavior ↔ Environment`), which norms activate `TPJ/amygdala/DLPFC` enforcement (`fairness, property, inclusion`) is co-constructed through bidirectional cultural and social learning.\n- **Unit 3 (`Levy 2011`, `Griffiths 2002`, `Gilbert, Sapp & Tauber 2012`):** Treating DNA as a literal master command is a heuristic **fiction** (`Levy`), developmental resources enjoy **causal parity** (`Griffiths`), and humans themselves are **symbiotic holobionts** (`Gilbert, Sapp & Tauber`) whose physiology, immunity, and development depend constitutively on ecological **co-existence** rather than isolated atomistic competition.\n\n**5. Conclusion:** Biology illuminates **how** humans possess the cognitive capacity for impartial justice (`Buckholtz & Marois`) and **why** genuine moral motivation (`Altruism_P`) can flourish evolutionarily (`Wilson`), while leaving **normative justification (`what ought to be just`)** squarely open to philosophical critique, cultural reform, and pluralistic moral reasoning.',
+        simpleAnswerHi:
+          'इस 20-अंक के समापन निबंध की शुरुआत मानव समाज के बड़े पैमाने के सहयोग और कच्चे biological reductionism के खतरे से कीजिए। पहले भाग में **Buckholtz & Marois (2012)** का **third-party punishment** और दो-नेटवर्क मॉडल (`amygdala/insula` + `TPJ/mPFC` से **DLPFC** तक) समझाइए, और दिखाइए कि यह अलग "न्याय-अंग" नहीं बल्कि पुराने domain-general नेटवर्कों का **co-optation** है। दूसरे भाग में **Wilson (1998)** का `_E` बनाम `_P` अंतर और 2×2 मैट्रिक्स रखकर सच्चे **psychological altruism** को बचाइए। तीसरे भाग में पूरे कोर्स की सभी चारों इकाइयों को जोड़िए: neural co-optation Unit 1 के **spandrels / anti-Panglossianism** से जुड़ता है, सामाजिक नियमों का विकास Unit 2 के **probabilistic epigenesis** से, और गैर-नियतिवादी नैतिक विकास Unit 3 के **fictionalism, DST और holobiont** से। निष्कर्ष में स्पष्ट कीजिए कि गैर-reductionist जीव-दर्शन हमारी नैतिक जिम्मेदारी को खत्म करने के बजाय उसे और गहराई से समझने में मदद करता है।',
         examinerNote:
           'Top-band 20-mark essays integrate **all four units** explicitly (`co-optation/anti-Panglossianism`, `probabilistic epigenesis`, `fictionalism/DST/holobiont`, `DLPFC-TPJ justice + _E/_P altruism`) and directly address ethical/social anti-reductionism (`Learning Outcome 5`).',
         sourceAnchor: 'Full DSE 59 Capstone: Gould & Lewontin (1979), Amundson (1998), Sober (2005), Gould (1998), Gottlieb (2007), Levy (2011), Griffiths (2002), Gilbert, Sapp & Tauber (2012), Buckholtz & Marois (2012), Wilson (1998)',

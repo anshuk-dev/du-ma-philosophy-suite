@@ -184,6 +184,8 @@ const suite: CourseStudySuite = {
             'Frege (1892): If proper names had only denotation and no connotation/sense, then “Hesperus = Phosphorus” and “Hesperus = Hesperus” would express the exact same content, making astronomical identity discoveries inexplicable.',
           counterReply:
             'Millians (and later Kripkean direct-reference theorists) reply that the difference between “Hesperus = Phosphorus” and “Hesperus = Hesperus” lies in epistemic/metalinguistic awareness of distinct naming traditions or mental guises, not in descriptive attributes built into the semantic content of the names themselves.',
+          simpleSummaryHi:
+            'J. S. Mill का तर्क है कि कोई शब्द connotative तभी होता है जब वह वस्तु को दिखाने (denote) के साथ उसके गुण भी बताए ताकि गुण खत्म होने पर शब्द लागू न रहे। ’Dartmouth’ शहर का नाम भले ही Dart नदी के मुहाने पर होने के कारण पड़ा हो, लेकिन अगर नदी रास्ता बदल ले तब भी उस शहर का नाम ’Dartmouth’ ही रहेगा—इसलिए proper names में सिर्फ denotation होता है, connotation नहीं। Frege (1892) टोकते हैं कि अगर नामों में सिर्फ denotation होता तो ’Hesperus = Phosphorus’ और ’Hesperus = Hesperus’ में कोई फर्क न रहता; Millians और Kripkean theorists जवाब देते हैं कि यह फर्क semantic meaning का नहीं बल्कि cognitive या pragmatic समझ का है।',
         },
         {
           id: 'u1_ar2',
@@ -203,6 +205,8 @@ const suite: CourseStudySuite = {
             'Pardey & Wehmeier (2025) / Neo-Millians: Frege’s P3 dismisses sign-based or reflective accounts too quickly; recognizing that two distinct tokens/names co-refer is not “arbitrary,” and cognitive value may arise from how a subject coordinates representational vehicles rather than from objective Fregean senses.',
           counterReply:
             'Fregeans maintain that coordinating representations still requires grasping how each representation fixes its object—its mode of presentation—lest “cognitive value” collapse back into private psychological associations (Vorstellungen).',
+          simpleSummaryHi:
+            'Frege पूछते हैं कि ’a = a’ तो a priori और मामूली (trivial) लगता है, जबकि ’a = b’ (जैसे Hesperus = Phosphorus) कई बार बड़ा नया ज्ञान (cognitive value / Erkenntniswert) देता है। अगर identity केवल वस्तु और खुद के बीच का रिश्ता होती तो दोनों वाक्यों में कोई फर्क न होता, और अगर यह केवल मनमाने चिह्नों (signs) का रिश्ता होती तो ’a = b’ दुनिया के बारे में नहीं बल्कि सिर्फ भाषा के बारे में बताता। इसलिए चिह्न और Bedeutung (वस्तु) के अलावा एक तीसरा objective हिस्सा Sinn (sense / mode of presentation) मानना जरूरी है। Pardey & Wehmeier (2025) टोकते हैं कि Frege sign-coordination को बहुत जल्दी खारिज कर देते हैं, पर Fregeans कहते हैं कि दो निशानों को जोड़ने के लिए भी उनके object तक पहुँचने के तरीके (Sinn) को समझना जरूरी है।',
         },
       ],
       technicalLexicon: [
@@ -212,6 +216,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'denotare (to mark out) vs. connotare (to mark along with)',
           technicalMeaning:
             'Denotation is the object or class of objects to which a name applies; connotation is the attribute (or set of attributes) implied by the name that determines its application. Proper names denote without connoting.',
+          simpleMeaningHi:
+            'Denotation vs. Connotation Mill का फर्क है: denotation वह वस्तु या वर्ग है जिस पर नाम लागू होता है, और connotation वे गुण हैं जो उस नाम के अर्थ में छिपे होते हैं; proper names सिर्फ denote करते हैं, connote नहीं।',
           contrastTerm: 'Sinn vs. Bedeutung (Frege)',
           sourceAnchor: 'Mill (1872), Book I, Ch. II',
         },
@@ -222,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sense; “mode of presentation” (way of being given)',
           technicalMeaning:
             'The objective, public cognitive route or mode of presentation by which a sign picks out its Bedeutung. The Sinn of a declarative sentence is an objective Thought (Gedanke).',
+          simpleMeaningHi:
+            'Sinn (Sense) Frege के अनुसार वह objective, सार्वजनिक ’mode of presentation’ (देखने का तरीका) है जिसके जरिए कोई चिह्न अपनी वस्तु (Bedeutung) तक पहुँचता है; पूरे वाक्य का Sinn एक objective Thought (Gedanke) होता है (निजी Vorstellung से अलग)।',
           contrastTerm: 'Bedeutung (Reference) & Vorstellung (Subjective Idea)',
           sourceAnchor: 'Frege (1892/1970), pp. 56–62',
         },
@@ -232,6 +240,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Meaning, reference, or nominatum',
           technicalMeaning:
             'The extralinguistic entity designated by a singular term (an object) or by a complete declarative sentence (its truth-value: the True or the False). In indirect speech (ungerade Rede), a term’s Bedeutung shifts to its customary Sinn.',
+          simpleMeaningHi:
+            'Bedeutung (Reference) किसी नाम की बाहरी दुनिया की वस्तु है, और पूरे declarative वाक्य के लिए उसका truth-value (the True या the False); indirect speech (ungerade Rede) में शब्द का Bedeutung बदलकर उसका सामान्य Sinn बन जाता है।',
           contrastTerm: 'Sinn (Sense)',
           sourceAnchor: 'Frege (1892/1970), pp. 57–65',
         },
@@ -242,6 +252,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Epistemic or knowledge-yielding value',
           technicalMeaning:
             'The capacity of a statement to extend a thinker’s knowledge or provide substantive information, explaining why “a = b” can be rationally informative while “a = a” is trivial.',
+          simpleMeaningHi:
+            'Erkenntniswert (Cognitive Value) किसी कथन की वह ताकत है जिससे सुनने वाले का ज्ञान बढ़ता है—यही बताता है कि ’a = b’ नई जानकारी क्यों देता है जबकि ’a = a’ मामूली (trivial) लगता है।',
           contrastTerm: 'Analytic / Trivial Identity',
           sourceAnchor: 'Frege (1892/1970); Pardey & Wehmeier (2025), Ch. 6',
         },
@@ -375,6 +387,8 @@ const suite: CourseStudySuite = {
             'Strawson (1950): Russell’s quantificational analysis conflates asserting existence with presupposing existence; ordinary utterances of “The King of France is wise” do not assert `∃x Kx` and are neither true nor false when France has no king.',
           counterReply:
             'Russell (1957): “The King of France is wise” is genuinely false—not neither true nor false—and Strawson’s presupposition theory breaks down on negative existentials (“The round square does not exist”) while confusing definite descriptions with egocentric particulars.',
+          simpleSummaryHi:
+            'Bertrand Russell दिखाते हैं कि definite descriptions (’the F’) को सीधे proper name मानने पर तीन पहेलियाँ फँसती हैं—belief contexts में substitution (George IV और Scott), Excluded Middle (’फ्रांस का वर्तमान राजा गंजा नहीं है’), और negative existentials (’सोने का पहाड़ मौजूद नहीं है’)। Russell ’the F is G’ को incomplete symbol मानकर संदर्भ के अनुसार ∃x (Fx ∧ ∀y(Fy → y = x) ∧ Gx) में बदल देते हैं, जिससे Meinong की गैर-मौजूद वस्तुओं से छुटकारा मिलता है और primary बनाम secondary scope से तीनों पहेलियाँ हल हो जाती हैं। Strawson (1950) टोकते हैं कि Russell अस्तित्व को assert करने और presuppose करने को मिला देते हैं, पर Russell (1957) जवाब देते हैं कि खाली descriptions सीधे झूठे होते हैं और Strawson का नियम negative existentials पर अटक जाता है।',
         },
         {
           id: 'u2_ar2',
@@ -394,6 +408,8 @@ const suite: CourseStudySuite = {
             'Russell (1957) & Donnellan (1966): First, ordinary speakers often call empty descriptions outright false (Russell); second, Strawson himself wrongly assumes referring fails whenever nothing fits the description, overlooking successful referential uses of false descriptions (Donnellan).',
           counterReply:
             'Strawson (1959/2025, Individuals Ch. 6) refines presupposition structurally: introducing a particular into a proposition presupposes an identifying empirical fact, explaining why subject-terms differ categorically from predicate-terms even when conversational repairs occur.',
+          simpleSummaryHi:
+            'P. F. Strawson (1950) कहते हैं कि meaning वाक्य-प्रकार (sentence type) का गुण है, जबकि किसी वस्तु की तरफ इशारा करना (referring) और सच या झूठ होना वाक्य के एक खास अवसर पर उपयोग (use) का गुण है। 1950 में ’फ्रांस का राजा बुद्धिमान है’ बोलना अर्थहीन नहीं है, लेकिन चूँकि कोई राजा मौजूद नहीं है, इसलिए वक्ता की existential presupposition फेल हो जाती है और बयान झूठा होने के बजाय ’न सच, न झूठ’ (truth-value gap) रह जाता है। Russell (1957) और Donnellan (1966) इस पर सवाल उठाते हैं, जिसके बाद Strawson (Individuals Ch. 6) इसे और गहरा करते हैं कि किसी particular को logical subject बनाना ही पहचान के empirical तथ्य को presuppose करता है।',
         },
       ],
       technicalLexicon: [
@@ -403,6 +419,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A symbol lacking independent meaning outside sentential context',
           technicalMeaning:
             'An expression (such as “the author of Waverley”) that has no meaning in isolation and vanishes upon contextual logical translation into quantifiers, variables, predicates, and identity.',
+          simpleMeaningHi:
+            'Incomplete Symbol Russell का शब्द है उन phrases (जैसे ’the author of Waverley’) के लिए जिनका अकेले कोई अर्थ नहीं होता और जो पूरे वाक्य को quantifiers, variables और identity में बदलने पर गायब हो जाते हैं।',
           contrastTerm: 'Logically Proper Name (directly referring sign)',
           sourceAnchor: 'Russell (1905), Mind 14(56)',
         },
@@ -412,6 +430,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Wide scope vs. narrow scope placement of a definite description',
           technicalMeaning:
             'A description has primary occurrence when its existential quantifier takes wide scope outside an operator (negation or attitude verb); it has secondary occurrence when it falls inside the scope of that operator.',
+          simpleMeaningHi:
+            'Primary vs. Secondary Occurrence Russell का scope अंतर है: primary occurrence में description का quantifier negation या belief verb के बाहर (wide scope) रहता है, जबकि secondary occurrence में वह उस operator के अंदर (narrow scope) चला जाता है।',
           contrastTerm: 'De re vs. De dicto scope ambiguity',
           sourceAnchor: 'Russell (1905), pp. 489–491',
         },
@@ -421,6 +441,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Type-level linguistic tool vs. occasion-specific communicative act',
           technicalMeaning:
             'A sentence is a repeatable linguistic type possessing meaning (rules for use), whereas a use of a sentence on a specific occasion is what refers to an object and bears a truth-value.',
+          simpleMeaningHi:
+            'Sentence vs. Use of a Sentence Strawson (1950) का मुख्य फर्क है: sentence एक दोहराया जाने वाला भाषाई ढाँचा (type) है जिसका अर्थ होता है, जबकि किसी खास मौके पर उसका उपयोग (use) ही किसी वस्तु को refer करता है और सच या झूठ होता है।',
           contrastTerm: 'Utterance (dated physical token of speech/writing)',
           sourceAnchor: 'Strawson (1950), Mind 59(235), pp. 325–329',
         },
@@ -430,6 +452,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A precondition assumed in advance of truth-evaluable assertion',
           technicalMeaning:
             'A condition P presupposed by statement S such that P must be true for S (or its negation) to be either true or false; when P fails, S suffers a truth-value gap rather than being false.',
+          simpleMeaningHi:
+            'Presupposition (Truth-Value Gap) वह पूर्व-शर्त P है जिसका सच होना किसी बयान S (या उसके negation) के सच या झूठ होने के लिए जरूरी है; P के फेल होने पर Strawson के हिसाब से S झूठा नहीं बल्कि truth-value gap में जाता है।',
           contrastTerm: 'Logical Entailment (Russellian assertion of existence)',
           sourceAnchor: 'Strawson (1950), pp. 330–334',
         },
@@ -553,6 +577,8 @@ const suite: CourseStudySuite = {
             'Kripke (1977): Donnellan’s cases prove only that *speaker’s reference* (a pragmatic phenomenon) can diverge from *semantic reference* (the literal Russellian truth-conditions of the sentence), leaving Russell’s semantic theory intact.',
           counterReply:
             'Donnellan (1966/1982) maintains that in natural language, the referential function is not a mere conversational misuse of an attributive rule; the grammar of “the F” systematically supports two distinct speech-act functions—attributive and referential—neither of which reduces cleanly to the other.',
+          simpleSummaryHi:
+            'Keith Donnellan (1966) दिखाते हैं कि Russell (1905) और Strawson (1950) दोनों एक ही गलत मान्यता रखते हैं कि अगर कोई भी व्यक्ति description ’the F’ पर खरा न उतरे, तो वक्ता उस description से किसी की तरफ सही इशारा करके सच बात नहीं कह सकता। पार्टी वाले referential उदाहरण (’मार्टिनी पी रहा आदमी दार्शनिक है’, जबकि उसके गिलास में पानी है) में सुनने वाला ठीक उसी आदमी को पहचान लेता है और वक्ता उसके बारे में सच्ची बात कह देता है। Kripke (1977) टोकते हैं कि यह सिर्फ pragmatic speaker’s reference है और literal semantic reference Russell वाली ही रहती है, पर Donnellan जवाब देते हैं कि आम भाषा में referential उपयोग कोई गलती नहीं बल्कि व्याकरण और संवाद की बुनियादी भूमिका है।',
         },
         {
           id: 'u3_ar2',
@@ -572,6 +598,8 @@ const suite: CourseStudySuite = {
             'Quinean formalists argue that once proper names and descriptions are eliminated via Russellian quantification (`∃x (Sx ∧ Wx)`), all empirical existence claims shift into the existential quantifier and bound variables, erasing the logical subject–predicate asymmetry.',
           counterReply:
             'Strawson replies that even in quantified logic, understanding how variables range over concrete particulars still presupposes our ability to identify and re-identify particulars in space-time—a capacity grounded in presupposed empirical facts.',
+          simpleSummaryHi:
+            'Individuals (Chapter 6) में Strawson समझाते हैं कि किसी particular (जैसे Socrates) की पहचान केवल सामान्य गुणों से नहीं हो सकती, बल्कि समय-स्थान में उसके अस्तित्व का एक empirical तथ्य पहले से मानकर चलना (presuppose करना) पड़ता है। इसके उलट किसी universal (जैसे ’बुद्धिमान’) को predicate के रूप में लाने के लिए यह पहले से मानना जरूरी नहीं कि दुनिया में कोई बुद्धिमान है या नहीं। यही फर्क बताता है कि particulars ही मुख्य logical subjects क्यों बनते हैं। Quinean formalists कहते हैं कि Russell की quantification (∃x (Sx ∧ Wx)) सभी नामों को हटाकर इस फर्क को मिटा देती है, पर Strawson जवाब देते हैं कि variables किस पर लागू हो रहे हैं, यह समझने के लिए भी ठोस particulars की पहचान पहले से चाहिए।',
         },
       ],
       technicalLexicon: [
@@ -581,6 +609,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Using a description to pick out whoever/whatever has the attribute',
           technicalMeaning:
             'Using a definite description “the F” essentially to state something about whatever unique individual satisfies F; if nothing satisfies F, no reference is secured.',
+          simpleMeaningHi:
+            'Attributive Use Donnellan के अनुसार ’the F’ का वह इस्तेमाल है जहाँ description अनिवार्य रूप से उस गुण वाले व्यक्ति (’चाहे वह कोई भी हो’) की बात करता है; अगर कोई F नहीं है तो reference नहीं बनता।',
           contrastTerm: 'Referential Use',
           sourceAnchor: 'Donnellan (1966), pp. 285–292',
         },
@@ -590,6 +620,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Using a description purely as an instrumental pointer to an intended individual',
           technicalMeaning:
             'Using a definite description “the F” as a communicative tool to draw the hearer’s attention to a particular entity the speaker intends to talk about; reference can succeed even if F is false of that entity.',
+          simpleMeaningHi:
+            'Referential Use में वक्ता ’the F’ को सिर्फ सुनने वाले का ध्यान किसी खास आदमी की तरफ दिलाने के औज़ार की तरह इस्तेमाल करता है; इसमें वह गुण उस आदमी पर गलत होने पर भी reference सफल हो सकता है।',
           contrastTerm: 'Attributive Use; Semantic Reference (Kripke 1977)',
           sourceAnchor: 'Donnellan (1966), pp. 285–297',
         },
@@ -599,6 +631,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The complete identifying anchor vs. the incomplete characterizing link',
           technicalMeaning:
             'In Individuals Ch. 6, the fundamental asymmetry uniting the grammatical criterion (non-assertive completeness vs. propositional linkage) and the category criterion (particulars vs. universals).',
+          simpleMeaningHi:
+            'Logical Subject vs. Predicate Individuals Ch. 6 में Strawson का बुनियादी फर्क है जो grammatical criterion (पूर्ण/non-assertive subject बनाम अधूरा/assertive predicate) और category criterion (particulars बनाम universals) को एक साथ जोड़ता है।',
           contrastTerm: 'Universal Nominalization (secondary logical subject)',
           sourceAnchor: 'Strawson (1959/2025), Individuals Ch. 6',
         },
@@ -608,6 +642,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'An empirical existential truth taken as already established in introducing a subject',
           technicalMeaning:
             'The presupposed fact of an object’s existence and spatio-temporal identification required to introduce a particular as a logical subject—unlike predicates, whose introduction presupposes no empirical fact.',
+          simpleMeaningHi:
+            'Identifying Empirical Fact (Presupposition) वह पहले से माना गया अनुभवजन्य तथ्य है कि कोई particular दुनिया में मौजूद और पहचाना हुआ है—जो उसे logical subject बनाने के लिए जरूरी है, जबकि predicate लाने के लिए ऐसी शर्त नहीं होती।',
           contrastTerm: 'Fact-Neutral Predicate Introduction',
           sourceAnchor: 'Strawson (1959/2025), Individuals Ch. 6',
         },
@@ -765,6 +801,8 @@ const suite: CourseStudySuite = {
             'Evans (1973): A pure baptism-plus-causal-chain theory wrongly predicts “Madagascar” still refers to the African mainland; reference depends on the *dominant causal source* of the speaker’s current information, not merely an ancient baptism.',
           counterReply:
             'Kripke acknowledges social reference-shifts (in *Naming and Necessity* addenda and 1977) as special cases where a speaker intends to preserve the local community’s reference rather than an archaic origin, while insisting that descriptions still do not constitute the semantic meaning of the name.',
+          simpleSummaryHi:
+            'Saul Kripke descriptivism (कि proper name किसी description या उसके cluster के बराबर है) को तीन स्तरों पर तोड़ते हैं: modal तर्क (अगर ’Aristotle’ का अर्थ ’अलेक्जेंडर का शिक्षक’ होता तो यह जरूरी सच होता, जबकि वह शिक्षक न भी हो सकता था), epistemic/semantic तर्क (जैसे Feynman के बारे में अधूरी जानकारी या Gödel/Schmidt उदाहरण में गलत description के बावजूद सही व्यक्ति को refer करना), और rigidity (proper names हर possible world में उसी व्यक्ति को चुनते हैं, जबकि descriptions बदल जाते हैं)। इसलिए नाम rigid designators हैं जिनका रिश्ता initial baptism और causal chain से चलता है। Gareth Evans (1973) ’Madagascar’ उदाहरण से टोकते हैं कि reference बदलकर dominant causal source पर जा सकता है, जिसे Kripke सामाजिक reference-shift के खास मामलों में मान लेते हैं।',
         },
         {
           id: 'u4_ar2',
@@ -784,6 +822,8 @@ const suite: CourseStudySuite = {
             'Fregean defenders (and neo-Fregeans like Evans 1982) reply that “I” simply expresses a special, genuinely perspectival *de se* Fregean sense, saving the classical proposition model once senses are broadened beyond purely descriptive modes of presentation.',
           counterReply:
             'Perry (1979) argues that invoking private or limited-accessibility senses either makes belief-contents unsharable (violating Frege’s own publicity requirement for Thoughts) or secretly re-labels the very context-sensitive *belief state* Perry distinguishes from objective propositions.',
+          simpleSummaryHi:
+            'John Perry (1979) का messy-shopper तर्क दिखाता है कि अगर वे सुपरमार्केट में फटे हुए चीनी के थैले वाली ट्रॉली धकेल रहे हों, तो वे अपने बारे में सभी तीसरे व्यक्ति (third-person) वाले objective तथ्य मान सकते हैं (’फटे थैले वाला आदमी गंदगी कर रहा है’) और फिर भी रुकेंगे नहीं। वे तभी रुककर थैला सीधा करते हैं जब वे indexical विश्वास अपनाते हैं—’मैं (I) गंदगी कर रहा हूँ’—और ’I’ की जगह कोई भी नाम या description रखने से action का स्पष्टीकरण टूट जाता है। इसलिए indexicals अनिवार्य (essential) हैं और हमें timeless proposition तथा indexical belief state में फर्क करना पड़ता है। Neo-Fregeans (जैसे Evans) के ’de se Fregean sense’ वाले जवाब पर Perry कहते हैं कि निजी senses Frege की सार्वजनिकता (publicity) की शर्त तोड़ते हैं।',
         },
       ],
       technicalLexicon: [
@@ -793,6 +833,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'An expression that rigidly holds onto the same referent across possibilities',
           technicalMeaning:
             'A designator that picks out the exact same object in every possible world in which that object exists (and never designates anything else in worlds where it does not exist). Contrast with accidental/non-rigid designators like “the inventor of bifocals.”',
+          simpleMeaningHi:
+            'Rigid Designator Kripke की वह अभिव्यक्ति (जैसे proper name) है जो हर उस possible world में बिल्कुल उसी एक वस्तु को चुनती है जहाँ वह वस्तु मौजूद है (non-rigid या accidental descriptions के उलट)।',
           contrastTerm: 'Non-Rigid (Accidental) Designator',
           sourceAnchor: 'Kripke (1980), Lecture I, pp. 48–49',
         },
@@ -802,6 +844,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The primary origin of the empirical dossier associated with a name',
           technicalMeaning:
             'Evans’s correction to Kripke: a use of a name N refers to object x iff x is the dominant causal source of the body of beliefs/information the speaker (or community) associates with N—explaining reference shifts like “Madagascar.”',
+          simpleMeaningHi:
+            'Dominant Causal Source Gareth Evans (1973) का Kripke में सुधार है कि नाम N उसी वस्तु x को refer करता है जो उस नाम से जुड़ी जानकारी/विश्वासों के संग्रह का प्रमुख causal स्रोत है—यही ’Madagascar’ जैसे reference-shift को समझाता है।',
           contrastTerm: 'Pure Baptismal Causal Chain (Kripke)',
           sourceAnchor: 'Evans (1973), pp. 197–203',
         },
@@ -811,6 +855,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sociolinguistic reliance on experts to determine a term’s true extension',
           technicalMeaning:
             'Putnam’s thesis that a linguistic community as a whole possesses criteria (held by experts like chemists or botanists) to verify extensions of natural-kind terms (“gold,” “water,” “elm”), allowing lay speakers to refer successfully without knowing microstructure.',
+          simpleMeaningHi:
+            'Division of Linguistic Labor Putnam की वह थ्योरी है कि पूरे भाषाई समाज में विशेषज्ञों (जैसे केमिस्ट या बॉटनिस्ट) के पास ’सोना’ या ’पानी’ की असली पहचान की कसौटी होती है, जिसके सहारे आम लोग बिना रासायनिक सूत्र जाने भी सही संदर्भ में बात कर लेते हैं।',
           contrastTerm: 'Methodological Solipsism / Internalist Semantics',
           sourceAnchor: 'Putnam (1973), pp. 704–707',
         },
@@ -820,6 +866,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Irreducible context-anchored expression & context-to-content linguistic rule',
           technicalMeaning:
             'Perry’s term for indexicals (“I,” “here,” “now”) whose perspectival belief-state role cannot be replaced by names or descriptions without losing action-explanation; Stevens (2026) analyzes whether proper names likewise carry descriptive Kaplanian *characters* (rules fixing reference in context) paired with rigid contents.',
+          simpleMeaningHi:
+            'Essential Indexical & Descriptive Character में Perry दिखाते हैं कि ’I’, ’here’, ’now’ के बिना action-explanation नहीं चलता, और Stevens (2026) जाँचते हैं कि क्या proper names में संदर्भ-आधारित descriptive characters के साथ rigid content जोड़ा जा सकता है।',
           contrastTerm: 'Eternal / Non-Indexical Proposition',
           sourceAnchor: 'Perry (1979), Noûs 13(1); Stevens (2026), Synthese 207',
         },
@@ -836,17 +884,26 @@ const suite: CourseStudySuite = {
         topic: 'Mill on Denotation and Connotation',
         sourceAnchor: 'Mill (1872), Book I, Ch. II',
         stem: 'According to J. S. Mill in A System of Logic (Book I, Ch. II), why does the proper name “Dartmouth” remain non-connotative even though the town was originally named for lying at the mouth of the river Dart?',
+        stemHi: 'A System of Logic (Book I, Ch. II) में J. S. Mill के अनुसार, proper name “Dartmouth” तब भी non-connotative क्यों बना रहता है, जबकि उस शहर का नाम मूल रूप से Dart नदी के मुहाने पर होने के कारण रखा गया था?',
         options: [
           'Because if the river Dart altered its course or dried up, “Dartmouth” would still apply truthfully to the town, showing that the attribute is no part of the name’s signification.',
           'Because every proper name expresses an objective Fregean sense (Sinn) that floats free of geographical facts.',
           'Because “Dartmouth” is an abstract singular term that denotes an attribute rather than a concrete physical town.',
           'Because Mill holds that all singular terms—including definite descriptions like “the town at the mouth of the Dart”—lack connotation.',
         ],
+        optionsHi: [
+          'क्योंकि अगर Dart नदी अपना रास्ता बदल ले या सूख जाए, तब भी “Dartmouth” उस शहर पर सही लागू होगा, जिससे साबित होता है कि वह गुण नाम के अर्थ (signification) का हिस्सा नहीं है।',
+          'क्योंकि हर proper name एक objective Fregean sense (Sinn) व्यक्त करता है जो भौगोलिक तथ्यों से आजाद रहता है।',
+          'क्योंकि “Dartmouth” एक abstract singular term है जो किसी ठोस शहर के बजाय एक गुण को denote करता है।',
+          'क्योंकि Mill मानते हैं कि सभी singular terms—जिनमें “the town at the mouth of the Dart” जैसे definite descriptions शामिल हैं—में connotation नहीं होता।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Mill distinguishes the historical reason for giving a name from its semantic signification: if the river choked up or changed course, “Dartmouth” would remain the proper name of the town, proving proper names denote without connoting attributes.',
         teachingTakeaway:
           'Mill’s Dartmouth test separates etymological origin from semantic connotation: proper names are concrete singular non-connotative marks.',
+        explanationHi:
+          'Mill नाम रखने के ऐतिहासिक कारण और शब्द के असली semantic अर्थ में साफ फर्क करते हैं: नदी सूख जाने या रास्ता बदल लेने पर भी शहर ’Dartmouth’ ही कहलाएगा। यह दिखाता है कि proper names केवल वस्तु को चिह्नित (denote) करते हैं, किसी गुण को connote नहीं करते।',
         distractorAnalysis: {
           1: {
             trapName: 'Anachronistic Fregean Projection',
@@ -876,17 +933,26 @@ const suite: CourseStudySuite = {
         topic: 'Frege’s Telescope Analogy (Sinn, Bedeutung, Vorstellung)',
         sourceAnchor: 'Frege (1892/1970), On Sense and Reference, p. 60',
         stem: 'In Frege’s telescope analogy illustrating how someone observes the Moon, what corresponds to the Sense (Sinn) of a linguistic sign?',
+        stemHi: 'चाँद को दूरबीन (telescope) से देखने की Frege की प्रसिद्ध मिसाल में, किसी भाषाई चिह्न के Sense (Sinn) के बराबर क्या होता है?',
         options: [
           'The Moon itself, standing outside the telescope in physical space.',
           'The real optical image projected by the object-glass inside the telescope, which is objective and accessible to multiple observers.',
           'Each individual observer’s private retinal image and subjective mental impression.',
           'The physical brass tube of the telescope, corresponding to the material ink-mark of the sign.',
         ],
+        optionsHi: [
+          'स्वयं चाँद, जो भौतिक आकाश में दूरबीन के बाहर स्थित है।',
+          'दूरबीन के object-glass के भीतर बनने वाली वास्तविक प्रकाशीय छवि (real optical image), जो objective है और कई दर्शक उसे साझा रूप से देख सकते हैं।',
+          'हर अलग दर्शक की आँख के रेटिना पर बनने वाली निजी छवि और उसका व्यक्तिगत मानसिक अनुभव।',
+          'दूरबीन की पीतल की नली, जो चिह्न के भौतिक स्याही के निशान के बराबर है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Frege compares the Moon itself to the Bedeutung (reference), the real image inside the telescope’s object-glass—one-sided yet objective and shareable by different viewers—to the Sinn (sense), and each observer’s private retinal image to the subjective Vorstellung (idea).',
         teachingTakeaway:
           'Fregean Sinn is objective and sharable (like the telescope’s real optical image), sitting squarely between private psychology (Vorstellung) and the worldly object (Bedeutung).',
+        explanationHi:
+          'Frege की दूरबीन उपमा में चाँद स्वयं Bedeutung (reference) है, हर दर्शक के रेटिना की निजी छवि उसका व्यक्तिगत Vorstellung (idea) है, और दूरबीन के लेंस के भीतर की वास्तविक छवि—जो एकतरफा होते हुए भी objective और सबके लिए साझा है—Sinn (sense) के बराबर है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sinn/Bedeutung Collapse',
@@ -916,17 +982,26 @@ const suite: CourseStudySuite = {
         topic: 'Indirect Reference (Ungerade Bedeutung) in Belief Reports',
         sourceAnchor: 'Frege (1892/1970), pp. 65–68',
         stem: 'Consider the truth of “Anil believes that Hesperus is a planet” alongside “Hesperus = Phosphorus,” while “Anil believes that Phosphorus is a planet” is false. Under Frege’s compositional semantics for indirect speech (ungerade Rede), why does substituting “Phosphorus” for “Hesperus” fail to preserve the truth-value of the whole belief report?',
+        stemHi: 'मान लीजिए “अनिल मानता है कि Hesperus एक ग्रह है” और “Hesperus = Phosphorus” दोनों सच हैं, जबकि “अनिल मानता है कि Phosphorus एक ग्रह है” झूठ है। Indirect speech (ungerade Rede) के लिए Frege की compositional semantics के अनुसार, “Hesperus” की जगह “Phosphorus” रखने पर पूरे belief वाक्य का truth-value क्यों नहीं बचता?',
         options: [
           'Because “Hesperus” and “Phosphorus” lack any Bedeutung inside belief clauses and become meaningless marks.',
           'Because declarative sentences always have truth-values as their Bedeutung even inside “believes that…” clauses, so “Anil believes that…” cannot compose truth-functionally.',
           'Because inside an indirect context, a term’s customary Sinn becomes its indirect Bedeutung; since “Hesperus” and “Phosphorus” differ in customary Sinn, they have different indirect referents there.',
           'Because Frege treats “the evening star” as an incomplete symbol that disappears under existential quantification.',
         ],
+        optionsHi: [
+          'क्योंकि belief वाक्यों के भीतर “Hesperus” और “Phosphorus” का कोई Bedeutung नहीं बचता और वे अर्थहीन निशान बन जाते हैं।',
+          'क्योंकि declarative वाक्यों का Bedeutung हमेशा “believes that…” के भीतर भी truth-value ही रहता है, इसलिए वाक्य जुड़ नहीं पाता।',
+          'क्योंकि indirect संदर्भ में किसी शब्द का सामान्य Sinn ही उसका indirect Bedeutung बन जाता है; और चूँकि “Hesperus” व “Phosphorus” का सामान्य Sinn अलग है, इसलिए वहाँ उनके indirect referents अलग हो जाते हैं।',
+          'क्योंकि Frege “the evening star” को एक incomplete symbol मानते हैं जो existential quantification में गायब हो जाता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Frege rescues compositionality (substitutivity of co-referentials preserves sentence Bedeutung) by arguing that in indirect speech (ungerade Rede) words shift their reference: their customary Sinn becomes their indirect Bedeutung, and the embedded clause refers to a Thought (Gedanke) rather than a truth-value.',
         teachingTakeaway:
           'In Fregean semantics, oblique contexts trigger reference-shift: indirect Bedeutung = customary Sinn.',
+        explanationHi:
+          'Frege compositionality बचाने के लिए दिखाते हैं कि indirect speech (ungerade Rede) में शब्दों का reference खिसक जाता है: उनका सामान्य Sinn ही उनका indirect Bedeutung बन जाता है। चूँकि ’Hesperus’ और ’Phosphorus’ के सामान्य Sinn अलग हैं, इसलिए belief clause में वे एक ही चीज़ को refer नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: 'Vacuity Misreading',
@@ -956,17 +1031,26 @@ const suite: CourseStudySuite = {
         topic: 'Mill’s Taxonomy of Singular Terms',
         sourceAnchor: 'Mill (1872), Book I, Ch. II',
         stem: 'Evaluate the following Assertion [A] and Reason [R]:\n[A] According to J. S. Mill (1872), all singular terms—including definite descriptions such as “the king who succeeded Louis XV”—are non-connotative.\n[R] In Mill’s System of Logic, a connotative term denotes a subject and implies an attribute, whereas a genuine proper name denotes an individual without implying any attribute.',
+        stemHi: 'निम्नलिखित Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A] J. S. Mill (1872) के अनुसार, सभी singular terms—जिनमें “the king who succeeded Louis XV” जैसे definite descriptions शामिल हैं—non-connotative होते हैं।\n[R] Mill के System of Logic में, एक connotative शब्द किसी विषय को denote करता है और एक गुण को imply (connote) करता है, जबकि असली proper name बिना किसी गुण को imply किए एक व्यक्ति को denote करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] is false because Mill explicitly restricts non-connotative singular concrete names to genuine proper names (“Paul,” “Caesar”); singular definite descriptions like “the king who succeeded Louis XV” are connotative because they imply attributes. [R] accurately states Mill’s definition of connotation and proper names.',
         teachingTakeaway:
           'For Mill, singular ≠ non-connotative: definite descriptions are singular AND connotative; proper names are singular and non-connotative.',
+        explanationHi:
+          '[A] गलत है क्योंकि Mill साफ तौर पर non-connotative singular नामों को सिर्फ असली proper names (’Paul’, ’Caesar’) तक सीमित रखते हैं; ’the king who succeeded Louis XV’ जैसे definite descriptions singular होने के बावजूद गुण बताते हैं, इसलिए वे connotative हैं। [R] पूरी तरह सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'False Equivalence of Singular and Non-Connotative',
@@ -996,12 +1080,21 @@ const suite: CourseStudySuite = {
         topic: 'Cognitive Value and Revisionist Frege Scholarship',
         sourceAnchor: 'Frege (1892/1970); Pardey & Wehmeier (2025), Ch. 6',
         stem: 'Consider the following statements regarding Frege’s puzzle of cognitive value (Erkenntniswert) and Pardey & Wehmeier’s (2025) revisionist analysis:\nI. In 1892, Frege rejects the view that identity is a relation between signs on the ground that if “a = b” merely reported that two arbitrary signs co-refer, it would express linguistic rather than worldly knowledge.\nII. Pardey & Wehmeier (2025) critically examine how “cognitive value” bridges epistemic informativity and semantic sense, challenging the assumption that cognitive-value differences automatically refute sophisticated sign-coordination or reflective accounts.\nIII. In Über Sinn und Bedeutung, Frege holds that two expressions with the same Sinn can nevertheless pick out different Bedeutungen in extensional contexts.\nWhich of the statements above are correct?',
+        stemHi: 'Frege की cognitive value (Erkenntniswert) पहेली और Pardey & Wehmeier (2025) के revisionist विश्लेषण के बारे में इन कथनों पर विचार करें:\nI. 1892 में Frege इस विचार को खारिज करते हैं कि identity चिह्नों के बीच का रिश्ता है, इस आधार पर कि अगर “a = b” सिर्फ दो मनमाने चिह्नों का एक वस्तु को दिखाना बताता, तो वह दुनिया के बजाय केवल भाषाई जानकारी देता।\nII. Pardey & Wehmeier (2025) आलोचनात्मक जांच करते हैं कि “cognitive value” कैसे epistemic जानकारी और semantic sense को जोड़ता है, और इस मान्यता को चुनौती देते हैं कि cognitive-value का फर्क अपने आप sign-coordination या reflective खातों को काट देता है।\nIII. Über Sinn und Bedeutung में Frege मानते हैं कि एक ही Sinn वाले दो शब्द extensional संदर्भों में अलग-अलग Bedeutungen चुन सकते हैं।\nइनमें से कौन-से कथन सही हैं?',
         options: ['I and II only', 'II and III only', 'I and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II और III सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I and II are correct: Frege’s 1892 opening argument rejects crude sign-identity via the “arbitrary sign / worldly knowledge” objection, while Pardey & Wehmeier (2025, Ch. 6) challenge the standard leap from cognitive value to Platonic senses by examining reflection and sign-identity. Statement III is false: in Frege’s semantics, Sinn uniquely determines Bedeutung (same Sinn → same Bedeutung in customary contexts; never two different Bedeutungen for one Sinn).',
         teachingTakeaway:
           'Fregean Sinn uniquely determines Bedeutung (many Sinnen → one Bedeutung is allowed, never one Sinn → multiple Bedeutungen); meanwhile Pardey & Wehmeier (2025) interrogate whether Erkenntniswert demands Sinn.',
+        explanationHi:
+          'कथन I और II सही हैं: Frege अपने 1892 के शुरुआती तर्क में चिह्न-आधारित identity को मनमाना बताकर खारिज करते हैं, जबकि Pardey & Wehmeier (2025) cognitive value से सीधे Sinn तक की उस छलांग की समीक्षा करते हैं। कथन III गलत है क्योंकि Frege के अनुसार एक Sinn हमेशा एक ही निश्चित Bedeutung तय करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverting Frege’s Determination Direction',
@@ -1031,17 +1124,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell’s Incomplete Symbols',
         sourceAnchor: 'Russell (1905), On Denoting, pp. 480–482',
         stem: 'In Bertrand Russell’s “On Denoting” (1905), what does it mean to call a definite description like “the author of Waverley” an “incomplete symbol”?',
+        stemHi: 'Bertrand Russell के “On Denoting” (1905) में, “the author of Waverley” जैसे definite description को “incomplete symbol” कहने का क्या मतलब है?',
         options: [
           'It is a grammatically fragmented phrase that cannot be uttered in ordinary English.',
           'It has no meaning in isolation, and its apparent referring role disappears when the whole sentence containing it is translated into quantified logical form.',
           'It refers to a Meinongian subsistent entity that lacks physical existence.',
           'It functions like an indexical whose referent shifts with the time and place of utterance.',
         ],
+        optionsHi: [
+          'यह व्याकरण की दृष्टि से टूटा हुआ वाक्यांश है जिसे सामान्य अंग्रेजी में नहीं बोला जा सकता।',
+          'इसका अकेले कोई अर्थ नहीं होता, और जब इसे शामिल करने वाले पूरे वाक्य को quantified logical form में बदला जाता है तो इसकी apparent referring भूमिका गायब हो जाती है।',
+          'यह किसी ऐसे Meinongian subsistent तत्व को दिखाता है जिसका भौतिक अस्तित्व नहीं होता।',
+          'यह एक indexical की तरह काम करता है जिसका referent बोलने के समय और स्थान के साथ बदलता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'For Russell, a denoting phrase is an incomplete symbol because it does not stand for any constituent of the proposition on its own; instead, it is defined contextually—every sentence containing “the F” is translated into an existential, uniqueness, and predicative quantification.',
         teachingTakeaway:
           'Incomplete symbols are defined *in use* (contextually): they vanish under quantificational paraphrase, avoiding Meinongian objects.',
+        explanationHi:
+          'Russell के लिए denoting phrase एक incomplete symbol है क्योंकि वह अकेले proposition के किसी हिस्से के लिए खड़ा नहीं होता। इसे संदर्भ में (contextually) परिभाषित किया जाता है और quantification में बदलते ही वह गायब हो जाता है, जिससे Meinong की गैर-मौजूद वस्तुओं से बचाव होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Syntactic Fragment Confusion',
@@ -1071,17 +1173,26 @@ const suite: CourseStudySuite = {
         topic: 'Primary vs. Secondary Occurrence and Excluded Middle',
         sourceAnchor: 'Russell (1905), pp. 485, 489–491',
         stem: 'How does Russell’s distinction between primary and secondary occurrence resolve the apparent failure of the Law of Excluded Middle for “The present King of France is bald” vs. “The present King of France is not bald”?',
+        stemHi: 'Russell का primary और secondary occurrence का अंतर “फ्रांस का वर्तमान राजा गंजा है” बनाम “फ्रांस का वर्तमान राजा गंजा नहीं है” में Law of Excluded Middle की दिखने वाली विफलता को कैसे सुलझाता है?',
         options: [
           'Under both primary and secondary occurrence, “The present King of France is not bald” is neither true nor false.',
           'Under primary occurrence, “The present King of France is not bald” is `¬∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx)` and therefore true.',
           'Under primary occurrence, “not bald” falls inside the existential scope `∃x(Kx ∧ ∀y(Ky → y = x) ∧ ¬Bx)` (false), whereas under secondary occurrence negation takes wide scope `¬∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx)` (true), saving Excluded Middle.',
           'Russell abandons the Law of Excluded Middle for all sentences containing empty definite descriptions.',
         ],
+        optionsHi: [
+          'Primary और secondary दोनों occurrences में, “फ्रांस का वर्तमान राजा गंजा नहीं है” न सच है और न झूठ।',
+          'Primary occurrence में, “फ्रांस का वर्तमान राजा गंजा नहीं है” का रूप ¬∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx) है और इसलिए यह सच है।',
+          'Primary occurrence में “not bald” existential scope के अंदर ∃x(Kx ∧ ∀y(Ky → y = x) ∧ ¬Bx) आता है (झूठ), जबकि secondary occurrence में negation बाहर wide scope ¬∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx) लेता है (सच), जिससे Excluded Middle बच जाता है।',
+          'Russell खाली definite descriptions वाले सभी वाक्यों के लिए Law of Excluded Middle छोड़ देते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Because France has no present king, `∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx)` is false, AND its primary-occurrence negation `∃x(Kx ∧ ∀y(Ky → y = x) ∧ ¬Bx)` is also false. Excluded Middle holds because the genuine logical contradictory is the secondary-occurrence reading `¬∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx)`, which is true.',
         teachingTakeaway:
           'Primary occurrence = description has WIDE scope (false here); Secondary occurrence = description has NARROW scope under `¬` (true here).',
+        explanationHi:
+          'चूँकि फ्रांस का कोई वर्तमान राजा नहीं है, इसलिए ’राजा है और गंजा है’ झूठा है और primary occurrence (’राजा है और गंजा नहीं है’) भी झूठा है। Law of Excluded Middle इसलिए बचता है क्योंकि असली logical negation secondary occurrence है (’ऐसा नहीं है कि कोई राजा है और गंजा है’), जो बिल्कुल सच है।',
         distractorAnalysis: {
           0: {
             trapName: 'Strawsonian Truth-Value Gap Projection',
@@ -1111,17 +1222,26 @@ const suite: CourseStudySuite = {
         topic: 'Strawson’s Trichotomy and Truth-Value Gaps',
         sourceAnchor: 'Strawson (1950), On Referring, Mind 59(235)',
         stem: 'In P. F. Strawson’s “On Referring” (1950), what is the exact semantic status of uttering “The King of France is wise” in 1950?',
+        stemHi: 'P. F. Strawson के “On Referring” (1950) में, 1950 में “फ्रांस का राजा बुद्धिमान है” बोलने की सटीक semantic स्थिति क्या होती है?',
         options: [
           'The sentence is meaningless because “the King of France” fails to denote any real individual.',
           'The statement is logically false because it entails and asserts `∃x Kx`.',
           'The utterance refers to the last historical King of France and makes a false statement about him.',
           'The sentence itself remains perfectly meaningful, but this particular use fails to refer due to a failed presupposition, resulting in a statement that is neither true nor false.',
         ],
+        optionsHi: [
+          'वाक्य अर्थहीन (meaningless) है क्योंकि “the King of France” किसी असली व्यक्ति को denote नहीं करता।',
+          'बयान तार्किक रूप से झूठा है क्योंकि यह ∃x Kx को entail और assert करता है।',
+          'यह कथन फ्रांस के आखिरी ऐतिहासिक राजा की तरफ इशारा करता है और उसके बारे में झूठी बात कहता है।',
+          'वाक्य स्वयं पूरी तरह अर्थपूर्ण रहता है, लेकिन यह विशेष उपयोग असफल presupposition के कारण refer नहीं कर पाता, जिससे बयान न सच होता है और न झूठ।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Strawson separates meaning (a property of the sentence-type—standing rules for use) from truth/reference (properties of a specific use). Because France has no king in 1950, the existential presupposition fails: the sentence is still meaningful, yet the statement lacks a truth-value (neither true nor false).',
         teachingTakeaway:
           'For Strawson (1950), empty descriptions yield truth-value gaps via failed presupposition—NOT meaninglessness and NOT falsehood.',
+        explanationHi:
+          'Strawson (1950) वाक्य के अर्थ (meaning) को किसी मौके पर उसके इस्तेमाल (use) से अलग करते हैं। 1950 में राजा न होने से वाक्य अर्थहीन नहीं होता और न ही झूठा; बल्कि existential presupposition टूटने के कारण वह truth-value gap (न सच, न झूठ) में चला जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Russell’s Dilemma Fallacy',
@@ -1151,17 +1271,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell’s (1957) Reply on Egocentric Particulars',
         sourceAnchor: 'Russell (1957), Mr. Strawson on Referring, Mind 66(263)',
         stem: 'Evaluate Assertion [A] and Reason [R] in light of Bertrand Russell’s “Mr. Strawson on Referring” (1957):\n[A] Russell contends that Strawson (1950) conflated the problem of definite descriptions with the distinct problem of egocentric particulars (“I,” “now,” “here,” “present”).\n[R] When “the present King of France” is replaced by the non-egocentric phrase “the King of France in 1905,” the sentence’s truth-value no longer varies across occasions of utterance.',
+        stemHi: 'Bertrand Russell के “Mr. Strawson on Referring” (1957) की रोशनी में Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A] Russell का तर्क है कि Strawson (1950) ने definite descriptions की समस्या को egocentric particulars (“I”, “now”, “here”, “present”) की अलग समस्या के साथ मिला दिया।\n[R] जब “the present King of France” की जगह गैर-egocentric वाक्यांश “the King of France in 1905” रखा जाता है, तो वाक्य का truth-value बोलने के अलग-अलग अवसरों पर नहीं बदलता।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Russell (1957) opens by accusing Strawson of confusing two wholly different issues—descriptions vs. egocentric particulars—and proves his point by substituting “the King of France in 1905” (or “in 1670”) for “the present King of France,” eliminating occasion-dependence altogether.',
         teachingTakeaway:
           'Russell (1957) neutralizes Strawson’s “different uses in 1670 vs. 1950” argument by isolating the tense/indexical element (“present”) as an egocentric particular.',
+        explanationHi:
+          'दोनों कथन सही हैं और [R] सीधे [A] को साबित करता है। Russell (1957) दिखाते हैं कि 1670 और 1950 में सच्चाई बदलने का कारण ’the King of France’ नहीं बल्कि उसमें छिपा समय-निर्भर शब्द ’present’ (egocentric particular) है—’in 1905’ लगाते ही यह बदलाव खत्म हो जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Explanatory Link',
@@ -1191,12 +1320,21 @@ const suite: CourseStudySuite = {
         topic: 'The Russell–Strawson Debate: Existence & Ordinary Usage',
         sourceAnchor: 'Russell (1905); Strawson (1950); Russell (1957)',
         stem: 'Assess the following three statements on the Russell–Strawson dispute:\nI. In “Mr. Strawson on Referring” (1957), Russell objects that Strawson’s presupposition account fails to explain true negative existentials such as “The round square does not exist.”\nII. Strawson (1950) holds that “The King of France is wise” presupposes the existence of a unique King of France, whereas “The King of France is not wise” asserts that no King of France exists.\nIII. Russell (1957) denies Strawson’s intuition about ordinary speech, insisting that if someone claims “The present King of France is bald,” ordinary speakers regard it as flatly false rather than “neither true nor false.”\nWhich statements are accurate?',
+        stemHi: 'Russell–Strawson विवाद पर इन तीन कथनों का मूल्यांकन करें:\nI. “Mr. Strawson on Referring” (1957) में Russell आपत्ति उठाते हैं कि Strawson का presupposition सिद्धांत “गोल वर्ग मौजूद नहीं है” (The round square does not exist) जैसे सच्चे negative existentials को नहीं समझा पाता।\nII. Strawson (1950) मानते हैं कि “फ्रांस का राजा बुद्धिमान है” एक राजा के अस्तित्व को presuppose करता है, जबकि “फ्रांस का राजा बुद्धिमान नहीं है” यह assert करता है कि फ्रांस का कोई राजा नहीं है।\nIII. Russell (1957) सामान्य बोलचाल पर Strawson के अंतर्ज्ञान को नकारते हैं और कहते हैं कि अगर कोई कहे “फ्रांस का वर्तमान राजा गंजा है”, तो आम लोग इसे “न सच न झूठ” के बजाय सीधे झूठा कहेंगे।\nकौन-से कथन सही हैं?',
         options: ['I only', 'I and III only', 'II and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I',
+          'केवल I और III',
+          'केवल II और III',
+          'I, II और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I and III accurately summarize Russell’s 1957 rejoinder (both his ordinary-falsehood counter-intuition and his negative-existential objection). Statement II is false: for Strawson, presupposition survives negation—both “S is P” and “S is not P” presuppose the existence of S (neither asserts nor denies S’s existence).',
         teachingTakeaway:
           'Presupposition projects through negation: in Strawson (1950), both “The King of France is wise” and “The King of France is not wise” presuppose a King of France.',
+        explanationHi:
+          'कथन I और III Russell (1957) के सटीक जवाबी तर्क हैं (negative existentials की दिक्कत और आम लोगों द्वारा सीधे झूठा कहना)। कथन II गलत है क्योंकि Strawson के अनुसार presupposition negation में भी कायम रहती है—’राजा बुद्धिमान नहीं है’ भी राजा के होने को presuppose करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Overlooking Russell’s Ordinary-Usage Rebuttal',
@@ -1226,17 +1364,26 @@ const suite: CourseStudySuite = {
         topic: 'Donnellan’s Referential vs. Attributive Uses',
         sourceAnchor: 'Donnellan (1966), Reference and Definite Descriptions, p. 287',
         stem: 'At a party, seeing a man across the room holding a cocktail glass filled with water, a speaker whispers: “The man drinking a martini is a famous philosopher.” According to Keith Donnellan (1966), what happens in this referential use?',
+        stemHi: 'एक पार्टी में कमरे के दूसरी तरफ पानी से भरा कॉकटेल गिलास पकड़े एक आदमी को देखकर वक्ता फुसफुसाता है: “मार्टिनी पी रहा आदमी एक मशहूर दार्शनिक है।” Keith Donnellan (1966) के अनुसार, इस referential उपयोग में क्या होता है?',
         options: [
           'The speaker fails to refer to anyone because no man in the room is drinking a martini.',
           'The speaker states an attributive proposition that is neither true nor false due to a failed Strawsonian presupposition.',
           'The speaker successfully refers to the water-drinking man and may say something true of him, even though the description is false of him.',
           'The sentence is semantically meaningless unless the speaker replaces “the man drinking a martini” with a proper name.',
         ],
+        optionsHi: [
+          'वक्ता किसी को भी refer नहीं कर पाता क्योंकि कमरे में कोई भी आदमी मार्टिनी नहीं पी रहा है।',
+          'वक्ता एक attributive proposition कहता है जो असफल Strawsonian presupposition के कारण न सच है न झूठ।',
+          'वक्ता पानी पी रहे उस आदमी को सफलतापूर्वक refer करता है और उसके बारे में सच बात कह सकता है, भले ही वह description उस पर गलत हो।',
+          'वाक्य तब तक अर्थहीन है जब तक वक्ता “मार्टिनी पी रहा आदमी” की जगह कोई proper name न रख दे।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In Donnellan’s classic martini/water example, the speaker uses “the man drinking a martini” referentially—merely as a conversational device to direct the listener’s gaze to a particular individual—so reference succeeds and a true statement about him can be made despite the misdescription.',
         teachingTakeaway:
           'Referential use ≠ Attributive use: in referential use, description-satisfaction is NOT required for successful reference.',
+        explanationHi:
+          'Donnellan के प्रसिद्ध मार्टिनी/पानी उदाहरण में वक्ता उस description का उपयोग केवल सुनने वाले का ध्यान उस खास आदमी की ओर ले जाने के औज़ार (referential use) की तरह करता है। इसलिए गिलास में पानी होने के बावजूद reference सफल होता है और अगर वह आदमी दार्शनिक है तो बात सच हो जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Russell/Strawson Shared Dogma',
@@ -1266,17 +1413,26 @@ const suite: CourseStudySuite = {
         topic: 'Donnellan’s Critique of Both Russell and Strawson',
         sourceAnchor: 'Donnellan (1966), pp. 282–297',
         stem: 'Which of the following accurately captures Keith Donnellan’s (1966) stance toward BOTH Russell (1905) and Strawson (1950)?',
+        stemHi: 'इनमें से कौन-सा कथन Russell (1905) और Strawson (1950) दोनों के प्रति Keith Donnellan (1966) के रुख को सटीक पकड़ता है?',
         options: [
           'Donnellan wholly endorses Russell for attributive uses and wholly endorses Strawson for referential uses.',
           'Donnellan claims that a speaker uses a description referentially if and only if the speaker knows the proper name of the referent.',
           'Donnellan concludes that definite descriptions are lexically ambiguous in the exact same way as homonyms like “bank.”',
           'Donnellan critiques Russell for ignoring referential uses (and presupposition in attributive uses) AND critiques Strawson for ignoring attributive uses while wrongly demanding description-satisfaction in referential uses.',
         ],
+        optionsHi: [
+          'Donnellan attributive उपयोगों के लिए पूरी तरह Russell का और referential उपयोगों के लिए पूरी तरह Strawson का समर्थन करते हैं।',
+          'Donnellan दावा करते हैं कि वक्ता किसी description को referentially तभी इस्तेमाल करता है जब वह referent का proper name जानता हो।',
+          'Donnellan निष्कर्ष निकालते हैं कि definite descriptions ठीक “bank” जैसे homonyms की तरह lexically ambiguous हैं।',
+          'Donnellan Russell की आलोचना करते हैं कि उन्होंने referential उपयोगों (और attributive में presupposition) को अनदेखा किया, और Strawson की आलोचना करते हैं कि उन्होंने attributive उपयोग छोड़े तथा referential उपयोग में भी description के सच होने की गलत शर्त रखी।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Donnellan mounts a dual critique: Russell misses referential uses entirely (and misreads presupposition in attributive cases), while Strawson misses attributive uses AND falsely assumes—along with Russell—that a definite description cannot refer to something that does not satisfy it.',
         teachingTakeaway:
           'Do not treat Donnellan (1966) as a simple Russell-plus-Strawson compromise; he rejects key assumptions of BOTH.',
+        explanationHi:
+          'Donnellan (1966) को Russell और Strawson का सीधा समझौता नहीं समझना चाहिए। वे दोनों की बड़ी कमजोरियाँ दिखाते हैं: Russell referential उपयोग को पूरी तरह चूक गए, और Strawson ने attributive उपयोग छोड़ने के साथ यह गलत मान लिया कि description सच हुए बिना reference नहीं हो सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'False Compromise Reading',
@@ -1306,17 +1462,26 @@ const suite: CourseStudySuite = {
         topic: 'Truth-Conditions Across Russell, Strawson, and Donnellan',
         sourceAnchor: 'Russell (1905); Strawson (1950); Donnellan (1966)',
         stem: 'Suppose Smith died of a heart attack (so ¬∃x Mx, where Mx = “x murdered Smith”), while Jones stands in the courtroom dock and is genuinely insane (Ij). A detective looking at Jones says: “Smith’s murderer is insane.” Which row correctly pairs each theorist’s verdict on this utterance?',
+        stemHi: 'मान लीजिए Smith की मौत दिल के दौरे से हुई (अर्थात ¬∃x Mx, जहाँ Mx = “x ने Smith की हत्या की”), जबकि Jones अदालत के कठघरे में खड़ा है और सचमुच पागल है (Ij)। Jones की तरफ देखते हुए एक जासूस कहता है: “Smith का हत्यारा पागल है।” कौन-सी पंक्ति इस कथन पर हर सिद्धांतकार का सही फैसला दिखाती है?',
         options: [
           'Russell: Strictly FALSE (`∃x(Mx ∧ ∀y(My→y=x) ∧ Ix)` fails) | Strawson (1950): Truth-value GAP | Donnellan (1966, referential use): Refers to Jones and says something TRUE (`Ij`).',
           'Russell: Truth-value GAP | Strawson: Strictly FALSE | Donnellan: Fails to refer to Jones.',
           'Russell: Strictly TRUE | Strawson: Strictly TRUE | Donnellan: Strictly FALSE.',
           'Russell: Strictly FALSE | Strawson: Refers to Jones (`Ij` true) | Donnellan: Truth-value GAP.',
         ],
+        optionsHi: [
+          'Russell: पूरी तरह FALSE (∃x(Mx ∧ ∀y(My→y=x) ∧ Ix) फेल होता है) | Strawson (1950): Truth-value GAP | Donnellan (1966, referential use): Jones को refer करता है और सच कहता है (Ij)।',
+          'Russell: Truth-value GAP | Strawson: पूरी तरह FALSE | Donnellan: Jones को refer करने में असफल।',
+          'Russell: पूरी तरह TRUE | Strawson: पूरी तरह TRUE | Donnellan: पूरी तरह FALSE।',
+          'Russell: पूरी तरह FALSE | Strawson: Jones को refer करता है (Ij सच) | Donnellan: Truth-value GAP।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'For Russell, the existential clause `∃x Mx` is false, rendering the entire sentence unconditionally false. For Strawson (1950), the existential presupposition `∃!x Mx` fails, creating a truth-value gap. For Donnellan (1966), if used referentially of Jones in the dock, the detective succeeds in referring to Jones and predicates insanity truly (`Ij`).',
         teachingTakeaway:
           'Three distinct verdicts on a false-description utterance: Russell = False; Strawson = Gap; Donnellan (referential) = True of intended target.',
+        explanationHi:
+          'तीनों दार्शनिकों के फैसले बिल्कुल अलग हैं: Russell के लिए कोई हत्यारा न होने से ∃x Mx झूठा है, इसलिए पूरा वाक्य FALSE है; Strawson (1950) के लिए presupposition फेल होने से Truth-value GAP बनता है; और Donnellan (1966) के referential उपयोग में जासूस Jones की ओर इशारा करके उसके बारे में सच (Ij) कहता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Russell/Strawson Reversal',
@@ -1346,17 +1511,26 @@ const suite: CourseStudySuite = {
         topic: 'Strawson’s Individuals Ch. 6: Particular-Introduction and Fact-Presupposition',
         sourceAnchor: 'Strawson (1959/2025), Individuals Ch. 6',
         stem: 'Evaluate the following Assertion [A] and Reason [R]:\n[A] In Individuals (Chapter 6), Strawson argues that introducing a particular into a proposition as a logical subject presupposes an empirical fact of existence/identification, whereas introducing a universal as a predicate does not.\n[R] In “On Referring” (1950), Strawson distinguishes a sentence-type (which carries general directions for use) from a dated physical utterance.',
+        stemHi: 'निम्नलिखित Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A] Individuals (Chapter 6) में Strawson तर्क देते हैं कि किसी particular को logical subject के रूप में प्रस्ताव में लाना अस्तित्व/पहचान के एक empirical तथ्य को presuppose करता है, जबकि किसी universal को predicate के रूप में लाना ऐसा नहीं करता।\n[R] “On Referring” (1950) में Strawson sentence-type (जिसमें उपयोग के सामान्य निर्देश होते हैं) को किसी खास समय के भौतिक utterance से अलग करते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are accurate statements of Strawson’s positions (in Individuals Ch. 6 and “On Referring” 1950, respectively), yet [R] does NOT explain [A]. The reason particular-introduction is fact-presupposing in Individuals Ch. 6 is the metaphysical asymmetry between identifying spatio-temporal particulars versus grasping non-instantiation-dependent universals—not the 1950 sentence/utterance distinction.',
         teachingTakeaway:
           'Keep Strawson (1950)’s pragmatic sentence/use trichotomy distinct from Strawson (1959/2025, Individuals Ch. 6)’s metaphysical account of particular-introduction vs. universal-predication.',
+        explanationHi:
+          '[A] और [R] दोनों Strawson के अपने-अपने ग्रंथों के सटीक विचार हैं, लेकिन [R] [A] की वजह नहीं बताता। Individuals Ch. 6 में particular-introduction का कारण sentence/use वाला फर्क नहीं, बल्कि यह metaphysical अंतर है कि particulars की पहचान के लिए समय-स्थान के empirical तथ्य जरूरी होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Same-Author Causal Link Trap',
@@ -1386,12 +1560,21 @@ const suite: CourseStudySuite = {
         topic: 'Grammatical vs. Category Criterion & Pragmatic vs. Semantic Reference',
         sourceAnchor: 'Strawson (1959/2025) Ch. 6; Donnellan (1966)',
         stem: 'Consider the following claims:\nI. In Individuals Ch. 6, Strawson bridges the “grammatical” criterion (complete vs. incomplete/assertive symbolism) and the “category” criterion (particulars vs. universals) through the thesis that particular-introduction presupposes empirical facts.\nII. According to Strawson in Individuals Ch. 6, universals can never appear as logical subjects in any sentence, even in nominalized form like “Wisdom is a virtue.”\nIII. In Donnellan (1966), the referential/attributive distinction applies not only to assertions but also to questions and imperatives (e.g., “Bring me the book on the table”).\nWhich statements are true?',
+        stemHi: 'इन कथनों पर विचार करें:\nI. Individuals Ch. 6 में Strawson इस सिद्धांत के जरिए “grammatical” मानदंड (पूर्ण बनाम अधूरा/assertive प्रतीक) और “category” मानदंड (particulars बनाम universals) को जोड़ते हैं कि particular-introduction empirical तथ्यों को presuppose करता है।\nII. Individuals Ch. 6 में Strawson के अनुसार, universals किसी भी वाक्य में कभी logical subjects नहीं बन सकते, यहाँ तक कि “Wisdom is a virtue” जैसे nominalized रूप में भी नहीं।\nIII. Donnellan (1966) में referential/attributive का अंतर केवल बयानों (assertions) पर ही नहीं बल्कि सवालों और आदेशों (जैसे “मेज पर रखी किताब लाओ”) पर भी लागू होता है।\nकौन-से कथन सच हैं?',
         options: ['I only', 'II and III only', 'I and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statement I is true: Strawson (Individuals Ch. 6) explains the grammatical completeness of subject-terms via the fact-presupposing nature of identifying particulars. Statement III is true: Donnellan (1966) explicitly extends the distinction to imperatives and questions. Statement II is false: Strawson explicitly accounts for how universals CAN serve derivatively/secondarily as logical subjects (“Wisdom is a virtue”) via secondary fact-presuppositions or analogies to particulars.',
         teachingTakeaway:
           'In Individuals Ch. 6, particulars are *primary* logical subjects, while universals can appear as *secondary/derivative* logical subjects—so “never” in II is false.',
+        explanationHi:
+          'कथन I और III बिल्कुल सही हैं: Strawson grammatical और category मानदंडों को empirical fact-presupposition से जोड़ते हैं, और Donnellan referential/attributive फर्क को सवालों व आदेशों तक बढ़ाते हैं। कथन II गलत है क्योंकि Strawson universals को ’Wisdom is a virtue’ में secondary/derivative logical subjects के रूप में स्वीकार करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Narrowing Donnellan to Assertions',
@@ -1421,17 +1604,26 @@ const suite: CourseStudySuite = {
         topic: 'Kripke’s Rigid vs. Non-Rigid Designators',
         sourceAnchor: 'Kripke (1980), Naming and Necessity, Lecture I',
         stem: 'In Saul Kripke’s Naming and Necessity (1980, Lecture I), what defines a “rigid designator”?',
+        stemHi: 'Saul Kripke के Naming and Necessity (1980, Lecture I) में “rigid designator” की परिभाषा क्या है?',
         options: [
           'An expression whose reference cannot be misunderstood by any speaker in a linguistic community.',
           'A definite description that picks out an object through necessary mathematical properties only.',
           'A term whose grammatical form remains fixed even when translated into another language.',
           'A term that designates the same individual in every possible world in which that individual exists.',
         ],
+        optionsHi: [
+          'एक ऐसी अभिव्यक्ति जिसके संदर्भ (reference) को किसी भाषाई समाज का कोई भी वक्ता गलत नहीं समझ सकता।',
+          'एक ऐसा definite description जो किसी वस्तु को केवल आवश्यक गणितीय गुणों के जरिए चुनता है।',
+          'एक ऐसा शब्द जिसका व्याकरणिक रूप दूसरी भाषा में अनुवाद होने पर भी नहीं बदलता।',
+          'एक ऐसा शब्द जो हर उस possible world में उसी एक व्यक्ति को designate करता है जिसमें वह व्यक्ति मौजूद है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Kripke defines a rigid designator as a term that designates the exact same object in every possible world where that object exists (e.g., “Nixon” designates Nixon even in counterfactual worlds where Nixon lost the 1968 election, whereas “the U.S. President in 1970” is non-rigid because it could have designated Humphrey).',
         teachingTakeaway:
           'Rigidity is a modal property (stability across possible worlds), NOT an epistemic property (being immune to speaker error).',
+        explanationHi:
+          'Kripke के अनुसार rigid designator वह शब्द है जो हर उस possible world में बिल्कुल उसी व्यक्ति को चुनता है जहाँ वह व्यक्ति मौजूद है (जैसे ’Nixon’ उस दुनिया में भी Nixon ही है जहाँ उसने 1968 का चुनाव न जीता हो)। यह एक modal गुण है, न कि गलती न होने का epistemic गुण।',
         distractorAnalysis: {
           0: {
             trapName: 'Epistemic Certainty Trap',
@@ -1461,17 +1653,26 @@ const suite: CourseStudySuite = {
         topic: 'Kripke’s Gödel/Schmidt Case and Reference-Fixing',
         sourceAnchor: 'Kripke (1980), Lectures I & II',
         stem: 'What philosophical conclusion does Saul Kripke draw from his Gödel/Schmidt thought experiment in Naming and Necessity (Lecture II)?',
+        stemHi: 'Naming and Necessity (Lecture II) में अपने Gödel/Schmidt thought experiment से Saul Kripke कौन-सा दार्शनिक निष्कर्ष निकालते हैं?',
         options: [
           'If “Gödel” meant “the man who proved the incompleteness of arithmetic,” ordinary speakers would falsely refer to Schmidt; since they still refer to Gödel, the description does not give the name’s meaning.',
           'Ordinary speakers succeed in referring to Gödel only because they subconsciously associate a cluster of mathematical theorems with him.',
           '“Gödel” is a non-rigid designator whose referent shifts to whoever proved the theorem in each possible world.',
           'Because Schmidt actually proved the theorem in the thought experiment, the sentence “Gödel proved incompleteness” becomes necessarily true.',
         ],
+        optionsHi: [
+          'अगर “Gödel” का अर्थ “वह आदमी जिसने अंकगणित की अपूर्णता साबित की” होता, तो आम वक्ता गलत तरीके से Schmidt को refer करते; चूँकि वे फिर भी Gödel को ही refer करते हैं, इसलिए वह description नाम का अर्थ नहीं देता।',
+          'आम वक्ता Gödel को तभी सही refer कर पाते हैं क्योंकि वे अनजाने में उनके साथ गणितीय प्रमेयों का एक cluster जोड़कर रखते हैं।',
+          '“Gödel” एक non-rigid designator है जिसका referent हर possible world में उस व्यक्ति पर बदल जाता है जिसने वह प्रमेय साबित किया।',
+          'क्योंकि इस thought experiment में Schmidt ने वास्तव में प्रमेय साबित किया था, इसलिए “Gödel ने अपूर्णता साबित की” वाक्य necessarily true बन जाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Kripke’s epistemic/semantic counterexample, even if most speakers know only “the man who proved the incompleteness of arithmetic” for “Gödel,” if Schmidt had actually proved it and Gödel stole it, speakers using “Gödel” would still refer to Gödel (and say something false of him), refuting descriptivism.',
         teachingTakeaway:
           'Gödel/Schmidt proves that even a uniquely identifying description believed by nearly everyone fails to determine the semantic reference of a proper name.',
+        explanationHi:
+          'Gödel/Schmidt उदाहरण दिखाता है कि अगर अधिकतर लोग Gödel के बारे में सिर्फ इतना जानते हों कि ’उसने incompleteness साबित की’, और असल में वह प्रमेय Schmidt ने खोजा हो, तब भी ’Gödel’ बोलते समय लोग Gödel को ही refer करते हैं (Schmidt को नहीं)। इससे साबित होता है कि uniquely identifying description भी proper name का semantic अर्थ तय नहीं करता।',
         distractorAnalysis: {
           1: {
             trapName: 'Searle’s Cluster Descriptivism',
@@ -1501,17 +1702,26 @@ const suite: CourseStudySuite = {
         topic: 'Modal Logic of Identity: Rigid Names vs. Non-Rigid Descriptions',
         sourceAnchor: 'Kripke (1980), Lecture I & II',
         stem: 'Let h = “Hesperus,” p = “Phosphorus,” and ιx Ex = “the brightest celestial body visible in the evening sky.” Assuming both h and p are rigid designators of Venus while ιx Ex is non-rigid, which modal formula holds (modulo existence of Venus) and how does Kripke classify its epistemic status?',
+        stemHi: 'मान लीजिए h = “Hesperus”, p = “Phosphorus”, और ιx Ex = “शाम के आकाश में दिखने वाला सबसे चमकीला खगोलीय पिंड”। यह मानते हुए कि h और p दोनों शुक्र ग्रह (Venus) के rigid designators हैं जबकि ιx Ex non-rigid है, कौन-सा modal सूत्र सही बैठता है (Venus के अस्तित्व की शर्त पर) और Kripke उसकी epistemic स्थिति को कैसे वर्गीकृत करते हैं?',
         options: [
           '`□(h = ιx Ex)` is true and known a priori, whereas `□(h = p)` is false.',
           '`□(h = p)` (given Venus exists) is metaphysically necessary yet discovered a posteriori, whereas `h = ιx Ex` is metaphysically contingent.',
           '`□(h = p)` is metaphysically necessary and therefore must also be knowable a priori.',
           'Both `□(h = p)` and `□(h = ιx Ex)` are metaphysically contingent because identity statements are empirical.',
         ],
+        optionsHi: [
+          '□(h = ιx Ex) सच है और a priori जाना जाता है, जबकि □(h = p) झूठ है।',
+          '□(h = p) (यदि Venus मौजूद है) metaphysically necessary है फिर भी a posteriori खोजा गया है, जबकि h = ιx Ex metaphysically contingent है।',
+          '□(h = p) metaphysically necessary है और इसलिए उसे a priori भी जाना जा सकना चाहिए।',
+          '□(h = p) और □(h = ιx Ex) दोनों metaphysically contingent हैं क्योंकि identity के बयान अनुभवजन्य (empirical) होते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Because h and p rigidly designate Venus in every possible world where Venus exists, `h = p` is metaphysically necessary (necessary a posteriori, discovered via astronomy). By contrast, Venus might not have been the brightest evening star, so `h = ιx Ex` is contingent.',
         teachingTakeaway:
           'Kripke decouples metaphysics from epistemology: rigid-designator identities (`Hesperus = Phosphorus`) are necessary a posteriori; reference-fixing links can be contingent a priori.',
+        explanationHi:
+          'चूँकि h और p दोनों हर possible world में rigidly Venus को चुनते हैं, इसलिए h = p metaphysically necessary है—भले ही हमें यह बात खगोल विज्ञान के अवलोकन (a posteriori) से पता चली। इसके उलट Venus का शाम का सबसे चमकीला तारा होना एक संयोग (metaphysically contingent) है। इसी से Kripke metaphysics और epistemology को अलग करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Description Rigidity Error',
@@ -1541,17 +1751,26 @@ const suite: CourseStudySuite = {
         topic: 'Putnam’s Twin Earth Thought Experiment (1750)',
         sourceAnchor: 'Putnam (1973), Meaning and Reference, J. Phil. 70(19)',
         stem: 'Evaluate Assertion [A] and Reason [R] regarding Hilary Putnam’s “Meaning and Reference” (1973):\n[A] In Putnam’s Twin Earth thought experiment set in the year 1750, Earth-Oscar and Twin-Oscar are in identical narrow psychological states yet their utterances of “water” have different extensions.\n[R] This difference in extension occurs because in 1750 Earth scientists already knew water’s molecular structure to be H₂O, whereas Twin Earth scientists knew their liquid was XYZ.',
+        stemHi: 'Hilary Putnam के “Meaning and Reference” (1973) के संदर्भ में Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A] 1750 के साल में रखे गए Putnam के Twin Earth thought experiment में, Earth-Oscar और Twin-Oscar बिल्कुल एक जैसी narrow psychological states में हैं, फिर भी उनके “water” शब्द के extensions अलग हैं।\n[R] Extension में यह फर्क इसलिए आता है क्योंकि 1750 में धरती के वैज्ञानिक पहले से जानते थे कि पानी की आणविक संरचना H₂O है, जबकि Twin Earth के वैज्ञानिक जानते थे कि उनका तरल XYZ है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[A] is true: Oscar and Twin-Oscar are mental/microphysical duplicates whose word “water” picks out H₂O vs. XYZ, proving “meanings just ain’t in the head.” [R] is FALSE: Putnam deliberately sets the thought experiment in 1750 (before modern chemistry) specifically so that NEITHER Earth nor Twin Earth scientists know H₂O or XYZ—guaranteeing their psychological states are strictly identical!',
         teachingTakeaway:
           'Putnam chooses 1750 precisely so nobody knows H₂O vs. XYZ yet—proving external microstructure, not expert beliefs inside the head, fixes extension.',
+        explanationHi:
+          '[A] बिल्कुल सही है—दोनों Oscars के दिमाग में सब कुछ एक जैसा होने के बावजूद एक का ’water’ H₂O को और दूसरे का XYZ को चुनता है (’meanings just ain’t in the head’)। लेकिन [R] गलत है क्योंकि Putnam जानबूझकर 1750 (रसायन विज्ञान से पहले) चुनते हैं ताकि किसी को H₂O या XYZ का पता न हो, जिससे साबित हो कि दिमाग के विश्वास नहीं बल्कि बाहरी भौतिक संरचना extension तय करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Modern Chemistry Chronology Slip',
@@ -1581,12 +1800,21 @@ const suite: CourseStudySuite = {
         topic: 'Evans (1973), Perry (1979), and Stevens (2026)',
         sourceAnchor: 'Evans (1973); Perry (1979); Stevens (2026)',
         stem: 'Assess the following three statements from Unit 4 readings:\nI. Gareth Evans (1973) cites the reference-shift of “Madagascar” to argue that a name’s referent is governed by the dominant causal source of the speaker’s associated body of information rather than an ancient initial baptism alone.\nII. In John Perry’s (1979) messy-shopper case, “I” is essential because two distinct people thinking “I am making a mess” occupy the same belief state while believing different propositions.\nIII. Graham Stevens (2026) examines how attributing Kaplanian descriptive characters to proper names can explain contextual/epistemic features while preserving rigidity at the level of propositional content.\nWhich statements are correct?',
+        stemHi: 'Unit 4 की readings से जुड़े इन तीन कथनों का मूल्यांकन करें:\nI. Gareth Evans (1973) “Madagascar” के reference-shift का उदाहरण देकर तर्क देते हैं कि किसी नाम का referent केवल प्राचीन शुरुआती नामकरण से नहीं बल्कि वक्ता की जुड़ी जानकारी के dominant causal source से तय होता है।\nII. John Perry (1979) के messy-shopper मामले में, “I” अनिवार्य है क्योंकि “मैं गंदगी कर रहा हूँ” सोचने वाले दो अलग लोग एक ही belief state में होते हुए भी अलग-अलग propositions मानते हैं।\nIII. Graham Stevens (2026) जाँचते हैं कि proper names को Kaplanian descriptive characters देने से कैसे संदर्भगत/epistemic पहलू समझाए जा सकते हैं जबकि propositional content के स्तर पर rigidity बनी रहती है।\nकौन-से कथन सही हैं?',
         options: ['I only', 'I and II only', 'II and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II और III सभी',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three statements accurately capture core theses of Unit 4: Evans’s (1973) “Madagascar” dominant-causal-source correction to Kripke, Perry’s (1979) distinction between shared indexical belief states and distinct propositions believed, and Stevens’s (2026) Synthese analysis of names, indexicals, and descriptive characters alongside rigid content.',
         teachingTakeaway:
           'Unit 4 synthesis: Evans refines Kripke via dominant causal source; Perry splits belief state from proposition; Stevens (2026) explores descriptive characters paired with rigid content.',
+        explanationHi:
+          'तीनों कथन Unit 4 की मुख्य स्थापनाओं को सटीक समेटते हैं: Evans (1973) का dominant causal source सुधार, Perry (1979) का साझा indexical belief state बनाम अलग propositions वाला भेद, और Stevens (2026) का descriptive character व rigid content के बीच संतुलन।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitting Perry & Stevens',
@@ -1616,6 +1844,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1 Match: Mill, Frege, and Cognitive Value',
         instruction: 'Match each thinker or technical concept in Column A with its exact semantic role in Column B.',
+        instructionHi:
+          'Column A के हर विचारक या तकनीकी अवधारणा को Column B की उसकी सटीक semantic भूमिका से मिलाएँ।',
         columnAHeader: 'Thinker / Term',
         columnBHeader: 'Semantic Role / Thesis',
         pairs: [
@@ -1624,30 +1854,40 @@ const suite: CourseStudySuite = {
             left: 'Mill: “Dartmouth”',
             right: 'Concrete singular non-connotative name; retains reference even if the river Dart moves.',
             rationale: 'Illustrates Mill’s (1872, Book I Ch. II) thesis that proper names denote without connoting attributes.',
+            rationaleHi:
+              'Mill (1872) का ’Dartmouth’ उदाहरण दिखाता है कि proper name एक concrete singular non-connotative नाम है जो नदी के रास्ता बदलने पर भी वही रहता है।',
           },
           {
             id: 'mc_u1_p2',
             left: 'Frege: Sinn (Sense)',
             right: 'Objective “mode of presentation” (Art des Gegebenseins); determines reference and explains cognitive value.',
             rationale: 'Frege (1892/1970) introduces Sinn to explain why “a = b” can be informative while “a = a” is trivial.',
+            rationaleHi:
+              'Frege का Sinn (Sense) वह objective ’mode of presentation’ है जो reference तय करता है और ’a = b’ के cognitive value को समझाता है।',
           },
           {
             id: 'mc_u1_p3',
             left: 'Frege: Gedanke (Thought)',
             right: 'The objective Sinn of a complete declarative sentence (distinct from its truth-value).',
             rationale: 'For a declarative sentence, Sinn = Thought (Gedanke), whereas Bedeutung = truth-value (the True or the False).',
+            rationaleHi:
+              'Frege के अनुसार पूरे declarative वाक्य का objective Sinn उसका Thought (Gedanke) होता है, जबकि उसका Bedeutung truth-value होता है।',
           },
           {
             id: 'mc_u1_p4',
             left: 'Frege: Ungerade Bedeutung',
             right: 'Reference-shift in oblique/belief contexts, where a term refers to its customary Sinn.',
             rationale: 'Explains why substituting coreferential names can fail inside “believes that…” clauses.',
+            rationaleHi:
+              'Frege का Ungerade Bedeutung दिखाता है कि belief contexts में शब्द का reference बदलकर उसका सामान्य Sinn बन जाता है।',
           },
           {
             id: 'mc_u1_p5',
             left: 'Pardey & Wehmeier (2025)',
             right: 'Revisionist critique interrogating whether cognitive value (Erkenntniswert) compels Frege’s rejection of sign-identity.',
             rationale: 'Chapter 6 (“Cognitive Value”) reassesses how identity challenges reflection without taking Frege’s leap to Sinn as automatic.',
+            rationaleHi:
+              'Pardey & Wehmeier (2025) की revisionist समीक्षा जाँचती है कि क्या cognitive value सचमुच Frege को sign-identity खारिज करने पर मजबूर करता है।',
           },
         ],
       },
@@ -1657,6 +1897,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2 Match: Russell (1905), Strawson (1950), and Russell (1957)',
         instruction: 'Pair each logical or ordinary-language concept in Column A with its accurate definition in Column B.',
+        instructionHi:
+          'Column A के हर तार्किक या ordinary-language विचार को Column B की उसकी सटीक परिभाषा से मिलाएँ।',
         columnAHeader: 'Concept / Move',
         columnBHeader: 'Analytical Definition',
         pairs: [
@@ -1665,30 +1907,40 @@ const suite: CourseStudySuite = {
             left: 'Incomplete Symbol (Russell 1905)',
             right: 'Denoting phrase with no isolated meaning that vanishes into quantifiers, variables, and identity upon analysis.',
             rationale: 'Core mechanism of Russell’s contextual definition of “the F is G.”',
+            rationaleHi:
+              'Russell (1905) का Incomplete Symbol वह denoting phrase है जिसका अकेले अर्थ नहीं होता और जो quantifiers व identity में बदलकर गायब हो जाता है।',
           },
           {
             id: 'mc_u2_p2',
             left: 'Primary Occurrence (Russell 1905)',
             right: 'Wide-scope reading where the description’s existential quantifier stands outside negation or attitude operators.',
             rationale: 'Makes “The present King of France is not bald” false (`∃x(Kx ∧ ... ∧ ¬Bx)`).',
+            rationaleHi:
+              'Primary Occurrence (Russell 1905) में description का quantifier negation के बाहर (wide scope) रहता है, जिससे ’राजा गंजा नहीं है’ झूठा बनता है।',
           },
           {
             id: 'mc_u2_p3',
             left: 'Secondary Occurrence (Russell 1905)',
             right: 'Narrow-scope reading where the description falls inside the scope of negation or an attitude verb.',
             rationale: 'Makes “The present King of France is not bald” true (`¬∃x(Kx ∧ ... ∧ Bx)`), preserving Excluded Middle.',
+            rationaleHi:
+              'Secondary Occurrence (Russell 1905) में description negation के अंदर (narrow scope) जाता है, जिससे ’राजा गंजा नहीं है’ सच होकर Excluded Middle बचाता है।',
           },
           {
             id: 'mc_u2_p4',
             left: 'Presupposition Failure (Strawson 1950)',
             right: 'Use of a meaningful sentence whose subject fails to exist, yielding a truth-value gap (neither true nor false).',
             rationale: 'Distinguishes Strawsonian presupposition from Russellian existential entailment.',
+            rationaleHi:
+              'Strawson (1950) की Presupposition Failure में अर्थपूर्ण वाक्य का विषय न मिलने पर बयान झूठा नहीं बल्कि truth-value gap में जाता है।',
           },
           {
             id: 'mc_u2_p5',
             left: 'Egocentric Particulars (Russell 1957)',
             right: 'Occasion-sensitive words (“I,” “now,” “present”) blamed by Russell for Strawson’s confusion of sentence and use.',
             rationale: 'Replacing “the present King of France” with “the King of France in 1905” eliminates occasion-dependence.',
+            rationaleHi:
+              'Russell (1957) ’I’, ’now’, ’present’ जैसे Egocentric Particulars को Strawson के sentence बनाम use भ्रम की जड़ बताते हैं।',
           },
         ],
       },
@@ -1698,6 +1950,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3 Match: Donnellan (1966) & Strawson (Individuals Ch. 6)',
         instruction: 'Match each distinction or criterion in Column A with its philosophical characterization in Column B.',
+        instructionHi:
+          'Column A के हर अंतर या मानदंड को Column B के उसके दार्शनिक विवरण से मिलाएँ।',
         columnAHeader: 'Distinction / Thesis',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1706,30 +1960,40 @@ const suite: CourseStudySuite = {
             left: 'Attributive Use (Donnellan 1966)',
             right: 'Description occurs essentially (“whoever murdered Smith”); if nobody fits F, no reference is secured.',
             rationale: 'Contrasts with referential use where the description is merely instrumental.',
+            rationaleHi:
+              'Donnellan (1966) के Attributive Use में description अनिवार्य होता है (’चाहे जिसने भी हत्या की हो’); कोई न मिलने पर reference नहीं बनता।',
           },
           {
             id: 'mc_u3_p2',
             left: 'Referential Use (Donnellan 1966)',
             right: 'Description acts as a pointer to an intended individual; speaker can refer and speak truly even if F is false of them.',
             rationale: 'Illustrated by “the man drinking a martini” when his glass holds water.',
+            rationaleHi:
+              'Donnellan (1966) के Referential Use में description सिर्फ एक pointer है; मार्टिनी/पानी उदाहरण में description गलत होने पर भी reference सफल होता है।',
           },
           {
             id: 'mc_u3_p3',
             left: 'Donnellan’s Critique of Strawson',
             right: 'Faults Strawson for missing attributive uses and falsely requiring description-satisfaction in referential uses.',
             rationale: 'Shows Donnellan disagrees with both Russell and Strawson.',
+            rationaleHi:
+              'Donnellan की Strawson आलोचना दिखाती है कि Strawson ने attributive उपयोग छोड़े और referential उपयोग में भी description सच होने की गलत शर्त रखी।',
           },
           {
             id: 'mc_u3_p4',
             left: 'Grammatical Criterion (Individuals Ch. 6)',
             right: 'Distinguishes complete/non-assertive subject expressions from incomplete/assertive predicate expressions.',
             rationale: 'One of the two classical criteria Strawson unifies in Chapter 6.',
+            rationaleHi:
+              'Individuals Ch. 6 का Grammatical Criterion पूर्ण/non-assertive subject अभिव्यक्तियों को अधूरी/assertive predicate अभिव्यक्तियों से अलग करता है।',
           },
           {
             id: 'mc_u3_p5',
             left: 'Fact-Presupposition (Individuals Ch. 6)',
             right: 'Introducing a particular as logical subject presupposes an empirical identifying fact, unlike introducing a universal.',
             rationale: 'Strawson’s deeper metaphysical ground explaining why particulars are paradigm logical subjects.',
+            rationaleHi:
+              'Individuals Ch. 6 का Fact-Presupposition बताता है कि particular को logical subject बनाने के लिए पहचान का empirical तथ्य पहले से चाहिए, जो उसे मुख्य विषय बनाता है।',
           },
         ],
       },
@@ -1739,6 +2003,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4 Match: Kripke, Evans, Putnam, Perry & Stevens',
         instruction: 'Match each Unit 4 theorist or notion in Column A with its signature argument or innovation in Column B.',
+        instructionHi:
+          'Column A के हर Unit 4 सिद्धांतकार या विचार को Column B के उसके मुख्य तर्क या नवाचार से मिलाएँ।',
         columnAHeader: 'Theorist / Concept',
         columnBHeader: 'Signature Argument / Innovation',
         pairs: [
@@ -1747,30 +2013,40 @@ const suite: CourseStudySuite = {
             left: 'Kripke (1980): Rigid Designator',
             right: 'Picks out the same individual across every possible world in which it exists; grounds necessary a posteriori identities.',
             rationale: 'Core modal wedge refuting Frege–Russell descriptivism.',
+            rationaleHi:
+              'Kripke (1980) का Rigid Designator हर possible world में उसी व्यक्ति को चुनता है और necessary a posteriori पहचान का आधार बनता है।',
           },
           {
             id: 'mc_u4_p2',
             left: 'Evans (1973): “Madagascar”',
             right: 'Demonstrates reference shifts to the dominant causal source of a community’s current information dossier.',
             rationale: 'Corrects Kripke’s pure initial-baptism transmission chain.',
+            rationaleHi:
+              'Evans (1973) का ’Madagascar’ उदाहरण दिखाता है कि नाम का reference बदलकर समुदाय के जानकारी-संग्रह के dominant causal source पर चला जाता है।',
           },
           {
             id: 'mc_u4_p3',
             left: 'Putnam (1973): Twin Earth (1750)',
             right: 'Shows identical narrow psychological states yield different extensions (H₂O vs. XYZ); “meanings just ain’t in the head.”',
             rationale: 'Establishes semantic externalism for natural-kind terms alongside the division of linguistic labor.',
+            rationaleHi:
+              'Putnam (1973) का Twin Earth (1750) दिखाता है कि समान मानसिक अवस्थाओं में भी H₂O बनाम XYZ के अलग extensions होते हैं—’meanings just ain’t in the head’।',
           },
           {
             id: 'mc_u4_p4',
             left: 'Perry (1979): Messy Shopper',
             right: 'Proves “I” is essential to action-explanation by separating shared belief states from propositions believed.',
             rationale: 'Refutes reducing indexical belief to timeless third-person propositions.',
+            rationaleHi:
+              'Perry (1979) का Messy Shopper दिखाता है कि साझा belief state और अलग propositions में फर्क किए बिना ’I’ के जरिए action-explanation नहीं होता।',
           },
           {
             id: 'mc_u4_p5',
             left: 'Stevens (2026): Descriptive Characters',
             right: 'Analyzes whether proper names possess context-sensitive descriptive rules (characters) paired with rigid content.',
             rationale: 'Bridges Kaplanian indexical semantics and Kripkean rigidity of proper names.',
+            rationaleHi:
+              'Stevens (2026) के Descriptive Characters जाँचते हैं कि क्या proper names संदर्भ-आधारित नियमों के साथ rigid content जोड़ सकते हैं।',
           },
         ],
       },
@@ -1784,6 +2060,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · ~150–250 words',
         question:
           'Explain J. S. Mill’s distinction between denotation and connotation, and show how his “Dartmouth” example supports the thesis that proper names are non-connotative.',
+        questionHi:
+          'J. S. Mill के denotation और connotation के बीच अंतर को समझाएँ, और दिखाएँ कि उनका “Dartmouth” उदाहरण इस सिद्धांत का समर्थन कैसे करता है कि proper names non-connotative होते हैं।',
         keyTermsToInclude: [
           'denotation vs. connotation',
           'non-connotative singular concrete name',
@@ -1798,6 +2076,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *A System of Logic* (1872, Book I, Chapter II), John Stuart Mill classifies names according to whether they possess **denotation** alone or both **denotation and connotation**. A **connotative** name denotes a subject and implies (connotes) one or more attributes in virtue of which it applies—for example, “white” denotes all white things and connotes the attribute of whiteness, while even singular definite descriptions such as “the king who succeeded Louis XV” are connotative because grasping them involves knowing descriptive attributes. By contrast, a **non-connotative** concrete singular name—paradigmatically a **proper name** like “Paul,” “Caesar,” or “Dartmouth”—acts like a pure distinguishing mark: it denotes an individual directly without implying any attributes as part of its meaning.\n\nMill defends this via his famous **Dartmouth** example. The town of Dartmouth may originally have received its name because it lies at the mouth of the river Dart. Yet if sand were to choke the river or an earthquake altered its course so the town no longer stood at the river’s mouth, the name “Dartmouth” would still apply truthfully and properly to that very town. This proves that the descriptive origin was merely the *reason* for bestowing the mark, never part of the name’s semantic *signification*. Proper names thus hook onto objects directly—setting up Frege’s (1892) famous challenge regarding how “Hesperus = Phosphorus” can be informative if both names merely denote Venus without connoting distinct senses.',
+        simpleAnswerHi:
+          'A System of Logic (1872, Book I, Ch. II) में J. S. Mill शब्दों को denotation (जिस वस्तु या वर्ग पर शब्द लागू हो) और connotation (वे गुण जो शब्द अपने अर्थ में बताता है) के आधार पर बाँटते हैं। ’White’ या ’the king who succeeded Louis XV’ जैसे सामान्य या descriptive शब्द connotative हैं क्योंकि वे वस्तु के साथ-साथ उसके गुण भी बताते हैं, जबकि ’Paul’ या ’Dartmouth’ जैसे असली proper names केवल वस्तु को चिह्नित (denote) करते हैं। Mill इसे ’Dartmouth’ के counterfactual उदाहरण से साबित करते हैं: भले ही शहर का नाम Dart नदी के मुहाने पर होने के कारण पड़ा हो, अगर नदी रास्ता बदल ले या सूख जाए तब भी शहर का नाम ’Dartmouth’ ही रहेगा—यानी वह गुण उसके semantic अर्थ का हिस्सा नहीं है। अंत में संक्षेप में जोड़ दें कि इसी शुद्ध non-connotative Millianism से आगे Frege की cognitive value (’Hesperus = Phosphorus’) वाली पहेली खड़ी होती है।',
         examinerNote:
           'Award full marks when the candidate clearly contrasts singular connotative descriptions with non-connotative proper names and explains the counterfactual river-shift point in the Dartmouth example.',
         sourceAnchor: 'Mill, J. S. (1872). Of names. In A system of logic (Book I, Ch. II).',
@@ -1810,6 +2090,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · ~400–600 words',
         question:
           'Reconstruct Frege’s puzzle of cognitive value (Erkenntniswert), explain how Sinn and Bedeutung resolve both identity statements and indirect belief contexts, and assess Pardey & Wehmeier’s (2025) revisionist challenge.',
+        questionHi:
+          'Frege की cognitive value (Erkenntniswert) की पहेली को फिर से बनाएँ, समझाएँ कि Sinn और Bedeutung identity वाक्यों और indirect belief संदर्भों दोनों को कैसे हल करते हैं, और Pardey & Wehmeier (2025) की revisionist चुनौती का आकलन करें।',
         keyTermsToInclude: [
           'Erkenntniswert (cognitive value)',
           'Sinn (Art des Gegebenseins)',
@@ -1825,6 +2107,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Über Sinn und Bedeutung” (1892; trans. 1970), Gottlob Frege opens with a razor-sharp puzzle about identity: true statements of the form **“a = a”** hold *a priori* and carry trivial **cognitive value (Erkenntniswert)**, whereas true statements of the form **“a = b”** (such as “Hesperus is Phosphorus” or “the morning star is the evening star”) often represent major empirical discoveries. If identity were solely a relation between an object and itself, then whenever “a = b” is true, it would express the exact same trivial self-relation as “a = a.” Conversely, if “a = b” merely stated a metalinguistic relation between signs (“‘a’ and ‘b’ designate the same object”), it would report only arbitrary linguistic conventions rather than genuine worldly knowledge about astronomy.\n\nTo break this dilemma, Frege splits semantic meaning into **Bedeutung** (reference—the extralinguistic object, or truth-value for a sentence) and **Sinn** (sense—the objective **mode of presentation**, *Art des Gegebenseins*, by which the object is given, or the objective **Thought** / *Gedanke* for a sentence). Crucially, *Sinn* is not a private psychological image (*Vorstellung*); in Frege’s telescope analogy, the Moon is the *Bedeutung*, the observer’s private retinal impression is the *Vorstellung*, and the objective optical image on the object-glass is the *Sinn*. Because “Hesperus” and “Phosphorus” share one *Bedeutung* (Venus) while expressing distinct *Sinne*, “Hesperus = Phosphorus” conveys substantive knowledge that two objective routes converge on the same planet.\n\nFrege extends this architecture to **indirect/oblique contexts (ungerade Rede)** such as propositional attitudes (“Copernicus believed that the planetary orbits are circles”). Normally, replacing a part with a co-referential expression preserves the sentence’s truth-value. Inside belief reports, however, substitution can fail because words undergo a **reference-shift**: their *indirect reference (ungerade Bedeutung)* becomes their *customary Sinn*, and the embedded clause denotes a *Gedanke* rather than a truth-value.\n\nYet in *Frege: Identity Challenges Reflection: A Revisionist View* (2025, Ch. 6 “Cognitive Value”), U. Pardey and K. F. Wehmeier challenge the standard textbook reading that *Erkenntniswert* automatically forces Platonic senses. They argue that Frege’s 1892 dismissal of his earlier *Begriffsschrift* sign-theory relies too heavily on treating signs as “arbitrary,” overlooking how reflective awareness and token-coordination explain why recognizing the co-reference of two distinct representations differs cognitively from recognizing recurrence of a single sign (“a = a”). While orthodox Fregeans maintain that sign-coordination still presupposes objective modes of presentation of the referent, Pardey and Wehmeier demonstrate that the inferential step from epistemic cognitive value to semantic *Sinn* remains far more contestable than classical Fregeanism admits.',
+        simpleAnswerHi:
+          'Frege (1892) इस पहेली से शुरू करते हैं कि ’a = a’ तो a priori और साधारण लगता है, जबकि ’a = b’ (जैसे ’Hesperus = Phosphorus’) अक्सर बड़ा नया खगोलीय ज्ञान (Erkenntniswert) देता है। वे दो आसान जवाब खारिज करते हैं: अगर identity सिर्फ वस्तु का खुद से रिश्ता है तो ’a = a’ और ’a = b’ में फर्क खत्म हो जाता है, और अगर यह केवल मनमाने चिह्नों का रिश्ता है तो ’a = b’ दुनिया के बजाय सिर्फ भाषा के बारे में बताएगा। इसलिए Frege Bedeutung (वस्तु/सत्य-मूल्य) के साथ objective Sinn (mode of presentation, जो निजी Vorstellung से अलग है) लाते हैं—दो अलग Sinnen एक ही वस्तु तक पहुँच सकते हैं जिससे ’a = b’ जानकारीपूर्ण बनता है, और indirect speech (ungerade Rede) में शब्दों का reference खिसककर उनका सामान्य Sinn बन जाता है। अंत में Pardey & Wehmeier (2025, Ch. 6) की revisionist चुनौती रखें कि cognitive value का फर्क अपने आप sign-coordination या reflective खातों को खत्म नहीं करता, इसलिए Frege के Sinn की छलांग पर दोबारा सोचने की जगह बनती है।',
         examinerNote:
           'Look for crystal-clear separation of Sinn vs. Vorstellung, accurate statement of reference-shift in ungerade Rede, and substantive engagement with Pardey & Wehmeier (2025) rather than treating Unit 1 as purely 1892.',
         sourceAnchor:
@@ -1838,6 +2122,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · ~150–250 words',
         question:
           'Explain Russell’s distinction between primary and secondary occurrence of a definite description, using “The present King of France is not bald” to show how it preserves the Law of Excluded Middle.',
+        questionHi:
+          'Definite description के primary और secondary occurrence में Russell का अंतर समझाएँ, और “फ्रांस का वर्तमान राजा गंजा नहीं है” के उदाहरण से दिखाएँ कि यह Law of Excluded Middle को कैसे बचाता है।',
         keyTermsToInclude: [
           'incomplete symbol',
           'primary occurrence (wide scope)',
@@ -1851,6 +2137,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “On Denoting” (1905), Bertrand Russell analyzes definite descriptions as **incomplete symbols** whose logical form is an existential-uniqueness complex: “The present King of France is bald” becomes `∃x (Kx ∧ ∀y (Ky → y = x) ∧ Bx)`. Because France has no king, this sentence is straightforwardly false. This creates an apparent paradox for the **Law of Excluded Middle** (“Either A is B or A is not B”): if “The present King of France is not bald” is also false, Excluded Middle seems violated.\n\nRussell resolves this via **scope ambiguity** between **primary** and **secondary occurrence**:\n- **Primary Occurrence (Wide Scope):** The description stands *outside* negation: `∃x (Kx ∧ ∀y (Ky → y = x) ∧ ¬Bx)` (“There is a unique present King of France, and he is not bald”). Because no such king exists, this reading is **FALSE**—so it is not the true logical contradictory of the affirmative sentence.\n- **Secondary Occurrence (Narrow Scope):** The description falls *inside* negation: `¬∃x (Kx ∧ ∀y (Ky → y = x) ∧ Bx)` (“It is not the case that there is a unique bald present King of France”). Since France has no king, this reading is **TRUE**.\n\nBecause the affirmative sentence and the secondary-occurrence negative sentence form a genuine contradictory pair (`P` and `¬P`), one is false and the other true—completely preserving the Law of Excluded Middle without inventing Meinongian non-existent kings.',
+        simpleAnswerHi:
+          '“On Denoting” (1905) में Russell definite descriptions को incomplete symbols मानकर ’The F is G’ का तार्किक रूप ∃x (Fx ∧ ∀y(Fy → y = x) ∧ Gx) बनाते हैं। चूँकि फ्रांस का कोई वर्तमान राजा नहीं है, इसलिए ’फ्रांस का वर्तमान राजा गंजा है’ सीधे झूठा (false) हो जाता है। अब ’फ्रांस का वर्तमान राजा गंजा नहीं है’ के दो scope रूप बनते हैं: primary occurrence में description wide scope लेता है—∃x (Kx ∧ ∀y(Ky → y = x) ∧ ¬Bx)—जो राजा न होने से यह भी झूठा (false) होता है; जबकि secondary occurrence में negation wide scope लेता है—¬∃x (Kx ∧ ∀y(Ky → y = x) ∧ Bx)—जो बिल्कुल सच (true) है। Examiner यह खास देखेगा कि आप primary (झूठ) और secondary (सच) को कभी उल्टा न करें, क्योंकि यही secondary occurrence असली logical contradictory बनकर Law of Excluded Middle को बचाता है।',
         examinerNote:
           'Ensure “primary = description wide scope (false)” and “secondary = description inside negation (true)” are never inverted.',
         sourceAnchor: 'Russell, B. (1905). On denoting. Mind, 14(56), 479–493.',
@@ -1863,6 +2151,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · ~900–1200 words',
         question:
           'Critically evaluate the debate between Bertrand Russell and P. F. Strawson on the semantics of definite descriptions across “On Denoting” (1905), “On Referring” (1950), and “Mr. Strawson on Referring” (1957). Which position better handles ordinary referring, presupposition, and negative existentials?',
+        questionHi:
+          '“On Denoting” (1905), “On Referring” (1950), और “Mr. Strawson on Referring” (1957) के जरिए definite descriptions की semantics पर Bertrand Russell और P. F. Strawson की बहस का आलोचनात्मक मूल्यांकन करें। कौन-सा नजरिया आम referring, presupposition और negative existentials को बेहतर संभालता है?',
         keyTermsToInclude: [
           'incomplete symbol & contextual definition',
           'sentence / use / utterance trichotomy',
@@ -1875,6 +2165,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Introduction: The Clash Between Logical Analysis and Ordinary Language\nThe debate between Bertrand Russell and P. F. Strawson stands as the classic confrontation between early twentieth-century formal logical atomism and mid-century Oxford ordinary-language philosophy. At stake is a deceptively simple question: when a speaker utters “The present King of France is wise,” what is the semantic contribution of the definite description “the present King of France”—and what happens to the statement’s truth-value when France is a republic?\n\n### 2. Russell (1905): Descriptions as Incomplete Symbols\nIn “On Denoting” (1905), Russell argues that surface grammar deceives us into treating “the F” as a logically proper name standing for a subject. If “the golden mountain” or “the present King of France” were a genuine name, then true negative existentials (“The golden mountain does not exist”) would force Meinongian ontology—positing shadowy “subsistent” objects just to talk about what does not exist. Russell’s surgical cure is to treat definite descriptions as **incomplete symbols** having no meaning in isolation, defined contextually as quantificational structures. “The F is G” reduces to the conjunction of existence (`∃x Fx`), uniqueness (`∀x∀y((Fx ∧ Fy) → x = y)`), and predication (`∀x(Fx → Gx)`): `∃x(Fx ∧ ∀y(Fy → y = x) ∧ Gx)`.\n\nThis analysis simultaneously resolves three classic puzzles: (1) **Propositional Attitudes**—George IV could wonder whether Scott was the author of *Waverley* without wondering whether `Scott = Scott`, because “the author of Waverley” is not a synonym for “Scott” and exhibits scope distinctions; (2) **Excluded Middle**—“The King of France is not bald” is false under **primary occurrence** (wide scope: `∃x(Kx ∧ ... ∧ ¬Bx)`) yet true under **secondary occurrence** (narrow scope: `¬∃x(Kx ∧ ... ∧ Bx)`), preserving classical bivalence; and (3) **Negative Existentials**—“The golden mountain does not exist” is cleanly true as `¬∃x(Gx ∧ Mx ∧ ...)` without ontological inflation.\n\n### 3. Strawson (1950): Expression, Use, and Presupposition\nForty-five years later, in “On Referring” (1950), P. F. Strawson argues that Russell’s formal brilliance fundamentally misdescribes natural language by ignoring the **three-way distinction** between (a) a **sentence/expression** (a repeatable linguistic type), (b) a **use** of a sentence/expression (an occasion-bound communicative act), and (c) an **utterance** (a physical event). Meaning belongs to the sentence-type—consisting in general conventions or directions for referring—whereas *referring* and *being true or false* belong strictly to a particular *use*. Russell fell into error because he assumed that if “the King of France” fails to denote today, the sentence would be meaningless unless analyzed away into existential assertions.\n\nFor Strawson, the sentence “The King of France is wise” remains 100% meaningful in 1950, just as it was in 1670 under Louis XIV. What differs is its use. Crucially, when a speaker uses “The King of France is wise,” she does **not assert** (nor does her statement logically entail) that a unique King of France exists. Rather, unique existence is a **presupposition**—a precondition for the statement to have any truth-value at all. When France has no king, the speaker fails to secure a logical subject for predication; consequently, the question of truth or falsity simply does not arise, producing a **truth-value gap** (neither true nor false) rather than straightforward falsehood. Moreover, because presupposition projects through ordinary predicate negation, both “The King of France is wise” and “The King of France is not wise” fail to achieve truth-values.\n\n### 4. Russell’s Rejoinder (1957): Egocentric Particulars and Existence\nIn “Mr. Strawson on Referring” (1957), Russell refuses to yield an inch, delivering four crisp counterblows:\n1. **The Egocentric-Particular Diagnosis:** Russell charges Strawson with confusing definite descriptions with **egocentric particulars** (“I,” “now,” “here,” “present”). The sentence “The King of France is wise” yields different truth-values in 1670 and 1950 solely because of the implicit indexical “present.” Replace it with “The King of France in 1905 is wise,” and occasion-dependence vanishes completely, collapsing Strawson’s motivation for separating sentence from use.\n2. **Logical Precision vs. Ordinary Etiquette:** Russell insists his goal was constructing an exact logical syntax free of ontological confusion, not cataloging conversational nuances.\n3. **Ordinary Falsehood Intuition:** Even on Strawson’s own turf of ordinary usage, Russell denies the truth-value gap: if someone seriously asserts “The present King of France is bald,” ordinary listeners regard the claim as simply **false**, not “spurious” or truth-valueless.\n4. **The Negative-Existential Breakdown:** Strawson’s presupposition rule cannot easily explain negative existentials like “The round square does not exist.” If using a subject-phrase presupposes its existence, then denying the existence of the round square presupposes what it denies!\n\n### 5. Critical Evaluation and Synthesis\nHow should we adjudicate the dispute? Each side scores decisive wins in different domains. **Russell (1905, 1957)** remains unmatched on negative existentials, bivalent quantification, and scope disambiguation—areas where Strawson (1950) offers no comparably rigorous formal solution (later pragmatic theorists had to distinguish *semantic* from *pragmatic* presupposition and treat “exists” as non-presupposing to rescue Strawson). Conversely, **Strawson (1950)** captures a genuine insight about ordinary communication and subject–predicate asymmetry (which he deepens metaphysically in *Individuals* Ch. 6): speakers using “the F” normally take existence as common ground rather than asserting `∃!x Fx`, and calling “The King of France is bald” simply “false” can misleadingly implicate that he has hair.\n\nUltimately, **Keith Donnellan (1966)** reveals that *both* Russell and Strawson missed a crucial distinction: Russell approximates **attributive** uses (ignoring presupposition), while Strawson grasps something closer to **referential** uses yet wrongly retains Russell’s demand that the target actually satisfy F. Thus Russell provides the stronger baseline for formal logic and existence claims, whereas Strawson inaugurates the pragmatic turn toward context, presupposition, and speech-act reference.',
+        simpleAnswerHi:
+          'इस 20-mark जवाब में तीनों मुख्य लेखों (1905, 1950, 1957) को बराबर वजन देकर रखना जरूरी है। पहले Russell (1905) का formal विश्लेषण दें: definite descriptions incomplete symbols हैं जिनका quantificational रूप ∃x (Fx ∧ ∀y(Fy → y = x) ∧ Gx) तीन पहेलियों (George IV, Excluded Middle, और negative existentials) को बिना Meinongian वस्तुओं के सुलझाता है। फिर Strawson (1950) की ordinary-language आलोचना रखें: वाक्य-प्रकार (meaning) और उसके इस्तेमाल (use: referring और truth-value) में फर्क करें, और दिखाएँ कि 1950 में ’फ्रांस का राजा बुद्धिमान है’ झूठा नहीं बल्कि असफल presupposition से truth-value gap बनाता है। इसके बाद Russell (1957) का तीखा पलटवार लिखें: Strawson ने descriptions को ’present’ जैसे egocentric particulars से मिला दिया (’in 1905’ रखने पर अवसर-निर्भरता खत्म होती है), आम लोग खाली descriptions को झूठा कहते हैं, और Strawson ’गोल वर्ग मौजूद नहीं है’ जैसे negative existentials पर अटकते हैं। निष्कर्ष में संतुलन दें कि आम बातचीत की pragmatics और presupposition समझने में Strawson मजबूत हैं, जबकि formal logic और negative existentials में Russell की पकड़ अधिक सटीक बैठती है।',
         examinerNote:
           'A top-tier 20-mark essay must cover all three primary papers (1905, 1950, 1957) symmetrically—never omitting Russell’s 1957 “egocentric particulars” reply or the negative-existentials test.',
         sourceAnchor: 'Russell (1905); Strawson (1950); Russell (1957).',
@@ -1887,6 +2179,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · ~150–250 words',
         question:
           'Distinguish Keith Donnellan’s (1966) attributive and referential uses of definite descriptions, and explain why a false description can still succeed in referring.',
+        questionHi:
+          'Keith Donnellan (1966) के definite descriptions के attributive और referential उपयोगों में अंतर करें, और समझाएँ कि एक गलत description भी refer करने में कैसे सफल हो सकता है।',
         keyTermsToInclude: [
           'attributive use (description essential)',
           'referential use (instrumental pointer)',
@@ -1900,6 +2194,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Reference and Definite Descriptions” (1966), Keith Donnellan distinguishes two distinct functions of a single definite description such as “Smith’s murderer is insane.” In the **attributive use**, the description occurs *essentially*: a detective standing over Smith’s mutilated corpse asserts that *whoever* murdered Smith is insane. Here, if Smith actually died by accident (no murderer exists), no individual is picked out and nothing true is predicated of anyone.\n\nIn the **referential use**, by contrast, the speaker uses the description merely as an instrumental device—like a pointing finger—to enable the audience to pick out a specific individual already intended in context (for instance, Jones acting erratically in the courtroom dock). Even if Jones is actually innocent, the speaker can still succeed in referring to Jones and say something true of him (that Jones is insane). Donnellan’s party example makes this vivid: whispering “The man drinking a martini is a philosopher” while looking at a man holding plain water still enables the listener to identify that man and judge the claim true of him. Thus, against both Russell (1905) and Strawson (1950), satisfying the description is **not** necessary for successful reference in referential uses.',
+        simpleAnswerHi:
+          '“Reference and Definite Descriptions” (1966) में Donnellan एक ही description के दो अलग उपयोग बताते हैं। Attributive use में description का गुण अनिवार्य होता है—जैसे Smith की लाश देखकर जासूस कहे ’Smith का हत्यारा पागल है’ (अर्थात जिसने भी यह किया है); अगर कोई हत्यारा नहीं निकला तो reference नहीं बनता। Referential use में वक्ता description को केवल सुनने वाले का ध्यान किसी खास आदमी की तरफ दिलाने के औज़ार की तरह इस्तेमाल करता है—जैसे पार्टी में पानी वाला गिलास पकड़े आदमी को देखकर कहना ’मार्टिनी पी रहा आदमी दार्शनिक है’। यहाँ description उस आदमी पर गलत होने के बावजूद सुनने वाला ठीक उसी व्यक्ति को पहचान लेता है और वक्ता उसके बारे में सच बात कह सकता है—जो Russell और Strawson दोनों की इस मान्यता को तोड़ता है कि reference के लिए description का सच होना जरूरी है (साथ ही ध्यान रहे कि यह फर्क केवल ’किसी को मन में रखने’ तक सीमित नहीं है)।',
         examinerNote:
           'Bonus clarity if the student notes Donnellan’s warning that the distinction does not reduce to “knowing who” or “having someone in mind.”',
         sourceAnchor: 'Donnellan, K. S. (1966). Reference and definite descriptions. Philosophical Review, 75(3), 281–304.',
@@ -1912,6 +2208,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · ~400–600 words',
         question:
           'Examine P. F. Strawson’s account of logical subjects, predicates, and presupposition in Individuals (Chapter 6). How does the thesis of fact-presupposing particular-introduction unite the grammatical and category criteria?',
+        questionHi:
+          'Individuals (Chapter 6) में logical subjects, predicates और presupposition पर P. F. Strawson के विचारों की जाँच करें। Fact-presupposing particular-introduction का सिद्धांत grammatical और category मानदंडों को एक साथ कैसे जोड़ता है?',
         keyTermsToInclude: [
           'grammatical criterion (completeness vs. assertive linkage)',
           'category criterion (particular vs. universal)',
@@ -1927,6 +2225,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 6 of *Individuals* (“Subject and Predicate (2): Logical Subjects and Particular Objects,” 1959/2025), P. F. Strawson deepens his 1950 account of presupposition into a general descriptive metaphysics of predication. Why do **particulars** (like Socrates) serve as the paradigm **logical subjects** of propositions, while **universals** (like wisdom) serve paradigmatically as **predicates**?\n\nStrawson evaluates two traditional ways of drawing the subject–predicate asymmetry. First, the **grammatical criterion** (inherited from Frege and Ramsey) observes that subject-terms (“Socrates”) are complete and non-assertive, whereas predicate-expressions (“…is wise”) carry the incomplete, assertive “propositional symbolism” needed to bind a sentence into a truth-claim. Second, the **category criterion** points to an ontological asymmetry: particulars can *only* be subjects (Socrates cannot be predicated of anything else), whereas universals naturally characterize particulars (though universals can also appear in grammatical subject position when nominalized, as in “Wisdom is a virtue”). Taken separately, neither criterion fully explains *why* the grammatical asymmetry aligns with the particular/universal divide.\n\nStrawson unites both criteria through the concept of **empirical fact-presupposition**. To introduce a *particular* into discourse so that a hearer knows which individual is being talked about, the speaker cannot rely merely on abstract concepts; identifying a spatio-temporal particular inherently **presupposes an already-established empirical fact**—namely, that there exists such a unique particular located in the shared framework (e.g., “the man in the corner” or “Socrates, the Athenian philosopher”). Because a subject-term’s entry into a proposition presupposes this empirical existential fact, the term itself must be complete and non-assertive: it *presupposes* a fact rather than *asserting* one.\n\nBy contrast, introducing a *universal* as a predicate (“…is wise”) **presupposes no empirical fact** whatsoever about whether anything instantiates wisdom. It supplies a general principle of grouping, leaving the assertive link to test whether the presupposed particular satisfies it. Finally, when universals *do* appear derivatively as logical subjects (“Wisdom is rare”), they borrow this subject-form by analogy with particulars, relying on higher-order or secondary identifying conditions. Thus, presupposition is no mere conversational quirk of definite descriptions—it is the fundamental epistemic-ontological ground of logical subjecthood itself.',
+        simpleAnswerHi:
+          'Individuals (Chapter 6) में Strawson इस बुनियादी सवाल को उठाते हैं कि particulars (जैसे Socrates) ही मुख्य logical subjects क्यों बनते हैं जबकि universals (जैसे wisdom) आमतौर पर predicates क्यों होते हैं। वे पहले दो पारंपरिक मानदंड रखते हैं: grammatical criterion (subject पूर्ण और non-assertive होता है, जबकि predicate अधूरा और वाक्य जोड़ने वाला/assertive होता है) और category criterion (particulars बनाम universals)। Strawson की असली खोज यह है कि ये दोनों मानदंड empirical fact-presupposition से जुड़ते हैं: किसी particular को logical subject के तौर पर पेश करने के लिए समय-स्थान में उसके अस्तित्व और पहचान का एक empirical तथ्य पहले से मानकर चलना (presuppose करना) पड़ता है, इसलिए वह अपने आप में पूर्ण है; जबकि किसी universal को predicate के तौर पर लाने में ऐसा कोई तथ्य पहले से जरूरी नहीं होता। अंत में यह भी जोड़ें कि Strawson ’Wisdom is rare’ जैसे वाक्यों में nominalized universals को secondary/derivative logical subjects मानकर इस ढाँचे को पूरा करते हैं।',
         examinerNote:
           'Strong answers explicitly name BOTH criteria (“grammatical” and “category”) and explain *how* empirical fact-presupposition bridges them.',
         sourceAnchor: 'Strawson, P. F. (1959/2025). Individuals, Chapter 6.',
@@ -1939,6 +2239,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · ~150–250 words',
         question:
           'Explain Hilary Putnam’s (1973) Twin Earth thought experiment and the “division of linguistic labor.” How do they support semantic externalism?',
+        questionHi:
+          'Hilary Putnam (1973) के Twin Earth thought experiment और “division of linguistic labor” को समझाएँ। ये दोनों semantic externalism का समर्थन कैसे करते हैं?',
         keyTermsToInclude: [
           'Twin Earth (1750)',
           'H₂O vs. XYZ',
@@ -1953,6 +2255,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Meaning and Reference” (1973), Hilary Putnam attacks two classical semantic assumptions: (1) that knowing a term’s meaning is purely a narrow psychological state inside the speaker’s mind, and (2) that internal intension alone determines extension. Putnam imagines **Twin Earth**, an exact duplicate of Earth—except its clear, drinkable liquid is not H₂O but a distinct chemical compound, **XYZ**. Crucially, Putnam sets the comparison in **1750**, before modern chemistry: Earth-Oscar and his molecule-for-molecule mental duplicate Twin-Oscar hold identical beliefs, sensations, and stereotypes regarding “water.” Yet Earth-Oscar’s word “water” refers exclusively to **H₂O**, whereas Twin-Oscar’s word “water” refers exclusively to **XYZ**, because natural-kind terms behave indexically/rigidly—picking out whatever shares the hidden microstructure of actual local samples. Hence Putnam’s celebrated slogan: **“meanings just ain’t in the head!”**\n\nTo explain how ordinary speakers who cannot distinguish gold from fool’s gold or elms from beeches still refer to genuine natural kinds, Putnam introduces the **division of linguistic labor**. Reference is a cooperative sociolinguistic achievement: lay speakers rely on a subset of **experts** (chemists, metallurgists, botanists) within the community who possess authoritative tests for true membership. Together, external physical microstructure and social linguistic labor anchor natural-kind reference outside individual minds.',
+        simpleAnswerHi:
+          '“Meaning and Reference” (1973) में Hilary Putnam semantic internalism की दो पुरानी मान्यताओं पर हमला करते हैं—कि शब्द का अर्थ केवल दिमाग की narrow psychological state है और वही अकेले extension तय करती है। वे 1750 के साल में धरती की बिल्कुल हूबहू जुड़वाँ दुनिया Twin Earth की कल्पना करते हैं, जहाँ पानी जैसा दिखने वाला तरल H₂O नहीं बल्कि XYZ है। 1750 इसलिए चुना गया है ताकि रसायन विज्ञान से पहले Earth-Oscar और Twin-Oscar के दिमाग की हर बात बिल्कुल एक जैसी हो; फिर भी Earth-Oscar का ’water’ H₂O को और Twin-Oscar का XYZ को चुनता है—जिससे साबित होता है कि ’meanings just ain’t in the head’। इसके साथ ’division of linguistic labor’ बताता है कि आम लोग बिना केमिस्ट्री जाने भी ’सोना’ या ’पानी’ पर सही संदर्भ इसलिए कर पाते हैं क्योंकि पूरे भाषाई समाज में विशेषज्ञों के पास इनकी असली कसौटी मौजूद है—इस तरह बाहरी पर्यावरण और सामाजिक विशेषज्ञता दोनों मिलकर semantic externalism स्थापित करते हैं।',
         examinerNote:
           'Check that the candidate explains why Putnam specifies **1750** (to guarantee identical mental states) and clearly links external environment + expert community.',
         sourceAnchor: 'Putnam, H. (1973). Meaning and reference. The Journal of Philosophy, 70(19), 699–711.',
@@ -1965,6 +2269,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · ~900–1200 words',
         question:
           'Trace the causal-externalist and indexical revolution in Unit 4: evaluate Kripke’s (1980) critique of descriptivism and theory of rigid designation, Evans’s (1973) information-source refinement, Perry’s (1979) problem of the essential indexical, and Stevens’s (2026) synthesis of names, indexicals, and descriptive characters.',
+        questionHi:
+          'Unit 4 की causal-externalist और indexical क्रांति का क्रमबद्ध मूल्यांकन करें: Kripke (1980) की descriptivism आलोचना और rigid designation सिद्धांत, Evans (1973) का information-source सुधार, Perry (1979) की essential indexical समस्या, और Stevens (2026) का names, indexicals व descriptive characters का संश्लेषण।',
         keyTermsToInclude: [
           'rigid vs. non-rigid designator',
           'modal, epistemic, and semantic arguments',
@@ -1979,6 +2285,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. From Descriptivism to Kripke’s Triple Refutation\nFor decades after Frege (1892) and Russell (1905), analytic philosophy largely embraced **descriptivism** (later refined into Searle’s cluster descriptivism): the thesis that a proper name’s reference is determined by, and its meaning is synonymous with, an associated definite description or weighted cluster of descriptions (“Aristotle” = “the teacher of Alexander and author of the *Metaphysics*”). In *Naming and Necessity* (1980, Lectures I & II), Saul Kripke dismantles descriptivism through three decisive arguments:\n- **Modal Argument:** If “Aristotle” were synonymous with “the teacher of Alexander,” then “If Aristotle existed, Aristotle taught Alexander” would be metaphysically necessary. Yet clearly Aristotle might never have entered philosophy or taught Alexander. Proper names are **rigid designators**—picking out the exact same individual in every possible world in which that individual exists—whereas ordinary descriptions are **non-rigid (accidental)** designators picking out different individuals across counterfactual worlds.\n- **Epistemic Argument (Gödel/Schmidt):** Even if almost every speaker associates only one uniquely identifying description with “Gödel”—“the man who proved the incompleteness of arithmetic”—suppose a man named Schmidt actually wrote the proof and Gödel stole it. Under descriptivism, speakers saying “Gödel” would unknowingly refer to Schmidt! Intuitively, however, they still refer to Gödel and hold a false belief about him.\n- **Semantic Argument (Ignorance and Error):** Ordinary speakers successfully refer to “Feynman” knowing only “a famous physicist” (failing uniqueness—cannot separate Feynman from Gell-Mann) or to “Columbus” believing the false claim “the first European to reach America.”\n\n### 2. Causal-Historical Reference and the Modal-Epistemic Split\nIn place of descriptivism, Kripke proposes a **causal-historical picture** (explicitly offered as a picture rather than a reductive set of necessary-and-sufficient conditions): a name is introduced at an **initial baptism**—either by ostension or by a **reference-fixing description** (crucially, fixing reference does *not* make the description synonymous with the name)—and is transmitted along a causal chain where each new speaker intends to preserve the reference received from predecessors. This yields Kripke’s famous decoupling of metaphysics from epistemology: because “Hesperus” and “Phosphorus” are both rigid designators of Venus, “Hesperus = Phosphorus” is true in every possible world where Venus exists—a **necessary a posteriori** truth discovered empirically. Conversely, fixing “one meter” as the length of stick S at t₀ makes “Stick S is one meter long at t₀” **contingent a priori**.\n\n### 3. Gareth Evans’s (1973) Hybrid Correction\nIn “The Causal Theory of Names” (1973), Gareth Evans exposes a critical flaw in Kripke’s pure transmission chain: **unintended reference shifts**. Originally, “Madagascar” denoted a portion of the African mainland; Marco Polo misapplied the sailors’ word to the great island off Africa’s coast. If reference were fixed solely by an initial baptism plus intentions to preserve predecessor-reference, we would still be referring to the African mainland! Similarly, if a man nicknamed “Turnip” is not the ancient namesake, speakers still refer to the man right in front of them. Evans corrects Kripke by proposing an **information-based causal theory**: a speaker’s use of name *N* refers to object *x* if and only if *x* is the **dominant causal source** of the body of beliefs/information the speaker or community associates with *N*. Evans thus preserves causal externalism while restoring an epistemic link to the speaker’s informational dossier.\n\n### 4. John Perry’s (1979) Problem of the Essential Indexical\nWhile Kripke and Evans focus on proper names and Putnam (1973) extends externalism to natural-kind terms, John Perry’s “The Problem of the Essential Indexical” (1979) exposes a parallel blind spot in classical propositional semantics concerning **indexicals** (“I,” “here,” “now”). Pushing a supermarket cart while following a sugar trail to warn the messy shopper, Perry sees himself in a mirror and thinks: **“I am making a mess!”**—and instantly stops to fix his torn bag. Perry demonstrates that replacing “I” with any proper name (“John Perry”) or definite description (“the shopper with a torn sack”) fails to explain his sudden change in action, because an amnesiac or distracted Perry could already believe “John Perry is making a mess” without straightening his cart unless he also believes “I = John Perry.”\n\nThis refutes the traditional Fregean doctrine that belief is purely a two-place relation to a timeless, objective proposition (or even a private *de se* sense, which violates Fregean publicity). Perry resolves the puzzle by distinguishing the **proposition believed** (the objective truth-conditional content) from the agent’s **belief state** (the internal, context-sensitive self-locating role). When two shoppers both think “I am making a mess,” they occupy the *same* belief state (explaining identical cart-checking behavior) while believing *different* propositions.\n\n### 5. Graham Stevens (2026): Names, Indexicals, and Descriptive Characters\nFinally, Graham Stevens’s “Names, indexicals, and descriptive characters” (*Synthese*, 2026) brings these two strands—Kripkean names and Perry/Kaplanian indexicals—into direct synthesis. In David Kaplan’s two-dimensional semantics, indexicals like “I” combine a **descriptive character** (a linguistic rule mapping context of utterance to referent: “the speaker of the context”) with a **rigid content** (the individual itself evaluated across possible worlds). Stevens examines the influential proposal that ordinary proper names—especially given homonymy (“Aristotle” the philosopher vs. “Aristotle” Onassis)—likewise carry **descriptive characters** (e.g., metalinguistic or context-sensitive rules such as “the salient bearer of *N* in context”), without collapsing back into Frege–Russell descriptivism! Because descriptive *character* operates strictly pre-propositionally to deliver the individual in context, while the individual itself enters the **content** evaluated at counterfactual worlds, Stevens shows how semantic theory can accommodate epistemic and contextual subtleties of names while preserving Kripkean rigidity of truth-conditional content.\n\n### 6. Critical Conclusion\nTaken together, Unit 4 charts a decisive transformation: language hooks onto the world not primarily via private mental descriptions (Mill’s intuition vindicated and deepened by Kripke, Evans, and Putnam), yet cognitive agency and context-resolution still require non-reducible indexical belief states (Perry) and context-to-content characters (Stevens 2026).',
+        simpleAnswerHi:
+          'इस 20-mark निबंध में Unit 4 के सभी प्रमुख विचारकों को एक साफ कहानी में जोड़ें। पहले Saul Kripke (1980) से शुरू करें: उन्होंने modal (Aristotle/शिक्षक), epistemic/semantic (Feynman, Gödel/Schmidt) और rigidity तर्कों से Frege–Russell–Searle के descriptivism को तोड़ा, proper names को rigid designators बताया, initial baptism व causal chain रखा और necessary a posteriori (’Hesperus = Phosphorus’) को संभव दिखाया। दूसरे, बाहरी संदर्भ (externalism) के दो बड़े कदम जोड़ें: Hilary Putnam (1973) का 1750 Twin Earth व division of linguistic labor, और Gareth Evans (1973) का ’Madagascar’ उदाहरण कि reference केवल शुरुआती नामकरण से नहीं बल्कि जानकारी के dominant causal source से बदल सकता है। तीसरे, John Perry (1979) का messy-shopper उदाहरण रखें जहाँ ’I’ के बिना action-explanation नहीं चलता और timeless proposition व indexical belief state में फर्क करना पड़ता है। अंत में Graham Stevens (2026) को लाएँ जो दिखाते हैं कि Kaplanian descriptive characters को rigid propositional content के साथ जोड़कर कैसे proper names और indexicals के बीच का तनाव सुलझाया जा सकता है।',
         examinerNote:
           'This flagship Sem 4 essay must integrate all five Unit 4 essential authors (Kripke 1980, Evans 1973, Putnam 1973 briefly or via externalism, Perry 1979, and Stevens 2026) into one coherent dialectical arc.',
         sourceAnchor:

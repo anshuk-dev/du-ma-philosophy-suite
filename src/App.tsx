@@ -264,10 +264,13 @@ export function App() {
         {suite && activeTab === 'concepts' && (
           <LayeredConceptsView suite={suite} language={language} />
         )}
-        {suite && activeTab === 'arguments' && <ArgumentsLexiconView suite={suite} />}
+        {suite && activeTab === 'arguments' && (
+          <ArgumentsLexiconView suite={suite} language={language} />
+        )}
         {suite && activeTab === 'mcq' && (
           <McqLabView
             suite={suite}
+            language={language}
             answers={courseProgress.mcqAnswers}
             onSelectAnswer={handleSelectMcq}
             onResetAnswers={handleResetMcq}
@@ -276,6 +279,7 @@ export function App() {
         {suite && activeTab === 'matching' && (
           <MatchingLabView
             suite={suite}
+            language={language}
             savedMatches={courseProgress.matchedSets}
             onSaveMatch={handleSaveMatch}
             onResetSet={handleResetMatchSet}
@@ -284,6 +288,7 @@ export function App() {
         {suite && activeTab === 'written' && (
           <WrittenQAsView
             suite={suite}
+            language={language}
             completedIds={courseProgress.completedWrittenIds}
             onToggleCompleted={handleToggleWritten}
           />

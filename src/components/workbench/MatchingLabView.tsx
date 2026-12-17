@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, Eye, RotateCcw, XCircle } from 'lucide-react';
 import type { CourseStudySuite, MatchingPair } from '../../types/duSuite';
+import type { StudyLanguage } from '../../utils/storage';
 import { RichText } from '../RichText';
 
 interface MatchingLabViewProps {
   suite: CourseStudySuite;
+  language: StudyLanguage;
   savedMatches: Record<string, Record<string, string>>;
   onSaveMatch: (setId: string, leftId: string, rightText: string) => void;
   onResetSet: (setId: string) => void;
@@ -28,6 +30,7 @@ function deterministicShuffle(pairs: MatchingPair[], seed: string): string[] {
 
 export function MatchingLabView({
   suite,
+  language,
   savedMatches,
   onSaveMatch,
   onResetSet,
@@ -80,7 +83,17 @@ export function MatchingLabView({
             <div className="concept-card-head">
               <div>
                 <h2 className="section-title">{set.title}</h2>
-                <p className="prose-body">{set.instruction}</p>
+                <p className="prose-body">
+                  {language === 'hi' && set.instructionHi ? set.instructionHi : set.instruction}
+                </p>
+                {language === 'hi' && set.instructionHi && (
+                  <details className="bilingual-peek" style={{ marginTop: 6 }}>
+                    <summary>English Instruction भी देखें</summary>
+                    <p className="prose-body" style={{ marginTop: 4 }}>
+                      {set.instruction}
+                    </p>
+                  </details>
+                )}
               </div>
               <div className="filter-group">
                 <span className="ledger-pill is-accent tabular">Unit {set.unitNumber}</span>
@@ -150,14 +163,21 @@ export function MatchingLabView({
                   className="btn btn-primary btn-sm"
                   onClick={() => setCheckedSets((p) => ({ ...p, [set.id]: true }))}
                 >
-                  Check Matches
+                  {language === 'hi' ? 'मिलान जाँचें (Check Matches)' : 'Check Matches'}
                 </button>
                 <button
                   type="button"
                   className="btn btn-ghost-surface btn-sm"
                   onClick={() => setRevealedSets((p) => ({ ...p, [set.id]: !p[set.id] }))}
                 >
-                  <Eye size={13} /> {isRevealed ? 'Hide Canonical Key' : 'Reveal Key & Rationales'}
+                  <Eye size={13} />{' '}
+                  {language === 'hi'
+                    ? isRevealed
+                      ? 'उत्तर छुपाएँ (Hide Key)'
+                      : 'सही जोड़े व तर्क देखें (Reveal Key)'
+                    : isRevealed
+                      ? 'Hide Canonical Key'
+                      : 'Reveal Key & Rationales'}
                 </button>
                 <button
                   type="button"
@@ -190,6 +210,11 @@ export function MatchingLabView({
                       → <span className="match-target">{p.right}</span>
                     </div>
                     <p className="prose-body">
+                      {language === 'hi' && p.rationaleHi && (
+                        <span className="bilingual-match-hi">
+                          <strong>सरल हिंदी:</strong> <RichText text={p.rationaleHi} />
+                        </span>
+                      )}
                       <RichText text={p.rationale} />
                     </p>
                   </div>

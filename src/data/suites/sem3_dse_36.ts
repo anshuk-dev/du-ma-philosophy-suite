@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             '**Georgi Gardiner (`2018`) & Jennifer Lackey (`2009`)**: Causal “explanatory salience” is pragmatic and audience-relative (`Gardiner`), failing to cleanly rule out **Fake Barn environmental luck** or handle **testimonial knowledge (`Chicago Visitor`)** where the speaker—not the hearer—deserves salient credit.',
           counterReply:
             'Greco replies that epistemic evaluation fixes stable, non-arbitrary normative standards for salience (`relevant to communities of information-sharers`), and in testimony the hearer’s reliable **reception/monitoring ability** remains an indispensable explanatory contributor.',
+          simpleSummaryHi:
+            'John Greco कहते हैं कि ज्ञान एक बौद्धिक उपलब्धि (cognitive achievement) है, जिसमें सच्चा विश्वास संयोग से नहीं बल्कि खुद जानने वाले की क्षमता के मुख्य कारण (**explanatory salience**) से बनता है। इसी वजह से Gettier मामलों में (जैसे रुकी हुई घड़ी देखकर सही समय बताना) व्यक्ति के पास क्षमता और सच दोनों होने पर भी ज्ञान नहीं होता, क्योंकि सच क्षमता के कारण नहीं मिला। जब Georgi Gardiner और Jennifer Lackey कहती हैं कि "explanatory salience" सुनने वाले के हिसाब से बदलती है, तो Greco जवाब देते हैं कि जानकारी बांटने वाले समुदायों के पास इसके लिए स्थिर मानक होते हैं।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             '**Environmental Luck Critique (`Pritchard`)**: In Fake Barn County, Sosa admits Henry’s first-order visual shot hits the real barn *aptly* (`granting Animal Knowledge!`), whereas standard epistemology judges Henry lacks knowledge outright due to high nearby error risk.',
           counterReply:
             'Sosa bites the bullet strategically: distinguishing **Animal** from **Reflective** knowledge captures *both* intuitions cleanly—Henry possesses genuine first-order perceptual aptness (`Animal`) while lacking second-order Situation-competence (`Reflective / knowing full well`).',
+          simpleSummaryHi:
+            'Ernest Sosa हर विश्वास को एक performance मानते हैं जिसे **AAA** (Accuracy = सच, Adroitness = कौशल, Aptness = कौशल *के कारण* सच) से परखा जाता है। जब कोई विश्वास पहले स्तर पर अपनी **SSS** (Seat, Shape, Situation) क्षमता से सच होता है, तो वह **Animal Knowledge** (apt belief) है; लेकिन पूर्ण मानवीय ज्ञान यानी **Reflective Knowledge** (*knowing full well*) के लिए दूसरे स्तर की **meta-aptness** (अपनी स्थिति और क्षमता का सही आकलन) जरूरी है। Fake Barn County में Henry को Animal Knowledge तो मिलती है, लेकिन meta-aptness न होने से Reflective Knowledge नहीं मिलती।',
         },
       ],
       technicalLexicon: [
@@ -190,6 +194,8 @@ const suite: CourseStudySuite = {
           tradition: 'Virtue Reliabilism (John Greco 2012)',
           literalMeaning: 'Truth achieved through one’s own cognitive skill.',
           technicalMeaning: 'The thesis that S knows p iff S’s believing the truth is explained saliently by S’s reliable cognitive abilities, thereby earning S epistemic credit.',
+          simpleMeaningHi:
+            '**Success from Ability (Credit Theory)** (Greco) वह सिद्धांत है कि S को p का ज्ञान तभी है जब S का सच विश्वास मुख्य रूप से S की अपनी बौद्धिक क्षमता के कारण बना हो, जिससे S को उसका श्रेय (credit) मिले।',
           contrastTerm: 'Pure Process Reliabilism / Lucky True Belief',
           sourceAnchor: 'John Greco (2012), pp. 97–115',
         },
@@ -198,6 +204,8 @@ const suite: CourseStudySuite = {
           tradition: 'Virtue Epistemology & Causation (Greco 2012; Gardiner 2018)',
           literalMeaning: 'Prominence of a factor inside an explanation.',
           technicalMeaning: 'The causal-explanatory condition determining whether cognitive ability (`rather than luck or another agent`) counts as the decisive explanation of a true belief—challenged by Gardiner as overly pragmatic.',
+          simpleMeaningHi:
+            '**Explanatory Salience** वह कारणात्मक शर्त है जो तय करती है कि किसी सच विश्वास की मुख्य वजह संयोग या दूसरा व्यक्ति नहीं, बल्कि खुद व्यक्ति की अपनी क्षमता है (जिसे Gardiner संदर्भ-सापेक्ष मानती हैं)।',
           contrastTerm: 'Bare Causal Sufficiency',
           sourceAnchor: 'Georgi Gardiner (2018), pp. 296–308',
         },
@@ -206,6 +214,8 @@ const suite: CourseStudySuite = {
           tradition: 'Performance-Normative Epistemology (Ernest Sosa 2012)',
           literalMeaning: 'Three standards evaluating any goal-directed performance.',
           technicalMeaning: 'Framework evaluating belief by truth (`Accuracy`), competence manifestation (`Adroitness`), and truth *because of* competence (`Aptness`).',
+          simpleMeaningHi:
+            'Sosa का **AAA Structure** हर विश्वास को तीन पैमानों पर परखता है: **Accuracy** (सही होना), **Adroitness** (कौशल दिखाना), और **Aptness** (कौशल *के कारण* सही होना)।',
           contrastTerm: 'Justified True Belief (JTB)',
           sourceAnchor: 'Ernest Sosa (2012), pp. 73–96',
         },
@@ -214,6 +224,8 @@ const suite: CourseStudySuite = {
           tradition: 'Bi-level Virtue Epistemology (Ernest Sosa 2012)',
           literalMeaning: 'Skillful second-order tracking of one’s own first-order skill.',
           technicalMeaning: 'The higher-order competence of assessing whether one’s cognitive Seat, Shape, and Situation permit apt belief, distinguishing Reflective Knowledge from unreflective Animal Knowledge.',
+          simpleMeaningHi:
+            '**Meta-Aptness** दूसरे स्तर की वह कुशलता है जिससे व्यक्ति यह भांप लेता है कि उसकी अपनी क्षमता (Seat, Shape, Situation) इस समय सच पकड़ने के लायक है या नहीं—यही **Reflective Knowledge** (*knowing full well*) बनाती है।',
           contrastTerm: 'Animal Knowledge (`First-Order Apt Belief`)',
           sourceAnchor: 'Ernest Sosa (2012), pp. 171–184',
         },
@@ -329,6 +341,8 @@ const suite: CourseStudySuite = {
             '**Bayesian Probabilists & Pure Virtue Reliabilists**: Modal “closeness of worlds” seems intuitively unquantifiable compared to Bayesian probability, and Greco claims explanatory salience already excludes environmental luck without a separate modal safety condition.',
           counterReply:
             'Pritchard replies that modal closeness tracks standard counterfactual similarity metrics robustly (`explaining Lotteries where probability fails`), and pure explanatory salience struggles with Fake Barns without covertly smuggling modal safety into “normal environment.”',
+          simpleSummaryHi:
+            'Duncan Pritchard का तर्क है कि **epistemic risk** को केवल सांख्यिकीय संभावना (probability) से नहीं नापा जा सकता, क्योंकि 1 करोड़ में से 1 जीतने वाली लॉटरी में हारने की संभावना 99.99999% होने पर भी जीत की दुनिया बहुत पास (modally close) होती है। इसलिए जोखिम और सुरक्षा एक **modal (world-closeness)** मामला है, जो Gettier की intervening luck और Fake Barns की environmental luck दोनों को साफ पकड़ता है। Probabilists के इस डर पर कि modal closeness को नापना मुश्किल है, Pritchard कहते हैं कि यह counterfactual similarity से साफ दिखती है और लॉटरी जैसी पहेलियों को सुलझाती है।',
         },
         {
           id: 'u2_a2',
@@ -348,6 +362,8 @@ const suite: CourseStudySuite = {
             '**Partial-Credit / Joint-Agency Reply (`Greco 2012; Sosa 2012`)**: Morris exercises real cognitive competence in selecting a sane-looking informant and monitoring for falsehoods (`earning partial/joint credit just like a football receiver catching a great pass!`).',
           counterReply:
             'Lackey retorts with a dilemma: **strong credit** (`primary explanation`) falsely denies Morris knowledge; **weak credit** (`any tiny passive listener contribution suffices`) collapses into triviality and fails to explain why knowledge holds superior value (`undermining Unit 3’s Value Problem advantage!`).',
+          simpleSummaryHi:
+            'मजबूत Credit Theories (Greco, Sosa) कहती हैं कि ज्ञान के लिए सच का मुख्य श्रेय जानने वाले की अपनी क्षमता को मिलना चाहिए। लेकिन Jennifer Lackey के **Chicago Visitor (Morris)** मामले में Morris ट्रेन से उतरकर एक अनजान राहगीर से रास्ता पूछता है और सही जानकारी (ज्ञान) पाता है, जबकि लगभग सारी बौद्धिक मेहनत उस राहगीर की थी, Morris की नहीं। अगर Greco और Sosa कहें कि राहगीर को चुनने में Morris की भी थोड़ी क्षमता थी, तो Lackey दोराहे (dilemma) में फंसाती हैं: मजबूत श्रेय मानने पर Morris को ज्ञान नहीं मिलेगा, और मामूली सा श्रेय मानने पर ज्ञान की कीमत ही खत्म हो जाएगी।',
         },
       ],
       technicalLexicon: [
@@ -356,6 +372,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Risk Virtue Epistemology (Duncan Pritchard 2016)',
           literalMeaning: 'Exposure to the danger of believing falsely.',
           technicalMeaning: 'A modal measure of how *close* a possible world is in which an agent forms a false belief on the same basis (`distinct from bare statistical probability`).',
+          simpleMeaningHi:
+            'Pritchard का **Modal Epistemic Risk** सांख्यिकीय संभावना से अलग यह देखता है कि वह संभावित दुनिया कितनी *करीब* है जहां उसी तरीके से हमारा विश्वास गलत साबित हो जाए।',
           contrastTerm: 'Probabilistic Epistemic Risk',
           sourceAnchor: 'Duncan Pritchard (2016), pp. 550–571',
         },
@@ -364,6 +382,8 @@ const suite: CourseStudySuite = {
           tradition: 'Post-Gettier Modal Epistemology (Duncan Pritchard 2016)',
           literalMeaning: 'Disruptive coincidence inside a process vs. hostile surroundings around an intact process.',
           technicalMeaning: 'Intervening luck (`Gettier`) breaks the link between ability and truth; Environmental luck (`Fake Barns`) leaves perception intact yet places false-belief worlds right next door.',
+          simpleMeaningHi:
+            '**Intervening Luck** (Gettier) क्षमता और सच के बीच के रिश्ते को तोड़ती है, जबकि **Environmental Luck** (Fake Barns) में दृष्टि ठीक काम करती है पर गलत विश्वास वाली दुनिया ठीक बगल में खड़ी होती है।',
           contrastTerm: 'Benign / Evidential Luck',
           sourceAnchor: 'Duncan Pritchard (2016), pp. 550–571',
         },
@@ -372,6 +392,8 @@ const suite: CourseStudySuite = {
           tradition: 'Social & Testimonial Epistemology (Jennifer Lackey 2009)',
           literalMeaning: 'A tourist asking a stranger for directions.',
           technicalMeaning: 'Thought experiment demonstrating testimonial knowledge without primary hearer-credit, refuting strong individualist credit requirements.',
+          simpleMeaningHi:
+            '**Chicago Visitor Case (Morris)** (Lackey 2009) वह उदाहरण है जहां एक यात्री अनजान राहगीर से पूछकर ज्ञान पाता है, जो साबित करता है कि ज्ञान के लिए श्रोता को मुख्य श्रेय मिलना जरूरी नहीं।',
           contrastTerm: 'Self-Reliant Perceptual Achievement',
           sourceAnchor: 'Jennifer Lackey (2009), pp. 27–42',
         },
@@ -380,6 +402,8 @@ const suite: CourseStudySuite = {
           tradition: 'Testimonial Transmission Critique (Jennifer Lackey 2009)',
           literalMeaning: 'A teacher reliably instructing material she privately disbelieves.',
           technicalMeaning: 'Case proving a speaker can transmit testimonial knowledge via reliable *statements* (`Statement View`) even without personal belief or cognitive aptness in p.',
+          simpleMeaningHi:
+            '**Creationist Teacher Case (Stella)** (Lackey 2009) दिखाता है कि एक शिक्षिका जिस विकासवाद पर खुद विश्वास नहीं करती, वह भी सही बयानों के जरिए छात्रों को उसका ज्ञान दे सकती है।',
           contrastTerm: 'Belief-Dependent Transmission View',
           sourceAnchor: 'Jennifer Lackey (2009), pp. 27–42',
         },
@@ -495,6 +519,8 @@ const suite: CourseStudySuite = {
             '**Reliabilist & Performance Reply (`Sosa 2012; Greco 2012; Goldman`)**: Skillful performance (`hitting a target because of ability`) carries genuine **achievement value** exceeding accidental hits—you don’t need neo-Aristotelian character motivation to avoid swamping!',
           counterReply:
             'Zagzebski argues that mechanical sub-personal faculty firing (`retina working automatically`) lacks genuine agential merit unless embedded in conscientious, truth-motivated character agency.',
+          simpleSummaryHi:
+            'Linda Zagzebski **Espresso Machine** के उदाहरण से **Pure Process Reliabilism** पर हमला करती हैं: अगर एक विश्वसनीय मशीन की कीमत सिर्फ बढ़िया कॉफी बनाने का जरिया (instrumental value) है, तो एक बार बढ़िया कॉफी कप में आ जाने के बाद मशीन के विश्वसनीय होने से कॉफी की कीमत नहीं बढ़ती (**Swamping Principle**)। इसी तरह, अगर विश्वसनीयता केवल सच पाने का जरिया है, तो केवल सच की तुलना में ज्ञान ज्यादा कीमती नहीं हो सकता (जो Plato के *Meno* सवाल के खिलाफ है)। Reliabilists के इस जवाब पर कि कौशल खुद कीमती है, Zagzebski कहती हैं कि बिना सचेत **truth-motivation** के मशीनी इंद्रियों में कोई नैतिक-बौद्धिक गुण नहीं होता।',
         },
         {
           id: 'u3_a2',
@@ -514,6 +540,8 @@ const suite: CourseStudySuite = {
             '**Doxastic Involuntarism & Low-Bar Perception**: Since we cannot choose beliefs at will (`like raising an arm`), holding perceivers “epistemically responsible” risks over-intellectualizing basic animal or infant knowledge.',
           counterReply:
             'Brogaard notes that epistemic responsibility tracks normative **responsiveness to evidence, defeaters, and cognitive care**, rather than voluntary belief-choice or explicit philosophical reflection.',
+          simpleSummaryHi:
+            'Berit Brogaard (2023) दिखाती हैं कि Greco और Sosa जैसे **externalist virtue reliabilists** केवल क्षमता या मशीनी विश्वसनीयता से ज्ञान को नहीं समझा सकते, क्योंकि एक व्यक्ति विश्वसनीय इंद्रियों के बावजूद लापरवाह या सच के प्रति उदासीन हो सकता है। दरअसल किसी को epistemic credit या meta-aptness देने के पीछे पहले से ही **epistemic responsibility** का मानक छिपा होता है। इस आपत्ति पर कि हम इच्छा से विश्वास नहीं चुन सकते (doxastic involuntarism), Brogaard कहती हैं कि जिम्मेदारी का मतलब इच्छा से विश्वास चुनना नहीं, बल्कि सबूतों और defeaters के प्रति सचेत और संवेदनशील रहना है।',
         },
       ],
       technicalLexicon: [
@@ -522,6 +550,8 @@ const suite: CourseStudySuite = {
           tradition: 'Virtue Responsibilism (Linda Zagzebski 2000)',
           literalMeaning: 'Outcome value drowning out the instrumental value of its source.',
           technicalMeaning: 'Argument showing that if reliability’s value is merely instrumental to truth, Reliable True Belief cannot be more valuable than Mere True Belief—refuting Pure Reliabilism.',
+          simpleMeaningHi:
+            '**Swamping Problem** (*Meno* Value Problem) बताती है कि अगर विश्वसनीयता की कीमत सिर्फ सच पाने के साधन जैसी है, तो सच मिल जाने के बाद विश्वसनीय सच्चा विश्वास केवल सच्चे विश्वास से ज्यादा कीमती नहीं रहता।',
           contrastTerm: 'Intrinsic / Achievement Value',
           sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151',
         },
@@ -530,6 +560,8 @@ const suite: CourseStudySuite = {
           tradition: 'Character-Based Virtue Epistemology (Linda Zagzebski 2000)',
           literalMeaning: 'Epistemology built on responsible intellectual character traits.',
           technicalMeaning: 'Approach modeling epistemic virtues on acquired Aristotelian character dispositions (`courage, open-mindedness, conscientiousness`) combining internal truth-motivation with reliable success.',
+          simpleMeaningHi:
+            '**Virtue Responsibilism** (Zagzebski) बौद्धिक गुणों को आंखों की रोशनी जैसी क्षमता नहीं, बल्कि अरिस्टोटल के चरित्र-गुणों (जैसे खुला दिमाग, बौद्धिक साहस, सच की लगन) की तरह देखती है।',
           contrastTerm: 'Virtue Reliabilism (`Faculty Virtues`)',
           sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151',
         },
@@ -538,6 +570,8 @@ const suite: CourseStudySuite = {
           tradition: 'Zagzebskian Motivational Epistemology',
           literalMeaning: 'Caring deeply about grasping things as they truly are.',
           technicalMeaning: 'The defining internal motivational component of intellectual virtue—desiring truth and avoiding error for their own sake rather than vanity or utility.',
+          simpleMeaningHi:
+            '**Cognitive Contact with Reality (Truth-Motivation)** बौद्धिक गुण का वह आंतरिक हिस्सा है जिसमें इंसान दिखावे या फायदे के बजाय खुद सच को जानने और गलती से बचने की सच्ची चाहत रखता है।',
           contrastTerm: 'Purely Instrumental / Sub-Personal Processing',
           sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151',
         },
@@ -546,6 +580,8 @@ const suite: CourseStudySuite = {
           tradition: 'Responsibilist–Externalist Synthesis (Berit Brogaard 2023)',
           literalMeaning: 'Being normatively accountable for how one forms and maintains beliefs.',
           technicalMeaning: 'Normative standard encompassing cognitive care, defeater sensitivity, and truth-directedness—argued by Brogaard to bind even externalist virtue reliabilists.',
+          simpleMeaningHi:
+            '**Epistemic Responsibility** विश्वास बनाने में सावधानी, सबूतों और defeaters के प्रति संवेदनशीलता का वह मानक है, जिसे Brogaard externalist reliabilism के लिए भी अनिवार्य बताती हैं।',
           contrastTerm: 'Purely Causal Faculty Attribution',
           sourceAnchor: 'Berit Brogaard (2023), pp. 213–246',
         },
@@ -661,6 +697,8 @@ const suite: CourseStudySuite = {
             '**Sosa’s Animal/Reflective Split**: First-order Animal Knowledge needs no first-person theoretical intelligibility, while Reflective Knowledge (`meta-aptness`) already answers the adult rational perspective.',
           counterReply:
             'Kvanvig rejoins that *meta-aptness* remains an externalist competence-check on Situation rather than deep first-person **explanatory intelligibility** (`understanding *why* things hang together`).',
+          simpleSummaryHi:
+            'Jonathan L. Kvanvig (2020) epistemic internalism को दो हिस्सों में बांटते हैं—**Accessibilism** (आधारों तक चिंतनशील पहुंच) और **Mentalism** (आंतरिक मानसिक अवस्थाओं पर निर्भरता)। उनका मुख्य सवाल **Intelligibility Problem** है: ज्ञान का सिद्धांत ऐसा होना चाहिए जिससे जानने वाले को अपने ही नजरिए से यह समझ आए कि उसका विश्वास तार्किक क्यों है, जिसमें शुद्ध sub-personal virtue reliabilism पीछे रह जाती है। Sosa के इस जवाब पर कि Reflective Knowledge में meta-aptness होती है, Kvanvig कहते हैं कि वह भी बाहरी स्थिति की जांच ही है, गहरी पहली-व्यक्ति **understanding** नहीं।',
         },
         {
           id: 'u4_a2',
@@ -680,6 +718,8 @@ const suite: CourseStudySuite = {
             '**Hyper-Collectivism & Moral Collapse Worry**: Allowing outsourced tools or other-regarding generosity to count as *epistemic* virtues risks erasing individual epistemic credit and collapsing epistemology into moral altruism.',
           counterReply:
             'Jarczewski & Riggs show that distinguishing the three axes lets us honor **other-regarding epistemic goods** and **outsourced inquiry** cleanly while preserving individual accountability within social networks.',
+          simpleSummaryHi:
+            'Jarczewski & Riggs (2025) कहते हैं कि virtue epistemology में "individualism" को एक चीज मानने के बजाय तीन अलग हिस्सों में देखना चाहिए: **Subject Individualism** (केवल अकेला व्यक्ति), **Trait/Faculty Individualism** (केवल अंदरूनी गुण), और **Value Individualism** (केवल अपने लिए सच पाना)। चूंकि आज हम **epistemic outsourcing** (गूगल, विशेषज्ञ, उपकरण) और **other-regarding virtues** (जैसे दूसरों को ज्ञान बांटने की बौद्धिक उदारता) पर निर्भर हैं, इसलिए सामाजिकरण के लिए तीनों अक्षों में अलग-अलग सुधार करना होगा। उनके अनुसार इससे निजी जिम्मेदारी और नैतिकता में कोई भ्रम नहीं फैलता।',
         },
       ],
       technicalLexicon: [
@@ -688,6 +728,8 @@ const suite: CourseStudySuite = {
           tradition: 'Character-Based Virtue Epistemology (Jason Baehr 2015)',
           literalMeaning: 'Active, self-directed engagement in inquiry.',
           technicalMeaning: 'The knower’s active capacity to guide attention, weigh evidence, and regulate inquiry—linked by Baehr to character virtues inside **reflective knowledge**.',
+          simpleMeaningHi:
+            '**Epistemic Agency** (Jason Baehr) जांच को दिशा देने, सबूत तौलने और ध्यान केंद्रित करने की वह सक्रिय क्षमता है जो **reflective knowledge** में चरित्र गुणों को जोड़ती है।',
           contrastTerm: 'Passive Sub-Personal Reliability',
           sourceAnchor: 'Jason Baehr (2015), pp. 74–87',
         },
@@ -696,6 +738,8 @@ const suite: CourseStudySuite = {
           tradition: 'Internalist/Understanding Critique (Jonathan L. Kvanvig 2020)',
           literalMeaning: 'Making sense rationally from the agent’s own viewpoint.',
           technicalMeaning: 'The challenge of explaining how virtue-theoretic norms (`amid accessibilist vs. mentalist internalism`) render belief and assent rationally intelligible from the first-person perspective.',
+          simpleMeaningHi:
+            '**Intelligibility Problem** (Kvanvig) यह चुनौती है कि Accessibilism और Mentalism के बीच virtue epistemology कैसे समझाए कि विश्वास व्यक्ति के अपने नजरिए से तार्किक रूप से समझ में आता है।',
           contrastTerm: 'Blind Externalist Reliability',
           sourceAnchor: 'Jonathan L. Kvanvig (2020), pp. 147–165',
         },
@@ -704,6 +748,8 @@ const suite: CourseStudySuite = {
           tradition: 'Social Virtue Epistemology (D. Jarczewski & W. D. Riggs 2025)',
           literalMeaning: 'Three separable ways a theory can privilege the lone individual.',
           technicalMeaning: 'Jarczewski & Riggs’s taxonomy separating solo **Subject** (`vs. group`), solo **Trait/Faculty** (`challenged by epistemic outsourcing`), and solo **Value** (`challenged by other-regarding virtues`).',
+          simpleMeaningHi:
+            '**Subject, Trait & Value Individualism** (Jarczewski & Riggs 2025) अकेले व्यक्ति पर जोर देने के तीन अलग रूप हैं, जिन्हें **epistemic outsourcing** और **other-regarding virtues** चुनौती देते हैं।',
           contrastTerm: 'Socialized / Collective Virtue Epistemology',
           sourceAnchor: 'Jarczewski & Riggs (2025), pp. 1–19',
         },
@@ -712,6 +758,8 @@ const suite: CourseStudySuite = {
           tradition: 'Reasons-First Virtue Responsibilism (Kurt Sylvan 2020)',
           literalMeaning: 'Character responsibility anchored inside objective reasons.',
           technicalMeaning: 'Sylvan’s framework grounding intellectual character virtues and epistemic responsibility in sensitivity and responsiveness to **objective epistemic reasons** rather than pure truth-teleology.',
+          simpleMeaningHi:
+            '**Responsibilism Within Reason** (Kurt Sylvan 2020) बौद्धिक चरित्र गुणों और जिम्मेदारी को केवल अंधे सच-प्रेम के बजाय **objective epistemic reasons** के प्रति संवेदनशीलता पर खड़ा करता है।',
           contrastTerm: 'Purely Teleological / Consequentialist Responsibilism',
           sourceAnchor: 'Kurt Sylvan (2020), pp. 225–256',
         },
@@ -732,17 +780,26 @@ const suite: CourseStudySuite = {
         topic: 'Greco (2012): Success from Cognitive Ability',
         sourceAnchor: 'John Greco (2012), “The Nature of Knowledge”, pp. 97–115',
         stem: 'According to **John Greco (`2012`)**, why does a standard Gettier victim (`e.g., forming a true belief via a reliable process hijacked by freak coincidence`) fail to possess knowledge?',
+        stemHi: '**John Greco (`2012`)** के अनुसार, एक सामान्य Gettier शिकार (`जैसे संयोग से भटकी हुई विश्वसनीय प्रक्रिया से सच विश्वास बनना`) के पास ज्ञान क्यों नहीं होता?',
         options: [
           'Although the belief is both true and formed by a reliable ability, its **truth is NOT saliently explained by (`“because of”`) the agent’s cognitive ability**.',
           'Because any cognitive process that can ever yield a false belief fails Greco’s strict **Infallibilism** requirement.',
           'Because the Gettier victim lacks **reflective second-order awareness** of how reliable her sensory faculties are.',
           'Because Greco restricts knowledge exclusively to **moral and character virtues** rather than perceptual faculties.',
         ],
+        optionsHi: [
+          'भले ही विश्वास सच है और विश्वसनीय क्षमता से बना है, लेकिन उसके **सच होने की मुख्य वजह (`“because of”`) व्यक्ति की बौद्धिक क्षमता नहीं होती**।',
+          'क्योंकि कोई भी प्रक्रिया जो कभी गलत विश्वास दे सकती हो, Greco के कठोर **Infallibilism** में फेल हो जाती है।',
+          'क्योंकि Gettier शिकार को यह **दूसरे स्तर की जागरूकता** नहीं होती कि उसकी इंद्रियां कितनी विश्वसनीय हैं।',
+          'क्योंकि Greco ज्ञान को इंद्रिय क्षमताओं के बजाय केवल **नैतिक और चरित्र गुणों** तक सीमित रखते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Greco (`2012`)** defines knowledge as **success from ability**: *S* believes the truth **because of** *S*’s cognitive ability. In Gettier cases, reliability and truth coexist, yet the causal-explanatory nexus (`“because of”`) is snapped by freak luck rather than ability.',
         teachingTakeaway:
           '**Greco (`2012`):** Knowledge ≠ mere `True + Reliable` (`co-occurrence`); it demands **`True BECAUSE OF Ability`** (`explanatory salience`).',
+        explanationHi:
+          'Greco (`2012`) ज्ञान को **success from ability** मानते हैं: S सच पर विश्वास इसलिए करता है *क्योंकि* उसकी क्षमता ने काम किया। Gettier मामलों में सच और क्षमता दोनों होते हैं, लेकिन उनके बीच का कारणात्मक रिश्ता ("because of") संयोग के कारण टूट जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Infallibilist Confusion',
@@ -775,17 +832,26 @@ const suite: CourseStudySuite = {
         topic: 'Ernest Sosa (2012): Animal vs. Reflective Knowledge & Meta-Aptness',
         sourceAnchor: 'Ernest Sosa (2012), A Virtue Epistemology Vol. 1 (pp. 73–96) & “Knowing Full Well” (pp. 171–184)',
         stem: 'In **Ernest Sosa’s (`2012`)** performance-normative epistemology (*“Knowing Full Well”*), what exactly elevates **Animal Knowledge** into **Reflective Knowledge (`knowing full well`)**?',
+        stemHi: '**Ernest Sosa (`2012`)** की performance-normative epistemology (*“Knowing Full Well”*) में कौन सी चीज **Animal Knowledge** को **Reflective Knowledge (`knowing full well`)** में बदलती है?',
         options: [
           'Simply holding a true belief that happens to be produced by a reliable perceptual module (`Accuracy + Adroitness`).',
           '**Meta-aptness**: the first-order apt belief is itself **aptly noted**, manifesting a second-order competence tracking adequate conditions (`Seat, Shape, Situation`).',
           'Having any true second-order belief—even if formed by wishful thinking or lucky guess—that one’s first-order belief is reliable.',
           'Possessing Cartesian deductive proof ruling out all logically possible dreaming or evil-demon scenarios.',
         ],
+        optionsHi: [
+          'केवल एक विश्वसनीय इंद्रिय से बना सच विश्वास रखना (`Accuracy + Adroitness`)।',
+          '**Meta-aptness**: पहले स्तर का apt विश्वास खुद **aptly noted** हो, जो सही परिस्थितियों (`Seat, Shape, Situation`) को परखने की दूसरे स्तर की क्षमता दिखाए।',
+          'कोई भी सच दूसरा विश्वास रखना—भले ही वह तुक्के से बना हो—कि मेरा पहला विश्वास विश्वसनीय है।',
+          'हर तरह के सपने या evil-demon संदेह को काटने वाला Cartesian गणितीय सबूत होना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Sosa (`2012`)** defines **Animal Knowledge** as **apt belief** (`accurate because adroit`), while **Reflective Knowledge (`knowing full well`)** requires **apt belief *aptly* noted**—second-order **meta-aptness** regarding whether one’s Situation and faculties justify taking the epistemic shot.',
         teachingTakeaway:
           '**Sosa (`2012`):** `Apt belief` = Animal Knowledge; `Apt belief APTLY noted (meta-aptness)` = Reflective Knowledge (*knowing full well*).',
+        explanationHi:
+          'Sosa के अनुसार **Animal Knowledge** केवल **apt belief** है, जबकि **Reflective Knowledge** के लिए **apt belief *aptly* noted** यानी दूसरे स्तर की **meta-aptness** चाहिए—सिर्फ कोई भी तुक्के वाला दूसरा विश्वास काफी नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Accuracy + Adroitness Without Aptness',
@@ -818,17 +884,26 @@ const suite: CourseStudySuite = {
         topic: 'Georgi Gardiner (2018): Critique of Explanatory Salience',
         sourceAnchor: 'Georgi Gardiner (2018), “Virtue Epistemology and Explanatory Salience”, pp. 296–308',
         stem: '**Assertion [A]:** According to **Georgi Gardiner (`2018`)**, anchoring knowledge in causal **explanatory salience** (`Greco 2012`) creates a deep tension with treating knowledge as an objective epistemic status.\n**Reason [R]:** Causal explanatory salience varies pragmatically with conversational context, speaker interests, and background contrasts—factors that should not arbitrarily create or erase knowledge.',
+        stemHi: '**Assertion [A]:** **Georgi Gardiner (`2018`)** के अनुसार, ज्ञान को कारणात्मक **explanatory salience** (`Greco 2012`) पर टिकाने से ज्ञान की वस्तुनिष्ठ स्थिति (objective status) से गहरा टकराव होता है।\n**Reason [R]:** कारणात्मक explanatory salience बातचीत के संदर्भ, वक्ता की रुचियों और पृष्ठभूमि के हिसाब से बदलती रहती है—जो ज्ञान को मनमाने ढंग से बना या मिटा नहीं सकती।',
         options: [
           '[A] is true, but [R] is false.',
           '[A] is false, and [R] is true.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, और [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Gardiner (`2018`)** systematically exposes how causal **explanatory salience** depends on shifting **pragmatic and conversational interests** (`what feels abnormal or salient to an audience`), threatening the objectivity/stability of knowledge while failing to resolve Fake Barns and Testimony non-arbitrarily.',
         teachingTakeaway:
           '**Gardiner (`2018`):** Pragmatic **explanatory salience** fluctuates with audience interests—destabilizing Greco’s metaphysical definition of knowledge.',
+        explanationHi:
+          'दोनों कथन सही हैं और आपस में जुड़े हैं। Gardiner (`2018`) दिखाती हैं कि किसी कारण को मुख्य (salient) मानना श्रोता और संदर्भ की व्यावहारिक रुचियों पर निर्भर करता है, जिससे Greco के ज्ञान की परिभाषा अस्थिर और संदर्भ-सापेक्ष हो जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Pragmatic Diagnosis',
@@ -861,17 +936,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Cross-Synthesis (Greco, Gardiner, Sosa)',
         sourceAnchor: 'Greco (2012); Gardiner (2018); Sosa (2012)',
         stem: 'Examine three claims concerning **Unit 1 (`Ability and Knowledge`)**:\n(I) In **Sosa’s (`2012`)** archer analogy, an arrow can be both **Accurate** (`hits bullseye`) and **Adroit** (`shot skillfully`) yet still fail to be **Apt** (`if a freak gust deflected it and a second gust pushed it back`).\n(II) **Sosa (`2012`)** holds that **SSS (`Seat, Shape, Situation`)** constitutes the full profile of a complete cognitive competence.\n(III) **John Greco (`2012`)** rejects **Virtue Reliabilism** completely, arguing only **Zagzebskian moral character virtues** yield knowledge.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 (`Ability and Knowledge`)** के बारे में इन तीन दावों की जांच करें:\n(I) **Sosa (`2012`)** के तीरंदाज उदाहरण में, एक तीर **Accurate** (`निशाने पर लगना`) और **Adroit** (`कौशल से चलना`) दोनों होकर भी **Apt** होने से चूक सकता है (`अगर एक हवा उसे भटकाए और दूसरी वापस निशाने पर ला दे`)।\n(II) **Sosa (`2012`)** मानते हैं कि **SSS (`Seat, Shape, Situation`)** एक पूर्ण बौद्धिक क्षमता का पूरा प्रोफाइल है।\n(III) **John Greco (`2012`)** **Virtue Reliabilism** को पूरी तरह नकारते हैं और केवल **Zagzebski के चरित्र गुणों** से ज्ञान मानते हैं।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) captures Sosa’s exact Gettier diagnosis (`accurate + adroit without aptness`!), and (II) accurately states Sosa’s **SSS (`Seat, Shape, Situation`)** analysis of complete competence. (III) is false: **Greco (`2012`)** is a leading **Virtue Reliabilist**, not a Zagzebskian responsibilist.',
         teachingTakeaway:
           '**Sosa (`2012`):** `Accurate + Adroit` ≠ `Apt` (`double-gust Gettier`); Competence = **SSS (`Seat, Shape, Situation`)**; **Greco** = Virtue Reliabilist.',
+        explanationHi:
+          '(I) Sosa के Gettier विश्लेषण (accurate + adroit बिना aptness के) और (II) उनकी **SSS** संरचना को बिल्कुल सही बताता है। (III) गलत है क्योंकि Greco (`2012`) खुद **Virtue Reliabilism** के एक प्रमुख स्तंभ हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed SSS Profile',
@@ -904,17 +988,26 @@ const suite: CourseStudySuite = {
         topic: 'Sosa’s AAA Implication Relations',
         sourceAnchor: 'Ernest Sosa (2012), A Virtue Epistemology Vol. 1, pp. 73–96',
         stem: 'Let `Acc(B)` = Belief `B` is Accurate, `Adr(B)` = `B` is Adroit, and `Apt(B)` = `B` is Apt. Under **Ernest Sosa’s (`2012`) AAA normativity**, which formal entailment schema holds **universally** across all possible cognitive performances?',
+        stemHi: 'मान लें `Acc(B)` = विश्वास `B` Accurate है, `Adr(B)` = `B` Adroit है, और `Apt(B)` = `B` Apt है। **Ernest Sosa (`2012`) की AAA normativity** के तहत कौन सा तार्किक संबंध **सार्वभौम रूप से** सही है?',
         options: [
           '`Apt(B) → [Acc(B) ∧ Adr(B)]`, while `[Acc(B) ∧ Adr(B)] ⊬ Apt(B)`',
           '`[Acc(B) ∧ Adr(B)] ↔ Apt(B)`',
           '`Adr(B) → Acc(B)`, while `Apt(B) → ¬Acc(B)`',
           '`Acc(B) → Apt(B)`, while `Adr(B) ⊬ Acc(B)`',
         ],
+        optionsHi: [
+          '`Apt(B) → [Acc(B) ∧ Adr(B)]`, जबकि `[Acc(B) ∧ Adr(B)] ⊬ Apt(B)`',
+          '`[Acc(B) ∧ Adr(B)] ↔ Apt(B)` (दोनों एक-दूसरे के बराबर हैं)',
+          '`Adr(B) → Acc(B)`, जबकि `Apt(B) → ¬Acc(B)`',
+          '`Acc(B) → Apt(B)`, जबकि `Adr(B) ⊬ Acc(B)`',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Aptness (`accuracy *because of* adroitness`) **entails** both Accuracy (`Acc(B)`) and Adroitness (`Adr(B)`). However, merely holding Accuracy and Adroitness together (`Acc(B) ∧ Adr(B)`) does **NOT entail** Aptness (`double-gust Gettier counterexample!`).',
         teachingTakeaway:
           '**AAA Logic:** `Apt ⇒ (Accurate ∧ Adroit)`, NEVER the reverse! (`Gettier = Accurate ∧ Adroit ∧ ¬Apt`).',
+        explanationHi:
+          'Aptness (कौशल *के कारण* सच होना) का मतलब है कि Accuracy और Adroitness दोनों मौजूद हैं। लेकिन केवल Accuracy और Adroitness का साथ होना Aptness की गारंटी नहीं देता (जैसा दो हवाओं वाले Gettier मामले में दिखता है)।',
         distractorAnalysis: {
           1: {
             trapName: 'Biconditional Collapse',
@@ -951,17 +1044,26 @@ const suite: CourseStudySuite = {
         topic: 'Duncan Pritchard (2016): Modal Epistemic Risk vs. Probability',
         sourceAnchor: 'Duncan Pritchard (2016), “Epistemic Risk”, Journal of Philosophy 113(11): 550–571',
         stem: 'What is **Duncan Pritchard’s (`2016`)** central thesis in *“Epistemic Risk”* regarding how epistemic risk ought to be understood?',
+        stemHi: '*“Epistemic Risk”* में **Duncan Pritchard (`2016`)** का मुख्य सिद्धांत क्या है कि epistemic risk को कैसे समझा जाना चाहिए?',
         options: [
           'Epistemic risk is strictly identical to **subjective Bayesian probability** of error (`high odds = high risk`).',
           'Epistemic risk must be analyzed **modally (`how close error worlds lie`)** rather than purely **probabilistically**, explaining why lottery beliefs (`low odds of winning`) still carry high epistemic risk.',
           'Epistemic risk applies exclusively to **moral actions** and plays no role in analyzing knowledge or safety.',
           'Epistemic risk is eliminated completely once an agent exercises **Zagzebskian truth-motivation**.',
         ],
+        optionsHi: [
+          'Epistemic risk गलती की **सांख्यिकीय Bayesian संभावना** (`ज्यादा चांस = ज्यादा जोखिम`) के बिल्कुल बराबर है।',
+          'Epistemic risk को केवल **सांख्यिकीय** के बजाय **modally (`गलती वाली दुनिया कितनी करीब है`)** समझा जाना चाहिए, जो बताता है कि कम संभावना के बावजूद लॉटरी विश्वासों में भारी जोखिम क्यों है।',
+          'Epistemic risk केवल **नैतिक कर्मों** पर लागू होती है और ज्ञान या सुरक्षा में इसकी कोई भूमिका नहीं है।',
+          'जब कोई व्यक्ति **Zagzebski की truth-motivation** अपनाता है, तो epistemic risk पूरी तरह खत्म हो जाती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Pritchard (`2016`)** proves that probabilistic accounts fail (`e.g., 1-in-10,000,000 Lottery beliefs carry tiny error probability yet remain unsafe/high-risk because a winning world is **modally very close**`). Therefore, **epistemic risk is fundamentally modal**.',
         teachingTakeaway:
           '**Pritchard (`2016`):** **Epistemic Risk = Modal Closeness of Error Worlds**, NOT bare statistical probability.',
+        explanationHi:
+          'Pritchard (`2016`) लॉटरी के उदाहरण से दिखाते हैं कि 1 करोड़ में से 1 जीतने की सांख्यिकीय संभावना बहुत कम होने पर भी जीत वाली दुनिया **modally बहुत करीब** होती है। इसलिए epistemic risk एक modal घटना है, न कि केवल आंकड़ों का खेल।',
         distractorAnalysis: {
           0: {
             trapName: 'Probabilistic Identification Trap',
@@ -994,17 +1096,26 @@ const suite: CourseStudySuite = {
         topic: 'Jennifer Lackey (2009): Chicago Visitor & Creationist Teacher',
         sourceAnchor: 'Jennifer Lackey (2009), “Knowledge and Credit”, Philosophical Studies 142(1): 27–42',
         stem: 'What distinct theoretical challenge does **Jennifer Lackey’s (`2009`)** **Chicago Visitor (`Morris`)** case pose to **Greco’s and Sosa’s Credit Theory** of knowledge?',
+        stemHi: '**Jennifer Lackey (`2009`)** का **Chicago Visitor (`Morris`)** मामला **Greco और Sosa की Credit Theory** के सामने कौन सी अलग चुनौती रखता है?',
         options: [
           'It proves that **no one can ever gain knowledge from testimony**, validating skepticism about other minds.',
           'It shows that Morris knows where the Sears Tower is ONLY because Morris independently verified city maps prior to asking.',
           'It demonstrates **testimonial knowledge without primary hearer-credit**: Morris knows where the Sears Tower is, yet almost all cognitive credit belongs to the **reliable passerby**, not Morris.',
           'It proves that Morris’s true belief fails knowledge solely because of **Fake Barn environmental luck**.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि **कोई भी गवाही (testimony) से कभी ज्ञान नहीं पा सकता**, जो दूसरे मनों पर संदेह को सही ठहराता है।',
+          'यह दिखाता है कि Morris को Sears Tower का पता केवल इसलिए पता चलता है क्योंकि उसने पूछने से पहले शहर के नक्शे खुद जांचे थे।',
+          'यह **बिना मुख्य श्रोता-श्रेय के testimonial knowledge** दिखाता है: Morris को पता पता चल जाता है, लेकिन लगभग सारा बौद्धिक श्रेय **विश्वसनीय राहगीर** को जाता है, Morris को नहीं।',
+          'यह साबित करता है कि Morris का सच विश्वास केवल **Fake Barn environmental luck** के कारण ज्ञान नहीं बन पाता।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Lackey (`2009`)**, **Morris (`Chicago Visitor`)** asks the first passerby (`a reliable local`) for Sears Tower directions and gains knowledge—yet attributing primary credit to Morris’s minimal passive reception rather than the passerby distorts explanation, refuting strong **credit necessity**.',
         teachingTakeaway:
           '**Lackey (`2009`):** **Chicago Visitor (`Morris`)** = testimonial knowledge *without* primary hearer-credit; **Creationist Teacher (`Stella`)** = testimonial transmission *without* speaker belief.',
+        explanationHi:
+          'Lackey (`2009`) के Morris मामले में राहगीर से पूछकर ज्ञान तो मिल जाता है, लेकिन श्रेय की भाषा में लगभग सारा काम राहगीर का होता है। इससे साबित होता है कि ज्ञान के लिए खुद विश्वास करने वाले को मुख्य श्रेय मिलना जरूरी नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Testimonial Skepticism Trap',
@@ -1037,17 +1148,26 @@ const suite: CourseStudySuite = {
         topic: 'Intervening vs. Environmental Luck in Virtue Reliabilism',
         sourceAnchor: 'Duncan Pritchard (2016), “Epistemic Risk”, pp. 550–571',
         stem: '**Assertion [A]:** **Environmental epistemic luck (`Fake Barn County`)** poses a uniquely severe problem for pure **Virtue Reliabilism** that **intervening luck (`standard Gettier cases`)** does not.\n**Reason [R]:** In environmental luck cases, nothing disrupts the causal-explanatory connection between the agent’s cognitive ability and the true belief (`first-order aptness remains intact`), yet the belief remains modally unsafe due to nearby false-belief worlds.',
+        stemHi: '**Assertion [A]:** **Environmental epistemic luck (`Fake Barn County`)** शुद्ध **Virtue Reliabilism** के लिए एक ऐसी गंभीर समस्या है जो **intervening luck (`सामान्य Gettier मामले`)** में नहीं दिखती।\n**Reason [R]:** Environmental luck में व्यक्ति की क्षमता और सच विश्वास के बीच का कारणात्मक रिश्ता नहीं टूटता (`पहले स्तर की aptness बनी रहती है`), लेकिन पास की गलत-विश्वास वाली दुनियाओं के कारण विश्वास modally असुरक्षित रहता है।',
         options: [
           '[A] is true, but [R] is false.',
           '[A] is false, and [R] is true.',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, और [R] सही है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Pritchard distinguishes **intervening luck** (`disrupting ability-to-truth—easily handled by Sosa/Greco`) from **environmental luck** (`leaving ability-to-truth intact yet placing error right next door`), proving pure ability accounts need an explicit **modal Anti-Risk / Safety** clause.',
         teachingTakeaway:
           '**Environmental Luck (`Fake Barns`):** Ability hits truth cleanly (`Aptness intact!`), yet **Modal Safety fails** (`high epistemic risk`).',
+        explanationHi:
+          'दोनों कथन सही हैं और आपस में जुड़े हैं। Intervening luck में क्षमता और सच का रिश्ता टूटता है जिसे Greco/Sosa संभाल लेते हैं; लेकिन Fake Barn जैसे environmental luck में क्षमता बिल्कुल सही काम करती है फिर भी बगल में नकली खलिहान होने से विश्वास सुरक्षित (safe) नहीं रहता।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Mechanism',
@@ -1080,17 +1200,26 @@ const suite: CourseStudySuite = {
         topic: 'Creationist Teacher (`Stella`), ALVE & Credit Replies',
         sourceAnchor: 'Lackey (2009), pp. 27–42; Pritchard (2016), pp. 550–571',
         stem: 'Audit three theses from **Unit 2 (`Luck, Risk, and Testimony`)**:\n(I) In **Jennifer Lackey’s (`2009`) Creationist Teacher (`Stella`)** case, students can acquire testimonial **knowledge** of evolution from Stella even though Stella personally **disbelieves** evolution and lacks personal cognitive credit for it.\n(II) **Pritchard’s Anti-Luck Virtue Epistemology (`ALVE`)** combines a **cognitive ability condition** with an independent **modal anti-luck / anti-risk (`safety`) condition**.\n(III) **Jennifer Lackey (`2009`)** agrees with **Greco (`2012`)** that weakening “creditable to S” to allow *partial* passive hearer credit saves the Credit Theory cleanly without trivializing knowledge’s value.\nWhich statements are accurate?',
+        stemHi: '**Unit 2 (`Luck, Risk, and Testimony`)** के तीन सिद्धांतों की जांच करें:\n(I) **Jennifer Lackey (`2009`) के Creationist Teacher (`Stella`)** मामले में छात्र Stella से विकासवाद का **ज्ञान** पा सकते हैं, भले ही Stella खुद उस पर **विश्वास न करती हो**।\n(II) **Pritchard की Anti-Luck Virtue Epistemology (`ALVE`)** एक **cognitive ability condition** को एक स्वतंत्र **modal safety condition** के साथ जोड़ती है।\n(III) **Jennifer Lackey (`2009`)** **Greco (`2012`)** से सहमत हैं कि श्रोता को *थोड़ा सा* निष्क्रिय श्रेय देने से Credit Theory बिना किसी नुकसान के बच जाती है।\nकौन से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '(I) accurately states Lackey’s **Creationist Teacher (`Stella`)** refutation of belief/virtue-transmission models, and (II) captures Pritchard’s two-pillar **ALVE** synthesis. (III) is false: Lackey explicitly argues that diluting “credit” to any trivial listener monitoring **destroys** the Credit View’s explanatory power!',
         teachingTakeaway:
           '**Lackey (`2009`):** Diluting credit to trivial monitoring **trivializes the Credit Theory**; **Pritchard:** **ALVE = Cognitive Ability + Modal Safety/Anti-Risk**.',
+        explanationHi:
+          '(I) Stella मामले को और (II) Pritchard के ALVE मॉडल को सही दिखाते हैं। (III) गलत है क्योंकि Lackey साफ कहती हैं कि श्रेय को इतना हल्का करना (जैसे सिर्फ ध्यान से सुनने का श्रेय देना) Credit Theory को मामूली और बेमतलब बना देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Omitted ALVE Synthesis',
@@ -1123,17 +1252,26 @@ const suite: CourseStudySuite = {
         topic: 'Modal Safety / Anti-Risk vs. Probabilistic Error',
         sourceAnchor: 'Duncan Pritchard (2016), “Epistemic Risk”, pp. 550–571',
         stem: 'Let `Safe(B)` mean: *In all modally close possible worlds where S forms belief B on the same basis M, B is true (`¬◇_close (B_M ∧ ¬p)`)*, and let `LowProb(¬p)` mean *the statistical probability of error is < 0.0001*. Under **Pritchard’s (`2016`)** modal analysis of epistemic risk, which logical relation holds?',
+        stemHi: 'मान लें `Safe(B)` का मतलब है: *सभी modally करीब दुनियाओं में जहां S उसी आधार M पर विश्वास B बनाता है, B सच होता है (`¬◇_close (B_M ∧ ¬p)`)*, और `LowProb(¬p)` का मतलब है *गलती की सांख्यिकीय संभावना < 0.0001 है*। **Pritchard (`2016`)** के modal जोखिम विश्लेषण के अनुसार कौन सा तार्किक संबंध सही है?',
         options: [
           '`LowProb(¬p) → Safe(B)` universally (`low statistical odds guarantee low modal epistemic risk`).',
           '`LowProb(¬p) ⊬ Safe(B)`, as demonstrated by **Lottery beliefs** (`statistically tiny odds of winning, yet modally close error worlds`).',
           '`Safe(B) → LowProb(¬p)` fails strictly because all safe beliefs have 50% error probability.',
           '`Safe(B)` is identical to **Nozick’s Sensitivity** (`¬p □→ ¬B(p)`) across all worlds.',
         ],
+        optionsHi: [
+          '`LowProb(¬p) → Safe(B)` सार्वभौम रूप से (`कम आंकड़े कम modal जोखिम की गारंटी देते हैं`)।',
+          '`LowProb(¬p) ⊬ Safe(B)`, जैसा कि **लॉटरी विश्वासों** (`जीतने की सांख्यिकीय संभावना बहुत कम, फिर भी गलती की दुनिया बहुत करीब`) से दिखता है।',
+          '`Safe(B) → LowProb(¬p)` इसलिए फेल होता है क्योंकि सभी सुरक्षित विश्वासों में 50% गलती की संभावना होती है।',
+          '`Safe(B)` सभी दुनियाओं में **Nozick की Sensitivity** (`¬p □→ ¬B(p)`) के बिल्कुल बराबर है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Pritchard (`2016`) uses **Lotteries** (`and Fake Barns / low-probability Russian roulette`) to show **`LowProb(¬p)` does NOT entail `Safe(B)`**: a 1-in-10,000,000 lottery win sits only a tiny modal tweak away, creating **high modal epistemic risk** despite tiny statistical odds!',
         teachingTakeaway:
           '**Modal vs. Probabilistic:** `Low Statistical Probability ⊬ Low Modal Risk / Safety` (**Lottery Paradigm**).',
+        explanationHi:
+          'Pritchard (`2016`) लॉटरी के उदाहरण से साबित करते हैं कि गलती की सांख्यिकीय संभावना बहुत कम होने (`LowProb(¬p)`) से विश्वास सुरक्षित (`Safe(B)`) नहीं हो जाता, क्योंकि विजेता टिकट वाली दुनिया बस एक छोटे से बदलाव दूर (modally close) होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Probabilist Conflation',
@@ -1170,17 +1308,26 @@ const suite: CourseStudySuite = {
         topic: 'Linda Zagzebski (2000): The Espresso Machine Swamping Argument',
         sourceAnchor: 'Linda Zagzebski (2000), “From Reliabilism to Virtue Epistemology”, pp. 141–151',
         stem: 'What does **Linda Zagzebski’s (`2000`)** **Espresso Machine analogy** demonstrate against **Pure Process Reliabilism**?',
+        stemHi: '**Linda Zagzebski (`2000`)** का **Espresso Machine उदाहरण** **Pure Process Reliabilism** के खिलाफ क्या साबित करता है?',
         options: [
           'Reliable espresso machines produce tastier coffee, proving reliable cognitive faculties are intrinsically virtuous.',
           'Since coffee taste is subjective, knowledge has no objective value above false belief.',
           'Once **truth (`the good cup of espresso`)** is already achieved, the purely instrumental value of a **reliable source** adds **zero surplus value**—so Pure Reliabilism fails Plato’s *Meno* Value Problem.',
           'Truth itself has only instrumental value, whereas cognitive reliability is the sole intrinsic epistemic good.',
         ],
+        optionsHi: [
+          'विश्वसनीय एस्प्रेसो मशीनें ज्यादा स्वादिष्ट कॉफी बनाती हैं, जो साबित करता है कि विश्वसनीय इंद्रियां अपने आप में सद्गुण हैं।',
+          'चूंकि कॉफी का स्वाद व्यक्तिपरक है, इसलिए झूठे विश्वास के ऊपर ज्ञान का कोई वस्तुनिष्ठ मूल्य नहीं है।',
+          'एक बार **सच (`बढ़िया एस्प्रेसो का कप`)** मिल जाने के बाद, एक **विश्वसनीय स्रोत** का केवल साधन वाला मूल्य **शून्य अतिरिक्त मूल्य** जोड़ता है—इसलिए Pure Reliabilism Plato की *Meno* Value Problem में फेल हो जाती है।',
+          'सच का मूल्य केवल साधन के रूप में है, जबकि बौद्धिक विश्वसनीयता एकमात्र आंतरिक अच्छाई है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Zagzebski (`2000`)**, a reliable espresso machine’s value is purely **instrumental** (`good only for producing good espresso`). Once an equally delicious espresso is already in the cup, its reliable origin adds no extra value (`swamped by truth`), leaving Pure Reliabilism unable to explain why **knowledge outvalues mere true belief**!',
         teachingTakeaway:
           '**Zagzebski (`2000`):** Instrumental **reliability** gets **swamped** once **truth** is already obtained (`Meno Value Problem`).',
+        explanationHi:
+          'Zagzebski (`2000`) दिखाती हैं कि जैसे बढ़िया कॉफी हाथ में आने के बाद इस बात से कॉफी की कीमत नहीं बढ़ती कि मशीन कितनी विश्वसनीय थी, वैसे ही सच मिल जाने के बाद विश्वसनीयता कोई अतिरिक्त मूल्य नहीं जोड़ती (swamping)—जिससे ज्ञान को केवल सच से बेहतर नहीं बताया जा सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Analogy Trap',
@@ -1213,17 +1360,26 @@ const suite: CourseStudySuite = {
         topic: 'Zagzebski’s (2000) Dual-Component Virtue Responsibilism',
         sourceAnchor: 'Linda Zagzebski (2000), “From Reliabilism to Virtue Epistemology”, pp. 141–151',
         stem: 'According to **Linda Zagzebski (`2000`)**, which **two essential components** must every genuine **intellectual virtue** unite to solve *both* the Value Problem and Gettier cases?',
+        stemHi: '**Linda Zagzebski (`2000`)** के अनुसार, Value Problem और Gettier दोनों को हल करने के लिए हर असली **बौद्धिक सद्गुण (intellectual virtue)** में कौन से **दो जरूरी हिस्से** होने चाहिए?',
         options: [
           'Cartesian indubitable certainty **and** Bayesian probabilistic coherence.',
           'Innately wired visual sharpness **and** complete absence of environmental Fake Barns.',
           'Collective institutional consensus **and** pragmatic conversational salience.',
           'An internal **motivational component (`love of truth / cognitive contact with reality`)** **and** an external **reliable success component**.',
         ],
+        optionsHi: [
+          'Cartesian अचूक निश्चितता **और** Bayesian संभाव्य सुसंगतता।',
+          'जन्मजात तेज नजर **और** आसपास Fake Barns की पूरी अनुपस्थिति।',
+          'सामूहिक संस्थागत सहमति **और** बातचीत की व्यावहारिक प्रमुखता।',
+          'एक आंतरिक **प्रेरणा वाला हिस्सा (`सच से प्रेम / हकीकत से संज्ञानात्मक संपर्क`)** **और** एक बाहरी **विश्वसनीय सफलता वाला हिस्सा**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Zagzebski (`2000`)** models intellectual virtues as Aristotelian character traits uniting **(1) truth-motivation** (`conferring intrinsic admirable value solving *Meno*`) with **(2) reliable success** (`reaching truth *because of* virtuous agency, defeating Gettier luck`).',
         teachingTakeaway:
           '**Zagzebski’s (`2000`) Formula:** Intellectual Virtue = **Truth-Motivation (`intrinsic value`) + Reliable Success (`truth-tracking`)**.',
+        explanationHi:
+          'Zagzebski (`2000`) बौद्धिक सद्गुणों को अरिस्टोटल के चरित्र गुणों जैसा मानती हैं जिनमें (1) **truth-motivation** (जो *Meno* के लिए अतिरिक्त आंतरिक मूल्य देती है) और (2) **reliable success** (जो Gettier को रोककर सच तक पहुंचाती है) दोनों शामिल होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Cartesian–Bayesian Mix',
@@ -1256,17 +1412,26 @@ const suite: CourseStudySuite = {
         topic: 'Berit Brogaard (2023): Epistemic Responsibility Inside Externalism',
         sourceAnchor: 'Berit Brogaard (2023), “Virtue Epistemology and Epistemic Responsibility”, pp. 213–246',
         stem: '**Assertion [A]:** **Berit Brogaard (`2023`)** argues that even **externalist virtue reliabilists (`like Greco and Sosa`)** cannot consistently exclude **epistemic responsibility** and truth-motivation from their accounts of knowledge.\n**Reason [R]:** Purely causal faculty attribution cannot distinguish genuinely virtuous epistemic credit from blind cognitive performance (`ignoring defeaters or showing indifference to truth`), silently relying on agent-level responsibility.',
+        stemHi: '**Assertion [A]:** **Berit Brogaard (`2023`)** तर्क देती हैं कि **externalist virtue reliabilists (`जैसे Greco और Sosa`)** भी अपने ज्ञान के सिद्धांत से **epistemic responsibility** और truth-motivation को बाहर नहीं रख सकते।\n**Reason [R]:** केवल कारणात्मक इंद्रिय-क्षमता सच्चे बौद्धिक श्रेय को लापरवाह या सच के प्रति उदासीन प्रदर्शन से अलग नहीं कर सकती, और चुपचाप कर्ता के स्तर की जिम्मेदारी पर निर्भर रहती है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, and [R] is true.',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, और [R] सही है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Brogaard (`2023`)** examines the residual divide between reliabilists and responsibilists inside *Externalism about Knowledge*, demonstrating that Greco and Sosa are forced to concede **truth-motivational components** and **epistemic responsibility** beyond purely causal faculty attribution.',
         teachingTakeaway:
           '**Brogaard (`2023`):** Pure causal ability attribution leaves a normative gap—even externalist virtue reliabilism needs **epistemic responsibility** and **truth-motivation**.',
+        explanationHi:
+          'दोनों कथन सही हैं और आपस में जुड़े हैं। Brogaard (`2023`) दिखाती हैं कि अगर कोई व्यक्ति सबूतों या defeaters को अनदेखा करे, तो केवल मशीनी क्षमता उसे ज्ञान का श्रेय नहीं दिला सकती—इसलिए externalism के भीतर भी जिम्मेदारी और सच की प्रेरणा जरूरी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Brogaard’s Diagnosis',
@@ -1299,17 +1464,26 @@ const suite: CourseStudySuite = {
         topic: 'Reliabilism vs. Responsibilism & Value Debates (Unit 3 Synthesis)',
         sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151; Berit Brogaard (2023), pp. 213–246',
         stem: 'Evaluate three claims regarding **Unit 3 (`Responsibilist Approach to Virtue Epistemology`)**:\n(I) **Zagzebski (`2000`)** argues that **Virtue Responsibilism** treats intellectual virtues as **moral-style acquired character traits** (`e.g., intellectual courage, open-mindedness`), rather than sub-personal faculties like 20/20 vision.\n(II) A classic reliabilist objection against **Zagzebski (`2000`)** warns that demanding character virtues risks setting too high a bar for **simple perceptual or infant knowledge**.\n(III) **Berit Brogaard (`2023`)** concludes that **epistemic responsibility** requires total **doxastic voluntarism** (`freely choosing beliefs at will`) and therefore makes externalism impossible.\nWhich statements hold accurately?',
+        stemHi: '**Unit 3 (`Responsibilist Approach to Virtue Epistemology`)** के बारे में तीन दावों का मूल्यांकन करें:\n(I) **Zagzebski (`2000`)** तर्क देती हैं कि **Virtue Responsibilism** बौद्धिक गुणों को 20/20 दृष्टि जैसी शारीरिक क्षमताओं के बजाय **नैतिक-शैली के अर्जित चरित्र गुणों** (`जैसे बौद्धिक साहस, खुला दिमाग`) के रूप में देखती है।\n(II) **Zagzebski (`2000`)** के खिलाफ एक आम reliabilist आपत्ति चेतावनी देती है कि चरित्र गुण मांगने से **सरल इंद्रिय ज्ञान या शिशुओं के ज्ञान** के लिए पैमाना बहुत ऊंचा हो जाएगा।\n(III) **Berit Brogaard (`2023`)** निष्कर्ष निकालती हैं कि **epistemic responsibility** के लिए पूरी **doxastic voluntarism** (`इच्छा से विश्वास चुनना`) जरूरी है और इसलिए externalism असंभव है।\nकौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) accurately summarizes Zagzebski’s shift to character traits, and (II) states the textbook reliabilist objection (`perception/infants`). (III) is false: **Brogaard (`2023`)** integrates **epistemic responsibility** compatibly with **externalist constraints**, without requiring radical doxastic voluntarism.',
         teachingTakeaway:
           '**Unit 3 Nuance:** Zagzebski’s **character virtues** face the *infant/perception bar* objection; Brogaard reconciles **epistemic responsibility** with **externalism** without absurd voluntarism.',
+        explanationHi:
+          '(I) Zagzebski के चरित्र गुणों और (II) शिशु/इंद्रिय ज्ञान वाली आपत्ति को सही दिखाते हैं। (III) गलत है क्योंकि Brogaard (`2023`) बिना इच्छा से विश्वास चुनने की शर्त रखे ही **epistemic responsibility** को **externalism** के साथ जोड़ देती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Infant/Perception Objection',
@@ -1342,17 +1516,26 @@ const suite: CourseStudySuite = {
         topic: 'Structure of Zagzebski’s Swamping Argument',
         sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151',
         stem: 'Let `V(X)` denote epistemic value, `T` = true belief, `R` = reliable cognitive process, and `M` = intrinsically valuable truth-motivation (`virtuous character`). Which formal premise expresses **Zagzebski’s (`2000`) Swamping Principle** defeating Pure Reliabilism?',
+        stemHi: 'मान लें `V(X)` बौद्धिक मूल्य है, `T` = सच विश्वास, `R` = विश्वसनीय प्रक्रिया, और `M` = आंतरिक रूप से मूल्यवान सच की प्रेरणा (`सद्गुणी चरित्र`)। Pure Reliabilism को हराने वाला **Zagzebski (`2000`) का Swamping Principle** किस सूत्र से दिखता है?',
         options: [
           '`V(R ∧ T) > V(T)` whenever `R` is purely instrumental toward `T`.',
           '`V(M ∧ T) = V(T)` because truth always swamps character motivation too.',
           'If `V(R)` is *purely instrumental* toward `T`, then conditional on `T` obtaining, `V(R ∧ T) = V(T)`—whereas adding non-instrumental `M` yields `V(M ∧ R ∧ T) > V(T)`.',
           '`V(R) > V(T)` even when `R` produces a false belief (`¬T`).',
         ],
+        optionsHi: [
+          '`V(R ∧ T) > V(T)` जब भी `R` केवल `T` के लिए एक साधन हो।',
+          '`V(M ∧ T) = V(T)` क्योंकि सच हमेशा चरित्र प्रेरणा को भी दबा देता है।',
+          'यदि `V(R)` केवल `T` के लिए *साधन* है, तो `T` मिलने पर `V(R ∧ T) = V(T)`—जबकि गैर-साधन `M` जोड़ने पर `V(M ∧ R ∧ T) > V(T)` होता है।',
+          '`V(R) > V(T)` तब भी जब `R` एक गलत विश्वास (`¬T`) पैदा करे।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Purely instrumental reliability `R` adds **zero** value once `T` obtains (`V(R ∧ T) = V(T)` — **Swamping**). Only **intrinsically admirable truth-motivation `M`** (`Zagzebski’s character virtue`) prevents swamping and explains why `V(Knowledge) > V(Mere True Belief)`.',
         teachingTakeaway:
           '**Swamping Logic:** `Instrumental R + T = T` (`no surplus`); `Intrinsic M + R + T > T` (`Meno solved!`).',
+        explanationHi:
+          'साधन वाली विश्वसनीयता `R` सच `T` मिलने के बाद कोई अतिरिक्त मूल्य नहीं जोड़ती (`V(R ∧ T) = V(T)` — Swamping)। केवल आंतरिक रूप से सराहनीय सच-प्रेरणा `M` ही ज्ञान के मूल्य को केवल सच विश्वास से ऊपर उठाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Denying Swamping',
@@ -1389,17 +1572,26 @@ const suite: CourseStudySuite = {
         topic: 'Jason Baehr (2015): Character Virtues, Epistemic Agency & Reflective Knowledge',
         sourceAnchor: 'Jason Baehr (2015), “Character Virtues, Epistemic Agency, and Reflective Knowledge”, pp. 74–87',
         stem: 'What central bridge does **Jason Baehr (`2015`)** establish in *“Character Virtues, Epistemic Agency, and Reflective Knowledge”*?',
+        stemHi: '*“Character Virtues, Epistemic Agency, and Reflective Knowledge”* में **Jason Baehr (`2015`)** कौन सा मुख्य पुल बनाते हैं?',
         options: [
           'Character virtues apply solely to moral philanthropy and have zero connection to knowledge of any kind.',
           'Reflective knowledge is identical to passive sub-personal eyesight (`requiring no epistemic agency`).',
           'Epistemic agency undermines reflective knowledge because active deliberation always biases perception.',
           'Character virtues (`open-mindedness, thoroughness, courage`) are central exercises of **epistemic agency** that play a vital role in achieving **reflective knowledge**.',
         ],
+        optionsHi: [
+          'चरित्र गुण केवल नैतिक परोपकार पर लागू होते हैं और उनका किसी भी तरह के ज्ञान से कोई संबंध नहीं है।',
+          'Reflective knowledge निष्क्रिय शारीरिक दृष्टि के बिल्कुल बराबर है (`जिसमें किसी epistemic agency की जरूरत नहीं`)।',
+          'Epistemic agency reflective knowledge को कमजोर करती है क्योंकि सक्रिय सोच हमेशा धारणा को पक्षपाती बनाती है।',
+          'चरित्र गुण (`खुला दिमाग, गहराई, साहस`) **epistemic agency** के मुख्य प्रयोग हैं जो **reflective knowledge** पाने में अहम भूमिका निभाते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Baehr (`2015`)** rejects marginalizing character virtues as mere ethical side-dishes, demonstrating that **epistemic agency** (`actively directing inquiry, weighing evidence, checking defeaters`) integrates **character virtues** directly into the earning of **reflective knowledge**.',
         teachingTakeaway:
           '**Baehr (`2015`):** **Character Virtues** guide active **Epistemic Agency** inside **Reflective Knowledge**.',
+        explanationHi:
+          'Baehr (`2015`) चरित्र गुणों को ज्ञान से बाहर मानने की सोच को नकारते हैं और दिखाते हैं कि जांच को सक्रिय रूप से चलाने (**epistemic agency**) के जरिए चरित्र गुण सीधे **reflective knowledge** में काम आते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Responsibilist Stereotype',
@@ -1432,17 +1624,26 @@ const suite: CourseStudySuite = {
         topic: 'Jonathan L. Kvanvig (2020): Two Kinds of Internalism & Intelligibility',
         sourceAnchor: 'Jonathan L. Kvanvig (2020), “Virtue Epistemology, Two Kinds of Internalism, and the Intelligibility Problem”, pp. 147–165',
         stem: 'Which **two distinct forms of epistemic internalism** does **Jonathan L. Kvanvig (`2020`)** separate when posing **the Intelligibility Problem** to virtue epistemology?',
+        stemHi: 'Virtue epistemology के सामने **Intelligibility Problem** रखते समय **Jonathan L. Kvanvig (`2020`)** **epistemic internalism के किन दो अलग रूपों** को अलग करते हैं?',
         options: [
           '**Accessibilism** (`requiring reflective access to justifying grounds`) and **Mentalism** (`requiring justification to supervene strictly on internal mental states`).',
           '**Foundationalism** (`basic beliefs`) and **Coherentism** (`web of beliefs`).',
           '**Contextualism** (`pragmatic stakes`) and **Infallibilism** (`Cartesian certainty`).',
           '**Subject Individualism** (`solo minds`) and **Value Individualism** (`solo truth-goals`).',
         ],
+        optionsHi: [
+          '**Accessibilism** (`सही ठहराने वाले आधारों तक चिंतनशील पहुंच की मांग`) और **Mentalism** (`औचित्य का पूरी तरह आंतरिक मानसिक अवस्थाओं पर टिके रहने की मांग`)।',
+          '**Foundationalism** (`बुनियादी विश्वास`) और **Coherentism** (`विश्वासों का जाल`)।',
+          '**Contextualism** (`व्यावहारिक दांव`) और **Infallibilism** (`Cartesian निश्चितता`)।',
+          '**Subject Individualism** (`अकेला मन`) और **Value Individualism** (`अकेले सच का लक्ष्य`)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Kvanvig (`2020`)** carefully distinguishes **Accessibilism** (`first-person reflective access to grounds`) from **Mentalism** (`supervenience on internal mental states, pioneered by Conee & Feldman`), testing how virtue theories satisfy **rational intelligibility** from the agent’s standpoint.',
         teachingTakeaway:
           '**Kvanvig (`2020`):** Two Internalisms = **Accessibilism** vs. **Mentalism**; key challenge = **The Intelligibility Problem**.',
+        explanationHi:
+          'Kvanvig (`2020`) **Accessibilism** (व्यक्ति का अपने आधारों तक पहुंच पाना) और **Mentalism** (आंतरिक मानसिक अवस्थाओं पर निर्भरता) को अलग करके परखते हैं कि virtue सिद्धांत पहली-व्यक्ति की समझ (**Intelligibility Problem**) को कैसे पूरा करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Justification-Structure Confusion',
@@ -1475,17 +1676,26 @@ const suite: CourseStudySuite = {
         topic: 'Kurt Sylvan (2020): Responsibilism Within Reason',
         sourceAnchor: 'Kurt Sylvan (2020), “Responsibilism Within Reason”, pp. 225–256',
         stem: '**Assertion [A]:** **Kurt Sylvan (`2020`)** develops *“Responsibilism Within Reason”* to re-ground character-based virtue epistemology without reducing it to blind subjective conscientiousness.\n**Reason [R]:** Sylvan defines epistemic virtues and responsibility through **sensitivity and responsiveness to objective epistemic reasons**, rather than purely teleological love of truth regardless of evidence.',
+        stemHi: '**Assertion [A]:** **Kurt Sylvan (`2020`)** चरित्र-आधारित virtue epistemology को केवल अंधी ईमानदारी बनने से बचाने के लिए *“Responsibilism Within Reason”* विकसित करते हैं।\n**Reason [R]:** Sylvan बौद्धिक गुणों और जिम्मेदारी को बिना सबूत देखे सच के प्रति केवल भावनात्मक प्रेम के बजाय **वस्तुनिष्ठ तार्किक कारणों (objective epistemic reasons) के प्रति संवेदनशीलता और प्रतिक्रिया** से परिभाषित करते हैं।',
         options: [
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, and [R] is true.',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, और [R] सही है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Sylvan (`2020`)** anchors virtue responsibilism in **objective epistemic reasons (`reason-responsiveness`)**, avoiding the danger of pure subjective “sincerity” (`feeling conscientious on bad evidence`) and unifying character virtue with normative reasons.',
         teachingTakeaway:
           '**Sylvan (`2020`):** **Responsibilism Within Reason** = virtues rooted in **responsiveness to objective epistemic reasons**.',
+        explanationHi:
+          'दोनों कथन सही हैं और आपस में जुड़े हैं। Sylvan (`2020`) responsibilism को **reason-responsiveness** पर टिकाते हैं ताकि कोई व्यक्ति खराब सबूतों पर भी खुद को "ईमानदार" मानकर गुमराह न हो, बल्कि वस्तुनिष्ठ कारणों के अनुसार चले।',
         distractorAnalysis: {
           0: {
             trapName: 'Teleological Misattribution',
@@ -1518,17 +1728,26 @@ const suite: CourseStudySuite = {
         topic: 'D. Jarczewski & W. D. Riggs (2025): Socializing Virtue Epistemology',
         sourceAnchor: 'Dominik Jarczewski & Wayne D. Riggs (2025), “Socializing Virtue Epistemology”, Episteme, pp. 1–19',
         stem: 'Audit three claims concerning **Jarczewski & Riggs (`2025`)** (*“Socializing Virtue Epistemology”*):\n(I) They dissect hyper-individualism into three distinct dimensions: **Subject Individualism**, **Trait/Faculty Individualism**, and **Value Individualism**.\n(II) **Epistemic outsourcing** (`relying on others, instruments, and social structures`) directly pressures **Trait/Faculty Individualism**, while **other-regarding intellectual virtues** (`e.g., intellectual generosity`) pressure **Value Individualism**.\n(III) Jarczewski & Riggs conclude that **Virtue Reliabilism** and **Virtue Responsibilism** face the exact *identical* individualistic obstacle and require zero distinct reforms.\nWhich statements are accurate?',
+        stemHi: '**Jarczewski & Riggs (`2025`)** (*“Socializing Virtue Epistemology”*) के बारे में तीन दावों की जांच करें:\n(I) वे व्यक्तिवाद को तीन अलग हिस्सों में बांटते हैं: **Subject Individualism**, **Trait/Faculty Individualism**, और **Value Individualism**।\n(II) **Epistemic outsourcing** (`दूसरों, उपकरणों और सामाजिक ढांचों पर निर्भर रहना`) सीधे **Trait/Faculty Individualism** पर दबाव डालता है, जबकि **other-regarding बौद्धिक गुण** (`जैसे बौद्धिक उदारता`) **Value Individualism** पर दबाव डालते हैं।\n(III) Jarczewski & Riggs निष्कर्ष निकालते हैं कि **Virtue Reliabilism** और **Virtue Responsibilism** के सामने बिल्कुल *एक जैसी* व्यक्तिवादी बाधा है और किसी अलग सुधार की जरूरत नहीं है।\nकौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '(I) and (II) accurately state **Jarczewski & Riggs’s (`2025`)** three-part taxonomy and exact pressure points (**epistemic outsourcing** vs. **other-regarding virtues**). (III) is false: they explicitly analyze **how** these three individualisms generate **distinct** challenges for **Reliabilism** versus **Responsibilism**!',
         teachingTakeaway:
           '**Jarczewski & Riggs (`2025`):** **Subject** (`group agency`), **Trait/Faculty** (`epistemic outsourcing`), **Value** (`other-regarding virtues`)—affecting Reliabilism & Responsibilism **asymmetrically**.',
+        explanationHi:
+          '(I) और (II) Jarczewski & Riggs (`2025`) के तीन-स्तरीय विश्लेषण को बिल्कुल सही रखते हैं। (III) गलत है क्योंकि वे साफ बताते हैं कि ये तीनों व्यक्तिवाद Reliabilism और Responsibilism दोनों को अलग-अलग तरीकों से प्रभावित करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Outsourcing/Value Mapping',
@@ -1561,17 +1780,26 @@ const suite: CourseStudySuite = {
         topic: 'Complete DSE 36 Cross-Unit Diagnosis (`Units 1–4`)',
         sourceAnchor: 'Full DSE 36 Syllabus (Greco, Sosa, Pritchard, Lackey, Zagzebski, Brogaard, Baehr, Kvanvig, Jarczewski & Riggs, Sylvan)',
         stem: 'Which diagnostic mapping across **all four Units of DSE 36 (`Virtue Epistemology`)** preserves **100% textual and conceptual accuracy**?',
+        stemHi: '**DSE 36 (`Virtue Epistemology`) की चारों Units** का कौन सा मिलान **100% सटीक** है?',
         options: [
           'Unit 1 (`Sosa`): `Animal Knowledge = Meta-Aptness` | Unit 2 (`Pritchard`): `Epistemic Risk = Statistical Odds` | Unit 3 (`Zagzebski`): `Swamping defends Pure Reliabilism` | Unit 4 (`Sylvan`): `Virtues ignore Reasons`',
           'Unit 1 (`Greco`): `Explanatory Salience = Pure Internalism` | Unit 2 (`Lackey`): `Morris proves Hearer-Credit Necessity` | Unit 3 (`Brogaard`): `Responsibility refuted` | Unit 4 (`Kvanvig`): `Two Externalisms`',
           'Unit 1 (`Gardiner`): `Salience resolves Fake Barns` | Unit 2 (`Pritchard`): `Intervening Luck = Fake Barns` | Unit 3 (`Zagzebski`): `Faculty Virtues only` | Unit 4 (`Jarczewski & Riggs`): `Defends Solo Subject Individualism`',
           'Unit 1 (`Sosa`): `Reflective Knowledge = Meta-Aptness` | Unit 2 (`Lackey`): `Morris & Stella challenge Solo Credit` | Unit 3 (`Zagzebski`): `Swamping refutes Pure Reliabilism` | Unit 4 (`Jarczewski & Riggs`): `Three Individualisms vs. Social Virtue Theory`',
         ],
+        optionsHi: [
+          'Unit 1 (`Sosa`): `Animal Knowledge = Meta-Aptness` | Unit 2 (`Pritchard`): `Epistemic Risk = सांख्यिकीय संभावना` | Unit 3 (`Zagzebski`): `Swamping Pure Reliabilism को बचाती है` | Unit 4 (`Sylvan`): `गुण कारणों को नकारते हैं`',
+          'Unit 1 (`Greco`): `Explanatory Salience = शुद्ध Internalism` | Unit 2 (`Lackey`): `Morris श्रोता-श्रेय को जरूरी साबित करता है` | Unit 3 (`Brogaard`): `जिम्मेदारी खारिज` | Unit 4 (`Kvanvig`): `दो Externalisms`',
+          'Unit 1 (`Gardiner`): `Salience Fake Barns को सुलझाती है` | Unit 2 (`Pritchard`): `Intervening Luck = Fake Barns` | Unit 3 (`Zagzebski`): `केवल इंद्रिय गुण` | Unit 4 (`Jarczewski & Riggs`): `अकेले Subject Individualism का बचाव`',
+          'Unit 1 (`Sosa`): `Reflective Knowledge = Meta-Aptness` | Unit 2 (`Lackey`): `Morris & Stella अकेले श्रेय को चुनौती देते हैं` | Unit 3 (`Zagzebski`): `Swamping Pure Reliabilism को हराती है` | Unit 4 (`Jarczewski & Riggs`): `तीन Individualisms बनाम सामाजिक सिद्धांत`',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D cleanly nails **every single pillar across Units 1–4**: **Sosa (`Meta-Aptness = Reflective Knowledge`)**, **Lackey (`Morris & Stella challenging solo credit`)**, **Zagzebski (`Swamping refuting Pure Reliabilism`)**, and **Jarczewski & Riggs (`Three Individualisms`)**!',
         teachingTakeaway:
           '**DSE 36 Master Map:** `Ability/AAA (U1)` → `Modal Risk & Testimony (U2)` → `Swamping & Responsibility (U3)` → `Agency, Intelligibility, Reason & Socialization (U4)`.',
+        explanationHi:
+          'विकल्प D चारों Units के हर मुख्य स्तंभ को सटीक पकड़ता है: Sosa (Reflective Knowledge = Meta-Aptness), Lackey (Morris और Stella), Zagzebski (Swamping बनाम Pure Reliabilism), और Jarczewski & Riggs (तीन Individualisms बनाम सामाजिक virtue theory)।',
         distractorAnalysis: {
           0: {
             trapName: 'Four-Way Inversion',
@@ -1605,6 +1833,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Ability, Explanatory Salience & Sosa’s AAA Architecture',
         instruction: 'Match each Unit 1 concept or critique cleanly with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 1 के प्रत्येक concept या आलोचना को उसके सटीक दार्शनिक विवरण से मिलाएं।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1613,30 +1843,40 @@ const suite: CourseStudySuite = {
             left: 'Success from Ability (Greco 2012)',
             right: 'True belief occurs saliently because of the agent’s cognitive ability, earning intellectual credit',
             rationale: 'Explains why Gettier luck (`true + reliable without causal explanation`) fails knowledge.',
+            rationaleHi:
+              'Greco (2012) बताते हैं कि ज्ञान में सच विश्वास व्यक्ति की अपनी क्षमता के कारण होना चाहिए, जिससे Gettier संयोग बाहर हो जाता है।',
           },
           {
             id: 'p2',
             left: 'Explanatory Salience Critique (Gardiner 2018)',
             right: 'Exposes pragmatic, audience-relative shifts in causal salience threatening objective knowledge status',
             rationale: 'Forces Greco into a dilemma between pragmatic instability and Fake Barn/Testimony failure.',
+            rationaleHi:
+              'Gardiner (2018) दिखाती हैं कि कारण की प्रमुखता बातचीत के संदर्भ के हिसाब से बदलती है, जो ज्ञान की वस्तुनिष्ठता के लिए खतरा है।',
           },
           {
             id: 'p3',
             left: 'AAA Structure (Sosa 2012)',
             right: 'Evaluates cognitive performances by Accuracy (truth), Adroitness (skill), and Aptness (truth because of skill)',
             rationale: 'Establishes performance normativity as a general framework covering archery and belief alike.',
+            rationaleHi:
+              'Sosa (2012) तीरंदाजी और विश्वास दोनों को Accuracy, Adroitness और Aptness के AAA ढांचे से परखते हैं।',
           },
           {
             id: 'p4',
             left: 'Animal vs. Reflective Knowledge (Sosa 2012)',
             right: 'Distinguishes first-order apt belief from second-order meta-aptness (knowing full well)',
             rationale: 'Shows reflective knowledge demands aptly assessing Seat, Shape, and Situation, not merely any second-order belief.',
+            rationaleHi:
+              'Sosa पहले स्तर के apt विश्वास (Animal Knowledge) को दूसरे स्तर की meta-aptness (Reflective Knowledge) से अलग करते हैं।',
           },
           {
             id: 'p5',
             left: 'Competence SSS Profile (Sosa 2012)',
             right: 'Analyzes complete cognitive competence into internal Seat, current Shape, and external Situation',
             rationale: 'Clarifies how impairment (Shape) or rigged lighting (Situation) undercuts complete competence.',
+            rationaleHi:
+              'Sosa पूर्ण क्षमता को आंतरिक Seat, वर्तमान Shape और बाहरी Situation (SSS) के रूप में समझाते हैं।',
           },
         ],
       },
@@ -1646,6 +1886,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Epistemic Luck, Modal Risk & Testimonial Credit',
         instruction: 'Match each Unit 2 puzzle or thought experiment accurately with its exact epistemological lesson.',
+        instructionHi:
+          'Unit 2 की प्रत्येक पहेली या विचार प्रयोग को उसके सटीक epistemological सबक से मिलाएं।',
         columnAHeader: 'Case / Distinction',
         columnBHeader: 'Epistemological Lesson',
         pairs: [
@@ -1654,30 +1896,40 @@ const suite: CourseStudySuite = {
             left: 'Modal vs. Probabilistic Epistemic Risk (Pritchard 2016)',
             right: 'Demonstrates via Lotteries that low error odds still yield high risk when false-belief worlds lie modally close',
             rationale: 'Replaces statistical probability with modal closeness to unify anti-risk and anti-luck safety.',
+            rationaleHi:
+              'Pritchard (2016) लॉटरी से दिखाते हैं कि कम सांख्यिकीय संभावना होने पर भी अगर गलती की दुनिया करीब हो तो जोखिम ज्यादा रहता है।',
           },
           {
             id: 'p2',
             left: 'Intervening Epistemic Luck',
             right: 'Standard Gettier disruption breaking the causal link between cognitive ability and actual truth',
             rationale: 'Defeats both Aptness/Credit and Modal Safety simultaneously.',
+            rationaleHi:
+              'Intervening luck सामान्य Gettier रुकावट है जो क्षमता और सच के रिश्ते को तोड़कर Aptness और Safety दोनों को हराती है।',
           },
           {
             id: 'p3',
             left: 'Environmental Epistemic Luck (Fake Barns)',
             right: 'Leaves first-order perception intact while surrounding facades place error worlds right next door',
             rationale: 'Proves pure Virtue Reliabilism needs an explicit Modal Anti-Risk / Safety condition (ALVE).',
+            rationaleHi:
+              'Environmental luck (Fake Barns) में दृष्टि ठीक रहती है पर नकली खलिहानों के कारण Safety टूट जाती है, जिससे ALVE की जरूरत दिखती है।',
           },
           {
             id: 'p4',
             left: 'Chicago Visitor Case (Lackey 2009)',
             right: 'Morris knows Sears Tower location via a reliable passerby despite lacking primary cognitive credit',
             rationale: 'Refutes strong individualist credit-necessity across ordinary trusting testimony.',
+            rationaleHi:
+              'Chicago Visitor (Morris) दिखाता है कि राहगीर के भरोसे पर भी ज्ञान मिलता है, जिससे मजबूत व्यक्तिगत श्रेय की शर्त टूटती है।',
           },
           {
             id: 'p5',
             left: 'Creationist Teacher Case (Lackey 2009)',
             right: 'Stella transmits evolutionary knowledge reliably via accurate statements despite disbelieving evolution herself',
             rationale: 'Refutes speaker-belief and speaker-aptness transmission rules in favor of statement reliability.',
+            rationaleHi:
+              'Creationist Teacher (Stella) दिखाती है कि शिक्षिका के खुद विश्वास न करने पर भी सही बयानों से छात्रों को ज्ञान मिल सकता है।',
           },
         ],
       },
@@ -1687,6 +1939,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Value Problem, Character Responsibilism & Responsibility',
         instruction: 'Match each Unit 3 thesis cleanly with Zagzebski (2000) or Brogaard (2023).',
+        instructionHi:
+          'Unit 3 के प्रत्येक सिद्धांत को Zagzebski (2000) या Brogaard (2023) के अनुसार मिलाएं।',
         columnAHeader: 'Concept / Argument',
         columnBHeader: 'Theoretical Role',
         pairs: [
@@ -1695,24 +1949,32 @@ const suite: CourseStudySuite = {
             left: 'Espresso Machine Swamping Argument (Zagzebski 2000)',
             right: 'Shows purely instrumental reliability adds zero value once truth is achieved, failing the Meno problem',
             rationale: 'Refutes Pure Process Reliabilism by parity with an equally tasty espresso from an unreliable brewer.',
+            rationaleHi:
+              'Espresso Machine तर्क दिखाता है कि सच मिल जाने पर केवल साधन वाली विश्वसनीयता कोई अतिरिक्त मूल्य नहीं जोड़ती।',
           },
           {
             id: 'p2',
             left: 'Dual-Component Intellectual Virtue (Zagzebski 2000)',
             right: 'Unites internal truth-motivation (cognitive contact with reality) with external reliable success',
             rationale: 'Solves both Meno surplus value (intrinsic motive) and Gettier luck (truth via virtuous act).',
+            rationaleHi:
+              'Zagzebski बौद्धिक गुण में आंतरिक सच-प्रेरणा (Meno के लिए) और बाहरी विश्वसनीय सफलता (Gettier के लिए) दोनों को जोड़ती हैं।',
           },
           {
             id: 'p3',
             left: 'High-Bar Perception Objection',
             right: 'Warns character-based virtues risk excluding unreflective infant or instant perceptual knowledge',
             rationale: 'Central reliabilist counter-strike motivating hybrid and bi-level virtue accounts.',
+            rationaleHi:
+              'High-Bar Perception Objection चेतावनी देता है कि चरित्र गुण मांगने से शिशुओं और सामान्य दृष्टि का ज्ञान बाहर रह सकता है।',
           },
           {
             id: 'p4',
             left: 'Epistemic Responsibility in Externalism (Brogaard 2023)',
             right: 'Argues reliabilists like Greco and Sosa cannot drop truth-motivation or agent accountability',
             rationale: 'Demonstrates pure causal faculty attribution still leaves a normative defeater-sensitivity gap.',
+            rationaleHi:
+              'Brogaard (2023) दिखाती हैं कि Greco और Sosa जैसे externalists भी सच की प्रेरणा और कर्ता की जिम्मेदारी को नहीं छोड़ सकते।',
           },
         ],
       },
@@ -1722,6 +1984,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Agency, Intelligibility, Reason & Social Virtue Theory',
         instruction: 'Match each Unit 4 reading cleanly with its exact philosophical contribution.',
+        instructionHi:
+          'Unit 4 के प्रत्येक पाठ को उसके सटीक दार्शनिक योगदान से मिलाएं।',
         columnAHeader: 'Thinker / Framework',
         columnBHeader: 'Core Contribution',
         pairs: [
@@ -1730,24 +1994,32 @@ const suite: CourseStudySuite = {
             left: 'Jason Baehr (2015)',
             right: 'Integrates character virtues and active epistemic agency directly into the achievement of reflective knowledge',
             rationale: 'Rescues responsibilist traits from marginalization as mere non-epistemic inquiry habits.',
+            rationaleHi:
+              'Jason Baehr (2015) चरित्र गुणों और सक्रिय epistemic agency को सीधे reflective knowledge की प्राप्ति से जोड़ते हैं।',
           },
           {
             id: 'p2',
             left: 'Jonathan L. Kvanvig (2020)',
             right: 'Splits Accessibilism vs. Mentalism and presses the first-person Intelligibility Problem against virtue accounts',
             rationale: 'Links internal rational grasp cleanly to epistemology’s broader turn toward understanding.',
+            rationaleHi:
+              'Kvanvig (2020) Accessibilism और Mentalism को अलग कर virtue सिद्धांतों के सामने पहली-व्यक्ति Intelligibility Problem रखते हैं।',
           },
           {
             id: 'p3',
             left: 'D. Jarczewski & W. D. Riggs (2025)',
             right: 'Separates Subject, Trait/Faculty, and Value Individualism to handle epistemic outsourcing and other-regarding virtues',
             rationale: 'Maps asymmetric reform paths for socializing both Virtue Reliabilism and Virtue Responsibilism.',
+            rationaleHi:
+              'Jarczewski & Riggs (2025) epistemic outsourcing और other-regarding virtues के लिए तीन तरह के व्यक्तिवाद को अलग-अलग सुधारते हैं।',
           },
           {
             id: 'p4',
             left: 'Kurt Sylvan (2020) — Responsibilism Within Reason',
             right: 'Grounds intellectual character virtues in sensitivity and responsiveness to objective epistemic reasons',
             rationale: 'Prevents character responsibilism from collapsing into subjectivist conscientiousness regardless of evidence.',
+            rationaleHi:
+              'Kurt Sylvan (2020) चरित्र गुणों को केवल निजी ईमानदारी के बजाय वस्तुनिष्ठ तार्किक कारणों के प्रति संवेदनशीलता पर टिकाते हैं।',
           },
         ],
       },
@@ -1762,6 +2034,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Ernest Sosa’s (`2012`)** **AAA performance-normative structure** and distinguish clearly between **Animal Knowledge** and **Reflective Knowledge (`knowing full well`)**.',
+        questionHi:
+          '**Ernest Sosa (`2012`)** की **AAA performance-normative संरचना** को समझाएं और **Animal Knowledge** व **Reflective Knowledge (`knowing full well`)** के बीच साफ अंतर करें।',
         keyTermsToInclude: [
           'Accuracy, Adroitness, Aptness (AAA)',
           'Archer Analogy (double-gust Gettier)',
@@ -1776,6 +2050,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *A Virtue Epistemology* (`pp. 73–96`) and *“Knowing Full Well”* (`2012, pp. 171–184`), **Ernest Sosa** treats belief as a goal-directed cognitive performance governed by the **AAA structure**: **Accuracy** (`hitting truth`), **Adroitness** (`manifesting cognitive competence`), and **Aptness** (`being accurate *because* adroit`). Just as an archer’s arrow can hit the bullseye (`accurate`) from a skilled shot (`adroit`) yet fail **aptness** if one wild gust blew it off target and another gust blew it back, Gettier victims hold accurate, adroit beliefs that are **not apt**.\n\nSosa builds a two-tier epistemology on this normativity:\n1. **Animal Knowledge (`Apt Belief`):** First-order epistemic success manifesting one’s **SSS competence** (**Seat** of skill, **Shape** of agent, **Situation** of environment), available without higher-order philosophical reflection.\n2. **Reflective Knowledge (`Knowing Full Well`):** Requires more than adding *any* true second-order belief that one is reliable. It demands **meta-aptness**—the first-order apt belief must be **aptly noted**, meaning the agent exercises a second-order competence gauging whether her **Shape and Situation** safely warrant taking the epistemic shot (`blocking deceptive or Fake-Barn risk`).',
+        simpleAnswerHi:
+          'Ernest Sosa (`2012`) विश्वास को एक लक्ष्य-आधारित प्रदर्शन मानते हैं जिसे **AAA** से परखा जाता है: **Accuracy** (सच होना), **Adroitness** (कौशल या **SSS: Seat, Shape, Situation** क्षमता दिखाना), और **Aptness** (कौशल *के कारण* सच होना, जो Gettier संयोग को बाहर करता है)। पहले स्तर पर केवल **apt belief** होना **Animal Knowledge** है। वहीं **Reflective Knowledge (`knowing full well`)** के लिए **apt belief *aptly* noted** होना जरूरी है—यानी दूसरे स्तर की **meta-aptness**, जिससे व्यक्ति यह भांप सके कि उसकी क्षमता और स्थिति सच पकड़ने के अनुकूल है (न कि कोई भी तुक्के वाला दूसरा विश्वास)।',
         examinerNote:
           'Award full marks when **Aptness (`because of`)** is cleanly separated from `Accuracy + Adroitness`, and **meta-aptness** is not confused with *any* lucky second-order belief.',
         sourceAnchor: 'Ernest Sosa (2012), pp. 73–96 & pp. 171–184',
@@ -1788,6 +2064,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **John Greco’s (`2012`)** thesis that knowledge is **success from cognitive ability** (`explanatory salience and credit`) in light of **Georgi Gardiner’s (`2018`)** critique of explanatory salience and **Ernest Sosa’s (`2012`)** **AAA / Meta-Aptness** alternative.',
+        questionHi:
+          '**Georgi Gardiner (`2018`)** की explanatory salience की आलोचना और **Ernest Sosa (`2012`)** के **AAA / Meta-Aptness** विकल्प के आलोक में **John Greco (`2012`)** के इस सिद्धांत का आलोचनात्मक मूल्यांकन करें कि ज्ञान **बौद्धिक क्षमता से मिली सफलता** है।',
         keyTermsToInclude: [
           'Success because of Cognitive Ability (Greco 2012)',
           'Explanatory Salience & Credit Attribution',
@@ -1804,6 +2082,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Virtue Reliabilist Paradigm Shift:** Classical post-Gettier analysis repeatedly stalled trying to patch *Justified True Belief* with ad hoc fourth conditions. In *“The Nature of Knowledge”* (`2012, pp. 97–115`), **John Greco** proposes a sweeping inversion: **knowledge is an epistemic achievement—specifically, cognitive success (`true belief`) *because of* cognitive ability**. Unlike generic process reliabilism, where a belief can be *both* reliably formed and accidentally true (`Gettier`), Greco insists the agent’s reliable cognitive ability must **saliently explain** *why* she believes the truth rather than error, thereby meriting **intellectual credit**.\n\n**2. Greco’s Mechanism: Explanatory Salience & Credit:** In standard causal life, countless background conditions (`oxygen in the room, gravity`) help produce an event without explaining it. Greco identifies *“S believes truly **because of** S’s ability”* using **explanatory salience**: S’s perceptual, mnemonic, or inferential ability must stand as a **central, salient part of the causal explanation** of her true belief. In classic Gettier cases (`e.g., glancing at a stopped clock that happens to show the exact time`), visual ability operates normally, **yet freak coincidence—not ability—saliently explains why the belief hits truth**, withholding credit and knowledge cleanly.\n\n**3. Georgi Gardiner’s (`2018`) Critique of Explanatory Salience:** In *“Virtue Epistemology and Explanatory Salience”* (`pp. 296–308`), **Georgi Gardiner** strikes directly at Greco’s linchpin. Causal explanations are notoriously **pragmatic and interest-relative**: asked why a car crashed on a wet road, the mechanic cites worn brakes, the engineer cites road drainage, and the police cite speeding! Gardiner forces Greco onto a devastating **fork**:\n- *Horn 1 (`Pragmatic Salience`):* If explanatory salience shifts with audience expectations and practical contrasts, then whether an agent *knows p* fluctuates arbitrarily with irrelevant conversational storytelling—contradicting knowledge’s stable normative status!\n- *Horn 2 (`Metaphysical / Non-Pragmatic Causation`):* If Greco strips away conversational pragmatics to keep salience purely objective, he loses his flexibility against **Fake Barn environmental luck** (`where Henry’s eyes causally explain seeing the real barn perfectly well!`) and **testimony** (`where the speaker’s competence dwarfs the hearer’s causal role`).\n\n**4. Ernest Sosa’s (`2012`) AAA & Meta-Aptness Resolution:** Across *A Virtue Epistemology* (`pp. 73–96`) and *“Knowing Full Well”* (`pp. 171–184`), **Ernest Sosa** bypasses Greco’s pragmatic salience language via **performance normativity (`AAA`)**. Any performance aiming at **Accuracy** (`truth`) can be evaluated for **Adroitness** (`manifesting SSS competence: Seat, Shape, Situation`) and **Aptness** (`accurate *because* adroit—manifesting competence rather than lucky wind`). Crucially, Sosa splits knowledge into two levels: **Animal Knowledge** (`first-order apt belief`) and **Reflective Knowledge (`knowing full well`)**, which demands **meta-aptness**—competently judging that one’s **Shape and Situation** safely permit taking the epistemic shot! Facing Fake Barn County, Sosa avoids Greco’s awkward salience gymnastics: Henry *does* achieve **Animal Knowledge** (`his first-order visual shot manifests competence cleanly`), yet **fails Reflective Knowledge / Meta-Aptness** because he lacks second-order competence to rule out deceptive facade-environments!\n\n**5. Critical Synthesis:** While **Sosa’s AAA / meta-aptness** shields virtue reliabilism from **Gardiner’s (`2018`)** pragmatic-salience instability, critics in **Unit 2 (`Pritchard 2016; Lackey 2009`)** ask whether granting Fake-Barn Henry *even Animal Knowledge* underplays **modal epistemic risk**, and whether *either* Greco’s credit or Sosa’s solo aptness survives **passive testimonial knowledge**.',
+        simpleAnswerHi:
+          'John Greco (`2012`) ज्ञान को **success from ability** मानते हैं: S का सच विश्वास मुख्य रूप से S की अपनी क्षमता के कारण (**explanatory salience**) होना चाहिए, जिससे S को epistemic credit मिले। लेकिन **Georgi Gardiner (`2018`)** इस पर एक बड़ा संकट खड़ा करती हैं कि किसी कारण को मुख्य (salient) मानना बातचीत के संदर्भ और श्रोता की रुचियों के हिसाब से बदलता है—जिससे ज्ञान की वस्तुनिष्ठता खतरे में पड़ती है। इसके मुकाबले **Ernest Sosa (`2012`)** कारण की प्रमुखता के बजाय **AAA प्रदर्शन संरचना** और **Animal बनाम Reflective Knowledge (`meta-aptness`)** का दो-स्तरीय मॉडल देते हैं, जो बिना संदर्भ-सापेक्ष उलझन के Gettier और Fake Barns दोनों को ज्यादा साफ ढंग से संभालता है।',
         examinerNote:
           'Top-band 20-mark essays weave **Greco (`because of / explanatory salience / credit`)**, **Gardiner’s (`2018`) exact pragmatic-vs.-metaphysical fork**, and **Sosa’s (`2012`) AAA + Animal/Reflective (`meta-aptness`)** into one sustained dialectic.',
         sourceAnchor: 'Greco (2012), pp. 97–115; Gardiner (2018), pp. 296–308; Sosa (2012), pp. 73–96 & 171–184',
@@ -1816,6 +2096,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Intervening Epistemic Luck** from **Environmental Epistemic Luck** in **Duncan Pritchard (`2016`)**, and explain why the latter exposes a gap in pure **Virtue Reliabilism**.',
+        questionHi:
+          '**Duncan Pritchard (`2016`)** के अनुसार **Intervening Epistemic Luck** और **Environmental Epistemic Luck** में अंतर स्पष्ट करें, और बताएं कि दूसरा प्रकार शुद्ध **Virtue Reliabilism** में कौन सी कमी उजागर करता है।',
         keyTermsToInclude: [
           'Intervening Luck (Gettier)',
           'Environmental Luck (Fake Barn County)',
@@ -1830,6 +2112,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Epistemic Risk”* (`2016, pp. 550–571`), **Duncan Pritchard** sharpens post-Gettier analysis by distinguishing two varieties of knowledge-undermining luck:\n1. **Intervening Epistemic Luck:** Classic Gettier cases where freak interference breaks the explanatory link between ability and truth (`e.g., reading a stopped clock that happens to match the actual time`). Pure Virtue Reliabilism (`Greco, Sosa`) handles intervening luck cleanly because the true belief is **not apt / not because of ability**.\n2. **Environmental Epistemic Luck:** **Fake Barn County** cases where nothing intervenes between Henry’s keen eyesight and the genuine barn in front of him—yet dozens of nearby barn facades place a **false-belief world modally right next door** (`high epistemic risk`).\n\nThis exposes the exact flaw in pure **Robust Virtue Reliabilism**: Henry’s first-order visual performance is **apt** and causally explained by his ability, yet he intuitively **lacks knowledge** because his belief is **modally unsafe**. Pritchard therefore defends **Anti-Luck Virtue Epistemology (`ALVE`)**, pairing **cognitive ability** with an explicit **modal Anti-Risk / Safety** requirement.',
+        simpleAnswerHi:
+          'Duncan Pritchard (`2016`) ज्ञान को नष्ट करने वाले दो तरह के संयोग (luck) में फर्क करते हैं। **Intervening Epistemic Luck** (सामान्य Gettier मामले, जैसे रुकी हुई घड़ी) में कोई अजीब घटना क्षमता और सच के बीच के कारणात्मक रिश्ते को तोड़ देती है—जिसे Greco और Sosa आसानी से बाहर कर देते हैं। लेकिन **Environmental Epistemic Luck** (जैसे Fake Barn County) में देखने वाले की क्षमता बिल्कुल ठीक काम करती है और वह असली खलिहान ही देखता है (पहला स्तर `Aptness` सुरक्षित है), फिर भी आसपास नकली खलिहानों के कारण गलत विश्वास वाली दुनिया बहुत करीब होने से विश्वास सुरक्षित नहीं रहता। यही कमी दिखाती है कि शुद्ध Virtue Reliabilism को **Anti-Luck Virtue Epistemology (`ALVE`)** में एक अलग **modal safety** शर्त जोड़नी होगी।',
         examinerNote:
           'Ensure crystal separation between **disrupted ability-to-truth (`intervening`)** and **intact ability + nearby modal error (`environmental`)**.',
         sourceAnchor: 'Duncan Pritchard (2016), “Epistemic Risk”, pp. 550–571',
@@ -1842,6 +2126,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Jennifer Lackey’s (`2009`)** **Chicago Visitor (`Morris`)** and **Creationist Teacher (`Stella`)** thought experiments, assessing how severely they damage **Greco’s and Sosa’s** credit accounts of testimonial knowledge.',
+        questionHi:
+          '**Jennifer Lackey (`2009`)** के **Chicago Visitor (`Morris`)** और **Creationist Teacher (`Stella`)** विचार प्रयोगों का विश्लेषण करें, और आकलन करें कि वे **Greco और Sosa** के testimonial knowledge के श्रेय सिद्धांतों को कितना नुकसान पहुंचाते हैं।',
         keyTermsToInclude: [
           'Credit View of Knowledge (Greco / Sosa)',
           'Chicago Visitor (Morris) — Hearer-Credit Asymmetry',
@@ -1857,6 +2143,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Knowledge and Credit”* (`2009, pp. 27–42`), **Jennifer Lackey** launches a two-pronged assault on **Virtue Epistemology’s Credit View** (`S knows p only if S deserves primary epistemic credit for believing truly`).\n\n**1. Chicago Visitor (`Morris`) — Defeating Hearer-Credit Necessity:** Stepping off a train in Chicago, Morris asks the first random passerby (`who happens to be a reliable local`) for directions to the Sears Tower and immediately forms a true belief. Clearly, Morris acquires **testimonial knowledge**. Yet who deserves the **intellectual credit** for Morris getting it right? Nearly all cognitive skill explaining the true belief belongs to the knowledgeable stranger, whereas Morris merely exercised minimal everyday receptivity (`not trusting an obvious lunatic`). If strong Credit Theory demands Morris’s own cognitive abilities *saliently explain* his true belief, it falsely denies ordinary testimonial knowledge.\n\n**2. Creationist Teacher (`Stella`) — Challenging Speaker-Virtue Transmission:** Even worse for standard virtue transmission, Stella is a devout creationist biology teacher who personally **rejects** evolutionary theory, yet diligently teaches reliable, textbook-grounded science lessons to her students. Her students acquire genuine **knowledge** of evolution through Stella’s **reliable statements**, proving knowledge transmission depends on **reliable testimonial statements** rather than the speaker’s personal belief or aptness.\n\n**3. The Virtue Epistemologist’s Dilemma:** **Greco (`2012`)** and **Sosa (`2012`)** respond that Morris earns *partial* or *joint* credit (`like a receiver catching a well-thrown pass`) via subtle defeater-monitoring. Yet **Lackey (`2009`)** springs a decisive trap: keeping “creditable to S” *strong* excludes **Chicago Visitor**; weakening “credit” until bare gullibility-free listening qualifies **trivializes credit**, leaving virtue theory unable to explain knowledge’s special value—directly motivating **socialized virtue models (`Unit 4`)**!',
+        simpleAnswerHi:
+          'Jennifer Lackey (`2009`) दो प्रयोगों से Credit Theory (कि ज्ञान का मुख्य श्रेय खुद जानने वाले को मिलना चाहिए) पर हमला करती हैं। **Chicago Visitor (`Morris`)** में यात्री अनजान राहगीर से रास्ता पूछकर ज्ञान पा लेता है, जबकि लगभग सारी बौद्धिक मेहनत राहगीर की थी—जिससे साबित होता है कि श्रोता का मुख्य श्रेय जरूरी नहीं है। **Creationist Teacher (`Stella`)** में एक शिक्षिका जिस विकासवाद को खुद नहीं मानती, उसके सही बयानों से छात्र ज्ञान पा लेते हैं—जो दिखाता है कि वक्ता के खुद के विश्वास या सद्गुण के बजाय बयानों की विश्वसनीयता मायने रखती है। जब Greco और Sosa कहते हैं कि श्रोता ने भी राहगीर चुनने में थोड़ी क्षमता दिखाई, तो Lackey इसे दोराहे से काटती हैं कि या तो श्रेय इतना मजबूत रहे कि Morris फेल हो जाए, या इतना हल्का कि श्रेय का मतलब ही खत्म हो जाए।',
         examinerNote:
           'Credit explicit separation of **Morris (`hearer-credit asymmetry`)** from **Stella (`statement reliability without speaker belief`)**, plus Lackey’s **strong-vs.-trivial dilemma**.',
         sourceAnchor: 'Jennifer Lackey (2009), “Knowledge and Credit”, pp. 27–42',
@@ -1869,6 +2157,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Linda Zagzebski’s (`2000`)** **Swamping (`Meno` Value) Problem** against Pure Reliabilism and explain how **character-based Virtue Responsibilism** resolves it.',
+        questionHi:
+          'Pure Reliabilism के खिलाफ **Linda Zagzebski (`2000`)** की **Swamping (`Meno` Value) Problem** को समझाएं और बताएं कि **चरित्र-आधारित Virtue Responsibilism** इसे कैसे हल करती है।',
         keyTermsToInclude: [
           'Plato’s Meno Value Problem',
           'Espresso Machine Analogy',
@@ -1883,6 +2173,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“From Reliabilism to Virtue Epistemology”* (`2000, pp. 141–151`), **Linda Zagzebski** revives **Plato’s *Meno* problem** (*why does knowledge outvalue mere true belief?*) to refute **Pure Process Reliabilism**. Suppose Cup A (`from a 99%-reliable Italian machine`) and Cup B (`from a broken unreliable dripper`) taste identically delicious. Once the great espresso is in the cup, the reliable machine adds **zero extra value** to Cup A because its worth was **purely instrumental**! Likewise, if reliable cognitive faculties are valued *solely* as truth-producing tools, then once **truth** is achieved, **reliable true belief (`Reliabilism`) is completely swamped by mere true belief**.\n\nZagzebski solves this by shifting **from Reliabilism to Virtue Responsibilism**: intellectual virtues (`open-mindedness, intellectual courage, conscientiousness`) are **acquired character traits** uniting an **internal truth-motivation (`love of cognitive contact with reality`)** with **reliable success**. Because acting out of **virtuous truth-motivation** carries **intrinsic, admirable moral-epistemic worth** (`not merely instrumental utility`), reaching truth *through an act of intellectual virtue* adds genuine non-swamped value above mere true belief.',
+        simpleAnswerHi:
+          'Linda Zagzebski (`2000`) Plato के *Meno* सवाल (ज्ञान केवल सच विश्वास से ज्यादा कीमती क्यों है?) को उठाकर **Pure Process Reliabilism** को हराती हैं। वे **Espresso Machine** का उदाहरण देती हैं: अगर बढ़िया कॉफी एक बार कप में आ जाए, तो मशीन के विश्वसनीय होने से उस कॉफी की कीमत नहीं बढ़ती क्योंकि मशीन की कीमत केवल एक साधन (instrumental) थी—सच मिल जाने पर विश्वसनीयता का मूल्य **swamp** हो जाता है। इसे हल करने के लिए Zagzebski **Virtue Responsibilism** देती हैं, जहां बौद्धिक गुणों में बाहरी **reliable success** के साथ-साथ आंतरिक **truth-motivation** (सच से प्रेम) भी होती है, जो अपने आप में सराहनीय और कीमती होकर ज्ञान को केवल सच से ऊपर उठाती है।',
         examinerNote:
           'Highlight **conditional-on-truth swamping** (`not saying reliability is useless beforehand!`) and the **dual component (`truth-motivation + reliable success`)**.',
         sourceAnchor: 'Linda Zagzebski (2000), pp. 141–151',
@@ -1895,6 +2187,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine **Berit Brogaard’s (`2023`)** argument in *“Virtue Epistemology and Epistemic Responsibility”*, evaluating why she contends **externalist virtue reliabilists** still require **truth-motivation** and **epistemic responsibility**.',
+        questionHi:
+          '*“Virtue Epistemology and Epistemic Responsibility”* में **Berit Brogaard (`2023`)** के तर्क की जांच करें कि वे क्यों मानती हैं कि **externalist virtue reliabilists** को भी **truth-motivation** और **epistemic responsibility** की जरूरत है।',
         keyTermsToInclude: [
           'Virtue Reliabilism vs. Virtue Responsibilism',
           'Externalist Constraints (Brogaard 2023)',
@@ -1909,6 +2203,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Virtue Epistemology and Epistemic Responsibility”* (`in Oliveira ed., Externalism about Knowledge, 2023, pp. 213–246`), **Berit Brogaard** bridges the entrenched divide between **externalist virtue reliabilists (`Greco, Sosa`)** and **character-based virtue responsibilists (`Zagzebski`)**.\n\n**1. The Reliabilist Attempted Purge:** Virtue reliabilists aim to explain knowledge purely via external cognitive ability attribution (`credit`) or sub-personal performance (`AAA`), keeping messy motivational and moral-style character responsibility out of basic epistemic conditions.\n\n**2. Why Causal Ability Alone Falls Short:** Brogaard argues this purge fails on its own terms. Consider an agent whose sub-personal faculty operates reliably, yet who holds beliefs out of reckless carelessness, partisan indifference to truth, or willful blindness to available defeaters. Merely attributing *causal success* (`“the retina worked”`) cannot capture why genuine **intellectual virtue** merits epistemic credit or why Sosa’s **meta-aptness** commands normative respect. Once scrutinized, even Greco’s credit attribution and Sosa’s reflective competence presuppose **two responsibilist elements**: *(a)* a substantive **truth-motivational orientation**, and *(b)* an agent-level standard of **epistemic responsibility**.\n\n**3. Reconciling Responsibility with Externalism:** Critics warn that demanding epistemic responsibility risks presupposing *doxastic voluntarism* (`falsely assuming we choose beliefs at will`) or barring young children from perception. Brogaard answers carefully inside **externalism**: epistemic responsibility does not require voluntary belief-choice or armchair meta-philosophizing—it demands **normative care, defeater-responsiveness, and truth-directedness** operating alongside externalist reliability constraints.',
+        simpleAnswerHi:
+          'Berit Brogaard (`2023`) externalism के भीतर रहते हुए virtue reliabilists (Greco, Sosa) और responsibilists (Zagzebski) के बीच की खाई पाटती हैं। उनका तर्क है कि केवल मशीनी क्षमता या कारणात्मक विश्वसनीयता ज्ञान और श्रेय को पूरा नहीं समझा सकती, क्योंकि कोई व्यक्ति अच्छी इंद्रियों के बावजूद लापरवाह, सबूतों को अनदेखा करने वाला या सच के प्रति उदासीन हो सकता है। दरअसल Greco का epistemic credit या Sosa की meta-aptness भी चुपचाप कर्ता के स्तर की जिम्मेदारी पर टिके होते हैं। इसलिए Brogaard कहती हैं कि बिना इच्छा से विश्वास चुनने (doxastic voluntarism) की अजीब शर्त माने ही, externalism को **truth-motivation** और सबूतों व defeaters के प्रति **epistemic responsibility** को शामिल करना होगा।',
         examinerNote:
           'Emphasize that Brogaard writes **inside** externalist epistemology (`Oliveira 2023`), reconciling **epistemic responsibility + truth-motivation** with externalist truth-tracking rather than retreating to pure internalism.',
         sourceAnchor: 'Berit Brogaard (2023), pp. 213–246',
@@ -1921,6 +2217,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare **Jason Baehr (`2015`)** on **epistemic agency in reflective knowledge** with **Kurt Sylvan’s (`2020`)** **“Responsibilism Within Reason”**.',
+        questionHi:
+          'reflective knowledge में **epistemic agency** पर **Jason Baehr (`2015`)** के विचारों की तुलना **Kurt Sylvan (`2020`)** के **“Responsibilism Within Reason”** से करें।',
         keyTermsToInclude: [
           'Character Virtues & Epistemic Agency (Baehr 2015)',
           'Reflective Knowledge Integration',
@@ -1935,6 +2233,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **Jason Baehr (`2015`)** and **Kurt Sylvan (`2020`)** rehabilitate **Virtue Responsibilism** against charges that character traits belong merely to ethics rather than core epistemology.\n\nIn *“Character Virtues, Epistemic Agency, and Reflective Knowledge”* (`pp. 74–87`), **Baehr** argues that achieving **reflective knowledge**—unlike passive sub-personal animal perception—depends heavily on active **epistemic agency**: guiding inquiry, weighing counterevidence, and regulating cognitive effort. Character virtues (`open-mindedness, intellectual courage, thoroughness`) directly constitute excellent epistemic agency rather than sitting outside epistemology.\n\n**Sylvan (`2020, pp. 225–256`)** deepens this defense in *“Responsibilism Within Reason”*. Traditional responsibilism (`Zagzebski`) defines virtues teleologically via love of truth—risking awkwardness when conscientious agents follow bad evidence. Sylvan re-grounds character virtues and epistemic responsibility in **respect for and responsiveness to objective epistemic reasons**, unifying responsibilist character agency seamlessly with evidential rationality.',
+        simpleAnswerHi:
+          'Jason Baehr (`2015`) और Kurt Sylvan (`2020`) दोनों Virtue Responsibilism को इस आरोप से बचाते हैं कि चरित्र गुण केवल नैतिक बातें हैं, ज्ञान का मुख्य हिस्सा नहीं। **Baehr (`2015`)** दिखाते हैं कि खुला दिमाग या गहराई जैसे चरित्र गुण **epistemic agency** के सक्रिय रूप हैं, जो जांच का मार्गदर्शन करके **reflective knowledge** हासिल करने में सीधी भूमिका निभाते हैं। वहीं **Sylvan (`2020`)** चरित्र गुणों को केवल निजी ईमानदारी या अंधे सच-प्रेम पर छोड़ने के बजाय **objective epistemic reasons** के प्रति संवेदनशीलता (**Responsibilism Within Reason**) से जोड़ते हैं, जिससे चरित्र सद्गुण और तार्किक प्रमाण एक साथ जुड़ जाते हैं।',
         examinerNote:
           'Credit clear linkage: **Baehr = Character → Epistemic Agency → Reflective Knowledge**; **Sylvan = Character Virtues grounded in Objective Epistemic Reasons**.',
         sourceAnchor: 'Jason Baehr (2015), pp. 74–87; Kurt Sylvan (2020), pp. 225–256',
@@ -1947,6 +2247,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the contemporary frontiers of **Virtue Epistemology (`Unit 4`)**: examine **Jonathan L. Kvanvig’s (`2020`)** **Two Kinds of Internalism and the Intelligibility Problem** alongside **D. Jarczewski & W. D. Riggs’s (`2025`)** program for **Socializing Virtue Epistemology** (`Three Individualisms, Epistemic Outsourcing, and Other-Regarding Virtues`), connecting both to the course arc (`Units 1–4`).',
+        questionHi:
+          '**Virtue Epistemology (`Unit 4`)** की समकालीन सीमाओं का आलोचनात्मक मूल्यांकन करें: **Jonathan L. Kvanvig (`2020`)** की **Two Kinds of Internalism और Intelligibility Problem** को **D. Jarczewski & W. D. Riggs (`2025`)** के **Socializing Virtue Epistemology** (`Three Individualisms, Epistemic Outsourcing, और Other-Regarding Virtues`) के साथ जोड़कर Units 1–4 के पूरे सफर से मिलाएं।',
         keyTermsToInclude: [
           'Accessibilism vs. Mentalism (Kvanvig 2020)',
           'The Intelligibility Problem & Understanding',
@@ -1962,6 +2264,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Classical Virtue Theory to Unit 4 Reinvention:** Across Units 1–3, **Virtue Epistemology** promised to resolve Gettier luck (`Greco’s ability; Sosa’s AAA`) and Plato’s *Meno* Value Problem (`Zagzebski’s truth-motivated character virtues`) by centering the epistemic agent. Yet two profound pressures emerged: **Unit 2’s testimonial counterexamples (`Lackey 2009`)** exposed rampant hyper-individualism, while **Unit 3’s responsibility debates (`Brogaard 2023`)** exposed tension between sub-personal externalism and rational agency. **Unit 4** confronts these crises directly through **Kvanvig (`2020`)** and **Jarczewski & Riggs (`2025`)**—complemented by **Baehr (`2015`)** and **Sylvan (`2020`)**.\n\n**2. Kvanvig (`2020`): Two Internalisms & The Intelligibility Problem:** In *“Virtue Epistemology, Two Kinds of Internalism, and the Intelligibility Problem”* (`pp. 147–165`), **Jonathan L. Kvanvig** refuses to treat “internalism” as a monolith, distinguishing **Accessibilism** (`requiring reflective access to justifying reasons`) from **Mentalism** (`holding justification supervenes solely on internal mental states`). Standard **Virtue Reliabilism** rejects both, treating external truth-ratios or sub-personal competence as sufficient. Yet Kvanvig presses **the Intelligibility Problem**: how can a belief formed via an opaque external mechanism or unexamined trait remain **rationally intelligible from the knower’s first-person perspective**? Even *Mentalism*, if divorced from explanatory grasp, struggles here. Paired cleanly with **Jason Baehr (`2015`)** (`reflective knowledge via active epistemic agency`) and **Kurt Sylvan (`2020`)** (`grounding character virtues in objective reason-responsiveness`), Kvanvig’s critique shifts epistemology’s horizon beyond bare knowledge-tracking toward **cognitive understanding** and first-person rational intelligibility.\n\n**3. Jarczewski & Riggs (`2025`): Three Individualisms & Socializing Virtue Epistemology:** Simultaneously, **Dominik Jarczewski and Wayne D. Riggs** (*Episteme 2025, pp. 1–19*) dismantle the muddled charge that virtue epistemology is “too individualistic” by isolating **three separable forms of individualism**:\n- **Subject Individualism:** Restricting intellectual virtues and knowledge solely to individual solo minds rather than collective research groups or epistemic communities.\n- **Trait / Faculty Individualism:** Demanding that epistemic credit originate inside an agent’s *own* unassisted faculties—which collapses immediately under **epistemic outsourcing** (`relying on expert testimony, scientific instruments, and Lackey’s Chicago passerby!`).\n- **Value Individualism:** Assuming intellectual virtues exist solely to maximize the *agent’s own* true beliefs—which blinds epistemology to **other-regarding intellectual virtues** (`such as intellectual generosity, fair mentoring, and testimonial epistemic justice`, whose epistemic value benefits *other* knowers).\nCrucially, Jarczewski & Riggs prove that **Virtue Reliabilism** and **Virtue Responsibilism** face **different** stresses across these axes (`e.g., Reliabilism struggles sharply with outsourced extended processes, while Responsibilism struggles to distinguish other-regarding epistemic virtues from purely moral altruism`), charting targeted reforms rather than one crude collectivist slogan.\n\n**4. Critical Assessment & Course Synthesis:** Orthodox individualists (`Sosa, Greco`) caution against dissolving personal epistemic credit into faceless institutions or collapsing epistemic normativity into general ethics (`intellectual generosity vs. truth-tracking`), while externalists reply to Kvanvig that infant perception requires no first-person theoretical intelligibility. Yet integrating **Kvanvig’s intelligibility demand**, **Sylvan’s reason-responsiveness**, **Baehr’s epistemic agency**, and **Jarczewski & Riggs’s socialized triad** yields a far more mature epistemology—one where embodied, socialized human knowers share **outsourced epistemic labor**, honor **other-regarding virtues**, and grasp **intelligible reasons** together.',
+        simpleAnswerHi:
+          'Units 1–3 में Virtue Epistemology ने Gettier संयोग (Greco, Sosa) और *Meno* मूल्य समस्या (Zagzebski) को व्यक्ति की क्षमता और चरित्र से सुलझाने की कोशिश की, लेकिन Lackey के testimonial उदाहरणों ने अकेले व्यक्ति पर आधारित मॉडल को हिला दिया। Unit 4 में दो नई दिशाएं खुलती हैं: पहला, **Jonathan Kvanvig (`2020`)** internalism को **Accessibilism** और **Mentalism** में बांटकर **Intelligibility Problem** उठाते हैं कि विश्वास जानने वाले को अंदर से तार्किक कैसे लगे—जो हमें केवल ज्ञान से आगे **understanding** की ओर ले जाता है। दूसरा, **Jarczewski & Riggs (`2025`)** व्यक्तिवाद को **Subject, Trait/Faculty, और Value Individualism** में बांटकर दिखाते हैं कि **epistemic outsourcing** (तकनीक और दूसरों पर निर्भरता) तथा **other-regarding virtues** (दूसरों को ज्ञान बांटना) को सम्मान देने के लिए हमें व्यक्तिगत श्रेय खोए बिना virtue epistemology का अलग-अलग अक्षों पर सामाजिकरण करना होगा।',
         examinerNote:
           'Reward essays that articulate **Accessibilism vs. Mentalism (`Kvanvig 2020`)**, **all three individualisms (`Subject, Trait/Faculty, Value — Jarczewski & Riggs 2025`)**, **epistemic outsourcing & other-regarding virtues**, and smooth cross-links back to **Lackey (`Unit 2`)**, **Baehr (`2015`)**, and **Sylvan (`2020`)**.',
         sourceAnchor: 'Kvanvig (2020), pp. 147–165; Jarczewski & Riggs (2025), pp. 1–19; Baehr (2015); Sylvan (2020)',

@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             'Buddhist and naturalistic critics object that stripping away all five cognitive modifications (including valid cognition and memory) leaves mere blankness rather than liberating self-knowledge—and denies any independent static Puruṣa.',
           counterReply:
             'Yoga distinguishes dull sleep (nidrā, itself an ordinary tamasic vṛtti) from lucid objectless samādhi (asamprajñāta, YS 1.18): consciousness is self-luminous, not constructed out of vṛttis, so quieting mental noise reveals rather than extinguishes awareness.',
+          simpleSummaryHi:
+            'Patañjali (*Yogasūtra* 1.2–1.4, 1.12) कहते हैं कि आम जागृत जीवन में मन पाँच तरह की लगातार बदलती तरंगों (**citta-vṛtti**: *pramāṇa, viparyaya, vikalpa, nidrā, smṛti*) में उलझा रहता है, और शुद्ध साक्षी चेतना (**draṣṭṛ / Puruṣa**) गलती से खुद को इन्हीं तरंगों के जैसा मान लेती है। जब लगातार अभ्यास (**abhyāsa**) और वैराग्य (**vairāgya**) से इन सभी वृत्तियों को शांत किया जाता है (**citta-vṛtti-nirodha**), तो साक्षी चेतना फिर से अपने असली, दुख-मुक्त स्वरूप (**svarūpe ’vasthānam**) में टिक जाती है। बौद्ध और भौतिकवादी आलोचक पूछते हैं कि अगर सही ज्ञान और याददाश्त भी रुक जाएं तो क्या मन खाली जड़ता नहीं बन जाएगा—जिस पर Yoga जवाब देता है कि जड़ नींद (`nidrā`) खुद एक तामसिक vṛtti है, जबकि **asamprajñāta samādhi** स्पष्ट और स्वयं-प्रकाशित चेतना है।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'A skeptic may ask whether turning away from thoughts (asati-amanasikāra) or clenching teeth in restraint (Method 5) merely suppresses symptoms temporarily while leaving deep unconscious vāsanās intact.',
           counterReply:
             'MN 20 pairs behavioral restraint strictly with analytical insight into danger (ādīnava, Method 2) and root deconstruction of thought-formations (Method 4), matching Sn 4.1’s prescription of deep mindfulness and renunciation of craving at its root.',
+          simpleSummaryHi:
+            '*Kāma Sutta* (`Sn 4.1`) बताता है कि इंद्रिय-सुखों की लालसा (**kāma**) मन को अस्थिर बाहरी चीज़ों से बाँध देती है—इच्छा पूरी न हो तो तीर जैसा दुख चुभता है और मिल भी जाए तो खोने का डर व बाढ़ जैसी बेचैनी बनी रहती है। *Vitakkasaṇṭhāna Sutta* (`MN 20`) दिखाता है कि लोभ, द्वेष और मोह से जुड़े अकुशल विचार (**akusala vitakka**) बार-बार ध्यान देने से और गहरे होते हैं, इसलिए पाँच क्रमिक तरीक़ों (`शुभ विपरीत चिह्न, खतरे का बोध, ध्यान हटाना, मूल को धीमा करना, और अंतिम उपाय के रूप में बलपूर्वक रोक`) से इन्हें शांत किया जा सकता है। इस संदेह पर कि ध्यान हटाना या ज़ोर से रोकना केवल दमन है, `MN 20` स्पष्ट करता है कि यह अभ्यास खतरे की समझ (**ādīnava**) और जड़-विश्लेषण से जुड़ा है, जिससे `saṃskāra` और `vāsanā` की ताकत धीरे-धीरे खत्म होती है।',
         },
       ],
       technicalLexicon: [
@@ -213,6 +217,8 @@ const suite: CourseStudySuite = {
           tradition: 'Pātañjala Yoga (Yogasūtra 1.2–1.11)',
           literalMeaning: 'Whirlpool, turn, or fluctuation of the mind-field (citta).',
           technicalMeaning: 'Any of the five cognitive-affective modifications (pramāṇa, viparyaya, vikalpa, nidrā, smṛti)—afflicted or unafflicted—with which Puruṣa ordinarily misidentifies.',
+          simpleMeaningHi:
+            '**Citta-vṛtti** मन-क्षेत्र (`citta`) की पाँच तरह की मानसिक तरंगें या हलचलें (`pramāṇa, viparyaya, vikalpa, nidrā, smṛti`) हैं—चाहे दुखदायी हों या अदुखदायी—जिनके साथ सामान्य अवस्था में `Puruṣa` खुद को जोड़ लेता है। इसका विपरीत **Nirodha** और **Svarūpa-avasthāna** है।',
           contrastTerm: 'Nirodha / Svarūpa-avasthāna (stillness / resting in true form)',
           sourceAnchor: 'Yogasūtra Part 1 (Samādhipāda), 1.2–1.11',
         },
@@ -222,6 +228,8 @@ const suite: CourseStudySuite = {
           tradition: 'Buddhism & Classical Yoga',
           literalMeaning: 'Putting together, conditioning formation, or mental imprint.',
           technicalMeaning: 'Conditioned volitional constructs and subliminal dispositional traces left by prior intentional acts, shaping perception, emotion, and future experience.',
+          simpleMeaningHi:
+            '**Saṃskāra** पुराने सचेत कर्मों और इरादों से मन में बने हुए संस्कार या गहरे खाँचे हैं, जो हमारी आगे की धारणा, भावना और अनुभव को आकार देते हैं। यह अनिर्मित या मुक्त अवस्था (`Asaṃskṛta`, जैसे *Nirvāṇa*) के विपरीत है।',
           contrastTerm: 'Asaṃskṛta (unconditioned, e.g., Nirvāṇa)',
           sourceAnchor: 'Unit 1 Buddhism Syllabus; Yogasūtra 1.18, 1.50',
         },
@@ -231,6 +239,8 @@ const suite: CourseStudySuite = {
           tradition: 'Buddhist (Abhidharma/Yogācāra) & Yoga Psychology',
           literalMeaning: 'Perfuming, scenting, or lingering fragrance.',
           technicalMeaning: 'Habit-energy or deeply ingrained subliminal tendency perfumed into the mental continuum by repeated cravings and actions, biasing automatic reactivity.',
+          simpleMeaningHi:
+            '**Vāsanā** (`सुगंध या बची हुई छाप`) बार-बार की गई लालसा और आदतों से मन की गहराई में बसी वह सूक्ष्म habit-energy है जो अनजाने में हमारी तात्कालिक प्रतिक्रियाओं को मोड़ देती है। इसका अंत **Vāsanā-kṣaya** कहलाता है।',
           contrastTerm: 'Bīja-kṣaya / Vāsanā-kṣaya (exhaustion of latent habit-energy)',
           sourceAnchor: 'Unit 1 Syllabus Topic 2 (vāsanās / habit-energy)',
         },
@@ -240,6 +250,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Theravāda Buddhist Psychology',
           literalMeaning: 'Settling, stilling, or removing of distracting thoughts.',
           technicalMeaning: 'The five-stage contemplative method (opposite sign, danger, non-attention, root-stilling, forceful restraint) for dismantling unwholesome thoughts.',
+          simpleMeaningHi:
+            '**Vitakka-saṇṭhāna** अकुशल और परेशान करने वाले विचारों (`akusala vitakka`) को शांत करने की पाँच-चरणीय बौद्ध विधि है: शुभ विपरीत चिह्न लाना, खतरा देखना, ध्यान हटाना, जड़ को धीमा करना, और अंतिम उपाय में बलपूर्वक रोकना।',
           contrastTerm: 'Akusala vitakka (unwholesome obsessional thoughts)',
           sourceAnchor: 'Vitakkasaṇṭhāna Sutta (Majjhima Nikāya 20)',
         },
@@ -366,6 +378,8 @@ const suite: CourseStudySuite = {
             'Humean and Buddhist bundle theorists (and materialists) object that searching inside experience reveals only fleeting thoughts and sensations—never a bare static witness standing behind them.',
           counterReply:
             'Indian psychologists (Rao & Paranjpe 2023) respond that consciousness cannot appear as one object among objects precisely because it is the presupposed light (svayam-prakāśa) by which thoughts appear—verifiable directly when mental chatter stills in turīya or samādhi.',
+          simpleSummaryHi:
+            'भारतीय मनोविज्ञान का **Dṛk–Dṛśya (साक्षी–दृश्य)** तर्क कहता है कि जो कुछ भी परिवर्तनशील और अनुभव की वस्तु (`dṛśya`) के रूप में देखा जाता है, वह स्वयं अपरिवर्तनीय साक्षी (`dṛk`) नहीं हो सकता। स्थूल शरीर (`sthūla-śarīra`), सूक्ष्म मन-बुद्धि (`sūkṣma-śarīra`) और गहरी नींद का कारण शरीर (`kāraṇa-śarīra`)—तीनों ही अनुभव की बदलती अवस्थाओं में दृश्य बनकर सामने आते हैं, जबकि जागृत, स्वप्न और सुषुप्ति के बीच स्मृति और निरंतरता के लिए एक स्थिर साक्षी चेतना (**Ātman / Puruṣa / Turīya**) ज़रूरी है। Hume और बौद्ध bundle theorists कहते हैं कि भीतर झाँकने पर केवल बदलते विचार दिखते हैं, कोई स्थिर आत्मा नहीं—जिस पर Rao & Paranjpe (`2023`) जवाब देते हैं कि साक्षी चेतना वस्तुओं के बीच एक वस्तु नहीं है, बल्कि हर अनुभव को संभव बनाने वाला आधार है।',
         },
         {
           id: 'u2_a2',
@@ -385,6 +399,8 @@ const suite: CourseStudySuite = {
             'Hard-line experimental psychologists argue that first-person contemplative reports remain private, unfalsifiable, and vulnerable to doctrinal expectation.',
           counterReply:
             'Rao & Paranjpe note that trained contemplatives achieve high intersubjective agreement across distinct lineages, and modern contemplative neuroscience increasingly triangulates first-person phenomenological precision with physiological measures.',
+          simpleSummaryHi:
+            'Rao & Paranjpe (`2023`) तर्क देते हैं कि मनोविज्ञान का असली विषय चेतना, स्वप्न, गहरी नींद, ध्यान और अर्थपूर्ण आत्म-विकास जैसे आंतरिक अनुभव हैं। केवल तीसरे व्यक्ति के बाहरी माप (`behaviorism` या `neuro-reductionism`) से इन अनुभवों के बाहरी संकेत तो दिखते हैं, पर खुद जीवंत चेतना छूट जाती है—जबकि योग और बौद्ध परंपराएँ **śamatha, dhyāna, vairāgya** जैसी अनुशासित और दोहराई जा सकने वाली first-person विधियाँ देती हैं। कट्टर प्रयोगात्मक मनोवैज्ञानिक कहते हैं कि आंतरिक रिपोर्टें निजी और अविश्वसनीय होती हैं, जिसका जवाब यह है कि प्रशिक्षित साधकों में परंपराओं के पार गहरी सहमति दिखती है और आधुनिक contemplative neuroscience इसे third-person जाँच के साथ जोड़ रहा है।',
         },
       ],
       technicalLexicon: [
@@ -394,6 +410,8 @@ const suite: CourseStudySuite = {
           tradition: 'Vedānta & Indian Psychology',
           literalMeaning: 'Gross or dense body.',
           technicalMeaning: 'The physical organic body composed of gross elements (annamaya-kośa), active in waking state and subject to birth, decay, and death.',
+          simpleMeaningHi:
+            '**Sthūla-śarīra** (`स्थूल शरीर` / *annamaya-kośa*) भोजन से बना वह भौतिक शरीर है जो जागृत अवस्था में सक्रिय रहता है और जन्म, बुढ़ापे व मृत्यु के अधीन होता है। इसे सूक्ष्म शरीर (`Sūkṣma-śarīra`) से अलग माना जाता है।',
           contrastTerm: 'Sūkṣma-śarīra (subtle body)',
           sourceAnchor: 'Unit 2 Topic 1; Rao & Paranjpe (2023), Ch. 1',
         },
@@ -403,6 +421,8 @@ const suite: CourseStudySuite = {
           tradition: 'Sāṃkhya, Vedānta & Indian Psychology',
           literalMeaning: 'Subtle or fine body.',
           technicalMeaning: 'The psychophysical complex of vital energies (prāṇa), sense-motor faculties, and inner mind (manas, buddhi, ahaṃkāra) sustaining dreams and carrying karmic saṃskāras.',
+          simpleMeaningHi:
+            '**Sūkṣma-śarīra** (`सूक्ष्म शरीर`) प्राण, इंद्रियों और अंतःकरण (`manas, buddhi, ahaṃkāra`) का बना मन-प्राण तंत्र है, जो जागृत व स्वप्न अवस्था में सक्रिय रहता है और कर्म-संस्कारों को वहन करता है। यह न तो स्थूल शरीर है और न ही शुद्ध **Ātman**।',
           contrastTerm: 'Sthūla-śarīra (gross body) / Ātman (spiritual Self)',
           sourceAnchor: 'Unit 2 Topic 1; Rao & Paranjpe (2023), Ch. 1',
         },
@@ -412,6 +432,8 @@ const suite: CourseStudySuite = {
           tradition: 'Advaita Vedānta & Indian Psychology',
           literalMeaning: 'Causal body.',
           technicalMeaning: 'The latent seed-matrix of fundamental ignorance (avidyā / ānandamaya-kośa) that houses unmanifest potential during deep dreamless sleep (suṣupti).',
+          simpleMeaningHi:
+            '**Kāraṇa-śarīra** (`कारण शरीर`) मूल अज्ञान (`avidyā / ānandamaya-kośa`) की वह बीज-अवस्था है जिसमें गहरी स्वप्नरहित नींद (`suṣupti`) के दौरान सारी मानसिक संभावनाएँ अव्यक्त रूप में सोई रहती हैं। यह शुद्ध साक्षी **Turīya / Ātman** से भिन्न है।',
           contrastTerm: 'Turīya / Ātman (pure witnessing consciousness)',
           sourceAnchor: 'Unit 2 Topic 1; Rao & Paranjpe (2023), Ch. 1',
         },
@@ -421,6 +443,8 @@ const suite: CourseStudySuite = {
           tradition: 'Sāṃkhya-Vedānta & Jadunath Sinha (1961)',
           literalMeaning: 'Inner instrument or internal organ.',
           technicalMeaning: 'The fourfold psychological apparatus (manas, buddhi, ahaṃkāra, citta) mediating perception, emotion, and volition as subtle matter illuminated by consciousness.',
+          simpleMeaningHi:
+            '**Antaḥkaraṇa** (`अंतःकरण` या आंतरिक उपकरण) चार मानसिक कार्यों—`manas, buddhi, ahaṃkāra, citta`—का समूह है जो सूक्ष्म जड़ तत्व के रूप में चेतना से प्रकाशित होकर सोच, भाव और निर्णय को चलाता है। यह शुद्ध चेतना (`Cit / Puruṣa`) से अलग है।',
           contrastTerm: 'Cit / Puruṣa (pure non-instrumental consciousness)',
           sourceAnchor: 'Jadunath Sinha (1961), Vol. 2, Ch. 1; Rao & Paranjpe (2023), Ch. 1',
         },
@@ -547,6 +571,8 @@ const suite: CourseStudySuite = {
             'Critics charge cryptomnesia (unconsciously forgotten childhood exposure) or accuse Jung of unscientific Lamarckian inheritance of acquired ideas.',
           counterReply:
             'Jung distinguishes inherited archetypal forms (structural capacities for typical experience, like crystalline lattice patterns) from inherited ready-made images—and notes strict clinical timeline checks (the Mithraic text appeared in print years after the patient’s documented vision).',
+          simpleSummaryHi:
+            'C. G. Jung (`CW 9.1`) कहते हैं कि अगर अचेतन मन केवल व्यक्तिगत दमित अनुभवों (`Freud का personal unconscious`) तक सीमित होता, तो सपनों और मतिभ्रम के प्रतीक केवल व्यक्ति के अपने जीवन से ही आने चाहिए थे। लेकिन क्लिनिकल मामलों (`जैसे Burghölzli रोगी का Solar Phallus दृश्य`) में लोग बिना पहले पढ़े-सुने हूबहू प्राचीन मिथकीय प्रतीक रचते हैं, जो ठीक वैसे ही प्रजाति-व्यापी विरासत की ओर इशारा करते हैं जैसे शरीर के अंग और मूल प्रवृत्तियाँ—इसी से **Collective Unconscious** और **Archetypes** सिद्ध होते हैं। आलोचक इसे भूली हुई बचपन की याद (`cryptomnesia`) या Lamarckian विचार-विरासत कहते हैं, जिस पर Jung स्पष्ट करते हैं कि विरासत में तैयार चित्र नहीं, बल्कि क्रिस्टल की जाली जैसी संरचनात्मक प्रवृत्तियाँ (`archetypal forms`) मिलती हैं।',
         },
         {
           id: 'u3_a2',
@@ -566,6 +592,8 @@ const suite: CourseStudySuite = {
             'Classical Tantric practitioners object that reducing cakras to symbolic stages of Western psychotherapy overlooks real subtle-body physiology (nāḍīs, prāṇa) and metaphysical liberation.',
           counterReply:
             'Jung does not claim Indian metaphysics is “false” on its own terrain; rather, from an empirical psychological standpoint (esse in anima), cakra symbolism discloses universal psychic realities intelligible without assuming Westerners share Tantric ontology.',
+          simpleSummaryHi:
+            'Jung (*Psychology of Kundalini Yoga*, Lectures 1–2) एक चौंकाने वाला मनोवैज्ञानिक अर्थ देते हैं: **Mūlādhāra** (`पृथ्वी तत्व`) हमारा रोज़मर्रा का सचेत ego-जगत है जहाँ आध्यात्मिक रूपांतरण की शक्ति (**Kuṇḍalinī**) सोई रहती है। जब यह जागती है और **Svādhiṣṭhāna** (`जल / Makara`) की ओर बढ़ती है, तो सचेत अहंकार को अचेतन की गहरी और जोखिम भरी धारा में उतरना पड़ता है—इसलिए इसे केवल अहंकार की ज़िद से यांत्रिक रूप से नहीं जगाया जा सकता। पारंपरिक तांत्रिक आलोचक कहते हैं कि चक्रों को केवल मनोवैज्ञानिक प्रतीक मानना सूक्ष्म शरीर (`nāḍīs, prāṇa`) की अनदेखी है, जिस पर Jung स्पष्ट करते हैं कि वे भारतीय तत्वमीमांसा को गलत नहीं कह रहे, बल्कि मनोवैज्ञानिक स्तर पर (`esse in anima`) **individuation** का नक्शा समझा रहे हैं।',
         },
       ],
       technicalLexicon: [
@@ -574,6 +602,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytical Psychology (C. G. Jung, CW 9.1)',
           literalMeaning: 'Universal, transpersonal stratum of the unconscious psyche.',
           technicalMeaning: 'The deepest, inherited layer of the psyche shared across humanity—independent of personal repression—housing universal archetypes and instinctual patterns.',
+          simpleMeaningHi:
+            'Jung का **Collective Unconscious** मानवीय मन की वह सबसे गहरी, जन्मजात और साझा परत है जो व्यक्तिगत दमन (`Personal Unconscious`) से परे पूरी मानव जाति में एक जैसी होती है और जिसमें सार्वभौमिक archetypes रहते हैं।',
           contrastTerm: 'Personal Unconscious (repressed/forgotten biographical complexes)',
           sourceAnchor: 'C. G. Jung (1959), CW Vol. 9, Part 1, pp. 42–53',
         },
@@ -583,6 +613,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytical Psychology (C. G. Jung, CW 9.1)',
           literalMeaning: 'Primordial imprint or original pattern.',
           technicalMeaning: 'An innate, inherited structural predisposition of the collective unconscious that shapes typical human myths, dreams, and symbols when clothed in conscious imagery.',
+          simpleMeaningHi:
+            '**Archetype** (`आदिम साँचा`) collective unconscious की वह जन्मजात संरचनात्मक प्रवृत्ति है जो चेतन अनुभव में आकर दुनिया भर के मिथकों, सपनों और प्रतीकों को एक जैसे रूप देती है। यह निजी जीवन के भावनात्मक **Complex** से अलग है।',
           contrastTerm: 'Complex (personally acquired emotional cluster in personal unconscious)',
           sourceAnchor: 'C. G. Jung (1959), CW Vol. 9, Part 1, pp. 42–53',
         },
@@ -592,6 +624,8 @@ const suite: CourseStudySuite = {
           tradition: 'Tantric Yoga & Jungian Depth Psychology',
           literalMeaning: 'She who is coiled (like a sleeping serpent).',
           technicalMeaning: 'Dormant spiritual/suprapersonal psychic energy sleeping in Mūlādhāra; psychologically interpreted by Jung as the autonomous drive toward individuation and wholeness.',
+          simpleMeaningHi:
+            '**Kuṇḍalinī** (`कुंडली मारकर सोई शक्ति`) *Mūlādhāra* में सुप्त पड़ी आध्यात्मिक व परा-व्यक्तिगत ऊर्जा है, जिसे Jung मनोवैज्ञानिक रूप से पूर्णता और **individuation** की स्वायत्त प्रेरणा के तौर पर देखते हैं।',
           contrastTerm: 'Narrow ego-consciousness trapped in surface adaptation',
           sourceAnchor: 'C. G. Jung (1996), Psychology of Kundalini Yoga, Lectures 1–2',
         },
@@ -601,6 +635,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ṣaṭ-cakra-nirūpaṇa / Jung (1996)',
           literalMeaning: 'Root-support (Mūlādhāra) & Own-abode (Svādhiṣṭhāna).',
           technicalMeaning: 'First two cakras: Mūlādhāra (Earth) signifies ordinary conscious ego-world where Kuṇḍalinī sleeps; Svādhiṣṭhāna (Water/Makara) signifies baptismal immersion in the unconscious.',
+          simpleMeaningHi:
+            '**Mūlādhāra** (`पृथ्वी`) Jung की व्याख्या में हमारा रोज़मर्रा का सचेत ego-संसार है जहाँ Kuṇḍalinī सोई रहती है, जबकि **Svādhiṣṭhāna** (`जल / Makara`) अचेतन की गहराइयों में कठिन और रूपांतरणकारी डुबकी का प्रतीक है।',
           contrastTerm: 'Higher cakra realizations (Maṇipūra through Sahasrāra)',
           sourceAnchor: 'C. G. Jung (1996), Lectures 1 and 2',
         },
@@ -782,6 +818,8 @@ const suite: CourseStudySuite = {
             'Adams & Aizawa allege the “Coupling–Constitution Fallacy” and “Cognitive Bloat”: causal coupling with external ink marks does not make them genuine underived mental states, or else the entire internet becomes part of our minds.',
           counterReply:
             'Clark & Chalmers reply that the four strict trust-and-glue criteria block Cognitive Bloat (filtering out unendorsed libraries/webpages), while biological chauvinism about “underived content” begs the functional question.',
+          simpleSummaryHi:
+            'Clark & Chalmers (`1998`) के **Parity Principle** के अनुसार, अगर कोई बाहरी प्रक्रिया किसी संज्ञानात्मक काम में ठीक वही भूमिका निभाती है जिसे खोपड़ी के अंदर होने पर हम बिना झिझक मानसिक मानते, तो वह बाहर होने पर भी cognition का ही हिस्सा है। अल्ज़ाइमर से जूझ रहे **Otto की नोटबुक** ठीक वही व्यवहार-निर्देशक काम करती है जो **Inga की जैविक याददाश्त** करती है—इसलिए केवल त्वचा या खोपड़ी के बाहर होने के आधार पर उसे मन से बाहर रखना मनमाना पक्षपात है, और यही **Active Externalism** को सिद्ध करता है। Adams & Aizawa इसे Coupling–Constitution Fallacy और Cognitive Bloat कहते हैं, जिस पर Clark & Chalmers जवाब देते हैं कि उनके चार कड़े **trust-and-glue criteria** अनपढ़ी किताबों या Wikipedia को बाहर रखकर Cognitive Bloat को रोकते हैं।',
         },
         {
           id: 'u4_a2',
@@ -801,6 +839,8 @@ const suite: CourseStudySuite = {
             'John Searle’s Biological Naturalism objects that silicon symbol-manipulation implements only abstract syntax, lacking the specific biological causal powers of living brains required for real intentionality and consciousness.',
           counterReply:
             'Chalmers counters that Searle’s Chinese Room targets disembodied syntactic rule-following, whereas gradual silicon replacement preserves the concrete causal-functional dynamics of every synapse—making biological carbon chauvinism untenable.',
+          simpleSummaryHi:
+            'David Chalmers (`2012`) **Organizational Invariance** के ज़रिए दिखाते हैं कि अगर किसी सचेत मानव मस्तिष्क के जैविक न्यूरॉन्स को एक-एक करके वैसे ही काम करने वाले सिलिकॉन चिप्स से बदला जाए, तो यह बेहद अजीब होगा कि व्यवहार व रिपोर्टें वही रहें पर अनुभव धीरे-धीरे गायब हो जाए (`Fading Qualia`) या अजीब तरह से नाचने लगे (`Dancing Qualia`)। इसलिए चेतना कार्बन रसायन पर नहीं बल्कि बारीक causal-functional संगठन पर निर्भर करती है—और अगर भविष्य की कोई सिलिकॉन AI सुख-दुख महसूस करने (`phenomenal sentience`) में सक्षम हो, तो उसे गंभीर **moral status** मिलना चाहिए। John Searle के Biological Naturalism (`Chinese Room`) पर Chalmers का जवाब है कि धीरे-धीरे सिलिकॉन प्रतिस्थापन खोखले नियम-पालन से अलग पूरे स्थानीय causal ढाँचे को सुरक्षित रखता है।',
         },
       ],
       technicalLexicon: [
@@ -809,6 +849,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Philosophy of Cognitive Science',
           literalMeaning: 'Embodied, Embedded, Enacted, and Extended cognition.',
           technicalMeaning: 'A family of anti-neurocentric frameworks holding that mind is shaped by bodily morphology, scaffolded by environment, enacted via sensorimotor coupling, and extended across external tools.',
+          simpleMeaningHi:
+            '**4E Cognition** (`Embodied, Embedded, Enacted, Extended`) उन आधुनिक सिद्धांतों का समूह है जो मन को केवल मस्तिष्क के अंदर बंद कंप्यूटर (`neurocentric GOFAI`) मानने के बजाय शरीर, पर्यावरण, सक्रिय क्रिया और बाहरी उपकरणों से जुड़ा मानते हैं।',
           contrastTerm: 'Internalist / Neurocentric Classical Computationalism (GOFAI)',
           sourceAnchor: 'Unit 4 Topic 1; Clark & Chalmers (1998)',
         },
@@ -817,6 +859,8 @@ const suite: CourseStudySuite = {
           tradition: 'Active Externalism (Clark & Chalmers 1998)',
           literalMeaning: 'Equal functional standing across the skin-skull boundary.',
           technicalMeaning: 'The heuristic rule that if a worldly process would count as cognitive were it inside the head, it counts as cognitive even when located outside the head.',
+          simpleMeaningHi:
+            '**Parity Principle** (`Clark & Chalmers 1998`) का नियम है कि यदि कोई बाहरी प्रक्रिया वैसा ही संज्ञानात्मक काम करे जिसे सिर के अंदर होने पर हम मानसिक कहते, तो वह बाहर होने पर भी मन का ही हिस्सा मानी जाएगी—यह skin-skull chauvinism के ख़िलाफ़ है।',
           contrastTerm: 'Intracranial / Skin-Skull Chauvinism',
           sourceAnchor: 'Clark & Chalmers (1998), Analysis 58(1): 7–19',
         },
@@ -825,6 +869,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of Mind (Clark & Chalmers 1998)',
           literalMeaning: 'Externalism driven by real-time active environmental coupling.',
           technicalMeaning: 'The thesis that external artifacts (like Otto’s notebook) enter directly into here-and-now coupled cognitive loops, constituting genuine mental states and beliefs.',
+          simpleMeaningHi:
+            '**Active Externalism** कहता है कि Otto की नोटबुक जैसे बाहरी उपकरण वर्तमान समय के सक्रिय संज्ञानात्मक चक्र में सीधे जुड़कर असली मानसिक अवस्थाएँ और विश्वास बनाते हैं। यह Putnam/Burge के ऐतिहासिक Passive Semantic Externalism से अलग है।',
           contrastTerm: 'Passive Semantic Externalism (Putnam / Burge)',
           sourceAnchor: 'Clark & Chalmers (1998), Analysis 58(1): 7–19',
         },
@@ -833,6 +879,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of Mind & AI Ethics (David Chalmers 2012)',
           literalMeaning: 'Phenomenal experience remaining invariant under identical functional organization.',
           technicalMeaning: 'Chalmers’s principle that any system (carbon or silicon) with the right fine-grained functional organization possesses identical consciousness—grounding direct moral patienthood when sentience arises.',
+          simpleMeaningHi:
+            'Chalmers की **Organizational Invariance** कहती है कि सही बारीक functional संगठन होने पर कार्बन हो या सिलिकॉन, समान चेतना उत्पन्न हो सकती है—और जहाँ सुख-दुख का सच्चा अनुभव (`sentience`) हो, वहाँ सीधा नैतिक दर्जा (**Moral Status**) लागू होता है।',
           contrastTerm: 'Biological Naturalism (Searle) / Mere Philosophical Zombie Mimicry',
           sourceAnchor: 'Chalmers (2012), pp. 25–39; Unit 4 Topic 2',
         },
@@ -849,17 +897,26 @@ const suite: CourseStudySuite = {
         topic: 'Yogasūtra Part 1: Citta-vṛtti-nirodha',
         sourceAnchor: 'Patañjali, Yogasūtra 1.2–1.10',
         stem: 'According to Patañjali’s Yogasūtra (Part 1, Samādhipāda), which statement accurately captures the fivefold classification of citta-vṛttis and the consequence of their cessation (nirodha)?',
+        stemHi: 'Patañjali के *Yogasūtra* (`Part 1, Samādhipāda`) के अनुसार, कौन-सा कथन **citta-vṛttis** के पाँच वर्गों और उनके निरोध (`nirodha`) के परिणाम को सही ढंग से बताता है?',
         options: [
           'Citta-vṛttis comprise pramāṇa, viparyaya, vikalpa, nidrā, and smṛti (each either kliṣṭa or akliṣṭa); when all five cease, the seer (draṣṭṛ) abides in its own true form (svarūpe ’vasthānam).',
           'Citta-vṛttis refer solely to afflicted false beliefs (viparyaya) and sensual desires, whereas valid cognition (pramāṇa) and memory (smṛti) remain untouched during asamprajñāta samādhi.',
           'Deep sleep (nidrā) is already identical with yoga-nirodha because dreamless slumber contains no sensory objects or verbal concepts.',
           'When citta-vṛttis cease completely, witnessing consciousness (Puruṣa) dissolves into unconscious Prakṛti, ending all awareness.',
         ],
+        optionsHi: [
+          'Citta-vṛttis में pramāṇa, viparyaya, vikalpa, nidrā और smṛti (`प्रत्येक kliṣṭa या akliṣṭa`) शामिल हैं; जब ये पाँचों शांत हो जाती हैं, तो साक्षी (`draṣṭṛ`) अपने असली स्वरूप (`svarūpe ’vasthānam`) में स्थित हो जाता है।',
+          'Citta-vṛttis का अर्थ केवल दुखदायी गलत विश्वास (`viparyaya`) और कामनाएँ हैं, जबकि सही ज्ञान (`pramāṇa`) और स्मृति (`smṛti`) asamprajñāta samādhi में ज्यों के त्यों बने रहते हैं।',
+          'गहरी नींद (`nidrā`) पहले से ही yoga-nirodha के बिल्कुल बराबर है क्योंकि स्वप्नरहित नींद में कोई इंद्रिय विषय या शब्द नहीं होते।',
+          'जब citta-vṛttis पूरी तरह रुक जाती हैं, तो साक्षी चेतना (`Puruṣa`) अचेतन Prakṛti में घुल जाती है और सारी जागरूकता खत्म हो जाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Yogasūtra 1.2–1.6 defines yoga as citta-vṛtti-nirodhaḥ, leading to the seer resting in its own form (YS 1.3), and lists exactly five mental modifications—valid cognition (pramāṇa), error (viparyaya), verbal conceptualization (vikalpa), sleep (nidrā), and memory (smṛti)—each either afflicted (kliṣṭa) or unafflicted (akliṣṭa).',
         teachingTakeaway:
           'Even valid cognition (pramāṇa) and deep sleep (nidrā) are classified as vṛttis in Yogasūtra 1.5–1.10; nirodha quiets all five so Puruṣa stops misidentifying with mental waves.',
+        explanationHi:
+          '*Yogasūtra* 1.2–1.6 में योग को `citta-vṛtti-nirodhaḥ` कहा गया है, जिससे साक्षी अपने असली स्वरूप में टिकता है (`YS 1.3`)। ध्यान रहे कि सही ज्ञान (`pramāṇa`) और गहरी नींद (`nidrā`) भी पाँच vṛttis में गिने जाते हैं—इन सबके शांत होने पर ही Puruṣa की गलत पहचान टूटती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Moralizing Reduction of Vṛttis',
@@ -886,17 +943,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddhist Saṃskāra, Vāsanā, and Duḥkha',
         sourceAnchor: 'Unit 1 Buddhism Syllabus; Abhidharma/Yogācāra Psychology',
         stem: 'In Buddhist psychological analysis, how do saṃskāras and vāsanās jointly sustain psychological duḥkha even when a person intellectually recognizes that anger or craving is harmful?',
+        stemHi: 'बौद्ध मनोवैज्ञानिक विश्लेषण में, जब कोई व्यक्ति बौद्धिक रूप से जानता है कि क्रोध या लालसा नुकसानदेह है, तब भी **saṃskāras** और **vāsanās** मिलकर मानसिक `duḥkha` को कैसे जारी रखते हैं?',
         options: [
           'Because saṃskāras reside in an immutable eternal Ātman that resists all meditative insight and cannot be altered by mental training.',
           'Because intentional actions carve conditioned volitional grooves (saṃskāra) and leave lingering subliminal “habit-energies” (vāsanā) that automatically bias future perception, mood, and reactivity.',
           'Because vāsanās are strictly bodily hormonal secretions belonging to the sthūla-śarīra that vanish completely during dreaming.',
           'Because duḥkha consists exclusively of acute physical pain (duḥkha-duḥkhatā), whereas pleasant sensations contain no conditioned instability.',
         ],
+        optionsHi: [
+          'क्योंकि saṃskāras एक अपरिवर्तनीय शाश्वत Ātman में रहते हैं जो किसी भी ध्यान या मानसिक प्रशिक्षण से नहीं बदल सकता।',
+          'क्योंकि सचेत कर्म मन में कंडीशंड संस्कार (`saṃskāra`) और गहरी अवचेतन "habit-energies" (`vāsanā`) छोड़ जाते हैं, जो आगे की धारणा, मूड और प्रतिक्रिया को अपने-आप प्रभावित करते रहते हैं।',
+          'क्योंकि vāsanās केवल sthūla-śarīra के हार्मोनल स्राव हैं जो सपना देखते समय पूरी तरह गायब हो जाते हैं।',
+          'क्योंकि duḥkha केवल तीव्र शारीरिक दर्द (`duḥkha-duḥkhatā`) है, जबकि सुखद अनुभवों में कोई अस्थिरता नहीं होती।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Buddhist psychology distinguishes cognitive/volitional formations (saṃskāra) from deeply perfumed subliminal habit-energy (vāsanā): repeated craving reinforces reactive dispositions that persist beneath conscious intellectual assent, perpetuating threefold duḥkha.',
         teachingTakeaway:
           'Intellectual belief alone rarely breaks ingrained vāsanās; contemplative training must dissolve subliminal habit-energy at its affective and attentional roots.',
+        explanationHi:
+          'बौद्ध मनोविज्ञान बताता है कि बार-बार की इच्छा और प्रतिक्रिया मन में volitional खाँचे (**saṃskāra**) और गहरी सुप्त आदत-ऊर्जा (**vāsanā**) भर देती है। इसलिए केवल ऊपर से यह सोच लेना कि क्रोध बुरा है काफ़ी नहीं होता—ध्यान अभ्यास से इन गहरी जड़ों को ढीला करना पड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Substantialist Ātman Importation',
@@ -923,17 +989,26 @@ const suite: CourseStudySuite = {
         topic: 'Vitakkasaṇṭhāna Sutta (MN 20)',
         sourceAnchor: 'Majjhima Nikāya 20 (Vitakkasaṇṭhāna Sutta)',
         stem: 'Consider the following statements regarding the five thought-stilling methods in the Vitakkasaṇṭhāna Sutta (MN 20):\nI. Method 1 replaces an unwholesome object with a wholesome opposite sign (aññaṃ nimittaṃ), illustrated by a carpenter knocking out a coarse peg with a fine peg.\nII. Method 2 examines the danger and repulsiveness (ādīnava) of unwholesome thoughts, illustrated by recoiling from a carcass hung around one’s neck.\nIII. Method 5—forcefully crushing mind with mind—is prescribed as the mandatory first step before trying gentler attentional shifts.\nIV. Mastering all five yields autonomy over thought-pathways (vasī vitakkapariyāyapathesu).\nWhich statements are correct?',
+        stemHi: '*Vitakkasaṇṭhāna Sutta* (`MN 20`) में विचारों को शांत करने के पाँच तरीक़ों के बारे में इन कथनों पर विचार करें:\nI. विधि 1 अकुशल विषय की जगह शुभ विपरीत चिह्न (`aññaṃ nimittaṃ`) लाती है, जिसे बढ़ई द्वारा मोटी खूँटी को पतली खूँटी से निकालने के उदाहरण से समझाया गया है।\nII. विधि 2 अकुशल विचारों के खतरे और घृणास्पदता (`ādīnava`) की जाँच करती है, जिसे गले में बँधी लाश से दूर हटने के उदाहरण से दिखाया गया है।\nIII. विधि 5—मन से मन को बलपूर्वक दबाना—हल्के ध्यान बदलावों को आज़माने से पहले अनिवार्य पहला कदम बताया गया है।\nIV. पाँचों में महारत पाने से विचार-मार्गों पर स्वायत्तता (`vasī vitakkapariyāyapathesu`) मिलती है।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'I, III, and IV only',
           'I, II, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I, III और IV',
+          'केवल I, II और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I, II, and IV faithfully state MN 20: opposite sign (fine peg), danger scrutiny (carcass simile), and the resulting mastery (vasī vitakkapariyāyapathesu). Statement III is false because forceful restraint (Method 5, wrestler simile) is strictly the fifth and final resort when Methods 1–4 fail.',
         teachingTakeaway:
           'MN 20 follows a deliberate therapeutic gradient: cognitive substitution (1) → evaluative danger (2) → non-attention (3) → root-deceleration (4) → forceful emergency restraint (5).',
+        explanationHi:
+          'कथन I (`पतली खूँटी का उदाहरण`), II (`गले में बँधी लाश का उदाहरण`) और IV (`विचार-मार्गों पर स्वायत्तता`) `MN 20` के बिल्कुल सटीक विवरण हैं। कथन III गलत है क्योंकि बलपूर्वक रोकना (`विधि 5`, पहलवान का उदाहरण) पहला नहीं, बल्कि अंतिम आपात उपाय है।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -960,17 +1035,26 @@ const suite: CourseStudySuite = {
         topic: 'Kāma Sutta (Sutta Nipāta 4.1)',
         sourceAnchor: 'Kāma Sutta (Sutta Nipāta 4.1)',
         stem: 'Assertion [A]: In the Kāma Sutta (Sutta Nipāta 4.1), sensual craving (kāma) generates existential vulnerability and duḥkha whether the desired object is obtained or lost.\nReason [R]: When sensual cravings are thwarted, frustration pierces the person like an arrow; even when fulfilled, attachment to impermanent objects leaves the mind exposed to anxiety, conflict, and overwhelming flood like a leaking boat.',
+        stemHi: 'Assertion [A]: *Kāma Sutta* (`Sutta Nipāta 4.1`) में इंद्रिय-कामना (`kāma`) अस्तित्वगत असुरक्षा और `duḥkha` पैदा करती है, चाहे चाही हुई वस्तु मिले या छूट जाए।\nReason [R]: जब कामनाएँ पूरी नहीं होतीं तो निराशा तीर की तरह चुभती है; और पूरी हो जाने पर भी अनित्य वस्तुओं से मोह मन को चिंता, टकराव और टपकती नाव में पानी भरने जैसी बेचैनी के हवाले कर देता है।',
         options: [
           '[A] is true, but [R] is false because the Kāma Sutta celebrates fulfilled sensual pleasure as free from suffering.',
           '[A] is false, because the Kāma Sutta treats craving purely as a social-legal problem rather than a psychological one.',
           '[A] is true and [R] is true, yet [R] fails to explain [A] because Sn 4.1 recommends fulfilling all desires completely first.',
           'Both [A] and [R] are true, and [R] gives the exact psychological diagnosis of [A] in the Kāma Sutta.',
         ],
+        optionsHi: [
+          '[A] सही है, पर [R] गलत है क्योंकि Kāma Sutta पूरी हुई इंद्रिय-तृप्ति को दुख-मुक्त बताता है।',
+          '[A] गलत है, क्योंकि Kāma Sutta कामना को मनोवैज्ञानिक नहीं बल्कि केवल सामाजिक-कानूनी समस्या मानता है।',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की व्याख्या नहीं करता क्योंकि Sn 4.1 पहले सारी इच्छाएँ पूरी करने की सलाह देता है।',
+          '[A] और [R] दोनों सही हैं, और [R], Kāma Sutta में [A] का सटीक मनोवैज्ञानिक कारण बताता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'The Kāma Sutta (Sn 4.1) opens by noting that if one succeeds in sensual desire, one delights—yet if those pleasures fail or slip away, anguish pierces like an arrow and suffering floods the mind like water entering a damaged boat, motivating mindful restraint.',
         teachingTakeaway:
           'Sn 4.1 diagnoses the double bind of craving: even temporary gratification deepens attachment to impermanent objects, setting up inevitable vipariṇāma-duḥkhatā.',
+        explanationHi:
+          '*Kāma Sutta* (`Sn 4.1`) कामना के दोहरे फंदे को दिखाता है: इच्छा न मिले तो तीर जैसा दर्द चुभता है, और मिल जाए तो अनित्य सुख के खोने से टपकती नाव की तरह मन दुख से भर जाता है (`vipariṇāma-duḥkhatā`)। इसलिए [A] और [R] दोनों सही हैं और [R] सीधी व्याख्या देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hedonic Misreading',
@@ -997,17 +1081,26 @@ const suite: CourseStudySuite = {
         topic: 'Patañjali’s Non-Identity & Nirodha Inference',
         sourceAnchor: 'Yogasūtra 1.2–1.4, 1.12, 1.18',
         stem: 'Formalize Patañjali’s structural argument in Yogasūtra 1.2–1.4:\nP1: ∀x [Vṛtti(x) → Mutable(x) ∧ Objectified(x)]\nP2: Puruṣa = Witness(Citta) ∧ ¬Mutable(Puruṣa)\nP3: Suffering_Misidentification ↔ (Puruṣa appears identical with Vṛtti)\nP4: (Abhyāsa ∧ Vairāgya) ⊢ Nirodha(Vṛtti)\nWhich conclusion follows validly within Patañjali’s Yoga framework?',
+        stemHi: '*Yogasūtra* 1.2–1.4 में Patañjali के इस तार्किक ढाँचे पर विचार करें:\n`P1`: `∀x [Vṛtti(x) → Mutable(x) ∧ Objectified(x)]`\n`P2`: `Puruṣa = Witness(Citta) ∧ ¬Mutable(Puruṣa)`\n`P3`: `Suffering_Misidentification ↔ (Puruṣa appears identical with Vṛtti)`\n`P4`: `(Abhyāsa ∧ Vairāgya) ⊢ Nirodha(Vṛtti)`\nPatañjali के योग ढाँचे में कौन-सा निष्कर्ष वैध रूप से निकलता है?',
         options: [
           'Nirodha(Vṛtti) eliminates Suffering_Misidentification while leaving Puruṣa intact in its authentic nature (svarūpa-avasthāna), because Puruṣa ≠ Vṛtti.',
           'Since Puruṣa is the witness of Citta, Nirodha(Vṛtti) logically entails ¬Exists(Puruṣa).',
           'Because Vṛttis are mutable, Abhyāsa alone (without Vairāgya) is logically sufficient for Nirodha(Vṛtti).',
           'Valid cognition (pramāṇa) is exempt from P1 because truth cannot be a mutable mental modification.',
         ],
+        optionsHi: [
+          '`Nirodha(Vṛtti)` गलत पहचान के दुख (`Suffering_Misidentification`) को खत्म कर देता है और `Puruṣa` को उसके असली स्वरूप (`svarūpa-avasthāna`) में सुरक्षित रखता है, क्योंकि `Puruṣa ≠ Vṛtti`।',
+          'चूँकि `Puruṣa`, `Citta` का साक्षी है, इसलिए `Nirodha(Vṛtti)` से तार्किक रूप से `¬Exists(Puruṣa)` निकलता है।',
+          'चूँकि `Vṛttis` परिवर्तनशील हैं, इसलिए बिना `Vairāgya` के केवल `Abhyāsa` ही `Nirodha(Vṛtti)` के लिए पर्याप्त है।',
+          'सही ज्ञान (`pramāṇa`) `P1` से बाहर है क्योंकि सत्य कोई परिवर्तनशील मानसिक तरंग नहीं हो सकता।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'From P1–P4, Puruṣa is non-mutable and distinct from mutable vṛttis (P1–P2); when abhyāsa and vairāgya effect nirodha of vṛttis (P4), false identification (P3) ceases without harming Puruṣa (YS 1.3).',
         teachingTakeaway:
           'Distinguishing witness (Puruṣa) from witnessed mental waves (vṛtti) makes nirodha restorative rather than annihilative.',
+        explanationHi:
+          '`P1` और `P2` से स्पष्ट है कि अपरिवर्तनीय साक्षी `Puruṣa` बदलती `vṛttis` से अलग है। इसलिए जब `Abhyāsa` और `Vairāgya` से `vṛttis` शांत (`nirodha`) होती हैं (`P4`), तो गलत पहचान मिटती है (`P3`) और `Puruṣa` नष्ट न होकर अपने असली स्वरूप में प्रतिष्ठित हो जाता है (`YS 1.3`)।',
         distractorAnalysis: {
           1: {
             trapName: 'Dependent-Existence Fallacy',
@@ -1034,17 +1127,26 @@ const suite: CourseStudySuite = {
         topic: 'Gross, Subtle, Causal Bodies & Spiritual Self',
         sourceAnchor: 'Unit 2 Topic 1; Rao & Paranjpe (2023), Ch. 1',
         stem: 'In classical Indian psychology’s multi-layered model of embodiment (śarīra-traya / pañca-kośa), which pairing correctly matches each level to its psychological function and primary state?',
+        stemHi: 'शास्त्रीय भारतीय मनोविज्ञान के बहु-स्तरीय शरीर मॉडल (`śarīra-traya / pañca-kośa`) में कौन-सा जोड़ा हर स्तर को उसके मनोवैज्ञानिक कार्य और मुख्य अवस्था से सही मिलाता है?',
         options: [
           'Gross body (sthūla-śarīra) = seat of latent karmic ignorance in deep dreamless sleep (suṣupti); Causal body (kāraṇa-śarīra) = physical organs nourished by food.',
           'Gross body (sthūla) = physical organism in waking; Subtle body (sūkṣma) = prāṇa, senses, and antaḥkaraṇa active in waking/dreaming; Causal body (kāraṇa) = latent seed-potency in deep sleep; Spiritual Self = witnessing consciousness (Ātman/Turīya).',
           'Subtle body (sūkṣma-śarīra) = immutable spiritual Puruṣa completely untouched by dreams, emotions, or saṃskāras.',
           'Spiritual Self = the intellect (buddhi / vijñānamaya-kośa), because rational cognition is the highest possible layer in Indian thought.',
         ],
+        optionsHi: [
+          'स्थूल शरीर (`sthūla-śarīra`) = गहरी नींद (`suṣupti`) में सुप्त अज्ञान का केंद्र; कारण शरीर (`kāraṇa-śarīra`) = भोजन से पोषित भौतिक अंग।',
+          'स्थूल शरीर (`sthūla`) = जागृत अवस्था का भौतिक शरीर; सूक्ष्म शरीर (`sūkṣma`) = जागृत व स्वप्न में सक्रिय प्राण, इंद्रियाँ और अंतःकरण; कारण शरीर (`kāraṇa`) = गहरी नींद की सुप्त बीज-अवस्था; आध्यात्मिक स्व = साक्षी चेतना (`Ātman/Turīya`)।',
+          'सूक्ष्म शरीर (`sūkṣma-śarīra`) = अपरिवर्तनीय आध्यात्मिक `Puruṣa` जो सपनों, भावनाओं और संस्कारों से पूरी तरह अछूता है।',
+          'आध्यात्मिक स्व = बुद्धि (`buddhi / vijñānamaya-kośa`), क्योंकि भारतीय दर्शन में तार्किक बुद्धि ही सर्वोच्च स्तर है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Indian psychology distinguishes physical sthūla-śarīra (waking food-body), subtle sūkṣma-śarīra (prāṇa, indriyas, manas/buddhi/ahaṃkāra carrying saṃskāras across waking and dreaming), causal kāraṇa-śarīra (latent avidyā seed in suṣupti), and the non-composite Spiritual Self (Ātman/Puruṣa/Turīya).',
         teachingTakeaway:
           'Even intellect (buddhi) and mind (manas) belong to the subtle psychophysical body (sūkṣma-śarīra), NOT the ultimate witnessing Spiritual Self.',
+        explanationHi:
+          'भारतीय मनोविज्ञान साफ विभाजन करता है: भौतिक **sthūla-śarīra** (`जागृत`), मानसिक-प्राणिक **sūkṣma-śarīra** (`जागृत व स्वप्न, जिसमें manas व buddhi शामिल हैं`), सुप्त बीज रूप **kāraṇa-śarīra** (`सुषुप्ति`), और इन तीनों से परे शुद्ध साक्षी चेतना (**Ātman/Turīya**)। याद रखें कि बुद्धि (`buddhi`) भी सूक्ष्म शरीर का हिस्सा है, परम स्व नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Gross–Causal Reversal',
@@ -1071,17 +1173,26 @@ const suite: CourseStudySuite = {
         topic: 'Rao & Paranjpe (2023): Scope, Substance & Methods',
         sourceAnchor: 'Rao & Paranjpe (2023), Psychology in the Indian Tradition, Ch. 1',
         stem: 'According to K. Ramakrishna Rao and Anand C. Paranjpe (2023, Chapter 1), what fundamentally distinguishes “Indian Psychology” (IP) from mainstream Western psychology and from mere “cross-cultural psychology in India”?',
+        stemHi: 'K. Ramakrishna Rao और Anand C. Paranjpe (`2023, Chapter 1`) के अनुसार, "Indian Psychology" (`IP`) को मुख्यधारा के पश्चिमी मनोविज्ञान और केवल "भारत में cross-cultural psychology" से कौन-सी बात मूल रूप से अलग करती है?',
         options: [
           'IP studies only rural Indian folk rituals and refuses any dialogue with modern neuroscience or empirical observation.',
           'IP accepts Cartesian substance dualism between mind and brain while rejecting all first-person meditative methods as unscientific.',
           'IP is a universal psychology rooted in Indian traditions that covers four states of consciousness (including turīya), distinguishes pure consciousness (cit) from subtle mind (antaḥkaraṇa), and integrates trained first-person experiential methods with third-person inquiry.',
           'IP defines psychology exclusively as the statistical prediction of overt muscle movements in laboratory settings.',
         ],
+        optionsHi: [
+          'IP केवल ग्रामीण भारतीय लोक-रीतियों का अध्ययन करती है और आधुनिक न्यूरोसाइंस या अनुभवजन्य अवलोकन से किसी संवाद को अस्वीकार करती है।',
+          'IP मन और मस्तिष्क के बीच Cartesian substance dualism मानती है और सभी first-person ध्यान विधियों को अवैज्ञानिक बताकर खारिज करती है।',
+          'IP भारतीय परंपराओं पर आधारित एक सार्वभौमिक मनोविज्ञान है जो चेतना की चार अवस्थाओं (`turīya सहित`) को समेटती है, शुद्ध चेतना (`cit`) को सूक्ष्म मन (`antaḥkaraṇa`) से अलग करती है, और प्रशिक्षित first-person अनुभव-विधियों को third-person जाँच के साथ जोड़ती है।',
+          'IP मनोविज्ञान को केवल प्रयोगशाला में दिखने वाली मांसपेशियों की हलचल की सांख्यिकीय भविष्यवाणी के रूप में परिभाषित करती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Rao & Paranjpe (2023, Ch. 1) explicitly argue that Indian Psychology is universal in scope (jāgrat, svapna, suṣupti, turīya), distinguishes irreducible consciousness (cit) from psychophysical mind (manas/antaḥkaraṇa), and legitimizes disciplined first-person contemplative observation alongside empirical science.',
         teachingTakeaway:
           'Indian Psychology ≠ “psychology of Indians”; it is a universal consciousness-centered science with rigorous first-person methodology.',
+        explanationHi:
+          'Rao & Paranjpe (`2023, Ch. 1`) स्पष्ट करते हैं कि **Indian Psychology** केवल "भारतीयों का मनोविज्ञान" नहीं बल्कि एक सार्वभौमिक, चेतना-केंद्रित विज्ञान है। यह चारों अवस्थाओं (`jāgrat, svapna, suṣupti, turīya`) को देखती है, शुद्ध `cit` को `antaḥkaraṇa` से अलग करती है और first-person व third-person विधियों का मेल करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ethnopsychological Ghettoization',
@@ -1108,17 +1219,26 @@ const suite: CourseStudySuite = {
         topic: 'Jadunath Sinha (1961): Emotions, Volition & Indian Psychology',
         sourceAnchor: 'Jadunath Sinha (1961), Indian Psychology, Vol. 2, Ch. 1',
         stem: 'Assertion [A]: In Jadunath Sinha’s (1961, Vol. 2, Ch. 1) reconstruction of Indian psychology, emotions and feelings are not treated merely as blind physiological reflexes divorced from knowledge and will.\nReason [R]: Classical Indian schools analyze cognition (jñāna), affection/desire-aversion (icchā-dveṣa / sukha-duḥkha), and volition (prayatna) as causally interwoven within the antaḥkaraṇa/self, making emotional transformation achievable through cognitive insight and ethical-meditative discipline.',
+        stemHi: 'Assertion [A]: Jadunath Sinha (`1961, Vol. 2, Ch. 1`) के भारतीय मनोविज्ञान विश्लेषण में भावनाओं और संवेगों को ज्ञान व इच्छाशक्ति से कटी हुई अंधी शारीरिक प्रतिक्रियाएँ नहीं माना गया है।\nReason [R]: शास्त्रीय भारतीय परंपराएँ ज्ञान (`jñāna`), राग-द्वेष/सुख-दुख (`icchā-dveṣa / sukha-duḥkha`) और संकल्प (`prayatna`) को अंतःकरण/आत्मा के भीतर कारण-रूप से जुड़ा मानती हैं, जिससे संज्ञानात्मक बोध और नैतिक-ध्यान अभ्यास से भावनात्मक रूपांतरण संभव होता है।',
         options: [
           '[A] is false, because Sinha argues Indian systems completely ignored emotions and studied only abstract logic.',
           '[A] is true, but [R] is false because Nyāya and Sāṃkhya deny any link between cognition (jñāna) and desire/aversion (icchā-dveṣa).',
           '[A] is true and [R] is true, yet [R] is irrelevant because Indian psychology regards emotions as unchangeable genetic instincts.',
           'Both [A] and [R] are true, and [R] accurately explains why Indian psychology connects affective transformation to self-knowledge and volitional discipline.',
         ],
+        optionsHi: [
+          '[A] गलत है, क्योंकि Sinha कहते हैं कि भारतीय परंपराओं ने भावनाओं को पूरी तरह अनदेखा किया और केवल अमूर्त तर्क पढ़ा।',
+          '[A] सही है, पर [R] गलत है क्योंकि Nyāya और Sāṃkhya ज्ञान (`jñāna`) और इच्छा-द्वेष (`icchā-dveṣa`) के बीच किसी संबंध से इनकार करते हैं।',
+          '[A] और [R] दोनों सही हैं, पर [R] अप्रासंगिक है क्योंकि भारतीय मनोविज्ञान भावनाओं को अपरिवर्तनीय आनुवंशिक प्रवृत्ति मानता है।',
+          '[A] और [R] दोनों सही हैं, और [R] सटीक समझाता है कि भारतीय मनोविज्ञान भावनात्मक रूपांतरण को आत्मज्ञान और संकल्प-अनुशासन से क्यों जोड़ता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Sinha (1961, Vol. 2, Ch. 1) systematically demonstrates that Indian philosophical schools integrate cognition, affective feeling (sukha/duḥkha, rāga/dveṣa, bhāva), and conation (prayatna), grounding emotional mastery in cognitive deconstruction of error (mithyā-jñāna) and yogic practice.',
         teachingTakeaway:
           'Indian theories of emotion anticipate cognitive-appraisal psychology while adding transformative contemplative practices.',
+        explanationHi:
+          'Sinha (`1961, Vol. 2, Ch. 1`) दिखाते हैं कि भारतीय दर्शन में संज्ञान (`jñāna`), भावना (`sukha-duḥkha / rāga-dveṣa`) और इच्छाशक्ति (`prayatna`) आपस में गहराई से जुड़े हैं। यही कारण है कि सही समझ और साधना से भावनाओं का रूपांतरण संभव माना गया है।',
         distractorAnalysis: {
           0: {
             trapName: '“India Has Only Logic/Mysticism” Stereotype',
@@ -1145,17 +1265,26 @@ const suite: CourseStudySuite = {
         topic: 'Distinctive Features of Indian Psychology',
         sourceAnchor: 'Rao & Paranjpe (2023), Ch. 1; Sinha (1961), Vol. 2, Ch. 1',
         stem: 'Which of the following accurately express distinctive features of Indian Psychology across Rao & Paranjpe (2023) and Sinha (1961)?\nI. It prioritizes consciousness (cit/puruṣa) as irreducible rather than reducing awareness to brain states or overt behavior.\nII. It treats the individual mind-body complex holistically across gross, subtle, and causal layers.\nIII. It rejects normative/applied transformation, insisting psychology must remain strictly “value-neutral” like classical physics.\nIV. It accepts disciplined, replicable first-person contemplative verification alongside third-person observation.\nSelect the correct combination:',
+        stemHi: 'Rao & Paranjpe (`2023`) और Sinha (`1961`) के अनुसार इनमें से कौन-से कथन भारतीय मनोविज्ञान की विशिष्ट विशेषताओं को सही व्यक्त करते हैं?\nI. यह चेतना (`cit/puruṣa`) को मस्तिष्क की अवस्थाओं या बाहरी व्यवहार में घटाने के बजाय मूल और अखंड मानती है।\nII. यह व्यक्ति के मन-शरीर तंत्र को स्थूल, सूक्ष्म और कारण स्तरों पर समग्र रूप से देखती है।\nIII. यह नैतिक या आंतरिक रूपांतरण को खारिज करती है और मानती है कि मनोविज्ञान को शास्त्रीय भौतिकी की तरह पूरी तरह "value-neutral" होना चाहिए।\nIV. यह तीसरे व्यक्ति के अवलोकन के साथ अनुशासित, दोहराए जा सकने वाले first-person ध्यान-सत्यापन को स्वीकार करती है।\nसही विकल्प चुनें:',
         options: [
           'I, II, and IV only',
           'I and III only',
           'II, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II और IV',
+          'केवल I और III',
+          'केवल II, III और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and IV define Indian Psychology’s consciousness-first ontology, multi-layered holism, and integrative methodology. Statement III is false: Indian Psychology is explicitly value-oriented and soteriological/transformative—aimed at overcoming duḥkha and realizing higher human potential.',
         teachingTakeaway:
           'Unlike positivist Western psychology’s claim to value-neutrality, Indian Psychology integrates rigorous understanding directly with inner transformation and freedom from suffering.',
+        explanationHi:
+          'कथन I (`चेतना-प्रधान आधार`), II (`बहु-स्तरीय समग्रता`) और IV (`प्रशिक्षित first-person विधि`) भारतीय मनोविज्ञान की असली पहचान हैं। कथन III गलत है क्योंकि भारतीय मनोविज्ञान प्रत्यक्ष रूप से मूल्य-उन्मुख और दुख-मुक्ति की ओर ले जाने वाला रूपांतरणकारी शास्त्र है।',
         distractorAnalysis: {
           1: {
             trapName: 'Positivist Projection Trap',
@@ -1182,17 +1311,26 @@ const suite: CourseStudySuite = {
         topic: 'Dṛk–Dṛśya (Seer–Seen) Discrimination Inference',
         sourceAnchor: 'Rao & Paranjpe (2023), Ch. 1; Pañca-kośa / Three-Body Argument',
         stem: 'Consider the classic Indian psychological inference:\nP1: ∀x [Object_of_Awareness(x) ∧ Mutable(x) → ¬Witnessing_Self(x)]\nP2: Sthūla_Śarīra, Sūkṣma_Śarīra (including Manas & Buddhi), and Kāraṇa_Śarīra are all Object_of_Awareness ∧ Mutable.\nP3: Experience across waking, dream, and deep sleep requires an invariant Witnessing_Self.\nWhich conclusion follows validly?',
+        stemHi: 'शास्त्रीय भारतीय मनोविज्ञान के इस तर्क पर विचार करें:\n`P1`: `∀x [Object_of_Awareness(x) ∧ Mutable(x) → ¬Witnessing_Self(x)]`\n`P2`: `Sthūla_Śarīra`, `Sūkṣma_Śarīra` (`Manas और Buddhi सहित`), और `Kāraṇa_Śarīra` सभी `Object_of_Awareness ∧ Mutable` हैं।\n`P3`: जागृत, स्वप्न और गहरी नींद में अनुभव के लिए एक अपरिवर्तनीय `Witnessing_Self` आवश्यक है।\nकौन-सा निष्कर्ष वैध रूप से निकलता है?',
         options: [
           'Sūkṣma_Śarīra (manas and buddhi) is identical with Witnessing_Self because it witnesses the gross body.',
           'None of the three bodies (sthūla, sūkṣma, kāraṇa) can be the Witnessing_Self; the Spiritual Self transcends all three.',
           'Deep sleep (kāraṇa-śarīra) proves no Witnessing_Self exists because thoughts disappear there.',
           'The gross body (sthūla-śarīra) is immutable while only the subtle mind mutates.',
         ],
+        optionsHi: [
+          '`Sūkṣma_Śarīra` (`manas और buddhi`) ही `Witnessing_Self` के बराबर है क्योंकि वह स्थूल शरीर को देखता है।',
+          'तीनों शरीरों (`sthūla, sūkṣma, kāraṇa`) में से कोई भी `Witnessing_Self` नहीं हो सकता; आध्यात्मिक स्व तीनों से परे है।',
+          'गहरी नींद (`kāraṇa-śarīra`) साबित करती है कि कोई `Witnessing_Self` नहीं है क्योंकि वहाँ विचार गायब हो जाते हैं।',
+          'स्थूल शरीर (`sthūla-śarīra`) अपरिवर्तनीय है जबकि केवल सूक्ष्म मन बदलता रहता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'By universal instantiation and modus ponens on P1 and P2, sthūla, sūkṣma (including manas/buddhi), and kāraṇa bodies are each negated as Witnessing_Self; combined with P3, the invariant Spiritual Self must transcend all three bodies.',
         teachingTakeaway:
           'The dṛk–dṛśya rule cleanly separates mental instruments (antaḥkaraṇa in sūkṣma-śarīra) from pure witnessing consciousness.',
+        explanationHi:
+          '`P1` और `P2` पर modus ponens लगाने से स्थूल, सूक्ष्म (`manas/buddhi सहित`) और कारण—तीनों शरीर `Witnessing_Self` नहीं हो सकते। `P3` के साथ जोड़ने पर स्पष्ट होता है कि शुद्ध साक्षी आध्यात्मिक स्व तीनों शरीरों से परे है (`dṛk–dṛśya` नियम)।',
         distractorAnalysis: {
           0: {
             trapName: 'Relative-Witnessing Confusion',
@@ -1219,17 +1357,26 @@ const suite: CourseStudySuite = {
         topic: 'Jung (1959): Personal vs. Collective Unconscious & Archetypes',
         sourceAnchor: 'C. G. Jung (1959), CW Vol. 9, Part 1, pp. 42–53',
         stem: 'In “The Concept of the Collective Unconscious” (CW Vol. 9, Part 1, pp. 42–53), how does C. G. Jung characterize the relationship between the personal unconscious, the collective unconscious, and archetypes?',
+        stemHi: '"The Concept of the Collective Unconscious" (`CW Vol. 9, Part 1, pp. 42–53`) में C. G. Jung **personal unconscious**, **collective unconscious** और **archetypes** के बीच संबंध को कैसे समझाते हैं?',
         options: [
           'The collective unconscious is simply a collection of forgotten childhood traumas shared by members of one family.',
           'Archetypes are fully formed, conscious philosophical concepts memorized through formal schooling and cultural media.',
           'Unlike the personal unconscious (acquired through personal repression/forgetting and filled with complexes), the collective unconscious is universal, inherited, and composed of pre-existent structural forms called archetypes.',
           'Jung agrees entirely with Freud that every unconscious symbol reduces to personal infantile sexual repression.',
         ],
+        optionsHi: [
+          'Collective unconscious केवल एक ही परिवार के सदस्यों द्वारा साझा किए गए बचपन के भूले हुए आघातों का संग्रह है।',
+          'Archetypes पूरी तरह गढ़े हुए सचेत दार्शनिक विचार हैं जिन्हें औपचारिक स्कूली शिक्षा और मीडिया से याद किया जाता है।',
+          'Personal unconscious (`जो व्यक्तिगत दमन/भूलने से बनता है और complexes से भरा होता है`) के विपरीत, collective unconscious सार्वभौमिक, जन्मजात होता है और **archetypes** नामक पूर्व-निर्मित संरचनात्मक रूपों से बना होता है।',
+          'Jung पूरी तरह Freud से सहमत हैं कि हर अचेतन प्रतीक केवल बचपन के व्यक्तिगत यौन दमन तक सिमटता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In CW 9.1 (pp. 42–53), Jung explicitly separates the personal unconscious (personally acquired contents/complexes) from the collective unconscious (non-personal, universal, hereditary layer) whose contents are archetypes—innate structural forms analogous to biological patterns of behavior.',
         teachingTakeaway:
           'Personal unconscious = complexes (acquired in biography); Collective unconscious = archetypes (universal, inherited structural predispositions).',
+        explanationHi:
+          '`CW 9.1` (`pp. 42–53`) में Jung साफ फ़र्क करते हैं: **personal unconscious** व्यक्ति के अपने जीवन के भूले या दबे अनुभवों (`complexes`) से बनता है, जबकि **collective unconscious** जन्मजात और सार्वभौमिक स्तर है जिसमें **archetypes** नामक संरचनात्मक साँचे रहते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Personal-Expanded Misreading',
@@ -1256,17 +1403,26 @@ const suite: CourseStudySuite = {
         topic: 'Jung’s Psychology of Kundalini Yoga (Lectures 1 & 2)',
         sourceAnchor: 'C. G. Jung (1996), The Psychology of Kundalini Yoga, Lectures 1–2',
         stem: 'In Lectures 1 and 2 of The Psychology of Kundalini Yoga (1996), what surprising psychological meaning does C. G. Jung assign to Mūlādhāra and the awakening toward Svādhiṣṭhāna?',
+        stemHi: '*The Psychology of Kundalini Yoga* (`1996`) के Lectures 1 और 2 में, C. G. Jung **Mūlādhāra** और **Svādhiṣṭhāna** की ओर जागरण को कौन-सा चौंकाने वाला मनोवैज्ञानिक अर्थ देते हैं?',
         options: [
           'Mūlādhāra symbolizes pure disembodied rational enlightenment, while Svādhiṣṭhāna symbolizes physical muscle exercise.',
           'Cakras are literal anatomical glands inside the lower spine that Western clinicians should stimulate mechanically.',
           'Kuṇḍalinī is a personal Freudian defense mechanism whose awakening guarantees immediate freedom from all unconscious conflict.',
           'Mūlādhāra represents our ordinary conscious ego-world (where suprapersonal Kuṇḍalinī lies dormant), and moving to Svādhiṣṭhāna symbolizes a perilous baptismal descent into the watery depths of the unconscious.',
         ],
+        optionsHi: [
+          'Mūlādhāra शुद्ध अशरीरी तार्किक ज्ञान का प्रतीक है, जबकि Svādhiṣṭhāna शारीरिक मांसपेशियों के व्यायाम का प्रतीक है।',
+          'चक्र रीढ़ की हड्डी के निचले हिस्से की शाब्दिक शारीरिक ग्रंथियाँ हैं जिन्हें पश्चिमी डॉक्टरों को यांत्रिक रूप से उत्तेजित करना चाहिए।',
+          'Kuṇḍalinī एक व्यक्तिगत Freudian रक्षा तंत्र है जिसके जागने से हर अचेतन संघर्ष से तुरंत मुक्ति मिल जाती है।',
+          'Mūlādhāra हमारे सामान्य सचेत ego-संसार का प्रतीक है (`जहाँ परा-व्यक्तिगत Kuṇḍalinī सोई रहती है`), और Svādhiṣṭhāna की ओर बढ़ना अचेतन की जलीय गहराइयों में एक जोखिम भरे बपतिस्मा-उतरने का प्रतीक है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In Lecture 1, Jung ingeniously flips Western assumptions: Mūlādhāra (Earth) corresponds to our ordinary waking ego-reality where the divine/suprapersonal Kuṇḍalinī sleeps; in Lecture 2, awakening Kuṇḍalinī plunges the psyche into Svādhiṣṭhāna (Water / Makara), the perilous baptism into the unconscious.',
         teachingTakeaway:
           'For Jung, ascending from Mūlādhāra to Svādhiṣṭhāna paradoxically feels to the ego like descending into chaotic oceanic unconscious depths.',
+        explanationHi:
+          'Lecture 1 में Jung पश्चिमी धारणा को पलटते हुए दिखाते हैं कि **Mūlādhāra (`पृथ्वी`)** हमारा रोज़मर्रा का जागृत ego-संसार है जहाँ Kuṇḍalinī सोती है। Lecture 2 में जागरण के बाद **Svādhiṣṭhāna (`जल / Makara`)** में प्रवेश अहंकार को अचेतन की उथल-पुथल भरी गहराई में उतारने जैसा लगता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hierarchy-of-Light Assumption',
@@ -1293,17 +1449,26 @@ const suite: CourseStudySuite = {
         topic: 'Jung’s Evidence for Archetypes (Solar Phallus Case)',
         sourceAnchor: 'C. G. Jung (1959), CW Vol. 9, Part 1, pp. 49–53',
         stem: 'Assertion [A]: C. G. Jung invokes clinical cases like the Burghölzli patient’s “Solar Phallus” vision to prove that the collective unconscious is an empirical psychological hypothesis rather than speculative mysticism.\nReason [R]: Because the patient produced a precise ancient Mithraic symbol years before Dieterich’s critical text was widely accessible—and without prior personal exposure—personal repression or biographical memory cannot explain the motif’s emergence.',
+        stemHi: 'Assertion [A]: C. G. Jung, Burghölzli के मरीज़ के "Solar Phallus" दृश्य जैसे क्लिनिकल मामलों का हवाला यह साबित करने के लिए देते हैं कि collective unconscious कोरा रहस्यवाद नहीं बल्कि एक अनुभवजन्य (`empirical`) मनोवैज्ञानिक परिकल्पना है।\nReason [R]: चूँकि मरीज़ ने Dieterich के महत्वपूर्ण पाठ के व्यापक रूप से उपलब्ध होने से कई वर्ष पहले—और बिना किसी पिछले व्यक्तिगत संपर्क के—ठीक वही प्राचीन Mithraic प्रतीक प्रस्तुत किया, इसलिए व्यक्तिगत दमन या जीवनी-स्मृति इस प्रतीक के उद्भव को नहीं समझा सकती।',
         options: [
           'Both [A] and [R] are true, and [R] directly captures Jung’s empirical clinical argument in CW 9.1.',
           '[A] is true, but [R] is false because Jung dismissed clinical observation and relied exclusively on Hindu scripture.',
           '[A] is false, because the Solar Phallus vision was proved to be a hoax invented by Jung’s critic.',
           '[A] is true and [R] is true, yet [R] actually proves Freud’s personal repression theory rather than Jung’s collective unconscious.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], CW 9.1 में Jung के अनुभवजन्य क्लिनिकल तर्क को सीधे व्यक्त करता है।',
+          '[A] सही है, पर [R] गलत है क्योंकि Jung ने क्लिनिकल अवलोकन खारिज कर केवल हिंदू धर्मग्रंथों पर भरोसा किया।',
+          '[A] गलत है, क्योंकि Solar Phallus दृश्य को Jung के आलोचक द्वारा रचा गया धोखा साबित किया गया था।',
+          '[A] और [R] दोनों सही हैं, पर [R] वास्तव में Jung के collective unconscious के बजाय Freud के व्यक्तिगत दमन सिद्धांत को साबित करता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In CW 9.1 (pp. 49–53), Jung cites the Burghölzli paranoid schizophrenic patient’s spontaneous vision of the sun’s wind-producing phallus—matching Albrecht Dieterich’s Mithraic liturgy published later—specifically as empirical clinical proof against purely personal-repression models.',
         teachingTakeaway:
           'Jung defends the collective unconscious clinically through controlled case timelines, dreams, and active imagination—not mere armchair speculation.',
+        explanationHi:
+          '`CW 9.1` (`pp. 49–53`) में Jung Burghölzli के मरीज़ के उस दृश्य का उल्लेख करते हैं जिसमें सूर्य से निकलने वाली हवा की छवि बाद में प्रकाशित Dieterich के Mithraic पाठ से हूबहू मिली। चूँकि मरीज़ ने पहले वह पाठ नहीं पढ़ा था, इसलिए Jung इसे collective unconscious के क्लिनिकल प्रमाण के रूप में रखते हैं।',
         distractorAnalysis: {
           1: {
             trapName: '“Jung as Pure Mystic” Caricature',
@@ -1330,17 +1495,26 @@ const suite: CourseStudySuite = {
         topic: 'Jung on Individuation, Collective Consciousness & East–West Limits',
         sourceAnchor: 'Jung (1996), Lectures 1–2; Jung (1959), CW 9.1',
         stem: 'Evaluate the following claims regarding Jung’s comparison of individual consciousness, the collective unconscious, and Kundalini Yoga:\nI. Jung distinguishes his “collective unconscious” (inherited archetypal psyche) from sociological “collective consciousness” or ego-conformity.\nII. For Jung, individuation means integrating contents of the collective unconscious into conscious awareness without letting the ego inflate into believing “I am the cosmic Self.”\nIII. Jung urges Western students to force Kuṇḍalinī awakening immediately using Tantric breath-retention so they can bypass psychotherapy.\nIV. Jung warns that an unprepared Western ego summoning transpersonal symbols without facing Svādhiṣṭhāna’s shadow risks psychic dissociation or neurosis.\nWhich claims are accurate?',
+        stemHi: 'व्यक्तिगत चेतना, collective unconscious और Kundalini Yoga की Jung की तुलना के बारे में इन दावों का मूल्यांकन करें:\nI. Jung अपने "collective unconscious" (`जन्मजात archetypal मानस`) को समाजशास्त्रीय "collective consciousness" या भीड़ की नकल से अलग रखते हैं।\nII. Jung के लिए individuation का अर्थ collective unconscious की सामग्री को सचेत जागरूकता में इस तरह जोड़ना है कि अहंकार फूलकर खुद को "ब्रह्मांडीय स्व" न मान बैठे।\nIII. Jung पश्चिमी छात्रों से आग्रह करते हैं कि वे मनोचिकित्सा को छोड़कर तांत्रिक श्वास-रोक से तुरंत Kuṇḍalinī जगा लें।\nIV. Jung चेतावनी देते हैं कि यदि तैयार हुए बिना पश्चिमी अहंकार Svādhiṣṭhāna की छाया का सामना किए बग़ैर परा-व्यक्तिगत प्रतीकों को बुलाता है, तो मानसिक विघटन या neurosis का खतरा रहता है।\nकौन-से दावे सटीक हैं?',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II और IV',
+          'केवल II और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Claims I, II, and IV accurately reflect Jung’s subtle depth-psychological stance across CW 9.1 and Kundalini Lectures 1–2. Claim III is squarely false: Jung explicitly cautions Westerners against mechanically imitating Eastern yoga to bypass their own unconscious shadow work.',
         teachingTakeaway:
           'Jung honors Kundalini symbolism as a map of individuation precisely while warning against premature, ego-driven Western imitation.',
+        explanationHi:
+          'कथन I, II और IV `CW 9.1` और `Kundalini Lectures 1–2` में Jung के सूक्ष्म दृष्टिकोण को सटीक रखते हैं। कथन III बिल्कुल गलत है क्योंकि Jung साफ तौर पर पश्चिमी लोगों को मनोचिकित्सा छोड़कर पूर्वी योग की यांत्रिक नकल न करने की चेतावनी देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'New-Age Imitation Misreading',
@@ -1367,17 +1541,26 @@ const suite: CourseStudySuite = {
         topic: 'Ego, Self, and Emergence of Individual Consciousness',
         sourceAnchor: 'Jung (1959), CW 9.1; Jung (1996), Lectures 1–2',
         stem: 'In Jung’s psychology of individual and collective psyche, what is the structural relationship between individual ego-consciousness and the collective unconscious?',
+        stemHi: 'व्यक्तिगत और सामूहिक मानस के Jung के मनोविज्ञान में, व्यक्तिगत ego-चेतना और collective unconscious के बीच संरचनात्मक संबंध क्या है?',
         options: [
           'Individual ego-consciousness exists prior to birth completely independent of any collective psychic substrate.',
           'Once a person achieves individuation, the collective unconscious disappears permanently and only rational ego remains.',
           'Individual ego-consciousness emerges gradually out of the primordial collective unconscious and attains wholeness (the Self) only by maintaining a living, balanced dialogue with it.',
           'The collective unconscious is an optional cultural artifact invented only after the Industrial Revolution.',
         ],
+        optionsHi: [
+          'व्यक्तिगत ego-चेतना जन्म से पहले ही किसी भी सामूहिक मानसिक आधार से पूरी तरह स्वतंत्र होकर मौजूद रहती है।',
+          'एक बार कोई व्यक्ति individuation प्राप्त कर ले, तो collective unconscious हमेशा के लिए गायब हो जाता है और केवल तार्किक अहंकार बचता है।',
+          'व्यक्तिगत ego-चेतना धीरे-धीरे आदिम collective unconscious से उभरती है और उसके साथ जीवंत, संतुलित संवाद बनाए रखकर ही पूर्णता (`the Self`) प्राप्त करती है।',
+          'Collective unconscious केवल औद्योगिक क्रांति के बाद गढ़ी गई एक वैकल्पिक सांस्कृतिक चीज़ है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'For Jung, consciousness is a late evolutionary and developmental achievement rising like an island out of the oceanic collective unconscious; psychological maturity (individuation / Self-realization) requires ongoing integration between ego and collective depths.',
         teachingTakeaway:
           'Neither dissolving ego into collective chaos nor sealing ego off from unconscious archetypes achieves wholeness; individuation bridges both.',
+        explanationHi:
+          'Jung के अनुसार सचेत अहंकार किसी महासागर (`collective unconscious`) से धीरे-धीरे उभरे हुए द्वीप जैसा है। मानसिक परिपक्वता (**individuation / Self**) तब मिलती है जब अहंकार न तो अचेतन में डूबे और न ही उससे कटकर बंद हो जाए, बल्कि संतुलित संवाद बनाए रखे।',
         distractorAnalysis: {
           0: {
             trapName: 'Tabula Rasa Atomism',
@@ -1404,17 +1587,26 @@ const suite: CourseStudySuite = {
         topic: '4E Cognition Distinctions',
         sourceAnchor: 'Unit 4 Topic 1; Clark & Chalmers (1998)',
         stem: 'Within 4E Cognition, how do “Embedded” and “Extended” cognition differ most sharply?',
+        stemHi: '**4E Cognition** के भीतर, **"Embedded"** और **"Extended"** cognition में सबसे तीखा अंतर क्या है?',
         options: [
           'Embedded cognition applies only to robots, whereas Extended cognition applies only to human biological neurons.',
           'Extended cognition claims cognition is shaped by bodily anatomy alone, whereas Embedded cognition claims minds float free of bodies.',
           'Both Embedded and Extended cognition assert that external notebooks are literally conscious with phenomenal qualia.',
           'Embedded cognition holds that external environments causally scaffold internal brain/body processing, whereas Extended cognition (Clark & Chalmers) holds that tightly coupled external tools literally constitute parts of the cognitive process itself.',
         ],
+        optionsHi: [
+          'Embedded cognition केवल रोबोट पर लागू होती है, जबकि Extended cognition केवल मानव जैविक न्यूरॉन्स पर लागू होती है।',
+          'Extended cognition कहती है कि सोच केवल शारीरिक संरचना से बनती है, जबकि Embedded cognition कहती है कि मन शरीर से अलग हवा में तैरता है।',
+          'Embedded और Extended cognition दोनों दावा करती हैं कि बाहरी नोटबुक्स में सचमुच सचेत अनुभव (`qualia`) होते हैं।',
+          'Embedded cognition मानती है कि बाहरी वातावरण केवल मस्तिष्क/शरीर की अंदरूनी प्रक्रिया को कारण-रूप से सहारा (`scaffold`) देता है, जबकि Extended cognition (`Clark & Chalmers`) मानती है कि गहराई से जुड़े बाहरी उपकरण स्वयं संज्ञानात्मक प्रक्रिया का वास्तविक हिस्सा (`constitute`) बनते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both Embedded and Extended views highlight environmental scaffolding, yet Embedded cognition keeps the boundary of mind strictly inside the organism (causal support only), whereas Extended cognition crosses skin and skull (constitutive externalism).',
         teachingTakeaway:
           'Causal scaffolding (Embedded) ≠ constitutive inclusion (Extended); that distinction drives the entire internalist vs. extended-mind debate.',
+        explanationHi:
+          'दोनों विचार पर्यावरण की भूमिका को महत्व देते हैं, लेकिन **Embedded** मन की सीमा को शरीर के भीतर ही रखता है (`केवल causal सहायता`), जबकि **Extended** त्वचा और खोपड़ी की सीमा पार करके जुड़े हुए उपकरणों को cognition का हिस्सा मानता है (`constitutive inclusion`)।',
         distractorAnalysis: {
           0: {
             trapName: 'AI–Human Split Confusion',
@@ -1441,17 +1633,26 @@ const suite: CourseStudySuite = {
         topic: 'Clark & Chalmers (1998): Parity Principle & Otto/Inga',
         sourceAnchor: 'Clark & Chalmers (1998), “The Extended Mind,” Analysis 58(1): 7–19',
         stem: 'In Clark and Chalmers’s (1998) “The Extended Mind,” what does the Otto and Inga thought experiment aim to establish via the Parity Principle?',
+        stemHi: 'Clark और Chalmers (`1998`) के "The Extended Mind" में, **Otto और Inga** का thought experiment **Parity Principle** के ज़रिए क्या स्थापित करना चाहता है?',
         options: [
           'Because Otto’s notebook plays the exact same functional, behavior-guiding role as Inga’s biological memory, Otto already holds the dispositional belief “MoMA is on 53rd Street” via an extended cognitive system prior to opening the notebook.',
           'Because Otto has Alzheimer’s, he possesses zero genuine beliefs and merely pretends to navigate New York through lucky guesses.',
           'Inga’s memory itself is actually illusory, proving that neither internal brains nor external notebooks store real beliefs.',
           'Semantic meanings of words like “water” are fixed historically by Twin-Earth chemistry even when speakers know nothing about chemistry.',
         ],
+        optionsHi: [
+          'चूँकि Otto की नोटबुक ठीक वही व्यवहार-निर्देशक कार्य करती है जो Inga की जैविक याददाश्त करती है, इसलिए नोटबुक खोलने से पहले ही Otto अपने extended cognitive system के माध्यम से "MoMA 53rd Street पर है" का dispositional विश्वास रखता है।',
+          'चूँकि Otto को अल्ज़ाइमर है, इसलिए उसके पास कोई भी सच्चा विश्वास नहीं है और वह केवल तुक्के से न्यूयॉर्क में घूमता है।',
+          'Inga की याददाश्त खुद भ्रामक है, जिससे साबित होता है कि न मस्तिष्क और न नोटबुक में सच्चे विश्वास रहते हैं।',
+          '"पानी" जैसे शब्दों के अर्थ ऐतिहासिक रूप से Twin-Earth रसायन से तय होते हैं, भले ही बोलने वाले रसायन न जानते हों।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Clark & Chalmers (1998) use Inga (biological retrieval) and Otto (notebook retrieval) to illustrate functional parity: when an external resource meets constant availability, easy access, automatic endorsement, and past endorsement, excluding it merely because it sits outside the skull is arbitrary.',
         teachingTakeaway:
           'Otto’s notebook is not merely a memory aid he reads to *form* a new belief—it serves as his standing dispositional memory bank itself.',
+        explanationHi:
+          'Clark & Chalmers (`1998`) दिखाते हैं कि जब बाहरी संसाधन लगातार उपलब्धता, आसान पहुँच, स्वतः स्वीकृति और पूर्व-अनुमोदन की शर्तें पूरी करे, तो Otto की नोटबुक केवल नया विश्वास बनाने की चीज़ नहीं बल्कि Inga की याददाश्त की तरह उसकी स्थायी **dispositional memory** का हिस्सा है।',
         distractorAnalysis: {
           1: {
             trapName: 'Internalist Default Premise',
@@ -1478,17 +1679,26 @@ const suite: CourseStudySuite = {
         topic: 'Trust-and-Glue Criteria & Cognitive Bloat Defense',
         sourceAnchor: 'Clark & Chalmers (1998), Analysis 58(1): 17',
         stem: 'Critics warn that the Extended Mind thesis triggers “Cognitive Bloat”—making every fact on Wikipedia or inside a library part of your beliefs. Which of Clark & Chalmers’s “trust-and-glue” criteria legitimately block Cognitive Bloat?\nI. The resource must be reliably available and typically invoked when relevant.\nII. Information retrieved from it must be more or less automatically endorsed without critical skepticism.\nIII. The information must be easily accessible when needed.\nIV. The information need never have been endorsed by the agent in the past; any stranger’s diary counts automatically.\nSelect the correct set:',
+        stemHi: 'आलोचक चेतावनी देते हैं कि Extended Mind सिद्धांत से **"Cognitive Bloat"** पैदा होता है—यानी Wikipedia या लाइब्रेरी का हर तथ्य आपका विश्वास बन जाएगा। Clark & Chalmers के कौन-से **"trust-and-glue"** मानदंड Cognitive Bloat को वैध रूप से रोकते हैं?\nI. संसाधन विश्वसनीय रूप से उपलब्ध होना चाहिए और ज़रूरत पड़ने पर आमतौर पर इस्तेमाल किया जाना चाहिए।\nII. उससे मिली जानकारी को बिना संदेह लगभग स्वतः स्वीकार (`automatically endorsed`) किया जाना चाहिए।\nIII. ज़रूरत पड़ने पर जानकारी आसानी से सुलभ होनी चाहिए।\nIV. यह ज़रूरी नहीं कि एजेंट ने पहले कभी उस जानकारी को मंजूरी दी हो; किसी भी अनजान व्यक्ति की डायरी अपने-आप गिनी जाती है।\nसही समूह चुनें:',
         options: [
           'I and II only',
           'I, II, and III only',
           'II, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I, II और III',
+          'केवल II, III और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Clark & Chalmers (1998, p. 17) list four criteria: constant availability/typical invocation (I), automatic endorsement (II), easy accessibility (III), and past endorsement by the agent (negating IV). A random library book or stranger’s diary fails automatic and past endorsement, blocking Cognitive Bloat.',
         teachingTakeaway:
           'The fourth criterion—past endorsement—is key: Wikipedia entries you have never read or endorsed do not count as your standing beliefs.',
+        explanationHi:
+          'Clark & Chalmers (`1998, p. 17`) चार शर्तें रखते हैं: नियमित उपलब्धता (`I`), स्वतः स्वीकृति (`II`), आसान पहुँच (`III`), और **पूर्व में एजेंट द्वारा अनुमोदन (`past endorsement`)**—जो कथन `IV` को गलत साबित करता है। इसी चौथी शर्त से अनपढ़े Wikipedia पेज आपके विश्वास नहीं बनते।',
         distractorAnalysis: {
           0: {
             trapName: 'Omission of Easy Accessibility',
@@ -1515,17 +1725,26 @@ const suite: CourseStudySuite = {
         topic: 'Chalmers (2012): Organizational Invariance & AI Consciousness',
         sourceAnchor: 'David J. Chalmers (2012), “Artificial Intelligence and the Nature of Consciousness,” pp. 25–39',
         stem: 'Assertion [A]: David Chalmers (2012) argues that silicon-based artificial intelligence can in principle possess genuine phenomenal consciousness, rejecting biological “carbon chauvinism.”\nReason [R]: By his Principle of Organizational Invariance (defended via the Fading and Dancing Qualia thought experiments), phenomenal consciousness depends on fine-grained causal-functional organization rather than biological substrate—even though consciousness itself remains non-reducible under the Hard Problem.',
+        stemHi: 'Assertion [A]: David Chalmers (`2012`) जैविक "carbon chauvinism" को खारिज करते हुए तर्क देते हैं कि सिलिकॉन-आधारित artificial intelligence में सिद्धांततः वास्तविक phenomenal consciousness हो सकती है।\nReason [R]: उनके Principle of Organizational Invariance (`जिसे Fading और Dancing Qualia के विचार-प्रयोगों से समर्थित किया गया है`) के अनुसार, phenomenal consciousness जैविक पदार्थ के बजाय बारीक causal-functional संगठन पर निर्भर करती है—भले ही Hard Problem के तहत चेतना को पूरी तरह भौतिकी में घटाया न जा सके।',
         options: [
           '[A] is false, because Chalmers holds John Searle’s view that only biological neurons possess causal powers for consciousness.',
           '[A] is true, but [R] is false because Chalmers is a reductive physicalist who denies the Hard Problem of consciousness.',
           'Both [A] and [R] are true, and [R] accurately explains Chalmers’s non-reductive functionalist position on AI consciousness.',
           '[A] is true and [R] is true, yet [R] applies only to human brains and forbids silicon chips from ever having qualia.',
         ],
+        optionsHi: [
+          '[A] गलत है, क्योंकि Chalmers, John Searle के इस विचार को मानते हैं कि केवल जैविक न्यूरॉन्स में ही चेतना की कारण-शक्ति होती है।',
+          '[A] सही है, पर [R] गलत है क्योंकि Chalmers एक reductive physicalist हैं जो चेतना की Hard Problem से इनकार करते हैं।',
+          '[A] और [R] दोनों सही हैं, और [R] AI चेतना पर Chalmers के non-reductive functionalist दृष्टिकोण की सटीक व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, पर [R] केवल मानव मस्तिष्क पर लागू होता है और सिलिकॉन चिप्स में qualia होने से रोकता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Chalmers (2012) uniquely combines non-reductive realism about the Hard Problem (phenomenal experience does not reduce logically to physics) with Organizational Invariance (Fading/Dancing Qualia), concluding that any silicon AI realizing the appropriate functional organization would be conscious.',
         teachingTakeaway:
           'Chalmers rejects both Searle’s biological chauvinism AND reductive physicalism: AI consciousness is possible via functional invariance plus fundamental psychophysical laws.',
+        explanationHi:
+          'Chalmers (`2012`) एक साथ दो बातें रखते हैं: Hard Problem के कारण चेतना को भौतिकी में सीधे नहीं घटाया जा सकता (`non-reductive`), और फिर भी **Organizational Invariance** (`Fading/Dancing Qualia`) से सिलिकॉन AI सही functional संगठन होने पर सचेत हो सकती है। इस तरह वे Searle के biological chauvinism और reductive physicalism दोनों को खारिज करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Searle–Chalmers Swap',
@@ -1552,17 +1771,26 @@ const suite: CourseStudySuite = {
         topic: 'AI Consciousness & Moral Status Inference',
         sourceAnchor: 'Chalmers (2012), pp. 25–39; Unit 4 Topic 2',
         stem: 'Analyze the normative argument linking Chalmers (2012) to AI moral status:\nP1: ∀x [Phenomenal_Sentience(x) → Direct_Moral_Status(x)]\nP2: Organizational_Invariance ⊢ ◇∃ai [Silicon(ai) ∧ Phenomenal_Sentience(ai)]\nP3: Linguistic_Turing_Performance(ai) alone ⊬ Phenomenal_Sentience(ai) (Hard Problem / Zombie possibility)\nWhich ethical-epistemic conclusion follows rigorously?',
+        stemHi: 'Chalmers (`2012`) को AI के नैतिक दर्जे (`moral status`) से जोड़ने वाले इस तर्क का विश्लेषण करें:\n`P1`: `∀x [Phenomenal_Sentience(x) → Direct_Moral_Status(x)]`\n`P2`: `Organizational_Invariance ⊢ ◇∃ai [Silicon(ai) ∧ Phenomenal_Sentience(ai)]`\n`P3`: अकेला `Linguistic_Turing_Performance(ai) ⊬ Phenomenal_Sentience(ai)` (`Hard Problem / Zombie की संभावना`)\nकौन-सा नैतिक-ज्ञानमीमांसीय निष्कर्ष तार्किक रूप से निकलता है?',
         options: [
           'Any chatbot passing the linguistic Turing Test automatically proves Phenomenal_Sentience(ai) and full moral status.',
           'Because silicon AI cannot feel pain in principle, humans bear zero moral obligations regarding advanced AI systems.',
           'Moral status depends strictly on biological DNA rather than phenomenal sentience.',
           'Silicon AI can possess moral status in principle if it achieves consciousness-supporting functional organization, yet evaluating moral patienthood requires deeper architectural criteria than surface linguistic mimicry alone.',
         ],
+        optionsHi: [
+          'भाषाई Turing Test पास करने वाला कोई भी चैटबॉट अपने-आप `Phenomenal_Sentience(ai)` और पूरा नैतिक दर्जा साबित कर देता है।',
+          'चूँकि सिलिकॉन AI सिद्धांततः दर्द महसूस नहीं कर सकती, इसलिए उन्नत AI प्रणालियों के प्रति मनुष्यों की कोई नैतिक ज़िम्मेदारी नहीं है।',
+          'नैतिक दर्जा phenomenal sentience के बजाय सख्ती से जैविक DNA पर निर्भर करता है।',
+          'सिलिकॉन AI में चेतना-समर्थक functional संगठन होने पर सिद्धांततः नैतिक दर्जा हो सकता है, फिर भी moral patienthood का मूल्यांकन करने के लिए केवल सतही भाषाई नकल से कहीं गहरे वास्तुशिल्प मानदंड (`architectural criteria`) ज़रूरी हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'P2 establishes the in-principle possibility of sentient silicon AI; P1 assigns direct moral status wherever sentience obtains; and P3 warns that surface Turing-style chat mimicry neither proves nor rules out inner sentience, demanding principled structural/cognitive markers and moral caution.',
         teachingTakeaway:
           'Moral patienthood follows sentience (P1), not linguistic charm (P3) or carbon biology (P2)—creating urgent twin risks of under-attributing rights to sentient AI or over-attributing care to unconscious mimics.',
+        explanationHi:
+          '`P2` सिलिकॉन AI में संभावित sentience को खोलता है, `P1` sentience होने पर सीधा moral status देता है, और `P3` चेतावनी देता है कि केवल चतुर बातचीत (`Turing mimicry`) अंदरूनी अनुभव का सबूत नहीं है। इसलिए नैतिक दर्जे का फैसला DNA या मीठी बातों से नहीं, बल्कि चेतना के गहरे संरचनात्मक मानदंडों से होना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Behavioral Turing Fallacy',
@@ -1590,6 +1818,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Indian Psychological Concepts & Prescriptive Texts',
         instruction: 'Match each canonical concept or text from Unit 1 with its precise psychological mechanism.',
+        instructionHi:
+          'Unit 1 की प्रत्येक प्रमुख अवधारणा या पाठ को उसकी सटीक मनोवैज्ञानिक प्रक्रिया से मिलाएँ।',
         columnAHeader: 'Term / Primary Text',
         columnBHeader: 'Psychological Function / Teaching',
         pairs: [
@@ -1598,30 +1828,40 @@ const suite: CourseStudySuite = {
             left: 'Patañjali’s Yogasūtra (Part 1)',
             right: 'Citta-vṛtti-nirodha via abhyāsa and vairāgya',
             rationale: 'YS 1.2 & 1.12 define yoga as stilling the fivefold mental modifications through sustained practice and dispassion.',
+            rationaleHi:
+              'Patañjali का *Yogasūtra* (`Part 1`) योग को **abhyāsa** और **vairāgya** के माध्यम से पाँचों मानसिक वृत्तियों के निरोध (`citta-vṛtti-nirodha`) के रूप में परिभाषित करता है।',
           },
           {
             id: 'u1_p2',
             left: 'Vitakkasaṇṭhāna Sutta (MN 20)',
             right: 'Five sequential methods for settling unwholesome thoughts',
             rationale: 'Prescribes opposite sign, danger scrutiny, non-attention, root-calming, and last-resort forceful restraint.',
+            rationaleHi:
+              '*Vitakkasaṇṭhāna Sutta* (`MN 20`) अकुशल विचारों को शांत करने के पाँच क्रमिक तरीक़े बताता है—शुभ चिह्न, खतरा-बोध, ध्यान हटाना, जड़ शांत करना और अंतिम बलपूर्वक रोक।',
           },
           {
             id: 'u1_p3',
             left: 'Kāma Sutta (Sutta Nipāta 4.1)',
             right: 'Diagnoses sensual craving as breeding anxiety and duḥkha',
             rationale: 'Illustrates how attachment to unstable sensual objects pierces the mind like an arrow or floods a leaking boat.',
+            rationaleHi:
+              '*Kāma Sutta* (`Sutta Nipāta 4.1`) दिखाता है कि अस्थिर इंद्रिय-सुखों की लालसा तीर की तरह दर्द और टपकती नाव जैसी चिंता व `duḥkha` पैदा करती है।',
           },
           {
             id: 'u1_p4',
             left: 'Saṃskāra (Saṅkhāra)',
             right: 'Conditioned volitional constructs and karmic imprints',
             rationale: 'Mental formations shaped by intentional action that condition future perception and suffering.',
+            rationaleHi:
+              '**Saṃskāra (`Saṅkhāra`)** सचेत कर्मों से बने कंडीशंड मानसिक संस्कार और कर्म-छाप हैं जो आगे के अनुभव व दुख को आकार देते हैं।',
           },
           {
             id: 'u1_p5',
             left: 'Vāsanā',
             right: 'Lingering subliminal “habit-energy” perfuming cognition',
             rationale: 'Subtle dispositional residue from repeated passions that biases automatic emotional reactions.',
+            rationaleHi:
+              '**Vāsanā** बार-बार के राग-द्वेष से मन में बसी सूक्ष्म "habit-energy" है जो हमारी स्वचालित भावनात्मक प्रतिक्रियाओं को प्रभावित करती है।',
           },
         ],
       },
@@ -1631,6 +1871,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Layers of Embodiment & Indian Psychology Thinkers',
         instruction: 'Pair each Indian psychological stratum or author with its exact doctrinal characterization.',
+        instructionHi:
+          'भारतीय मनोविज्ञान के प्रत्येक स्तर या लेखक को उसकी सटीक सैद्धांतिक पहचान से मिलाएँ।',
         columnAHeader: 'Stratum / Author',
         columnBHeader: 'Core Characterization',
         pairs: [
@@ -1639,30 +1881,40 @@ const suite: CourseStudySuite = {
             left: 'Sthūla-śarīra (Gross Body)',
             right: 'Food-nourished physical body active in waking (annamaya)',
             rationale: 'Gross material organism subject to birth, decay, and third-person observation.',
+            rationaleHi:
+              '**Sthūla-śarīra** (`स्थूल शरीर` / *annamaya*) भोजन से पोषित भौतिक शरीर है जो जागृत अवस्था में सक्रिय रहता है और बाहरी अवलोकन के अधीन है।',
           },
           {
             id: 'u2_p2',
             left: 'Sūkṣma-śarīra (Subtle Body)',
             right: 'Prāṇa, senses, and antaḥkaraṇa active in dreaming and carrying saṃskāras',
             rationale: 'Includes prāṇamaya, manomaya, and vijñānamaya kośas mediating thought, feeling, and memory.',
+            rationaleHi:
+              '**Sūkṣma-śarīra** (`सूक्ष्म शरीर`) में प्राण, इंद्रियाँ और अंतःकरण शामिल हैं जो स्वप्न में सक्रिय रहते हैं और कर्म-संस्कारों को वहन करते हैं।',
           },
           {
             id: 'u2_p3',
             left: 'Kāraṇa-śarīra (Causal Body)',
             right: 'Latent seed-state of ignorance active in deep dreamless sleep (suṣupti)',
             rationale: 'Undifferentiated potential (ānandamaya-kośa) from which waking and dreaming re-emerge.',
+            rationaleHi:
+              '**Kāraṇa-śarīra** (`कारण शरीर`) गहरी स्वप्नरहित नींद (`suṣupti`) में सक्रिय अज्ञान की सुप्त बीज-अवस्था (`ānandamaya-kośa`) है।',
           },
           {
             id: 'u2_p4',
             left: 'Spiritual Self (Ātman / Turīya)',
             right: 'Non-composite witnessing consciousness transcending all three bodies',
             rationale: 'Pure witness (dṛk/sākṣin) distinct from mutable physical and mental instruments.',
+            rationaleHi:
+              '**Spiritual Self (`Ātman / Turīya`)** तीनों बदलते शरीरों और मानसिक उपकरणों से परे अखंड साक्षी चेतना (`dṛk/sākṣin`) है।',
           },
           {
             id: 'u2_p5',
             left: 'Rao & Paranjpe (2023) & Sinha (1961)',
             right: 'First-person experiential methods and cognitive-affective unity',
             rationale: 'Rao & Paranjpe establish IP’s consciousness-first scope/method; Sinha reconstructs emotion and will systematically.',
+            rationaleHi:
+              '**Rao & Paranjpe (`2023`)** भारतीय मनोविज्ञान की चेतना-प्रधान first-person विधि स्थापित करते हैं, जबकि **Sinha (`1961`)** संज्ञान, भावना और इच्छाशक्ति की एकता को व्यवस्थित रूप से प्रस्तुत करते हैं।',
           },
         ],
       },
@@ -1672,6 +1924,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Jung’s Collective Unconscious & Kundalini Symbolism',
         instruction: 'Match each Jungian concept or Kundalini cakra from Unit 3 to its precise psychological meaning.',
+        instructionHi:
+          'Unit 3 की प्रत्येक Jungian अवधारणा या कुंडलिनी चक्र को उसके सटीक मनोवैज्ञानिक अर्थ से मिलाएँ।',
         columnAHeader: 'Jungian / Kundalini Concept',
         columnBHeader: 'Psychological Significance',
         pairs: [
@@ -1680,24 +1934,32 @@ const suite: CourseStudySuite = {
             left: 'Personal Unconscious',
             right: 'Forgotten or repressed biographical contents forming complexes',
             rationale: 'Acquired during one’s own lifetime, contrasted in CW 9.1 with the deeper transpersonal layer.',
+            rationaleHi:
+              '**Personal Unconscious** व्यक्ति के अपने जीवन के भूले या दमित अनुभवों और **complexes** से बना स्तर है, जिसे Jung (`CW 9.1`) गहरे सामूहिक स्तर से अलग करते हैं।',
           },
           {
             id: 'u3_p2',
             left: 'Collective Unconscious & Archetypes',
             right: 'Inherited, universal psychic substrate of innate structural forms',
             rationale: 'Evidenced clinically across myths and visions (e.g., the Solar Phallus motif) beyond personal memory.',
+            rationaleHi:
+              '**Collective Unconscious & Archetypes** जन्मजात, सार्वभौमिक मानसिक आधार और संरचनात्मक साँचे हैं, जिनका क्लिनिकल प्रमाण Jung `Solar Phallus` जैसे प्रतीकों से देते हैं।',
           },
           {
             id: 'u3_p3',
             left: 'Mūlādhāra (Lecture 1)',
             right: 'Ordinary earthbound conscious ego-world where Kuṇḍalinī sleeps',
             rationale: 'Jung’s signature insight: suprapersonal energy lies dormant right beneath everyday waking adaptation.',
+            rationaleHi:
+              '**Mūlādhāra (`Lecture 1`)** Jung के अनुसार रोज़मर्रा का सचेत पृथ्वी-संसार (`ego-world`) है, जहाँ परा-व्यक्तिगत Kuṇḍalinī सोई रहती है।',
           },
           {
             id: 'u3_p4',
             left: 'Svādhiṣṭhāna (Lecture 2)',
             right: 'Watery baptismal descent into the perilous unconscious (Makara)',
             rationale: 'Awakening Kuṇḍalinī requires confronting raw instinctual chaos and shadow before higher integration.',
+            rationaleHi:
+              '**Svādhiṣṭhāna (`Lecture 2`)** जल और `Makara` के प्रतीक के ज़रिए अचेतन की जोखिम भरी गहराई और shadow से रूबरू होने का चरण दिखाता है।',
           },
         ],
       },
@@ -1707,6 +1969,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: 4E Cognition, Extended Mind & AI Consciousness',
         instruction: 'Match each contemporary 21st-century concept or theorist to its defining thesis.',
+        instructionHi:
+          '21वीं सदी की प्रत्येक अवधारणा या विचारक को उनके मुख्य सिद्धांत से मिलाएँ।',
         columnAHeader: 'Concept / Debate',
         columnBHeader: 'Defining Thesis',
         pairs: [
@@ -1715,30 +1979,40 @@ const suite: CourseStudySuite = {
             left: 'Embodied Cognition',
             right: 'Bodily morphology and sensorimotor physiology constitutively shape thought',
             rationale: 'Rejects treating mind as software wholly indifferent to bodily hardware.',
+            rationaleHi:
+              '**Embodied Cognition** कहती है कि शरीर की बनावट और sensorimotor संरचना सीधे सोच को आकार देती है—मन शरीर से बेपरवाह कोई सॉफ्टवेयर नहीं है।',
           },
           {
             id: 'u4_p2',
             left: 'Embedded Cognition',
             right: 'Environment causally scaffolds internal cognitive processing',
             rationale: 'Acknowledges external props while keeping cognitive boundaries inside the organism.',
+            rationaleHi:
+              '**Embedded Cognition** मानती है कि बाहरी वातावरण अंदरूनी मानसिक प्रक्रिया को कारण-रूप से सहारा देता है, पर मन की सीमा शरीर के भीतर ही रहती है।',
           },
           {
             id: 'u4_p3',
             left: 'Enacted Cognition',
             right: 'Mind arises through active sensorimotor sense-making with the world',
             rationale: 'Replaces passive internal mirroring with dynamic organism–environment coupling.',
+            rationaleHi:
+              '**Enacted Cognition** दिखाती है कि मन दुनिया की निष्क्रिय नकल नहीं, बल्कि जीव और पर्यावरण की सक्रिय sensorimotor अंतःक्रिया से उत्पन्न होता है।',
           },
           {
             id: 'u4_p4',
             left: 'Extended Mind / Parity Principle (Clark & Chalmers 1998)',
             right: 'Otto’s reliably coupled notebook constitutes genuine dispositional belief',
             rationale: 'External resources passing the four trust-and-glue criteria cross the skin-skull boundary.',
+            rationaleHi:
+              '**Extended Mind / Parity Principle (`Clark & Chalmers 1998`)** बताता है कि चारों trust-and-glue शर्तें पूरी करने पर Otto की नोटबुक उसके वास्तविक dispositional विश्वास का हिस्सा बनती है।',
           },
           {
             id: 'u4_p5',
             left: 'Organizational Invariance & Moral Status (Chalmers 2012)',
             right: 'Silicon AI replicating conscious organization merits moral patienthood',
             rationale: 'Fading/Dancing Qualia supports substrate independence, raising urgent moral stakes beyond behavioral mimicry.',
+            rationaleHi:
+              '**Organizational Invariance & Moral Status (`Chalmers 2012`)** दिखाता है कि चेतना-समर्थक संगठन वाली सिलिकॉन AI में सच्चा अनुभव संभव है और तब वह केवल भाषाई नकल से परे नैतिक दर्जे की अधिकारी होगी।',
           },
         ],
       },
@@ -1753,6 +2027,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Patañjali’s definition of Yoga as citta-vṛtti-nirodha (Yogasūtra 1.2–1.12), clearly listing the five types of mental modifications (vṛttis) and the twin means of their cessation.',
+        questionHi:
+          'Patañjali की योग की परिभाषा **`citta-vṛtti-nirodha`** (`Yogasūtra 1.2–1.12`) की व्याख्या कीजिए, पाँचों प्रकार की मानसिक वृत्तियों (`vṛttis`) के नाम स्पष्ट रूप से लिखिए और उनके निरोध के दोनों साधन बताइए।',
         keyTermsToInclude: [
           'Citta-vṛtti-nirodha (YS 1.2)',
           'Vṛtti-sārūpya vs. Svarūpa-avasthāna (YS 1.3–1.4)',
@@ -1767,6 +2043,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Yogasūtra* 1.2 (*Samādhipāda*), **Patañjali** defines yoga psychologically as **`yogaś citta-vṛtti-nirodhaḥ`**—the cessation or stilling of the modifications (`vṛtti`s) of the mind-field (`citta`). Normally, pure witnessing consciousness (*draṣṭṛ* / *Puruṣa*) misidentifies itself with fluctuating mental waves (`vṛtti-sārūpyam itaratra`, *YS* 1.4), generating existential restlessness. When those waves subside, the seer abides in its own luminous nature (`svarūpe ’vasthānam`, *YS* 1.3).\n\nCrucially, Patañjali classifies *all* mental operations—both afflicted (*kliṣṭa*) and unafflicted (*akliṣṭa*)—into **five distinct *vṛtti*s** (*YS* 1.5–1.11): **(1) *Pramāṇa*** (valid cognition: perception, inference, testimony), **(2) *Viparyaya*** (misconception/error), **(3) *Vikalpa*** (verbal imagination lacking an empirical referent), **(4) *Nidrā*** (deep sleep, a *tamas*-based modification apprehending absence), and **(5) *Smṛti*** (memory, non-stealing retention of past experience).\n\nCessation (*nirodha*) is achieved *not* through violent repression, but through **two complementary disciplines (*YS* 1.12)**: **sustained meditative practice (`abhyāsa`)**—repeatedly steadying attention—and **dispassion (`vairāgya`)**—releasing craving for seen and unseen objects, culminating from seeded (`samprajñāta`) into seedless (`asamprajñāta`) *samādhi*.',
+        simpleAnswerHi:
+          '*Yogasūtra* 1.2 (*Samādhipāda*) में Patañjali योग को **`yogaś citta-vṛtti-nirodhaḥ`**—यानी मन-क्षेत्र (`citta`) की बदलती तरंगों (`vṛttis`) को शांत करना—कहते हैं। सामान्य अवस्था में शुद्ध साक्षी चेतना (`draṣṭṛ / Puruṣa`) इन तरंगों के साथ एक हो जाती है (`vṛtti-sārūpyam itaratra`, *YS* 1.4), जबकि निरोध होने पर साक्षी अपने असली स्वरूप में टिक जाता है (`tadā draṣṭuḥ svarūpe ’vasthānam`, *YS* 1.3)। Patañjali (`YS` 1.5–1.11) ठीक पाँच वृत्तियाँ बताते हैं, जिनमें से प्रत्येक दुखदायी (`kliṣṭa`) या अदुखदायी (`akliṣṭa`) हो सकती है: **(1) Pramāṇa** (`सही ज्ञान`), **(2) Viparyaya** (`भ्रम/गलत ज्ञान`), **(3) Vikalpa** (`केवल शब्द पर टिका काल्पनिक विचार`), **(4) Nidrā** (`गहरी नींद`), और **(5) Smṛti** (`स्मृति`)। इन पाँचों के निरोध के लिए *YS* 1.12 दो परस्पर पूरक साधन बताता है: **Abhyāsa** (`स्थिरता के लिए लंबा, निरंतर और समर्पित अभ्यास`) और **Vairāgya** (`देखे व सुने विषयों की लालसा से वैराग्य`)।',
         examinerNote:
           'Award full credit when all five vṛttis are named accurately in Sanskrit/English and both kliṣṭa/akliṣṭa plus abhyāsa/vairāgya are included.',
         sourceAnchor: 'Patañjali, Yogasūtra, Part 1 (YS 1.2–1.12)',
@@ -1779,6 +2057,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'How do the Kāma Sutta (Sutta Nipāta 4.1) and the Vitakkasaṇṭhāna Sutta (MN 20) diagnose and treat affective suffering (duḥkha) fueled by saṃskāras and vāsanās?',
+        questionHi:
+          '*Kāma Sutta* (`Sutta Nipāta 4.1`) और *Vitakkasaṇṭhāna Sutta* (`MN 20`), **saṃskāras** और **vāsanās** से पोषित भावनात्मक दुख (`duḥkha`) का निदान और उपचार कैसे करते हैं?',
         keyTermsToInclude: [
           'Kāma Sutta (Sn 4.1) & affective vulnerability',
           'Saṃskāra (volitional grooves) & Vāsanā (habit-energy)',
@@ -1793,6 +2073,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Early Buddhist psychology locates the engine of psychological suffering (**`duḥkha`**) inside craving and cognitive conditioning rather than external objects alone. While acute pain (*duḥkha-duḥkhatā*) is obvious, the deeper distress lies in pleasure’s instability (*vipariṇāma-duḥkhatā*) and conditioned fabrication (*saṃskāra-duḥkhatā*). Repeated intentional grasping carves volitional imprints (**`saṃskāra`s**) and sediments lingering subliminal habit-energy (**`vāsanā`s**), causing unwholesome impulses to resurface automatically.\n\n**1. Affective Diagnosis in the *Kāma Sutta* (*Sutta Nipāta* 4.1):** The *Kāma Sutta* exposes the double bind of sensual desire (*kāma*). Initially, when desires succeed, a person rejoices; yet because every conditioned object is impermanent, loss or frustration inevitably pierces the mind like a sharp arrow. Worse, clinging to possessions, status, or sensory thrills breeds constant fear and interpersonal conflict, flooding the unguarded mind just as water pours into a leaking boat. Liberation therefore begins with diagnostic insight: seeing that chasing unstable objects to cure inner restlessness only deepens underlying *vāsanā*s.\n\n**2. Graded Cognitive Therapy in the *Vitakkasaṇṭhāna Sutta* (*MN* 20):** Having diagnosed craving, *MN* 20 provides a systematic **five-step protocol** for dismantling unwholesome thoughts (*akusala vitakka*) connected with greed (*lobha*), hatred (*dosa*), and delusion (*moha*):\n- **(i) Opposite Wholesome Sign (`Aññaṃ nimittaṃ`):** Redirect attention to an incompatible wholesome object (e.g., *mettā* against anger), just as a carpenter knocks out a coarse wooden peg with a finer peg.\n- **(ii) Scrutinizing Danger (`Ādīnava`):** Reflect vividly on the misery and shame of indulging the thought, like a clean youth recoiling from a rotting carcass hung around the neck.\n- **(iii) Non-Attention (`Asati-amanasikāra`):** Starve the thought of cognitive fuel by turning away, like closing one’s eyes before an unpleasant sight.\n- **(iv) Calming the Thought-Formation Root (`Vitakka-saṅkhāra-saṇṭhāna`):** Trace the thought back to its subtle somatic/intentional momentum and progressively decelerate, like slowing from running to walking, standing, sitting, and lying down.\n- **(v) Forceful Restraint (`Cetasā cittaṃ abhiniggaṇheyya`):** Only if Methods 1–4 fail, clench teeth and subdue mind with mind like a strong wrestler pinning a weaker opponent.\n\n**Synthesis:** Together, *Sn* 4.1 and *MN* 20 bridge affective insight and practical mental regulation. Rather than brute-forcing repression on step one, the practitioner weakens *saṃskāra*s and *vāsanā*s through attentional substitution, evaluative wisdom, and root-deceleration—attaining **`vasī vitakkapariyāyapathesu`**, sovereign mastery over the pathways of thought.',
+        simpleAnswerHi:
+          'प्रारंभिक बौद्ध मनोविज्ञान `duḥkha` की जड़ बाहरी घटनाओं के बजाय तृष्णा और मानसिक कंडीशनिंग में देखता है: बार-बार की गई लालसा मन में volitional खाँचे (**saṃskāra**) और गहरी सुप्त आदत-ऊर्जा (**vāsanā**) जमा कर देती है। *Kāma Sutta* (`Sn 4.1`) इंद्रिय-कामना के दोहरे जाल को उजागर करता है—इच्छा पूरी न हो तो दुख तीर की तरह चुभता है, और मिल भी जाए तो अनित्य सुख के खोने से टपकती नाव में पानी भरने जैसी बेचैनी (`vipariṇāma-duḥkhatā`) घेर लेती है। इसके व्यावहारिक उपचार के लिए *Vitakkasaṇṭhāna Sutta* (`MN 20`) अकुशल विचारों (`लोभ, द्वेष, मोह`) को शांत करने के पाँच क्रमिक उपाय देता है: **(1)** अकुशल चिह्न की जगह शुभ विपरीत चिह्न लाना (`पतली खूँटी से मोटी खूँटी निकालना`), **(2)** उन विचारों के खतरे और अपमान (`ādīnava`) को देखना (`गले में बँधी लाश से घृणा`), **(3)** उन पर ध्यान न देना (`आँख बंद करना या दूसरी ओर देखना`), **(4)** विचार-प्रवाह की जड़ को धीरे-धीरे शांत करना (`दौड़ने से चलने, बैठने और लेटने तक धीमा पड़ना`), और **(5)** अंतिम आपात उपाय के रूप में दाँत भींचकर बलपूर्वक मन को रोकना (`मज़बूत पहलवान द्वारा कमज़ोर को काबू करना`)। इस क्रमबद्ध अभ्यास से साधक विचारों का गुलाम न रहकर स्वामी (`vasī vitakkapariyāyapathesu`) बन जाता है।',
         examinerNote:
           'High-scoring answers explicitly distinguish saṃskāra vs. vāsanā, cite Sn 4.1’s arrow/boat imagery, and list all 5 MN 20 steps in exact order.',
         sourceAnchor: 'Kāma Sutta (Sn 4.1); Vitakkasaṇṭhāna Sutta (MN 20)',
@@ -1805,6 +2087,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish the gross, subtle, causal, and spiritual dimensions of selfhood in Indian psychology, and explain why Rao & Paranjpe (2023) argue this framework requires first-person experiential methods.',
+        questionHi:
+          'भारतीय मनोविज्ञान में स्व के स्थूल (`gross`), सूक्ष्म (`subtle`), कारण (`causal`) और आध्यात्मिक (`spiritual`) आयामों में अंतर कीजिए, और समझाइए कि Rao & Paranjpe (`2023`) इस ढाँचे के लिए first-person अनुभवात्मक विधियों को क्यों आवश्यक मानते हैं।',
         keyTermsToInclude: [
           'Sthūla-śarīra (Annamaya)',
           'Sūkṣma-śarīra (Prāṇa, Manas, Buddhi, Saṃskāras)',
@@ -1819,6 +2103,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Classical Indian psychology models human existence across **three nested bodies (`śarīra-traya`)** illuminated by the **Spiritual Self**:\n1. **Gross Body (`sthūla-śarīra` / *annamaya-kośa*):** The physical organism sustained by food, active in waking (*jāgrat*) and subject to decay.\n2. **Subtle Body (`sūkṣma-śarīra`):** Comprising vital breaths (*prāṇa*), sensory-motor powers, and the inner psychological apparatus (*antaḥkaraṇa*: *manas, buddhi, ahaṃkāra*), active in waking and dreaming (*svapna*) and carrying karmic *saṃskāra*s.\n3. **Causal Body (`kāraṇa-śarīra`):** The latent seed-state of ignorance (*avidyā*) predominating in deep dreamless sleep (*suṣupti*).\n4. **Spiritual Self (`Ātman` / `Puruṣa` / `Turīya`):** Pure, non-composite witnessing consciousness (*dṛk* / *sākṣin*) transcending all three mutable layers.\n\nIn Chapter 1 of *Psychology in the Indian Tradition* (`2023`), **Rao & Paranjpe** emphasize that mainstream third-person behaviorism and neuroimaging measure *only* gross bodily (`sthūla`) outputs, ignoring subjective phenomenology and higher consciousness (*turīya*). Because *manas* and pure *cit* are accessed directly from within, Indian Psychology integrates **disciplined first-person meditative methods** (*dhyāna, sādhana*) alongside objective observation, calibrating subjective awareness just as science calibrates instruments.',
+        simpleAnswerHi:
+          'शास्त्रीय भारतीय मनोविज्ञान मानवीय अस्तित्व को तीन परतों वाले शरीर (`śarīra-traya`) और उन्हें प्रकाशित करने वाले आध्यात्मिक स्व में बाँटता है: **(1) Sthūla-śarīra** (`स्थूल शरीर / annamaya-kośa`)—भोजन से बना भौतिक शरीर जो जागृत अवस्था (`jāgrat`) में सक्रिय रहता है; **(2) Sūkṣma-śarīra** (`सूक्ष्म शरीर`)—प्राण, इंद्रियों और अंतःकरण (`manas, buddhi, ahaṃkāra`) का तंत्र जो जागृत व स्वप्न में चलता है और कर्म-संस्कारों को ढोता है; **(3) Kāraṇa-śarīra** (`कारण शरीर`)—गहरी स्वप्नरहित नींद (`suṣupti`) में अज्ञान की सुप्त बीज-अवस्था; और **(4) Spiritual Self (`Ātman / Puruṣa / Turīya`)**—इन तीनों बदलती परतों से परे शुद्ध साक्षी चेतना। ध्यान देने की बात है कि मन (`manas`) और बुद्धि (`buddhi`) भी सूक्ष्म शरीर के उपकरण हैं, परम चेतना नहीं। इसी कारण **Rao & Paranjpe (`2023, Ch. 1`)** तर्क देते हैं कि तीसरे व्यक्ति की बाहरी प्रयोगशाला विधियाँ केवल स्थूल शरीर के संकेतों को नाप सकती हैं—चेतना की गहरी अवस्थाओं और सूक्ष्म मानसिक प्रक्रियाओं को समझने के लिए योग व ध्यान जैसी प्रशिक्षित **first-person experiential methods** अनिवार्य हैं।',
         examinerNote:
           'Make sure the distinction between subtle mind (sūkṣma) and pure witnessing Self (Ātman/Turīya) is unmistakable.',
         sourceAnchor: 'Rao & Paranjpe (2023), Ch. 1; Unit 2 Topic 1',
@@ -1831,6 +2117,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the distinctive features of Indian Psychology as articulated by Jadunath Sinha (1961) and Rao & Paranjpe (2023). How do its consciousness-first ontology, multi-body selfhood, and affective-volitional analyses challenge reductive Western psychology?',
+        questionHi:
+          'Jadunath Sinha (`1961`) और Rao & Paranjpe (`2023`) द्वारा वर्णित भारतीय मनोविज्ञान की विशिष्ट विशेषताओं का आलोचनात्मक मूल्यांकन कीजिए। इसकी चेतना-प्रधान सत्तामीमांसा (`consciousness-first ontology`), बहु-शरीर आत्म-धारणा और भावना-संकल्प विश्लेषण कैसे reductive पश्चिमी मनोविज्ञान को चुनौती देते हैं?',
         keyTermsToInclude: [
           'Jadunath Sinha (1961) Vol. 2 Ch. 1 (Emotion & Will)',
           'Rao & Paranjpe (2023) Ch. 1 (Scope, Substance, Methods)',
@@ -1848,6 +2136,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Beyond the 1879 Myth of Psychology**\nHistories of academic psychology frequently locate the birth of scientific psychology exclusively in late nineteenth-century European laboratories, dismissing earlier Asian traditions as speculative theology. **Jadunath Sinha (1961)** in *Indian Psychology* (Vol. 2, Ch. 1) and **K. Ramakrishna Rao & Anand C. Paranjpe (2023)** in *Psychology in the Indian Tradition* (Ch. 1) decisively overturn that narrative. Together, they establish **Indian Psychology (`IP`)** not as a regional “ethnopsychology” limited to Indian subjects, but as a **universal, consciousness-centered psychological science** possessing a coherent ontology, rich accounts of emotion and will, and replicable first-person methodologies.\n\n**2. Substance and Scope: Consciousness vs. Mind Across Four States (`Rao & Paranjpe 2023`)**\nA primary source of Western philosophical deadlock is **Cartesian dualism**—forcing theorists to choose between an isolated ghostly *res cogitans* and reductive brain materialism. As **Rao & Paranjpe (2023, Ch. 1)** clarify, Indian systems bypass this trap by distinguishing **pure Consciousness (`cit` / `Puruṣa` / `Ātman`)** from **Mind (`citta` / `manas` / `antaḥkaraṇa`)**:\n- **Mind is subtle material-informational nature (`sūkṣma prakṛti`)**: thinking, memory, ego-sense (*ahaṃkāra*), and intellect (*buddhi*) are mutable instruments—not ultimate consciousness itself.\n- **Consciousness is the irreducible witness (`dṛk` / `sākṣin`)**: self-luminous awareness illuminating mental operations without reducing to electrochemical spikes.\n\nThis ontological clarity supports IP’s expansive **fourfold scope**: whereas Western laboratories historically focused almost exclusively on waking (`jāgrat`) overt behavior, IP maps **four states of consciousness**—waking (`jāgrat`), dreaming (`svapna`), deep dreamless sleep (`suṣupti`), and transcendental witnessing (`turīya` / *samādhi*)—across **three nested bodies** (*sthūla* physical, *sūkṣma* subtle psychophysical, and *kāraṇa* causal latency) crowned by the non-composite **Spiritual Self**.\n\n**3. Emotion, Passion, and Volition (`Jadunath Sinha 1961, Vol. 2, Ch. 1`)**\nComplimenting Rao & Paranjpe’s meta-theory, **Jadunath Sinha (1961)** systematically documents how classical *Nyāya, Sāṃkhya-Yoga, Vedānta, Mīmāṃsā, and Buddhism* analyzed affective and conative life (`sukha/duḥkha`, `rāga/dveṣa`, `bhāva/rasa`, `icchā`, and `prayatna`). Three distinctive insights emerge from Sinha’s reconstruction:\n- **Tripartite Causal Unity:** Rather than isolating emotion as an irrational bodily spasm disconnected from reason, Indian schools bind cognition (*jñāna*), affective valuation (*icchā/dveṣa*), and volitional effort (*prayatna*) into one dynamic continuum. Passions like greed, anger, and jealousy stem from cognitive distortion (*mithyā-jñāna* / *avidyā*) and latent *saṃskāra*s.\n- **Moral and Aesthetic Sublimation:** Emotions are not merely cataloged; they are ethically evaluated (`kliṣṭa` vs. `akliṣṭa` or *kuśala* vs. *akuśala*) and cultivated—whether through *bhakti*, aesthetic *rasa*, or yogic *maitrī-karuṇā*.\n- **Transformative Teleology:** Unlike positivist psychology’s claim to “value-neutral” description, Indian psychology treats **alleviation of existential suffering (`duḥkha-nivṛtti`) and self-realization** as intrinsic benchmarks of psychological adequacy.\n\n**4. Methodological Controversy: First-Person Experientialism Under Critique**\nMainstream experimentalists level two serious objections against IP:\n- **Objection A (Unreliability of Introspection):** Early Western introspectionism collapsed because untrained observers disagreed on fleeting inner impressions; cognitive science shows people often confabulate motives. **Reply (`Rao & Paranjpe 2023`):** Classical Yoga and Buddhism anticipated this exact flaw! Untrained, passion-agitated *citta* is notoriously biased—which is why IP mandates **rigorous ethical and attentional calibration (`śīla, vairāgya, śamatha, dhyāna`)** before first-person observation yields intersubjectively stable data, now increasingly triangulated with contemplative neuroscience.\n- **Objection B (Translational Distortion):** Contemporary scholars note that pioneers like **Sinha (1961)** occasionally risked compressing non-Western terms (*buddhi, citta, manas*) into early twentieth-century Western faculty categories. Combining Sinha’s textual rigor with Rao & Paranjpe’s indigenous hermeneutics guards against such distortion.\n\n**5. Conclusion**\nBy anchoring psychology in irreducible witnessing consciousness, mapping gross-to-spiritual layers of personhood, integrating cognitive-affective transformations, and disciplining first-person methods, Indian Psychology offers a vital corrective to brain-only reductionism—opening direct dialogue with Jungian depth psychology (Unit 3) and contemporary consciousness science (Unit 4).',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत इस ऐतिहासिक बिंदु से करें कि आधुनिक मनोविज्ञान की शुरुआत केवल 1879 की यूरोपीय प्रयोगशाला से मानना गलत है—**Jadunath Sinha (`1961`, Vol. 2, Ch. 1)** और **K. Ramakrishna Rao & Anand C. Paranjpe (`2023`, Ch. 1)** दिखाते हैं कि भारतीय परंपराओं में एक सुव्यवस्थित, सार्वभौमिक मनोविज्ञान मौजूद है। पहले हिस्से में **Rao & Paranjpe (`2023`)** का ढाँचा स्पष्ट करें: भारतीय मनोविज्ञान चेतना की चार अवस्थाओं (`jāgrat, svapna, suṣupti, turīya`) को समेटता है, शुद्ध अखंड चेतना (`cit/Puruṣa`) को सूक्ष्म मन (`antaḥkaraṇa`) से अलग करता है, और स्थूल-सूक्ष्म-कारण शरीर के माध्यम से बहु-स्तरीय मानवीय मॉडल रखता है—जो व्यवहारवाद और न्यूरो-रिडक्शनिज़्म को सीधी चुनौती देता है। दूसरे हिस्से में **Jadunath Sinha (`1961`)** का योगदान रखें: भारतीय दर्शनों (`Nyāya, Sāṃkhya, Vedānta, Buddhism`) में संज्ञान (`jñāna`), भावना (`sukha-duḥkha, rāga-dveṣa`) और इच्छाशक्ति (`prayatna`) अलग-थलग नहीं बल्कि आपस में जुड़े हैं, जिससे भावनात्मक रूपांतरण आत्मज्ञान और नैतिक अनुशासन से संभव होता है। तीसरे हिस्से में पद्धतिगत बहस और आलोचनाओं पर बात करें: प्रयोगात्मक मनोवैज्ञानिक first-person ध्यान रिपोर्टों को व्यक्तिपरक कहते हैं, जिसका जवाब प्रशिक्षित साधकों के बीच अंतर-परंपरागत सहमति और contemplative neuroscience में first-person व third-person विधियों का तालमेल है। निष्कर्ष में दिखाएँ कि भारतीय मनोविज्ञान केवल मूल्य-तटस्थ विवरण नहीं, बल्कि चेतना-अध्ययन और समग्र मानसिक स्वास्थ्य का रूपांतरणकारी विज्ञान है।',
         examinerNote:
           'Check for balanced treatment of BOTH Unit 2 essential texts (Sinha 1961 AND Rao & Paranjpe 2023), explicit body-self distinctions, and a sharp defense of trained first-person methodology.',
         sourceAnchor: 'Jadunath Sinha (1961), Vol. 2, Ch. 1; Rao & Paranjpe (2023), Ch. 1',
@@ -1860,6 +2150,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish C. G. Jung’s “personal unconscious” from the “collective unconscious” (CW Vol. 9, Part 1, pp. 42–53), and briefly explain how Jung empirically supports the existence of archetypes.',
+        questionHi:
+          'C. G. Jung के "personal unconscious" और "collective unconscious" (`CW Vol. 9, Part 1, pp. 42–53`) में अंतर स्पष्ट कीजिए, और संक्षेप में बताइए कि Jung archetypes के अस्तित्व को अनुभवजन्य (`empirically`) रूप से कैसे समर्थित करते हैं।',
         keyTermsToInclude: [
           'Personal Unconscious (repressed complexes)',
           'Collective Unconscious (universal, inherited)',
@@ -1874,6 +2166,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Concept of the Collective Unconscious”* (`1959`, *CW* Vol. 9, Part 1, pp. 42–53), **C. G. Jung** divides the unconscious psyche into two distinct strata:\n1. **The Personal Unconscious:** A relatively superficial layer containing forgotten memories, subliminal perceptions, and emotionally charged **complexes** acquired during an individual’s own biography (broadly corresponding to Freudian repression).\n2. **The Collective Unconscious:** A deeper, universal, **hereditary** psychic foundation that owes nothing to personal experience. Its contents are **archetypes**—not inherited ready-made thoughts or pictures, but **innate, pre-existent structural forms** (comparable to biological instincts or *patterns of behavior*) that organize myth, dreams, and symbols across cultures.\n\nRejecting charges of metaphysical speculation, Jung grounds archetypes **empirically in clinical observation**: dreams, active imagination, and psychotic fantasies spontaneously produce detailed archaic mythological motifs impossible to trace to personal education. His famous example is the Burghölzli psychiatric patient who perceived the sun possessing a swinging wind-producing phallus—matching a rare **Mithraic liturgy** published by Dieterich years *after* the vision was recorded—demonstrating a shared transpersonal archetypal layer beneath individual consciousness.',
+        simpleAnswerHi:
+          '*"The Concept of the Collective Unconscious"* (`CW` Vol. 9, Part 1, pp. 42–53) में C. G. Jung अचेतन मन को दो स्तरों में बाँटते हैं। पहला है **Personal Unconscious**, जो अपेक्षाकृत ऊपरी परत है और व्यक्ति के अपने जीवन के भूले हुए अनुभवों, दमित इच्छाओं और भावनात्मक **complexes** से बनती है (`यह Freud के अचेतन के करीब है`)। दूसरा है **Collective Unconscious**, जो गहरा, सार्वभौमिक और जन्मजात स्तर है—यह किसी व्यक्ति के निजी अनुभव से नहीं आता, बल्कि पूरी मानव जाति में साझा होता है और इसके घटक **archetypes** कहलाते हैं। Jung स्पष्ट करते हैं कि archetypes विरासत में मिले तैयार चित्र या विचार नहीं, बल्कि क्रिस्टल की जाली जैसे जन्मजात संरचनात्मक साँचे हैं जो चेतन अनुभव में आकर मिथकों व सपनों को आकार देते हैं। इसके अनुभवजन्य प्रमाण के रूप में Jung क्लिनिकल मामलों—विशेषकर Burghölzli के मरीज़ के **Solar Phallus** दृश्य—का उदाहरण देते हैं, जो प्राचीन Mithraic ग्रंथ के व्यापक प्रकाशन से पहले ही बिना किसी व्यक्तिगत परिचय के प्रकट हुआ था।',
         examinerNote:
           'Verify that the student explicitly clarifies archetypes are structural forms (not inherited concrete images) and cites the Solar Phallus evidence.',
         sourceAnchor: 'C. G. Jung (1959), CW Vol. 9, Part 1, pp. 42–53',
@@ -1886,6 +2180,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine C. G. Jung’s psychological interpretation of Mūlādhāra and Svādhiṣṭhāna in Lectures 1 and 2 of The Psychology of Kundalini Yoga (1996), and explain why he warns Westerners against blindly imitating Eastern yoga.',
+        questionHi:
+          '*The Psychology of Kundalini Yoga* (`1996`) के Lectures 1 और 2 में C. G. Jung द्वारा **Mūlādhāra** और **Svādhiṣṭhāna** की मनोवैज्ञानिक व्याख्या का परीक्षण कीजिए, और समझाइए कि वे पश्चिमी लोगों को पूर्वी योग की अंधी नकल से क्यों सावधान करते हैं।',
         keyTermsToInclude: [
           'Ṣaṭ-cakra-nirūpaṇa as symbolic map of individuation',
           'Mūlādhāra (Earth, conscious ego-world, sleeping Kuṇḍalinī)',
@@ -1901,6 +2197,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Lectures 1 and 2 of *The Psychology of Kundalini Yoga* (`1996`), **C. G. Jung** approaches Tantric *cakra* symbolism neither as literal physiology nor as supernatural magic, but as a **profound symbolic cartography of individuation**—the psychological journey connecting individual ego-consciousness to the **collective unconscious** and the **Self**.\n\n**1. Lecture 1 — The Paradox of *Mūlādhāra* (Earth):** Western readers typically assume the lowest root center represents dark, primitive unconsciousness. Jung brilliantly inverts this expectation: **Mūlādhāra symbolizes our ordinary, daylight conscious ego-world**—anchored in solid earth, social duty, and rational adaptation. Yet coiled around the *liṅga* inside *Mūlādhāra* sleeps **Kuṇḍalinī**, the dormant suprapersonal psychic energy aiming toward wholeness. Hence the divine/collective reality does not hover above our heads; **it sleeps unrecognized inside the earthly foundations of ordinary life**, rendering our complacent ego-world spiritually asleep.\n\n**2. Lecture 2 — Immersion in *Svādhiṣṭhāna* (Water and the *Makara*):** Awakening *Kuṇḍalinī* shatters ego complacency and plunges consciousness into **Svādhiṣṭhāna**, symbolized by **water** and the devouring sea-monster **Makara (Leviathan)**. Psychologically, moving “upward” to *Svādhiṣṭhāna* feels to the ego like **descending downward into a dark, baptismal ocean**: the **perilous collective unconscious**. Here the individual confronts untamed instincts, sexuality, fear, and the personal/collective Shadow—a dangerous threshold where weak egos risk being swallowed before reaching the fiery self-assertion of *Maṇipūra*.\n\n**3. Why Jung Warns Against Blind Western Imitation:** Precisely because *Kuṇḍalinī* is an autonomous transpersonal force rather than an ego-toy, **Jung warns modern Westerners against mechanically adopting Eastern yoga techniques out of spiritual ambition**. Traditional Indian practitioners operate inside centuries of living symbolic containment, ethical discipline (*śīla/vairāgya*), and teacher guidance. By contrast, a rationalistic Western ego—alienated from its own unconscious roots—that forces *kuṇḍalinī* upward without first descending honestly through *Svādhiṣṭhāna*’s watery shadow risks **archetypal inflation** (“I am cosmic!”) or psychotic dissociation. Westerners must therefore achieve individuation through honest confrontation with their own dreams, shadow, and collective unconscious rather than shortcut imitation.',
+        simpleAnswerHi:
+          '*The Psychology of Kundalini Yoga* (`1996`, Lectures 1–2) में C. G. Jung तांत्रिक चक्रों को न तो शाब्दिक शारीरिक ग्रंथि मानते हैं और न ही कोई जादू, बल्कि वे इन्हें **individuation**—यानी सचेत अहंकार के collective unconscious और **Self** से जुड़ने—के गहरे प्रतीकात्मक नक्शे के रूप में पढ़ते हैं। **Lecture 1 (`Mūlādhāra`)** में Jung एक अनोखा विरोधाभास दिखाते हैं: पश्चिमी लोग अक्सर Mūlādhāra को आदिम समझते हैं, जबकि असल में यह पृथ्वी-केंद्र हमारा रोज़मर्रा का तार्किक, सचेत ego-संसार है, जिसके भीतर परा-व्यक्तिगत रूपांतरण शक्ति (**Kuṇḍalinī**) सोई रहती है। **Lecture 2 (`Svādhiṣṭhāna`)** में Kuṇḍalinī के जागने पर व्यक्ति जल और समुद्री जीव `Makara` के क्षेत्र में उतरता है—जो सचेत अहंकार के लिए अचेतन की अनियंत्रित, डरावनी गहराइयों और अपनी छाया (`shadow`) से आमने-सामने होने का बपतिस्मा-अनुभव है। इसी कारण Jung पश्चिमी लोगों को चेतावनी देते हैं कि वे निजी मनोचिकित्सा और shadow-work को छोड़कर तांत्रिक तकनीकों की यांत्रिक नकल न करें; क्योंकि बिना तैयारी के परा-व्यक्तिगत शक्तियों से छेड़छाड़ अहंकार के फूलापन (`ego inflation`), मानसिक विघटन या गंभीर neurosis को जन्म दे सकती है।',
         examinerNote:
           'Highlight Jung’s paradoxical reversal of Mūlādhāra (ordinary conscious world!) and Svādhiṣṭhāna (baptismal descent into unconscious chaos).',
         sourceAnchor: 'C. G. Jung (1996), The Psychology of Kundalini Yoga, Lectures 1 and 2',
@@ -1913,6 +2211,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Andy Clark and David Chalmers’s (1998) Parity Principle through the Otto and Inga case, and show how their “trust-and-glue” criteria answer the Cognitive Bloat objection.',
+        questionHi:
+          'Otto और Inga के उदाहरण के माध्यम से Andy Clark और David Chalmers (`1998`) के **Parity Principle** की व्याख्या कीजिए, और दिखाइए कि उनके **"trust-and-glue" criteria** Cognitive Bloat की आपत्ति का उत्तर कैसे देते हैं।',
         keyTermsToInclude: [
           'Active Externalism vs. Internalism',
           'Parity Principle',
@@ -1927,6 +2227,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Extended Mind”* (`Analysis`, 1998), **Andy Clark and David Chalmers** challenge intracranialism with **Active Externalism**, anchored in the **Parity Principle**: if an external worldly process functions such that, were it inside the head, we would unhesitatingly call it cognitive, then that external process *is* part of the cognitive process.\n\nTo demonstrate this, they compare **Inga** and **Otto**. When told of a museum exhibit, Inga recalls from biological memory that MoMA is on 53rd Street and walks there; she held that dispositional belief even *before* recalling it. **Otto**, who has mild Alzheimer’s, records key facts in a constant notebook; hearing of the exhibit, he flips open his notebook, reads “MoMA is on 53rd Street,” and walks there. Clark & Chalmers argue Otto’s notebook performs the **exact functional role** of Inga’s biological memory, making it part of Otto’s extended mind.\n\nCritics object this invites **Cognitive Bloat** (*“Does the entire internet become my mind?”*). Clark & Chalmers block bloat via **four strict “trust-and-glue” criteria** (`p. 17`): the external resource must be **(1) constantly available** and typically invoked, **(2) directly accessible** without hassle, **(3) automatically endorsed** upon retrieval, and **(4) previously endorsed** by the agent. Because unread encyclopedias or skeptical web searches fail automatic and past endorsement, Otto’s notebook extends his mind without bloating it endlessly.',
+        simpleAnswerHi:
+          '*"The Extended Mind"* (`1998`) में Andy Clark और David Chalmers मन को खोपड़ी के भीतर बंद मानने की धारणा को **Active Externalism** और **Parity Principle** से चुनौती देते हैं: यदि कोई बाहरी प्रक्रिया किसी संज्ञानात्मक कार्य में ऐसी भूमिका निभाती है जिसे सिर के अंदर होने पर हम बिना झिझक मानसिक मानते, तो वह बाहरी प्रक्रिया भी cognition का ही हिस्सा है। इसे दिखाने के लिए वे **Inga** (`जो अपनी जैविक स्मृति से याद करती है कि MoMA 53rd Street पर है`) और अल्ज़ाइमर से पीड़ित **Otto** (`जो अपनी हमेशा साथ रहने वाली नोटबुक देखकर वही जानकारी पाता है`) की तुलना करते हैं—दोनों के विश्वास व्यवहार को ठीक एक ही ढंग से निर्देशित करते हैं, इसलिए Otto की नोटबुक उसके extended mind का अंग है। आलोचकों ने **Cognitive Bloat** की आपत्ति उठाई कि ऐसे तो Wikipedia या हर लाइब्रेरी की किताब हमारा विश्वास बन जाएगी। इसका जवाब Clark & Chalmers चार कड़े **trust-and-glue criteria** से देते हैं: संसाधन **(1)** लगातार उपलब्ध व सामान्यतः प्रयुक्त हो, **(2)** आसानी से सुलभ हो, **(3)** उससे मिली जानकारी स्वतः स्वीकार की जाए, और **(4)** एजेंट ने पहले उस जानकारी का अनुमोदन किया हो—जिससे अनपढ़े Wikipedia लेख और अनजान किताबें बाहर हो जाती हैं।',
         examinerNote:
           'Ensure all 4 trust-and-glue criteria are explicitly stated to show how Cognitive Bloat is blocked.',
         sourceAnchor: 'Clark & Chalmers (1998), Analysis 58(1): 7–19',
@@ -1939,6 +2241,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize the 21st-century debates of Unit 4—4E Cognition (Clark & Chalmers 1998) and AI Consciousness & Moral Status (Chalmers 2012)—while bringing them into critical dialogue with Indian and Jungian theories of consciousness from Units 1–3.',
+        questionHi:
+          'Unit 4 की 21वीं सदी की बहसों—**4E Cognition (`Clark & Chalmers 1998`)** और **AI Consciousness व Moral Status (`Chalmers 2012`)**—का समन्वय कीजिए, और उन्हें Units 1–3 के भारतीय व Jungian चेतना सिद्धांतों के साथ आलोचनात्मक संवाद में लाइए।',
         keyTermsToInclude: [
           '4E Cognition (Embodied, Embedded, Enacted, Extended)',
           'Active Externalism, Parity Principle & Coupling–Constitution Critique',
@@ -1956,6 +2260,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Breaking Open the Cranial Box**\nAcross the twenty-first century, philosophy of psychology has dismantled the classical Cartesian picture of mind as an isolated software ghost sealed inside a skull. Unit 4 explores two bold consequences of that collapse: **4E Cognition** (**Andy Clark & David Chalmers 1998**), which extends cognitive processing outward into bodies, artifacts, and environments; and **AI Consciousness and Moral Status** (**David J. Chalmers 2012**), which asks whether non-biological silicon architectures could instantiate phenomenal experience—and thereby claim direct moral standing.\n\n**2. 4E Cognition and the Extended Mind (`Clark & Chalmers 1998`)**\n**4E Cognition** rejects neurocentric computationalism along four complementary axes: cognition is **Embodied** (constitutively shaped by sensorimotor anatomy), **Embedded** (causally scaffolded by environmental structure), **Enacted** (emergent through dynamic organism–world sense-making), and **Extended**. Clark & Chalmers (1998) radicalize embeddedness into **Active Externalism** through the **Parity Principle**: functional equivalence across the skin-skull barrier confers equal cognitive status. In their signature thought experiment, **Otto’s** constantly carried, automatically endorsed notebook stores dispositional beliefs (“MoMA is on 53rd Street”) just as genuinely as **Inga’s** biological hippocampus—provided all four **trust-and-glue criteria** block arbitrary **Cognitive Bloat**.\n\nInternalists like **Fred Adams and Kenneth Aizawa** counter with the **Coupling–Constitution Fallacy**: intense causal interaction with a notebook does not make paper marks *constitutively* mental, because only biological brains generate “intrinsic, underived” intentionality. Defenders reply that requiring carbon-based “intrinsic magic” begs the functional question—yet notice a subtle tension even Clark & Chalmers concede: *dispositional beliefs* extend readily, whereas **phenomenal consciousness** poses a far thornier boundary.\n\n**3. AI Consciousness, Substrate Independence, and Moral Status (`Chalmers 2012`)**\nThat thornier boundary is **David Chalmers’s (2012)** central focus in *“Artificial Intelligence and the Nature of Consciousness.”* Even if AI engineers conquer every “easy problem” (fluent language, planning, metacognitive report), the **Hard Problem** remains: *Is there “something it is like” from the inside to be an AI?* Crucially, Chalmers is a **non-reductive realist about consciousness** who nonetheless defends **artificial consciousness** via **Organizational Invariance**:\n- **Fading and Dancing Qualia:** Imagine gradually replacing a conscious brain’s biological neurons with functionally isomorphic silicon chips. If behavior and introspective reports remain unchanged while qualia mysteriously fade out or flicker invisibly, consciousness would become absurdly detached from cognitive organization. Hence, **phenomenal consciousness tracks fine-grained causal-functional organization, not carbon chemistry**—directly refuting **John Searle’s Biological Naturalism** (“only living biological brains secrete consciousness”).\n- **Moral Status Debates:** Once silicon AI is conscious in principle, ethics enters urgently. Under sentience-based theories of **moral patienthood**, any entity capable of phenomenal suffering or valence holds direct moral status. Yet because **Turing-style linguistic fluency neither guarantees nor rules out inner experience**, humanity faces symmetrical moral hazards: **under-attribution** (exploiting or deleting genuinely sentient AI) versus **over-attribution** (squandering moral duties on hollow statistical mimics).\n\n**4. Cross-Cultural Synthesis: Dialogue with Units 1–3**\nReading Unit 4 alongside Units 1–3 illuminates remarkable philosophical resonances and contrasts:\n- **Mind vs. Consciousness (`Unit 2`):** Indian psychology (**Rao & Paranjpe 2023; Sinha 1961**) anticipates 4E’s flexibility regarding *mind* by treating **`antaḥkaraṇa` (`manas, buddhi`) as subtle material instrumentality (`prakṛti`)** rather than sacred ghost-stuff—making functional extension across tools far less shocking to Indian thought than to Descartes! Yet Indian traditions insist **pure witnessing consciousness (`cit` / `Puruṣa`)** cannot be reduced to syntactic computation, challenging purely functionalist readings of awareness.\n- **Conditioned Habits vs. Autonomous Agency (`Unit 1` & `Unit 3`):** Both Buddhist **`saṃskāra`/`vāsanā`** (*MN* 20, *Sn* 4.1) and **Jung’s (`1959, 1996`) Collective Unconscious** remind contemporary AI researchers that real human psychology is saturated with embodied desire, suffering (*duḥkha*), and archetypal depths—dimensions absent from disembodied large-language predictors.\n\n**5. Conclusion**\nTogether, Clark & Chalmers (1998) and Chalmers (2012) compel twenty-first-century philosophy of psychology to embrace **functional openness** (recognizing extended cognition and the possibility of non-biological sentience) paired with **phenomenal rigor** (never confusing surface behavioral mimicry with felt consciousness or inner awakening).',
+        simpleAnswerHi:
+          'इस दीर्घ उत्तर को चार सुगठित भागों में लिखें। शुरुआत में दिखाएँ कि 21वीं सदी में मन को खोपड़ी के अंदर बंद अलग-थलग सॉफ्टवेयर मानने वाली Cartesian छवि टूट चुकी है। पहले हिस्से में **4E Cognition (`Clark & Chalmers 1998`)** का विश्लेषण करें: Embodied, Embedded (`causal सहारा`), Enacted और Extended (`constitutive जुड़ाव`) में स्पष्ट अंतर रखें; Otto–Inga उदाहरण, Parity Principle, Coupling–Constitution आपत्ति और Cognitive Bloat रोकने वाले चारों trust-and-glue मानदंड समझाएँ। दूसरे हिस्से में **David Chalmers (`2012`)** का AI चेतना और नैतिक दर्जे का सिद्धांत रखें: Easy Problems बनाम **Hard Problem of Consciousness**, **Organizational Invariance** (`Fading और Dancing Qualia` विचार-प्रयोग), John Searle के Biological Naturalism (`Chinese Room`) से टकराव, और यह नैतिक निष्कर्ष कि केवल चैटबॉट की भाषाई नकल (`Turing mimicry`) नहीं बल्कि वास्तविक `phenomenal sentience` ही AI को **moral patienthood** का अधिकारी बनाएगी। तीसरे हिस्से में Units 1–3 से गहरा संवाद कराएँ: 4E का विस्तारित संज्ञानात्मक तंत्र भारतीय दर्शन के जड़-सूक्ष्म उपकरण (`antaḥkaraṇa`) से तो मेल खाता है, पर Patañjali (`Unit 1`) और Rao & Paranjpe (`Unit 2`) की शुद्ध साक्षी चेतना (`Puruṣa/Cit`) को केवल functional संगठन में समेटने पर गंभीर सवाल उठते हैं—और Jung (`Unit 3`) का collective unconscious व individuation याद दिलाता है कि गहरी मानवीय अर्थ-रचना केवल डेटा प्रोसेसिंग से कहीं अधिक है। निष्कर्ष में एक संतुलित दृष्टिकोण रखें जो 4E विस्तार और AI के प्रति नैतिक सतर्कता को भारतीय व Jungian चेतना-बोध के साथ जोड़ता हो।',
         examinerNote:
           'Top marks require rigorous internal mastery of Unit 4 (4E distinctions, Otto/Inga, Coupling–Constitution, Fading/Dancing Qualia, Searle vs. Chalmers, Moral Status) AND genuine integrative dialogue with Units 1–3.',
         sourceAnchor: 'Clark & Chalmers (1998); Chalmers (2012); Full DSE 71 Course Synthesis',

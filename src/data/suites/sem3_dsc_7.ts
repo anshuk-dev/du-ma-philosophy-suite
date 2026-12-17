@@ -181,6 +181,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Nominalism cannot abolish all universals; at least one universal relation (*resemblance*) must subsist mind-independently, defeating systematic anti-realism about universals.',
           classicObjection: 'Trope Nominalists (D. C. Williams) reply that exact similarity between particular property-instances (*tropes*) is an *internal relation* requiring no extra universal entity bridging them.',
           counterReply: 'Russell anticipates that dropping *resemblance* as a genuinely shared relation leaves exact likeness brute and ungrounded across distinct numerical pairs—forcing realism back in through relational invariance.',
+          simpleSummaryHi:
+            'Russell कहते हैं कि अगर Nominalism ’whiteness’ जैसे universals को हटाकर कहे कि सफेद चीजें बस एक standard white patch से resemble करती हैं, तो भी ’resemblance’ नाम का relational universal बचा रह जाता है। इसे हटाने के लिए दूसरी resemblance लाना infinite regress पैदा करता है। Trope nominalists (D. C. Williams) कहते हैं कि resemblance एक internal relation है, पर Russell का जवाब है कि साझा relation हटाने पर सटीक likeness बिना आधार की (brute) रह जाती है।',
         },
         {
           id: 'u1_a2',
@@ -196,6 +198,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Common-sense truisms stand undefeated against both skepticism and idealism, while leaving philosophical *analysis* open for inquiry.',
           classicObjection: 'Skeptics object that appealing to certainty begs the question, while Wittgenstein (*On Certainty*) objects that Moore mistakes foundational "hinge rules" for empirical knowledge claims.',
           counterReply: 'Moore does not offer his truisms as a deductive *proof* from external-world-free premises; rather, he exposes how skeptical philosophies secretly rely on everyday knowledge more secure than their own theoretical inferences.',
+          simpleSummaryHi:
+            'Moore का तर्क है कि common-sense truisms (जैसे ’मेरा शरीर है’, ’दूसरे लोग भी हैं’) इतने पक्के हैं कि जो skeptic इनसे टकराता है वह खुद ’we’ या ’human beliefs’ कहकर इन्हें मान बैठता है। किसी बात का सही philosophical analysis (जैसे sense-data बनाम physical surface) न पता होने का मतलब यह नहीं कि वह बात सच नहीं है। Skeptics और Wittgenstein (’hinge rules’) इस पर सवाल उठाते हैं, पर Moore कोई external-world-free proof नहीं दे रहे बल्कि skeptics की अपनी contradiction दिखा रहे हैं।',
         },
       ],
       technicalLexicon: [
@@ -204,6 +208,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Analytic Epistemology (Russell)',
           literalMeaning: 'What is directly given to the senses',
           technicalMeaning: 'The immediate objects apprehended in sensory experience (specific color patches, sounds, textures), strictly distinct both from the mental *act* of sensation and from the inferred physical object causing them.',
+          simpleMeaningHi:
+            'इंद्रियों को सीधे मिलने वाला तात्कालिक अनुभव (जैसे रंग का धब्बा या सख्ती), जो महसूस करने के मानसिक act (**sensation**) और बाहरी physical object दोनों से अलग होता है।',
           contrastTerm: 'Sensation (the mental act of awareness) / Physical Object',
           sourceAnchor: 'Russell, The Problems of Philosophy, Ch. I',
         },
@@ -212,6 +218,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Analytic Epistemology (Russell)',
           literalMeaning: 'Direct face-to-face awareness',
           technicalMeaning: 'Direct cognitive presentation of an object (*sense-data, memory, introspection, universals*) without any mediation of inference or propositional truth-knowledge ("knowledge *of* things" rather than "knowledge *of* truths").',
+          simpleMeaningHi:
+            'किसी चीज की सीधी, आमने-सामने की जानकारी (*sense-data, memory, introspection, universals*) जिसमें बीच में कोई inference या तर्क नहीं होता। [Contrast: Knowledge by Description]',
           contrastTerm: 'Knowledge by Description',
           sourceAnchor: 'Russell, The Problems of Philosophy, Ch. V',
         },
@@ -220,6 +228,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Analytic Epistemology (Russell)',
           literalMeaning: 'Indirect knowing via descriptive phrases',
           technicalMeaning: 'Knowledge of an object *via* true propositions utilizing indefinite (`"a so-and-so"`) or definite (`"the so-and-so"`) descriptions composed wholly of constituents with which we are acquainted.',
+          simpleMeaningHi:
+            'किसी चीज को सीधे देखे बिना, सही descriptive phrases (`"a so-and-so"` या `"the so-and-so"`) के जरिए जानना, जिनके हिस्से हमारे acquaintance से जुड़े हों।',
           contrastTerm: 'Knowledge by Acquaintance',
           sourceAnchor: 'Russell, The Problems of Philosophy, Ch. V',
         },
@@ -228,6 +238,8 @@ const suite: CourseStudySuite = {
           tradition: 'Russellian Ontology',
           literalMeaning: 'Timeless holding-of-being',
           technicalMeaning: 'The non-spatiotemporal mode of reality proper to universals (e.g., justice, *north of*, numbers), contrasted with *existence* in time and space proper to physical particulars and passing thoughts.',
+          simpleMeaningHi:
+            'Universals (जैसे justice, *north of*, numbers) का समय और जगह से परे बने रहना, जो समय-स्थान में मौजूद (**existence**) होने वाले physical objects और विचारों से अलग है।',
           contrastTerm: 'Existence (spatiotemporal occurrence)',
           sourceAnchor: 'Russell, The Problems of Philosophy, Ch. IX',
         },
@@ -236,6 +248,8 @@ const suite: CourseStudySuite = {
           tradition: 'Moore’s Common-Sense Philosophy',
           literalMeaning: 'Understanding ordinary sense vs. unpacking logical structure',
           technicalMeaning: 'Knowing what an ordinary sentence means and that it is unmistakably true (*"Here is a hand"*), even while remaining philosophically uncertain about its ultimate reductive constituents (*analysis*).',
+          simpleMeaningHi:
+            'इस बात को पक्का जानना कि आम वाक्य का मतलब क्या है और वह सच है (`"Here is a hand"`), भले ही उसके अंतिम philosophical **analysis** को लेकर पक्का न हों।',
           contrastTerm: 'Philosophical Scepticism / Speculative Revisionism',
           sourceAnchor: 'Moore, "A Defence of Common Sense" (1925 / 1993)',
         },
@@ -368,6 +382,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Traditional metaphysical puzzles spawned by *E* dissolve through systematic restatement, without declaring ordinary speech false or unintelligible.',
           classicObjection: 'Quine (*Word and Object*) and Platonists point out that paraphrasing abstract terms inside higher-order generalizations ("Red is a color") still resists simple nominalist elimination.',
           counterReply: 'Ryle welcomes the test: *where* a paraphrase genuinely resists elimination, philosophy discovers a real logical category; where paraphrase succeeds smoothly, bogus entities vanish.',
+          simpleSummaryHi:
+            'Ryle बताते हैं कि कई रोजमर्रा के वाक्य (जैसे ’Carnivorous cows do not exist’) देखने में Subject + Predicate जैसे लगते हैं, जिससे philosophers गलतफहमी में नकली entities मान बैठते हैं। अगर इन्हें साफ logical paraphrase (’Nothing is both a cow and carnivorous’) में लिख दें तो नकली entities गायब हो जाती हैं। Quine और Platonists कहते हैं कि ’Red is a color’ जैसे वाक्यों का paraphrase मुश्किल है, और Ryle मानते हैं कि जहाँ paraphrase न हो पाए वहीं असली logical category मिलती है।',
         },
         {
           id: 'u2_a2',
@@ -383,6 +399,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: The textbook dismissal of OLP rests on a historical caricature; properly refined, ordinary language diagnosis remains vital for conceptual inquiry and engineering.',
           classicObjection: 'Hardline scientific metaphysicians (Sider, Williamson) insist philosophy investigates reality’s fundamental joints ("what is"), not human linguistic habits.',
           counterReply: 'Cappelen & McKeever reply that before revising or cutting at "reality’s joints," theorists first articulate *which concepts* (`knowledge`, `freedom`, `cause`) our inquiry aims to model—requiring ordinary conceptual competence as the starting constraint.',
+          simpleSummaryHi:
+            'Cappelen & McKeever (2022) कहते हैं कि OLP (Ordinary Language Philosophy) को यह कहकर खारिज करना गलत है कि Austin या Ryle ’weird to say = false’ (Assertion Fallacy) मानते थे। असल में OLP ने speech-act conditions और context-dependence को truth-conditions से अलग रखा था, जो आज के contextualism और conceptual engineering की नींव है। Sider और Williamson जैसे metaphysicians भाषा के बजाय reality की बात करते हैं, पर Cappelen & McKeever जवाब देते हैं कि reality जांचने से पहले अपने concepts साफ करने पड़ते हैं।',
         },
       ],
       technicalLexicon: [
@@ -391,6 +409,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ordinary Language Analysis (Ryle)',
           literalMeaning: 'Grammatical form hiding real logical structure',
           technicalMeaning: 'An idiomatic sentence useful in everyday communication yet couched in a syntactic uniform improper to the state of affairs recorded, reliably tempting philosophers into false ontology.',
+          simpleMeaningHi:
+            'रोजमर्रा की बोलचाल का ऐसा सही वाक्य जिसकी व्याकरण वाली बनावट असली logical structure को छिपाती है और philosophers को नकली entities मानने के भ्रम में डाल देती है।',
           contrastTerm: 'Logically Transparent Paraphrase',
           sourceAnchor: 'Ryle, "On Systematically Misleading Expressions" (1932)',
         },
@@ -399,6 +419,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ordinary Language Analysis (Ryle)',
           literalMeaning: 'Pseudo-existence assertion',
           technicalMeaning: 'Sentences such as *"Satan does not exist"* or *"Mr. Pickwick is a fiction"* that disguise negative/meta-linguistic facts as subject–predicate statements possessing a bogus existence predicate.',
+          simpleMeaningHi:
+            '`"Satan does not exist"` या `"Mr. Pickwick is a fiction"` जैसे वाक्य जो दिखने में किसी चीज पर गुण लगाते हैं, पर असल में नकली existence predicate इस्तेमाल करते हैं।',
           contrastTerm: 'Genuine Predication of Concrete Objects',
           sourceAnchor: 'Ryle (1932), Part I',
         },
@@ -407,6 +429,8 @@ const suite: CourseStudySuite = {
           tradition: 'Logical & Ordinary Language Analysis',
           literalMeaning: 'False qualifying attribute in syntax',
           technicalMeaning: 'A grammatical verb or adjective (notably `"exists"`, `"is real"`, `"is not a reality"`) occupying predicate syntax while adding no real descriptive property to an individual object.',
+          simpleMeaningHi:
+            '`"exists"` या `"is real"` जैसे शब्द जो व्याकरण में predicate की जगह आते हैं लेकिन किसी वस्तु में कोई असली गुण नहीं जोड़ते।',
           contrastTerm: 'First-Order Qualifying Predicate',
           sourceAnchor: 'Ryle (1932); cf. Kant & Russell',
         },
@@ -415,6 +439,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ordinary Language Analysis (Ryle)',
           literalMeaning: 'Misleading `"the so-and-so"` expression',
           technicalMeaning: 'Definite `"the"`-constructions (like `"the top of the tree"` or `"the thought of going to hospital"`) that grammatically mimic singular object names without designating independent entities.',
+          simpleMeaningHi:
+            '`"the top of the tree"` या `"the thought of going to hospital"` जैसे `"the"` वाले phrase जो किसी अलग वस्तु के नाम जैसे दिखते हैं, पर असल में कोई स्वतंत्र चीज नहीं बताते।',
           contrastTerm: 'Genuine Singular Referring Expression',
           sourceAnchor: 'Ryle (1932), Part IV',
         },
@@ -423,6 +449,8 @@ const suite: CourseStudySuite = {
           tradition: 'Metaphilosophy (Grice/Searle vs. OLP)',
           literalMeaning: 'Confusing unassertability with falsity',
           technicalMeaning: 'The alleged error of inferring that a sentence *P* is semantically *false* simply because asserting *P* in ordinary contexts violates conversational appropriateness—rebutted by Cappelen & McKeever (2022).',
+          simpleMeaningHi:
+            'यह गलत आरोप कि OLP वाले किसी वाक्य के बोलने में अजीब लगने को उसका semantic झूठ मान लेते हैं—जिसे Cappelen & McKeever (2022) ने खारिज किया।',
           contrastTerm: 'Defeasible Diagnostic Usage Evidence',
           sourceAnchor: 'Cappelen & McKeever (2022), Metaphilosophy 53',
         },
@@ -555,6 +583,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Traditional metaphysical systems are neither false nor conjectural hypotheses—they are cognitively meaningless and must be excluded from theoretical philosophy, leaving **logical analysis of science**.',
           classicObjection: 'The Self-Refutation Charge: Carnap’s own P1 (*Empirical Verification Principle*) is neither a protocol observation report nor a mathematical tautology—rendering it meaningless by its own standard.',
           counterReply: 'Carnap replies that P1 is an explicit *methodological convention / explication proposal* defining cognitive scientific meaning, evaluated by practical utility rather than claiming cosmic metaphysical truth.',
+          simpleSummaryHi:
+            'Carnap के अनुसार कोई statement तभी cognitively meaningful (सच या झूठ) होता है जब उसके शब्द empirical observation से जुड़े हों और वह logical syntax के नियमों का पालन करे। Speculative metaphysics अनुभव से परे जाकर बातें करती है, इसलिए इसके वाक्य **pseudo-statements (Scheinsätze)** हैं जो सिर्फ **Lebensgefühl** (जीवन के प्रति भावना) व्यक्त करते हैं। Self-refutation के आरोप पर Carnap कहते हैं कि उनका Verification Principle कोई factual claim नहीं बल्कि एक व्यावहारिक methodological proposal है।',
         },
         {
           id: 'u3_a2',
@@ -570,6 +600,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Both dogmas collapse together; knowledge forms a single seamless **web of belief** facing sensory experience as a corporate whole, leaving every belief—even logic—pragmatically revisable in principle.',
           classicObjection: 'Grice & Strawson (1956) argue that conceptual inter-definition across a family (`analytic`/`synonymous`/`necessary`) does not render those distinctions illusory, and ordinary speakers apply the boundary robustly.',
           counterReply: 'Quine insists that unexplicated informal intuitions of "obviousness" track *pragmatic centrality and reluctance to revise*, not a metaphysical bifurcation between "truth purely by meaning" and "truth purely by fact."',
+          simpleSummaryHi:
+            'Quine दोनों empiricist dogmas को तोड़ते हैं: ’bachelor = unmarried man’ जैसी **analyticity** बिना circularity (definition, salva veritate, या semantical rules) के परिभाषित नहीं हो सकती। साथ ही **reductionism** (हर वाक्य का अलग sensory test) भी गलत है क्योंकि ज्ञान एक जुड़ा हुआ **web of belief** है जो अनुभव का सामना एक साथ करता है। Grice & Strawson के बचाव पर Quine कहते हैं कि ’obviousness’ सिर्फ बदलाव से बचने की व्यावहारिक आदत है, कोई पक्की linguistic सीमा नहीं।',
         },
       ],
       technicalLexicon: [
@@ -578,6 +610,8 @@ const suite: CourseStudySuite = {
           tradition: 'Logical Positivism (Carnap)',
           literalMeaning: 'Apparent / counterfeit statement',
           technicalMeaning: 'A grammatically well-formed string of words that lacks truth-value altogether because it contains empirically unanchored metaphysical terms (*archē*, *Absolute*) or violates logical syntax (`"The Nothing nihilates"`).',
+          simpleMeaningHi:
+            'व्याकरण से सही दिखने वाला ऐसा वाक्य जिसमें न तो अनुभव से जुड़ा कोई अर्थ हो और न सही logical syntax, इसलिए वह न सच होता है न झूठ।',
           contrastTerm: 'Meaningful Empirical Statement / Logical Tautology',
           sourceAnchor: 'Carnap, "Elimination of Metaphysics" (1959)',
         },
@@ -586,6 +620,8 @@ const suite: CourseStudySuite = {
           tradition: 'Logical Positivism (Carnap)',
           literalMeaning: 'Feeling or emotional orientation toward existence',
           technicalMeaning: 'The expressive, non-cognitive mood that music, poetry, and (unwittingly) speculative metaphysics actually vent, mistaken by metaphysicians for theoretical knowledge.',
+          simpleMeaningHi:
+            'जीवन के प्रति एक भावनात्मक रवैया या मूड, जिसे संगीत, कविता और अनजाने में speculative metaphysics व्यक्त करती है—ज्ञान नहीं देती।',
           contrastTerm: 'Darstellungsfunktion (Cognitive Representation)',
           sourceAnchor: 'Carnap (1959), §7',
         },
@@ -594,6 +630,8 @@ const suite: CourseStudySuite = {
           tradition: 'Post-Positivist Analytic Philosophy (Quine)',
           literalMeaning: 'Sameness of meaning trapped inside mutual circularity',
           technicalMeaning: 'The tight family of notions (**analyticity, synonymy, definition, necessity, semantical rule**) whose members define one another in a closed loop without ever grounding in extensional or behavioral criteria.',
+          simpleMeaningHi:
+            'Analyticity, synonymy, definition और necessity जैसे शब्दों का आपस में गोल-गोल घूमता दायरा, जो बिना किसी ठोस बाहरी आधार के एक-दूसरे को परिभाषित करते रहते हैं।',
           contrastTerm: 'Co-extensionality (*Salva Veritate* under Extension)',
           sourceAnchor: 'Quine, "Two Dogmas of Empiricism" (1951), §§1–4',
         },
@@ -602,6 +640,8 @@ const suite: CourseStudySuite = {
           tradition: 'Logical Empiricism (critiqued by Quine)',
           literalMeaning: 'Statement-by-statement sensory translation',
           technicalMeaning: 'The doctrine that every meaningful statement can be translated into (or individually confirmed/refuted by) a discrete fund of immediate sense-data experiences.',
+          simpleMeaningHi:
+            'यह सिद्धांत (Second Dogma) कि हर सार्थक वाक्य को अलग से सीधे sense-data के अनुभवों में तोड़ा या परखा जा सकता है।',
           contrastTerm: 'Confirmational Holism (Duhem–Quine)',
           sourceAnchor: 'Quine, "Two Dogmas of Empiricism", §5',
         },
@@ -610,6 +650,8 @@ const suite: CourseStudySuite = {
           tradition: 'Naturalized Empiricism / Pragmatism (Quine)',
           literalMeaning: 'Corporate sensory testing of total theory',
           technicalMeaning: 'The thesis that scientific and everyday statements face the tribunal of sense experience only as an interconnected network, rendering **all** beliefs—including logic and math—pragmatically revisable.',
+          simpleMeaningHi:
+            'यह विचार कि हमारे सारे विश्वास एक जुड़े हुए **web of belief** की तरह हैं जो एक साथ अनुभव का सामना करते हैं, इसलिए logic भी अनुभव के हिसाब से बदला जा सकता है।',
           contrastTerm: 'Atomistic Verificationism',
           sourceAnchor: 'Quine, "Two Dogmas of Empiricism", §6',
         },
@@ -742,6 +784,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: **Simple objects must exist** (*TLP* 2.021) as the unalterable substance of the world, combining into states of affairs mirrored structurally by elementary propositions.',
           classicObjection: 'Wittgenstein himself later destroyed this argument in *Philosophical Investigations* §§39–47: `"simple"` is entirely relative to a context/game (`Is a chess-king simple or wooden pieces?`), and `"Excalibur"` remains meaningful even after the sword breaks!',
           counterReply: 'Zalabardo (2024) notes that early Wittgenstein deduced simples *a priori* as a logical postulate of determinate representation rather than claiming to display empirical examples—making the later contextual turn a true methodological revolution.',
+          simpleSummaryHi:
+            'Early Wittgenstein (*Tractatus*) कहते हैं कि वाक्यों का **determinate sense** होने के लिए दुनिया में अपरिवर्तनीय **simple objects (Gegenstände)** होने जरूरी हैं। वरना किसी वाक्य का अर्थ भी इस बात पर निर्भर हो जाता कि कोई और वाक्य सच है या नहीं, और हम बिना सच जाने दुनिया का picture नहीं बना पाते। बाद में *PI* §§39–47 में खुद Wittgenstein ने इसे तोड़ा, पर Zalabardo (2024) बताते हैं कि *TLP* में यह कोई अनुभवजन्य दावा नहीं बल्कि representation की a priori शर्त थी।',
         },
         {
           id: 'u4_a2',
@@ -758,6 +802,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: **A logically private language (`§243`) is impossible**; even sensation words like `"pain"` draw their meaningful grammar from natural expressions and shared human practices—without reducing pain to mere behavior (*§304*).',
           classicObjection: 'A. J. Ayer argues a lone Crusoe could use memory consistently to name private sensations just as he names rocks, or use physiological cross-checks later.',
           counterReply: 'Allowing physiological or external physical checks *abandons* §243’s premise of in-principle privacy (*making the language publicly verifiable/teachable!*); keeping strict *in-principle* privacy removes every foothold between "right" and "seeming right."',
+          simpleSummaryHi:
+            'Later Wittgenstein (*PI* §§243, 258) दिखाते हैं कि एक **logically private language** असंभव है क्योंकि भाषा के लिए सही और गलत का अंतर (rule-following) जरूरी है। अगर कोई अकेला व्यक्ति अपनी अंदरूनी sensation को ’S’ नाम दे, तो कल उसके पास यह जांचने का कोई बाहरी पैमाना नहीं होगा कि उसे जो सही लग रहा है वह वाकई सही है या नहीं। Ayer के Crusoe वाले objection पर जवाब यही है कि अगर याददाश्त या बाहरी check मान लिया जाए तो भाषा private नहीं रह जाती।',
         },
       ],
       technicalLexicon: [
@@ -766,6 +812,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Wittgenstein (Tractatus 1–4)',
           literalMeaning: 'Atomic combination of objects',
           technicalMeaning: 'An irreducible possible nexus (*Sachverhalt*) of simple objects whose structural mode of combination (**logical form**) is shared invisibly by any elementary proposition picturing it.',
+          simpleMeaningHi:
+            'Simple objects का एक संभावित मेल (**Sachverhalt**) जिसकी संरचना (**logical form**) को कोई elementary proposition साझा करके उसका picture बनाती है।',
           contrastTerm: 'Fact (*Tatsache* — obtaining state of affairs)',
           sourceAnchor: 'Wittgenstein, Tractatus Logico-Philosophicus, §§2–2.18',
         },
@@ -774,6 +822,8 @@ const suite: CourseStudySuite = {
           tradition: 'Early Wittgenstein (Tractatus)',
           literalMeaning: 'Assertoric depiction vs. non-propositional display',
           technicalMeaning: 'Bipolar empirical propositions **say** contingent facts (`how things stand`); **logical form**, tautological structure, and ethical/mystical boundaries cannot be propositionally *said*—they **show** themselves in meaningful speech (*TLP* 4.1212).',
+          simpleMeaningHi:
+            'सामान्य वाक्य संभावित तथ्यों को **say** करते हैं, जबकि logical form या नैतिक-रहस्यमय बातें कही नहीं जा सकतीं, वे खुद को **show** करती हैं।',
           contrastTerm: 'Unsinnig (metaphysical nonsense trying to *say* what can only *show*)',
           sourceAnchor: 'Wittgenstein, Tractatus 2.172, 4.12–4.1212',
         },
@@ -782,6 +832,8 @@ const suite: CourseStudySuite = {
           tradition: 'Later Wittgenstein (Philosophical Investigations)',
           literalMeaning: 'Whole of speech and intertwined action',
           technicalMeaning: 'Both simplified training models (such as the Builders’ `"Slab!"` game, §2) and **"the whole, consisting of language and the actions into which it is woven"** (§7)—demonstrating diverse non-naming uses of words.',
+          simpleMeaningHi:
+            'भाषा और उसके साथ जुड़े कामों का पूरा ताना-बाना (जैसे Builders का `"Slab!"` game), जो दिखाता है कि हर शब्द सिर्फ नाम रखने के लिए नहीं होता।',
           contrastTerm: 'Augustinian Picture of Naming',
           sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§1–23, §43',
         },
@@ -790,6 +842,8 @@ const suite: CourseStudySuite = {
           tradition: 'Later Wittgenstein (Philosophical Investigations)',
           literalMeaning: 'Trained custom vs. endless interpretation',
           technicalMeaning: 'Shared customary engagement proving in §201–202 that grasping a rule is **not an endless mental interpretation (*Deutung*)**, making it impossible to follow a rule "privately" (`privat`).',
+          simpleMeaningHi:
+            'नियम को समझना मन में बार-बार नई **interpretation (Deutung)** करना नहीं बल्कि एक सार्वजनिक **practice (Praxis)** है, इसलिए नियम अकेले में (privately) नहीं निभाया जा सकता।',
           contrastTerm: 'Mental Interpretation / Platonic Rails',
           sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§185–202',
         },
@@ -798,6 +852,8 @@ const suite: CourseStudySuite = {
           tradition: 'Later Wittgenstein (Philosophical Investigations)',
           literalMeaning: 'In-principle solitary sensation-code',
           technicalMeaning: 'A supposed language intelligible strictly to one speaker because its words name immediate private sensations (§243); refuted by the **Private Diary (§258)** and **Beetle in the Box (§293)** showing private objects "cancel out" of public grammar.',
+          simpleMeaningHi:
+            'सिर्फ एक व्यक्ति की निजी अनुभूतियों से जुड़ी ऐसी भाषा जिसे दूसरा कोई समझ ही न सके; इसे **Private Diary (§258)** और **Beetle in the Box (§293)** से गलत साबित किया गया है।',
           contrastTerm: 'Public Expressive Grammar of Pain (§244, §304)',
           sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§243–315',
         },
@@ -819,17 +875,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell: Sense-Data vs. Sensation',
         sourceAnchor: 'Russell, Problems of Philosophy, Ch. I & V',
         stem: 'In Chapter I of *The Problems of Philosophy*, how does Bertrand Russell distinguish **sense-data** from **sensation** when inspecting a brown oblong table?',
+        stemHi: '*The Problems of Philosophy* के Chapter I में Bertrand Russell भूरे मेज को देखते समय **sense-data** और **sensation** में क्या फर्क करते हैं?',
         options: [
           'A **sense-datum** is the immediate **object** directly apprehended (such as a brown color patch or hardness), whereas **sensation** is the mental **act/experience** of being aware of that datum.',
           'Both **sense-data** and **sensation** refer to physical light waves traveling outside the skull before striking human eyeballs.',
           'A **sense-datum** is a purely conceptual mathematical universal, whereas **sensation** is the physical table existing in the dark.',
           '**Sense-data** are wholly fallible statistical hypotheses, whereas **sensation** directly touches things-in-themselves without appearances.',
         ],
+        optionsHi: [
+          '**Sense-datum** वह तात्कालिक **object** है जिसे सीधे देखा/महसूस किया जाता है (जैसे भूरा रंग या सख्ती), जबकि **sensation** उसके प्रति जागरूक होने का मानसिक **act/experience** है।',
+          '**Sense-data** और **sensation** दोनों खोपड़ी के बाहर चलने वाली भौतिक light waves को कहते हैं।',
+          '**Sense-datum** एक शुद्ध गणितीय universal है, जबकि **sensation** अंधेरे में रखा भौतिक मेज है।',
+          '**Sense-data** पूरी तरह अनुमानित statistical hypotheses हैं, जबकि **sensation** बिना किसी appearance के सीधे things-in-themselves को छूता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Russell strictly separates **what we are immediately aware of** (**sense-data**: color patches, sounds, shapes, hardness) from **the experience/act of being immediately aware of them** (**sensation**). Distinguishing object-of-awareness from act-of-awareness stops Berkeleyan idealism from collapsing colors into states of mind.',
         teachingTakeaway:
           'Sensation = cognitive act (*mental*); Sense-datum = immediate object (*non-mental appearance*); Physical table = inferred public cause.',
+        explanationHi:
+          'Russell साफ अलग करते हैं कि **हम किस चीज से सीधे परिचित हैं** (**sense-data**: रंग, आकार, सख्ती) और **परिचित होने का अनुभव क्या है** (**sensation**)। Sensation मानसिक act है, sense-datum तात्कालिक object, और भौतिक मेज इनका अनुमानित बाहरी कारण है।',
         distractorAnalysis: {
           1: {
             trapName: 'Causal Physics Reduction',
@@ -862,17 +927,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell: Knowledge by Acquaintance & Fundamental Principle',
         sourceAnchor: 'Russell, Problems of Philosophy, Ch. V',
         stem: 'Under Russell’s **Fundamental Principle** in Chapter V of *The Problems of Philosophy*, how can we understand the proposition *"Bismarck was an astute diplomat"* despite never having met Otto von Bismarck?',
+        stemHi: 'Russell के Chapter V के **Fundamental Principle** के अनुसार, Otto von Bismarck से कभी न मिलने के बावजूद हम *"Bismarck was an astute diplomat"* वाक्य को कैसे समझ पाते हैं?',
         options: [
           'Because proper names bypass acquaintance completely and refer magically across history without descriptive concepts.',
           'Because **"Bismarck"** functions for us as an **abbreviated definite description** whose descriptive constituents (*sense-data*, *universals*, and known particulars) are all entities with which we **are** acquainted.',
           'Because we retain direct non-inferential **acquaintance** with historical persons through collective racial memory.',
           'Because Russell limits understanding strictly to physical objects directly touched by one’s own sense organs.',
         ],
+        optionsHi: [
+          'क्योंकि proper names बिना किसी descriptive concept के सीधे इतिहास में जाकर संदर्भ से जुड़ जाते हैं।',
+          'क्योंकि **"Bismarck"** हमारे लिए एक **abbreviated definite description** की तरह काम करता है, जिसके सभी हिस्से (*sense-data*, *universals*, जाने-पहचाने particulars) हमारे **acquaintance** में हैं।',
+          'क्योंकि हमारे पास collective racial memory के जरिए ऐतिहासिक व्यक्तियों का सीधा non-inferential **acquaintance** होता है।',
+          'क्योंकि Russell समझ को सिर्फ उन्हीं भौतिक वस्तुओं तक सीमित मानते हैं जिन्हें हम अपनी इंद्रियों से छू सकें।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Russell’s Fundamental Principle (*"Every proposition which we can understand must be composed wholly of constituents with which we are acquainted"*) requires unpacking ordinary names (`"Bismarck"`) into **definite descriptions** (such as *"the first Chancellor of the German Empire"*) built wholly out of **universals and acquainted particulars**.',
         teachingTakeaway:
           'Ordinary proper names are nearly always **disguised definite descriptions**; acquaintance anchors all descriptive understanding.',
+        explanationHi:
+          'Russell का Fundamental Principle कहता है कि हम जो भी proposition समझते हैं, उसके सभी हिस्से हमारे **acquaintance** से बने होने चाहिए। इसलिए **"Bismarck"** जैसे साधारण नाम असल में छिपे हुए **definite descriptions** होते हैं जिनका आधार हमारे परिचित sense-data और universals में होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Direct-Reference Anachronism',
@@ -905,17 +979,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell: World of Universals & Resemblance Regress',
         sourceAnchor: 'Russell, Problems of Philosophy, Ch. IX',
         stem: 'Consider Assertion (A) and Reason (R) on Russell’s Chapter IX (*"The World of Universals"*):\n**Assertion (A):** Nominalism fails to eliminate all universals when reducing *"whiteness"* to *"resembling a chosen standard white patch."*\n**Reason (R):** The relation **"resembles"** holding across countless pairs of white patches is itself a genuine **universal**, and trying to replace *it* with further standard pairs generates an infinite regress.',
+        stemHi: 'Russell के Chapter IX (*"The World of Universals"*) पर Assertion (A) और Reason (R) देखें:\n**Assertion (A):** Nominalism *"whiteness"* को *"एक standard white patch से resemble करने"* में बदलकर भी सभी universals को खत्म नहीं कर पाता।\n**Reason (R):** कई सफेद चीजों के बीच पाया जाने वाला **"resembles"** संबंध खुद एक असली **universal** है, और इसे दूसरे standard pairs से बदलने पर infinite regress शुरू हो जाता है।',
         options: [
           'Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).',
           '(A) is true, but (R) is false.',
           'Both (A) and (R) are true, and (R) is the exact deductive explanation of (A).',
           '(A) is false, because Nominalism succeeds by admitting universals only inside mental thoughts.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सच हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।',
+          '(A) सच है, लेकिन (R) झूठ है।',
+          '(A) और (R) दोनों सच हैं, और (R), (A) की सटीक deductive व्याख्या है।',
+          '(A) झूठ है, क्योंकि Nominalism केवल मन के विचारों में universals मानकर सफल हो जाता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'This is verbatim Russell’s celebrated **Resemblance Regress** in Chapter IX: eliminating concrete quality-universals (`whiteness`) via similarity to a paradigm immediately forces admitting **relational universals (`resemblance`)**—breaking Nominalism cleanly without stopping until an infinite regress forces a halt.',
         teachingTakeaway:
           'You cannot banish *all* universals via resemblance: **resemblance itself is a universal**!',
+        explanationHi:
+          'यह Russell का प्रसिद्ध **Resemblance Regress** है। आप *whiteness* जैसे quality universal को हटाने के लिए similarity का सहारा लेते हैं, पर **resemblance** खुद एक relational universal निकल आता है जिसे खत्म करने पर अनंत regress बनता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal-Logical Decoupling Trap',
@@ -948,17 +1031,26 @@ const suite: CourseStudySuite = {
         topic: 'Moore: A Defence of Common Sense',
         sourceAnchor: 'G. E. Moore, "A Defence of Common Sense" (Baldwin 1993)',
         stem: 'Examine the following statements regarding G. E. Moore’s *"A Defence of Common Sense"*:\n(I) Moore claims with certainty to know Class (1) truisms (such as *"My body exists and the earth existed for many years before my body was born"*) AND Class (2) truisms (*other mature humans have likewise known similar truisms*).\n(II) Moore asserts that he also knows with 100% certainty the **ultimate correct philosophical analysis** of material-thing statements—namely, direct realism free of sense-data.\n(III) Skeptical philosophers often contradict themselves practically by using `"we"` or `"human beliefs"` while denying anyone knows external objects or other minds.\nWhich combination is strictly true?',
+        stemHi: 'G. E. Moore के *"A Defence of Common Sense"* के बारे में इन कथनों को जांचें:\n(I) Moore पक्के तौर पर Class (1) truisms (*"मेरा शरीर है और पृथ्वी मेरे जन्म से पहले से है"*) और Class (2) truisms (*दूसरे लोग भी ऐसे ही truisms जानते रहे हैं*) को जानने का दावा करते हैं।\n(II) Moore यह भी 100% पक्के तौर पर जानने का दावा करते हैं कि भौतिक वस्तुओं वाले वाक्यों का अंतिम सही **philosophical analysis** (sense-data से मुक्त direct realism) क्या है।\n(III) Skeptical philosophers अक्सर व्यवहार में खुद को काटते हैं जब वे किसी बाहरी वस्तु या दूसरे मन के ज्ञान से इनकार करते हुए भी `"we"` या `"human beliefs"` बोलते हैं।\nइनमें से कौन-सा विकल्प बिल्कुल सही है?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements (I) and (III) are core pillars of Moore’s 1925 essay. Statement (II) is **false**: Moore’s great methodological move is separating **total certainty about *truth-value* (ordinary meaning)** from **profound uncertainty over *philosophical analysis***—he explicitly lists *rival analyses* (Russellian, Millian phenomenalist, etc.) without endorsing any single one as settled!',
         teachingTakeaway:
           'Moore: **Certain** of *"Here is a hand"*; **Uncertain** of whether `"hand"` analyzes into sense-data or unperceived physical surfaces!',
+        explanationHi:
+          'कथन (I) और (III) Moore के निबंध के मुख्य आधार हैं। कथन (II) गलत है क्योंकि Moore की खास चाल यही है कि हम किसी बात की **सच्चाई (ordinary meaning)** पक्के तौर पर जान सकते हैं, भले ही उसका सही **philosophical analysis** (sense-data बनाम physical surface) अनिश्चित रहे।',
         distractorAnalysis: {
           0: {
             trapName: 'Over-Dogmatic Realism Trap',
@@ -991,17 +1083,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell: Subsistence vs. Existence & Mental Ideas',
         sourceAnchor: 'Russell, Problems of Philosophy, Ch. IX',
         stem: 'Why does Russell conclude in Chapter IX that relations like *"north of"* and universals like *"justice"* **subsist** (have being) rather than **exist** in the mind?',
+        stemHi: 'Chapter IX में Russell यह क्यों निष्कर्ष निकालते हैं कि *"north of"* जैसे संबंध और *"justice"* जैसे universals मन में **exist** करने के बजाय **subsist** (being रखते) हैं?',
         options: [
           'Because *"Edinburgh is north of London"* would remain true even if no humans ever existed to think of either city, and universals lack the fleeting spatiotemporal location characteristic of physical things and mental acts.',
           'Because universals exist physically as tiny geometric particles embedded inside the brains of speakers.',
           'Because "subsistence" simply means subjective agreement among members of the British Academy.',
           'Because only moral virtues like *justice* subsist outside space and time, whereas spatial relations like *"north of"* sit physically inside soil.',
         ],
+        optionsHi: [
+          'क्योंकि *"Edinburgh is north of London"* तब भी सच रहता अगर इसे सोचने वाला कोई इंसान न होता, और universals में भौतिक चीजों व मानसिक क्रियाओं जैसी समय-स्थान वाली स्थिति नहीं होती।',
+          'क्योंकि universals बोलने वालों के दिमाग के भीतर छोटे geometric particles के रूप में मौजूद रहते हैं।',
+          'क्योंकि "subsistence" का मतलब सिर्फ British Academy के सदस्यों की आपसी सहमति है।',
+          'क्योंकि सिर्फ *justice* जैसे नैतिक गुण समय-स्थान से बाहर subsist करते हैं, जबकि *"north of"* जैसे संबंध जमीन के भीतर मौजूद होते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Russell distinguishes **existing** (occupying time and often space: minds, acts of thinking, mountains) from **subsisting / having being** (timeless, spaceless, immutable universals). Since `Edinburgh is north of London` is entirely independent of whether any mind thinks it, *north of* cannot be merely a subjective mental idea.',
         teachingTakeaway:
           '**Existence** = spatiotemporal/temporal (particulars & thoughts); **Subsistence** = timeless, mind-independent reality (universals).',
+        explanationHi:
+          'Russell **existing** (जो समय और स्थान में हो, जैसे मन, विचार, पहाड़) और **subsisting** (जो समय, स्थान और मन से स्वतंत्र हो, जैसे universals) में फर्क करते हैं। `Edinburgh is north of London` मानवीय विचारों से पूरी तरह स्वतंत्र सच है।',
         distractorAnalysis: {
           1: {
             trapName: 'Neural Physicalism Error',
@@ -1034,17 +1135,26 @@ const suite: CourseStudySuite = {
         topic: 'Russell: Objects of Acquaintance & Physical Objects',
         sourceAnchor: 'Russell, Problems of Philosophy, Ch. V',
         stem: 'In Chapter V (*"Knowledge by Acquaintance and Knowledge by Description"*), which item is **EXCLUDED** by Russell from direct **knowledge by acquaintance**?',
+        stemHi: 'Chapter V (*"Knowledge by Acquaintance and Knowledge by Description"*) में Russell किसे सीधे **knowledge by acquaintance** से **बाहर (EXCLUDED)** रखते हैं?',
         options: [
           'Immediate visual sense-data (e.g., this brown color patch)',
           'Universal concepts such as *whiteness*, *diversity*, or *brotherhood*',
           'Independent physical objects (e.g., the real wooden table) and other people’s minds',
           'Immediate memory of a sensory experience just encountered moments ago',
         ],
+        optionsHi: [
+          'तात्कालिक visual sense-data (जैसे भूरे रंग का धब्बा)',
+          '*Whiteness*, *diversity*, या *brotherhood* जैसे universal concepts',
+          'स्वतंत्र भौतिक वस्तुएं (जैसे असली लकड़ी का मेज) और दूसरे लोगों के मन',
+          'कुछ पल पहले हुए संवेदी अनुभव की तात्कालिक memory',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Russell lists **sense-data, memory-data, introspection (mental acts), and universals** as objects of acquaintance (cautiously keeping bare acquaintance with the *Self* probable rather than certain)—explicitly teaching that **physical objects** (the real table) and **other minds** are known strictly **by description**, never by acquaintance!',
         teachingTakeaway:
           'Never place *"the real physical table"* or *"Bismarck"* inside acquaintance—both are known **strictly by description**!',
+        explanationHi:
+          'Russell **sense-data, memory-data, introspection, और universals** को acquaintance में गिनते हैं। लेकिन **असली भौतिक मेज** या दूसरे लोगों के मन (और Bismarck) सीधे acquaintance में नहीं आते, इन्हें हम सिर्फ **description** से जानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Core Paradigm Confusion',
@@ -1079,17 +1189,26 @@ const suite: CourseStudySuite = {
         topic: 'Ryle: Systematically Misleading Expressions',
         sourceAnchor: 'Gilbert Ryle, "On Systematically Misleading Expressions" (PAS 1932)',
         stem: 'What does Gilbert Ryle mean by calling an ordinary idiom like *"Unpunctuality is reprehensible"* or *"Carnivorous cows do not exist"* a **"systematically misleading expression"**?',
+        stemHi: 'Gilbert Ryle *"Unpunctuality is reprehensible"* या *"Carnivorous cows do not exist"* जैसे आम वाक्यों को **"systematically misleading expression"** क्यों कहते हैं?',
         options: [
           'An expression that is grammatically ill-formed and always causes ordinary speakers to utter factual falsehoods in everyday life.',
           'A grammatically smooth, everyday truthful expression whose **surface grammatical syntax conceals its true logical form**, regularly tempting philosophers into bogus metaphysical entities.',
           'A deliberately deceptive political slogan invented to manipulate citizens in public elections.',
           'A poetic metaphor devoid of any literal truth-conditions capable of logical restatement.',
         ],
+        optionsHi: [
+          'ऐसा वाक्य जिसकी व्याकरण गलत हो और जो आम लोगों से रोजमर्रा में झूठ बुलवाता हो।',
+          'व्याकरण में बिल्कुल सही और रोजमर्रा में सच लगने वाला ऐसा वाक्य जिसकी **ऊपरी बनावट उसके असली logical form को छिपाती है**, जिससे philosophers नकली metaphysical entities मान बैठते हैं।',
+          'चुनावों में जनता को भ्रमित करने के लिए बनाया गया कोई राजनीतिक नारा।',
+          'एक ऐसा काव्यात्मक रूपक जिसका कोई सच-झूठ या logical रूप हो ही न सके।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Ryle stresses that systematically misleading expressions are **perfectly good, true ordinary English** that do *not* confuse plain speakers—yet their uniform grammatical syntax (`Noun + Verb/Predicate`) systematically traps **philosophers** into hypostatizing phantom things (*Unpunctuality*, *non-existent cows*), calling for **transparent philosophical paraphrase**.',
         teachingTakeaway:
           'Misleading *to philosophers’ theory-building*, NOT false or unusable in daily life!',
+        explanationHi:
+          'Ryle जोर देते हैं कि ऐसे वाक्य रोजमर्रा की बोलचाल में बिल्कुल सही और सार्थक होते हैं और आम लोगों को भ्रमित नहीं करते। इनका uniform `Noun + Predicate` रूप खासतौर पर **philosophers** को नकली entities गढ़ने के जाल में फंसाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Error-Theory Overkill',
@@ -1122,17 +1241,26 @@ const suite: CourseStudySuite = {
         topic: 'Ryle: Quasi-Ontological, Quasi-Platonic & Quasi-Descriptive',
         sourceAnchor: 'Gilbert Ryle, "On Systematically Misleading Expressions" (1932)',
         stem: 'Inspect Ryle’s diagnosis of misleading classes in *"On Systematically Misleading Expressions"*:\n(I) In *"Mr. Pickwick is a fiction"* or *"Carnivorous cows do not exist,"* `"exists"` and `"is a fiction"` act as **bogus predicates** inside **quasi-ontological** statements.\n(II) In *"Unpunctuality is reprehensible,"* a **quasi-Platonic** abstract subject can be restated transparently without positing an entity called `Unpunctuality` (*"Whoever is unpunctual acts reprehensibly"*).\n(III) In *"A bird perched on the top of the tree,"* `"the top of the tree"` refers to a detachable physical sub-object sitting independently atop branches.\nWhich statements are accurate?',
+        stemHi: '*"On Systematically Misleading Expressions"* में Ryle के वर्गीकरण को जांचें:\n(I) *"Mr. Pickwick is a fiction"* या *"Carnivorous cows do not exist"* में `"exists"` और `"is a fiction"` **quasi-ontological** वाक्यों में **bogus predicates** की तरह काम करते हैं।\n(II) *"Unpunctuality is reprehensible"* जैसे **quasi-Platonic** वाक्य को बिना `Unpunctuality` नाम की किसी अलग वस्तु को माने सीधे रूप में लिखा जा सकता है (*"Whoever is unpunctual acts reprehensibly"*)।\n(III) *"A bird perched on the top of the tree"* में `"the top of the tree"` शाखाओं के ऊपर रखी किसी अलग भौतिक वस्तु को बताता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) accurately capture Ryle’s Class I (Quasi-Ontological) and Class II (Quasi-Platonic) analyses. (III) is the **exact fallacy Ryle attacks** under **Quasi-Descriptive Phrases**: `"the top of the tree"` refers to no extra object—rephrasing as *"higher than any other part of the tree"* removes `"the top"` completely!',
         teachingTakeaway:
           'Ryle’s triad: **Quasi-Ontological** (`exists` bogus predicate), **Quasi-Platonic** (`Virtue`), **Quasi-Descriptive** (`"the top of"`, `"the thought of"`).',
+        explanationHi:
+          '(I) और (II) Ryle के Quasi-Ontological और Quasi-Platonic विश्लेषण को सही पकड़ते हैं। (III) ठीक वही गलती है जिस पर Ryle **Quasi-Descriptive Phrases** के तहत हमला करते हैं—`"the top of the tree"` कोई अलग चीज नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recognition',
@@ -1165,17 +1293,26 @@ const suite: CourseStudySuite = {
         topic: 'Ryle: Problems with Descriptive Language & Predicative "The"',
         sourceAnchor: 'Gilbert Ryle, "On Systematically Misleading Expressions" (1932), Part IV',
         stem: 'According to Ryle’s discussion of **descriptive language**, why is *"Baldwin is the Prime Minister"* misleading if interpreted as a strict identity statement matching *"Baldwin = Person B"*?',
+        stemHi: 'Ryle के **descriptive language** वाले विश्लेषण के अनुसार, *"Baldwin is the Prime Minister"* को *"Baldwin = Person B"* जैसी strict identity मान लेना क्यों भ्रामक है?',
         options: [
           'Because `"the Prime Minister"` here operates **predicatively** (attributing a unique office to Baldwin: *"Baldwin governs as PM and no one else does"*), rather than functioning like a second proper name naming an object alongside `"Baldwin."`',
           'Because proper names in English never successfully refer to living politicians.',
           'Because Ryle argues all offices like Prime Minister are fictional illusions lacking social reality.',
           'Because logical identities can never hold between human beings, only mathematical numbers.',
         ],
+        optionsHi: [
+          'क्योंकि यहाँ `"the Prime Minister"` **predicatively** काम करता है (Baldwin का खास पद बताता है कि वे PM हैं और कोई नहीं), न कि किसी दूसरे नाम की तरह एक अलग व्यक्ति का नाम लेता है।',
+          'क्योंकि अंग्रेजी में proper names कभी जीवित राजनेताओं को संदर्भित ही नहीं कर सकते।',
+          'क्योंकि Ryle मानते हैं कि Prime Minister जैसे पद केवल काल्पनिक भ्रम हैं।',
+          'क्योंकि logical identity सिर्फ गणित की संख्याओं में होती है, इंसानों में नहीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Part IV, Ryle shows that even a true singular descriptive phrase like `"the Vice-Chancellor"` or `"the Prime Minister"` in predicate position (*"is the PM"*) works **predicatively**, characterizing someone’s unique role—not linking two proper names like *"Cicero is Tully"*!',
         teachingTakeaway:
           '**"X is the F"** usually **predicates** unique F-ness of X rather than stating identity between two independent proper names.',
+        explanationHi:
+          'Part IV में Ryle दिखाते हैं कि predicate की जगह पर आने वाला `"the Prime Minister"` या `"the Vice-Chancellor"` किसी व्यक्ति की भूमिका या गुण को **predicate** करता है, दो अलग नामों के बीच identity नहीं जोड़ता।',
         distractorAnalysis: {
           1: {
             trapName: 'Radical Anti-Reference Myth',
@@ -1208,17 +1345,26 @@ const suite: CourseStudySuite = {
         topic: 'Cappelen & McKeever (2022): Defense of OLP',
         sourceAnchor: 'Cappelen & McKeever (2022), "In Defense of Ordinary Language Philosophy"',
         stem: 'How do **Herman Cappelen and Matthew McKeever (2022)** dismantle the classic **Gricean / Assertion Fallacy** obituary claiming Ordinary Language Philosophy (OLP) is dead?',
+        stemHi: '**Herman Cappelen और Matthew McKeever (2022)** इस पुरानी **Gricean / Assertion Fallacy** कहानी को कैसे तोड़ते हैं कि Ordinary Language Philosophy (OLP) खत्म हो चुकी है?',
         options: [
           'They argue Gricean pragmatics is completely false and insist every weird-sounding sentence in English must be semantically false.',
           'They abandon Ryle and Austin completely and recommend banning everyday intuitions from analytic journals.',
           'They show that sophisticated OLP practitioners never relied on the crude fallacy (*"weird to say = false"*), but used ordinary speech-act patterns as **defeasible diagnostic evidence** compatible with contextualism, pragmatics, and **conceptual engineering**.',
           'They defend OLP solely as empirical lexicography restricted to compiling historical Oxford dictionaries.',
         ],
+        optionsHi: [
+          'वे कहते हैं कि Gricean pragmatics पूरी तरह गलत है और हर अजीब लगने वाला वाक्य semantically झूठ होता है।',
+          'वे Ryle और Austin को पूरी तरह छोड़ देते हैं और आम भाषा के अंतर्ज्ञान पर रोक लगाने की सलाह देते हैं।',
+          'वे दिखाते हैं कि असली OLP कभी *"weird to say = false"* जैसी कच्ची गलती पर नहीं टिकी थी, बल्कि आम बोलचाल के तरीकों को contextualism, pragmatics और **conceptual engineering** के अनुकूल **defeasible diagnostic evidence** मानती थी।',
+          'वे OLP को केवल Oxford शब्दकोश बनाने वाले ऐतिहासिक कोशविज्ञान के रूप में बचाते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Cappelen & McKeever prove the textbook "Grice killed OLP" narrative attacks a straw man: real OLP examines **what we ordinarily say** to uncover **speech-act distinctions, context-sensitivity, and conceptual structure** as **defeasible clues**—dovetailing naturally with contemporary semantic contextualism and conceptual engineering.',
         teachingTakeaway:
           'Cappelen & McKeever (2022): **Defeasible ordinary competence + speech-act subtlety + conceptual engineering**, NOT "weird to say = false"!',
+        explanationHi:
+          'Cappelen & McKeever साबित करते हैं कि "Grice ने OLP को मार डाला" वाली कहानी एक straw man है। असली OLP speech-act के बारीक अंतर और संदर्भ को समझने के लिए आम भाषा को **defeasible clues** की तरह इस्तेमाल करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Straw-Man Endorsement',
@@ -1251,17 +1397,26 @@ const suite: CourseStudySuite = {
         topic: 'Ryle: Mental "Thoughts" & Philosophy’s Positive Task',
         sourceAnchor: 'Gilbert Ryle (1932), Parts IV–V',
         stem: 'How does Ryle’s paraphrase method treat a phrase like *"Jones hates **the thought of** going to hospital"*?',
+        stemHi: 'Ryle की paraphrase विधि *"Jones hates **the thought of** going to hospital"* जैसे वाक्य का इलाज कैसे करती है?',
         options: [
           'It discovers a special mental substance called *"a thought"* residing alongside neurons inside Jones’s skull.',
           'It accepts `"the thought"` as an abstract Fregean third-realm object that enters causal emotional interactions.',
           'It dismisses the sentence as a cognitive *Scheinsatz* lacking any communicative truth-value.',
           'It recasts the sentence transparently as **"Jones feels horror whenever he thinks of going to hospital,"** dissolving the illusory singular object *"the thought."* ',
         ],
+        optionsHi: [
+          'यह Jones की खोपड़ी में न्यूरॉन्स के पास रहने वाले *"a thought"* नाम के खास मानसिक पदार्थ को खोजती है।',
+          'यह `"the thought"` को एक अमूर्त Fregean third-realm वस्तु मानती है जो भावनाओं से टकराती है।',
+          'यह वाक्य को बिना किसी अर्थ वाला *Scheinsatz* मानकर खारिज कर देती है।',
+          'यह इसे साफ रूप में **"Jones feels horror whenever he thinks of going to hospital"** लिखती है, जिससे *"the thought"* नाम की काल्पनिक वस्तु गायब हो जाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In Part IV, Ryle targets `"the thought of X"` and `"the meaning of W"` as classic **quasi-descriptive phrases** tempting philosophers into mentalistic or Platonic ghost-objects. Paraphrasing `"hates the thought of..."` into the verbal/adverbial `"feels horror when he thinks of..."` keeps ordinary truth intact while eliminating the bogus inner object!',
         teachingTakeaway:
           'Nominalized mental nouns (`"the thought of"`, `"the fear of"`) collapse cleanly back into **adverbial/verbal human actions**!',
+        explanationHi:
+          'Part IV में Ryle `"the thought of X"` जैसे **quasi-descriptive phrases** को निशाना बनाते हैं जो नकली मानसिक वस्तुओं का भ्रम पैदा करते हैं। इसे क्रिया और भाव में बदलने पर वह काल्पनिक संज्ञा गायब हो जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cartesian Ghost-Object Trap',
@@ -1294,17 +1449,26 @@ const suite: CourseStudySuite = {
         topic: 'Ryle vs. Ordinary Usage',
         sourceAnchor: 'Gilbert Ryle (1932), Conclusions',
         stem: '**Assertion (A):** In *"On Systematically Misleading Expressions,"* Ryle insists that philosophy’s task is *not* to ban ordinary idioms or instruct citizens to speak exclusively in symbolic calculus.\n**Reason (R):** Systematically misleading expressions convey genuine everyday facts clearly to ordinary speakers; their grammatical form becomes dangerous *primarily* when philosophers treat grammar as a mirror of ontological categories.',
+        stemHi: '**Assertion (A):** *"On Systematically Misleading Expressions"* में Ryle जोर देते हैं कि दर्शन का काम आम मुहावरों पर रोक लगाना या लोगों को symbolic calculus में बोलने को कहना नहीं है।\n**Reason (R):** Systematically misleading expressions आम बोलने वालों को रोजमर्रा की बातें साफ बताती हैं; उनकी व्याकरणिक बनावट मुख्यतः तब खतरनाक होती है जब philosophers व्याकरण को वास्तविकता की नकल मान बैठते हैं।',
         options: [
           '(A) is false, because Ryle commands philosophers to replace all natural language with Russell’s *Principia* notation.',
           'Both (A) and (R) are true, and (R) accurately explains (A).',
           '(A) is true, but (R) is false because plain speakers are constantly misled about unpunctuality and tops of trees.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) झूठ है, क्योंकि Ryle दार्शनिकों को सारी प्राकृतिक भाषा बदलकर Russell के *Principia* में लिखने का आदेश देते हैं।',
+          '(A) और (R) दोनों सच हैं, और (R), (A) की सटीक व्याख्या करता है।',
+          '(A) सच है, लेकिन (R) झूठ है क्योंकि आम लोग भी हमेशा वृक्ष के सिरे और असमय-निष्ठा को लेकर भ्रम में रहते हैं।',
+          '(A) और (R) दोनों झूठ हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Ryle explicitly clarifies this distinction at the start and close of his 1932 paper: plain speakers use *"the top of the tree"* and *"Unpunctuality is reprehensible"* cleanly without believing in floating *Tops* or *Unpunctualities*; only **philosophical theories** mistake grammatical syntax for ontological structure, making philosophical restatement (not everyday speech-policing) philosophy’s proper job.',
         teachingTakeaway:
           'Philosophy acts as **conceptual therapy/restatement for theorists**, not as a grammar police correcting ordinary conversation!',
+        explanationHi:
+          'Ryle अपने 1932 के निबंध में साफ कहते हैं कि आम बोलने वाले `"the top of the tree"` बोलकर किसी उड़ते हुए *Top* पर विश्वास नहीं करते। दर्शन का काम आम बोलचाल की पुलिसिंग करना नहीं, बल्कि दार्शनिक सिद्धांतों के लिए **conceptual restatement** करना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ideal-Language Misattribution',
@@ -1339,17 +1503,26 @@ const suite: CourseStudySuite = {
         topic: 'Carnap: Two Sources of Meaningless Pseudo-Statements',
         sourceAnchor: 'Rudolf Carnap, "Elimination of Metaphysics" (1959)',
         stem: 'In *"The Elimination of Metaphysics Through Logical Analysis of Language,"* what is Carnap’s classic diagnosis of **"Caesar is a prime number"**?',
+        stemHi: '*"The Elimination of Metaphysics Through Logical Analysis of Language"* में Carnap **"Caesar is a prime number"** का क्या निदान करते हैं?',
         options: [
           'It is a **empirically false** historical statement disproven by Roman biographical archives.',
           'It is a **formal logical contradiction** equivalent to `p ∧ ¬p`.',
           'Even though every single word (`"Caesar"`, `"is"`, `"prime number"`) is meaningful individually, the sentence is a **cognitively meaningless pseudo-statement (*Scheinsatz*)** because it violates **logical syntax** by combining a person-name with a numerical predicate.',
           'It is a **synthetic a priori** truth accessible through pure transcendental intuition.',
         ],
+        optionsHi: [
+          'यह रोमन इतिहास से गलत साबित हुआ एक **empirically false** वाक्य है।',
+          'यह `p ∧ ¬p` जैसा एक **formal logical contradiction** है।',
+          'भले ही इसका हर शब्द (`"Caesar"`, `"is"`, `"prime number"`) अलग से सार्थक है, फिर भी यह वाक्य एक **cognitively meaningless pseudo-statement (Scheinsatz)** है क्योंकि यह व्यक्ति के नाम को संख्या के गुण से जोड़कर **logical syntax** तोड़ता है।',
+          'यह शुद्ध transcendental अंतर्ज्ञान से मिलने वाला **synthetic a priori** सत्य है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Carnap uses *"Caesar is a prime number"* to prove that **grammatical well-formedness (`Subject + is + Predicate`) does NOT guarantee logical syntax**! `"Prime number"` belongs to the logical category of numbers, never persons—making both `"Caesar is a prime number"` and `"Caesar is not a prime number"` equally **meaningless pseudo-statements**, not falsehoods!',
         teachingTakeaway:
           '`"Caesar is a prime number"` = Type/Category clash in **logical syntax** -> **meaningless** (*neither true nor false*!).',
+        explanationHi:
+          'Carnap इस उदाहरण से दिखाते हैं कि सही व्याकरण (`Subject + is + Predicate`) होने से **logical syntax** सही नहीं हो जाता। `"Prime number"` संख्याओं की श्रेणी का शब्द है, इंसानों का नहीं—इसलिए यह वाक्य न सच है न झूठ, बल्कि **meaningless** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Falsehood vs. Nonsense Trap',
@@ -1382,17 +1555,26 @@ const suite: CourseStudySuite = {
         topic: 'Carnap on Heidegger & Metaphysics as Lebensgefühl',
         sourceAnchor: 'Rudolf Carnap, "Elimination of Metaphysics" (1959), §§5–7',
         stem: 'How does Carnap analyze **Martin Heidegger’s** claim *"The Nothing itself nihilates"* (*Das Nichts selbst nichtet*), and what positive role does Carnap assign to metaphysics instead?',
+        stemHi: 'Carnap, **Martin Heidegger** के दावे *"The Nothing itself nihilates"* (*Das Nichts selbst nichtet*) का विश्लेषण कैसे करते हैं, और metaphysics को कौन-सी सकारात्मक भूमिका देते हैं?',
         options: [
           'He argues Heidegger misuses the logical quantifier `"nothing"` (`¬∃x`) as a pseudo-name alongside a meaningless verb `"nihilate"`, diagnosing metaphysics as non-cognitive **expression of an attitude toward life (*Lebensgefühl*)**—calling metaphysicians *"musicians without musical ability."*',
           'He accepts Heidegger’s existential analysis of *Angst* as empirically confirmed psychological science.',
           'He refutes Heidegger by showing that empirical physics proves the vacuum contains quantum particles rather than pure Nothing.',
           'He insists metaphysics supplies indispensable, objectively true theoretical foundations beneath formal predicate logic.',
         ],
+        optionsHi: [
+          'वे कहते हैं कि Heidegger ने logical quantifier `"nothing"` (`¬∃x`) को गलत तरीके से एक नाम मान लिया और `"nihilate"` जैसी अर्थहीन क्रिया गढ़ ली; metaphysics असल में **Lebensgefühl** (जीवन के प्रति भाव) की अभिव्यक्ति है और तत्वमीमांसक *"बिना संगीत-योग्यता वाले संगीतकार"* हैं।',
+          'वे Heidegger के *Angst* वाले विश्लेषण को अनुभवजन्य मनोविज्ञान के रूप में स्वीकार करते हैं।',
+          'वे भौतिकी के जरिए Heidegger को गलत साबित करते हैं कि निर्वात में शुद्ध शून्य नहीं बल्कि क्वांटम कण होते हैं।',
+          'वे जोर देते हैं कि metaphysics औपचारिक predicate logic के नीचे आवश्यक सैद्धांतिक आधार देती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Section 5 of Carnap’s paper dissects Heidegger’s *What Is Metaphysics?* directly, showing `"Nothing is outside"` means simply `¬∃x Outside(x)`—with no entity named `"the Nothing"`. Section 7 diagnoses metaphysics as **expressive** (*Ausdrucksfunktion*) of *Lebensgefühl* (*"musicians without musical ability"*), praising Nietzsche’s poetic *Zarathustra* for owning its artistic medium honestly.',
         teachingTakeaway:
           'Carnap on Heidegger: `¬∃x` misread as proper noun `"the Nothing"` + invented verb `"nihilate"`; Metaphysics = disguised **music/poetry (*Lebensgefühl*)**.',
+        explanationHi:
+          'Section 5 में Carnap दिखाते हैं कि `"Nothing is outside"` का सही तार्किक रूप `¬∃x Outside(x)` है, कोई `"the Nothing"` नाम की चीज नहीं। Section 7 में वे metaphysics को ज्ञान नहीं बल्कि संगीत/कविता जैसा **expressive (Lebensgefühl)** बताते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Empirical Validation Reversal',
@@ -1425,17 +1607,26 @@ const suite: CourseStudySuite = {
         topic: 'Quine: Failure of Interchangeability Salva Veritate',
         sourceAnchor: 'W. V. O. Quine, "Two Dogmas of Empiricism" (Talisse & Aikin 2011), §3',
         stem: 'In *"Two Dogmas of Empiricism,"* why does Quine reject defining **cognitive synonymy** simply as **"interchangeability *salva veritate* (preserving truth-value) in all extensional contexts"**?',
+        stemHi: '*"Two Dogmas of Empiricism"* में Quine **cognitive synonymy** को केवल **"सभी extensional संदर्भों में सत्य-मूल्य बचाते हुए अदला-बदली (*salva veritate*)"** के रूप में क्यों खारिज करते हैं?',
         options: [
           'Because NO two distinct English expressions ever have the same truth-value in any sentence.',
           'Because dictionary writers refuse to include co-referring terms in standard dictionaries.',
           'Because logically tautological truths cannot preserve truth-value inside symbolic predicate logic.',
           'Because two non-synonymous predicates with accidentally identical extensions—such as **"creature with a heart"** and **"creature with a kidney"**—can be swapped everywhere *salva veritate* inside an extensional language without meaning the same thing; and adding `"Necessarily..."` to block that clash circularly presupposes **analyticity**!',
         ],
+        optionsHi: [
+          'क्योंकि अंग्रेजी के किसी भी दो अलग शब्दों का किसी वाक्य में समान सत्य-मूल्य कभी नहीं होता।',
+          'क्योंकि शब्दकोश बनाने वाले समान अर्थ वाले शब्दों को शामिल करने से इनकार करते हैं।',
+          'क्योंकि तार्किक tautologies symbolic predicate logic में सत्य-मूल्य नहीं बचा पातीं।',
+          'क्योंकि अलग-अलग अर्थ वाले दो पद—जैसे **"creature with a heart"** और **"creature with a kidney"**—संयोग से एक ही चीजों पर लागू होकर हर extensional वाक्य में बदले जा सकते हैं, और इसे रोकने के लिए `"Necessarily..."` जोड़ना पहले से **analyticity** मान बैठता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Quine’s `"creature with a heart"` (*cordate*) vs. `"creature with a kidney"` (*renate*) argument is surgical: in biology, every creature with a heart happens to have a kidney (`∀x (Hx ↔ Kx)`), so swapping them preserves truth across all extensional sentences despite starkly different meanings! Adding the modal operator **`"Necessarily"`** blocks that biological accident *only* because `"Necessarily p"` presupposes `"p is analytic"`—closing the circular trap!',
         teachingTakeaway:
           '**Extension (`heart` / `kidney`)** ≠ **Synonymy**; adding **Modal `"Necessarily"`** begs **Analyticity**!',
+        explanationHi:
+          'Quine का `"heart"` बनाम `"kidney"` तर्क बहुत सटीक है: जीवविज्ञान में हर हृदय वाले जीव के पास गुर्दा है, इसलिए extension एक होने से ये दोनों *salva veritate* बदल सकते हैं पर इनका अर्थ एक नहीं है। और modal `"Necessarily"` जोड़ना **analyticity** पर ही निर्भर हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Extreme Nihilism Error',
@@ -1468,17 +1659,26 @@ const suite: CourseStudySuite = {
         topic: 'Quine: Identity of Both Dogmas & Confirmational Holism',
         sourceAnchor: 'W. V. O. Quine, "Two Dogmas of Empiricism" (§§5–6)',
         stem: '**Assertion (A):** In Section 5 of *"Two Dogmas of Empiricism,"* Quine declares that the analytic–synthetic dogma and empirical reductionism are *"at root identical."*\n**Reason (R):** Both dogmas assume each **individual isolated statement** splits cleanly into a purely linguistic component and a sensory empirical component—whereas in reality statements face the tribunal of sense experience **only as a corporate body (holism)**.',
+        stemHi: '**Assertion (A):** *"Two Dogmas of Empiricism"* के Section 5 में Quine कहते हैं कि analytic–synthetic का भेद और empirical reductionism *"जड़ से एक ही हैं (at root identical)।"*\n**Reason (R):** दोनों ही मान लेते हैं कि हर **अकेला वाक्य** अलग से एक भाषाई हिस्से और एक अनुभवजन्य हिस्से में बंटा होता है—जबकि असल में वाक्य अनुभव का सामना **एक साथ पूरे समूह (holism)** के रूप में करते हैं।',
         options: [
           '(A) is false, because verificationism proves analytic statements effortlessly without touching holism.',
           'Both (A) and (R) are true, and (R) provides Quine’s exact explanation of (A).',
           '(A) is true, but (R) is false because Quine holds laws of logic strictly immune from empirical revision.',
           '(A) and (R) are both false because Carnap’s *Aufbau* completed reductionism cleanly.',
         ],
+        optionsHi: [
+          '(A) झूठ है, क्योंकि verificationism बिना holism को छुए आसानी से analytic वाक्य साबित कर देता है।',
+          '(A) और (R) दोनों सच हैं, और (R), (A) की सटीक व्याख्या है।',
+          '(A) सच है, लेकिन (R) झूठ है क्योंकि Quine तर्क के नियमों को अनुभव से पूरी तरह अछूता मानते हैं।',
+          '(A) और (R) दोनों झूठ हैं क्योंकि Carnap की *Aufbau* ने reductionism पूरा कर दिया था।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Quine proves in §5 that if a single sentence possessed its own private fund of confirming sense experiences (**Reductionism**), a limiting case confirmed *"come what sensory experience may"* would define **Analyticity**! Dismantling isolated sentence-by-sentence confirmation via **Confirmational Holism** destroys both dogmas simultaneously—and §6 explicitly insists no statement, not even logic, stands wholly immune from pragmatic revision.',
         teachingTakeaway:
           'Sentence-level empirical isolation (**Dogma 2**) creates the illusion of purely linguistic vacuous sentences (**Dogma 1**). **Holism** dismantles both!',
+        explanationHi:
+          'Section 5 में Quine दिखाते हैं कि अगर हर वाक्य का अपना अलग अनुभवजन्य आधार (**Reductionism**) हो, तो जिस वाक्य पर किसी भी अनुभव का असर न पड़े वह **Analytic** कहलाएगा। **Holism** दोनों को एक साथ खत्म कर देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Positivist Sympathy Error',
@@ -1511,17 +1711,26 @@ const suite: CourseStudySuite = {
         topic: 'Quine: Two Types of Analyticity',
         sourceAnchor: 'W. V. O. Quine, "Two Dogmas of Empiricism" (§1)',
         stem: 'In Section 1 of *"Two Dogmas of Empiricism,"* which sentence represents the **second class** of statements traditionally called "analytic" whose status *specifically triggers* Quine’s puzzle over **synonymy**?',
+        stemHi: '*"Two Dogmas of Empiricism"* के Section 1 में कौन-सा वाक्य परंपरागत रूप से "analytic" कहे जाने वाले कथनों के **दूसरे वर्ग (second class)** का उदाहरण है, जो खासतौर पर **synonymy** की पहेली खड़ा करता है?',
         options: [
           '*"No unmarried man is married"* (a formal logical truth holding under all reinterpretations of non-logical constants)',
           '*"No bachelor is married"* (requires substituting a synonym like `unmarried man` for `bachelor` to become a logical truth)',
           '*"Some bachelors live in Delhi"* (an empirical statement settled by census data)',
           '*"Caesar is a prime number"* (Carnap’s syntactic category violation)',
         ],
+        optionsHi: [
+          '*"No unmarried man is married"* (एक औपचारिक तार्किक सत्य जो हर व्याख्या में सच रहता है)',
+          '*"No bachelor is married"* (जिसे तार्किक सत्य बनाने के लिए `bachelor` की जगह उसके synonym `unmarried man` को रखना पड़ता है)',
+          '*"Some bachelors live in Delhi"* (जनगणना से तय होने वाला एक अनुभवजन्य वाक्य)',
+          '*"Caesar is a prime number"* (Carnap का syntactic श्रेणी-दोष)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Quine separates Class 1 (**logical truth**: `"No unmarried man is married"`, clear once logical particles `no, un-, is` are fixed) from Class 2 (**broad analyticity**: `"No bachelor is married"`), noting that turning Class 2 into Class 1 requires an uncircular criterion of **cognitive synonymy** linking `bachelor` and `unmarried man`—which fails!',
         teachingTakeaway:
           '**Class 1** (`unmarried man / married`) = formal logic; **Class 2** (`bachelor / married`) = where **synonymy** breaks down!',
+        explanationHi:
+          'Quine Class 1 (**logical truth**: `"No unmarried man is married"`) और Class 2 (**broad analyticity**: `"No bachelor is married"`) में फर्क करते हैं। Class 2 को Class 1 में बदलने के लिए **synonymy** चाहिए, और यहीं पूरी दिक्कत शुरू होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Class 1 vs. Class 2 Swap',
@@ -1554,17 +1763,26 @@ const suite: CourseStudySuite = {
         topic: 'Carnap vs. Quine on Philosophy’s Role',
         sourceAnchor: 'Carnap (1959) & Quine (1951)',
         stem: 'Compare Carnap (*"Elimination of Metaphysics"*) and Quine (*"Two Dogmas of Empiricism"*):\n(I) Carnap praises Friedrich Nietzsche’s *Thus Spoke Zarathustra* over traditional metaphysicians because Nietzsche openly employed artistic/poetic form rather than disguising *Lebensgefühl* as logical proof.\n(II) Quine’s holism compares belief in physical objects epistemologically to belief in the gods of Homer as conceptual posits, while pragmatically affirming physical posits as far superior for organizing sense experience.\n(III) Carnap relies cleanly on *semantical rules* of artificial languages (`L0`) without facing any Quinean circularity objection.\nWhich statements are accurate?',
+        stemHi: 'Carnap (*"Elimination of Metaphysics"*) और Quine (*"Two Dogmas of Empiricism"*) की तुलना करें:\n(I) Carnap पारंपरिक तत्वमीमांसकों के मुकाबले Friedrich Nietzsche की *Thus Spoke Zarathustra* की तारीफ करते हैं क्योंकि Nietzsche ने *Lebensgefühl* को तार्किक प्रमाण बताने का ढोंग करने के बजाय खुले तौर पर कला और कविता का रूप अपनाया।\n(II) Quine का holism भौतिक वस्तुओं के विश्वास की तुलना ज्ञानमीमांसा के स्तर पर होमर के देवताओं से एक conceptual posit के रूप में करता है, पर अनुभव को व्यवस्थित करने में भौतिक वस्तुओं को व्यावहारिक रूप से कहीं बेहतर मानता है।\n(III) Carnap कृत्रिम भाषाओं (`L0`) के *semantical rules* पर बिना किसी Quinean circularity की आपत्ति के भरोसा कर सकते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (III) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I) और (III)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements (I) and (II) faithfully represent Carnap §7 and Quine §6 respectively. Statement (III) is **false**: Section 4 of *"Two Dogmas"* dismantles **Carnap’s semantical rules** directly, arguing that listing sentences under `"analytic-for-L0"` merely labels them with an unexplained tag rather than defining what *analytic* means!',
         teachingTakeaway:
           'Both Carnap’s subtle respect for honest art (*Nietzsche*) and Quine’s pragmatic realism (*Homeric gods analogy*) deserve exact retention; Carnap’s *semantical rules* fail §4!',
+        explanationHi:
+          'कथन (I) और (II) क्रमशः Carnap §7 और Quine §6 को सही ढंग से दिखाते हैं। कथन (III) गलत है क्योंकि *"Two Dogmas"* के Section 4 में Quine ने Carnap के **semantical rules** को सीधे खारिज कर दिया था।',
         distractorAnalysis: {
           0: {
             trapName: 'Carnapian Overconfidence',
@@ -1599,17 +1817,26 @@ const suite: CourseStudySuite = {
         topic: 'Tractatus (1–4): Facts, States of Affairs, & Saying/Showing',
         sourceAnchor: 'Wittgenstein, Tractatus Logico-Philosophicus 1–4; Zalabardo (2024)',
         stem: 'According to *Tractatus Logico-Philosophicus* (Propositions 1–4), why can a proposition **NOT depict its own pictorial/logical form**, even though that form makes every picture true or false?',
+        stemHi: '*Tractatus Logico-Philosophicus* (Propositions 1–4) के अनुसार कोई proposition **अपने खुद के pictorial/logical form को क्यों नहीं दर्शा (depict) सकता**, जबकि यही form हर picture को सच या झूठ बनाती है?',
         options: [
           'Because propositions describe only subjective emotional feelings inside the human mind.',
           'Because pictorial/logical form is shared exclusively by false sentences, never true facts.',
           'Because logic rules that **tautologies** can only describe things-in-themselves outside language.',
           'Because to depict its own logical form, a picture would have to place itself **outside** logic and outside the world; therefore logical form **cannot be said (*gesagt*)**, it **displays / shows (*zeigt*) itself** inside meaningful propositions (`TLP` 2.172, 4.121).',
         ],
+        optionsHi: [
+          'क्योंकि propositions केवल इंसान के मन के भीतर की व्यक्तिपरक भावनाओं का वर्णन करते हैं।',
+          'क्योंकि pictorial/logical form सिर्फ झूठे वाक्यों में होती है, सच्चे तथ्यों में नहीं।',
+          'क्योंकि तर्क का नियम है कि **tautologies** भाषा से बाहर की things-in-themselves को ही बता सकती हैं।',
+          'क्योंकि अपने खुद के logical form को दर्शाने के लिए किसी picture को तर्क और दुनिया के **बाहर** जाना होगा; इसलिए logical form **कहा (gesagt) नहीं जा सकता**, बल्कि वह सार्थक वाक्यों के भीतर खुद को **दिखाता/दर्शाता (zeigt) है** (`TLP` 2.172, 4.121)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *TLP* 2.172 and 4.12–4.121, logical form is the structural condition making depiction possible—just as an eye sits *at the boundary* of the visual field rather than inside it (`5.633`). Propositions can depict contingent *facts* (**say** how things stand), while displaying their **logical form** (*showing*). Attempting to state logical form in propositions yields **nonsense (*Unsinn*)**!',
         teachingTakeaway:
           '**Say (*sagen*)** = contingent bipolar pictures; **Show (*zeigen*)** = logical form (*TLP* 2.172, 4.1212).',
+        explanationHi:
+          '*TLP* 2.172 और 4.121 के अनुसार, logical form वह आधार है जो चित्रण को संभव बनाता है—जैसे आंख अपने दृश्य क्षेत्र की सीमा पर होती है, उसके अंदर नहीं (`5.633`)। इसलिए वाक्य तथ्यों को **say** करते हैं, पर logical form खुद को **show** करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Psychologism Projection',
@@ -1642,17 +1869,26 @@ const suite: CourseStudySuite = {
         topic: 'Investigations (§§1–43): Ostensive Definition & Language-Games',
         sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§1–43',
         stem: 'In *Philosophical Investigations* (**§§28–32**), why does **ostensive definition** (pointing at an object and uttering a word like *"sepia"* or *"two"*) fail to explain language *from the ground up*?',
+        stemHi: '*Philosophical Investigations* (**§§28–32**) में **ostensive definition** (किसी चीज की ओर उंगली उठाकर *"sepia"* या *"two"* बोलना) भाषा को *बिल्कुल शुरुआत से* क्यों नहीं समझा सकती?',
         options: [
           'Because physical fingers always point vaguely in empty air without intersecting mathematical space.',
           'Because humans possess innate Platonic concepts prior to birth (*anamnesis*), making teaching unnecessary.',
           'Because pointing can always be interpreted in countless ways (pointing at *color, shape, number, compass direction, or material*); therefore ostensive definition works **only if the learner already grasps the overall role (post/game)** the word plays in a practice (`§30`).',
           'Because nouns exist exclusively as private inner images inside a speaker’s brain.',
         ],
+        optionsHi: [
+          'क्योंकि उंगलियां हमेशा हवा में अस्पष्ट इशारा करती हैं और गणितीय स्थान को नहीं छूतीं।',
+          'क्योंकि मनुष्यों में जन्म से पहले ही Platonic अवधारणाएं (*anamnesis*) मौजूद होती हैं, जिससे सिखाने की जरूरत नहीं रहती।',
+          'क्योंकि उंगली के इशारे के अनगिनत मतलब निकाले जा सकते हैं (*रंग, आकार, संख्या, दिशा, या सामग्री*); इसलिए ostensive definition **तभी काम करती है जब सीखने वाला पहले से जानता हो कि उस शब्द की भाषा के खेल में क्या भूमिका (post/game) है** (`§30`)।',
+          'क्योंकि संज्ञाएं सिर्फ बोलने वाले के दिमाग के भीतर निजी छवियों के रूप में रहती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Wittgenstein’s two-nuts example (`§28`): pointing at two nuts and saying *"That is called ’two’"* is wholly ambiguous—the listener might equally assume *"two"* names *that cluster of nuts*, *brown*, or *roundness*! **§30 concludes:** *"So one might say: the ostensive definition explains the use—the meaning—of the word when the overall role of the word in language is clear"* (you already know you’re asking for a *color* or *number*).',
         teachingTakeaway:
           'Ostension does **NOT** ground language from zero; pointing presupposes **already mastering the surrounding language-game role (`§30`)**!',
+        explanationHi:
+          'Wittgenstein का दो अखरोटों वाला उदाहरण (`§28`) दिखाता है कि इशारा करके *"यह ’दो’ है"* कहने का मतलब रंग या आकार भी समझा जा सकता है। **§30** साफ कहता है कि ostension भाषा की शुरुआत नहीं कर सकती; इसके लिए पहले से language-game की समझ जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Geometric Quibble',
@@ -1685,17 +1921,26 @@ const suite: CourseStudySuite = {
         topic: 'Investigations (§§185–202): Rule-Following Paradox & Resolution',
         sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§185–202',
         stem: 'How does Wittgenstein resolve the **rule-following paradox** (`§201`: *"no course of action could be determined by a rule, because every course of action can be made out to accord with the rule"*) in **§§201–202**?',
+        stemHi: '**§§201–202** में Wittgenstein **rule-following paradox** (`§201`: *"कोई भी कार्य किसी नियम से तय नहीं हो सकता, क्योंकि हर कार्य को नियम के अनुसार सिद्ध किया जा सकता है"*) को कैसे सुलझाते हैं?',
         options: [
           'He exposes the paradox as a **misunderstanding**: **"there is a way of grasping a rule which is *not* an interpretation"** (*Deutung*), grounded instead in trained custom and public **practice (*Praxis*)**—showing that *"obeying a rule"* cannot be done purely *"privately"* (*privat*).',
           'He concedes the paradox is wholly unsolvable, concluding that mathematics and grammar rest on arbitrary illusions with no right or wrong answers.',
           'He introduces infinite Platonic mental rails (`§218`) pre-determined inside the unconscious brain to fix `+2` past `1000`.',
           'He recommends hiring an endless hierarchy of secondary rules to interpret every primary mathematical formula.',
         ],
+        optionsHi: [
+          'वे इस paradox को एक **गलतफहमी** बताते हैं: **"नियम को समझने का एक ऐसा तरीका है जो interpretation (Deutung) नहीं है"**, बल्कि वह प्रशिक्षण और सार्वजनिक **practice (Praxis)** पर टिका है—जो दिखाता है कि नियम का पालन पूरी तरह *"निजी" (privat)* नहीं हो सकता।',
+          'वे मान लेते हैं कि यह paradox पूरी तरह असाध्य है और गणित व व्याकरण मनमाने भ्रम हैं।',
+          'वे `1000` के बाद `+2` तय करने के लिए अचेतन मन में अनंत Platonic mental rails (`§218`) की कल्पना करते हैं।',
+          'वे हर मुख्य गणितीय सूत्र की व्याख्या के लिए द्वितीयक नियमों की एक अनंत श्रृंखला बनाने की सलाह देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Never miss Paragraph 2 of **`§201`**! Wittgenstein puts forward the skeptical paradox ONLY to diagnose its mistake: assuming every rule-following requires an intervening mental **interpretation (*Deutung*)**. If grasping a rule is concrete mastery inside shared **practice (*Praxis*, `§202`)**, the regress stops immediately—and private-only rule-following collapses.',
         teachingTakeaway:
           '§201 = **Anti-regress breakthrough**: Grasping a rule ≠ infinite *interpretation*; it is concrete mastery inside public **practice (`Praxis`, `§202`)**!',
+        explanationHi:
+          '**§201** के दूसरे पैराग्राफ में Wittgenstein साफ करते हैं कि यह paradox तभी बनता है जब हम मान लें कि हर नियम के लिए मन में एक **interpretation (Deutung)** जरूरी है। असल में नियम समझना एक सीखी हुई सार्वजनिक **practice (Praxis, §202)** है।',
         distractorAnalysis: {
           1: {
             trapName: 'Meaning-Skepticism Caricature',
@@ -1728,17 +1973,26 @@ const suite: CourseStudySuite = {
         topic: 'Investigations (§§243–315): Private Language & Beetle',
         sourceAnchor: 'Wittgenstein, Philosophical Investigations, §§243–315',
         stem: 'Evaluate these three claims about the **Private Language Argument (*PI* §§243–315)**:\n(I) A *"logically private language"* (`§243`) does NOT mean a secret diary written in English cipher or a lone Robinson Crusoe speaking about island trees; it means signs tied strictly to immediate private sensations that **another person cannot in principle understand**.\n(II) In the **Private Diary (`§258`)**, `"S"` fails because no independent criterion separates *remembering `"S"` correctly* from *thinking one remembers it*—leaving **"whatever is going to seem right to me is right."**\n(III) With the **Beetle in the Box (`§293`)** and **§304**, Wittgenstein defends logical **behaviorism**, insisting pain literally *is* groaning and nothing real exists inwardly.\nWhich statements are accurate?',
+        stemHi: '**Private Language Argument (*PI* §§243–315)** के बारे में इन तीन दावों का मूल्यांकन करें:\n(I) *"Logically private language"* (`§243`) का मतलब अंग्रेजी कोड में लिखी गुप्त डायरी या द्वीप पर अकेला Crusoe नहीं है; इसका मतलब ऐसे संकेत हैं जो केवल निजी संवेदनाओं से जुड़े हों जिन्हें **दूसरा व्यक्ति सिद्धांत रूप में समझ ही न सके**।\n(II) **Private Diary (`§258`)** में `"S"` इसलिए विफल होता है क्योंकि *"S" को सही याद रखने* और *सही याद रखने का भ्रम होने* में कोई स्वतंत्र पैमाना नहीं बचता—बचता है बस **"जो भी मुझे सही लगेगा वही सही है।"**\n(III) **Beetle in the Box (`§293`)** और **§304** के जरिए Wittgenstein तार्किक **behaviorism** का समर्थन करते हैं और कहते हैं कि दर्द सिर्फ कराहना है, भीतर कुछ नहीं होता।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements (I) and (II) nail §§243 & 258. Statement (III) is **false**: in **§304 & §307–308**, Wittgenstein explicitly repudiates crude behaviorism (*"`Not a something, but not a nothing either!`"*): rejecting the **"object and designation"** grammatical model of pain does *NOT* deny the reality of felt pain!',
         teachingTakeaway:
           '**PI §§243–315**: Destroys *private inner-object naming* (`§258`, `§293`) **WITHOUT** endorsing *behaviorism* (`§304`: *"Not a nothing either!"*).',
+        explanationHi:
+          'कथन (I) और (II) §§243 व 258 को बिल्कुल सही बताते हैं। कथन (III) गलत है क्योंकि **§304** में Wittgenstein खुले तौर पर behaviorism को खारिज करते हैं (*"Not a something, but not a nothing either!"*)।',
         distractorAnalysis: {
           0: {
             trapName: 'Half-Analysis Error',
@@ -1771,17 +2025,26 @@ const suite: CourseStudySuite = {
         topic: 'Tractatus (1–4) vs. Philosophical Investigations: Meaning & Grammar',
         sourceAnchor: 'Wittgenstein, TLP 1–4; PI §§1–43',
         stem: 'Which shift **most accurately** captures the transition from early Wittgenstein (*Tractatus* 1–4) to later Wittgenstein (*Philosophical Investigations* §§1–43)?',
+        stemHi: 'कौन-सा बदलाव early Wittgenstein (*Tractatus* 1–4) से later Wittgenstein (*Philosophical Investigations* §§1–43) की ओर जाने को **सबसे सटीक** रूप में दर्शाता है?',
         options: [
           'From viewing language as having **one hidden crystalline logical essence** mirroring atomic *states of affairs* (*picture theory*) to viewing language as an open family of **diverse tool-like uses** (*language-games*) governed by human **practices**.',
           'From advocating logical behaviorism in the *Tractatus* to resurrecting Cartesian dualism in the *Investigations*.',
           'From empiricist holism in the *Tractatus* to strict Carnapian protocol verificationism in the *Investigations*.',
           'From treating ethical propositions as scientifically true facts in the *Tractatus* to claiming all ordinary sentences are *unsinnig* in the *Investigations*.',
         ],
+        optionsHi: [
+          'भाषा को atomic *states of affairs* की नकल करने वाले **एक छिपे हुए क्रिस्टलीय तार्किक सार** (*picture theory*) के रूप में देखने से हटकर, भाषा को मानवीय **practices** से जुड़े **औजारों जैसे विविध उपयोगों** (*language-games*) के खुले परिवार के रूप में देखना।',
+          '*Tractatus* में तार्किक behaviorism की वकालत करने से *Investigations* में Cartesian dualism को फिर से जीवित करना।',
+          '*Tractatus* में अनुभवजन्य holism से *Investigations* में सख्त Carnapian verificationism की ओर जाना।',
+          '*Tractatus* में नैतिक वाक्यों को वैज्ञानिक तथ्य मानने से *Investigations* में सभी आम वाक्यों को *unsinnig* कहना।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Early Wittgenstein (`TLP`) sought one universal, crystal-pure **general form of the proposition** picturing atomic states of affairs; later Wittgenstein (`PI`) explodes that essentialist urge (*"Back to the rough ground!"*, `§107`) through the **toolbox (`§11`)**, **builders’ game (`§2`)**, **family resemblance**, and **meaning as use (`§43`)**.',
         teachingTakeaway:
           'Early (`TLP`): **One logical essence + Bipolar Picture**; Later (`PI`): **Diverse Toolbox Uses + Public Practices**.',
+        explanationHi:
+          'Early Wittgenstein (`TLP`) में एक सार्वभौमिक तार्किक रूप और bipolar picture theory की तलाश थी, जबकि later Wittgenstein (`PI`) ने *"Back to the rough ground!"* (`§107`) कहते हुए **विविध language-games और सार्वजनिक practices** पर जोर दिया।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Psychology Error',
@@ -1814,17 +2077,26 @@ const suite: CourseStudySuite = {
         topic: 'Tractatus (2–4): Sense (Sinn), Bipolarity & Tautologies',
         sourceAnchor: 'Wittgenstein, Tractatus Logico-Philosophicus, §§2.2–4.46 (Zalabardo 2024)',
         stem: 'Under *Tractatus* **2.221–4.46** (and Zalabardo 2024 Ch. 2–3), why does a **tautology** such as *"Either it is raining or it is not raining"* (`p ∨ ¬p`) qualify as **senseless (*sinnlos*)**, unlike a genuine empirical proposition (*"It is raining"*)?',
+        stemHi: '*Tractatus* **2.221–4.46** (और Zalabardo 2024 Ch. 2–3) के तहत, *"या तो बारिश हो रही है या बारिश नहीं हो रही है"* (`p ∨ ¬p`) जैसी **tautology** एक वास्तविक अनुभवजन्य वाक्य (*"बारिश हो रही है"*) से अलग **senseless (sinnlos)** क्यों मानी जाती है?',
         options: [
           'Because `"either... or..."` violates English syntax and constitutes metaphysical gibberish (*unsinnig*).',
           'Because we have no sensory acquaintance with rain until stepping outside the house.',
           'Because a tautology holds unconditionally true in **every** truth-possibility of elementary propositions (`all T`), thereby failing **bipolarity**—it draws no division inside logical space and **says nothing** about how the world actually stands (`4.461`).',
           'Because tautologies are *false* in some possible worlds and therefore empirically uncertain.',
         ],
+        optionsHi: [
+          'क्योंकि `"either... or..."` अंग्रेजी व्याकरण को तोड़ता है और एक metaphysical बकवास (*unsinnig*) है।',
+          'क्योंकि घर से बाहर कदम रखे बिना हमें बारिश का कोई संवेदी परिचय नहीं होता।',
+          'क्योंकि tautology elementary propositions की **हर** truth-possibility में बिना किसी शर्त के सच होती है (`all T`), जिससे वह वास्तविकता की कोई सीमा तय नहीं करती और कुछ भी **say** करने में असफल रहती है—भले ही वह तार्किक ढांचा दिखाती है।',
+          'क्योंकि tautologies कुछ संभावित दुनियाओं में *झूठी* होती हैं और इसलिए अनुभव से अनिश्चित होती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In the *Tractatus*, genuine sense (*Sinn*) requires **bipolarity** (`agreeing with some truth-possibilities while disagreeing with others`). *"Either it is raining or it is not raining"* leaves every weather condition open (`all T`, saying **nothing** about the weather, `4.461`)—making tautologies and contradictions **senseless (*sinnlos*)**, though NOT illegitimate nonsense (*unsinnig*)!',
         teachingTakeaway:
           '**Bipolarity** = can be *true* or *false* (`Sinn`); `Tautology` / `Contradiction` = *all T* / *all F* → **sinnlos** (says nothing, shows logical scaffolding)!',
+        explanationHi:
+          '*Tractatus* में असली अर्थ (**Sinn**) के लिए **bipolarity** (सच भी हो सकना और झूठ भी हो सकना) जरूरी है। `p ∨ ¬p` हर स्थिति में सच (`all T`) है, इसलिए यह मौसम के बारे में कुछ नहीं बताती—यह **sinnlos** है (पर *unsinnig* बकवास नहीं)।',
         distractorAnalysis: {
           0: {
             trapName: '*Sinnlos* vs. *Unsinnig* Confusion',
@@ -1862,6 +2134,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 1 Match: Early Analytic Epistemology & Ontology (Russell & Moore)',
         instruction:
           'Match each concept from Russell (*Problems of Philosophy* Ch. I, V, IX) and Moore (*Defence of Common Sense*) in List I with its exact analytic characterization in List II.',
+        instructionHi:
+          'List I में दिए गए Russell और Moore के सिद्धांतों को List II में उनकी सटीक दार्शनिक व्याख्या से मिलाएं।',
         columnAHeader: 'Concept / Thesis',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1871,6 +2145,8 @@ const suite: CourseStudySuite = {
             right: 'Immediate sensory patch apprehended versus the mental act of awareness',
             rationale:
               'Chapter I distinguishes the **object** immediately given (*sense-datum*) from the **act** (*sensation*), resisting Berkeleyan conflation.',
+            rationaleHi:
+              'Chapter I सीधे महसूस किए जाने वाले **object** (*sense-datum*) और जागरूक होने के **act** (*sensation*) को अलग करता है।',
           },
           {
             id: 'u1_m1_p2',
@@ -1878,6 +2154,8 @@ const suite: CourseStudySuite = {
             right: 'Every understood proposition rests wholly on constituents known by acquaintance',
             rationale:
               'Even descriptive names like `"Bismarck"` must unpack into **sense-data, memory, introspection, and universals** directly familiar to us.',
+            rationaleHi:
+              '`"Bismarck"` जैसे नाम भी अंततः उन **sense-data, memory, introspection, और universals** में टूटते हैं जिनसे हम परिचित हैं।',
           },
           {
             id: 'u1_m1_p3',
@@ -1885,6 +2163,8 @@ const suite: CourseStudySuite = {
             right: 'Refutation of Nominalism showing at least one relational universal must subsist',
             rationale:
               'Explaining *whiteness* via similarity to a paradigm re-imports the relational universal **resemblance** ad infinitum.',
+            rationaleHi:
+              'मानक के साथ समानता से *whiteness* समझाने की कोशिश में **resemblance** नाम का relational universal अनंत बार लौट आता है।',
           },
           {
             id: 'u1_m1_p4',
@@ -1892,6 +2172,8 @@ const suite: CourseStudySuite = {
             right: 'Timeless spaceless being of universals versus temporal occurrence of particulars',
             rationale:
               '*North of* and *justice* subsist outside time and mind; human thoughts and tables exist within time/space.',
+            rationaleHi:
+              '*North of* और *justice* समय व मन से बाहर **subsist** करते हैं, जबकि इंसान के विचार और मेज समय/स्थान में **exist** करते हैं।',
           },
           {
             id: 'u1_m1_p5',
@@ -1899,6 +2181,8 @@ const suite: CourseStudySuite = {
             right: 'Certainty of everyday common-sense truth alongside uncertainty of reductive analysis',
             rationale:
               'Moore knows for sure *"Here is a hand"* even while keeping sense-datum vs. physical-surface *analyses* open.',
+            rationaleHi:
+              'Moore `"Here is a hand"` की सच्चाई पक्के तौर पर जानते हैं, भले ही sense-datum बनाम physical-surface वाला *analysis* खुला रहे।',
           },
         ],
       },
@@ -1909,6 +2193,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 2 Match: Ordinary Language Analysis (Ryle & Cappelen–McKeever)',
         instruction:
           'Match each diagnosis or defense in List I with its precise analytic function in List II.',
+        instructionHi:
+          'List I के हर निदान या बचाव को List II में उसके सटीक विश्लेषणात्मक कार्य से मिलाएं।',
         columnAHeader: 'Expression Class / Argument',
         columnBHeader: 'Diagnostic Function',
         pairs: [
@@ -1918,6 +2204,8 @@ const suite: CourseStudySuite = {
             right: 'Surface subject paired with bogus existence predicate like Carnivorous cows do not exist',
             rationale:
               'Paraphrased cleanly (`¬∃x (Cow(x) ∧ Carnivorous(x))`), exposing `"exists"` as adding no object-property.',
+            rationaleHi:
+              'इसे `¬∃x (Cow(x) ∧ Carnivorous(x))` में बदलने पर दिखता है कि `"exists"` कोई असली गुण नहीं जोड़ता।',
           },
           {
             id: 'u2_m1_p2',
@@ -1925,6 +2213,8 @@ const suite: CourseStudySuite = {
             right: 'Nominalized abstraction disguised as subject like Unpunctuality is reprehensible',
             rationale:
               'Restated directly over concrete agents (*"Anyone unpunctual acts reprehensibly"*), dissolving hypostatized abstract nouns.',
+            rationaleHi:
+              '`"Anyone unpunctual acts reprehensibly"` लिखने से `Unpunctuality` जैसी नकली अमूर्त संज्ञा खत्म हो जाती है।',
           },
           {
             id: 'u2_m1_p3',
@@ -1932,6 +2222,8 @@ const suite: CourseStudySuite = {
             right: 'Grammatical the-phrase masquerading as an object like the top of the tree',
             rationale:
               'Includes `"the top of the tree"` and `"the thought of hospital"`, dissolved via adverbial or relational restatement.',
+            rationaleHi:
+              '`"the top of the tree"` और `"the thought of hospital"` जैसे वाक्यांश क्रियात्मक या संबंधपरक paraphrase से सुलझते हैं।',
           },
           {
             id: 'u2_m1_p4',
@@ -1939,6 +2231,8 @@ const suite: CourseStudySuite = {
             right: 'Predicate-role office description rather than two-name identity like is the PM',
             rationale:
               'In `"Baldwin is the Prime Minister,"` `"the PM"` characterizes Baldwin’s unique role rather than naming a second person.',
+            rationaleHi:
+              '`"Baldwin is the Prime Minister"` में `"the PM"` दो नामों की identity नहीं बल्कि Baldwin की अनूठी भूमिका बताता है।',
           },
           {
             id: 'u2_m1_p5',
@@ -1946,6 +2240,8 @@ const suite: CourseStudySuite = {
             right: 'Rescue of ordinary competence from Assertion Fallacy toward conceptual engineering',
             rationale:
               'Demonstrates OLP treats ordinary speech patterns as defeasible speech-act diagnostics rather than naive dictionary dogma.',
+            rationaleHi:
+              'यह दिखाता है कि OLP आम भाषा को शब्दकोश की हठधर्मिता नहीं बल्कि defeasible speech-act diagnostics मानती है।',
           },
         ],
       },
@@ -1956,6 +2252,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 3 Match: Carnap vs. Quine on Meaning, Syntax & Holism',
         instruction:
           'Match each concept from Carnap (1959) and Quine (1951) in List I with its exact epistemological role in List II.',
+        instructionHi:
+          'List I में Carnap (1959) और Quine (1951) के सिद्धांतों को List II में उनकी सटीक ज्ञानमीमांसीय भूमिका से मिलाएं।',
         columnAHeader: 'Logical Concept / Critique',
         columnBHeader: 'Positivist or Holist Function',
         pairs: [
@@ -1965,6 +2263,8 @@ const suite: CourseStudySuite = {
             right: 'Syntactic category violation using meaningful words to create a pseudo-statement',
             rationale:
               'Demonstrates grammatical English hides type-clashes (`Person` + `Number Predicate`), yielding neither truth nor falsity.',
+            rationaleHi:
+              'यह दिखाता है कि सही अंग्रेजी व्याकरण भी `Person + Number Predicate` जैसी category-गलती छिपाकर वाक्य को अर्थहीन बना देती है।',
           },
           {
             id: 'u3_m1_p2',
@@ -1972,6 +2272,8 @@ const suite: CourseStudySuite = {
             right: 'Quantifier word misconstrued as referring noun alongside meaningless verb to noth',
             rationale:
               'Replaces `"The Nothing nihilates"` with correct predicate-logic negation `¬∃x` devoid of spooky entities.',
+            rationaleHi:
+              '`"The Nothing nihilates"` को सही predicate-logic निषेध `¬∃x` में बदलकर काल्पनिक सत्ता को हटाता है।',
           },
           {
             id: 'u3_m1_p3',
@@ -1979,6 +2281,8 @@ const suite: CourseStudySuite = {
             right: 'Non-cognitive mood vented via metaphysics by musicians without musical ability',
             rationale:
               'Accounts for metaphysics’ enduring cultural appeal via *Ausdrucksfunktion*, praising Nietzsche’s open poetry.',
+            rationaleHi:
+              'यह *Ausdrucksfunktion* के जरिए बताता है कि metaphysics क्यों आकर्षित करती है, और Nietzsche की खुली कविता की तारीफ करता है।',
           },
           {
             id: 'u3_m1_p4',
@@ -1986,6 +2290,8 @@ const suite: CourseStudySuite = {
             right: 'Co-extensional non-synonyms refuting extensional interchangeability salva veritate',
             rationale:
               'All chordates with hearts happen to have kidneys yet differ in meaning; adding `"Necessarily"` begs *analyticity*.',
+            rationaleHi:
+              'हृदय वाले सभी जीवों के पास गुर्दा है फिर भी इनके अर्थ अलग हैं; `"Necessarily"` जोड़ना पहले से *analyticity* मान लेता है।',
           },
           {
             id: 'u3_m1_p5',
@@ -1993,6 +2299,8 @@ const suite: CourseStudySuite = {
             right: 'Corporate web of belief leaving even logic pragmatically revisable under experience',
             rationale:
               'Dismantles reductionism and analyticity simultaneously: scientific theories face experience collectively.',
+            rationaleHi:
+              'यह reductionism और analyticity दोनों को एक साथ गिराता है: वैज्ञानिक सिद्धांत सामूहिक रूप से अनुभव का सामना करते हैं।',
           },
         ],
       },
@@ -2003,6 +2311,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 4 Match: Early & Later Wittgenstein (TLP & PI)',
         instruction:
           'Match each key Wittgensteinian notion from *Tractatus* 1–4 or *Philosophical Investigations* in List I with its exact characterization in List II.',
+        instructionHi:
+          'List I में *Tractatus* 1–4 या *Philosophical Investigations* की प्रमुख अवधारणा को List II में उसके सटीक विवरण से मिलाएं।',
         columnAHeader: 'Wittgensteinian Term / Section',
         columnBHeader: 'Philosophical Meaning & Target',
         pairs: [
@@ -2012,6 +2322,8 @@ const suite: CourseStudySuite = {
             right: 'Shared structural configuration between picture and fact that cannot be said',
             rationale:
               'Can only **show** itself inside propositions (*TLP* 2.172, 4.121); trying to *say* it yields *Unsinn*.',
+            rationaleHi:
+              'यह वाक्यों के भीतर खुद को केवल **show** कर सकती है (*TLP* 2.172, 4.121); इसे *say* करने की कोशिश *Unsinn* पैदा करती है।',
           },
           {
             id: 'u4_m1_p2',
@@ -2019,6 +2331,8 @@ const suite: CourseStudySuite = {
             right: 'Senseless formula holding unconditionally true while saying nothing about facts',
             rationale:
               'Distinct from meaningless gibberish (*unsinnig*): **sinnlos** formulas reveal pure logical scaffolding.',
+            rationaleHi:
+              'यह अर्थहीन बकवास (*unsinnig*) से अलग है: **sinnlos** सूत्र शुद्ध तार्किक ढांचे को उजागर करते हैं।',
           },
           {
             id: 'u4_m1_p3',
@@ -2026,6 +2340,8 @@ const suite: CourseStudySuite = {
             right: 'Action-woven use replacing Augustinian object-naming across diverse linguistic tools',
             rationale:
               '`"Slab!"` works as a complete move inside shared masonry activity, grounding *"meaning as use"* for a large class.',
+            rationaleHi:
+              'मकान बनाने वालों के साझा काम में `"Slab!"` एक पूरा कदम है, जो बड़े वर्ग के लिए *"meaning as use"* की नींव रखता है।',
           },
           {
             id: 'u4_m1_p4',
@@ -2033,6 +2349,8 @@ const suite: CourseStudySuite = {
             right: 'Proof that grasping a rule is trained public practice rather than interpretation',
             rationale:
               'Stops the infinite *Deutung* regress cleanly in §201–202: obeying a rule is shared *Praxis*, impossible privately.',
+            rationaleHi:
+              '§201–202 में अनंत *Deutung* regress को रोकता है: नियम का पालन साझा *Praxis* है, अकेले में असंभव।',
           },
           {
             id: 'u4_m1_p5',
@@ -2040,6 +2358,8 @@ const suite: CourseStudySuite = {
             right: 'Collapse of private sensation-naming without endorsing crude behaviorism',
             rationale:
               'Removes any *seeming-right vs. being-right* check in §258, while §304 insists pain is *"not a nothing either."* ',
+            rationaleHi:
+              '§258 में सही-गलत का पैमाना हट जाता है, जबकि §304 साफ कहता है कि दर्द *"not a nothing either"* है।',
           },
         ],
       },
@@ -2058,6 +2378,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish Russell’s **knowledge by acquaintance** from **knowledge by description** in *The Problems of Philosophy* (Chapter V), stating and explaining his **Fundamental Principle**.',
+        questionHi:
+          '*The Problems of Philosophy* (Chapter V) में Russell के **knowledge by acquaintance** और **knowledge by description** में अंतर स्पष्ट करें, तथा उनके **Fundamental Principle** को बताएं और समझाएं।',
         keyTermsToInclude: [
           'Knowledge by acquaintance',
           'Knowledge by description',
@@ -2072,6 +2394,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter V of *The Problems of Philosophy* (1971 OUP), Bertrand Russell divides **knowledge of things** into two sharply unequal tiers: **acquaintance** and **description**. We have **knowledge by acquaintance** with anything of which we are **directly aware, without the intermediary of any process of inference or any knowledge of truths**. Calling someone *acquainted* with a brown table-patch, a sharp pain, an immediate memory, an introspected act of desiring, or a universal like *whiteness* means direct cognitive presentation—leaving zero gap between mind and datum.\n\nBy contrast, we have **knowledge by description** whenever we know an entity only indirectly as *"a so-and-so"* or **"the so-and-so"**—for example, knowing the physical table itself (*"the physical object causing my brown sense-data"*), other human minds, or historical figures like Otto von Bismarck (*"the first Chancellor of the German Empire"*). Notice that most ordinary proper names (`"Bismarck"`, `"Socrates"`) operate psychologically for us as **abbreviated definite descriptions**, not direct acquaintance-labels.\n\nRussell connects both tiers via his **Fundamental Principle in the Analysis of Propositions**: **"Every proposition which we can understand must be composed wholly of constituents with which we are acquainted."** Even when reasoning about unexperienced objects—such as *"the center of mass of the Solar System"* or *"Bismarck"*—our minds never grasp those absent individuals nakedly; we assemble descriptive propositions solely out of **universals** and familiar **particulars** we *are* directly acquainted with.',
+        simpleAnswerHi:
+          'Russell **knowledge of things** को दो स्तरों में बांटते हैं: **acquaintance** (बिना किसी inference या तर्क के सीधे परिचय, जैसे *sense-data, memory, introspection, और universals*) और **description** (`"a so-and-so"` या `"the so-and-so"` जैसे वाक्यों के जरिए अप्रत्यक्ष ज्ञान)। **Fundamental Principle** कहता है कि हम जिस भी proposition को समझते हैं, वह पूरी तरह उन्हीं हिस्सों से बना होना चाहिए जिनसे हम सीधे परिचित (acquainted) हैं। परीक्षा में यह जरूर लिखें कि **असली भौतिक वस्तुएं** (जैसे मेज) और **Bismarck** जैसे साधारण नाम acquaintance में नहीं बल्कि strictly **description** में आते हैं।',
         examinerNote:
           'Ensure students highlight that **physical objects** (the table itself) and ordinary proper names (except indexicals like `"this"` pointing to a present sense-datum) belong strictly to *description*, while *universals* sit inside *acquaintance*.',
         sourceAnchor: 'Russell, The Problems of Philosophy (1971 OUP), Ch. V',
@@ -2084,6 +2408,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Reconstruct Bertrand Russell’s defense of **Platonic universals** in Chapter IX of *The Problems of Philosophy*, detailing his **Resemblance Regress** against Nominalism and his distinction between **existence** and **subsistence**.',
+        questionHi:
+          '*The Problems of Philosophy* के Chapter IX में Bertrand Russell के **Platonic universals** के बचाव का पुनर्निर्माण करें, जिसमें Nominalism के खिलाफ उनका **Resemblance Regress** और **existence** बनाम **subsistence** का अंतर विस्तार से हो।',
         keyTermsToInclude: [
           'Particulars vs. Universals',
           'Nominalism (Berkeley/Hume)',
@@ -2099,6 +2425,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'At the birth of analytic philosophy, Bertrand Russell broke boldly with British Empiricism’s allergy to abstract entities. In Chapter IX (*"The World of Universals"*) of *The Problems of Philosophy*, he argues that no coherent account of science, language, or even simple perception can dispense with **universals**—entities capable of being shared identically by multiple distinct objects or pairs simultaneously.\n\n**1. Why Relations Expose Nominalist Blind Spots:** Philosophers historically fixated on adjective-universals (*"whiteness"*, *"justice"*), inviting empiricists like Berkeley and Hume (**Nominalists**) to dismiss general terms as mere shared names anchored to particular mental images. Suppose the Nominalist attempts to abolish *"whiteness"* by choosing one standard snow-patch and defining *"white"* simply as **"anything possessing the right likeness/resemblance to this chosen standard patch."**\n\n**2. Russell’s Devastating Resemblance Regress:** Russell springs an inescapable logical trap right on the Nominalist’s own cure: **what about the relation of *resemblance* itself?!** Since hundreds of white paper sheets, clouds, and shirts each resemble the chosen paradigm, **there are many different white things, and the relation *"resemblance"* holds identically between every pair!** Thus, `resemblance` itself **must be a true universal**! If the Nominalist desperately tries to eliminate *resemblance* too by choosing a "standard pair of resembling objects" and requiring all other white pairs to *resemble* that standard pair, the exact same relational universal (*resemblance*) immediately reappears at the second level—launching a vicious infinite regress. Consequently, **at least one universal (*resemblance*) must be admitted**, shattering total Nominalism cleanly.\n\n**3. Anti-Psychologism and *Subsistence vs. Existence*:** Could universals instead be mere **mental concepts** (*Conceptualism*) living inside human thought? Russell refutes this using ***"Edinburgh is north of London"***: that spatial truth depended in no way on human minds coming into existence and knowing England or Scotland! While our *act* of thinking of *"north of"* happens inside our minds, the **relation itself** is completely mind-independent.\n\nFinally, Russell coins a sharp ontological vocabulary separating **existence** from **subsistence (being)**:\n- **Particulars** (apples, mountains) and **mental acts** **exist** inside time (and space), constantly changing and perishing.\n- **Universals** (numbers, `north of`, `whiteness`, `justice`) **subsist** or **have being**: timeless, immutable, uncreated, and inhabiting neither physical space nor private thoughts—forming the timeless realm studied directly by pure mathematics and *a priori* logic.',
+        simpleAnswerHi:
+          'Russell बताते हैं कि विज्ञान और भाषा के लिए *whiteness* (गुण) और *north of* (संबंध) जैसे **universals** जरूरी हैं जिन्हें कई चीजें साझा कर सकें। Nominalism इन्हें हटाकर किसी standard white patch से *resemblance* की बात करता है, पर Russell **Resemblance Regress** से दिखाते हैं कि *resemblance* खुद एक relational universal है जिसे हटाने पर अनंत regress बनता है। Conceptualism के खिलाफ `Edinburgh is north of London` का उदाहरण देकर वे साबित करते हैं कि universals मन से स्वतंत्र **subsist** (समय-स्थान से परे होना) करते हैं, जबकि भौतिक चीजें **exist** करती हैं।',
         examinerNote:
           'Full marks depend on executing the exact two-step **Resemblance Regress** (not merely stating "Nominalists disagree"), citing `Edinburgh is north of London` against mentalism, and keeping *existence* (temporal) cleanly distinct from *subsistence* (timeless).',
         sourceAnchor: 'Russell, The Problems of Philosophy (1971 OUP), Ch. IX',
@@ -2111,6 +2439,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine G. E. Moore’s *"A Defence of Common Sense"* (1925), analyzing his **Class (1) and Class (2) truisms**, his strategy against skeptical and idealist self-contradiction, and his decisive analytic separation between **knowing a proposition’s meaning/truth** and **knowing its correct philosophical analysis**.',
+        questionHi:
+          'G. E. Moore के *"A Defence of Common Sense"* (1925) का आलोचनात्मक परीक्षण करें—उनके **Class (1) और Class (2) truisms**, skeptical व idealist self-contradiction के खिलाफ उनकी रणनीति, और **वाक्य का अर्थ/सत्य जानने** बनाम **उसका सही दार्शनिक analysis जानने** के बीच के बड़े अंतर का विश्लेषण करें।',
         keyTermsToInclude: [
           'Class (1) & Class (2) truisms',
           'Common Sense view of the world',
@@ -2128,6 +2458,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Moore’s Common-Sense Counter-Revolution:** In early twentieth-century Britain, neo-Hegelian idealists (F. H. Bradley, McTaggart) casually declared *"Time is unreal"* or *"Matter is appearance,"* while epistemological skeptics maintained that nobody genuinely knows whether external physical bodies or other minds exist. In *"A Defence of Common Sense"* (1925; Baldwin 1993), G. E. Moore refuses to play by speculative rules that treat fantastic metaphysical hypotheses as more secure than plain experience—executing a landmark shift toward **conceptual analysis** anchored in shared certainty.\n\n**2. Two Tiers of Truisms (*Class 1* and *Class 2*):** Rather than defending popular superstitions or folk theories (which Moore expressly leaves outside), Moore begins by dictating a tightly curated list of wholly unremarkable **Class (1) truisms** he claims to know **with 100% certainty**:\n- *"There exists at present a living human body, which is my body."* It was born at a definite past time, grew steadily from an infant state, and has remained continuously near or in contact with the earth.\n- **Deep historical continuity:** *"The earth had existed also for many years before my body was born,"* inhabited by vast numbers of other living human bodies.\n- **Mental and perceptual truths:** *"I am a human being, and have, at different times since my body was born, had many different experiences"*—perceiving my own body, observing other trees and human bodies, imagining, dreaming, and having beliefs both true and false.\n\nMoore immediately crowns this list with a devastating **Class (2) universal truism**: just as I know my Class (1) list with certainty, **every other mature human being who has lived has similarly known with certainty a corresponding set of Class (1) truisms** about *their* own body and world! Furthermore, Moore insists that key terms inside these truisms (`"earth"`, `"existed"`, `"many years"`, `"body"`) carry wholly familiar **ordinary meanings**, NOT esoteric philosophical codes.\n\n**3. Exposing Philosophical Self-Contradiction:** Why does adding Class (2) shatter radical skepticism and idealism? Moore observes that philosophers who loudly proclaim *"No human being has ever known with certainty that external physical objects or other selves exist"* almost invariably commit **pragmatic self-refutation** right inside their own essays! They speak of **"we philosophers,"** cite past thinkers, or claim **"many *human beings* hold common-sense *beliefs* which are false"**—quietly presupposing the existence of *other humans, their bodies, and shared time* (Class 2!) in the very sentence used to deny them. Calling this the **G. E. Moore Shift**, Moore holds that whenever an abstract skeptical premise (`"Nobody knows any statement contingent on sense-evidence"`) conflicts with `"I know here is a hand"`, our epistemic certainty in *"Here is a hand"* vastly outweighs our confidence in the skeptic’s abstract premise—warranting Modus Tollens *against the skeptic*!\n\n**4. The Decisive Analytic Pivot — Meaning vs. Analysis:** If common-sense truisms are *that* obvious, why have brilliant thinkers wrestled over them for centuries? Moore pinpoints a single pervasive confusion: **confounding "knowing what a sentence *means* (and knowing it is true)" with "knowing its correct *philosophical analysis*."** Notice Moore’s surgical honesty in Part IV of the essay:\n- **What is 100% Certain:** I know unmistakably what `"This is a hand"` means, and I know for certain it is **true**.\n- **What Remains Deeply Uncertain:** Exactly **how** the ultimate metaphysical proposition `"I am perceiving a physical hand"` breaks down into its elementary constituents! When I look at my palm, I apprehend an immediate *sense-datum*. Moore evaluates **three rival philosophical analyses** of how that sense-datum relates to the real physical hand:\n  1. **Direct Identity View:** The sense-datum itself literally *is* part of the physical hand’s surface (*problematic because tilting views produce conflicting circular/elliptical shapes*).\n  2. **Causal / Lockean-Russellian Representative View:** The hand is an inferred permanent physical cause generating my sense-data (*leaving mysterious our knowledge of its intrinsic non-phenomenal nature*).\n  3. **Millian / Phenomenalist View:** Material-object claims reduce cleanly to permanent counterfactual conditionals about what sense-data *would* appear under given conditions (*leaving puzzling how causal persistence holds unperceived*).\n\nStrikingly, **Moore confesses deep doubt over *which* of those three analyses succeeds**! Yet ignorance of *structural micro-analysis* casts **zero** shadow on everyday truth—just as a biologist knew `"Water quenches thirst"` long before discovering `H₂O`!\n\n**5. Critical Evaluation:** Critics from two traditions challenge Moore powerfully. **Cartesian epistemologists** charge Moore with *dogmatically begging the question*: citing *"Here is a hand"* against the Evil Demon skips answering *how* you rule out vivid dream-deception! **Later Wittgenstein** (who devoted *On Certainty* to Moore’s essay) offers a far deeper linguistic diagnosis: Moore rightly saw that `"The earth existed long before I was born"` cannot meaningfully be doubted—yet Moore mistakenly framed it as **"empirical knowledge (*I know*)"**. For Wittgenstein, those bedrock truisms are **hinge propositions** forming the **unquestioned axis** around which all checking, proving, and doubting spin. Even through Wittgenstein’s refinement, however, Moore’s 1925 essay permanently anchored twentieth-century **analytic philosophy**: clarifying the distinction between **ordinary truth** and **logical analysis** as the true engine of philosophical method.',
+        simpleAnswerHi:
+          'Moore ने 1925 में आदर्शवाद और संदेहवाद के बोझ को पलटते हुए **Class (1)** (मेरा शरीर है, पृथ्वी मुझसे पहले से है) और **Class (2)** (बाकी लोग भी यह जानते हैं) के आम truisms को पक्का सत्य बताया। जो दार्शनिक इन्हें नकारते हैं वे खुद `"we"` या `"human beliefs"` कहकर Class (2) मान बैठते हैं (self-contradiction)। Moore की सबसे बड़ी चाल यह है कि किसी वाक्य की सच्चाई और आम मतलब पक्के तौर पर जानना उसके **अंतिम दार्शनिक analysis** (sense-data बनाम physical surfaces) को जानने से बिल्कुल अलग है। उत्तर में G. E. Moore Shift और Wittgenstein (*On Certainty*) की आलोचना दोनों का संतुलन दिखाएं।',
         examinerNote:
           'Top answers cleanly display **both** sides of Moore: (1) fierce anti-skeptical defense of Class (1) + Class (2) *truth*; and (2) radical analytic **humility** regarding **how sense-data relate to physical surfaces** across the three competing *analyses*, bridging to Wittgenstein’s *On Certainty*.',
         sourceAnchor: 'G. E. Moore, "A Defence of Common Sense" (1925; in Baldwin 1993, pp. 106–133)',
@@ -2142,6 +2474,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Gilbert Ryle’s distinction between **grammatical form** and **logical form** in *"On Systematically Misleading Expressions"* (1932), illustrating why *"Carnivorous cows do not exist"* uses a **bogus predicate**.',
+        questionHi:
+          '*"On Systematically Misleading Expressions"* (1932) में Gilbert Ryle के **grammatical form** और **logical form** के अंतर को समझाएं, और दिखाएं कि *"Carnivorous cows do not exist"* में एक **bogus predicate** कैसे इस्तेमाल होता है।',
         keyTermsToInclude: [
           'Systematically misleading expression',
           'Grammatical vs. logical form',
@@ -2156,6 +2490,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"On Systematically Misleading Expressions"* (*PAS* 1932), Gilbert Ryle argues that ordinary English constantly uses **grammatical uniforms** that match everyday communication cleanly yet conceal the sentence’s true **logical form** (what state of affairs makes it true). When philosophers treat surface grammar as an X-ray of reality, they invent mythical entities—making such idioms **systematically misleading** to philosophical theory.\n\nConsider Ryle’s flagship **quasi-ontological** specimen: **"Carnivorous cows do not exist."** On the surface, it sits grammatically side-by-side with **"Jamaican swans do not fly"**: both look like they first name a group of real objects (*carnivorous cows*), and then deny a property (`flying` vs. `existing`) of them! That grammatical illusion misled thinkers like Meinong into positing shadowy, unactualized "non-existent carnivorous cows" waiting just outside reality’s door.\n\nIn logical truth, **`"exists"` (like `"is real"` or `"is a fiction"`) is a bogus predicate**—it adds zero descriptive quality to an object. When we strip off the misleading dress and paraphrase the sentence into transparent logical form, **"Carnivorous cows do not exist"** means simply: **"Nothing in the universe is both a cow and carnivorous"** (`¬∃x (Cow(x) ∧ Carnivorous(x))`). The phantom subject vanishes completely, solving the metaphysical puzzle through clean linguistic restatement.',
+        simpleAnswerHi:
+          'Ryle बताते हैं कि कई रोजमर्रा के वाक्य आम बोलचाल में बिल्कुल सही और सच होते हैं, पर उनकी **ऊपरी grammatical बनावट** उनके असली **logical form** को छिपा लेती है। *"Carnivorous cows do not exist"* देखने में किसी गाय के गुण (`Subject + Predicate`) जैसा लगता है, जिससे दार्शनिक नकली अस्तित्व मान बैठते हैं। इसे साफ paraphrase (`"Nothing is both a cow and carnivorous"`) में लिखने से साफ हो जाता है कि `"exists"` कोई असली गुण नहीं बल्कि एक **bogus predicate** है।',
         examinerNote:
           'Reward sharp clarity: Ryle does NOT ban `"Carnivorous cows do not exist"` from daily English—he exposes its hidden existential grammar (`¬∃x`) so `"exists"` stops functioning as a fake descriptive predicate.',
         sourceAnchor: 'Gilbert Ryle, "On Systematically Misleading Expressions" (PAS 1932, pp. 139–170)',
@@ -2168,6 +2504,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Ryle’s threefold classification of **systematically misleading expressions**—**quasi-ontological**, **quasi-Platonic**, and **quasi-descriptive**—demonstrating how restatement cures problems with **descriptive language**.',
+        questionHi:
+          'Ryle के **systematically misleading expressions** के तीन वर्गों—**quasi-ontological**, **quasi-Platonic**, और **quasi-descriptive**—का विश्लेषण करें और दिखाएं कि restatement कैसे **descriptive language** की समस्याओं को ठीक करता है।',
         keyTermsToInclude: [
           'Quasi-ontological statements',
           'Quasi-Platonic abstractions',
@@ -2183,6 +2521,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"On Systematically Misleading Expressions"* (1932), Gilbert Ryle maps **three recurring grammatical disguises** inside idiomatic English that systematically trick philosophers into multiplying spurious entities:\n\n**1. Quasi-Ontological Statements (Bogus Predicates):** Sentences such as *"Carnivorous cows do not exist,"* *"Satan is not a reality,"* or *"Mr. Pickwick is an imaginary being"* use singular names or plural nouns in the grammatical subject slot paired with quasi-ontological predicates (`exists`, `is real`, `is a fiction`). Taken literally, `"Mr. Pickwick is a fiction"` tricks theorists into wondering what strange realm *"Mr. Pickwick"* occupies! Ryle restates it cleanly: *"Dickens wrote a novel containing the name-like symbol ’Mr. Pickwick’ while telling sentences that apply truly to no real historical person."* Neither Pickwick nor non-existent entities enter ontology.\n\n**2. Quasi-Platonic Statements (Hypostatized Universals):** Everyday talk regularly packs adjectives and verbs into shiny abstract nouns at the front of sentences: *"Unpunctuality is reprehensible,"* *"Colour involves extension,"* or *"Virtue is its own reward."* This noun-clothing tempted centuries of Platonists to populate a ghostly museum holding timeless objects named `Unpunctuality` and `Virtue`. Ryle cures the illusion by unpacking nominalizations back into ordinary predicates over concrete people and things: **"Whoever is unpunctual acts reprehensibly"** and **"Anything colored is extended."**\n\n**3. Quasi-Descriptive Expressions (Problems with `"The"`-Language):** The subtlest illusions lurk inside phrases starting with the definite article **"the"** (`"the..."`), which mimic singular naming expressions (*"the tallest Himalayan peak"*):\n- **Pseudo-Spatial Entities (`"the top of the tree"`):** A bird perched *"on the top of the tree"* isn’t resting on a separate removable widget called `the top`! Paraphrased cleanly, *"the bird sits higher than any other part of the tree."*\n- **Predicative vs. Referring `"The"` (`"Baldwin is the Prime Minister"`):** Unlike *"Cicero is Tully"* (equating two names for one man), `"is the Prime Minister"` functions **predicatively** to declare Baldwin uniquely occupies the premiership.\n- **Mental/Semantic Quasi-Descriptions (`"Jones hates the thought of going to hospital"`, `"the meaning of W"`):** These do *not* report Jones glaring at an inner ghostly picture called `the thought`, nor inspecting an ethereal aura called `the meaning`; they restate cleanly as **"Jones feels horror whenever he thinks of going to hospital"** and **"how speakers use W."**\n\nAcross all three classes, **philosophy’s proper activity is detection and restatement**: replacing grammatically seductive prose with **ontologically transparent paraphrases** that save everyday truth while evicting phantom entities.',
+        simpleAnswerHi:
+          'Ryle 1932 में तीन व्याकरणिक जाल दिखाते हैं: (1) **Quasi-Ontological** (`"Mr. Pickwick is a fiction"`, `"Carnivorous cows do not exist"`), जहाँ `exists` जैसे **bogus predicates** को `¬∃x` paraphrase से हटाया जाता है। (2) **Quasi-Platonic** (`"Unpunctuality is reprehensible"`), जहाँ अमूर्त संज्ञाओं को ठोस व्यक्तियों की क्रिया में बदला जाता है। (3) **Quasi-Descriptive** (`"the top of the tree"`, `"the thought of hospital"`, `"Baldwin is the PM"`), जहाँ `"the PM"` का **predicative** उपयोग अलग नाम की identity से अलग करके काल्पनिक वस्तुओं को खत्म किया जाता है।',
         examinerNote:
           'Credit clear textual examples across *all three* Rylean categories, especially distinguishing `"is the Prime Minister"` (**predicative** use) from `"the top of the tree"` / `"the thought of hospital"` (**non-referential** `"the"`-phrases).',
         sourceAnchor: 'Gilbert Ryle, "On Systematically Misleading Expressions" (PAS 1932, pp. 139–170)',
@@ -2195,6 +2535,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Evaluate the legacy and contemporary defense of **Ordinary Language Philosophy (OLP)** by comparing **Gilbert Ryle’s (1932)** linguistic-paraphrase program with **Herman Cappelen & Matthew McKeever’s (2022)** *"In Defense of Ordinary Language Philosophy."*',
+        questionHi:
+          '**Gilbert Ryle (1932)** के भाषाई paraphrase कार्यक्रम की तुलना **Herman Cappelen & Matthew McKeever (2022)** के *"In Defense of Ordinary Language Philosophy"* से करते हुए **Ordinary Language Philosophy (OLP)** की विरासत और समकालीन बचाव का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Systematically misleading expressions',
           'Logical paraphrase vs. formal calculus',
@@ -2212,6 +2554,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Rise and Mythic "Obituary" of Ordinary Language Philosophy:** Mid-twentieth-century Oxford **Ordinary Language Philosophy (OLP)**—pioneered by **Gilbert Ryle** (*1932*), **J. L. Austin**, **P. F. Strawson**, and **later Wittgenstein**—transformed analytic philosophy by turning attention away from artificial logical calculi toward the fine-grained richness of natural human speech. Yet by the 1980s, mainstream historiography told a triumphant obituary: *OLP was a dogmatic fad slain permanently by Paul Grice’s theory of conversational implicature, Saul Kripke’s causal semantics, and Quinean scientific naturalism.* Bringing **Ryle (1932)** together with **Herman Cappelen and Matthew McKeever’s *"In Defense of Ordinary Language Philosophy"* (2022)** exposes how profoundly that obituary distorted both early OLP and its contemporary relevance.\n\n**2. Ryle’s Nuanced Starting Point (1932):** Notice immediately how *little* Gilbert Ryle matches the popular caricature of an "armchair linguist who blindly worships English grammar!" Far from trusting English syntax uncritically, Ryle’s *"On Systematically Misleading Expressions"* opens with a subtle **double posture**:\n- **Epistemic respect for everyday use:** Ordinary citizens are *not* deceived when saying *"Unpunctuality is reprehensible,"* *"Satan does not exist,"* or *"A bird sits on the top of the tree"*—those expressions communicate real facts accurately.\n- **Critical suspicion of surface syntax:** Precisely because everyday syntax lumps radically different logical jobs into uniform `Subject + Predicate` or `"the X"` boxes, **philosophers** routinely extrapolate bogus entities (`"the thought"`, `"non-existent objects"`, `"existence predicates"`).\n\nPhilosophy’s mission for Ryle is therefore **remedial restatement**: crafting clearer paraphrases exposing true truth-conditions without inventing an esoteric heaven or banning ordinary English.\n\n**3. Three Classic Objections and Cappelen & McKeever’s (2022) Rebuttal:** Why, then, did post-1960s analytic philosophy declare OLP refuted? Cappelen & McKeever reconstruct and dismantle **three chief indictments**:\n\n**(a) The Assertion / Pragmatics Fallacy (Grice, Searle):** Critics alleged OLP committed a blatant logical blunder: noticing *"It sounds bizarre to tell a friend in broad daylight ’I know that is a red barn’ (or ’He did it voluntarily’ when he simply scratched his nose)"*, OLP supposedly leaped invalidly to **"Therefore ’I know that is a red barn’ is semantically FALSE!"** Grice showed that everyday awkwardness stems from **pragmatic conversational norms** (*maxim of quantity*: don’t assert the obvious unless doubt exists!), leaving literal semantic truth intact.\n- *Cappelen & McKeever’s Counter-Strike:* First, close textual reading of Austin, Ryle, and Wittgenstein shows they **rarely** committed this naive leap—Austin himself meticulously separated *truth-conditions* from *felicity conditions* and speech-act norms! Second, ordinary weirdness patterns remain **legitimate defeasible clues**: pragmatic oddness frequently illuminates hidden **illocutionary dimensions, presuppositions, or context-sensitivity**, foreshadowing contemporary **epistemic contextualism** rather than crashing against pragmatics.\n\n**(b) Linguistic Conservatism / Dictionary-Worship (Russell, Ernest Gellner):** Russell mocked OLP for elevating everyday gossip over scientific revision, while Gellner dismissed it as trivial English lexicography treating inherited habits as eternal metaphysical boundaries.\n- *Cappelen & McKeever’s Counter-Strike:* Paying patient attention to distinctions already encoded in nuanced discourse (*mistakes vs. accidents*, *seeing vs. watching*, *knowing vs. believing*) is **conceptual cartography**, not dogmatic worship of status quo dictionaries! Far more critically, Cappelen & McKeever connect OLP cleanly with **Conceptual Engineering** (asking how concepts like *person, truth, marriage, knowledge* **ought** to be improved): even an engineer rebuilding a bridge must first inspect the load-bearing structure already standing!\n\n**(c) "Words Instead of the World" (Scientism vs. Conceptual Inquiry):** Contemporary metaphysicians like Timothy Williamson or Theodore Sider insist philosophy investigates *reality* directly, not words. Cappelen & McKeever reply that examining *what speakers mean when asking "Is free will compatible with determinism?"* is not ignoring the world—it ensures our high-altitude theories still answer the **human questions we set out to investigate**, rather than quietly changing the subject!\n\n**4. Balanced Critical Assessment:** Does rehabilitating OLP leave its ambitions wholly spotless? Two rigorous caveats remain vital:\n1. **Limits of Paraphrase (Ryle’s Frontier):** As Platonists and formal semanticists point out, Ryle’s 1932 anti-Platonist paraphrases struggle with irreducible abstract comparisons (*"Red resembles orange more closely than green"*), where higher-order nominal quantification refuses easy dissolution.\n2. **Subcultural Intuition Variance (Experimental Philosophy):** Empirical studies in *X-Phi* warn that "what *we* would ordinarily say" can vary subtly across cultures, sociolects, and training—demanding that modern OLP supplement armchair reflection with broader empirical linguistic evidence where claims generalize widely.\n\nYet taken together, **Ryle (1932)** and **Cappelen & McKeever (2022)** vindicate Ordinary Language Analysis as neither naive word-worship nor dead history, but an enduring **diagnostic conscience** of analytic philosophy: keeping metaphysics tethered to the rich, nuanced practices of living human reason.',
+        simpleAnswerHi:
+          'बीसवीं सदी के मध्य में Ryle, Austin और Strawson ने OLP को आगे बढ़ाया, पर बाद में Grice की **Assertion Fallacy** (अजीब बोलना = झूठ) के आरोप से इसे मृत घोषित कर दिया गया। Cappelen & McKeever (2022) साबित करते हैं कि यह एक straw man है: असली OLP आम भाषा को speech-act, संदर्भ और **conceptual engineering** के लिए **defeasible diagnostic evidence** मानती थी। उत्तर में Ryle (1932) की सतर्कता और आधुनिक conceptual engineering के बीच की निरंतरता को जरूर जोड़ें।',
         examinerNote:
           'Outstanding answers explicitly trace **continuity** between Ryle’s healthy skepticism of surface syntax (`1932`) and Cappelen & McKeever’s **semantic–pragmatic defense + conceptual engineering framework (`2022`)**, avoiding the caricatures of "mere dictionaries."',
         sourceAnchor: 'Ryle (1932), PAS 32; Cappelen & McKeever (2022), Metaphilosophy 53(2-3)',
@@ -2226,6 +2570,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the **two ways** in which a statement becomes a **meaningless pseudo-statement (*Scheinsatz*)** according to Rudolf Carnap’s *"The Elimination of Metaphysics Through Logical Analysis of Language."* ',
+        questionHi:
+          'Rudolf Carnap के *"The Elimination of Metaphysics Through Logical Analysis of Language"* के अनुसार, एक कथन किन **दो तरीकों** से **अर्थहीन pseudo-statement (Scheinsatz)** बन जाता है?',
         keyTermsToInclude: [
           'Pseudo-statement (Scheinsatz)',
           'Empirical word-meaning criterion',
@@ -2240,6 +2586,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Elimination of Metaphysics Through Logical Analysis of Language"* (in Ayer 1959), Rudolf Carnap wields modern symbolic logic to prove that metaphysical claims are not unverified hypotheses or poetic falsehoods—they are **cognitively meaningless pseudo-statements (*Scheinsätze*)**, utterances lacking any truth-value altogether.\n\nCarnap shows that a grammatical string collapses into a pseudo-statement in **exactly two ways**:\n\n**1. Meaningless Vocabulary (Empirical Failure):** A word has cognitive meaning *only* if two rules are fixed: **(a)** its **syntax** inside elementary sentences (`"x is a stone"`), and **(b)** **empirical verification conditions** reducing that elementary sentence down to direct observation/**protocol sentences**. When metaphysicians detach terms like **"the Principle (*archē*)"**, **"the Absolute"**, or non-empirical **"God"** from all sensory criteria—while claiming they still feel profound—those terms shrink to pure vocal noise like Carnap’s invented nonsense syllable **`"babig"`**.\n\n**2. Violations of Logical Syntax:** Even when **every single word possesses clear empirical meaning**, sentences fail if arranged against **logical syntax** (*combinatorial category rules*). While `"Caesar is and"` visibly breaks school grammar, **"Caesar is a prime number"** tricks English grammar (`Subject + is + Predicate`) while violating logical syntax—since `"prime number"` applies strictly to numbers, never persons! Both `"Caesar is a prime number"` and `"The Nothing itself nihilates"` look grammatical yet assert zero state of affairs.',
+        simpleAnswerHi:
+          'Carnap के अनुसार तत्वमीमांसीय वाक्य झूठे नहीं होते बल्कि **cognitively meaningless (Scheinsätze)** होते हैं—न सच, न झूठ। यह दो कारणों से होता है: (1) **Vocabulary Failure**, जहाँ कोई शब्द अनुभवजन्य observation वाक्यों से जुड़ने के मानदंड पर खरा न उतरे (जैसे `principle`, `God`); और (2) **Logical Syntax Failure**, जहाँ सार्थक शब्दों को भी श्रेणी-विरोधी तरीके से जोड़ा जाए (जैसे *"Caesar is a prime number"* या Heidegger का *"The Nothing nihilates"*)। उत्तर में झूठ (जिसका निषेध सच हो) और meaningless वाक्य का फर्क साफ रखें।',
         examinerNote:
           'Make sure to contrast **false** statements (whose negations are true) from **meaningless pseudo-statements** (whose negations are *equally* meaningless), giving both Carnapian defects clearly.',
         sourceAnchor: 'Rudolf Carnap, "The Elimination of Metaphysics" (in Ayer 1959, pp. 60–73)',
@@ -2252,6 +2600,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Carnap’s critique of **Martin Heidegger’s *What Is Metaphysics?*** and his positive diagnosis of metaphysics as the expression of an **"attitude toward life" (*Lebensgefühl*)**.',
+        questionHi:
+          '**Martin Heidegger के *What Is Metaphysics?*** पर Carnap की आलोचना और metaphysics को **"जीवन के प्रति रवैये" (Lebensgefühl)** की अभिव्यक्ति बताने वाले उनके सकारात्मक निदान का विश्लेषण करें।',
         keyTermsToInclude: [
           'Das Nichts selbst nichtet',
           'Existential quantifier negation (¬∃x)',
@@ -2267,6 +2617,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'To prove his logical critique catches living philosophy rather than dead medieval straw men, Rudolf Carnap devotes Section 5 of *"The Elimination of Metaphysics"* to dissecting **Martin Heidegger’s** celebrated Freiburg lecture *What Is Metaphysics?* (studied in DSC 8 Unit 3).\n\n**1. Quantifier Confusion and Syntactic Nonsense in Heidegger:** Carnap traces how ordinary language lures Heidegger from sober sense into pseudo-statements across three steps. Take the plain empirical sentence: **"Nothing is outside"** (*"Es ist nichts draußen"*). Correct symbolic logic clarifies that the word **"nothing"** here is **NOT the name of an object**; it expresses a **universal negative existential claim**: **`¬∃x (Outside(x))`** (*"There does not exist any thing x such that x is outside"*).\n\nMisled by German’s grammatical resemblance between `"Rain is outside"` and `"Nothing is outside,"` Heidegger asks: *"What about **this Nothing**?"* and answers: **"The Nothing itself nihilates"** (*Das Nichts selbst nichtet*). Carnap convicts this sentence of **three compounded defects**: **(a)** turning a logical negation-quantifier (`¬∃x`) into a spurious **singular noun-name** (*"The Nothing"*); **(b)** inventing the meaningless non-empirical verb **`"to noth / nihilate"`**; and **(c)** even if someone insists *"The Nothing exists"*, logical notation `∃x (Nothing(x))` yields outright incoherence! When Heidegger argues *Angst* reveals the Nothing outside "superficial logic," Carnap notes dryly that abandoning logic simply abandons truth-bearing cognitive speech altogether.\n\n**2. Metaphysics as Disguised *Lebensgefühl* (§7):** If metaphysical books contain zero true or false statements, why have brilliant minds produced them for 2,500 years? In Section 7, Carnap draws a vital psychological boundary between **cognitive representation (*Darstellungsfunktion*)**—belonging solely to science and logical analysis—and **expressive function (*Ausdrucksfunktion*)**—the venting of emotion, mood, and an **attitude toward life (*Lebensgefühl*)**.\n\nJust as a lyrical poem about autumn tears or a symphony expresses tragic majesty or serene peace *without asserting verifiable propositions*, speculative metaphysics expresses an author’s **Lebensgefühl** (whether Spinozistic harmony, Hegelian cosmic optimism, or Heideggerian existential dread). Metaphysics goes wrong **NOT** because expressing life-attitudes is worthless, but because it **masquerades as theoretical knowledge**, using fraudulent logical arguments! Hence Carnap’s famous verdict: **"Metaphysicians are musicians without musical ability."** Significantly, Carnap ends by praising **Friedrich Nietzsche**: in *Thus Spoke Zarathustra*, Nietzsche wisely dropped deceptive syllogistic proofs and chose open artistic myth to express his Dionysian *Lebensgefühl*.',
+        simpleAnswerHi:
+          'Carnap अपनी आलोचना को आधुनिक दर्शन पर परखने के लिए Heidegger के 1929 के व्याख्यान को चुनते हैं। वे दिखाते हैं कि `"Nothing is outside"` का सही तार्किक रूप `¬∃x Outside(x)` है; Heidegger `"nothing"` quantifier को एक नाम बना देते हैं और `"nihilate"` जैसी अर्थहीन क्रिया जोड़ देते हैं। Section 7 में Carnap **Darstellungsfunktion** (तथ्य बताना) और **Ausdrucksfunktion** (भाव व्यक्त करना) को अलग करते हैं और metaphysics को **Lebensgefühl** की अभिव्यक्ति बताते हुए Nietzsche के खुले काव्यात्मक रूप की तारीफ करते हैं।',
         examinerNote:
           'Reward showing **symbolic transcription** (`¬∃x Outside(x)`) clearly, explaining both **Ausdrucksfunktion vs. Darstellungsfunktion**, and citing Carnap’s pointed contrast between standard metaphysicians and Nietzsche.',
         sourceAnchor: 'Rudolf Carnap, "The Elimination of Metaphysics" (in Ayer 1959, §§5 & 7)',
@@ -2279,6 +2631,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically reconstruct W. V. O. Quine’s *"Two Dogmas of Empiricism"* (1951), showing how he dismantles both the **analytic–synthetic distinction** and **reductionism**, why they turn out to be *"at root identical,"* and how **confirmational holism** reshapes epistemology and logic.',
+        questionHi:
+          'W. V. O. Quine के *"Two Dogmas of Empiricism"* (1951) का आलोचनात्मक पुनर्निर्माण करें—दिखाएं कि वे कैसे **analytic–synthetic भेद** और **reductionism** दोनों को तोड़ते हैं, क्यों दोनों *"जड़ से एक ही"* हैं, और **confirmational holism** ज्ञानमीमांसा व तर्क को कैसे बदल देता है।',
         keyTermsToInclude: [
           'Class 1 vs. Class 2 analyticity',
           'Intensional circle (synonymy, definition)',
@@ -2296,6 +2650,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Empiricism Turns the Scalpel on Itself:** Throughout the first half of the twentieth century, Logical Positivists like Rudolf Carnap explained *a priori* necessity in logic and mathematics without yielding to Kantian *synthetic a priori* intuition by leaning on a single distinction: empirical science supplies **synthetic** truths checked by observation, whereas logic and mathematics consist strictly of **analytic** truths grounded purely in linguistic meanings. In *"Two Dogmas of Empiricism"* (1951; Talisse & Aikin 2011), W. V. O. Quine—a devoted empiricist—shatters that framework by attacking its two pillars: **(1)** belief in a sharp **analytic–synthetic** cleavage, and **(2)** **reductionism**, the assumption that each meaningful statement equals some construct of immediate sensory terms.\n\n**2. Attacking Dogma 1: The Intensional Circle Around Analyticity (§§1–4):** Setting aside Kant’s vague metaphor of *"predicates contained inside subjects,"* Quine sharply divides putative analytic truths into **two classes**:\n- **Class 1 (Logical Truths):** e.g., *"No unmarried man is married,"* which stays true under every reinterpretation of non-logical words (`man`, `married`) given fixed logical constants (`no, un-, is`).\n- **Class 2 (Broadly Analytic Statements):** e.g., *"No bachelor is married,"* which turns into Class 1 only if we replace `bachelor` with its supposed **synonym** `unmarried man`. Everything therefore hangs on finding an objective, non-circular definition of **cognitive synonymy**.\n\nQuine destroys every candidate route in turn:\n- **(a) Definition (§2):** Does dictionary definition fix synonymy? No—the lexicographer is an empirical scientist who *already relies* on pre-existing synonymies among speakers! Nor do philosophical *"explications"* or pure stipulative shortcuts break out of prior synonymy.\n- **(b) Interchangeability *Salva Veritate* (§3):** Suppose two terms count as synonymous whenever swapping one for the other preserves sentence truth-value everywhere (`salva veritate`). In an **extensional** language devoid of modal terms, `"creature with a heart"` (*cordate*) and `"creature with a kidney"` (*renate*) happen empirically to designate the exact same biological animals—swapping them preserves truth *everywhere* without their *meaning* the same thing! To exclude `"heart/kidney"` accidents, one must apply the swap inside modal contexts like **"Necessarily (all and only bachelors are unmarried men)"**—yet **"Necessarily..."** makes sense *only* if we already possess a settled criterion for **analyticity**!\n- **(c) Semantical Rules (§4):** Calling artificial language `L0`’s postulates *"analytic"* via explicit lists (`semantical rules`) achieves nothing: we understand *"truth-for-L0"* cleanly, yet *"analytic-for-L0"* behaves like an unexplained red label (`X-for-L0`) without telling us *why* those rules are analytic rather than contingent postulates! **Conclusion:** *Analyticity, synonymy, definition, necessity, and semantical rule spin inside a closed "intensional circle."* \n\n**3. Attacking Dogma 2: Reductionism and the Hidden Root (§5):** Next Quine examines **radical reductionism**—first Locke and Hume’s atomic idea-empiricism, then Carnap’s heroic *Der logische Aufbau der Welt* attempting step-by-step translation of physical-space sentences into sensory primitives, which Carnap himself abandoned as unworkable even for `"Quality Q is at point-instant x,y,z,t"` (*"is at"* remains an unreduced connective). Yet even watered-down **Verification Theory of Meaning** preserves the dogma in disguised form by imagining each **individual sentence** owns a private set of confirming vs. disconfirming sense experiences. Notice the hidden kinship: **if each isolated sentence breaks neatly into a factual-sensory portion and a linguistic portion, a sentence needing zero sensory support appears "analytic."** Therefore, **"the two dogmas are, indeed, at root identical."**\n\n**4. Empiricism Without Dogmas: Confirmational Holism (§6):** Echoing Pierre Duhem, Quine replaces verificationist atomism with **Confirmational Holism**: **"The unit of empirical significance is the whole of science."** More famously: **"Our statements about the external world face the tribunal of sense experience not individually but only as a corporate body."**\n\nThink of human knowledge as a vast **force-field / web of belief** whose boundary touches sensory experience only along its outer edges. When a recalcitrant observation shocks the boundary, total logic never forces us to abandon *one specific* sentence: we retain wide pragmatic freedom to readjust the interior—modifying an observation claim (`"my instrument slipped"`), revising a physical law, or **even revising deep core principles of mathematics or logic** (as proposed for the **Law of Excluded Middle** inside quantum mechanics!). Consequently, **no statement is immune from revision** (*destroying analyticity*), and **physical molecules** resemble **Homeric gods** in being *epistemic conceptual posits*—differing decisively only in pragmatic elegance and sweeping predictive success (*naturalized pragmatism*).\n\n**5. Critical Evaluation:** Six years later, **H. P. Grice and P. F. Strawson (*"In Defense of a Dogma"*, 1956)** fired back with two potent objections: **(i)** requiring an uncircular definition outside a tight conceptual family misunderstands how basic logical/moral families work (truth, falsehood, and inconsistency inter-define too without collapsing!); and **(ii)** fluent speakers reliably distinguish semantic absurdity (*"My child is an adult"*) from wild empirical falsehood (*"My child understands astrophysics"*). Meanwhile, later critics (Fodor & Lepore) warned that **extreme Duhemian holism**—making *all* of science the single unit of meaning—risks rendering rational cross-theory disagreement unintelligible. Quine eventually tempered total holism toward *moderate* holism (testing *clusters* of sentences), yet *"Two Dogmas"* forever broke Logical Positivism’s grip and inaugurated modern naturalized epistemology.',
+        simpleAnswerHi:
+          'Quine empiricism के दो आधारों पर हमला करते हैं: Dogma 1 (**Analytic–Synthetic**) में Class 2 (`"No bachelor is married"`) को तार्किक सत्य बनाने के लिए **synonymy** चाहिए, पर definition, `Heart vs. Kidney` (*salva veritate*), और Carnap के *semantical rules* सब circular निकलते हैं। Dogma 2 (**Reductionism**) मानता है कि हर वाक्य अलग से अनुभव पर परखा जाता है—और यही अलगाव Dogma 1 को जन्म देता है, इसलिए दोनों जड़ से एक हैं। **Holism** के तहत पूरा ज्ञान एक **web of belief** है जहाँ तर्क के नियम भी अनुभव से बदले जा सकते हैं; अंत में Grice & Strawson (1956) की प्रतिक्रिया भी जोड़ें।',
         examinerNote:
           'For top marks, verify you cleanly trace **(1) Class 1 vs. Class 2**, **(2) Definition / `Heart vs. Kidney` / Semantical Rules**, **(3) why Dogma 1 & Dogma 2 share the exact same root (§5)**, and **(4) §6’s revisability of logic + Grice & Strawson’s classic counter-reply**.',
         sourceAnchor: 'W. V. O. Quine, "Two Dogmas of Empiricism" (1951; Talisse & Aikin 2011, pp. 202–220)',
@@ -2310,6 +2666,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the core architecture of Wittgenstein’s **Tractarian view of language** (*Tractatus Logico-Philosophicus* 1–4, with Zalabardo 2024), covering **facts vs. things**, the **picture theory (*logical form*)**, and **saying vs. showing**.',
+        questionHi:
+          'Wittgenstein के प्रारंभिक भाषा-दर्शन (*Tractatus Logico-Philosophicus* 1–4, Zalabardo 2024 के साथ) के मुख्य ढांचे को समझाएं, जिसमें **facts बनाम things**, **picture theory (logical form)**, और **saying बनाम showing** शामिल हों।',
         keyTermsToInclude: [
           'Facts (Tatsachen) vs. Things',
           'States of affairs (Sachverhalte)',
@@ -2324,6 +2682,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Tractatus Logico-Philosophicus* (Propositions 1–4, illuminated in J. L. Zalabardo’s 2024 *Critical Guide*), early Ludwig Wittgenstein accounts for how language represents reality through **logical atomism** and the **picture theory of meaning**. Opening famously at **1–1.1**, Wittgenstein declares: **"The world is the totality of facts (*Tatsachen*), not of things."** Simple, unalterable **objects** (*Gegenstände*) form reality’s bare substance, yet facts come into being only when objects configure into **states of affairs (*Sachverhalte*)** (*"The book rests upon the desk"*).\n\nHow does a proposition depict reality? Like a physical scale-model in a traffic trial, **a proposition is a logical picture (*Bild*) of reality** (`2.1`, `4.01`): the arrangement of simple **names** inside an elementary proposition mirrors the possible arrangement of simple **objects** in a state of affairs. To function as a picture at all, proposition and world must share a single structural architecture: **logical form** (*logische Form*, `2.18`). Because the configuration could either obtain or fail to obtain, every genuine proposition exhibits **bipolarity**—possessing determinate **sense (*Sinn*)** independently of knowing whether it turns out true or false (`4.024`).\n\nCrucially, `TLP` 2.172 and 4.121 draw an absolute limit between **saying (*sagen*)** and **showing (*zeigen*)**. Propositions *say* contingent empirical facts; yet **a picture cannot depict its own pictorial/logical form**—it **displays (*shows*)** it! While **tautologies** (`p ∨ ¬p`) are **senseless (*sinnlos*)** (saying zero about facts), any philosophical attempt to *say* logical form, essence, or the metaphysical nature of simple objects collapses strictly into **nonsense (*unsinnig*)**.',
+        simpleAnswerHi:
+          '*TLP* 1–2 में दुनिया स्वतंत्र वस्तुओं का नहीं बल्कि **facts (Tatsachen)**—यानी simple objects के जुड़ने से बने states of affairs (*Sachverhalte*)—का कुल योग है। **Picture Theory (2.1–4)** कहती है कि कोई भी वाक्य तथ्य से अपनी **logical form** साझा करके उसका संभावित चित्र बनाता है। **Saying vs. Showing (`2.172`, `4.121`)** की सीमा यह है कि वाक्य संभावित तथ्यों को **say** करते हैं, पर **logical form** कही नहीं जा सकती—वह खुद को **show** करती है; *sinnlos* (tautologies) और *unsinnig* (metaphysics) का अंतर साफ रखें।',
         examinerNote:
           'Make sure to keep *TLP* **facts (*Tatsachen*)**, **states of affairs (*Sachverhalte*)**, **senseless (*sinnlos*)** tautologies, and **nonsensical (*unsinnig*)** metaphysical assertions razor-sharp.',
         sourceAnchor: 'Wittgenstein, Tractatus Logico-Philosophicus 1–4 (Pears & McGuinness); Zalabardo (2024), Ch. 2–3',
@@ -2336,6 +2696,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace later Wittgenstein’s demolition of the **Augustinian picture of language** across **Philosophical Investigations §§1–43**, showing how **language-games**, the **toolbox analogy**, the critique of **ostensive definition**, and **meaning as use (`§43`)** overturn early atomism.',
+        questionHi:
+          '**Philosophical Investigations §§1–43** में उत्तरवर्ती Wittgenstein द्वारा **Augustinian picture of language** के ध्वंस को रेखांकित करें—दिखाएं कि **language-games**, **toolbox की उपमा**, **ostensive definition** की आलोचना, और **meaning as use (`§43`)** कैसे प्रारंभिक atomism को पलट देते हैं।',
         keyTermsToInclude: [
           'Augustinian picture',
           'Five red apples (§1) & Builders (§2)',
@@ -2352,6 +2714,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the opening forty-three sections of *Philosophical Investigations* (1999 Blackwell), later Wittgenstein dismantles both traditional semantics and his own *Tractarian* picture by exposing a single captivating illusion: the **Augustinian picture of language (*PI* §1)**—the assumption that *"the individual words in language name objects—sentences are combinations of such names,"* making the object itself the word’s meaning.\n\n**1. "Five Red Apples" and the Builders’ Game (§§1–7):** Wittgenstein immediately explodes this monolithic picture with an everyday errand (*§1*): someone hands a grocer a slip reading **"Five red apples."** The grocer opens the *"apples"* drawer, matches *"red"* against a color chart, and *recites number-words `"1, 2, 3, 4, 5"`* while picking fruit! Notice there is **no object** corresponding to `"five"` sitting next to apples—the words execute radically diverse **actions inside practical human life**. He reinforces this in **§2** via the primitive **Builders’ Game**: Builder `A` shouts **`"Slab!"`**, **`"Pillar!"`**, and assistant `B` carries the named stone. Far from being a truncated silent sentence (*§19*), `"Slab!"` works completely as a move inside **"the whole, consisting of language and the actions into which it is woven"**—what Wittgenstein defines as a **language-game (*Sprachspiel*, §7)**.\n\n**2. The Toolbox Analogy & Failure of Bare Ostension (§§11, 28–36):** Why did philosophers get fooled into believing all words share one uniform naming job? Because printed words inside a dictionary look as tidy and uniform as **handles inside a toolbox (*§11*)**—hammer, pliers, saw, glue-pot, rule—yet their actual functions differ wholly! Nor can pointing (**ostensive definition**, §§28–32) magically connect word to world from scratch: pointing at two nuts and saying `"That is two"` leaves the learner clueless whether `"two"` names their shape, color, compass orientation, or count! **§30** concludes sharply: ostension teaches a word **only when the overall role (post) of the word in the language-game is already clear**.\n\n**3. Abandoning Simple Objects for "Meaning as Use" (§§38–43):** Rejecting his own *Tractatus* dogma that names require indestructible simple objects (noting **"Excalibur"** remains perfectly meaningful even if the physical sword is shattered to dust, **§39**!), Wittgenstein distills his therapeutic breakthrough in **§43**: *"For a **large class of cases**—though not for all—in which we employ the word ’meaning’ it can be defined thus: **the meaning of a word is its use in the language**."* Language has no single hidden logical essence; philosophical puzzles dissolve when we stop seeking hidden essences behind words and watch how we actually play their diverse public games (*§107, §116*).',
+        simpleAnswerHi:
+          '*PI* §1 में Wittgenstein उस Augustinian भ्रम को तोड़ते हैं कि हर शब्द किसी वस्तु का नाम है। *"Five red apples"* (`§1`) और Builders का `"Slab!"` game (`§2, §7`) दिखाते हैं कि शब्द toolbox (`§11`) के अलग-अलग औजारों की तरह काम करते हैं। **Ostensive definition (`§§28–32`)** भाषा की नींव नहीं रख सकती क्योंकि इशारा तभी समझ आता है जब आप पहले से उस **language-game में शब्द की भूमिका (`§30`)** जानते हों। अंततः **§43** (*"एक बड़े वर्ग के लिए शब्द का अर्थ भाषा में उसका प्रयोग है"*) और `§39` प्रारंभिक simple objects के atomism को खत्म कर देते हैं।',
         examinerNote:
           'Notice how *both* **`§30` (ostension presupposes prior grasp of the game-role)** *and* **`§43`’s crucial qualifier ("for a large class of cases")** separate thorough M.A. answers from vague textbook generalizations.',
         sourceAnchor: 'Wittgenstein, Philosophical Investigations (1999 Blackwell), §§1–43',
@@ -2364,6 +2728,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine later Wittgenstein’s **rule-following paradox (*PI* §§185–202)** and **Private Language Argument (*PI* §§243–315)**, demonstrating how they connect through **public practice (*Praxis*)** and why Wittgenstein’s **"Beetle in the Box"** rejects Cartesian inner-object grammar without collapsing into crude **behaviorism**.',
+        questionHi:
+          'उत्तरवर्ती Wittgenstein के **rule-following paradox (*PI* §§185–202)** और **Private Language Argument (*PI* §§243–315)** का आलोचनात्मक परीक्षण करें—दिखाएं कि दोनों **सार्वजनिक अभ्यास (Praxis)** से कैसे जुड़े हैं और **"Beetle in the Box"** बिना कच्चे **behaviorism** में गिरे Cartesian आंतरिक-वस्तु व्याकरण को कैसे खारिज करता है।',
         keyTermsToInclude: [
           'Deviant +2 pupil (§185)',
           'Rule-following paradox (§201)',
@@ -2382,6 +2748,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Hidden Hinge Connecting Rules and Privacy:** Standard survey accounts often treat *Philosophical Investigations* **§§185–202** (Mathematics and Rule-Following) and **§§243–315** (Inner Pain and Privacy) as two disconnected chapters. In reality, **§202 is the exact conceptual linchpin of the Private Language Argument**: once Wittgenstein shows why *"obeying a rule"* cannot rest on private inner interpretations, a language anchored purely inside private inner sensations collapses on impact.\n\n**2. The Rule-Following Paradox and Practice (*PI* §§185–202):** In **§185**, a pupil learns to write `"add 2"` flawlessly up to `1000`, then suddenly continues `1004, 1008, 1012`—calmly protesting, *"But I **did** follow your instruction (`+2` up to 1000, `+4` up to 2000)!"* Every attempt to pin down `"correct obedience"` from inside the teacher’s skull fails cleanly: finite previous examples don’t exclude bent formulas; saying *"I already meant `1002` in my head"* invokes just another mental symbol or picture, **and any mental picture or verbal rule can always be *re-interpreted* (`Deutung`) differently**! Nor do mystical "Platonic infinite rails" (`§218`) explain human learning.\n\nIn **§201**, Wittgenstein formulates the resulting paradox—*"no course of action could be determined by a rule, because every course of action can be made out to accord with the rule"*—and **immediately exposes the paradox as a misunderstanding**:\n> *"What this shows is that **there is a way of grasping a rule which is not an interpretation**, but which is exhibited in what we call ’obeying the rule’ and ’going against it’ in actual cases."*\nJust as a hiker obeys a forest signpost *not* by inventing endless meta-instructions (*§198*), but through **training, custom, and public practice (`Praxis`)**, **§202** concludes: *"Hence it is **not possible to obey a rule ’privately’ (*privat*)**: otherwise thinking one was obeying a rule would be the same thing as obeying it."*\n\n**3. Dismantling the Logically Private Language (*PI* §§243–258):** In **§243**, Wittgenstein turns this public-practice requirement onto Cartesian dualism by defining a **logically private language**: *NOT* a lonely Robinson Crusoe keeping a nature-diary in English or inventing a cipher (which remains publicly teachable in principle!), but a language whose words *"refer to what can only be known to the person speaking; to his immediate private sensations. So another person **cannot** understand the language."* Notice §246 simultaneously demolishes `"Only I can KNOW I am in pain"`: where genuine doubt is logically nonsensical, saying *"I know I’m in pain"* says nothing beyond *"I am in pain"*—whereas *others* often genuinely *know* whether I am in pain!\n\nTo test whether inner ostension can create a genuine private rule, **§258** designs the **Private Diary Experiment**: suppose I concentrate silently on a private tickle and write **"S"** in my diary to name it. What guarantees tomorrow when I write `"S"` again that I’m following yesterday’s rule rather than subtly misremembering? Only *another* private memory impression! Checking an unverified memory against itself resembles **"buying several copies of the morning paper to assure oneself that what it said was true" (*§265*)**! Without independent public friction separating **seeming right** from **being right**, **§258 delivers its verdict**: **"Whatever is going to seem right to me is right. And that only means that here we can’t talk about ’right.’"** Meaning dissolves completely into empty illusion.\n\n**4. The "Beetle in the Box" and Repudiation of Behaviorism (§§293–315):** Wittgenstein’s **Beetle in the Box (*§293*)** drives this grammatical insight home: if everyone carries a closed box invisible to all neighbors and calls whatever sits inside *"beetle,"* public conversation about *"beetles"* cannot rest on each box’s secret contents—*"the thing in the box has no place in the language-game at all; not even as a something: for the box might even be empty!"* Pain-words (`§244`) take root NOT by naming hidden inner specimens, but by learning refined **verbal pain-behavior** replacing natural crying (`"Look, it hurts!"`).\n\nAt once an anxious critic objects (*§304*): *"So aren’t you saying pain doesn’t exist inwardly—making you a **behaviorist in disguise** (`§307`)?"* Wittgenstein’s reply is surgical: **"`It is not a something, but not a nothing either!`" (*§304*)**. Rejecting the **"object and designation"** grammatical model (*treating sensations like tiny inner pebbles inside mental boxes*) does NOT deny real conscious suffering—it merely frees philosophy from the dualist trap that forced theorists into either ghostly Cartesian boxes or bleak behaviorist reductions (`§308`)!\n\n**5. Contemporary Dialectical Controversies:** While **Saul Kripke (1982)** read `§201` as embracing meaning-skepticism cured only by community assertibility (*Kripkenstein*), **Baker & Hacker** (*Suggested Reading*) and **John McDowell** show that `§201` *repudiates* skepticism outright by recovering **normative rule-mastery embedded directly inside shared human forms of life**. Similarly, although **A. J. Ayer** protested that Crusoe could verify sensations via memory alone, `§258`’s demand for an independent criterion between *feeling right* and *being right* remains one of the most formidable arguments against Cartesian solipsism ever written.',
+        simpleAnswerHi:
+          '§§185–202 में `+2` वाले छात्र के उदाहरण से नियम-पालन का paradox उठता है, जिसे Wittgenstein **§201–202** में यह कहकर सुलझाते हैं कि नियम समझना अनंत **interpretation (Deutung)** नहीं बल्कि एक सार्वजनिक **practice (Praxis)** है—जिसे अकेले (privately) नहीं निभाया जा सकता। यही **§202** सीधे **§243** की logically private language को असंभव साबित करता है, और **§258** की Private Diary में सही-गलत का कोई पैमाना नहीं बचता। **Beetle in the Box (`§293`)** और **§304** (*"Not a something, but not a nothing either!"*) आंतरिक वस्तु के मॉडल को तोड़ते हैं पर crude behaviorism को भी खारिज करते हैं; अंत में Kripke बनाम McDowell और Ayer के Crusoe पर भी टिप्पणी करें।',
         examinerNote:
           'First-class M.A. answers tightly interlock `§201–202` into `§258`, explicitly guard against the Crusoe misreading (`§243`), analyze `§293`’s *"cancels out"* metaphor, and quote `§304`’s exact repudiation of *both* Cartesian inner-objects and behaviorism.',
         sourceAnchor: 'Wittgenstein, Philosophical Investigations (1999 Blackwell), §§185–202 & §§243–315',

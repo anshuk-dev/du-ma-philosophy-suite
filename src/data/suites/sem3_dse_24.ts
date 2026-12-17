@@ -180,6 +180,8 @@ const suite: CourseStudySuite = {
             'Pure curiosity objectors argue that great philosophy begins in disinterested wonder (*thaumazein*) without needing utilitarian “stakes” or audience justification.',
           counterReply:
             'Booth et al. clarify that **conceptual stakes** are *internal to intellectual wonder itself*: showing how a puzzle reshapes our grasp of freedom, truth, or an author’s system explains *why* that wonder deepens shared inquiry rather than remaining private trivia.',
+          simpleSummaryHi:
+            'Booth, Colomb & Williams (2016) बताते हैं कि सिर्फ किसी विषय की जानकारी इकट्ठा करना (*Topic*) शोध नहीं है; असली शोध `Topic → Focused Question → Conceptual Problem` की तरफ बढ़ता है, जहाँ आप दिखाते हैं कि अगर यह सवाल अनसुलझा रहा तो किस बड़ी समझ का नुकसान (**conceptual cost**) होगा। Lipson (2018) इसमें स्रोतों की उपलब्धता और व्यावहारिक सीमाएं जोड़ते हैं। शुद्ध जिज्ञासा वाले आलोचकों को जवाब देते हुए वे कहते हैं कि ये stakes बाहरी उपयोगिता नहीं बल्कि खुद दार्शनिक समझ की गहराई का हिस्सा हैं।',
         },
         {
           id: 'u1_a2',
@@ -199,6 +201,8 @@ const suite: CourseStudySuite = {
             'Critics note that attacking a reconstructed version risks rejecting an author’s argument solely because the critic’s own supplied “hidden premise” was weak (`a strawman`).',
           counterReply:
             'Rosenberg counters via the **Principle of Charity**: any supplied enthymematic premise must be the **most plausible and faithful assumption** the text supports; if no plausible premise bridges the gap, the original prose suffers from a genuine inferential flaw.',
+          simpleSummaryHi:
+            'Rosenberg (1984) दिखाते हैं कि दार्शनिक लेखों में अक्सर छिपे हुए premises होते हैं, इसलिए आलोचना से पहले तर्क को साफ `P1, P2 ⊢ C` के रूप में लिखना जरूरी है। एक deductive तर्क केवल दो तरह से फेल होता है: या तो उसका रूप **invalid** हो, या कोई premise **झूठा (unsound)** हो—जिसे **counterexample** या **reductio ad absurdum** से दिखाया जाता है। कोई अपनी तरफ से कमजोर premise न जोड़ दे, इसके लिए Rosenberg **Principle of Charity** के तहत लेखक के सबसे मजबूत मतलब को लेने पर जोर देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -207,6 +211,8 @@ const suite: CourseStudySuite = {
           tradition: 'Research Methodology (Booth, Colomb & Williams 2016)',
           literalMeaning: 'An intellectual puzzle whose answer repairs flawed understanding.',
           technicalMeaning: 'Distinguished from a Practical Problem (`“what to do”`), a Conceptual Problem joins an **incomplete/contradictory theoretical condition** (`“we do not know X”`) with a **conceptual cost** (`“so we misinterpret Y”`).',
+          simpleMeaningHi:
+            'व्यावहारिक समस्या (*"क्या करें"*) से अलग एक ऐसी बौद्धिक पहेली, जो किसी अधूरी या विरोधाभासी समझ को उसके वैचारिक नुकसान (*conceptual cost*) से जोड़ती है।',
           contrastTerm: 'Broad Topic / Practical Problem',
           sourceAnchor: 'Booth, Colomb & Williams (2016), Ch. 4, pp. 49–64',
         },
@@ -215,6 +221,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytic Philosophical Writing (Jim Pryor 2019; Lipson 2018)',
           literalMeaning: 'The central arguable proposition a paper defends.',
           technicalMeaning: 'A clear, specific, contestable claim stated early in a paper that answers the focused research question and anchors every subsequent premise, example, and objection.',
+          simpleMeaningHi:
+            'पेपर के शुरू में दिया गया एक स्पष्ट, विशिष्ट और तर्कयोग्य दावा जो मुख्य शोध-प्रश्न का उत्तर देता है और पूरे पेपर के तर्कों को संभालता है।',
           contrastTerm: 'Descriptive Summary / Topic Sentence',
           sourceAnchor: 'Jim Pryor (2019), "Guidelines on Writing a Philosophy Paper"',
         },
@@ -224,6 +232,8 @@ const suite: CourseStudySuite = {
           tradition: 'Western & Indian Dialectical Logic (Rosenberg 1984)',
           literalMeaning: 'Driving an opponent’s premise down to self-contradiction.',
           technicalMeaning: 'An indirect refutation strategy that temporarily assumes a thesis `P` (`or an opponent’s premise`) and derives either a formal contradiction (`Q ∧ ¬Q`) or an untenable absurdity, forcing rejection of `P`.',
+          simpleMeaningHi:
+            'खंडन की एक अप्रत्यक्ष विधि जिसमें विरोधी के किसी आधार को थोड़ी देर के लिए मानकर उससे विरोधाभास (`Q ∧ ¬Q`) या असंभव नतीजा निकाला जाता है ताकि उसे खारिज किया जा सके।',
           contrastTerm: 'Direct Counterexample',
           sourceAnchor: 'Jay F. Rosenberg (1984), Ch. 3, pp. 55–88',
         },
@@ -233,6 +243,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophical Methodology (Unit 1 Topic 3)',
           literalMeaning: 'Laboratory test conducted inside the imagination.',
           technicalMeaning: 'A structured counterfactual scenario (`e.g., Gettier cases, Ring of Gyges`) engineered to isolate one conceptual variable and test the sufficiency or necessity of philosophical definitions.',
+          simpleMeaningHi:
+            'कल्पना में किया गया एक सुव्यवस्थित प्रयोग (जैसे Gettier cases), जो दार्शनिक परिभाषाओं की शर्तों को परखने के लिए किसी एक पहलू को अलग करके जांचता है।',
           contrastTerm: 'Empirical Experiment / Textual Exegesis',
           sourceAnchor: 'DU DSE 24 Unit 1 Topic 3',
         },
@@ -376,6 +388,8 @@ const suite: CourseStudySuite = {
             'Foundationalists argue that coherent systematization merely reshuffles internal beliefs without guaranteeing truth unless anchored in self-evident foundational axioms.',
           counterReply:
             'Rescher notes that so-called “self-evident” axioms are themselves participants inside aporetic clashes whenever rival philosophies conflict; systemic plausibility weighting incorporates experiential and logical constraints rather than floating arbitrarily.',
+          simpleSummaryHi:
+            'Rescher (2017) कहते हैं कि दार्शनिक समस्याएं **aporetic clusters** से पैदा होती हैं—यानी ऐसे विश्वास जो अलग-अलग तो सच लगते हैं पर एक साथ रखने पर आपस में टकराते हैं। तार्किक संगति बचाने के लिए हमें इनमें से किसी एक को बदलना या छोड़ना पड़ता है, और **Rational Systematization** वही विकल्प चुनती है जिससे बाकी ज्ञान को कम से कम नुकसान (**minimal-cost coherence**) हो। Foundationalists की आपत्ति पर Rescher कहते हैं कि स्वयंसिद्ध माने जाने वाले सिद्धांत भी इन टकरावों का हिस्सा होते हैं, इसलिए तुलनात्मक लागत ही सबसे बेहतर कसौटी है।',
         },
         {
           id: 'u2_a2',
@@ -395,6 +409,8 @@ const suite: CourseStudySuite = {
             'Historical researchers worry that thematic grouping wrenches philosophical positions out of the chronological order in which Thinker B directly answered Thinker A.',
           counterReply:
             'Ridley clarifies that thematic synthesis easily accommodates chronological sub-sequences *inside* a thematic section (`showing how Debate Theme T evolved from A to B to C`), preserving historical causality without collapsing into a mindless book report.',
+          simpleSummaryHi:
+            'Hart (2018) और Ridley (2012) स्पष्ट करते हैं कि **literature review** का काम लेखकों की अलग-अलग सूची (`"A ने X कहा; B ने Y कहा"`) बनाना नहीं, बल्कि सहमति, टकराव और **research gaps** को उजागर करना है। इसलिए इसे **thematic synthesis** (साझा विषयों और बहसों के अनुसार समूह बनाकर) और तर्कों की वैधता परखते हुए लिखा जाना चाहिए। ऐतिहासिक क्रम बिगड़ने की चिंता पर Ridley कहती हैं कि एक थीम के भीतर ही चिंतकों का कालक्रम आसानी से दिखाया जा सकता है।',
         },
       ],
       technicalLexicon: [
@@ -404,6 +420,8 @@ const suite: CourseStudySuite = {
           tradition: 'Metaphilosophy (Nicholas Rescher 2017)',
           literalMeaning: 'A knot of individually plausible beliefs that clash together.',
           technicalMeaning: 'A finite set of philosophical propositions (`{P1, P2, P3}`) each possessing genuine initial plausibility yet jointly yielding logical contradiction, forcing systematic revision.',
+          simpleMeaningHi:
+            'ऐसे दार्शनिक कथनों (`{P1, P2, P3}`) का समूह जो अकेले तो काफी सही लगते हैं पर साथ रखने पर तार्किक विरोधाभास पैदा करते हैं, जिससे उनमें से किसी को बदलना जरूरी हो जाता है।',
           contrastTerm: 'Systematic Consistency / Foundational Deduction',
           sourceAnchor: 'Nicholas Rescher (2017), pp. 32–43',
         },
@@ -412,6 +430,8 @@ const suite: CourseStudySuite = {
           tradition: 'Literature Review Methodology (Chris Hart 2018)',
           literalMeaning: 'Creative yet disciplined capacity to see connections across scholarship.',
           technicalMeaning: 'The analytical ability—cultivated via broad mapping and classification—to spot neglected assumptions, cross-disciplinary links, and original angles beyond routine literature summaries.',
+          simpleMeaningHi:
+            'विद्वानों के काम को केवल रटने के बजाय उनके बीच छिपी मान्यताओं, अनदेखे संबंधों और नए दृष्टिकोणों को देख पाने की विश्लेषणात्मक क्षमता।',
           contrastTerm: 'Mechanical / Descriptive Bibliography',
           sourceAnchor: 'Chris Hart (2018), Ch. 1, pp. 1–26',
         },
@@ -420,6 +440,8 @@ const suite: CourseStudySuite = {
           tradition: 'Literature Review Writing (Diana Ridley 2012)',
           literalMeaning: 'Weaving multiple sources together around shared conceptual themes.',
           technicalMeaning: 'Organizing a literature review around recurring arguments, tensions, and gaps rather than treating each source sequentially, critically weighing authors against one another.',
+          simpleMeaningHi:
+            'हर लेखक का अलग-अलग सारांश लिखने के बजाय साहित्य समीक्षा को साझा तर्कों, तनावों और कमियों के इर्द-गिर्द थीम के हिसाब से पिरोना।',
           contrastTerm: 'Author-by-Author Annotated List',
           sourceAnchor: 'Diana Ridley (2012), Ch. 6, pp. 89–106',
         },
@@ -428,6 +450,8 @@ const suite: CourseStudySuite = {
           tradition: 'Academic Research Design (Unit 2 Topic 1)',
           literalMeaning: 'Original philosophical text versus scholarly commentary upon it.',
           technicalMeaning: 'Primary sources are original foundational texts/editions (`e.g., Śaṅkara’s Brahmasūtra-bhāṣya, Kant’s Critique`); secondary sources are peer-reviewed analyses interpreting those texts; tertiary sources (`encyclopedias`) orient without substituting for either.',
+          simpleMeaningHi:
+            'मूल दार्शनिक ग्रंथ (Primary, जैसे Śaṅkara या Kant), उन पर लिखे गए शोध-लेख (Secondary), और सामान्य जानकारी वाले विश्वकोश (Tertiary) के बीच का अंतर।',
           contrastTerm: 'Tertiary / Popular Reference',
           sourceAnchor: 'DU DSE 24 Unit 2 Topic 1',
         },
@@ -571,6 +595,8 @@ const suite: CourseStudySuite = {
             'Traditional post-Śaṅkara scholars argue that later sub-commentaries did not distort Śaṅkara, but supplied necessary logical defenses against sophisticated Nyāya and Dvaita realists.',
           counterReply:
             'Saccidānandendra replies that defensive scholastic constructs (`like positive bhāvarūpa-avidyā`) create internal contradictions that obscure Śaṅkara’s simpler, universally accessible appeal to *anvaya–vyatireka* across waking, dream, and deep sleep.',
+          simpleSummaryHi:
+            'Svāmī Saccidānandendra Sarasvatī (1997) तर्क देते हैं कि Advaita Vedānta में **Brahman** कोई सामान्य वस्तु नहीं है जिसे केवल सूखे तर्क से जाना जा सके; इसलिए *śruti* और Śaṅkara **adhyāropa–apavāda** और **anvaya–vyatireka** जैसी खास शिक्षण विधि (**prakriyā**) अपनाते हैं। बाद के टीकाकारों ने इन अस्थायी शिक्षण उपायों को ही पक्के दार्शनिक सिद्धांत मानकर भ्रम पैदा किया। परंपरागत विद्वानों के बचाव पर वे कहते हैं कि *bhāvarūpa-avidyā* जैसी बाद की कल्पनाएं आंतरिक विरोधाभास पैदा करती हैं और Śaṅkara के सीधे अनुभव (*anubhūti*) के रास्ते को ढक लेती हैं।',
         },
         {
           id: 'u3_a2',
@@ -590,6 +616,8 @@ const suite: CourseStudySuite = {
             'Pragmatic practitioners argue that first-order conceptual improvements (`e.g., redefining “marriage” or “planet”`) succeed practically in science and law without waiting for philosophers to settle abstract debates over what “concepts” are.',
           counterReply:
             'Isaac rejoins that ad hoc intuitive fixes hit a wall on complex philosophical and social concepts (`where semantic externalism, cognitive biases, and competing normative goals collide`), making a systematic cognitive-representational foundation indispensable for reliable implementation.',
+          simpleSummaryHi:
+            'Manuel Gustavo Isaac (2020) कहते हैं कि **Conceptual Engineering** विज्ञान और दर्शन में खराब concepts को सुधारने या बदलने का लक्ष्य रखती है, लेकिन अभी खुद इसके पास यह साफ सिद्धांत नहीं है कि "concept" क्या है और "engineering" कैसे काम करती है। बिना बुनियाद के यह विधि बस टुकड़ों में बंटी और अव्यावहारिक रह जाएगी, इसलिए हमें पहले **conceptual engineering को ही conceptually engineer** करना होगा। व्यावहारिक सुधारों की दलील पर Isaac कहते हैं कि जटिल दार्शनिक अवधारणाओं के लिए बिना ठोस ढांचे के काम चलाऊ सुधार दीवार से टकरा जाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -599,6 +627,8 @@ const suite: CourseStudySuite = {
           tradition: 'Advaita Vedānta Methodology (Saccidānandendra 1997)',
           literalMeaning: 'Provisional attribution followed by corrective removal.',
           technicalMeaning: 'Core *śruti* pedagogical method (`prakriyā`) that provisionally attributes cosmic causality or attributes to non-dual *Brahman* for instruction, then negates them (`neti, neti`) so the non-relational truth shines directly.',
+          simpleMeaningHi:
+            '*Śruti* की वह शिक्षण विधि (*prakriyā*) जिसमें पहले अद्वैत *Brahman* पर जगत् के गुणों का अस्थायी आरोप किया जाता है और फिर *neti, neti* कहकर उसे हटा दिया जाता है।',
           contrastTerm: 'Dogmatic Literalism / Independent Speculation (*śuṣka-tarka*)',
           sourceAnchor: 'Svāmī Saccidānandendra Sarasvatī (1997), pp. 9–27',
         },
@@ -608,6 +638,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Logic & Advaita Vedānta (Saccidānandendra 1997)',
           literalMeaning: 'Positive concomitance and negative exclusion.',
           technicalMeaning: 'Analytical method tracking what persists invariant across changing conditions (`e.g., witness-consciousness persisting across waking, dream, and deep sleep while objective contents appear and vanish`).',
+          simpleMeaningHi:
+            'बदलती अवस्थाओं (जाग्रत, स्वप्न, सुषुप्ति) में जो चीज लगातार बनी रहती है (*anvaya*) और जो आती-जाती है (*vyatireka*), उनके अंतर से साक्षी चेतना को पहचानने की विधि।',
           contrastTerm: 'Unanalyzed Conflation (*adhyāsa*)',
           sourceAnchor: 'Svāmī Saccidānandendra Sarasvatī (1997), pp. 9–27',
         },
@@ -617,6 +649,8 @@ const suite: CourseStudySuite = {
           tradition: 'Navya-Nyāya & Sanskrit Grammar (Frits Staal 1988)',
           literalMeaning: 'Property specifying the exact scope or boundary of a relation.',
           technicalMeaning: 'Indian formalisation device (`alongside Pāṇini’s anubandha markers`) that eliminates scope and relational ambiguity inside technical Sanskrit without introducing Western non-verbal variables.',
+          simpleMeaningHi:
+            'संस्कृत में ही बिना पश्चिमी प्रतीकों (`∀x, ∃x`) के, संबंधों और गुणों की सटीक सीमा तय करके अस्पष्टता खत्म करने वाले भारतीय औपचारिक उपकरण।',
           contrastTerm: 'Western Symbolic Quantification (`∀x, ∃x`)',
           sourceAnchor: 'Frits Staal (1988), pp. 81–87',
         },
@@ -625,6 +659,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Analytic Metaphilosophy (Manuel Gustavo Isaac 2020)',
           literalMeaning: 'Deliberate design, testing, and improvement of concepts.',
           technicalMeaning: 'Normative philosophical methodology (`rooted in Carnapian explication & ameliorative inquiry`) that evaluates and redesigns concepts rather than merely describing ordinary usage—requiring Isaac’s meta-engineering of “concept” and “engineering.”',
+          simpleMeaningHi:
+            'शब्दों के प्रचलित प्रयोग का केवल वर्णन करने के बजाय, किसी अवधारणा को बेहतर बनाने के लिए उसे सोच-समझकर जांचने, सुधारने और नया रूप देने की दार्शनिक विधि।',
           contrastTerm: 'Descriptive Conceptual Analysis',
           sourceAnchor: 'Manuel Gustavo Isaac (2020), Inquiry 63(1): 1–24',
         },
@@ -746,6 +782,8 @@ const suite: CourseStudySuite = {
             'Some writers complain that rigid adherence to Chicago vs. APA punctuation quirks distracts students from creative thinking and original argumentation.',
           counterReply:
             'Turabian responds that shared conventions act like musical notation: once mastered (`or automated with careful manual auditing`), standardized grammar frees readers from decoding idiosyncratic references so all attention stays on the philosophical argument itself.',
+          simpleSummaryHi:
+            'Kate L. Turabian (2018) बताती हैं कि सटीक **citation** केवल सजावट या किताबी नियम नहीं है; इससे पाठक हर दावे की जांच कर सकता है (**epistemic verifiability**) और यह साफ रहता है कि कौन-सा विचार आपका है और कौन-सा किसी और का (**intellectual accountability**)। मानक प्रणालियां (`Notes–Bibliography` या `Author–Date`) हर स्रोत का पूरा पता साफ दर्ज करती हैं। नियम बहुत सख्त होने की शिकायत पर वे कहती हैं कि एक बार संगीत के स्वरों की तरह इन्हें सीख लेने पर ये लेखक का ध्यान भटकाने के बजाय काम को आसान बना देते हैं।',
         },
         {
           id: 'u4_a2',
@@ -765,6 +803,8 @@ const suite: CourseStudySuite = {
             'Critics argue that a fixed `10%` Level 0 ceiling treats Turnitin percentages mechanically as a “free copying allowance.”',
           counterReply:
             'The UGC framework explicitly defines Level 0 as *minor accidental similarities*—not deliberate theft; unattributed copying of core arguments or fabricated citations remains punishable misconduct regardless of percentage.',
+          simpleSummaryHi:
+            'DU / UGC (2018) के नियम सामान्य वाक्यांशों या सही उद्धृत अंशों और असली साहित्यिक चोरी में फर्क करते हैं, और नकल के प्रतिशत के अनुसार आनुपातिक दंड (**Levels 0–3**) तय करते हैं। साथ ही यह भी स्पष्ट है कि मूल विचारों की चोरी, नकली संदर्भ (**fabrication**), या अनुवाद में हेरफेर (**falsification**) जैसे अपराध कम प्रतिशत होने पर भी गंभीर कदाचार हैं। Level 0 (`≤10%`) को ’मुफ्त नकल की छूट’ मानने की आलोचना पर नियम साफ करते हैं कि यह केवल अनजाने में होने वाली छोटी समानताओं के लिए है, जानबूझकर की गई चोरी के लिए नहीं।',
         },
       ],
       technicalLexicon: [
@@ -773,6 +813,8 @@ const suite: CourseStudySuite = {
           tradition: 'Chicago / Turabian Citation System (Turabian 2018, Ch. 17)',
           literalMeaning: 'Superscript notes paired with an alphabetical bibliography.',
           technicalMeaning: 'Preferred humanities/philosophy citation style placing page-specific citations and substantive discursive commentary in numbered footnotes/endnotes while gathering full entries in a closing Bibliography.',
+          simpleMeaningHi:
+            'मानविकी और दर्शन की पसंदीदा citation शैली, जिसमें पेज नंबर व टिप्पणियां क्रमबद्ध footnotes/endnotes में दी जाती हैं और अंत में पूरी Bibliography लगती है।',
           contrastTerm: 'Author–Date Style / APA',
           sourceAnchor: 'Kate L. Turabian (2018), Ch. 16–17, pp. 142–194',
         },
@@ -781,6 +823,8 @@ const suite: CourseStudySuite = {
           tradition: 'Attribution Ethics & Turabian Style (Unit 4 Tutorial #7)',
           literalMeaning: 'Citing an examined original versus citing through an intermediary.',
           technicalMeaning: 'Direct citation of an original work read firsthand versus *“quoted in”* secondary citation required whenever the original edition could not be verified directly.',
+          simpleMeaningHi:
+            'खुद पढ़े गए मूल ग्रंथ का सीधा संदर्भ देना बनाम किसी दूसरे विद्वान की किताब में पढ़े गए उद्धरण के लिए अनिवार्य रूप से *"quoted in"* लिखना।',
           contrastTerm: 'Unverified Direct Citation (Misrepresentation)',
           sourceAnchor: 'Turabian (2018); DU DSE 24 Tutorial #7',
         },
@@ -789,6 +833,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Higher Education Integrity Law (DU/UGC 2018)',
           literalMeaning: 'Four tiered brackets of unattributed textual similarity.',
           technicalMeaning: 'Regulatory scale: **L0 (`≤10%`: no penalty)**; **L1 (`>10–40%`: revise ≤6 months)**; **L2 (`>40–60%`: 1-year debarment)**; **L3 (`>60%`: programme registration cancelled)**.',
+          simpleMeaningHi:
+            'बिना श्रेय की समानता के चार स्तर: **L0 (`≤10%`: कोई दंड नहीं)**; **L1 (`>10–40%`: 6 माह में सुधार)**; **L2 (`>40–60%`: 1 वर्ष की रोक)**; **L3 (`>60%`: पंजीकरण रद्द)**।',
           contrastTerm: 'Excluded Quoted/Bibliographic Material',
           sourceAnchor: 'DU / UGC Notification (19.09.2018)',
         },
@@ -797,6 +843,8 @@ const suite: CourseStudySuite = {
           tradition: 'Research Ethics & Responsible Scholarship (Unit 4 Topic 2)',
           literalMeaning: 'Inventing evidence or distorting real evidence.',
           technicalMeaning: '**Fabrication** is making up non-existent texts, data, or citations; **Falsification** is selectively altering translations, quotes, or findings to manufacture misleading support.',
+          simpleMeaningHi:
+            '**Fabrication** का अर्थ है नकली किताबें या संदर्भ गढ़ना, जबकि **Falsification** का अर्थ है अपने पक्ष में झूठा समर्थन दिखाने के लिए अनुवाद या उद्धरणों को तोड़ना-मरोड़ना।',
           contrastTerm: 'Verifiable Attribution & Faithful Exegesis',
           sourceAnchor: 'DU DSE 24 Unit 4 Topic 2; UGC (2018)',
         },
@@ -814,17 +862,26 @@ const suite: CourseStudySuite = {
         topic: 'Jim Pryor (2019): Purpose & Structure of a Philosophy Paper',
         sourceAnchor: 'Jim Pryor (2019), "Guidelines on Writing a Philosophy Paper"',
         stem: 'According to **Jim Pryor (2019)** in *“What Does One Do in a Philosophy Paper?”* and *“Arguing for Your Thesis,”* what fundamentally distinguishes a genuine philosophy paper from an intellectual summary?',
+        stemHi: '**Jim Pryor (2019)** के *"What Does One Do in a Philosophy Paper?"* और *"Arguing for Your Thesis"* के अनुसार, एक असली दर्शन-शोधपत्र को केवल एक बौद्धिक सारांश से बुनियादी तौर पर क्या अलग करता है?',
         options: [
           'Offering a reasoned defense of a clear, specific thesis while anticipating and answering strong counterobjections.',
           'Surveying at least five historical thinkers neutrally without taking any evaluative stand.',
           'Using rhetorical flourishes and personal autobiographical anecdotes to persuade readers emotionally.',
           'Refusing to mention potential objections so that the main thesis appears completely unassailable.',
         ],
+        optionsHi: [
+          'एक स्पष्ट और विशिष्ट thesis का तार्किक बचाव करना, साथ ही मजबूत विरोधों का अनुमान लगाकर उनका जवाब देना।',
+          'बिना कोई पक्ष लिए कम से कम पांच ऐतिहासिक चिंतकों का तटस्थ सर्वेक्षण करना।',
+          'पाठकों को भावनात्मक रूप से मनाने के लिए अलंकारिक भाषा और निजी आत्मकथात्मक किस्सों का उपयोग करना।',
+          'संभावित आपत्तियों का जिक्र करने से बचना ताकि मुख्य thesis पूरी तरह अजेय दिखे।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Correct! **Jim Pryor (2019)** emphasizes that philosophy papers are **thesis-driven**: you state a clear, modest, specific claim upfront, supply explicit premises supporting it, and **actively anticipate and address the strongest objections** rather than summarizing authors or hiding weaknesses.',
         teachingTakeaway:
           '**Pryor (2019):** A philosophy paper = **explicit thesis + explicit argument + charitable engagement with objections**.',
+        explanationHi:
+          'Jim Pryor (2019) जोर देते हैं कि दर्शन का पेपर **thesis-driven** होता है: आप शुरुआत में एक साफ दावा रखते हैं, उसके पक्ष में तर्क देते हैं और सबसे मजबूत आपत्तियों का खुद सामना करके उनका जवाब देते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Book-Report Illusion',
@@ -857,17 +914,26 @@ const suite: CourseStudySuite = {
         topic: 'Booth, Colomb & Williams (2016): From Topics to Conceptual Problems',
         sourceAnchor: 'Booth, Colomb & Williams (2016), Ch. 3–4, pp. 35–64',
         stem: 'In **Booth, Colomb & Williams’s (2016)** three-step progression (*Topic → Question → Research Problem*), what transforms a focused philosophical question into a **Conceptual Research Problem**?',
+        stemHi: '**Booth, Colomb & Williams (2016)** के तीन चरणों (*Topic → Question → Research Problem*) में, क्या चीज एक केंद्रित दार्शनिक प्रश्न को **Conceptual Research Problem** में बदलती है?',
         options: [
           'Adding at least twenty footnotes from recent encyclopedia articles.',
           'Identifying a specific conceptual gap or inconsistency *plus* the epistemic cost—what larger misunderstanding persists if left unsolved.',
           'Proving that the question solves an immediate public-policy crisis or engineering failure.',
           'Expanding the question back into a broad survey covering an entire historical century.',
         ],
+        optionsHi: [
+          'हाल के विश्वकोश लेखों से कम से कम बीस footnotes जोड़ना।',
+          'एक विशिष्ट वैचारिक कमी या असंगति की पहचान करना *और* उसका epistemic cost बताना—कि इसे न सुलझाने पर कौन-सी बड़ी गलतफहमी बनी रहेगी।',
+          'यह साबित करना कि प्रश्न किसी तात्कालिक सार्वजनिक नीति संकट या इंजीनियरिंग विफलता को हल करता है।',
+          'प्रश्न को फिर से फैलाकर पूरी एक ऐतिहासिक सदी का व्यापक सर्वेक्षण बना देना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Booth et al. (`Ch. 4, pp. 49–64`)**: a **Conceptual Problem** pairs *(a)* a condition of incomplete or contradictory understanding (`“we don’t know X”`) with *(b)* a clear **conceptual cost/consequence** (`“...so we misread Y or leave paradox Z unresolved”`).',
         teachingTakeaway:
           '**Booth et al. (2016):** `I am studying X [Topic], because I want to find out Y [Question], in order to help readers understand Z [Conceptual Stakes/Cost]`.',
+        explanationHi:
+          'Booth et al. के अनुसार एक **Conceptual Problem** में दो बातें जुड़ती हैं: (a) अधूरी या विरोधाभासी समझ की स्थिति, और (b) उसका **conceptual cost**—यानी इसे हल करने से हमारी समझ कैसे सुधरेगी।',
         distractorAnalysis: {
           0: {
             trapName: 'Quantity-over-Problem Trap',
@@ -900,17 +966,26 @@ const suite: CourseStudySuite = {
         topic: 'Jay F. Rosenberg (1984): Reconstructing & Criticizing Arguments',
         sourceAnchor: 'Jay F. Rosenberg (1984), Ch. 2–3, pp. 23–88',
         stem: 'Following **Jay F. Rosenberg (1984)** in *The Practice of Philosophy* (`Ch. 2–3`), suppose you reconstruct a philosopher’s argument into numbered premises `P1, P2 ⊢ C`. If the deductive inference is **valid**, which combination of diagnostic moves legitimately refutes the argument?',
+        stemHi: '**Jay F. Rosenberg (1984)** के *The Practice of Philosophy* (`Ch. 2–3`) के अनुसार, मान लें आप किसी दार्शनिक के तर्क को `P1, P2 ⊢ C` में लिखते हैं। यदि deductive inference **valid** है, तो कौन-सा तरीका तर्क को सही ढंग से खंडित करता है?',
         options: [
           'Showing that the conclusion `C` feels counterintuitive without touching `P1` or `P2`.',
           'Adding an unstated premise that makes the author look foolish and attacking that addition.',
           'Demonstrating that at least one premise (`P1` or `P2`) is false—either via a direct **counterexample** or by deriving a contradiction via ***reductio ad absurdum***.',
           'Asserting that valid arguments are automatically sound regardless of premise truth.',
         ],
+        optionsHi: [
+          '`P1` या `P2` को छुए बिना यह दिखाना कि निष्कर्ष `C` अजीब लगता है।',
+          'एक ऐसा अनकहा premise जोड़ना जिससे लेखक मूर्ख लगे और फिर उस पर हमला करना।',
+          'यह दिखाना कि कम से कम एक premise (`P1` या `P2`) झूठा है—या तो सीधे **counterexample** से या ***reductio ad absurdum*** से विरोधाभास निकालकर।',
+          'यह दावा करना कि premises की सच्चाई की परवाह किए बिना valid तर्क अपने आप sound होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Spot on! **Rosenberg (1984, Ch. 3)** proves that once an argument is **valid**, the *only* way to defeat its conclusion rationally is attacking **premise truth (`soundness`)**—standardly via **counterexamples** (`for universal claims`) or ***reductio ad absurdum*** (`showing a premise entails absurdity/contradiction`).',
         teachingTakeaway:
           '**Rosenberg (1984):** Valid deductive form passes truth downward—to reject `C`, refute a premise via **Counterexample** or **Reductio**!',
+        explanationHi:
+          'Rosenberg (1984) बताते हैं कि अगर कोई तर्क **valid** है, तो उसके निष्कर्ष को खारिज करने का एकमात्र तार्किक तरीका किसी **premise को झूठा (unsound)** साबित करना है—जो **counterexample** या **reductio** से होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Bare Denial Fallacy',
@@ -943,17 +1018,26 @@ const suite: CourseStudySuite = {
         topic: 'Charles Lipson (2018) & Philosophical Research Methods',
         sourceAnchor: 'Charles Lipson (2018), Ch. 2; DU DSE 24 Unit 1 Topic 3',
         stem: 'Consider the Assertion `[A]` and Reason `[R]` regarding **Unit 1 research methods and question feasibility (`Lipson 2018`)**:\n**[A]** A good comparative philosophy research question pairs two traditions through a clearly defined third analytical problem (*tertium comparationis*) rather than vague surface similarities.\n**[R]** Without a shared structural problem and textual fidelity, comparative analysis degenerates into superficial “parallelomania,” erasing distinct metaphysical and linguistic frameworks.',
+        stemHi: '**Unit 1 की शोध विधियों और प्रश्न की व्यावहारिकता (`Lipson 2018`)** पर Assertion `[A]` और Reason `[R]` देखें:\n**[A]** तुलनात्मक दर्शन का एक अच्छा शोध-प्रश्न अस्पष्ट सतही समानताओं के बजाय एक स्पष्ट तीसरी विश्लेषणात्मक समस्या (*tertium comparationis*) के जरिए दो परंपराओं को जोड़ता है।\n**[R]** बिना किसी साझा संरचनात्मक समस्या और मूल पाठ के प्रति ईमानदारी के, तुलनात्मक विश्लेषण सतही "parallelomania" में बदल जाता है जो अलग-अलग दार्शनिक ढांचों को मिटा देता है।',
         options: [
           '`[A]` is true, `[R]` is false.',
           '`[A]` is false, `[R]` is true.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, and `[R]` is the exact explanation of `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सच है, `[R]` झूठ है।',
+          '`[A]` झूठ है, `[R]` सच है।',
+          '`[A]` और `[R]` दोनों सच हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` और `[R]` दोनों सच हैं, और `[R]`, `[A]` की सटीक व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both `[A]` and `[R]` are true, and `[R]` explains `[A]` directly: comparative analysis succeeds only when anchored in a common third problem and primary textual fidelity, preventing careless equivalences (`e.g., equating Śaṅkara’s māyā loosely with Cartesian evil-demon dreaming`).',
         teachingTakeaway:
           '**Comparative Rigor:** Shared *tertium comparationis* + philological asymmetry awareness prevents **parallelomania**.',
+        explanationHi:
+          'दोनों कथन सच हैं और `[R]`, `[A]` की व्याख्या करता है। तुलनात्मक दर्शन तभी सार्थक होता है जब दोनों परंपराओं को किसी साझा समस्या (*tertium comparationis*) और मूल पाठों की सटीक समझ से जोड़ा जाए।',
         distractorAnalysis: {
           0: {
             trapName: 'False Rejection of `[R]`',
@@ -986,17 +1070,26 @@ const suite: CourseStudySuite = {
         topic: 'Thought Experiments, Conceptual Analysis & Textual Interpretation',
         sourceAnchor: 'DU DSE 24 Unit 1 Topics 1–3; Pryor (2019); Rosenberg (1984)',
         stem: 'Evaluate the following three statements on **Unit 1 philosophical methods**:\n(I) **Thought experiments** test necessary or sufficient conditions of a concept by isolating specific counterfactual variables (`e.g., Gettier cases testing JTB`).\n(II) **Textual interpretation** requires balancing historical/linguistic fidelity with charitable rational reconstruction of an author’s arguments.\n(III) **Conceptual analysis** aims strictly to collect statistical public-opinion polls on how non-philosophers spell words.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 की दार्शनिक विधियों** पर इन तीन कथनों का मूल्यांकन करें:\n(I) **Thought experiments** किसी अवधारणा की आवश्यक या पर्याप्त शर्तों को परखने के लिए काल्पनिक स्थितियों में एक विशेष पहलू को अलग करते हैं (`जैसे JTB पर Gettier cases`)।\n(II) **Textual interpretation** के लिए ऐतिहासिक/भाषाई सटीकता और लेखक के तर्कों के उदार तार्किक पुनर्निर्माण के बीच संतुलन जरूरी है।\n(III) **Conceptual analysis** का उद्देश्य केवल यह जानना है कि आम लोग शब्दों की वर्तनी कैसे लिखते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements (I) and (II) capture **thought experiments** and **textual interpretation** cleanly. Statement (III) mischaracterizes **conceptual analysis**, which probes logical conditions, conceptual relations, and counterexamples rather than mere spelling polls (`and even X-Phi tests conceptual intuitions, not orthography`).',
         teachingTakeaway:
           '**Method Precision:** Thought experiments isolate conceptual variables; textual hermeneutics marries philology with charity; conceptual analysis maps logical conditions.',
+        explanationHi:
+          'कथन (I) और (II) बिल्कुल सही हैं। कथन (III) गलत है क्योंकि **conceptual analysis** शब्दों की वर्तनी का सर्वेक्षण नहीं, बल्कि अवधारणाओं की तार्किक शर्तों और संबंधों की जांच करती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Lexicography Confusion',
@@ -1031,17 +1124,26 @@ const suite: CourseStudySuite = {
         topic: 'Chris Hart (2018) & Diana Ridley (2012): Literature Review Goals',
         sourceAnchor: 'Chris Hart (2018), Ch. 1–2; Diana Ridley (2012), Ch. 4 & 6',
         stem: 'In **Diana Ridley’s (2012)** *The Literature Review* (`Ch. 6`) and **Chris Hart’s (2018)** *Doing a Literature Review* (`Ch. 1–2`), what is the decisive flaw of organizing a literature review purely as a **sequential author-by-author summary** (*“Author A writes X; Author B writes Y...”*)?',
+        stemHi: '**Diana Ridley (2012)** की *The Literature Review* (`Ch. 6`) और **Chris Hart (2018)** की *Doing a Literature Review* (`Ch. 1–2`) में, साहित्य समीक्षा को केवल **लेखकों के क्रमिक सारांश** (*"Author A writes X; Author B writes Y..."*) के रूप में लिखने का सबसे बड़ा दोष क्या है?',
         options: [
           'It cites too many peer-reviewed journal articles instead of textbooks.',
           'It fails to classify, critically evaluate, and **synthesize** sources thematically around shared debates and research gaps.',
           'It uses alphabetical order instead of random ordering.',
           'It omits the author’s personal biography and birth year.',
         ],
+        optionsHi: [
+          'इसमें पाठ्यपुस्तकों के बजाय बहुत अधिक peer-reviewed जर्नल लेखों का हवाला दिया जाता है।',
+          'यह साझा बहसों और research gaps के इर्द-गिर्द स्रोतों का वर्गीकरण, आलोचनात्मक मूल्यांकन और **thematic synthesis** करने में विफल रहता है।',
+          'इसमें अनियमित क्रम के बजाय वर्णमाला के क्रम का उपयोग होता है।',
+          'इसमें लेखक की व्यक्तिगत जीवनी और जन्म वर्ष छूट जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Accurate! Both **Hart (2018)** (`classification maps & research imagination`) and **Ridley (2012)** (`critical analysis in Ch. 4 & thematic synthesis in Ch. 6`) stress that a literature review must **group arguments around conceptual themes/debates**, showing how scholars agree, clash, and leave a gap for your thesis.',
         teachingTakeaway:
           '**Hart + Ridley:** Thematic synthesis + critical evaluation > passive author-by-author book reports.',
+        explanationHi:
+          'Hart (2018) और Ridley (2012) दोनों जोर देते हैं कि साहित्य समीक्षा कोई book report नहीं है; इसे साझा **थीम (thematic synthesis)**, तर्कों की तुलना और कमियों को दिखाने के लिए लिखा जाना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Source-Count Distractor',
@@ -1074,17 +1176,26 @@ const suite: CourseStudySuite = {
         topic: 'Nicholas Rescher (2017): Aporetic Clusters & Rational Systematization',
         sourceAnchor: 'Nicholas Rescher (2017), "Philosophy as Rational Systematization," pp. 32–43',
         stem: 'According to **Nicholas Rescher (2017)** in *“Philosophy as Rational Systematization”* (`pp. 32–43`), what is an **aporetic cluster** and how does philosophy resolve it?',
+        stemHi: '**Nicholas Rescher (2017)** के *"Philosophy as Rational Systematization"* (`pp. 32–43`) के अनुसार, **aporetic cluster** क्या है और दर्शन इसे कैसे सुलझाता है?',
         options: [
           'A set of unprovable religious dogmas accepted purely on institutional authority.',
           'A historical timeline of dead philosophers whose systems have no relevance today.',
           'A set of individually plausible propositions that are **collectively inconsistent**, resolved by **minimal-cost systematic coherence** (`revising or dropping the weakest commitment`).',
           'An empirical survey dataset collected across multiple universities using mixed methods.',
         ],
+        optionsHi: [
+          'केवल संस्थागत अधिकार पर स्वीकार किए गए अप्रमाणित धार्मिक सिद्धांतों का एक समूह।',
+          'मृत दार्शनिकों की एक ऐतिहासिक समयरेखा जिनका आज कोई महत्व नहीं है।',
+          'अलग-अलग सच लगने वाले ऐसे कथनों का समूह जो **एक साथ असंगत** होते हैं, और जिसे **minimal-cost systematic coherence** (`सबसे कमजोर प्रतिबद्धता को बदलकर या छोड़कर`) से सुलझाया जाता है।',
+          'विश्वविद्यालयों से mixed methods द्वारा एकत्र किया गया एक अनुभवजन्य सर्वेक्षण डेटासेट।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Rescher (`2017, pp. 32–43`)**: philosophical problems arise from **cognitive over-commitment** (`plausible propositions `{P1, P2, P3}` clashing logically`). **Rational Systematization** resolves the *aporetic cluster* by retaining maximum overall systematic coherence at **minimal plausibility cost**.',
         teachingTakeaway:
           '**Rescher (2017):** `Aporetic Cluster` = individually plausible, jointly inconsistent triad → solved via **Rational Systematization** (`minimal-cost coherence`).',
+        explanationHi:
+          'Rescher के अनुसार जब हमारे विश्वसनीय विचार आपस में टकराते हैं तो **aporetic cluster** बनता है, जिसे **Rational Systematization** कम से कम वैचारिक नुकसान वाली संगत व्यवस्था चुनकर सुलझाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Authoritarian Dogmatism',
@@ -1117,17 +1228,26 @@ const suite: CourseStudySuite = {
         topic: 'Database Strategy (PhilPapers, JSTOR, Google Scholar) & Source Tiers',
         sourceAnchor: 'DU DSE 24 Unit 2 Topic 1',
         stem: 'When designing a systematic literature search in philosophy (`Unit 2 Topic 1`), which pairing of **database strength** and **source hierarchy** is most accurate?',
+        stemHi: 'दर्शन में व्यवस्थित साहित्य खोज (`Unit 2 Topic 1`) के लिए **डेटाबेस की ताकत** और **स्रोत पदानुक्रम** का कौन-सा जोड़ा सबसे सटीक है?',
         options: [
           'Relying exclusively on popular philosophy blogs because they use simpler terminology than JSTOR.',
           'Treating Wikipedia and Stanford Encyclopedia of Philosophy (`SEP`) entries as **primary sources** replacing original treatises.',
           'Using **PhilPapers** for sub-discipline taxonomy without ever checking peer-reviewed journals.',
           'Combining **PhilPapers** (`philosophical taxonomy`), **JSTOR** (`archival journals`), and **Google Scholar** (`forward citation tracking`), while prioritizing **primary texts and peer-reviewed secondary studies** over tertiary summaries.',
         ],
+        optionsHi: [
+          'केवल लोकप्रिय दर्शन ब्लॉगों पर भरोसा करना क्योंकि वे JSTOR से आसान शब्दावली इस्तेमाल करते हैं।',
+          'Wikipedia और Stanford Encyclopedia of Philosophy (`SEP`) को मूल ग्रंथों की जगह **primary sources** मान लेना।',
+          'Peer-reviewed जर्नलों की जांच किए बिना केवल विषय वर्गीकरण के लिए **PhilPapers** का उपयोग करना।',
+          '**PhilPapers** (`दार्शनिक वर्गीकरण`), **JSTOR** (`पुराने शोध जर्नल`), और **Google Scholar** (`forward citation tracking`) को मिलाकर उपयोग करना, तथा tertiary सारांशों के बजाय **primary texts और peer-reviewed secondary studies** को प्राथमिकता देना।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Correct! Systematic philosophical search triangulates **PhilPapers** (`subject-area taxonomy`), **JSTOR** (`deep peer-reviewed journal archives`), and **Google Scholar** (`“Cited by” forward snowballing`), grounding arguments in **primary editions + peer-reviewed secondary literature** (`using tertiary encyclopedias strictly for initial orientation`).',
         teachingTakeaway:
           '**Unit 2 Search Hygiene:** Triangulate **PhilPapers + JSTOR + Google Scholar**; anchor in **Primary + Peer-Reviewed Secondary** sources.',
+        explanationHi:
+          'सटीक शोध के लिए **PhilPapers**, **JSTOR**, और **Google Scholar** तीनों की मदद ली जाती है और तर्कों का आधार हमेशा **मूल ग्रंथों (primary)** व **peer-reviewed** शोध-लेखों को बनाया जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Popular-Source Shortcut',
@@ -1160,17 +1280,26 @@ const suite: CourseStudySuite = {
         topic: 'Alessandra Tanesini (2017), Hart (2018) & Premise–Inference Research Design',
         sourceAnchor: 'Tanesini (2017); Hart (2018); DU DSE 24 Unit 2 Topics 2–3',
         stem: 'Audit three theses connecting **Unit 2 Research Design** and **Metaphilosophy**:\n(I) **Alessandra Tanesini (2017)** highlights that “doing philosophy” involves reflective conceptual, argumentative, and epistemic-virtue practices rather than a single mechanical laboratory recipe.\n(II) In **premise–inference research design**, dissertation chapters should each perform an analytical step (`e.g., reconstructing the problem, critiquing rival theories, defending a thesis, answering counterarguments`) rather than acting as isolated biographical summaries.\n(III) **Chris Hart (2018)** argues that genuine **research imagination** emerges strictly by avoiding cross-disciplinary classification maps so one’s ideas stay “pure.”\nWhich statements hold?',
+        stemHi: '**Unit 2 Research Design** और **Metaphilosophy** से जुड़े तीन दावों की जांच करें:\n(I) **Alessandra Tanesini (2017)** बताती हैं कि दर्शन करना किसी यांत्रिक प्रयोगशाला नुस्खे के बजाय चिंतनशील वैचारिक, तार्किक और epistemic-virtue अभ्यास है।\n(II) **Premise–inference research design** में थीसिस का हर अध्याय जीवनी का सारांश होने के बजाय एक विश्लेषणात्मक कदम (`जैसे समस्या का पुनर्निर्माण, विरोधी सिद्धांतों की आलोचना, अपनी thesis का बचाव`) उठाता है।\n(III) **Chris Hart (2018)** का तर्क है कि विचारों को "शुद्ध" रखने के लिए अंतर-विषयक वर्गीकरण मानचित्रों से बचना ही असली **research imagination** है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '(I) and (II) accurately capture **Tanesini (2017)** and **Unit 2’s premise–inference proposal design**. Statement (III) inverts **Chris Hart (`2018, Ch. 1–2`)**, who champions **mapping and classifying ideas across perspectives** specifically to *release* the research imagination!',
         teachingTakeaway:
           '**Unit 2 Design:** Tanesini (`plural reflective craft`) + Hart (`classification maps unlock imagination`) + **Premise–Inference chapters**.',
+        explanationHi:
+          'कथन (I) और (II) बिल्कुल सही हैं। कथन (III) Chris Hart (2018) के ठीक उलट है, क्योंकि वे विचारों की मैपिंग और वर्गीकरण को ही **research imagination** जगाने का मुख्य तरीका मानते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Hart Trap',
@@ -1203,17 +1332,26 @@ const suite: CourseStudySuite = {
         topic: 'Diana Ridley (2012, Ch. 4) & Argumentative Counterargument Design',
         sourceAnchor: 'Diana Ridley (2012), Ch. 4 ("Developing Your Critical Analysis Skills"), pp. 51–70',
         stem: 'Evaluate Assertion `[A]` and Reason `[R]`:\n**[A]** According to **Diana Ridley (2012, Ch. 4)**, critical reading in a literature review requires checking whether an author’s evidence and inferences actually warrant their conclusions, not merely praising or attacking their style.\n**[R]** Because philosophical research proposals are structured as premise–inference chains (`Unit 2 Topic 3`), diagnosing hidden assumptions in secondary scholarship both motivates your research gap and strengthens your anticipated counterarguments.',
+        stemHi: 'Assertion `[A]` और Reason `[R]` का मूल्यांकन करें:\n**[A]** **Diana Ridley (2012, Ch. 4)** के अनुसार, साहित्य समीक्षा में आलोचनात्मक पठन का अर्थ केवल लेखन शैली की तारीफ या बुराई करना नहीं, बल्कि यह जांचना है कि लेखक के साक्ष्य और तर्क वास्तव में उसके निष्कर्ष को सिद्ध करते हैं या नहीं।\n**[R]** चूंकि दार्शनिक शोध प्रस्ताव **premise–inference chains** (`Unit 2 Topic 3`) के रूप में बनते हैं, इसलिए द्वितीयक शोध में छिपी मान्यताओं को पकड़ना आपकी research gap को स्पष्ट करता है और आपके संभावित विरोधों के जवाब को मजबूत बनाता है।',
         options: [
           '`[A]` is true, `[R]` is false.',
           'Both `[A]` and `[R]` are true, and `[R]` correctly explains `[A]`.',
           '`[A]` is false, `[R]` is true.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the explanation of `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सच है, `[R]` झूठ है।',
+          '`[A]` और `[R]` दोनों सच हैं, और `[R]`, `[A]` की सही व्याख्या करता है।',
+          '`[A]` झूठ है, `[R]` सच है।',
+          '`[A]` और `[R]` दोनों सच हैं, लेकिन `[R]`, `[A]` की व्याख्या नहीं है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both `[A]` and `[R]` hold tightly together: **Ridley (`Ch. 4`)** trains researchers to audit premise–conclusion support critically rather than offering surface praise/blame, directly empowering **Unit 2’s premise–inference design** and counterargument anticipation.',
         teachingTakeaway:
           '**Ridley (Ch. 4) → Unit 2.3:** Critical literature auditing directly builds the **premises and counterarguments** of your own research design.',
+        explanationHi:
+          'दोनों कथन एक साथ जुड़ते हैं: Ridley (Ch. 4) का आलोचनात्मक पठन आपको दूसरों के तर्कों की कमजोरियां पकड़ना सिखाता है, जो सीधे आपके अपने शोध-प्रस्ताव के **premises और counterarguments** को मजबूत करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dismissal of Research-Design Bridge',
@@ -1248,17 +1386,26 @@ const suite: CourseStudySuite = {
         topic: 'Saccidānandendra Sarasvatī (1997): True Method of Advaita Vedānta',
         sourceAnchor: 'Svāmī Saccidānandendra Sarasvatī (1997), Methods of Vedānta, pp. 9–27',
         stem: 'In *“The Need for Establishing the True Method”* (`Methods of Vedānta`, 1997, pp. 9–27), what does **Svāmī Saccidānandendra Sarasvatī** diagnose as the core methodological mistake of post-Śaṅkara Advaita sub-commentators?',
+        stemHi: '*"The Need for Establishing the True Method"* (`Methods of Vedānta`, 1997, pp. 9–27) में **Svāmī Saccidānandendra Sarasvatī** Śaṅkara के बाद के Advaita उप-टीकाकारों की मुख्य पद्धतिगत गलती क्या बताते हैं?',
         options: [
           'They abandoned Sanskrit altogether and translated the *Upaniṣads* into Western symbolic logic.',
           'They rejected *śruti* completely in favor of empirical laboratory psychology.',
           'They obscured Śaṅkara’s traditional *śruti*-based pedagogical method (*prakriyā*—such as ***adhyāropa–apavāda*** and ***anvaya–vyatireka***) by reifying provisional teaching devices into competing speculative doctrines.',
           'They adopted Carvāka materialism while pretending to endorse the *Brahmasūtras*.',
         ],
+        optionsHi: [
+          'उन्होंने संस्कृत पूरी तरह छोड़ दी और *Upaniṣads* का पश्चिमी symbolic logic में अनुवाद किया।',
+          'उन्होंने अनुभवजन्य प्रयोगशाला मनोविज्ञान के पक्ष में *śruti* को पूरी तरह खारिज कर दिया।',
+          'उन्होंने अस्थायी शिक्षण उपायों को ही प्रतिस्पर्धी काल्पनिक सिद्धांतों में बदलकर Śaṅkara की पारंपरिक *śruti*-आधारित शिक्षण विधि (*prakriyā*—जैसे ***adhyāropa–apavāda*** और ***anvaya–vyatireka***) को धुंधला कर दिया।',
+          'उन्होंने *Brahmasūtras* का समर्थन करने का दिखावा करते हुए Carvāka भौतिकवाद अपना लिया।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Saccidānandendra (`1997, pp. 9–27`)**: Advaita is not an arena for speculative scholastic constructs; Śaṅkara’s authentic *sampradāya-prakriyā* uses *śruti*-anchored **adhyāropa–apavāda** (`superimposition and negation`) and **anvaya–vyatireka** (`tracking invariant consciousness across states`) to awaken direct non-dual realization (*anubhūti*).',
         teachingTakeaway:
           '**Saccidānandendra (1997):** Recover Śaṅkara’s experiential teaching method (*prakriyā*: `adhyāropa–apavāda` + `anvaya–vyatireka`) beneath post-Śaṅkara scholasticism!',
+        explanationHi:
+          'Saccidānandendra (1997) के अनुसार Advaita का लक्ष्य सूखी अटकलें नहीं बल्कि *śruti* पर आधारित **adhyāropa–apavāda** और **anvaya–vyatireka** की **prakriyā** से अद्वैत अनुभव (*anubhūti*) कराना है, जिसे बाद की टीकाओं ने छिपा दिया।',
         distractorAnalysis: {
           0: {
             trapName: 'Anachronistic Logic Import',
@@ -1291,17 +1438,26 @@ const suite: CourseStudySuite = {
         topic: 'Frits Staal (1988): Means of Formalisation in Indian and Western Logic',
         sourceAnchor: 'Frits Staal (1988), Universals: Studies in Indian Logic and Linguistics, pp. 81–87',
         stem: 'According to **Frits Staal (1988)** in *“Means of Formalisation in Indian and Western Logic”* (`pp. 81–87`), how do **Indian** (`Pāṇini` & `Navya-Nyāya`) and **Western** (`Aristotle/Frege`) logical traditions differ in their **means of formalisation**?',
+        stemHi: '**Frits Staal (1988)** के *"Means of Formalisation in Indian and Western Logic"* (`pp. 81–87`) के अनुसार, **भारतीय** (`Pāṇini` & `Navya-Nyāya`) और **पश्चिमी** (`Aristotle/Frege`) तार्किक परंपराएं अपने **means of formalisation** में कैसे भिन्न हैं?',
         options: [
           'Western logic is completely informal, whereas Indian logic relies purely on poetic intuition.',
           'Both traditions independently invented identical Latin-alphabet predicate quantifiers (`∀x, ∃x`) in antiquity.',
           'Indian formalisation applies strictly to Vedic rituals and never analyzes inference or linguistic ambiguity.',
           'Western logic formalises via **artificial non-verbal symbols and variables**, whereas Indian logic achieves equal rigor inside **technical Sanskrit** via **Pāṇinian metalanguage conventions** and **Navya-Nyāya relational abstracts (*avacchedakatā, pratiyogitā*)**.',
         ],
+        optionsHi: [
+          'पश्चिमी तर्क पूरी तरह अनौपचारिक है, जबकि भारतीय तर्क केवल काव्यात्मक अंतर्ज्ञान पर निर्भर है।',
+          'दोनों परंपराओं ने प्राचीन काल में स्वतंत्र रूप से एक जैसे लैटिन-अक्षर वाले predicate quantifiers (`∀x, ∃x`) का आविष्कार किया।',
+          'भारतीय औपचारिकीकरण केवल वैदिक कर्मकांडों पर लागू होता है और कभी भाषा की अस्पष्टता का विश्लेषण नहीं करता।',
+          'पश्चिमी तर्क **कृत्रिम गैर-शाब्दिक प्रतीकों और variables** से औपचारिकीकरण करता है, जबकि भारतीय तर्क **तकनीकी संस्कृत** के भीतर ही **Pāṇinian धातु-भाषा (metalanguage)** और **Navya-Nyāya संबंधपरक अमूर्तनों (*avacchedakatā, pratiyogitā*)** से उतनी ही सटीकता हासिल करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Spot on! **Staal (1988, pp. 81–87)** refutes the myth that formalisation requires Fregean algebra: **Pāṇini’s** metalinguistic markers (*anubandha*, case conventions) and **Navya-Nyāya’s** nested nominalized limitors (*avacchedakatā, pratiyogitā*) disambiguate scope and relation with mathematical precision *without leaving technical Sanskrit*.',
         teachingTakeaway:
           '**Staal (1988):** Different *means*, shared formal rigor — `Artificial Symbolic Variables (West)` vs. `Pāṇinian Metalanguage + Navya-Nyāya Abstracts (India)`.',
+        explanationHi:
+          'Staal (1988) इस मिथक को तोड़ते हैं कि औपचारिक तर्क के लिए केवल Fregean बीजगणित चाहिए। **Pāṇini** के *anubandha* और **Navya-Nyāya** के *avacchedakatā* तकनीकी संस्कृत में ही पूरी तार्किक सटीकता हासिल करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Eurocentric Stereotype',
@@ -1334,17 +1490,26 @@ const suite: CourseStudySuite = {
         topic: 'Manuel Gustavo Isaac (2020): How to Conceptually Engineer Conceptual Engineering',
         sourceAnchor: 'Manuel Gustavo Isaac (2020), "How to Conceptually Engineer Conceptual Engineering," Inquiry 63(1): 1–24',
         stem: 'What is **Manuel Gustavo Isaac’s (2020)** central diagnosis and prescription in *“How to Conceptually Engineer Conceptual Engineering”* (`Inquiry` 63(1): 1–24)?',
+        stemHi: '*"How to Conceptually Engineer Conceptual Engineering"* (`Inquiry` 63(1): 1–24) में **Manuel Gustavo Isaac (2020)** का मुख्य निदान और सुझाव क्या है?',
         options: [
           'Conceptual engineering lacks a rigorous account of its own subject matter (`what “concepts” are and what “engineering” entails`), so theorists must turn conceptual-engineering tools reflexively onto conceptual engineering itself.',
           'Conceptual engineering should be abandoned completely in favor of pure ordinary-language lexicography.',
           'Rudolf Carnap’s method of explication already solved all implementation problems in 1950, leaving nothing left to clarify.',
           'Conceptual engineering applies exclusively to mathematical physics and can never address social or normative concepts.',
         ],
+        optionsHi: [
+          'Conceptual engineering के पास अपने ही विषय (`"concepts" क्या हैं और "engineering" क्या है`) का ठोस सिद्धांत नहीं है, इसलिए विचारकों को पहले खुद conceptual engineering पर ही इसके औजार लागू करने चाहिए।',
+          'शुद्ध आम-भाषा के शब्दकोश बनाने के लिए conceptual engineering को पूरी तरह छोड़ देना चाहिए।',
+          'Rudolf Carnap की explication विधि ने 1950 में ही सभी व्यावहारिक समस्याएं हल कर दी थीं, अब कुछ स्पष्ट करने को नहीं बचा।',
+          'Conceptual engineering केवल गणितीय भौतिकी पर लागू होती है और सामाजिक या नैतिक अवधारणाओं को नहीं छू सकती।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Isaac (`2020, Inquiry 63(1): 1–24`)**: despite growing enthusiasm for assessing and redesigning concepts (`following Carnapian explication & ameliorative inquiry`), the field lacks a clear, actionable foundation for **what concepts are** (`favoring cognitive/representational accounts over purely abstract ones`) and **how engineering implements change**—demanding a **metatheoretical “engineering of conceptual engineering.”**',
         teachingTakeaway:
           '**Isaac (2020):** Meta-level Conceptual Engineering = first clarify **what “concepts” are** and **how “engineering” works** to make first-order conceptual revision actionable.',
+        explanationHi:
+          'Isaac (2020) कहते हैं कि किसी अवधारणा को सुधारने से पहले हमें खुद **"concept"** और **"engineering"** की प्रकृति को स्पष्ट करना होगा, तभी यह विधि व्यावहारिक और कारगर बन पाएगी।',
         distractorAnalysis: {
           1: {
             trapName: 'Reactionary Abandonment',
@@ -1377,17 +1542,26 @@ const suite: CourseStudySuite = {
         topic: 'Adhyāropa–Apavāda & Anvaya–Vyatireka Logical Structure',
         sourceAnchor: 'Svāmī Saccidānandendra Sarasvatī (1997), pp. 9–27',
         stem: 'Consider how **anvaya–vyatireka** (`agreement and difference`) functions inside Advaita Vedānta methodology (`Saccidānandendra 1997`) when analyzing the three states (`waking, dreaming, deep sleep`). Which logical pattern best captures its structural inference?',
+        stemHi: 'तीन अवस्थाओं (`जाग्रत, स्वप्न, सुषुप्ति`) का विश्लेषण करते समय Advaita Vedānta विधि (`Saccidānandendra 1997`) में **anvaya–vyatireka** (`अन्वय और व्यतिरेक`) कैसे काम करता है?',
         options: [
           'If X appears only in waking and disappears in deep sleep, then X must be eternal *Brahman*.',
           'That which remains **present across all changing states (`anvaya`)** while specific objective states **come and go (`vyatireka`)** reveals invariant witness-consciousness (*ātman/sākṣin*) distinct from transient objects.',
           'Whenever dream objects appear, physical tables must simultaneously exist outside the dreamer.',
           'Non-dual reality is deduced purely by counting empirical sense-organs without *śruti*.',
         ],
+        optionsHi: [
+          'यदि X केवल जाग्रत अवस्था में दिखता है और सुषुप्ति में गायब हो जाता है, तो X अवश्य ही शाश्वत *Brahman* होगा।',
+          'जो सभी बदलती अवस्थाओं में **उपस्थित रहता है (`anvaya`)** जबकि विशेष विषय **आते-जाते रहते हैं (`vyatireka`)**, वह बदलते विषयों से अलग अपरिवर्तनीय साक्षी-चेतना (*ātman/sākṣin*) को प्रकट करता है।',
+          'जब भी स्वप्न के पदार्थ दिखते हैं, तो स्वप्न देखने वाले के बाहर भी भौतिक मेज मौजूद रहते हैं।',
+          'अद्वैत सत्य को बिना *śruti* के केवल बाहरी इंद्रियों की गिनती से सिद्ध किया जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Clean! By **anvaya–vyatireka**, whatever **varies or disappears** (`objects, mental images, waking ego` — present in one state, absent in deep sleep) is contingent and distinct from the **invariant witness-awareness** (`persisting across waking, dream, and sleep` as recognized through *śruti*’s *prakriyā*).',
         teachingTakeaway:
           '**Anvaya–Vyatireka:** `Invariant presence (anvaya)` vs. `state-bound absence (vyatireka)` distinguishes witness-consciousness from transient phenomena.',
+        explanationHi:
+          '**Anvaya–vyatireka** से जो बदलता या गायब होता है (जैसे जाग्रत व स्वप्न के विषय जो सुषुप्ति में नहीं रहते) वह साक्षी-चेतना से अलग है; जबकि साक्षी-चेतना सभी अवस्थाओं में बनी रहती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Predicate Error',
@@ -1420,17 +1594,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 3 Synthesis (Saccidānandendra, Staal, Isaac)',
         sourceAnchor: 'Saccidānandendra (1997); Staal (1988); Isaac (2020)',
         stem: 'Assess three comparative methodological claims across **Unit 3**:\n(I) Both **Svāmī Saccidānandendra (1997)** and **Manuel Gustavo Isaac (2020)** warn that a philosophical tradition loses rigor when practitioners neglect foundational reflection on **their own method** (`Vedānta prakriyā` vs. `meta-level conceptual engineering`).\n(II) **Frits Staal (1988)** demonstrates that **Navya-Nyāya’s** avoidance of algebraic letters (`x, y`) proves Indian logicians cared solely about poetic beauty rather than scope disambiguation.\n(III) Unlike purely descriptive conceptual analysis, **Conceptual Engineering (`Isaac 2020`)** adopts a **normative, revisionary stance** toward improving defective concepts.\nWhich statements are accurate?',
+        stemHi: '**Unit 3** से जुड़े तीन तुलनात्मक पद्धतिगत दावों का आकलन करें:\n(I) **Svāmī Saccidānandendra (1997)** और **Manuel Gustavo Isaac (2020)** दोनों चेतावनी देते हैं कि जब विचारक **अपनी ही विधि** (`Vedānta prakriyā` बनाम `meta-level conceptual engineering`) पर ध्यान नहीं देते तो परंपरा अपनी सटीकता खो देती है।\n(II) **Frits Staal (1988)** दिखाते हैं कि **Navya-Nyāya** द्वारा बीजगणितीय अक्षरों (`x, y`) से बचना साबित करता है कि भारतीय तार्किकों को केवल काव्यात्मक सुंदरता की चिंता थी।\n(III) केवल वर्णनात्मक विश्लेषण के विपरीत, **Conceptual Engineering (`Isaac 2020`)** दोषपूर्ण अवधारणाओं को सुधारने के लिए एक **normative और revisionary** रुख अपनाती है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '(I) and (III) build an exact comparative bridge across Unit 3: **Saccidānandendra** and **Isaac** both demand *methodological self-clarification*, and **Conceptual Engineering** is explicitly *normative/revisionary*. Statement (II) radically inverts **Staal (1988)**, who proves Navya-Nyāya engineered technical Sanskrit specifically for **exact scope and relational disambiguation**!',
         teachingTakeaway:
           '**Unit 3 Bridge:** `Saccidānandendra & Isaac` (`methodological self-audit`) + `Staal` (`Navya-Nyāya = ultra-exact formalisation, never vague poetry`).',
+        explanationHi:
+          'कथन (I) और (III) Unit 3 के तीनों विचारकों को सटीक रूप से जोड़ते हैं। कथन (II) गलत है क्योंकि Staal दिखाते हैं कि Navya-Nyāya कविता नहीं बल्कि अत्यंत सटीक **औपचारिक विश्लेषण** करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Normative Contrast',
@@ -1465,17 +1648,26 @@ const suite: CourseStudySuite = {
         topic: 'Strunk & White (2020): Elementary Principles of Composition',
         sourceAnchor: 'William Strunk Jr. & E. B. White (2020), The Elements of Style, Ch. II & V',
         stem: 'In *The Elements of Style* (`2020, Ch. II, pp. 15–33`), which set of prescriptions accurately reflects **Strunk & White’s** elementary principles of scholarly composition?',
+        stemHi: '*The Elements of Style* (`2020, Ch. II, pp. 15–33`) में कौन-सा नियम-समूह **Strunk & White** के विद्वत्तापूर्ण लेखन के बुनियादी सिद्धांतों को सही दर्शाता है?',
         options: [
           'Use passive voice everywhere, expand short phrases into multi-clause circumlocutions, and avoid topic sentences.',
           'Put statements in negative form wherever possible and mix multiple unrelated topics inside every paragraph.',
           'Favor obscure Latinate jargon over concrete phrasing to convey philosophical depth (`Ch. V`).',
           'Make the **paragraph the unit of composition**, use the **active voice** and **positive form**, and **omit needless words** (`while prioritizing natural clarity over ornament in Ch. V`).',
         ],
+        optionsHi: [
+          'हर जगह passive voice का प्रयोग करें, छोटे वाक्यांशों को लंबे घुमावदार वाक्यों में फैलाएं, और topic sentences से बचें।',
+          'जहाँ संभव हो कथनों को नकारात्मक रूप में रखें और हर पैराग्राफ में कई अलग-अलग विषय मिला दें।',
+          'दार्शनिक गहराई दिखाने के लिए सरल शब्दों के बजाय कठिन लैटिन शब्दावली को प्राथमिकता दें (`Ch. V`)।',
+          '**पैराग्राफ को रचना की इकाई** बनाएं, **active voice** और **positive form** का उपयोग करें, और **अनावश्यक शब्दों को हटाएं** (`Ch. V में बनावटी सजावट से ऊपर सहज स्पष्टता रखते हुए`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **Strunk & White (`2020, Ch. II & V`)**: Rule 13 (*“Make the paragraph the unit of composition”*), Rule 14 (*“Use the active voice”*), Rule 15 (*“Put statements in positive form”*), and Rule 17 (*“Omit needless words”*), capped in Ch. V by honest, unadorned clarity.',
         teachingTakeaway:
           '**Strunk & White:** `One topic per paragraph` + `Active & Positive syntax` + `Omit needless words` + `Clarity over pretense`.',
+        explanationHi:
+          'Strunk & White के मुख्य नियम हैं: एक पैराग्राफ में एक ही मुख्य विचार हो, वाक्य active और सकारात्मक हों, फालतू शब्द हटाए जाएं, और दिखावे के बजाय **स्पष्टता** को प्राथमिकता दी जाए।',
         distractorAnalysis: {
           0: {
             trapName: 'Academic Bloat Caricature',
@@ -1508,17 +1700,26 @@ const suite: CourseStudySuite = {
         topic: 'Kate L. Turabian (2018): Notes–Bibliography vs. Author–Date & Secondary Citations',
         sourceAnchor: 'Kate L. Turabian (2018), A Manual for Writers (9th ed.), Ch. 16–17, pp. 142–194',
         stem: 'Under **Kate L. Turabian’s (2018)** *Notes–Bibliography* guidelines (`Ch. 16–17`) and **DSE 24 Tutorial #7**, what must you do if you wish to cite a Sanskrit passage from **Śaṅkara** that you have **only** read quoted inside a modern book by **Saccidānandendra** (`without verifying the original primary edition yourself`)?',
+        stemHi: '**Kate L. Turabian (2018)** के *Notes–Bibliography* नियमों (`Ch. 16–17`) और **DSE 24 Tutorial #7** के अनुसार, यदि आप **Śaṅkara** का कोई संस्कृत अंश उद्धृत करना चाहते हैं जिसे आपने **केवल** **Saccidānandendra** की आधुनिक किताब में उद्धृत देखा है (`बिना मूल संस्करण खुद देखे`), तो आपको क्या करना चाहिए?',
         options: [
           'Cite Śaṅkara using a **secondary (“quoted in”) citation** acknowledging both the primary attribution and Saccidānandendra’s work where you actually saw it (`or verify the primary edition directly first`).',
           'Cite Śaṅkara directly with invented page numbers from a primary edition you never opened.',
           'Omit any citation altogether because classical Indian texts belong to universal oral tradition.',
           'Cite only the modern author Saccidānandendra as if he originally authored Śaṅkara’s *bhāṣya*.',
         ],
+        optionsHi: [
+          'Śaṅkara का हवाला देते समय **secondary (“quoted in”) citation** का उपयोग करें जिसमें मूल स्रोत और Saccidānandendra की किताब दोनों का उल्लेख हो (`या पहले मूल संस्करण खुद जांचें`)।',
+          'किसी ऐसे मूल संस्करण के मनगढ़ंत पेज नंबर के साथ सीधे Śaṅkara का हवाला दें जिसे आपने कभी खोला ही नहीं।',
+          'किसी भी citation को छोड़ दें क्योंकि शास्त्रीय भारतीय ग्रंथ मौखिक परंपरा के हैं।',
+          'केवल आधुनिक लेखक Saccidānandendra का नाम दें जैसे उन्होंने ही Śaṅkara का *bhāṣya* लिखा हो।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Turabian (`Ch. 16–17`) & Tutorial #7** integrity! Never pretend you consulted a primary edition you did not inspect: either verify the primary edition firsthand OR explicitly signal a **secondary citation (`“quoted in…”`)** so accountability remains transparent.',
         teachingTakeaway:
           '**Turabian Attribution Rule:** Verify primary editions directly; if relying on an intermediary, always mark **“quoted in [Secondary Source]”**!',
+        explanationHi:
+          'Turabian और अकादमिक ईमानदारी का नियम साफ है: जिस मूल किताब को आपने खुद नहीं पढ़ा, उसका सीधा हवाला न दें। या तो उसे खुद जांचें या स्पष्ट रूप से **"quoted in [Secondary Source]"** लिखें।',
         distractorAnalysis: {
           1: {
             trapName: 'Citation Fabrication',
@@ -1551,17 +1752,26 @@ const suite: CourseStudySuite = {
         topic: 'DU / UGC (2018) Plagiarism Similarity Tiers (Levels 0–3)',
         sourceAnchor: 'DU / UGC Academic Integrity & Plagiarism Regulations (2018)',
         stem: 'Under the **DU / UGC (2018) Regulations on Academic Integrity and Prevention of Plagiarism**, what is the exact student penalty for **Level 2 plagiarism** (`unattributed similarities above 40% up to 60%`)?',
+        stemHi: '**DU / UGC (2018) शैक्षणिक अखंडता और साहित्यिक चोरी रोकथाम विनियमों** के तहत, **Level 2 साहित्यिक चोरी** (`40% से अधिक और 60% तक बिना श्रेय की समानता`) के लिए छात्र को क्या सटीक दंड मिलता है?',
         options: [
           'No penalty, provided the student apologizes verbally to the supervisor.',
           'The student is **debarred from submitting a revised script for a period of 1 year**.',
           'Immediate permanent cancellation of the student’s programme registration.',
           'Mandatory resubmission of a revised script within 6 months (`no debarment`).',
         ],
+        optionsHi: [
+          'कोई दंड नहीं, बशर्ते छात्र सुपरवाइजर से मौखिक माफी मांग ले।',
+          'छात्र को **1 वर्ष की अवधि के लिए संशोधित स्क्रिप्ट जमा करने से वंचित (debarred)** कर दिया जाता है।',
+          'छात्र के कार्यक्रम का पंजीकरण तुरंत और स्थायी रूप से रद्द कर दिया जाता है।',
+          '6 महीने के भीतर अनिवार्य रूप से संशोधित स्क्रिप्ट फिर से जमा करना (`कोई रोक नहीं`)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **UGC (2018) Section 8**: **Level 0 (`≤10%`)** = No penalty; **Level 1 (`>10%–40%`)** = Revise within ≤6 months; **Level 2 (`>40%–60%`)** = **Debarred from submitting a revised script for 1 year**; **Level 3 (`>60%`)** = **Registration for the programme cancelled**.',
         teachingTakeaway:
           '**UGC (2018) Ladder:** `L0 ≤10% (None)` → `L1 >10–40% (Revise ≤6m)` → `L2 >40–60% (Debarred 1yr)` → `L3 >60% (Cancelled)`.',
+        explanationHi:
+          'UGC (2018) के चार स्तर याद रखें: **L0 (`≤10%`)** कोई दंड नहीं; **L1 (`>10–40%`)** ≤6 महीने में सुधार; **L2 (`>40–60%`)** **1 वर्ष की रोक**; **L3 (`>60%`)** पंजीकरण रद्द।',
         distractorAnalysis: {
           0: {
             trapName: 'Leniency Confusion',
@@ -1594,17 +1804,26 @@ const suite: CourseStudySuite = {
         topic: 'Qualitative Plagiarism, Idea Theft & Similarity Software Limits',
         sourceAnchor: 'DU / UGC (2018); DU DSE 24 Unit 4 Topic 2',
         stem: 'Consider Assertion `[A]` and Reason `[R]` regarding **Research Ethics**:\n**[A]** Scoring below `10%` (`Level 0`) on similarity-detection software does NOT automatically guarantee that a philosophy dissertation is free from plagiarism or academic misconduct.\n**[R]** Unattributed paraphrasing of someone else’s original argument structure, theft of an unpublished peer-review idea, or **fabrication/falsification** of citations can fail to trigger string-matching software while still violating scholarly integrity.',
+        stemHi: '**Research Ethics** के संबंध में Assertion `[A]` और Reason `[R]` देखें:\n**[A]** समानता-जांच सॉफ्टवेयर पर `10%` (`Level 0`) से कम स्कोर आना अपने आप इस बात की गारंटी नहीं देता कि दर्शन का शोध-निबंध साहित्यिक चोरी या कदाचार से मुक्त है।\n**[R]** बिना श्रेय दिए किसी और के मूल तर्क की संरचना को अपने शब्दों में लिखना, किसी अप्रकाशित विचार की चोरी करना, या संदर्भों का **fabrication/falsification** करना सॉफ्टवेयर की पकड़ में आए बिना भी शोध नैतिकता का उल्लंघन करता है।',
         options: [
           '`[A]` is true, `[R]` is false.',
           '`[A]` is false, `[R]` is true.',
           'Both `[A]` and `[R]` are true, and `[R]` is the exact explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the explanation of `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सच है, `[R]` झूठ है।',
+          '`[A]` झूठ है, `[R]` सच है।',
+          '`[A]` और `[R]` दोनों सच हैं, और `[R]`, `[A]` की सटीक व्याख्या है।',
+          '`[A]` और `[R]` दोनों सच हैं, लेकिन `[R]`, `[A]` की व्याख्या नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Spot on! Similarity checkers match *surface word strings*, not **conceptual authorship, paraphrase structure, or fabricated footnotes**. Hence **UGC Level 0 (`≤10%`)** covers strictly minor incidental phrase overlaps—never qualitative **idea theft, unattributed paraphrasing, fabrication, or falsification** (`[R]` directly explains `[A]`).',
         teachingTakeaway:
           '**Ethics > Software Percentage:** String-matching software misses **unattributed paraphrases, idea theft, and fabricated references**.',
+        explanationHi:
+          'समानता जांचने वाले सॉफ्टवेयर केवल शब्दों की नकल पकड़ते हैं; वे **paraphrase किए गए तर्कों की चोरी, विचारों की चोरी, या नकली संदर्भों (fabrication)** को नहीं पकड़ सकते। इसलिए नैतिकता केवल प्रतिशत से कहीं बड़ी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Naive Algorithm Faith',
@@ -1637,17 +1856,26 @@ const suite: CourseStudySuite = {
         topic: 'Turabian Punctuation, Non-English Indian Citations & Citation Software',
         sourceAnchor: 'Kate L. Turabian (2018), Ch. 16–17; DU DSE 24 Tutorial #7–8',
         stem: 'Audit three technical rules for **philosophical writing and citation (`Unit 4`)**:\n(I) In **Turabian (2018) Notes–Bibliography** style, a first **footnote** uses `Author First Last` with commas and parentheses around publication data, whereas the corresponding **Bibliography** entry flips to `Last, First` separated by periods without parentheses.\n(II) When citing **Indian philosophical texts written in Sanskrit or regional languages (`Tutorial #8`)**, scholars should standardize **IAST diacritics**, identify **canonical verse/sūtra numbers alongside translator and edition**, and manually verify software-exported references (`Zotero/Mendeley`) because scrapers frequently strip diacritics.\n(III) **Turabian (2018)** mandates inserting the entire bibliography inside the paper’s **150-word Abstract** so database users avoid reading the footnotes.\nWhich statements hold?',
+        stemHi: '**दार्शनिक लेखन और citation (`Unit 4`)** के तीन तकनीकी नियमों की जांच करें:\n(I) **Turabian (2018) Notes–Bibliography** में पहला **footnote** `Author First Last` कॉमा और कोष्ठक के साथ लिखता है, जबकि **Bibliography** प्रविष्टि `Last, First` को बिना कोष्ठक के पूर्ण विराम से अलग करती है।\n(II) संस्कृत या क्षेत्रीय भाषाओं के **भारतीय दार्शनिक ग्रंथों (`Tutorial #8`)** का हवाला देते समय **IAST diacritics**, **मानक श्लोक/सूत्र संख्या व अनुवादक**, और `Zotero/Mendeley` से निकले संदर्भों की **मैनुअल जांच** जरूरी है क्योंकि सॉफ्टवेयर अक्सर diacritics हटा देते हैं।\n(III) **Turabian (2018)** के अनुसार पूरी bibliography को पेपर के **150-शब्द के Abstract** के भीतर ही डाल देना चाहिए ताकि पाठक footnotes न पढ़ें।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) capture exact **Turabian (`Ch. 16–17`)** mechanics and **Tutorial #8** standards for Indian philosophical citations. Statement (III) is absurd: an **Abstract** concisely summarizes the problem, thesis, method, and conclusion—never dumping the bibliography inside it!',
         teachingTakeaway:
           '**Unit 4 Precision:** Master **Footnote vs. Bibliography punctuation (`Turabian`)**, **IAST + Translator + Canonical numbering**, and **manual Zotero audits**.',
+        explanationHi:
+          '(I) और (II) Turabian और भारतीय दार्शनिक स्रोतों के सटीक नियम हैं। (III) बिल्कुल गलत है क्योंकि **Abstract** में पेपर की समस्या, thesis और निष्कर्ष का संक्षिप्त सार होता है, न कि पूरी bibliography।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Multilingual Hygiene',
@@ -1681,6 +1909,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Problem Formulation, Argument Criticism & Philosophical Methods',
         instruction: 'Match each Unit 1 theorist or method with its exact methodological function.',
+        instructionHi:
+          'Unit 1 के प्रत्येक विचारक या विधि को उसके सटीक पद्धतिगत कार्य से मिलाएं।',
         columnAHeader: 'Thinker / Method',
         columnBHeader: 'Methodological Function',
         pairs: [
@@ -1689,30 +1919,40 @@ const suite: CourseStudySuite = {
             left: 'Jim Pryor (2019)',
             right: 'Defending a clear, specific thesis with explicit arguments and charitable replies to objections',
             rationale: 'Pryor defines philosophical writing around active thesis defense rather than neutral summary.',
+            rationaleHi:
+              'Pryor दार्शनिक लेखन को तटस्थ सारांश के बजाय सक्रिय रूप से thesis का बचाव करने पर केंद्रित मानते हैं।',
           },
           {
             id: 'p2',
             left: 'Jay F. Rosenberg (1984, Ch. 2–3)',
             right: 'Reconstructing prose into numbered premises and criticizing via validity, counterexample, or reductio',
             rationale: 'Standardizes enthymematic philosophical prose before testing logical form and premise truth.',
+            rationaleHi:
+              'तार्किक रूप और आधारों की सच्चाई परखने से पहले दार्शनिक गद्य को मानक premises में बदलने का तरीका।',
           },
           {
             id: 'p3',
             left: 'Booth, Colomb & Williams (2016)',
             right: 'Moving from Topic to Focused Question to Conceptual Research Problem (condition + epistemic cost)',
             rationale: 'Clarifies why answering a philosophical question matters to shared scholarly understanding.',
+            rationaleHi:
+              'यह स्पष्ट करता है कि किसी दार्शनिक प्रश्न का उत्तर देना विद्वानों की साझा समझ के लिए क्यों मायने रखता है।',
           },
           {
             id: 'p4',
             left: 'Charles Lipson (2018, Ch. 2)',
             right: 'Calibrating thesis questions for feasibility, primary-source access, and answerable scope',
             rationale: 'Prevents overbroad encyclopedia topics that cannot be executed rigorously.',
+            rationaleHi:
+              'अत्यधिक बड़े विश्वकोशीय विषयों से बचाता है जिन्हें समय और स्रोतों की सीमा में पूरा नहीं किया जा सकता।',
           },
           {
             id: 'p5',
             left: 'Thought Experiment & Comparative Analysis',
             right: 'Isolating conceptual variables counterfactually vs. bridging traditions via a shared tertium comparationis',
             rationale: 'Separates counterfactual intuition testing from rigorous cross-traditional dialogue.',
+            rationaleHi:
+              'काल्पनिक अंतर्ज्ञान परीक्षण को कठोर अंतर-परंपरागत संवाद (*tertium comparationis*) से अलग करता है।',
           },
         ],
       },
@@ -1722,6 +1962,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Literature Review, Aporetic Systematization & Research Design',
         instruction: 'Match each Unit 2 concept or source with its precise role in literature review and research design.',
+        instructionHi:
+          'Unit 2 की प्रत्येक अवधारणा या स्रोत को साहित्य समीक्षा और शोध डिजाइन में उसकी सटीक भूमिका से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Role in Research Design',
         pairs: [
@@ -1730,30 +1972,40 @@ const suite: CourseStudySuite = {
             left: 'Chris Hart (2018, Ch. 1–2)',
             right: 'Releasing the research imagination by mapping, classifying, and organizing scholarly traditions',
             rationale: 'Transforms passive reading into structural field-mapping that spots hidden gaps.',
+            rationaleHi:
+              'निष्क्रिय पठन को संरचनात्मक मानचित्रण में बदलकर छिपे हुए शोध-अंतराल (gaps) को पहचानने में मदद करता है।',
           },
           {
             id: 'p2',
             left: 'Diana Ridley (2012, Ch. 4 & 6)',
             right: 'Auditing authors’ inferential evidence critically and weaving sources into a thematic synthesis',
             rationale: 'Replaces sequential author-by-author summaries with problem-centered dialogue.',
+            rationaleHi:
+              'लेखकों के क्रमिक सारांशों की जगह समस्या-केंद्रित संवाद और तर्कों की आलोचनात्मक जांच रखता है।',
           },
           {
             id: 'p3',
             left: 'Nicholas Rescher (2017)',
             right: 'Resolving inconsistent aporetic clusters via minimal-cost rational systematization and coherence',
             rationale: 'Explains philosophical schools as rival cost-minimizing edits to colliding plausible claims.',
+            rationaleHi:
+              'दार्शनिक संप्रदायों को टकराते हुए विचारों में सबसे कम लागत वाले सुधार के रूप में समझाता है।',
           },
           {
             id: 'p4',
             left: 'Alessandra Tanesini (2017)',
             right: 'Analyzing philosophical practice as reflective, virtue-guided inquiry beyond one empirical formula',
             rationale: 'Grounds methodology in lived philosophical norms and intellectual virtues.',
+            rationaleHi:
+              'शोध पद्धति को एक यांत्रिक नुस्खे के बजाय बौद्धिक सद्गुणों और चिंतनशील अभ्यास से जोड़ता है।',
           },
           {
             id: 'p5',
             left: 'PhilPapers, JSTOR & Google Scholar',
             right: 'Triangulating philosophical taxonomy, archival journals, and forward citation-tracking chains',
             rationale: 'Ensures comprehensive retrieval across primary and peer-reviewed secondary scholarship.',
+            rationaleHi:
+              'मूल और peer-reviewed द्वितीयक शोध की व्यापक खोज के लिए तीनों डेटाबेस का समन्वय।',
           },
         ],
       },
@@ -1763,6 +2015,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Indian Prakriyā, Logical Formalisation & Conceptual Engineering',
         instruction: 'Match each Unit 3 methodological concept accurately with its tradition and exact mechanism.',
+        instructionHi:
+          'Unit 3 की प्रत्येक पद्धतिगत अवधारणा को उसकी परंपरा और सटीक प्रक्रिया से मिलाएं।',
         columnAHeader: 'Term / Thinker',
         columnBHeader: 'Methodological Mechanism',
         pairs: [
@@ -1771,30 +2025,40 @@ const suite: CourseStudySuite = {
             left: 'Adhyāropa–Apavāda (Saccidānandendra 1997)',
             right: 'Śruti-based provisional superimposition followed by corrective negation leading to non-dual anubhūti',
             rationale: 'Recovers Śaṅkara’s pedagogical method beneath later reified scholastic doctrines.',
+            rationaleHi:
+              'बाद के जटिल सिद्धांतों के नीचे से Śaṅkara की *śruti*-आधारित शिक्षण विधि (*prakriyā*) को वापस निकालता है।',
           },
           {
             id: 'p2',
             left: 'Anvaya–Vyatireka (Vedānta Prakriyā)',
             right: 'Tracking invariant witness-consciousness across changing waking, dream, and deep-sleep states',
             rationale: 'Grounds Advaita non-duality in universal phenomenological analysis of three states.',
+            rationaleHi:
+              'तीनों अवस्थाओं के सार्वभौमिक अनुभव से साक्षी-चेतना की अद्वैत प्रकृति को सिद्ध करता है।',
           },
           {
             id: 'p3',
             left: 'Pāṇinian Metalanguage (Staal 1988)',
             right: 'Using artificial meta-markers (anubandha) and case conventions to formalize grammar inside Sanskrit',
             rationale: 'Demonstrates rule-governed formalisation without inventing non-verbal algebraic alphabets.',
+            rationaleHi:
+              'बिना किसी गैर-शाब्दिक बीजगणित के संस्कृत के भीतर ही नियमबद्ध औपचारिकीकरण दिखाता है।',
           },
           {
             id: 'p4',
             left: 'Navya-Nyāya Avacchedakatā (Staal 1988)',
             right: 'Eliminating quantifier and relational scope ambiguity via nested technical nominal abstracts',
             rationale: 'Matches Western symbolic predicate rigor directly within technical Sanskrit prose.',
+            rationaleHi:
+              'तकनीकी संस्कृत गद्य में ही पश्चिमी प्रतीकात्मक तर्कशास्त्र जैसी सटीकता हासिल करता है।',
           },
           {
             id: 'p5',
             left: 'Conceptual Engineering (Isaac 2020)',
             right: 'Metatheoretical demand to clarify “concept” and “engineering” so normative concept revision becomes actionable',
             rationale: 'Turns conceptual engineering reflexively onto its own cognitive and implementation foundations.',
+            rationaleHi:
+              'अवधारणा सुधार को कारगर बनाने के लिए खुद "concept" और "engineering" की नींव को साफ करता है।',
           },
         ],
       },
@@ -1804,6 +2068,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 4: Style, Citation Grammar & UGC Academic Integrity',
         instruction: 'Match each Unit 4 standard or regulation with its precise rule.',
+        instructionHi:
+          'Unit 4 के प्रत्येक मानक या विनियम को उसके सटीक नियम से मिलाएं।',
         columnAHeader: 'Standard / Tier',
         columnBHeader: 'Exact Requirement or Sanction',
         pairs: [
@@ -1812,30 +2078,40 @@ const suite: CourseStudySuite = {
             left: 'Strunk & White (2020, Ch. II & V)',
             right: 'Paragraph as unit of composition, active/positive syntax, omitting needless words, and unadorned clarity',
             rationale: 'Frees dense philosophical arguments from bureaucratic passive sprawl.',
+            rationaleHi:
+              'कठिन दार्शनिक तर्कों को भारी-भरकम passive वाक्यों के जाल से मुक्त कर स्पष्ट बनाता है।',
           },
           {
             id: 'p2',
             left: 'Turabian Notes–Bibliography (Ch. 17)',
             right: 'Numbered footnotes (First Last, commas/parens) paired with closing Bibliography (Last, First, periods)',
             rationale: 'Separates in-text argument flow from rich primary-text and page documentation.',
+            rationaleHi:
+              'मूल पाठ के संदर्भों और टिप्पणियों को मुख्य पाठ के प्रवाह से अलग रखकर स्पष्टता बढ़ाता है।',
           },
           {
             id: 'p3',
             left: 'Secondary Citation (“Quoted in”)',
             right: 'Mandatory attribution whenever a primary source is accessed only through another scholar’s book',
             rationale: 'Prevents misrepresenting unverified secondary excerpts as firsthand primary research.',
+            rationaleHi:
+              'दूसरों के लेखों में देखे गए उद्धरणों को खुद पढ़े गए मूल ग्रंथों की तरह दिखाने से रोकता है।',
           },
           {
             id: 'p4',
             left: 'UGC Level 1 vs. Level 2 Plagiarism (2018)',
             right: '>10%–40% requires revision within 6 months; >40%–60% imposes 1-year debarment from resubmission',
             rationale: 'Applies proportional sanctions to moderate and severe unattributed similarity.',
+            rationaleHi:
+              'मध्यम और गंभीर बिना श्रेय वाली समानता पर आनुपातिक शैक्षणिक दंड लागू करता है।',
           },
           {
             id: 'p5',
             left: 'UGC Level 3 & Qualitative Misconduct',
             right: '>60% similarity cancels programme registration; fabrication and paraphrase theft violate ethics at any %',
             rationale: 'Pairs strict upper quantitative ceiling with zero-tolerance qualitative honesty.',
+            rationaleHi:
+              'गंभीर नकल पर पंजीकरण रद्द होता है, और बिना सॉफ्टवेयर पकड़े नकली संदर्भ गढ़ना भी कदाचार है।',
           },
         ],
       },
@@ -1851,6 +2127,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Booth, Colomb & Williams’s (2016)** three-step transition from **Topic → Question → Conceptual Research Problem**, illustrating how **Charles Lipson (2018)** and **Jim Pryor (2019)** refine a question into an arguable philosophical thesis.',
+        questionHi:
+          '**Booth, Colomb & Williams (2016)** के **Topic → Question → Conceptual Research Problem** के तीन चरणों को समझाएं, और दिखाएं कि **Charles Lipson (2018)** तथा **Jim Pryor (2019)** एक प्रश्न को तर्कयोग्य दार्शनिक thesis में कैसे निखारते हैं।',
         keyTermsToInclude: [
           'Topic vs. Focused Question',
           'Conceptual Problem (Gap + Epistemic Cost)',
@@ -1864,6 +2142,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *The Craft of Research* (`2016, Ch. 3–4, pp. 35–64`), **Booth, Colomb, and Williams** show that a broad subject (`e.g., “Kant’s ethics”`) is merely an encyclopedia **Topic**, not yet research. Scholars convert topics into focused **Questions** and then into **Conceptual Research Problems** via a three-step formula: *“I am studying [Topic X] because I want to find out [Question Y], in order to help readers understand [Conceptual Significance Z].”* Unlike **Practical Problems** (`solving tangible worldly action`), philosophical **Conceptual Problems** join an **epistemic gap or contradiction** (`“we do not know how two claims in Kant cohere”`) with an **epistemic cost** (`“leaving this unresolved forces misreading Kantian autonomy as arbitrary”`).\n\n**Charles Lipson (2018, Ch. 2, pp. 7–26)** adds vital practical discipline: a viable thesis question must be **narrowed to realistic page limits**, **answerable using accessible primary texts**, and genuinely **open to debate**. Finally, **Jim Pryor (2019)** completes the bridge from question to paper: once your inquiry yields an answer, state that answer early as an explicit, contestable **thesis statement**, back it with numbered reasoning, and engage the strongest counterobjections directly.',
+        simpleAnswerHi:
+          'Booth, Colomb & Williams (2016) का प्रसिद्ध सूत्र है: `Topic (X) → Question (Y) → Conceptual Cost (Z)`—अर्थात मैं X का अध्ययन कर रहा हूं ताकि Y जान सकूं और पाठकों को Z (बड़ी गलतफहमी का समाधान) समझा सकूं। यह **Practical Problem** (*क्या करें*) से अलग है क्योंकि इसका नुकसान वैचारिक समझ से जुड़ा होता है। **Lipson (2018)** इसे स्रोतों और समय की सीमा में व्यावहारिक बनाते हैं, और **Pryor (2019)** इसे एक साफ **Thesis Statement** में बदलकर मजबूत विरोधों का जवाब देने की दिशा देते हैं।',
         examinerNote:
           'Reward precise distinction between **Practical vs. Conceptual Problems** (`epistemic cost`) and crisp integration of **Lipson** and **Pryor**.',
         sourceAnchor: 'Booth, Colomb & Williams (2016), Ch. 3–4; Lipson (2018), Ch. 2; Pryor (2019)',
@@ -1876,6 +2156,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine how **Jay F. Rosenberg (1984)** and **Jim Pryor (2019)** structure philosophical argument reconstruction and criticism, and evaluate how the **four Unit 1 methods** (`conceptual analysis, textual interpretation, comparative analysis, thought experiments`) operationalize focused research questions (`Booth et al. 2016; Lipson 2018`).',
+        questionHi:
+          'परीक्षण करें कि **Jay F. Rosenberg (1984)** और **Jim Pryor (2019)** दार्शनिक तर्क के पुनर्निर्माण और आलोचना की संरचना कैसे करते हैं, तथा मूल्यांकन करें कि **Unit 1 की चार विधियां** (`conceptual analysis, textual interpretation, comparative analysis, thought experiments`) केंद्रित शोध-प्रश्नों (`Booth et al. 2016; Lipson 2018`) को कैसे लागू करती हैं।',
         keyTermsToInclude: [
           'Enthymemes & Principle of Charity (Rosenberg Ch. 2)',
           'Validity vs. Soundness, Counterexamples & Reductio ad Absurdum (Rosenberg Ch. 3)',
@@ -1892,6 +2174,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Wonder to Methodological Discipline:** Philosophical inquiry begins in conceptual puzzles, yet raw wonder rarely produces publishable scholarship until disciplined into a focused problem, a defensible thesis, and an appropriate method. Unit 1 of DSE 24 integrates problem formulation (**Booth, Colomb & Williams 2016; Lipson 2018**), argumentative execution (**Pryor 2019; Rosenberg 1984**), and four core philosophical methods into a single research workflow.\n\n**2. Framing Questions and Theses (`Booth et al.`, `Lipson`, `Pryor`):** **Booth, Colomb & Williams (`2016, Ch. 3–4, pp. 35–64`)** insist that moving from a **Topic** (`“Free Will”`) to a **Focused Question** (`“How does Frankfurt’s alternate-possibilities counterexample challenge leeway incompatibilism?”`) still falls short unless anchored in a **Conceptual Problem**: the **epistemic cost** of leaving the gap unresolved (`e.g., conflating moral responsibility with metaphysical indeterminism`). **Charles Lipson (`2018, Ch. 2, pp. 7–26`)** filters questions through **feasibility**—matching scope to available pages and verifying primary-text accessibility. Once inquiry produces an answer, **Jim Pryor (`2019`)** mandates stating it explicitly as a clear, modest **thesis**, organizing every section as direct argumentative support, and charitably confronting the sharpest counterobjections rather than writing an opinionated book report.\n\n**3. Reconstructing and Criticizing Prose (`Jay F. Rosenberg 1984, Ch. 2–3`):** Before a researcher can criticize an existing position or defend a thesis, dense philosophical prose must be analyzed rigorously. In Chapter 2 (*“Analyzing Philosophical Prose,” pp. 23–54*), **Rosenberg** trains readers to isolate main conclusions from rhetorical transitions, surface suppressed **enthymematic premises**, resolve term equivocations, and format reasoning into numbered `Premise → Conclusion` reconstructions guided by the **Principle of Charity** (`reconstructing the strongest plausible reading the text supports`). In Chapter 3 (*“Criticizing Arguments,” pp. 55–88*), Rosenberg divides critique into two exhaustive avenues: *(a)* testing **Logical Validity** (`does the conclusion follow from the stated premises, or is a bridge rule missing?`), and *(b)* testing **Premise Truth (`Soundness`)** through concrete **Counterexamples** (`producing a genuine instance satisfying a universal premise’s antecedent while falsifying its consequent`) or ***Reductio ad Absurdum*** (`assuming a premise provisionally and deriving a formal contradiction or untenable absurdity`).\n\n**4. Choosing and Auditing the Four Philosophical Methods:** Different research questions demand distinct operational methods:\n- **Conceptual Analysis:** Maps necessary and sufficient conditions of core concepts (`e.g., justice, knowledge`), refining definitions iteratively against boundary counterexamples.\n- **Textual Interpretation (`Hermeneutics`):** Combines philological sensitivity (`Sanskrit grammar, Greek terms, historical genre`) with rational reconstruction (`Rosenberg Ch. 2`) to resolve apparent contradictions inside canonical works.\n- **Comparative Analysis:** Places distinct traditions (`e.g., Advaita and Western phenomenology`) in dialogue around a sharp third problem (**tertium comparationis**), guarding strictly against superficial *“parallelomania”* that erases incompatible metaphysical commitments.\n- **Thought Experiments:** Engineers controlled counterfactual scenarios (`Gettier’s 10 Coins, Thomson’s Violinist`) to pump intuitions on isolated conceptual variables—requiring careful scrutiny against hidden framing biases.\n\n**5. Conclusion:** Far from arbitrary speculation, philosophical research succeeds when **Booth/Lipson’s** problem-focus, **Pryor/Rosenberg’s** charitable argument reconstruction, and disciplined selection among **Unit 1’s four methods** work in seamless coordination.',
+        simpleAnswerHi:
+          'दार्शनिक शोध कोई निष्क्रिय सर्वेक्षण नहीं बल्कि समस्या-केंद्रित तर्क है। पहले **Booth et al.** और **Lipson** से एक सटीक वैचारिक समस्या बनती है; फिर **Pryor** स्पष्ट thesis और मजबूत आपत्तियों का ढांचा देते हैं, जबकि **Rosenberg (1984)** तर्कों को `P1, P2 ⊢ C` में लिखकर **Validity** और **Soundness** (`counterexample / reductio`) परखते हैं। इसके बाद प्रश्न के अनुसार **चार विधियों** का उपयोग होता है—विशेषकर तुलनात्मक दर्शन में समान *tertium comparationis* रखकर *parallelomania* से बचना जरूरी है।',
         examinerNote:
           'Top-band 20-mark essays integrate **all four Unit 1 readings** seamlessly, distinguish **Validity vs. Soundness (`counterexample / reductio`)**, and specify **guards against parallelomania and strawman reconstructions**.',
         sourceAnchor: 'Pryor (2019); Rosenberg (1984), Ch. 2–3; Booth et al. (2016), Ch. 3–4; Lipson (2018), Ch. 2',
@@ -1906,6 +2190,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Chris Hart’s (2018)** concept of **Research Imagination** and **Diana Ridley’s (2012)** **Thematic Synthesis** against an annotated bibliography, noting how **PhilPapers, JSTOR, and Google Scholar** support systematic searching.',
+        questionHi:
+          '**Chris Hart (2018)** की **Research Imagination** और **Diana Ridley (2012)** की **Thematic Synthesis** की तुलना एक साधारण annotated bibliography से करें, और बताएं कि **PhilPapers, JSTOR, तथा Google Scholar** व्यवस्थित खोज में कैसे मदद करते हैं।',
         keyTermsToInclude: [
           'Research Imagination & Classification Maps (Hart 2018)',
           'Critical Analysis & Thematic Synthesis (Ridley 2012)',
@@ -1919,6 +2205,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'An annotated bibliography lists individual works one after another (`“Author A argues X; Author B argues Y”`) without exposing how those arguments collide. By contrast, **Chris Hart (2018, Ch. 1–2, pp. 1–62)** defines a scholarly literature review as an exercise in **Research Imagination**: constructing **feature maps and classification trees** that organize rival paradigms, methods, and hidden assumptions so the researcher sees precisely where genuine novelty is needed. **Diana Ridley (2012, Ch. 4 & 6, pp. 51–70, 89–106)** translates this vision into prose practice through **critical analysis** (`auditing whether an author’s evidence truly warrants their conclusion`) and **thematic synthesis** (`structuring paragraphs around recurring conceptual debates and contrasting camps rather than summarizing one book per paragraph`).\n\nTo gather comprehensive evidence prior to synthesis, Unit 2 pairs **PhilPapers** (`for precise sub-disciplinary taxonomy`), **JSTOR** (`for deep archival peer-reviewed journals`), and **Google Scholar** (`for backward reference mining and forward “Cited by” tracking`), ensuring primary philosophical editions and peer-reviewed articles anchor the review.',
+        simpleAnswerHi:
+          'Annotated bibliography केवल लेखकों की एक के बाद एक सूची (`"A ने X कहा; B ने Y कहा"`) होती है, जो तर्कों के आपसी टकराव को नहीं दिखाती। इसके विपरीत, **Chris Hart (2018)** की **Research Imagination** फीचर मैप बनाकर विचारधाराओं को वर्गीकृत करती है, और **Diana Ridley (2012)** तर्कों के साक्ष्य परखकर उन्हें साझा विषयों (**Thematic Synthesis**) में पिरोती हैं। व्यवस्थित खोज के लिए **PhilPapers** (विषय वर्गीकरण), **JSTOR** (जर्नल आर्काइव), और **Google Scholar** (forward citations) का तालमेल सबसे प्रभावी है।',
         examinerNote:
           'Credit clear contrast between **sequential listing** and **thematic synthesis / classification mapping**, plus accurate roles for all three databases.',
         sourceAnchor: 'Hart (2018), Ch. 1–2; Ridley (2012), Ch. 4 & 6; DU DSE 24 Unit 2 Topic 1',
@@ -1931,6 +2219,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain **Nicholas Rescher’s (2017)** account of **Philosophy as Rational Systematization (`Aporetic Clusters`)**, and show how it integrates with **Alessandra Tanesini’s (2017)** view of **Doing Philosophy** to guide **Unit 2 Research Proposal Design**.',
+        questionHi:
+          '**Nicholas Rescher (2017)** के **Philosophy as Rational Systematization (`Aporetic Clusters`)** के सिद्धांत को समझाएं, और दिखाएं कि यह **Alessandra Tanesini (2017)** के **Doing Philosophy** के विचार से जुड़कर **Unit 2 Research Proposal Design** का मार्गदर्शन कैसे करता है।',
         keyTermsToInclude: [
           'Aporetic Cluster (Individually Plausible, Jointly Inconsistent)',
           'Rational Systematization & Minimal-Cost Coherence (Rescher 2017)',
@@ -1944,6 +2234,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Why do philosophical debates persist across centuries without settling like simple factual measurements? In *“Philosophy as Rational Systematization”* (`2017, pp. 32–43`), **Nicholas Rescher** traces philosophical inquiry to **cognitive over-commitment**: we inherit sets of individually plausible pre-theoretical intuitions—**Aporetic Clusters** (`e.g., {P1: Every event has a sufficient physical cause; P2: Moral responsibility requires uncaused choice; P3: Agents are morally responsible}`)—that turn out **jointly inconsistent**. Because logic prohibits keeping every member intact, philosophy proceeds by **Rational Systematization**: assessing which proposition can be abandoned, qualified, or reinterpreted at the **lowest overall systematic cost** to coherence, explanatory scope, and plausibility.\n\nAlongside Rescher, **Alessandra Tanesini’s** *“Doing Philosophy”* (`2017`) situates methodology inside lived reflective practice—highlighting how conceptual clarification, argumentative rigor, and epistemic virtues (`charity, intellectual honesty, open-mindedness`) guide philosophers across plural sub-disciplines without mimicking laboratory physics.\n\n**Payoff for Research Proposal Design (`Unit 2 Topics 2–3`):** Together, **Rescher** and **Tanesini** transform how a postgraduate designs a dissertation:\n1. **Literature Synthesis via Aporia:** Instead of listing disconnected summaries, your literature review diagnoses the exact **aporetic cluster** animating the field and classifies existing scholars by *which* premise they sacrifice.\n2. **Premise–Inference Chapter Blueprint:** Each proposed chapter executes an explicit inferential task—*(Ch. 1)* framing the aporetic gap, *(Ch. 2)* critiquing high-cost rival solutions, *(Ch. 3)* defending your minimal-cost thesis via structured premises, and *(Ch. 4)* answering counterarguments—backed by realistic milestones and verified primary/secondary bibliographies.',
+        simpleAnswerHi:
+          'Rescher (2017) बताते हैं कि दार्शनिक बहसें **Aporetic Clusters** से जन्म लेती हैं—ऐसे विश्वसनीय विचार जो साथ रखने पर टकराते हैं—और **Rational Systematization** कम से कम नुकसान (**minimal-cost coherence**) के साथ सबसे संगत समाधान चुनती है। **Tanesini (2017)** इसे बौद्धिक सद्गुणों और चिंतनशील वैचारिक अभ्यास के रूप में पूरा करती हैं। शोध-प्रस्ताव डिजाइन में इसका सीधा फायदा यह है कि हर अध्याय जीवनी लिखने के बजाय किसी एक तार्किक कदम (समस्या, विरोधियों की लागत, अपनी thesis का बचाव) को पूरा करता है।',
         examinerNote:
           'Reward concrete illustration of an **aporetic cluster** and explicit translation of **Rescher + Tanesini** into **chapter-level premise–inference design**.',
         sourceAnchor: 'Rescher (2017), pp. 32–43; Tanesini (2017); DU DSE 24 Unit 2 Topics 2–3',
@@ -1958,6 +2250,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Svāmī Saccidānandendra Sarasvatī’s (1997)** call to establish the **true method of Vedānta (`prakriyā`)**, highlighting the roles of *śruti*, ***adhyāropa–apavāda***, and ***anvaya–vyatireka***.',
+        questionHi:
+          '**Svāmī Saccidānandendra Sarasvatī (1997)** के **वेदांत की सच्ची विधि (`prakriyā`)** को स्थापित करने के आह्वान को समझाएं, जिसमें *śruti*, ***adhyāropa–apavāda***, और ***anvaya–vyatireka*** की भूमिकाओं को रेखांकित किया गया हो।',
         keyTermsToInclude: [
           'Sampradāya-Prakriyā (Traditional Teaching Method)',
           'Śruti as Pramāṇa & Ancillary Tarka',
@@ -1972,6 +2266,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Need for Establishing the True Method”* (`Methods of Vedānta`, 1997, pp. 9–27), **Svāmī Saccidānandendra Sarasvatī** contends that authentic Advaita Vedānta (`prasthāna-trayī` as interpreted by Śaṅkara) cannot be understood through independent speculative reasoning (*śuṣka-tarka*), because non-dual **Brahman** is never an object among objects. Instead, *śruti* operates as a precise traditional teaching method (*sampradāya-prakriyā*) utilizing logical reflection (*manana*) and contemplation (*nididhyāsana*) to awaken immediate self-realization (**anubhūti**).\n\nTwo methodological tools define this *prakriyā*: first, **adhyāropa–apavāda** provisionally superimposes familiar relational concepts (`e.g., Brahman as world-cause`) onto reality solely to sublate them later (`neti, neti`), clearing dualistic misconceptions; second, **anvaya–vyatireka** (`co-presence and co-absence`) examines universal human experience across waking, dream, and deep sleep to distinguish invariant witness-consciousness (*sākṣin/ātman*) from transient objects. Saccidānandendra insists that recovering this direct method resolves apparent scriptural contradictions caused when later post-Śaṅkara dialecticians froze pedagogical metaphors into rival scholastic entities.',
+        simpleAnswerHi:
+          'Saccidānandendra (1997) कहते हैं कि अद्वैत *Brahman* कोई वस्तु नहीं है जिसे केवल सूखे तर्क (*śuṣka-tarka*) से पकड़ा जा सके; इसके लिए *śruti* और Śaṅkara की खास शिक्षण **prakriyā** जरूरी है। **Adhyāropa–apavāda** पहले समझाने के लिए द्वैत का अस्थायी आरोप करता है और फिर *neti, neti* से उसे हटाता है, जबकि **anvaya–vyatireka** तीन अवस्थाओं में लगातार बनी रहने वाली साक्षी-चेतना को अलग करता है। उन्होंने बाद के टीकाकारों की आलोचना की कि उन्होंने इन शिक्षण उपायों को ही पक्के सिद्धांत मान लिया।',
         examinerNote:
           'Verify accurate Sanskrit terminology (`prakriyā, adhyāropa–apavāda, anvaya–vyatireka, anubhūti`) and clear statement of *śruti*-guided reasoning.',
         sourceAnchor: 'Svāmī Saccidānandendra Sarasvatī (1997), Methods of Vedānta, pp. 9–27',
@@ -1984,6 +2280,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Compare the three methodological paradigms of **Unit 3**: **Svāmī Saccidānandendra Sarasvatī (1997)** on Vedāntic *prakriyā*, **Frits Staal (1988)** on Indian vs. Western logical **formalisation**, and **Manuel Gustavo Isaac (2020)** on **conceptually engineering conceptual engineering**. What overarching lessons emerge for cross-traditional philosophical methodology?',
+        questionHi:
+          '**Unit 3** के तीन पद्धतिगत प्रतिमानों की तुलना करें: वेदांत *prakriyā* पर **Svāmī Saccidānandendra Sarasvatī (1997)**, भारतीय बनाम पश्चिमी तार्किक **formalisation** पर **Frits Staal (1988)**, और **conceptually engineering conceptual engineering** पर **Manuel Gustavo Isaac (2020)**। अंतर-परंपरागत दार्शनिक पद्धति के लिए इससे क्या बड़े सबक निकलते हैं?',
         keyTermsToInclude: [
           'Śruti-based Prakriyā, Adhyāropa–Apavāda & Anvaya–Vyatireka (Saccidānandendra 1997)',
           'Pāṇinian Metalanguage & Navya-Nyāya Avacchedakatā vs. Symbolic Variables (Staal 1988)',
@@ -2000,6 +2298,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Three Engines of Philosophical Rigor:** Unit 3 challenges any narrow stereotype equating “philosophical methodology” exclusively with twentieth-century Western analytic symbols. Placing **Svāmī Saccidānandendra Sarasvatī (1997)**, **Frits Staal (1988)**, and **Manuel Gustavo Isaac (2020)** in dialogue reveals how Indian and Western traditions engineer distinct methods tailored to fundamentally different epistemic aims—experiential liberation (*anubhūti*), formal disambiguation, and normative concept redesign.\n\n**2. Vedāntic Hermeneutics and Experiential Method (`Saccidānandendra 1997, pp. 9–27`):** In *“The Need for Establishing the True Method,”* **Saccidānandendra** argues that Advaita Vedānta fails whenever interpreters treat Upaniṣadic statements as ordinary empirical propositions or speculative dogmas. Because non-dual **Brahman** transcends subject–object duality, *śruti* employs a disciplined pedagogical **prakriyā**: *(a)* **adhyāropa–apavāda** provisionally attributes cosmic causality or qualities to Brahman only to sublate them later (`neti, neti`), dissolving conceptual superimpositions; *(b)* **anvaya–vyatireka** examines universal experience across waking, dream, and deep sleep to isolate invariant witness-consciousness (*sākṣin*) from fleeting appearances. Reason (*manana*) and meditation (*nididhyāsana*) serve *within* this *śruti*-guided horizon to culminate in non-dual realization (*anubhūti*)—which Saccidānandendra rescues from later post-Śaṅkara scholastic reifications.\n\n**3. Formalisation Without Algebraic Symbols (`Frits Staal 1988, pp. 81–87`):** Turning to comparative logic, **Frits Staal** dismantles the Eurocentric assumption that formalisation exists only where artificial non-verbal alphabets (`Aristotle’s schematic letters → Frege/Russell’s quantifiers and variables`) replace natural language. In *“Means of Formalisation in Indian and Western Logic,”* Staal proves India pioneered two formidable non-symbolic formal systems directly inside refined Sanskrit: **Pāṇini’s** *Aṣṭādhyāyī*, which separates object-language from metalanguage via artificial meta-markers (*anubandha*) and technical case rules, and **Navya-Nyāya**, which uses nested relational abstracts—such as **avacchedakatā** (`limitor-hood`) and **pratiyogitā** (`counterpositiveness`)—to lock down quantifier scope and relational direction unambiguously. Western symbolic logic excels at **compact mechanical/algorithmic calculation**, whereas Indian technical Sanskrit preserves **rich semantic integration with grammar and ontology**.\n\n**4. Metatheoretical Conceptual Engineering (`Manuel Gustavo Isaac 2020, Inquiry 63(1): 1–24`):** Contemporary analytic philosophy itself has increasingly outgrown purely descriptive **conceptual analysis** (`Unit 1`) toward **Conceptual Engineering**—actively assessing, revising, and replacing defective concepts (`extending Rudolf Carnap’s scientific explication and Sally Haslanger’s ameliorative inquiry`). Yet **Manuel Gustavo Isaac (2020)** exposes a glaring metatheoretical gap: practitioners fiercely debate revising concepts like *truth*, *knowledge*, or *gender* without agreeing on **what a “concept” actually is** (`abstract Fregean meaning vs. cognitive/mental representation`) or **what systematic “engineering” entails (`the Implementation Problem`)**. Isaac prescribes turning engineering tools **reflexively onto conceptual engineering itself**, arguing that anchoring concepts in cognitive/psychological structures makes deliberate conceptual redesign empirically actionable rather than an armchair wish.\n\n**5. Comparative Synthesis:** Uniting all three readings yields three doctoral lessons: *(1)* **Method must fit epistemic telos** (`non-dual self-knowledge requires apavāda, scope logic requires formalisation, and normative reform requires conceptual engineering`); *(2)* **Formal rigor wears multiple scripts** (`Pāṇini and Navya-Nyāya rival Frege without symbolic variables`); and *(3)* **Self-reflexive method-critique (`Saccidānandendra` auditing Advaita; `Isaac` auditing Conceptual Engineering)** is the lifeblood keeping any philosophical tradition honest and alive.',
+        simpleAnswerHi:
+          'Unit 3 दिखाता है कि दार्शनिक कठोरता केवल आधुनिक पश्चिमी प्रतीकों तक सीमित नहीं है। **Saccidānandendra** *śruti*-आधारित अनुभवात्मक *prakriyā* को वापस लाते हैं; **Staal (1988)** साबित करते हैं कि **Pāṇini** और **Navya-Nyāya** ने बिना अलग अक्षरों के संस्कृत में ही पश्चिमी तर्कशास्त्र जैसी औपचारिक सटीकता पाई; और **Isaac (2020)** खुद conceptual engineering की नींव को सुधारने की मांग करते हैं। मुख्य सबक यही है कि हर परंपरा की विधि उसके लक्ष्य तय करती है, और किसी भी विधि को समय-समय पर आत्म-निरीक्षण की जरूरत होती है।',
         examinerNote:
           'Excellent 20-mark answers balance textual precision across **Saccidānandendra (`prakriyā`)**, **Staal (`Pāṇini/Navya-Nyāya vs. Western symbols`)**, and **Isaac (`meta-engineering of concept & implementation`)**, ending with genuine synthesis rather than three disconnected summaries.',
         sourceAnchor: 'Saccidānandendra (1997), pp. 9–27; Staal (1988), pp. 81–87; Isaac (2020), pp. 1–24',
@@ -2014,6 +2314,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize the **four similarity levels and student penalties** under the **DU / UGC (2018) Plagiarism Regulations**, and explain why staying below `10%` on similarity software does not excuse **paraphrase theft, fabrication, or falsification**.',
+        questionHi:
+          '**DU / UGC (2018) साहित्यिक चोरी विनियमों** के तहत **चार समानता स्तरों और छात्र दंडों** का सारांश दें, और समझाएं कि समानता सॉफ्टवेयर पर `10%` से कम रहने पर भी **paraphrase theft, fabrication, या falsification** को माफी क्यों नहीं मिलती।',
         keyTermsToInclude: [
           'UGC Levels 0–3 (≤10%, >10–40%, >40–60%, >60%)',
           'Exact Penalties (None, 6-Month Revision, 1-Year Debarment, Cancellation)',
@@ -2027,6 +2329,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Under the **University of Delhi / UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018**, unattributed textual similarity in student theses and papers (`excluding properly cited quotations, references, and common phrases`) is penalized across four graduated tiers:\n- **Level 0 (`Up to 10%`):** Minor similarities — **no penalty**.\n- **Level 1 (`Above 10% up to 40%`):** Student must **submit a revised script within 6 months**.\n- **Level 2 (`Above 40% up to 60%`):** Student is **debarred from submitting a revised script for 1 year**.\n- **Level 3 (`Above 60%`):** Student’s **programme registration is cancelled**.\n\nCrucially, **Level 0 (`≤10%`) is NOT a license to plagiarize**. Automated detection tools only match surface word strings; they routinely miss **unattributed paraphrase plagiarism** (`rewording another scholar’s original argument without credit`), **idea theft** (`from lectures or peer-review drafts`), **fabrication** (`inventing non-existent primary editions or citations`), and **falsification** (`altering quotes or translations to force textual support`). Responsible philosophical scholarship therefore pairs low similarity scores with rigorous qualitative honesty in attribution and citation.',
+        simpleAnswerHi:
+          'UGC (2018) के नियमों में उद्धृत अंशों व ग्रंथसूची को छोड़कर चार स्तर हैं: **Level 0 (`≤10%`)** कोई दंड नहीं; **Level 1 (`>10–40%`)** 6 माह के भीतर सुधार; **Level 2 (`>40–60%`)** 1 वर्ष तक जमा करने पर रोक; और **Level 3 (`>60%`)** पंजीकरण रद्द। लेकिन सॉफ्टवेयर केवल एक जैसे शब्दों को पकड़ता है—वह बिना श्रेय के **paraphrase किए गए तर्कों की चोरी**, नकली संदर्भ गढ़ने (**fabrication**), या अनुवाद बदलने (**falsification**) को नहीं पकड़ सकता, जो हर हाल में गंभीर अपराध हैं।',
         examinerNote:
           'Verify exact percentage brackets and exact student penalties (`6 months`, `1 year`, `registration cancelled`) plus qualitative misconduct distinctions.',
         sourceAnchor: 'DU / UGC Academic Integrity Notification (19.09.2018); DU DSE 24 Unit 4 Topic 2',
@@ -2039,6 +2343,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Demonstrate how **Kate L. Turabian’s (2018)** **Grammar of Citations (`Notes–Bibliography` vs. `Author–Date`)** and **William Strunk Jr. & E. B. White’s (2020)** **Principles of Composition** work together to produce publication-ready philosophical papers—specifically addressing **abstracts** and **citations of non-English Indian philosophical texts**.',
+        questionHi:
+          'प्रदर्शित करें कि **Kate L. Turabian (2018)** के **Citation व्याकरण (`Notes–Bibliography` बनाम `Author–Date`)** और **William Strunk Jr. & E. B. White (2020)** के **लेखन सिद्धांत** प्रकाशन-योग्य दार्शनिक पेपर बनाने के लिए साथ कैसे काम करते हैं—विशेष रूप से **abstracts** और **गैर-अंग्रेजी भारतीय दार्शनिक ग्रंथों के citations** के संदर्भ में।',
         keyTermsToInclude: [
           'Strunk & White (Paragraph Unit, Active/Positive Syntax, Omit Needless Words)',
           'Thesis-Driven Abstract & Keywords',
@@ -2053,6 +2359,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'A brilliant philosophical argument fails its audience if buried under opaque prose or sloppy documentation. Unit 4 unites **William Strunk Jr. & E. B. White’s (2020)** stylistic discipline with **Kate L. Turabian’s (2018)** citation architecture to make philosophical research both readable and verifiable.\n\n**1. Structural Clarity & Prose Economy (`Strunk & White 2020, Ch. II & V`):** Following *The Elements of Style*, every paper opens with a lean **Abstract (`150–250 words`)** and **Keywords** that reveal the research problem, thesis, methodology, and main conclusion directly—never acting as a vague teaser. Inside the body, **each paragraph functions as a distinct unit of thought** (`announced by a topic sentence`), framed in **active voice** (*“Śaṅkara rejects…”* rather than *“It is rejected by…”*) and **positive form**, while **omitting needless words** and pretentious ornament (`Ch. V`).\n\n**2. Citation Grammar Across Styles (`Turabian 2018, Ch. 16–17`):** **Turabian** organizes citation around four universal metadata questions (`Who, What, Where, When`) across two Chicago systems: **Notes–Bibliography (`N-B`)**—widely favored in textual and Indian philosophy because numbered **footnotes** keep main prose clean while hosting Sanskrit variants and primary references—and **Author–Date (`A-D`, cognate with APA)**, favored where publication recency matters (`unlike MLA’s author–page focus`). Scholars must respect exact punctuation shifts (`Footnote: First Last, *Title* (Place: Publisher, Year), 45.` vs. `Bibliography: Last, First. *Title*. Place: Publisher, Year.`) and enforce the **primary vs. secondary (“quoted in”) rule** whenever an original work was not verified firsthand.\n\n**3. Citing Indian Non-English Texts & Managing Software (`Tutorials #7–8`):** When citing Sanskrit or regional-language philosophy, scholars must standardize **IAST diacritics** (*Brahmasūtrabhāṣya*), pair **canonical section/sūtra numbers** (`e.g., NS 1.1.4`) with exact **translator and critical edition details**, and provide clean English glosses `[in brackets]` for non-English titles. Although tools like **Zotero or Mendeley** accelerate formatting across books, chapters, journal articles, encyclopedias, and theses, automated scrapers frequently drop diacritics or translators—requiring diligent manual proofing before submission.',
+        simpleAnswerHi:
+          'एक मजबूत दार्शनिक तर्क भी खराब गद्य या गलत संदर्भों से बेअसर हो जाता है। **Strunk & White (2020)** पैराग्राफ की एकता, active voice, और अनावश्यक शब्द हटाकर लेखन को धारदार बनाते हैं, जबकि **Turabian (2018)** मानविकी के लिए **Notes–Bibliography** (`footnote में First Last और Bibliography में Last, First`) के जरिए हर दावे को सत्यापन योग्य बनाती हैं। एक अच्छा **Abstract** समस्या, thesis और निष्कर्ष बताता है, और भारतीय संस्कृत ग्रंथों के लिए मानक **IAST diacritics**, सूत्र संख्या, अनुवादक और Zotero की मैनुअल जांच अनिवार्य है।',
         examinerNote:
           'Award full marks for accurate **Turabian footnote vs. bibliography mechanics**, **thesis-revealing Abstract rules**, and explicit handling of **IAST/translator/Zotero auditing** for Indian philosophical sources.',
         sourceAnchor: 'Turabian (2018), Ch. 16–17; Strunk & White (2020), Ch. II & V; DU DSE 24 Tutorials #2, #7, #8',

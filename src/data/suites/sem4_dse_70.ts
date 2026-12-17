@@ -157,7 +157,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Meno’s Paradox / Directionality Objection: If the Socratic facilitator never supplies content, how do participants avoid circling aimlessly in shared ignorance—or else being covertly manipulated by leading questions?',
           counterReply:
-            'Nelson replies that the facilitator provides rigorous *formal discipline* (demanding concrete examples, testing consistency, exposing contradictions) while refusing to dictate *substantive verdicts*, trusting reason’s shared structure to emerge through honest collaborative scrutiny.'
+            'Nelson replies that the facilitator provides rigorous *formal discipline* (demanding concrete examples, testing consistency, exposing contradictions) while refusing to dictate *substantive verdicts*, trusting reason’s shared structure to emerge through honest collaborative scrutiny.',
+          simpleSummaryHi:
+            'Leonard Nelson (`1949`) कहते हैं कि सच्ची दार्शनिक समझ बाहर से रटकर या लेक्चर सुनकर नहीं आती, बल्कि व्यक्ति के अपने तार्किक आत्म-निश्चय से पैदा होती है। आम लोगों के रोज़मर्रा के ठोस निर्णयों के भीतर पहले से ही सार्वभौमिक तार्किक सिद्धांत छिपे होते हैं—इसलिए dogmatic lecturing के बजाय **regressive Socratic abstraction** से उन्हीं ठोस अनुभवों को पीछे की ओर जाँचकर छिपे आधार स्पष्ट किए जाने चाहिए। Meno’s Paradox जैसी आपत्ति पर कि अगर facilitator कोई सामग्री न दे तो चर्चा भटक सकती है, Nelson जवाब देते हैं कि facilitator सख्त *formal discipline* (`ठोस उदाहरण माँगना, संगति जाँचना, विरोधाभास दिखाना`) के ज़रिए संवाद को सही दिशा में रखता है।',
         },
         {
           id: 'u1_arg2',
@@ -176,7 +178,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Jon Mills (2001) and anti-positivist critics object that the neat split between “rational problems in living” and “irrational clinical pathology” oversimplifies human suffering, where existential dread and psychodynamic distortion interpenetrate.',
           counterReply:
-            'Marinoff concedes overlap in mild distress and supports inter-professional respect, yet maintains that clear clinical guardrails protect vulnerable clients from ideological hubris and untreated medical emergencies.'
+            'Marinoff concedes overlap in mild distress and supports inter-professional respect, yet maintains that clear clinical guardrails protect vulnerable clients from ideological hubris and untreated medical emergencies.',
+          simpleSummaryHi:
+            'Lou Marinoff (`1998`) का तर्क है कि philosophical counselling मुख्यतः तार्किक संवाद, अवधारणात्मक स्पष्टता और worldview examination के ज़रिए काम करती है। इसलिए जहाँ गंभीर organic brain pathology या acute psychosis व्यक्ति की reality-testing और तार्किक क्षमता को ही बाधित कर दे, वहाँ चिकित्सा और psychiatric care ज़रूरी है—जबकि मूल्य-संघर्ष या अस्तित्वगत दुविधाओं (`non-medical problems in living`) के लिए philosophical counselling सबसे उपयुक्त है। Jon Mills (`2001`) जैसे आलोचक कहते हैं कि "तार्किक जीवन-समस्या" और "clinical pathology" के बीच इतनी सख्त लकीर खींचना कृत्रिम है, जिस पर Marinoff हल्के मामलों में overlap मानते हुए भी सुरक्षा के लिए स्पष्ट clinical सीमाओं को अनिवार्य बताते हैं।',
         }
       ],
       technicalLexicon: [
@@ -186,6 +190,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Exegesis of one’s implicit frame of life',
           technicalMeaning:
             'The hermeneutic practice of uncovering and critically expanding the implicit network of beliefs, values, and existential attitudes through which a person interprets reality and suffers.',
+          simpleMeaningHi:
+            '**Worldview Interpretation** वह दार्शनिक अभ्यास है जिसमें क्लाइंट के छिपे हुए विश्वासों, मूल्यों और जीवन-दृष्टि को सामने लाकर गहराई से समझा व विस्तृत किया जाता है। यह clinical symptom diagnosis या रेडीमेड self-help नुस्खों से अलग है।',
           contrastTerm: 'Clinical Symptom Diagnosis / Self-Help Recipe',
           sourceAnchor: 'Lahav, R. (2013), Philosophical counseling and self-transformation'
         },
@@ -196,6 +202,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Stepping backward from concrete cases to foundational grounds',
           technicalMeaning:
             'Socratic movement from particular, felt, concrete everyday judgments back to the hidden universal philosophical principles presupposed by those judgments.',
+          simpleMeaningHi:
+            'Leonard Nelson का **Regressive Abstraction** वह Socratic तरीका है जिसमें रोज़मर्रा के ठोस, अनुभूत निर्णयों से पीछे की ओर चलते हुए उनके भीतर छिपे सार्वभौमिक तार्किक सिद्धांतों तक पहुँचा जाता है। यह ऊपर से सिद्धांत थोपने वाले dogmatic deduction के उलट है।',
           contrastTerm: 'Dogmatic Deduction (Progressive Method)',
           sourceAnchor: 'Nelson, L. (1949), Socratic method and critical philosophy'
         },
@@ -205,6 +213,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Activating Event – Belief – Consequence – Disputation – Effective Philosophy',
           technicalMeaning:
             'Framework demonstrating that emotional disturbance (C) follows from rigid, absolutistic Beliefs (B)—especially “musts” and awfulizing—about Activating events (A), remediable via philosophical Disputation (D).',
+          simpleMeaningHi:
+            'Albert Ellis का **ABC(DE) Disputation Model** दिखाता है कि भावनात्मक परेशानी (`C`) सीधे बाहरी घटना (`A`) से नहीं, बल्कि कठोर और absolutistic विश्वासों (`B`, जैसे "musts") से पैदा होती है, जिन्हें दार्शनिक बहस (`D`) से लचीले दृष्टिकोण (`E`) में बदला जा सकता है।',
           contrastTerm: 'Stimulus–Response Determinism (A → C)',
           sourceAnchor: 'Ellis, A. (2002), Rational emotive behavior therapy'
         },
@@ -214,6 +224,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Measure of philosophical reflectivity and existential discernment',
           technicalMeaning:
             'A person’s cultivated capacity for critical self-reflection, conceptual clarity, value discernment, and existential resilience—nurtured via philosophical counselling alongside IQ and EQ.',
+          simpleMeaningHi:
+            '**Philosophical Quotient (PhilQ)** व्यक्ति की उस विकसित क्षमता का नाम है जिसमें आलोचनात्मक आत्म-चिंतन, अवधारणात्मक स्पष्टता, मूल्य-विवेक और अस्तित्वगत मज़बूती शामिल है—यह केवल तकनीकी IQ से अलग, जीवन के अर्थ को समझने की शक्ति है।',
           contrastTerm: 'Purely Instrumental IQ / Technical Problem-Solving',
           sourceAnchor: 'Chopra, N. (2025), Journal of Philosophical Papers (Suggested Reading)'
         }
@@ -318,7 +330,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Strong narrativists (e.g., Dennett or radical social constructionists) reply that pre-reflective “mineness” is an illusion or merely neural binding; only culturally narrated selves carry moral agency and therapeutic significance.',
           counterReply:
-            'Zahavi counters that without pre-reflective first-personal givenness, no organism could distinguish its own experiences from third-person reports or recognize a narrative as *its own*—rendering moral responsibility and therapeutic insight unintelligible.'
+            'Zahavi counters that without pre-reflective first-personal givenness, no organism could distinguish its own experiences from third-person reports or recognize a narrative as *its own*—rendering moral responsibility and therapeutic insight unintelligible.',
+          simpleSummaryHi:
+            'Dan Zahavi (`2007`) उन narrative सिद्धांतों की सीमा दिखाते हैं जो मानते हैं कि हमारा स्व (`selfhood`) पूरी तरह भाषाई कहानियों से बनता है। असल बात यह है कि किसी दर्द, याद या अनुभव को "मेरा" मानने और उसे आत्मकथा में पिरोने के लिए पहले से एक pre-reflective **minimal self** (`first-personal givenness`) होना ज़रूरी है, और सहानुभूति (`empathy`) भी सामने वाले के शारीरिक भावों को किसी कहानी से पहले सीधे पकड़ती है। Dennett या कट्टर narrativists कहते हैं कि यह "mineness" सिर्फ़ एक भ्रम है, जिस पर Zahavi जवाब देते हैं कि pre-reflective अनुभव के बिना कोई भी व्यक्ति अपने अनुभव को किसी तीसरे व्यक्ति की रिपोर्ट से अलग ही नहीं कर पाएगा।',
         },
         {
           id: 'u2_arg2',
@@ -337,7 +351,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Biological psychiatrists object that pharmacological interventions (such as SSRIs) alter mood rapidly, proving that neurochemistry drives affective states.',
           counterReply:
-            'Aho does not deny neurobiological correlates; rather, he argues that pharmacology alters a substrate without explaining the *meaning-structure* of human despair—phenomenology captures the lived world-loss that makes pharmacological or therapeutic recovery intelligible to the person.'
+            'Aho does not deny neurobiological correlates; rather, he argues that pharmacology alters a substrate without explaining the *meaning-structure* of human despair—phenomenology captures the lived world-loss that makes pharmacological or therapeutic recovery intelligible to the person.',
+          simpleSummaryHi:
+            'Kevin A. Aho (`2019`) दिखाते हैं कि biomedical psychiatry और शुद्ध cognitivism depression व anxiety को केवल दिमाग़ी रसायनों या अकेले गलत विचारों तक सीमित कर देते हैं। Heidegger की **Befindlichkeit** और **Stimmung** के आधार पर वे तर्क देते हैं कि mood एक व्यापक, world-disclosing वातावरण है जो हमारे शरीर, समय-बोध और संभावनाओं को पहले से आकार देता है—और affective disorders में यही पूरा bodily-world attunement टूटता है। Biological psychiatrists कहते हैं कि SSRI दवाएँ तेज़ी से mood बदलती हैं, जिस पर Aho जवाब देते हैं कि दवाएँ केवल जैविक आधार को बदलती हैं, लेकिन वे इंसान के जीते-जागते अर्थ-जगत (`meaning-structure`) की व्याख्या नहीं करतीं।',
         }
       ],
       technicalLexicon: [
@@ -348,6 +364,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Distress originating in the noëtic (meaning/spiritual) dimension',
           technicalMeaning:
             'Suffering arising not from repressed instinctual drives or organic brain disease, but from existential frustration, moral conflicts, and an unfulfilled will to meaning (existential vacuum).',
+          simpleMeaningHi:
+            'Viktor Frankl की **Noögenic Neurosis** वह मानसिक और अस्तित्वगत पीड़ा है जो दबी हुई वासनाओं (`psychogenic`) या शारीरिक रोग (`somatogenic`) से नहीं, बल्कि अर्थ के अभाव (`existential vacuum`) और नैतिक संघर्ष से पैदा होती है।',
           contrastTerm: 'Psychogenic Neurosis / Somatogenic Illness',
           sourceAnchor: 'Miller, C. D. (2004), For what are we born to become?'
         },
@@ -357,6 +375,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Situatedness / disposedness and mood / attunement',
           technicalMeaning:
             'Pre-reflective affective attunement through which Dasein finds itself already thrown into a meaningful (or collapsed) world-horizon, shaping bodily temporality and possibilities prior to explicit judgment.',
+          simpleMeaningHi:
+            'Heidegger के **Befindlichkeit & Stimmung** उस pre-reflective भावनात्मक वातावरण (`mood/attunement`) को बताते हैं जिसमें इंसान खुद को किसी अर्थपूर्ण या सिमटे हुए संसार में पहले से खड़ा पाता है। यह किसी अलग-थलग अंदरूनी विचार या कोरे न्यूरल सिग्नल से भिन्न है।',
           contrastTerm: 'Isolated Intrapsychic Emotion / Neural Ephenomenon',
           sourceAnchor: 'Aho, K. A. (2019), Affectivity and its disorders'
         },
@@ -366,6 +386,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Selfhood as bare pre-reflective first-personal givenness',
           technicalMeaning:
             'The invariant “mineness” built into all conscious experience prior to linguistic narration, social construction, or diachronic memory—setting essential limits on narrative therapy.',
+          simpleMeaningHi:
+            'Dan Zahavi का **Minimal Self (Ipseity)** हर चेतन अनुभव में पहले से मौजूद "मेरेपन" (`first-personal givenness`) की बुनियादी अनुभूति है, जो किसी भाषाई कहानी या आत्मकथा (`Narrative Self`) से पहले ही मौजूद रहती है।',
           contrastTerm: 'Narrative / Autobiographical Self',
           sourceAnchor: 'Zahavi, D. (2007), Self and other: The limits of narrative understanding'
         },
@@ -375,6 +397,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Phenomenological structural mapping of lived existence',
           technicalMeaning:
             'A counselling and research method applying Husserlian epochē and description to chart client tensions across four worlds: Umwelt (physical), Mitwelt (social), Eigenwelt (personal), and Überwelt (spiritual/ideological).',
+          simpleMeaningHi:
+            'Emmy van Deurzen का **Structural Existential Analysis (SEA)** Husserlian `epochē` (`पूर्वाग्रहों को अलग रखना`) का उपयोग करके क्लाइंट के जीवन-तनावों को चार आयामों—**Umwelt** (`भौतिक`), **Mitwelt** (`सामाजिक`), **Eigenwelt** (`व्यक्तिगत`) और **Überwelt** (`आध्यात्मिक/वैचारिक`)—में परखता है।',
           contrastTerm: 'Diagnostic Symptom-Checklist / Manualized CBT',
           sourceAnchor: 'van Deurzen, E. (2014), Structural existential analysis (SEA)'
         }
@@ -479,7 +503,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Modern activism objects that decoupling action from desired outcomes destroys moral motivation and fosters political passivity.',
           counterReply:
-            'Śaṅkara and Devarakonda reply that *niṣkāma karma* rejects *egoistic anxiety* over results—not purposeful ethical competence (*yogah karmasu kauśalam*, skill in action); liberated from fear of personal loss, the agent acts with greater clarity and compassion.'
+            'Śaṅkara and Devarakonda reply that *niṣkāma karma* rejects *egoistic anxiety* over results—not purposeful ethical competence (*yogah karmasu kauśalam*, skill in action); liberated from fear of personal loss, the agent acts with greater clarity and compassion.',
+          simpleSummaryHi:
+            'Śaṅkara की Bhagavadgītā व्याख्या के अनुसार गहरा शोक और कर्म-पलायन (**viṣāda**) **avidyā** (`अज्ञान`) से पैदा होता है, जब इंसान नश्वर शरीर-मन और उसके रिश्तों को ही अविनाशी **Ātman** समझ बैठता है। फल की अहंकारी लालसा छोड़कर अपना नैतिक कर्तव्य करने (**niṣkāma karma**) से मन शुद्ध होता है (**citta-śuddhi**) और सुख-दुख या जीत-हार में संतुलन (**samatā**) आता है, जो व्यक्ति को **sthitaprajña** बनाता है। आधुनिक आलोचकों के इस सवाल पर कि फल की इच्छा छोड़ने से कर्म की प्रेरणा खत्म हो जाएगी, Śaṅkara और Devarakonda जवाब देते हैं कि *niṣkāma karma* केवल अहंकारी चिंता को हटाता है, उद्देश्यपूर्ण कुशलता (*yogaḥ karmasu kauśalam*) को नहीं।',
         },
         {
           id: 'u3_arg2',
@@ -498,7 +524,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Clinical psychologists and Jungians (cf. Suzuki & Jung, 1948) object that Eastern *satori* requires years of monastic discipline and cannot substitute for clinical ego-repair in traumatized Western clients.',
           counterReply:
-            'Fromm acknowledges that Zen is not a medical cure for severe clinical psychosis, yet argues that its existential orientation saves psychoanalysis from shallow conformism and illuminates genuine human flourishing.'
+            'Fromm acknowledges that Zen is not a medical cure for severe clinical psychosis, yet argues that its existential orientation saves psychoanalysis from shallow conformism and illuminates genuine human flourishing.',
+          simpleSummaryHi:
+            'Erich Fromm और D. T. Suzuki (`1960`) तर्क देते हैं कि आधुनिक इंसान की असली बेचैनी केवल दबी हुई इच्छाओं से नहीं, बल्कि गहरे **existential alienation** से आती है—जहाँ व्यक्ति खुद को दुनिया से कटा हुआ एक अलग ego महसूस करता है। केवल लक्षण ठीक करने वाली therapy इस subject–object विभाजन को वैसा ही छोड़ देती है, जबकि Zen का **satori** और Fromm का humanistic psychoanalysis अहंकार की रक्षात्मक दीवार गिराकर वास्तविक अखंडता और उपस्थिति की ओर ले जाते हैं। आलोचक कहते हैं कि Zen के लिए वर्षों की मठवासी साधना चाहिए, जिस पर Fromm मानते हैं कि यह गंभीर psychosis का चिकित्सकीय इलाज नहीं है, लेकिन यह psychoanalysis को महज़ सामाजिक conformism बनने से बचाता है।',
         }
       ],
       technicalLexicon: [
@@ -509,6 +537,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sameness/equanimity and one of steady wisdom',
           technicalMeaning:
             'Balanced mental composure across opposites (gain/loss, praise/blame) grounded in non-attached action (niṣkāma karma) and discriminatory wisdom—constituting philosophical health.',
+          simpleMeaningHi:
+            '**Samatā** (`सुख-दुख, लाभ-हानि में समभाव`) और **Sthitaprajña** (`स्थिर बुद्धि वाला व्यक्ति`) *niṣkāma karma* और विवेक से मिलने वाला मानसिक संतुलन हैं, जो अस्तित्वगत निराशा (`viṣāda`) और राग-द्वेष के विपरीत दार्शनिक स्वास्थ्य का आदर्श है।',
           contrastTerm: 'Viṣāda (existential despondency) & Rāga–Dveṣa',
           sourceAnchor: 'Gambhirananda (1997), Bhagavadgītā; Devarakonda (2024)'
         },
@@ -519,6 +549,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doctrine of non-one-sidedness and conditional predication (“in a certain respect”)',
           technicalMeaning:
             'Metaphysical pluralism paired with a sevenfold perspectival logic (saptabhaṅgī) teaching that truth-claims hold from specific standpoints (nayavāda), countering cognitive absolutism.',
+          simpleMeaningHi:
+            'जैन दर्शन के **Anekāntavāda** (`सत्य के अनेक पहलू`) और **Syādvāda** (`किसी एक दृष्टिकोण से कथन—saptabhaṅgī`) दिखाते हैं कि हर दावा किसी खास दृष्टि (`nayavāda`) से सच होता है, जिससे एकतरफ़ा हठधर्मिता (`ekāntavāda`) टूटती है।',
           contrastTerm: 'Ekāntavāda (one-sided dogmatism)',
           sourceAnchor: 'Long, J. D. (2010), Jain philosophy'
         },
@@ -528,6 +560,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Awakening / sudden realization',
           technicalMeaning:
             'Direct, non-conceptual breakthrough beyond the dualistic ego-mind into living “suchness” (tathatā), resolving existential alienation rather than adding intellectual beliefs.',
+          simpleMeaningHi:
+            'Zen Buddhism का **Satori** वह सीधा, गैर-वैचारिक बोध (`awakening`) है जो द्वैतवादी अहंकार की सोच से पार जाकर जीवंत यथार्थ (`tathatā`) का अनुभव कराता है और अस्तित्वगत अलगाव को मिटाता है।',
           contrastTerm: 'Dualistic Ego-Intellection / Conceptual Rumination',
           sourceAnchor: 'Fromm, Suzuki & De Martino (1960), Zen Buddhism and psychoanalysis'
         },
@@ -538,6 +572,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Clear seeing / direct insight into reality as it is',
           technicalMeaning:
             'Non-judgmental observation of rising and passing sensations and thoughts (revealing anicca, impermanence), paired in Krishnamurti with passive observation free of an inner censor (“the observer is the observed”).',
+          simpleMeaningHi:
+            '**Vipassanā** उठते-गिरते संवेदनों और विचारों को बिना प्रतिक्रिया के देखकर अनित्यता (`anicca`) समझने का अभ्यास है, जबकि Krishnamurti की **Choiceless Awareness** बिना किसी अंदरूनी जज के ऐसा शांत निरीक्षण है जहाँ "observer ही observed है"।',
           contrastTerm: 'Compulsive Ego-Control / Repressive Judgment',
           sourceAnchor: 'Course Objectives & Krishnamurti, J. (1954), The first and last freedom'
         }
@@ -642,7 +678,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Brendan Kelly et al. (2010) object that defining disease strictly via visible gross lesions ignores complex neurobiological, genetic, and functional syndromes (such as severe psychosis or bipolar disorder) and leaves severely incapacitated persons without vital medical care.',
           counterReply:
-            'Szasz replies that if a specific condition *is* proven to be a genuine brain lesion, it is simply a *brain disease* (neurology), not a “mental” illness—yet he concedes little ground on involuntary coercion, whereas Kelly et al. advocate a humane, rights-respecting psychiatry alongside philosophical and social support.'
+            'Szasz replies that if a specific condition *is* proven to be a genuine brain lesion, it is simply a *brain disease* (neurology), not a “mental” illness—yet he concedes little ground on involuntary coercion, whereas Kelly et al. advocate a humane, rights-respecting psychiatry alongside philosophical and social support.',
+          simpleSummaryHi:
+            'Thomas Szasz (`1960`) कहते हैं कि चिकित्सा विज्ञान में असली "बीमारी" (`disease`) का मतलब शरीर में कोई प्रत्यक्ष भौतिक या जैव-रासायनिक घाव (`lesion`) होता है। इसके विपरीत, साबित हो चुके brain diseases को छोड़कर जिन्हें "mental illness" कहा जाता है, वे असल में सामाजिक, नैतिक और संवाद संबंधी **problems in living** होते हैं—इन्हें बीमारी का नाम देना मूल्य-निर्णयों को तटस्थ मेडिकल तथ्य जैसा दिखाता है और जबरन इलाज को बढ़ावा देता है। Brendan Kelly et al. (`2010`) आपत्ति करते हैं कि आज केवल दिखने वाले घाव को बीमारी मानना जटिल neurobiological और आनुवंशिक विकारों को अनदेखा करना है, जिस पर Szasz कहते हैं कि अगर कोई सचमुच brain lesion साबित हो जाए तो वह neurology की *brain disease* है, न कि "mental" illness।',
         },
         {
           id: 'u4_arg2',
@@ -661,7 +699,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Hard-line demarcationists worry that collaboration muddies professional accountability and exposes clients to mixed messages.',
           counterReply:
-            'Clear informed consent, transparent role definitions (as practiced in Unit 4 clinical supervision), and shared triage protocols ensure accountability while honoring both empirical care and philosophical depth.'
+            'Clear informed consent, transparent role definitions (as practiced in Unit 4 clinical supervision), and shared triage protocols ensure accountability while honoring both empirical care and philosophical depth.',
+          simpleSummaryHi:
+            'Devarakonda, Baniwal और Garg (`2023`) का तर्क है कि psychological counselling और philosophical counselling के तरीक़े अलग हैं—एक clinical assessment और symptom relief पर ध्यान देता है, जबकि दूसरा worldview, अर्थ और नैतिक विवेक पर। असल ज़िंदगी के संकट (`जैसे identity crisis, depression या moral conflict`) में भावनात्मक पीड़ा और अस्तित्वगत उलझन साथ-साथ चलते हैं, इसलिए न तो आपसी विरोध और न ही सीमाओं को पूरी तरह मिटाना क्लाइंट के हित में है। आलोचकों की इस चिंता पर कि सहयोग से पेशेवर जवाबदेही धुँधली होगी, इसका जवाब स्पष्ट informed consent, तय भूमिकाएँ, clinical supervision और साझा triage protocols हैं।',
         }
       ],
       technicalLexicon: [
@@ -671,6 +711,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Moral, relational, and existential struggles of daily existence',
           technicalMeaning:
             'Szasz’s alternative term for non-organic human distress—framing anxiety, conflict, and non-conformity as challenges of agency, ethics, and communication rather than bodily diseases.',
+          simpleMeaningHi:
+            'Thomas Szasz का **Problems in Living** गैर-शारीरिक मानसिक संकटों के लिए वैकल्पिक शब्द है, जो चिंता, संघर्ष और सामाजिक असहमति को किसी शारीरिक बीमारी के बजाय नैतिक, संवाद और जीवन-चयन की चुनौतियों के रूप में देखता है।',
           contrastTerm: 'Biomedical “Mental Illness” / Somatic Lesion',
           sourceAnchor: 'Szasz, T. (1960), The myth of mental illness'
         },
@@ -680,6 +722,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Separating observed record from theoretical interpretation',
           technicalMeaning:
             'Two-column clinical documentation during a mental-health internship: concrete, anonymized behavioral/verbal observations kept distinct from philosophical hypotheses and self-reflection.',
+          simpleMeaningHi:
+            'मानसिक स्वास्थ्य इंटर्नशिप में **Descriptive vs. Reflective Field Notes** का मतलब है गोपनीयता रखते हुए जो वास्तव में देखा-सुना गया (`descriptive`) उसे अपनी दार्शनिक व्याख्या या अनुमान (`reflective`) से बिल्कुल अलग दर्ज करना।',
           contrastTerm: 'Premature Diagnostic Labelling',
           sourceAnchor: 'Unit 4 Practicum Component & Tutorial Activities'
         },
@@ -689,6 +733,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sorting which client needs belong to medical psychiatry vs. philosophical dialogue',
           technicalMeaning:
             'Ethical protocol whereby philosophical practitioners identify acute clinical red flags (active suicidality, psychosis, organic impairment) and refer promptly to psychiatric care.',
+          simpleMeaningHi:
+            '**Differential Triage & Referral Boundary** वह नैतिक प्रोटोकॉल है जिसके तहत दार्शनिक परामर्शदाता आत्महत्या के खतरे, psychosis या गंभीर शारीरिक लक्षणों (`clinical red flags`) को पहचानकर क्लाइंट को तुरंत मनोचिकित्सक के पास भेजता है।',
           contrastTerm: 'Unbounded Ideological Intervention',
           sourceAnchor: 'Marinoff (1998); Kelly et al. (2010); Unit 4'
         },
@@ -698,6 +744,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Co-created non-coercive arena of deep listening and philosophical inquiry',
           technicalMeaning:
             'A relational encounter (exemplified by Arjuna–Kṛṣṇa in the Gītā and Socratic counselling demonstrations) where attentive listening suspends judgment so worldview assumptions emerge safely.',
+          simpleMeaningHi:
+            '**Dialogical Space & Reflective Listening** वह दबाव-मुक्त और संवेदनशील संवाद का माहौल है (`जैसे गीता में कृष्ण-अर्जुन संवाद`), जहाँ बिना तुरंत फैसला सुनाए गहरी सुनने की कला से क्लाइंट की छिपी धारणाएँ सुरक्षित ढंग से सामने आती हैं।',
           contrastTerm: 'Monological Lecturing / Prescriptive Advice-Giving',
           sourceAnchor: 'Tutorial Activities; Devarakonda & Goutham (2025)'
         }
@@ -714,17 +762,26 @@ const suite: CourseStudySuite = {
         topic: 'Nature of Philosophical Counselling',
         sourceAnchor: 'Schuster, S. C. (1991). Philosophical counselling.',
         stem: 'According to Shlomit C. Schuster (1991), how does philosophical counselling primarily differ from standard medicalized or clinical psychotherapy?',
+        stemHi: 'Shlomit C. Schuster (`1991`) के अनुसार, philosophical counselling मानक चिकित्सा-आधारित या clinical psychotherapy से मुख्य रूप से कैसे अलग है?',
         options: [
           'It engages clients in open, non-diagnostic dialogue about lived concepts, values, and worldviews rather than classifying symptoms as mental illness',
           'It replaces all talk with silent meditation and forbids conceptual analysis during sessions',
           'It treats every human dilemma as a neurochemical imbalance requiring pharmacological intervention',
           'It administers standardized personality inventories to assign DSM diagnostic codes before dialogue'
         ],
+        optionsHi: [
+          'यह लक्षणों को मानसिक बीमारी के रूप में वर्गीकृत करने के बजाय जीवन की अवधारणाओं, मूल्यों और worldviews पर खुले, गैर-diagnostic संवाद के ज़रिए क्लाइंट से जुड़ती है',
+          'यह सारी बातचीत की जगह मौन ध्यान रखती है और सत्र के दौरान किसी भी वैचारिक विश्लेषण पर रोक लगाती है',
+          'यह हर मानवीय दुविधा को दवाओं की ज़रूरत वाला neurochemical असंतुलन मानती है',
+          'यह बातचीत शुरू करने से पहले DSM diagnostic codes देने के लिए मानक personality tests कराती है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Schuster (1991) characterizes philosophical counselling (rooted in Achenbach’s Philosophische Praxis) as an open, non-diagnostic philosophical encounter focused on examining worldviews, concepts, and life-questions rather than diagnosing psychopathology.',
         teachingTakeaway:
           'Philosophical counselling treats the visitor as a reflective meaning-maker rather than a symptomatic patient.',
+        explanationHi:
+          'Schuster (`1991`), Achenbach की *Philosophische Praxis* के आधार पर philosophical counselling को एक खुले, गैर-diagnostic संवाद के रूप में देखती हैं। यहाँ आने वाले व्यक्ति को रोगी नहीं, बल्कि अपने मूल्यों और worldview पर विचार करने वाला चिंतक माना जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Quietist Contemplative Reduction',
@@ -751,17 +808,26 @@ const suite: CourseStudySuite = {
         topic: 'Nelson’s Socratic Method & Ellis’s REBT',
         sourceAnchor: 'Nelson (1949); Ellis (2002).',
         stem: 'Consider the following statements regarding Leonard Nelson’s Socratic Method (1949) and Albert Ellis’s REBT (2002):\nI. Nelson’s regressive abstraction begins with concrete everyday judgments and traces them backward to underlying rational principles.\nII. In Ellis’s ABC model, external Activating events (A) directly and mechanically cause emotional Consequences (C) regardless of Belief (B).\nIII. Ellis’s philosophical Disputation (D) challenges rigid absolutistic “musts” in order to cultivate flexible, preferential beliefs.\nWhich of the statements above are correct?',
+        stemHi: 'Leonard Nelson की Socratic Method (`1949`) और Albert Ellis के REBT (`2002`) के बारे में इन कथनों पर विचार करें:\nI. Nelson का regressive abstraction रोज़मर्रा के ठोस निर्णयों से शुरू करके पीछे की ओर उनके मूल तार्किक सिद्धांतों तक पहुँचता है।\nII. Ellis के ABC मॉडल में बाहरी घटनाएँ (`A`) बिना किसी विश्वास (`B`) की भूमिका के सीधे और यांत्रिक रूप से भावनात्मक परिणाम (`C`) पैदा करती हैं।\nIII. Ellis का दार्शनिक Disputation (`D`) कठोर, absolutistic "musts" को चुनौती देकर लचीले और preferential विश्वास विकसित करता है।\nऊपर दिए गए कथनों में से कौन-से सही हैं?',
         options: [
           'I and II only',
           'I and III only',
           'II and III only',
           'I, II, and III'
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I और III',
+          'केवल II और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I and III accurately capture Nelson’s regressive Socratic abstraction and Ellis’s philosophical disputation of absolutistic “musts.” Statement II is false because Ellis explicitly argues that B (beliefs) mediates between A and C.',
         teachingTakeaway:
           'Both Nelson and Ellis hold that hidden rational/evaluative premises mediate lived experience and can be examined dialogically.',
+        explanationHi:
+          'कथन I (`Nelson का regressive abstraction`) और III (`Ellis का absolutistic musts पर disputation`) बिल्कुल सही हैं। कथन II गलत है क्योंकि Ellis का मुख्य सिद्धांत ही यह है कि घटना `A` और परिणाम `C` के बीच हमारे विश्वास `B` निर्णायक भूमिका निभाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Behaviorist S–R Confusion',
@@ -788,17 +854,26 @@ const suite: CourseStudySuite = {
         topic: 'Lahav on Self-Transformation',
         sourceAnchor: 'Lahav, R. (2013). Philosophical counseling and self-transformation.',
         stem: 'In Ran Lahav’s (2013) analysis of “philosophical counseling and self-transformation,” how does genuine philosophical counselling move beyond mere everyday problem-solving?',
+        stemHi: 'Ran Lahav (`2013`) के "philosophical counseling and self-transformation" विश्लेषण के अनुसार, सच्ची philosophical counselling साधारण रोज़मर्रा की problem-solving से आगे कैसे जाती है?',
         options: [
           'By supplying clients with ready-made academic summaries of famous philosophers to memorize',
           'By replacing moral reflection with behavioral reinforcement schedules',
           'By interpreting the client’s implicit worldview and expanding their perimeter of awareness toward deeper existential resonance',
           'By diagnosing repressed infantile trauma through free association on a clinical couch'
         ],
+        optionsHi: [
+          'क्लाइंट को रटने के लिए प्रसिद्ध दार्शनिकों के रेडीमेड अकादमिक सारांश देकर',
+          'नैतिक चिंतन की जगह behavioral reinforcement schedules लागू करके',
+          'क्लाइंट के छिपे हुए worldview की व्याख्या करके और गहरे अस्तित्वगत बोध के लिए उनकी जागरूकता का दायरा बढ़ाकर',
+          'क्लिनिकल काउच पर free association के ज़रिए बचपन के दबे हुए trauma का निदान करके',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Lahav (2013) argues that philosophical counselling should not stop at narrow instrumental problem-solving; through worldview interpretation and deep philosophical reflection, it expands the client’s horizon of meaning, catalyzing genuine self-transformation.',
         teachingTakeaway:
           'Lahav’s “worldview interpretation” aims at existential broadening, not tactical coping tricks.',
+        explanationHi:
+          'Lahav (`2013`) के अनुसार philosophical counselling केवल तात्कालिक समस्या सुलझाने की तकनीक नहीं है। यह **worldview interpretation** के ज़रिए क्लाइंट के अर्थ और जागरूकता के क्षितिज को फैलाती है, जिससे वास्तविक **self-transformation** संभव होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Didactic Lecture Fallacy',
@@ -825,17 +900,26 @@ const suite: CourseStudySuite = {
         topic: 'Marinoff vs. Mills on Psychotherapy',
         sourceAnchor: 'Marinoff (1998); Mills (2001).',
         stem: 'Assertion [A]: Lou Marinoff (1998) maintains that philosophical counselling cannot treat acute organic psychoses or medical emergencies requiring psychiatric care.\nReason [R]: According to Jon Mills (2001), philosophical counselling is strictly prohibited from engaging with any emotional, relational, or psychodynamic dimensions of human suffering.',
+        stemHi: 'Assertion [A]: Lou Marinoff (`1998`) मानते हैं कि philosophical counselling उन गंभीर organic psychoses या चिकित्सा आपात स्थितियों का इलाज नहीं कर सकती जिनमें psychiatric care ज़रूरी हो।\nReason [R]: Jon Mills (`2001`) के अनुसार, philosophical counselling को मानवीय दुख के किसी भी भावनात्मक, संबंधात्मक या psychodynamic पहलू से जुड़ने की सख्त मनाही है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
           '[A] is true, but [R] is false'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की सही व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] सही है, लेकिन [R] गलत है',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] accurately states Marinoff’s (1998) demarcation regarding acute organic/psychiatric pathology. However, [R] completely misrepresents Jon Mills (2001), who argues precisely the opposite: that philosophical counselling functions as an eclectic psychotherapy engaging psychodynamic and emotional life.',
         teachingTakeaway:
           'Always separate Marinoff’s boundary demarcation from Mills’s eclectic psychotherapeutic integration.',
+        explanationHi:
+          '[A] पूरी तरह सही है क्योंकि Marinoff (`1998`) गंभीर psychiatric मामलों में स्पष्ट सीमा और referral पर ज़ोर देते हैं। लेकिन [R] गलत है, क्योंकि Jon Mills (`2001`) इसके ठीक उलट कहते हैं कि philosophical counselling को eclectic psychotherapy की तरह भावनात्मक और psychodynamic पहलुओं से भी जुड़ना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Thinker-Merger Error',
@@ -862,17 +946,26 @@ const suite: CourseStudySuite = {
         topic: 'Logical Structure of REBT & Boundary Conditions',
         sourceAnchor: 'Ellis (2002); Marinoff (1998).',
         stem: 'Let A = “activating adverse event occurs,” B_irr = “client holds an absolutistic irrational demand (‘must’),” B_pref = “client holds a flexible rational preference,” C_dist = “self-defeating disturbance,” and C_healthy = “healthy negative concern.” Which formal conditional best models Albert Ellis’s (2002) core philosophical thesis against naive event-determinism?',
+        stemHi: 'मान लें `A` = "कोई प्रतिकूल घटना घटती है", `B_irr` = "क्लाइंट एक कठोर irrational माँग (`must`) रखता है", `B_pref` = "क्लाइंट एक लचीली rational प्राथमिकता रखता है", `C_dist` = "नुकसानदेह भावनात्मक बेचैनी", और `C_healthy` = "स्वस्थ नकारात्मक चिंता"। कौन-सा तार्किक सूत्र सरल event-determinism के ख़िलाफ़ Albert Ellis (`2002`) के मुख्य सिद्धांत को सही दिखाता है?',
         options: [
           '¬(A ⊢ C_dist) ∧ ((A ∧ B_irr) → C_dist) ∧ ((A ∧ B_pref) → C_healthy)',
           '(A → C_dist) ∧ (B_irr ↔ B_pref)',
           '(A ∧ ¬B_irr) → C_dist',
           'C_dist → ¬A'
         ],
+        optionsHi: [
+          '`¬(A ⊢ C_dist) ∧ ((A ∧ B_irr) → C_dist) ∧ ((A ∧ B_pref) → C_healthy)` — घटना `A` अकेले बेचैनी नहीं लाती, बल्कि `B_irr` के साथ बेचैनी और `B_pref` के साथ स्वस्थ चिंता बनती है',
+          '`(A → C_dist) ∧ (B_irr ↔ B_pref)` — घटना `A` सीधे बेचैनी लाती है और दोनों तरह के विश्वास बराबर हैं',
+          '`(A ∧ ¬B_irr) → C_dist` — घटना `A` और irrational विश्वास न होने पर भी बेचैनी तय है',
+          '`C_dist → ¬A` — बेचैनी होने का मतलब है कि प्रतिकूल घटना `A` घटी ही नहीं',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A formally captures Ellis’s REBT triad: an activating event A alone does not entail disturbance ¬(A ⊢ C_dist); rather, A combined with absolutistic irrational beliefs yields disturbance, whereas A combined with flexible preferences yields healthy, non-disturbed concern.',
         teachingTakeaway:
           'Disputing B_irr into B_pref preserves realistic concern without collapsing into toxic indifference or panic.',
+        explanationHi:
+          'विकल्प A Ellis के REBT मॉडल का सटीक तार्किक रूप है: बाहरी घटना `A` अकेले भावनात्मक विघटन नहीं लाती (`¬(A ⊢ C_dist)`); `A` के साथ कठोर माँग (`B_irr`) जुड़ने पर परेशानी (`C_dist`) होती है, जबकि लचीली प्राथमिकता (`B_pref`) से यथार्थवादी स्वस्थ चिंता (`C_healthy`) बनती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Fatalistic Event-Determinism',
@@ -899,17 +992,26 @@ const suite: CourseStudySuite = {
         topic: 'Viktor Frankl’s Logotherapy',
         sourceAnchor: 'Miller, C. D. (2004). For what are we born to become? The logotherapy of Dr. Victor Frankl.',
         stem: 'In C. D. Miller’s (2004) account of Viktor Frankl’s logotherapy, what does “noögenic neurosis” specifically denote?',
+        stemHi: 'C. D. Miller (`2004`) द्वारा प्रस्तुत Viktor Frankl की logotherapy में "noögenic neurosis" का विशेष अर्थ क्या है?',
         options: [
           'A purely hereditary brain disorder triggered by seasonal neurotransmitter depletion',
           'Psychological and existential distress arising from frustrated meaning, moral conflict, and an “existential vacuum”',
           'A Freudian fixation rooted exclusively in repressed early-childhood psychosexual impulses',
           'A conditioned phobia cured solely through classical stimulus–response extinction'
         ],
+        optionsHi: [
+          'मौसमी neurotransmitter कमी से पैदा होने वाला पूरी तरह आनुवंशिक मस्तिष्क रोग',
+          'अर्थ की कमी, नैतिक संघर्ष और "existential vacuum" से पैदा होने वाली मनोवैज्ञानिक व अस्तित्वगत पीड़ा',
+          'केवल बचपन की दबी हुई psychosexual इच्छाओं से जुड़ा एक Freudian fixation',
+          'ऐसा conditioned डर जो केवल stimulus–response अभ्यास से ठीक हो जाता है',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Logotherapy distinguishes noögenic neuroses (from Greek nous) as suffering originating in the dimension of meaning, conscience, and value—when a person’s primary will to meaning goes unmet (the existential vacuum).',
         teachingTakeaway:
           'Frankl’s Third Viennese School places the will to meaning above Freud’s pleasure principle and Adler’s will to power.',
+        explanationHi:
+          'Logotherapy में **noögenic neurosis** (`Greek: nous`) उस दुख को कहते हैं जो इंसान की मूल **will to meaning** पूरी न होने और **existential vacuum** के कारण जन्म लेता है। यह Freud की pleasure-आधारित या Adler की power-आधारित व्याख्या से अलग है।',
         distractorAnalysis: {
           0: {
             trapName: 'Somatogenic Reduction',
@@ -936,17 +1038,26 @@ const suite: CourseStudySuite = {
         topic: 'Aho on Phenomenological Affectivity',
         sourceAnchor: 'Aho, K. A. (2019). Affectivity and its disorders.',
         stem: 'According to Kevin A. Aho’s (2019) phenomenological analysis of affectivity and its disorders, how do moods (Stimmung) differ from discrete cognitive beliefs or internal brain states?',
+        stemHi: 'Kevin A. Aho (`2019`) के affectivity और उसके विकारों के phenomenological विश्लेषण के अनुसार, moods (`Stimmung`) अलग-अलग cognitive beliefs या अंदरूनी brain states से कैसे भिन्न हैं?',
         options: [
           'Moods are brief conscious judgments about specific external objects, like judging a snake dangerous',
           'Moods are illusionary linguistic habits that disappear once a client adopts logical positivism',
           'Moods are atmospheric, pre-reflective ways of being attuned to the world (Befindlichkeit) that shape bodily time and possibilities before explicit beliefs form',
           'Moods exist strictly inside an isolated Cartesian mind completely disconnected from bodily posture and social space'
         ],
+        optionsHi: [
+          'Moods किसी खास बाहरी वस्तु के बारे में संक्षिप्त सचेत फैसले होते हैं, जैसे साँप को खतरनाक समझना',
+          'Moods भ्रामक भाषाई आदतें हैं जो क्लाइंट के logical positivism अपनाते ही गायब हो जाती हैं',
+          'Moods दुनिया के साथ जुड़े होने का एक व्यापक, pre-reflective वातावरण (`Befindlichkeit`) हैं जो स्पष्ट विश्वास बनने से पहले ही हमारे शारीरिक समय और संभावनाओं को आकार देते हैं',
+          'Moods पूरी तरह शरीर की मुद्रा और सामाजिक स्थान से कटे एक अकेले Cartesian मन के भीतर रहते हैं',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Drawing on Heidegger and phenomenological psychopathology, Aho (2019) argues that mood (Stimmung) is an embodied, world-disclosing atmosphere (Befindlichkeit) that opens or constricts lived space, temporality, and practical affordances prior to explicit propositional beliefs.',
         teachingTakeaway:
           'In phenomenological counselling, depression is experienced not as an isolated thought, but as a collapsed world-atmosphere.',
+        explanationHi:
+          'Heidegger और phenomenological psychopathology के आधार पर Aho (`2019`) बताते हैं कि **mood (`Stimmung`)** कोई अकेला विचार नहीं बल्कि embodied, world-disclosing वातावरण (**Befindlichkeit**) है। Depression में यही पूरा जीवंत संसार-बोध सिमट जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mood vs. Intentional Emotion Collapse',
@@ -973,17 +1084,26 @@ const suite: CourseStudySuite = {
         topic: 'Emmy van Deurzen’s Structural Existential Analysis (SEA)',
         sourceAnchor: 'van Deurzen, E. (2014). Structural existential analysis (SEA).',
         stem: 'Assertion [A]: In Structural Existential Analysis (SEA), Emmy van Deurzen (2014) supplements the classical Umwelt, Mitwelt, and Eigenwelt triad with a fourth dimension—Überwelt—to examine ultimate values, worldview, and spiritual ideals.\nReason [R]: SEA begins by applying Husserlian epochē (bracketing diagnostic biases) so that existential tensions across all four dimensions can be described faithfully rather than forced into symptom checklists.',
+        stemHi: 'Assertion [A]: Structural Existential Analysis (`SEA`) में Emmy van Deurzen (`2014`) क्लासिकल Umwelt, Mitwelt और Eigenwelt के साथ चौथे आयाम—Überwelt—को जोड़ती हैं ताकि परम मूल्यों, worldview और आध्यात्मिक आदर्शों की जाँच हो सके।\nReason [R]: SEA की शुरुआत Husserlian `epochē` (`diagnostic पूर्वाग्रहों को अलग रखना`) से होती है ताकि सभी चार आयामों के अस्तित्वगत तनावों को symptom checklist में बाँधे बिना ईमानदारी से समझा जा सके।',
         options: [
           '[A] is true, but [R] is false',
           '[A] is false, but [R] is true',
           'Both [A] and [R] are true, and [R] directly explains why Überwelt is reducible to Umwelt',
           'Both [A] and [R] are true, and [R] explains the phenomenological method guiding four-dimensional mapping in [A]'
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] और [R] दोनों सही हैं, और [R] सीधे समझाता है कि Überwelt को Umwelt में क्यों घटाया जा सकता है',
+          '[A] और [R] दोनों सही हैं, और [R] उस phenomenological पद्धति को समझाता है जो [A] के चार-आयामी विश्लेषण का मार्गदर्शन करती है',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both [A] and [R] are true: van Deurzen’s SEA uses Husserlian epochē and phenomenological description ([R]) to map the client’s lived polarities across all four worlds—Umwelt, Mitwelt, Eigenwelt, and Überwelt ([A]).',
         teachingTakeaway:
           'SEA unites Husserlian bracketing with existential mapping of the Four Worlds without reducing meaning to pathology.',
+        explanationHi:
+          'दोनों कथन बिल्कुल सही हैं: van Deurzen का **SEA** Husserlian `epochē` और ईमानदार विवरण (`[R]`) के सहारे क्लाइंट के अनुभवों को चारों जीवंत आयामों—Umwelt, Mitwelt, Eigenwelt और Überwelt (`[A]`)—में समझता है, बिना अर्थ को बीमारी में घटाए।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Phenomenological Split',
@@ -1010,17 +1130,26 @@ const suite: CourseStudySuite = {
         topic: 'Zahavi on Minimal vs. Narrative Selfhood',
         sourceAnchor: 'Zahavi, D. (2007). Self and other: The limits of narrative understanding.',
         stem: 'Let M(x) denote “x possesses a pre-reflective minimal experiential self (first-personal givenness)” and N(x) denote “x possesses an articulated autobiographical narrative self.” Which formal relation accurately expresses Dan Zahavi’s (2007) thesis on the limits of narrative understanding?',
+        stemHi: 'मान लें `M(x)` का अर्थ है "`x` में pre-reflective minimal experiential self (`first-personal givenness`) है" और `N(x)` का अर्थ है "`x` में एक स्पष्ट आत्मकथात्मक narrative self है"। कौन-सा तार्किक संबंध narrative समझ की सीमाओं पर Dan Zahavi (`2007`) के सिद्धांत को सटीक व्यक्त करता है?',
         options: [
           '∀x (N(x) → M(x)) ∧ ∃x (M(x) ∧ ¬N(x))',
           '∀x (M(x) ↔ N(x))',
           '∀x (M(x) → N(x)) ∧ ¬∃x (M(x) ∧ ¬N(x))',
           '∀x (N(x) → ¬M(x))'
         ],
+        optionsHi: [
+          '`∀x (N(x) → M(x)) ∧ ∃x (M(x) ∧ ¬N(x))` — हर narrative self के लिए minimal self ज़रूरी है, और ऐसे जीव भी हैं जिनमें बिना narrative self के minimal self मौजूद है',
+          '`∀x (M(x) ↔ N(x))` — minimal self और narrative self एक-दूसरे के बिल्कुल बराबर हैं',
+          '`∀x (M(x) → N(x)) ∧ ¬∃x (M(x) ∧ ¬N(x))` — हर minimal self में narrative self ज़रूर होता है और इसके बिना कोई minimal self नहीं',
+          '`∀x (N(x) → ¬M(x))` — narrative self होने का मतलब है कि minimal self मौजूद नहीं हो सकता',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Zahavi (2007) argues that narrative selfhood presupposes pre-reflective experiential mineness (every narrative self requires a minimal self: N(x) → M(x)), while minimal selfhood can exist without full autobiographical storytelling (e.g., infants, severe amnesia, or pre-reflective immediacy: ∃x (M(x) ∧ ¬N(x))).',
         teachingTakeaway:
           'Minimal selfhood is a necessary condition for—not an identical product of—narrative self-construction.',
+        explanationHi:
+          'Zahavi (`2007`) दिखाते हैं कि आत्मकथात्मक कहानी (`N`) बनाने के लिए पहले से अनुभवात्मक "मेरापन" (`M`) होना ज़रूरी है (`N(x) → M(x)`), लेकिन शिशुओं या गैर-भाषाई अवस्थाओं में कहानी के बिना भी minimal self होता है (`∃x (M(x) ∧ ¬N(x))`)। यानी minimal self, narrative self की आवश्यक शर्त है, उसका उत्पाद नहीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Identity-Collapse Fallacy',
@@ -1047,17 +1176,26 @@ const suite: CourseStudySuite = {
         topic: 'Existential Psychopathology & Logotherapy Synthesis',
         sourceAnchor: 'Miller (2004); Aho (2019); Ghaemi (2001); Chopra (2025).',
         stem: 'Evaluate the following propositions across Unit 2 readings:\nI. Frankl’s “attitudinal values” refer to choosing a dignified, courageous stance even toward genuinely unavoidable suffering.\nII. Ludwig Binswanger’s existential analysis (Daseinsanalyse, as reviewed by Ghaemi, 2001) rejects Freudian natural-scientific reductionism in favor of understanding the patient’s concrete being-in-the-world.\nIII. Dan Zahavi (2007) argues that empathy requires completely rewriting the Other’s life into our own autobiographical story.\nWhich propositions are accurate?',
+        stemHi: 'Unit 2 के पाठों पर आधारित इन कथनों का मूल्यांकन करें:\nI. Frankl के "attitudinal values" का अर्थ वास्तव में न टाली जा सकने वाली पीड़ा के प्रति भी गरिमापूर्ण और साहसी रुख चुनना है।\nII. Ludwig Binswanger का existential analysis (`Daseinsanalyse`, जैसा Ghaemi `2001` ने समीक्षा की) Freudian प्राकृतिक-वैज्ञानिक reductionism को छोड़कर रोगी के ठोस being-in-the-world को समझने पर ज़ोर देता है।\nIII. Dan Zahavi (`2007`) कहते हैं कि सहानुभूति (`empathy`) के लिए दूसरे व्यक्ति के पूरे जीवन को अपनी खुद की आत्मकथा में बदलकर लिखना ज़रूरी है।\nइनमें से कौन-से कथन सटीक हैं?',
         options: [
           'I only',
           'I and II only',
           'II and III only',
           'I, II, and III'
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Propositions I and II accurately summarize Frankl’s attitudinal values (Miller, 2004) and Binswanger’s existential contribution (Ghaemi, 2001). Proposition III inverts Zahavi (2007), who stresses that encountering the Other respects alterity beyond our narrative projections.',
         teachingTakeaway:
           'Existential-phenomenological counselling honors both chosen meaning-stances and the irreducible otherness of the client.',
+        explanationHi:
+          'कथन I (`Frankl के attitudinal values`) और II (`Binswanger का Daseinsanalyse`) बिल्कुल सही हैं। कथन III गलत है क्योंकि Zahavi (`2007`) ज़ोर देते हैं कि सच्ची सहानुभूति सामने वाले की भिन्नता (`alterity`) का सम्मान करती है, न कि उसे अपनी कहानी में ढालती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Binswanger Neglect',
@@ -1084,17 +1222,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhagavadgītā, Samatā & Sthitaprajña',
         sourceAnchor: 'Gambhirananda (1997); Devarakonda (2024, 2025).',
         stem: 'In Śaṅkarācārya’s Bhagavadgītā commentary (Gambhirananda, 1997) and contemporary Indian philosophical counselling (Devarakonda, 2024), what is the primary therapeutic function of niṣkāma karma and samatā?',
+        stemHi: 'Śaṅkarācārya के Bhagavadgītā भाष्य (`Gambhirananda, 1997`) और समकालीन भारतीय philosophical counselling (`Devarakonda, 2024`) में **niṣkāma karma** और **samatā** की मुख्य उपचारात्मक भूमिका क्या है?',
         options: [
           'To suppress all external ethical action and retreat permanently from civic duties',
           'To guarantee material wealth and worldly success through ritualistic bargains',
           'To purify the mind (citta-śuddhi) of anxious craving for fruits, cultivating equanimity (samatā) and steady wisdom (sthitaprajña) amidst life’s dualities',
           'To diagnose Arjuna’s battlefield distress as an incurable biological defect'
         ],
+        optionsHi: [
+          'सभी बाहरी नैतिक कर्मों को दबा देना और नागरिक कर्तव्यों से स्थायी संन्यास ले लेना',
+          'कर्मकांडी सौदेबाज़ी के ज़रिए भौतिक धन और सांसारिक सफलता की गारंटी पाना',
+          'फल की व्याकुल लालसा से मन को शुद्ध (`citta-śuddhi`) करना, तथा जीवन के द्वंद्वों के बीच समभाव (`samatā`) और स्थिर बुद्धि (`sthitaprajña`) विकसित करना',
+          'युद्धभूमि में अर्जुन के संकट को एक लाइलाज जैविक दोष घोषित करना',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Niṣkāma karma detaches committed ethical action from egoistic anxiety over results, purifying the mind (citta-śuddhi) so the agent develops samatā (equanimity across gain/loss and pleasure/pain) and moves toward sthitaprajña—steadiness of wisdom.',
         teachingTakeaway:
           'Samatā is active, lucid equanimity in action—not cold apathy or fatalistic withdrawal.',
+        explanationHi:
+          '**Niṣkāma karma** जिम्मेदार नैतिक कर्म को परिणाम की अहंकारी चिंता से अलग करके मन को शुद्ध (`citta-śuddhi`) करता है। इससे सुख-दुख और लाभ-हानि के बीच सक्रिय, स्पष्ट समभाव (**samatā**) विकसित होता है जो व्यक्ति को **sthitaprajña** की ओर ले जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Akarma / Escapism Trap',
@@ -1121,17 +1268,26 @@ const suite: CourseStudySuite = {
         topic: 'Jain Anekāntavāda & Syādvāda',
         sourceAnchor: 'Long, J. D. (2010). Jain philosophy.',
         stem: 'In Jeffery D. Long’s (2010) exposition of Jain philosophy, what does the prefix “syāt” in syādvāda literally signify when applied to evaluate conflicting viewpoints in life and counselling?',
+        stemHi: 'Jeffery D. Long (`2010`) की जैन दर्शन व्याख्या में, जीवन और काउंसलिंग के विरोधी दृष्टिकोणों को परखते समय **syādvāda** में उपसर्ग "**syāt**" का वास्तविक अर्थ क्या है?',
         options: [
           '“Perhaps / maybe,” indicating radical skepticism that nothing can ever be known',
           '“Absolutely and unconditionally,” proving one’s personal perspective is universally final',
           '“Purely illusory,” dismissing all empirical experience as dreamlike fiction',
           '“In a certain respect / from a specific standpoint,” recognizing that complex reality supports multiple true partial perspectives (nayavāda)'
         ],
+        optionsHi: [
+          '"शायद / संभवतः", जो इस कट्टर संदेहवाद को दिखाता है कि कुछ भी कभी जाना नहीं जा सकता',
+          '"पूर्णतः और बिना शर्त", जो साबित करता है कि किसी व्यक्ति का निजी नज़रिया ही सार्वभौमिक अंतिम सत्य है',
+          '"पूरी तरह मायावी", जो हर व्यावहारिक अनुभव को सपने जैसा भ्रम बताकर खारिज करता है',
+          '"किसी एक विशेष दृष्टि से / किसी खास पहलू में", जो यह मानता है कि जटिल यथार्थ के कई सच्चे आंशिक दृष्टिकोण (`nayavāda`) हो सकते हैं',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Long (2010) emphasizes that syāt in Jain logic does not mean “maybe” or relativistic doubt; it means “in a certain respect” (from a given standpoint, naya), guarding against one-sided dogmatism (ekāntavāda) while honoring real facets of truth.',
         teachingTakeaway:
           'Syādvāda replaces dogmatic absolutism with perspectival precision—not wishy-washy relativism.',
+        explanationHi:
+          'Long (`2010`) स्पष्ट करते हैं कि जैन तर्क में `syāt` का मतलब अनिश्चित "शायद" या ढीला-ढाला relativism नहीं है। इसका अर्थ है "किसी निश्चित दृष्टिकोण (`naya`) से", जो एकतरफ़ा हठधर्मिता (`ekāntavāda`) से बचाते हुए सत्य के विविध पहलुओं का सम्मान करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skeptical “Maybe” Mistranslation',
@@ -1158,17 +1314,26 @@ const suite: CourseStudySuite = {
         topic: 'Zen Buddhism and Psychoanalysis',
         sourceAnchor: 'Fromm, E., Suzuki, D. T., & De Martino, R. (1960). Zen Buddhism and psychoanalysis.',
         stem: 'In Fromm, Suzuki, and De Martino’s (1960) Zen Buddhism and Psychoanalysis, how does Erich Fromm’s humanistic goal for psychoanalysis converge with D. T. Suzuki’s account of Zen satori?',
+        stemHi: 'Fromm, Suzuki और De Martino (`1960`) की पुस्तक *Zen Buddhism and Psychoanalysis* में, Erich Fromm का humanistic psychoanalysis लक्ष्य D. T. Suzuki के Zen **satori** विवरण से कहाँ मेल खाता है?',
         options: [
           'Both look beyond shallow social symptom-adjustment toward overcoming existential alienation and the defensive dualistic ego-split',
           'Both aim primarily to make clients more obedient consumers adjusted to industrial society',
           'Both reject consciousness altogether in favor of electroconvulsive shock therapy',
           'Both insist that reading ancient Zen koans requires lifelong monastic celibacy before any therapeutic benefit occurs'
         ],
+        optionsHi: [
+          'दोनों सतही सामाजिक लक्षण-समायोजन से आगे बढ़कर अस्तित्वगत अलगाव (`existential alienation`) और रक्षात्मक द्वैतवादी अहंकार के विभाजन को पार करने का लक्ष्य रखते हैं',
+          'दोनों का मुख्य उद्देश्य क्लाइंट को औद्योगिक समाज के अनुरूप अधिक आज्ञाकारी उपभोक्ता बनाना है',
+          'दोनों electroconvulsive shock therapy के पक्ष में चेतना को पूरी तरह नकार देते हैं',
+          'दोनों इस बात पर अड़े हैं कि किसी भी लाभ से पहले प्राचीन Zen koans पढ़ने के लिए आजीवन मठवासी ब्रह्मचर्य अनिवार्य है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Fromm argues that deep psychoanalysis aims at de-repression and overcoming human alienation—not mere social conformity—converging with Suzuki’s Zen satori, which awakens direct non-dual presence beyond the alienated subject–object ego.',
         teachingTakeaway:
           'Frommian psychoanalysis and Zen share an emancipatory horizon: transforming alienated consciousness rather than normalizing neurosis.',
+        explanationHi:
+          'Fromm मानते हैं कि गहरा psychoanalysis केवल समाज के अनुरूप ढालने के लिए नहीं बल्कि de-repression और अलगाव मिटाने के लिए है। यही लक्ष्य Suzuki के Zen **satori** से जुड़ता है, जो अहंकार के subject–object विभाजन से ऊपर उठकर सहज उपस्थिति की ओर ले जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Conformist Adjustment Fallacy',
@@ -1195,17 +1360,26 @@ const suite: CourseStudySuite = {
         topic: 'Śaṅkara’s Advaita vs. Karma-Samuccaya in the Gītā',
         sourceAnchor: 'Gambhirananda (1997); Devarakonda (2021, 2024).',
         stem: 'Assertion [A]: In Śaṅkarācārya’s commentary on the Bhagavadgītā (Gambhirananda, 1997), niṣkāma karma is indispensable for purifying the mind (sattva-śuddhi) and fostering equanimity, even though ultimate liberation (mokṣa) arises directly from Self-knowledge (jñāna).\nReason [R]: According to Śaṅkara, action and knowledge operate at distinct epistemic levels: action belongs to the realm of agency and duality, whereas jñāna removes foundational ignorance (avidyā).',
+        stemHi: 'Assertion [A]: Śaṅkarācārya के Bhagavadgītā भाष्य (`Gambhirananda, 1997`) में, **niṣkāma karma** मन की शुद्धि (`sattva-śuddhi`) और समभाव के लिए अनिवार्य है, भले ही अंतिम मुक्ति (`mokṣa`) सीधे आत्मज्ञान (`jñāna`) से मिलती है।\nReason [R]: Śaṅkara के अनुसार कर्म और ज्ञान अलग-अलग epistemic स्तरों पर काम करते हैं: कर्म कर्तृत्व और द्वैत के क्षेत्र से जुड़ा है, जबकि `jñāna` मूलभूत अज्ञान (`avidyā`) को मिटाता है।',
         options: [
           '[A] is true, but [R] is false',
           'Both [A] and [R] are true, and [R] correctly explains [A]',
           '[A] is false, but [R] is true',
           'Both [A] and [R] are false'
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या करता है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] और [R] दोनों गलत हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are faithful to Śaṅkara’s Advaita Vedānta reading of the Gītā: action (niṣkāma karma) purifies the internal organ (citta-śuddhi) and stabilizes equanimity, while Self-knowledge (jñāna) alone removes avidyā because action presupposes the subject–object duality that jñāna transcends.',
         teachingTakeaway:
           'Śaṅkara honors karma-yoga as essential psychological preparation while reserving ultimate mokṣa for non-dual jñāna.',
+        explanationHi:
+          'दोनों कथन Śaṅkara के Advaita Vedānta के अनुरूप हैं: *niṣkāma karma* अंतःकरण को शुद्ध करके समभाव लाता है (`[A]`), लेकिन चूँकि कर्म द्वैत पर टिका होता है, इसलिए मूल *avidyā* को केवल अद्वैत *jñāna* ही मिटा सकता है (`[R]`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Advaita Epistemic Denial',
@@ -1232,17 +1406,26 @@ const suite: CourseStudySuite = {
         topic: 'Krishnamurti, Vipassanā, and Suzuki on Mindful Self-Inquiry',
         sourceAnchor: 'Krishnamurti (1954); Fromm, Suzuki & De Martino (1960); Suzuki & Jung (1948); Course Objectives.',
         stem: 'Assess the following subtle comparisons across Unit 3 contemplative resources:\nI. J. Krishnamurti (1954) advocates “choiceless awareness,” observing psychological conditioning without a judging inner controller—realizing “the observer is the observed.”\nII. Vipassanā meditation cultivates direct somatic insight into impermanence (anicca), helping loosen compulsive craving and aversion.\nIII. D. T. Suzuki’s Zen concept of the “Unconscious” (mushin) is identical to Sigmund Freud’s repressed reservoir of childhood sexual and aggressive instincts.\nWhich of the above are correct?',
+        stemHi: 'Unit 3 के ध्यान और चिंतन स्रोतों की इन सूक्ष्म तुलनाओं का आकलन करें:\nI. J. Krishnamurti (`1954`) "choiceless awareness" की बात करते हैं—बिना किसी अंदरूनी जज के अपनी मानसिक कंडीशनिंग को देखना, जिससे बोध होता है कि "the observer is the observed"।\nII. Vipassanā ध्यान अनित्यता (`anicca`) का सीधा शारीरिक बोध जगाकर बाध्यकारी राग और द्वेष को ढीला करता है।\nIII. D. T. Suzuki की Zen "Unconscious" (`mushin`) की अवधारणा बिल्कुल Sigmund Freud के बचपन की दबी यौन व आक्रामक इच्छाओं के भंडार जैसी ही है।\nऊपर दिए गए कथनों में से कौन-से सही हैं?',
         options: [
           'I only',
           'III only',
           'I and II only',
           'I, II, and III'
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल III',
+          'केवल I और II',
+          'I, II, और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I and II accurately capture Krishnamurti’s choiceless awareness (1954) and Vipassanā’s insight into anicca. Statement III is a classic expert trap: Suzuki explicitly distinguishes Zen’s cosmic/pre-dual “Unconscious” (no-mind / mushin) from Freud’s repressed personal unconscious.',
         teachingTakeaway:
           'Never collapse Zen “no-mind” (mushin) into the Freudian repressed unconscious; one is non-dual openness, the other repressed conflict.',
+        explanationHi:
+          'कथन I (`Krishnamurti की choiceless awareness`) और II (`Vipassanā द्वारा anicca का बोध`) सही हैं। कथन III एक अहम फँसाव है: Suzuki साफ कहते हैं कि Zen का `mushin` (`no-mind`) गैर-द्वैत खुलापन है, न कि Freud का दबा हुआ दमित unconscious।',
         distractorAnalysis: {
           0: {
             trapName: 'Vipassanā Omission',
@@ -1269,17 +1452,26 @@ const suite: CourseStudySuite = {
         topic: 'Internship Field Notes & Clinical Supervision',
         sourceAnchor: 'Unit 4 Practicum Component & Tutorial Activities.',
         stem: 'During Unit 4’s one-month internship in a psychiatric clinic or mental-health centre, what is the primary methodological rule for writing field notes?',
+        stemHi: 'Unit 4 के तहत किसी psychiatric clinic या मानसिक स्वास्थ्य केंद्र में एक महीने की इंटर्नशिप के दौरान field notes लिखने का मुख्य पद्धतिगत नियम क्या है?',
         options: [
           'Include full real names and medical chart numbers so supervisors can verify diagnoses publicly',
           'Replace observed conversations with instant philosophical verdicts such as “patient exhibits Sartrean bad faith”',
           'Avoid recording anything emotional and note only prescribed medication dosages',
           'Maintain strict confidentiality and clearly separate verbatim/descriptive observations from interpretive philosophical reflections'
         ],
+        optionsHi: [
+          'सभी असली नाम और मेडिकल चार्ट नंबर शामिल करें ताकि सुपरवाइज़र सार्वजनिक रूप से निदान की जाँच कर सकें',
+          'देखी गई बातचीत की जगह तुरंत दार्शनिक फैसले लिख दें, जैसे "मरीज़ Sartrean bad faith दिखा रहा है"',
+          'किसी भी भावनात्मक पहलू को दर्ज न करें और केवल लिखी गई दवाओं की खुराक नोट करें',
+          'सख्त गोपनीयता (`confidentiality`) बनाए रखें और प्रत्यक्ष/वर्णनात्मक अवलोकनों को अपनी व्याख्यात्मक दार्शनिक टिप्पणियों से साफ अलग रखें',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Sound clinical practicum pedagogy requires anonymized confidentiality alongside a disciplined distinction between descriptive observation (what occurred and was said) and reflective/philosophical analysis.',
         teachingTakeaway:
           'Good field notes protect privacy first and never mistake philosophical interpretation for raw clinical fact.',
+        explanationHi:
+          'उत्तम clinical practicum के लिए सबसे पहले क्लाइंट की पहचान गोपनीय रखनी होती है, और जो वास्तव में देखा-सुना गया (`descriptive observation`) उसे अपनी दार्शनिक व्याख्या (`reflective analysis`) से अलग कॉलम में लिखना ज़रूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Confidentiality Breach Trap',
@@ -1306,17 +1498,26 @@ const suite: CourseStudySuite = {
         topic: 'Counselling Dialogue Practice & Tutorial Micro-Skills',
         sourceAnchor: 'Unit 4 Dialogue Practice; Tutorial Activities; Devarakonda, Baniwal & Garg (2023).',
         stem: 'Which practices belong to an ethical, competent demonstration of philosophical counselling dialogue?\nI. Beginning with deep reflective listening and phenomenological bracketing before introducing conceptual challenges.\nII. Matching philosophical tools (e.g., Socratic questioning, REBT disputation, SEA mapping, or samatā inquiry) to the client’s concrete predicament.\nIII. Pressuring a grief-stricken client to accept the counsellor’s preferred metaphysical system as fast as possible.\nSelect the correct option:',
+        stemHi: 'एक नैतिक और सक्षम philosophical counselling संवाद प्रदर्शन में कौन-से अभ्यास शामिल होते हैं?\nI. वैचारिक चुनौतियाँ रखने से पहले गहरी reflective listening और phenomenological bracketing से शुरुआत करना।\nII. क्लाइंट की ठोस समस्या के अनुसार दार्शनिक उपकरणों (`जैसे Socratic questioning, REBT disputation, SEA mapping या samatā inquiry`) का चुनाव करना।\nIII. शोक में डूबे क्लाइंट पर दबाव डालना कि वह जल्द से जल्द काउंसलर की पसंदीदा दार्शनिक प्रणाली स्वीकार कर ले।\nसही विकल्प चुनें:',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III'
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Practices I and II reflect disciplined, client-centered philosophical dialogue: listen and clarify first, then match philosophical methods responsively. Practice III violates non-coercive Socratic autonomy and clinical empathy.',
         teachingTakeaway:
           'Philosophical dialogue opens space for the client’s autonomous wisdom; it never imposes the counsellor’s personal dogma.',
+        explanationHi:
+          'अभ्यास I (`गहरी सुनना व bracketing`) और II (`क्लाइंट की ज़रूरत के अनुसार उपयुक्त दार्शनिक विधि चुनना`) क्लाइंट-केंद्रित दार्शनिक संवाद की पहचान हैं। अभ्यास III क्लाइंट पर अपना मत थोपता है, जो Socratic स्वायत्तता और करुणा दोनों के ख़िलाफ़ है।',
         distractorAnalysis: {
           1: {
             trapName: 'Ideological Paternalism Trap',
@@ -1343,17 +1544,26 @@ const suite: CourseStudySuite = {
         topic: 'Szasz’s “The Myth of Mental Illness”',
         sourceAnchor: 'Szasz, T. (1960). The myth of mental illness. American Psychologist.',
         stem: 'When Thomas Szasz (1960) famously argues that “mental illness is a myth,” what exact philosophical claim is he making?',
+        stemHi: 'जब Thomas Szasz (`1960`) प्रसिद्ध रूप से तर्क देते हैं कि "mental illness is a myth", तो वे ठीक कौन-सा दार्शनिक दावा कर रहे हैं?',
         options: [
           'That people experiencing extreme grief, anxiety, or social alienation are faking their suffering for attention',
           'That literal medical disease requires a demonstrable bodily lesion, whereas non-organic psychiatric diagnoses convert moral, social, and communicative “problems in living” into deceptive medical metaphors',
           'That neurological brain tumors and strokes should also be treated exclusively through Socratic dialogue',
           'That involuntary psychiatric hospitalization is always the best way to protect philosophical freedom'
         ],
+        optionsHi: [
+          'कि गहरे दुख, चिंता या सामाजिक अलगाव से गुज़र रहे लोग ध्यान खींचने के लिए पीड़ा का नाटक कर रहे हैं',
+          'कि वास्तविक चिकित्सकीय बीमारी के लिए प्रत्यक्ष शारीरिक lesion ज़रूरी है, जबकि गैर-शारीरिक psychiatric निदान नैतिक, सामाजिक और संवाद संबंधी "problems in living" को भ्रामक मेडिकल रूपकों में बदल देते हैं',
+          'कि ब्रेन ट्यूमर और स्ट्रोक जैसी न्यूरोलॉजिकल बीमारियों का इलाज भी केवल Socratic संवाद से होना चाहिए',
+          'कि दार्शनिक स्वतंत्रता की रक्षा के लिए जबरन मानसिक अस्पताल में भर्ती करना हमेशा सबसे अच्छा रास्ता है',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Szasz (1960) never denies that human misery is real; rather, he argues that calling non-lesional behavioral/moral struggles “illnesses” commits a category mistake—disguising “problems in living” as bodily diseases and legitimizing coercive psychiatric control.',
         teachingTakeaway:
           'Szasz challenges the *medicalization and coercion* of problems in living—not the reality of human distress.',
+        explanationHi:
+          'Szasz (`1960`) कभी यह नहीं कहते कि मानवीय दुख झूठा है। उनका दार्शनिक बिंदु यह है कि बिना शारीरिक lesion के नैतिक या सामाजिक संघर्षों (`problems in living`) को शाब्दिक "बीमारी" कहना एक category mistake है, जो अक्सर जबरन हस्तक्षेप को बढ़ावा देती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Malingering Caricature',
@@ -1380,17 +1590,26 @@ const suite: CourseStudySuite = {
         topic: 'Differential Triage & Referral Ethics',
         sourceAnchor: 'Kelly et al. (2010); Marinoff (1998); Course Objective 6.',
         stem: 'During an internship or private philosophical practice intake, a visitor reports three days without sleep, commanding auditory hallucinations urging immediate self-harm, and severe psychomotor agitation. Applying Kelly et al. (2010) and Marinoff (1998), what is the practitioner’s primary ethical duty?',
+        stemHi: 'इंटर्नशिप या निजी philosophical practice के दौरान एक आगंतुक बताता है कि वह तीन दिनों से नहीं सोया है, उसे खुद को तुरंत नुकसान पहुँचाने का आदेश देने वाली आवाज़ें (`commanding auditory hallucinations`) सुनाई दे रही हैं, और वह गंभीर बेचैनी में है। Kelly et al. (`2010`) और Marinoff (`1998`) के अनुसार, प्रैक्टिशनर का प्राथमिक नैतिक कर्तव्य क्या है?',
         options: [
           'Launch an intense two-hour Nelsonian Socratic elenchus to prove the hallucinations logically incoherent',
           'Assign homework on Jain syādvāda and schedule a routine follow-up next month',
           'Recognize an acute psychiatric/safety emergency beyond the scope of philosophical counselling and initiate immediate psychiatric/crisis referral under supervision',
           'Adopt Szasz’s lesion-only criterion to refuse all medical referral on libertarian grounds'
         ],
+        optionsHi: [
+          'आवाज़ों को तार्किक रूप से असंगत साबित करने के लिए दो घंटे का कड़ा Nelsonian Socratic elenchus शुरू करना',
+          'जैन syādvāda पर होमवर्क देना और अगले महीने सामान्य फॉलो-अप तय करना',
+          'इसे philosophical counselling के दायरे से बाहर की गंभीर psychiatric/सुरक्षा आपात स्थिति पहचानना और सुपरविज़न में तुरंत psychiatric/crisis referral करना',
+          'स्वतंत्रता के नाम पर Szasz के केवल-lesion मानदंड को अपनाकर हर मेडिकल referral से इनकार करना',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Active suicidal intent paired with commanding hallucinations and severe agitation constitutes an acute clinical emergency. Both Marinoff’s demarcation ethics and Kelly et al.’s 50-year reassessment require immediate psychiatric/emergency triage rather than solitary philosophical dialogue.',
         teachingTakeaway:
           'Ethical triage protects human life first; philosophical inquiry resumes only when medical safety and reality-testing stabilize.',
+        explanationHi:
+          'आत्म-नुकसान का आदेश देने वाली hallucinations, तीन दिन की अनिद्रा और तीव्र बेचैनी एक तत्काल जीवन-रक्षक emergency है। Marinoff की सीमा-नैतिकता और Kelly et al. (`2010`) के संतुलित मूल्यांकन दोनों के अनुसार, पहले जीवन-रक्षा के लिए तुरंत psychiatric referral करना अनिवार्य है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dialogical Hubris Trap',
@@ -1417,17 +1636,26 @@ const suite: CourseStudySuite = {
         topic: 'Convergence and Divergence of Counselling Disciplines',
         sourceAnchor: 'Devarakonda, B., Baniwal, V., & Garg, V. (2023); Kelly et al. (2010).',
         stem: 'Assertion [A]: Devarakonda, Baniwal, and Garg (2023) argue that philosophical counselling and psychological counselling exhibit genuine methodological divergences yet constructive areas of convergence in holistic mental-health care.\nReason [R]: While psychological counselling focuses on clinical assessment, diagnostic frameworks, and symptom relief, philosophical counselling engages worldview clarification, existential meaning, and normative wisdom—allowing complementary inter-professional collaboration without collapsing disciplinary identity.',
+        stemHi: 'Assertion [A]: Devarakonda, Baniwal और Garg (`2023`) तर्क देते हैं कि समग्र मानसिक स्वास्थ्य देखभाल में philosophical counselling और psychological counselling के बीच वास्तविक पद्धतिगत भिन्नताएँ (`divergences`) होने के बावजूद रचनात्मक तालमेल (`convergence`) के क्षेत्र मौजूद हैं।\nReason [R]: जहाँ psychological counselling clinical assessment, निदान और लक्षण राहत पर केंद्रित है, वहीं philosophical counselling worldview स्पष्टता, अस्तित्वगत अर्थ और नैतिक विवेक से जुड़ती है—जिससे अनुशासनात्मक पहचान मिटाए बिना पूरक सहयोग संभव होता है।',
         options: [
           '[A] is true, but [R] is false',
           '[A] is false, but [R] is true',
           'Both [A] and [R] are false',
           'Both [A] and [R] are true, and [R] accurately explains [A]'
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] और [R] दोनों गलत हैं',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या करता है',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both [A] and [R] faithfully reflect Devarakonda, Baniwal & Garg (2023) and the overarching arc of DSE 70: preserving clear methodological boundaries (divergences) enables respectful, non-reductive interdisciplinary partnership (convergences) around human flourishing.',
         teachingTakeaway:
           'Mature philosophical practice is neither anti-clinical arrogance nor medical subordination—it is principled interdisciplinary dialogue.',
+        explanationHi:
+          'दोनों कथन Devarakonda, Baniwal & Garg (`2023`) और DSE 70 के समग्र संदेश को सटीक रखते हैं। स्पष्ट पद्धतिगत सीमाएँ (`divergences`) बनाए रखते हुए दोनों विधाएँ क्लाइंट के संपूर्ण कल्याण के लिए सम्मानजनक सहयोग (`convergence`) कर सकती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Dichotomous Either/Or Bias',
@@ -1454,6 +1682,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1 Thinkers & Core Counselling Contributions',
         instruction: 'Match each Unit 1 author with their defining philosophical counselling method or thesis.',
+        instructionHi:
+          'Unit 1 के प्रत्येक लेखक को उनकी मुख्य philosophical counselling पद्धति या सिद्धांत से मिलाएँ।',
         columnAHeader: 'Thinker / Source',
         columnBHeader: 'Defining Method or Thesis',
         pairs: [
@@ -1461,31 +1691,41 @@ const suite: CourseStudySuite = {
             id: 'u1_m1',
             left: 'Shlomit C. Schuster (1991)',
             right: 'Open, non-diagnostic philosophical practice rooted in dialogue over life-questions rather than clinical labelling',
-            rationale: 'Schuster introduces Achenbach-inspired philosophical counselling as distinct from diagnostic therapy.'
+            rationale: 'Schuster introduces Achenbach-inspired philosophical counselling as distinct from diagnostic therapy.',
+            rationaleHi:
+              'Shlomit C. Schuster (`1991`) Achenbach से प्रेरित उस खुली, गैर-diagnostic दार्शनिक प्रथा को प्रस्तुत करती हैं जो क्लिनिकल लेबलिंग के बजाय जीवन के प्रश्नों पर संवाद करती है।',
           },
           {
             id: 'u1_m2',
             left: 'Ran Lahav (2013)',
             right: 'Worldview interpretation aimed at expanding awareness and genuine self-transformation',
-            rationale: 'Lahav contrasts superficial problem-solving with deep philosophical self-transformation.'
+            rationale: 'Lahav contrasts superficial problem-solving with deep philosophical self-transformation.',
+            rationaleHi:
+              'Ran Lahav (`2013`) सतही समस्या-समाधान के बजाय **worldview interpretation** पर ज़ोर देते हैं ताकि जागरूकता बढ़े और गहरा self-transformation हो सके।',
           },
           {
             id: 'u1_m3',
             left: 'Leonard Nelson (1949)',
             right: 'Regressive Socratic abstraction from concrete judgments to underlying rational principles',
-            rationale: 'Nelson’s neo-Socratic method avoids lecturing, guiding interlocutors regressively to examine hidden assumptions.'
+            rationale: 'Nelson’s neo-Socratic method avoids lecturing, guiding interlocutors regressively to examine hidden assumptions.',
+            rationaleHi:
+              'Leonard Nelson (`1949`) की neo-Socratic विधि लेक्चर देने से बचती है और ठोस निर्णयों से पीछे की ओर (`regressive abstraction`) छिपे तार्किक आधारों की जाँच कराती है।',
           },
           {
             id: 'u1_m4',
             left: 'Albert Ellis (2002)',
             right: 'REBT ABC(DE) disputation of rigid absolutistic “musts” causing emotional disturbance',
-            rationale: 'Ellis draws on Stoic philosophy to dispute irrational Beliefs (B) mediating Activating events (A) and Consequences (C).'
+            rationale: 'Ellis draws on Stoic philosophy to dispute irrational Beliefs (B) mediating Activating events (A) and Consequences (C).',
+            rationaleHi:
+              'Albert Ellis (`2002`) Stoic दर्शन से प्रेरित **REBT ABC(DE)** के ज़रिए उन कठोर absolutistic "musts" का खंडन करते हैं जो भावनात्मक परेशानी पैदा करते हैं।',
           },
           {
             id: 'u1_m5',
             left: 'Lou Marinoff (1998) vs. Jon Mills (2001)',
             right: 'Strict clinical boundary demarcation vs. eclectic integration of philosophy as psychotherapy',
-            rationale: 'Marinoff excludes acute medical/psychotic disorders; Mills argues for an eclectic psychotherapeutic synthesis.'
+            rationale: 'Marinoff excludes acute medical/psychotic disorders; Mills argues for an eclectic psychotherapeutic synthesis.',
+            rationaleHi:
+              'Lou Marinoff (`1998`) गंभीर क्लिनिकल विकारों के लिए सख्त सीमा तय करते हैं, जबकि Jon Mills (`2001`) दर्शन को एक eclectic psychotherapy के रूप में जोड़ने की वकालत करते हैं।',
           }
         ]
       },
@@ -1495,6 +1735,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Phenomenological & Existential Concepts in Counselling',
         instruction: 'Match each Unit 2 thinker with their central phenomenological or existential contribution.',
+        instructionHi:
+          'Unit 2 के प्रत्येक विचारक को उनके प्रमुख phenomenological या existential योगदान से मिलाएँ।',
         columnAHeader: 'Thinker / Source',
         columnBHeader: 'Core Concept / Framework',
         pairs: [
@@ -1502,25 +1744,33 @@ const suite: CourseStudySuite = {
             id: 'u2_m1',
             left: 'Viktor Frankl / C. D. Miller (2004)',
             right: 'Will to meaning, existential vacuum, noögenic neurosis, paradoxical intention & dereflection',
-            rationale: 'Miller interprets Frankl’s logotherapy as healing meaning-frustration through creative, experiential, and attitudinal values.'
+            rationale: 'Miller interprets Frankl’s logotherapy as healing meaning-frustration through creative, experiential, and attitudinal values.',
+            rationaleHi:
+              'Viktor Frankl और C. D. Miller (`2004`) की logotherapy **will to meaning**, existential vacuum, noögenic neurosis और तीन अर्थ-मार्गों के ज़रिए अर्थहीनता का उपचार करती है।',
           },
           {
             id: 'u2_m2',
             left: 'Kevin A. Aho (2019)',
             right: 'Heideggerian Befindlichkeit and Stimmung (atmospheric mood) as embodied world-disclosure in affective disorders',
-            rationale: 'Aho critiques internalist/biomedical reduction by showing how mood reshapes lived temporality and affordances.'
+            rationale: 'Aho critiques internalist/biomedical reduction by showing how mood reshapes lived temporality and affordances.',
+            rationaleHi:
+              'Kevin A. Aho (`2019`) Heidegger के **Befindlichkeit** और **Stimmung** से दिखाते हैं कि affective disorders में mood केवल अंदरूनी विचार नहीं बल्कि संसार को खोलने या समेटने वाला शारीरिक वातावरण है।',
           },
           {
             id: 'u2_m3',
             left: 'Dan Zahavi (2007)',
             right: 'Minimal pre-reflective experiential self (ipseity) setting limits on purely narrative self-understanding',
-            rationale: 'Zahavi shows autobiographical stories presuppose immediate first-personal givenness and cannot exhaust the Other.'
+            rationale: 'Zahavi shows autobiographical stories presuppose immediate first-personal givenness and cannot exhaust the Other.',
+            rationaleHi:
+              'Dan Zahavi (`2007`) बताते हैं कि pre-reflective **minimal self (`ipseity`)** हर आत्मकथात्मक कहानी से पहले मौजूद रहता है और दूसरे व्यक्ति की भिन्नता को पूरी तरह कहानी में नहीं समेटा जा सकता।',
           },
           {
             id: 'u2_m4',
             left: 'Emmy van Deurzen (2014)',
             right: 'Structural Existential Analysis (SEA) mapping Umwelt, Mitwelt, Eigenwelt, and Überwelt via epochē',
-            rationale: 'van Deurzen operationalizes phenomenological bracketing across four dimensions of existential paradox.'
+            rationale: 'van Deurzen operationalizes phenomenological bracketing across four dimensions of existential paradox.',
+            rationaleHi:
+              'Emmy van Deurzen (`2014`) का **SEA** Husserlian `epochē` के ज़रिए जीवन के चार आयामों—Umwelt, Mitwelt, Eigenwelt और Überwelt—में अस्तित्वगत तनावों का मानचित्रण करता है।',
           }
         ]
       },
@@ -1530,6 +1780,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Eastern Philosophical Traditions & Therapeutic Insights',
         instruction: 'Match each Eastern concept or text with its specific counselling mechanism in Unit 3.',
+        instructionHi:
+          'Unit 3 की प्रत्येक पूर्वी अवधारणा या पाठ को उसकी विशिष्ट काउंसलिंग प्रक्रिया से मिलाएँ।',
         columnAHeader: 'Tradition / Concept',
         columnBHeader: 'Counselling Mechanism',
         pairs: [
@@ -1537,31 +1789,41 @@ const suite: CourseStudySuite = {
             id: 'u3_m1',
             left: 'Śaṅkara’s Bhagavadgītā (Gambhirananda, 1997)',
             right: 'Niṣkāma karma (citta-śuddhi) cultivating samatā (equanimity) and sthitaprajña amidst viṣāda',
-            rationale: 'Detaching ethical action from outcome-craving steadies the mind and opens space for Self-knowledge.'
+            rationale: 'Detaching ethical action from outcome-craving steadies the mind and opens space for Self-knowledge.',
+            rationaleHi:
+              'Śaṅkara की Bhagavadgītā व्याख्या (`Gambhirananda, 1997`) में **niṣkāma karma** मन को शुद्ध (`citta-śuddhi`) करके `viṣāda` के बीच **samatā** और **sthitaprajña** स्थापित करता है।',
           },
           {
             id: 'u3_m2',
             left: 'Jain Anekāntavāda & Syādvāda (Long, 2010)',
             right: 'Perspectival humility (“in a certain respect”) dissolving dogmatic ekāntavāda and intellectual violence',
-            rationale: 'Recognizing partial standpoints (nayavāda) curbs rigid perfectionism and interpersonal intolerance.'
+            rationale: 'Recognizing partial standpoints (nayavāda) curbs rigid perfectionism and interpersonal intolerance.',
+            rationaleHi:
+              'जैन **Anekāntavāda & Syādvāda (`Long, 2010`)** "किसी एक दृष्टिकोण से" की विनम्रता सिखाकर एकतरफ़ा हठधर्मिता (`ekāntavāda`) और वैचारिक हिंसा को कम करते हैं।',
           },
           {
             id: 'u3_m3',
             left: 'Zen & Psychoanalysis (Fromm, Suzuki & De Martino, 1960)',
             right: 'Overcoming existential alienation and subject–object ego dualism toward satori / de-repression',
-            rationale: 'Fromm and Suzuki align radical healing with awakening beyond ego-armour rather than conformist adaptation.'
+            rationale: 'Fromm and Suzuki align radical healing with awakening beyond ego-armour rather than conformist adaptation.',
+            rationaleHi:
+              'Fromm, Suzuki और De Martino (`1960`) का संवाद सतही समायोजन से आगे जाकर अहंकार के द्वैत और अस्तित्वगत अलगाव को तोड़ते हुए **satori** और de-repression की ओर ले जाता है।',
           },
           {
             id: 'u3_m4',
             left: 'J. Krishnamurti (1954)',
             right: 'Choiceless awareness dissolving psychological conflict by seeing “the observer is the observed”',
-            rationale: 'Krishnamurti critiques mechanical control, urging passive, non-condemning observation of conditioning.'
+            rationale: 'Krishnamurti critiques mechanical control, urging passive, non-condemning observation of conditioning.',
+            rationaleHi:
+              'J. Krishnamurti (`1954`) की **choiceless awareness** बिना दमन या निंदा के मानसिक कंडीशनिंग को देखने की कला है, जहाँ "observer ही observed" दिखता है।',
           },
           {
             id: 'u3_m5',
             left: 'Vipassanā Practice (Course Objectives)',
             right: 'Direct somatic observation of rising/passing sensations revealing anicca (impermanence) without reactivity',
-            rationale: 'Clear seeing loosens automatic craving and aversion by grounding awareness in moment-to-moment impermanence.'
+            rationale: 'Clear seeing loosens automatic craving and aversion by grounding awareness in moment-to-moment impermanence.',
+            rationaleHi:
+              '**Vipassanā** अभ्यास उठते-मिटते संवेदनों को सीधे देखकर अनित्यता (`anicca`) का बोध कराता है और स्वचालित राग-द्वेष को शांत करता है।',
           }
         ]
       },
@@ -1571,6 +1833,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Applied Clinical Ethics, Critique & Practicum Artifacts',
         instruction: 'Match each Unit 4 concept or reading with its role in applied philosophical counselling.',
+        instructionHi:
+          'Unit 4 की प्रत्येक अवधारणा या पाठ को व्यावहारिक philosophical counselling में उसकी भूमिका से मिलाएँ।',
         columnAHeader: 'Concept / Reading',
         columnBHeader: 'Operational Role in Practice',
         pairs: [
@@ -1578,25 +1842,33 @@ const suite: CourseStudySuite = {
             id: 'u4_m1',
             left: 'Thomas Szasz (1960)',
             right: 'Exposes category error of treating moral/social “problems in living” as literal bodily lesions justifying coercion',
-            rationale: 'Szasz warns philosophical counsellors against uncritically medicalizing non-organic human struggles.'
+            rationale: 'Szasz warns philosophical counsellors against uncritically medicalizing non-organic human struggles.',
+            rationaleHi:
+              'Thomas Szasz (`1960`) नैतिक व सामाजिक "problems in living" को शाब्दिक शारीरिक बीमारी मानने की भूल उजागर करते हैं और अनावश्यक medicalization से सावधान करते हैं।',
           },
           {
             id: 'u4_m2',
             left: 'Kelly et al. (2010)',
             right: '50-year reassessment honoring Szasz’s autonomy critique while affirming medical care for severe disabling disorders',
-            rationale: 'Balances anti-coercion vigilance with clinical responsibility for psychosis, mania, and acute suicidality.'
+            rationale: 'Balances anti-coercion vigilance with clinical responsibility for psychosis, mania, and acute suicidality.',
+            rationaleHi:
+              'Kelly et al. (`2010`) 50 वर्ष बाद Szasz की स्वायत्तता-चेतावनी का सम्मान करते हुए भी psychosis, mania और आत्महत्या के जोखिम में चिकित्सा देखभाल की ज़रूरत पुष्ट करते हैं।',
           },
           {
             id: 'u4_m3',
             left: 'Internship Field Notes & Supervision',
             right: 'Anonymized separation of descriptive clinical observation from philosophical reflection under mentor oversight',
-            rationale: 'Prevents premature diagnostic labelling, confidentiality breaches, and unsafe countertransference.'
+            rationale: 'Prevents premature diagnostic labelling, confidentiality breaches, and unsafe countertransference.',
+            rationaleHi:
+              'इंटर्नशिप के **Field Notes & Supervision** गोपनीयता रखते हुए प्रत्यक्ष अवलोकन को दार्शनिक व्याख्या से अलग करते हैं और क्लाइंट की सुरक्षा सुनिश्चित करते हैं।',
           },
           {
             id: 'u4_m4',
             left: 'Devarakonda, Baniwal & Garg (2023)',
             right: 'Convergence–divergence framework guiding interdisciplinary referral and dialogue practice',
-            rationale: 'Articulates how philosophical and psychological counselling collaborate without erasing distinct competencies.'
+            rationale: 'Articulates how philosophical and psychological counselling collaborate without erasing distinct competencies.',
+            rationaleHi:
+              'Devarakonda, Baniwal & Garg (`2023`) का **convergence–divergence** ढाँचा बताता है कि दार्शनिक और मनोवैज्ञानिक काउंसलर अपनी अलग विशेषज्ञता बचाते हुए कैसे सहयोग कर सकते हैं।',
           }
         ]
       }
@@ -1610,6 +1882,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish between Shlomit C. Schuster’s (1991) non-diagnostic philosophical dialogue and Albert Ellis’s (2002) Rational Emotive Behavior Therapy (REBT) in addressing human distress.',
+        questionHi:
+          'मानवीय संकट को सुलझाने में Shlomit C. Schuster (`1991`) के गैर-diagnostic दार्शनिक संवाद और Albert Ellis (`2002`) की Rational Emotive Behavior Therapy (`REBT`) के बीच अंतर स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Non-diagnostic worldview dialogue',
           'Philosophische Praxis',
@@ -1623,6 +1897,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both Shlomit C. Schuster (1991) and Albert Ellis (2002) trace emotional suffering to philosophical assumptions rather than purely biological mechanisms, yet they operationalize philosophical intervention differently. Drawing on Gerd Achenbach’s *Philosophische Praxis*, Schuster defines philosophical counselling as an open, non-diagnostic encounter without standardized intake protocols or pre-set clinical goals. The counsellor meets the visitor as a reflective partner, exploring the unique concepts, ethical dilemmas, and life-questions shaping their predicament without labelling them mentally ill.\n\nBy contrast, Albert Ellis’s REBT—explicitly inspired by Stoic thinkers like Epictetus—offers a highly structured, directive therapeutic framework mapped through the **ABC(DE)** model. Ellis argues that Activating events (**A**) do not mechanically produce emotional Consequences (**C**); rather, rigid, absolutistic Beliefs (**B**)—especially dogmatic “musts,” awfulizing, and low frustration tolerance—generate disturbance. Through active philosophical Disputation (**D**), the therapist challenges irrational demands on empirical, logical, and pragmatic grounds to cultivate flexible preferences and an Effective philosophy (**E**). Thus, whereas Schuster prioritizes open-ended philosophical exploration of meaning without symptom-targeting, Ellis employs targeted rational disputation for rapid cognitive-emotional relief.',
+        simpleAnswerHi:
+          'हालाँकि Schuster (`1991`) और Ellis (`2002`) दोनों भावनात्मक पीड़ा के पीछे केवल जैविक कारण नहीं बल्कि दार्शनिक धारणाओं को देखते हैं, लेकिन उनके काम करने के तरीके काफी अलग हैं। Gerd Achenbach की *Philosophische Praxis* से प्रेरित होकर **Schuster** philosophical counselling को एक खुले, गैर-diagnostic और बिना तय प्रोटोकॉल वाले संवाद के रूप में रखती हैं, जहाँ क्लाइंट के जीवन-प्रश्नों और worldview को मिलकर खोजा जाता है। इसके विपरीत, **Albert Ellis** की **REBT** एक संरचित और निर्देशात्मक पद्धति है जो Stoic विचार पर टिकी है: उनके **ABC(DE)** मॉडल में बाहरी घटना (`A`) नहीं बल्कि कठोर, absolutistic विश्वास (`B`, जैसे "musts") परेशानी (`C`) पैदा करते हैं, जिन्हें सक्रिय दार्शनिक Disputation (`D`) के ज़रिए लचीले दृष्टिकोण (`E`) में बदला जाता है। संक्षेप में, Schuster का तरीका अन्वेषणात्मक और गैर-फ़ॉर्मूलाबद्ध है, जबकि Ellis का तरीका लक्षित संज्ञानात्मक सुधार पर केंद्रित है।',
         examinerNote:
           'Award full credit for clearly contrasting Schuster’s open non-diagnostic stance with Ellis’s structured ABC(DE) disputation of absolutistic beliefs.',
         sourceAnchor: 'Schuster, S. C. (1991); Ellis, A. (2002).'
@@ -1635,6 +1911,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine the boundary debate between philosophical counselling and psychotherapy with reference to Lou Marinoff (1998), Jon Mills (2001), Leonard Nelson (1949), and Ran Lahav (2013).',
+        questionHi:
+          'Lou Marinoff (`1998`), Jon Mills (`2001`), Leonard Nelson (`1949`) और Ran Lahav (`2013`) के संदर्भ में philosophical counselling और psychotherapy के बीच सीमा-विवाद (`boundary debate`) का आलोचनात्मक परीक्षण कीजिए।',
         keyTermsToInclude: [
           'Worldview interpretation & self-transformation',
           'Regressive Socratic abstraction',
@@ -1650,6 +1928,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Framing the Disciplinary Question\nSince the revival of *Philosophische Praxis* in the late twentieth century, philosophical counselling has faced a defining boundary question: is it an autonomous alternative to psychotherapy, or a specialized philosophical style *within* psychotherapeutic care? Answering this requires examining both what makes the practice distinctly *philosophical* (Leonard Nelson, Ran Lahav) and where its clinical limits lie (Lou Marinoff, Jon Mills).\n\n### 2. What Makes Counselling Philosophical: Nelson and Lahav\nFirst, Leonard Nelson (1949) provides the rigorous dialogical engine through his neo-Kantian **regressive method of abstraction**. Rather than imposing textbook doctrines dogmatically, the Socratic practitioner anchors inquiry in a concrete judgment voiced by the client and guides them regressively to uncover the universal rational presuppositions hidden within it. Knowledge emerges through disciplined *elenchus* and autonomous self-conviction.\n\nRan Lahav (2013) deepens this dialogical method into **worldview interpretation and self-transformation**. Every human crisis presupposes an implicit interpretive matrix—a worldview governing what counts as valuable, threatening, or worthwhile. Lahav warns against reducing philosophical counselling to shallow tactical problem-solving (“how to manage workplace stress”). Genuine philosophical counselling expands the client’s perimeter of awareness, loosening narrow ego-fixations so they undergo existential *self-transformation*.\n\n### 3. Lou Marinoff’s Strict Boundary Demarcation (1998)\nIn *What Philosophical Counseling Can’t Do*, Lou Marinoff (1998) draws a sharp ethical firewall between philosophical practice and clinical psychiatry/psychotherapy. Philosophical dialogue presupposes an intact capacity for reflective reasoning, reality-testing, and voluntary self-examination. Consequently, Marinoff specifies what philosophical counselling **cannot** cure:\n- **Organic brain diseases and neurochemical disorders** (e.g., neurological degeneration, severe bipolar mania, endogenous schizophrenia).\n- **Acute psychiatric crises** involving active psychosis, severe clinical dissociation, or imminent danger to self and others.\n- **Medical dependencies** requiring detoxification or pharmacological stabilization.\n\nMarinoff’s demarcation does not trivialize philosophy; rather, it protects philosophy’s proper domain—*problems in living* (moral dilemmas, grief, career disillusionment, value collisions)—from medical overreach while protecting acutely ill patients from ideological malpractice.\n\n### 4. Jon Mills’s Eclectic Psychotherapeutic Critique (2001)\nJon Mills (2001) mounts a formidable challenge to Marinoff-style boundary policing. In *Philosophical Counseling as Psychotherapy: An Eclectic Approach*, Mills argues that the neat divide between “rational problems in living” and “irrational psychological pathology” rests on a caricature of both fields. Psychotherapy at its best—especially existential, humanistic, and psychodynamic traditions—is already an ethical, hermeneutic inquiry into human meaning, freedom, and suffering.\n\nConversely, Mills observes that philosophical counsellors who ignore psychodynamic realities become clinically naive. A client often clings to an illogical belief not out of mere conceptual ignorance, but because unconscious defense mechanisms, developmental trauma, and emotional transference protect fragile self-esteem. Pure Socratic refutation in the face of affective resistance triggers shame or intellectualization rather than liberation. Therefore, Mills advocates an **eclectic integration** combining rigorous philosophical reflection with psychological sensitivity to transference, emotion, and unconscious conflict.\n\n### 5. Critical Evaluation and Contemporary Synthesis\nHow should a reflective practitioner adjudicate between Marinoff and Mills? Both capture vital truths, and each carries a characteristic hazard if pushed to an extreme. Unchecked *Millsian integration* risks blurring scope-of-practice ethics—tempting philosophy graduates without clinical training to treat severe psychopathology. Conversely, rigid *Marinoffian separatism* risks splitting human persons artificially into “pure intellect” (for philosophers) and “broken emotions/brains” (for clinicians).\n\nContemporary Indian and comparative scholarship—such as Devarakonda, Baniwal, and Garg’s (2023) convergence–divergence model—points toward a balanced middle path: philosophical counselling preserves its *distinct methodological identity* (worldview inquiry, Socratic clarity, *PhilQ* cultivation as in Chopra, 2025) and honors strict medical triage for acute psychosis or suicidality, while remaining psychologically informed about affective resistance, transference, and embodied vulnerability.',
+        simpleAnswerHi:
+          'आधुनिक *Philosophische Praxis* के सामने सबसे बड़ा सवाल यही है कि क्या philosophical counselling मनोचिकित्सा (`psychotherapy`) से अलग एक स्वतंत्र विधा है या उसी के भीतर एक विशेष शैली। पहले हिस्से में इसकी सकारात्मक दार्शनिक पहचान स्थापित करें: **Leonard Nelson (`1949`)** का **regressive Socratic abstraction** रोज़मर्रा के निर्णयों से छिपे तार्किक सिद्धांत उजागर करता है, और **Ran Lahav (`2013`)** की **worldview interpretation** सतही समस्या-समाधान से आगे बढ़कर गहरे self-transformation की ओर ले जाती है। दूसरे हिस्से में **Lou Marinoff (`1998`)** का स्पष्ट सीमांकन (`demarcation`) रखें: चूँकि दार्शनिक संवाद तर्क और reality-testing पर टिका है, इसलिए गंभीर organic psychosis या क्लिनिकल आपातकाल इसके दायरे के बाहर हैं और वहाँ मेडिकल referral ज़रूरी है। तीसरे हिस्से में **Jon Mills (`2001`)** की एकीकृत आलोचना रखें: वे कहते हैं कि दार्शनिक और भावनात्मक संकट को इतनी कठोरता से नहीं बाँटा जा सकता, इसलिए philosophical counselling को transference और रक्षात्मक तंत्रों को समझते हुए eclectic psychotherapy की तरह काम करना चाहिए। निष्कर्ष में **Devarakonda et al. (`2023`)** के साथ संतुलन बनाएँ—यानी स्पष्ट क्लिनिकल सुरक्षा-सीमाएँ और referral नैतिकता रखते हुए भी psychodynamic व existential संवेदनशीलता अपनाना सबसे परिपक्व रास्ता है।',
         examinerNote:
           'Top-tier answers explicitly reconstruct both Marinoff’s clinical exclusions and Mills’s psychodynamic critique, anchored by Nelson and Lahav’s positive philosophical methodology.',
         sourceAnchor: 'Marinoff (1998); Mills (2001); Nelson (1949); Lahav (2013); Devarakonda et al. (2023).'
@@ -1662,6 +1942,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Viktor Frankl’s concepts of the “existential vacuum” and “noögenic neurosis” as presented by C. D. Miller (2004).',
+        questionHi:
+          'C. D. Miller (`2004`) द्वारा प्रस्तुत Viktor Frankl की "existential vacuum" और "noögenic neurosis" अवधारणाओं की व्याख्या कीजिए।',
         keyTermsToInclude: [
           'Will to meaning',
           'Existential vacuum',
@@ -1675,6 +1957,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In C. D. Miller’s (2004) exposition of Viktor Frankl’s logotherapy—the “Third Viennese School of Psychotherapy”—human motivation is anchored neither in Freud’s *will to pleasure* nor in Adler’s *will to power*, but in the **will to meaning**. When traditional anchors dissolve or individuals lose sight of a concrete purpose worth living for, they experience an **existential vacuum**: a pervasive sense of inner emptiness, boredom, and aimlessness that material comfort cannot cure.\n\nFrom this existential frustration arises **noögenic neurosis** (derived from Greek *nous*, meaning/spirit). Unlike *somatogenic* illnesses caused by bodily lesions or *psychogenic* neuroses rooted in repressed drives, noögenic neuroses originate in conflicts of conscience, moral collisions, and meaning-despair. Logotherapy heals this distress not by inventing arbitrary fantasies, but by helping clients discover unique life-meaning through three pathways: **creative values** (what we give the world through work/action), **experiential values** (what we receive via love, beauty, and truth), and **attitudinal values** (the dignified stance chosen toward unavoidable suffering), reinforced by techniques such as *paradoxical intention* and *dereflection*.',
+        simpleAnswerHi:
+          'C. D. Miller (`2004`) की व्याख्या में Viktor Frankl की logotherapy—जिसे वियना की तीसरी मनोचिकित्सा धारा कहा जाता है—Freud की *will to pleasure* और Adler की *will to power* से अलग इंसान की मूल प्रेरणा **will to meaning** को मानती है। जब पारंपरिक सामाजिक सहारे टूटते हैं या व्यक्ति को जीने का कोई ठोस उद्देश्य नहीं दिखता, तो वह गहरी ऊब, खालीपन और अर्थहीनता की अवस्था में पहुँच जाता है जिसे Frankl **existential vacuum** कहते हैं। इसी अर्थहीनता, मूल्य-संघर्ष या विवेक के टकराव से पैदा होने वाली पीड़ा को **noögenic neurosis** कहा जाता है, जो दबी इच्छाओं (`psychogenic`) या शारीरिक रोग (`somatogenic`) से अलग होती है। Frankl दिखाते हैं कि इस शून्य को तीन मार्गों से भरा जा सकता है: सृजनात्मक कार्य (`creative values`), प्रेम व सौंदर्य का अनुभव (`experiential values`), और अपरिहार्य दुख के प्रति गरिमापूर्ण रुख (`attitudinal values`)।',
         examinerNote:
           'Check for clear differentiation of noögenic from psychogenic/somatogenic neuroses and accurate mention of the three meaning-pathways.',
         sourceAnchor: 'Miller, C. D. (2004). For what are we born to become? The logotherapy of Dr. Victor Frankl.'
@@ -1687,6 +1971,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine Dan Zahavi’s (2007) critique of purely narrative theories of self-understanding alongside Kevin A. Aho’s (2019) phenomenological account of affectivity and mood disorders.',
+        questionHi:
+          'Dan Zahavi (`2007`) की शुद्ध narrative आत्म-समझ की आलोचना और Kevin A. Aho (`2019`) के affectivity तथा mood disorders के phenomenological विश्लेषण का साथ-साथ परीक्षण कीजिए।',
         keyTermsToInclude: [
           'Minimal / pre-reflective self (ipseity)',
           'Limits of narrative understanding',
@@ -1701,6 +1987,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Contemporary counselling often swings between two reductive poles: biomedical psychiatry, which views distress as internal brain-chemistry malfunction, and postmodern narrative therapy, which treats the self purely as an autobiographical story. Together, Dan Zahavi (2007) and Kevin A. Aho (2019) articulate a powerful phenomenological corrective that protects pre-reflective lived experience in therapeutic practice.\n\nIn *Self and Other: The Limits of Narrative Understanding*, Dan Zahavi (2007) does not reject the value of autobiographical storytelling for diachronic identity; rather, he refutes **narrative reductionism**—the claim that selfhood is *exhaustively* constituted by language and stories. Zahavi advances two decisive arguments. First, any capacity to weave memories and actions into “my” life-story presupposes an invariant, pre-reflective **minimal experiential self** (*ipseity*): the immediate first-personal *mineness* built into every sensation, pain, or perception prior to narration. Even in severe amnesia or pre-linguistic infancy, conscious experience retains first-personal givenness. Second, reducing intersubjective understanding to storytelling erases the genuine alterity of the **Other**: in direct embodied empathy, we encounter another person’s grief or joy before—and often in tension with—any tidy biographical plot we project onto them.\n\nKevin A. Aho (2019) deepens this pre-reflective focus in *Affectivity and Its Disorders*. Drawing on Heidegger’s *Befindlichkeit* (situated attunement) and *Stimmung* (mood), Aho argues that depressive and anxious disorders are neither isolated neural deficits nor discrete mistaken propositions. Unlike object-directed emotions (fear *of* a dog), moods are atmospheric, world-disclosing backgrounds that color space, bodily weight, social solicitude, and lived temporality prior to explicit thought. In severe depression, the future closes down into impossibility and the lived world shrinks into leaden flatness.\n\nTaken together, Zahavi and Aho transform how philosophical counsellors listen: therapeutic dialogue cannot merely edit a client’s verbal “story” or argue against isolated beliefs while ignoring pre-reflective bodily-affective attunement and the irreducible immediacy of lived experience.',
+        simpleAnswerHi:
+          'आधुनिक काउंसलिंग अक्सर दो चरम सिरों पर झूलती है—या तो सब कुछ दिमागी रसायन मान लेना (`biomedical reductionism`), या फिर इंसान को केवल भाषाई कहानी मान लेना (`pure narrativism`)। **Dan Zahavi (`2007`)** दूसरे सिरे को चुनौती देते हैं: वे दिखाते हैं कि आत्मकथात्मक कहानी बनाने के लिए पहले से एक pre-reflective **minimal experiential self** (`first-personal givenness`) होना ज़रूरी है, और दूसरों को समझने में empathy सीधे उनके जीवंत शारीरिक भावों से जुड़ती है—किसी की पूरी वास्तविकता को कहानी में नहीं समेटा जा सकता। दूसरी ओर **Kevin A. Aho (`2019`)** Heidegger की **Befindlichkeit** और **Stimmung** के सहारे पहले सिरे को काटते हैं: वे बताते हैं कि depression और anxiety केवल अंदरूनी रासायनिक गड़बड़ी या गलत विचार नहीं हैं, बल्कि ऐसे world-disclosing moods हैं जो व्यक्ति के शारीरिक समय, स्थान और संभावनाओं के पूरे क्षितिज को समेट देते हैं। दोनों विचारक मिलकर यह सिखाते हैं कि प्रभावी काउंसलिंग को केवल बातों या कहानियों तक सीमित न रहकर क्लाइंट के pre-reflective शारीरिक और भावनात्मक संसार-बोध का सम्मान करना चाहिए।',
         examinerNote:
           'Strong answers show how Zahavi’s anti-narrativist minimal self and Aho’s world-disclosing Stimmung mutually reinforce pre-reflective phenomenology.',
         sourceAnchor: 'Zahavi, D. (2007); Aho, K. A. (2019).'
@@ -1713,6 +2001,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How do Jain concepts of anekāntavāda and syādvāda (Long, 2010) function as practical philosophical tools against cognitive dogmatism and interpersonal conflict?',
+        questionHi:
+          'जैन दर्शन के **anekāntavāda** और **syādvāda** (`Long, 2010`) संज्ञानात्मक हठधर्मिता (`cognitive dogmatism`) और पारस्परिक संघर्ष को दूर करने में व्यावहारिक दार्शनिक उपकरण के रूप में कैसे काम करते हैं?',
         keyTermsToInclude: [
           'Anekāntavāda (non-one-sidedness)',
           'Nayavāda (partial standpoints)',
@@ -1726,6 +2016,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'As expounded by Jeffery D. Long (2010), Jain philosophy grounds epistemic humility in **anekāntavāda**—the metaphysical insight that reality is infinitely complex, possessing myriad qualities and changing modes alongside enduring substance. Because human cognition is finite, any single assertion captures only one partial standpoint (**nayavāda**). To mistake a partial view for the absolute whole is **ekāntavāda** (one-sided dogmatism), which fuels fanaticism, interpersonal bitterness, and inner rigidity.\n\n**Syādvāda** translates this insight into disciplined speech by qualifying claims with *syāt*—crucially meaning **“in a certain respect / from a specific standpoint”** rather than skeptical “maybe.” In philosophical counselling, *syādvāda* dismantles destructive all-or-nothing self-judgments (“I failed this interview, therefore I am totally worthless”) by helping the client specify respects (“in respect of technical preparation here, I fell short; in respect of resilience and care, I grew”). Extending *ahiṃsā* (non-violence) into thought and speech, Jain pluralism cultivates empathic listening without sliding into moral relativism.',
+        simpleAnswerHi:
+          'Jeffery D. Long (`2010`) के अनुसार जैन दर्शन **anekāntavāda** से शुरू होता है—यानी यथार्थ अनंत पहलुओं और गुणों से भरा है। चूँकि मानवीय बुद्धि सीमित है, इसलिए हमारा कोई भी कथन सत्य के केवल एक आंशिक पहलू (**nayavāda**) को पकड़ता है; इसी आंशिक दृष्टि को पूरा और अंतिम सत्य मान लेना ही हठधर्मिता (**ekāntavāda**) है, जो वैचारिक हिंसा और रिश्तों के टकराव को जन्म देती है। इसके उपाय के रूप में **syādvāda** हर कथन के साथ **syāt** जोड़ता है—जिसका अर्थ संदेहवादी "शायद" नहीं, बल्कि "किसी एक विशेष दृष्टिकोण से" होता है। काउंसलिंग में यह सिद्धांत क्लाइंट के कठोर perfectionism, "सब कुछ या कुछ नहीं" वाली सोच और पारस्परिक दोषारोपण को नरम करता है, और बौद्धिक अहिंसा (`ahiṃsā`) व संवाद की गुंजाइश खोलता है।',
         examinerNote:
           'Ensure “syāt” is accurately glossed as “in a certain respect / from a standpoint,” never as skeptical “maybe.”',
         sourceAnchor: 'Long, J. D. (2010). Jain philosophy.'
@@ -1738,6 +2030,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Evaluate the counselling potential of Eastern philosophical resources by comparing Śaṅkara’s Bhagavadgītā ideal of samatā and sthitaprajña (Gambhirananda, 1997; Devarakonda, 2024) with Fromm and Suzuki’s Zen–Psychoanalysis dialogue (1960) and Vipassanā/Krishnamurti inquiry.',
+        questionHi:
+          'Śaṅkara के Bhagavadgītā आदर्श **samatā** और **sthitaprajña** (`Gambhirananda, 1997; Devarakonda, 2024`) की तुलना Fromm व Suzuki के Zen–Psychoanalysis संवाद (`1960`) तथा Vipassanā/Krishnamurti के चिंतन से करते हुए पूर्वी दार्शनिक स्रोतों की काउंसलिंग क्षमता का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Viṣāda & dialogical space',
           'Niṣkāma karma & citta-śuddhi',
@@ -1754,6 +2048,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Beyond Ego-Fortification: The Eastern Therapeutic Turn\nWhile many Western counselling schools aim to strengthen a stressed ego so it copes better with everyday demands, classical Indian and East Asian philosophical traditions diagnose the grasping, dualistic ego *itself* as a primary source of *duḥkha* (suffering) and existential agitation. Across Unit 3’s prescribed and suggested texts—Śaṅkara’s *Bhagavadgītā*, Fromm and Suzuki’s *Zen Buddhism and Psychoanalysis*, Krishnamurti’s self-inquiry, and *Vipassanā*—healing entails transforming how consciousness relates to action, desire, and reality.\n\n### 2. The Bhagavadgītā: Dialogical Space, Niṣkāma Karma, and Samatā\nRead through Swami Gambhirananda’s translation of Śaṅkarācārya’s commentary (1997) and B. Devarakonda’s scholarship (2024, 2025), the *Bhagavadgītā* opens with an unmistakable counselling crisis: Arjuna collapses into somatic trembling, moral confusion, and grief (*viṣāda*). Rather than dismissing his despair or prescribing blind obedience, Kṛṣṇa establishes a compassionate **dialogical space** inviting rigorous self-inquiry—ultimately affirming Arjuna’s freedom to reflect and choose (BG 18.63).\n\nŚaṅkara’s *Advaita* framework identifies the root of *viṣāda* as *avidyā* (ignorance): mistaking the perishable body-mind and external roles for the immutable *Ātman*, which breeds anxious attachment to results. Although Śaṅkara insists that ultimate liberation (*mokṣa*) arises from non-dual Self-knowledge (*jñāna*) rather than action alone, **niṣkāma karma** (performing ethical duty without egoistic craving for fruits) plays a decisive therapeutic role by purifying the mind (*citta-śuddhi*) and weakening *rāga–dveṣa* (compulsive craving and aversion). The experiential fruit of this discipline is **samatā** (equanimity across gain/loss, praise/blame, pleasure/pain; BG 2.48), culminating in the **sthitaprajña** (BG 2.55–72)—the person of steady wisdom whose inner poise constitutes philosophical health (Devarakonda, 2024).\n\n### 3. Zen Buddhism and Humanistic Psychoanalysis (Fromm, Suzuki & De Martino, 1960)\nIn *Zen Buddhism and Psychoanalysis*, Erich Fromm and D. T. Suzuki bridge depth psychology and Mahāyāna awakening. Suzuki diagnoses neurotic despair as the product of a bifurcated ego-consciousness that splits reality into a grasping subject (“I”) and threatening objects. Through *zazen* and *koan* confrontation, discursive intellect exhausts its defensive tricks, opening into **satori**—immediate, non-dual awakening to living *tathatā* (suchness) right inside ordinary life.\n\nFromm connects Suzuki’s insight to humanistic psychoanalysis by critiquing mere social adjustment (“making the alienated person less miserable within consumer society”). Genuine cure requires *de-repression* and overcoming existential alienation—experiencing wholeness without defensive armour. Crucially, however, Suzuki distinguishes Zen’s **Unconscious** (*mushin* / no-mind)—a primordial wholeness *prior* to the conscious/unconscious split—from Freud’s repressed reservoir of forbidden drives.\n\n### 4. Krishnamurti’s Choiceless Awareness and Vipassanā\nComplementing the Gītā and Zen, J. Krishnamurti (1954) warns that even meditation techniques can become subtle ego-projects if an internal censor tries to “achieve” peace. He urges **choiceless awareness**: observing fear, envy, or conditioned thought passively without judgment until the artificial divide dissolves and “the observer *is* the observed.” Similarly, **Vipassanā** trains non-reactive somatic attention to rising and passing sensations, cultivating direct experiential insight into *anicca* (impermanence) so automatic craving and aversion loosen.\n\n### 5. Comparative Critique and Clinical Cautions\nComparing these models reveals productive tensions. The *Gītā* provides structured **ethical-relational scaffolding** (*svadharma*, *lokasaṅgraha*, *samatā*) especially suited to clients paralysed by moral dilemmas and perfectionism, whereas Zen, Krishnamurti, and *Vipassanā* excel at interrupting **obsessive rumination and hyper-control** through present-moment non-dual awareness. Yet clinical caution is vital: as Jung’s dialogue with Suzuki (1948) implies, prematurely urging ego-transcendence on severely traumatized or fragile clients risks “spiritual bypassing”—using detached slogans to avoid grief or psychological repair. Integrated responsibly within a compassionate counselling dialogue, however, Eastern resources transform philosophy from abstract theory into lived equanimity and freedom.',
+        simpleAnswerHi:
+          'जहाँ कई पश्चिमी काउंसलिंग पद्धतियाँ तनावग्रस्त अहंकार को मज़बूत करके रोज़मर्रा से तालमेल बिठाने पर ज़ोर देती हैं, वहीं पूर्वी परंपराएँ खुद पकड़ने वाले, द्वैतवादी अहंकार को ही `duḥkha` और बेचैनी की जड़ मानती हैं। पहले हिस्से में **Śaṅkara की Bhagavadgītā व्याख्या (`Gambhirananda, 1997; Devarakonda, 2024`)** रखें: कृष्ण अर्जुन के `viṣāda` के लिए सुरक्षित संवाद का स्थान बनाते हैं, और **niṣkāma karma** के ज़रिए मन की शुद्धि (`citta-śuddhi`) व समभाव (**samatā**) विकसित कराते हैं—ध्यान रहे कि Śaṅkara के अनुसार कर्म तैयारी है जबकि अंतिम मुक्ति अद्वैत `jñāna` से मिलती है। दूसरे हिस्से में **Fromm और Suzuki (`1960`)** का संवाद समझाएँ: दोनों सतही सामाजिक समायोजन से आगे बढ़कर अस्तित्वगत अलगाव तोड़ने और **satori** की अद्वैत उपस्थिति की बात करते हैं, लेकिन ध्यान रखें कि Zen का `mushin` (`no-mind`) Freud के दमित unconscious से बिल्कुल अलग है। तीसरे हिस्से में **J. Krishnamurti (`1954`)** की **choiceless awareness** (`"observer is the observed"`) और **Vipassanā** द्वारा अनित्यता (`anicca`) के प्रत्यक्ष शारीरिक बोध को जोड़ें। अंत में संतुलित मूल्यांकन करें: ये परंपराएँ गहरे आंतरिक रूपांतरण की अपार क्षमता रखती हैं, पर बिना क्लिनिकल समझ के इनके गलत प्रयोग से spiritual bypassing या कमज़ोर ego वाले क्लाइंट में अस्थिरता का खतरा भी रह सकता है।',
         examinerNote:
           'High-scoring essays distinguish Śaṅkara’s preparatory niṣkāma karma from ultimate jñāna, avoid conflating Zen mushin with Freud’s repressed unconscious, and engage clinical caveats like spiritual bypassing.',
         sourceAnchor: 'Gambhirananda (1997); Devarakonda (2024, 2025); Fromm, Suzuki & De Martino (1960); Krishnamurti (1954).'
@@ -1766,6 +2062,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline the pedagogical and ethical functions of field notes, clinical supervision, and the reflective report during DSE 70’s one-month mental-health internship.',
+        questionHi:
+          'DSE 70 की एक महीने की मानसिक स्वास्थ्य इंटर्नशिप के दौरान field notes, clinical supervision और reflective report की शैक्षणिक व नैतिक भूमिकाओं की रूपरेखा बताइए।',
         keyTermsToInclude: [
           'Descriptive vs. reflective field notes',
           'Confidentiality & anonymization',
@@ -1779,6 +2077,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 4’s one-month internship in a psychiatric clinic, hospital, or mental-health centre bridges academic philosophy with acute lived suffering (depression, suicidality, fear, and identity crises). Three interlocking practices ensure this immersion remains both rigorous and ethically safe.\n\nFirst, structured **field notes** train observational discipline. Maintaining strict patient anonymization and institutional confidentiality, the intern separates concrete *descriptive observations* (what was said, affective tone, contextual cues) from *interpretive philosophical reflections*—preventing students from projecting hasty textbook labels onto vulnerable patients.\n\nSecond, ongoing **supervision** by clinicians and faculty mentors acts as an ethical safety harness. Supervision helps interns recognize boundaries of competence, catch countertransference or emotional overwhelm, and avoid counterproductive interventions—such as initiating aggressive Socratic cross-examination with an exhausted or psychotic patient.\n\nThird, the **reflective report** synthesizes clinical observations with Units 1–3 frameworks—critically assessing where philosophical dialogue illuminated a patient’s struggle and where psychiatric or social care remained indispensable.',
+        simpleAnswerHi:
+          'Unit 4 की एक महीने की इंटर्नशिप छात्रों को किताबी दर्शन से निकालकर depression, आत्महत्या की प्रवृत्ति, भय और पहचान संकट जैसे वास्तविक मानवीय दुखों के सामने खड़ा करती है। इसे सुरक्षित और सार्थक बनाने के लिए तीन अभ्यास मिलकर काम करते हैं: पहला, **field notes**—जिनमें मरीज़ की पहचान पूरी तरह गोपनीय रखते हुए प्रत्यक्ष अवलोकन (`descriptive column: क्या देखा-सुना गया`) को अपनी दार्शनिक व्याख्या (`reflective column`) से साफ अलग लिखा जाता है, ताकि समय से पहले गलत लेबलिंग न हो। दूसरा, **clinical supervision**—जो मरीज़ की सुरक्षा सुनिश्चित करता है, प्रशिक्षु को अनावश्यक दार्शनिक उपदेश देने से रोकता है, और भावनात्मक बोझ या countertransference को संभालने में मदद करता है। तीसरा, **reflective report**—जो पूरे अनुभव को Units 1–3 के दार्शनिक सिद्धांतों से जोड़कर यह सिखाता है कि दार्शनिक संवाद कहाँ मददगार है और कहाँ मेडिकल मदद अनिवार्य है।',
         examinerNote:
           'Reward explicit separation of descriptive vs. reflective columns, confidentiality ethics, and supervisory safeguards.',
         sourceAnchor: 'Unit 4 Practicum Component & Course Objective 6.'
@@ -1791,6 +2091,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Assess Thomas Szasz’s The Myth of Mental Illness (1960) alongside Brendan Kelly et al.’s 50-year reassessment (2010) in establishing safe differential boundaries and referral ethics for philosophical counsellors.',
+        questionHi:
+          'दार्शनिक काउंसलरों के लिए सुरक्षित सीमाएँ (`differential boundaries`) और referral ethics तय करने में Thomas Szasz के *The Myth of Mental Illness* (`1960`) और Brendan Kelly et al. के 50-वर्षीय पुनर्मूल्यांकन (`2010`) का आकलन कीजिए।',
         keyTermsToInclude: [
           'Bodily lesion criterion',
           'Problems in living',
@@ -1805,6 +2107,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Thomas Szasz’s landmark paper *The Myth of Mental Illness* (1960) remains essential for philosophical counselling because it challenges unchecked psychiatric medicalization—yet applying it uncritically inside real clinics can endanger lives. Evaluating Szasz alongside Brendan Kelly et al.’s (2010) 50-year reassessment enables philosophical counsellors to establish principled, life-safe referral boundaries.\n\nSzasz (1960) advances a strict conceptual critique: in medicine, literal *disease* denotes an objective physicochemical or structural lesion in the body. Because most psychiatric conditions (outside proven neurological disorders) are identified by deviations from psychosocial, ethical, and legal norms rather than demonstrable lesions, Szasz argues that “mental illness” is a misleading metaphor. Crucially, Szasz never denies that human suffering is real; rather, he insists that non-organic distress consists of **problems in living**—moral, relational, and communicative struggles. Calling them “diseases” obscures personal agency and legitimizes involuntary psychiatric coercion.\n\nFifty years later, Kelly et al. (2010) offer a nuanced clinical reassessment. They honor Szasz’s enduring ethical legacy: his skepticism toward diagnostic inflation (“medicalizing ordinary grief or non-conformity”) and his defense of informed consent, civil liberties, and respectful dialogue directly nourish philosophical counselling. However, Kelly et al. expose the flaw in Szasz’s rigid gross-lesion requirement: severe conditions such as acute schizophrenia, bipolar mania, and melancholic suicidality involve profound neurobiological and functional impairment that devastates autonomous reality-testing. Denying medical care to severely incapacitated patients on ideological grounds inflicts real harm.\n\nFor applied philosophical practice (complementing Marinoff, 1998, and Devarakonda, Baniwal & Garg, 2023), this synthesis yields clear **triage ethics**: philosophical counsellors refuse to pathologize ordinary moral conflict, existential dread, or identity crises, yet maintain vigilant screening for acute clinical red flags—commanding hallucinations, active suicidal intent, severe psychomotor collapse, or organic delirium—triggering prompt psychiatric referral and collaborative care.',
+        simpleAnswerHi:
+          'Thomas Szasz का प्रसिद्ध लेख *The Myth of Mental Illness* (`1960`) दार्शनिक काउंसलिंग के लिए बेहद महत्वपूर्ण है क्योंकि वह अंधाधुंध psychiatric medicalization पर सवाल उठाता है। Szasz का तर्क है कि वास्तविक बीमारी के लिए प्रत्यक्ष शारीरिक lesion ज़रूरी है; इसके बिना नैतिक, सामाजिक और संवाद संबंधी संघर्षों (**problems in living**) को "मानसिक बीमारी" कहना एक category error है जो जबरन इलाज को वैध बनाती है—हालाँकि Szasz यह कभी नहीं कहते कि इंसानी दुख काल्पनिक है। इसके जवाब में **Brendan Kelly et al. (`2010`)** 50 वर्ष बाद एक ज़रूरी संतुलन लाते हैं: वे मानवाधिकार और ज़बरदस्ती के विरोध में Szasz की चेतावनी का सम्मान करते हैं, लेकिन साफ करते हैं कि आधुनिक चिकित्सा में गंभीर psychosis, mania, severe depression और आत्महत्या के संकट को केवल पुराने lesion मॉडल से नकारना खतरनाक है। इन दोनों को **Marinoff (`1998`)** और **Devarakonda et al. (`2023`)** के साथ जोड़ने पर स्पष्ट triage नीति निकलती है: दार्शनिक काउंसलर को रोज़मर्रा के अस्तित्वगत व मूल्य संकटों को अनावश्यक रूप से medicalize नहीं करना चाहिए, पर गंभीर clinical red flags दिखते ही तुरंत मेडिकल referral करना उसका प्राथमिक नैतिक कर्तव्य है।',
         examinerNote:
           'Credit accurate reconstruction of Szasz’s lesion criterion (not denying real suffering) balanced against Kelly et al.’s clinical safety mandate.',
         sourceAnchor: 'Szasz, T. (1960); Kelly, B. et al. (2010); Marinoff (1998); Devarakonda et al. (2023).'

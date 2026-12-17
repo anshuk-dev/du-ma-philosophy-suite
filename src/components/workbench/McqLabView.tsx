@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, Clock, RotateCcw, XCircle } from 'lucide-react';
 import type { CourseStudySuite, DifficultyTier } from '../../types/duSuite';
+import type { StudyLanguage } from '../../utils/storage';
 import { RichText } from '../RichText';
 
 interface McqLabViewProps {
   suite: CourseStudySuite;
+  language: StudyLanguage;
   answers: Record<string, number>;
   onSelectAnswer: (qId: string, optionIdx: number) => void;
   onResetAnswers: () => void;
@@ -12,6 +14,7 @@ interface McqLabViewProps {
 
 export function McqLabView({
   suite,
+  language,
   answers,
   onSelectAnswer,
   onResetAnswers,
@@ -167,13 +170,22 @@ export function McqLabView({
           <RichText text={currentQ.topic} />
         </div>
         <p className="question-stem">
-          <RichText text={currentQ.stem} />
+          <RichText text={language === 'hi' && currentQ.stemHi ? currentQ.stemHi : currentQ.stem} />
         </p>
+        {language === 'hi' && currentQ.stemHi && (
+          <details className="bilingual-peek" style={{ marginBottom: 14 }}>
+            <summary>English Question भी देखें (Compare English)</summary>
+            <p className="prose-body" style={{ marginTop: 6 }}>
+              <RichText text={currentQ.stem} />
+            </p>
+          </details>
+        )}
 
         <div className="options-stack">
           {currentQ.options.map((opt, idx) => {
             const picked = chosen === idx;
             const isCorrect = idx === currentQ.correctIndex;
+            const optHi = language === 'hi' ? currentQ.optionsHi?.[idx] : undefined;
             let cls = 'option-btn';
             if (isRevealed && isCorrect) cls += ' is-correct';
             else if (isRevealed && picked && !isCorrect) cls += ' is-wrong';
@@ -187,7 +199,12 @@ export function McqLabView({
               >
                 <span className="option-letter tabular">{String.fromCharCode(65 + idx)}</span>
                 <span className="option-text">
-                  <RichText text={opt} />
+                  <RichText text={optHi ?? opt} />
+                  {optHi && (
+                    <span className="bilingual-opt-en">
+                      EN: <RichText text={opt} />
+                    </span>
+                  )}
                 </span>
                 {isRevealed && isCorrect && <CheckCircle2 size={17} className="opt-icon" />}
                 {isRevealed && picked && !isCorrect && <XCircle size={17} className="opt-icon" />}
@@ -198,6 +215,16 @@ export function McqLabView({
 
         {isRevealed && (
           <div className="diagnosis-stack">
+            {language === 'hi' && currentQ.explanationHi && (
+              <div className="simple-primer-box">
+                <div className="field-label" style={{ color: 'var(--accent-primary)' }}>
+                  सरल हिंदी में उत्तर की व्याख्या (Option {String.fromCharCode(65 + currentQ.correctIndex)})
+                </div>
+                <p className="prose-body" style={{ marginTop: 4 }}>
+                  <RichText text={currentQ.explanationHi} />
+                </p>
+              </div>
+            )}
             <div className="analysis-correct">
               <div className="field-label">Canonical Explanation (Option {String.fromCharCode(65 + currentQ.correctIndex)})</div>
               <p className="prose-body">

@@ -151,6 +151,8 @@ const suite: CourseStudySuite = {
             'Searle’s Chinese Room (`1980`) and Ned Block’s Blockhead show behavioral indistinguishability via formal syntactic rules leaves genuine semantic comprehension completely absent.',
           counterReply:
             'Turing defenders emphasize his proposal of **learning "Child Machines"** (`evolving grounded adaptive weights rather than rigid static lookup-tables`) and warn solipsistic skepticism fails equally against other human brains.',
+          simpleSummaryHi:
+            'Alan Turing कहते हैं कि ’Can machines think?’ एक अस्पष्ट सवाल है, इसलिए इसकी जगह **Imitation Game** (अंधे टेक्स्ट-चैट में इंसानों जैसा लचीला संवाद) को कसौटी बनाना चाहिए; और *Consciousness Objection* के खिलाफ वे **other-minds parity** देते हैं कि हम दूसरे इंसानों के मन को भी बाहर के व्यवहार से ही मानते हैं। Searle और Ned Block का एतराज है कि सिर्फ नियमों (syntax) से की गई नकल में असली समझ (semantics) नहीं होती, जिस पर Turing के समर्थक उनके **learning ’Child Machines’** के विचार की ओर इशारा करते हैं जो अनुभव से खुद सीखती हैं।',
         },
         {
           id: 'u1_a2',
@@ -170,6 +172,8 @@ const suite: CourseStudySuite = {
             'The **Systems & Virtual-Mind Replies** argue the conscious English narrator only plays the role of central CPU; comprehension emerges at the higher total system-process level (`just as individual mute neurons generate conscious speakers globally`).',
           counterReply:
             'Searle counters that once the human *memorizes the whole ledger*, there is zero causal pathway inside the system apart from the same syntactic step-following—leaving zero semantic intentionality anywhere inside.',
+          simpleSummaryHi:
+            'John Searle समझाते हैं कि कंप्यूटर प्रोग्राम सिर्फ **syntax** (आकृतियों को नियमों से मिलाना) पर चलते हैं जबकि असली मन में **semantics** (मतलब की समझ) होती है; अपने **Chinese Room** में एक व्यक्ति बिना चीनी जाने नियम-पुस्तिका से सटीक चीनी उत्तर दे देता है, जिससे साबित होता है कि सिर्फ syntax से समझ नहीं आती और **Strong AI** गलत है। **Systems Reply** कहता है कि व्यक्ति नहीं बल्कि पूरा कमरा चीनी समझता है, पर Searle जवाब देते हैं कि अगर वह व्यक्ति पूरी किताब याद कर ले (खुद पूरा सिस्टम बन जाए) तो भी उसे चीनी का एक शब्द समझ नहीं आएगा।',
         },
       ],
       technicalLexicon: [
@@ -178,6 +182,8 @@ const suite: CourseStudySuite = {
           tradition: 'Methodology of Cognitive Science (Andrew Brook 2009)',
           literalMeaning: 'First-order cognitive modeling versus second-order philosophy of science.',
           technicalMeaning: 'Philosophy IN builds hypotheses directly inside cognitive science (`mind architecture, modularity`); Philosophy OF critically audits explanatory concepts, reduction claims, and lab methods across its member fields.',
+          simpleMeaningHi:
+            '**Philosophy IN** सीधे cognitive science के भीतर काम करते हुए मन की संरचना पर पहले स्तर के सिद्धांत बनाती है, जबकि **Philosophy OF** दूसरे स्तर पर उसके तरीकों, अवधारणाओं और सीमाओं की जांच करती है। यह बिना विज्ञान के होने वाली **Pure Armchair Speculation** से अलग है।',
           contrastTerm: 'Pure Armchair Speculation',
           sourceAnchor: 'Andrew Brook (2009), Topics in Cognitive Science 1(2): 216–230',
         },
@@ -186,6 +192,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of AI (John Searle 1980)',
           literalMeaning: 'Software literally creates mind versus software simulates intelligence usefully.',
           technicalMeaning: 'Weak AI treats computational models strictly as valuable empirical tools simulating mental tasks; Strong AI claims running the right computational program literally *is* a conscious understanding mind.',
+          simpleMeaningHi:
+            '**Weak AI** कंप्यूटर प्रोग्राम को केवल मन की नकल करके प्रयोग करने का एक उपयोगी औजार मानता है, जबकि **Strong AI** यह दावा करता है कि सही प्रोग्राम चलाने वाला कंप्यूटर सचमुच सोचने और समझने वाला मन *बन जाता* है। इसके उलट Searle का **Biological Naturalism** है।',
           contrastTerm: 'Biological Naturalism (Searle)',
           sourceAnchor: 'Searle (1980), Behavioral and Brain Sciences 3: 417–424',
         },
@@ -194,6 +202,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of Language & AI (Searle 1980)',
           literalMeaning: 'Formal rule-guided symbol shuffling versus real referential meaning.',
           technicalMeaning: 'Computers operate syntactically (`manipulating uninterpreted shape patterns`), whereas intentional human cognition possesses semantics (`aboutness` grasping real-world significance); Searle argues syntax alone never produces semantics.',
+          simpleMeaningHi:
+            '**Syntax** का अर्थ है नियमों के हिसाब से बिना मतलब समझे चिन्हों को इधर-उधर रखना (जैसा कंप्यूटर करता है), जबकि **Semantics** का अर्थ है शब्दों के असली मतलब और बाहरी दुनिया से उनके जुड़ाव को समझना। यह **Turing Computational Functionalism** की बड़ी चुनौती है।',
           contrastTerm: 'Turing Computational Functionalism',
           sourceAnchor: 'Searle (1980), BBS 3: 417–424',
         },
@@ -202,6 +212,8 @@ const suite: CourseStudySuite = {
           tradition: 'Foundations of AI (Alan Turing 1950)',
           literalMeaning: 'Blind text-chat benchmark replacing "Can machines think?".',
           technicalMeaning: 'Operational empirical test where an interrogator engages hidden computer and human respondents via text alone; Turing proposes broad linguistic indistinguishability supersedes biological flesh prejudices.',
+          simpleMeaningHi:
+            'यह एक अंधा (blind) टेक्स्ट-चैट परीक्षण है जो ’क्या मशीनें सोच सकती हैं?’ जैसे अस्पष्ट सवाल की जगह लेता है; इसमें एक प्रश्नकर्ता छुपे हुए इंसान और कंप्यूटर से बात करके पहचानने की कोशिश करता है। यह अंदरूनी एहसास खोजने वाले **Internalist Qualia Criterion** से अलग है।',
           contrastTerm: 'Internalist Qualia Criterion',
           sourceAnchor: 'Turing (1950), Mind 59: 433–460',
         },
@@ -317,6 +329,8 @@ const suite: CourseStudySuite = {
             'Minimalist Chomskyans reply that stripping `UG` solely down to bare recursive **`Merge`** accommodates unlimited surface cross-linguistic variation while preserving innate human linguistic uniqueness.',
           counterReply:
             'Usage-based theorists maintain even hierarchical combination traces directly to domain-general social communication, tool-use recursion, and shared intentionality rather than an isolated grammar organ.',
+          simpleSummaryHi:
+            'Noam Chomsky के **Poverty of the Stimulus** तर्क के मुताबिक बच्चे कम, अधूरे और बिना सुधार वाले इनपुट के बावजूद जटिल व्याकरण सीख लेते हैं, इसलिए उनमें जन्मजात **Universal Grammar (UG)** होना चाहिए; पर Ibbotson और Tomasello दिखाते हैं कि दुनिया की ~7,000 भाषाएं किसी एक तय UG में फिट नहीं होतीं और बच्चे **intention-reading व pattern-finding** जैसी सामान्य सामाजिक क्षमताओं से भाषा सीखते हैं। Minimalist Chomskyans कहते हैं कि UG को केवल बुनियादी **Merge** तक सीमित रखने से सारी विविधता समा जाती है, पर usage-based सिद्धांतकार मानते हैं कि यह भी सामाजिक संवाद और टूल-उपयोग से ही विकसित होता है।',
         },
         {
           id: 'u2_a2',
@@ -336,6 +350,8 @@ const suite: CourseStudySuite = {
             'Ultra-strong Whorfians claim lexical habits wire low-level sensory perception irreversibly; universalists object Name Strategy is merely shallow post-perceptual verbal bias.',
           counterReply:
             'Kay & Kempton chart the exact middle ground (`and later Right Visual Field tests by Regier/Kay confirm linguistic categories engage rapidly yet remain soft/overridable rather than deterministic`).',
+          simpleSummaryHi:
+            'Kay और Kempton दिखाते हैं कि जहाँ अंग्रेजी हरा और नीला अलग शब्दों में बांटती है वहीं Tarahumara दोनों को *siyóname* कहती है; Experiment 1 में अंग्रेजी बोलने वालों ने हरे-नीले की सीमा पर फर्क बढ़ा-चढ़ाकर देखा (**The Name Strategy**), पर Experiment 2 में शब्दों का इस्तेमाल रोकने पर यह फर्क गायब हो गया—जो **moderate Sapir–Whorfian relativity** साबित करता है। कट्टर Whorfians इसे स्थायी दृष्टि-बदलाव मानते हैं जबकि universalists इसे सिर्फ ऊपरी जुबानी चाल कहते हैं, पर Kay और Kempton इन दोनों के बीच संतुलित रास्ता दिखाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -344,6 +360,8 @@ const suite: CourseStudySuite = {
           tradition: 'Generative Linguistics (Noam Chomsky 1993)',
           literalMeaning: 'Internal individual cognitive grammar versus external shared public corpus.',
           technicalMeaning: 'Chomsky restricts scientific linguistics to **I-language** (`internal, individual, intensional brain grammar state`) rather than amorphous external **E-language** (`cultural collections of spoken utterances`).',
+          simpleMeaningHi:
+            'Chomsky भाषा विज्ञान को **I-language** (इंसान के दिमाग के अंदर मौजूद व्यक्तिगत व्याकरण की स्थिति) तक सीमित रखते हैं, न कि बाहर समाज में बिखरी हुई भाषा की **E-language** (बोली जाने वाली बातों के संग्रह) तक। यह **Usage-Based Communicative Corpus** के नजरिये से अलग है।',
           contrastTerm: 'Usage-Based Communicative Corpus',
           sourceAnchor: 'Noam Chomsky (1993), pp. 513–534',
         },
@@ -352,6 +370,8 @@ const suite: CourseStudySuite = {
           tradition: 'Developmental Cognitive Linguistics (Ibbotson & Tomasello 2016)',
           literalMeaning: 'Grammar emerging gradually from meaningful communicative use.',
           technicalMeaning: 'Explains language acquisition *without Universal Grammar* via two domain-general human abilities: **shared intention-reading** (`joint attention`) and **statistical pattern-finding** across real utterances.',
+          simpleMeaningHi:
+            'यह सिद्धांत मानता है कि बच्चे बिना किसी जन्मजात *Universal Grammar* के, दो सामान्य मानवीय क्षमताओं—**shared intention-reading** (साझा ध्यान) और **statistical pattern-finding**—से असली बातचीत के जरिए भाषा सीखते हैं। यह **Innate Universal Grammar (UG)** का विकल्प है।',
           contrastTerm: 'Innate Universal Grammar (UG)',
           sourceAnchor: 'Ibbotson & Tomasello (2016), Scientific American 315(5): 70–75',
         },
@@ -360,6 +380,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cognitive Anthropology (Kay & Kempton 1984)',
           literalMeaning: 'Using verbal category labels implicitly to judge perceptual similarity.',
           technicalMeaning: 'Cognitive shortcut where English speakers exaggerate differences across the `green/blue` threshold (`absent in Tarahumara *siyóname*`), reversible once lexical labeling is blocked in Experiment 2.',
+          simpleMeaningHi:
+            'यह वह मानसिक शॉर्टकट है जहाँ अंग्रेजी बोलने वाले ’green’ और ’blue’ जैसे शब्दों के लेबल की वजह से रंगों के बीच का फर्क बढ़ा-चढ़ाकर देखते हैं (जो Tarahumara में नहीं दिखता), लेकिन Experiment 2 में नामकरण रोकने पर यह गायब हो जाता है। यह कट्टर **Strong Linguistic Determinism** से अलग है।',
           contrastTerm: 'Strong Linguistic Determinism',
           sourceAnchor: 'Kay & Kempton (1984), American Anthropologist 86(1): 65–79',
         },
@@ -368,6 +390,8 @@ const suite: CourseStudySuite = {
           tradition: 'Neo-Empiricist Cognitive Science (Jesse Prinz 2002)',
           literalMeaning: 'Context-sensitive modal perceptual representations acting in working memory.',
           technicalMeaning: 'Perceptually derived multimodal simulations (`vision, sound, motor, emotion`) stored in long-term memory that stand in flexibly for categories (`refuting static Lockean portraits and purely amodal Fodorian Mentalese`).',
+          simpleMeaningHi:
+            'Jesse Prinz के अनुसार ये working memory में सक्रिय होने वाले बहु-संवेदी (देखने, सुनने, गति, भावना) और संदर्भ के अनुसार बदलने वाले मॉडल हैं जो अवधारणाओं की जगह काम करते हैं—और ये Fodor की अमूर्त **Amodal Language of Thought (#SYMBOLS#)** तथा Locke की स्थिर तस्वीरों को खारिज करते हैं।',
           contrastTerm: 'Amodal Language of Thought (#SYMBOLS#)',
           sourceAnchor: 'Jesse J. Prinz (2002), Cognition 84(2): 207–231',
         },
@@ -471,6 +495,8 @@ const suite: CourseStudySuite = {
             'Analytic philosophers (`Searle`) argue sub-personal brain rules and detached planning (`mathematical deduction, moral argument`) operate cleanly via explicit propositional content without needing immediate bodily grasp.',
           counterReply:
             'Dreyfus concedes detached logical thought emerges wonderfully during breakdown or abstract math—yet proves its capacity to mean anything at all still rests permanently upon our embodied background *Being-in-the-world*.',
+          simpleSummaryHi:
+            'Hubert Dreyfus कहते हैं कि विश्लेषणात्मक दर्शन (Frege, Searle), Husserl और GOFAI सभी मन को आंतरिक नियमों (representations) से भरा मानते हैं, पर **Frame Problem** दिखाता है कि नियमों की कोई सूची तुरंत यह तय नहीं कर सकती कि किस मौके पर कौन-सा तथ्य काम का है; असली आधार Heidegger और Merleau-Ponty की **absorbed skilled coping** है। Searle कहते हैं कि गणित या योजना बनाने में तो नियम चलते ही हैं, जिस पर Dreyfus जवाब देते हैं कि नियम और तर्क सिर्फ किसी रुकावट (breakdown) पर ही सामने आते हैं और उनकी जड़ भी रोजमर्रा के शारीरिक अभ्यास में है।',
         },
         {
           id: 'u3_a2',
@@ -490,6 +516,8 @@ const suite: CourseStudySuite = {
             'Rationalists protest that metabolic sensorimotor twigs cannot generate truth-conditional mathematical theorems or counterfactual planning (`"representation-hungry cognition"`).',
           counterReply:
             'Hooijmans & Keijzer show offline human abstraction evolves *out* of anchored biological agency (`not apart from it`), avoiding empty floating symbols.',
+          simpleSummaryHi:
+            'Hooijmans और Keijzer तर्क देते हैं कि शास्त्रीय AI ने Frege के गणितीय तर्क (जो मनोविज्ञान से पूरी तरह कटा था) को जीवित दिमाग का मॉडल मान लिया, जिससे **Symbol Grounding Problem** पैदा हुआ—क्योंकि शब्दकोश में एक शब्द के लिए दूसरे शब्द देखने से असली अर्थ नहीं जुड़ता; असली अर्थ जीवित जीव के **metabolic self-maintenance** और पर्यावरण से सक्रिय जुड़ाव से आता है। Rationalists पूछते हैं कि जैविक क्रिया से अमूर्त गणित कैसे बनेगा, जिस पर वे जवाब देते हैं कि ऊंची अमूर्त सोच भी इसी शारीरिक जुड़ाव से विकसित होती है।',
         },
       ],
       technicalLexicon: [
@@ -498,6 +526,8 @@ const suite: CourseStudySuite = {
           tradition: 'Existential Phenomenology (Dreyfus 1999; Heidegger)',
           literalMeaning: 'Unthinking absorbed bodily engagement with familiar tools and worlds.',
           technicalMeaning: 'Direct, fluid responsiveness to environmental solicitations (`opening doors, braking`) operating *prior* to explicit conscious propositions (`Know-That` / detached *Vorhandenheit* only enters at breakdown).',
+          simpleMeaningHi:
+            'यह दरवाजा खोलने या ब्रेक लगाने जैसी बिना सोचे-समझे शरीर द्वारा की जाने वाली सहज क्रिया है जो किसी सचेत नियम (**Know-That** / *Vorhandenheit*) से पहले आती है—नियम तो तभी याद आते हैं जब कोई चीज टूट जाए। यह **Detached Propositional Representation (GOFAI)** के खिलाफ है।',
           contrastTerm: 'Detached Propositional Representation (GOFAI)',
           sourceAnchor: 'Dreyfus (1999), Philosophical Topics 27(2): 3–24',
         },
@@ -506,6 +536,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of AI & Phenomenology (Dreyfus 1999)',
           literalMeaning: 'Difficulty determining instantaneously which background facts matter.',
           technicalMeaning: 'Fatal bottleneck in logic-based AI: explicit rule-systems lack holistic situational intuition, forcing exhaustive inefficient scans determining what changes vs. stays relevant when acting.',
+          simpleMeaningHi:
+            'यह नियम-आधारित AI की वह बड़ी समस्या है जहाँ मशीन के पास स्थिति की सहज समझ नहीं होती, इसलिए हर छोटे काम के बाद उसे पूरे डेटाबेस में खोजना पड़ता है कि क्या बदला और क्या जरूरी है। यह इंसान की सहज **Holistic Background Being-in-the-World** से हल होता है।',
           contrastTerm: 'Holistic Background Being-in-the-World',
           sourceAnchor: 'Dreyfus (1999), Philosophical Topics 27(2): 10–18',
         },
@@ -514,6 +546,8 @@ const suite: CourseStudySuite = {
           tradition: 'Embodied Robotics & Philosophy of CogSci (Hooijmans & Keijzer 2007)',
           literalMeaning: 'Rooting meaning inside living biological self-maintenance and motion.',
           technicalMeaning: 'Thesis that genuine cognitive meaning grows from self-preserving metabolic agency and tight sensorimotor world-interaction rather than disembodied Fregean truth-calculi.',
+          simpleMeaningHi:
+            'यह विचार है कि असली संज्ञानात्मक अर्थ (meaning) अमूर्त Fregean तर्क के बजाय जीवित जीव के खुद को बचाए रखने (metabolic agency) और पर्यावरण के साथ सक्रिय शारीरिक जुड़ाव से पैदा होता है। यह **Fregean Anti-Psychologist Symbolism** के विपरीत है।',
           contrastTerm: 'Fregean Anti-Psychologist Symbolism',
           sourceAnchor: 'Hooijmans & Keijzer (2007), Pragmatics & Cognition 15(3): 515–546',
         },
@@ -522,6 +556,8 @@ const suite: CourseStudySuite = {
           tradition: 'AI & Philosophy of Mind (Harnad / Searle / Hooijmans & Keijzer)',
           literalMeaning: 'How arbitrary formal signs attach to real physical objects.',
           technicalMeaning: 'Puzzle facing pure symbolic processors (`comparing dictionaries strictly defining words via circular unknown words`): without embodied causal grounding, inner tokens hold zero real meaning.',
+          simpleMeaningHi:
+            'यह पहेली है कि कंप्यूटर के भीतर के कोरे चिन्ह असली बाहरी वस्तुओं से कैसे जुड़ते हैं (जैसे किसी अनजान भाषा के शब्दकोश में एक शब्द का अर्थ दूसरे अनजान शब्द से देखना)। बिना शारीरिक जुड़ाव (**Sensorimotor Embodied Anchoring**) के चिन्ह खाली रहते हैं।',
           contrastTerm: 'Iconic / Sensorimotor Embodied Anchoring',
           sourceAnchor: 'Hooijmans & Keijzer (2007)',
         },
@@ -625,6 +661,8 @@ const suite: CourseStudySuite = {
             'Formal rationalists object that objective logical truths (`modus ponens`, prime numbers) hold universally regardless of whether evolved apes walk upright with balanced inner ears.',
           counterReply:
             'Johnson responds that pure truth-preservation without biological semantics floats empty—understanding *why* containment (`A ⊂ B`) or justice matters requires living organismic schemas evolved inside physical environments.',
+          simpleSummaryHi:
+            'Mark Johnson इस धारणा को खारिज करते हैं कि तर्क (Reason) शरीर से पूरी तरह अलग और अमूर्त होता है; cognitive linguistics दिखाती है कि हमारी अमूर्त सोच असल में **Image Schemas** (जैसे *Container*, *Balance*, *Path*) पर टिकी है जो शारीरिक अनुभव से बनते हैं और **Conceptual Metaphor** के जरिए न्याय व तर्क में ढलते हैं। Formal rationalists कहते हैं कि गणितीय सत्य इंसान के शरीर पर निर्भर नहीं होते, पर Johnson जवाब देते हैं कि बिना जैविक और शारीरिक अर्थ के औपचारिक चिन्ह बिल्कुल खोखले रहते हैं।',
         },
         {
           id: 'u4_a2',
@@ -644,6 +682,8 @@ const suite: CourseStudySuite = {
             'Critics (`Adams & Aizawa`) invoke the *Coupling–Constitution Fallacy*, charging radical enactivism confuses causal environment coupling with genuine cognitive constitution.',
           counterReply:
             'Kiverstein argues symmetric continuous feedback coupling (`eye–hand–world mutual constraint`) defies carving cleanly into isolated internal thinker vs. dead external prop.',
+          simpleSummaryHi:
+            'Julian Kiverstein दिखाते हैं कि ’embodiment’ को दो अलग अर्थों में लिया जाता है: **Conservative** मानता है कि शरीर सिर्फ खोपड़ी के अंदर के दिमाग की *मदद (causal influence)* करता है, जबकि **Radical Enactive** मानता है कि मस्तिष्क-शरीर-पर्यावरण का जुड़ाव खुद मन का *हिस्सा (constitutive)* है। Adams और Aizawa **Coupling–Constitution Fallacy** का आरोप लगाते हैं कि मदद करने वाली बाहरी चीज को मन का हिस्सा नहीं माना जा सकता, पर Kiverstein कहते हैं कि आंख-हाथ-दुनिया के लगातार दोतरफा जुड़ाव को अंदर-बाहर में नहीं तोड़ा जा सकता।',
         },
       ],
       technicalLexicon: [
@@ -652,6 +692,8 @@ const suite: CourseStudySuite = {
           tradition: '4E Cognitive Science (Julian Kiverstein 2012)',
           literalMeaning: 'Body as neural helper versus body–world loop constituting mind.',
           technicalMeaning: 'Conservative embodiment retains inner neural representations while showing body states causally assist cognition; Radical enactive embodiment treats coupled organism–environment action itself as constitutive of cognition.',
+          simpleMeaningHi:
+            '**Conservative** दृष्टिकोण मानता है कि शरीर केवल खोपड़ी के भीतर के न्यूरल प्रतिनिधित्व की मदद करता है, जबकि **Radical Enactive** दृष्टिकोण मानता है कि जीव और पर्यावरण का सक्रिय जुड़ाव खुद ही संज्ञान (cognition) को रचता है। दोनों **Classical Amodal Disembodied AI** से अलग हैं।',
           contrastTerm: 'Classical Amodal Disembodied AI',
           sourceAnchor: 'Julian Kiverstein (2012), Topics in Cognitive Science 4(4): 740–758',
         },
@@ -660,6 +702,8 @@ const suite: CourseStudySuite = {
           tradition: 'Embodied Philosophy & Cognitive Linguistics (Mark Johnson 1999)',
           literalMeaning: 'Pre-verbal kinesthetic spatial skeletons from bodily movement.',
           technicalMeaning: 'Dynamic cross-modal patterns emerging naturally from human bodily posture and force (`Container, Balance, Path, Compulsion`) structuring abstract conceptual metaphor and logic.',
+          simpleMeaningHi:
+            'ये हमारे शारीरिक अनुभव और चलने-फिरने से पैदा होने वाले गतिशील पैटर्न हैं—जैसे *Container*, *Balance*, *Path*, *Compulsion*—जो बाद में हमारी अमूर्त सोच और तर्क का ढांचा बनाते हैं। ये स्थिर चित्रों या **Abstract Fregean Rules** से बिल्कुल अलग हैं।',
           contrastTerm: 'Static Visual Pictures / Abstract Fregean Rules',
           sourceAnchor: 'Mark Johnson (1999), pp. 81–102',
         },
@@ -668,6 +712,8 @@ const suite: CourseStudySuite = {
           tradition: 'Embodied Semantics (Johnson 1999; Lakoff)',
           literalMeaning: 'Systematic cognitive mapping across bodily and abstract domains.',
           technicalMeaning: 'Not casual literary ornament, but deep cognitive projection reusing concrete spatial/bodily sensorimotor topology (`"Argument is War"`, `"Justice is Balance"`) to reason about abstract domains.',
+          simpleMeaningHi:
+            'यह केवल कविता का अलंकार नहीं है, बल्कि एक गहरी संज्ञानात्मक प्रक्रिया है जो शारीरिक और स्थानिक अनुभवों (’तर्क एक युद्ध है’, ’न्याय एक तराजू है’) का उपयोग करके अमूर्त विषयों पर विचार करने में मदद करती है। यह सिर्फ **Dead Literal Dictionary Ambiguity** नहीं है।',
           contrastTerm: 'Dead Literal Dictionary Ambiguity',
           sourceAnchor: 'Mark Johnson (1999), pp. 81–102',
         },
@@ -676,6 +722,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of Extended & Embodied Mind (Kiverstein 2012 discussion)',
           literalMeaning: 'Warning against confusing causal support with constituent membership.',
           technicalMeaning: 'Analytic critique (`Adams & Aizawa / Rupert`) charging radical embodiment mistakenly infers external tools or environments literally *are* part of mind merely because they causally interact tightly with brains.',
+          simpleMeaningHi:
+            'यह विश्लेषणात्मक आलोचना (*Adams & Aizawa / Rupert*) कहती है कि radical embodiment वाले लोग इस बात की गलती करते हैं कि जो बाहरी औजार या पर्यावरण दिमाग की *मदद (causal support)* करते हैं, उन्हें ही सीधे मन का *हिस्सा (constituent)* मान लेते हैं। यह **Sensorimotor Enactive Loop Constitution** को चुनौती देती है।',
           contrastTerm: 'Sensorimotor Enactive Loop Constitution',
           sourceAnchor: 'Kiverstein (2012), Topics in Cognitive Science 4(4)',
         },
@@ -694,17 +742,26 @@ const suite: CourseStudySuite = {
         topic: 'Andrew Brook (2009): Philosophy IN vs. Philosophy OF Cognitive Science',
         sourceAnchor: 'Andrew Brook (2009), Topics in Cognitive Science 1(2): 216–230',
         stem: 'According to **Andrew Brook (2009)**, how does **Philosophy *in* Cognitive Science** differ fundamentally from **Philosophy *of* Cognitive Science**?',
+        stemHi: '**Andrew Brook (2009)** के अनुसार, **Philosophy *in* Cognitive Science** बुनियादी रूप से **Philosophy *of* Cognitive Science** से कैसे अलग है?',
         options: [
           'Philosophy *in* cognitive science develops first-order theories/architectures inside the science itself (`mind, consciousness, representation`), whereas Philosophy *of* cognitive science audits its concepts, methods, and explanatory limits at a second-order level.',
           'Philosophy *in* cognitive science bans empirical experiments, whereas Philosophy *of* cognitive science administers MRI scanners.',
           'Philosophy *in* cognitive science covers only ancient Greek mythology, while Philosophy *of* covers modern statistics.',
           'Brook argues there is zero legitimate distinction between the two enterprises.',
         ],
+        optionsHi: [
+          'Philosophy *in* cognitive science खुद विज्ञान के भीतर रहकर पहले स्तर के सिद्धांत/संरचनाएं (मन, चेतना, प्रतिनिधित्व) बनाती है, जबकि Philosophy *of* cognitive science दूसरे स्तर पर उसकी अवधारणाओं, तरीकों और सीमाओं की जांच करती है।',
+          'Philosophy *in* cognitive science अनुभवजन्य प्रयोगों पर रोक लगाती है, जबकि Philosophy *of* cognitive science MRI स्कैनर चलाती है।',
+          'Philosophy *in* cognitive science सिर्फ प्राचीन ग्रीक पौराणिक कथाओं को देखती है, जबकि Philosophy *of* आधुनिक सांख्यिकी को।',
+          'Brook का तर्क है कि इन दोनों कार्यों के बीच कोई वैध अंतर नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Brook (`pp. 216–230`) draws this crisp boundary: philosophers working **IN** cognitive science (`Fodor, Dennett, Chalmers`) collaborate inside core theory-building (`cognitive architecture, consciousness`), while philosophers **OF** cognitive science act as philosophers of science evaluating explanatory validity, reduction, and conceptual confusion.',
         teachingTakeaway:
           '**Brook’s Two Roles:** Philosophy **IN** = First-order mind architect; Philosophy **OF** = Second-order methodological auditor.',
+        explanationHi:
+          'Brook (pp. 216–230) यह साफ रेखा खींचते हैं: विज्ञान **IN** के दार्शनिक (जैसे Fodor, Dennett) मन के मॉडल बनाने में हाथ बंटाते हैं, जबकि **OF** के दार्शनिक विज्ञान के तरीकों और दावों की समीक्षा (audit) करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Methodological Swap',
@@ -737,17 +794,26 @@ const suite: CourseStudySuite = {
         topic: 'Alan Turing (1950): The Consciousness & Lady Lovelace Objections',
         sourceAnchor: 'Alan Turing (1950), Mind 59: 433–460',
         stem: 'How does **Alan Turing (1950)** answer the **"Consciousness Objection"** (*"No machine can truly feel sadness over an unsuccessful sonnet or enjoy strawberries and cream"*), and how does he counter **Lady Lovelace’s Objection** (*"Machines never originate anything beyond what we order"*)?',
+        stemHi: '**Alan Turing (1950)** **"Consciousness Objection"** (*’कोई मशीन अधूरे सॉनेट पर उदासी या स्ट्रॉबेरी-क्रीम का स्वाद महसूस नहीं कर सकती’*) और **Lady Lovelace’s Objection** (*’मशीनें हमारे आदेश से परे कुछ नया नहीं रचतीं’*) का क्या जवाब देते हैं?',
         options: [
           'He concedes machines can never learn anything new and argues sonnets are mathematically pointless.',
           'He counters Consciousness via **other-minds parity** (`otherwise we slip into solipsism doubting other humans feel too!`), and counters Lady Lovelace via **learning "Child Machines"** capable of surprising creators through experience.',
           'He proves digital computers already possess biological hormones secreting dopamine.',
           'He declares only human chess grandmasters deserve moral standing.',
         ],
+        optionsHi: [
+          'वे मान लेते हैं कि मशीनें कभी कुछ नया नहीं सीख सकतीं और कहते हैं कि सॉनेट गणितीय रूप से बेकार हैं।',
+          'वे Consciousness के लिए **other-minds parity** देते हैं (वरना हम *solipsism* में फंसकर दूसरे इंसानों की भावना पर भी शक करेंगे!), और Lady Lovelace के जवाब में सीखने वाली **"Child Machines"** की बात करते हैं जो अनुभव से अपने निर्माताओं को भी चौंका सकती हैं।',
+          'वे साबित करते हैं कि डिजिटल कंप्यूटर में पहले से ही डोपामिन बनाने वाले जैविक हार्मोन होते हैं।',
+          'वे घोषणा करते हैं कि केवल शतरंज के मानव ग्रैंडमास्टर ही नैतिक सम्मान के हकदार हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Classic **Mind (1950)** precision! Against **Jefferson’s Consciousness Objection**, Turing warns pushing *"must feel emotions from inside to verify thought"* traps us inside **solipsism** (`we never verify other people’s inner feelings except via rich dialogue/behavior!`). Against **Lady Lovelace**, Turing invents adaptive **Child-Machine education** where evolving learning programs shock programmers with unexpected behavior!',
         teachingTakeaway:
           '**Turing’s Rebuttals:** `Consciousness objection` → Avoids **solipsism**; `Lady Lovelace` → **Child-Machine learning** surprises designers!',
+        explanationHi:
+          'Turing का *Mind (1950)* वाला जवाब बहुत सटीक है: अंदरूनी एहसास की जिद हमें **solipsism** की तरफ ले जाती है, और **Child Machines** जैसे लर्निंग प्रोग्राम अपने बनाने वालों को भी चौंका सकते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Defeatist Inversion',
@@ -780,17 +846,26 @@ const suite: CourseStudySuite = {
         topic: 'John Searle (1980): Countering the Systems Reply',
         sourceAnchor: 'John Searle (1980), BBS 3: 417–424',
         stem: 'When critics pose the **"Systems Reply"** to the Chinese Room (*"Sure, you the individual man don’t understand Mandarin—but the WHOLE ROOM system, including the rulebook and paper slips, does understand Mandarin!"*), how does **John Searle (1980)** demolish this defense?',
+        stemHi: 'जब आलोचक Chinese Room के खिलाफ **"Systems Reply"** रखते हैं (*’ठीक है, तुम अकेले आदमी चीनी नहीं समझते—लेकिन नियम-पुस्तिका और पर्चियों सहित पूरा कमरा सिस्टम तो चीनी समझता है!’*), तो **John Searle (1980)** इस बचाव को कैसे ध्वस्त करते हैं?',
         options: [
           'By arguing physical paper slips always catch fire inside computational rooms.',
           'By surrendering completely and admitting the whole building learns Chinese effortlessly.',
           'By letting the English speaker **memorize the entire rulebook and work completely in an open field**: even though he now *is* the whole formal system internally, he still understands zero Chinese!',
           'By insisting human brains run strictly using non-physical ghostly ectoplasm.',
         ],
+        optionsHi: [
+          'यह कहकर कि कंप्यूटेशनल कमरों के अंदर कागज की पर्चियों में हमेशा आग लग जाती है।',
+          'पूरी तरह हार मानकर और यह स्वीकार करके कि पूरी इमारत बिना मेहनत के चीनी सीख लेती है।',
+          'अंग्रेजी बोलने वाले व्यक्ति को **पूरी नियम-पुस्तिका याद करवाकर और खुले मैदान में काम करवाकर**: भले ही अब वह *खुद* अंदर से पूरा औपचारिक सिस्टम बन गया है, फिर भी उसे चीनी की रत्ती भर समझ नहीं आती!',
+          'इस बात पर जोर देकर कि मानव मस्तिष्क केवल गैर-भौतिक भूतिया तत्व (ectoplasm) से चलते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Searle’s ingenious counter-move collapses the entire room directly inside one person’s skull: let the person memorize every lookup rule and squiggle table inside an open field. Now *person = whole formal system*, yet **purely syntactic symbol manipulation still yields zero semantic comprehension of Mandarin**!',
         teachingTakeaway:
           '**Searle’s Systems Counter:** Memorize the whole rulebook (`become the whole system!`) → still zero semantics (**syntax ⇏ semantics**)!',
+        explanationHi:
+          'Searle पूरे कमरे को एक ही इंसान के दिमाग में समेट देते हैं: नियम याद करके खुले मैदान में खड़ा व्यक्ति अब खुद पूरा **system** है, फिर भी उसे कुछ समझ नहीं आता—यानी **syntax ⇏ semantics**।',
         distractorAnalysis: {
           0: {
             trapName: 'Comedic Non-Sequitur',
@@ -823,17 +898,26 @@ const suite: CourseStudySuite = {
         topic: 'Strong AI, Weak AI & Biological Naturalism (Searle 1980)',
         sourceAnchor: 'John Searle (1980), BBS 3: 417–424',
         stem: 'Inspect three claims about **John Searle’s (1980)** critique in *Minds, Brains, and Programs*:\n(I) Searle accepts **Weak AI** (`viewing computer simulations as invaluable instruments for testing hypotheses about mind`) while rejecting **Strong AI** (`viewing programmed computers literally as understanding minds`).\n(II) According to Searle, attaching mechanical robot arms and digital cameras onto the Chinese Room instantly converts syntactic rules into genuine semantic understanding.\n(III) Searle affirms **Biological Naturalism**, maintaining consciousness and intentionality emerge from specific causal properties of physical brains (`analogous to stomachs digesting food`), not purely abstract software.\nWhich claims are accurate?',
+        stemHi: '*Minds, Brains, and Programs* में **John Searle (1980)** की आलोचना से जुड़े तीन कथनों की जांच करें:\n(I) Searle **Weak AI** (कंप्यूटर सिमुलेशन को मन के सिद्धांत परखने का उपयोगी औजार मानना) को स्वीकार करते हैं, जबकि **Strong AI** (प्रोग्राम्ड कंप्यूटर को सचमुच समझने वाला मन मानना) को खारिज करते हैं।\n(II) Searle के अनुसार, Chinese Room में यांत्रिक रोबोट हाथ और डिजिटल कैमरे जोड़ते ही सिंटैक्टिक नियम तुरंत असली अर्थ (semantic understanding) में बदल जाते हैं।\n(III) Searle **Biological Naturalism** का समर्थन करते हैं, यानी चेतना और आशय (intentionality) सॉफ्टवेयर से नहीं बल्कि भौतिक मस्तिष्क के खास जैविक गुणों से निकलते हैं (जैसे पेट भोजन पचाता है)।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) represent Searle’s exact positions in `BBS 1980` (`Weak AI = yes; Strong AI = no; Biological Naturalism = brain causation matters`). Statement (II) flips Searle’s rebuttal of the **Robot Reply** totally upside-down: cameras just feed more uninterpreted symbols into the identical rulebook without producing real semantics!',
         teachingTakeaway:
           '**Searle Guard:** **Weak AI** (`tool`) ✅ | **Strong AI** (`program = mind`) ❌ | **Robot Reply** (`cams just add blind shapes`) ❌.',
+        explanationHi:
+          '(I) और (III) Searle (1980) की सटीक स्थिति हैं। कथन (II) उनके **Robot Reply** के खंडन को उल्टा कर देता है क्योंकि कैमरे लगाने से भी कमरे के भीतर मौजूद आदमी को सिर्फ नए अनजान प्रतीक ही मिलते हैं, असली अर्थ नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Positive Theory',
@@ -866,17 +950,26 @@ const suite: CourseStudySuite = {
         topic: 'Brain Simulator Reply vs. Real Causal Powers (Searle 1980)',
         sourceAnchor: 'John Searle (1980), BBS 3: 417–424',
         stem: '**Assertion (A):** In **Searle (1980)**, even a detailed computer simulation modeling every single firing pattern of human neural synapses (**The Brain Simulator Reply**) fails to possess literal semantic understanding or consciousness.\n**Reason (R):** For Searle, a formal simulation of a physical process preserves only formal causal structure without duplicating actual biological neuro-causal powers—just as running a flawless hurricane or stomach-digestion simulation inside a computer never wets the room or digests real pizza.',
+        stemHi: '**Assertion (A):** **Searle (1980)** के अनुसार, मानव मस्तिष्क के न्यूरॉन्स के हर सिग्नल की नकल करने वाला विस्तृत कंप्यूटर सिमुलेशन (**The Brain Simulator Reply**) भी असली अर्थ-समझ या चेतना नहीं रखता।\n**Reason (R):** Searle के लिए, किसी भौतिक प्रक्रिया का औपचारिक सिमुलेशन केवल रूप की नकल करता है, असली जैविक कारण-शक्ति की नकल नहीं—ठीक वैसे ही जैसे कंप्यूटर में तूफान या पेट के पाचन का सटीक सिमुलेशन चलाने से कमरा गीला नहीं होता या असली पिज्जा नहीं पचता।',
         options: [
           'Both (A) and (R) are true, and (R) reproduces Searle’s exact simulation-vs.-duplication distinction.',
           'Both (A) and (R) are true, yet (R) rejects Biological Naturalism.',
           '(A) is false because Searle thinks silicon neuron simulations feel genuine Chinese poetry.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R) Searle के simulation बनाम duplication वाले सटीक फर्क को दोहराता है।',
+          '(A) और (R) दोनों सही हैं, फिर भी (R) Biological Naturalism को खारिज करता है।',
+          '(A) गलत है क्योंकि Searle मानते हैं कि सिलिकॉन न्यूरॉन सिमुलेशन असली चीनी कविता महसूस करते हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Assertion (A) and Reason (R) state Searle’s devastating distinction between **formal simulation (`weather/digestion software`)** and **real physical causal duplication**: simulating brain synapses formally via water-pipes or silicon toggles fails identically for the exact reason a simulated milk-stomach never digests real milk!',
         teachingTakeaway:
           '**Simulation ≠ Duplication (`Searle`):** Hurricane software doesn’t soak keyboards → Brain-firing software doesn’t literally *understand* without neurobiological causation!',
+        explanationHi:
+          'दोनों कथन बिल्कुल सही हैं और Searle के मशहूर **Simulation ≠ Duplication** तर्क को रखते हैं: आग या तूफान का सॉफ्टवेयर किसी को जलाता या भिगोता नहीं, उसी तरह दिमाग का सॉफ्टवेयर बिना जैविक शक्ति के सोच नहीं सकता।',
         distractorAnalysis: {
           1: {
             trapName: 'Internal Misreading',
@@ -911,17 +1004,26 @@ const suite: CourseStudySuite = {
         topic: 'Chomsky (1993): Poverty of the Stimulus & I-Language',
         sourceAnchor: 'Noam Chomsky (1993), pp. 513–534',
         stem: 'What central empirical mystery does **Noam Chomsky’s (1993) "Poverty of the Stimulus"** (`Plato’s Problem`) highlight to argue for an innate **Universal Grammar (`UG`)**?',
+        stemHi: '**Noam Chomsky (1993)** जन्मजात **Universal Grammar (`UG`)** के पक्ष में तर्क देने के लिए किस मुख्य अनुभवजन्य रहस्य **"Poverty of the Stimulus"** (*Plato’s Problem*) को उजागर करते हैं?',
         options: [
           'Adult parents teach infants formal Aristotelian logic syllogisms continuously from birth.',
           'Young children effortlessly master intricate, structure-dependent grammatical rules despite receiving finite, noisy, fragmentary spoken input lacking explicit systematic error correction.',
           'All humans are born already knowing exact English and Mandarin dictionary vocabulary words.',
           'Human brains contain zero specialized biological organization for syntax whatsoever.',
         ],
+        optionsHi: [
+          'माता-पिता जन्म से ही शिशुओं को लगातार अरस्तू के औपचारिक तर्कशास्त्र के नियम पढ़ाते हैं।',
+          'छोटे बच्चे सीमित, शोरगुल वाले और अधूरे भाषाई इनपुट (और बिना नियमित गलती-सुधार) के बावजूद बड़ी आसानी से जटिल और संरचना-आधारित व्याकरण के नियमों में महारत हासिल कर लेते हैं।',
+          'सभी इंसान जन्म से ही अंग्रेजी और मंदारिन शब्दकोश के सारे शब्द पहले से जानकर पैदा होते हैं।',
+          'मानव मस्तिष्क में सिंटैक्स के लिए किसी भी तरह का विशेष जैविक संगठन नहीं होता।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Chomsky’s **Poverty of the Stimulus** points out a striking input–output asymmetry: children never hear negative evidence for subtle syntactic constraints (`yet never guess naive linear word-moving rules!`), leading Chomsky to posit an innate genetic **Language Faculty (`Universal Grammar` / `I-language`)**.',
         teachingTakeaway:
           '**Poverty of the Stimulus (`Chomsky`):** `Meager/noisy childhood input` ≪ `Rich effortless syntactic competence` ⇒ **Innate Universal Grammar (`UG`)**.',
+        explanationHi:
+          'Chomsky का **Poverty of the Stimulus** दिखाता है कि बच्चे को जितना कम और बिखरा हुआ इनपुट मिलता है, उसकी तुलना में उसकी व्याकरण की समझ बहुत गहरी होती है—इसलिए दिमाग में जन्मजात **UG** होना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Factual Inversion',
@@ -954,17 +1056,26 @@ const suite: CourseStudySuite = {
         topic: 'Ibbotson & Tomasello (2016): Refuting Universal Grammar',
         sourceAnchor: 'Ibbotson & Tomasello (2016), Scientific American 315(5): 70–75',
         stem: 'In *"Language in a New Key"* (*Scientific American*, 2016), how do **Paul Ibbotson and Michael Tomasello** explain children’s language mastery *after* rejecting **Chomsky’s Universal Grammar (`UG`)**?',
+        stemHi: '*"Language in a New Key"* (*Scientific American*, 2016) में, **Chomsky के Universal Grammar (`UG`)** को खारिज करने के बाद **Paul Ibbotson और Michael Tomasello** बच्चों के भाषा सीखने को कैसे समझाते हैं?',
         options: [
           'By returning strictly to B. F. Skinner’s blind conditioned pigeon pecking (`zero social awareness`).',
           'By claiming children invent random private syntax completely independent of social dialogue.',
           'Through two evolved **domain-general human capacities**: **Intention-Reading** (`shared joint attention decoding speakers’ goals`) and **Statistical Pattern-Finding** (`gradual construction-grammar generalization across real utterances`).',
           'By proving all ~7,000 world languages share identical rigid English word order.',
         ],
+        optionsHi: [
+          'सीधे B. F. Skinner के बिना सामाजिक समझ वाले कबूतर-अनुबंधन (conditioned pecking) पर लौटकर।',
+          'यह दावा करके कि बच्चे सामाजिक संवाद से पूरी तरह अलग अपनी निजी मनमानी व्याकरण बना लेते हैं।',
+          'दो विकसित **domain-general मानवीय क्षमताओं** के जरिए: **Intention-Reading** (बोलने वाले के इरादे को साझा ध्यान से समझना) और **Statistical Pattern-Finding** (असली बातचीत से धीरे-धीरे निर्माण-व्याकरण सीखना)।',
+          'यह साबित करके कि दुनिया की सभी ~7,000 भाषाओं में एक जैसा सख्त अंग्रेजी शब्द-क्रम होता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Ibbotson & Tomasello (`pp. 70–75`) explicitly separate usage-based cognitive linguistics from old behaviorism: kids bring sharp social **Intention-Reading** (`unlike chimps, toddlers follow pointing & shared social goals`) plus **Pattern-Finding** (`abstracting flexible constructions from concrete speech`), explaining vast cross-linguistic diversity without rigid innate `UG`!',
         teachingTakeaway:
           '**Usage-Based Pair (`Tomasello 2016`):** **Intention-Reading** + **Pattern-Finding** (`+ vast ~7,000-language diversity`) replaces **Universal Grammar**!',
+        explanationHi:
+          'Ibbotson और Tomasello (pp. 70–75) स्पष्ट करते हैं कि बच्चे सामाजिक रूप से दूसरों के इरादे पढ़ते हैं (**Intention-Reading**) और आंकड़ों/पैटर्न को पकड़ते हैं (**Pattern-Finding**)—जिससे ~7,000 भाषाओं की विविधता बिना UG के समझ आती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skinner Strawman',
@@ -997,17 +1108,26 @@ const suite: CourseStudySuite = {
         topic: 'Kay & Kempton (1984): English vs. Tarahumara & The Name Strategy',
         sourceAnchor: 'Kay & Kempton (1984), American Anthropologist 86(1): 65–79',
         stem: 'What critical lesson did **Kay & Kempton (1984)** uncover across Experiments 1 and 2 comparing **English** (`separating "green" and "blue"`) and **Tarahumara** (`unifying both under *siyóname*`) speakers on color triads?',
+        stemHi: '**Kay और Kempton (1984)** ने **English** (जो ’green’ और ’blue’ को अलग करती है) और **Tarahumara** (जो दोनों को *siyóname* कहती है) बोलने वालों पर रंगों के दो प्रयोगों (Experiments 1 और 2) में क्या महत्वपूर्ण सबक खोजा?',
         options: [
           'English speakers suffer permanent physiological retinal mutations altering blue–green cones.',
           'Tarahumara speakers are colorblind and cannot tell green chips from blue chips apart.',
           'English speakers failed completely on every triad whenever words were printed aloud.',
           'English speakers exaggerated differences across the `green/blue` threshold via **The Name Strategy** (`Experiment 1`), yet that Whorfian distortion vanished once lexical labeling tricks were neutralized (`Experiment 2`), confirming **moderate relativity**, not rigid determinism.',
         ],
+        optionsHi: [
+          'अंग्रेजी बोलने वालों की आंखों में नीले-हरे शंकु बदलने वाले स्थायी शारीरिक उत्परिवर्तन (mutations) होते हैं।',
+          'Tarahumara बोलने वाले वर्णांध (colorblind) होते हैं और हरे व नीले चिप्स में फर्क नहीं कर सकते।',
+          'जब भी शब्द जोर से बोले गए, अंग्रेजी बोलने वाले हर तिकड़ी (triad) में पूरी तरह असफल रहे।',
+          'अंग्रेजी बोलने वालों ने **The Name Strategy** के जरिए `green/blue` की सीमा पर अंतर बढ़ा-चढ़ाकर देखा (`Experiment 1`), लेकिन शब्दों के लेबल हटाने पर यह Whorfian झुकाव गायब हो गया (`Experiment 2`)—जिससे कठोर नियतिवाद नहीं बल्कि **moderate relativity** साबित हुई।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'This two-step design makes Kay & Kempton (1984) a classic (`pp. 65–79`): **Exp. 1** vindicates Whorf moderately (`English speakers lean on verbal category labels *"green vs. blue"* while Tarahumara judges track physical spacing`), while **Exp. 2** refutes hard determinism (`neutralizing lexical boundary names instantly restores English performance to clean physical parity!`).',
         teachingTakeaway:
           '**Kay & Kempton 2-Step:** `Exp. 1 Name Strategy bias` ✅ + `Exp. 2 Reversible under re-framing` ✅ = **Moderate Whorfian Relativity**.',
+        explanationHi:
+          'यह दो-चरणीय प्रयोग (pp. 65–79) साबित करता है कि भाषा हमारी सोच को थोड़ा मोड़ती जरूर है (**Name Strategy**), पर हमें अंधा नहीं बनाती क्योंकि निर्देश बदलने पर यह असर पलट जाता है (**Moderate Whorfian Relativity** )।',
         distractorAnalysis: {
           0: {
             trapName: 'Retinal Mutation Myth',
@@ -1040,17 +1160,26 @@ const suite: CourseStudySuite = {
         topic: 'Jesse Prinz (2002): Proxytypes vs. Fodorian Amodal Concepts',
         sourceAnchor: 'Jesse J. Prinz (2002), Cognition 84(2): 207–231',
         stem: 'How does **Jesse Prinz’s (2002)** theory of **Proxytypes (`Concept Empiricism`)** differ from *both* **John Locke’s naive mental images** and **Jerry Fodor’s amodal Mentalese**?',
+        stemHi: '**Jesse Prinz (2002)** का **Proxytypes (`Concept Empiricism`)** का सिद्धांत **John Locke की सरल मानसिक तस्वीरों** और **Jerry Fodor की अमूर्त (amodal) Mentalese**—*दोनों* से कैसे अलग है?',
         options: [
           'Unlike Locke’s rigid static pictures, **Proxytypes** are dynamic, context-sensitive **multimodal perceptual/motor/affective simulations** activated in working memory; unlike Fodor’s disembodied abstract symbols, concepts stay grounded in **sensory–bodily brain modalities**.',
           'Prinz claims human brains store infinite amodal ASCII spreadsheets with zero perceptual cortex activity.',
           'Prinz argues abstract concepts like *"justice"* or *"truth"* are completely impossible for humans to think.',
           'Prinz affirms humans share identical fixed mental pictures frozen identically across every task.',
         ],
+        optionsHi: [
+          'Locke की स्थिर तस्वीरों के उलट, **Proxytypes** working memory में सक्रिय होने वाले गतिशील, संदर्भ-संवेदनशील **multimodal perceptual/motor/affective simulations** हैं; और Fodor के शरीर-रहित अमूर्त चिन्हों के उलट, अवधारणाएं **संवेदी-शारीरिक मस्तिष्क प्रणालियों** से जुड़ी रहती हैं।',
+          'Prinz का दावा है कि मानव मस्तिष्क बिना किसी संवेदी हिस्से की गतिविधि के अनंत amodal ASCII स्प्रेडशीट रखते हैं।',
+          'Prinz का तर्क है कि *’justice’* या *’truth’* जैसी अमूर्त अवधारणाओं को सोचना इंसानों के लिए बिल्कुल असंभव है।',
+          'Prinz मानते हैं कि सभी इंसान हर काम में बिल्कुल एक जैसी जमी हुई मानसिक तस्वीरें साझा करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Prinz’s `2002` rehabilitation (`pp. 207–231`) rescues empiricism gracefully by avoiding 17th-century blurry snapshot traps (`proxytypes tailor dynamically to context`) while citing brain-imaging and behavioral evidence against pure **amodal Fodorian Mentalese** (`showing visual, auditory, somatic, and affective simulation active even during abstract reasoning!`).',
         teachingTakeaway:
           '**Prinz (2002):** `Dynamic Multimodal Simulations (Proxytypes)` ≠ static Lockean snapshots ≠ disembodied amodal Fodorian `#SYMBOLS#`.',
+        explanationHi:
+          'Prinz (2002, pp. 207–231) अनुभववाद को नया रूप देते हैं: उनकी अवधारणाएं न तो Locke की धुंधली फोटो हैं और न ही Fodor के शरीर-विहीन `#SYMBOLS#`, बल्कि मस्तिष्क में चलने वाले गतिशील बहु-संवेदी सिमुलेशन हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Amodal Fodor Swap',
@@ -1083,17 +1212,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 2 Synthesis: Chomsky, Tomasello, Prinz & Kay/Kempton',
         sourceAnchor: 'Chomsky (1993); Kay & Kempton (1984); Ibbotson & Tomasello (2016); Prinz (2002)',
         stem: 'Consider three claims regarding **Unit 2 (*Language and Mind*)**:\n(I) **Ibbotson & Tomasello (2016)** align conceptually with **Jesse Prinz’s (2002)** empiricist spirit by shifting explanation away from a rigid, innate, domain-specific formal module (`UG / amodal Mentalese`) toward flexible, experience-grounded cognition (`usage-based social intention + multimodal proxytypes`).\n(II) **Chomsky (1993)** urges linguistics to prioritize external social speech communities (**E-Language**) over internal brain-computational grammar (**I-Language**).\n(III) **Kay & Kempton (1984)** demonstrate that vocabulary creates *soft cognitive bias* via **The Name Strategy** without producing permanent visual blindness.\nWhich statements are valid?',
+        stemHi: '**Unit 2 (*Language and Mind*)** के बारे में इन तीन कथनों पर विचार करें:\n(I) **Ibbotson और Tomasello (2016)** एक सख्त, जन्मजात, औपचारिक मॉड्यूल (`UG / amodal Mentalese`) के बजाय लचीले और अनुभव-आधारित संज्ञान (`usage-based social intention + multimodal proxytypes`) की ओर मुड़कर **Jesse Prinz (2002)** की अनुभववादी भावना से जुड़ते हैं।\n(II) **Chomsky (1993)** भाषाविज्ञान से आग्रह करते हैं कि वह आंतरिक मस्तिष्क-व्याकरण (**I-Language**) के ऊपर बाहरी सामाजिक बोलचाल (**E-Language**) को प्राथमिकता दे।\n(III) **Kay और Kempton (1984)** दिखाते हैं कि शब्दावली **The Name Strategy** के जरिए *हल्का संज्ञानात्मक झुकाव* पैदा करती है, बिना कोई स्थायी दृष्टिहीनता लाए।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (III) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (III)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (III) capture Unit 2’s core analytical landscape cleanly (`empiricist/usage alignment + Kay/Kempton moderate Whorfianism`). Statement (II) flips Chomsky (1993) completely backwards: **Chomsky champions `I-Language`** (`individual internal brain-state`) and dismisses external `E-Language` as scientifically unsystematic!',
         teachingTakeaway:
           '**Chomsky’s Flip Guard:** `Chomsky = I-Language` (`Internal/Individual`) **OVER** `E-Language` (`External corpus`).',
+        explanationHi:
+          '(I) और (III) Unit 2 के मुख्य विचारों को बिल्कुल ठीक पकड़ते हैं। कथन (II) Chomsky (1993) की बात को उल्टा लिख देता है क्योंकि वे बाहरी **E-Language** के बजाय आंतरिक **I-Language** पर जोर देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -1128,17 +1266,26 @@ const suite: CourseStudySuite = {
         topic: 'Hubert Dreyfus (1999): Heideggerian Coping vs. Husserlian Intentionality',
         sourceAnchor: 'Hubert L. Dreyfus (1999), Philosophical Topics 27(2): 3–24',
         stem: 'Why does **Hubert Dreyfus (1999)** group **Edmund Husserl** surprisingly alongside **rationalist logical analysts and GOFAI programmers**, elevating **Heidegger and Merleau-Ponty** above them?',
+        stemHi: '**Hubert Dreyfus (1999)** आश्चर्यजनक रूप से **Edmund Husserl** को **तार्किक विश्लेषकों और GOFAI प्रोग्रामर** के साथ क्यों रखते हैं, और **Heidegger व Merleau-Ponty** को उनसे ऊपर क्यों रखते हैं?',
         options: [
           'Because Husserl built electronic robotic arms at MIT in the 1920s.',
           'Because Heidegger rejected human bodily existence in favor of formal symbolic equations.',
           'Because Husserl pictured conscious perception as strictly mediated by **explicit internal mental contents (`noema` / representational rules)**—whereas Heidegger and Merleau-Ponty reveal our primary relation to the world is **non-representational absorbed skilled coping (`Know-How`)**.',
           'Because Dreyfus argues phenomenological experience has no value whatsoever in cognitive science.',
         ],
+        optionsHi: [
+          'क्योंकि Husserl ने 1920 के दशक में MIT में इलेक्ट्रॉनिक रोबोटिक हाथ बनाए थे।',
+          'क्योंकि Heidegger ने औपचारिक प्रतीकात्मक समीकरणों के पक्ष में मानव शारीरिक अस्तित्व को खारिज कर दिया था।',
+          'क्योंकि Husserl ने सचेत बोध को **स्पष्ट आंतरिक मानसिक सामग्री (`noema` / representational rules)** से बंधा माना—जबकि Heidegger और Merleau-Ponty दिखाते हैं कि दुनिया से हमारा पहला संबंध **गैर-प्रतिनिधि (non-representational) absorbed skilled coping (`Know-How`)** है।',
+          'क्योंकि Dreyfus मानते हैं कि cognitive science में phenomenological अनुभव का कोई मूल्य नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Dreyfus’s eye-opening 1999 thesis (`pp. 3–24`): **Husserl** (and **Searle’s** `"conditions of satisfaction"`) remained intellectualist—requiring internal **mental representations** before we touch anything! **Heidegger (`Being-in-the-world / Zuhandenheit`)** and **Merleau-Ponty** prove fluent **bodily coping (`Know-How`)** precedes detached reflection (`Know-That`).',
         teachingTakeaway:
           '**Dreyfus (1999):** `Husserl + Searle + GOFAI` = Representationalism first; `Heidegger + Merleau-Ponty` = **Absorbed Skilled Coping** first!',
+        explanationHi:
+          'Dreyfus (1999, pp. 3–24) का अनोखा तर्क यही है: Husserl (और Searle) हर काम से पहले मन में एक representation मांगते हैं, जबकि Heidegger और Merleau-Ponty दिखाते हैं कि हमारा शरीर बिना सोचे-समझे दुनिया से सीधे जुड़ा रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anachronistic Invention',
@@ -1171,17 +1318,26 @@ const suite: CourseStudySuite = {
         topic: 'Dreyfus (1999): The Frame Problem & Breakdown',
         sourceAnchor: 'Hubert L. Dreyfus (1999), pp. 8–20',
         stem: 'According to **Hubert Dreyfus (1999)**, when do explicit propositions and detached logical rules (`Vorhandenheit` / *Know-That*) genuinely take center stage inside human activity?',
+        stemHi: '**Hubert Dreyfus (1999)** के अनुसार, मानवीय गतिविधि में स्पष्ट प्रस्ताव और अलग-थलग तार्किक नियम (`Vorhandenheit` / *Know-That*) सचमुच केंद्र में कब आते हैं?',
         options: [
           'Throughout every millisecond of smooth expert dancing, cycling, and door-opening.',
           'Only before birth inside unconscious genetic chromosomes.',
           'Never—human beings lack any capacity to analyze propositions or rules rationally.',
           'Specifically during **practical breakdown (`e.g. a broken tool, stuck latch, or novice confusion`)** when effortless **absorbed coping (*Zuhandenheit*)** hits resistance and forces reflective analysis.',
         ],
+        optionsHi: [
+          'सहज नृत्य, साइकिल चलाने और दरवाजा खोलने के हर मिलीसेकंड के दौरान।',
+          'केवल जन्म से पहले अचेतन आनुवंशिक गुणसूत्रों के अंदर।',
+          'कभी नहीं—मनुष्यों में प्रस्तावों या नियमों का तार्किक विश्लेषण करने की कोई क्षमता ही नहीं है।',
+          'खास तौर पर **व्यावहारिक रुकावट (practical breakdown—जैसे टूटा औजार, अटका कुंडा, या नए सीखने वाले की उलझन)** के दौरान जब सहज **absorbed coping (*Zuhandenheit*)** रुकती है और चिंतन करना पड़ता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Following *Being and Time*, Dreyfus (`1999`) proves **detached logical reflection (`Vorhandenheit`) is strictly *derivative***: you notice the heavy weight of your hammer or dissect mechanical propositions **only when the hammer breaks (`breakdown`)**! Smooth daily life runs via pre-reflective **readiness-to-hand (*Zuhandenheit*)**—which is why AI suffers the **Frame Problem** trying to replace coping with rule lists.',
         teachingTakeaway:
           '**Dreyfus Priority:** `Smooth Coping (Zuhandenheit)` = Default Primary; `Detached Rules/Logic (Vorhandenheit)` = **Derivative upon Breakdown**.',
+        explanationHi:
+          'Heidegger के अनुसार **Vorhandenheit** (तार्किक विश्लेषण) बाद की चीज है: हम हथौड़े के वजन या नियमों के बारे में तभी सोचते हैं जब काम अटक जाए (**breakdown**), वरना सामान्य तौर पर **Zuhandenheit** अपने आप चलता रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hyper-Intellectualist Trap',
@@ -1214,17 +1370,26 @@ const suite: CourseStudySuite = {
         topic: 'Hooijmans & Keijzer (2007): The Fregean Legacy & Biological Grounding',
         sourceAnchor: 'Hooijmans & Keijzer (2007), Pragmatics & Cognition 15(3): 515–546',
         stem: 'Why do **Hooijmans and Keijzer (2007)** blame **Gottlob Frege’s anti-psychologist tradition** for misleading classical AI robotics (`causing the Symbol Grounding crisis`)?',
+        stemHi: '**Hooijmans और Keijzer (2007)** शास्त्रीय AI रोबोटिक्स को भटकाने (जिससे **Symbol Grounding संकट** पैदा हुआ) का दोष **Gottlob Frege की मनोविज्ञान-विरोधी परंपरा** पर क्यों मढ़ते हैं?',
         options: [
           'Because cognitive science mistook **Frege’s disembodied, objective logical calculus** (`truth/reference divorced cleanly from living biological drives`) for a general architecture of biological animal/robotic minds—ignoring **metabolic and sensorimotor grounding**.',
           'Because Frege invented modern electrical transistors that overheated inside 1970s MIT labs.',
           'Because Frege forbade logicians from studying arithmetic or quantification altogether.',
           'Because Frege advocated purely biological robotic evolution over logic.',
         ],
+        optionsHi: [
+          'क्योंकि cognitive science ने **Frege के शरीर-विहीन, वस्तुनिष्ठ तार्किक गणित** (जो जीवित जैविक जरूरतों से बिल्कुल अलग था) को गलती से जैविक/रोबोटिक दिमाग का सामान्य ढांचा समझ लिया—और **metabolic व sensorimotor grounding** को अनदेखा कर दिया।',
+          'क्योंकि Frege ने आधुनिक इलेक्ट्रिकल ट्रांजिस्टर बनाए थे जो 1970 के दशक की MIT लैब में ज्यादा गर्म हो जाते थे।',
+          'क्योंकि Frege ने तर्कशास्त्रियों को अंकगणित या परिमाणीकरण का अध्ययन करने से पूरी तरह मना किया था।',
+          'क्योंकि Frege ने तर्क से ऊपर पूरी तरह जैविक रोबोटिक विकास की वकालत की थी।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hooijmans & Keijzer (`pp. 515–546`) deliver an incisive intellectual history: **Frege** severed pure logical *Sinn* and *Bedeutung* sharply from psychological survival to safeguard math logic. Classical AI then modeled living minds as floating **Fregean inference machines**, detaching words (`"apple"`, `"table"`) from **biological metabolism and dynamic action–perception loops** (`creating ungrounded symbols`)!',
         teachingTakeaway:
           '**Fregean Trap (`Hooijmans & Keijzer 2007`):** What purified abstract mathematics (*anti-psychologism*) crippled real-world AI when treated as the core of **living biological intelligence**!',
+        explanationHi:
+          'Hooijmans और Keijzer (pp. 515–546) बताते हैं कि Frege ने गणित बचाने के लिए तर्क को मनोविज्ञान और जीवविज्ञान से अलग किया था; पर AI ने उसी को जीवित दिमाग का नियम मान लिया जिससे प्रतीक हवा में लटक गए।',
         distractorAnalysis: {
           1: {
             trapName: 'Anachronistic Tech Confusion',
@@ -1257,17 +1422,26 @@ const suite: CourseStudySuite = {
         topic: 'Searle’s Robot Reply vs. True Biological Grounding',
         sourceAnchor: 'Searle (1980); Hooijmans & Keijzer (2007)',
         stem: 'How does **Hooijmans & Keijzer’s (2007) biological grounding** go significantly deeper than the crude **"Robot Reply"** rejected by **John Searle (1980)**?',
+        stemHi: '**Hooijmans और Keijzer (2007) की biological grounding** उस साधारण **"Robot Reply"** से कहीं ज्यादा गहरी कैसे है जिसे **John Searle (1980)** ने खारिज कर दिया था?',
         options: [
           'By putting even faster silicon chess programs inside a taller steel puppet.',
           'Searle’s 1980 Robot Reply kept a **blind syntactic Chinese-Room computer** glued onto mechanical sensors (`leaving symbols detached`); true **biological grounding** argues living cognitive meaning arises only from **self-maintaining metabolic organization + continuous sensorimotor coupling**, abandoning disembodied pure syntax.',
           'By deleting sensors and locking the computer back inside a cardboard closet.',
           'By arguing living bacteria write Mandarin poetry automatically.',
         ],
+        optionsHi: [
+          'एक ऊंची स्टील की कठपुतली के अंदर और भी तेज सिलिकॉन शतरंज प्रोग्राम डालकर।',
+          'Searle के 1980 वाले Robot Reply में यांत्रिक सेंसर के साथ एक **अंधा सिंटैक्टिक Chinese-Room कंप्यूटर** ही चिपका था; जबकि असली **biological grounding** कहती है कि अर्थ केवल **खुद को बनाए रखने वाले metabolic संगठन + लगातार sensorimotor जुड़ाव** से पैदा होता है, न कि शरीर-रहित syntax से।',
+          'सेंसर हटाकर और कंप्यूटर को वापस गत्ते के बंद कमरे में बंद करके।',
+          'यह तर्क देकर कि जीवित बैक्टीरिया अपने आप मंदारिन कविता लिखते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Notice how cleanly this bridges Unit 1 and Unit 3! Searle crushed the 1980 **Robot Reply** easily precisely because its designers simply bolted cameras onto an *unchanged syntactic Chinese Room*. True **biological grounding (`Hooijmans & Keijzer`)** dissolves the inner syntax–room architecture itself, anchoring sense inside **metabolic homeostasis and organismic action–perception loops**!',
         teachingTakeaway:
           '**Puppet AI vs. Biological Robotics:** `Camera + Syntactic Room` = still ungrounded (`Searle beats it`); `Metabolic sensorimotor autonomy` = genuine **biological grounding** (`Hooijmans & Keijzer`).',
+        explanationHi:
+          'Unit 1 और Unit 3 का यह बहुत सुंदर जुड़ाव है: कठपुतली वाले रोबोट में सिर्फ कैमरा लगा देने से भीतर का सिंटैक्टिक नियम नहीं बदलता (जिसे Searle हरा देते हैं), जबकि **biological grounding** खुद जीवित रहने और पर्यावरण से निरंतर सक्रिय संपर्क पर टिकी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Bigger-Hardware Myth',
@@ -1300,17 +1474,26 @@ const suite: CourseStudySuite = {
         topic: 'Why The Frame Problem Resists Mere Memory Upgrades',
         sourceAnchor: 'Hubert L. Dreyfus (1999), pp. 10–19',
         stem: '**Assertion (A):** According to **Hubert Dreyfus (1999)**, scaling up a GOFAI system by feeding it *billions* more isolated propositional facts (`"grass is green"`, `"doors swing inward"`) actually **worsens** rather than cures its common-sense **Frame Problem**.\n**Reason (R):** Without pre-reflective, holistic bodily familiarity (*Being-in-the-world*) to immediately spotlight situationally relevant affordances, forcing an explicit rule-checker to verify which stored facts remain relevant or change after every action creates an exponentially exploding search bottleneck.',
+        stemHi: '**Assertion (A):** **Hubert Dreyfus (1999)** के अनुसार, GOFAI सिस्टम में *अरबों* और सामान्य तथ्यों (`’घास हरी है’`, `’दरवाजे अंदर खुलते हैं’`) को डालने से उसकी आम-समझ वाली **Frame Problem** सुलझने के बजाय **और बिगड़ जाती है**।\n**Reason (R):** परिस्थिति के हिसाब से काम की चीज को तुरंत पकड़ने वाले पूर्व-चिंतन शारीरिक परिचय (*Being-in-the-world*) के बिना, हर काम के बाद एक नियम-जांचने वाले सिस्टम से यह जांचवाना कि कौन-से संग्रहीत तथ्य बदले और कौन-से नहीं, खोज का एक अनंत विस्फोट पैदा कर देता है।',
         options: [
           'Both (A) and (R) are true, yet (R) undermines Dreyfus’s argument.',
           '(A) is false because adding more explicit encyclopedia sentences makes symbolic AI run faster.',
           'Both (A) and (R) are true, and (R) pinpoints why **Frame Problem** is structural rather than merely lacking data.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, फिर भी (R) Dreyfus के तर्क को कमजोर करता है।',
+          '(A) गलत है क्योंकि अधिक विश्वकोश वाक्य जोड़ने से प्रतीकात्मक AI तेजी से चलता है।',
+          '(A) और (R) दोनों सही हैं, और (R) ठीक से दिखाता है कि **Frame Problem** केवल डेटा की कमी नहीं बल्कि एक संरचनात्मक समस्या है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Assertion (A) and Reason (R) state Dreyfus’s devastating computational-phenomenological diagnosis (`pp. 10–19`): adding *more* ungrounded context-free propositions only expands the haystack through which a blind syntactic checker must hunt (`exponentially magnifying relevance failure`), proving human intelligence relies on **non-propositional embodied holism**!',
         teachingTakeaway:
           '**Frame Problem Law (`Dreyfus`):** More un-situated `Know-That` rules ⇒ *Bigger haystack*! Only lived **bodily holism** bypasses combinatorial explosion.',
+        explanationHi:
+          'दोनों कथन Dreyfus (pp. 10–19) की सटीक पहचान हैं: संदर्भ से कटे हुए ज्यादा तथ्य जोड़ने से केवल भूसे का ढेर बड़ा होता है, जिसे पार करने के लिए इंसान के पास समग्र शारीरिक समझ होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Argument Polarity Error',
@@ -1345,17 +1528,26 @@ const suite: CourseStudySuite = {
         topic: 'Julian Kiverstein (2012): Conservative vs. Radical Embodiment',
         sourceAnchor: 'Julian Kiverstein (2012), Topics in Cognitive Science 4(4): 740–758',
         stem: 'In **Julian Kiverstein’s (2012)** taxonomy of embodied cognitive science, what divides **Conservative (`Body-Bounded`) Embodiment** sharply from **Radical (`Enactive`) Embodiment**?',
+        stemHi: '**Julian Kiverstein (2012)** के embodied cognitive science के वर्गीकरण में, **Conservative (`Body-Bounded`) Embodiment** को **Radical (`Enactive`) Embodiment** से कौन-सी बात साफ तौर पर अलग करती है?',
         options: [
           'Conservative theorists believe animals lack physical bodies altogether.',
           'Radical theorists believe cognition occurs exclusively inside dead marble rocks.',
           'There is no disagreement—both theories endorse purely amodal Turing tape computers.',
           'Conservative embodiment sees the body strictly as a **causal assistant/format (`still keeping cognition inside skull representations`)**, whereas **Radical embodiment** argues tightly coupled **brain–body–world interaction literally *constitutes* cognition without classical inner symbols**.',
         ],
+        optionsHi: [
+          'Conservative सिद्धांतकार मानते हैं कि जानवरों में कोई भौतिक शरीर ही नहीं होता।',
+          'Radical सिद्धांतकार मानते हैं कि संज्ञान (cognition) केवल मृत संगमरमर की चट्टानों के अंदर होता है।',
+          'कोई असहमति नहीं है—दोनों सिद्धांत पूरी तरह अमूर्त Turing टेप कंप्यूटरों का समर्थन करते हैं।',
+          'Conservative embodiment शरीर को केवल एक **causal सहायक/माध्यम (संज्ञान को अभी भी खोपड़ी के अंदर के प्रतिनिधित्व में रखते हुए)** मानता है, जबकि **Radical embodiment** मानता है कि सघन रूप से जुड़ा **brain–body–world interaction बिना शास्त्रीय आंतरिक प्रतीकों के सचमुच संज्ञान को *रचता (constitutes)* है**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Kiverstein (`pp. 740–758`) separates `"mild embodiment"` from genuine revolution cleanly: **Conservative (`Clark/Goldman/Barsalou`)** preserves **neural-cranial constitution** (`using bodily cues causally or modal simulations inside brains`), while **Radical Enactive (`Thompson, Noë, Chemero`)** pushes cognitive constitution directly across **dynamic organism–world action loops**!',
         teachingTakeaway:
           '**Kiverstein’s Line:** `Causal body input inside skull` (**Conservative**) vs. `Brain–Body–World constitutes mind` (**Radical Enactive**).',
+        explanationHi:
+          'Kiverstein (pp. 740–758) नरम और क्रांतिकारी विचारों को अलग करते हैं: **Conservative** दिमाग को खोपड़ी के भीतर ही रखता है (शरीर सिर्फ मददगार है), जबकि **Radical** मस्तिष्क-शरीर-दुनिया के जुड़ाव को ही मन मानता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Denial',
@@ -1388,17 +1580,26 @@ const suite: CourseStudySuite = {
         topic: 'Mark Johnson (1999): Image Schemas & Conceptual Metaphor',
         sourceAnchor: 'Mark Johnson (1999), Perspectives on Embodiment, pp. 81–102',
         stem: 'How does **Mark Johnson (1999)** prove that even **abstract logic, morality, and law** (`not just everyday kicking or hugging`) are thoroughly **embodied**?',
+        stemHi: '**Mark Johnson (1999)** यह कैसे साबित करते हैं कि रोजमर्रा की शारीरिक हरकतों के अलावा **अमूर्त तर्क, नैतिकता और कानून** भी पूरी तरह **embodied** हैं?',
         options: [
           'Through **Image Schemas** (`recurring bodily movement patterns like *Container*, *Balance*, and *Source–Path–Goal*`) projected systematically upward via **Conceptual Metaphor** to structure abstract inferential logic, set containment, and moral equality.',
           'By asserting logic rules sit genetically coded purely inside human knee ligaments without brain involvement.',
           'By abolishing mathematical reasoning completely in favor of silent sports.',
           'By proving conceptual metaphors are solely decorative poetry unrelated to logical inference.',
         ],
+        optionsHi: [
+          '**Image Schemas** (शारीरिक गति के दोहराए जाने वाले पैटर्न जैसे *Container*, *Balance*, और *Source–Path–Goal*) के जरिए, जिन्हें **Conceptual Metaphor** द्वारा व्यवस्थित रूप से अमूर्त तार्किक अनुमान, समुच्चय समावेशन और नैतिक समानता को गढ़ने के लिए ऊपर प्रोजेक्ट किया जाता है।',
+          'यह दावा करके कि तर्क के नियम बिना मस्तिष्क की भागीदारी के आनुवंशिक रूप से केवल मानव घुटने के स्नायुबंधन में कोडित होते हैं।',
+          'मूक खेलों के पक्ष में गणितीय तर्क को पूरी तरह समाप्त करके।',
+          'यह साबित करके कि conceptual metaphors केवल सजावटी कविता हैं जिनका तार्किक अनुमान से कोई लेना-देना नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Johnson (`pp. 81–102`) demolishes Cartesian/Kantian **"pure disembodied Reason"**: elementary bodily **Image Schemas** (`understanding inside–outside containers, gravity balance, force paths`) project directly into formal **Boolean inclusion (`x ∈ A ⊂ B`)**, **Justice as Equilibrium scales**, and **Causality as forced paths**—providing the very spatial logic human thought draws upon!',
         teachingTakeaway:
           '**Johnson (1999):** **Bodily Image Schemas** (`Container, Balance, Path`) + **Conceptual Metaphor** = Grounding of **Abstract Logic & Ethics**!',
+        explanationHi:
+          'Johnson (pp. 81–102) ’शरीर-विहीन शुद्ध तर्क’ के मिथक को तोड़ते हैं: बचपन के शारीरिक **Image Schemas** (अंदर-बाहर, संतुलन, रास्ता) ही बाद में तार्किक समावेशन (A ⊂ B) और न्याय की भावना का आधार बनते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Knee-Ligament Caricature',
@@ -1431,17 +1632,26 @@ const suite: CourseStudySuite = {
         topic: 'Coupling–Constitution Objection (`Kiverstein 2012`)',
         sourceAnchor: 'Julian Kiverstein (2012), Topics in Cognitive Science 4(4)',
         stem: 'What philosophical trap does **Adams & Aizawa / Rupert’s "Coupling–Constitution Fallacy"** (`analyzed by Julian Kiverstein 2012`) warn radical embodied/extended-mind theorists against?',
+        stemHi: '**Adams & Aizawa / Rupert का "Coupling–Constitution Fallacy"** (जिसका विश्लेषण Julian Kiverstein 2012 करते हैं) radical embodied/extended-mind सिद्धांतकारों को किस दार्शनिक जाल से सावधान करता है?',
         options: [
           'Assuming every digital computer automatically holds a biological nervous system.',
           'Mistaking a **useful external causal interaction (`e.g. a notebook or finger aiding thought`)** for being a **literal constituent organ/part of the cognitive mind itself** (`just as oxygen aids brains without making the atmosphere literally "thinking"`).',
           'Forgetting to add battery power to autonomous robots inside labs.',
           'Claiming English and Tarahumara share identical basic color vocabularies.',
         ],
+        optionsHi: [
+          'यह मान लेना कि हर डिजिटल कंप्यूटर में अपने आप एक जैविक तंत्रिका तंत्र होता है।',
+          '**किसी उपयोगी बाहरी कारण-सहायता (causal interaction—जैसे सोच में मदद करने वाली नोटबुक या उंगली)** को गलती से **खुद संज्ञान करने वाले मन का वास्तविक अंग/हिस्सा** मान लेना (जैसे ऑक्सीजन दिमाग की मदद करती है पर वातावरण खुद ’सोचने’ नहीं लगता)।',
+          'प्रयोगशालाओं में स्वायत्त रोबोटों में बैटरी पावर जोड़ना भूल जाना।',
+          'यह दावा करना कि अंग्रेजी और Tarahumara एक जैसी बुनियादी रंग शब्दावली साझा करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'This crisp analytic objection (`discussed carefully across Kiverstein 2012`) sharpens the border between Conservative and Radical embodiment: **causal dependence (`A helps B think`) ≠ constitutive identity (`A is literally inside mind`)**! Radical enactivists respond that continuous **bidirectional nonlinear coupling** forms one irreducible system rather than discrete passive props.',
         teachingTakeaway:
           '**Coupling–Constitution Trap:** `Causally assists thought` (`pencil/cane`) ≟ `Literally constitutes thought`! Core divide in 4E science.',
+        explanationHi:
+          'यह 4E विज्ञान की एक बड़ी बहस है: किसी चीज का सोचने में *मदद करना* (**causal coupling**) और खुद मन का *हिस्सा होना* (**constitution**) एक बात नहीं है—हालांकि Radical सिद्धांतकार कहते हैं कि दोतरफा फीडबैक में यह सीमा टूट जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hardware Error',
@@ -1474,17 +1684,26 @@ const suite: CourseStudySuite = {
         topic: 'Johnson (1999): Nature of Image Schemas',
         sourceAnchor: 'Mark Johnson (1999), pp. 85–95',
         stem: 'Why does **Mark Johnson (1999)** carefully clarify that **Image Schemas** (`e.g. CONTAINER`, `BALANCE`, `PATH`) are **NOT** concrete photographic pictures inside the mind (`avoiding Berkeley’s critique of Locke`)?',
+        stemHi: '**Mark Johnson (1999)** सावधानी से यह स्पष्ट क्यों करते हैं कि **Image Schemas** (जैसे `CONTAINER`, `BALANCE`, `PATH`) मन के अंदर की ठोस **फोटोग्राफिक तस्वीरें नहीं हैं** (जिससे वे Locke पर Berkeley की आलोचना से बच सकें)?',
         options: [
           'Because Image Schemas exist solely inside written English dictionaries and never occur in infants.',
           'Because Johnson agrees with Fodor that mental representations must contain zero sensory ties.',
           'Because Image Schemas are **dynamic, recurring cross-modal sensorimotor patterns of bodily action and orientation** (`skeletal movement topologies across touch, sight, balance, and proprioception`), flexible enough to structure infinite concrete and abstract concepts.',
           'Because human eyes cannot see physical shapes or colors.',
         ],
+        optionsHi: [
+          'क्योंकि Image Schemas केवल लिखित अंग्रेजी शब्दकोशों में होते हैं और शिशुओं में कभी नहीं होते।',
+          'क्योंकि Johnson Fodor से सहमत हैं कि मानसिक प्रतिनिधित्व में कोई संवेदी जुड़ाव नहीं होना चाहिए।',
+          'क्योंकि Image Schemas **शारीरिक क्रिया और दिशा के गतिशील, बार-बार होने वाले cross-modal sensorimotor पैटर्न** (स्पर्श, दृष्टि, संतुलन और शरीर-बोध में गति के ढांचे) हैं, जो अनंत ठोस व अमूर्त अवधारणाओं को गढ़ने लायक लचीले होते हैं।',
+          'क्योंकि मानव आंखें भौतिक आकृतियों या रंगों को देख ही नहीं सकतीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exactly right! Just as **Prinz (2002)** avoids Lockean snapshot absurdities via dynamic *proxytypes*, **Johnson (1999)** defines **Image Schemas** (`pp. 85–95`) as **pre-conceptual dynamic kinesthetic–perceptual topologies** (`moving in/out, tipping/balancing, pushing forward`) spanning **vision, touch, inner ear equilibrium, and muscle effort**—far more versatile than any frozen flat portrait!',
         teachingTakeaway:
           '**Image Schemas ≠ Snapshots:** They are **dynamic cross-modal sensorimotor movement topologies** (`in–out, balance, path`)!',
+        explanationHi:
+          'जैसे Prinz के proxytypes स्थिर तस्वीर नहीं हैं, वैसे ही Johnson के **Image Schemas** (pp. 85–95) भी कोई जमे हुए फोटो नहीं बल्कि शरीर के हिलने-डुलने और संतुलन बनाने के गतिशील **sensorimotor** ढांचे हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Verbal-Only Flip',
@@ -1517,17 +1736,26 @@ const suite: CourseStudySuite = {
         topic: 'Full GE 1 Capstone Synthesis: Computationalism vs. 4E Cognitive Science',
         sourceAnchor: 'Full GE 1 (Units 1–4)',
         stem: 'Assess three synthesizing propositions connecting **all four Units of GE 1**:\n(I) **Alan Turing (1950)** and **Noam Chomsky (1993)** exemplify classical cognitive science’s computational abstraction (`treating intelligence or grammar as formal information rules separable in principle from specific organic bodies`), whereas **Searle (1980)**, **Dreyfus (1999)**, **Hooijmans & Keijzer (2007)**, **Kiverstein (2012)**, and **Johnson (1999)** expose why abstraction stripped from biology, phenomenology, or semantics breaks down.\n(II) Both **Jesse Prinz’s (2002) Proxytypes** and **Mark Johnson’s (1999) Image Schemas** defend disembodied amodal `#SYMBOLS#` wholly cut off from sensory and motor systems.\n(III) **Hubert Dreyfus’s (1999)** critique of explicit propositional rules (`Know-That`) directly parallels **Kiverstein’s (2012) Radical Enactivism** by locating primary cognitive skill inside active world-engagement rather than passive inner databases.\nWhich statements are accurate?',
+        stemHi: '**GE 1 की चारों Units** को जोड़ने वाले इन तीन संश्लेषित कथनों का आकलन करें:\n(I) **Alan Turing (1950)** और **Noam Chomsky (1993)** शास्त्रीय संज्ञानात्मक विज्ञान के अमूर्त संगणनात्मक रूप (बुद्धि या व्याकरण को विशिष्ट जैविक शरीर से अलग औपचारिक नियमों के रूप में देखना) का उदाहरण हैं, जबकि **Searle (1980)**, **Dreyfus (1999)**, **Hooijmans & Keijzer (2007)**, **Kiverstein (2012)**, और **Johnson (1999)** दिखाते हैं कि जीवविज्ञान, phenomenology या अर्थ से कटा अमूर्तन क्यों विफल होता है।\n(II) **Jesse Prinz के (2002) Proxytypes** और **Mark Johnson के (1999) Image Schemas** दोनों ही संवेदी और मोटर प्रणालियों से पूरी तरह कटे हुए शरीर-रहित अमूर्त `#SYMBOLS#` का बचाव करते हैं।\n(III) **Hubert Dreyfus (1999)** की स्पष्ट प्रस्ताव नियमों (`Know-That`) की आलोचना **Kiverstein (2012) के Radical Enactivism** के समानांतर है क्योंकि दोनों मुख्य कौशल को निष्क्रिय आंतरिक डेटाबेस के बजाय दुनिया से सक्रिय जुड़ाव में देखते हैं।\nइनमें से कौन-से कथन सटीक हैं?',
         options: [
           '(I) only',
           '(III) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) trace GE 1’s exact philosophical arc cleanly from computational formalism (`Turing/Chomsky`) to embodied–enactive critiques (`Searle, Dreyfus, Hooijmans & Keijzer, Kiverstein, Johnson`)! Statement (II) inverts **both Prinz and Johnson** upside-down (`they champion sensory/motor/bodily grounding specifically AGAINST disembodied amodal Mentalese!`).',
         teachingTakeaway:
           '**GE 1 Unified Blueprint:** `Formal Rule Mind (Turing/Chomsky)` → `Semantic/Frame/Grounding Critiques (Searle/Dreyfus/Keijzer)` → `Modal & Enactive Embodiment (Prinz/Johnson/Kiverstein)`.',
+        explanationHi:
+          '(I) और (III) पूरे GE 1 कोर्स की कहानी को बिल्कुल ठीक जोड़ते हैं—औपचारिक नियमों से शुरू होकर शारीरिक और सक्रिय संज्ञान तक। कथन (II) Prinz और Johnson दोनों के मुख्य विचार को बिल्कुल उल्टा बताता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Phenomenology–Enactive Bridge',
@@ -1561,6 +1789,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Philosophy & AI Foundations (Brook, Turing, Searle)',
         instruction: 'Match each Unit 1 concept or rebuttal with its exact philosophical meaning.',
+        instructionHi:
+          'Unit 1 की प्रत्येक अवधारणा या खंडन को उसके सटीक दार्शनिक अर्थ से मिलाएं।',
         columnAHeader: 'Concept / Debate Term',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1569,30 +1799,40 @@ const suite: CourseStudySuite = {
             left: 'Philosophy IN Cognitive Science (Brook 2009)',
             right: 'Collaborates directly inside mind science building first-order hypotheses on consciousness and representation',
             rationale: 'Contrasts with second-order Philosophy OF cognitive science auditing methods.',
+            rationaleHi:
+              '**Philosophy IN Cognitive Science** (Brook 2009) विज्ञान के तरीकों की बाहरी जांच करने के बजाय खुद विज्ञान के अंदर मन और चेतना के पहले स्तर के मॉडल बनाती है।',
           },
           {
             id: 'p2',
             left: 'Imitation Game / Turing Test (1950)',
             right: 'Operational blind text-chat benchmark replacing the vague metaphysical riddle Can machines think?',
             rationale: 'Detaches intellectual evaluation from silicon vs. biological flesh prejudices.',
+            rationaleHi:
+              '**Imitation Game / Turing Test** ’क्या मशीनें सोच सकती हैं?’ के अस्पष्ट सवाल को हटाकर सिर्फ लिखित संवाद के जरिए बुद्धि परखने का व्यावहारिक तरीका देता है।',
           },
           {
             id: 'p3',
             left: 'Child Machine Reply (Turing)',
             right: 'Adaptive learning program capable of surprising designers, refuting Lady Lovelace’s limitation claim',
             rationale: 'Anticipated machine learning overcoming rigid pre-programmed determinism.',
+            rationaleHi:
+              '**Child Machine Reply** सीखने वाले प्रोग्राम की बात करके Lady Lovelace के इस दावे को काटता है कि मशीनें अपने निर्माता को कभी चौंका नहीं सकतीं।',
           },
           {
             id: 'p4',
             left: 'Chinese Room Core Principle (Searle 1980)',
             right: 'Pure formal symbol syntax is never sufficient for genuine semantic understanding or intentionality',
             rationale: 'Separates Weak AI simulation utility from literal Strong AI claims.',
+            rationaleHi:
+              '**Chinese Room Core Principle** साबित करता है कि कोरे नियम-आधारित **syntax** से कभी असली अर्थ (**semantics**) या आशय पैदा नहीं हो सकता।',
           },
           {
             id: 'p5',
             left: 'Biological Naturalism (Searle)',
             right: 'Consciousness arises from real neurobiological brain causation like stomach digestion, not software alone',
             rationale: 'Rejects both Cartesian substance dualism and Strong computational functionalism.',
+            rationaleHi:
+              '**Biological Naturalism** मानता है कि पाचन की तरह चेतना भी केवल सॉफ्टवेयर से नहीं बल्कि असली मस्तिष्क की जैविक कारण-प्रक्रिया से निकलती है।',
           },
         ],
       },
@@ -1602,6 +1842,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Language, Nativism, Relativity & Concepts',
         instruction: 'Match each Unit 2 thinker or concept to its precise theoretical claim.',
+        instructionHi:
+          'Unit 2 के प्रत्येक विचारक या अवधारणा को उसके सटीक सैद्धांतिक दावे से मिलाएं।',
         columnAHeader: 'Thinker / Term',
         columnBHeader: 'Exact Theoretical Claim',
         pairs: [
@@ -1610,30 +1852,40 @@ const suite: CourseStudySuite = {
             left: 'Chomsky (1993) — I-Language & Poverty of Stimulus',
             right: 'Internal individual syntactic grammar far outstrips sparse childhood input, requiring innate Universal Grammar',
             rationale: 'Shifts linguistics onto internal cognitive constraints over social corpora.',
+            rationaleHi:
+              '**Chomsky (1993)** का कहना है कि बच्चे के पास मिलने वाले कम इनपुट की तुलना में आंतरिक व्याकरण (**I-Language**) बहुत बड़ा है, इसलिए जन्मजात Universal Grammar जरूरी है।',
           },
           {
             id: 'p2',
             left: 'Ibbotson & Tomasello (2016) — Usage-Based Model',
             right: 'Children learn diverse constructions via social intention-reading and statistical pattern-finding without UG',
             rationale: 'Challenges Universal Grammar using 7,000-language diversity and infant joint attention.',
+            rationaleHi:
+              '**Ibbotson & Tomasello (2016)** ~7,000 भाषाओं की विविधता दिखाकर कहते हैं कि बच्चे UG के बिना सामाजिक **intention-reading** और **pattern-finding** से सीखते हैं।',
           },
           {
             id: 'p3',
             left: 'Kay & Kempton (1984) — The Name Strategy',
             right: 'English green/blue words exaggerate perceptual gaps (absent in Tarahumara), yet reverse when labeling is blocked',
             rationale: 'Establishes moderate Sapir–Whorfian relativity rather than hard determinism.',
+            rationaleHi:
+              '**Kay & Kempton (1984)** दिखाते हैं कि शब्द रंगों में फर्क बढ़ाते हैं पर लेबल हटाने पर यह असर मिट जाता है—यानी **moderate Whorfian relativity**।',
           },
           {
             id: 'p4',
             left: 'Jesse Prinz (2002) — Proxytypes',
             right: 'Context-flexible multimodal perceptual and somatic brain simulations grounding concrete and abstract concepts',
             rationale: 'Revives concept empiricism over static Lockean portraits and amodal Mentalese.',
+            rationaleHi:
+              '**Jesse Prinz (2002)** के **Proxytypes** संदर्भ के अनुसार बदलने वाले बहु-संवेदी मस्तिष्क सिमुलेशन हैं जो Locke की तस्वीरों और अमूर्त Mentalese से बेहतर हैं।',
           },
           {
             id: 'p5',
             left: 'Amodal Mentalese Target',
             right: 'Classical assumption that core thought deploys abstract disembodied symbols wholly detached from sensory cortex',
             rationale: 'Targeted directly by Prinz’s perceptual grounding and neurocognitive studies.',
+            rationaleHi:
+              '**Amodal Mentalese Target** वह पुरानी धारणा है कि सोच संवेदी हिस्सों से कटे अमूर्त चिन्हों में चलती है, जिसे Prinz सीधे चुनौती देते हैं।',
           },
         ],
       },
@@ -1643,6 +1895,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Phenomenology, Symbol Grounding & Robotics',
         instruction: 'Match each Unit 3 concept or critique accurately to Dreyfus (1999) or Hooijmans & Keijzer (2007).',
+        instructionHi:
+          'Unit 3 की प्रत्येक अवधारणा या आलोचना को Dreyfus (1999) या Hooijmans & Keijzer (2007) से सटीक रूप से मिलाएं।',
         columnAHeader: 'Concept / Position',
         columnBHeader: 'Analytical Significance',
         pairs: [
@@ -1651,30 +1905,40 @@ const suite: CourseStudySuite = {
             left: 'Absorbed Skilled Coping (Dreyfus 1999)',
             right: 'Primary non-representational bodily Know-How preceding explicit logical rules and propositions',
             rationale: 'Drawn from Heidegger (Zuhandenheit) and Merleau-Ponty against GOFAI.',
+            rationaleHi:
+              '**Absorbed Skilled Coping** (Dreyfus) Heidegger और Merleau-Ponty के आधार पर शारीरिक **Know-How** को तार्किक नियमों से पहले रखता है।',
           },
           {
             id: 'p2',
             left: 'Husserl / Searle Representational Alignment',
             right: 'Both make internal mental contents or conditions of satisfaction primary before fluent world action',
             rationale: 'Explains why Dreyfus places Husserl closer to logical GOFAI than to Heidegger.',
+            rationaleHi:
+              '**Husserl / Searle Representational Alignment** दिखाता है कि Dreyfus Husserl को भी आंतरिक मानसिक सामग्री पर जोर देने के कारण GOFAI के करीब रखते हैं।',
           },
           {
             id: 'p3',
             left: 'Practical Breakdown (Vorhandenheit)',
             right: 'Disruption of smooth habit prompting explicit reflective propositional thinking as derivative backup',
             rationale: 'Explains why detached logic emerges secondarily during failure or novelty.',
+            rationaleHi:
+              '**Practical Breakdown (Vorhandenheit)** बताता है कि अलग-थलग तार्किक चिंतन तभी सामने आता है जब सहज आदत किसी रुकावट से टूटती है।',
           },
           {
             id: 'p4',
             left: 'The Frame Problem',
             right: 'Exponential bottleneck confronting rule-based AI trying to identify situationally relevant facts via logic alone',
             rationale: 'Solved effortlessly in lived humans by holistic bodily background familiarity.',
+            rationaleHi:
+              '**The Frame Problem** नियम-आधारित AI की वह सीमा है जहाँ अनगिनत तथ्यों में काम का तथ्य छांटना कठिन हो जाता है, जिसे इंसान शारीरिक समझ से हल कर लेता है।',
           },
           {
             id: 'p5',
             left: 'Biological Grounding (Hooijmans & Keijzer 2007)',
             right: 'Anchoring cognitive meaning in metabolic organism self-maintenance and sensorimotor action against Fregean AI',
             rationale: 'Goes beyond puppet-robot cameras to explain authentic representational semantics.',
+            rationaleHi:
+              '**Biological Grounding** (Hooijmans & Keijzer) Fregean AI के खिलाफ जीव के अपने अस्तित्व-रक्षण और sensorimotor जुड़ाव को अर्थ का आधार बनाती है।',
           },
         ],
       },
@@ -1684,6 +1948,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Conservative vs. Radical Embodiment & Image Schemas',
         instruction: 'Match each Unit 4 distinction or concept to its exact position in Kiverstein (2012) and Johnson (1999).',
+        instructionHi:
+          'Unit 4 के प्रत्येक भेद या अवधारणा को Kiverstein (2012) और Johnson (1999) की सटीक स्थिति से मिलाएं।',
         columnAHeader: 'Concept / Debate Term',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1692,30 +1958,40 @@ const suite: CourseStudySuite = {
             left: 'Conservative Embodiment (Kiverstein 2012)',
             right: 'Treats body cues and gestures strictly as causal inputs aiding neural representations inside the skull',
             rationale: 'Reforms rather than overturns computational neural-internalism.',
+            rationaleHi:
+              '**Conservative Embodiment** (Kiverstein) शरीर और हावभाव को केवल खोपड़ी के अंदर होने वाली सोच की मदद करने वाला कारण-सहायक मानता है।',
           },
           {
             id: 'p2',
             left: 'Radical Enactive Embodiment (Kiverstein 2012)',
             right: 'Maintains tightly coupled brain–body–environment sensorimotor loops literally constitute cognition itself',
             rationale: 'Dissolves sharp inner-computer vs. passive-external boundaries.',
+            rationaleHi:
+              '**Radical Enactive Embodiment** मानता है कि मस्तिष्क-शरीर-पर्यावरण का सघन sensorimotor चक्र खुद ही संज्ञान को रचता है।',
           },
           {
             id: 'p3',
             left: 'Coupling–Constitution Objection',
             right: 'Charges extended/radical theorists with confusing helpful causal tools for literal parts of mind',
             rationale: 'Critique (Adams & Aizawa) answered via reciprocal bidirectional dynamic loops.',
+            rationaleHi:
+              '**Coupling–Constitution Objection** यह चेतावनी देता है कि मदद करने वाले बाहरी औजारों को मन का हिस्सा न समझ लिया जाए, जिसका जवाब दोतरफा गतिशील जुड़ाव से दिया जाता है।',
           },
           {
             id: 'p4',
             left: 'Image Schemas (Mark Johnson 1999)',
             right: 'Recurring pre-verbal kinesthetic movement topologies like Container, Balance, and Path–Goal',
             rationale: 'Dynamic cross-modal patterns—never frozen flat mental snapshots.',
+            rationaleHi:
+              '**Image Schemas** (Mark Johnson) Container, Balance और Path जैसे बार-बार होने वाले गतिशील शारीरिक ढांचे हैं, न कि स्थिर तस्वीरें।',
           },
           {
             id: 'p5',
             left: 'Conceptual Metaphor in Reason',
             right: 'Projects physical spatial logic from bodily schemas straight into abstract deductive logic and moral justice',
             rationale: 'Dismantles objectivist myths of pure fleshless Reason.',
+            rationaleHi:
+              '**Conceptual Metaphor in Reason** शारीरिक अनुभवों के तर्क को अमूर्त गणित और न्याय तक ले जाकर शरीर-विहीन Reason के मिथक को तोड़ता है।',
           },
         ],
       },
@@ -1731,6 +2007,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **John Searle’s (1980) Chinese Room Argument** against **Strong AI**, and explain his responses to both the **Systems Reply** and the **Robot Reply**.',
+        questionHi:
+          '**Strong AI** के खिलाफ **John Searle (1980) के Chinese Room Argument** का सारांश लिखें, और **Systems Reply** तथा **Robot Reply** दोनों पर उनके जवाब समझाएं।',
         keyTermsToInclude: [
           'Weak AI vs. Strong AI',
           'Syntax vs. Semantics (intentionality)',
@@ -1745,6 +2023,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Minds, Brains, and Programs"* (*Behavioral and Brain Sciences*, 1980), **John R. Searle** draws a decisive line between **Weak AI** (`treating computer programs as handy scientific simulation tools`, which he endorses) and **Strong AI** (`the bold thesis that an appropriately programmed computer literally *is* a mind holding genuine understanding`, which he refutes).\n\nImagine an English-only speaker locked inside a room manipulating unfamiliar Mandarin characters strictly via faultless English rule-books (`matching squiggle shapes purely syntactically`). Outside native speakers praise flawless answers—passing the **Turing Test**—yet inside, the operator understands **not a single word of Chinese!** Searle’s axiom stands clear: **syntax (`formal symbol rules`) is never sufficient for semantics (`intentional real-world meaning`)**.\n\n**Countering Rebuttals:**\n1. **The Systems Reply** protests that the *whole room system* (`not the individual inside`) understands Mandarin. Searle collapses this cleanly: let the inmate **memorize every ledger and walk outside in an open field**—now he *is* the entire formal system, yet still grasps zero Chinese!\n2. **The Robot Reply** bolts cameras and robotic arms onto the room. Searle replies that external cameras simply transmit digital sensory codes back into the identical syntactic lookup table, leaving real **semantic understanding (`grounded in neurobiological causation — Biological Naturalism`)** wholly absent.',
+        simpleAnswerHi:
+          'शुरुआत **Weak AI** (कंप्यूटर को उपयोगी सिमुलेशन टूल मानना, जिसे Searle मानते हैं) और **Strong AI** (सही प्रोग्राम खुद मन बन जाता है, जिसे वे नकारते हैं) के फर्क से करें। फिर मुख्य सिद्धांत रखें कि कंप्यूटर केवल **syntax** (नियम से चिन्ह मिलाना) चलाता है, जबकि समझ के लिए **semantics** (अर्थ की पकड़) चाहिए—जिसे चीनी कमरे में बैठा अनजान व्यक्ति साबित करता है। इसके बाद दोनों मुख्य जवाब लिखें: *(a)* **Systems Reply** पर Searle कहते हैं कि व्यक्ति पूरी किताब याद कर ले (खुद पूरा सिस्टम बन जाए) तो भी चीनी नहीं समझेगा; और *(b)* **Robot Reply** पर कि कैमरे और हाथ लगाने से भी अंदर सिंटैक्स ही जाता है। अंत में Searle का **Biological Naturalism** बताकर स्पष्ट करें कि वे Cartesian dualist नहीं हैं।',
         examinerNote:
           'Preserve **Weak vs. Strong AI**, **memorization rebuttal**, and avoid accusing Searle of Cartesian dualism (`highlight Biological Naturalism`).',
         sourceAnchor: 'John R. Searle (1980), Behavioral and Brain Sciences 3: 417–424',
@@ -1757,6 +2037,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Alan Turing’s (1950)** rationale for replacing *"Can machines think?"* with the **Imitation Game**, critically evaluating his defenses against **Consciousness** and **Lady Lovelace’s** objections alongside **Andrew Brook’s (2009)** distinction between philosophy *in* and *of* cognitive science.',
+        questionHi:
+          '*"Can machines think?"* की जगह **Imitation Game** लाने के **Alan Turing (1950)** के तर्क का विश्लेषण करें, और **Consciousness** व **Lady Lovelace** की आपत्तियों पर उनके बचाव का मूल्यांकन **Andrew Brook (2009)** के philosophy *in* और *of* cognitive science के भेद के साथ करें।',
         keyTermsToInclude: [
           'Philosophy IN vs. OF cognitive science (Brook 2009)',
           'Imitation Game operational benchmark',
@@ -1772,6 +2054,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1 opens by defining philosophy’s double contribution to mind-science (**Andrew Brook 2009**): **Philosophy *in* Cognitive Science** builds foundational conceptual models (`functionalism, architecture of thought`), whereas **Philosophy *of* Cognitive Science** audits explanatory coherence across linguistics, neuroscience, and AI.\n\n**1. Alan Turing’s Operational Reset (1950):** Seeing *"Can machines think?"* trapped in vague ordinary-language guesswork and anatomical prejudice, **Alan Turing** constructs the text-only **Imitation Game** (*Mind* 59): an interrogator converses blindly via teletype across domains to tell computer from human. Isolating typed intellect prevents knee-jerk rejection purely over copper wires (`carbon chauvinism`).\n\n**2. Key Philosophical Defenses (`Mind 1950`):**\n- **Against Jefferson’s Consciousness Objection:** Critics insist a computer can never *feel* grief over writing a sonnet. Turing strikes clinically: **how do you know *other humans* experience inward feelings apart from witty, emotional conversation and behavior?** Requiring private first-person inspection slips straight into **solipsism** (`making behavioral indistinguishability the only fair intersubjective test`).\n- **Against Lady Lovelace’s Objection:** To *"machines only obey programmers blindly,"* Turing answers presciently by proposing **learning "Child Machines"** subjected to reinforcement feedback—predicting emergent machine behavior capable of surprising creators completely.\n\n**3. Critical Verdict (`Philosophy OF Cognitive Science Audit`):** Turing excels pragmatically *if* viewed as dismantling biological chauvinism (`Brook’s IN mode`), yet falls vulnerable once behaviorism gets inflated into metaphysics (`Searle’s Chinese Room` & `Blockhead` lookup-tables prove outward typing can match humans **syntactically** without interior consciousness or grounded semantics—fueling the embodied turn in Units 3–4!).',
+        simpleAnswerHi:
+          'जवाब की शुरुआत **Andrew Brook (2009)** के दोहरे भेद से करें: **Philosophy *in* CogSci** (जो Turing की तरह मन के मॉडल बनाती है) और **Philosophy *of* CogSci** (जो उनकी सीमाओं की जांच करती है)। फिर **Turing (1950)** के व्यावहारिक मोड़ को समझाएं कि उन्होंने अस्पष्ट सवाल को छोड़कर अंधे टेक्स्ट-चैट (Imitation Game) को क्यों चुना ताकि मांस-मज्जा बनाम सिलिकॉन का पक्षपात हटे। इसके बाद उनकी दोनों मुख्य रक्षा लिखें: *(i)* **Consciousness Objection** का जवाब **other-minds parity** से (वरना *solipsism* होगा), और *(ii)* **Lady Lovelace** का जवाब सीखने वाली **Child Machines** से। अंत में Blockhead और Searle के Chinese Room से इसकी सीमाओं का संतुलित मूल्यांकन करें।',
         examinerNote:
           'Weave **Brook (2009)** cleanly into the **Turing–Searle** assessment to demonstrate genuine Unit 1 integration.',
         sourceAnchor: 'Andrew Brook (2009); Alan Turing (1950), Mind 59: 433–460',
@@ -1786,6 +2070,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain how **Paul Kay & Willett Kempton’s (1984)** two-stage color experiment comparing **English** and **Tarahumara** speakers supports a **Moderate (`rather than Deterministic`) Sapir–Whorf Hypothesis**.',
+        questionHi:
+          'समझाएं कि **English** और **Tarahumara** बोलने वालों की तुलना करने वाला **Paul Kay और Willett Kempton (1984)** का दो-चरणीय रंग प्रयोग किस तरह एक **Moderate (`न कि Deterministic`) Sapir–Whorf Hypothesis** का समर्थन करता है।',
         keyTermsToInclude: [
           'English (green vs. blue) vs. Tarahumara (siyóname)',
           'Experiment 1: The Name Strategy',
@@ -1800,6 +2086,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"What is the Sapir-Whorf Hypothesis?"* (*American Anthropologist*, 1984), **Paul Kay and Willett Kempton** test whether spoken language alters non-linguistic perception by comparing **English speakers** (`splitting "green" and "blue" strictly`) against **Tarahumara speakers** (`using one umbrella word *siyóname* spanning both`).\n\nIn **Experiment 1**, subjects picked which endpoint differed most across three physically equidistant chips straddling the English `green–blue` borderline. **Tarahumara** judges aligned cleanly with real optical wavelengths, whereas **English speakers systematically exaggerated differences straddling the English lexical boundary**—unconsciously deploying **The Name Strategy** (*"Chips A and B are both green while C is blue, so C must look further away!"*).\n\nCrucially, **Experiment 2** refuted hard linguistic determinism (*which claims language permanently wires visual blindness*): when researchers phrased instructions neutrally to block categorical naming (*"compare greenness vs. blueness directly"*), **English judgments collapsed seamlessly back to unbiased physical perception!** Together, both experiments establish a **Moderate Sapir–Whorfian Relativity**: language quietly nudges habitual categorization (`Name Strategy`), without imprisoning human vision inside irreversible reality walls.',
+        simpleAnswerHi:
+          'पहले शब्दों का अंतर बताएं: **English** में हरा (green) और नीला (blue) अलग शब्द हैं, जबकि **Tarahumara** दोनों के लिए एक ही शब्द *siyóname* इस्तेमाल करती है। फिर **Experiment 1** समझाएं: समान भौतिक दूरी वाले रंगों की तिकड़ी में अंग्रेजी बोलने वालों ने हरा-नीला सीमा पर फर्क बढ़ा-चढ़ाकर आंका (**The Name Strategy**), जबकि Tarahumara बोलने वालों ने वास्तविक रंग दूरी देखी। इसके बाद **Experiment 2** लिखें: जब निर्देशों से शब्दों के नामकरण को रोका गया, तो अंग्रेजी बोलने वालों का यह पूर्वाग्रह तुरंत **गायब** हो गया। इससे साफ साबित होता है कि भाषा दृष्टि को स्थायी रूप से नहीं बांधती बल्कि केवल नरम, पलटने लायक संज्ञानात्मक झुकाव (**Moderate Relativity**) पैदा करती है।',
         examinerNote:
           'Always cite **Experiment 1 (`Name Strategy` present)** AND **Experiment 2 (`reversible once naming neutralized`)**.',
         sourceAnchor: 'Paul Kay & Willett Kempton (1984), American Anthropologist 86(1): 65–79',
@@ -1812,6 +2100,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the clash between **Classical Cognitivist Nativism (`Chomsky 1993` & `Amodal Symbols`)** and the **Empiricist / Usage-Based Revolution (`Ibbotson & Tomasello 2016` & `Jesse Prinz 2002`)** across language acquisition, linguistic relativity (`Kay & Kempton 1984`), and mental representation.',
+        questionHi:
+          'भाषा अर्जन, भाषाई सापेक्षता (`Kay & Kempton 1984`), और मानसिक प्रतिनिधित्व के संदर्भ में **Classical Cognitivist Nativism (`Chomsky 1993` & `Amodal Symbols`)** और **Empiricist / Usage-Based Revolution (`Ibbotson & Tomasello 2016` & `Jesse Prinz 2002`)** के बीच के टकराव का आलोचनात्मक मूल्यांकन करें।',
         keyTermsToInclude: [
           'I-Language vs. E-Language & Poverty of Stimulus (Chomsky)',
           'Universal Grammar (UG) vs. 7,000-language diversity',
@@ -1829,6 +2119,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Battle Over Cognitive Architecture:** Few debates inside modern philosophy of cognitive science cut deeper than **Unit 2’s** clash between **Rationalist Nativism** (`led by Noam Chomsky and Jerry Fodor`) and **Empiricist–Interactive Architecture** (`championed by Michael Tomasello, Jesse Prinz, and moderate linguistic relativists`). At stake is how human infants climb from biological cries into infinite abstract meaning—and whether our brains think in **disembodied innate syntax (`UG / Mentalese`)** or **sensorimotor, socially grounded simulations**.\n\n**2. Chomsky’s Biolinguistic Rationalism (`1993`):** In *"On the nature, use, and acquisition of language,"* **Noam Chomsky** frames scientific linguistics strictly around **I-Language** (`internal, individual, intensional brain states`), setting loose public usage (**E-Language**) aside. Pointing to **Plato’s Problem (`Poverty of the Stimulus`)**—toddlers never hear negative grammatical drills yet instantaneously reject flat word-order moves in *"The man who is tall is happy"*—Chomsky concludes general associative learning cannot explain syntax. Only an innate, domain-specific genetic **Universal Grammar (`UG`)** pre-equips human brains with abstract hierarchical constraints awaiting environmental switches.\n\n**3. Usage-Based Refutation (`Ibbotson & Tomasello 2016`):** Nearly a quarter-century later, **Paul Ibbotson and Michael Tomasello** (*Scientific American* 2016) marshal striking empirical evidence that **Universal Grammar** failed cross-linguistic validation: **~7,000 world languages** (`Pirahã, Straits Salish, Riau Indonesian`) defy clean universal Chomskyan syntactic categories! Even closer to nursery reality, infants don’t operate abstract algebraic trees early on—they acquire frozen functional expressions (`"I wanna..."`, `"More milk"`) through two powerful **domain-general human evolutionary endowments**: **(a) Shared Intention-Reading** (`gaze-following and communicative cooperation decoding what caregivers mean`), and **(b) Statistical Pattern-Finding** (`gradually extracting flexible construction templates by analogy`). Rather than reverting to blind Skinnerian behaviorism, Tomasello replaces isolated syntactic switches with rich social–pragmatic intelligence!\n\n**4. Concept Empiricism (`Jesse Prinz 2002`) & Linguistic Relativity (`Kay & Kempton 1984`):** Paralleling Chomsky’s `UG` in syntax, **Jerry Fodor** insisted human concepts live inside **amodal, disembodied `Language of Thought` tokens (`#DEMOCRACY#`)**. **Jesse Prinz (2002)** dismantles that purely rationalist picture with **Concept Empiricism**: drawing on neurocognitive simulations, **Proxytypes** show thinking recruits context-variable ensembles across **vision, sound, motor memory, and bodily somatic feelings**—avoiding Locke’s static-portrait flaws while grounding even abstract nouns (`"justice"`, `"causation"`) directly inside perceptual–affective experience! Meanwhile, **Kay & Kempton (1984)** demonstrate across **English vs. Tarahumara** color boundaries that spoken lexical words (*"green" vs. "blue"*) subtly guide perceptual judgment via **The Name Strategy** (`Experiment 1`), yet stay gently overridable once explicit phrasing removes lexical naming (`Experiment 2`)—refining how language interacts flexibly with shared perceptual hardware!\n\n**5. Critical Synthesis & Open Frontiers:** Neither camp achieves effortless total victory alone. **Chomskyans (`2017`)** counter cleanly by trimming `UG` down to tiny recursive **`Merge`** (`claiming vast surface language variety never refutes a simple innate recursive seed!`), while critics of Prinz (`Machery`) challenge purely modal simulations over strict logical connectives (`"or"`, `"not"`). Even so, putting **Tomasello, Prinz, and Kay & Kempton** together delivers a decisive paradigm shift: **abstract mind doesn’t drop fully formed from isolated genetic syntax modules—it grows interactively out of shared social intention, cultural vocabulary, and multimodal perceptual grounding**, paving the exact road toward Unit 3’s phenomenological critique and Unit 4’s Embodied Mind.',
+        simpleAnswerHi:
+          'इस 20-नंबर के निबंध में Unit 2 की बड़ी बहस को सामने रखें: क्या मन जन्मजात अमूर्त नियमों से शुरू होता है या अनुभव और सामाजिक संवाद से? पहले भाग में **Chomsky (1993)** का पक्ष रखें (*I-Language*, *Poverty of the Stimulus*, जन्मजात *UG*) और Fodor का अमूर्त *Mentalese*। दूसरे भाग में **Ibbotson & Tomasello (2016)** की चुनौती रखें (~7,000 भाषाओं की विविधता, *Intention-Reading* और *Pattern-Finding*)। तीसरे भाग में **Prinz (2002)** के *Proxytypes* (बहु-संवेदी सिमुलेशन) और **Kay & Kempton (1984)** की *moderate relativity* को जोड़ें। अंत में Chomsky के नए **Minimalist Merge** जवाबों को भी परखते हुए एक संतुलित निष्कर्ष दें कि कैसे जीवविज्ञान और सामाजिक अनुभव मिलकर भाषा व विचार गढ़ते हैं।',
         examinerNote:
           'Check integration across **all four Unit 2 readings** (`Chomsky 1993`, `Ibbotson & Tomasello 2016`, `Kay & Kempton 1984`, `Prinz 2002`) plus explicit **Chomskyan Minimalist / Amodal counter-checks**.',
         sourceAnchor: 'Chomsky (1993); Kay & Kempton (1984); Ibbotson & Tomasello (2016); Prinz (2002)',
@@ -1843,6 +2135,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain why **Hubert Dreyfus (1999)** gives **Heideggerian phenomenology** primacy over *both* **Husserlian intentionality** and **classical logical AI (`GOFAI`)**.',
+        questionHi:
+          'समझाएं कि **Hubert Dreyfus (1999)** **Heideggerian phenomenology** को **Husserlian intentionality** और **classical logical AI (`GOFAI`)**—*दोनों* से ऊपर क्यों रखते हैं।',
         keyTermsToInclude: [
           'Husserl’s internal noema vs. Heidegger’s coping',
           'Zuhandenheit (Know-How) vs. Vorhandenheit (Know-That)',
@@ -1857,6 +2151,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Primacy of Phenomenology over Logical Analysis"* (*Philosophical Topics*, 1999), **Hubert L. Dreyfus** challenges classic analytic philosophy and symbolic AI (`GOFAI`) by drawing a striking boundary **inside** phenomenology itself.\n\n**1. Husserl Inside the Representational Trap:** Surprisingly, Dreyfus demonstrates that **Edmund Husserl** shares the exact foundational mistake of Frege, **John Searle (`conditions of satisfaction`)**, and GOFAI programmers: treating everyday intelligent perception as governed first by explicit **internal mental representations (`noema` / propositional rules)** inside consciousness. That model runs straight into **the Frame Problem**: no giant rule-list can logically specify which tiny sliver of infinite facts matters in fluid situations without combinatorial explosion.\n\n**2. Heidegger & Merleau-Ponty’s Primacy of Coping:** Following *Being and Time*, Dreyfus proves **Know-How (`absorbed skilled coping / Zuhandenheit`) precedes Know-That (`detached logical rules / Vorhandenheit`)**. Reaching effortlessly for a doorknob or recognizing familiar mood involves zero internal propositional computation; **explicit conscious rules emerge solely when coping suffers practical breakdown (`e.g., a jammed handle`)**, demonstrating phenomenology’s primordial explanatory grounding over detached logical analysis.',
+        simpleAnswerHi:
+          'सबसे पहले Dreyfus के चौंकाने वाले वर्गीकरण को बताएं: वे **Husserl (`noema`)**, **Frege/Searle**, और **GOFAI** सभी को एक ही तरफ रखते हैं क्योंकि ये सब किसी भी काम से पहले मन में स्पष्ट मानसिक नियमों (representations) की मांग करते हैं। इसके बाद **Heidegger और Merleau-Ponty** का उलटवार रखें: हमारा असली आधार बिना विचारों वाला **absorbed skilled coping (`Know-How` / *Zuhandenheit*)** है। यही बात **Frame Problem** को समझाती है (तथ्यों की कोई अंतहीन सूची स्थिति की सहज समझ नहीं दे सकती) और दिखाती है कि अलग-थलग तार्किक सोच (*Vorhandenheit*) केवल काम में रुकावट (**breakdown**) आने पर ही पैदा होती है।',
         examinerNote:
           'Clearly isolate why **Husserl** sits on the *representationalist* side in Dreyfus (1999) while **Heidegger + Merleau-Ponty** rescue *non-representational coping*.',
         sourceAnchor: 'Hubert L. Dreyfus (1999), Philosophical Topics 27(2): 3–24',
@@ -1869,6 +2165,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Hooijmans & Keijzer’s (2007)** critique of the **Fregean AI tradition**, explaining how **biological grounding** resolves the **Symbol Grounding Problem** far more radically than the classic **"Robot Reply"** criticized by Searle.',
+        questionHi:
+          '**Hooijmans और Keijzer (2007)** द्वारा की गई **Fregean AI tradition** की आलोचना का विश्लेषण करें, और समझाएं कि **biological grounding** किस तरह **Symbol Grounding Problem** को Searle द्वारा आलोचित पुराने **"Robot Reply"** से कहीं ज्यादा बुनियादी तरीके से हल करती है।',
         keyTermsToInclude: [
           'Frege’s anti-psychologist Sense/Reference split',
           'Symbol Grounding Problem (uninterpreted circularity)',
@@ -1883,6 +2181,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Robotics, biological grounding and the Fregean tradition"* (*Pragmatics & Cognition*, 2007), **Hooijmans and Keijzer** trace symbolic AI’s stagnation directly to a historic philosophical category error.\n\n**1. The Misapplied Fregean Blueprint:** **Gottlob Frege** famously purged psychology and biology out of logic to protect pure mathematical objectivity (`separating timeless Sinn and truth-values from living brain chemistry`). While brilliant for mathematics, importing Frege’s **disembodied, anti-biological truth-calculus** straight into cognitive science convinced early AI pioneers that human minds work like context-free logic software—triggering the acute **Symbol Grounding Problem**: inside a pure computer, tokens point solely toward other arbitrary symbols (`"dictionary-in-Chinese"` with zero real-world reference!).\n\n**2. Why Biological Grounding Beats Searle’s "Robot Reply":** In 1980, **John Searle** swatted aside the **"Robot Reply"** effortlessly because its proponents kept a blind syntactic Chinese-Room ledger inside the robot’s head (`camera pixels simply arrived as ungrounded extra squiggles`). **Hooijmans & Keijzer** propose a radically deeper biological cure: genuine cognitive grounding requires **self-maintaining metabolic organization coupled continuously to sensorimotor action** (`inspired by autonomous living bacteria and adaptive behavior-based robotics`). For an active metabolizing organism, a sugar gradient or colliding wall isn’t an arbitrary ASCII code—it carries immediate **biological survival significance (`enabling authentic meaning prior to Fregean syntax`)**.',
+        simpleAnswerHi:
+          'शुरुआत इस बात से करें कि Hooijmans & Keijzer गणित में Frege का सम्मान करते हैं, पर यह ऐतिहासिक गलती दिखाते हैं कि AI ने उनके मनोविज्ञान-विहीन तार्किक मॉडल (*Sinn/Bedeutung*) को जीवित दिमाग का मॉडल मान लिया। इससे **Symbol Grounding Problem** पैदा हुआ—जहाँ चिन्ह सिर्फ दूसरे चिन्हों की ओर इशारा करते हैं और दुनिया से नहीं जुड़ते। फिर **Searle के 1980 Robot Reply** से फर्क साफ करें: एक सिंटैक्टिक कंप्यूटर पर सिर्फ कैमरा लगा देने से प्रतीक जीवंत नहीं होते, जबकि असली **biological grounding** में अर्थ जीव के अपने **metabolic अस्तित्व-रक्षण और निरंतर sensorimotor जुड़ाव** से पैदा होता है।',
         examinerNote:
           'Make clear that Hooijmans & Keijzer honor Frege inside *mathematics* while pinpointing why applying his anti-psychologism to *biological cognition* failed.',
         sourceAnchor: 'M. P. L. M. Hooijmans & Fred Keijzer (2007), Pragmatics & Cognition 15(3): 515–546',
@@ -1897,6 +2197,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Conservative (`Body-Bounded`) Embodiment** from **Radical (`Enactive`) Embodiment** in **Julian Kiverstein (2012)**, clarifying the role of the **Coupling–Constitution** debate.',
+        questionHi:
+          '**Julian Kiverstein (2012)** में **Conservative (`Body-Bounded`) Embodiment** और **Radical (`Enactive`) Embodiment** के बीच फर्क बताएं, और इसमें **Coupling–Constitution** बहस की भूमिका स्पष्ट करें।',
         keyTermsToInclude: [
           'Conservative / Body-Bounded Embodiment',
           'Radical / Enactive Embodiment',
@@ -1911,6 +2213,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Meaning of Embodiment"* (*Topics in Cognitive Science* 4(4), 2012), **Julian Kiverstein** proves *"embodied cognition"* splits cleanly into **two fundamentally opposed research programs**:\n\n**1. Conservative (`Body-Bounded`) Embodiment:** Thinkers like Goldman or early modal cognitivists agree human anatomy, hand gestures, and sensory formats **causally shape and assist thought** (`offloading memory or shaping modal brain simulations`). Crucially, however, they preserve classical internalism regarding **constitution**: real cognition still happens exclusively *inside neural skull boundaries*.\n\n**2. Radical (`Enactive`) Embodiment:** Theorists like Evan Thompson, Alva Noë, and Anthony Chemero reject traditional skull-bound representation altogether, insisting **cognition *is* the continuous, dynamically coupled interaction spanning brain, moving body, and structured world** (`such as skilled blind navigation via a vibrating cane`).\n\nThis exact split triggers the **Coupling–Constitution Objection** (`Adams & Aizawa`): critics charge radicals commit a category error by equating helpful causal environment coupling (`like air helping brains stay alive`) with genuine cognitive constitution. Radicals respond that where symmetric continuous world–body feedback loops operate seamlessly, drawing sharp cuts inside the cranium fractures one coherent living cognitive process.',
+        simpleAnswerHi:
+          'इस 5-नंबर के उत्तर के केंद्र में **Causation (Conservative)** बनाम **Constitution (Radical)** का अंतर रखें। **Conservative Embodiment** मानता है कि शरीर की बनावट, हावभाव और संवेदी क्षेत्र सिर्फ *कारण-सहायक* हैं—असली संज्ञान अभी भी खोपड़ी के अंदर के न्यूरल प्रतिनिधित्व में ही रहता है। इसके उलट **Radical Enactive Embodiment** दावा करता है कि मस्तिष्क, शरीर और पर्यावरण के बीच का सक्रिय sensorimotor जुड़ाव खुद ही संज्ञान को **रचता (constitutes)** है, बिना किसी पारंपरिक आंतरिक प्रतीक के। अंत में **Coupling–Constitution Critique** (`Adams & Aizawa`) समझाएं कि मदद करने वाली बाहरी चीजों को मन का हिस्सा मानने की गलती से कैसे बचा जाए।',
         examinerNote:
           'Ensure **Causation (`Conservative`) vs. Constitution (`Radical`)** sits visibly at the center of the contrast.',
         sourceAnchor: 'Julian Kiverstein (2012), Topics in Cognitive Science 4(4): 740–758',
@@ -1923,6 +2227,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Construct an overarching synthesis of **GE 1 (*Introduction to Cognitive Science*)** linking **Mark Johnson’s (1999) *Embodied Reason* (`Image Schemas & Conceptual Metaphor`)** and **Julian Kiverstein’s (2012) *Radical vs. Conservative Embodiment*** back to **classical AI limits (`Turing 1950; Searle 1980`)**, **linguistic-conceptual grounding (`Chomsky, Tomasello, Prinz`)**, and **phenomenology (`Dreyfus, Hooijmans & Keijzer`)**.',
+        questionHi:
+          '**GE 1 (*Introduction to Cognitive Science*)** का एक व्यापक संश्लेषण तैयार करें जो **Mark Johnson (1999) के *Embodied Reason* (`Image Schemas & Conceptual Metaphor`)** और **Julian Kiverstein (2012) के *Radical vs. Conservative Embodiment*** को वापस **classical AI की सीमाओं (`Turing 1950; Searle 1980`)**, **भाषाई-वैचारिक आधार (`Chomsky, Tomasello, Prinz`)**, और **phenomenology (`Dreyfus, Hooijmans & Keijzer`)** से जोड़े।',
         keyTermsToInclude: [
           'Syntactic vs. Semantic gap (Turing / Searle)',
           'UG vs. Usage-based & Proxytypes (Chomsky / Tomasello / Prinz)',
@@ -1940,6 +2246,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Software Inside Skulls to Embodied Organisms in Worlds:** Organized around **Andrew Brook’s (2009)** twin mandate—Philosophy *IN* cognitive science (`modeling mind`) and Philosophy *OF* cognitive science (`auditing foundations`)—DU **GE 1** tells one dramatic intellectual story: the rise, crisis, and embodied transformation of cognitive science.\n\n**2. Act I — Formal Computation & The Grounding Crisis (`Turing, Searle, Dreyfus, Hooijmans & Keijzer`):**\nFirst-generation cognitive science modeled the brain after **Alan Turing’s (1950)** discrete symbol-processor and **Gottlob Frege’s** anti-biological truth-calculus—treating intelligence as amodal syntax independent of living flesh. Immediately, three devastating philosophical diagnostics exposed fatal hollowness inside pure symbol-shuffling:\n- **Searle’s Chinese Room (1980):** Demonstrated cleanly that passing behavioral **Imitation Games** purely via blind rule-tables delivers **syntax without genuine intentional semantics** (`defeating Strong AI even against Systems, Robot, and Brain-Simulator replies`, grounding *Biological Naturalism*).\n- **Dreyfus’s Frame Problem (1999):** Indicted both **GOFAI** and **Husserl’s inner *noema*** (`plus Searlean internal satisfaction conditions!`), proving absorbed **Heidegger–Merleau-Ponty bodily coping (`Zuhandenheit / Know-How`)** outperforms context-free propositional lists (`Vorhandenheit`), which enter strictly derivatively upon practical **breakdown**.\n- **Hooijmans & Keijzer (2007):** Diagnosed how copying Frege divorced symbols from living survival, arguing genuine robotic/human intelligence demands **self-maintaining metabolic organization + sensorimotor feedback loops** (`biological grounding`).\n\n**3. Act II — Rebuilding Language & Concepts From Flesh & Social Use (`Chomsky, Tomasello, Kay/Kempton, Prinz, Johnson`):**\nUnit 2 and Unit 4 replace disembodied innateness cleanly from the ground up:\n- **Language Without Rigid Blueprints:** Challenging **Chomsky’s (1993)** **Universal Grammar (`UG` / `I-Language`)**, **Ibbotson & Tomasello (2016)** explain ~7,000 divergent languages via **shared human social intention-reading and statistical pattern-finding**, while **Kay & Kempton (1984)** prove lexical labels (`green/blue` vs. Tarahumara *siyóname*) steer categorical judgments softly (`Name Strategy`) without genetic determinism.\n- **Concepts & Reason Anchored in Sensorimotor Schemas:** **Jesse Prinz (2002)** dismantles pure amodal `#SYMBOLS#` through **Proxytypes** (`dynamic multimodal sensory/affective simulations`), which **Mark Johnson (1999)** pushes cleanly up into pure philosophy itself: even abstract deductive containment (`All A are B`), causal necessity, and moral fairness deploy evolutionary kinesthetic **Image Schemas (`CONTAINER, BALANCE, SOURCE–PATH–GOAL`)** via **Conceptual Metaphor** (`"no fleshless pure Reason!"`).\n\n**4. Act III — Arbitrating Conservative vs. Radical Embodiment (`Julian Kiverstein 2012`):**\nEven after rejecting disembodied logic, Unit 4 guards against empty buzzwords through **Kiverstein’s (2012)** decisive fork:\n- **Conservative Embodiment** (`Prinz, Goldman, barsalou-style simulations`) anchors thought inside modal sensory-motor *brain* processes assisted causally by hands and language—avoiding the **Coupling–Constitution Fallacy (`Adams & Aizawa`)** while retaining clean accounts of **offline imagination (`mathematics, distant future plans`)**.\n- **Radical Enactive Embodiment** (`Dreyfus, Thompson, Noë, Hooijmans & Keijzer`) pushes further, treating **bidirectional brain–body–world sensorimotor engagement itself as constitutive of live cognition**—best capturing real-time fluid perception, robotic agility, and absorbed coping.\n\n**5. Final Verdict:** A comprehensive cognitive science neither discards symbolic abstraction (`nor reduces poetry/justice purely to mechanical reflexes`) nor traps intelligence inside ungrounded Chinese Rooms: it roots **flexible social language (`Tomasello`), contextual sensory concepts (`Prinz`), and metaphorical logic (`Johnson`)** securely inside **biologically grounded, enactively coupled human embodiment (`Dreyfus, Hooijmans & Keijzer, Kiverstein`)**.',
+        simpleAnswerHi:
+          'इस 20-नंबर के संश्लेषण की शुरुआत **Andrew Brook (2009)** के Philosophy *IN* और *OF* Cognitive Science के ढांचे से करें—जो दिखाता है कि संज्ञानात्मक विज्ञान कैसे शरीर-विहीन सॉफ्टवेयर मॉडल से शरीर-बद्ध और सक्रिय मन की ओर बढ़ा। **Arc 1 (Units 1 & 3)** में दिखाएं कि कैसे Turing के औपचारिक चिन्ह Searle की **syntax vs. semantics**, Dreyfus के **Frame Problem**, और Keijzer की **Fregean AI** आलोचना से टकराते हैं। **Arc 2 (Units 2 & 4)** में Chomsky के जन्मजात नियमों के सामने Tomasello की सामाजिक समझ, Prinz के *Proxytypes*, Kay–Kempton की सापेक्षता, और **Johnson** के *Image Schemas* व *Conceptual Metaphor* को रखें। अंत में **Kiverstein (2012)** की Conservative बनाम Radical बहस से निष्कर्ष निकालें कि परिपक्व संज्ञानात्मक विज्ञान कैसे अमूर्त विज्ञान और शारीरिक जुड़ाव दोनों को संतुलित करता है।',
         examinerNote:
           'Distinction-level capstone responses connect **Brook’s IN/OF lens**, **Searle’s Syntax/Semantics**, **Dreyfus’s Heidegger vs. Husserl**, **Keijzer’s Fregean critique**, **Chomsky vs. Tomasello**, **Prinz/Johnson**, and **Kiverstein’s Causal-vs.-Constitutive split** into one seamless narrative.',
         sourceAnchor: 'Full GE 1 Synthesis: Brook, Turing, Searle, Chomsky, Kay/Kempton, Tomasello, Prinz, Dreyfus, Hooijmans & Keijzer, Kiverstein, Johnson',

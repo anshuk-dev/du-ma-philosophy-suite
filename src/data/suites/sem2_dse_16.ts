@@ -218,6 +218,8 @@ const suite: CourseStudySuite = {
             '**The Systems Reply & Robot Reply (`1980`):** Even if the lone English-speaking operator doesn’t understand Chinese, **the whole Room system** (`person + rulebook + scratchpad + robotic sensorimotor loop`) understands Chinese at the system level!',
           counterReply:
             '**Searle’s Rebuttal:** Let the operator **memorize the entire rulebook and run all calculations in his head** (`internalizing the entire system!`) and hook robot cameras feeding symbols into his room—he *still* processes meaningless syntactic squiggles with zero Chinese semantics!',
+          simpleSummaryHi:
+            'John Searle अपने **Chinese Room** प्रयोग से दिखाते हैं कि कंप्यूटर प्रोग्राम केवल चिह्नों के रूप (**syntax**) को नियमों से बदलते हैं, जबकि असली समझ के लिए अर्थ (**semantics** / intrinsic intentionality) चाहिए। कमरे में बंद अंग्रेजी भाषी व्यक्ति नियम-पुस्तिका देखकर चीनी अक्षरों का सटीक जवाब दे सकता है (Turing Test पास कर सकता है), फिर भी वह चीनी का एक शब्द नहीं समझता। **Systems Reply** के जवाब में Searle कहते हैं कि अगर वह व्यक्ति पूरी किताब याद कर ले तब भी अर्थ नहीं आएगा—इसलिए **Strong AI** गलत है और समझ के लिए जैविक मस्तिष्क की शक्ति चाहिए।',
         },
         {
           id: 'u1_a2',
@@ -237,6 +239,8 @@ const suite: CourseStudySuite = {
             '**Classical & Moderate Computationalists (`Wheeler 2005` / `Fodor`):** While absorbed hammering or bacterial taxis needs zero Mentalese, **higher-order offline planning, language, and scientific abstraction** require compositional internal representations (`pushing toward Wheeler’s moderate Heideggerianism rather than Dreyfus’s pure anti-representationalism`).',
           counterReply:
             '**Enactivists (`Thompson 2007`) & Taylor (`1993`)** reply that even scientific abstraction and mathematical reflection remain **anchored in bodily habits, shared linguistic practices, and living sense-making**—never returning to disembodied Cartesian internalism!',
+          simpleSummaryHi:
+            'Heideggerian और Enactive संज्ञानात्मक विज्ञान (Taylor, Wheeler & Kiverstein, Thompson) मानते हैं कि इंसान पहले दुनिया में डूबकर शारीरिक कौशल से काम करता है (**Zuhandenheit**), और अलग बैठकर मानसिक प्रतीकों से सोचना (**Vorhandenheit**) केवल काम अटकने पर आता है। कोई भी नियम या प्रतीक अपने आप अर्थ नहीं रखता, बल्कि वह शरीर की अनकही सांस्कृतिक पृष्ठभूमि (**Background**) और जीवन के खुद को बचाए रखने वाले तंत्र (**Autopoiesis / Sense-Making**) पर टिका होता है। भले ही विज्ञान जैसी अमूर्त सोच प्रतीकों का उपयोग करे, उसकी जड़ें हमेशा शरीर और आदतों में ही रहती हैं।',
         },
       ],
       technicalLexicon: [
@@ -246,6 +250,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Shape-driven rule processor mimicking meaning-driven reasoning',
           technicalMeaning:
             'In **RTM (`Fodor / Heil Ch. 7`)**, minds act as **syntactic engines** transforming physical Mentalese symbol shapes purely via formal rules in ways that preserve external truth (`mimicking semantic engines`); **Searle (`1980`)** denies syntax suffices for genuine semantics.',
+          simpleMeaningHi:
+            '**Syntactic Engine vs. Semantic Engine (RTM)**: क्लासिकल **RTM** में मन केवल प्रतीकों के आकार बदलकर (**syntactic engine**) अर्थ-आधारित तर्क (**semantic engine**) की नकल करता है; Searle दिखाते हैं कि बिना जैविक अर्थ के केवल **syntax** से समझ पैदा नहीं होती।',
           contrastTerm: 'Intrinsic Intentionality / Biological Naturalism',
           sourceAnchor: 'John Heil (2013), Ch. 7; John R. Searle (1980)',
         },
@@ -255,6 +261,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Tethering arbitrary symbols to non-symbolic sensory experience',
           technicalMeaning:
             'The challenge of making the meanings of formal symbols **intrinsic** (`rather than parasitic on outside interpreters or circular symbol-only dictionaries`) via bottom-up **iconic** projections and **connectionist categorical** invariants.',
+          simpleMeaningHi:
+            '**The Symbol Grounding Problem** (Stevan Harnad 1990) यह सवाल है कि बिना किसी बाहरी इंसान या गोल-गोल घूमते शब्दकोश पर निर्भर रहे, कंप्यूटर के अमूर्त प्रतीकों को सीधे संवेदी अनुभव (**iconic** और **categorical** स्तरों) से असली अर्थ कैसे मिले।',
           contrastTerm: 'Purely Symbolic / Amodal Dictionary Loop',
           sourceAnchor: 'Stevan Harnad (1990), Physica D 42: 335–346',
         },
@@ -264,6 +272,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Ready-to-hand smooth use vs. present-at-hand detached inspection',
           technicalMeaning:
             '**Ready-to-hand (`Zuhandenheit`)** designates transparent absorbed skill (`using a hammer seamlessly within Taylor’s holistic Background`); **Present-at-hand (`Vorhandenheit`)** marks detached theoretical contemplation arising after equipment breakdown.',
+          simpleMeaningHi:
+            '**Zuhandenheit vs. Vorhandenheit (Background)**: **Zuhandenheit** का मतलब है किसी औज़ार का बिना सोचे-समझे सहज इस्तेमाल करना (Taylor के समग्र **Background** में), जबकि **Vorhandenheit** तब आता है जब काम अटकने पर हम उसे अलग बैठकर वस्तु की तरह परखते हैं।',
           contrastTerm: 'Cartesian Mediational Epistemology',
           sourceAnchor: 'Wheeler & Kiverstein (2008), Ch. 1; Charles Taylor (1993)',
         },
@@ -273,6 +283,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-producing living organization enacting significance',
           technicalMeaning:
             '**Autopoiesis** is a self-producing biochemical network maintaining its own boundary via **operational closure** (`while open thermodynamically`); paired with **adaptivity**, it generates **sense-making**—grounding **Life–Mind Continuity**.',
+          simpleMeaningHi:
+            '**Autopoiesis & Enactive Sense-Making** (Evan Thompson 2007): **Autopoiesis** वह जीवित प्रणाली है जो खुद अपनी सीमा और अंग बनाती है (**operational closure**), और **adaptivity** के साथ मिलकर पर्यावरण में अपने जीने लायक अर्थ (**sense-making**) पैदा करती है।',
           contrastTerm: 'Disembodied Functionalism / Software Mind',
           sourceAnchor: 'Evan Thompson (2007), Mind in Life, Chs. 2–3',
         },
@@ -443,6 +455,8 @@ const suite: CourseStudySuite = {
             '**Amodal Defenders (`Mahon & Caramazza 2008`):** Motor and visual cortical activation during word comprehension is merely **downstream spreading activation (`post-semantic imagery`)** triggered *after* an amodal concept has already retrieved meaning!',
           counterReply:
             '**Barsalou (`2008`) & Prinz** cite **TMS and neurological lesion evidence** showing that disrupting or stimulating primary motor/sensory areas causally impairs or speeds conceptual and linguistic comprehension—establishing constitutive, not merely epiphenomenal, involvement.',
+          simpleSummaryHi:
+            'Lawrence Barsalou और Jesse Prinz तर्क देते हैं कि अगर विचार केवल शरीर से कटे अमूर्त प्रतीक (**amodal symbols**) होते, तो इंद्रियों या गति से जुड़ा कोई व्यवस्थित असर नहीं दिखना चाहिए। लेकिन प्रयोगों में **modality-switching costs** (आवाज़ से स्वाद की तरफ जाने में देरी) और **Action–Sentence Compatibility Effect (ACE)** साफ दिखते हैं, और **TMS** या मस्तिष्क चोट से मोटर/संवेदी हिस्सों को प्रभावित करने पर शब्दों की समझ पर सीधा असर पड़ता है। इसलिए हमारे विचार दिमाग के उन्हीं संवेदी-मोटर हिस्सों में आंशिक पुनर्रचना (**Perceptual Symbol Systems**) से चलते हैं।',
         },
         {
           id: 'u2_a2',
@@ -462,6 +476,8 @@ const suite: CourseStudySuite = {
             '**Radical Anti-Representationalists (`Keijzer 2002` / `Chemero`):** Allowing *"embodied"* or *"action-oriented representations"* back into DST dilutes the conceptual revolution and smuggles Cartesian inner surrogates back in.',
           counterReply:
             '**Clark (`2014`) & Prinz & Barsalou (`2000`)** respond that refusing *all* internal representations leaves offline planning and abstract counterfactual thought unexplained; **action-oriented / modal representations** strip away disembodied GOFAI baggage while preserving genuine decoupling.',
+          simpleSummaryHi:
+            '**Dynamical Systems Theory (DST)** दिखाती है कि असल समय के शारीरिक काम—जैसे Watt का गवर्नर या बच्चे का **A-not-B** खिलौने तक हाथ बढ़ाना—दिमाग, शरीर और माहौल के लगातार आपसी बदलाव से बिना किसी स्थिर अंदरूनी नक्शे के हो जाते हैं। जहाँ Keijzer (2002) पुराने ’representation’ शब्द को पूरी तरह छोड़ने की सलाह देते हैं, वहीं Andy Clark (2014) चेतावनी देते हैं कि भविष्य की योजना बनाने या गैर-मौजूद चीज़ों पर सोचने जैसे **representation-hungry** कामों के लिए कुछ आंतरिक प्रतीकों की ज़रूरत फिर भी रहती है।',
         },
       ],
       technicalLexicon: [
@@ -471,6 +487,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Concepts as partial sensorimotor neural re-enactments',
           technicalMeaning:
             'Modal neural representations stored in association areas (`simulators`) that partially re-enact visual, auditory, motor, bodily, and introspective states (`simulations`) to implement conceptual thought without amodal symbols.',
+          simpleMeaningHi:
+            '**Perceptual Symbol Systems (Modal Simulation)** (Lawrence Barsalou 2008) कहता है कि हमारी अवधारणाएँ शरीर से कटे अमूर्त कोड नहीं हैं, बल्कि वे मस्तिष्क के संवेदी और मोटर क्षेत्रों में अनुभवों की आंशिक पुनर्रचना (**simulations**) हैं।',
           contrastTerm: 'Amodal / Arbitrary Symbolic Representation',
           sourceAnchor: 'Lawrence W. Barsalou (2008), pp. 617–645; Prinz & Barsalou (2000)',
         },
@@ -480,6 +498,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Simultaneous mutual co-determination across coupled parts',
           technicalMeaning:
             'Causal dynamics where brain, body, and environment continuously and simultaneously modulate each other’s trajectories (`like Watt’s governor arms and steam throttle`), resisting discrete sequential `Input → Compute → Output` stages.',
+          simpleMeaningHi:
+            '**Continuous Reciprocal Causation (CRC)** (Andy Clark 2014) वह आपसी गतिशीलता है जहाँ दिमाग, शरीर और वातावरण (जैसे Watt का गवर्नर और भाप वाल्व) अलग-अलग चरणों में नहीं, बल्कि हर पल एक साथ एक-दूसरे को बदलते रहते हैं।',
           contrastTerm: 'Sequential Sense–Think–Act Pipeline',
           sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 7',
         },
@@ -489,6 +509,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Passive internal copies vs. extended sensorimotor coupling',
           technicalMeaning:
             '**Keijzer (2002)** argues classical representation assumes passive internal world-reflections sitting between input and output, whereas dynamical cognition shifts explanation to temporally extended **sensorimotor behavioral dynamics** demanding distinct vocabulary.',
+          simpleMeaningHi:
+            '**Static ’End-Station’ Representation vs. Behavioral Dynamics** (Fred Keijzer 2002) बताता है कि इनपुट-आउटपुट के बीच बैठे निष्क्रिय अंदरूनी नक्शों के बजाय, गतिशील संज्ञान समय के साथ फैले संवेदी-मोटर तालमेल (**behavioral dynamics**) पर ध्यान देता है।',
           contrastTerm: 'Moderate Representational Reconciliation',
           sourceAnchor: 'Fred Keijzer (2002), Cognitive Systems Research 3(3): 275–288',
         },
@@ -498,6 +520,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Emergent transient coordination across body, memory, and cue',
           technicalMeaning:
             '**Soft assembly** builds behaviors transiently from interacting bodily, neural, and environmental factors (`no rigid master program`); **A-not-B reaching errors** arise from competition between motor habit traces (`A`) and decaying visual cues (`B`), modifiable by posture or wrist-weights.',
+          simpleMeaningHi:
+            '**Soft Assembly & The A-not-B Error** (Smith & Thelen 2003): **Soft assembly** का मतलब है शरीर, आदत और माहौल से तुरंत उभरने वाला व्यवहार; **A-not-B error** किसी मॉड्यूल की कमी नहीं, बल्कि पुरानी मोटर आदत, धुंधली याद और बैठने-खड़े होने की मुद्रा का नतीजा है।',
           contrastTerm: 'Hardwired Stage / Missing Object-Permanence Module',
           sourceAnchor: 'Smith & Thelen (2003), TICS 7(8): 343–348',
         },
@@ -624,6 +648,8 @@ const suite: CourseStudySuite = {
             '**Classical Symbolic Theorists (`Fodor & Pylyshyn`):** Graceful degradation and statistical smoothing are useful for low-level sensory recognition, yet fail completely to explain **crisp logical deduction, variable binding, and arbitrary compositional systematicity**.',
           counterReply:
             '**Clark (`2014 Ch. 4`) & McClelland (`2009`)** emphasize **recurrent PDP models, tensor-product bindings, and language-scaffolded hybrid architectures**—arguing soft subsymbolic dynamics come *first* biologically while crisp logic emerges as a specialized cultural/linguistic skill!',
+          simpleSummaryHi:
+            'असली जिंदगी में चीज़ों को पहचानने या अस्पष्ट वाक्यों को समझने के लिए हमें एक साथ सैकड़ों छोटे-बड़े संकेतों को तौलना पड़ता है, जहाँ नियम-आधारित **GOFAI** प्रोग्राम जरा सी गड़बड़ी पर अटक जाते हैं। इसके उलट **Parallel Distributed Processing (PDP)** नेटवर्क जानकारी को न्यूरॉन्स के बीच के **weights** में फैलाकर रखते हैं, जिससे शोर होने या कुछ हिस्से खराब होने पर भी वे धीरे-धीरे ढलते हैं (**graceful degradation**) और अधूरे संकेत से पूरी छवि याद कर लेते हैं। बड़े तार्किक वाक्यों के लिए Clark और McClelland **recurrent** और **tensor-product** हाइब्रिड नेटवर्क का बचाव करते हैं।',
         },
         {
           id: 'u3_a2',
@@ -643,6 +669,8 @@ const suite: CourseStudySuite = {
             '**Smolensky & Moderate Connectionists (`Clark 2014 Ch. 4`):** **Tensor-product distributed representations** encode compositional structure directly in continuous vector spaces *while retaining* distributed metric similarity, prototype effects, and graceful degradation absent from Classical Mentalese!',
           counterReply:
             '**Clark (`2014`)** concludes that **structured/recurrent PDP** successfully escapes the *"mere implementation"* trap—because vector-space compositionality displays distinctively **subsymbolic causal properties (`context-sensitivity & similarity clustering`)** invisible at the Classical level!',
+          simpleSummaryHi:
+            'Fodor और Pylyshyn का मशहूर **Systematicity** तर्क कनेक्शनवाद के सामने दो तरफा संकट खड़ा करता है: चूँकि मानवीय सोच व्यवस्थित है (’John loves Mary’ समझने वाला ’Mary loves John’ भी समझ सकता है), इसलिए विचारों में अलग-अलग जुड़ने वाले सिंटैक्स के हिस्से होने जरूरी हैं। अगर **PDP** नेटवर्क इन हिस्सों के बिना चलते हैं तो वे मानवीय सोच को नहीं समझा सकते, और अगर वे इन्हें बना लेते हैं तो वे कोई नया सिद्धांत न रहकर केवल क्लासिकल **RTM** को लागू करने वाले हार्डवेयर (**mere implementation**) बन जाते हैं। हालांकि Andy Clark मानते हैं कि वेक्टर-स्पेस में बनी **tensor-product** संरचना इस जाल से साफ बच निकलती है।',
         },
       ],
       technicalLexicon: [
@@ -652,6 +680,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Simultaneous computation across overlapping neural weights',
           technicalMeaning:
             'Cognitive architecture modeling intelligence via **networks of simple interconnected units**, where current states are **distributed activation patterns** and long-term knowledge lives in **adaptable connection weights** tuned by learning.',
+          simpleMeaningHi:
+            '**Parallel Distributed Processing (PDP)** दिमाग को आपस में जुड़े सरल न्यूरॉन्स के नेटवर्क जैसा मानता है, जहाँ तात्कालिक सोच फैली हुई **activations** में और लंबा सीखा ज्ञान **connection weights** में रहता है।',
           contrastTerm: 'Serial Rule-Governed GOFAI / Localist Symbolism',
           sourceAnchor: 'McClelland & Cleeremans (2009), pp. 155–159; Clark (2014), Ch. 4',
         },
@@ -661,6 +691,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Smooth performance drop under damage & cue-based recall',
           technicalMeaning:
             'Because distributed representations overlap across many weights, **unit loss degrades output gradually** (`not catastrophically`) and **partial/noisy cues restore whole patterns** directly by similarity.',
+          simpleMeaningHi:
+            '**Graceful Degradation & Content-Addressable Memory**: फैली हुई स्टोरेज के कारण, थोड़ा नुकसान या शोर होने पर **PDP** पूरी तरह क्रैश न होकर धीरे-धीरे कमज़ोर होता है (**graceful degradation**), और अधूरे संकेत से पूरी याद वापस ले आता है।',
           contrastTerm: 'Brittle Address-Indexed Storage',
           sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4',
         },
@@ -670,6 +702,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Settling into coherent patterns by weighing many soft clues together',
           technicalMeaning:
             'Interactive updating across excitatory/inhibitory connections allowing multiple competing contextual constraints to converge rapidly onto a best-fitting global interpretation (`e.g. disambiguating blurred letters or sustaining stable conscious coalitions`).',
+          simpleMeaningHi:
+            '**Parallel Constraint Satisfaction** वह प्रक्रिया है जिसमें नेटवर्क एक साथ कई सही-गलत संकेतों और संदर्भों को तौलकर सबसे सटीक और सुसंगत अर्थ पर पहुँचता है (जैसे धुंधले अक्षरों को शब्द के संदर्भ से पढ़ लेना)।',
           contrastTerm: 'Rigid Sequential Binary Branching',
           sourceAnchor: 'McClelland & Cleeremans (2009), pp. 155–159',
         },
@@ -679,6 +713,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Recombinable thought capacities vs. neural hardware substrate',
           technicalMeaning:
             '**Systematicity** denotes the linked capacity to entertain structural permutations (`"aRb ↔ bRa"`); **Mere Implementation** claims PDP merely wires Classical symbolic architectures at a sub-cognitive biological level (`challenged by Smolensky’s Tensor Products`).',
+          simpleMeaningHi:
+            '**Systematicity & Mere-Implementation Thesis**: **Systematicity** विचारों के हिस्सों को पलटने (`aRb ↔ bRa`) की क्षमता है; **Mere Implementation** का आरोप कहता है कि कनेक्शनवाद केवल पुराने सिंबॉलिक सिस्टम को न्यूरल हार्डवेयर पर चलाने का तरीका भर है।',
           contrastTerm: 'Subsymbolic Tensor-Product Compositionality',
           sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4',
         },
@@ -849,6 +885,8 @@ const suite: CourseStudySuite = {
             '**Strict Encapsulationists (`Firestone & Scholl`):** Alleged top-down color or category penetrations vanish once subtle **feature-based internal attention** and **post-perceptual response biases** are filtered out.',
           counterReply:
             '**Vetter & Newen (`2014`)** distinguish overt spatial attention cleanly from **semantic/contextual feedback modulation occurring rapidly in V1** without overt eye shifts—insisting multiple varieties of penetration merit graded investigation rather than wholesale denial.',
+          simpleSummaryHi:
+            'क्लासिकल **Fodorian modularity** कहती थी कि शुरुआती दृष्टि (**V1–V4**) केवल आँखों से आने वाले डेटा से नीचे-से-ऊपर चलती है और हमारे विश्वासों या उम्मीदों से पूरी तरह अछूती (**encapsulated**) रहती है। Petra Vetter और Albert Newen (2014) न्यूरोएनाटॉमी से दिखाते हैं कि ऊपर से **V1** तक आने वाले घने **feedback loops** मौजूद हैं जो सिर्फ ध्यान मोड़ने तक सीमित न रहकर देखने की शुरुआती प्रक्रिया को बदलते हैं (**Cognitive Penetration**)। फिर भी नीचे से आने वाली **prediction errors** के कारण ’देखना’ और ’मानना’ एक नहीं होते, बल्कि दृष्टि कई आंशिक रूप से स्वतंत्र स्तरों के **multi-level cascade** में काम करती है।',
         },
         {
           id: 'u4_a2',
@@ -868,6 +906,8 @@ const suite: CourseStudySuite = {
             '**Chomskyan Biolinguists:** Non-human primates possess mirror neurons and social hierarchies yet utterly lack recursive human syntax—proving **innate biological recursion (`Universal Grammar`)**, not social-cultural ratcheting, must carry the explanatory burden.',
           counterReply:
             '**Tomasello (`1999`) & Gallese (`2008`)** reply that **chimps crucially lack human *shared intentionality* (`joint attention & cooperative communication`)**; once mirror-parity and primate social categorization enter a cooperative ratchet across millennia, **abstract grammar evolves culturally and gets learned ontogenetically via pattern-finding**!',
+          simpleSummaryHi:
+            'Seyfarth और Cheney (2018) दिखाते हैं कि जंगली बबून भी बिना भाषा बोले परिवार और रैंक (**kin × rank**) के जटिल सामाजिक नियम समझते हैं, और Arbib-Rizzolatti व Gallese बताते हैं कि हाथ पकड़ने वाले **mirror neurons** (**Area F5**, जो इंसान के **Broca’s area** जैसा है) भाषा की समझ के लिए शारीरिक आधार देते हैं। फिर भी चिम्पांजी में मानव जैसी भाषा इसलिए नहीं आई क्योंकि उनमें **shared intentionality** की कमी है—जो इंसानों में मिलकर ध्यान देने और पीढ़ी-दर-पीढ़ी संस्कृति को आगे बढ़ाने (**The Cultural Ratchet Effect**, Tomasello 1999) की अनूठी क्षमता जगाती है।',
         },
       ],
       technicalLexicon: [
@@ -877,6 +917,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Top-down beliefs and expectations altering visual processing',
           technicalMeaning:
             'Direct top-down modulation of early visual processing and conscious visual experience (`down to V1`) by cognitive states (`expectations, concepts`), modeled via **partially independent cascading levels** rather than Fodorian encapsulation.',
+          simpleMeaningHi:
+            '**Cognitive Penetration (Multi-Level Cascade)** (Vetter & Newen 2014) का मतलब है कि हमारी उम्मीदें और विचार सीधे शुरुआती दृष्टि (**V1**) को प्रभावित करते हैं, लेकिन **partially independent** स्तरों के कारण देखना और सोचना एक नहीं हो जाते।',
           contrastTerm: 'Informational Encapsulation / Spatial Attention Shift',
           sourceAnchor: 'Vetter & Newen (2014), Consciousness and Cognition 27: 62–75',
         },
@@ -886,6 +928,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Direct perceptual encounter with others in shared bodily space',
           technicalMeaning:
             '**Ratcliffe (2008)** argues social understanding occurs primarily via direct, second-personal perception of embodied others (`Heidegger’s Mitsein / Merleau-Ponty`), rejecting **Theory-Theory (`TT`)** and **Simulation-Theory (`ST`)** models treating minds as hidden unobservables.',
+          simpleMeaningHi:
+            '**Embodied Intersubjectivity (vs. TT / ST)** (Matthew Ratcliffe 2008) मानता है कि हम दूसरों को किसी छिपे मन का अनुमान लगाकर (**TT**) या मन में नकल करके (**ST**) नहीं, बल्कि साझा शारीरिक माहौल में सीधे देखकर समझते हैं।',
           contrastTerm: 'Detached Mindreading (TT / ST)',
           sourceAnchor: 'Matthew Ratcliffe (2008), pp. 329–345',
         },
@@ -895,6 +939,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Execution–observation motor neurons co-opted for language',
           technicalMeaning:
             'Neurons in macaque **Area F5** (`homologue of human Broca’s area`) firing during both action performance and observation (**Arbib & Rizzolatti**); **Gallese (2008)** argues evolution co-opted these sensorimotor simulation circuits (**Neural Exploitation**) to ground social meaning and language.',
+          simpleMeaningHi:
+            '**Mirror Neurons & Neural Exploitation Hypothesis**: मकाक बंदरों के **Area F5** (इंसान के **Broca’s area** के समकक्ष) के **mirror neurons** काम करते और देखते समय दोनों बार चलते हैं; Gallese (2008) कहते हैं कि भाषा ने इन्हीं मोटर सर्किट का उपयोग (**Neural Exploitation**) किया है।',
           contrastTerm: 'Disembodied Amodal Linguistic Module',
           sourceAnchor: 'Arbib & Rizzolatti (1997), TINS 20: 188–194; Gallese (2008)',
         },
@@ -904,6 +950,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Combinatorial social thought & irreversible cultural accumulation',
           technicalMeaning:
             '**Seyfarth & Cheney (2018)** show primate social tracking (`kin × rank`) supplies pre-linguistic combinatorial structure; **Tomasello (1999)** shows **shared intentionality** drives faithful imitative transmission (**Ratchet Effect**) across **phylogenetic, historical, and ontogenetic timescales**.',
+          simpleMeaningHi:
+            '**Social Preadaptation & The Cultural Ratchet Effect**: Seyfarth & Cheney (2018) दिखाते हैं कि प्राइमेट्स में भाषा से पहले ही सामाजिक ढांचा था, और Tomasello (1999) दिखाते हैं कि **shared intentionality** संस्कृति को पीढ़ी-दर-पीढ़ी जमा करके आगे बढ़ाती (**Ratchet Effect**) है।',
           contrastTerm: 'Individual Trial-and-Error / Genetic Universal Grammar',
           sourceAnchor: 'Seyfarth & Cheney (2018), pp. 15–24; Michael Tomasello (1999)',
         },
@@ -922,16 +970,25 @@ const suite: CourseStudySuite = {
         topic: 'Heil (2013) & Searle (1980): Syntax vs. Semantics',
         sourceAnchor: 'John Heil (2013), Ch. 7; John R. Searle (1980), BBS 3(3)',
         stem: 'In **John Heil’s (2013, Ch. 7)** reconstruction of the **Representational Theory of Mind (`RTM`)** and **John Searle’s (1980)** *Chinese Room*, why does **Strong AI** fail according to Searle?',
+        stemHi: 'John Heil (2013) के **Representational Theory of Mind (`RTM`)** और John Searle (1980) के *Chinese Room* के अनुसार **Strong AI** क्यों विफल होता है?',
         options: [
           'Formal computer programs operate purely via **syntactic manipulation (`symbol shapes`)**, whereas genuine minds require **semantic content (`intrinsic intentionality`)** that syntax alone never supplies.',
           'Digital computers cannot store sufficient memory lists to pass any behavioral Turing Test in any natural language.',
           'Human brains process thoughts without using any biological causal mechanisms whatsoever.',
           'Mental representations inside **Fodor’s Language of Thought** lack syntactic structure altogether.',
         ],
+        optionsHi: [
+          'कंप्यूटर प्रोग्राम केवल **syntactic manipulation** (प्रतीकों के आकार बदलना) से चलते हैं, जबकि असली मन के लिए **semantic content** (वास्तविक अर्थ/आशय) चाहिए जो केवल सिंटैक्स से कभी नहीं आता।',
+          'डिजिटल कंप्यूटर किसी भी प्राकृतिक भाषा में Turing Test पास करने लायक पर्याप्त मेमोरी सूची नहीं रख सकते।',
+          'मानव मस्तिष्क बिना किसी जैविक कारण-तंत्र के विचार पैदा करता है।',
+          'Fodor की **Language of Thought** में प्रतीकों के भीतर कोई **syntactic structure** नहीं होता।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Searle (1980)** grants computers might simulate human dialogue flawlessly (`passing the Turing Test`, **Weak AI**), yet insists formal symbol-pushing (**syntax**) never automatically generates genuine meaning or understanding (**semantics / intrinsic intentionality**).',
         teachingTakeaway: '**Searle (1980):** **Syntax ≠ Semantics**; passing the Turing Test does not prove genuine intentional understanding.',
+        explanationHi:
+          'Searle (1980) मानते हैं कि कंप्यूटर Turing Test पास करके इंसान जैसा व्यवहार (**Weak AI**) कर सकता है, पर नियम देखकर अक्षर मिलाना (**syntax**) कभी शब्दों का असली अर्थ (**semantics**) समझना नहीं बन सकता।',
         distractorAnalysis: {
           1: {
             trapName: 'Behavioral Failure Confusion',
@@ -958,16 +1015,25 @@ const suite: CourseStudySuite = {
         topic: 'Harnad (1990): The Symbol Grounding Problem',
         sourceAnchor: 'Stevan Harnad (1990), Physica D 42: 335–346',
         stem: 'How does **Stevan Harnad’s (1990)** proposed solution to **The Symbol Grounding Problem** fundamentally differ from **Searle’s (1980)** *Chinese Room* verdict?',
+        stemHi: '**The Symbol Grounding Problem** पर Stevan Harnad (1990) का प्रस्तावित हल John Searle (1980) के *Chinese Room* फैसले से बुनियादी रूप से कैसे अलग है?',
         options: [
           'Harnad argues that a purely monolingual dictionary of arbitrary symbols already grounds itself without any sensory contact.',
           'While agreeing pure symbol-to-symbol systems lack intrinsic meaning, Harnad argues **hybrid systems grounding elementary symbols bottom-up in iconic projections and connectionist categorical invariants** *can* achieve intrinsic symbol grounding.',
           'Harnad rejects all symbolic computation completely in favor of Heideggerian hammering without internal representations.',
           'Harnad endorses **Cartesian Substance Dualism** as the sole source of linguistic semantics.',
         ],
+        optionsHi: [
+          'Harnad तर्क देते हैं कि केवल प्रतीकों का एकभाषी शब्दकोश बिना किसी संवेदी संपर्क के ही खुद को अर्थ दे देता है।',
+          'यह मानते हुए कि शुद्ध प्रतीक-से-प्रतीक वाले सिस्टम में अर्थ नहीं होता, Harnad तर्क देते हैं कि **हाइब्रिड सिस्टम** जो शुरुआती प्रतीकों को नीचे से **iconic projections** और **connectionist categorical invariants** से जोड़ते हैं, वे असली **symbol grounding** पा सकते हैं।',
+          'Harnad बिना किसी अंदरूनी प्रतीक के Heidegger के हथौड़े चलाने के पक्ष में सभी प्रतीकात्मक गणना को खारिज करते हैं।',
+          'Harnad भाषाई अर्थ के एकमात्र स्रोत के रूप में **Cartesian Substance Dualism** का समर्थन करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Unlike **Searle** (who dismisses the Robot Reply as mere extra meaningless input), **Harnad (1990)** constructs a **bottom-up hybrid model**: nonsymbolic **iconic representations** feed **connectionist categorical invariants**, directly grounding elementary symbols from which compositional symbols (`"zebra = horse + stripes"`) inherit meaning.',
         teachingTakeaway: '**Harnad (1990):** Solves the dictionary merry-go-round via **Iconic → Categorical (PDP) → Grounded Symbols**.',
+        explanationHi:
+          'Searle ने रोबोट रिप्लाई को भी बेकार माना, लेकिन Harnad (1990) ने शब्दकोश के गोल-चक्कर से निकलने के लिए एक **bottom-up hybrid** रास्ता सुझाया: इंद्रियों की छवि (**iconic**) → श्रेणी की पहचान (**connectionist**) → जुड़े हुए प्रतीक।',
         distractorAnalysis: {
           0: {
             trapName: 'Merry-Go-Round Acceptance',
@@ -994,16 +1060,25 @@ const suite: CourseStudySuite = {
         topic: 'Wheeler & Kiverstein (2008) & Taylor (1993): Heideggerian Coping',
         sourceAnchor: 'Wheeler & Kiverstein (2008), Ch. 1; Charles Taylor (1993), pp. 317–336',
         stem: 'According to **Wheeler & Kiverstein (2008 Ch. 1)** and **Charles Taylor (1993)**, when do explicit **present-at-hand (`Vorhandenheit`)** mental representations typically arise in human agency?',
+        stemHi: 'Wheeler & Kiverstein (2008) और Charles Taylor (1993) के अनुसार मानवीय कार्यों में स्पष्ट **present-at-hand (`Vorhandenheit`)** मानसिक प्रतीक आमतौर पर कब सामने आते हैं?',
         options: [
           'Continuously during every millisecond of unconscious muscle contraction and smooth hammering.',
           'Solely before birth inside Fodor’s innate Language of Thought module.',
           'Upon **practical breakdown (`Unzuhandenheit`)** or detached theoretical reflection, resting derivatively upon primary absorbed coping (**ready-to-hand / *Zuhandenheit***) and a holistic **Background**.',
           'Exclusively inside artificial digital Turing machines running backpropagation.',
         ],
+        optionsHi: [
+          'सुचारू हथौड़ा चलाने और हर मिलीसेकंड की सामान्य मांसपेशी हरकत के दौरान लगातार।',
+          'केवल जन्म से पहले Fodor के जन्मजात Language of Thought मॉड्यूल के भीतर।',
+          '**काम में कोई अड़चन आने (`Unzuhandenheit`)** या अलग बैठकर सैद्धांतिक विचार करने पर—जो कि पहले से मौजूद सहज जुड़ाव (**ready-to-hand / Zuhandenheit**) और समग्र **Background** पर निर्भर होता है।',
+          'केवल backpropagation चलाने वाली कृत्रिम डिजिटल Turing मशीनों के भीतर।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In Heideggerian cognitive science (**Wheeler & Kiverstein 2008**; **Taylor 1993**), fluent engaged skill (**ready-to-hand / *Zuhandenheit***) operates transparently without explicit representations; detached objectifying awareness (**present-at-hand / *Vorhandenheit***) emerges derivatively upon **malfunction/breakdown** against an unformalizable **Background**.',
         teachingTakeaway: '**Ready-to-hand (`smooth coping`)** is primary; **Present-at-hand (`detached representation`)** is derivative upon **breakdown**.',
+        explanationHi:
+          'Heideggerian संज्ञानात्मक विज्ञान में जब तक काम आराम से चलता है (**ready-to-hand**), तब तक दिमाग में अलग से मानसिक चित्र या नियम नहीं चलते; अलग बैठकर जांच करने वाले प्रतीक (**present-at-hand**) केवल गड़बड़ी आने पर ही पैदा होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Cartesian Ubiquity Mistake',
@@ -1030,16 +1105,25 @@ const suite: CourseStudySuite = {
         topic: 'Thompson (2007): Autopoiesis, Operational Closure & Sense-Making',
         sourceAnchor: 'Evan Thompson (2007), Mind in Life, Chs. 2–3',
         stem: 'Evaluate the following propositions from **Evan Thompson (2007, *Mind in Life*, Chs. 2–3)**:\n1. An **autopoietic** cell maintains **operational closure** by recursively regenerating its own biochemical network and boundary (`while remaining thermodynamically open to matter and energy`).\n2. **Sense-making** emerges when an autonomous system exhibits **adaptivity**—regulating interactions relative to viability norms (`e.g. bacteria swimming up sugar gradients`).\n3. **Life–Mind Continuity** asserts that cognition could easily run identically in detached inorganic software with zero biological autonomy.\n\nWhich are **CORRECT**?',
+        stemHi: 'Evan Thompson (2007, *Mind in Life*, Chs. 2–3) के इन कथनों को परखें:\n1. एक **autopoietic** कोशिका खुद अपना जैव-रासायनिक नेटवर्क और सीमा बनाकर **operational closure** रखती है (जबकि ऊर्जा और पदार्थ के लिए ऊष्मागतिक रूप से खुली रहती है)।\n2. **Sense-making** तब उभरती है जब एक स्वायत्त प्रणाली **adaptivity** दिखाती है—यानी जीने के मानकों के हिसाब से अपने व्यवहार को ढालती है (जैसे बैक्टीरिया का चीनी की ओर तैरना)।\n3. **Life–Mind Continuity** कहती है कि संज्ञान बिना किसी जैविक स्वायत्तता के किसी निर्जीव सॉफ्टवेयर में भी बिल्कुल वैसे ही चल सकता है।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           'Only 1 and 3',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 1 और 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`operational closure ≠ thermodynamic isolation`) and **2** (`autopoiesis + adaptivity = enacted sense-making`) capture **Thompson (2007 Chs. 2–3)** accurately! Statement **3** reverses **Life–Mind Continuity**, which explicitly ties mind’s organizational roots to autonomous living systems (`against disembodied functionalism`).',
         teachingTakeaway: '**Thompson (2007):** **Autopoiesis + Operational Closure + Adaptivity (`1, 2`)** ground **Enactive Sense-Making** (`NOT software functionalism, 3`).',
+        explanationHi:
+          'कथन 1 (**operational closure** का मतलब ऊर्जा से कटना नहीं है) और 2 (**autopoiesis + adaptivity = sense-making**) बिल्कुल सही हैं। कथन 3 **Life–Mind Continuity** का उल्टा है, क्योंकि यह सिद्धांत संज्ञान को जीवित होने से गहराई से जोड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skipped Adaptivity Link',
@@ -1066,16 +1150,25 @@ const suite: CourseStudySuite = {
         topic: 'Taylor (1993): Engaged Agency & Holistic Background vs. GOFAI',
         sourceAnchor: 'Charles Taylor (1993), "Engaged agency and background in Heidegger," pp. 317–336',
         stem: '**Assertion (`A`):** According to **Charles Taylor (1993)**, Classical Cognitivism cannot capture everyday human intelligence merely by expanding its database of explicit propositional rules.\n**Reason (`R`):** Explicit beliefs and representations only make sense against **The Background**—a holistic, unarticulated horizon of bodily know-how and cultural significance that cannot be atomistically decomposed into finite context-free facts.',
+        stemHi: '**Assertion (`A`):** Charles Taylor (1993) के अनुसार Classical Cognitivism केवल स्पष्ट नियमों और तथ्यों का डेटाबेस बढ़ाकर रोज़मर्रा की मानवीय समझ को नहीं पकड़ सकता।\n**Reason (`R`):** स्पष्ट विश्वास और प्रतीक केवल **The Background**—यानी शारीरिक कौशल और सांस्कृतिक अर्थ के एक समग्र, अनकहे क्षितिज—के सहारे ही समझ में आते हैं, जिसे छोटे-छोटे संदर्भ-मुक्त तथ्यों में नहीं तोड़ा जा सकता।',
         options: [
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Both `A` and `R` state Taylor’s (`1993`) central Heideggerian critique of Mediational Epistemology and GOFAI**: because **The Background** is bodily, tacit, and non-atomistically holistic (`R`), trying to serialize every contextual relevance rule explicitly triggers endless regress (`A`, echoing Dreyfus’s Frame Problem).',
         teachingTakeaway: 'Holistic **Background** (`R`) explains why adding endless propositional facts cannot rescue GOFAI (`A`).',
+        explanationHi:
+          'दोनों `A` और `R` Taylor (1993) के **Mediational Epistemology** और **GOFAI** पर मुख्य हमले को बताते हैं: समग्र **Background** (`R`) को कभी नियमों की सूची में नहीं बदला जा सकता, इसलिए डेटाबेस बड़ा करने से भी समस्या हल नहीं होती (`A`)।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Reasoning Slip',
@@ -1104,16 +1197,25 @@ const suite: CourseStudySuite = {
         topic: 'Barsalou (2008): Grounded Cognition & Perceptual Symbol Systems',
         sourceAnchor: 'Lawrence W. Barsalou (2008), Annual Review of Psychology 59: 617–645',
         stem: 'Why does **Lawrence Barsalou (2008)** argue that **Modality-Switching Costs** and the **Action–Sentence Compatibility Effect (`ACE`)** challenge standard Classical theories of concepts?',
+        stemHi: 'Lawrence Barsalou (2008) क्यों कहते हैं कि **Modality-Switching Costs** और **Action–Sentence Compatibility Effect (`ACE`)** अवधारणाओं के शास्त्रीय सिद्धांतों को चुनौती देते हैं?',
         options: [
           'They prove human concepts are completely hardwired in the retina without cortical memory.',
           'They demonstrate that conceptual retrieval and language comprehension **reactivate modal sensorimotor brain simulations (`Perceptual Symbol Systems`)**, rather than consulting detached **amodal symbol lists**.',
           'They show human beings are incapable of thinking about abstract ideas like justice or negation.',
           'They confirm that consciousness operates identically inside disembodied digital lookup tables.',
         ],
+        optionsHi: [
+          'वे साबित करते हैं कि मानव अवधारणाएँ बिना कॉर्टिकल मेमोरी के सीधे आंख के रेटिना में बंधी होती हैं।',
+          'वे दिखाते हैं कि अवधारणाओं को याद करने और भाषा समझने में दिमाग में संवेदी-मोटर सिमुलेशन (**Perceptual Symbol Systems**) फिर से सक्रिय होते हैं, न कि कोई तटस्थ **amodal symbol list**।',
+          'वे दिखाते हैं कि इंसान न्याय या निषेध जैसे अमूर्त विचारों के बारे में सोचने में असमर्थ हैं।',
+          'वे पुष्टि करते हैं कि चेतना डिजिटल लुकअप टेबल्स के भीतर बिल्कुल एक जैसी काम करती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Under amodal theories, verifying `"loud"` after `"tart"` (`sensory modality switch`) or moving an arm toward vs. away while reading `"give you pizza"` should produce **no systematic interference**. **Barsalou (2008)** shows these effects occur because concepts run via **modal sensorimotor simulations**.',
         teachingTakeaway: '**Modality-switching costs + ACE** empirically confirm **modal simulations** over neutral **amodal symbol tables**.',
+        explanationHi:
+          'अगर शब्द केवल अमूर्त (**amodal**) सूची होते, तो ’तेज़ आवाज़’ के बाद ’खट्टा स्वाद’ जाँचने में समय नहीं लगता (**modality-switching cost**), न ही हाथ हिलाने की दिशा वाक्य समझने पर असर डालती (**ACE**)। यह असर साबित करता है कि विचार दिमाग के संवेदी-मोटर हिस्सों का उपयोग करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Peripheral Retina Error',
@@ -1140,16 +1242,25 @@ const suite: CourseStudySuite = {
         topic: 'Prinz & Barsalou (2000): Steering a Course for Embodied Representation',
         sourceAnchor: 'Prinz & Barsalou (2000), "Steering a course for embodied representation"',
         stem: 'In **"Steering a course for embodied representation"** (**Prinz & Barsalou 2000**), between WHICH two theoretical extremes do the authors deliberately chart a middle path?',
+        stemHi: '*’Steering a course for embodied representation’* (Prinz & Barsalou 2000) में लेखक किन दो सैद्धांतिक सिरों के बीच जानबूझकर एक बीच का रास्ता चुनते हैं?',
         options: [
           'Between Cartesian Dualism and Berkeleyan Subjective Idealism.',
           'Between Connectionist Backpropagation and Freudian Psychoanalysis.',
           'Between **Classical Disembodied Amodal Symbolism** (`ignoring sensorimotor grounding`) and **Extreme Anti-Representationalism** (`denying internal mental representations altogether`).',
           'Between Macaque Vocal Calls and Human Written Orthography.',
         ],
+        optionsHi: [
+          'Cartesian द्वैतवाद और बर्कले के आत्मनिष्ठ आदर्शवाद के बीच।',
+          'कनेक्शनिस्ट बैकप्रोपगेशन और फ्रायड के मनोविश्लेषण के बीच।',
+          '**क्लासिकल शरीर-रहित अमूर्त प्रतीकवाद (Classical Disembodied Amodal Symbolism)** और **कट्टर प्रतीक-विरोध (Extreme Anti-Representationalism)** के बीच।',
+          'मकाक बंदरों की आवाज़ और इंसानों की लिखित वर्तनी के बीच।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Prinz & Barsalou (2000)** defend **embodied, modal representations**: rejecting **amodal cognitivism** (`which strips out sensorimotor roots`) while ALSO warning against **extreme dynamicist anti-representationalism** (`which loses productive offline conceptual thought`).',
         teachingTakeaway: '**Prinz & Barsalou (2000):** Steers between **disembodied amodal symbols** and **zero-representation extremism** by defending **embodied representations**.',
+        explanationHi:
+          'Prinz और Barsalou (2000) एक तरफ शरीर से कटे **amodal** प्रतीकों को खारिज करते हैं, तो दूसरी तरफ उन कट्टर गतिशीलतावादियों से भी बचते हैं जो दिमाग में किसी भी तरह के अंदरूनी **representation** को मानने से मना करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Early-Modern Metaphysics Drift',
@@ -1176,16 +1287,25 @@ const suite: CourseStudySuite = {
         topic: 'Clark (2014 Ch. 7) & Keijzer (2002): Dynamical Cognition & Representation',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 7; Fred Keijzer (2002)',
         stem: 'Assess these propositions regarding **Dynamical Systems Theory (`DST`)** in **Unit 2**:\n1. **Andy Clark (2014 Ch. 7)** uses the **Watt Centrifugal Governor** to illustrate **Continuous Reciprocal Causation (`CRC`)**—where variables co-evolve smoothly without discrete sense–compute–act stages.\n2. **Fred Keijzer (2002)** warns that stretching classical *"representation"* labels onto coupled dynamical sensorimotor loops obscures a fundamental paradigm shift toward **behavioral dynamics**.\n3. **Clark (2014 Ch. 7)** concludes that purely non-representational DST trivially solves **"representation-hungry" tasks** (`e.g. reasoning about distant counterfactual futures`) better than any representational model.\n\nWhich are **CORRECT**?',
+        stemHi: '**Unit 2** में **Dynamical Systems Theory (`DST`)** से जुड़े इन कथनों को परखें:\n1. Andy Clark (2014, Ch. 7) **Watt Centrifugal Governor** के उदाहरण से **Continuous Reciprocal Causation (`CRC`)** समझाते हैं—जहाँ घटक बिना किसी अलग ’सोचो-फिर-करो’ चरण के लगातार साथ-साथ बदलते हैं।\n2. Fred Keijzer (2002) चेतावनी देते हैं कि गतिशील संवेदी-मोटर चक्रों पर पुराना ’representation’ शब्द चिपकाने से **behavioral dynamics** की ओर होने वाला असली बदलाव धुंधला पड़ जाता है।\n3. Clark (2014, Ch. 7) निष्कर्ष निकालते हैं कि बिना प्रतीक वाला **DST** दूर के भविष्य की योजना बनाने जैसे **’representation-hungry’ tasks** को किसी भी अन्य मॉडल से बेहतर हल कर लेता है।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2 and 3',
           'Only 3',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2 और 3',
+          'केवल 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`Watt governor / CRC`) and **2** (`Keijzer’s terminological warning against stretching static representation concepts`) are spot-on! Statement **3** reverses **Clark’s (2014 Ch. 7)** central caveat: Clark explicitly highlights **"representation-hungry"** offline tasks as the exact zone where pure anti-representational DST struggles!',
         teachingTakeaway: '**CRC (`1`) + Keijzer’s dynamical shift (`2`)** hold; **representation-hungry tasks challenge pure DST (`NOT 3`)**.',
+        explanationHi:
+          'कथन 1 (**CRC / Watt governor**) और 2 (Keijzer की शब्दावली वाली चेतावनी) सही हैं। कथन 3 उल्टा है—Clark साफ चेतावनी देते हैं कि **representation-hungry** (गैर-मौजूद चीज़ों या भविष्य से जुड़े) कामों में शुद्ध **DST** को कठिनाई आती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Keijzer Thesis',
@@ -1212,16 +1332,25 @@ const suite: CourseStudySuite = {
         topic: 'Smith & Thelen (2003): Infant A-not-B Error',
         sourceAnchor: 'Linda B. Smith & Esther Thelen (2003), TICS 7(8): 343–348',
         stem: 'According to **Smith & Thelen (2003)**, why does changing an infant’s posture (`standing vs. sitting`) or adding light wrist-weights dramatically alter the classic **A-not-B reaching error**?',
+        stemHi: 'Smith & Thelen (2003) के अनुसार, शिशु के बैठने या खड़े होने की मुद्रा बदल देने या कलाई पर हल्का वजन बांध देने से क्लासिक **A-not-B reaching error** नाटकीय ढंग से क्यों बदल जाती है?',
         options: [
           'Because reaching emerges dynamically from **soft assembly** across coupled motor-memory traces (`at A`), decaying visual cues (`at B`), and real-time **bodily/proprioceptive dynamics**—rather than reflecting a missing abstract `"object concept"` module.',
           'Because tying wrist-weights instantaneously injects mature Chomskyan propositional grammar into infant motor cortex.',
           'Because standing upright permanently erases visual memory of the toy’s physical color and size.',
           'Because experimental variability is meaningless measurement noise that disappears once posture stays constant.',
         ],
+        optionsHi: [
+          'क्योंकि हाथ बढ़ाना किसी अमूर्त ’object concept’ मॉड्यूल की कमी के बजाय **`A` पर बनी मोटर-याददाश्त**, `B` के धुंधले पड़ते दृश्य संकेत, और तात्कालिक **शारीरिक/proprioceptive गतिशीलता** के **soft assembly** से उपजता है।',
+          'क्योंकि कलाई पर वजन बांधने से शिशु के मोटर कॉर्टेक्स में तुरंत चॉम्स्की का व्याकरण आ जाता है।',
+          'क्योंकि सीधे खड़े होने से खिलौने के रंग और आकार की दृश्य याददाश्त हमेशा के लिए मिट जाती है।',
+          'क्योंकि प्रयोग में होने वाला उतार-चढ़ाव केवल मापन की बेकार गलती है जो मुद्रा स्थिर होने पर गायब हो जाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Smith & Thelen (2003)** prove the **A-not-B error** is a **multi-causal dynamic field phenomenon**: changing posture or arm weights perturbs the proprioceptive/motor-memory attractor toward `A`, letting the weaker visual cue at `B` guide correct reaching without any new conceptual teaching!',
         teachingTakeaway: '**A-not-B error (`Smith & Thelen`)** = **soft assembly (`motor trace at A + decaying cue at B + posture`)**, not a missing static concept.',
+        explanationHi:
+          'Smith और Thelen (2003) साबित करते हैं कि **A-not-B error** कोई पक्की दिमागी कमी नहीं है; मुद्रा या वजन बदलते ही शरीर की मोटर आदत (`A` की ओर) में बदलाव आता है और बच्चा सही जगह `B` पर हाथ बढ़ा देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Nativist Non-Sequitur',
@@ -1248,16 +1377,25 @@ const suite: CourseStudySuite = {
         topic: 'Behavioral Variability & Phase Transitions in Developmental DST',
         sourceAnchor: 'Linda B. Smith & Esther Thelen (2003), TICS 7(8): 343–348',
         stem: '**Assertion (`A`):** Unlike traditional developmental psychology, **Dynamic Systems Theory (`Smith & Thelen 2003`)** treats high **behavioral variability** across infant trials as valuable explanatory data rather than nuisance noise.\n**Reason (`R`):** In coupled dynamical systems, rising instability and fluctuation signify weakening of an existing **attractor state** (`enabling soft assembly to shift into a new stable skill`).',
+        stemHi: '**Assertion (`A`):** पारंपरिक विकासात्मक मनोविज्ञान के उलट, **Dynamic Systems Theory (`Smith & Thelen 2003`)** शिशुओं के प्रयासों में आने वाले उतार-चढ़ाव (**behavioral variability**) को बेकार शोर के बजाय कीमती डेटा मानती है।\n**Reason (`R`):** जुड़े हुए गतिशील तंत्रों में बढ़ती अस्थिरता और उतार-चढ़ाव इस बात का संकेत होते हैं कि पुरानी **attractor state** कमजोर हो रही है (जिससे **soft assembly** किसी नए स्थिर कौशल की ओर बदल सके)।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Both `A` and `R` capture Smith & Thelen’s (`2003`) dynamical methodology**: spikes in trial-to-trial variability (`A`) reveal moments when old motor/cognitive attractors destabilize (`R`), making phase transitions into crawling, walking, or overcoming `A-not-B` possible!',
         teachingTakeaway: '**Variability = Signal (`A`)** because instability marks **attractor transition points (`R`)**.',
+        explanationHi:
+          'यही **DST** की खास विधि है: जब बच्चा रेंगने से चलने की ओर बढ़ता है, तो पुराने संतुलन में अस्थिरता और उतार-चढ़ाव (`A`) दिखते हैं, जो नए कौशल में बदलने के संक्रमण बिंदु (`R`) को दर्शाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Reasoning Slip',
@@ -1286,16 +1424,25 @@ const suite: CourseStudySuite = {
         topic: 'Clark (2014 Ch. 4) & McClelland & Cleeremans (2009): PDP Architecture',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4; McClelland & Cleeremans (2009)',
         stem: 'In a **Connectionist / Parallel Distributed Processing (`PDP`)** model (**Clark 2014 Ch. 4**; **McClelland & Cleeremans 2009**), where do **short-term active mental states** versus **long-term acquired knowledge** respectively reside?',
+        stemHi: 'एक **Connectionist / Parallel Distributed Processing (`PDP`)** मॉडल (Clark 2014; McClelland & Cleeremans 2009) में **तात्कालिक सक्रिय विचार** और **लंबे समय तक सीखा गया ज्ञान** क्रमशः कहाँ रहते हैं?',
         options: [
           'Short-term thought lives inside a single CPU clock register; long-term knowledge lives inside explicit IF–THEN rules.',
           'Both short-term thought and long-term knowledge live exclusively inside isolated `"grandmother neuron"` localist units.',
           'Short-term states exist as **distributed patterns of activation across units**, whereas long-term knowledge is encoded in the **weighted connections between units** tuned by learning.',
           'Knowledge lives outside the network strictly inside non-physical Sense-Data.',
         ],
+        optionsHi: [
+          'तात्कालिक विचार एकल CPU क्लॉक रजिस्टर में रहते हैं; और लंबा ज्ञान स्पष्ट IF–THEN नियमों में रहता है।',
+          'दोनों केवल अलग-थलग ’grandmother neuron’ इकाइयों के भीतर रहते हैं।',
+          'तात्कालिक अवस्थाएँ **इकाइयों में फैले सक्रियण पैटर्न (`distributed activations`)** के रूप में होती हैं, जबकि लंबा ज्ञान सीखने से तय हुए **इकाइयों के बीच के भारित जुड़ावों (`connection weights`)** में रहता है।',
+          'ज्ञान नेटवर्क के बाहर पूरी तरह अभौतिक Sense-Data में रहता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Unlike GOFAI (`explicit rule files + address registers`), PDP stores **current active representations** in **distributed activation vectors**, while **long-term statistical knowledge** resides inside **inter-unit synaptic connection weights** modified gradually through experience.',
         teachingTakeaway: '**PDP Core Split:** **Activations** = fleeting active patterns; **Weights** = long-term learned knowledge.',
+        explanationHi:
+          '**GOFAI** की तरह अलग मेमोरी-पते और नियम-फाइलें रखने के बजाय, **PDP** वर्तमान स्थिति को फैले हुए **activation** पैटर्न में और लंबे अनुभव को **connection weights** की ताकत में जमा करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'GOFAI Hardware Confusion',
@@ -1322,16 +1469,25 @@ const suite: CourseStudySuite = {
         topic: 'Graceful Degradation & Content-Addressable Memory (Clark 2014 Ch. 4)',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4 ("Connectionism")',
         stem: 'Which pair of functional properties most clearly distinguishes distributed **PDP networks** from brittle **Classical Symbolic (`GOFAI`)** programs under noisy input or partial unit loss (**Clark 2014 Ch. 4**)?',
+        stemHi: 'शोर वाले डेटा या कुछ इकाइयों के खराब होने पर कौन से दो गुण **PDP networks** को नाजुक **GOFAI** प्रोग्रामों से साफ अलग करते हैं (Clark 2014)?',
         options: [
           'Absolute resistance to any error during arithmetic and strict serial step-by-step execution.',
           'Inability to generalize across novel examples and reliance on hand-coded propositional axioms.',
           'Complete independence from connection weights and zero statistical sensitivity.',
           '**Graceful degradation** (`smooth performance decline rather than catastrophic crashes`) and **content-addressable pattern completion** (`recovering full patterns from partial noisy cues`).',
         ],
+        optionsHi: [
+          'गणित में गलती होने की शून्य संभावना और सख्त क्रमिक चरण-दर-चरण क्रियान्वयन।',
+          'नए उदाहरणों पर सामान्यीकरण करने में असमर्थता और हाथ से लिखे गए नियमों पर निर्भरता।',
+          'कनेक्शन वेट्स से पूर्ण स्वतंत्रता और शून्य सांख्यिकीय संवेदनशीलता।',
+          '**Graceful degradation** (एकदम क्रैश होने के बजाय प्रदर्शन में धीमी गिरावट) और **content-addressable pattern completion** (अधूरे या धुंधले संकेत से पूरा पैटर्न वापस पाना)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Clark (2014 Ch. 4)** spotlights **Graceful Degradation**, **Content-Addressable Pattern Completion**, and **Prototype Generalization** as hallmark advantages flowing naturally from distributed overlapping weight spaces (`unlike brittle GOFAI memory pointers`).',
         teachingTakeaway: '**Distributed Overlap (`PDP`) ⇒ Graceful Degradation + Content-Addressable Pattern Completion**.',
+        explanationHi:
+          'चूँकि **PDP** में जानकारी कई वेट्स पर फैली होती है, इसलिए थोड़ी खराबी से सिस्टम एकदम बंद नहीं होता (**graceful degradation**) और समानता के आधार पर अधूरे संकेत से पूरी जानकारी मिल जाती है (**pattern completion**)।',
         distractorAnalysis: {
           0: {
             trapName: 'GOFAI Virtues Swap',
@@ -1358,16 +1514,25 @@ const suite: CourseStudySuite = {
         topic: 'McClelland & Cleeremans (2009): Consciousness & Implicit Processing',
         sourceAnchor: 'McClelland & Cleeremans (2009), "Connectionist models," pp. 155–159',
         stem: 'In **McClelland & Cleeremans (2009)**, how do connectionist models illuminate the relation between **unconscious (`implicit`)** and **conscious (`explicit`)** cognitive processing?',
+        stemHi: 'McClelland & Cleeremans (2009) में कनेक्शनिस्ट मॉडल **अचेतन (`implicit`)** और **सचेत (`explicit`)** संज्ञानात्मक प्रक्रियाओं के संबंध को कैसे समझाते हैं?',
         options: [
           'Both emerge along a **graded continuum of representational quality**: weak, transient activations influence behavior implicitly (`statistical learning`), whereas strong, stable, sustained coalitions achieved via **parallel constraint satisfaction** support conscious availability and control.',
           'Consciousness resides in a completely separate, non-neural Cartesian module detached from connection weights.',
           'Connectionist models prove unconscious implicit learning is physically impossible in neural networks.',
           'Conscious awareness instantaneously vanishes whenever any parallel constraint satisfaction occurs.',
         ],
+        optionsHi: [
+          'दोनों **प्रतिनिधित्व गुणवत्ता की एक क्रमिक धारा (`graded continuum`)** पर उभरते हैं: कमजोर, क्षणिक सक्रियता व्यवहार को परोक्ष रूप से प्रभावित करती है, जबकि **parallel constraint satisfaction** से बने मजबूत और स्थिर गठबंधन सचेत जागरूकता व नियंत्रण को सहारा देते हैं।',
+          'चेतना कनेक्शन वेट्स से कटे एक पूरी तरह अलग, गैर-तंत्रिका Cartesian मॉड्यूल में रहती है।',
+          'कनेक्शनिस्ट मॉडल साबित करते हैं कि न्यूरल नेटवर्क में अचेतन सीखना शारीरिक रूप से असंभव है।',
+          'जब भी कोई parallel constraint satisfaction होता है, सचेत जागरूकता तुरंत गायब हो जाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**McClelland & Cleeremans (2009, pp. 155–159)** reject a rigid all-or-nothing box separating conscious vs. unconscious processing: **graded subsymbolic representations** drive subtle implicit priming/learning when weak/transient and reach conscious availability as patterns stabilize, strengthen, and persist over cycles.',
         teachingTakeaway: '**McClelland & Cleeremans (`2009`):** Implicit vs. conscious is **graded (`weak transient activation → stable strong coalition`)**.',
+        explanationHi:
+          'McClelland & Cleeremans (2009) सचेत और अचेतन के बीच कोई सख्त दीवार नहीं मानते; उनके अनुसार कमजोर और अस्थायी पैटर्न **implicit** असर डालते हैं, और जब पैटर्न स्थिर व मजबूत हो जाता है तो वह चेतना में उभर आता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Dualist Module Myth',
@@ -1394,16 +1559,25 @@ const suite: CourseStudySuite = {
         topic: 'Fodor & Pylyshyn’s Systematicity Challenge (Clark 2014 Ch. 4)',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4 ("Connectionism")',
         stem: 'Let `Sys(x)` denote possessing systematic combinatorial thought (`Thinking "R(a,b)" ⇒ Capable of thinking "R(b,a)"`), `Comp(x)` denote possessing combinatorial syntactic constituency, and `Impl(x)` denote being merely a low-level hardware implementation of Classical RTM. Which exact **dilemma** do **Fodor & Pylyshyn** (`analyzed in Clark 2014 Ch. 4`) pose against Connectionist network `N`?',
+        stemHi: 'मान लें `Sys(x)` = व्यवस्थित संयोजी सोच (`R(a,b)` सोचने वाला `R(b,a)` सोच सके), `Comp(x)` = संयोजी सिंटैक्स हिस्से होना, और `Impl(x)` = क्लासिकल **RTM** का महज हार्डवेयर कार्यान्वयन होना। Fodor & Pylyshyn कनेक्शनिस्ट नेटवर्क `N` के सामने कौन सी सटीक **दुविधा** रखते हैं?',
         options: [
           '`Sys(N) ∧ ¬Comp(N) ∧ ¬Impl(N)`: Connectionism achieves full systematicity easily without any combinatorial structure or classical overlap.',
           '`(¬Comp(N) → ¬Sys(N)) ∧ (Comp(N) → Impl(N))`: Either `N` lacks combinatorial constituency (`and therefore fails systematicity`) OR `N` builds constituency (`collapsing into mere implementation of Classical RTM`).',
           '`¬Impl(N) → Comp(N)`: Denying implementation automatically forces Classical Mentalese.',
           '`Sys(N) ↔ ¬Weight(N)`: Having connection weights logically destroys every human language.',
         ],
+        optionsHi: [
+          '`Sys(N) ∧ ¬Comp(N) ∧ ¬Impl(N)`: कनेक्शनवाद बिना किसी संयोजी संरचना के आसानी से पूरी systematicity पा लेता है।',
+          '`(¬Comp(N) → ¬Sys(N)) ∧ (Comp(N) → Impl(N))`: या तो `N` में संयोजी हिस्से नहीं हैं (इसलिए वह systematicity में फेल होगा) या वह हिस्से बना लेता है (तो क्लासिकल RTM का महज implementation बन जाएगा)।',
+          '`¬Impl(N) → Comp(N)`: implementation से इनकार अपने आप क्लासिकल Mentalese लाता है।',
+          '`Sys(N) ↔ ¬Weight(N)`: कनेक्शन वेट्स होने से हर मानवीय भाषा तार्किक रूप से नष्ट हो जाती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'That exact fork captures **Fodor & Pylyshyn’s famous Dilemma** (`Clark 2014 Ch. 4`): if PDP omits structured constituent slots (`¬Comp`), it fails to guarantee systematic thought (`¬Sys`); if it builds constituent slots (`Comp`), Classicists claim it reduces to **Mere Implementation** (`Impl`) rather than an alternative cognitive paradigm!',
         teachingTakeaway: '**Classicist Dilemma:** `(¬Comp → ¬Sys) ∧ (Comp → Mere Implementation)` — escaped via **Smolensky’s Tensor Products / Hybrid PDP**!',
+        explanationHi:
+          'यही Fodor & Pylyshyn की दो-धारी दुविधा है: बिना सिंटैक्स के हिस्सों (**¬Comp**) के नेटवर्क व्यवस्थित सोच (**¬Sys**) में फेल होगा, और हिस्से बना लेने (**Comp**) पर वह बस क्लासिकल मॉडल का **mere implementation** कहलाएगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Horn #1',
@@ -1430,16 +1604,25 @@ const suite: CourseStudySuite = {
         topic: 'Escaping the "Mere Implementation" Trap (Clark 2014 Ch. 4)',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4 ("Connectionism")',
         stem: 'Assess how **Andy Clark (2014 Ch. 4)** evaluates **Connectionist replies** to Fodor & Pylyshyn’s *"Mere Implementation"* dilemma:\n1. **Smolensky’s Tensor-Product Representations** encode compositional role–filler structure (`e.g. [Agent: John] + [Patient: Mary]`) directly inside continuous distributed vector spaces—yielding structure *without* Classical discrete token-copying.\n2. **Radical / Quasi-Systematicity Connectionists** note real human reasoning isn’t purely formalistic (`exhibiting context-sensitivity and prototype effects predicted better by subsymbolic similarity metrics than rigid Mentalese`).\n3. **Clark** concludes that because neural networks run on silicon computers in simulations, Connectionism belongs strictly inside **GOFAI** without genuine explanatory novelty.\n\nWhich are **CORRECT**?',
+        stemHi: 'Fodor & Pylyshyn की **’Mere Implementation’** दुविधा के कनेक्शनिस्ट जवाबों को Andy Clark (2014, Ch. 4) किस तरह आंकते हैं?\n1. Smolensky के **Tensor-Product Representations** निरंतर फैले हुए वेक्टर स्पेस में सीधे भूमिका–पूरक (`[Agent: John] + [Patient: Mary]`) की संरचना को कोड करते हैं—बिना क्लासिकल टोकन-कॉपी के।\n2. **Radical / Quasi-Systematicity** समर्थक बताते हैं कि असली मानवीय सोच पूरी तरह औपचारिक नहीं है, बल्कि संदर्भ-संवेदनशील और प्रोटोटाइप-आधारित है।\n3. Clark निष्कर्ष निकालते हैं कि चूँकि न्यूरल नेटवर्क सिलिकॉन कंप्यूटर पर सिमुलेशन में चलते हैं, इसलिए कनेक्शनवाद में कोई नई व्याख्यात्मक ताकत नहीं है और वह **GOFAI** का ही हिस्सा है।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2 and 3',
           '1 and 2 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2 और 3',
+          'केवल 1 और 2',
+          '1, 2, और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **1** (`Smolensky’s distributed vector-space compositionality`) and **2** (`context-sensitive quasi-systematicity`) show *why* PDP isn’t just passive hardware wiring for Mentalese! Statement **3** confuses running a *simulation* on digital hardware with sharing *Classical symbolic cognitive architecture*.',
         teachingTakeaway: '**Tensor-Product Structure (`1`) + Context-Sensitive Quasi-Systematicity (`2`)** prove PDP offers distinct cognitive-level explanations (`NOT 3`).',
+        explanationHi:
+          'कथन 1 (Smolensky के **Tensor Products**) और 2 (संदर्भ-संवेदनशील **Quasi-Systematicity**) दिखाते हैं कि **PDP** वास्तव में **mere implementation** से आगे है। कथन 3 गलत है क्योंकि सिमुलेशन का कंप्यूटर पर चलना सिद्धांत को **GOFAI** नहीं बना देता।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Context-Sensitivity',
@@ -1468,16 +1651,25 @@ const suite: CourseStudySuite = {
         topic: 'Vetter & Newen (2014): Cognitive Penetration vs. Collapse',
         sourceAnchor: 'Petra Vetter & Albert Newen (2014), Consciousness and Cognition 27: 62–75',
         stem: 'What balanced architectural conclusion do **Petra Vetter & Albert Newen (2014)** draw from neuroscientific evidence of **top-down feedback loops modulating early visual cortex (`V1`)**?',
+        stemHi: 'Petra Vetter और Albert Newen (2014) शुरुआती विजुअल कॉर्टेक्स (**V1**) को प्रभावित करने वाले **top-down feedback loops** के न्यूरोसाइंटिफिक सबूतों से क्या संतुलित निष्कर्ष निकालते हैं?',
         options: [
           'Early visual processing is 100% Fodorian-encapsulated and completely immune to any top-down expectation or category influence.',
           'Every distinction between **Perception** and **Cognition** must be discarded completely so that seeing literally becomes indistinguishable from believing.',
           'Top-down expectations alter vision solely by shifting eyeballs toward different physical light sources (`overt gaze shifts`).',
           'Strict **cognitive impenetrability fails**, yet rather than collapsing the border, vision operates as a **multi-level cascade of partially independent processing stages** responsive to top-down predictive constraints.',
         ],
+        optionsHi: [
+          'शुरुआती दृश्य प्रसंस्करण 100% Fodorian-encapsulated है और किसी भी उम्मीद या श्रेणी से पूरी तरह अछूता है।',
+          '**Perception** और **Cognition** के बीच हर अंतर को पूरी तरह मिटा देना चाहिए ताकि देखना literally मानने जैसा बन जाए।',
+          'ऊपरी उम्मीदें केवल आंखों की पुतलियों को अलग रोशनी की तरफ घुमाकर ही देखने को बदलती हैं।',
+          'सख्त **cognitive impenetrability** विफल होती है, फिर भी सीमा पूरी तरह मिटाने के बजाय दृष्टि ऊपरी भविष्यवाणियों से प्रभावित होने वाले **आंशिक रूप से स्वतंत्र प्रसंस्करण स्तरों के multi-level cascade** के रूप में काम करती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Vetter & Newen (2014)** reject extreme **Fodorian impenetrability** (`citing structural/early V1 feedback & semantic context effects`) while avoiding radical collapse via a **cascade of partially independent processing levels** constrained by bottom-up error signals.',
         teachingTakeaway: '**Vetter & Newen (`2014`):** No strict encapsulation wall (`top-down V1 feedback exists`), yet **multi-level cascade** preserves partial perceptual autonomy.',
+        explanationHi:
+          'Vetter और Newen (2014) न तो पुरानी सख्त दीवार (**impenetrability**) को मानते हैं और न ही देखने-सोचने को एक कर देते हैं; बल्कि वे एक **multi-level cascade** मॉडल देते हैं जहाँ ऊपर से असर होने पर भी निचले संवेदी स्तरों की आंशिक स्वायत्तता बनी रहती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Orthodox Modularist Reversal',
@@ -1504,16 +1696,25 @@ const suite: CourseStudySuite = {
         topic: 'Ratcliffe (2008): Phenomenology vs. Theory-Theory & Simulation-Theory',
         sourceAnchor: 'Matthew Ratcliffe (2008), "Phenomenology, neuroscience, and intersubjectivity," pp. 329–345',
         stem: 'In **Matthew Ratcliffe’s (2008)** phenomenological critique, what hidden **Cartesian presupposition** unites **Theory-Theory (`TT`)** and **Simulation-Theory (`ST`)** of social cognition?',
+        stemHi: 'Matthew Ratcliffe (2008) की फेनोमेनोलॉजिकल आलोचना के अनुसार, सामाजिक समझ की **Theory-Theory (`TT`)** और **Simulation-Theory (`ST`)** के पीछे कौन सी छुपी हुई **Cartesian** मान्यता दोनों को जोड़ती है?',
         options: [
           'Both assume that other minds are hidden, unobservable inner states behind neutral physical bodies, requiring detached inference (`TT`) or inner private mimicry (`ST`) rather than **direct embodied perceptual encounter**.',
           'Both deny that human beings have biological brains or mirror neurons.',
           'Both claim non-human primates already speak fully recursive grammatical languages.',
           'Both treat intersubjectivity as identical to Chomsky’s Universal Grammar.',
         ],
+        optionsHi: [
+          'दोनों मानती हैं कि दूसरों के मन तटस्थ भौतिक शरीरों के पीछे छुपी हुई, न दिखने वाली अंदरूनी अवस्थाएँ हैं, जिन्हें समझने के लिए अलग से अनुमान (**TT**) या मन में अंदरूनी नकल (**ST**) चाहिए—न कि **सीधा शारीरिक संवेदी सामना**।',
+          'दोनों नकारती हैं कि इंसानों में जैविक दिमाग या mirror neurons होते हैं।',
+          'दोनों दावा करती हैं कि गैर-मानव प्राइमेट्स पहले से ही पूरा पुनरावर्ती व्याकरण बोलते हैं।',
+          'दोनों अंतर-विषयता (**intersubjectivity**) को चॉम्स्की के Universal Grammar के बराबर मानती हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Ratcliffe (2008, pp. 329–345)** exposes how **TT** (`folk-psychology axioms`) and **ST** (`mental pretense`) both presuppose detached spectators trying to infer unseen inner minds—missing primary **embodied, perceptual, second-personal relatedness** emphasized by Husserl, Heidegger, and Merleau-Ponty.',
         teachingTakeaway: '**Ratcliffe (2008):** **TT & ST** both treat minds as hidden inner ghosts behind meat; **Phenomenology** begins with **direct embodied perceptual intersubjectivity**.',
+        explanationHi:
+          'Ratcliffe (2008) पकड़ते हैं कि **TT** और **ST** दोनों पहले यह मान लेते हैं कि दूसरे का मन शरीर के अंदर छुपा कोई अदृश्य भूत है, जबकि फेनोमेनोलॉजी के अनुसार हम साझा शारीरिक माहौल में दूसरों की भावनाओं को सीधे महसूस करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Brain-Denial Caricature',
@@ -1540,16 +1741,25 @@ const suite: CourseStudySuite = {
         topic: 'Arbib & Rizzolatti (1997) & Gallese (2008): Mirror System Hypothesis',
         sourceAnchor: 'Arbib & Rizzolatti (1997), TINS 20: 188–194; Vittorio Gallese (2008)',
         stem: 'How do **Arbib & Rizzolatti (1997, *"Language within grasp"*)** and **Vittorio Gallese (2008)** connect macaque **Area F5 mirror neurons** directly to human **language**?',
+        stemHi: 'Arbib & Rizzolatti (1997) और Vittorio Gallese (2008) मकाक बंदरों के **Area F5 mirror neurons** को सीधे इंसान की **भाषा** से कैसे जोड़ते हैं?',
         options: [
           'They claim macaque Area F5 already produces full phonetic human speech vowels effortlessly.',
           'Because macaque **Area F5** (`matching grasping execution & observation`) is homologous to **Broca’s area**, **manual gesture-recognition parity** scaffolded language evolution (`Arbib & Rizzolatti`), and **Neural Exploitation (`Gallese`)** co-opts those motor simulation circuits for linguistic meaning.',
           'They argue mirror neurons confirm Classical GOFAI’s thesis that language understanding uses zero sensorimotor brain regions.',
           'They locate human Broca’s area strictly inside the retinal ganglion cells of the eye.',
         ],
+        optionsHi: [
+          'वे दावा करते हैं कि मकाक का Area F5 पहले से ही इंसानी भाषण के स्वर आसानी से पैदा करता है।',
+          'चूँकि मकाक का **Area F5** (हाथ से पकड़ने और देखने दोनों में सक्रिय) इंसान के **Broca’s area** के समकक्ष है, इसलिए **हाथ के इशारे-पहचान की समानता** ने भाषा के विकास को आधार दिया (Arbib & Rizzolatti), और **Neural Exploitation** (Gallese) ने उन्हीं मोटर सर्किट का उपयोग भाषाई अर्थ के लिए किया।',
+          'वे तर्क देते हैं कि mirror neurons क्लासिकल GOFAI की पुष्टि करते हैं कि भाषा में किसी संवेदी-मोटर क्षेत्र की ज़रूरत नहीं।',
+          'वे इंसान के Broca’s area को केवल आंख की रेटिना कोशिकाओं के भीतर स्थित मानते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Arbib & Rizzolatti (1997)** establish **Area F5 ↔ Broca’s Area homology** (`Mirror System Hypothesis`: language evolved from manual grasping parity `"within grasp"` rather than fixed monkey calls); **Gallese (2008)** extends this via **Neural Exploitation & Embodied Simulation** (`grounding action language in somatotopic motor simulation`).',
         teachingTakeaway: '**Macaque F5 ↔ Human Broca’s:** Manual action parity (`Arbib & Rizzolatti`) + **Neural Exploitation / Embodied Simulation** (`Gallese`).',
+        explanationHi:
+          'बंदरों का पकड़ने वाला **Area F5** और इंसान का बोलने वाला **Broca’s area** विकासवादी रूप से समरूप हैं—जिससे साबित होता है कि भाषा हाथ के कामों की पारस्परिक समझ (**Mirror System**) से विकसित हुई और उन्हीं मोटर सर्किट को अर्थ के लिए इस्तेमाल (**Neural Exploitation**) करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Monkey-Speech Overreach',
@@ -1576,16 +1786,25 @@ const suite: CourseStudySuite = {
         topic: 'Seyfarth & Cheney (2018) & Tomasello (1999): Social-Cultural Origins',
         sourceAnchor: 'Seyfarth & Cheney (2018), pp. 15–24; Michael Tomasello (1999)',
         stem: 'Assess the following claims synthesizing **Seyfarth & Cheney (2018)** and **Michael Tomasello (1999)**:\n1. **Seyfarth & Cheney (2018)** demonstrate from wild baboon playback studies that non-human primates possess **discrete, combinatorial, rule-governed *social cognition*** (`kin × dominance rank`) long before articulate speech evolved.\n2. **Tomasello (1999)** identifies understanding conspecifics as **intentional agents** (`enabling joint attention & imitative learning`) as the biological adaptation driving **cumulative cultural evolution (`The Ratchet Effect`)**.\n3. Both **Seyfarth & Cheney (2018)** and **Tomasello (1999)** maintain that non-human primates lack *all* structured social cognition until after memorizing an explicit Chomskyan Universal Grammar.\n\nWhich are **CORRECT**?',
+        stemHi: 'Seyfarth & Cheney (2018) और Michael Tomasello (1999) को जोड़ने वाले इन कथनों का मूल्यांकन करें:\n1. Seyfarth & Cheney (2018) जंगली बबून के अध्ययनों से दिखाते हैं कि स्पष्ट भाषण विकसित होने से बहुत पहले गैर-मानव प्राइमेट्स में नियम-आधारित संयोजी **social cognition** (`kin × dominance rank`) मौजूद था।\n2. Tomasello (1999) दूसरों को **intentional agents** के रूप में समझने की क्षमता को वह जैविक बदलाव मानते हैं जो **संचयी सांस्कृतिक विकास (`The Ratchet Effect`)** को चलाता है।\n3. Seyfarth & Cheney (2018) और Tomasello (1999) दोनों मानते हैं कि चॉम्स्की का Universal Grammar रटे बिना प्राइमेट्स में कोई भी व्यवस्थित सामाजिक समझ नहीं होती।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           '1 and 2 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 1 और 2',
+          '1, 2, और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **1** (`primate combinatorial social knowledge precedes speech`, **Seyfarth & Cheney 2018**) and **2** (`shared intentionality triggers the Cultural Ratchet Effect`, **Tomasello 1999**) capture Unit 4’s evolutionary climax! Statement **3** reverses **both** authors cleanly (`social thought precedes grammar; language is culturally acquired usage, not innate Universal Grammar`).',
         teachingTakeaway: '**Combinatorial Social Thought (`1`) + Shared Intentionality / Ratchet (`2`)** stand together; **NO innate UG prerequisite (`NOT 3`)**.',
+        explanationHi:
+          'कथन 1 (बोलने से पहले ही प्राइमेट्स में संयोजी सामाजिक ज्ञान) और 2 (**shared intentionality** से **Cultural Ratchet Effect**) बिल्कुल सही हैं। कथन 3 गलत है क्योंकि दोनों दिखाते हैं कि सामाजिक संज्ञान जन्मजात व्याकरण मॉड्यूल का मोहताज नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Tomasello Ratchet',
@@ -1612,16 +1831,25 @@ const suite: CourseStudySuite = {
         topic: 'Tomasello (1999): Three Timescales & Why Only Humans Ratchet Culture',
         sourceAnchor: 'Michael Tomasello (1999), The Cultural Origins of Human Cognition (DU syllabus Ch. 8)',
         stem: '**Assertion (`A`):** According to **Michael Tomasello (1999)**, humans achieved vast cognitive differences from other great apes (`tools, mathematics, complex grammar`) across relatively brief evolutionary time **without** evolving dozens of separate genetic modules for each cultural domain.\n**Reason (`R`):** A single biological adaptation—**understanding conspecifics as intentional mental agents**—unlocked **historical cultural time (`The Ratchet Effect`)** and **ontogenetic cultural learning**, allowing innovations to accumulate faithfully across generations.',
+        stemHi: '**Assertion (`A`):** Michael Tomasello (1999) के अनुसार, इंसानों ने अपेक्षाकृत कम विकासवादी समय में बिना हर सांस्कृतिक क्षेत्र के लिए दर्जनों अलग आनुवंशिक मॉड्यूल विकसित किए अन्य बड़े वानरों से इतना बड़ा संज्ञानात्मक अंतर हासिल कर लिया।\n**Reason (`R`):** केवल एक जैविक अनुकूलन—**दूसरों को इरादतन मानसिक कर्ता (`intentional agents`) के रूप में समझना**—ने ऐतिहासिक सांस्कृतिक समय (**The Ratchet Effect**) और सामाजिक सीखने को खोल दिया, जिससे आविष्कार पीढ़ी-दर-पीढ़ी सुरक्षित जमा होते गए।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Both `A` and `R` articulate Tomasello’s (`1999`) celebrated temporal synthesis (`Phylogenetic × Historical × Ontogenetic`)**: biological evolution (`~6 million years`) lacked time to hand-wire separate math or grammar modules (`A`), because **one pivotal adaptation for shared intentionality** harnessed **cultural ratcheting** across generations (`R`)!',
         teachingTakeaway: '**Too little time for dozens of gene modules (`A`) ⇒ Solved by ONE social-cognitive key unlocking the Cultural Ratchet (`R`)**!',
+        explanationHi:
+          'करीब 60 लाख साल में हर विषय (गणित, औज़ार, व्याकरण) के लिए अलग जीन-मॉड्यूल बनने का समय ही नहीं था (`A`), इसलिए एक सामाजिक-संज्ञानात्मक चाबी (**shared intentionality**) ने **Cultural Ratchet Effect** (`R`) खोलकर सारी सांस्कृतिक प्रगति संभव बनाई।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Reasoning Slip',
@@ -1649,6 +1877,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Classical Cognitivism vs. Phenomenological-Enactive Critiques',
         instruction: 'Match each **Unit 1 theorist or concept** (`Column A`) to its exact **core thesis** (`Column B`).',
+        instructionHi:
+          '**Unit 1** के प्रत्येक विचारक या अवधारणा (`Column A`) को उसके सटीक मूल सिद्धांत (`Column B`) से मिलाएँ।',
         columnAHeader: 'Unit 1 Theorist / Concept',
         columnBHeader: 'Exact Philosophical Thesis',
         pairs: [
@@ -1657,30 +1887,40 @@ const suite: CourseStudySuite = {
             left: 'Heil (2013 Ch. 7): RTM / Mentalese',
             right: 'Beliefs and thoughts are computational relations to combinatorial internal symbols acting as syntactic engines mimicking semantic engines',
             rationale: 'Summarizes Classical **Representational & Computational Theory of Mind (`Fodor`)**.',
+            rationaleHi:
+              '**Heil (2013): RTM / Mentalese** मानता है कि विचार आंतरिक संयोजी प्रतीकों से जुड़े कंप्यूटेशनल संबंध हैं जहाँ सिंटैक्स अर्थ की नकल करता है।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Searle (1980): Chinese Room',
             right: 'Formal syntactic symbol manipulation never generates semantic understanding (`refuting Strong AI while preserving Weak AI`)',
             rationale: 'Establishes **Syntax ≠ Semantics** and **Biological Naturalism**.',
+            rationaleHi:
+              '**Searle (1980): Chinese Room** दिखाता है कि प्रतीकों के आकार बदलना (**syntax**) कभी वास्तविक समझ (**semantics**) नहीं बना सकता (**Strong AI** का खंडन)।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Harnad (1990): Hybrid Grounding',
             right: 'Tethering arbitrary symbols bottom-up via nonsymbolic iconic projections and connectionist categorical feature invariants',
             rationale: 'Escapes the **Chinese–Chinese dictionary merry-go-round** through sensorimotor grounding.',
+            rationaleHi:
+              '**Harnad (1990): Hybrid Grounding** शब्दकोश के चक्कर से निकलने के लिए अमूर्त प्रतीकों को नीचे से **iconic** और **connectionist** श्रेणियों से जोड़ता है।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Taylor (1993) & Wheeler (2008): Background / Zuhandenheit',
             right: 'Absorbed bodily coping against an unformalizable holistic horizon precedes detached theoretical Vorhandenheit reflection',
             rationale: 'Inverts Cartesian mediational epistemology using Heideggerian engaged agency.',
+            rationaleHi:
+              '**Taylor (1993) & Wheeler (2008)** दिखाते हैं कि अनकहे **Background** में सहज शारीरिक काम (**Zuhandenheit**) अलग बैठकर सोचने (**Vorhandenheit**) से पहले आता है।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Thompson (2007): Autopoiesis & Sense-Making',
             right: 'Self-producing operationally closed living systems regulate viability adaptively, anchoring Life–Mind Continuity',
             rationale: 'Grounds Enactive cognition in biological autonomy (`Chs. 2–3`).',
+            rationaleHi:
+              '**Thompson (2007): Autopoiesis & Sense-Making** खुद को बनाने वाली जीवित प्रणालियों की अनुकूलनशीलता में जीवन और मन की निरंतरता को रखता है।',
           },
         ],
       },
@@ -1690,6 +1930,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Grounded Simulation & Dynamical Systems Theory',
         instruction: 'Match each **Unit 2 construct** (`Column A`) to its exact **explanatory mechanism** (`Column B`).',
+        instructionHi:
+          '**Unit 2** की प्रत्येक अवधारणा (`Column A`) को उसके सटीक व्याख्यात्मक तंत्र (`Column B`) से मिलाएँ।',
         columnAHeader: 'Unit 2 Construct',
         columnBHeader: 'Explanatory Mechanism',
         pairs: [
@@ -1698,30 +1940,40 @@ const suite: CourseStudySuite = {
             left: 'Barsalou (2008): Perceptual Symbol Systems',
             right: 'Concepts function as simulators reactivating partial modal sensorimotor, bodily, and introspective states rather than amodal codes',
             rationale: 'Explains **modality-switching costs** and **Action–Sentence Compatibility Effects**.',
+            rationaleHi:
+              '**Barsalou (2008): Perceptual Symbol Systems** अवधारणाओं को अमूर्त कोड के बजाय संवेदी-मोटर व शारीरिक अवस्थाओं की आंशिक पुनर्रचना मानता है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Prinz & Barsalou (2000): Embodied Steering',
             right: 'Charting a middle path defending schematic modal representations against both disembodied amodalism and zero-representation extremism',
             rationale: 'Reconciles productive conceptual representation with sensorimotor grounding.',
+            rationaleHi:
+              '**Prinz & Barsalou (2000)** अमूर्त प्रतीकवाद और पूर्ण प्रतीक-विरोध के बीच संवेदी-मोटर प्रतीकों वाला मध्य मार्ग चुनते हैं।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Clark (2014 Ch. 7): Watt Governor & CRC',
             right: 'Coupled mechanical variables co-evolving continuously over time without sequential sense–compute–act representational stages',
             rationale: 'Illustrates **Continuous Reciprocal Causation** (`alongside representation-hungry caveats`).',
+            rationaleHi:
+              '**Clark (2014): Watt Governor & CRC** दिखाता है कि कैसे आपस में जुड़े घटक बिना क्रमबद्ध चरणों के लगातार एक-दूसरे को प्रभावित करते हैं।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Keijzer (2002): Dynamical Terminological Critique',
             right: 'Warning that applying static internal end-station "representation" concepts to coupled dynamical agents obscures a true paradigm shift',
             rationale: 'Champions **behavioral dynamics** over confused representational compromises.',
+            rationaleHi:
+              '**Keijzer (2002)** चेतावनी देते हैं कि गतिशील प्रणालियों पर पुराना स्थिर ’representation’ शब्द लगाने से असली वैज्ञानिक बदलाव छुप जाता है।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Smith & Thelen (2003): A-not-B Dynamics',
             right: 'Perseverative infant reaching emerging from competing motor habit traces, decaying visual cues, posture, and wrist-weights',
             rationale: 'Demonstrates **soft assembly** and **variability as transition fuel**.',
+            rationaleHi:
+              '**Smith & Thelen (2003): A-not-B Dynamics** दिखाता है कि शिशु की हाथ बढ़ाने की गलती पुरानी मोटर आदत, धुंधली याद, मुद्रा और वजन से उभरती है।',
           },
         ],
       },
@@ -1731,6 +1983,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Connectionism / PDP & The Classicist Debate',
         instruction: 'Match each **Unit 3 PDP principle or debate term** (`Column A`) to its exact **cognitive role** (`Column B`).',
+        instructionHi:
+          '**Unit 3** के प्रत्येक **PDP** सिद्धांत या बहस के शब्द (`Column A`) को उसकी संज्ञानात्मक भूमिका (`Column B`) से मिलाएँ।',
         columnAHeader: 'Unit 3 Principle / Term',
         columnBHeader: 'Exact Cognitive Role',
         pairs: [
@@ -1739,30 +1993,40 @@ const suite: CourseStudySuite = {
             left: 'Weighted Connections vs. Activations',
             right: 'Long-term statistical memory stored across inter-unit synaptic strengths versus transient active patterns across units',
             rationale: 'Defines **PDP memory architecture** (`Clark 2014 Ch. 4`; `McClelland & Cleeremans 2009`).',
+            rationaleHi:
+              '**Weighted Connections vs. Activations** क्रमशः लंबे समय की सीखी हुई मेमोरी (सिनेप्टिक ताकत) और तात्कालिक सक्रिय विचार पैटर्न को दर्शाते हैं।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Graceful Degradation',
             right: 'Smooth, gradual decline in performance under neural damage or noisy inputs due to overlapping distributed encoding',
             rationale: 'Contrasts sharply against brittle localist GOFAI memory pointers.',
+            rationaleHi:
+              '**Graceful Degradation** का मतलब है कि फैली हुई स्टोरेज के कारण क्षति या शोर होने पर भी नेटवर्क एकदम क्रैश होने के बजाय धीरे-धीरे घटता है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Parallel Constraint Satisfaction',
             right: 'Simultaneous weighted settling across competing contextual cues to recover complete patterns or coherent interpretations',
             rationale: 'Models ambiguous disambiguation and **graded conscious coalitions**.',
+            rationaleHi:
+              '**Parallel Constraint Satisfaction** एक साथ कई संकेतों को तौलकर अधूरे पैटर्न पूरा करने और सचेत गठबंधन बनाने का तरीका है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Systematicity & Mere Implementation',
             right: 'Fodor & Pylyshyn’s dilemma claiming associative nets either fail combinatorial thought or merely wire up Classical RTM',
             rationale: 'Central philosophical obstacle addressed in **Clark (2014 Ch. 4)**.',
+            rationaleHi:
+              '**Systematicity & Mere Implementation** Fodor & Pylyshyn की दुविधा है कि नेटवर्क या तो संयोजी सोच में फेल होंगे या बस क्लासिकल **RTM** के हार्डवेयर बनेंगे।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Tensor-Product Representations (Smolensky)',
             right: 'Encoding combinatorial role–filler bindings directly inside continuous vector spaces while keeping distributed similarity metrics',
             rationale: 'Allows structured PDP to escape **Mere Implementation** cleanly.',
+            rationaleHi:
+              '**Tensor-Product Representations** (Smolensky) निरंतर वेक्टर स्पेस में ही भूमिका-पूरक संरचना को कोड करके **Mere Implementation** से बचते हैं।',
           },
         ],
       },
@@ -1772,6 +2036,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Penetration, Intersubjectivity, Mirror Language & Cultural Ratchet',
         instruction: 'Match each **Unit 4 theorist/mechanism** (`Column A`) to its exact **empirical-philosophical breakthrough** (`Column B`).',
+        instructionHi:
+          '**Unit 4** के प्रत्येक सिद्धांतकार या तंत्र (`Column A`) को उसकी अनुभवजन्य-दार्शनिक उपलब्धि (`Column B`) से मिलाएँ।',
         columnAHeader: 'Unit 4 Theorist / Mechanism',
         columnBHeader: 'Empirical-Philosophical Breakthrough',
         pairs: [
@@ -1780,30 +2046,40 @@ const suite: CourseStudySuite = {
             left: 'Vetter & Newen (2014): Predictive Cascade',
             right: 'Early top-down feedback to V1 refutes strict Fodorian encapsulation while partially independent cascade levels preserve perception',
             rationale: 'Balances empirical **Cognitive Penetration** against radical collapse.',
+            rationaleHi:
+              '**Vetter & Newen (2014)** दिखाते हैं कि **V1** तक ऊपर से आने वाला फीडबैक सख्त **encapsulation** को तोड़ता है पर स्तरों की आंशिक स्वायत्तता बची रहती है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Ratcliffe (2008): Embodied Intersubjectivity',
             right: 'Rejecting hidden-mind Cartesian premises of Theory-Theory and Simulation-Theory in favor of direct perceptual relatedness',
             rationale: 'Synthesizes phenomenology (`Husserl/Heidegger/Merleau-Ponty`) with social neuroscience.',
+            rationaleHi:
+              '**Ratcliffe (2008)** **TT** और **ST** के ’छुपे हुए मन’ वाली धारणा को खारिज कर दूसरों से सीधे शारीरिक संवेदी जुड़ाव की बात करते हैं।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Arbib & Rizzolatti (1997): Area F5 Parity',
             right: 'Macaque manual grasping mirror neurons homologous to Broca’s area suggest language evolved from action-gesture parity',
             rationale: 'Foundational **Mirror System Hypothesis** (`"Language within grasp"`).',
+            rationaleHi:
+              '**Arbib & Rizzolatti (1997)** बंदरों के **Area F5** और इंसान के **Broca’s area** की समानता से भाषा का विकास हाथ के कामों के तालमेल से जोड़ते हैं।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Gallese (2008): Neural Exploitation',
             right: 'Co-opting ancient premotor simulation circuits to ground social attunement and somatotopic linguistic comprehension',
             rationale: 'Links mirror neurons directly to **Embodied Simulation** semantics.',
+            rationaleHi:
+              '**Gallese (2008): Neural Exploitation** बताता है कि भाषा ने सामाजिक जुड़ाव और अर्थ समझने के लिए पुराने मोटर सिमुलेशन सर्किट को ही अपनाया।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Seyfarth & Cheney (2018) + Tomasello (1999)',
             right: 'Pre-linguistic primate combinatorial social tracking (`kin × rank`) plus human shared intentionality driving the Cultural Ratchet Effect',
             rationale: 'Completes the evolutionary–developmental–cultural synthesis of human language.',
+            rationaleHi:
+              '**Seyfarth & Cheney + Tomasello** भाषा से पहले के सामाजिक ज्ञान और मानवीय **shared intentionality** को जोड़कर **Cultural Ratchet Effect** समझाते हैं।',
           },
         ],
       },
@@ -1818,6 +2094,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **John Searle’s (1980)** *Chinese Room* critique of Strong AI with **Stevan Harnad’s (1990)** proposed solution to **The Symbol Grounding Problem**.',
+        questionHi:
+          '**Strong AI** पर John Searle (1980) की *Chinese Room* आलोचना की तुलना Stevan Harnad (1990) द्वारा **The Symbol Grounding Problem** के प्रस्तावित हल से करें।',
         keyTermsToInclude: [
           'Weak AI vs. Strong AI',
           'Syntax ≠ Semantics (Intrinsic Intentionality)',
@@ -1832,6 +2110,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **John Searle (1980)** and **Stevan Harnad (1990)** expose a fatal semantic deficit inside Classical Cognitivism (**Heil 2013 Ch. 7**): pure formal symbol manipulation (`syntax`) lacks intrinsic meaning (`semantics`). In Searle’s **Chinese Room**, an English speaker following an English rulebook matches Chinese characters perfectly without understanding Chinese—refuting **Strong AI** (`running a program = having a mind`) while leaving **Weak AI** (`computers as simulation tools`) intact. Even attaching robotic cameras (**Robot Reply**) merely pipes extra uninterpreted symbols inside the room; Searle concludes genuine **intrinsic intentionality** requires specific causal powers of **biological brains**.\n\n**Stevan Harnad (1990)** sharpens this impasse as **The Symbol Grounding Problem** via his **Chinese–Chinese dictionary merry-go-round**: looking up meaningless symbols solely in terms of other arbitrary symbols traps meaning outside the system (`parasitic on human interpreters`). Crucially, however, Harnad **rejects Searle’s biological pessimism**! Instead, Harnad outlines a **hybrid connectionist–symbolic solution** that grounds symbols bottom-up: **(1)** sensory transducers capture nonsymbolic **iconic representations**; **(2)** **connectionist neural nets** extract invariant **categorical representations** (`e.g. horse, stripes`); and **(3)** elementary symbols attach causally to those invariants, allowing higher compositional strings (`"zebra = horse + stripes"`) to inherit genuine grounded meaning.',
+        simpleAnswerHi:
+          'Searle (1980) और Harnad (1990) दोनों क्लासिकल **GOFAI** की सबसे बड़ी कमजोरी दिखाते हैं: केवल प्रतीकों के नियम चलाना (**syntax**) अपने आप असली अर्थ (**semantics**) पैदा नहीं करता। Searle के **Chinese Room** में अंग्रेजी जानने वाला व्यक्ति नियम-किताब से चीनी सवालों का सही जवाब दे देता है पर कुछ नहीं समझता—जिससे **Strong AI** खारिज होता है; Searle मानते हैं कि रोबोट को सेंसर लगा देने पर भी अर्थ नहीं आएगा और इसके लिए जैविक मस्तिष्क जरूरी है। यहीं Harnad (1990) अलग रास्ता लेते हैं: वे शब्दकोश के गोल चक्कर से निकलने के लिए एक **bottom-up hybrid** मॉडल देते हैं जहाँ प्रतीकों को नीचे से संवेदी **iconic projections** और कनेक्शनिस्ट **categorical invariants** से जोड़ा जाए, ताकि वे आंतरिक रूप से अर्थपूर्ण (**grounded**) हो सकें।',
         examinerNote:
           'Reward sharp precision distinguishing **Searle’s categorical rejection of computational robotics** from **Harnad’s optimistic hybrid bottom-up grounding (`Iconic + Categorical PDP + Symbolic`)**.',
         sourceAnchor: 'John R. Searle (1980), BBS 3(3): 417–457; Stevan Harnad (1990), Physica D 42: 335–346',
@@ -1844,6 +2124,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the shift from **Classical Cognitivism (`Heil 2013 Ch. 7`, `Searle 1980`, `Harnad 1990`)** to **Heideggerian and Enactive Cognitive Science (`Wheeler & Kiverstein 2008 Ch. 1`, `Taylor 1993`, `Thompson 2007 Chs. 2–3`)**, assessing whether **engaged coping and biological autopoiesis** can account for abstract offline cognition.',
+        questionHi:
+          '**Classical Cognitivism** (`Heil 2013`, `Searle 1980`, `Harnad 1990`) से **Heideggerian और Enactive Cognitive Science** (`Wheeler & Kiverstein 2008`, `Taylor 1993`, `Thompson 2007`) की ओर बदलाव का आलोचनात्मक मूल्यांकन करें—यह जांचते हुए कि क्या सक्रिय जुड़ाव और जैविक **autopoiesis** अमूर्त **offline cognition** की व्याख्या कर सकते हैं।',
         keyTermsToInclude: [
           'Representational Theory of Mind (Mentalese / Syntactic Engine)',
           'Chinese Room & Symbol Grounding Regress',
@@ -1861,6 +2143,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. First-Generation Foundations and the Semantic Crisis (`Heil 2013`, `Searle 1980`, `Harnad 1990`):** First-generation cognitive science modeled human intelligence directly on the digital computer—a paradigm given canonical philosophical articulation in **John Heil’s (2013, Ch. 7)** account of the **Representational Theory of Mind (`RTM`)**. Under RTM (`developed prominently by Jerry Fodor`), propositional attitudes such as believing or desiring consist in functional-computational relations to discrete internal mental representations written in a **Language of Thought (`Mentalese`)**. Minds act as **syntactic engines mimicking semantic engines**: purely physical neural or computational mechanisms transform symbol shapes (`syntax`) according to formal algorithmic rules in ways that systematically preserve external truth and reference (`semantics`), thereby accounting for the **productivity** (`infinite novel thoughts from finite primitives`) and **systematicity** (`"John loves Mary" ↔ "Mary loves John"`) of rational thought.\n\nYet two devastating internal critiques revealed that formal symbol shuffling fails to secure genuine **meaning (`intentionality`)**. First, **John Searle’s (1980)** celebrated *Chinese Room* thought experiment imagines a monolingual English speaker locked inside a room using an English rulebook to correlate Chinese characters purely by physical shape. Although the room passes the Chinese **Turing Test** indistinguishably, the operator understands nothing of the stories. Searle concludes that **syntax alone is never sufficient for semantics**, refuting **Strong AI** (`the claim that instantiating a computer program literally constitutes a mind`) while endorsing **Weak AI** (`computers as empirical simulation tools`). Against the **Systems Reply** (`"the whole room understands"`) and **Robot Reply** (`"hook cameras and limbs to the computer"`), Searle insists that even memorizing the rulebook or feeding digitized camera signals still delivers only uninterpreted syntactic inputs; genuine **intrinsic intentionality** requires the specific biological causal powers of living brains (**Biological Naturalism**).\n\nSecond, **Stevan Harnad (1990)** diagnosed **The Symbol Grounding Problem**: if a formal system defines symbols strictly in terms of other arbitrary symbols, meaning stays trapped in an endless **Chinese–Chinese dictionary merry-go-round**, dependent parasitically on outside human interpreters. Unlike Searle’s biological pessimism, however, Harnad proposed a **hybrid connectionist–symbolic escape**: sensory transducers generate continuous nonsymbolic **iconic representations**; **connectionist neural networks** learn invariant **categorical representations** (`distinguishing horses from stripes`); and elementary symbols tether causally onto those invariants so higher-order compositional strings (`"zebra = horse + stripes"`) inherit intrinsic bottom-up grounding.\n\n**2. The Heideggerian Phenomenological Inversion (`Wheeler & Kiverstein 2008`; `Taylor 1993`):** While Searle and Harnad exposed semantic emptiness within computationalism, **Heideggerian Cognitive Science** attacks the deeper **Cartesian mediational premise** uniting classical philosophy and GOFAI alike. In *"Engaged Agency and Background in Heidegger"* (**1993, pp. 317–336**), **Charles Taylor** dismantles **mediational epistemology**—the picture of an isolated subject accessing an objective external world solely via internal representational intermediaries. Taylor shows that basic spatial orientations (`up/down`, `near/far`) and practical meanings (`graspable`, `threatening`) exist constitutively for **bodily engaged agents** coping within an environment. Crucially, explicit propositional beliefs and representations remain intelligible *only* against **The Background**: an unarticulated, holistic horizon of bodily skills, social norms, and shared practices (`Heidegger’s pre-understanding / Wittgenstein’s forms of life`). Because the Background is fundamentally **holistic and tacit**, it resists atomistic decomposition into finite lists of context-free GOFAI facts and rules—illuminating why classical AI stalls repeatedly on contextual relevance (**The Frame Problem**).\n\n**Michael Wheeler & Julian Kiverstein (2008, Ch. 1)** translate Heidegger’s *Being and Time* directly into architectural cognitive science through the contrast between **ready-to-hand (`Zuhandenheit`)** and **present-at-hand (`Vorhandenheit`)**. In everyday **Dasein** (`Being-in-the-world`), primary intelligence unfolds as **smooth, absorbed practical coping**: a skilled carpenter hammering a nail does not mentally calculate detached physical properties of a wooden-and-steel object (`IF handle angle = 30° THEN strike`). Instead, the hammer withdraws into **phenomenological transparency**, acting seamlessly alongside the hand within an integrated field of **affordances**. Detached thematic representations of isolated objects bearing context-independent predicates (**present-at-hand / `Vorhandenheit`**) emerge **derivatively** only upon **equipmental breakdown (`Unzuhandenheit`)**—when the hammer head flies off or goes missing—or during detached scientific reflection. Classical Cognitivism thus inverts human phenomenology by treating rare, breakdown-induced *present-at-hand* inspection as the primary engine of cognition.\n\n**3. Biological Autonomy and Enactive Sense-Making (`Thompson 2007 Chs. 2–3`):** **Evan Thompson’s *Mind in Life* (`2007, Chs. 2–3`)** anchors this phenomenological turn inside **autonomous living biology** via the **Enactive Life–Mind Continuity Thesis**, decisively rejecting substrate-neutral software functionalism. In Chapter 2, Thompson characterizes living organisms (`down to single biological cells`) as **autopoietic systems**: self-producing networks of biochemical processes that continuously regenerate their own internal components and semi-permeable spatial boundary. Crucially, **operational closure** denotes internal self-specifying recursive organization (`network processes produce the very network that maintains them`), which **requires continuous thermodynamic openness** to environmental matter and energy rather than solipsistic isolation.\n\nIn Chapter 3, Thompson demonstrates how autopoiesis coupled with **adaptivity**—an organism’s capacity to sense and regulate its internal and interactive dynamics relative to norms of metabolic viability—generates **intrinsic teleology, agency, and sense-making**. When a motile bacterium swims up a sucrose gradient while avoiding noxious toxins (**chemotaxis**), it transforms chemically neutral molecules into **meaningful biological valence (`food vs. poison`)**. Cognition is therefore neither passive representational mirroring of a pre-given world nor arbitrary symbol pushing; it is **embodied, autonomous, enacted sense-making** continuous with the self-organizing dynamics of life itself.\n\n**4. Critical Evaluation: Offline Scaling and the Representation Compromise:** Critics from **Classical RTM (`Fodor`)** and contemporary **Extended / Situated Cognitive Science (`Wheeler 2005`, `Clark`)** raise a formidable **scale-up objection**: smooth hammering, engaged Background coping, and bacterial chemotaxis operate in tightly coupled real-time environments, yet humans also prove abstract mathematical theorems, plan distant future careers, and reason about absent counterfactual worlds (`"representation-hungry"` tasks). Here **Wheeler & Kiverstein (2008 Ch. 1)** spotlight a decisive internal debate within Heideggerian cognitive science itself: **Radical Dreyfusians** (`Hubert Dreyfus`) insist absorbed skilled coping leaves zero room for neural representations or computational modeling, whereas **Wheeler’s Naturalized Heideggerianism** argues that integrating **action-oriented representations**, **embodied simulations (`Unit 2`)**, and **dynamical systems** preserves Heidegger’s anti-Cartesian insights while empowering cognitive science to explain both fluid online engagement and abstract offline thought.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध में पहले **Unit 1** की चार-चरण की तस्वीर रखें। पहले भाग में **Heil (2013)** का **RTM/Mentalese** मॉडल और Searle व Harnad द्वारा उजागर किया गया उसका **semantic/grounding** संकट दिखाएँ। दूसरे भाग में Heideggerian बदलाव (Wheeler & Kiverstein 2008; Taylor 1993) समझाएँ: सहज शारीरिक जुड़ाव (**Zuhandenheit**) और अनकहा **Background** अलग बैठकर सोचने (**Vorhandenheit**) से पहले आता है। तीसरे भाग में **Thompson (2007)** का जैविक एनेक्टिविज्म (**Autopoiesis**, **operational closure** जो ऊर्जा के लिए खुला है, **adaptivity**, और **Life–Mind Continuity**) रखें। चौथे भाग में आलोचनात्मक मूल्यांकन करें: क्या गणित या भविष्य की योजना जैसे अमूर्त **offline** विचार बिना प्रतीकों के चल सकते हैं? यहाँ **Wheeler** का मध्यम मार्ग दिखाते हुए समझाएँ कि अमूर्त सोच भी आखिरकार शरीर और आदतों से ही जुड़ी रहती है।',
         examinerNote:
           'Top-band essays seamlessly weave **all six Unit 1 texts** (`Heil, Searle, Harnad, Wheeler & Kiverstein, Taylor, Thompson`), clarify **operational closure ≠ thermodynamic isolation**, and address the **Dreyfus vs. Wheeler representation debate**.',
         sourceAnchor: 'Unit 1 Full Synthesis: Heil (2013); Searle (1980); Harnad (1990); Wheeler & Kiverstein (2008); Taylor (1993); Thompson (2007)',
@@ -1873,6 +2157,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Lawrence Barsalou’s (`2008`) *Grounded Cognition / Perceptual Symbol Systems*** and clarify why **Prinz & Barsalou (`2000`)** steer a middle course for *embodied representation*.',
+        questionHi:
+          'Lawrence Barsalou (2008) के **Grounded Cognition / Perceptual Symbol Systems** को समझाएँ, और स्पष्ट करें कि Prinz व Barsalou (2000) **embodied representation** के लिए एक मध्य मार्ग क्यों चुनते हैं।',
         keyTermsToInclude: [
           'Amodal Symbols vs. Modal Simulations',
           'Simulators & Conjunctive Association Zones',
@@ -1887,6 +2173,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Grounded Cognition"* (`2008`), **Lawrence Barsalou** challenges standard cognitive theories claiming concepts are stored as **amodal, arbitrary symbol structures** completely divorced from the brain’s sensory and motor regions. Instead, **Grounded Cognition** encompasses **modal neural simulations (`Perceptual Symbol Systems / PSS`)**, **bodily states**, and **situated environmental action**. During experience, sensory, motor, and introspective cortices activate together while **conjunctive association areas** capture patterns into dynamic **simulators**; later conceptual processing or word comprehension triggers partial, predominantly unconscious **modal re-enactments (`simulations`)**. Empirical signatures—such as **modality-switching costs** (`slowing when shifting from visual to auditory property verification`) and the **Action–Sentence Compatibility Effect (`ACE`)**—directly contradict amodal predictions.\n\nCrucially, **Jesse Prinz & Lawrence Barsalou (`2000`)** steer a careful **middle course** between two extremes: rejecting **disembodied amodal symbols** on one side, while resisting **radical anti-representationalists** (`who deny internal representations exist altogether`) on the other. By defending **schematic, selective, combinatorial modal representations**, they show embodied simulations support abstraction, type–token distinction, and conceptual productivity.',
+        simpleAnswerHi:
+          'Barsalou (2008) उस पारंपरिक सिद्धांत को चुनौती देते हैं जो अवधारणाओं को दिमाग के संवेदी-मोटर क्षेत्रों से कटे हुए **amodal** प्रतीकों के रूप में देखता है। इसके बजाय, **Perceptual Symbol Systems (PSS)** बताता है कि जब हम कुछ सोचते हैं, तो दिमाग उन्हीं संवेदी, मोटर और अंदरूनी अनुभवों की आंशिक पुनर्रचना (**modal simulations**) करता है—न कि कोई सचेत फोटो दिखाता है। फिर Prinz और Barsalou (2000) का मध्य मार्ग साफ करें: वे एक तरफ शरीर-रहित **amodal symbolism** को छोड़ते हैं जो प्रयोगों में फेल है, और दूसरी तरफ कट्टर **anti-representationalism** से भी बचते हैं जो संयोजी सोच की व्याख्या नहीं कर सकता—और बीच में योजनाबद्ध **embodied representations** का बचाव करते हैं।',
         examinerNote:
           'Verify accurate separation of **modal simulations** from *conscious mental pictures*, plus the **two poles** avoided in Prinz & Barsalou (2000).',
         sourceAnchor: 'Barsalou (2008), Annual Review of Psychology 59: 617–645; Prinz & Barsalou (2000)',
@@ -1899,6 +2187,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'How does **Dynamic Systems Theory (`Clark 2014 Ch. 7`; `Keijzer 2002`)** transform classical cognitive explanation, and how do **Smith & Thelen (`2003`)** apply it to resolve Piaget’s **A-not-B Error**?',
+        questionHi:
+          '**Dynamic Systems Theory** (`Clark 2014 Ch. 7`; `Keijzer 2002`) किस तरह शास्त्रीय संज्ञानात्मक व्याख्या को बदलती है, और Smith & Thelen (2003) Piaget की **A-not-B Error** को सुलझाने में इसका उपयोग कैसे करते हैं?',
         keyTermsToInclude: [
           'Watt Centrifugal Governor & Differential Equations',
           'Continuous Reciprocal Causation (CRC) & State Space / Attractors',
@@ -1913,6 +2203,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Whereas Classical Cognitivism pictures intelligence as a serial digital computer executing discrete `Sense → Represent → Compute → Act` algorithms over internal symbols, **Dynamical Systems Theory (`DST`)** models cognition as a set of quantitative variables evolving continuously in real time across brain, body, and environment (**Andy Clark 2014, Ch. 7**). Drawing on Tim van Gelder’s celebrated **Watt Centrifugal Governor**, Clark illustrates **Continuous Reciprocal Causation (`CRC`)**: weighted governor arms bolted to a steam spindle and engine throttle speed co-evolve smoothly through coupled physical feedback governed by **differential equations**, regulating steam velocity reliably without sensors encoding numbers, internal memories, or symbolic `IF–THEN` rules. Rather than discrete rule steps, DST explains behavior geometrically through **state spaces**, **trajectories**, and **attractor basins** spanning the entire coupled organism–environment system.\n\n**1. The Dynamical Representation Debate (`Keijzer 2002` vs. `Clark 2014 Ch. 7`):** Does embracing DST eliminate mental representations completely? **Fred Keijzer (`2002, pp. 275–288`)** warns sharply against smoothing over this conceptual rupture: traditional cognitive science defines representations as static internal codes serving as passive sensory end-stations and motor starting points (`mirroring external facts inside the skull`). In dynamical and embodied systems, however, internal neural activity operates inside temporally extended **sensorimotor behavioral dynamics** coupled continuously to action. Stretching the word `"representation"` to cover coupled dynamical trajectories hides a genuine **paradigm shift**, prompting Keijzer to advocate fresh non-representational dynamical terminology. **Andy Clark (`2014 Ch. 7`)**, by contrast, defends a more pluralistic boundary: while pure coupled dynamics captures fluid real-time sensorimotor skills brilliantly, higher human thought regularly tackles **"representation-hungry" problems**—reasoning about **absent, distal, abstract, or counterfactual states** (`e.g. planning tomorrow’s travel or recalling last year’s mistake`, where continuous physical coupling with the target is impossible)—requiring internal **action-oriented or minimal representations** alongside DST (`aligning with Prinz & Barsalou 2000`).\n\n**2. Developmental Dynamics & Resolving the A-not-B Error (`Smith & Thelen 2003`):** **Linda Smith & Esther Thelen (`2003, pp. 343–348`)** demonstrate DST’s empirical explanatory power by overturning Piaget’s classical interpretation of the infant **A-not-B reaching error**. In Piaget’s task, 8-to-10-month-old infants repeatedly uncover a toy hidden at location `A`, then watch attentively as the toy is visibly hidden at location `B`, yet after a brief 3-second delay reach mistakenly straight back to empty `A`. Classical cognitivism blamed a missing static `"object-permanence concept"` or immature prefrontal inhibition module.\n\nSmith & Thelen instead explain reaching as **soft assembly**: emergent coordination across heterogeneous, multi-causal bodily and environmental processes unfolding across nested timescales. Repeated successful reaches build a strong **slow-timescale motor-habit attractor peak at `A`**, which competes in a dynamic neural–motor field against the **fast-decaying visual perceptual cue at `B`** (`fading over the 3-second delay`). Decisively, simply **standing the infant upright** (`changing posture between A and B trials`) or **strapping light weights onto the infant’s wrists** alters proprioceptive dynamics enough to disrupt the `A` motor bias and **eliminate the error immediately** without teaching any new abstract concept! Equally, DST reframes **behavioral trial-to-trial variability** not as experimental `"noise"`, but as essential **destabilizing energy** marking attractor transitions where novel developmental skills emerge.',
+        simpleAnswerHi:
+          'इस 10-अंक के उत्तर में पहले **GOFAI** के `Sense → Represent → Compute → Act` मॉडल की तुलना **DST** से करें, जो दिमाग, शरीर और पर्यावरण को लगातार एक साथ बदलते हुए (**Continuous Reciprocal Causation**, जैसे **Watt Governor**) देखता है। इसके बाद **representation** की बहस पर प्रकाश डालें: जहाँ Keijzer (2002) पुराने स्थिर ’end-station’ शब्दों को छोड़कर **behavioral dynamics** अपनाने को कहते हैं, वहीं Clark (2014) **representation-hungry** कार्यों की सीमा भी याद दिलाते हैं। अंत में Smith & Thelen (2003) द्वारा **A-not-B error** का हल रखें: शिशु की गलती किसी मॉड्यूल के अभाव से नहीं, बल्कि `A` पर बनी मोटर आदत, `B` के धुंधले संकेत, और मुद्रा या कलाई के वजन बदलने जैसे **soft assembly** के कारणों से पैदा होती है—जहाँ उतार-चढ़ाव बदलाव का कीमती संकेत होते हैं।',
         examinerNote:
           'Check for accurate integration of **CRC / Watt Governor (`Clark`)**, **Keijzer’s terminological warning (`2002`)**, **representation-hungry caveats**, and **posture/wrist-weight perturbation (`Smith & Thelen 2003`)**.',
         sourceAnchor: 'Clark (2014), Mindware, Ch. 7; Keijzer (2002); Smith & Thelen (2003), TICS 7(8): 343–348',
@@ -1925,6 +2217,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline the core architectural differences between **Classical Symbolic AI (`GOFAI`)** and **Parallel Distributed Processing (`PDP / Connectionism`)**, highlighting **graceful degradation** and **parallel constraint satisfaction** (**Clark 2014 Ch. 4**; **McClelland & Cleeremans 2009**).',
+        questionHi:
+          '**Classical Symbolic AI (`GOFAI`)** और **Parallel Distributed Processing (`PDP / Connectionism`)** के बीच मुख्य संरचनात्मक अंतर बताएँ, तथा **graceful degradation** और **parallel constraint satisfaction** को रेखांकित करें (`Clark 2014`; `McClelland & Cleeremans 2009`)।',
         keyTermsToInclude: [
           'Serial Rule Manipulation vs. Parallel Distributed Units',
           'Localist Address Storage vs. Connection Weights',
@@ -1939,6 +2233,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**Classical Symbolic AI (`GOFAI`)** processes discrete language-like symbols sequentially (`one rule at a time`) using explicit programmer-coded `IF–THEN` instructions and isolated local memory addresses. By contrast, **Parallel Distributed Processing (`PDP` / Connectionism)** models human cognition as networks of simple, interconnected neuron-like units firing simultaneously (**Clark 2014 Ch. 4**; **McClelland & Cleeremans 2009**): active mental states consist of **distributed patterns of activation**, while long-term knowledge resides across **weighted connections** adjusted gradually through experience (`learning algorithms`).\n\nThis subsymbolic distributed design yields biological properties alien to brittle GOFAI: *(1)* **Graceful Degradation**—because no single unit monopolizes a concept, losing neurons or adding noise degrades output smoothly rather than crashing catastrophically; *(2)* **Content-Addressable Pattern Completion**—partial or noisy cues restore full prototypes automatically; and *(3)* **Parallel Constraint Satisfaction**—soft excitatory and inhibitory weights integrate competing cues simultaneously (`e.g. disambiguating blurred letters`), while **McClelland & Cleeremans (`2009`)** show how weak transient activations drive implicit learning whereas strong, sustained coalitions underpin conscious awareness.',
+        simpleAnswerHi:
+          'शुरुआत में दोनों प्रणालियों की बुनियाद अलग दिखाएँ: **GOFAI** अलग-अलग मेमोरी पतों में रखे प्रतीकों पर एक समय में एक नियम (`IF–THEN`) चलाता है, जबकि **PDP** एक साथ जुड़े न्यूरॉन्स के नेटवर्क में काम करता है जहाँ तात्कालिक सोच फैली हुई **activations** में और लंबा ज्ञान **connection weights** में रहता है। इसके दो बड़े फायदे साफ समझाएँ: पहला, **graceful degradation** और **content-addressable** मेमोरी—जहाँ शोर या कुछ नुकसान होने पर भी सिस्टम अचानक क्रैश न होकर अधूरे संकेत से पूरी जानकारी निकाल लेता है। दूसरा, **parallel constraint satisfaction**—जहाँ एक साथ कई संकेतों को तौलकर सटीक अर्थ निकलता है और McClelland & Cleeremans (2009) के अनुसार मजबूत स्थिर गठबंधन ही अचेतन से सचेत जागरूकता बनाते हैं।',
         examinerNote:
           'Reward crisp architectural contrast (`Activations vs. Weights`, `Parallel Constraint Satisfaction`, `Graceful Degradation`) grounded accurately in both Unit 3 readings.',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4; McClelland & Cleeremans (2009), pp. 155–159',
@@ -1951,6 +2247,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Reconstruct **Fodor & Pylyshyn’s Systematicity Challenge** against Connectionism and critically evaluate how **Andy Clark (`2014 Ch. 4`)** assesses connectionist attempts to escape the **"Mere Implementation"** dilemma.',
+        questionHi:
+          'कनेक्शनवाद के खिलाफ Fodor & Pylyshyn की **Systematicity Challenge** को फिर से प्रस्तुत करें, और मूल्यांकन करें कि Andy Clark (2014, Ch. 4) **’Mere Implementation’** दुविधा से बचने की कनेक्शनिस्ट कोशिशों को कैसे जांचते हैं।',
         keyTermsToInclude: [
           'Systematicity, Productivity & Compositionality',
           'Combinatorial Constituent Syntax',
@@ -1965,6 +2263,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Mindware* Chapter 4 (`2014`), **Andy Clark** dissects cognitive science’s most rigorous theoretical dispute between **Classical Symbolic Cognitivism (`RTM`)** and **Parallel Distributed Processing (`PDP`)**: **Jerry Fodor & Zenon Pylyshyn’s (1988) Systematicity & Compositionality Challenge**.\n\n**1. The Classicist Dilemma (`Fodor & Pylyshyn`):** Human thought exhibits **Productivity** (`generating infinitely many novel thoughts from finite ingredients`) and **Systematicity**—cognitive capacities come intrinsically bound in structured families, such that any thinker genuinely capable of entertaining *"John loves Mary"* automatically understands *"Mary loves John"*. According to Fodor & Pylyshyn, explaining systematicity non-accidentally requires **combinatorially structured internal representations** (`Mentalese`) composed of discrete, movable constituent symbols assigned to syntactic slots (`Subject – Relation – Object`). Because simple unstructured associative networks merely link global input vectors to output patterns (`blending constituents together into holistic superpositions without discrete slot-separability`), Fodor & Pylyshyn force a lethal **two-horned dilemma** onto Connectionism:\n- **Horn 1 (`Eliminative Failure`):** If PDP networks reject combinatorial constituency (`claiming no symbolic slots exist`), they fail systematically to generalize across unseen permutations (`empirically falsified as models of human thought`).\n- **Horn 2 (`Mere Implementation`):** If PDP networks construct internal machinery that faithfully mirrors syntactic constituent structure, then Connectionism ceases to be a **rival cognitive architecture**—becoming merely a **low-level biological hardware implementation** of Classical Mentalese (`just as silicon gates implement Python without altering computational theory`)!\n\n**2. Connectionist Escapes Evaluated by Clark (`2014 Ch. 4`):** Rather than conceding defeat, Clark examines three sophisticated PDP counter-strategies—drawing alongside **McClelland & Cleeremans (`2009`)** on adaptive statistical representation:\n- **Quasi-Systematicity & Empirical Realism:** Radical connectionists challenge Fodor’s idealized portrait of human thought as uniformly logical and context-free. Real human comprehension exhibits strong **prototype grading, statistical bias, and context-sensitivity** (`e.g. understanding "The child kicked the ball" vs. "The toddler kicked the bucket"`)—behaving *"quasi-systematically"* exactly as subsymbolic **parallel constraint satisfaction** predicts rather than rigid syntactic rules.\n- **Structured Subsymbolic Representations (`Smolensky’s Tensor Products` & Recurrent Nets):** Most decisively, **Paul Smolensky** proves continuous vector spaces can mathematically bind fillers to structural roles (`[Agent ⊗ John] + [Patient ⊗ Mary]`) inside distributed superposed patterns! Crucially, tensor-product networks escape **"Mere Implementation"** because their representations retain distinctively **subsymbolic causal properties** (`similarity metrics, graceful degradation, and prototype interference`) completely invisible at the classical symbol level.\n- **Hybrid Cultural Scaffolding (`Clark`):** Finally, Clark suggests biological brains operate primarily via subsymbolic **PDP pattern completion and weight-space learning** (`McClelland & Cleeremans 2009`), acquiring crisp classical systematicity **culturally** by learning and manipulating **external public language**—bridging Unit 3 seamlessly into Unit 4’s cultural evolution!',
+        simpleAnswerHi:
+          'पहले **Systematicity** समझाएँ: जो मन ’John loves Mary’ सोच सकता है, वह व्यवस्थित रूप से ’Mary loves John’ भी सोच सकता है। इसके बाद Fodor & Pylyshyn की दोनों ओर की दुविधा साफ रखें: अगर कनेक्शनिस्ट नेटवर्क में सिंटैक्स के हिस्से नहीं हैं तो वह **Systematicity** में फेल होगा, और अगर वह हिस्से बना लेता है तो वह कोई नया सिद्धांत न रहकर बस **Classical RTM** का **mere implementation** बन जाएगा। फिर Andy Clark (2014) द्वारा जाँचे गए तीन जवाबों का मूल्यांकन करें: (1) संदर्भ-संवेदनशील **Quasi-Systematicity**, (2) भाषा के बाहरी संकेतों से मदद, और (3) सबसे अहम, Smolensky के **Tensor-Product Representations** जो वेक्टर स्पेस में ही भूमिका-पूरक संरचना दिखाकर **mere implementation** के जाल से बाहर निकलते हैं।',
         examinerNote:
           'Ensure crystal-clear statement of **both horns of Fodor & Pylyshyn’s dilemma** and why **Smolensky’s Tensor Products** avoid collapsing into *Mere Implementation*.',
         sourceAnchor: 'Andy Clark (2014), Mindware, Ch. 4 ("Connectionism"); McClelland & Cleeremans (2009)',
@@ -1977,6 +2277,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Petra Vetter & Albert Newen’s (`2014`)** empirical-philosophical case for **Cognitive Penetration in Visual Perception**, explaining how their **multi-level cascade** avoids erasing the Perception/Cognition boundary.',
+        questionHi:
+          'दृश्य बोध में **Cognitive Penetration** के पक्ष में Petra Vetter और Albert Newen (2014) के अनुभवजन्य-दार्शनिक तर्क का सार लिखें, और समझाएँ कि उनका **multi-level cascade** Perception और Cognition की सीमा मिटने से कैसे बचाता है।',
         keyTermsToInclude: [
           'Cognitive Impenetrability / Fodorian Encapsulation',
           'Top-Down Feedback to Early Visual Cortex (V1)',
@@ -1991,6 +2293,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Cognitive Penetration in Visual Perception"* (`Consciousness and Cognition 27: 62–75`, 2014), **Petra Vetter & Albert Newen** directly challenge classical **Fodorian cognitive impenetrability**—the claim that early visual modules process retinal input strictly bottom-up without influence from beliefs, expectations, or concepts. Marshaling structural neuroanatomy and psychophysics, they highlight **extensive top-down feedback fibers projecting downward from higher cortical regions back to early visual cortex (`including primary visual cortex V1`)**, showing temporally rapid semantic and contextual modulation (`aligning closely with **Bayesian Predictive Coding**`).\n\nCrucially, Vetter & Newen carefully separate genuine **cognitive penetration** from **overt spatial eye-attention shifts** (`which alter retinal input`) and **post-perceptual judgment bias**. Even more importantly, they reject the false dilemma between *"total Fodorian encapsulation"* and *"perception collapsing into wishful believing"*: instead, they propose a **multi-level cascade of partially independent processing stages**. Because bottom-up prediction errors continually constrain top-down cognitive priors, strong structural illusions (`like Müller-Lyer`) stay stubbornly intact while ambiguous or context-sensitive features admit genuine top-down penetration.',
+        simpleAnswerHi:
+          'Petra Vetter और Albert Newen (2014) क्लासिकल **Fodorian cognitive impenetrability** को चुनौती देते हैं जो मानती थी कि शुरुआती दृष्टि हमारे विश्वासों और उम्मीदों से बिल्कुल अछूती रहती है। वे **V1** तक आने वाले घने **feedback loops** और मस्तिष्क के तेज़ ऊपरी प्रभावों के सबूत देते हैं—और सावधानी से साफ करते हैं कि यह केवल आँख घुमाने (**spatial attention**) या बाद के फैसले का भ्रम नहीं है। साथ ही, वे इस अति से भी बचते हैं कि देखना और मानना बिल्कुल एक हो जाएँ: उनका **multi-level cascade** मॉडल दिखाता है कि आंशिक रूप से स्वतंत्र स्तरों और निचले स्तर की **prediction errors** की वजह से हमारी उम्मीदें दृश्य अनुभव को प्रभावित तो कर सकती हैं, पर उसे पूरी तरह मनमाना नहीं बना सकतीं।',
         examinerNote:
           'Look for clean distinction from attention/judgment confounds plus accurate account of the **partially independent cascade** model.',
         sourceAnchor: 'Petra Vetter & Albert Newen (2014), Consciousness and Cognition 27: 62–75',
@@ -2003,6 +2307,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 4’s concrete case studies on Intersubjectivity and Language (`Ratcliffe 2008`, `Arbib & Rizzolatti 1997`, `Gallese 2008`, `Seyfarth & Cheney 2018`, `Tomasello 1999`)**, evaluating how they fulfill the **second-generation embodied–enactive–social paradigm** developed across **Units 1–3**.',
+        questionHi:
+          'अंतर-विषयता और भाषा पर **Unit 4** के ठोस अध्ययनों (`Ratcliffe 2008`, `Arbib & Rizzolatti 1997`, `Gallese 2008`, `Seyfarth & Cheney 2018`, `Tomasello 1999`) का समन्वय करें, और मूल्यांकन करें कि वे **Units 1–3** में विकसित **embodied–enactive–social** प्रतिमान को कैसे पूरा करते हैं।',
         keyTermsToInclude: [
           'Cartesian Mindreading (TT / ST) vs. Embodied Intersubjectivity (Ratcliffe 2008)',
           'Area F5 / Broca’s Homology & Mirror System Hypothesis (Arbib & Rizzolatti 1997)',
@@ -2020,6 +2326,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Detached Symbol Machines to Social-Embodied Minds (`Units 1–4`):** Across Units 1–3, **DSE 16** systematically deconstructed Classical Cognitivism’s portrait of mind as an isolated digital computer manipulating amodal Mentalese syntax (`Heil 2013 Ch. 7; Searle 1980; Harnad 1990`). In its place, second-generation cognitive science built a continuous biological–dynamical–connectionist architecture: **Heideggerian engaged agency & holistic Background (`Wheeler & Kiverstein 2008; Taylor 1993`)**, **autopoietic sense-making (`Thompson 2007 Chs. 2–3`)**, **modal perceptual simulations (`Barsalou 2008; Prinz & Barsalou 2000`)**, **coupled continuous dynamics (`Clark 2014 Ch. 7; Keijzer 2002; Smith & Thelen 2003`)**, and **adaptive PDP neural weights (`Clark 2014 Ch. 4; McClelland & Cleeremans 2009`)**. **Unit 4** tests this embodied, dynamic architecture across concrete human capacities—**visual perception (`Vetter & Newen 2014`)**, **intersubjectivity (`Ratcliffe 2008`)**, and **the evolution and grounding of language (`Arbib & Rizzolatti 1997; Gallese 2008; Seyfarth & Cheney 2018; Tomasello 1999`)**—revealing human cognition as fundamentally predictive, motor-grounded, intersubjective, and culturally cumulative.\n\n**2. Intersubjectivity Beyond Detached Mindreading (`Ratcliffe 2008`):** Traditional analytic social cognition split between **Theory-Theory (`TT` — attributing hidden beliefs and desires via folk-psychological laws)** and **Simulation-Theory (`ST` — projecting private inner pretend-states onto others)**. In *"Phenomenology, Neuroscience, and Intersubjectivity"* (`2008, pp. 329–345`), **Matthew Ratcliffe** diagnoses their shared **Cartesian presupposition**: both assume other minds lurk unseen behind meaningless physical bodies (`forcing detached spectator inference`), echoing the exact mediational epistemology **Taylor (1993)** attacked in Unit 1! Drawing on **Husserl, Heidegger (`Mitsein` / being-with), Scheler, and Merleau-Ponty**, Ratcliffe argues primary intersubjectivity is **direct, embodied, second-personal perceptual encounter**: we directly perceive anger in a clenched posture or sorrow in a voice within a shared bodily world (`Leib`), prior to explicit theorizing. Simultaneously, Ratcliffe models rigorous interdisciplinary balance—warning neuroscientists against simplistic reductionism that equates sub-personal neural firing directly with lived second-person recognition.\n\n**3. Mirror Systems, Action Parity & Embodied Language (`Arbib & Rizzolatti 1997`; `Gallese 2008`):** Social neuroscience furnishes the sub-personal substrate for this embodied intersubjectivity through the discovery of **mirror neurons**. In *"Language within grasp"* (`1997, pp. 188–194`), **Michael Arbib & Giacomo Rizzolatti** show that neurons in macaque ventral premotor **Area F5** discharge both when a monkey executes a goal-directed manual grasp and when it passively observes another agent perform that grasp. Because **macaque Area F5 is the evolutionary homologue of human Broca’s area (`BA 44/45`)**, their **Mirror System Hypothesis** argues human language did *not* emerge directly from rigid, genetically constrained primate vocal cries; rather, it evolved from a **manual action-recognition parity system** bridging physical grasping (`"within grasp"`) through pantomime and protosign into spoken symbolic communication.\n\n**Vittorio Gallese (`2008`)** deepens this neuro-phenomenological synthesis through **Embodied Simulation** and **The Neural Exploitation Hypothesis**. First, automatic mirror-circuit resonance generates **intentional attunement** within a shared pre-reflective **"we-centric space"** (`supplying empirical grounding for Ratcliffe’s embodied relatedness`). Second, through **Neural Exploitation**, evolutionary adaptation co-opted ancient sensorimotor hand–mouth control networks to support linguistic semantics and syntax without losing their motor character: hearing action verbs such as `"grasp"`, `"bite"`, or `"kick"` triggers covert **somatotopic motor simulations** in premotor cortex! Notice how powerfully Gallese’s neurophysiology unifies Units 1, 2, and 4: **Embodied Simulation provides the concrete neural engine behind Barsalou’s (`2008`) Perceptual Symbol Systems (`Unit 2`) while grounding arbitrary linguistic tokens in sensorimotor experience—resolving Harnad’s (`1990`) Symbol Grounding Problem (`Unit 1`)**!\n\n**4. Primate Social Cognition & The Cultural Ratchet (`Seyfarth & Cheney 2018`; `Tomasello 1999`):** Yet how do mirror parity and motor simulations scale upward into recursive human syntax and cumulative science? **Robert Seyfarth & Dorothy Cheney (`2018, pp. 15–24`)** close the apparent chasm between animal calls and grammar through decades of wild vervet monkey and baboon playback experiments. While non-human primate vocal *production* remains relatively fixed and emotional, primate social *perception* tracks **individual identity, matrilineal kinship, and linear dominance rank** simultaneously—evaluating third-party social interactions through **discrete, combinatorial, rule-governed conceptual structures**. Consequently, **complex structured social cognition preceded and preadapted primate brains for language**, rather than language first creating combinatorial thought!\n\n**Michael Tomasello (`1999`)** completes the evolutionary–developmental picture by integrating **three timescales**: **phylogenetic (`biological`), historical (`cultural`), and ontogenetic (`individual development`)**. Why did only *Homo sapiens* generate calculus, complex institutions, and recursive grammar over just six million years since diverging from chimpanzees—far too brief for dozens of separate Chomskyan genetic modules? Tomasello identifies **one pivotal biological adaptation**: **understanding conspecifics as intentional mental agents like oneself**, emerging around **9–12 months** in **triadic joint attention** and true **imitative cultural learning**. Unlike apes’ individual trial-and-error or goal emulation, human cultural learning preserves innovations faithfully without slippage (**The Cultural Ratchet Effect**). Over historical millennia, the Ratchet transforms shared communication into diverse grammatical conventions—which human toddlers then construct dynamically during ontogeny via pattern-finding and intention-reading without innate Universal Grammar.\n\n**5. Critical Tensions and Comprehensive Verdict Across DSE 16:** Crucially, Unit 4’s synthesis does not gloss over remaining philosophical disputes. Modularists (`Firestone & Scholl`) press **Vetter & Newen (`2014`)** to ensure alleged top-down color or category effects do not secretly stem from subtle feature-based attention or post-perceptual reporting bias; phenomenologists (`Ratcliffe 2008`) caution against reducing genuine interpersonal moral recognition to blind F5 mirror discharges; and Chomskyan biolinguists counter **Tomasello (`1999`)** and **Seyfarth & Cheney (`2018`)** by asking why human children acquire recursive syntax effortlessly where ape peers fail. Yet **Vetter & Newen’s (`2014`)** multi-level **predictive visual cascade** (`top-down feedback to V1 balanced against bottom-up error constraint`), **Gallese’s (`2008`)** somatotopic motor simulation, and **Tomasello’s (`1999`)** single shared-intentionality key powering cultural ratcheting answer these challenges coherently. Taken as a whole, Units 1–4 demonstrate that human cognition is neither an ungrounded Mentalese dictionary inside a skull nor an isolated von Neumann chip, but a **living autopoietic (`Thompson`), practically engaged (`Wheeler/Taylor`), dynamically coupled (`Clark/Keijzer/Smith & Thelen`), plastically weighted (`McClelland & Cleeremans`), motor-simulating (`Barsalou/Gallese`), socially preadapted (`Seyfarth & Cheney`), and culturally ratcheted (`Tomasello`) mind**.',
+        simpleAnswerHi:
+          'यह 20-अंक का अंतिम निबंध दिखाता है कि कैसे **Unit 4** ने **Units 1–3** के सिद्धांतों को वास्तविक सामाजिक व विकासवादी प्रयोगों में सच साबित किया। पहले भाग में Ratcliffe (2008) से दिखाएँ कि **TT** और **ST** छुपे हुए मन की पुरानी Cartesian भूल पर टिके हैं, जबकि हम दूसरों को साझा शारीरिक अनुभव में सीधे समझते हैं। दूसरे भाग में Arbib & Rizzolatti (1997) की **Area F5 ↔ Broca’s area** समानता और Gallese (2008) का **Neural Exploitation** रखें, जो भाषा को मोटर सिमुलेशन से जोड़ते हैं। तीसरे भाग में Seyfarth & Cheney (2018) का भाषा-पूर्व सामाजिक ज्ञान (`kin × rank`) और Tomasello (1999) का **shared intentionality** व **Cultural Ratchet Effect** रखें। अंत में Vetter & Newen (2014) और **Units 1–3** (Background, Autopoiesis, PSS, DST, PDP) को जोड़कर दिखाएँ कि मानव मन कोई अलग-थलग कंप्यूटर नहीं बल्कि शारीरिक, सामाजिक और सांस्कृतिक रूप से रचा-बसा तंत्र है।',
         examinerNote:
           'First-class 20-mark essays integrate **all six Unit 4 essential texts** (`Vetter & Newen` included cleanly alongside `Ratcliffe`, `Arbib & Rizzolatti`, `Gallese`, `Seyfarth & Cheney`, `Tomasello`) and explicitly link **Embodied Simulation (`Gallese/Barsalou`)**, **Symbol Grounding (`Harnad`)**, and **Cultural Scaffolding (`Tomasello/Clark`)**.',
         sourceAnchor: 'Unit 4 & Full DSE 16 Synthesis: Vetter & Newen (2014); Ratcliffe (2008); Arbib & Rizzolatti (1997); Gallese (2008); Seyfarth & Cheney (2018); Tomasello (1999)',

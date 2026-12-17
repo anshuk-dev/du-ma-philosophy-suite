@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Textual minimalists contend that *pūrvapakṣas* are polemical strawmen invented by orthodox authors for dialectical exercise rather than faithful records of real materialist schools.',
           counterReply:
             'The recurrence of specific *sūtra*-style fragments, named thinkers (`Ajita Keśakambalī, Purandara, Jayarāśi`), and technical shifts inside *Nyāya* and Buddhist epistemology (`Gokhale 2022`) proves orthodox philosophers were answering a genuine, formidable opponent.',
+          simpleSummaryHi:
+            'असल बात यह है कि प्राचीन *Lokāyata* के मूल ग्रंथ (`Bṛhaspati Sūtra`) नष्ट हो गए, लेकिन *Nyāya, Vedānta, Mīmāṃsā*, Buddhist और Jaina ग्रंथों में उनके *pūrvapakṣa* quotes बार-बार मिलते हैं। अलग-अलग विरोधी परंपराओं में एक जैसी बातें मिलने से हम moralizing ताने (`जैसे ’कर्ज लेकर घी पियो’`) हटाकर असली भौतिकवादी सिद्धांत निकाल सकते हैं। अगर कोई कहे कि *pūrvapakṣas* सिर्फ नकली strawmen हैं, तो जवाब यह है कि इनमें खास *sūtra* टुकड़े और *Ajita Keśakambalī, Purandara, Jayarāśi* जैसे असली नामों के कारण ही *Nyāya* और *Buddhism* में तकनीकी बदलाव आए।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Orthodox doxographers (`like Mādhavācārya`) present *Cārvāka* as a single unified school at the bottom of the *darśana* ladder.',
           counterReply:
             'Doxographical compression served pedagogical hierarchy (`setting up an easy foil for Vedānta`), whereas primary commentaries (`Jayanta Bhaṭṭa, Kamalaśīla, Jayarāśi`) explicitly testify to sharp internal distinctions inside the Cārvāka camp.',
+          simpleSummaryHi:
+            'Pradeep P. Gokhale (`2022`) बताते हैं कि *Lokāyata/Cārvāka* कोई एक कठोर सिद्धांत नहीं है, बल्कि इसमें *Dhūrta*, *Suśikṣita*, और *Jayarāśi* जैसे अलग-अलग ज्ञानमीमांसीय दृष्टिकोण शामिल हैं। इन सबको जोड़ने वाली असली बात है *śruti*, पारलौकिक देवताओं और *paraloka* का विरोध करके इसी दुनिया (*iha-loka*) पर ध्यान देना। *Mādhavācārya* जैसे doxographers ने इसे *Vedānta* के लिए आसान निशाना बनाने को एक सांचे में ढाला, पर असल में यह ’unity-in-diversity’ वाली परंपरा है।',
         },
       ],
       technicalLexicon: [
@@ -191,6 +195,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Materialism (`Arthaśāstra / Bārhaspatya`)',
           literalMeaning: 'Prevalent among the people (*lokeṣu āyataḥ*), or grounded in the observable this-world (*loka*).',
           technicalMeaning: 'The ancient Indian naturalistic and secular philosophical tradition rejecting transcendent afterlife (*paraloka*), Vedic revelation, and disembodied souls while affirming worldly inquiry (`classified as ānvīkṣikī by Kauṭilya`).',
+          simpleMeaningHi:
+            '*Lokāyata* का मतलब है वह दर्शन जो लोगों के बीच फैला है (*lokeṣu āyataḥ*) और इसी दिखने वाली दुनिया (*iha-loka*) पर टिका है। यह *paraloka* (परलोक), वेद और अलग आत्मा को नकारकर लौकिक जांच को मानता है, जबकि *Vaidika* रूढ़िवाद परलोक पर जोर देता है।',
           contrastTerm: 'Paralokavāda / Vaidika Orthodoxy',
           sourceAnchor: 'K. B. Krishna (2006), pp. 1–29; Pradeep P. Gokhale (2022), pp. 1–22',
         },
@@ -200,6 +206,8 @@ const suite: CourseStudySuite = {
           tradition: 'Classical Doxography (`Jayanta Bhaṭṭa / Gokhale 2022`)',
           literalMeaning: '“Well-educated / refined” Cārvāka versus “cunning / crude” Cārvāka.',
           technicalMeaning: 'Distinction within *Lokāyata* between sophisticated empiricists (`e.g., Purandara`) who accept ordinary empirical inference (*laukika anumāna*) and radical/vulgar exponents portrayed as rejecting inference altogether.',
+          simpleMeaningHi:
+            '*Suśikṣita Cārvāka* (`जैसे Purandara`) पढ़े-लिखे अनुभववादी थे जो रोज़मर्रा के *laukika anumāna* को मानते थे। इसके उलट *Dhūrta Cārvāka* को ऐसे कट्टर या भोंडे रूप में दिखाया गया जो हर तरह के अनुमान को नकारते हैं।',
           contrastTerm: 'Monolithic “Crude Cārvāka” Caricature',
           sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22',
         },
@@ -209,6 +217,8 @@ const suite: CourseStudySuite = {
           tradition: 'Skeptical *Lokāyata* Branch (`c. 8th c. CE`)',
           literalMeaning: '“The Lion of the Upset/Destruction of All Categories/Principles.”',
           technicalMeaning: 'The sole surviving full-length classical treatise linked to the *Bārhaspatya* lineage, in which **Jayarāśi** deploys destructive dialectic to refute *all pramāṇas* (`Nyāya, Mīmāṃsā, Buddhist, and even naive Cārvāka`), leaving ordinary worldly convention (*vyavahāra*) intact.',
+          simpleMeaningHi:
+            '*Tattvopaplavasiṃha* **Jayarāśi** का इकलौता पूरा बचा हुआ ग्रंथ है, जो *Bārhaspatya* परंपरा से जुड़ा है। इसमें वे सभी *pramāṇas* (`Nyāya, Mīmāṃsā, Buddhist` और यहां तक कि साधारण *Cārvāka* सिद्धांतों) को काटते हैं, जबकि *Pramāṇavāda* ज्ञान के पक्के आधार खोजता है।',
           contrastTerm: 'Pramāṇavāda (Foundationalist Epistemology)',
           sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22; Ethan Mills (2015)',
         },
@@ -218,6 +228,8 @@ const suite: CourseStudySuite = {
           tradition: 'Classical Indian Dialectics',
           literalMeaning: '“Prior wing / opponent’s position.”',
           technicalMeaning: 'The opening summary of a rival school’s thesis in a philosophical commentary prior to refutation (*khaṇḍana*) and establishment of one’s own conclusion (*siddhānta*); the primary indirect repository from which lost *Bṛhaspati* fragments are recovered.',
+          simpleMeaningHi:
+            '*Pūrvapakṣa* का मतलब किसी भाष्य की शुरुआत में विरोधी के पक्ष को रखना है, ताकि बाद में उसका खंडन (*khaṇḍana*) करके अपना सिद्धांत (*siddhānta*) साबित किया जा सके। *Lokāyata* के मूल ग्रंथ न होने से यही *pūrvapakṣa* हमारी मुख्य ऐतिहासिक सामग्री हैं।',
           contrastTerm: 'Siddhānta (Established Conclusion)',
           sourceAnchor: 'K. B. Krishna (2006), pp. 1–29',
         },
@@ -333,6 +345,8 @@ const suite: CourseStudySuite = {
             'Idealists point out that classical *Sāṃkhya* affirms dualistic *Puruṣa* and classical *Nyāya-Vaiśeṣika* affirms *ātman* and *mokṣa*, disqualifying them from pure materialism.',
           counterReply:
             'Roy grants their residual dualism in later syntheses while proving that their **cosmological and physical cores** (`prakṛti` and `paramāṇu`) operated on naturalistic, non-theistic premises prior to Brahmanical idealist co-optation.',
+          simpleSummaryHi:
+            'M. N. Roy (`1940`) ’Spiritual East vs. Materialist West’ के मिथक को तोड़ते हुए दिखाते हैं कि भारत में *Cārvāka* के साथ-साथ शुरुआती *Vaiśeṣika* (`Kaṇāda` का *paramāṇuvāda*) और शुरुआती *Sāṃkhya* (`nirīśvara prakṛti`) में भी वैज्ञानिक प्रकृतिवाद था। बाद में ब्राह्मणवादी-ईश्वरवादी मिलावट ने *Lokāyata* को हाशिए पर धकेला और इन दर्शनों को आध्यात्मिक रंग दिया। भले ही बाद में *Puruṣa* या *ātman* जुड़ गए, पर इनकी मूल भौतिक और ब्रह्मांडीय व्याख्या (*prakṛti* और *paramāṇu*) अपने आप में प्राकृतिक नियमों पर चलती थी।',
         },
         {
           id: 'u2_a2',
@@ -352,6 +366,8 @@ const suite: CourseStudySuite = {
             'Textbooks claim Cārvāka’s epistemology was quickly refuted once *Nyāya* proved inference is indispensable for everyday life.',
           counterReply:
             'Gokhale (`1993, 2022`) shows sophisticated Cārvākas (`like Purandara`) already accepted *laukika* empirical inference while leaving *alaukika* claims (`heaven, karma, God`) unproved—a challenge orthodox schools never answered empirically.',
+          simpleSummaryHi:
+            'Gokhale (`2022`) के मुताबिक *Cārvāka* भारतीय दर्शन के लिए एक ’dialectical catalyst’ यानी तर्क को धार देने वाली शक्ति रहा है। *Cārvāka* ने *pratyakṣa* सबूत मांगकर और *śabda* की गोल-मोल दलीलों को खोलकर *Nyāya, Mīmāṃsā*, Buddhist और Jaina दार्शनिकों को *vyāpti* और *hetvābhāsa* के कड़े नियम बनाने पर मजबूर किया। यह कहना गलत है कि *Nyāya* ने *Cārvāka* को तुरंत हरा दिया, क्योंकि *Purandara* जैसे *Suśikṣita Cārvāka* रोज़मर्रा के *laukika anumāna* को तो मानते ही थे।',
         },
       ],
       technicalLexicon: [
@@ -361,6 +377,8 @@ const suite: CourseStudySuite = {
           tradition: 'Vaiśeṣika Naturalism (`Kaṇāda / M. N. Roy 1940`)',
           literalMeaning: 'Doctrine of ultimate indivisible particles (*parama + aṇu*).',
           technicalMeaning: 'Classical *Vaiśeṣika* physical theory explaining gross material objects through the combination of eternal, indivisible atoms of earth, water, fire, and air—cited by **M. N. Roy** as indigenous proto-scientific materialism.',
+          simpleMeaningHi:
+            '*Paramāṇuvāda* क्लासिकल *Vaiśeṣika* का सिद्धांत है, जो कहता है कि दुनिया की हर स्थूल चीज पृथ्वी, जल, अग्नि और वायु के अनंत, अविभाज्य कणों (*paramāṇu*) के मिलने से बनी है। **M. N. Roy** इसे *Māyāvāda* के उलट भारत का शुरुआती वैज्ञानिक प्रकृतिवाद मानते हैं।',
           contrastTerm: 'Māyāvāda / Vijñānavāda (Idealist Illusoriness of Matter)',
           sourceAnchor: 'M. N. Roy (1940), pp. 124–166',
         },
@@ -370,6 +388,8 @@ const suite: CourseStudySuite = {
           tradition: 'Classical Sāṃkhya (`Roy 1940 / Chattopadhyaya`)',
           literalMeaning: '“God-less / non-theistic Sāṃkhya.”',
           technicalMeaning: 'Early *Sāṃkhya* cosmology deriving cosmic multiplicity, sense organs, and mind from unconscious dynamic **prakṛti** without positing a creator God (*Īśvara*), distinguishing it from later *Seśvara* (theistic) *Yoga/Vedānta* syntheses.',
+          simpleMeaningHi:
+            '*Nirīśvara Sāṃkhya* शुरुआती *Sāṃkhya* दर्शन है जो बिना किसी सृष्टिकर्ता ईश्वर (*Īśvara*) के ही अचेतन और सक्रिय **prakṛti** से पूरी सृष्टि का विकास मानता है। बाद के *Seśvara-Sāṃkhya* और *Vedānta* से यह अलग है।',
           contrastTerm: 'Seśvara-Sāṃkhya / Vedāntic Brahmavāda',
           sourceAnchor: 'M. N. Roy (1940), pp. 124–166',
         },
@@ -379,6 +399,8 @@ const suite: CourseStudySuite = {
           tradition: 'Nyāya-Vaiśeṣika / Orthodox Soteriology',
           literalMeaning: '“The unseen.”',
           technicalMeaning: 'Accumulated unseen moral merit (*dharma*) and demerit (*adharma*) invoked by *Vaiśeṣika* to explain initial atomic motion and karmic rebirth—fiercely rejected by Cārvākas in favor of observable **svabhāva**.',
+          simpleMeaningHi:
+            '*Adṛṣṭa* का मतलब अनदेखा कर्म-फल (*dharma-adharma*) है, जिसे *Vaiśeṣika* परमाणुओं की पहली गति और पुनर्जन्म समझाने के लिए मानता है। *Cārvāka* इसे खारिज करके दिखने वाले प्राकृतिक स्वभाव (**svabhāva**) को मानते हैं।',
           contrastTerm: 'Svabhāvavāda (Inherent Natural Causality)',
           sourceAnchor: 'M. N. Roy (1940); Pradeep P. Gokhale (2022), pp. 180–198',
         },
@@ -388,6 +410,8 @@ const suite: CourseStudySuite = {
           tradition: 'Brahmanical / Śramaṇa Soteriology vs. Cārvāka',
           literalMeaning: '“The other world / realm beyond.”',
           technicalMeaning: 'Any transcendent afterlife realm (`heaven, hell, post-mortem rebirth`) whose existence Cārvāka denies on epistemic and ontological grounds, restricting rational ethics and meaning to *iha-loka* (this visible world).',
+          simpleMeaningHi:
+            '*Paraloka* का मतलब स्वर्ग, नरक या मृत्यु के बाद का कोई भी दूसरा लोक है। *Cārvāka* सबूत की कमी के कारण इसे नकारते हैं और सारा अर्थ व नैतिकता इसी दुनिया (*iha-loka*) तक सीमित रखते हैं।',
           contrastTerm: 'Ihaloka (This Empirical World)',
           sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22 & 180–198',
         },
@@ -503,6 +527,8 @@ const suite: CourseStudySuite = {
             'Nyāya and Vedānta object that memory, personal identity across bodily aging, and dream experiences occur without outer sensory contact, proving an unchanging immaterial *ātman*.',
           counterReply:
             'Memory and dreams persist only via continuous bodily brain/sense traces (`saṃskāras`) within an intact organism (`“my childhood body” remains physically continuous`), never in a severed corpse.',
+          simpleSummaryHi:
+            'सीधे शब्दों में, सिर्फ चार दिखने वाले तत्व (`earth, water, fire, air`) ही सच हैं और शरीर के बाहर कोई *ātman* कभी नहीं दिखता। जैसे गुड़-चावल-खमीर मिलाने से नशा (*madya-śakti*) पैदा होता है या पान-चूना-कत्था से लाल रंग, वैसे ही इन चार तत्वों के जीवित संगठन (*deha*) से चेतना (*caitanya*) उभरती है (*bhūtacaitanyavāda*) और शरीर खत्म होते ही मिट जाती है। यादों और सपनों का कारण कोई अमर आत्मा नहीं, बल्कि जीवित शरीर में बने *saṃskāras* हैं।',
         },
         {
           id: 'u3_a2',
@@ -522,6 +548,8 @@ const suite: CourseStudySuite = {
             'Critics charge *self-refutation*: using an argument to reject inference presupposes the validity of inference itself.',
           counterReply:
             '*Purandara* (`Gokhale 1993`) accepts *laukika* probabilistic reasoning for worldly debate while using *prasaṅga* (`reductio`) to show that the opponent’s own *alaukika* inference violates their strict *vyāpti* demand.',
+          simpleSummaryHi:
+            '*Nyāya* का *anumāna* बिना किसी अपवाद वाली *vyāpti* पर टिका है, जिसे सीमित *pratyakṣa* से पूरे भविष्य और अनदेखे मामलों के लिए साबित नहीं किया जा सकता—और दूसरे *anumāna* से साबित करने पर *anavasthā* (infinite regress) दोष आता है। ईश्वर, *svarga* या *ātman* जैसे *alaukika* दावों के लिए तो कोई देखा हुआ उदाहरण (*dṛṣṭānta*) भी नहीं है। खुद को काटने (*self-refutation*) के आरोप पर *Purandara* कहते हैं कि वे रोज़मर्रा के *laukika* अनुमान को मानते हैं और सिर्फ विरोधी के तर्क की कमजोरी दिखाने को *prasaṅga* करते हैं।',
         },
       ],
       technicalLexicon: [
@@ -531,6 +559,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cārvāka / Lokāyata Ontology',
           literalMeaning: 'Doctrine of consciousness (*caitanya*) arising from material elements (*bhūtas*).',
           technicalMeaning: 'Emergentist materialist thesis holding that consciousness is not an immortal soul (*ātman*) but a novel property generated by the living structural organization of earth, water, fire, and air (`analogous to fermentation`).',
+          simpleMeaningHi:
+            '*Bhūtacaitanyavāda* कहता है कि चेतना (*caitanya*) कोई अमर आत्मा (*ātman*) नहीं, बल्कि पृथ्वी, जल, अग्नि और वायु के जीवित शरीर में खास ढंग से मिलने से उभरने वाला नया गुण है। यह *Ātmavāda* (अलग आत्मा के सिद्धांत) के बिल्कुल उलट है।',
           contrastTerm: 'Ātmavāda (Substantial Soul Theory)',
           sourceAnchor: 'R. Puligandla, pp. 13–22; D. Chattopadhyaya (2020), pp. 65–85',
         },
@@ -540,6 +570,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cārvāka / Naturalistic Metaphysics',
           literalMeaning: 'Doctrine of inherent nature (*sva + bhāva*).',
           technicalMeaning: 'Naturalistic theory of causation asserting that physical things act, transform, and produce effects by their own intrinsic material properties rather than divine will (*Īśvara*) or unseen karmic destiny (*adṛṣṭa*).',
+          simpleMeaningHi:
+            '*Svabhāvavāda* का मतलब है कि चीजें किसी ईश्वर (*Īśvara*), अनदेखे कर्म (*adṛṣṭa*) या महज संयोग (*yadṛcchā*) से नहीं, बल्कि अपने अंदरूनी प्राकृतिक गुणों (**svabhāva**) से काम करती और बदलती हैं।',
           contrastTerm: 'Īśvaravāda / Adṛṣṭavāda / Yadṛcchāvāda (Pure Chance)',
           sourceAnchor: 'D. Chattopadhyaya (2020), pp. 65–85; R. Puligandla, pp. 13–22',
         },
@@ -549,6 +581,8 @@ const suite: CourseStudySuite = {
           tradition: 'Classical Indian Epistemology (`Cārvāka vs. Nyāya`)',
           literalMeaning: '“Pervasion” (*invariable concomitance*) and “adventitious/limiting condition.”',
           technicalMeaning: 'In *anumāna*, **vyāpti** is the exceptionless relation between *hetu* (smoke) and *sādhya* (fire); Cārvāka argues finite observation cannot verify *vyāpti* across all instances or exclude hidden **upādhis** (`such as wet fuel`).',
+          simpleMeaningHi:
+            '*Anumāna* में **vyāpti** का मतलब धुएं और आग जैसा बिना अपवाद का पक्का संबंध है, और **upādhi** वह छिपी हुई शर्त है जो नियम तोड़ सकती है। *Cārvāka* कहते हैं कि सीमित देखने से न तो पूरी *vyāpti* साबित हो सकती है और न सारी छिपी *upādhis* हट सकती हैं।',
           contrastTerm: 'Laukika Anumāna (Probabilistic Worldly Inference)',
           sourceAnchor: 'R. Puligandla, pp. 13–22; Pradeep P. Gokhale (1993), pp. 675–682',
         },
@@ -558,6 +592,8 @@ const suite: CourseStudySuite = {
           tradition: 'Suśikṣita Cārvāka (`Purandara / Gokhale 1993`)',
           literalMeaning: '“Worldly/empirical” versus “otherworldly/trans-empirical” inference.',
           technicalMeaning: 'Crucial distinction preserved from **Purandara**: Cārvākas accept everyday **laukika** inference grounded in perceived regularity (`smoke → fire`), while rejecting **alaukika** inference used by priests and metaphysicians to infer heaven, God, or disembodied souls.',
+          simpleMeaningHi:
+            '**Purandara** का यह फर्क बहुत अहम है: *Cārvāka* रोज़मर्रा के अनुभव पर टिके **laukika anumāna** (`जैसे धुआं देखकर आग का अंदाज़ा`) को मानते हैं, पर ईश्वर या परलोक साबित करने वाले **alaukika anumāna** को पूरी तरह नकारते हैं।',
           contrastTerm: 'Blanket Anti-Inferentialism (*Dhūrta* Stereotype)',
           sourceAnchor: 'Pradeep P. Gokhale (1993), pp. 675–682',
         },
@@ -673,6 +709,8 @@ const suite: CourseStudySuite = {
             'Idealists object that *Advaita Vedānta* contains sophisticated logical dialectics and inspired egalitarian Neo-Vedāntic reformers.',
           counterReply:
             'Chattopadhyaya grants the technical subtlety of idealist debates while maintaining that *māyāvāda’s* systemic denial of empirical reality and orthodox *varṇāśrama* allegiance remain philosophically and socially regressive.',
+          simpleSummaryHi:
+            'Debiprasad Chattopadhyaya (`2010`) भारतीय दर्शन को ’What is Living’ और ’What is Dead’ में बांटते हैं: जो धाराएं वैज्ञानिक जांच, *secularism* और सामाजिक बराबरी को बढ़ाती हैं (`Lokāyata, Caraka Āyurveda, Nyāya-Vaiśeṣika, Sāṃkhya`), वे जिंदा हैं। इसके उलट *māyāvāda* जैसी दुनिया को झूठा बताने वाली और जाति-व्यवस्था को बचाने वाली आदर्शवादी धाराएं ’मृत’ हैं। *Advaita Vedānta* की तार्किक बारीकियों के बावजूद, इसका दुनिया को नकारना और *varṇa* रूढ़िवाद को ढकना इसे आज के लिए बेकार बनाता है।',
         },
         {
           id: 'u4_a2',
@@ -692,6 +730,8 @@ const suite: CourseStudySuite = {
             'Liberal theists argue that one can remain a humanist and social reformer while retaining personal faith in a benevolent God.',
           counterReply:
             'Ramendra responds that while individual theists can be humane, **philosophical consistency** with scientific rationalism and full emancipation from scriptural-priestly authority finds its coherent foundation in **secular atheist humanism**.',
+          simpleSummaryHi:
+            'Ramendra के अनुसार **Rationalism, Atheism और Humanism** आपस में जुड़े हुए हैं: जब हम हर दावे को तर्क और सबूत की कसौटी पर कसते हैं (`Rationalism`), तो बिना सबूत वाले सर्वशक्तिमान ईश्वर (`Theism`) की बात गिर जाती है (`Atheism`)। पारलौकिक मोक्ष और ईश्वरीय ऊंच-नीच हटने पर नैतिकता का केंद्र सीधे इस दुनिया में इंसान की गरिमा और भलाई बन जाता है (`Humanism`)। कुछ उदार आस्तिक भले ही मानवीय हों, पर वैज्ञानिक तर्क और धार्मिक बंधनों से पूरी आज़ादी के लिए *M. N. Roy, Periyar* और *Ambedkar* वाला यह एकीकृत नजरिया ही सबसे सुसंगत है।',
         },
       ],
       technicalLexicon: [
@@ -700,6 +740,8 @@ const suite: CourseStudySuite = {
           tradition: 'Materialist Historiography (`Chattopadhyaya 2010`)',
           literalMeaning: 'Critical sorting of progressive versus obsolete philosophical heritage.',
           technicalMeaning: 'Chattopadhyaya’s normative-historical criterion separating **Living** Indian philosophy (`secularism, scientific naturalism, Lokāyata, Sāṃkhya, Caraka, Nyāya`) from **Dead** philosophy (`māyāvāda world-denial, Vedic dogma, caste-karma obscurantism`).',
+          simpleMeaningHi:
+            '**Chattopadhyaya** का यह पैमाना भारतीय दर्शन के प्रगतिशील और जड़ हिस्सों को अलग करता है: *Living* में विज्ञान, *secularism* और *Lokāyata* आते हैं, जबकि *Dead* में *māyāvāda* और जातिवादी रूढ़िवाद आता है—यह अंधे ’Golden Age’ गुणगान से उलट है।',
           contrastTerm: 'Uncritical “Golden Age” Revivalism',
           sourceAnchor: 'Debiprasad Chattopadhyaya (2010), pp. 282–298',
         },
@@ -708,6 +750,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philological Materialism (`Ramkrishna Bhattacharya`)',
           literalMeaning: 'This-worldly human-centered ethos of *Lokāyata*.',
           technicalMeaning: 'Reconstruction of Cārvāka ethics as rational, compassionate, anti-caste, and life-affirming concern for real living humans—refuting the orthodox *“drink ghee on debt”* libertine caricature.',
+          simpleMeaningHi:
+            '*Lokāyata Humanism* यह दिखाता है कि *Cārvāka* नैतिकता असल में तर्कसंगत, करुणापूर्ण, जाति-विरोधी और जीवित इंसानों की भलाई पर केंद्रित थी। यह विरोधियों के बनाए ’कर्ज लेकर घी पियो’ जैसे भोगवादी ताने को झूठा साबित करता है।',
           contrastTerm: 'Vulgar Hedonism Caricature',
           sourceAnchor: 'Ramkrishna Bhattacharya, “Humanist Thought in Lokāyata” & (2013)',
         },
@@ -716,6 +760,8 @@ const suite: CourseStudySuite = {
           tradition: 'Twentieth-Century Indian Thought (`M. N. Roy / Ramendra`)',
           literalMeaning: 'Human-centered ethical philosophy rooted in scientific naturalism.',
           technicalMeaning: 'Non-theistic moral and social philosophy placing human reason, freedom, and earthly flourishing above supernatural deities, caste *śāstras*, or totalitarian collectivism.',
+          simpleMeaningHi:
+            '*Radical / Secular Humanism* बिना किसी ईश्वर के विज्ञान और तर्क पर टिकी नैतिकता है, जो इंसान की आज़ादी, कारण-बुद्धि और इसी धरती पर खुशहाली को धर्मग्रंथों (*śāstras*) या देवताओं से ऊपर रखती है।',
           contrastTerm: 'Theocentric / Śāstric Authoritarianism',
           sourceAnchor: 'Ramendra, “Rationalism, Humanism and Atheism”',
         },
@@ -724,6 +770,8 @@ const suite: CourseStudySuite = {
           tradition: 'Modern Indian Rationalist & Anti-Caste Thought (`Ramendra / Periyar / Lorenzen 2013`)',
           literalMeaning: 'Advocacy of critical reason and evidential inquiry (*buddhi* / Tamil *pakuttarivu*).',
           technicalMeaning: 'In contemporary Indian debates, the active philosophical commitment to test all religious, caste, and miracle claims by empirical observation and logic rather than *śruti* or tradition.',
+          simpleMeaningHi:
+            '*Buddhivāda / Pakuttarivu* आज के भारतीय संदर्भ में वह सक्रिय तार्किक रवैया है जो धर्म, जाति और चमत्कार के हर दावे को *śruti* या अंधविश्वास (*andha-viśvāsa*) के बजाय सबूत और तर्क की कसौटी पर परखता है।',
           contrastTerm: 'Śabda-prāmāṇya / Blind Faith (*Andha-viśvāsa*)',
           sourceAnchor: 'Ramendra; David N. Lorenzen (2013)',
         },
@@ -741,17 +789,26 @@ const suite: CourseStudySuite = {
         topic: 'Historiographical Recovery of Ancient Lokāyata (K. B. Krishna 2006)',
         sourceAnchor: 'K. B. Krishna (2006), Studies in Hindu Materialism, Vol. 1, pp. 1–29',
         stem: 'Why does **K. B. Krishna (2006)** emphasize comparative analysis of **pūrvapakṣa** citations across orthodox, Buddhist, and Jaina texts when reconstructing ancient Indian materialism?',
+        stemHi: '**K. B. Krishna (`2006`)** प्राचीन भारतीय भौतिकवाद को फिर से जोड़ने के लिए orthodox, Buddhist और Jaina ग्रंथों में आए **pūrvapakṣa** उद्धरणों की तुलनात्मक जांच पर क्यों जोर देते हैं?',
         options: [
           'Because original *Bṛhaspati Sūtra* manuscripts perished under dominant institutional preservation, making cross-school *pūrvapakṣa* fragments the primary archaeological evidence for separating authentic *Lokāyata* theses from polemical caricature.',
           'Because *Bṛhaspati* explicitly forbade materialists from writing philosophical texts in Sanskrit or Pāli.',
           'Because *pūrvapakṣa* summaries in *Sarvadarśanasaṃgraha* always quote materialist treatises with complete sympathy and zero distortion.',
           'Because *Lokāyata* originated only in the 18th century CE through European translations of Vedic hymns.',
         ],
+        optionsHi: [
+          'क्योंकि मूल *Bṛhaspati Sūtra* संस्थागत संरक्षण के अभाव में नष्ट हो गए थे, इसलिए अलग-अलग ग्रंथों के *pūrvapakṣa* टुकड़ों की तुलना ही असली *Lokāyata* विचारों को व्यंग्य से अलग करने का मुख्य सबूत है।',
+          'क्योंकि *Bṛhaspati* ने भौतिकवादियों को संस्कृत या पाली में कोई भी किताब लिखने से साफ मना किया था।',
+          'क्योंकि *Sarvadarśanasaṃgraha* जैसे ग्रंथ हमेशा भौतिकवादियों की बात पूरी सहानुभूति और बिना किसी तोड़-मरोड़ के लिखते हैं।',
+          'क्योंकि *Lokāyata* की शुरुआत ही 18वीं सदी में वैदिक मंत्रों के यूरोपीय अनुवाद से हुई थी।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**K. B. Krishna (2006, pp. 1–29)** highlights that unlike *Nyāya* or *Vedānta*, almost no independent classical materialist treatise survived institutional neglect and suppression; therefore, authentic *Bārhaspatya* aphorisms and *Lokāyata* doctrines must be carefully excavated by cross-checking rival *pūrvapakṣas* and stripping away hostile slanders.',
         teachingTakeaway:
           '**Source Methodology:** Reconstructing *Lokāyata* demands forensic cross-verification of *pūrvapakṣa* fragments rather than swallowing polemical caricatures verbatim.',
+        explanationHi:
+          'सही जवाब (A) है क्योंकि *Nyāya* या *Vedānta* की तरह *Lokāyata* के स्वतंत्र ग्रंथ मठों या पुरोहितों द्वारा बचाए नहीं गए। इसलिए **K. B. Krishna (`2006`)** दिखाते हैं कि विरोधी परंपराओं के *pūrvapakṣa* को आपस में मिलाने से ही नकली ताने और असली *Bārhaspatya* सूत्र अलग किए जा सकते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Oral-Taboo Fabrication',
@@ -784,17 +841,26 @@ const suite: CourseStudySuite = {
         topic: 'Suśikṣita vs. Dhūrta Cārvākas (Pradeep P. Gokhale 2022)',
         sourceAnchor: 'Pradeep P. Gokhale (2022), “Unity and Diversity in the Lokāyata/Cārvāka Perspective,” pp. 1–22',
         stem: 'In **Pradeep P. Gokhale’s (2022)** mapping of internal diversity within the *Lokāyata/Cārvāka* tradition, what distinguishes the **Suśikṣita** (“educated/refined”) Cārvākas from the **Dhūrta** (“vulgar/uncompromising”) Cārvākas?',
+        stemHi: '**Pradeep P. Gokhale (`2022`)** के अनुसार *Lokāyata/Cārvāka* परंपरा के भीतर **Suśikṣita** (’पढ़े-लिखे’) और **Dhūrta** (’कट्टर/भोंडे’) *Cārvākas* में क्या मुख्य फर्क है?',
         options: [
           '**Suśikṣita** Cārvākas accepted Vedic *śruti* as infallible, whereas **Dhūrta** Cārvākas rejected *śruti*.',
           '**Suśikṣita** Cārvākas (`such as Purandara`) admitted ordinary, experience-grounded empirical inference (*laukika anumāna*) while rejecting trans-empirical claims, whereas **Dhūrta** Cārvākas were portrayed as rejecting inference altogether.',
           '**Suśikṣita** Cārvākas affirmed an immortal disembodied *ātman*, whereas **Dhūrta** Cārvākas affirmed four-element materialism.',
           '**Suśikṣita** Cārvākas worshipped *Īśvara* as creator, whereas **Dhūrta** Cārvākas followed *Jaina syādvāda*.',
         ],
+        optionsHi: [
+          '**Suśikṣita** *Cārvākas* वेदों (*śruti*) को अचूक मानते थे, जबकि **Dhūrta** *Cārvākas* वेदों को नकारते थे।',
+          '**Suśikṣita** *Cārvākas* (`जैसे Purandara`) अनुभव पर टिके रोज़मर्रा के *laukika anumāna* को मानते थे और परलोक संबंधी दावे नकारते थे, जबकि **Dhūrta** *Cārvākas* को हर तरह के अनुमान का विरोधी दिखाया गया।',
+          '**Suśikṣita** *Cārvākas* अमर आत्मा (*ātman*) को मानते थे, जबकि **Dhūrta** *Cārvākas* चार तत्वों के भौतिकवाद को मानते थे।',
+          '**Suśikṣita** *Cārvākas* ईश्वर को सृष्टिकर्ता मानते थे, जबकि **Dhūrta** *Cārvākas* जैन *syādvāda* को मानते थे।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'As **Gokhale (2022, pp. 1–22)** explains via classical commentators (`Jayanta Bhaṭṭa, Kamalāśīla`), *Lokāyata* was never monolithic: *Dhūrta* Cārvākas were depicted as rejecting *anumāna* wholesale, whereas **Suśikṣita** Cārvākas—exemplified by **Purandara**—accepted probabilistic empirical inference rooted in sensory life while barring supernatural inference.',
         teachingTakeaway:
           '**Suśikṣita ≠ Blanket Irrationalism:** Refined Cārvākas embraced everyday empirical reasoning (*laukika*) while excluding metaphysical speculation (*alaukika*).',
+        explanationHi:
+          'सही जवाब (B) है। **Gokhale (`2022`)** क्लासिकल भाष्यकारों (`Jayanta Bhaṭṭa, Kamalāśīla`) के हवाले से दिखाते हैं कि *Suśikṣita Cārvākas* रोज़मर्रा की व्यावहारिक तर्क-बुद्धि (*laukika anumāna*) को अपनाते थे, न कि *Dhūrta* छवि की तरह हर तर्क को आंख मूंदकर नकारते थे।',
         distractorAnalysis: {
           0: {
             trapName: 'Vedic Assimilation Error',
@@ -827,17 +893,26 @@ const suite: CourseStudySuite = {
         topic: 'Unity and Diversity in Lokāyata (Gokhale 2022)',
         sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22; Ethan Mills (2015)',
         stem: '**Assertion (A):** According to **Pradeep P. Gokhale (2022)**, treating *Cārvāka/Lokāyata* as a single rigid doctrine claiming “only perception is valid and all four elements are ultimate truths” distorts the historical tradition.\n**Reason (R):** The *Lokāyata* spectrum unified around anti-Vedic, anti-*paraloka*, this-worldly (*loka*) critique while encompassing diverse positions—from **Ajita Keśakambalī’s** elemental materialism and **Purandara’s** mitigated empiricism to **Jayarāśi Bhaṭṭa’s** radical anti-epistemological skepticism in *Tattvopaplavasiṃha*.',
+        stemHi: '**Assertion (A):** **Pradeep P. Gokhale (`2022`)** के अनुसार *Cārvāka/Lokāyata* को एक कठोर सिद्धांत (’सिर्फ प्रत्यक्ष सच है और चार तत्व अंतिम सत्य हैं’) मान लेना ऐतिहासिक परंपरा को बिगाड़ता है।\n**Reason (R):** *Lokāyata* वेद-विरोधी और *iha-loka* केंद्रित होते हुए भी अलग-अलग धाराओं को समेटता है—**Ajita Keśakambalī** के तत्ववाद और **Purandara** के अनुभववाद से लेकर **Jayarāśi Bhaṭṭa** के *Tattvopaplavasiṃha* वाले कट्टर संदेहवाद तक।',
         options: [
           '(A) is true, but (R) is false because **Jayarāśi Bhaṭṭa** wrote a defense of *Advaita Vedānta*.',
           '(A) is false, because **Mādhavācārya’s** *Sarvadarśanasaṃgraha* proves all Cārvākas held identical views.',
           'Both (A) and (R) are true, and (R) accurately explains why **Gokhale (2022)** frames *Lokāyata/Cārvāka* through “unity and diversity.”',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) सही है, लेकिन (R) गलत है क्योंकि **Jayarāśi Bhaṭṭa** ने *Advaita Vedānta* के समर्थन में किताब लिखी थी।',
+          '(A) गलत है, क्योंकि **Mādhavācārya** का *Sarvadarśanasaṃgraha* साबित करता है कि सभी *Cārvākas* के विचार एक जैसे थे।',
+          '(A) और (R) दोनों सही हैं, और (R) बिल्कुल ठीक समझाता है कि **Gokhale (`2022`)** इसे ’unity and diversity’ क्यों कहते हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact thesis of **Gokhale (2022, pp. 1–22)**: *Unity* consists in rejecting Vedic authority, creator deities, and otherworldly *paraloka*, while *Diversity* embraces proto-*Svabhāvavāda*, *Ajita Keśakambalī*, *Dhūrta/Suśikṣita* debates, and **Jayarāśi Bhaṭṭa’s** *Tattvopaplavasiṃha* (`who destabilizes even pratyakṣa as a pramāṇa to clear space for ordinary vyavahāra`).',
         teachingTakeaway:
           '**Unity-in-Diversity (`Gokhale 2022`):** *Lokāyata* unites around *iha-loka* secularism while spanning naturalists, mitigated empiricists, and Jayarāśi’s radical skeptics.',
+        explanationHi:
+          'सही जवाब (C) है। **Gokhale (`2022`)** का मुख्य तर्क यही है कि *Lokāyata* में वेद, ईश्वर और परलोक के विरोध की ’Unity’ है, लेकिन ज्ञानमीमांसा के तरीकों में *Svabhāvavāda, Purandara* और *Jayarāśi* जैसी ’Diversity’ भी मौजूद है।',
         distractorAnalysis: {
           0: {
             trapName: 'Advaita Misattribution',
@@ -870,17 +945,26 @@ const suite: CourseStudySuite = {
         topic: 'Early Sources & Semantic Evolution of Lokāyata',
         sourceAnchor: 'K. B. Krishna (2006), pp. 1–29; R. Bhattacharya (2013); Kauṭilya’s Arthaśāstra',
         stem: 'Consider three historical statements regarding early sources of Indian materialism:\n(I) In **Kauṭilya’s *Arthaśāstra***, **Lokāyata** is grouped alongside *Sāṃkhya* and *Yoga* under **ānvīkṣikī** (critical/investigative philosophy), showing it was not originally dismissed as mere street-gluttony.\n(II) In the Pāli **Sāmaññaphala Sutta**, **Ajita Keśakambalī** teaches that a person consists of the four great elements (*mahābhūtas*) which dissolve completely at death, leaving no afterlife karmic fruit.\n(III) Early *Lokāyata* fragments survive primarily in pristine, sympathetic *Upaniṣadic* anthologies compiled by *Mīmāṃsakas*.\nWhich statements are historically accurate?',
+        stemHi: 'भारतीय भौतिकवाद के शुरुआती स्रोतों से जुड़े तीन ऐतिहासिक कथनों पर विचार करें:\n(I) **Kauṭilya** के *Arthaśāstra* में **Lokāyata** को *Sāṃkhya* और *Yoga* के साथ **ānvīkṣikī** (तार्किक जांच) में रखा गया है।\n(II) पाली ग्रंथ *Sāmaññaphala Sutta* में **Ajita Keśakambalī** सिखाते हैं कि इंसान चार *mahābhūtas* से बना है जो मृत्यु पर पूरी तरह मिट जाते हैं।\n(III) शुरुआती *Lokāyata* के टुकड़े मुख्य रूप से *Mīmāṃsakas* द्वारा संकलित सहानुभूतिपूर्ण *Upaniṣadic* संग्रहों में बचे हैं।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **(I)** (`Arthaśāstra’s ānvīkṣikī triad: Sāṃkhya, Yoga, Lokāyata`) and **(II)** (`Ajita Keśakambalī’s annihilationist materialism in the Dīgha Nikāya`) are foundational facts emphasized by **K. B. Krishna (2006)**, **Gokhale (2022)**, and **Ramkrishna Bhattacharya (2013)**. Statement **(III)** is false—*Mīmāṃsakas* were staunch Vedic ritualists who attacked *Lokāyata* in hostile *pūrvapakṣas*, never compiling sympathetic anthologies.',
         teachingTakeaway:
           '**Early Canon Anchors:** Remember **Kauṭilya’s *ānvīkṣikī*** and **Ajita Keśakambalī’s** *Sāmaññaphala Sutta* discourse as primary early anchors of Indian materialism.',
+        explanationHi:
+          'सही जवाब (D) है। कथन (I) और (II) बिल्कुल सही ऐतिहासिक तथ्य हैं जो दिखाते हैं कि *Lokāyata* को गंभीर दार्शनिक परंपरा माना जाता था, जबकि (III) गलत है क्योंकि *Mīmāṃsakas* ने कोई सहानुभूतिपूर्ण *Lokāyata* संग्रह नहीं बचाया।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Pāli Source',
@@ -913,17 +997,26 @@ const suite: CourseStudySuite = {
         topic: 'Jayarāśi Bhaṭṭa’s Skepticism (Gokhale 2022 & Ethan Mills 2015)',
         sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22; Ethan Mills (2015), “Jayarāśi’s Delightful Destruction of Epistemology”',
         stem: 'How does **Jayarāśi Bhaṭṭa’s** *Tattvopaplavasiṃha*—examined by **Gokhale (2022)** and **Ethan Mills (2015)**—differ decisively from standard *bhūtacaitanyavāda* materialism?',
+        stemHi: '**Jayarāśi Bhaṭṭa** का *Tattvopaplavasiṃha*—जिसकी चर्चा **Gokhale (`2022`)** और **Ethan Mills (`2015`)** करते हैं—सामान्य *bhūtacaitanyavāda* भौतिकवाद से निर्णायक रूप से कैसे अलग है?',
         options: [
           'Instead of dogmatically establishing four material elements via *pratyakṣa*, Jayarāśi turns destructive dialectic against **all *pramāṇa* definitions (`including perception itself`)**, leaving ordinary worldly conventions (*vyavahāra*) intact without metaphysical foundations.',
           'Jayarāśi rejects *Bṛhaspati* altogether and defends *Nyāya’s* sixteen categories (*padārthas*) as ultimate truth.',
           'Jayarāśi argues that only *śabda* (Vedic testimony) can rescue epistemology from skepticism.',
           'Jayarāśi accepts *alaukika anumāna* to prove the existence of *paraloka* and *ātman*.',
         ],
+        optionsHi: [
+          '*Pratyakṣa* से चार तत्वों को पक्का मानने के बजाय, Jayarāśi खुद **सभी *pramāṇa* परिभाषाओं (`यहां तक कि प्रत्यक्ष की भी`)** को तर्क से काटते हैं और बिना किसी अंतिम आधार के रोज़मर्रा के व्यवहार (*vyavahāra*) को रहने देते हैं।',
+          'Jayarāśi *Bṛhaspati* को पूरी तरह नकारते हैं और *Nyāya* के सोलह *padārthas* को अंतिम सत्य मानते हैं।',
+          'Jayarāśi तर्क देते हैं कि केवल *śabda* (वैदिक वचन) ही ज्ञानमीमांसा को संदेहवाद से बचा सकता है।',
+          'Jayarāśi *paraloka* और *ātman* को साबित करने के लिए *alaukika anumāna* को स्वीकार करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both **Gokhale (2022, pp. 1–22)** and **Ethan Mills (2015, pp. 498–541)** demonstrate that **Jayarāśi Bhaṭṭa**—while explicitly honoring **Bṛhaspati**—is a **skeptical anti-epistemologist** (`or “philosophical destroyer of pramāṇa-systems”`): he shows that *every* school’s definition of perception and inference collapses under scrutiny, freeing everyday *laukika* life from metaphysical dogmatism.',
         teachingTakeaway:
           '**Jayarāśi’s Uniqueness:** *Tattvopaplavasiṃha* is *Lokāyata*-aligned **anti-foundationalist skepticism** (`refuting all pramāṇas`), not dogmatic four-element realism.',
+        explanationHi:
+          'सही जवाब (A) है। **Jayarāśi** *Bṛhaspati* का सम्मान करते हुए भी किसी दार्शनिक नींव को नहीं मानते—वे हर *pramāṇa* के सिद्धांत को गिरा देते हैं और सिर्फ सामान्य लोक-व्यवहार (*vyavahāra*) के साथ जीने की बात करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Nyāya Reversal',
@@ -958,17 +1051,26 @@ const suite: CourseStudySuite = {
         topic: 'M. N. Roy (1940) on Materialism Across Indian Schools',
         sourceAnchor: 'M. N. Roy (1940), “Materialism in Indian Philosophy,” pp. 124–166',
         stem: 'Which pair of classical Indian currents does **M. N. Roy (1940)** retrieve—alongside **Cārvāka**—to prove that ancient India developed a genuine proto-scientific, naturalistic worldview prior to the triumph of spiritual idealism?',
+        stemHi: '**M. N. Roy (`1940`)** यह साबित करने के लिए कि प्राचीन भारत में आध्यात्मिक आदर्शवाद से पहले एक असली वैज्ञानिक-प्रकृतिवादी सोच थी, **Cārvāka** के साथ किन दो क्लासिकल भारतीय धाराओं को सामने लाते हैं?',
         options: [
           '*Advaita Vedānta* (*māyāvāda*) and *Yogācāra Vijñānavāda*',
           'Early **Vaiśeṣika** physical atomism (**paramāṇuvāda**) and early non-theistic **Sāṃkhya** (**nirīśvara prakṛti** evolution)',
           '*Pūrva Mīmāṃsā* ritualism and *Viśiṣṭādvaita* devotion',
           '*Śaiva Siddhānta* theism and *Dvaita* dualism',
         ],
+        optionsHi: [
+          '*Advaita Vedānta* (*māyāvāda*) और *Yogācāra Vijñānavāda*',
+          'शुरुआती **Vaiśeṣika** का भौतिक परमाणुवाद (**paramāṇuvāda**) और शुरुआती अनीश्वरवादी **Sāṃkhya** (**nirīśvara prakṛti** विकास)',
+          '*Pūrva Mīmāṃsā* का कर्मकांड और *Viśiṣṭādvaita* की भक्ति',
+          '*Śaiva Siddhānta* का ईश्वरवाद और *Dvaita* का द्वैतवाद',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *Materialism* (`1940, pp. 124–166`), **M. N. Roy** directly challenges the “Spiritual East” stereotype by recovering indigenous scientific naturalism in **Cārvāka**, **Kaṇāda’s Vaiśeṣika atomism** (`material paramāṇus explaining physical reality`), and **early *nirīśvara* Sāṃkhya** (`deriving nature and mind from unconscious dynamic prakṛti without a creator God`).',
         teachingTakeaway:
           '**M. N. Roy’s Triad:** *Cārvāka* (`elemental materialism`) + *Vaiśeṣika* (`atomism`) + *early Sāṃkhya* (`non-theistic prakṛti`) refute the “exclusively spiritual India” myth.',
+        explanationHi:
+          'सही जवाब (B) है। *Materialism* (`1940`) में **M. N. Roy** ’Spiritual East’ के मिथक को तोड़ने के लिए *Cārvāka* के साथ **Kaṇāda** के भौतिक परमाणुवाद और **Sāṃkhya** के बिना ईश्वर वाले *prakṛti*-विकास को भारतीय विज्ञान की जड़ बताते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Idealist Reversal',
@@ -1001,17 +1103,26 @@ const suite: CourseStudySuite = {
         topic: 'Cārvāka as Catalyst of Indian Philosophy (Pradeep P. Gokhale 2022)',
         sourceAnchor: 'Pradeep P. Gokhale (2022), “Revisiting Indian Philosophy through Cārvāka Perspective,” pp. 180–198',
         stem: 'What central meta-philosophical claim does **Pradeep P. Gokhale (2022)** advance in *“Revisiting Indian Philosophy through Cārvāka Perspective”* (`pp. 180–198`)?',
+        stemHi: '**Pradeep P. Gokhale (`2022`)** अपने लेख *’Revisiting Indian Philosophy through Cārvāka Perspective’* में कौन-सा केंद्रीय दार्शनिक दावा करते हैं?',
         options: [
           'Cārvāka was completely irrelevant to classical *Nyāya*, *Buddhist*, and *Vedāntic* debates because it offered no epistemological arguments.',
           'Cārvāka secretly agreed with *Advaita Vedānta* that the empirical world is ultimately illusory (*mithyā*).',
           'Cārvāka’s uncompromising empirical, anti-Vedic, and non-supernaturalist challenge forced both *āstika* and *śramaṇa* traditions to sharpen their theories of *pramāṇa*, *vyāpti*, and metaphysical justification—exposing unproved otherworldly dogmas across traditional canons.',
           'Cārvāka invented the doctrine of *apūrva* to defend Vedic animal sacrifices.',
         ],
+        optionsHi: [
+          '*Cārvāka* क्लासिकल *Nyāya*, बौद्ध और *Vedāntic* बहसों के लिए बिल्कुल बेकार था क्योंकि उसके पास कोई ज्ञानमीमांसीय तर्क नहीं थे।',
+          '*Cārvāka* भीतर से *Advaita Vedānta* से सहमत था कि दुनिया आखिर में *mithyā* (झूठी) है।',
+          '*Cārvāka* की सख्त अनुभववादी और अलौकिक-विरोधी चुनौती ने *āstika* और *śramaṇa* दोनों परंपराओं को अपने *pramāṇa* और *vyāpti* सिद्धांतों को धारदार बनाने पर मजबूर किया, और उनके अनसुलझे परलोक-दावों को उजागर किया।',
+          '*Cārvāka* ने वैदिक पशु-बलि को बचाने के लिए *apūrva* का सिद्धांत गढ़ा था।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Gokhale (2022, pp. 180–198)** re-evaluates Indian philosophy from the Cārvāka vantage point: Cārvāka functioned as India’s essential critical conscience, compelling *Nyāya*, *Buddhism*, and *Mīmāṃsā* to build sophisticated logic while exposing the lack of empirical proof behind *śruti*, *rebirth*, and *karma* assumptions shared by orthodox and heterodox soteriologies alike.',
         teachingTakeaway:
           '**Philosophical Catalyst:** Revisiting Indian philosophy via Cārvāka reveals how materialist skepticism drove classical *pramāṇa* sophistication.',
+        explanationHi:
+          'सही जवाब (C) है। **Gokhale (`2022`)** दिखाते हैं कि *Cārvāka* भारतीय दर्शन का एक जरूरी ’critical conscience’ था, जिसके तीखे सवालों के जवाब देने में ही *Nyāya*, बौद्ध और *Mīmāṃsā* का तर्कशास्त्र इतना विकसित हुआ।',
         distractorAnalysis: {
           0: {
             trapName: 'Marginalization Cliché',
@@ -1044,17 +1155,26 @@ const suite: CourseStudySuite = {
         topic: 'M. N. Roy on Early vs. Later Vaiśeṣika and Sāṃkhya',
         sourceAnchor: 'M. N. Roy (1940), pp. 124–166',
         stem: '**Assertion (A):** **M. N. Roy (1940)** acknowledges that classical *Nyāya-Vaiśeṣika* and *Sāṃkhya* are not identical to pure *Cārvāka* materialism, yet still places their foundational physics within India’s materialist heritage.\n**Reason (R):** Prior to later Brahmanical-theistic syncretism (`introducing Īśvara proofs and spiritualist re-interpretations`), early *Vaiśeṣika* explained physical diversity through eternal material **paramāṇus** and early *Sāṃkhya* derived cosmic evolution from unconscious **prakṛti** without a creator deity.',
+        stemHi: '**Assertion (A):** **M. N. Roy (`1940`)** मानते हैं कि क्लासिकल *Nyāya-Vaiśeṣika* और *Sāṃkhya* शुद्ध *Cārvāka* भौतिकवाद जैसे नहीं हैं, फिर भी वे उनकी मूल भौतिकी को भारत की भौतिकवादी विरासत में रखते हैं।\n**Reason (R):** बाद के ईश्वरवादी मिलावट से पहले, शुरुआती *Vaiśeṣika* ने भौतिक विविधता को अनंत **paramāṇus** से समझाया और शुरुआती *Sāṃkhya* ने बिना सृष्टिकर्ता के अचेतन **prakṛti** से सृष्टि का विकास माना।',
         options: [
           '(A) is false, because **M. N. Roy** declared *Sāṃkhya* and *Vaiśeṣika* purely *Advaitic* idealisms.',
           '(A) is true, but (R) is false because *Vaiśeṣika* denied the existence of physical atoms.',
           '(A) is false and (R) is true.',
           'Both (A) and (R) are true, and (R) provides the exact historical-philosophical reason for Roy’s nuanced classification.',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि **M. N. Roy** ने *Sāṃkhya* और *Vaiśeṣika* को शुद्ध *Advaitic* आदर्शवाद घोषित किया था।',
+          '(A) सही है, लेकिन (R) गलत है क्योंकि *Vaiśeṣika* भौतिक परमाणुओं को नहीं मानता था।',
+          '(A) गलत है और (R) सही है।',
+          '(A) और (R) दोनों सही हैं, और (R) Roy के इस संतुलित वर्गीकरण का बिल्कुल सटीक ऐतिहासिक-दार्शनिक कारण है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Roy (`1940, pp. 124–166`) avoids crude conflation: he recognizes *Sāṃkhya’s* dualistic *Puruṣa* and *Vaiśeṣika’s* *ātman/adṛṣṭa*, yet demonstrates that their core physical theories—**Kaṇāda’s atomic mechanics** and **non-theistic *prakṛti-pariṇāma***—represent genuine proto-scientific naturalism later overlaid by theistic orthodoxy.',
         teachingTakeaway:
           '**Nuanced Historiography (`Roy 1940`):** Separate early naturalistic physics (`paramāṇu, nirīśvara prakṛti`) from later *Īśvara*-centric syncretism.',
+        explanationHi:
+          'सही जवाब (D) है। Roy (`1940`) अंधी मिलावट नहीं करते: वे *Sāṃkhya* के *Puruṣa* और *Vaiśeṣika* के *ātman/adṛṣṭa* को पहचानते हुए भी यह साफ करते हैं कि इनकी बुनियादी भौतिक व्याख्याएं पूरी तरह प्राकृतिक थीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Over-Simplification of Roy',
@@ -1087,17 +1207,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-School Comparison: Cārvāka, Vaiśeṣika, Sāṃkhya & Early Buddhism',
         sourceAnchor: 'M. N. Roy (1940); Pradeep P. Gokhale (2022), pp. 180–198',
         stem: 'Evaluate three comparative claims about Indian schools from the **Unit 2** materialist perspective:\n(I) **Cārvāka** and **early Buddhism** converge in rejecting Vedic infallibility (*śruti*), a creator God (*Īśvara*), and an eternal substantial soul (*ātman*).\n(II) **Early Buddhism** diverges sharply from **Cārvāka** by affirming karmic rebirth (*punarbhava*) and transcendent liberation (*nirvāṇa*).\n(III) **Vaiśeṣika** invokes **svabhāvavāda** to eliminate **adṛṣṭa** completely from atomic combination.\nWhich statements are accurate?',
+        stemHi: '**Unit 2** के भौतिकवादी नजरिए से भारतीय दर्शनों की तीन तुलनात्मक बातों को परखें:\n(I) **Cārvāka** और **शुरुआती बौद्ध धर्म** दोनों वेद (*śruti*), सृष्टिकर्ता ईश्वर (*Īśvara*) और अमर आत्मा (*ātman*) को नकारते हैं।\n(II) **शुरुआती बौद्ध धर्म** पुनर्जन्म (*punarbhava*) और *nirvāṇa* को मानकर **Cārvāka** से बिल्कुल अलग हो जाता है।\n(III) **Vaiśeṣika** परमाणुओं के जुड़ाव से **adṛṣṭa** को पूरी तरह हटाने के लिए **svabhāvavāda** का सहारा लेता है।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **(I)** and **(II)** pinpoint the exact intersection and divergence between *Cārvāka* and *Buddhism* highlighted by **Gokhale (2022, pp. 180–198)**. Statement **(III)** is false: *Vaiśeṣika* famously relies on **adṛṣṭa** (unseen karmic merit/demerit) to explain initial atomic motion and moral world-order—a supernatural postulate that **Cārvāka *svabhāvavāda*** rejects.',
         teachingTakeaway:
           '**Allies Yet Distinct:** *Buddhism* joins *Cārvāka* against *Veda/Īśvara/ātman*, yet splits over *rebirth/nirvāṇa*; *Vaiśeṣika* keeps *adṛṣṭa*, whereas *Cārvāka* upholds *svabhāva*.',
+        explanationHi:
+          'सही जवाब (A) है। (I) और (II) **Gokhale (`2022`)** द्वारा बताए गए *Cārvāka* और बौद्ध धर्म के मेल व फर्क को ठीक-ठीक दिखाते हैं। कथन (III) गलत है क्योंकि *Vaiśeṣika* परमाणुओं की गति के लिए *adṛṣṭa* को मानता है, जबकि *svabhāvavāda* *Cārvāka* का है।',
         distractorAnalysis: {
           1: {
             trapName: 'Adṛṣṭa–Svabhāva Swap',
@@ -1130,17 +1259,26 @@ const suite: CourseStudySuite = {
         topic: 'The “Spiritual East” Myth & Idealist Counter-Revolution (Roy 1940 & Gokhale 2022)',
         sourceAnchor: 'M. N. Roy (1940), pp. 124–166; Pradeep P. Gokhale (2022), pp. 180–198',
         stem: 'When **Pradeep P. Gokhale (2022)** argues that even orthodox and Buddhist refutations never truly *refuted* Cārvāka’s rejection of rebirth and disembodied soul on empirical grounds, what underlying methodological critique is he making?',
+        stemHi: 'जब **Pradeep P. Gokhale (`2022`)** कहते हैं कि रूढ़िवादी और बौद्ध खंडन भी पुनर्जन्म और अलग आत्मा के *Cārvāka* विरोध को अनुभव के आधार पर कभी *हरा* नहीं पाए, तो वे किस बुनियादी कार्यप्रणाली की आलोचना कर रहे हैं?',
         options: [
           'That *Nyāya* syllogisms proved rebirth experimentally via laboratory observation.',
           'That classical schools treated **trans-empirical *karma* and *paraloka*** as shared cultural axioms (`pre-philosophical assumptions`), so consensus among spiritual schools reflected shared religious dogma rather than empirically verified refutation of Cārvāka naturalism.',
           'That **M. N. Roy** and **Debiprasad Chattopadhyaya** invented Cārvāka epistemology in the 20th century.',
           'That Cārvāka secretly accepted rebirth whenever Vedic *śruti* commanded it.',
         ],
+        optionsHi: [
+          'कि *Nyāya* के तर्कों ने प्रयोगशाला में निरीक्षण करके पुनर्जन्म को साबित कर दिया था।',
+          'कि क्लासिकल दर्शनों ने **karma और paraloka** को पहले से मानी हुई साझा धार्मिक मान्यता बना लिया था, इसलिए उनकी आपसी सहमति *Cārvāka* प्रकृतिवाद का तार्किक खंडन नहीं बल्कि साझा आस्था थी।',
+          'कि **M. N. Roy** और **Debiprasad Chattopadhyaya** ने 20वीं सदी में *Cārvāka* ज्ञानमीमांसा का आविष्कार किया।',
+          'कि जब भी वैदिक *śruti* ने आदेश दिया, *Cārvāka* ने चुपचाप पुनर्जन्म मान लिया।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Gokhale (2022, pp. 180–198)** exposes a major historiographical illusion: textbooks equate *“every other school rejected Cārvāka”* with *“Cārvāka was rationally disproved.”* In reality, *Nyāya*, *Vedānta*, *Buddhism*, and *Jainism* presupposed rebirth and karmic retribution as non-negotiable soteriological premises—never meeting Cārvāka’s demand for **empirically verifiable proof** of a disembodied soul.',
         teachingTakeaway:
           '**Consensus ≠ Refutation:** Shared metaphysical presuppositions among rival religious schools do not constitute empirical disproof of materialist naturalism.',
+        explanationHi:
+          'सही जवाब (B) है। **Gokhale (`2022`)** इस भ्रम को तोड़ते हैं कि ’हर किसी ने *Cārvāka* को गलत कहा’ का मतलब यह है कि उसे तार्किक रूप से हरा दिया गया। असल में बाकी सभी दर्शन *karma* और पुनर्जन्म को बिना सबूत के मानकर चलते थे।',
         distractorAnalysis: {
           0: {
             trapName: 'Pseudo-Empirical Claim',
@@ -1175,17 +1313,26 @@ const suite: CourseStudySuite = {
         topic: 'Cārvāka Ontology: Four Elements & Rejection of Ākāśa',
         sourceAnchor: 'R. Puligandla, Fundamentals of Indian Philosophy, pp. 13–22',
         stem: 'Why does Cārvāka ontology accept only **four material elements (*pṛthvī, ap, tejas, vāyu*)** and exclude **ākāśa** (ether/space), whereas *Nyāya-Vaiśeṣika* accepts five?',
+        stemHi: '*Cārvāka* तत्वमीमांसा सिर्फ **चार भौतिक तत्वों (`pṛthvī, ap, tejas, vāyu`)** को मानती है और **ākāśa** को क्यों बाहर रखती है, जबकि *Nyāya-Vaiśeṣika* पांच तत्व मानता है?',
         options: [
           'Because *ākāśa* is worshipped as a Vedic deity in the *Ṛgveda*.',
           'Because *ākāśa* is identical to the disembodied soul (*ātman*).',
           'Because *ākāśa* cannot be directly perceived by the senses (`being posited only through inference as the unobservable substratum of sound`), violating Cārvāka’s empiricist criterion of reality.',
           'Because Cārvākas believed sound does not exist at all.',
         ],
+        optionsHi: [
+          'क्योंकि *Ṛgveda* में *ākāśa* की पूजा एक वैदिक देवता के रूप में होती है।',
+          'क्योंकि *ākāśa* बिल्कुल अलग आत्मा (*ātman*) जैसा ही है।',
+          'क्योंकि *ākāśa* इंद्रियों से सीधे दिखाई नहीं देता (`उसे सिर्फ शब्द के आधार के रूप में अनुमान से माना जाता है`), जो *Cārvāka* की प्रत्यक्षवादी कसौटी के खिलाफ है।',
+          'क्योंकि *Cārvākas* का मानना था कि ध्वनि (शब्द) का कोई अस्तित्व ही नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'As **R. Puligandla (pp. 13–22)** explains, *Nyāya-Vaiśeṣika* infers **ākāśa** as an eternal, all-pervading, imperceptible substance needed to carry sound (*śabda*). Bound strictly to **pratyakṣa** (direct perception), Cārvākas reject imperceptible inferred substances and admit only the **four perceptible elements** (`earth, water, fire, air`).',
         teachingTakeaway:
           '**Epistemology Dictates Ontology:** Because **pratyakṣa** is the criterion of real existence, imperceptible **ākāśa** is pruned out (`caturbhūtavāda`).',
+        explanationHi:
+          'सही जवाब (C) है। **R. Puligandla** समझाते हैं कि *Nyāya-Vaiśeṣika* ध्वनि को ढोने के लिए अनदेखे *ākāśa* का अनुमान लगाता है, लेकिन सिर्फ **pratyakṣa** को सच मानने वाले *Cārvāka* अनदेखे *ākāśa* को स्वीकार नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: 'Mythological Confusion',
@@ -1218,17 +1365,26 @@ const suite: CourseStudySuite = {
         topic: 'Critique of Unconditional Vyāpti & Upādhi (Cārvāka Logic)',
         sourceAnchor: 'R. Puligandla, pp. 13–22; Pradeep P. Gokhale (1993), pp. 675–682',
         stem: 'Classical *Nyāya* inference (`“The hill has fire, because it has smoke”`) requires universal invariable concomitance: **∀x (Smoke(x) → Fire(x))**, free of limiting conditions (**upādhi**). Why does Cārvāka formally block claiming deductive certainty (`⊨ ∀x (H(x) → S(x))`) from finite sense perceptions (**pratyakṣa**)?',
+        stemHi: 'क्लासिकल *Nyāya* अनुमान (’पहाड़ी पर आग है, क्योंकि वहां धुआं है’) को बिना शर्त सार्वभौमिक संबंध **∀x (Smoke(x) → Fire(x))** चाहिए, जो **upādhi** से मुक्त हो। *Cārvāka* सीमित **pratyakṣa** से ऐसी पक्की निश्चितता (`⊨ ∀x (H(x) → S(x))`) मानने से क्यों रोकते हैं?',
         options: [
           'Because *pratyakṣa* immediately perceives universal Platonic forms across all future times.',
           'Because *smoke* and *fire* can never be perceived together even once.',
           'Because proving *vyāpti* via *śabda* is empirically infallible.',
           'Because finite observation only yields `∃x (H(x) ∧ S(x))` across witnessed instances (`dṛṣṭānta`)—it cannot rule out unobserved counterexamples `∃y (H(y) ∧ ¬S(y))` or hidden **upādhis**, and proving *vyāpti* via another *anumāna* triggers infinite regress (*anavasthā*).',
         ],
+        optionsHi: [
+          'क्योंकि *pratyakṣa* आने वाले सभी समय के प्लेटो जैसे अमूर्त रूपों को तुरंत देख लेता है।',
+          'क्योंकि *धुआं* और *आग* एक बार भी साथ नहीं देखे जा सकते।',
+          'क्योंकि *śabda* के जरिए *vyāpti* साबित करना अनुभव के स्तर पर अचूक होता है।',
+          'क्योंकि सीमित निरीक्षण से सिर्फ देखे गए उदाहरणों `∃x (H(x) ∧ S(x))` का पता चलता है—यह अनदेखे अपवादों `∃y (H(y) ∧ ¬S(y))` या छिपी **upādhis** को बाहर नहीं कर सकता, और दूसरे *anumāna* से साबित करने पर *anavasthā* (infinite regress) दोष आता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Logically, moving from observed conjunctions `Smoke(a) ∧ Fire(a)` to the unrestricted universal quantifier `∀x (Smoke(x) → Fire(x))` faces the **problem of induction** and hidden **upādhi** conditions (`e.g., “fire produces smoke” actually fails without the upādhi of wet fuel!`). Attempting to justify *vyāpti* via perception fails (`limited to present particulars`), and justifying it via another inference launches **infinite regress (*anavasthā*)**.',
         teachingTakeaway:
           '**Formal Diagnosis of Vyāpti:** Finite **pratyakṣa** cannot license unrestricted `∀x (H(x) → S(x))`, and *anumāna* cannot bootstrap itself without *anavasthā*.',
+        explanationHi:
+          'सही जवाब (D) है। तार्किक रूप से, देखे गए कुछ मामलों से पूरे ब्रह्मांड (`∀x`) के लिए नियम बनाना *problem of induction* और छिपी *upādhis* (`जैसे गीली लकड़ी की शर्त`) में फंस जाता है, जिसे बिना गोल-मोल घूमे साबित नहीं किया जा सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Nyāya Sāmānyalakṣaṇa Assumption',
@@ -1261,17 +1417,26 @@ const suite: CourseStudySuite = {
         topic: 'Purandara on Laukika vs. Alaukika Anumāna (Gokhale 1993)',
         sourceAnchor: 'Pradeep P. Gokhale (1993), “The Cārvāka Theory of Pramāṇas: A Restatement,” Philosophy East and West, pp. 675–682',
         stem: 'According to **Pradeep P. Gokhale’s (1993)** restatement of the Cārvāka philosopher **Purandara** (quoted by *Kamalaśīla* and *Vādidevasūri*), what is the authentic Cārvāka position on **inference (*anumāna*)**?',
+        stemHi: '**Pradeep P. Gokhale (`1993`)** द्वारा *Cārvāka* दार्शनिक **Purandara** (जिन्हें *Kamalaśīla* और *Vādidevasūri* ने उद्धृत किया) की पुनर्व्याख्या के अनुसार, **अनुमान (*anumāna*)** पर *Cārvāka* का असली पक्ष क्या है?',
         options: [
           'Cārvākas accept **laukika anumāna** (`worldly inference grounded in familiar empirical experience, yielding practical probability`) while strictly rejecting **alaukika anumāna** (`trans-empirical inference claiming to prove God, soul, heaven, or karma`).',
           'Cārvākas reject *pratyakṣa* and accept *alaukika anumāna* alone.',
           'Purandara proved that **svarga** and **apūrva** can be established by ordinary worldly inference.',
           'Purandara was a *Pūrva Mīmāṃsā* commentator attacking *Bṛhaspati*.',
         ],
+        optionsHi: [
+          '*Cārvākas* **laukika anumāna** (`रोज़मर्रा के अनुभव पर टिका अनुमान, जो व्यावहारिक संभावना देता है`) को मानते हैं, लेकिन **alaukika anumāna** (`ईश्वर, आत्मा, स्वर्ग या कर्म साबित करने वाला पारलौकिक अनुमान`) को सख्ती से नकारते हैं।',
+          '*Cārvākas* *pratyakṣa* को नकारते हैं और सिर्फ *alaukika anumāna* को मानते हैं।',
+          'Purandara ने साबित किया कि **svarga** और **apūrva** को साधारण लौकिक अनुमान से जाना जा सकता है।',
+          'Purandara *Pūrva Mīmāṃsā* के एक टीकाकार थे जिन्होंने *Bṛhaspati* पर हमला किया।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Purandara’s** famous Sanskrit dictum—highlighted by **Gokhale (1993, pp. 675–682)**—states that Cārvākas willingly accept **laukika** (worldly, empirically grounded) inference (`e.g., inferring fire from smoke in ordinary life`), while barring metaphysicians from using **alaukika** (super-worldly) inference to invent imperceptible entities like God, *ātman*, or *paraloka*.',
         teachingTakeaway:
           '**Purandara’s Rule:** Worldly (*laukika*) inference = **accepted** (`probabilistic/practical`); Trans-empirical (*alaukika*) inference = **rejected**.',
+        explanationHi:
+          'सही जवाब (A) है। **Purandara** के प्रसिद्ध कथन से साफ होता है कि *Cārvākas* व्यावहारिक दुनिया के **laukika** अनुमान से परहेज नहीं करते, बल्कि उनका विरोध सिर्फ पुरोहितों के **alaukika** (पारलौकिक) अनुमानों से है।',
         distractorAnalysis: {
           1: {
             trapName: 'Total Inversion',
@@ -1304,17 +1469,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhūtacaitanyavāda & Deha-Ātmavāda (Puligandla & Chattopadhyaya 2020)',
         sourceAnchor: 'R. Puligandla, pp. 13–22; Debiprasad Chattopadhyaya (2020), pp. 65–85',
         stem: '**Assertion (A):** Under **bhūtacaitanyavāda**, Cārvākas do not claim that an isolated clod of earth or drop of water possesses consciousness on its own.\n**Reason (R):** Just as intoxicating power (*madya-śakti*) emerges only when rice, molasses, and yeast undergo specific organic combination/fermentation, **consciousness (*caitanya*)** arises as an **emergent property of the four elements organized into a living body (*deha*)** and ceases when that bodily organization dissolves.',
+        stemHi: '**Assertion (A):** **bhūtacaitanyavāda** के तहत *Cārvākas* यह दावा नहीं करते कि मिट्टी के एक ढेले या पानी की एक बूंद में अलग से चेतना होती है।\n**Reason (R):** जैसे चावल, गुड़ और खमीर के खास जैविक मिलन से नशा (*madya-śakti*) पैदा होता है, वैसे ही **चेतना (*caitanya*)** चार तत्वों के जीवित शरीर (*deha*) में संगठित होने से एक **उभरता हुआ गुण (emergent property)** है और शरीर टूटते ही खत्म हो जाती है।',
         options: [
           '(A) is false, because Cārvākas were panpsychists attributing consciousness to every dead stone.',
           'Both (A) and (R) are true, and (R) supplies the classic Cārvāka fermentation/betel analogy explaining emergent consciousness.',
           '(A) is true, yet (R) is false because Cārvākas believed *ātman* enters the body from heaven at birth.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि *Cārvākas* हर बेजान पत्थर में चेतना मानने वाले panpsychists थे।',
+          '(A) और (R) दोनों सही हैं, और (R) उभरती हुई चेतना को समझाने वाला क्लासिकल खमीर/पान वाला उदाहरण देता है।',
+          '(A) सही है, लेकिन (R) गलत है क्योंकि *Cārvākas* मानते थे कि *ātman* जन्म के समय स्वर्ग से शरीर में आता है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact doctrine of **bhūtacaitanyavāda / deha-ātmavāda** (`Puligandla, pp. 13–22; Chattopadhyaya 2020, pp. 65–85`): consciousness is **emergent** upon a living material configuration—illustrated canonically by **fermenting yeast (`kiṇvādi`)** or **betel-leaf + areca-nut + lime (`tāmbūla`)** producing redness absent in any separate ingredient.',
         teachingTakeaway:
           '**Emergentism ≠ Panpsychism:** Consciousness belongs to the **organized living organism (*deha*)**, not isolated inert atoms.',
+        explanationHi:
+          'सही जवाब (B) है। *Bhūtacaitanyavāda* का मतलब यह नहीं कि हर परमाणु में चेतना है, बल्कि चेतना जीवित शरीर के खास संगठन का **emergent** नतीजा है—जिसे *Cārvāka* शराब के खमीर या पान की लाली के उदाहरण से समझाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Panpsychist Misreading',
@@ -1347,17 +1521,26 @@ const suite: CourseStudySuite = {
         topic: 'Cārvāka Ethics & Critique of Priestly Exploitation (Chattopadhyaya 2020)',
         sourceAnchor: 'Debiprasad Chattopadhyaya (2020), pp. 65–85; R. Puligandla, pp. 13–22',
         stem: 'Analyze three ethical claims attributed to *Lokāyata / Cārvāka* in **Debiprasad Chattopadhyaya (2020)** and **R. Puligandla**:\n(I) Cārvākas reject **mokṣa** and **paraloka** as priestly fictions, affirming **artha** (material welfare) and intelligent **kāma** (worldly happiness) despite inevitable mixed suffering (`“one does not throw away rice because of husks”`).\n(II) Classical *Bṛhaspati* fragments satirize Vedic **śrāddha** rites and animal sacrifices as mechanisms of **priestly livelihood (*jīvikā*)** exploiting human grief and fear.\n(III) The infamous slogan *“borrow money to drink ghee”* (*ṛṇaṃ kṛtvā ghṛtaṃ pibet*) represents the authentic, universally endorsed core precept of early *Bṛhaspati Sūtra* ethics.\nWhich statements are accurate?',
+        stemHi: '**Debiprasad Chattopadhyaya (`2020`)** और **R. Puligandla** के अनुसार *Lokāyata / Cārvāka* की तीन नैतिक बातों का विश्लेषण करें:\n(I) *Cārvākas* **mokṣa** और **paraloka** को पुरोहितों की कल्पना मानकर नकारते हैं, और मिले-जुले दुख के बावजूद **artha** तथा समझदार **kāma** को अपनाते हैं (’भूसी की वजह से कोई चावल नहीं फेंकता’)।\n(II) क्लासिकल *Bṛhaspati* टुकड़े वैदिक **śrāddha** और पशु-बलि का मज़ाक उड़ाते हुए इन्हें **पुरोहितों की रोज़ी-रोटी (*jīvikā*)** बताते हैं।\n(III) बदनाम नारा *’कर्ज लेकर घी पियो’* (*ṛṇaṃ kṛtvā ghṛtaṃ pibet*) शुरुआती *Bṛhaspati Sūtra* की असली और सर्वमान्य नैतिक शिक्षा है।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) and (III) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (III)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **(I)** and **(II)** faithfully express authentic Cārvāka humanist prudence and anti-ritual critique (`Puligandla, pp. 13–22; Chattopadhyaya 2020, pp. 65–85`). Statement **(III)** is the classic exam trap exposed by **Chattopadhyaya** and **Ramkrishna Bhattacharya**: *“borrow money to drink ghee”* is a **hostile orthodox caricature** (`absent from early fragments and contradicting Cārvāka’s emphasis on productive artha`).',
         teachingTakeaway:
           '**Caricature Alert:** *“Rice-husks / fish-bones”* prudence + anti-*śrāddha* critique = **authentic**; *“borrow money to drink ghee”* = **hostile *pūrvapakṣa* smear**.',
+        explanationHi:
+          'सही जवाब (C) है। (I) और (II) *Cārvāka* की असली यथार्थवादी नैतिकता और कर्मकांड-विरोध को दिखाते हैं, जबकि (III) यानी ’कर्ज लेकर घी पियो’ विरोधियों द्वारा गढ़ा गया एक बाद का व्यंग्य है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hostile Slogan Trap',
@@ -1392,17 +1575,26 @@ const suite: CourseStudySuite = {
         topic: 'What is Living and What is Dead in Indian Philosophy (Chattopadhyaya 2010)',
         sourceAnchor: 'Debiprasad Chattopadhyaya (2010), What is Living and What is Dead in Indian Philosophy, pp. 282–298',
         stem: 'In **Debiprasad Chattopadhyaya’s (2010)** *What is Living and What is Dead in Indian Philosophy* (`pp. 282–298`), which elements constitute **“What is Living”** versus **“What is Dead”** in India’s philosophical past?',
+        stemHi: '**Debiprasad Chattopadhyaya (`2010`)** की *What is Living and What is Dead in Indian Philosophy* के अनुसार भारतीय दार्शनिक अतीत में **’What is Living’** बनाम **’What is Dead’** क्या है?',
         options: [
           '**Living:** *Advaita māyāvāda* and *varṇa* orthodoxy; **Dead:** *Lokāyata* and *Nyāya* logic.',
           '**Living:** Vedic animal sacrifices; **Dead:** Modern empirical medicine.',
           '**Living:** Purely inward yogic intuition; **Dead:** Secular rationalism.',
           '**Living:** Secularism, scientific naturalism, *Lokāyata*, *Sāṃkhya* material causality, *Nyāya-Vaiśeṣika* logic/atomism, and *Caraka’s* empirical medicine; **Dead:** World-denying idealism (*māyāvāda*), blind *śruti* dogma, and caste-fatalist obscurantism.',
         ],
+        optionsHi: [
+          '**Living:** *Advaita māyāvāda* और *varṇa* रूढ़िवाद; **Dead:** *Lokāyata* और *Nyāya* तर्कशास्त्र।',
+          '**Living:** वैदिक पशु-बलि; **Dead:** आधुनिक अनुभवजन्य चिकित्सा।',
+          '**Living:** केवल अंदरूनी योगिक अंतर्ज्ञान; **Dead:** धर्मनिरपेक्ष तर्कवाद।',
+          '**Living:** धर्मनिरपेक्षता, वैज्ञानिक प्रकृतिवाद, *Lokāyata*, *Sāṃkhya* भौतिक कारणता, *Nyāya-Vaiśeṣika* तर्क/परमाणुवाद और *Caraka* का अनुभवजन्य चिकित्सा विज्ञान; **Dead:** दुनिया को झूठा मानने वाला आदर्शवाद (*māyāvāda*), अंधा *śruti* हठ और जातिवादी अंधविश्वास।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In the concluding synthesis of *What is Living and What is Dead in Indian Philosophy* (`2010, pp. 282–298`), **Chattopadhyaya** affirms **secularism, rationalism, and proto-scientific materialism** (`Lokāyata, Sāṃkhya, Caraka Āyurveda, Nyāya-Vaiśeṣika, earth-affirming proto-Tantra`) as **Living**, while rejecting **idealist illusionism (*māyāvāda*)** and **priestly *varṇāśrama* obscurantism** as **Dead**.',
         teachingTakeaway:
           '**Chattopadhyaya’s Yardstick:** Whatever advances **secular science and human equality** lives; whatever denies the real world to shield caste hierarchy is dead.',
+        explanationHi:
+          'सही जवाब (D) है। **Chattopadhyaya (`2010`)** स्पष्ट करते हैं कि जो परंपराएं प्रकृति की जांच, विज्ञान और मानवीय बराबरी को बढ़ावा देती हैं वे ’Living’ हैं, और जो दुनिया को *māyā* बताकर जाति-व्यवस्था बचाती हैं वे ’Dead’ हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Polar Inversion',
@@ -1435,17 +1627,26 @@ const suite: CourseStudySuite = {
         topic: 'Ramkrishna Bhattacharya on Humanist Thought in Lokāyata',
         sourceAnchor: 'Ramkrishna Bhattacharya, “Humanist Thought in Lokāyata” & (2013) Development of Materialism in India',
         stem: 'How does **Ramkrishna Bhattacharya** substantiate his thesis of **“Humanist Thought in Lokāyata”** against traditional moral attacks?',
+        stemHi: '**Ramkrishna Bhattacharya** पारंपरिक नैतिक हमलों के खिलाफ **’Humanist Thought in Lokāyata’** के अपने सिद्धांत को कैसे साबित करते हैं?',
         options: [
           'By demonstrating through **Sanskrit and Pāli textual philology** that early authentic *Lokāyata* fragments critiqued priestly cruelty and centered ethical value on **living human welfare (*iha-loka*)**, whereas debauched slogans like *“drink ghee on debt”* are late hostile fabrications absent from early sources.',
           'By arguing that *Lokāyata* was actually a branch of *Bhakti* temple worship.',
           'By claiming that ancient materialists advocated exploiting *Śūdras* for luxury.',
           'By showing that *Bṛhaspati* wrote *Manusmṛti* under a pseudonym.',
         ],
+        optionsHi: [
+          '**संस्कृत और पाली भाषाशास्त्र (philology)** से यह दिखाकर कि शुरुआती असली *Lokāyata* टुकड़े पुरोहिती क्रूरता का विरोध करते थे और **जीवित इंसान की भलाई (*iha-loka*)** को केंद्र में रखते थे, जबकि ’कर्ज लेकर घी पियो’ जैसे श्लोक बाद की विरोधी मिलावट हैं।',
+          'यह तर्क देकर कि *Lokāyata* असल में *Bhakti* मंदिर पूजा की एक शाखा थी।',
+          'यह दावा करके कि प्राचीन भौतिकवादियों ने विलासिता के लिए शूद्रों के शोषण का समर्थन किया।',
+          'यह दिखाकर कि *Bṛhaspati* ने ही किसी दूसरे नाम से *Manusmṛti* लिखी थी।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Ramkrishna Bhattacharya’s** philological research (`“Humanist Thought in Lokāyata”` and `2013`) traces manuscript variants across centuries, separating genuine early materialist commitments—**compassionate realism, rejection of animal sacrifice and *śrāddha* waste, human dignity**—from late satirical interpolations fabricated by hostile commentators.',
         teachingTakeaway:
           '**Philology Meets Humanism (`Bhattacharya`):** Authentic *Lokāyata* rejected priestly exploitation *in defense of living human beings*, not selfish debauchery.',
+        explanationHi:
+          'सही जवाब (A) है। **Ramkrishna Bhattacharya** पांडुलिपियों और पाठों की गहरी छानबीन से दिखाते हैं कि शुरुआती *Lokāyata* में भोगवाद नहीं, बल्कि जीवित मनुष्यों के प्रति करुणा और बलि-विरोधी मानवतावाद था।',
         distractorAnalysis: {
           1: {
             trapName: 'Theistic Bhakti Conflation',
@@ -1478,17 +1679,26 @@ const suite: CourseStudySuite = {
         topic: 'Ramendra on Rationalism, Humanism, and Atheism',
         sourceAnchor: 'Ramendra, “Rationalism, Humanism and Atheism,” Humanism and Atheism in Twentieth Century Indian Thought',
         stem: '**Assertion (A):** In **Ramendra’s** analysis of twentieth-century Indian thought, **Rationalism, Atheism, and Humanism** are mutually reinforcing philosophical commitments rather than isolated attitudes.\n**Reason (R):** Applying **rationalism** (`accepting claims proportionally to reason and empirical evidence`) undermines unproved theological dogmas (**atheism**), which strips caste *śāstras* of divine sanctity and grounds moral equality squarely in earthly human dignity (**humanism**)—as exemplified by **M. N. Roy**, **Periyar**, and **B. R. Ambedkar**.',
+        stemHi: '**Assertion (A):** **Ramendra** के बीसवीं सदी के भारतीय चिंतन के विश्लेषण में **Rationalism, Atheism और Humanism** अलग-थलग नहीं बल्कि एक-दूसरे को मजबूत करने वाले सिद्धांत हैं।\n**Reason (R):** **Rationalism** (`तर्क और सबूत के आधार पर बात मानना`) बिना सबूत की धार्मिक मान्यताओं को गिराता है (**atheism**), जिससे जातिवादी *śāstras* की दैवीय पवित्रता खत्म होती है और नैतिक बराबरी सीधे मानवीय गरिमा (**humanism**) पर टिक जाती है—जैसा **M. N. Roy**, **Periyar** और **B. R. Ambedkar** में दिखता है।',
         options: [
           '(A) is false, because **Periyar** and **M. N. Roy** defended Vedic scriptural infallibility.',
           'Both (A) and (R) are true, and (R) accurately articulates **Ramendra’s** conceptual triad and twentieth-century Indian synthesis.',
           '(A) is true, but (R) is false because **Ramendra** separates humanism completely from rationalist critique of religion.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि **Periyar** और **M. N. Roy** ने वैदिक ग्रंथों की अचूकता का बचाव किया था।',
+          '(A) और (R) दोनों सही हैं, और (R) **Ramendra** के इस वैचारिक त्रिकोण और बीसवीं सदी के भारतीय संश्लेषण को ठीक-ठीक समझाता है।',
+          '(A) सही है, लेकिन (R) गलत है क्योंकि **Ramendra** मानवतावाद को धर्म की तार्किक आलोचना से बिल्कुल अलग रखते हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact argument of **Ramendra** in *“Rationalism, Humanism and Atheism”*: consistent evidential **rationalism** leads away from supernatural revelation toward **atheism/non-theism**, clearing the ideological ground for egalitarian **secular humanism**—a trajectory **Ramendra** traces through **M. N. Roy’s** *Radical Humanism*, **Periyar’s** *Self-Respect* atheism, and **Ambedkar’s** rationalist anti-caste reconstruction.',
         teachingTakeaway:
           '**Ramendra’s Triad:** *Rationalism* (`evidence/reason`) → *Atheism* (`no unproved God/śruti`) → *Humanism* (`human dignity & social equality`).',
+        explanationHi:
+          'सही जवाब (B) है। **Ramendra** का तर्क यही है कि सबूत-आधारित तर्कवाद (`Rationalism`) हमें ईश्वर-केंद्रित अंधविश्वास से बाहर निकालकर (`Atheism`) सीधे इंसान की बराबरी और आज़ादी (`Humanism`) पर ला खड़ा करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Periyar/Roy Inversion',
@@ -1521,17 +1731,26 @@ const suite: CourseStudySuite = {
         topic: 'Sociological Roots of Idealism vs. Materialism (Chattopadhyaya 2010)',
         sourceAnchor: 'Debiprasad Chattopadhyaya (2010), pp. 282–298; (1978) Science and Society in Ancient India',
         stem: 'Consider three claims regarding **Debiprasad Chattopadhyaya’s** critique of Indian idealism (`Unit 4`):\n(I) Idealist *māyāvāda* grew sociologically alongside the rigid separation of **manual labor (`artisans, farmers, physicians`)** from **leisured priestly elites**, who devalued sensory reality and physical work.\n(II) **Caraka’s** secular medical tradition (*Āyurveda*) relied on *svabhāva* and empirical observation (`living core`), resisting priestly attempts to reduce disease to karmic sin.\n(III) **Chattopadhyaya** claims that *Lokāyata* already discovered modern quantum field theory and nuclear physics in the Vedic period.\nWhich statements accurately represent Chattopadhyaya?',
+        stemHi: 'भारतीय आदर्शवाद पर **Debiprasad Chattopadhyaya** की आलोचना (`Unit 4`) से जुड़े तीन दावों पर विचार करें:\n(I) आदर्शवादी *māyāvāda* समाज में **शारीरिक श्रम (`कारीगर, किसान, वैद्य`)** और **आरामपसंद पुरोहित वर्ग** के बीच अलगाव के साथ बढ़ा, जिसने इंद्रिय-जगत और मेहनत को नीचा दिखाया।\n(II) **Caraka** की धर्मनिरपेक्ष चिकित्सा परंपरा (*Āyurveda*) ने *svabhāva* और अनुभव पर भरोसा किया और बीमारी को कर्म का पाप मानने से इनकार किया।\n(III) **Chattopadhyaya** दावा करते हैं कि *Lokāyata* ने वैदिक काल में ही आधुनिक क्वांटम फील्ड थ्योरी और परमाणु भौतिकी खोज ली थी।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **(I)** and **(II)** capture **Chattopadhyaya’s (2010, pp. 282–298; 1978)** signature socio-historical thesis tying empirical science (*Caraka, Lokāyata*) to productive engagement with matter versus *māyāvāda* elitism. Statement **(III)** is false—Chattopadhyaya rigorously criticizes anachronistic “Vedic quantum physics” nationalism as pseudo-science.',
         teachingTakeaway:
           '**Historical Rigor:** Chattopadhyaya prizes *proto-scientific empirical method* (`observing natural causality`), never anachronistic “ancient nuclear physics” myths.',
+        explanationHi:
+          'सही जवाब (C) है। (I) और (II) **Chattopadhyaya** के असली सामाजिक-ऐतिहासिक विश्लेषण को दिखाते हैं, जबकि (III) गलत है क्योंकि वे हमेशा ऐतिहासिक यथार्थवाद और अनुभवजन्य पद्धति की बात करते हैं, न कि ’प्राचीन परमाणु बम’ जैसे काल्पनिक दावों की।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Caraka Link',
@@ -1564,17 +1783,26 @@ const suite: CourseStudySuite = {
         topic: 'Meaning of “Rationalism” in Contemporary Indian Materialist Debates',
         sourceAnchor: 'Ramendra, “Rationalism, Humanism and Atheism”; David N. Lorenzen (2013)',
         stem: 'In contemporary Indian debates (**Ramendra; Lorenzen 2013**), why must students avoid conflating Indian **Rationalism** (*buddhivāda / pakuttarivu*) with classical European **Continental Rationalism** (`Descartes, Spinoza, Leibniz`)?',
+        stemHi: 'समकालीन भारतीय बहसों (**Ramendra; Lorenzen 2013**) में छात्रों को भारतीय **Rationalism** (*buddhivāda / pakuttarivu*) को क्लासिकल यूरोपीय **Continental Rationalism** (`Descartes, Spinoza, Leibniz`) से क्यों नहीं मिलाना चाहिए?',
         options: [
           'Because Indian rationalists defend *Vedic śruti* as innate a priori truth.',
           'Because Indian rationalists believe physical matter does not exist.',
           'Because European rationalists were all ancient *Cārvākas*.',
           'Because whereas Cartesian rationalism privileges **innate ideas independent of sensory experience**, Indian rationalist movements (**Lokāyata-inspired, M. N. Roy, Periyar, Ramendra**) align reason with **empirical scientific evidence**, rejecting blind faith, *śruti*, miracles, and caste dogma.',
         ],
+        optionsHi: [
+          'क्योंकि भारतीय तर्कवादी वैदिक *śruti* को जन्मजात अचूक सत्य मानते हैं।',
+          'क्योंकि भारतीय तर्कवादी मानते हैं कि भौतिक पदार्थ का कोई अस्तित्व नहीं है।',
+          'क्योंकि सभी यूरोपीय तर्कवादी असल में प्राचीन *Cārvākas* ही थे।',
+          'क्योंकि जहां कार्टेशियन तर्कवाद **इंद्रिय अनुभव से स्वतंत्र जन्मजात विचारों (`innate ideas`)** को महत्व देता है, वहीं भारतीय तर्कवादी आंदोलन (**Lokāyata-प्रेरित, M. N. Roy, Periyar, Ramendra**) तर्क को **अनुभवजन्य वैज्ञानिक सबूत** के साथ जोड़कर अंधविश्वास, *śruti*, चमत्कार और जातिवाद को नकारते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'This subtle conceptual trap separates Western epistemological taxonomy from Indian socio-philosophical usage: **Descartes/Leibniz** contrasted *rationalism* (innate pure reason) against *empiricism* (sense experience), whereas in **modern Indian debates (`Ramendra; Lorenzen 2013`)**, **Rationalism** opposes **superstition, revelation (*śruti*), and priestly dogma**—uniting **logic and empirical observation** directly with materialist humanism!',
         teachingTakeaway:
           '**Cross-Tradition Distinction:** *Indian Rationalism (`buddhivāda / pakuttarivu`)* = **reason + empirical evidence vs. dogma/superstition**, NOT Cartesian innate-idea anti-empiricism.',
+        explanationHi:
+          'सही जवाब (D) है। यह एक अहम फर्क है: यूरोप में *Rationalism* का मतलब अक्सर अनुभव के बिना शुद्ध बुद्धि (`innate ideas`) था, जबकि भारत में *buddhivāda / pakuttarivu* का मतलब है विज्ञान और सबूत के साथ जुड़कर अंधविश्वास व रूढ़ियों का विरोध करना।',
         distractorAnalysis: {
           0: {
             trapName: 'Śruti-as-A-Priori Error',
@@ -1608,6 +1836,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Sources, Strata & Sub-Schools of Indian Materialism',
         instruction: 'Match each Unit 1 source, thinker, or sub-tradition with its precise historical-philosophical characterization.',
+        instructionHi:
+          'Unit 1 के प्रत्येक स्रोत, विचारक या उप-परंपरा को उसके सटीक ऐतिहासिक-दार्शनिक विवरण से मिलाएं।',
         columnAHeader: 'Source / Thinker / Sub-School',
         columnBHeader: 'Precise Characterization',
         pairs: [
@@ -1616,30 +1846,40 @@ const suite: CourseStudySuite = {
             left: 'K. B. Krishna (2006)',
             right: 'Reconstructs *Bṛhaspati* fragments & *Lokāyata* via forensic cross-checking of *pūrvapakṣas* and social conflict',
             rationale: 'Demonstrates in Studies in Hindu Materialism (pp. 1–29) how authentic materialism is recovered beneath hostile orthodox summaries.',
+            rationaleHi:
+              '**K. B. Krishna (`2006`)** विरोधी *pūrvapakṣas* और सामाजिक संघर्ष की छानबीन करके *Bṛhaspati* के टुकड़ों और असली *Lokāyata* को फिर से जोड़ते हैं।',
           },
           {
             id: 'p2',
             left: 'Pradeep P. Gokhale (2022, Ch. 1)',
             right: 'Frames *Lokāyata/Cārvāka* through “Unity and Diversity”—shared secular *loka* focus across plural sub-schools',
             rationale: 'Refutes monolithic stereotypes by mapping *Svabhāvavāda*, *Dhūrta*, *Suśikṣita*, and *Jayarāśi* within one spectrum.',
+            rationaleHi:
+              '**Pradeep P. Gokhale (`2022`)** *Lokāyata/Cārvāka* को ’Unity and Diversity’ के रूप में देखते हैं—जहां *iha-loka* का साझा फोकस कई अलग-अलग उप-धाराओं को जोड़ता है।',
           },
           {
             id: 'p3',
             left: 'Ajita Keśakambalī (Pāli Canon)',
             right: 'Early Śramaṇa-era materialist teaching total dissolution of four elements at death with no afterlife karma',
             rationale: 'Preserved in the *Sāmaññaphala Sutta* as a foundational pre-Cārvāka anchor (`Krishna 2006; Bhattacharya 2013`).',
+            rationaleHi:
+              '**Ajita Keśakambalī** पाली ग्रंथों के शुरुआती *Śramaṇa* भौतिकवादी हैं, जो मृत्यु पर चार तत्वों के पूरी तरह मिटने और पुनर्जन्म न होने की शिक्षा देते हैं।',
           },
           {
             id: 'p4',
             left: 'Suśikṣita Cārvākas (`e.g., Purandara`)',
             right: 'Educated empiricists accepting worldly inference (*laukika*) while barring trans-empirical speculation (*alaukika*)',
             rationale: 'Contrasts sharply with the *Dhūrta* stereotype of blanket rejection of all inference (`Gokhale 2022`).',
+            rationaleHi:
+              '**Suśikṣita Cārvākas (`जैसे Purandara`)** पढ़े-लिखे अनुभववादी हैं जो लौकिक अनुमान (*laukika*) को मानते हैं, पर पारलौकिक (*alaukika*) अटकलों को खारिज करते हैं।',
           },
           {
             id: 'p5',
             left: 'Jayarāśi Bhaṭṭa (*Tattvopaplavasiṃha*)',
             right: 'Bārhaspatya-aligned skeptic dismantling *all pramāṇas* (`even perception`) while preserving ordinary *vyavahāra*',
             rationale: 'Sole surviving complete classical text from the *Lokāyata* orbit (`Gokhale 2022; Ethan Mills 2015`).',
+            rationaleHi:
+              '**Jayarāśi Bhaṭṭa (`Tattvopaplavasiṃha`)** *Bārhaspatya* परंपरा के ऐसे संदेहवादी हैं जो प्रत्यक्ष समेत सभी *pramāṇas* को काटते हैं, पर सामान्य *vyavahāra* को बनाए रखते हैं।',
           },
         ],
       },
@@ -1649,6 +1889,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Materialism Across Classical Indian Schools',
         instruction: 'Match each Unit 2 interpreter or classical school with its exact materialist / naturalistic status.',
+        instructionHi:
+          'Unit 2 के प्रत्येक व्याख्याकार या क्लासिकल दर्शन को उसके सटीक भौतिकवादी / प्रकृतिवादी रूप से मिलाएं।',
         columnAHeader: 'Thinker / School',
         columnBHeader: 'Role in Materialist Historiography',
         pairs: [
@@ -1657,30 +1899,40 @@ const suite: CourseStudySuite = {
             left: 'M. N. Roy (1940)',
             right: 'Recovers indigenous proto-science across *Cārvāka*, *Vaiśeṣika*, and *Sāṃkhya* against the “Spiritual India” myth',
             rationale: 'Core thesis of *Materialism: An Outline of the History of Scientific Thought* (pp. 124–166).',
+            rationaleHi:
+              '**M. N. Roy (`1940`)** ’Spiritual India’ के मिथक के खिलाफ *Cārvāka*, *Vaiśeṣika* और *Sāṃkhya* में भारत के शुरुआती वैज्ञानिक प्रकृतिवाद को खोजते हैं।',
           },
           {
             id: 'p2',
             left: 'Early Vaiśeṣika (`Kaṇāda`)',
             right: 'Physical atomism (**paramāṇuvāda**) explaining matter mechanistically (`paired with ātman and adṛṣṭa`)',
             rationale: 'Cited by Roy as Indian proto-physics prior to later Nyāya-Vaiśeṣika theistic synthesis.',
+            rationaleHi:
+              '**शुरुआती Vaiśeṣika (`Kaṇāda`)** भौतिक परमाणुवाद (*paramāṇuvāda*) के जरिए पदार्थ को यांत्रिक ढंग से समझाता है, हालांकि इसमें *ātman* और *adṛṣṭa* भी जुड़े रहते हैं।',
           },
           {
             id: 'p3',
             left: 'Early Nirīśvara Sāṃkhya',
             right: 'Non-theistic cosmic evolution (**pariṇāma**) from unconscious dynamic material **prakṛti** (`alongside passive Puruṣa`)',
             rationale: 'Demonstrates autonomous naturalistic causation without requiring a creator *Īśvara* (`Roy 1940`).',
+            rationaleHi:
+              '**शुरुआती Nirīśvara Sāṃkhya** बिना किसी सृष्टिकर्ता *Īśvara* के ही अचेतन और गतिशील **prakṛti** से ब्रह्मांड के विकास (*pariṇāma*) को समझाता है।',
           },
           {
             id: 'p4',
             left: 'Pradeep P. Gokhale (2022, Ch. 7)',
             right: 'Treats Cārvāka as epistemological catalyst forcing *Nyāya*, *Buddhism*, and *Vedānta* to refine *pramāṇa* proofs',
             rationale: 'Reverses *Vedāntic* hierarchy in *“Revisiting Indian Philosophy through Cārvāka Perspective”* (pp. 180–198).',
+            rationaleHi:
+              '**Pradeep P. Gokhale (`2022`)** *Cārvāka* को एक ऐसे ज्ञानमीमांसीय उत्प्रेरक के रूप में देखते हैं जिसने *Nyāya*, बौद्धों और *Vedānta* को *pramāṇa* के नियम पक्के करने पर मजबूर किया।',
           },
           {
             id: 'p5',
             left: 'Early Buddhism (from Cārvāka Lens)',
             right: 'Shares anti-Vedic, anti-*Īśvara*, anti-*ātman* critique yet diverges over *punarbhava* (rebirth) and *nirvāṇa*',
             rationale: 'Illustrates Gokhale’s distinction between partial naturalistic allies and full *paraloka*-denying materialism.',
+            rationaleHi:
+              '**शुरुआती बौद्ध धर्म** वेद, *Īśvara* और *ātman* के विरोध में *Cārvāka* के साथ है, पर पुनर्जन्म (*punarbhava*) और *nirvāṇa* को मानकर उससे अलग हो जाता है।',
           },
         ],
       },
@@ -1690,6 +1942,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Ontology, Epistemology & Ethics of Cārvāka / Lokāyata',
         instruction: 'Match each Cārvāka doctrine or technical term with its exact philosophical meaning.',
+        instructionHi:
+          'प्रत्येक *Cārvāka* सिद्धांत या तकनीकी शब्द को उसके सटीक दार्शनिक अर्थ से मिलाएं।',
         columnAHeader: 'Cārvāka Term / Concept',
         columnBHeader: 'Philosophical Mechanism / Thesis',
         pairs: [
@@ -1698,30 +1952,40 @@ const suite: CourseStudySuite = {
             left: 'Caturbhūtavāda (Four Elements)',
             right: 'Admits earth, water, fire, air while rejecting *ākāśa* as imperceptible and merely inferred',
             rationale: 'Applies strict *pratyakṣa*-empiricism to prune unobservable substances (`Puligandla, pp. 13–22`).',
+            rationaleHi:
+              '**Caturbhūtavāda** केवल पृथ्वी, जल, अग्नि और वायु को मानता है और अनदेखे व केवल अनुमानित *ākāśa* को सिरे से नकारता है।',
           },
           {
             id: 'p2',
             left: 'Bhūtacaitanyavāda / Deha-ātmavāda',
             right: 'Consciousness emerges from organized living elements (`fermentation/betel analogy`); body = self',
             rationale: 'Replaces immortal *ātman* with non-reductive biological emergence (`Chattopadhyaya 2020, pp. 65–85`).',
+            rationaleHi:
+              '**Bhūtacaitanyavāda / Deha-ātmavāda** कहता है कि चेतना जीवित तत्वों के संगठन से उभरती है (`खमीर/पान का उदाहरण`) और जीवित शरीर ही आत्मा है।',
           },
           {
             id: 'p3',
             left: 'Svabhāvavāda',
             right: 'Things operate by inherent material nature without divine design (*Īśvara*) or unseen karma (*adṛṣṭa*)',
             rationale: 'Establishes autonomous natural causality in place of supernatural teleology.',
+            rationaleHi:
+              '**Svabhāvavāda** मानता है कि चीजें किसी ईश्वर (*Īśvara*) या अनदेखे कर्म (*adṛṣṭa*) से नहीं, बल्कि अपने खुद के भौतिक स्वभाव से काम करती हैं।',
           },
           {
             id: 'p4',
             left: 'Critique of Vyāpti & Upādhi',
             right: 'Finite observation cannot verify exceptionless universality or rule out hidden limiting conditions',
             rationale: 'Blocks trans-empirical deduction while leaving *Purandara’s laukika* probabilistic reasoning intact (`Gokhale 1993`).',
+            rationaleHi:
+              '**Critique of Vyāpti & Upādhi** दिखाता है कि सीमित निरीक्षण बिना अपवाद वाली सार्वभौमिकता साबित नहीं कर सकता, हालांकि *Purandara* का *laukika* अनुमान बना रहता है।',
           },
           {
             id: 'p5',
             left: 'Artha–Kāma Humanism vs. Śrāddha Critique',
             right: 'Pursues intelligent earthly flourishing (`rice-husks/fish-bones prudence`) while exposing priestly funeral fraud',
             rationale: 'Reclaims authentic Cārvāka ethics beneath the hostile *“drink ghee on debt”* slander (`Chattopadhyaya 2020`).',
+            rationaleHi:
+              '**Artha–Kāma Humanism vs. Śrāddha Critique** समझदार सांसारिक सुख (’भूसी-चावल’ वाला उदाहरण) को अपनाता है और श्राद्ध जैसे पुरोहिती ढोंग को उजागर करता है।',
           },
         ],
       },
@@ -1731,6 +1995,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Contemporary Materialism, Humanism & Atheism',
         instruction: 'Match each modern Indian philosopher or concept with its decisive contribution to Unit 4 debates.',
+        instructionHi:
+          'Unit 4 की बहसों में प्रत्येक आधुनिक भारतीय दार्शनिक या अवधारणा को उसके मुख्य योगदान से मिलाएं।',
         columnAHeader: 'Thinker / Debate Axis',
         columnBHeader: 'Philosophical Intervention',
         pairs: [
@@ -1739,30 +2005,40 @@ const suite: CourseStudySuite = {
             left: 'Debiprasad Chattopadhyaya (2010)',
             right: 'Separates “Living” secular-scientific currents (*Lokāyata, Caraka, Sāṃkhya, Nyāya*) from “Dead” *māyāvāda* idealism',
             rationale: 'Links scientific empiricism to manual/productive engagement with nature vs. priestly elitism (pp. 282–298).',
+            rationaleHi:
+              '**Debiprasad Chattopadhyaya (`2010`)** ’Living’ धर्मनिरपेक्ष-वैज्ञानिक धाराओं (*Lokāyata, Caraka, Sāṃkhya, Nyāya*) को ’Dead’ *māyāvāda* आदर्शवाद से अलग करते हैं।',
           },
           {
             id: 'p2',
             left: 'Ramkrishna Bhattacharya',
             right: 'Uses Sanskrit/Pāli philology to recover compassionate *Lokāyata* humanism and expose *“drink ghee”* as late slander',
             rationale: 'Distinguishes pre-Cārvākas from Cārvākas (`2013`) and defends *Lokāyata* ethical integrity.',
+            rationaleHi:
+              '**Ramkrishna Bhattacharya** संस्कृत/पाली भाषाशास्त्र की मदद से करुणापूर्ण *Lokāyata* मानवतावाद को उभारते हैं और ’घी पीने’ वाले श्लोक को बाद का व्यंग्य साबित करते हैं।',
           },
           {
             id: 'p3',
             left: 'Ramendra (Rationalism, Humanism, Atheism)',
             right: 'Integrates evidential rationalism, non-theism, and human dignity across **M. N. Roy, Periyar, and Ambedkar**',
             rationale: 'Demonstrates why dismantling supernatural caste-theology requires unified rationalist-humanist critique.',
+            rationaleHi:
+              '**Ramendra** सबूत-आधारित तर्कवाद, अनीश्वरवाद और मानवीय गरिमा को **M. N. Roy, Periyar और Ambedkar** की विचारधारा में एक साथ जोड़ते हैं।',
           },
           {
             id: 'p4',
             left: 'Katti Padma Rao (1997) / Anti-Caste Lineage',
             right: 'Reads *Cārvāka darśana* as an emancipatory ancient proto-Dalit counter-philosophy against *varṇa* ideology',
             rationale: 'Connects ancient *Lokāyata* anti-Vedic egalitarianism directly to contemporary anti-caste struggles.',
+            rationaleHi:
+              '**Katti Padma Rao (`1997`)** *Cārvāka darśana* को *varṇa* विचारधारा के खिलाफ एक प्राचीन मुक्तिदायी proto-Dalit प्रति-दर्शन के रूप में पढ़ते हैं।',
           },
           {
             id: 'p5',
             left: 'Buddhivāda / Pakuttarivu (Indian Rationalism)',
             right: 'Tests religious, caste, and miracle claims via empirical reason—distinct from Cartesian innate-idea rationalism',
             rationale: 'Key Unit 4 conceptual clarification (`Ramendra; Lorenzen 2013`).',
+            rationaleHi:
+              '**Buddhivāda / Pakuttarivu** धर्म, जाति और चमत्कार के दावों को अनुभवजन्य तर्क से परखता है—जो कार्टेशियन *innate-idea* तर्कवाद से बिल्कुल अलग है।',
           },
         ],
       },
@@ -1777,6 +2053,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **K. B. Krishna’s (2006)** methodology for reconstructing ancient **Lokāyata** and **Bṛhaspati** fragments from hostile **pūrvapakṣa** sources.',
+        questionHi:
+          'विरोधी **pūrvapakṣa** स्रोतों से प्राचीन **Lokāyata** और **Bṛhaspati** के टुकड़ों को फिर से जोड़ने के लिए **K. B. Krishna (`2006`)** की कार्यप्रणाली को समझाएं।',
         keyTermsToInclude: [
           'Bṛhaspati Sūtra loss & institutional suppression',
           'Cross-school Pūrvapakṣa triangulation',
@@ -1790,6 +2068,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unlike orthodox schools whose treatises were preserved across monastic and priestly institutions, classical Indian materialism (**Lokāyata / Bārhaspatya / Cārvāka**) lacks surviving primary *sūtra* manuscripts. In *Studies in Hindu Materialism* (`Vol. 1, 2006, pp. 1–29`), **K. B. Krishna** addresses this problem through **forensic textual and socio-historical reconstruction**.\n\n**Method of Excavation:** First, Krishna traces proto-materialist doubts across early Vedic skepticism, Upaniṣadic naturalistic currents, and early Pāli records (`such as Ajita Keśakambalī` and `Kauṭilya’s Arthaśāstra` classifying *Lokāyata* as *ānvīkṣikī*). Second, he cross-examines surviving **Bṛhaspati** aphorisms preserved inside rival **pūrvapakṣas** across mutually opposed traditions—Brahmanical (*Śaṅkara, Jayanta Bhaṭṭa, Mādhavācārya*), Buddhist (*Kamalaśīla*), and Jaina (*Guṇaratna*). Where independent adversaries converge on identical arguments (`four-element ontology, emergent consciousness, critique of Vedic sacrifice`), historians recover authentic doctrine; where late compendia insert mocking couplets (`like borrowing money to drink ghee`), Krishna exposes ideological slander.\n\nCrucially, Krishna interprets the loss of original *Lokāyata* texts sociologically: materialism challenged priestly ritual monopolies and class-caste privilege, explaining both why dominant custodians neglected its manuscripts and why rival philosophers nonetheless felt compelled to refute it for over a millennium.',
+        simpleAnswerHi:
+          'इस जवाब की शुरुआत इस समस्या से करें कि संस्थागत उपेक्षा के कारण प्राचीन भारतीय भौतिकवाद (`Bṛhaspati Sūtra`) के मूल ग्रंथ नहीं बचे हैं। इसके बाद **K. B. Krishna (`2006`)** की ’forensic reconstruction’ विधि बताएं: वे आपस में लड़ने वाले अलग-अलग दर्शनों (*Nyāya, Vedānta, Mīmāṃsā*, बौद्ध और जैन) के *pūrvapakṣa* उद्धरणों को आपस में मिलाते हैं। इससे वे दिखाते हैं कि किन बातों पर सभी विरोधी एक जैसे संकेत देते हैं (`जैसे चार तत्व और वेद-विरोध`), और कौन-सी बातें सिर्फ बाद का नैतिक व्यंग्य (`जैसे ’कर्ज लेकर घी पियो’`) हैं। अंत में स्पष्ट करें कि यह तरीका न तो अंधविश्वास से व्यंग्य को सच मानता है और न ही *Lokāyata* के अस्तित्व से इनकार करता है।',
         examinerNote:
           'Clearly state **why cross-school convergence in *pūrvapakṣas*** guards against both **uncritical acceptance of caricatures** and **skeptical denial that Lokāyata existed**.',
         sourceAnchor: 'K. B. Krishna (2006), Studies in Hindu Materialism, Vol. 1, pp. 1–29',
@@ -1802,6 +2082,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically examine **Pradeep P. Gokhale’s (2022)** thesis of **“Unity and Diversity in the Lokāyata/Cārvāka Perspective”**, highlighting the distinctions among early **Svabhāvavāda**, **Ajita Keśakambalī**, **Dhūrta vs. Suśikṣita Cārvākas**, and **Jayarāśi Bhaṭṭa**.',
+        questionHi:
+          '**Pradeep P. Gokhale (`2022`)** के **’Unity and Diversity in the Lokāyata/Cārvāka Perspective’** सिद्धांत की आलोचनात्मक जांच करें, और शुरुआती **Svabhāvavāda**, **Ajita Keśakambalī**, **Dhūrta बनाम Suśikṣita Cārvākas**, तथा **Jayarāśi Bhaṭṭa** के बीच के फर्क को उजागर करें।',
         keyTermsToInclude: [
           'Unity: Anti-Vedic, Anti-Paraloka, Iha-loka focus',
           'Ajita Keśakambalī & Svabhāvavāda',
@@ -1816,6 +2098,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Standard Indian philosophy compendia—modeled on Mādhavācārya’s *Sarvadarśanasaṃgraha*—customarily reduce **Cārvāka / Lokāyata** to a single uniform creed: *“only perception is valid; only four elements exist; enjoy sensory pleasure.”* In *“Unity and Diversity in the Lokāyata/Cārvāka Perspective”* (`2022, pp. 1–22`), **Pradeep P. Gokhale** dismantles this monolithic caricature, demonstrating that Indian materialism operated as a **plural philosophical family** bound by a shared secular orientation yet enriched by vigorous internal debates.\n\n**1. The Unifying Core (*Unity*):** Across all internal variants, *Lokāyata/Cārvāka* thinkers unite negatively and positively: they reject Vedic scriptural infallibility (*śruti*), a transcendent creator God (*Īśvara*), an immortal transmigrating soul (*ātman*), and post-mortem karmic retribution (*paraloka/adṛṣṭa*), while grounding reason, value, and human inquiry firmly in **iha-loka** (this observable world).\n\n**2. The Plural Spectrum (*Diversity*):** Gokhale maps four distinct strata documented across primary Sanskrit and Pāli texts:\n- **Proto-Materialist *Svabhāvavāda* & *Ajita Keśakambalī*:** Early Śramaṇa-era materialism (`Sāmaññaphala Sutta`) taught that human beings consist strictly of the four *mahābhūtas* dissolving at death, while *Svabhāvavāda* attributed natural order to matter’s own inherent properties.\n- **Dhūrta vs. Suśikṣita Cārvākas:** Commentators like Jayanta Bhaṭṭa distinguish crude/uncompromising **Dhūrta** exponents (`depicted as rejecting inference altogether and equating mind crudely with matter`) from refined **Suśikṣita** (“well-educated”) Cārvākas—notably **Purandara**—who accepted **worldly empirical inference (*laukika anumāna*)** while barring trans-empirical speculation (*alaukika*).\n- **Jayarāśi Bhaṭṭa (*Tattvopaplavasiṃha*):** Rather than affirming dogmatic four-element realism, Jayarāśi—explicitly invoking **Bṛhaspati**—turned radical skepticism against **all *pramāṇa* definitions**, including perception itself (`Mills 2015`), freeing ordinary everyday practice (*vyavahāra*) from metaphysical foundationalism.\n\n**Evaluation:** Gokhale’s unity-in-diversity model resolves classical “contradictions” (`e.g., why some sources say Cārvākas reject all inference while Purandara accepts empirical inference`)—proving *Lokāyata* was an evolving, self-critical tradition rather than a static strawman.',
+        simpleAnswerHi:
+          'सबसे पहले *Mādhavācārya* वाली उस किताबी भूल को बताएं जो *Cārvāka* को एक ही सांचे में ढाल देती है। फिर **Gokhale (`2022`)** की ’Unity’ समझाएं: सभी धाराएं वेद (*śruti*), ईश्वर (*Īśvara*), अमर आत्मा (*ātman*) और *paraloka* को नकारकर इसी दुनिया (*iha-loka*) को केंद्र में रखती हैं। इसके बाद चारों स्तरों की ’Diversity’ साफ-साफ लिखें: (1) **Ajita Keśakambalī** और **Svabhāvavāda** का प्राकृतिक भौतिकवाद, (2) हर अनुमान को नकारने वाले **Dhūrta Cārvākas**, (3) *laukika anumāna* को मानने वाले **Suśikṣita Cārvākas (`Purandara`)**, और (4) सभी *pramāṇas* को काटने वाले **Jayarāśi Bhaṭṭa** का संदेहवाद। निष्कर्ष में बताएं कि यह बहुलतावादी मॉडल पुराने विरोधाभासों को कैसे सुलझाता है।',
         examinerNote:
           'Be sure to explicitly name **all four strata** (`Svabhāvavāda/Ajita`, `Dhūrta`, `Suśikṣita/Purandara`, `Jayarāśi`) and clearly explain **what unites them** alongside **how they diverge**.',
         sourceAnchor: 'Pradeep P. Gokhale (2022), pp. 1–22; Ethan Mills (2015)',
@@ -1828,6 +2112,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Evaluate **M. N. Roy’s (1940)** retrieval of materialist and proto-scientific currents across **Cārvāka**, **Vaiśeṣika**, and **Sāṃkhya** against the “Spiritual India” stereotype.',
+        questionHi:
+          '’Spiritual India’ की छवि के खिलाफ **Cārvāka**, **Vaiśeṣika** और **Sāṃkhya** में **M. N. Roy (`1940`)** द्वारा भौतिकवादी और वैज्ञानिक धाराओं की खोज का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Spiritual East stereotype critique',
           'Cārvāka empirical naturalism',
@@ -1841,6 +2127,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Materialism in Indian Philosophy”* (*Materialism*, `1940, pp. 124–166`), **M. N. Roy** dismantles the dominant narrative—shared by colonial Orientalists and spiritualist nationalists—that Indian philosophy was intrinsically anti-scientific and otherworldly. Roy demonstrates that ancient India forged vigorous **naturalistic and proto-scientific systems** long before priestly idealism achieved dominance.\n\n**Three Pillars of Indigenous Naturalism:** Alongside **Cārvāka’s** uncompromising rejection of deities, souls, and Vedic revelation, Roy highlights two foundational *āstika* systems whose early cosmology operated on physicalist principles: **(1) Early Vaiśeṣika**, where **Kaṇāda** explained material diversity through eternal, indivisible **paramāṇus** (atoms of earth, water, fire, air) combining mechanistically without requiring a creator God; and **(2) Early *Nirīśvara* Sāṃkhya**, which derived the entire physical and mental cosmos through transformations (**pariṇāma**) of unconscious, dynamic material **prakṛti** rather than divine creation.\n\nRoy acknowledges later dualistic and theistic accretions (`such as Nyāya-Vaiśeṣika proofs for Īśvara`), attributing them to a post-Buddhist Brahmanical counter-revolution that suppressed *Lokāyata* texts. Recovering this native scientific core proves that modern secular rationalism and **humanism** grow organically out of India’s own philosophical history.',
+        simpleAnswerHi:
+          '**M. N. Roy (`1940`)** का मुख्य उद्देश्य इस औपनिवेशिक और राष्ट्रवादी मिथक को तोड़ना है कि भारत की सोच हमेशा से अलौकिक और विज्ञान-विरोधी रही है। वे तीन प्रमुख स्तंभों को सामने लाते हैं: **Cārvāka** का सीधा भौतिकवाद, शुरुआती **Vaiśeṣika (`Kaṇāda`)** का भौतिक **paramāṇuvāda**, और शुरुआती **Sāṃkhya** का बिना ईश्वर वाला **nirīśvara prakṛti** विकासवाद। ध्यान से स्पष्ट करें कि Roy इन तीनों को एक बराबर *Cārvāka* नहीं मान लेते; वे बाद के *Īśvara*-केंद्रित मिलावट और *Puruṣa/adṛṣṭa* को पहचानते हुए भी यह दिखाते हैं कि इनकी मूल भौतिक व्याख्याएं प्राकृतिक नियमों पर टिकी थीं।',
         examinerNote:
           'Mention both **paramāṇuvāda (Vaiśeṣika)** and **nirīśvara prakṛti (Sāṃkhya)** cleanly—never treat Roy as reducing all of them identically to *Cārvāka*.',
         sourceAnchor: 'M. N. Roy (1940), Materialism, pp. 124–166',
@@ -1853,6 +2141,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically assess how **M. N. Roy (1940)** and **Pradeep P. Gokhale (2022)** transform our understanding of classical Indian philosophy—combining **Roy’s retrieval of naturalistic strands across schools** with **Gokhale’s account of Cārvāka as the dialectical catalyst** that reshaped *Nyāya*, *Buddhist*, and *Vedāntic* epistemology.',
+        questionHi:
+          '**M. N. Roy (`1940`)** और **Pradeep P. Gokhale (`2022`)** क्लासिकल भारतीय दर्शन की हमारी समझ को कैसे बदलते हैं—**Roy** द्वारा विभिन्न दर्शनों में प्रकृतिवाद की खोज और **Gokhale** के इस विचार को जोड़कर समझाएं कि *Cārvāka* ने *Nyāya*, बौद्ध और *Vedānta* की ज्ञानमीमांसा को बदलने वाले उत्प्रेरक का काम किया।',
         keyTermsToInclude: [
           'Critique of Spiritual-India historiography',
           'M. N. Roy: Cārvāka, Vaiśeṣika paramāṇu, nirīśvara Sāṃkhya prakṛti',
@@ -1869,6 +2159,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Re-centering Materialism in Indian Historiography:** Traditional histories of Indian philosophy treat *Advaita Vedānta* as the natural culmination of Indian wisdom and dismiss *Cārvāka* in a brief opening chapter as a naive foil. **Unit 2** overturns this hierarchy through two complementary interventions: **M. N. Roy (1940)** excavates suppressed proto-scientific naturalism *inside* classical schools, while **Pradeep P. Gokhale (2022)** revisits the entire Indian canon *from the Cārvāka perspective* to show how materialist critique drove classical Indian epistemology to maturity.\n\n**2. M. N. Roy (1940): Uncovering Proto-Science Beyond the “Spiritual East”:** In *“Materialism in Indian Philosophy”* (`1940, pp. 124–166`), **M. N. Roy** attacks the twin colonial and nationalist myth that India is essentially mystical and anti-materialist. Roy demonstrates that early Indian thought generated robust naturalistic explanations of the cosmos: *(a)* **Cārvāka / Lokāyata** rejected supernatural creation, Vedic revelation, and disembodied souls outright; *(b)* **early Vaiśeṣika** (`Kaṇāda`) pioneered physical **paramāṇuvāda**, explaining physical reality through indivisible material atoms combining without a creator deity; and *(c)* **early *nirīśvara* Sāṃkhya** derived the universe—including mind (*buddhi*) and senses—through lawful transformations (**pariṇāma**) of unconscious material **prakṛti**. Roy carefully notes later dualist/theistic accretions (`e.g., Nyāya-Vaiśeṣika’s later proofs for Īśvara`), arguing they reflected a post-Buddhist priestly counter-revolution that marginalized *Lokāyata* manuscripts rather than an absence of scientific spirit in India.\n\n**3. Pradeep P. Gokhale (2022): Cārvāka as Dialectical Catalyst:** In *“Revisiting Indian Philosophy through Cārvāka Perspective”* (`2022, pp. 180–198`), **Gokhale** shifts from historical excavation to meta-philosophical critique. Acting much like **David Hume** in European philosophy, Cārvāka served as the indispensable **epistemological catalyst** of classical India. By challenging *śabda-prāmāṇya* (scriptural infallibility), demanding perceptual evidence (*pratyakṣa*), and exposing circularity in universal concomitance (**vyāpti**), Cārvāka forced orthodox and heterodox thinkers out of dogmatic assertion. **Nyāya** had to invent rigorous *upādhi*-elimination, *tarka*, and *hetvābhāsa* classifications; **Dignāga and Dharmakīrti** had to anchor inference in strict *tādātmya* and *tadutpatti*; and **Mīmāṃsā** had to construct elaborate theories of intrinsic validity (*svataḥ-prāmāṇya*)—all because Cārvāka’s empirical razor refused to grant supernatural claims a free pass.\n\n**4. Precision Across Schools (`Full Materialism vs. Partial Naturalism`):** Synthesizing Roy and Gokhale prevents sloppy conflations across schools. While **Cārvāka** stands alone in denying *all* immaterial souls, *adṛṣṭa*, and *paraloka*, neighboring traditions share critical intersections: **Vaiśeṣika** offers naturalistic atomic physics yet retains *ātman* and moral *adṛṣṭa* (`needed for initial atomic motion`); **Sāṃkhya** offers material *prakṛti*-evolution yet retains passive *Puruṣas*; and **early Buddhism** allies powerfully with *Lokāyata* against Vedic infallibility, creator *Īśvara*, and eternal substance-soul (*anātman*), while diverging sharply by upholding karmic rebirth (*punarbhava*) and transcendent *nirvāṇa*.\n\n**5. Critical Evaluation & Conclusion:** Idealist critics object that every major classical school ultimately “refuted” Cārvāka’s denial of rebirth and inference. Yet **Gokhale (2022)** delivers a decisive rejoinder: *consensus among religious-soteriological schools is not empirical refutation!* *Nyāya*, *Vedānta*, *Buddhism*, and *Jainism* treated *karma* and rebirth as shared cultural axioms, never producing publicly verifiable evidence of disembodied survival—while refined Cārvākas like **Purandara** already accommodated *laukika* empirical inference. Together, **Roy (1940)** and **Gokhale (2022)** prove that materialism is neither an alien Western import nor a minor Indian footnote, but a vital engine of India’s rationalist heritage.',
+        simpleAnswerHi:
+          'इस बड़े निबंध की शुरुआत पारंपरिक भारतीय दर्शन इतिहास को पलटने से करें, जहां *Advaita Vedānta* को शिखर और *Cārvāka* को एक छोटा फुटनोट मान लिया जाता है। पहले भाग में **M. N. Roy (`1940`)** के जरिए *Cārvāka*, *Vaiśeṣika* के परमाणुवाद और *Sāṃkhya* की *nirīśvara prakṛti* में छिपे वैज्ञानिक प्रकृतिवाद को रखें। दूसरे भाग में **Gokhale (`2022`)** के ’dialectical catalyst’ सिद्धांत को विस्तार से लिखें—कैसे *Cārvāka* की *pratyakṣa* मांग ने *Nyāya*, बौद्ध और *Mīmāṃsā* को *vyāpti* और तर्कशास्त्र मजबूत करने पर मजबूर किया। तीसरे भाग में *Cārvāka* की तुलना *Vaiśeṣika (`adṛṣṭa`)*, *Sāṃkhya (`Puruṣa`)* और बौद्ध धर्म (`punarbhava/nirvāṇa`) से करें, और अंत में ’सबने *Cārvāka* को हरा दिया’ वाली आपत्ति का जवाब Gokhale के साझा धार्मिक मान्यताओं वाले तर्क से दें।',
         examinerNote:
           'Balance **Roy’s historical retrieval (`Vaiśeṣika, Sāṃkhya, Cārvāka`)** with **Gokhale’s dialectical catalyst thesis** and **cross-school distinctions (`adṛṣṭa, Puruṣa, rebirth`)**.',
         sourceAnchor: 'M. N. Roy (1940), pp. 124–166; Pradeep P. Gokhale (2022), pp. 180–198',
@@ -1881,6 +2173,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the core features of **Cārvāka ontology**—specifically **four-element materialism**, **bhūtacaitanyavāda**, **deha-ātmavāda**, and **svabhāvavāda**—citing **R. Puligandla** and **Debiprasad Chattopadhyaya (2020)**.',
+        questionHi:
+          '**R. Puligandla** और **Debiprasad Chattopadhyaya (`2020`)** के हवाले से **Cārvāka तत्वमीमांसा** की मुख्य विशेषताओं—**four-element materialism**, **bhūtacaitanyavāda**, **deha-ātmavāda**, और **svabhāvavāda**—को समझाएं।',
         keyTermsToInclude: [
           'Caturbhūtavāda (exclusion of ākāśa)',
           'Bhūtacaitanyavāda (fermentation/betel analogy)',
@@ -1894,6 +2188,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'As reconstructed by **R. Puligandla** (`pp. 13–22`) and **Debiprasad Chattopadhyaya** (`2020, pp. 65–85`), Cārvāka ontology is a rigorous **naturalistic materialism** governed by empirical perceptibility.\n\n**1. Four-Element Realism (*Caturbhūtavāda*):** Only four perceptible physical elements—**earth (*pṛthvī*), water (*ap*), fire (*tejas*), and air (*vāyu*)**—constitute reality. Unlike *Nyāya-Vaiśeṣika*, Cārvākas reject **ākāśa** (ether/space) because it is unobservable and known solely by inference.\n\n**2. Emergent Consciousness (*Bhūtacaitanyavāda*) & *Deha-Ātmavāda*:** Rejecting any immortal, disembodied soul (*ātman*), Cārvāka holds that consciousness (*caitanya*) arises as an **emergent property** when the four material elements combine in a living body (*deha*). Using the classic analogies of **intoxicating potency (*madya-śakti*)** emerging from fermented grain and yeast, or red color emerging from betel leaf, areca nut, and lime, Cārvākas maintain that the conscious living organism alone is the self (**deha-ātmavāda**)—ceasing completely when the body disintegrates.\n\n**3. *Svabhāvavāda*:** Physical regularities (`fire burning, water cooling`) flow from the **inherent nature (*svabhāva*)** of material things, eliminating the need for a divine creator (*Īśvara*) or unseen karmic destiny (*adṛṣṭa*).',
+        simpleAnswerHi:
+          'सबसे पहले **Caturbhūtavāda** (`pṛthvī, ap, tejas, vāyu`) को समझाएं और यह जरूर लिखें कि इंद्रियों से न दिखने और सिर्फ अनुमान पर टिके होने के कारण **ākāśa** को क्यों बाहर रखा गया (`Puligandla`)। इसके बाद **bhūtacaitanyavāda** और **deha-ātmavāda** को समझाएं: जैसे चावल-गुड़-खमीर से नशा या पान-चूना से लाली उभरती है, वैसे ही जीवित शरीर में चार तत्वों के संगठन से चेतना उभरती है और शरीर ही आत्मा है। अंत में **svabhāvavāda** लिखें, जो कहता है कि प्रकृति अपने अंदरूनी गुणों से चलती है, न कि ईश्वर (*Īśvara*) या अनदेखे *adṛṣṭa* से।',
         examinerNote:
           'Be sure to include **why *ākāśa* is excluded** and **the fermentation/betel emergence analogy** distinguishing *bhūtacaitanyavāda* from crude panpsychism.',
         sourceAnchor: 'R. Puligandla, pp. 13–22; Debiprasad Chattopadhyaya (2020), pp. 65–85',
@@ -1906,6 +2202,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Cārvāka epistemology** (`pratyakṣa` supremacy, critique of `vyāpti` and Vedic `śabda`, and **Purandara’s** distinction between *laukika* and *alaukika* inference in **Gokhale 1993**) and show how it grounds **Cārvāka’s humanist ethics**.',
+        questionHi:
+          '**Cārvāka ज्ञानमीमांसा** (`pratyakṣa` की सर्वोच्चता, `vyāpti` और वैदिक `śabda` की आलोचना, तथा **Gokhale 1993** में **Purandara** का *laukika* बनाम *alaukika* अनुमान) का विश्लेषण करें और दिखाएं कि यह **Cārvāka की मानवतावादी नैतिकता** को कैसे आधार देती है।',
         keyTermsToInclude: [
           'Pratyakṣa supremacy & Śabda critique',
           'Critique of unconditional Vyāpti & Upādhi',
@@ -1919,6 +2217,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Cārvāka philosophy achieves remarkable systematic unity: its **empirical epistemology** directly clears away supernatural metaphysics to establish a **this-worldly humanist ethics**.\n\n**1. *Pratyakṣa* Supremacy & Critique of Unconditional *Vyāpti*:** In classical reconstructions (`Puligandla, pp. 13–22`), **perception (*pratyakṣa*)** is the sole self-standing foundation of valid knowledge. Orthodox **anumāna** (deductive-universal inference) collapses when claiming certainty because it relies on unconditional **vyāpti** (`invariable universal concomitance free of any limiting condition—upādhi`). Perception grasps only present particulars, never all past, future, or unperceived cases; justifying *vyāpti* by another inference launches **infinite regress (*anavasthā*)**; and Vedic **śabda** merely begs the question while containing internal contradictions.\n\n**2. *Purandara’s* Breakthrough & Reply to Self-Refutation (`Gokhale 1993, pp. 675–682`):** Critics charge that denying all inference traps Cārvākas in *self-refutation* (*svavyāghāta*)—even arguing uses inference! **Pradeep P. Gokhale (1993)** highlights **Purandara’s** crucial distinction: Cārvākas accept **laukika anumāna**—ordinary, practically reliable inference grounded in observable regularities (`like expecting fire from smoke`)—while rejecting **alaukika anumāna** claiming to prove imperceptible entities (`God, soul, svarga, apūrva`).\n\n**3. Grounding Humanist Ethics (`Chattopadhyaya 2020, pp. 65–85`):** Because no *alaukika* proof establishes *paraloka*, *mokṣa*, or karmic *adṛṣṭa*, ethical rationality turns squarely to **iha-loka**. Rejecting ascetic world-denial, Cārvāka affirms **artha** (material production and social well-being) alongside prudent **kāma** (`“no one discards rice because of husks or fish because of bones”`), while unmasking Vedic **śrāddha** rites and animal sacrifices as **priestly livelihood (*jīvikā*)**. **Chattopadhyaya** proves the notorious *“borrow money to drink ghee”* slogan is hostile *pūrvapakṣa* defamation, not authentic *Bārhaspatya* ethics.',
+        simpleAnswerHi:
+          'पहले **pratyakṣa** को मुख्य प्रमाण के रूप में रखें और *vyāpti* की सटीक आलोचना लिखें—क्यों सीमित निरीक्षण से सार्वभौमिक नियम (`∀x`) और छिपी *upādhis* से मुक्ति साबित नहीं हो सकती, तथा वेद (*śabda*) की अचूकता क्यों संदिग्ध है। फिर **Purandara (`Gokhale 1993`)** का अहम सुधार जोड़ें कि *Cārvākas* रोज़मर्रा के व्यावहारिक **laukika anumāna** को मानते हैं और सिर्फ पारलौकिक **alaukika anumāna** को रोकते हैं। अंत में ज्ञानमीमांसा को नैतिकता से जोड़ें: जब स्वर्ग, नरक और *paraloka* का सबूत ही नहीं है, तो पुरोहिती *śrāddha* बेमानी हो जाता है और इसी दुनिया में समझदार सुख व मानवीय भलाई (`artha–kāma`, ’भूसी-चावल’ वाला यथार्थवाद) असली नैतिकता बन जाती है।',
         examinerNote:
           'Integrating **Purandara (`laukika vs. alaukika`)** into the epistemology-to-ethics bridge elevates the essay immediately to M.A. Distinction standard.',
         sourceAnchor: 'Puligandla, pp. 13–22; Gokhale (1993), pp. 675–682; Chattopadhyaya (2020), pp. 65–85',
@@ -1931,6 +2231,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Examine **Ramkrishna Bhattacharya’s** philological recovery of **“Humanist Thought in Lokāyata”** and its significance for contemporary debates on Indian materialism.',
+        questionHi:
+          '**’Humanist Thought in Lokāyata’** की **Ramkrishna Bhattacharya** द्वारा की गई भाषाशास्त्रीय (philological) खोज और भारतीय भौतिकवाद पर समकालीन बहसों में इसके महत्व की जांच करें।',
         keyTermsToInclude: [
           'Sanskrit & Pāli philological forensics',
           'Pre-Cārvākas vs. Cārvākas (2013)',
@@ -1944,6 +2246,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Humanist Thought in Lokāyata”* and *Development of Materialism in India: the pre-Cārvākas and the Cārvākas* (`2013`), **Ramkrishna Bhattacharya** fortifies contemporary Indian materialism through rigorous **Sanskrit and Pāli textual philology**.\n\n**Philological Forensics:** Tracing surviving fragments across *Śaṅkara, Jayanta Bhaṭṭa, Kamalaśīla, Guṇaratna,* and *Mādhavācārya*, Bhattacharya distinguishes early proto-materialists (*Ajita Keśakambalī, Pāyāsi*) from the later formalized *Cārvāka* *darśana* (`Purandara, Aviddhakarṇa`). Crucially, manuscript comparison reveals that the infamous libertine slogan *“while living, borrow money and drink ghee”* (`ṛṇaṃ kṛtvā ghṛtaṃ pibet`) is absent from the earliest authentic citations and originated as **hostile satirical propaganda**.\n\n**Humanist Significance:** What survives textual scrutiny is a deeply **humanist philosophy**: *Lokāyata* denounced violent animal sacrifices, exposed *śrāddha* feeding of invisible ghosts as priestly parasitism, and rejected fatalistic *karma* dogmas that blamed suffering humans on past lives. By insisting that **no higher realm stands above living human welfare (`iha-loka`)**, Bhattacharya demonstrates that ancient *Lokāyata* furnishes indigenous moral resources for modern secular humanism.',
+        simpleAnswerHi:
+          '**Ramkrishna Bhattacharya** की खास ताकत उनकी संस्कृत और पाली **textual philology** है, जिससे वे *Śaṅkara, Jayanta Bhaṭṭa, Kamalaśīla* और *Mādhavācārya* जैसे अलग-अलग ग्रंथों की परतों की तुलना करते हैं। वे दिखाते हैं कि बदनाम श्लोक *’कर्ज लेकर घी पियो’* (*ṛṇaṃ kṛtvā ghṛtaṃ pibet*) शुरुआती स्रोतों में नहीं है, बल्कि विरोधियों द्वारा बाद में जोड़ा गया एक व्यंग्य है। इस सफाई के बाद जो असली *Lokāyata* उभरता है, वह पशु-बलि और पुरोहिती शोषण का विरोध करते हुए जीवित इंसान की भलाई और यथार्थवादी मानवतावाद पर खड़ा दिखता है। यही वजह है कि आज की बहसों में *Lokāyata* को स्वार्थी भोगवाद के बजाय एक गंभीर नैतिक परंपरा के रूप में देखा जाता है।',
         examinerNote:
           'Highlight **Bhattacharya’s philological method** (`tracking exact textual strata and interpolations`) alongside his constructive **humanist** conclusion.',
         sourceAnchor: 'Ramkrishna Bhattacharya, “Humanist Thought in Lokāyata” & (2013)',
@@ -1956,6 +2260,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the contemporary Indian debates on **Materialism, Humanism, Rationalism, and Atheism**—synthesizing **Debiprasad Chattopadhyaya’s (2010)** *What is Living and What is Dead in Indian Philosophy* (`pp. 282–298`), **Ramkrishna Bhattacharya’s** humanist recovery, and **Ramendra’s** twentieth-century lineage (**M. N. Roy, Periyar, and B. R. Ambedkar**).',
+        questionHi:
+          '**Materialism, Humanism, Rationalism और Atheism** पर समकालीन भारतीय बहसों का आलोचनात्मक मूल्यांकन करें—**Debiprasad Chattopadhyaya (`2010`)** की *What is Living and What is Dead in Indian Philosophy*, **Ramkrishna Bhattacharya** के मानवतावाद और **Ramendra** की बीसवीं सदी की परंपरा (**M. N. Roy, Periyar, और B. R. Ambedkar**) को जोड़कर समझाएं।',
         keyTermsToInclude: [
           'What is Living vs. What is Dead (Chattopadhyaya 2010)',
           'Manual labor/Caraka/Lokāyata vs. Māyāvāda & caste',
@@ -1972,6 +2278,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Ancient Excavation to Modern Emancipation:** Having traced *Lokāyata’s* fragmentary origins (Unit 1), its scientific intersections across schools (Unit 2), and its ontology, epistemology, and ethics (Unit 3), **Unit 4** confronts Indian materialism’s contemporary philosophical stakes. Across **Debiprasad Chattopadhyaya (2010)**, **Ramkrishna Bhattacharya**, and **Ramendra**, Indian materialism emerges not as an antiquarian curiosity, but as a living intellectual weapon against **idealist obscurantism, supernatural fatalism, and caste oppression**.\n\n**2. Critique of Idealism — “What is Living and What is Dead” (`Chattopadhyaya 2010, pp. 282–298`):** Refusing both chauvinistic nostalgia and colonial self-hatred, **Chattopadhyaya** applies a rigorous socio-epistemological criterion to India’s philosophical heritage. **“What is Living”** consists of currents oriented toward **secularism, rationalism, and empirical science**—spanning *Lokāyata* naturalism, early non-theistic *Sāṃkhya* (*prakṛti*), *Nyāya-Vaiśeṣika* logic and atomism, earth-affirming proto-*Tantra*, and **Caraka’s** empirical *Āyurveda*. Conversely, **“What is Dead”** encompasses **world-denying idealism (*māyāvāda*)**, scriptural authoritarianism (*śabda-prāmāṇya* above sense and reason), and *karma*-fatalism. Sociologically, Chattopadhyaya ties this divide to *varṇa* stratification: artisans, farmers, and physicians engaged real matter and valued **svabhāva**, whereas leisured priestly elites disparaged physical labor, branded the observable world *mithyā*, and shielded *varṇāśrama* privilege from empirical critique.\n\n**3. Materialism and Humanism (`Ramkrishna Bhattacharya`):** Complementing Chattopadhyaya’s socio-historical analysis, **Ramkrishna Bhattacharya** (`“Humanist Thought in Lokāyata”` & `2013`) provides irrefutable **textual philology**. Separating pre-Cārvāka precursors (`Ajita Keśakambalī, Pāyāsi`) from later *Cārvāka* dialecticians and exposing *“borrow money to drink ghee”* as late hostile interpolation, Bhattacharya restores *Lokāyata’s* authentic **humanist core**: defending living human beings against bloody animal sacrifices, fraudulent *śrāddha* rituals, and soul-myths that devalue earthly justice.\n\n**4. Rationalism, Humanism, and Atheism (`Ramendra`):** In *“Rationalism, Humanism and Atheism,”* **Ramendra** bridges ancient *Lokāyata* directly to **twentieth-century Indian emancipatory thought**. Carefully defining **Rationalism** (*buddhivāda*) as grounding belief in **reason and empirical evidence** rather than blind faith or *śruti* (`critically distinct from Cartesian innate-idea anti-empiricism`), Ramendra argues that consistent rationalism entails **Atheism** (`rejecting unproved creator deities`) and culminates in **Secular Humanism** (`placing human dignity, equality, and earthly well-being above divine commands`). He traces this unified vanguard across **M. N. Roy’s** *Radical Humanism*, **Periyar E. V. Ramasamy’s** militant *Self-Respect* atheism (`pakuttarivu`), and **B. R. Ambedkar’s** rationalist demolition of *śāstric* caste slavery (`echoed by Katti Padma Rao’s 1997 Dalit-Lokāyata perspective and David Lorenzen’s 2013 history of organized rationalism`).\n\n**5. Critical Evaluation & Conclusion:** Spiritual humanists (`like Neo-Vedāntins`) object that universal love can flourish inside theism without adopting materialism or atheism. Yet **Chattopadhyaya**, **Bhattacharya**, and **Ramendra** deliver a compelling philosophical reply: while individual believers may act benevolently, **theological *karma* and *śruti* hierarchies in India historically sanctified graded caste inequality**. Only a **rationalist, naturalistic, and non-supernaturalist humanism**—rooted natively in *Lokāyata* and modernized by Roy, Periyar, and Ambedkar—anchors human equality in verifiable reason rather than priestly dogma.',
+        simpleAnswerHi:
+          'इस निबंध को प्राचीन खोज से आधुनिक मुक्ति की ओर ले जाते हुए लिखें। पहले भाग में **Chattopadhyaya (`2010`)** का पैमाना समझाएं: कैसे *Lokāyata, Caraka, Sāṃkhya* और *Nyāya* का वैज्ञानिक-धर्मनिरपेक्ष हिस्सा ’Living’ है, जबकि शारीरिक श्रम को नीचा दिखाने वाला और जाति-व्यवस्था को ढकने वाला *māyāvāda* ’Dead’ है। दूसरे भाग में **Ramkrishna Bhattacharya** की भाषाशास्त्रीय खोज से *Lokāyata* के करुणापूर्ण मानवतावाद को स्पष्ट करें। तीसरे भाग में **Ramendra** का **Rationalism → Atheism → Humanism** वाला तार्किक पुल समझाएं और इसे **M. N. Roy, Periyar व B. R. Ambedkar** से जोड़ें। अंत में *Indian Rationalism (`buddhivāda / pakuttarivu`)* और यूरोपीय कार्टेशियन तर्कवाद का फर्क बताते हुए *Neo-Vedāntic* आपत्तियों का संतुलित जवाब दें।',
         examinerNote:
           'Synthesize all three Essential Readings (**Chattopadhyaya 2010**, **Bhattacharya**, **Ramendra**) cleanly, connect **M. N. Roy / Periyar / Ambedkar**, and keep **Indian Rationalism vs. Cartesian Rationalism** crystal clear.',
         sourceAnchor: 'Chattopadhyaya (2010), pp. 282–298; R. Bhattacharya; Ramendra; Lorenzen (2013)',

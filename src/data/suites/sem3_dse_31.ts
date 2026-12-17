@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Early Buddhist empiricism objects that turning inward (*āvṛtta-cakṣuḥ*) reveals only shifting mental states, sensations, and consciousness (*khandhas*), not a permanent substantial *Ātman* or *Puruṣa*.',
           counterReply:
             'The Upaniṣadic tradition replies that shifting mental states belong to *manas* and *buddhi* (still part of the chariot’s apparatus, 3.10); the witnessing *rathin* (*Puruṣa*) is the invariant ground enabling those subtle states to appear at all (*pratyag-ātmā*).',
+          simpleSummaryHi:
+            '*Kaṭha Upaniṣad* कहता है कि हमारी इंद्रियां (*indriyas*) बाहर की बदलती चीजों को देखने के लिए बनी हैं (`parāñci khāni`), और बिना लगाम के वे *manas* व *buddhi* को *saṃsāra* में घसीटती हैं। चूंकि सूक्ष्म *Puruṣa* को बाहरी आंख से नहीं देखा जा सकता, इसलिए अमरता (*amṛtatva*) पाने के लिए ध्यान को अंदर मोड़ना (*āvṛtta-cakṣuḥ*) जरूरी है। अगर शुरुआती बौद्ध विचारक कहें कि अंदर देखने पर भी सिर्फ बदलते मानसिक भाव (*khandhas*) दिखते हैं, तो उपनिषद जवाब देते हैं कि वे बदलते भाव *manas* और *buddhi* के हैं, जबकि साक्षी *Puruṣa* उनसे भी सूक्ष्म और शांत है।',
         },
         {
           id: 'u1_arg2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Pūrva-Mīmāṃsā ritualists and later Nyāya critics ask: if mind dissolves completely into quietude (*laya*), isn’t this indistinguishable from deep sleep or unconscious stupor rather than liberating knowledge?',
           counterReply:
             'Maitrī guards against sheer stupor by embedding **tarka** (analytical discernment, 6.18) and *Oṃkāra* contemplation before final *samādhi*: it is *cognitive delusion* and *craving-driven distraction* that dissolve, revealing the luminous, partless *Ātman* rather than blank unconsciousness.',
+          simpleSummaryHi:
+            '*Maitrī Upaniṣad* में तर्क दिया गया है कि मन की बेचैनी बाहरी विषयों (*viṣaya-saṅga*) से जुड़े रहने के कारण होती है—जैसे ईंधन मिलने तक आग जलती रहती है। छह अंगों वाले योग (*ṣaḍaṅga-yoga*: *prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi*) और *Oṃkāra* से जब मन का इंद्रिय-ईंधन रोका जाता है, तो वह बिना ईंधन की आग (*nirindhana-agni*) की तरह अपने मूल स्रोत में शांत (*mano-laya*) हो जाता है। अगर *Mīmāṃsā* या *Nyāya* इसे गहरी नींद या बेहोशी जैसा कहें, तो *Maitrī* इसमें *tarka* (विवेकपूर्ण चिंतन) को शामिल करके साफ करती है कि यह होशपूर्ण मुक्ति है, जड़ता नहीं।',
         },
       ],
       technicalLexicon: [
@@ -192,6 +196,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sitting near with reverence / meditative contemplation',
           technicalMeaning:
             'In early Upaniṣads, *upāsanā* denotes sustained contemplative identification with a cosmic or symbolic truth (such as *Oṃ* or *Puruṣa* in the heart), gradually evolving into *dhyāna*—focused, non-discursive inward absorption leading to liberating direct insight.',
+          simpleMeaningHi:
+            'शुरुआती उपनिषदों में *upāsanā* का मतलब किसी प्रतीक (`जैसे Oṃ या हृदय में स्थित Puruṣa`) के साथ श्रद्धापूर्ण एकाग्र चिंतन था, जो बाद में बिना शब्दों वाले शांत *dhyāna* में विकसित हुआ—यह फल की इच्छा वाले बाहरी *kāmya-karma* से अलग है।',
           contrastTerm: 'Kāmya-karma (ritual action aimed at finite external fruits)',
           sourceAnchor: 'Unit 1 Overview; Kaṭha 3, Śvetāśvatara 3, Maitrī 6 (Olivelle 1998; Galewicz 2020)',
         },
@@ -202,6 +208,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'With eyes turned inward / the inward-facing Self',
           technicalMeaning:
             'The deliberate reversal of ordinary outward-pierced sensory attention (*parāñci khāni*) so that purified *buddhi* directly realizes the immortal, inner witnessing Self.',
+          simpleMeaningHi:
+            '*Āvṛtta-cakṣuḥ* का मतलब है बाहर की ओर भागने वाली इंद्रियों (*parāñci khāni*) को जानबूझकर भीतर की ओर मोड़ना, ताकि शुद्ध *buddhi* अंदर के अमर साक्षी *pratyag-ātmā* को सीधे पहचान सके।',
           contrastTerm: 'Parāñci khāni (outward-directed apertures/senses seeking external objects)',
           sourceAnchor: 'Kaṭha Upaniṣad 4.1 (Olivelle 1998, p. 391)',
         },
@@ -212,6 +220,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Person of the measure of a thumb',
           technicalMeaning:
             'Symbolic contemplative designation of the all-pervading *Puruṣa* as experienced inside the practitioner’s heart-space (*hṛdaye sanniviṣṭaḥ*), realized jointly via heart, wisdom, and mind (*hṛdā manīṣā manasā*).',
+          simpleMeaningHi:
+            '*Aṅguṣṭha-mātra Puruṣa* (अंगूठे के बराबर *Puruṣa*) सर्वव्यापी परमात्मा का वह प्रतीकात्मक रूप है जिसे साधक अपने हृदय के भीतर महसूस करता है और जिसे हृदय, बुद्धि व मन (*hṛdā manīṣā manasā*) से जाना जाता है।',
           contrastTerm: 'Sarvānana-śiro-grīvaḥ (cosmic transcendent aspect pervading all forms)',
           sourceAnchor: 'Śvetāśvatara Upaniṣad 3.13 (Olivelle 1998, p. 419)',
         },
@@ -222,6 +232,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Six-limbed Yoga / philosophical discernment',
           technicalMeaning:
             'The early Upaniṣadic sixfold meditative discipline (*prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi*), omitting *yama–niyama–āsana*, reversing *dhāraṇā/dhyāna*, and elevating reflective inquiry (*tarka*) as an integral contemplative limb.',
+          simpleMeaningHi:
+            '*Ṣaḍaṅga Yoga* *Maitrī Upaniṣad* का छह अंगों वाला ध्यान-मार्ग है (`prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi`), जो *yama-niyama-āsana* को छोड़कर **tarka** (तार्किक विवेक) को खास जगह देता है—यह Patañjali के *Aṣṭāṅga Yoga* से अलग है।',
           contrastTerm: 'Aṣṭāṅga Yoga (Patañjali’s eightfold path without tarka as a limb)',
           sourceAnchor: 'Maitrī Upaniṣad 6.18 (Cowell 1870, p. 268)',
         },
@@ -348,6 +360,8 @@ const suite: CourseStudySuite = {
             'Traditional *samatha*-oriented critics argue that without mastering all four formal *rūpa-jhānas* first, *satipaṭṭhāna* lacks the unifying power needed to cut subtle defilements.',
           counterReply:
             'Anālayo (and *MN* 10’s *cittānupassanā* referencing *mahaggata/samāhita* states) notes that *satipaṭṭhāna* naturally fosters deep *samādhi* (*bojjhaṅga* #6) alongside *dhammavicaya* (#2), operating flexibly across varying depths of concentration.',
+          simpleSummaryHi:
+            'Bhikkhu Anālayo समझाते हैं कि *Satipaṭṭhāna* को *ekāyano maggo* इसलिए कहा गया है क्योंकि यह *kāya, vedanā, citta* और *dhamma* के जरिए सीधे एक ही लक्ष्य (*Nibbāna*) तक ले जाता है। हर अभ्यास के अंत में आने वाला refrain—भीतर-बाहर और उदय-व्यय (*samudaya-vaya*) को बिना किसी आसक्ति (*anissito*) के देखना—अहं और स्थायीपन के भ्रम को तोड़ता है। जो लोग कहते हैं कि पहले चारों *rūpa-jhānas* के बिना *satipaṭṭhāna* अधूरा है, उन्हें Anālayo याद दिलाते हैं कि खुद *MN* 10 के *cittānupassanā* और *bojjhaṅgas* से गहरी *samādhi* अपने आप विकसित होती है।',
         },
         {
           id: 'u2_arg2',
@@ -367,6 +381,8 @@ const suite: CourseStudySuite = {
             'A hedonistic or Upaniṣadic objector might ask: does dissecting *sukha-vedanā* rob human life of all joy, leaving only bleak indifference?',
           counterReply:
             'By explicitly validating *nirāmisa sukha* (unworldly meditative joy) and *pīti/passaddhi* among the Awakening Factors (*bojjhaṅgas*), *MN* 10 shows meditation replaces precarious, craving-bound pleasure with deeper, unentangled serenity.',
+          simpleSummaryHi:
+            '*Paṭiccasamuppāda* में बिना जांची-परखी सुखद अनुभूति (*sukha-vedanā*) लालसा (*taṇhā*) को जन्म देती है, और दुखद अनुभूति घृणा को। *Vedanānupassanā* सांसारिक (*sāmisa*) और असांसारिक (*nirāmisa*) भावनाओं में फर्क करती है, तथा *dhammānupassanā* पांच बाधाओं (*nīvaraṇas*) के बनने-मिटने को दिखाकर ’मैं’ के जुड़ाव को तोड़ती है। अगर कोई कहे कि सुख की जांच करने से जीवन नीरस हो जाएगा, तो *MN* 10 साफ करता है कि यह साधना *nirāmisa sukha* और *pīti/passaddhi* जैसे गहरे शांत आनंद को बढ़ावा देती है।',
         },
       ],
       technicalLexicon: [
@@ -377,6 +393,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Memory/recollection & clear/full comprehension',
           technicalMeaning:
             '*Sati* is lucid, retentive mental presence holding the meditative object and *dhamma* context steadily in mind; *sampajañña* is the accompanying cognitive clarity assessing appropriateness, purpose, and impermanence.',
+          simpleMeaningHi:
+            '*Sati* का मतलब है ध्यान के विषय और *dhamma* के संदर्भ को सक्रिय रूप से याद व हाजिर रखना, जबकि *sampajañña* उसके साथ चलने वाली वह साफ समझ है जो हर स्थिति में औचित्य और अनित्यता को परखती है—यह भुलक्कड़पन (*muṭṭhassacca*) के उलट है।',
           contrastTerm: 'Muṭṭhassacca (forgetfulness / absent-minded distraction)',
           sourceAnchor: 'Shaw (2024) Ch. 2; Anālayo (2006) Ch. 3; MN 10',
         },
@@ -387,6 +405,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'One-going path / direct path',
           technicalMeaning:
             'The programmatic opening epithet of *Satipaṭṭhāna Sutta* signifying a direct, unbranching path converging solely on purification, overcoming sorrow, and realizing *Nibbāna*.',
+          simpleMeaningHi:
+            '*Ekāyano maggo* *Satipaṭṭhāna Sutta* का शुरुआती वाक्य है, जिसका मतलब है बिना भटकाव वाला सीधा रास्ता जो सीधे चित्त की शुद्धि और *Nibbāna* की ओर ले जाता है।',
           contrastTerm: 'Dvidhā-patha (forked or meandering path of doubt/distraction)',
           sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, p. 145); Anālayo (2006) Ch. 1',
         },
@@ -397,6 +417,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Carnal/worldly vs. non-carnal/spiritual feeling-tone',
           technicalMeaning:
             'The canonical subdivision of pleasant, painful, and neutral feelings into those bound up with sensual household attachment (*sāmisa*) and those arising from renunciation, calm, and liberating practice (*nirāmisa*).',
+          simpleMeaningHi:
+            '*Sāmisa* बनाम *Nirāmisa Vedanā* में सुख, दुख और तटस्थ भावनाओं को दो हिस्सों में बांटा जाता है: वे जो सांसारिक कामनाओं से जुड़ी हैं (*sāmisa*), और वे जो वैराग्य व शांत साधना से निकलती हैं (*nirāmisa*)।',
           contrastTerm: 'Vipallāsa-driven craving (blind identification with pleasant or painful feeling)',
           sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, p. 149); Anālayo (2006) Ch. 5',
         },
@@ -407,6 +429,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Mental hindrances & factors of awakening',
           technicalMeaning:
             'The five obstacles obstructing meditative clarity (sensual desire, ill-will, sloth-torpor, restlessness-worry, doubt) contrasted with the seven liberating factors cultivated under *dhammānupassanā* (*sati, dhammavicaya, viriya, pīti, passaddhi, samādhi, upekkhā*).',
+          simpleMeaningHi:
+            '*Nīvaraṇa* मन की वे पांच बाधाएं हैं (`काम, द्वेष, आलस्य, बेचैनी, संदेह`) जो ध्यान रोकती हैं, जबकि *Bojjhaṅga* वे सात जागृति के गुण हैं जिन्हें *dhammānupassanā* में विकसित किया जाता है।',
           contrastTerm: 'Āsavas / Upādānakkhandhas (defilements and clinging aggregates)',
           sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, pp. 151–154); Anālayo (2006) Ch. 6',
         },
@@ -522,6 +546,8 @@ const suite: CourseStudySuite = {
             'Historians like Johannes Bronkhorst (1993) object that early Buddhism originally juxtaposed two incompatible traditions—non-Buddhist thought-cessation (*control*) and distinctively Buddhist liberating insight (*freedom*)—rather than designing one neat hourglass.',
           counterReply:
             'Swearer’s reading targets the *canonical literary structure of the Pāli Suttas themselves*: regardless of pre-canonical strata, the Suttas deliberately subordinate *samādhi* as instrument and elevate *paññā* as liberative release, resolving historical tension into soteriological harmony.',
+          simpleSummaryHi:
+            'Donald K. Swearer (`1973`) पाली सुत्तों के ध्यान को एक ’hourglass’ (रेत-घड़ी) के रूप में दिखाते हैं: पहले *sīla* और *samādhi/jhāna* बिखरे हुए मन को संकुचित करके स्थिर करते हैं (**Control**), और फिर वह एकाग्र मन *anicca, dukkha, anattā* को देखकर मुक्तिदायी प्रज्ञा (**Freedom / vipassanā**) में फैल जाता है। इतिहासकार Johannes Bronkhorst (`1993`) भले ही इसे दो अलग प्राचीन धाराओं का जोड़ मानें, पर Swearer का तर्क खुद पाली सुत्तों की मौजूदा साहित्यिक संरचना पर टिका है जो दोनों को एक-दूसरे का पूरक बनाती है।',
         },
         {
           id: 'u3_arg2',
@@ -541,6 +567,8 @@ const suite: CourseStudySuite = {
             'Rigid *jhāna*-first literalists argue that because the Buddha defined *sammā-samādhi* as the four *jhānas*, *suddha-vipassanā* without prior *rūpa-jhāna* contradicts the Eightfold Path.',
           counterReply:
             'Bodhi replies that *AN* 4.170 (*Yuganaddha Sutta*) explicitly recognizes *vipassanā* preceding *samatha*, and *khaṇika-samādhi* supplies functional access-strength stability until *lokuttara-jhāna* fulfills *sammā-samādhi* at the moment of the Path.',
+          simpleSummaryHi:
+            'Bhikkhu Bodhi (`1998`) दिखाते हैं कि साधक दो रास्तों से आगे बढ़ सकते हैं: *samatha-yānika* पहले *appanā-samādhi* (*jhāna*) पाता है और फिर उसके अंगों में *anicca* देखता है, जबकि *suddha-vipassanā-yānika* सीधे *khaṇika-samādhi* के सहारे मन-शरीर (*nāma-rūpa*) के बदलाव को देखता है। दोनों ही अंत में *lokuttara magga-phala* (लोकोत्तर मार्ग) के क्षण पर *jhāna* जैसी गहराई पा लेते हैं। कट्टर *jhāna*-समर्थकों की आपत्ति पर Bodhi *Yuganaddha Sutta* (*AN* 4.170) का हवाला देते हैं, जहां *vipassanā* के पहले आने को भी मान्यता दी गई है।',
         },
       ],
       technicalLexicon: [
@@ -551,6 +579,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Calm/tranquility vs. clear/special seeing (insight)',
           technicalMeaning:
             '*Samatha* calms, unifies, and stabilizes consciousness on a single object to subdue hindrances (*Control* in Swearer); *vipassanā* investigates arising-and-passing phenomena to discern *anicca, dukkha, anattā* and uproot defilements (*Freedom*).',
+          simpleMeaningHi:
+            '*Samatha* मन को एक विषय पर शांत व स्थिर करके बाधाओं को दबाता है (**Control**), जबकि *Vipassanā* चीजों के बनने-मिटने को देखकर *anicca, dukkha, anattā* की गहरी प्रज्ञा (**Freedom**) जगाती है।',
           contrastTerm: 'Kāma-vitakka & Avijjā (sensual distraction and ignorance)',
           sourceAnchor: 'Swearer (1973); Bodhi (1998); Wallace (1999)',
         },
@@ -561,6 +591,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'One taking serenity as vehicle vs. one taking pure insight as vehicle',
           technicalMeaning:
             'The *samatha-yānika* attains formal *jhāna* first and then contemplates *jhāna*-factors with insight; the *suddha-vipassanā-yānika* (*sukkhavipassaka*) bypasses prior *jhāna* mastery and develops insight directly via *khaṇika-samādhi*.',
+          simpleMeaningHi:
+            '*Samatha-yānika* पहले औपचारिक *jhāna* पाकर फिर उसके अंगों में *vipassanā* देखता है, जबकि *Suddha-vipassanā-yānika* पहले *jhāna* पाए बिना ही सीधे क्षणिक एकाग्रता से *nāma-rūpa* के बदलाव को देखता है।',
           contrastTerm: 'Lokuttara-magga (the shared supramundane attainment where both converge)',
           sourceAnchor: 'Bhikkhu Bodhi (1998), Two Styles of Insight Meditation (BPS Essay 45)',
         },
@@ -571,6 +603,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Momentary concentration vs. fixed absorption concentration',
           technicalMeaning:
             '*Appanā-samādhi* is sustained *jhānic* absorption locked onto a stable conceptual sign (*nimitta*); *khaṇika-samādhi* is fluid, moment-to-moment mental unification tracking rapidly changing *nāma-rūpa* phenomena.',
+          simpleMeaningHi:
+            '*Appanā-samādhi* किसी स्थिर निमित्त पर टिकी गहरी *jhāna* लीनता है, जबकि *Khaṇika-samādhi* तेजी से बदलते हुए मानसिक-शारीरिक अनुभवों के साथ पल-दर-पल चलने वाली लचीली एकाग्रता है।',
           contrastTerm: 'Upacāra-samādhi (neighborhood/access concentration preceding appanā)',
           sourceAnchor: 'Bhikkhu Bodhi (1998); Visuddhimagga tradition',
         },
@@ -581,6 +615,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Liberation of mind & liberation by wisdom',
           technicalMeaning:
             'The twin canonical descriptors of the awakened mind (*āsavakkhaya*): *cetovimutti* emphasizes unshakeable freedom from lust/clinging through mastered concentration, while *paññāvimutti* emphasizes cognitive release from ignorance through liberating insight.',
+          simpleMeaningHi:
+            '*Cetovimutti* गहरी समाधि के जरिए राग-क्लेश से मन की अडिग मुक्ति को दिखाता है, और *Paññāvimutti* प्रज्ञा के जरिए अज्ञान के नाश को—ये दोनों मिलकर अस्थायी *jhāna* मुक्ति से अलग पक्की अर्हत-मुक्ति बनाते हैं।',
           contrastTerm: 'Kuppā cetovimutti (temporary, reversible mental release of mundane jhāna)',
           sourceAnchor: 'Swearer (1973), PEW 23(4): 435–455; Pāli Nikāyas',
         },
@@ -696,6 +732,8 @@ const suite: CourseStudySuite = {
             'If *nirbīja samādhi* drops every cognitive object and even *viveka*-thought ceases, how does the yogin avoid falling backward into unconscious *Prakṛti-laya*?',
           counterReply:
             'Vyāsa and Vācaspati reply that *nirbīja* is preceded by *para-vairāgya* (supreme dispassion) and *dharmamegha-samādhi* rooted in *viveka-khyāti*: unlike ignorant *Prakṛti-laya* (where *kleśa*-seeds slumber ready to re-emerge), *nirbīja* permanently roasts the seeds of *avidyā* so *citta* dissolves irreversibly (*pratiprasava*).',
+          simpleSummaryHi:
+            'Patañjali के *Vibhūti Pāda* में पहले पांच अंग (*yama, niyama, āsana, prāṇāyāma, pratyāhāra*) बाहरी (*bahiraṅga*) हैं, जबकि *dhāraṇā, dhyāna* और *samādhi* का एक साथ अभ्यास (*saṃyama*) *samprajñāta samādhi* के लिए भीतरी (*antaraṅga*) है। लेकिन *samprajñāta* में भी *Prakṛti* का कोई सूक्ष्म विषय या बीज बना रहता है, इसलिए *Kaivalya* के लिए जरूरी *nirbīja (asamprajñāta) samādhi* के सामने खुद *saṃyama* भी *bahiraṅga* है (*YS* 3.8)। व्यास और वाचस्पति मिश्र स्पष्ट करते हैं कि *nirbīja* में कोई बेहोशी नहीं होती क्योंकि यह *para-vairāgya* और *viveka-khyāti* के बाद आता है।',
         },
         {
           id: 'u4_arg2',
@@ -715,6 +753,8 @@ const suite: CourseStudySuite = {
             'Comparative scholars point out that *Bhagavad-Gītā* and bhakti-Yoga traditions—and even *YS* 1.23’s *Īśvara-praṇidhāna*—integrate devotional surrender to a supreme Lord, challenging Eliade’s purely autonomous model.',
           counterReply:
             'Eliade acknowledges *Īśvara*’s pedagogical role as a meditation-support (*ālambana*) in Patañjali, yet demonstrates that structurally *Īśvara* never creates *Puruṣas* or grants salvation by arbitrary grace outside *citta-vṛtti-nirodha*; the summit *Kaivalya* remains strictly *Puruṣa*’s own autonomy.',
+          simpleSummaryHi:
+            'Mircea Eliade (`2009`) कहते हैं कि सामान्य मन आदतों, इंद्रियों और *vāsanās* का गुलाम है, जिसे *aṣṭāṅga-yoga* धीरे-धीरे डी-कंडीशन करता है। जब सारी *citta-vṛttis* रुक जाती हैं, तो न तो किसी ईश्वर में भावनात्मक विलय होता है (*ecstasy*) और न ही बौद्ध *anattā* जैसा शून्य—बल्कि *Puruṣa* अपने ही शुद्ध रूप में स्थित होकर पूर्ण स्वायत्तता (*enstasy*) पाता है। भले ही *YS* 1.23 में *Īśvara-praṇidhāna* का जिक्र हो, पर संरचनात्मक रूप से *Īśvara* ध्यान का एक सहारा (*ālambana*) मात्र है, कोई सृष्टिकर्ता या मुक्तिदाता नहीं।',
         },
       ],
       technicalLexicon: [
@@ -725,6 +765,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'External-limbed vs. internal-limbed practice',
           technicalMeaning:
             'The first five limbs (*yama, niyama, āsana, prāṇāyāma, pratyāhāra*) are *bahiraṅga* (external/preparatory); the final three (*dhāraṇā, dhyāna, samādhi*) are *antaraṅga* (internal) to *samprajñāta samādhi*, yet become *bahiraṅga* relative to *nirbīja samādhi* (*YS* 3.8).',
+          simpleMeaningHi:
+            'योग के पहले पांच अंग (*yama* से *pratyāhāra*) *bahiraṅga* (बाहरी/तैयारी वाले) हैं, जबकि *dhāraṇā, dhyāna, samādhi* *samprajñāta samādhi* के लिए *antaraṅga* (भीतरी) हैं—पर *nirbīja samādhi* के मुकाबले वे भी *bahiraṅga* हैं।',
           contrastTerm: 'Nirbīja / Asamprajñāta Samādhi (seedless absorption beyond saṃyama)',
           sourceAnchor: 'Yoga-sūtra 3.7–3.8 with Vyāsa-bhāṣya (Ganganath Jha 1907)',
         },
@@ -735,6 +777,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Complete holding together / total restraint',
           technicalMeaning:
             'The unified practice of **dhāraṇā** (locus-binding), **dhyāna** (unbroken flow), and **samādhi** (object-only shining) applied simultaneously to a single object (*trayam ekatra saṃyamaḥ*), generating *prajñāloka* (illuminating insight).',
+          simpleMeaningHi:
+            '*Saṃyama* का मतलब है किसी एक ही विषय पर **dhāraṇā**, **dhyāna** और **samādhi** तीनों का एक साथ सध जाना (*trayam ekatra*), जिससे *prajñāloka* (प्रज्ञा का प्रकाश) प्रकट होता है।',
           contrastTerm: 'Vyutthāna (dispersed, ordinary outgoing mental states)',
           sourceAnchor: 'Yoga-sūtra 3.1–3.5 with Tattvavaiśāradī (Ganganath Jha 1907)',
         },
@@ -745,6 +789,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cognitive/object-supported vs. non-cognitive/seedless absorption',
           technicalMeaning:
             '*Samprajñāta* retains an object-support across four progressive levels (*vitarka, vicāra, ānanda, asmitā*); *asamprajñāta* (*nirbīja*) halts every objective *vṛtti* and burns latent *saṃskāras*, leaving *Puruṣa* alone.',
+          simpleMeaningHi:
+            '*Samprajñāta samādhi* में मन किसी सूक्ष्म विषय (*vitarka, vicāra, ānanda, asmitā*) का सहारा लिए रहता है, जबकि *Asamprajñāta (Nirbīja) samādhi* में हर विषय और *vṛtti* रुककर पुराने *saṃskāras* भी भस्म हो जाते हैं।',
           contrastTerm: 'Prakṛti-laya (ignorant temporary dissolution into unmanifest matter)',
           sourceAnchor: 'Yoga-sūtra 1.17–18, 3.8–12 with Vyāsa & Vācaspati (Jha 1907)',
         },
@@ -755,6 +801,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Standing within oneself',
           technicalMeaning:
             'Mircea Eliade’s technical term for Yogic *samādhi* as absolute inward self-coincidence and autonomous isolation of *Puruṣa* (*svarūpa-pratiṣṭhā*), sharply distinguished from mystical *ecstasy* (emotional transport outside oneself).',
+          simpleMeaningHi:
+            '**Enstasy** Mircea Eliade का शब्द है जिसका मतलब है ’खुद के भीतर स्थित होना’—यानी *Puruṣa* का अपने शुद्ध स्वरूप में ठहरना (*svarūpa-pratiṣṭhā*), जो बाहर की ओर ले जाने वाले भावुक *ecstasy* के बिल्कुल उलट है।',
           contrastTerm: 'Ecstasy (ekstasis — stepping outside oneself in visionary or devotional transport)',
           sourceAnchor: 'Eliade (2009), Yoga: Immortality and Freedom, Ch. 2',
         },
@@ -774,17 +822,26 @@ const suite: CourseStudySuite = {
         topic: 'Kaṭha Upaniṣad Vallī 3 — Chariot Hierarchy',
         sourceAnchor: 'Kaṭha Upaniṣad 3.3–3.11 (Olivelle 1998, pp. 387–389)',
         stem: 'In *Kaṭha Upaniṣad* 3.10–3.11, what is the exact ascending order of subtlety immediately above the sense faculties (*indriyas*) up to *Puruṣa*?',
+        stemHi: '*Kaṭha Upaniṣad* 3.10–3.11 में इंद्रियों (*indriyas*) से ठीक ऊपर से लेकर *Puruṣa* तक सूक्ष्मता का सही बढ़ता क्रम क्या है?',
         options: [
           'Sense objects (*arthas*) → mind (*manas*) → intellect (*buddhi*) → Great Self (*mahān ātmā*) → Unmanifest (*avyakta*) → *Puruṣa*',
           'Mind (*manas*) → sense objects (*arthas*) → intellect (*buddhi*) → Unmanifest (*avyakta*) → Great Self (*mahān ātmā*) → *Puruṣa*',
           'Intellect (*buddhi*) → mind (*manas*) → sense objects (*arthas*) → Great Self (*mahān ātmā*) → Unmanifest (*avyakta*) → *Puruṣa*',
           'Mind (*manas*) → intellect (*buddhi*) → Great Self (*mahān ātmā*) → *ahaṃkāra* → Unmanifest (*avyakta*) → *Puruṣa*',
         ],
+        optionsHi: [
+          'इंद्रियों के विषय (*arthas*) → मन (*manas*) → बुद्धि (*buddhi*) → महान आत्मा (*mahān ātmā*) → अव्यक्त (*avyakta*) → *Puruṣa*',
+          'मन (*manas*) → विषय (*arthas*) → बुद्धि (*buddhi*) → अव्यक्त (*avyakta*) → महान आत्मा (*mahān ātmā*) → *Puruṣa*',
+          'बुद्धि (*buddhi*) → मन (*manas*) → विषय (*arthas*) → महान आत्मा (*mahān ātmā*) → अव्यक्त (*avyakta*) → *Puruṣa*',
+          'मन (*manas*) → बुद्धि (*buddhi*) → महान आत्मा (*mahān ātmā*) → *ahaṃkāra* → अव्यक्त (*avyakta*) → *Puruṣa*',
+        ],
         correctIndex: 0,
         correctExplanation:
           '*Kaṭha Upaniṣad* 3.10–3.11 states verbatim: *indriyebhyaḥ parā hy arthā arthebhyaś ca paraṃ manaḥ / manasas tu parā buddhir buddher ātmā mahān paraḥ / mahataḥ param avyaktam avyaktāt puruṣaḥ paraḥ*—placing *arthas* (objects) immediately above *indriyas*, followed by *manas, buddhi, mahān ātmā, avyakta,* and *Puruṣa*.',
         teachingTakeaway:
           'In *Kaṭha* 3.10, sense-objects (*arthas*) rank *above/beyond* the senses (*indriyas*) before *manas*, reflecting how external targets govern sensory pull until reined in.',
+        explanationHi:
+          'सही जवाब (A) है। *Kaṭha Upaniṣad* 3.10–3.11 में साफ क्रम दिया गया है कि इंद्रियों से ऊपर *arthas* (विषय), उनसे ऊपर *manas*, फिर *buddhi*, *mahān ātmā*, *avyakta* और सबसे ऊपर *Puruṣa* है।',
         distractorAnalysis: {
           1: {
             trapName: 'Indriya–Manas Direct Jump',
@@ -811,17 +868,26 @@ const suite: CourseStudySuite = {
         topic: 'Kaṭha Upaniṣad 4.1 — Inward-Turned Gaze',
         sourceAnchor: 'Kaṭha Upaniṣad 4.1 & 3.12 (Olivelle 1998, pp. 389–391)',
         stem: 'Consider the following Assertion [A] and Reason [R] regarding *Kaṭha Upaniṣad* 4.1:\n\n**Assertion [A]:** Ordinary beings perceive external things rather than the inner Self (*antarātman*).\n**Reason [R]:** The Self-existent (*Svayambhū*) pierced the apertures of the senses outward (*parāñci khāni*), so only a steadfast seeker (*dhīra*) desiring immortality turns the eye inward (*āvṛtta-cakṣuḥ*).',
+        stemHi: '*Kaṭha Upaniṣad* 4.1 के बारे में Assertion [A] और Reason [R] पर विचार करें:\n**Assertion [A]:** सामान्य प्राणी भीतर के *antarātman* के बजाय बाहरी चीजों को देखते हैं।\n**Reason [R]:** *Svayambhū* ने इंद्रियों के द्वार बाहर की ओर खोले (*parāñci khāni*), इसलिए केवल अमरता की इच्छा रखने वाला धीर साधक (*dhīra*) ही दृष्टि को भीतर मोड़ता है (*āvṛtta-cakṣuḥ*)।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A]',
           'Both [A] and [R] are true, and [R] IS the exact explanation of [A]',
           '[A] is true, but [R] is false because *Kaṭha* 4.1 attributes outward perception solely to *māyā*',
           '[A] is false, because *Kaṭha* teaches that ordinary senses perceive *Brahman* directly',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सटीक व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि *Kaṭha* 4.1 बाहरी दृष्टि को केवल *māyā* बताता है।',
+          '[A] गलत है, क्योंकि *Kaṭha* सिखाता है कि सामान्य इंद्रियां सीधे *Brahman* को देखती हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] directly paraphrase *Kaṭha Upaniṣad* 4.1 (*parāñci khāni vyatṛṇat svayambhūs tasmāt parāṅ paśyati nāntarātman / kaścid dhīraḥ pratyag-ātmānam aikṣad āvṛtta-cakṣur amṛtatvam icchan*), where *tasmāt* (“therefore”) makes [R] the direct causal explanation of [A].',
         teachingTakeaway:
           'In *Kaṭha* 4.1, *tasmāt* links the outward design of sense apertures (*parāñci khāni*) directly to outward-bound cognition and the need for contemplative reversal (*āvṛtta-cakṣuḥ*).',
+        explanationHi:
+          'सही जवाब (B) है। *Kaṭha* 4.1 खुद *tasmāt* (’इसलिए’) जोड़कर बताता है कि इंद्रियों की बनावट बाहर की ओर होने के कारण ही सामान्य लोग बाहर देखते हैं, और साधक को दृष्टि भीतर मोड़नी पड़ती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Link (Tasmāt)',
@@ -848,17 +914,26 @@ const suite: CourseStudySuite = {
         topic: 'Śvetāśvatara Upaniṣad 3.8–15',
         sourceAnchor: 'Śvetāśvatara Upaniṣad 3.8–15 (Olivelle 1998, pp. 417–421)',
         stem: 'Which of the following statements accurately reflect *Śvetāśvatara Upaniṣad* Adhyāya 3.8–15?\n\n**I.** Knowing the Great *Puruṣa*, sun-colored beyond darkness (*ādityavarṇaṃ tamasaḥ parastāt*), is declared the sole way to pass beyond death.\n**II.** That *Puruṣa* is *aṅguṣṭha-mātra* (thumb-sized) seated in the heart, yet simultaneously *arūpam* (formless) and *sarvabhūta-guhāśayaḥ* (dwelling in all beings).\n**III.** *Śvetāśvatara* 3.13 specifies that this inner *Puruṣa* is realized solely through sensory austerity (*tapas*), explicitly rejecting intellect (*manīṣā*) and mind (*manas*).\n\nSelect the correct combination:',
+        stemHi: '*Śvetāśvatara Upaniṣad* 3.8–15 के बारे में इनमें से कौन-से कथन सही हैं?\n**I.** अंधकार से परे सूर्य-समान *Puruṣa* को जानना ही मृत्यु से पार जाने का एकमात्र रास्ता बताया गया है।\n**II.** वह *Puruṣa* हृदय में अंगूठे के आकार (*aṅguṣṭha-mātra*) का है, पर साथ ही निराकार (*arūpam*) और सब प्राणियों में बसने वाला है।\n**III.** *Śvetāśvatara* 3.13 कहता है कि इस *Puruṣa* को सिर्फ कठोर तपस्या से जाना जाता है और यह *manīṣā* व *manas* को सिरे से नकारता है।\nसही विकल्प चुनें:',
         options: [
           'I only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I (*3.8*) and II (*3.10–11, 3.13*) accurately capture *Śvetāśvatara* 3.8–15. Statement III is false because verse 3.13 explicitly affirms realization through heart, wisdom/intellect, and mind (*hṛdā manīṣā manasābhiklṛptaḥ*).',
         teachingTakeaway:
           '*Śvetāśvatara* 3.13 unites affective heart (*hṛdā*), discerning wisdom (*manīṣā*), and steadied mind (*manasā*) rather than rejecting intellectual discernment.',
+        explanationHi:
+          'सही जवाब (C) है। कथन I और II बिल्कुल सही हैं, जबकि III गलत है क्योंकि श्लोक 3.13 साफ कहता है कि वह *Puruṣa* हृदय, प्रज्ञा (*manīṣā*) और मन (*manas*) के द्वारा जाना जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Heart-vs.-Formless False Dichotomy',
@@ -885,17 +960,26 @@ const suite: CourseStudySuite = {
         topic: 'Maitrī Upaniṣad 6.18 — Ṣaḍaṅga Yoga vs. Aṣṭāṅga Yoga',
         sourceAnchor: 'Maitrī Upaniṣad 6.18 (Cowell 1870, p. 268)',
         stem: 'How does the *ṣaḍaṅga yoga* (sixfold yoga) of *Maitrī Upaniṣad* 6.18 differ structurally from Patañjali’s *aṣṭāṅga yoga*?',
+        stemHi: '*Maitrī Upaniṣad* 6.18 का *ṣaḍaṅga yoga* (छह अंगों वाला योग) Patañjali के *aṣṭāṅga yoga* से संरचना में कैसे अलग है?',
         options: [
           '*Maitrī* replaces *prāṇāyāma* and *samādhi* with Vedic sacrifice and *Oṃkāra* chanting',
           '*Maitrī* adds *bhakti* and *jñāna* to Patañjali’s six internal limbs',
           '*Maitrī* places *dhāraṇā* before *dhyāna* and includes *āsana* as the foundational first limb',
           '*Maitrī* omits *yama, niyama,* and *āsana*, places *dhyāna* before *dhāraṇā*, and includes *tarka* (reflective discernment)',
         ],
+        optionsHi: [
+          '*Maitrī* *prāṇāyāma* और *samādhi* की जगह वैदिक यज्ञ और *Oṃkāra* जप रखती है।',
+          '*Maitrī* Patañjali के छह भीतरी अंगों में *bhakti* और *jñāna* जोड़ती है।',
+          '*Maitrī* *dhāraṇā* को *dhyāna* से पहले रखती है और *āsana* को पहला मुख्य अंग मानती है।',
+          '*Maitrī* *yama, niyama* और *āsana* को छोड़ देती है, *dhyāna* को *dhāraṇā* से पहले रखती है, और **tarka** (विवेकपूर्ण चिंतन) को शामिल करती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *Maitrī Upaniṣad* 6.18 (Cowell 1870, p. 268), the six limbs are *prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka,* and *samādhi*. Thus it omits *yama, niyama, āsana*, reverses Patañjali’s *dhāraṇā → dhyāna* sequence, and uniquely elevates *tarka* as an independent limb.',
         teachingTakeaway:
           'Always remember *Maitrī* 6.18’s exact six limbs: *prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi*.',
+        explanationHi:
+          'सही जवाब (D) है। *Maitrī* 6.18 के छह अंग हैं: *prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka* और *samādhi*—इसमें *yama-niyama-āsana* नहीं हैं, क्रम थोड़ा उलटा है और *tarka* जुड़ा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ritual-Substitution Misreading',
@@ -922,17 +1006,26 @@ const suite: CourseStudySuite = {
         topic: 'Maitrī Upaniṣad 6.24–25 — Nirindhana-Agni Mind-Dissolution',
         sourceAnchor: 'Maitrī Upaniṣad 6.24–25 (Cowell 1870, pp. 270–272)',
         stem: 'Let `F(x)` mean “*x* persists as agitated fuel-driven fire/thought”, `S(x)` mean “*x* receives external sense-fuel (*viṣaya-saṅga*)”, and `L(x)` mean “*x* subsides into its own pure source (*svayonau upaśāmyati*)”. Which logical schema best formalizes *Maitrī Upaniṣad* 6.24–25’s *nirindhana-agni* argument for liberation?',
+        stemHi: 'मान लें `F(x)` = ’*x* ईंधन से जलती आग/विचार की तरह बेचैन है’, `S(x)` = ’*x* को बाहरी इंद्रिय-ईंधन (*viṣaya-saṅga*) मिल रहा है’, और `L(x)` = ’*x* अपने शुद्ध स्रोत में शांत हो जाता है (*svayonau upaśāmyati*)’। *Maitrī Upaniṣad* 6.24–25 के *nirindhana-agni* तर्क को कौन-सा तार्किक रूप सबसे सही दिखाता है?',
         options: [
           '`∀x (F(x) ↔ S(x)) ∧ (¬S(citta) → L(citta))` — because mental turbulence depends on sensory fuel, withdrawing fuel causes *citta* to subside naturally into its source',
           '`∀x (S(x) → L(x))` — multiplying sensory objects accelerates mental dissolution into *Brahman*',
           '`¬∃x L(x)` — neither fire nor mind can ever return to its origin once ignited',
           '`∀x (L(x) ↔ ¬P(x))` where `P` is *prāṇāyāma* — cessation of breath-control alone brings *mano-laya*',
         ],
+        optionsHi: [
+          '`∀x (F(x) ↔ S(x)) ∧ (¬S(citta) → L(citta))` — क्योंकि मन की बेचैनी इंद्रिय-ईंधन पर टिकी है, ईंधन हटाने पर *citta* अपने आप अपने स्रोत में शांत हो जाता है।',
+          '`∀x (S(x) → L(x))` — इंद्रिय-विषयों को बढ़ाने से मन जल्दी *Brahman* में लीन होता है।',
+          '`¬∃x L(x)` — एक बार जलने के बाद न आग और न मन कभी अपने स्रोत में लौट सकता है।',
+          '`∀x (L(x) ↔ ¬P(x))` जहां `P` = *prāṇāyāma* — केवल सांस रोकना बंद करने से ही *mano-laya* होता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '*Maitrī* 6.24–25 argues that just as fire burns only while fed fuel (`F(x) ↔ S(x)`), so *citta* remains bound and agitated only through sensory fuel (*viṣaya-saṅga*); halting sensory fuel (`¬S(citta)`) causes *citta* to subside effortlessly into its source (`L(citta)`).',
         teachingTakeaway:
           'The *nirindhana-agni* principle grounds *mano-laya* causally: starving *citta* of sensory fuel dissolves bondage without violent suppression.',
+        explanationHi:
+          'सही जवाब (A) है। *Maitrī* 6.24–25 का *nirindhana-agni* सिद्धांत बताता है कि जब तक ईंधन (`S`) है, बेचैनी (`F`) है; इसलिए *citta* से इंद्रिय-ईंधन हटाना (`¬S`) उसे अपने आप शांत (*L*) कर देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Tantric-Hedonic Inversion',
@@ -963,17 +1056,26 @@ const suite: CourseStudySuite = {
         topic: 'Meaning of Sati — Sarah Shaw & Anālayo',
         sourceAnchor: 'Shaw (2024) Ch. 2; Anālayo (2006) Ch. 3; MN 10',
         stem: 'According to Sarah Shaw (2024, Ch. 2) and Bhikkhu Anālayo (2006, Ch. 3), what is the foundational Pāli meaning and operational role of *sati* (Skt. *smṛti*) in early Buddhist meditation?',
+        stemHi: 'Sarah Shaw (`2024`) और Bhikkhu Anālayo (`2006`) के अनुसार शुरुआती बौद्ध ध्यान में *sati* (संस्कृत *smṛti*) का बुनियादी अर्थ और काम क्या है?',
         options: [
           'Blank, contentless cognitive emptiness that eliminates all conceptual memory',
           'Active recollection/calling-to-mind and lucid present awareness that guards the meditative frame alongside *sampajañña* and *ātāpī*',
           'Passive, morally neutral relaxation stripped of wholesome (*kusala*) vs. unwholesome (*akusala*) discernment',
           'Discursive philosophical debate over metaphysical *Ātman* doctrines',
         ],
+        optionsHi: [
+          'एकदम खाली और विचारहीन शून्य जिसमें सारी स्मृति खत्म हो जाती है।',
+          'सक्रिय रूप से याद/हाजिर रखना और सजग वर्तमान उपस्थिति जो *sampajañña* व *ātāpī* के साथ ध्यान के दायरे की रक्षा करती है।',
+          'सही (*kusala*) और गलत (*akusala*) की परख से रहित एक तटस्थ विश्राम।',
+          'स्थायी *Ātman* के सिद्धांतों पर दार्शनिक बहस करना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Shaw (2024, Ch. 2) emphasizes that *sati* retains its root sense of memory/recollection—an active, watchful presence (like the *dovārika* gatekeeper) keeping the meditation object and Dhamma truths steadily in mind alongside *ātāpī* and *sampajañña*.',
         teachingTakeaway:
           'Early Buddhist *sati* is active lucid recollection within an ethical-soteriological framework, not blank stupor or value-free stress reduction.',
+        explanationHi:
+          'सही जवाब (B) है। Shaw और Anālayo दोनों जोर देते हैं कि *sati* एक द्वारपाल (*dovārika*) की तरह सक्रिय सजगता है जो ध्यान के विषय और धम्म की समझ को लगातार याद रखती है, न कि कोई खाली सुन्नपन।',
         distractorAnalysis: {
           0: {
             trapName: 'Blank-Mind Fallacy',
@@ -1000,17 +1102,26 @@ const suite: CourseStudySuite = {
         topic: 'Ekāyano Maggo & Satipaṭṭhāna Refrain',
         sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, pp. 145–146); Anālayo (2006) Chs. 1–2',
         stem: 'In Bhikkhu Anālayo’s analysis of the *Satipaṭṭhāna Sutta* (*MN* 10, Chs. 1–2), what does the phrase *ekāyano maggo* signify, and what recurring instruction closes every single contemplation?',
+        stemHi: '*Satipaṭṭhāna Sutta* (*MN* 10) पर Bhikkhu Anālayo के विश्लेषण में *ekāyano maggo* का क्या अर्थ है, और हर अभ्यास के अंत में कौन-सा दोहराया जाने वाला निर्देश (refrain) आता है?',
         options: [
           '“An exclusive sectarian path rejecting all *jhāna*”; closing refrain focuses exclusively on internal (*ajjhattaṃ*) breath',
           '“A forked two-stage path separating laypeople from monastics”; closing refrain recommends praying for rebirth in heaven',
           '“The direct (unbranching) path leading to one goal (*Nibbāna*)”; closing refrain directs attention internally, externally, and both, to arising-and-passing (*samudaya-vaya*), clinging to nothing (*anissito*)',
           '“The purely physical path”; closing refrain restricts *samudaya-vaya* observation strictly to *kāyānupassanā*',
         ],
+        optionsHi: [
+          '’सभी *jhāna* को नकारने वाला संप्रदायवादी रास्ता’; अंतिम निर्देश केवल अंदरूनी (*ajjhattaṃ*) सांस पर ध्यान देता है।',
+          '’गृहस्थों और भिक्षुओं को अलग करने वाला दो-चरणीय रास्ता’; अंतिम निर्देश स्वर्ग में जन्म की प्रार्थना करने को कहता है।',
+          '’एक ही लक्ष्य (*Nibbāna*) की ओर ले जाने वाला सीधा रास्ता’; अंतिम निर्देश भीतर, बाहर और दोनों ओर उदय-व्यय (*samudaya-vaya*) को बिना आसक्ति (*anissito*) देखने को कहता है।',
+          '’सिर्फ शारीरिक रास्ता’; अंतिम निर्देश *samudaya-vaya* को केवल *kāyānupassanā* तक सीमित रखता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Anālayo (Ch. 1) shows *ekāyano* means “direct path” going straight to one destination (*Nibbāna*), while the universal refrain (Ch. 2) recurs after *every* exercise across all four foundations—directing insight to *ajjhattaṃ*, *bahiddhā*, both, *samudaya-vaya*, bare awareness (*ñāṇamattāya*), and non-clinging (*anissito*).',
         teachingTakeaway:
           'The *Satipaṭṭhāna* refrain (*ajjhattaṃ/bahiddhā* + *samudaya-vaya* + *anissito*) is the engine transforming descriptive noticing into liberating *vipassanā*.',
+        explanationHi:
+          'सही जवाब (C) है। *Ekāyano maggo* का मतलब *Nibbāna* का सीधा रास्ता है, और हर खंड के अंत का refrain सामान्य देखने को *samudaya-vaya* व *anissito* के जरिए *vipassanā* प्रज्ञा में बदल देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sectarian Exclusivity & Internal-Only Error',
@@ -1037,17 +1148,26 @@ const suite: CourseStudySuite = {
         topic: 'Kāyānupassanā & Vedanānupassanā (MN 10)',
         sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, pp. 146–150); Anālayo (2006) Chs. 4–5',
         stem: 'Evaluate the following statements about the first two foundations in the *Satipaṭṭhāna Sutta* (*MN* 10):\n\n**I.** *Kāyānupassanā* includes *ānāpānasati*, four postures (*iriyāpatha*), *sampajañña*, 31 anatomical parts (*paṭikkūlamanasikāra*), four elements (*dhātumanasikāra*), and nine charnel-ground contemplations.\n**II.** In *vedanānupassanā*, pleasant, painful, and neutral feelings are each subdivided into worldly (*sāmisa*) and unworldly (*nirāmisa*).\n**III.** *Asubha* and charnel-ground contemplations aim to generate self-hatred and depressed grief (*domanassa*) toward physical existence.\n\nWhich statements are accurate?',
+        stemHi: '*Satipaṭṭhāna Sutta* (*MN* 10) के पहले दो आधारों के बारे में इन कथनों को परखें:\n**I.** *Kāyānupassanā* में *ānāpānasati*, चार आसन (*iriyāpatha*), *sampajañña*, 31 शारीरिक अंग, चार तत्व और नौ श्मशान-चिंतन शामिल हैं।\n**II.** *Vedanānupassanā* में सुखद, दुखद और तटस्थ भावनाओं को सांसारिक (*sāmisa*) और असांसारिक (*nirāmisa*) में बांटा गया है।\n**III.** *Asubha* और श्मशान-चिंतन का मकसद शरीर के प्रति आत्म-घृणा और उदासी (*domanassa*) पैदा करना है।\nकौन-से कथन सही हैं?',
         options: [
           'I only',
           'II and III only',
           'I, II, and III',
           'I and II only',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'I, II, और III',
+          'केवल I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I and II accurately summarize *kāyānupassanā* and *vedanānupassanā* in *MN* 10. Statement III is false: *MN* 10 explicitly instructs *vineyya loke abhijjhā-domanassaṃ* (removing both craving *and* grief/aversion); *asubha* counters infatuation (*rāga*) rather than cultivating depression.',
         teachingTakeaway:
           'Remember *vineyya abhijjhā-domanassaṃ*: *Satipaṭṭhāna* eliminates *domanassa* (aversion/dejection) just as firmly as *abhijjhā* (covetousness).',
+        explanationHi:
+          'सही जवाब (D) है। कथन I और II बिल्कुल सही हैं, जबकि III गलत है क्योंकि *MN* 10 शुरू से ही *abhijjhā-domanassaṃ* (लालच और उदासी/घृणा दोनों) को दूर करने का निर्देश देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Vedanā Subdivision',
@@ -1074,17 +1194,26 @@ const suite: CourseStudySuite = {
         topic: 'Cittānupassanā & Dhammānupassanā Nuances',
         sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, pp. 150–155); Anālayo (2006) Chs. 6 & 10',
         stem: 'In *MN* 10’s *cittānupassanā*, what does the pair *saṅkhittaṃ cittaṃ* vs. *vikkhittaṃ cittaṃ* signify, and what are the five frameworks contemplatively examined under *dhammānupassanā*?',
+        stemHi: '*MN* 10 के *cittānupassanā* में *saṅkhittaṃ cittaṃ* बनाम *vikkhittaṃ cittaṃ* का क्या मतलब है, और *dhammānupassanā* में किन पांच ढांचों की जांच की जाती है?',
         options: [
           '*Saṅkhitta* = sluggish/contracted mind (tainted by sloth-torpor) vs. *vikkhitta* = scattered/distracted mind; *dhammānupassanā* examines Five Hindrances, Five Aggregates, Six Sense-Bases, Seven Awakening Factors, and Four Noble Truths',
           '*Saṅkhitta* = concentrated *jhāna* mind vs. *vikkhitta* = liberated mind; *dhammānupassanā* examines only the Four Noble Truths and *Kasiṇas*',
           '*Saṅkhitta* = mind with lust vs. *vikkhitta* = mind without lust; *dhammānupassanā* examines the Eightfold Path and Four *Brahmavihāras*',
           '*Saṅkhitta* = non-self *citta* vs. *vikkhitta* = eternal *Ātman*; *dhammānupassanā* examines Patañjali’s five *kleśas*',
         ],
+        optionsHi: [
+          '*Saṅkhitta* = सुस्त/सिकुड़ा हुआ मन (आलस्य से ग्रस्त) बनाम *vikkhitta* = बिखरा हुआ मन; *dhammānupassanā* में पांच बाधाएं, पांच स्कंध, छह इंद्रिय-द्वार, सात जागृति-अंग और चार आर्य सत्य देखे जाते हैं।',
+          '*Saṅkhitta* = एकाग्र *jhāna* मन बनाम *vikkhitta* = मुक्त मन; *dhammānupassanā* केवल चार आर्य सत्य और *Kasiṇas* देखता है।',
+          '*Saṅkhitta* = राग वाला मन बनाम *vikkhitta* = राग-रहित मन; *dhammānupassanā* अष्टांगिक मार्ग और चार *Brahmavihāras* देखता है।',
+          '*Saṅkhitta* = *anattā* मन बनाम *vikkhitta* = अमर *Ātman*; *dhammānupassanā* पतंजलि के पांच *kleśas* देखता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'As Anālayo (Ch. 6) and the Pāli commentaries clarify, *saṅkhittaṃ cittaṃ* denotes a shrunken/sluggish mind under *thīna-middha* (not positive *samādhi*, which appears separately as *samāhitaṃ cittaṃ*!), paired with *vikkhitta* (restlessly distracted). *Dhammānupassanā* comprises the five frameworks: *nīvaraṇas, khandhas, āyatanas, bojjhaṅgas,* and *ariyasaccas*.',
         teachingTakeaway:
           'Never confuse *saṅkhittaṃ cittaṃ* (slothfully contracted) with *samāhitaṃ cittaṃ* (healthily concentrated) in *MN* 10!',
+        explanationHi:
+          'सही जवाब (A) है। *Saṅkhittaṃ cittaṃ* को *samāhita* (अच्छी एकाग्रता) से नहीं मिलाना चाहिए; यह *thīna-middha* (सुस्ती) से सिकुड़ा हुआ मन है, जिसके विपरीत *vikkhitta* बिखरा हुआ मन है।',
         distractorAnalysis: {
           1: {
             trapName: 'Saṅkhitta = Samādhi False Equivalence',
@@ -1111,17 +1240,26 @@ const suite: CourseStudySuite = {
         topic: 'Satipaṭṭhāna Culmination & Sati in Bojjhaṅgas',
         sourceAnchor: 'MN 10 (Ñāṇamoli & Bodhi 1995, pp. 153–155); Anālayo (2006) Chs. 6 & 10',
         stem: 'Consider Assertion [A] and Reason [R] regarding the climax of the *Satipaṭṭhāna Sutta* (*MN* 10, Anālayo Chs. 6 & 10):\n\n**Assertion [A]:** *Satipaṭṭhāna* practice can culminate directly in either *Arahattaphala* (final knowledge here and now) or *Anāgāmitā* (Non-Return) within seven years down to seven days.\n**Reason [R]:** Within *dhammānupassanā*, *sati* itself stands first among the Seven Awakening Factors (*bojjhaṅgas*), initiating *dhammavicaya, viriya, pīti, passaddhi, samādhi,* and *upekkhā*, and directly realizing the Four Noble Truths.',
+        stemHi: '*Satipaṭṭhāna Sutta* (*MN* 10) के चरम फल पर Assertion [A] और Reason [R] पर विचार करें:\n**Assertion [A]:** *Satipaṭṭhāna* का अभ्यास सात साल से लेकर सात दिन के भीतर सीधे *Arahattaphala* या *Anāgāmitā* तक पहुंचा सकता है।\n**Reason [R]:** *Dhammānupassanā* में *sati* ही सात जागृति-अंगों (*bojjhaṅgas*) में सबसे पहले आता है, जो *dhammavicaya, viriya, pīti, passaddhi, samādhi, upekkhā* को जगाकर चार आर्य सत्यों का साक्षात्कार कराता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT a relevant causal support for [A]',
           'Both [A] and [R] are true, and [R] explains how *satipaṭṭhāna* matures into Awakening',
           '[A] is false, because *MN* 10 promises at best Stream-Entry (*Sotāpatti*), never *Arahattaphala*',
           '[R] is false, because *upekkhā* stands first among the Seven Awakening Factors',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] का प्रासंगिक कारण नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R] बताता है कि *satipaṭṭhāna* जागृति में कैसे पकता है।',
+          '[A] गलत है, क्योंकि *MN* 10 ज्यादा से ज्यादा *Sotāpatti* का वादा करता है, *Arahattaphala* का नहीं।',
+          '[R] गलत है, क्योंकि सात जागृति-अंगों में *upekkhā* सबसे पहले आता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] (*MN* 10 closing *byākaraṇa*, Anālayo Ch. 10) and [R] (*bojjhaṅga* and *ariyasacca* sections of *dhammānupassanā*, Ch. 6) are exact textual facts, and the *bojjhaṅga–ariyasacca* progression explains *how* sustained *satipaṭṭhāna* matures into *Arahattaphala* or *Anāgāmitā*.',
         teachingTakeaway:
           'In *MN* 10’s closing *byākaraṇa*, the two guaranteed fruits of dedicated practice are *aññā* (*Arahatship*) or *Anāgāmitā*—and *sati-bojjhaṅga* launches the Awakening sequence.',
+        explanationHi:
+          'सही जवाब (B) है। *MN* 10 के अंत में *Arahattaphala* या *Anāgāmitā* का स्पष्ट आश्वासन है, और *bojjhaṅga* श्रृंखला में *sati* ही पहला कदम है जो साधना को पूर्ण जागृति तक ले जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected-Climax Misreading',
@@ -1152,17 +1290,26 @@ const suite: CourseStudySuite = {
         topic: 'Swearer (1973) — Control and Freedom Hourglass Model',
         sourceAnchor: 'Swearer, D. K. (1973), Control and Freedom, PEW 23(4): 435–455',
         stem: 'In Donald K. Swearer’s (1973) *“Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas,”* what does his **hourglass metaphor** illustrate?',
+        stemHi: 'Donald K. Swearer (`1973`) के लेख *’Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas’* में उनकी **hourglass (रेत-घड़ी) उपमा** क्या दर्शाती है?',
         options: [
           'That Buddhist meditation begins in unrestricted freedom and ends in rigid sensory control',
           'That *samādhi* and *vipassanā* are incompatible historical accidents that never interact',
           'That meditation narrows consciousness through ethical-concentrative **control** (*sīla / samādhi*) to a unified focal point before opening outward into expansive **freedom** (*vipassanā / paññā / Nibbāna*)',
           'That time spent meditating is strictly limited to one hour per sitting',
         ],
+        optionsHi: [
+          'कि बौद्ध ध्यान असीम स्वतंत्रता से शुरू होकर कठोर इंद्रिय-नियंत्रण पर खत्म होता है।',
+          'कि *samādhi* और *vipassanā* दो बेमेल ऐतिहासिक दुर्घटनाएं हैं जो कभी नहीं मिलतीं।',
+          'कि ध्यान पहले नैतिक-एकाग्र **control** (*sīla / samādhi*) के जरिए चेतना को एक बिंदु पर केंद्रित करता है और फिर व्यापक **freedom** (*vipassanā / paññā / Nibbāna*) में खुल जाता है।',
+          'कि ध्यान करने का समय प्रति बैठक ठीक एक घंटे तक सीमित होता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Swearer (1973) uses the hourglass figure to show the dialectical structure of Pāli meditation: wide ethical/worldly foundation → progressive narrowing into concentrated *samādhi* (**Control**) → opening outward into unconditioned insight and release (**Freedom**).',
         teachingTakeaway:
           'Swearer’s hourglass captures complementarity: *Control* (*samādhi*) purifies and focuses the mind so *Freedom* (*vipassanā/Nibbāna*) can blossom.',
+        explanationHi:
+          'सही जवाब (C) है। Swearer की hourglass आकृति दिखाती है कि *samādhi* का ’Control’ मन को साधने का जरिया है, ताकि बाद में *vipassanā* और *Nibbāna* की ’Freedom’ पूरी तरह खिल सके।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Hourglass Direction',
@@ -1189,17 +1336,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhikkhu Bodhi (1998) — Two Styles of Insight Meditation',
         sourceAnchor: 'Bodhi, B. (1998), Two Styles of Insight Meditation, BPS Essay 45',
         stem: 'How does Bhikkhu Bodhi (1998) distinguish the *samatha-yānika* from the *suddha-vipassanā-yānika* practitioner?',
+        stemHi: 'Bhikkhu Bodhi (`1998`) *samatha-yānika* और *suddha-vipassanā-yānika* साधकों के बीच क्या अंतर करते हैं?',
         options: [
           'The *samatha-yānika* practices strictly seated breath meditation, whereas *suddha-vipassanā-yānika* practices only ritual chanting',
           'The *samatha-yānika* rejects *anicca* and *anattā* insight forever, whereas *suddha-vipassanā-yānika* attains *Nibbāna* with zero concentration',
           'The *samatha-yānika* follows Mahāyāna Buddhism, whereas *suddha-vipassanā-yānika* follows Hindu Vedānta',
           'The *samatha-yānika* attains *upacāra/appanā jhāna* first and then contemplates the *jhāna*-factors with insight, whereas *suddha-vipassanā-yānika* bypasses prior *jhāna* mastery and develops insight directly using *khaṇika-samādhi*',
         ],
+        optionsHi: [
+          '*Samatha-yānika* केवल बैठकर सांस का ध्यान करता है, जबकि *suddha-vipassanā-yānika* केवल मंत्र जाप करता है।',
+          '*Samatha-yānika* हमेशा के लिए *anicca* और *anattā* की समझ को नकारता है, जबकि *suddha-vipassanā-yānika* बिना किसी एकाग्रता के *Nibbāna* पा लेता है।',
+          '*Samatha-yānika* महायान बौद्ध धर्म को मानता है, जबकि *suddha-vipassanā-yānika* हिंदू वेदांत को मानता है।',
+          '*Samatha-yānika* पहले *upacāra/appanā jhāna* प्राप्त करता है और फिर *jhāna* के अंगों पर *vipassanā* करता है, जबकि *suddha-vipassanā-yānika* पहले *jhāna* में गए बिना *khaṇika-samādhi* से सीधे *vipassanā* विकसित करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Bhikkhu Bodhi (1998) defines *samatha-yānika* (serenity-vehicle) as developing formal *jhāna* first before inspecting *jhāna*-factors as *anicca, dukkha, anattā*; *suddha-vipassanā-yānika* (pure/dry-insight) bypasses prior *jhāna* and uses *khaṇika-samādhi* (momentary concentration) directly on *nāma-rūpa* flux.',
         teachingTakeaway:
           'Both Bodhi vehicles aim at *vipassanā* insight; they differ in *entry sequence* (*jhāna*-first vs. *khaṇika-samādhi* direct insight).',
+        explanationHi:
+          'सही जवाब (D) है। Bodhi (`1998`) के अनुसार दोनों का लक्ष्य *vipassanā* प्रज्ञा ही है, फर्क सिर्फ शुरुआत के क्रम का है—एक *jhāna* से होकर जाता है और दूसरा *khaṇika-samādhi* से सीधे अंतर्दृष्टि बढ़ाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Practice-Medium Confusion',
@@ -1226,17 +1382,26 @@ const suite: CourseStudySuite = {
         topic: 'Convergence of Both Vehicles at Lokuttara Magga (Bodhi 1998)',
         sourceAnchor: 'Bodhi, B. (1998), BPS Essay 45',
         stem: 'Assess Assertion [A] and Reason [R] based on Bhikkhu Bodhi (1998):\n\n**Assertion [A]:** Even a *suddha-vipassanā-yānika* practitioner cannot achieve supramundane awakening (*lokuttara magga-phala*) completely devoid of *jhāna*-level concentration.\n**Reason [R]:** According to Theravāda Abhidhamma/commentarial analysis cited by Bodhi, at the exact moment the supramundane Path (*magga*) takes *Nibbāna* as its object, concentration automatically reaches *appanā/jhāna* absorption strength (*lokuttara-jhāna*).',
+        stemHi: 'Bhikkhu Bodhi (`1998`) के आधार पर Assertion [A] और Reason [R] को परखें:\n**Assertion [A]:** एक *suddha-vipassanā-yānika* साधक भी *jhāna*-स्तर की एकाग्रता के बिना लोकोत्तर जागृति (*lokuttara magga-phala*) नहीं पा सकता।\n**Reason [R]:** थेरवाद अभिधम्म/टीका विश्लेषण के अनुसार, जिस ठीक क्षण लोकोत्तर मार्ग (*magga*) *Nibbāna* को अपना विषय बनाता है, एकाग्रता अपने आप *appanā/jhāna* की गहराई (*lokuttara-jhāna*) पर पहुंच जाती है।',
         options: [
           'Both [A] and [R] are true, and [R] IS the exact explanation of [A]',
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A]',
           '[A] is true, but [R] is false because *suddha-vipassanā* permanently excludes *jhāna* even at *magga-phala*',
           'Both [A] and [R] are false because *Nibbāna* is achieved solely through mundane *rūpa-jhāna*',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सटीक व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि *suddha-vipassanā* *magga-phala* के समय भी *jhāna* को बाहर रखता है।',
+          '[A] और [R] दोनों गलत हैं क्योंकि *Nibbāna* केवल लौकिक *rūpa-jhāna* से मिलता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bodhi (1998) explicitly resolves the *jhāna*-necessity debate with this classic Theravāda synthesis: while *suddha-vipassanā-yānika* skips mundane *jhāna* beforehand (relying on *khaṇika-samādhi*), *lokuttara magga-phala* itself always includes *jhāna*-strength unification (*lokuttara-jhāna*), reconciling *sutta* definitions of *sammā-samādhi* with dry-insight practice.',
         teachingTakeaway:
           'Skip *mundane* *jhāna* beforehand? Yes, in *suddha-vipassanā*. Skip *supramundane* *jhāna* at the Path moment? No—both vehicles converge in *lokuttara-jhāna*!',
+        explanationHi:
+          'सही जवाब (A) है। Bodhi (`1998`) यही समाधान देते हैं: साधना के दौरान पहले से लौकिक *jhāna* छोड़ना मुमकिन है, लेकिन *magga-phala* के पल पर *lokuttara-jhāna* की एकाग्रता दोनों रास्तों में अनिवार्य रूप से मौजूद होती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Reconciliation Mechanism',
@@ -1263,17 +1428,26 @@ const suite: CourseStudySuite = {
         topic: 'Wallace (1999), Bronkhorst (1993) & Harvey (2015)',
         sourceAnchor: 'Suggested Readings: Wallace (1999); Bronkhorst (1993); Harvey (2015)',
         stem: 'Consider the following claims drawn from DSE 31’s Unit 3 Suggested Readings:\n\n**I.** B. Alan Wallace (1999) argues that *samatha* refines attention by overcoming twin defects—laxity/dullness (lack of vividness) and excitation (lack of stability)—forming a reliable empirical instrument to examine consciousness.\n**II.** Johannes Bronkhorst (1993) distinguishes an older ascetic cessation tradition (stopping mental/bodily activity to eliminate karma) from a distinctively Buddhist stream emphasizing pleasant *jhāna* coupled with liberating insight.\n**III.** Peter Harvey (2015) argues that modern secular mindfulness preserves classical Theravāda’s full soteriological framework (*anicca, anattā, nibbāna*) without alteration.\n\nWhich statements are correct?',
+        stemHi: 'DSE 31 के Unit 3 Suggested Readings से लिए गए इन दावों पर विचार करें:\n**I.** B. Alan Wallace (`1999`) का तर्क है कि *samatha* सुस्ती (स्पष्टता की कमी) और उत्तेजना (स्थिरता की कमी) दोनों दोषों को दूर करके चेतना को परखने का भरोसेमंद तरीका बनता है।\n**II.** Johannes Bronkhorst (`1993`) कर्म काटने वाली एक पुरानी तपस्वी-निरोध परंपरा को सुखद *jhāna* और प्रज्ञा पर जोर देने वाली बौद्ध धारा से अलग करते हैं।\n**III.** Peter Harvey (`2015`) का तर्क है कि आधुनिक धर्मनिरपेक्ष माइंडफुलनेस क्लासिकल थेरवाद के पूरे मुक्ति-ढांचे (*anicca, anattā, nibbāna*) को बिना किसी बदलाव के बचाए रखती है।\nकौन-से कथन सही हैं?',
         options: [
           'I only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I (Wallace 1999) and II (Bronkhorst 1993) accurately summarize their theses. Statement III is false: Harvey (2015) specifically contrasts traditional Theravāda *samatha/vipassanā* mindfulness (embedded in *sīla*, *anicca/anattā*, and *Nibbāna*) with modern secular mindfulness that brackets out those soteriological commitments.',
         teachingTakeaway:
           'Know the exact scholarly signatures: Wallace = *samatha* attentional refinement (stability + vividness); Bronkhorst = two ancient Indian meditation streams; Harvey = traditional vs. secular mindfulness.',
+        explanationHi:
+          'सही जवाब (B) है। कथन I (Wallace) और II (Bronkhorst) बिल्कुल सही हैं, जबकि III गलत है क्योंकि Harvey (`2015`) पारंपरिक थेरवाद और आधुनिक धर्मनिरपेक्ष माइंडफुलनेस के बीच के बड़े अंतर को दिखाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Bronkhorst Thesis',
@@ -1300,17 +1474,26 @@ const suite: CourseStudySuite = {
         topic: 'Swearer’s Structural Critique of Unbalanced Meditation',
         sourceAnchor: 'Swearer (1973); Bodhi (1998)',
         stem: 'Let `C` = *samādhi* (Control), `F` = *vipassanā/paññā* (Freedom), `S` = liberation from *āsavas* (*Nibbāna*), and `B` = subtle attachment to conditioned bliss (*jhāna-nikanti*). Which formal expression captures Swearer’s (1973) and Bodhi’s (1998) joint warning about *samādhi* practiced *without* *vipassanā*?',
+        stemHi: 'मान लें `C` = *samādhi* (Control), `F` = *vipassanā/paññā* (Freedom), `S` = *āsavas* से मुक्ति (*Nibbāna*), और `B` = *jhāna* के सुख के प्रति सूक्ष्म आसक्ति (*jhāna-nikanti*)। *vipassanā* के बिना की गई *samādhi* के बारे में Swearer (`1973`) और Bodhi (`1998`) की साझा चेतावनी को कौन-सा तार्किक रूप दिखाता है?',
         options: [
           '`(C ∧ ¬F) → S`',
           '`¬C → S`',
           '`(C ∧ ¬F) → ¬S ∧ ◇B` — control without insight leaves conditioned *saṅkhata* attachment intact and risks clinging to *jhāna*-bliss',
           '`C ↔ ¬F` — concentration and insight are mutually contradictory states',
         ],
+        optionsHi: [
+          '`(C ∧ ¬F) → S` — प्रज्ञा के बिना नियंत्रण मुक्ति दिलाता है',
+          '`¬C → S` — बिना एकाग्रता के ही मुक्ति मिल जाती है',
+          '`(C ∧ ¬F) → ¬S ∧ ◇B` — प्रज्ञा के बिना नियंत्रण *saṅkhata* आसक्ति को बनाए रखता है और *jhāna*-सुख से चिपकने का जोखिम पैदा करता है।',
+          '`C ↔ ¬F` — एकाग्रता और प्रज्ञा एक-दूसरे के बिल्कुल विरोधी अवस्थाएं हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both Swearer (1973) and Bodhi (1998) stress that *samādhi* alone (`C ∧ ¬F`) only temporarily suppresses hindrances (*vikkhambhana-pahāna*): it cannot destroy ignorance (`¬S`) and risks subtle attachment to peaceful *jhāna* states (`◇B`). Only joining insight (`F`) turns control into liberation.',
         teachingTakeaway:
           'In Pāli Buddhism, *samādhi* without *vipassanā* yields temporary calm, never *āsavakkhaya*—and risks mistaking conditioned *jhāna*-bliss for final freedom.',
+        explanationHi:
+          'सही जवाब (C) है। बिना *vipassanā* के अकेली *samādhi* (`C ∧ ¬F`) केवल अस्थायी शांति देती है; वह अज्ञान को नहीं काटती (`¬S`) और *jhāna* के आनंद से चिपकने का खतरा (`◇B`) छोड़ देती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Jhāna-Sufficiency Fallacy',
@@ -1341,17 +1524,26 @@ const suite: CourseStudySuite = {
         topic: 'Sādhana Pāda — Bahiraṅga Limbs & Pratipakṣa-Bhāvana',
         sourceAnchor: 'Yoga-sūtra 2.28–55 with Vyāsa-bhāṣya (Ganganath Jha 1907)',
         stem: 'In Patañjali’s *Sādhana Pāda* (*YS* 2.28–55), which of the following accurately pairs a *bahiraṅga* concept with its canonical definition?',
+        stemHi: 'Patañjali के *Sādhana Pāda* (*YS* 2.28–55) में इनमें से कौन-सा जोड़ा *bahiraṅga* अंग को उसकी शास्त्रीय परिभाषा से सही मिलाता है?',
         options: [
           '*Āsana* = forceful twisting of breath; *Prāṇāyāma* = imitating the mind’s form by the senses',
           '*Yama* = personal devotional self-study (*svādhyāya*); *Niyama* = universal non-injury (*ahiṃsā*)',
           '*Pratyāhāra* = binding the mind to a single locus (*deśabandha*); *Pratipakṣa-bhāvana* = ignoring unwholesome urges',
           '*Āsana* = steady and comfortable posture (*sthira-sukham*); *Prāṇāyāma* = regulating breath-flow removing the veil over inner light (*prakāśāvaraṇa*); *Pratyāhāra* = senses imitating *citta*’s form upon withdrawing from objects',
         ],
+        optionsHi: [
+          '*Āsana* = सांस को जबरदस्ती मोड़ना; *Prāṇāyāma* = इंद्रियों द्वारा मन के रूप की नकल करना।',
+          '*Yama* = व्यक्तिगत स्वाध्याय (*svādhyāya*); *Niyama* = सार्वभौमिक अहिंसा (*ahiṃsā*)।',
+          '*Pratyāhāra* = मन को एक स्थान पर बांधना (*deśabandha*); *Pratipakṣa-bhāvana* = बुरे विचारों को अनदेखा करना।',
+          '*Āsana* = स्थिर और सुखद बैठने की स्थिति (*sthira-sukham*); *Prāṇāyāma* = सांस की गति का नियमन जो भीतर के प्रकाश का आवरण (*prakāśāvaraṇa*) हटाता है; *Pratyāhāra* = विषयों से हटकर इंद्रियों का *citta* के स्वरूप का अनुकरण करना।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '*YS* 2.46 defines *āsana* as *sthira-sukham*; *YS* 2.49–53 defines *prāṇāyāma* as *śvāsa-praśvāsayor gati-vicchedaḥ*, wearing away *prakāśāvaraṇa* and fitting *manas* for *dhāraṇā*; and *YS* 2.54 defines *pratyāhāra* as senses disengaging from objects and imitating *citta*’s form (*cittasvarūpānukāra*).',
         teachingTakeaway:
           'Each *bahiraṅga* limb has a razor-sharp functional definition in *Sādhana Pāda*: *āsana* (*2.46*), *prāṇāyāma* (*2.49–53*), *pratyāhāra* (*2.54*).',
+        explanationHi:
+          'सही जवाब (D) है। *YS* 2.46 (*sthira-sukham*), 2.49–53 (*prāṇāyāma* और *prakāśāvaraṇa* का नाश) तथा 2.54 (*pratyāhāra*) इन तीनों बाहरी अंगों की सटीक परिभाषाएं हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Āsana–Prāṇāyāma–Pratyāhāra Scramble',
@@ -1378,17 +1570,26 @@ const suite: CourseStudySuite = {
         topic: 'Vibhūti Pāda — Saṃyama & Relativity of Antaraṅga/Bahiraṅga',
         sourceAnchor: 'Yoga-sūtra 3.1–3.8 with Vyāsa & Tattvavaiśāradī (Ganganath Jha 1907)',
         stem: 'According to *Vibhūti Pāda* (*YS* 3.1–3.8), what constitutes *saṃyama*, and why does Patañjali call *saṃyama* simultaneously *antaraṅga* (internal) and *bahiraṅga* (external)?',
+        stemHi: '*Vibhūti Pāda* (*YS* 3.1–3.8) के अनुसार *saṃyama* क्या है, और Patañjali *saṃyama* को एक साथ *antaraṅga* (भीतरी) और *bahiraṅga* (बाहरी) दोनों क्यों कहते हैं?',
         options: [
           '*Saṃyama* is *dhāraṇā, dhyāna,* and *samādhi* applied together to one object (*3.4*); it is *antaraṅga* relative to the first five limbs (*3.7*) yet *bahiraṅga* relative to *nirbīja (asamprajñāta) samādhi* (*3.8*)',
           '*Saṃyama* is *yama, niyama,* and *āsana* combined; it is *antaraṅga* only for householders and *bahiraṅga* for monks',
           '*Saṃyama* is *prāṇāyāma* plus *pratyāhāra*; it is *antaraṅga* to *kaivalya* and never *bahiraṅga* to anything',
           '*Saṃyama* is *nirbīja samādhi* itself; it is *bahiraṅga* only because it requires vocal mantra recitation',
         ],
+        optionsHi: [
+          '*Saṃyama* एक ही विषय पर *dhāraṇā, dhyāna* और *samādhi* का मिलन (*3.4*) है; यह पहले पांच अंगों की तुलना में *antaraṅga* (*3.7*) है, लेकिन *nirbīja (asamprajñāta) samādhi* की तुलना में *bahiraṅga* (*3.8*) है।',
+          '*Saṃyama* *yama, niyama* और *āsana* का जोड़ है; यह केवल गृहस्थों के लिए *antaraṅga* और संन्यासियों के लिए *bahiraṅga* है।',
+          '*Saṃyama* *prāṇāyāma* और *pratyāhāra* है; यह *kaivalya* के लिए हमेशा *antaraṅga* है।',
+          '*Saṃyama* खुद *nirbīja samādhi* है; यह केवल मंत्र जाप के कारण *bahiraṅga* कहलाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '*YS* 3.4 defines *saṃyama* as *trayam ekatra saṃyamaḥ* (*dhāraṇā + dhyāna + samādhi* on one object). *YS* 3.7 declares this triad *antaraṅga* compared to the five external limbs, while *YS* 3.8 declares even this triad *bahiraṅga* compared to seedless *nirbīja samādhi*, since *saṃyama* still retains an object-support (*ālambana*).',
         teachingTakeaway:
           '*Antaraṅga* vs. *bahiraṅga* in *Vibhūti Pāda* is strictly relational: *saṃyama* (`3.1–4`) is internal to *samprajñāta* (`3.7`) yet external to *nirbīja* (`3.8`).',
+        explanationHi:
+          'सही जवाब (A) है। *Vibhūti Pāda* में *antaraṅga* और *bahiraṅga* सापेक्ष शब्द हैं: *saṃyama* (*3.1–4*) *samprajñāta* के लिए तो भीतरी है (*3.7*), पर बिना बीज वाले *nirbīja samādhi* के सामने बाहरी ही रहता है (*3.8*)।',
         distractorAnalysis: {
           1: {
             trapName: 'Ethical-Triad Substitution',
@@ -1415,17 +1616,26 @@ const suite: CourseStudySuite = {
         topic: 'Vyāsa-bhāṣya & Tattvavaiśāradī on Samādhi & Citta-Pariṇāma',
         sourceAnchor: 'Yoga-sūtra 3.3, 3.9–13 with Vyāsa & Vācaspati Miśra (Jha 1907)',
         stem: 'Which of the following statements accurately reflect Vyāsa’s *Yoga-bhāṣya* and Vācaspati Miśra’s *Tattvavaiśāradī* on *Vibhūti Pāda* (3.1–16)?\n\n**I.** In *samādhi* (*YS* 3.3), *svarūpa-śūnyam iva* indicates that meditative awareness becomes transparent like a crystal, shining solely as the object (*arthamātra-nirbhāsa*) rather than literally annihilating consciousness.\n**II.** *Nirodha-pariṇāma* (*3.9*), *samādhi-pariṇāma* (*3.11*), and *ekāgratā-pariṇāma* (*3.12*) describe real transformations within mutable *citta* (*Prakṛti*), leaving immutable *Puruṣa* unchanged.\n**III.** Vācaspati Miśra teaches that because *citta* transforms into *nirodha*, *Puruṣa* itself undergoes *dharma-lakṣaṇa-avasthā pariṇāma*.\n\nChoose the correct option:',
+        stemHi: '*Vibhūti Pāda* (3.1–16) पर व्यास के *Yoga-bhāṣya* और वाचस्पति मिश्र की *Tattvavaiśāradī* के बारे में कौन-से कथन सही हैं?\n**I.** *Samādhi* (*YS* 3.3) में *svarūpa-śūnyam iva* का मतलब है कि ध्यान में चेतना स्फटिक की तरह पारदर्शी होकर केवल विषय को दिखाती है, न कि चेतना सचमुच नष्ट हो जाती है।\n**II.** *Nirodha-pariṇāma* (*3.9*), *samādhi-pariṇāma* (*3.11*) और *ekāgratā-pariṇāma* (*3.12*) परिवर्तनशील *citta* (*Prakṛti*) के वास्तविक बदलाव हैं, जिनसे अपरिवर्तनीय *Puruṣa* अछूता रहता है।\n**III.** वाचस्पति मिश्र सिखाते हैं कि *citta* के *nirodha* में बदलने से खुद *Puruṣa* में भी *dharma-lakṣaṇa-avasthā pariṇāma* होता है।\nसही विकल्प चुनें:',
         options: [
           'I only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I (*3.3* *iva* qualifier) and II (*3.9–13* *pariṇāmas* belonging strictly to *citta/Prakṛti*) are accurate to Vyāsa and Vācaspati Miśra. Statement III is false: Sāṃkhya-Yoga dualism strictly insists *Puruṣa* is *apariṇāmin* (immutable); all *pariṇāmas* occur exclusively in *citta* (*Prakṛti*).',
         teachingTakeaway:
           'In Pātañjala Yoga, *citta* evolves and transforms (*pariṇāma*), whereas *Puruṣa* remains forever *apariṇāmin* (changeless witness).',
+        explanationHi:
+          'सही जवाब (B) है। कथन I और II बिल्कुल सही हैं, जबकि III गलत है क्योंकि सांख्य-योग में *Puruṣa* हमेशा *apariṇāmin* (बदलाव से परे) रहता है; सारे *pariṇāma* केवल *citta/Prakṛti* में होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Pariṇāma Attribution Hesitation',
@@ -1452,17 +1662,26 @@ const suite: CourseStudySuite = {
         topic: 'Mircea Eliade (2009, Ch. 2) — Enstasy vs. Ecstasy',
         sourceAnchor: 'Eliade, M. (2009), Yoga: Immortality and Freedom, Ch. 2',
         stem: 'Why does Mircea Eliade (2009, Ch. 2) coin the term **“enstasy”** rather than **“ecstasy”** to characterize Pātañjala *samādhi*?',
+        stemHi: 'Mircea Eliade (`2009`) Patañjali की *samādhi* को **’ecstasy’** के बजाय **’enstasy’** शब्द से क्यों समझाते हैं?',
         options: [
           'Because *samādhi* induces emotional frenzy and possession by external deities',
           'Because Eliade believes Yoga requires abandoning meditation in favor of sensory pleasure',
           'Because whereas *ecstasy* means standing *outside* oneself in visionary or divine transport, *enstasy* means standing *within* oneself—recovering *Puruṣa*’s autonomous, unconditioned self-coincidence (*svarūpa-pratiṣṭhā*) by de-conditioning *vāsanās*',
           'Because *enstasy* proves the non-existence of any enduring self (*anattā*), uniting Yoga with early Buddhism',
         ],
+        optionsHi: [
+          'क्योंकि *samādhi* में बाहरी देवताओं का आवेश और भावनात्मक उन्माद आता है।',
+          'क्योंकि Eliade मानते हैं कि योग में ध्यान छोड़कर इंद्रिय सुख अपनाना होता है।',
+          'क्योंकि जहां *ecstasy* का मतलब किसी दिव्य आवेग में खुद से *बाहर* निकल जाना है, वहीं *enstasy* का मतलब खुद के *भीतर* ठहरना है—*vāsanās* को हटाकर *Puruṣa* की स्वतंत्र आत्म-स्थिति (*svarūpa-pratiṣṭhā*) पाना।',
+          'क्योंकि *enstasy* किसी भी स्थायी आत्मा के न होने (*anattā*) को साबित करके योग को बौद्ध धर्म से जोड़ती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Eliade (2009, Ch. 2) defines Patañjali’s *aṣṭāṅga-yoga* as systematic techniques of autonomy dismantling conditioned subconscious drives (*vāsanās*). Unlike *ecstasy* (*ek-stasis*, stepping out of oneself), *samādhi* is **enstasy** (*en-stasis*, standing inside oneself—*Puruṣa* abiding in *svarūpa-pratiṣṭhā*).',
         teachingTakeaway:
           'Eliade’s signature contrast: Western mysticism often seeks *ecstasy* (outward rapture/union), whereas Yogic *samādhi* realizes *enstasy* (autonomous inward stillness of *Puruṣa*).',
+        explanationHi:
+          'सही जवाब (C) है। Eliade का यह प्रसिद्ध अंतर बताता है कि पश्चिमी रहस्यवाद अक्सर *ecstasy* (बाहरी समागम) खोजता है, जबकि योग की *samādhi* *enstasy* यानी *Puruṣa* की अपने भीतर पूर्ण स्वायत्तता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ecstasy Definition Reversal',
@@ -1489,17 +1708,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Tradition Comparison — Upaniṣads, Early Buddhism & Yoga',
         sourceAnchor: 'Course Synthesis: Units 1–4 (Olivelle 1998; MN 10; Jha 1907; Eliade 2009)',
         stem: 'Evaluate Assertion [A] and Reason [R] comparing the three traditions of DSE 31:\n\n**Assertion [A]:** Although *Maitrī Upaniṣad* (6.24–25), early Buddhism (*MN* 10), and Pātañjala Yoga (*YS* 1.2, 3.8) all cultivate disciplined stillness of the restless mind, their meditative practices yield fundamentally different metaphysical conclusions.\n**Reason [R]:** Upaniṣadic *mano-laya* seeks absorption into non-dual *Ātman–Brahman*, Pātañjala *citta-vṛtti-nirodha* isolates an eternal plural *Puruṣa* from *Prakṛti* (*Kaivalya*), and Buddhist *satipaṭṭhāna–vipassanā* exposes the impermanence and non-self (*anattā*) of all mental and bodily formations.',
+        stemHi: 'DSE 31 की तीनों परंपराओं की तुलना करने वाले Assertion [A] और Reason [R] को परखें:\n**Assertion [A]:** यद्यपि *Maitrī Upaniṣad* (6.24–25), शुरुआती बौद्ध धर्म (*MN* 10) और Pātañjala Yoga (*YS* 1.2, 3.8) सभी चंचल मन को अनुशासित शांति में ले जाते हैं, पर उनके ध्यान से बिल्कुल अलग तत्वमीमांसीय निष्कर्ष निकलते हैं।\n**Reason [R]:** उपनिषदों का *mano-laya* अद्वैत *Ātman–Brahman* में लीन होना चाहता है, Pātañjala *citta-vṛtti-nirodha* अनंत बहुल *Puruṣa* को *Prakṛti* से अलग करता है (*Kaivalya*), और बौद्ध *satipaṭṭhāna–vipassanā* सभी मानसिक-शारीरिक संस्कारों की अनित्यता व *anattā* को उजागर करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A]',
           '[A] is true, but [R] is false because Pātañjala Yoga rejects *Puruṣa* in favor of *anattā*',
           '[A] is false, because all three traditions teach the identical *Brahman*-monism',
           'Both [A] and [R] are true, and [R] IS the exact explanation of [A]',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Pātañjala Yoga *Puruṣa* को नकारकर *anattā* मानता है।',
+          '[A] गलत है, क्योंकि तीनों परंपराएं एक ही *Brahman*-अद्वैत सिखाती हैं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सटीक व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'This captures Course Objective 2 & 3 of DSE 31: contemplative methods are deeply embedded in doctrinal frameworks. Similar psychophysical techniques (*prāṇāyāma/ānāpāna*, sensory restraint, one-pointed absorption) serve divergent ontologies—*Ātman–Brahman* unity (*Maitrī/Śvetāśvatara*), *Puruṣa–Prakṛti* isolation (*Patañjali/Eliade*), and *anattā/Nibbāna* (*Satipaṭṭhāna/Swearer/Bodhi*).',
         teachingTakeaway:
           'Meditation in Indian philosophy is never doctrine-neutral: *how* you interpret stillness depends on whether the goal is *Brahman*-union, *Puruṣa*-isolation, or *anattā*-awakening.',
+        explanationHi:
+          'सही जवाब (D) है। भारतीय दर्शन में ध्यान कभी सिद्धांत-निरपेक्ष (doctrine-neutral) नहीं होता: सांस या मन को शांत करने के एक जैसे तरीकों का अंतिम अर्थ लक्ष्य के हिसाब से *Brahman*, *Kaivalya* या *anattā* में बदल जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Grounding',
@@ -1530,6 +1758,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Early Upaniṣadic Metaphors, Limbs & Concepts',
         instruction: 'Match each Upaniṣadic term or text in Column A with its exact doctrinal referent in Column B.',
+        instructionHi:
+          'Column A के प्रत्येक उपनिषदिक शब्द या ग्रंथ को Column B में उसके सटीक सिद्धांत से मिलाएं।',
         columnAHeader: 'Upaniṣadic Term / Verse',
         columnBHeader: 'Philosophical Referent',
         pairs: [
@@ -1538,30 +1768,40 @@ const suite: CourseStudySuite = {
             left: '*Kaṭha Upaniṣad* 3.3–4 (*Ratha-kalpanā*)',
             right: '*Ātman* as chariot-owner (*rathin*), *buddhi* as charioteer, *manas* as reins, *indriyas* as horses',
             rationale: 'Maps the psychological hierarchy required to master outward sensory pull.',
+            rationaleHi:
+              '**Kaṭha Upaniṣad 3.3–4 (*Ratha-kalpanā*)** में *Ātman* रथी, *buddhi* सारथी, *manas* लगाम और *indriyas* घोड़े हैं—जो बाहरी आकर्षण पर काबू पाने का नक्शा है।',
           },
           {
             id: 'u1_m1_p2',
             left: '*Kaṭha Upaniṣad* 4.1 (*Āvṛtta-cakṣuḥ*)',
             right: 'Reversing outward-pierced senses (*parāñci khāni*) inward to realize *pratyag-ātmā*',
             rationale: 'Explains why rare steadfast seekers (*dhīras*) turn attention inward for immortality.',
+            rationaleHi:
+              '**Kaṭha Upaniṣad 4.1 (*Āvṛtta-cakṣuḥ*)** बताता है कि बाहर की ओर बनी इंद्रियों को भीतर मोड़कर ही *pratyag-ātmā* को देखा जा सकता है।',
           },
           {
             id: 'u1_m1_p3',
             left: '*Śvetāśvatara Upaniṣad* 3.13',
             right: 'Thumb-sized inner *Puruṣa* in the heart realized via *hṛdā manīṣā manasā*',
             rationale: 'Unites cosmic *Puruṣa* theology (*3.8–15*) with heart-centered contemplative knowledge.',
+            rationaleHi:
+              '**Śvetāśvatara Upaniṣad 3.13** हृदय में बसे अंगूठे-माप *Puruṣa* को *hṛdā manīṣā manasā* के जरिए जानने की बात करता है।',
           },
           {
             id: 'u1_m1_p4',
             left: '*Maitrī Upaniṣad* 6.18 (*Ṣaḍaṅga Yoga*)',
             right: '*Prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka,* and *samādhi*',
             rationale: 'Early sixfold yoga omitting *yama–niyama–āsana* and uniquely including *tarka*.',
+            rationaleHi:
+              '**Maitrī Upaniṣad 6.18 (*Ṣaḍaṅga Yoga*)** छह अंग (`prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi`) देता है जिसमें *tarka* शामिल है।',
           },
           {
             id: 'u1_m1_p5',
             left: '*Maitrī Upaniṣad* 6.24–25 (*Nirindhana-agni*)',
             right: 'Mind stripped of sensory fuel (*nirviṣaya*) subsiding into its own source (*mano-laya*)',
             rationale: 'Analogizes liberation to fire subsiding naturally when deprived of fuel.',
+            rationaleHi:
+              '**Maitrī Upaniṣad 6.24–25 (*Nirindhana-agni*)** इंद्रिय-ईंधन के बिना मन के अपने स्रोत में शांत होने (*mano-laya*) को बिना ईंधन की आग से समझाता है।',
           },
         ],
       },
@@ -1571,6 +1811,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Sati & the Four Foundations of Satipaṭṭhāna (MN 10)',
         instruction: 'Match each Pāli concept from Shaw (2024), *MN* 10, and Anālayo (2006) in Column A with its precise role in Column B.',
+        instructionHi:
+          'Column A की प्रत्येक पाली अवधारणा को Column B में उसकी सटीक भूमिका से मिलाएं।',
         columnAHeader: 'Pāli Concept / Domain',
         columnBHeader: 'Canonical Function / Content',
         pairs: [
@@ -1579,30 +1821,40 @@ const suite: CourseStudySuite = {
             left: '*Sati* (Shaw 2024 Ch. 2; *dovārika* simile)',
             right: 'Active lucid recollection holding meditation object and *dhamma* frame steady with *sampajañña*',
             rationale: 'Corrects passive-blankness stereotypes by retaining *smṛti*’s watchful memory sense.',
+            rationaleHi:
+              '**Sati (`Shaw 2024; dovārika`)** एक सक्रिय सजग स्मृति है जो *sampajañña* के साथ ध्यान के विषय को संभाले रखती है।',
           },
           {
             id: 'u2_m1_p2',
             left: '*Ekāyano maggo* (Anālayo Ch. 1)',
             right: 'Direct, unbranching path converging straight on purification and *Nibbāna*',
             rationale: 'Opening programmatic characterization of *satipaṭṭhāna* in *MN* 10.',
+            rationaleHi:
+              '**Ekāyano maggo (`Anālayo Ch. 1`)** *MN* 10 की शुरुआत में *satipaṭṭhāna* को सीधे *Nibbāna* तक ले जाने वाला एकमात्र सीधा मार्ग बताता है।',
           },
           {
             id: 'u2_m1_p3',
             left: '*Kāyānupassanā* (*MN* 10)',
             right: '*Ānāpānasati*, postures, *sampajañña*, 31 parts (*asubha*), 4 elements, 9 charnel-ground stages',
             rationale: 'Six somatic exercises dismantling vanity and bodily identification.',
+            rationaleHi:
+              '**Kāyānupassanā (`MN` 10)** में *ānāpānasati*, चार आसन, 31 अंग, चार तत्व और 9 श्मशान-चिंतन जैसे छह शारीरिक अभ्यास आते हैं।',
           },
           {
             id: 'u2_m1_p4',
             left: '*Vedanānupassanā* (*Sāmisa / Nirāmisa*)',
             right: 'Discerning pleasant, painful, and neutral feelings as worldly or unworldly to sever *taṇhā*',
             rationale: 'Interrupts the *vedanā → taṇhā* link in Dependent Origination.',
+            rationaleHi:
+              '**Vedanānupassanā (`Sāmisa / Nirāmisa`)** सुख-दुख की भावनाओं को सांसारिक और असांसारिक में बांटकर *taṇhā* की कड़ी को तोड़ती है।',
           },
           {
             id: 'u2_m1_p5',
             left: '*Dhammānupassanā* (*MN* 10)',
             right: 'Five frameworks: *nīvaraṇas, khandhas, āyatanas, bojjhaṅgas,* and Four Noble Truths',
             rationale: 'Pivots meditative presence directly into diagnostic liberating wisdom (*paññā*).',
+            rationaleHi:
+              '**Dhammānupassanā (`MN` 10)** पांच ढांचों (`nīvaraṇas, khandhas, āyatanas, bojjhaṅgas`, चार आर्य सत्य) से ध्यान को प्रज्ञा में बदलती है।',
           },
         ],
       },
@@ -1612,6 +1864,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Structural Analyses & Styles of Buddhist Meditation',
         instruction: 'Match each thinker or technical category in Column A with its exact thesis in Column B.',
+        instructionHi:
+          'Column A के प्रत्येक विचारक या श्रेणी को Column B में उसके सटीक सिद्धांत से मिलाएं।',
         columnAHeader: 'Thinker / Technical Term',
         columnBHeader: 'Analytical Thesis / Characteristic',
         pairs: [
@@ -1620,30 +1874,40 @@ const suite: CourseStudySuite = {
             left: 'Donald K. Swearer (1973) — Hourglass Model',
             right: 'Meditation narrows through *samādhi* (**Control**) before opening outward into *vipassanā/Nibbāna* (**Freedom**)',
             rationale: 'Captures dialectical complementarity of concentration and wisdom in Pāli Suttas.',
+            rationaleHi:
+              '**Donald K. Swearer (`1973`)** का Hourglass Model दिखाता है कि ध्यान *samādhi* (**Control**) से संकुचित होकर *vipassanā* (**Freedom**) में खुलता है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Bhikkhu Bodhi (1998) — *Samatha-yānika*',
             right: 'Develops *upacāra/appanā jhāna* first, then contemplates *jhāna*-factors as *anicca, dukkha, anattā*',
             rationale: 'Serenity-vehicle style leveraging deep calm prior to insight.',
+            rationaleHi:
+              '**Samatha-yānika (`Bodhi 1998`)** पहले *upacāra/appanā jhāna* पाकर फिर उन *jhāna*-अंगों को *anicca, dukkha, anattā* के रूप में देखता है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Bhikkhu Bodhi (1998) — *Suddha-vipassanā-yānika*',
             right: 'Bypasses mundane *jhāna* mastery and contemplates *nāma-rūpa* flux via *khaṇika-samādhi*',
             rationale: 'Pure/dry-insight style converging with *samatha-yānika* at *lokuttara-magga*.',
+            rationaleHi:
+              '**Suddha-vipassanā-yānika (`Bodhi 1998`)** पहले *jhāna* में जाए बिना *khaṇika-samādhi* से सीधे *nāma-rūpa* के प्रवाह को देखता है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'B. Alan Wallace (1999)',
             right: '*Samatha* overcomes laxity (vividness) and excitation (stability) to examine consciousness',
             rationale: 'Frames *samatha* as empirical attentional refinement analogous to a steady telescope.',
+            rationaleHi:
+              '**B. Alan Wallace (`1999`)** बताते हैं कि *samatha* सुस्ती और उत्तेजना को दूर कर चेतना को जांचने की क्षमता निखारता है।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Johannes Bronkhorst (1993)',
             right: 'Separates non-Buddhist cessation asceticism from distinctively Buddhist pleasant *jhāna* + insight',
             rationale: 'Historical thesis contrasting two ancient Indian contemplative streams.',
+            rationaleHi:
+              '**Johannes Bronkhorst (`1993`)** गैर-बौद्ध निरोध-तपस्या को सुखद *jhāna* और प्रज्ञा वाली बौद्ध धारा से अलग करते हैं।',
           },
         ],
       },
@@ -1653,6 +1917,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Pātañjala Yoga, Commentators & Mircea Eliade',
         instruction: 'Match each Yoga concept or interpreter in Column A with its exact specification in Column B.',
+        instructionHi:
+          'Column A की प्रत्येक योग अवधारणा या व्याख्याकार को Column B में उसके सटीक विवरण से मिलाएं।',
         columnAHeader: 'Yoga Term / Thinker',
         columnBHeader: 'Sūtra Definition / Philosophical Claim',
         pairs: [
@@ -1661,30 +1927,40 @@ const suite: CourseStudySuite = {
             left: '*Pratyāhāra* (*YS* 2.54)',
             right: 'Senses disengage from objects and imitate the form of *citta* (*cittasvarūpānukāra*)',
             rationale: 'Illustrated by Vyāsa’s queen-bee simile where senses follow restrained *citta*.',
+            rationaleHi:
+              '**Pratyāhāra (`YS` 2.54)** में इंद्रियां विषयों से हटकर *citta* के स्वरूप की नकल करती हैं (`रानी मधुमक्खी वाला उदाहरण`)।',
           },
           {
             id: 'u4_m1_p2',
             left: '*Saṃyama* (*YS* 3.1–4)',
             right: '*Dhāraṇā, dhyāna,* and *samādhi* unified on a single object (*trayam ekatra*)',
             rationale: 'Internal (*antaraṅga*) to *samprajñāta* yet external (*bahiraṅga*) to *nirbīja* (*3.7–8*).',
+            rationaleHi:
+              '**Saṃyama (`YS` 3.1–4)** एक ही विषय पर *dhāraṇā, dhyāna* और *samādhi* का मिलन है, जो *samprajñāta* के लिए *antaraṅga* और *nirbīja* के लिए *bahiraṅga* है।',
           },
           {
             id: 'u4_m1_p3',
             left: '*Nirbīja / Asamprajñāta Samādhi* (*YS* 3.8)',
             right: 'Seedless absorption halting all objective *vṛttis* and burning latent *saṃskāras*',
             rationale: 'Transcends *saṃyama* and *samprajñāta* levels (*vitarka, vicāra, ānanda, asmitā*).',
+            rationaleHi:
+              '**Nirbīja / Asamprajñāta Samādhi (`YS` 3.8)** हर विषय-वृत्ति को रोककर पुराने *saṃskāras* के बीज भी जला देता है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Vyāsa & Vācaspati Miśra (*YS* 3.9–13)',
             right: '*Nirodha, samādhi,* and *ekāgratā pariṇāmas* occur strictly in mutable *citta/Prakṛti*',
             rationale: 'Preserves *Puruṣa*’s absolute immutability (*apariṇāmitva*) against *citta* evolution.',
+            rationaleHi:
+              '**Vyāsa & Vācaspati Miśra (`YS` 3.9–13)** स्पष्ट करते हैं कि सारे *pariṇāmas* केवल *citta/Prakṛti* में होते हैं, *Puruṣa* हमेशा अपरिवर्तनीय रहता है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Mircea Eliade (2009, Ch. 2) — **Enstasy**',
             right: 'Autonomous self-coincidence *within Puruṣa* (*svarūpa-pratiṣṭhā*), opposite of outward *ecstasy*',
             rationale: 'Highlights Yoga’s de-conditioning of *vāsanās* without dissolving selfhood into *anattā*.',
+            rationaleHi:
+              '**Mircea Eliade (`2009`) — Enstasy** का मतलब *Puruṣa* का अपने भीतर स्वतंत्र ठहरना (*svarūpa-pratiṣṭhā*) है, जो बाहरी *ecstasy* से उलट है।',
           },
         ],
       },
@@ -1703,6 +1979,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the chariot allegory (*ratha-kalpanā*) and the inward reversal (*āvṛtta-cakṣuḥ*) in *Kaṭha Upaniṣad* Vallī 3 and 4.1 (*Olivelle 1998*), showing how they ground early Upaniṣadic meditation.',
+        questionHi:
+          '*Kaṭha Upaniṣad* Vallī 3 और 4.1 (*Olivelle 1998*) में रथ के रूपक (*ratha-kalpanā*) और दृष्टि को भीतर मोड़ने (*āvṛtta-cakṣuḥ*) की व्याख्या करें और दिखाएं कि वे शुरुआती उपनिषदिक ध्यान का आधार कैसे बनते हैं।',
         keyTermsToInclude: [
           'Rathin (Ātman) & Sārathi (Buddhi)',
           'Pragraha (Manas) & Hayas (Indriyas)',
@@ -1717,6 +1995,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Kaṭha Upaniṣad* Vallī 3 (`3.3–3.15`, Olivelle 1998, pp. 387–390), meditation is framed as disciplined faculty-governance through the **chariot allegory (`ratha-kalpanā`)**. The *Ātman* is the chariot-owner (*rathin*), the body is the chariot (*ratha*), the intellect (*buddhi*) is the charioteer (*sārathi*), the mind (*manas*) is the reins (*pragraha*), the senses (*indriyas*) are the horses (*hayas*), and sense-objects (*viṣayas*) are the roads. Without a discerning charioteer and firmly held reins, wild sense-horses drag the embodied self through *saṃsāra*; when *buddhi* is discerning and *manas* disciplined, the horses become obedient, leading to the supreme goal (*tad viṣṇoḥ paramaṃ padam*, `3.9`).\n\nVerses `3.10–3.13` convert this psychology into an explicit **meditative ascent**: senses < sense-objects (*arthas*) < *manas* < *buddhi* < Great Self (*mahān ātmā*) < Unmanifest (*avyakta*) < **Puruṣa**, beyond whom nothing exists. Because this subtle *Puruṣa* is hidden from coarse perception, it is seen solely by a razor-sharp, concentrated intellect (*agryayā buddhyā sūkṣmayā*, `3.12`) as speech, mind, and *buddhi* merge sequentially inward (`3.13`). Verse `4.1` supplies the epistemological necessity for this inversion: *Svayambhū* pierced the sense-openings outward (*parāñci khāni*), so ordinary mortals look outward and miss the inner Self. Only a rare steadfast seeker (*dhīra*) desiring immortality turns the eye inward (**āvṛtta-cakṣuḥ**) to realize **pratyag-ātmā**.',
+        simpleAnswerHi:
+          'सबसे पहले *Kaṭha* 3.3–9 का रथ रूपक (*ratha-kalpanā*) ठीक से बैठाएं: *Ātman* रथी, शरीर रथ, *buddhi* सारथी, *manas* लगाम और *indriyas* घोड़े हैं—और *ayukta* बनाम *yukta* मन का फर्क बताएं। इसके बाद 3.10–13 की सूक्ष्मता की सीढ़ी लिखें, जिसमें *indriyas* के बाद *arthas* (विषय) से लेकर *manas, buddhi, mahān ātmā, avyakta* और अंत में *Puruṣa* आता है। अंत में *Kaṭha* 4.1 जोड़ें कि चूंकि इंद्रियां बाहर की ओर बनी हैं (*parāñci khāni*), इसलिए अमरता के लिए ध्यान को भीतर मोड़ना (*āvṛtta-cakṣuḥ*) जरूरी हो जाता है।',
         examinerNote:
           'Verify accurate mapping of every chariot part, retention of *arthas* between *indriyas* and *manas* in `3.10`, and the link between *parāñci khāni* and *āvṛtta-cakṣuḥ* in `4.1`.',
         sourceAnchor: 'Kaṭha Upaniṣad 3.3–3.15 & 4.1 (Olivelle 1998, pp. 387–391)',
@@ -1729,6 +2009,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare the meditative visions of **Śvetāśvatara Upaniṣad** (Adhyāya 3.8–15, Olivelle 1998) and **Maitrī Upaniṣad** (6.17–25, Cowell 1870), highlighting *Maitrī*’s *ṣaḍaṅga-yoga* and *nirindhana-agni* model of mind-dissolution.',
+        questionHi:
+          '**Śvetāśvatara Upaniṣad** (3.8–15, *Olivelle 1998*) और **Maitrī Upaniṣad** (6.17–25, *Cowell 1870*) के ध्यान-दृष्टिकोण की तुलना करें, विशेष रूप से *Maitrī* के *ṣaḍaṅga-yoga* और *nirindhana-agni* मॉडल को उजागर करते हुए।',
         keyTermsToInclude: [
           'Ādityavarṇa Puruṣa (Śvet. 3.8)',
           'Aṅguṣṭha-mātra / Hṛdā manīṣā manasā (3.13)',
@@ -1745,6 +2027,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Transition from Cosmic Vision to Systematic Yoga:** Together, *Śvetāśvatara Upaniṣad* (`3.8–15`, Olivelle 1998, pp. 417–421) and *Maitrī Upaniṣad* (`6.17–25`, Cowell 1870, pp. 267–272) illustrate how early Upaniṣadic *upāsanā* matured from visionary cosmic contemplation into technical psychophysical yoga.\n\n**2. Cosmic & Heart-Seated Meditation in *Śvetāśvatara* (3.8–15):** Adhyāya 3 opens soteriologically (`3.8`): knowing the Great *Puruṣa*—radiant like the sun beyond darkness (*ādityavarṇaṃ tamasaḥ parastāt*)—is the sole way beyond death (*nānyaḥ panthā vidyate ’yanāya*). Ontologically, *Puruṣa* is supreme (`3.9`), formless and pain-free (*arūpam anāmayam*, `3.10`), yet immanent with every face and head (`3.11`) and adapting Vedic *Puruṣa-sūkta* hymnography (*sahasraśīrṣā*, `3.14–15`). Crucially, verse `3.13` bridges cosmic infinitude and interior meditation: this *Puruṣa* dwells as the **thumb-sized inner self (`aṅguṣṭha-mātra`)** in the heart-cave of all beings, apprehended jointly through **heart (`hṛdā`), insightful wisdom (`manīṣā`), and disciplined mind (`manasābhiklṛptaḥ`)**. Meditation here is integrative *dhyāna-bhakti*: attuning emotion, intellect, and attention to recognize cosmic Lordship within the heart.\n\n**3. *Ṣaḍaṅga Yoga* & Mind-Dissolution in *Maitrī* (6.17–25):** *Maitrī* shifts decisively toward procedural methodology. Grounded in the unthinkable, ungraspable *Brahman* (`6.17`), verse `6.18` codifies **ṣaḍaṅga yoga** (six-limbed yoga): **prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka,** and **samādhi**. Historically and structurally, *Maitrī*’s list differs sharply from Patañjali’s later *aṣṭāṅga-yoga*: it **omits** *yama, niyama,* and *āsana*; places **dhyāna before dhāraṇā**; and elevates **tarka** (reflective philosophical discernment) as the fifth limb bridging concentration and absorption. *Maitrī* (`6.19–23`) further pairs breath-regulation and tongue-restraint with rising up the *suṣumnā* channel on the syllable **Oṃ**, ascending from sounded *śabda-brahman* to silent *aśabda-brahman*.\n\n**4. *Nirindhana-Agni* & Critical Contrast (`6.24–25`):** Concluding this section, *Maitrī* declares mind the pivot of bondage and freedom: clinging to sense-objects binds, while objectless purity liberates. Just as a **fire deprived of fuel (`nirindhano ’gniḥ`)** subsides quietly into its own origin (*svayonau*), so *citta*—starved of sensory fuel via *ṣaḍaṅga* practice—dissolves its restless *vṛttis* into non-dual *Ātman–Brahman* (`mano-laya`). Thus, whereas *Śvetāśvatara* emphasizes luminous heart-recognition of a cosmic Lord, *Maitrī* pioneers the psycho-physiological mechanics of breath, sensory withdrawal, *tarka*, and *nirindhana* mental cessation that later systematists like Patañjali will adapt within *Puruṣa–Prakṛti* dualism.',
+        simpleAnswerHi:
+          'शुरुआत में बताएं कि कैसे उपनिषदिक *upāsanā* बाहरी कर्मकांड से भीतरी योग की ओर बढ़ती है। *Śvetāśvatara* 3.8–15 में ब्रह्मांडीय और हृदय-स्थित *aṅguṣṭha-mātra Puruṣa* का वर्णन करें, जिसे *hṛdā manīṣā manasā* से जाना जाता है। फिर *Maitrī* 6.17–25 के व्यवस्थित *ṣaḍaṅga-yoga* के छहों अंग (`prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi`), *yama-niyama-āsana* के न होने, *Oṃkāra* और *nirindhana-agni* (बिना ईंधन की आग की तरह मन का शांत होना) को समझाएं। अंत में दोनों की तुलना करें: एक तरफ दर्शन-भक्ति वाला *dhyāna* है और दूसरी तरफ तकनीकी *aṅga*-पद्धति।',
         examinerNote:
           'Reward explicit citations of *Śvet.* `3.8, 3.10, 3.13, 3.14–15` and *Maitrī* `6.18, 6.22–25`, especially noting *Maitrī*’s exact 6 limbs and *nirindhana-agni* analogy.',
         sourceAnchor: 'Śvetāśvatara 3.8–15 (Olivelle 1998, pp. 417–421); Maitrī 6.17–25 (Cowell 1870, pp. 267–272)',
@@ -1759,6 +2043,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Clarify the etymological and functional meaning of *sati* (*smṛti*) in early Buddhism following Sarah Shaw (2024, Ch. 2) and Bhikkhu Anālayo (2006, Ch. 3), explaining why *sati* is not mere passive “blank mind.”',
+        questionHi:
+          'Sarah Shaw (`2024`, Ch. 2) और Bhikkhu Anālayo (`2006`, Ch. 3) के अनुसार शुरुआती बौद्ध धर्म में *sati* (*smṛti*) का व्युत्पत्तिगत और व्यावहारिक अर्थ स्पष्ट करें, और बताएं कि *sati* केवल निष्क्रिय ’खाली मन’ क्यों नहीं है।',
         keyTermsToInclude: [
           'Sati / Smṛti (memory / calling to mind)',
           'Dovārika (gatekeeper simile)',
@@ -1773,6 +2059,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In early Pāli Buddhism, **sati** (Sanskrit *smṛti*) literally denotes **memory, recollection, and calling to mind**. As Sarah Shaw (2024, Ch. 2) and Bhikkhu Anālayo (2006, Ch. 3) demonstrate, Buddhist usage transforms this mnemonic root into **active, lucid present awareness** (*upaṭṭhitā sati*) that prevents forgetfulness (*muṭṭhassacca*) and retains the chosen meditation anchor and Dhamma context steadily in view. Far from being a blank, contentless stupor or morally neutral stress-relief technique, canonical *sati* acts like a **vigilant city gatekeeper (`dovārika`)**: it recognizes wholesome and unwholesome mental visitors the moment they arise without reactive suppression or blind indulgence.\n\nIn the *Satipaṭṭhāna Sutta* (*MN* 10), *sati* never functions alone. It works in tight partnership with **ātāpī** (diligent, balanced energy), **sampajāno** (clear comprehension of purpose and impermanence), and **vineyya loke abhijjhā-domanassaṃ** (removing covetousness and grief). Embedded as *sammā-sati* within the Noble Eightfold Path, *sati* sustains non-reactive observation across *kāya, vedanā, citta,* and *dhamma* precisely so wisdom (*paññā*) can discern *anicca, dukkha,* and *anattā* and extinguish craving.',
+        simpleAnswerHi:
+          'बताएं कि पाली *sati* (संस्कृत *smṛti*) का मूल अर्थ ’स्मृति’ या ’याद रखना’ है। Shaw (`2024`) और Anālayo (`2006`) दिखाते हैं कि ध्यान में यह निष्क्रिय खालीपन नहीं बल्कि एक सक्रिय, सजग वर्तमान उपस्थिति (*upaṭṭhitā sati*) है, जो भुलक्कड़पन (*muṭṭhassacca*) को रोकती है। इसे *dovārika* (द्वारपाल) के उदाहरण से समझाएं और दिखाएं कि कैसे *MN* 10 में यह *ātāpī*, *sampajañña* और सही-गलत (*kusala/akusala*) की नैतिक परख के साथ मिलकर काम करती है।',
         examinerNote:
           'Credit clear articulation of *smṛti*’s mnemonic sense evolving into active watchful presence, paired with *ātāpī*, *sampajañña*, and the *dovārika* gatekeeper role.',
         sourceAnchor: 'Shaw (2024) Ch. 2; Anālayo (2006) Ch. 3; MN 10 (Ñāṇamoli & Bodhi 1995, p. 145)',
@@ -1785,6 +2073,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Provide a comprehensive philosophical exposition of the **Satipaṭṭhāna Sutta** (*Majjhima Nikāya* 10, Ñāṇamoli & Bodhi 1995, pp. 145–155) in light of Bhikkhu Anālayo’s *Satipaṭṭhāna: The Direct Path to Realization* (2006, Chs. 1–6 & 10), analyzing *ekāyano maggo*, the structural refrain, all four foundations, and its soteriological fruition.',
+        questionHi:
+          'Bhikkhu Anālayo की पुस्तक *Satipaṭṭhāna: The Direct Path to Realization* (`2006`, Chs. 1–6 & 10) के प्रकाश में **Satipaṭṭhāna Sutta** (*MN* 10) का विस्तृत दार्शनिक विश्लेषण करें—*ekāyano maggo*, इसके refrain, चारों आधारों और इसके मुक्ति-फल की जांच करते हुए।',
         keyTermsToInclude: [
           'Ekāyano maggo (Ch. 1)',
           'Ātāpī, Sampajāno, Satimā, Vineyya abhijjhā-domanassaṃ',
@@ -1805,6 +2095,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Architectural Significance of *MN* 10:** The *Satipaṭṭhāna Sutta* (*Majjhima Nikāya* 10; Ñāṇamoli & Bodhi 1995, pp. 145–155), expounded in Bhikkhu Anālayo’s *Satipaṭṭhāna: The Direct Path to Realization* (2006, Chs. 1–6 & 10), stands as early Buddhism’s premier contemplative treatise. Rejecting both severe physical self-mortification and Upaniṣadic quests for an eternal substantial *Ātman*, *MN* 10 organizes direct phenomenological inquiry across four mutually reinforcing domains—body (*kāya*), feeling-tones (*vedanā*), mind-states (*citta*), and phenomena/principles (*dhamma*)—to dismantle the cognitive perversions (*vipallāsas*) sustaining *dukkha*.\n\n**2. *Ekāyano Maggo* and Mental Qualities (Anālayo Chs. 1 & 3):** The sutta opens by proclaiming *satipaṭṭhāna* as **ekāyano ayaṃ bhikkhave maggo**—the direct path for purifying beings, surmounting sorrow and lamentation, extinguishing pain and grief, attaining the true way, and realizing *Nibbāna*. Anālayo (Ch. 1) refutes rendering *ekāyano* as “the *only* path” in a sectarian sense (since *satipaṭṭhāna* is itself the seventh factor of the Noble Eightfold Path), demonstrating instead that *ekāyana* denotes a **direct, unbranching road** converging straight upon one goal (*Nibbāna*). Immediately after, the Buddha specifies *how* one contemplates: **ardent (`ātāpī`), clearly comprehending (`sampajāno`), mindful (`satimā`), having put away covetousness and grief regarding the world (`vineyya loke abhijjhā-domanassaṃ`)**. As Shaw (2024) and Anālayo (Ch. 3) stress, *sati* (*smṛti*) is active watchful retention working with balanced effort and situational wisdom—not passive blankness or morbid aversion.\n\n**3. The Structural Refrain: Engine of Insight (Anālayo Ch. 2):** Every single exercise across all four foundations closes with an identical analytical refrain. The meditator contemplates the domain **internally (`ajjhattaṃ`), externally (`bahiddhā`), and both**—dissolving the boundary between “my” inner self and others; observes **arising factors (`samudaya-dhamma`), vanishing factors (`vaya-dhamma`), and both**—undercutting delusions of permanence; establishes mindfulness *just to the extent necessary for bare knowledge and continuous awareness* (*yāvadeva ñāṇamattāya paṭissatimattāya*); and abides **independent, clinging to nothing in the world (`anissito viharati na ca kiñci loke upādiyati`)**. Through this refrain, simple somatic or emotional observation turns into penetrative *vipassanā* insight.\n\n**4. *Kāyānupassanā* & *Vedanānupassanā* (Anālayo Chs. 4–5):**\n- **Body (*Kāya*, Ch. 4)** comprises six disciplined practices: (i) **ānāpānasati** (mindfulness of long/short breaths, experiencing the whole breath-body, tranquilizing bodily formation); (ii) **iriyāpatha** (knowing walking, standing, sitting, lying down impersonally); (iii) **sampajañña** (clear comprehension in everyday movements like looking, eating, speaking); (iv) **paṭikkūlamanasikāra / asubha** (reflecting on 31 anatomical parts from head-hair to urine like inspecting a bag of mixed grains); (v) **dhātumanasikāra** (dissecting the body into earth, water, fire, air like a skilled butcher dividing a cow into meat-portions); and (vi) **sīvathikā** (nine charnel-ground contemplations on a decomposing corpse, applying impermanence to one’s own body). Far from breeding depression (*domanassa* is already excluded!), these exercises strip away narcissism and bodily ego-clinging.\n- **Feeling-Tones (*Vedanā*, Ch. 5)** trains the meditator to recognize pleasant (*sukha*), painful (*dukkha*), and neutral (*adukkhamasukha*) affective tones as they occur, further differentiating each into **worldly/carnal (`sāmisa`, tied to sensual clinging)** and **unworldly/spiritual (`nirāmisa`, born of meditative renunciation)**. Because *vedanā* is the exact bottleneck in Dependent Origination (*paṭiccasamuppāda*) where feeling triggers craving (*taṇhā*), non-reactive discernment of *vedanā*’s impermanence severs compulsion at its root.\n\n**5. *Cittānupassanā* & *Dhammānupassanā* (Anālayo Ch. 6):**\n- **Mind-States (*Citta*)** inspects overall consciousness across eight dyadic pairs: with/without lust (*sarāga/vītarāga*), hatred (*sadosa/vītadosa*), delusion (*samoha/vītamoha*), contracted (*saṅkhitta*, tainted by sloth-torpor) vs. distracted (*vikkhitta*, restless), exalted (*mahaggata*, meditative) vs. unexalted (*amahaggata*), surpassed vs. unsurpassed (*sa-uttara/anuttara*), concentrated vs. unconcentrated (*samāhita/asamāhita*), and liberated vs. unliberated (*vimutta/avimutta*). Objectifying *sarāgaṃ cittaṃ* as “a mind with lust” rather than “I am lustful” dissolves ego-identification.\n- **Phenomena (*Dhammas*)** applies five diagnostic Buddhist lenses directly to experience: (i) **Five Hindrances (*nīvaraṇas*)**—sensual desire, ill-will, sloth-torpor, restlessness-worry, and doubt—tracking both presence/absence and causal conditions of arising and non-recurrence; (ii) **Five Aggregates (*upādānakkhandhas*)**—form, feeling, perception, formations, consciousness—exposing the composite, *anattā* structure of personhood; (iii) **Six Internal–External Sense-Bases (*āyatanas*)** and the fetters (*saṃyojanas*) conditioned by sense-contact; (iv) **Seven Awakening Factors (*bojjhaṅgas*)**—opening with *sati* and maturing through *dhammavicaya, viriya, pīti, passaddhi, samādhi,* and *upekkhā*; and (v) **Four Noble Truths (*ariyasaccas*)**, realizing suffering, its origin, cessation, and path directly (*yathābhūtaṃ*).\n\n**6. Culmination & Critical Assessment (Anālayo Ch. 10):** The sutta concludes with a bold **byākaraṇa** (assurance): whoever practices these four *satipaṭṭhānas* continuously in this manner may expect either **final knowledge (*aññā* = *Arahatship*)** here and now, or—if a residue of clinging remains—**Non-Return (*Anāgāmitā*)**, within seven years down to **seven days**. Critically, *MN* 10 stands in sharp philosophical tension with both Upaniṣadic meditation (*Unit 1*, which seeks an invariant *Puruṣa/Ātman* beneath mental flux) and Pātañjala Yoga (*Unit 4*, which freezes *citta-vṛtti* to isolate eternal *Puruṣa*): *Satipaṭṭhāna* turns sustained, lucid attention *onto* bodily and mental flux itself, demonstrating that freedom arises not from discovering a permanent owner behind experience, but from relinquishing clinging (*anissito*) through clear insight into dependent impermanence.',
+        simpleAnswerHi:
+          'इस 20 अंकों के निबंध में पहले *MN* 10 को *Nibbāna* तक ले जाने वाले मुख्य ग्रंथ के रूप में रखें, और *ekāyano maggo* व *ātāpī–sampajāno–satimā* गुणों को समझाएं (`Anālayo Chs. 1, 3`)। दूसरे हिस्से में सार्वभौमिक refrain (`ajjhattaṃ/bahiddhā, samudaya-vaya, anissito`) की भूमिका बताएं (`Ch. 2`)। तीसरे और चौथे हिस्से में चारों आधारों—*Kāyānupassanā* के 6 अभ्यास, *Vedanānupassanā* के *sāmisa/nirāmisa* भेद, *Cittānupassanā* के 8 जोड़े (`saṅkhitta` की बारीकी सहित), और *Dhammānupassanā* के 5 ढांचे (`nīvaraṇas` से चार आर्य सत्य तक)—का व्यवस्थित वर्णन करें। अंत में *MN* 10 के समापन आश्वासन (*Arahatship* या *Anāgāmitā*) और आधुनिक *secular mindfulness* से इसके फर्क का मूल्यांकन करें।',
         examinerNote:
           'A full 20-mark script must cover all 4 chapters of *MN* 10 systematically, integrate Anālayo Chs. 1–6 & 10 (*ekāyano*, refrain, *sāmisa/nirāmisa*, *saṅkhitta* nuance, 5 *dhammānupassanā* matrices, *byākaraṇa*), and articulate the philosophical contrast with *Ātman/Puruṣa* traditions.',
         sourceAnchor: 'Satipaṭṭhāna Sutta (MN 10, Ñāṇamoli & Bodhi 1995, pp. 145–155); Anālayo (2006) Chs. 1–6 & 10',
@@ -1819,6 +2111,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Donald K. Swearer’s (1973) “Control and Freedom” thesis and **hourglass model** of Buddhist meditation in the Pāli Suttas.',
+        questionHi:
+          'पाली सुत्तों में बौद्ध ध्यान पर Donald K. Swearer (`1973`) के ’Control and Freedom’ सिद्धांत और **hourglass (रेत-घड़ी) मॉडल** को समझाएं।',
         keyTermsToInclude: [
           'Control (Sīla / Indriya-saṃvara / Samādhi)',
           'Freedom (Vipassanā / Paññā / Nibbāna)',
@@ -1833,6 +2127,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas”* (*PEW* 1973, pp. 435–455), **Donald K. Swearer** argues that early Buddhist meditation is unified by a dialectical complementarity between **Control** and **Freedom**, visually modeled as an **hourglass**. Ordinary human existence is scattered across sense-desires and hindrances; the broad lower base of the path begins with ethical discipline (*sīla*) and sense-restraint (*indriya-saṃvara*), progressively narrowing consciousness through **Control** (*samādhi / samatha* and the *jhānas*) to a sharp, quiet focal waist of one-pointed unification (*citta-ekaggatā*). Crucially, however, Pāli Buddhism refuses to stop at *jhāna*, recognizing that even deep absorption remains conditioned (*saṅkhata*) and impermanent.\n\nFrom that narrowed focal point of calm stability, the hourglass opens outward into the spacious upper chamber of **Freedom** (*vipassanā / paññā / Nibbāna*). Equipped with a purified, malleable mind (*samāhita citta*), the meditator contemplates the three marks—*anicca, dukkha, anattā*—shattering ignorance and clinging (*cetovimutti* and *paññāvimutti*). Thus, for Swearer, control is never mere authoritarian suppression, nor is freedom undisciplined license: *samādhi* (control) frees attention from sensory bondage so *vipassanā* (freedom) can realize unconditioned liberation.',
+        simpleAnswerHi:
+          'Swearer (`1973`) के अनुसार पाली ध्यान में **Control** (*sīla* और *samādhi/jhāna*) और **Freedom** (*vipassanā/paññā/Nibbāna*) एक-दूसरे के पूरक हैं। Hourglass मॉडल में नीचे का चौड़ा आधार नैतिक जीवन है, बीच का संकरा हिस्सा *samādhi* द्वारा मन को एक बिंदु पर साधने (’Control’) को दिखाता है, और ऊपर का खुलता हिस्सा *anicca, dukkha, anattā* की प्रज्ञा (’Freedom’) को दर्शाता है। यह भी साफ करें कि अकेला *jhāna* अंतिम लक्ष्य नहीं बल्कि प्रज्ञा जगाने का एक साधन है।',
         examinerNote:
           'Look for accurate articulation of the hourglass visual model, exact mapping of *samādhi* = Control and *vipassanā/Nibbāna* = Freedom, and why *jhāna* is instrumental rather than final.',
         sourceAnchor: 'Swearer, D. K. (1973), PEW 23(4), 435–455',
@@ -1845,6 +2141,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically compare the **samatha-yānika** and **suddha-vipassanā-yānika** paths in Bhikkhu Bodhi’s *“Two Styles of Insight Meditation”* (1998), showing how both address the five hindrances and converge at *lokuttara-magga*.',
+        questionHi:
+          'Bhikkhu Bodhi के लेख *’Two Styles of Insight Meditation’* (`1998`) में **samatha-yānika** और **suddha-vipassanā-yānika** मार्गों की आलोचनात्मक तुलना करें, और दिखाएं कि दोनों पांच बाधाओं से कैसे निपटते हैं व *lokuttara-magga* पर कैसे मिलते हैं।',
         keyTermsToInclude: [
           'Samatha-yānika (Upacāra / Appanā Jhāna)',
           'Jhāna-factors as Vipassanā objects',
@@ -1861,6 +2159,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Intra-Theravāda Problematic:** While every Theravāda tradition agrees that liberating wisdom (*vipassanā*) must penetrate impermanence (*anicca*), unsatisfactoriness (*dukkha*), and non-self (*anattā*), practitioners diverge over *how* mental stillness (*samatha*) prepares the mind. In *“Two Styles of Insight Meditation”* (1998, BPS Essay 45), **Bhikkhu Bodhi** clarifies two authentic commentarial and contemporary paradigms: the **samatha-yānika** (“serenity-vehicle”) and the **suddha-vipassanā-yānika** (“pure/dry-insight” *sukkhavipassaka* vehicle).\n\n**2. The *Samatha-Yānika* Vehicle:** Taking serenity as the starting vehicle, the practitioner focuses on a stable conceptual sign (*nimitta*) such as breath (*ānāpānasati*) or a *kasiṇa* until the five hindrances (*nīvaraṇas*) subside in access concentration (*upacāra-samādhi*) and deepen into full absorption (*appanā-samādhi* = *jhāna*). Because *jhāna* alone only temporarily suspends defilements (*vikkhambhana-pahāna*), the meditator emerges from absorption and directs *vipassanā* onto the *jhāna*-factors themselves (*vitakka, vicāra, pīti, sukha, ekaggatā*)—discerning their conditioned arising and vanishing. Its great strength is crystalline clarity free from sensory turbulence; its classic peril is subtle attachment to *jhāna*-bliss (*jhāna-nikanti*), mistaking calm for *Nibbāna* (echoing Swearer 1973 and Wallace 1999).\n\n**3. The *Suddha-Vipassanā-Yānika* Vehicle:** Promoted vigorously in modern Burmese *satipaṭṭhāna* lineages, the “dry-insight” practitioner bypasses mundane *jhāna* attainment and turns directly to ultimate moment-to-moment mind-body processes (*nāma-rūpa*) across the four foundations. Crucially, Bodhi corrects a widespread misconception: *suddha-vipassanā* does **not** operate without concentration. Rather than fixed *appanā-samādhi*, continuous observation generates **khaṇika-samādhi** (momentary concentration) tracking shifting phenomena with sufficient steadiness to suppress the hindrances while insight matures through the *vipassanā-ñāṇas*. Its strength is rapid, direct engagement with *anattā* and daily life; its peril is fatigue, dry tension, or distraction when calm is underdeveloped.\n\n**4. Convergence at *Lokuttara Magga* & Critical Assessment:** Bodhi resolves sectarian disputes (referencing *AN* 4.170’s *Yuganaddha Sutta* accommodating *samatha*-first, *vipassanā*-first, and yoked sequences) by invoking classical Abhidhamma precision: **even the dry-insight meditator cannot skip *jhāna* at the moment of awakening itself!** When supramundane Path-consciousness (*lokuttara magga-citta*) flashes forth taking *Nibbāna* as its object, *samatha* and *vipassanā* fuse at *appanā/jhāna* intensity (*lokuttara-jhāna*), fulfilling *sammā-samādhi*. Both styles thus prove valid paths conditioned by individual temperament (*carita*), united at liberation.',
+        simpleAnswerHi:
+          'पहले इस बहस को रखें कि क्या *vipassanā* से पहले औपचारिक *jhāna* अनिवार्य है। फिर *samatha-yānika* की प्रक्रिया (`उपचार/अर्पणा ध्यान → ध्यान के अंगों पर विपश्यना`) और उसके जोखिम (`jhāna-nikanti` यानी ध्यान-सुख से चिपकना) समझाएं। इसके मुकाबले *suddha-vipassanā-yānika* (`khaṇika-samādhi` के सहारे सीधे *nāma-rūpa* का निरीक्षण) और उसकी अस्थिरता का खतरा लिखें। अंत में Bodhi का अभिधम्म समाधान दें कि *lokuttara magga-phala* के क्षण पर दोनों मार्ग *lokuttara-jhāna* में एक साथ मिल जाते हैं।',
         examinerNote:
           'Award high marks for carefully distinguishing *upacāra, appanā,* and *khaṇika-samādhi*, noting the distinct hazards of each vehicle, and explaining Bodhi’s *lokuttara-jhāna* convergence.',
         sourceAnchor: 'Bhikkhu Bodhi (1998), Two Styles of Insight Meditation, BPS Essay 45',
@@ -1875,6 +2175,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish *dhāraṇā*, *dhyāna*, and *samādhi* (*saṃyama*) in Patañjali’s *Vibhūti Pāda* (*YS* 3.1–3.8) with *Vyāsa-bhāṣya* and *Tattvavaiśāradī*, explaining why *saṃyama* is *bahiraṅga* to *nirbīja samādhi*.',
+        questionHi:
+          'व्यास-भाष्य और *Tattvavaiśāradī* के साथ Patañjali के *Vibhūti Pāda* (*YS* 3.1–3.8) में *dhāraṇā*, *dhyāna*, और *samādhi* (*saṃyama*) का अंतर बताएं, और समझाएं कि *saṃyama* *nirbīja samādhi* के लिए *bahiraṅga* क्यों है।',
         keyTermsToInclude: [
           'Dhāraṇā (Deśabandha, YS 3.1)',
           'Dhyāna (Pratyayaikatānatā, YS 3.2)',
@@ -1889,6 +2191,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Opening *Vibhūti Pāda* (`YS` 3.1–3.8, Ganganath Jha 1907), Patañjali defines the three internal (*antaraṅga*) contemplative limbs as progressive intensifications of attention: **(1) Dhāraṇā** (`3.1`, *deśabandhaś cittasya*) binds the mind to a single chosen locus (such as the heart-lotus or breath-point); **(2) Dhyāna** (`3.2`, *tatra pratyayaikatānatā*) sustains an uninterrupted, uniform flow of identical cognitions toward that object without intrusive distractions; and **(3) Samādhi** (`3.3`, *tad evārthamātra-nirbhāsaṃ svarūpa-śūnyam iva*) occurs when that steady flow becomes completely transparent, shining solely as the essence of the object while appearing empty of the meditator’s self-reflective ego-form. Practicing all three seamlessly on a single object constitutes **saṃyama** (`3.4`), unleashing the light of wisdom (*prajñāloka*, `3.5`).\n\nVyāsa and Vācaspati Miśra (*Tattvavaiśāradī*) highlight the nuanced relational taxonomy of `3.7–3.8`: compared to *yama, niyama, āsana, prāṇāyāma,* and *pratyāhāra*, this *saṃyama* triad is directly internal (**antaraṅga**, `3.7`). Yet `3.8` immediately adds: **even *saṃyama* is external (`bahiraṅga`) to seedless (`nirbīja / asamprajñāta`) *samādhi***. Because *saṃyama* and *samprajñāta samādhi* still lean on an objective *Prakṛti*-support (*bīja / ālambana*), subtle *vṛtti*-impressions persist; only *nirbīja samādhi* halts every objective modification, isolating immutable *Puruṣa*.',
+        simpleAnswerHi:
+          '*Vibhūti Pāda* के शुरुआती तीन सूत्रों को क्रम से परिभाषित करें: *dhāraṇā* (`3.1`, एक स्थान पर मन बांधना), *dhyāna* (`3.2`, एकसमान प्रवाह), और *samādhi* (`3.3`, जहां *svarūpa-śūnyam iva* के जरिए केवल विषय चमकता है—चेतना मिटती नहीं)। इन तीनों का एक साथ अभ्यास *saṃyama* (`3.4`) है, जो पहले पांच अंगों से *antaraṅga* (`3.7`) है। लेकिन *samprajñāta* में भी *Prakṛti* का विषय-बीज बचा रहता है, इसलिए हर आलंबन से खाली *nirbīja (asamprajñāta) samādhi* के मुकाबले *saṃyama* भी *bahiraṅga* (`3.8`) रहता है।',
         examinerNote:
           'Reward exact Sanskrit definitions of `3.1–3.4`, accurate gloss of *svarūpa-śūnyam iva* (transparency rather than literal annihilation), and clear explanation of the `3.7–3.8` relational pivot.',
         sourceAnchor: 'Yoga-sūtra 3.1–3.8 with Vyāsa-bhāṣya & Tattvavaiśāradī (Ganganath Jha 1907)',
@@ -1901,6 +2205,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Expound Patañjali’s **Aṣṭāṅga-yoga** across *Sādhana Pāda* and *Vibhūti Pāda* (*Yoga-sūtra* with *Vyāsa-bhāṣya* and Vācaspati Miśra’s *Tattvavaiśāradī*, Jha 1907), and critically evaluate **Mircea Eliade’s** interpretation of Yoga as “techniques of autonomy” and **enstasy** (2009, Ch. 2) in dialogue with Upaniṣadic and Buddhist meditation.',
+        questionHi:
+          '*Sādhana Pāda* और *Vibhūti Pāda* (*Yoga-sūtra*, व्यास-भाष्य और वाचस्पति मिश्र की *Tattvavaiśāradī*) के आधार पर Patañjali के **Aṣṭāṅga-yoga** का वर्णन करें, और उपनिषदिक व बौद्ध ध्यान के संवाद में **Mircea Eliade** की ’techniques of autonomy’ और **enstasy** (`2009`) की व्याख्या का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Aśuddhi-kṣaya & Viveka-khyāti (YS 2.28)',
           'Bahiraṅga: Yama (Mahāvrata), Niyama, Pratipakṣa-bhāvana, Āsana, Prāṇāyāma, Pratyāhāra',
@@ -1920,6 +2226,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Patañjali’s Dualist Architecture:** Within DSE 31, classical **Pātañjala Yoga**—read through *Sādhana Pāda* and *Vibhūti Pāda* alongside **Vyāsa’s *Yoga-bhāṣya*** and **Vācaspati Miśra’s *Tattvavaiśāradī*** (Ganganath Jha 1907)—represents India’s most systematic psychophysical engineering of liberation. Rooted in Sāṃkhya-Yoga dualism between mutable, three-*guṇa* unconscious nature (**Prakṛti / citta**) and eternally pure witnessing consciousness (**Puruṣa**), Patañjali’s eightfold path (**Aṣṭāṅga-yoga**, *YS* `2.28–29`) exists to burn away mental impurities (*aśuddhi-kṣaya*), awaken discriminative discernment (*viveka-khyāti*), and restore *Puruṣa* to its own unconditioned essence (*svarūpa-pratiṣṭhā / Kaivalya*).\n\n**2. The Five *Bahiraṅga* Limbs in *Sādhana Pāda* (`YS` 2.28–55):** To stabilize *buddhi-sattva* before subtle contemplation, Patañjali prescribes five external limbs: (i) **Yama** (`2.30–31`): *ahiṃsā* (non-injury—which Vyāsa treats as the root of all restraints), *satya, asteya, brahmacarya,* and *aparigraha*, binding universally as a *mahāvrata* across all times, places, and births; (ii) **Niyama** (`2.32`): *śauca, santoṣa, tapas, svādhyāya,* and *īśvara-praṇidhāna*, reinforced against unwholesome urges (*vitarkas*) by **pratipakṣa-bhāvana** (`2.33–34`), actively cultivating opposing wholesome reflections; (iii) **Āsana** (`2.46–48`): steady, comfortable posture (*sthira-sukham*) perfected through effortless relaxation and meditation on the Infinite, neutralizing dualities (*dvandvas*); (iv) **Prāṇāyāma** (`2.49–53`): systematic regulation of inhalation and exhalation across external, internal, suspended, and subtle fourth modes, wearing away the veil obscuring inner light (*prakāśāvaraṇa*) and making *manas* fit for *dhāraṇā*; and (v) **Pratyāhāra** (`2.54–55`): sensory withdrawal wherein the senses disengage from external objects and **imitate the mind’s own form (`cittasvarūpānukāra`)**—illustrated by Vyāsa’s queen-bee simile.\n\n**3. *Antaraṅga* Triad, *Saṃyama*, and *Citta-Pariṇāmas* in *Vibhūti Pāda* (`YS` 3.1–16):** Opening *Vibhūti Pāda*, Patañjali defines the three internal limbs: **dhāraṇā** (`3.1`, binding mind to a single locus), **dhyāna** (`3.2`, unbroken uniform flow of cognition toward that locus), and **samādhi** (`3.3`, absorption shining solely as the object, seemingly empty of subjective self-form—*svarūpa-śūnyam iva*, transparent rather than blank). Unified on one object, this triad forms **saṃyama** (`3.4`), generating *prajñāloka* (`3.5`) across ascending meditative stages (*vitarka, vicāra, ānanda, asmitā* in *samprajñāta samādhi*). Crucially, `3.7–3.8` establish a double hierarchy: *saṃyama* is *antaraṅga* relative to the first five limbs (`3.7`), yet **even *saṃyama* is *bahiraṅga* relative to seedless (`nirbīja / asamprajñāta`) *samādhi* (`3.8`)**, because *samprajñāta* still rests on a subtle object-support (*bīja*). Vyāsa and Vācaspati Miśra explain (`3.9–13`) that real-time transformations—*nirodha-pariṇāma* (restraining impressions overpowering outgoing distractions), *samādhi-pariṇāma* (waning of many-pointedness), and *ekāgratā-pariṇāma* (identity of consecutive cognitions)—transpire entirely within mutable *citta/Prakṛti*, leaving *Puruṣa* eternally *apariṇāmin* (immutable), while `3.37` and `3.50` warn against clinging to *siddhis*.\n\n**4. Mircea Eliade’s Philosophical Reflections (2009, Ch. 2):** Interpreting Patañjali for comparative philosophy, **Mircea Eliade** characterizes *aṣṭāṅga-yoga* as deliberate **techniques of autonomy**. Ordinary human consciousness is enslaved to biological automatisms, sensory dispersion, and subconscious karmic impressions (*vāsanās*). Unlike modern psychoanalysis, which excavates the unconscious merely to adjust egoic life, Patañjali’s *aṣṭāṅga* de-conditions posture, breath, senses, and finally the entire *vāsanā*-reservoir (*nirbīja*). Most famously, Eliade contrasts Western mystical **ecstasy** (*ek-stasis*—“standing outside oneself” in emotional transport or union with a divine Other) with Yogic **enstasy** (*en-stasis*—“standing inside oneself”): in *samādhi*, the yogin does not flee outward into vision or divine rapture, but strips away conditioned *Prakṛti* until autonomous Spirit (**Puruṣa**) coincides wholly with itself (*svarūpa-pratiṣṭhā*).\n\n**5. Critical Dialogue Across DSE 31 & Evaluation of Eliade:** Eliade’s *enstasy* thesis sharpens the central tri-tradition debate of DSE 31. **First**, compared with *Unit 1*’s Upaniṣads (*Kaṭha* 3–4, *Śvetāśvatara* 3, *Maitrī* 6), Pātañjala Yoga shares inward reversal (*āvṛtta-cakṣuḥ*) and mind-dissolution (*mano-laya*), yet replaces non-dual *Ātman–Brahman* union with **plural, mutually distinct *Puruṣas*** isolated from *Prakṛti*. **Second**, compared with *Units 2–3*’s early Buddhism (*Satipaṭṭhāna*, Swearer, Bodhi), both traditions master sensory restraint and one-pointed calm (*samādhi/samatha*); however, Buddhism treats calm as an hourglass instrument (*Control*) serving *vipassanā* (*Freedom*) to expose **non-self (`anattā`)** and conditioned *paṭiccasamuppāda*, whereas Patañjali suspends *citta-vṛtti* precisely to rescue an eternal substantial **Puruṣa**. Critics rightly push back on two points: Bhakti/theistic commentators challenge Eliade’s purely solitary autonomy by noting Patañjali’s inclusion of *Īśvara-praṇidhāna* (`1.23, 2.1, 2.32`), while Buddhists press *YS* `4.19` and `3.8` from the opposite side, asking how an objectless, thought-free *Puruṣa* differs experientially from *nirodha* without an unchanging soul. Even with those tensions, Patañjali, Vyāsa, Vācaspati, and Eliade articulate one of philosophy’s most rigorous mappings of contemplative consciousness and autonomous freedom.',
+        simpleAnswerHi:
+          'शुरुआत Patañjali के द्वैतवादी ढांचे (`citta-vṛtti-nirodha → Kaivalya`) से करें। पहले भाग में *Sādhana Pāda* के पांच *bahiraṅga* अंगों (`yama-mahāvrata, niyama, āsana, prāṇāyāma, pratyāhāra` और रानी मधुमक्खी उपमा) को रखें। दूसरे भाग में *Vibhūti Pāda* के *antaraṅga* अंग, *saṃyama*, `3.7–3.8` का सापेक्ष भेद, और *citta-pariṇāma* बनाम अपरिवर्तनीय *Puruṣa* समझाएं। तीसरे भाग में Eliade (`2009`) की ’techniques of autonomy’ और **enstasy** (बनाम *ecstasy*) की व्याख्या करें। अंत में उपनिषदों (*Brahman*), बौद्ध धर्म (*anattā*) और योग (*Kaivalya*) की तुलना करते हुए *Īśvara-praṇidhāna* पर Eliade के नजरिए का मूल्यांकन करें।',
         examinerNote:
           'Top 20-mark essays integrate exact *Sādhana* (`2.28–55`) and *Vibhūti* (`3.1–16`) sutras, Vyāsa/Vācaspati distinctions (*queen-bee*, *iva*, *citta-pariṇāma* vs. *apariṇāmin Puruṣa*), Eliade’s *autonomy/enstasy vs. ecstasy*, and the cross-unit comparison with Upaniṣads and Buddhism.',
         sourceAnchor: 'Yoga-sūtra Sādhana & Vibhūti Pādas (Jha 1907); Eliade (2009) Ch. 2',

@@ -190,6 +190,8 @@ const suite: CourseStudySuite = {
             'Human decision-makers are also biased, inconsistent, and fatigued; well-calibrated statistical models can achieve higher average predictive accuracy across large populations than unaided human intuition.',
           counterReply:
             'Broussard grants that computers excel at narrow calculation and pattern retrieval, but statistical accuracy on biased proxies is not justice; tools should assist transparent human accountability rather than usurp normative decisions.',
+          simpleSummaryHi:
+            'Meredith Broussard का यह argument बताता है कि Machine Learning और Deep Learning सिर्फ historical data में mathematical patterns ढूंढते हैं, उन्हें असली social context या moral judgment की समझ नहीं होती। चूंकि पुराने data में अक्सर social biases छिपे होते हैं, इसलिए technochauvinism के चक्कर में सामाजिक फैसले मशीनों पर छोड़ना गलत है। अगर कोई कहे कि इंसान भी biased और थके हुए होते हैं, तो Broussard का जवाब है कि biased proxies पर statistical accuracy लाना न्याय (justice) नहीं है — मशीनें सिर्फ narrow calculation में मदद करें, फैसले की जिम्मेदारी इंसान के पास रहे।',
         },
         {
           id: 'u1_a2',
@@ -209,6 +211,8 @@ const suite: CourseStudySuite = {
             'If moral status depends on how humans relate to machines rather than whether machines can suffer or value their lives, then clever deceptive interfaces (`anthropomorphic robots`) could manufacture unearned moral rights at the expense of real sentient beings.',
           counterReply:
             'Relational STS does not grant machines rights identical to sentient persons; rather, it diagnoses how relational engagement generates real ethical responsibilities for designers and users—precisely explaining why deceptive anthropomorphism must be regulated.',
+          simpleSummaryHi:
+            'Riccardo Redaelli का relational STS argument कहता है कि AI के moral status को सिर्फ अंदरूनी properties (जैसे consciousness या sentience) से तय करना काफी नहीं है, क्योंकि ’problem of other minds’ की वजह से मशीन के अंदर क्या चल रहा है, यह जानना लगभग नामुमकिन है। असली दुनिया में AI इंसानों के साथ trust, care और नैतिक जिम्मेदारियों के रिश्ते बदलता है, इसलिए हमें socio-technical relations को भी देखना होगा। इस आपत्ति पर कि इससे चालाक interfaces हमें धोखा देकर rights ले लेंगे, Redaelli साफ करते हैं कि इसका मतलब मशीन को इंसान जैसे rights देना नहीं, बल्कि रिश्तों से पैदा होने वाली असली नैतिक जिम्मेदारियों को समझना है।',
         },
       ],
       technicalLexicon: [
@@ -219,6 +223,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Bias favoring technological or computational fixes over human judgment',
           technicalMeaning:
             'The ideological assumption that computational solutions, algorithms, and quantitative data are inherently more objective, fair, and superior to human, qualitative, or institutional decision-making.',
+          simpleMeaningHi:
+            'Technochauvinism वह गलत सोच है कि computer, algorithms और आंकड़े हमेशा इंसानी समझ और social judgment से ज्यादा सही, निष्पक्ष और बेहतर होते हैं। इसके उलट Human-Centered और Context-Sensitive Design में तकनीक के साथ इंसानी संदर्भ को प्राथमिकता दी जाती है।',
           contrastTerm: 'Human-Centered / Context-Sensitive Design',
           sourceAnchor: 'Broussard (2018), Artificial Unintelligence, pp. 87–121',
         },
@@ -229,6 +235,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Data-driven pattern induction (`ML`) and multi-layered neural architectures (`DL`)',
           technicalMeaning:
             'Machine Learning infers statistical models from training data rather than explicit rule programming; Deep Learning stacks multiple layers of weighted artificial neural nodes to extract hierarchical representations from massive datasets (`Big Data`), sacrificing human interpretability.',
+          simpleMeaningHi:
+            'Machine Learning (ML) में सिस्टम को सीधे नियम लिखने के बजाय training data से statistical patterns सीखना सिखाया जाता है, जबकि Deep Learning (DL) कई परतों वाले neural networks से गहरे patterns निकालता है। यह Symbolic AI (GOFAI) से अलग है जहां इंसान खुद साफ-सुथरे logical rules लिखते हैं।',
           contrastTerm: 'Symbolic AI (`GOFAI` — explicit logical rules)',
           sourceAnchor: 'Müller (2025, pp. 14–30); Broussard (2018, pp. 87–121)',
         },
@@ -239,6 +247,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Task-bounded competence vs. cross-domain cognitive generality',
           technicalMeaning:
             'Narrow AI excels within strictly bounded problem spaces (`image classification, game playing`) without general comprehension; Artificial General Intelligence (`AGI`) denotes hypothetical systems matching or exceeding broad, flexible human-level cognition across domains.',
+          simpleMeaningHi:
+            'Narrow AI किसी एक सीमित काम (जैसे image पहचानना या game खेलना) में बहुत तेज होता है, पर उसे दुनिया की सामान्य समझ नहीं होती। इसके उलट Artificial General Intelligence (AGI) एक काल्पनिक AI है जो हर क्षेत्र में इंसान जैसी या उससे बेहतर समझ रख सके।',
           contrastTerm: 'Artificial General Intelligence (`AGI`) / Superintelligence',
           sourceAnchor: 'Müller (2025, pp. 14–30)',
         },
@@ -249,6 +259,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Standing to owe moral duties (`agency`) or receive moral consideration (`patiency`)',
           technicalMeaning:
             'Moral agency entails capacity for morally accountable action; moral patiency entails deserving ethical regard or protection from mistreatment. STS contrasts intrinsic properties-based criteria with relational attribution in human–machine networks.',
+          simpleMeaningHi:
+            'Moral agency का मतलब है नैतिक जिम्मेदारी उठाने की क्षमता, जबकि moral patiency का मतलब है नैतिक देखभाल या सम्मान पाने का हक। STS इस बात पर बहस करता है कि AI को सिर्फ अंदरूनी गुणों (properties) से आंकें या इंसानों के साथ उसके relational बर्ताव से, न कि उसे महज एक neutral tool मान लें।',
           contrastTerm: 'Mere Instrument / Value-Neutral Tool',
           sourceAnchor: 'Redaelli (2023), Discover Artificial Intelligence, 3(1), 25',
         },
@@ -389,6 +401,8 @@ const suite: CourseStudySuite = {
             'Engineers need concrete, localized software metrics (`such as dataset balance or loss-function constraints`) to debug systems; broad socio-technical critiques offer no actionable programming specification.',
           counterReply:
             'Ananny does not reject technical metrics; rather, his four categories expose *which* real-world exclusions, probabilistic assumptions, and speed-induced accountability gaps technical specs must be redesigned to address.',
+          simpleSummaryHi:
+            'Mike Ananny कहते हैं कि algorithms को सिर्फ अकेले computer code की तरह जांचना गलत है; असल में वे code, data, institutions और इंसानों से बने networked socio-technical assemblages हैं। नैतिक नुकसान चार जगहों से पैदा होता है — convening (किसे शामिल या बाहर किया), observation (क्या दिखता है), probability (अनुमान को सच मान लेना), और timeliness (बहुत तेज फैसलों से सोचने का वक्त छिन जाना)। अगर engineers कहें कि उन्हें debugging के लिए छोटे technical metrics चाहिए, तो Ananny का जवाब है कि वे technical metrics के खिलाफ नहीं हैं, बल्कि ये चार आयाम बताते हैं कि किन असली social exclusions को नापना जरूरी है।',
         },
         {
           id: 'u2_a2',
@@ -408,6 +422,8 @@ const suite: CourseStudySuite = {
             'Emphasizing personal virtue in developers risks privatizing systemic corporate problems, while non-binding guidelines still lay indispensable conceptual groundwork for future international law (`Fjeld et al. 2019`).',
           counterReply:
             'Hagendorff explicitly pairs virtue-ethical cultivation with structural and legal enforcement; his target is *self-contained voluntary checklists* used as substitutes for real regulation and moral agency.',
+          simpleSummaryHi:
+            'Thilo Hagendorff का meta-ethical argument दिखाता है कि आज के ज्यादातर AI ethics guidelines सिर्फ कागजी, non-binding deontological principles हैं जिनका कंपनियों पर खास असर नहीं पड़ता और जो अक्सर ’ethics washing’ का काम करते हैं। असली नैतिक व्यवहार के लिए सिर्फ नियमों की लिस्ट नहीं, बल्कि engineers में virtue-ethical moral sensitivity और सख्त legal/institutional accountability चाहिए। अगर कोई कहे कि virtue पर जोर देने से corporate समस्याएं निजी बन जाएंगी, तो Hagendorff साफ करते हैं कि वे virtue को सख्त कानून और institutional enforcement के साथ जोड़ते हैं, न कि अकेले छोड़ते हैं।',
         },
       ],
       technicalLexicon: [
@@ -418,6 +434,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Formalized statement of norms governing professional practice',
           technicalMeaning:
             'Distinction highlighted by Paula Boddington between aspirational/educational declarations of shared ideals and enforceable regulatory codes backed by institutional oversight, technical specificity, and sanctions.',
+          simpleMeaningHi:
+            'Paula Boddington के अनुसार Code of Ethics दो तरह के होते हैं — aspirational (सिर्फ आदर्श बताने वाले) और regulatory (जिनके पीछे institutional जांच, technical नियम और सजा का प्रावधान हो)। यह बिना नियम वाली मनमानी corporate discretion से अलग है।',
           contrastTerm: 'Ad-Hoc / Unregulated Corporate Discretion',
           sourceAnchor: 'Boddington (2017), Towards a Code of Ethics for Artificial Intelligence',
         },
@@ -428,6 +446,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Entangled network of code, data, institutions, and human actors',
           technicalMeaning:
             'Mike Ananny’s unit of ethical analysis: refusing to isolate software code from the institutional practices, observational categories, probabilistic inferences, publics (`convening`), and temporal speeds (`timeliness`) that enact algorithmic power.',
+          simpleMeaningHi:
+            'Mike Ananny का Algorithmic Assemblage बताता है कि algorithm सिर्फ अकेला code नहीं, बल्कि code, data, संस्थाओं, लोगों और समय की रफ्तार से जुड़ा पूरा नेटवर्क है। यह सिर्फ code-centric या technical-only नजरिये से आगे बढ़कर सामाजिक पहलुओं को देखता है।',
           contrastTerm: 'Code-Centric / Technical-Only Determinism',
           sourceAnchor: 'Ananny (2016), Science, Technology, & Human Values, 41(1), 93–117',
         },
@@ -438,6 +458,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cosmetic adoption of ethical language to deflect scrutiny',
           technicalMeaning:
             'Strategic deployment of non-binding AI ethics principles, boards, or pledges by organizations to project moral legitimacy and pre-empt binding legal regulation without altering core business incentives or harmful designs.',
+          simpleMeaningHi:
+            'Ethics Washing का मतलब है कंपनियों द्वारा सिर्फ दिखावे के लिए non-binding AI ethics principles या boards बना लेना ताकि आलोचना और सख्त कानून से बचा जा सके, जबकि नुकसानदायक business model वैसा ही चलता रहे। इसका असली विकल्प enforceable accountability और structural बदलाव है।',
           contrastTerm: 'Enforceable Accountability & Structural Redesign',
           sourceAnchor: 'Hagendorff (2020), Minds and Machines, 30(1), 99–120',
         },
@@ -448,6 +470,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Evaluating the foundations, motivation, and efficacy of ethical codes themselves',
           technicalMeaning:
             'Second-order scrutiny of *how* AI ethics frameworks function—contrasting ungrounded deontological checklists against virtue-ethical moral psychology (`Hagendorff 2020; Vallor 2016`) and auditing gaps between declared principles and lived outcomes.',
+          simpleMeaningHi:
+            'Meta-Ethical Analysis of AI Ethics सिर्फ fairness या privacy जैसे सिद्धांतों की लिस्ट बनाने के बजाय यह जांचता है कि ये ethics codes खुद कितने असरदार हैं और व्यवहार क्यों नहीं बदल पाते। इसमें Hagendorff और Vallor जैसे विचारक कागजी checklist की जगह virtue ethics और moral psychology पर ध्यान देते हैं।',
           contrastTerm: 'First-Order Principle Listing (`e.g., naming fairness or privacy`)',
           sourceAnchor: 'Hagendorff (2020, pp. 99–120); Vallor (2016)',
         },
@@ -577,6 +601,8 @@ const suite: CourseStudySuite = {
             'Without an explicit theory of structural power, letting technical teams define and balance “universal human values” risks privileging dominant corporate or cultural norms.',
           counterReply:
             'VSD treats conceptual value definitions as revisable in light of empirical fieldwork with affected populations, providing an open scaffold that can be strengthened through explicit participatory and justice-centered commitments.',
+          simpleSummaryHi:
+            'Value Sensitive Design (VSD) का argument यह है कि technology कभी value-neutral नहीं होती — उसके design features और लोगों के इस्तेमाल के बीच लगातार interaction से moral values आकार लेते हैं। सिस्टम का असर सिर्फ direct users पर नहीं बल्कि indirect stakeholders (जो खुद सिस्टम नहीं चलाते) पर भी पड़ता है, इसलिए बाद में regulation लगाने के बजाय शुरुआत से ही Conceptual, Empirical और Technical जांच को बार-बार (iteratively) design में जोड़ना चाहिए। अगर यह आपत्ति उठे कि tech teams अपने हिसाब से ’universal values’ तय कर लेंगी, तो VSD का जवाब है कि affected लोगों के साथ empirical fieldwork करके इन value definitions को लगातार सुधारा जाता है।',
         },
         {
           id: 'u3_a2',
@@ -596,6 +622,8 @@ const suite: CourseStudySuite = {
             'In globalized technical infrastructures serving millions of heterogeneous users, full local community control over every algorithmic module is practically difficult to coordinate.',
           counterReply:
             'Design Justice does not demand chaos; it insists on accountable participatory governance, transparent impact evaluation prioritized over designer intent, and rejecting false one-size-fits-all deployments that harm vulnerable groups.',
+          simpleSummaryHi:
+            'Sasha Costanza-Chock का Design Justice argument कहता है कि कोई भी design प्रक्रिया race, class, gender और disability जैसी interlocking inequalities (matrix of domination) के भीतर काम करती है। आम ’universal design’ अनजाने में privileged लोगों को ही normal मान लेता है और marginalized लोगों को किनारे कर देता है, इसलिए अच्छी नीयत के बावजूद नुकसान जारी रहता है। अगर कोई कहे कि दुनिया भर के करोड़ों users वाले systems में हर जगह local community control मुमकिन नहीं, तो Design Justice का जवाब है कि इसका मतलब अराजकता नहीं, बल्कि accountable participatory governance और designer की नीयत से ज्यादा असली impact को प्राथमिकता देना है।',
         },
       ],
       technicalLexicon: [
@@ -606,6 +634,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Proactively engineering human moral values into technology',
           technicalMeaning:
             'An interactional design framework uniting Conceptual (`stakeholders & value tensions`), Empirical (`lived user context`), and Technical (`how architecture embeds or frustrates values`) investigations iteratively across direct and indirect stakeholders.',
+          simpleMeaningHi:
+            'Value Sensitive Design (VSD) एक ऐसा तरीका है जिसमें Conceptual, Empirical और Technical जांच को बार-बार जोड़कर शुरुआत से ही technology में moral values शामिल किए जाते हैं। यह इस Value-Neutrality सोच को खारिज करता है कि औजार तटस्थ होते हैं और सिर्फ इंसान अच्छे-बुरे होते हैं।',
           contrastTerm: 'Value-Neutrality Thesis (`“tools are neutral; only users are ethical”`)',
           sourceAnchor: 'Friedman, Kahn & Borning (2002), UW Technical Report, 2(8), 1–8',
         },
@@ -616,6 +646,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Hands-on system operators vs. non-interacting affected persons',
           technicalMeaning:
             'Direct stakeholders interact directly with an interface or system; indirect stakeholders never operate the interface directly yet experience material, privacy, or justice consequences from its deployment.',
+          simpleMeaningHi:
+            'Direct stakeholders वे लोग हैं जो खुद सिस्टम या interface का सीधा इस्तेमाल करते हैं, जबकि indirect stakeholders खुद सिस्टम नहीं चलाते फिर भी उसके फैसलों से उनकी privacy, रोजगार या न्याय पर सीधा असर पड़ता है। यह सिर्फ ’end-user’ तक सीमित सोच से कहीं व्यापक है।',
           contrastTerm: 'Narrow “End-User Only” Focus',
           sourceAnchor: 'Friedman, Kahn & Borning (2002, pp. 1–8)',
         },
@@ -626,6 +658,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Redistributing design power, benefits, and burdens equitably',
           technicalMeaning:
             'A framework authored by Sasha Costanza-Chock rethinking design processes so that marginalized communities most impacted by technological harms lead design decisions, challenging default privilege across the matrix of domination.',
+          simpleMeaningHi:
+            'Sasha Costanza-Chock का Design Justice मानता है कि तकनीक के नुकसान से सबसे ज्यादा प्रभावित marginalized समुदायों को खुद design के फैसलों का नेतृत्व करना चाहिए। यह ऊपर से थोपे जाने वाले expert-led ’universal’ design को चुनौती देता है।',
           contrastTerm: 'Expert-Led “Universal” Design',
           sourceAnchor: 'Costanza-Chock (2018), DRS Proceedings, pp. 1–15',
         },
@@ -636,6 +670,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Interlocking system of structural oppressions',
           technicalMeaning:
             'Framework explaining how race, class, gender, disability, and sexuality intersect across structural, disciplinary, hegemonic, and interpersonal domains—proving single-axis fairness checks miss compounded algorithmic harms.',
+          simpleMeaningHi:
+            'Matrix of Domination बताता है कि race, class, gender, disability और sexuality जैसी असमानताएं आपस में जुड़कर काम करती हैं। इसी वजह से सिर्फ एक-एक category की जांच (single-axis analysis) करने पर compounded algorithmic भेदभाव पकड़ में नहीं आता।',
           contrastTerm: 'Single-Axis Demographic Analysis',
           sourceAnchor: 'Costanza-Chock (2018, pp. 1–15); Buolamwini & Gebru (2018)',
         },
@@ -787,6 +823,8 @@ const suite: CourseStudySuite = {
             'Statistical models remove individual judicial whims and evaluate all defendants under uniform mathematical weights, reducing idiosyncratic human prejudice.',
           counterReply:
             'Uniformity across biased proxies does not yield fairness; mathematical standardization simply masks structural discrimination behind apparent objectivity and forecloses individualized accountability.',
+          simpleSummaryHi:
+            'Cathy O’Neil दिखाती हैं कि predictive policing और recidivism algorithms असली अपराध के बजाय पुराने arrest records, zip codes और आर्थिक proxies पर निर्भर करते हैं और पूरी तरह opaque (गोपनीय) होते हैं। जब पुलिस इन्हीं models के हिसाब से पहले से ज्यादा निगरानी वाले इलाकों में और patrol भेजती है, तो वहां ज्यादा छोटे मामलों में गिरफ्तारियां होती हैं और वही नया data फिर model को और सख्त बना देता है — इसे pernicious feedback loop कहते हैं। इस आपत्ति पर कि गणितीय model जजों की निजी मनमानी हटाकर सबको एक बराबर आंकता है, O’Neil का जवाब है कि biased proxies पर एक जैसा गणित लगाने से भेदभाव खत्म नहीं होता, बल्कि objectivity के पर्दे में और गहरा हो जाता है।',
         },
         {
           id: 'u4_a2',
@@ -806,6 +844,8 @@ const suite: CourseStudySuite = {
             'Increasing subgroup dataset collection (`for intersectional audits`) raises privacy/surveillance risks for marginalized communities, while user discomfort around autonomous cars may fade with familiarity.',
           counterReply:
             'Intersectional auditing demands ethical, consent-respecting data governance rather than non-consensual scraping (`linking back to Design Justice`); and even familiar automation must remain accountable to how it reshapes human moral agency rather than numbing responsibility.',
+          simpleSummaryHi:
+            'Buolamwini और Gebru (Gender Shades) के साथ Coeckelbergh की moral phenomenology मिलकर दिखाती हैं कि सिर्फ overall accuracy या कानूनी liability देखने से AI का सही मूल्यांकन नहीं होता। Single-axis metrics अक्सर darker-skinned महिलाओं पर होने वाली भारी गलतियों को छिपा देते हैं, और abstract trolley problems यह नहीं देखते कि self-driving cars इंसान के control, trust और जिम्मेदारी के अनुभव को कैसे बदलती हैं। अगर कोई कहे कि intersectional audit के लिए ज्यादा data जमा करने से privacy को खतरा होगा, तो जवाब है कि इसके लिए consent-based, ethical data governance जरूरी है, न कि बिना इजाजत data scraping।',
         },
       ],
       technicalLexicon: [
@@ -816,6 +856,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Interface tricks steering users against their own intent',
           technicalMeaning:
             'Design choices organized across high-, meso-, and low-level categories (`Gray & Mildner 2023`) that manipulate cognitive biases, obscure consent, or erect asymmetric friction (`obstruction, sneaking, forced action`) to subvert user autonomy.',
+          simpleMeaningHi:
+            'Dark Patterns ऐसे चालाक UI/interface designs हैं (जिन्हें Gray & Mildner ने high, meso और low स्तरों में बांटा है) जो user की सोच में हेरफेर करके उससे ऐसे काम करवा लेते हैं जो वह खुद नहीं करना चाहता। इसका उलट transparent और autonomy-respecting choice architecture है।',
           contrastTerm: 'Autonomy-Respecting / Transparent Choice Architecture',
           sourceAnchor: 'Gray & Mildner (2023), Behaviour & Information Technology, 42(sup1), 1–22',
         },
@@ -826,6 +868,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Harmful large-scale, opaque algorithmic scoring models',
           technicalMeaning:
             'Algorithmic systems defined by Opacity, Scale, and Damage (`O’Neil 2016`) that replace missing ground truth with biased proxies and generate self-reinforcing feedback loops worsening inequality.',
+          simpleMeaningHi:
+            'Weapons of Math Destruction (WMDs) Cathy O’Neil का शब्द है उन बड़े पैमाने के, गोपनीय (opaque) और नुकसानदायक algorithms के लिए जो biased proxies के जरिए self-reinforcing feedback loops बनाकर असमानता बढ़ाते हैं। इसके उलट transparent और auditable decision aids होते हैं।',
           contrastTerm: 'Transparent, Auditable, Context-Bounded Decision Aid',
           sourceAnchor: 'O’Neil (2016), Weapons of Math Destruction, Ch. 5',
         },
@@ -836,6 +880,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Analysis of how moral agency and responsibility feel in lived experience',
           technicalMeaning:
             'Mark Coeckelbergh’s examination of how interacting with autonomous systems (`e.g., self-driving cars`) alters lived perceptions of vulnerability, bodily skill, trust, control, and felt responsibility beyond purely third-person legal rules.',
+          simpleMeaningHi:
+            'Mark Coeckelbergh की Moral Phenomenology यह देखती है कि self-driving cars जैसी autonomous मशीनों के साथ रहते हुए इंसान को control, भरोसा, असुरक्षा और नैतिक जिम्मेदारी भीतर से कैसी महसूस होती है। यह सिर्फ सूखे कानूनी liability या abstract गणित से आगे की बात है।',
           contrastTerm: 'Purely Abstract Consequentialist / Legal Liability Calculus',
           sourceAnchor: 'Coeckelbergh (2016), Applied Artificial Intelligence, 30(8), 748–757',
         },
@@ -846,6 +892,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Compounded error gap across intersecting identity categories',
           technicalMeaning:
             'Performance disparities exposed when evaluation datasets (`like Gender Shades’ Pilot Parliaments Benchmark`) disaggregate simultaneously by multiple axes (`e.g., Fitzpatrick skin type × gender`), uncovering severe accuracy failures masked by aggregate or single-axis scores.',
+          simpleMeaningHi:
+            'Intersectional Accuracy Disparity तब सामने आती है जब AI की accuracy को एक साथ कई पहचानों (जैसे skin type × gender) के आधार पर जांचा जाए, जैसा Gender Shades ने किया। यह साधारण aggregate accuracy या single-axis जांच में छिपी भारी गलतियों को उजागर करती है।',
           contrastTerm: 'Aggregate Accuracy / Single-Axis Demographic Parity',
           sourceAnchor: 'Buolamwini & Gebru (2018), PMLR (FAT*), pp. 77–91',
         },
@@ -864,17 +912,26 @@ const suite: CourseStudySuite = {
         topic: 'Philosophy of AI: Narrow vs. General AI & Paradigms (Müller 2025)',
         sourceAnchor: 'Vincent C. Müller (2025), “Philosophy of AI: A structured overview”, pp. 14–30',
         stem: 'According to **Vincent C. Müller (2025)**, which distinction accurately separates contemporary deployed Machine Learning systems from hypothetical **Artificial General Intelligence (`AGI`)**?',
+        stemHi: '**Vincent C. Müller (2025)** के अनुसार, कौन-सा अंतर आज इस्तेमाल होने वाले Machine Learning systems और काल्पनिक **Artificial General Intelligence (`AGI`)** को सही तरीके से अलग करता है?',
         options: [
           'Contemporary AI systems are **Narrow (`Weak`) AI** achieving high competence inside bounded domains via statistical or rule-based optimization without broad human-like understanding or phenomenal consciousness.',
           'Contemporary AI systems already possess **Strong AI** intentionality whenever their deep neural networks exceed human speed on benchmark classification tests.',
           'Narrow AI relies exclusively on hand-coded **Symbolic logic (`GOFAI`)**, whereas **AGI** is defined purely by having more than three hidden neural layers.',
           'Philosophy of AI holds that functional problem-solving inside narrow tasks automatically settles the question of moral personhood.',
         ],
+        optionsHi: [
+          'आज के AI systems **Narrow (`Weak`) AI** हैं जो सीमित क्षेत्रों में statistical या rule-based तरीके से अच्छा काम करते हैं, लेकिन उनमें इंसान जैसी व्यापक समझ या consciousness नहीं होती।',
+          'आज के AI systems में जैसे ही deep neural networks classification tests में इंसान की रफ्तार पार कर लेते हैं, उनमें **Strong AI** वाली intentionality आ जाती है।',
+          'Narrow AI सिर्फ हाथ से लिखे **Symbolic logic (`GOFAI`)** पर चलता है, जबकि **AGI** की पहचान सिर्फ तीन से ज्यादा hidden neural layers होने से होती है।',
+          'Philosophy of AI मानती है कि सीमित कामों में सही problem-solving कर लेना अपने आप moral personhood साबित कर देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Müller (2025, pp. 14–30)** clarifies that present-day deployed systems—including deep neural models—remain **Narrow (`Weak`) AI**: powerful inside bounded statistical or rule-governed tasks without possessing general cross-domain comprehension or verified conscious mind (`Strong AI`).',
         teachingTakeaway:
           'Never conflate superhuman narrow statistical performance with general intelligence (`AGI`), semantic understanding, or conscious personhood.',
+        explanationHi:
+          '**Müller (2025)** साफ बताते हैं कि आज के deep neural models सहित सभी मौजूदा सिस्टम **Narrow (`Weak`) AI** हैं — वे किसी तय दायरे में बेहतरीन statistical प्रदर्शन करते हैं, पर उनमें cross-domain समझ या चेतना नहीं होती। याद रखें: किसी सीमित काम में superhuman speed होने का मतलब **AGI** या conscious personhood नहीं होता।',
         distractorAnalysis: {
           1: {
             trapName: 'Performance-to-Mind Equivocation',
@@ -901,17 +958,26 @@ const suite: CourseStudySuite = {
         topic: 'Machine Learning & Technochauvinism (Broussard 2018)',
         sourceAnchor: 'Meredith Broussard (2018), Artificial Unintelligence, pp. 87–121',
         stem: 'In *“Machine Learning: The DL on ML”* (`2018, pp. 87–121`), what does **Meredith Broussard** designate by the term **“technochauvinism”**?',
+        stemHi: '*“Machine Learning: The DL on ML”* (`2018, pp. 87–121`) में **Meredith Broussard** **“technochauvinism”** शब्द का इस्तेमाल किस बात के लिए करती हैं?',
         options: [
           'The scientific consensus that computers should never be used in journalism, healthcare, or public administration.',
           'The unfounded ideological assumption that computational and data-driven solutions are inherently superior, more objective, and more reliable than human judgment.',
           'The technical requirement that supervised Machine Learning models must separate training data from held-out test data.',
           'The mathematical proof that Deep Learning networks uncover causal physical laws rather than statistical correlations.',
         ],
+        optionsHi: [
+          'यह वैज्ञानिक सहमति कि journalism, healthcare या प्रशासन में computers का इस्तेमाल कभी नहीं होना चाहिए।',
+          'यह बेबुनियाद ideological धारणा कि computational और data-driven समाधान अपने आप इंसानी समझ से ज्यादा निष्पक्ष, भरोसेमंद और बेहतर होते हैं।',
+          'यह technical नियम कि supervised Machine Learning में training data और test data को अलग रखना जरूरी है।',
+          'यह गणितीय सबूत कि Deep Learning networks सिर्फ correlations नहीं बल्कि भौतिक विज्ञान के causal नियम खोज लेते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Broussard (2018, pp. 87–121)** coins **technochauvinism** to diagnose the misplaced faith that technological/computational fixes are always superior to human, qualitative, or institutional judgment—ignoring that ML only performs statistical pattern-matching over historical data.',
         teachingTakeaway:
           'Rejecting technochauvinism means matching computers to formalizable tasks while preserving human accountability for normative social judgments.',
+        explanationHi:
+          '**Broussard (2018)** ने **technochauvinism** शब्द उस अंधविश्वास के लिए गढ़ा है कि हर समस्या का सबसे अच्छा और निष्पक्ष हल computer या data के पास होता है। असल में ML सिर्फ ऐतिहासिक data में patterns ढूंढता है, इसलिए social और moral फैसलों में इंसानी जवाबदेही जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Tech Luddite Caricature',
@@ -938,17 +1004,26 @@ const suite: CourseStudySuite = {
         topic: 'Moral Status of AI in STS (Redaelli 2023)',
         sourceAnchor: 'Riccardo Redaelli (2023), Discover Artificial Intelligence, 3(1), 25',
         stem: '**Assertion `[A]`:** In **Riccardo Redaelli’s (2023)** comparative STS analysis, **relational approaches** evaluate the moral status of AI without making verified intrinsic consciousness the sole necessary criterion.\n**Reason `[R]`:** Because internal phenomenal properties (`sentience, qualia`) face the **problem of other minds** and anthropocentric bias, STS relational trends locate moral attribution within concrete human–machine interactions and socio-technical practices.',
+        stemHi: '**कथन `[A]`:** **Riccardo Redaelli (2023)** के तुलनात्मक STS विश्लेषण में **relational approaches** AI के moral status को तय करने के लिए सिर्फ अंदरूनी consciousness को अकेली जरूरी शर्त नहीं मानते।\n**कारण `[R]`:** क्योंकि अंदरूनी गुणों (`sentience, qualia`) को बाहर से जांचने में **problem of other minds** और anthropocentric bias आड़े आते हैं, इसलिए STS relational दृष्टिकोण नैतिक दर्जे को वास्तविक human–machine interactions और socio-technical practices में देखते हैं।',
         options: [
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
           'Both `[A]` and `[R]` are true, and `[R]` correctly explains `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` does NOT explain `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या करता है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं करता।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Redaelli (2023)** shows that STS relational frameworks move away from purely properties-based checklists (`consciousness/sentience`) precisely because intrinsic inner states are epistemically elusive (`other minds`) and anthropocentrically framed, whereas ethical significance visibly emerges in socio-technical mediation.',
         teachingTakeaway:
           'Relational STS shifts the moral-status question from “What hidden qualia reside inside silicon?” to “What moral relations and duties emerge between humans and AI?”',
+        explanationHi:
+          '**Redaelli (2023)** दिखाते हैं कि STS relational approach सिर्फ अंदरूनी consciousness वाली checklist से इसलिए हटता है क्योंकि अंदर के अनुभव (`other minds`) सीधे नहीं जांचे जा सकते और वे इंसान-केंद्रित होते हैं। इस तरह सवाल ’मशीन के अंदर क्या qualia हैं?’ से बदलकर ’इंसान और AI के बीच कैसे नैतिक रिश्ते और जिम्मेदारियां बनती हैं?’ पर आ जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Properties-Only Restriction',
@@ -975,17 +1050,26 @@ const suite: CourseStudySuite = {
         topic: 'Properties-Based vs. Relational Moral Status Logic (Redaelli 2023)',
         sourceAnchor: 'Redaelli (2023), Discover Artificial Intelligence, 3(1), 25',
         stem: 'Let `I(x)` mean “`x` possesses verified intrinsic sentience/consciousness,” `R(x)` mean “`x` occupies morally salient socio-technical relations,” and `M(x)` mean “`x` warrants ethical consideration/status.” Which formal conditional accurately distinguishes **strict properties-based moral status** from **Redaelli’s (2023) relational STS alternative**?',
+        stemHi: 'मान लीजिए `I(x)` का मतलब है “`x` में प्रमाणित अंदरूनी sentience/consciousness है”, `R(x)` का मतलब है “`x` महत्वपूर्ण socio-technical relations में शामिल है”, और `M(x)` का मतलब है “`x` को नैतिक विचार/दर्जा (`moral status`) मिलना चाहिए”। कौन-सा formal conditional **strict properties-based moral status** और **Redaelli (2023) के relational STS विकल्प** के बीच सही फर्क दिखाता है?',
         options: [
           'Properties-based asserts `∀x (R(x) → I(x))`, whereas relational STS asserts `∀x (M(x) ↔ ¬I(x))`.',
           'Properties-based asserts `∃x (M(x) ∧ ¬I(x))`, whereas relational STS asserts `∀x (M(x) → I(x))`.',
           'Both theories assert `∀x (M(x) ↔ (I(x) ∧ R(x)))` and differ only on programming languages.',
           'Properties-based restricts moral standing via `∀x (M(x) → I(x))`, whereas relational STS allows `∃x (R(x) ∧ ¬I(x) ∧ M(x))` without requiring verified inner sentience.',
         ],
+        optionsHi: [
+          'Properties-based मानता है `∀x (R(x) → I(x))`, जबकि relational STS मानता है `∀x (M(x) ↔ ¬I(x))`।',
+          'Properties-based मानता है `∃x (M(x) ∧ ¬I(x))`, जबकि relational STS मानता है `∀x (M(x) → I(x))`।',
+          'दोनों सिद्धांत `∀x (M(x) ↔ (I(x) ∧ R(x)))` मानते हैं और सिर्फ programming languages पर अलग हैं।',
+          'Properties-based नैतिक दर्जे को `∀x (M(x) → I(x))` तक सीमित रखता है, जबकि relational STS बिना अंदरूनी sentience के भी `∃x (R(x) ∧ ¬I(x) ∧ M(x))` की गुंजाइश देता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Strict properties-based ethics makes verified intrinsic capacities (`I(x)`) a **necessary condition** for moral standing (`∀x (M(x) → I(x))`). By contrast, relational STS (`Redaelli 2023`) permits socio-technical relations (`R(x)`) to confer forms of ethical consideration (`M(x)`) even when `¬I(x)` (`no verified inner sentience`).',
         teachingTakeaway:
           'Logically, relational STS denies that intrinsic sentience is a strict necessary condition (`M → I`) for all morally significant standing in socio-technical networks.',
+        explanationHi:
+          'Strict properties-based approach में अंदरूनी sentience (`I(x)`) नैतिक दर्जे (`M(x)`) के लिए एक जरूरी शर्त है (`∀x (M(x) → I(x))`)। इसके उलट **Redaelli (2023)** का relational STS मानता है कि कुछ मामलों में बिना प्रमाणित consciousness (`¬I(x)`) के भी socio-technical रिश्तों (`R(x)`) के कारण moral standing (`M(x)`) बन सकती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Exclusion of Sentient Beings',
@@ -1012,17 +1096,26 @@ const suite: CourseStudySuite = {
         topic: 'Machine Learning, Deep Learning & Epistemic Limits (Broussard 2018; Müller 2025)',
         sourceAnchor: 'Broussard (2018, pp. 87–121); Müller (2025, pp. 14–30)',
         stem: 'Consider the following statements regarding **Big Data, Machine Learning (`ML`), and Deep Learning (`DL`)**:\n**I.** Supervised ML optimizes mathematical weights over historical training examples rather than grasping semantic meaning.\n**II.** Scaling up training datasets automatically eliminates structural bias embedded in social records.\n**III.** Multi-layer Deep Learning models often gain predictive accuracy at the expense of human-readable transparency (`black-box opacity`).\nWhich statements are **correct**?',
+        stemHi: '**Big Data, Machine Learning (`ML`), और Deep Learning (`DL`)** के बारे में इन कथनों पर विचार करें:\n**I.** Supervised ML असली semantic meaning समझने के बजाय पुराने training उदाहरणों पर गणितीय weights को optimize करता है।\n**II.** Training datasets का आकार बड़ा कर देने से सामाजिक रिकॉर्ड में छिपा structural bias अपने आप खत्म हो जाता है।\n**III.** Multi-layer Deep Learning models अक्सर ज्यादा predictive accuracy तो देते हैं, लेकिन इंसानों के लिए उनकी transparency कम हो जाती है (`black-box opacity`)।\nकौन-से कथन **सही** हैं?',
         options: [
           '**I and III only**',
           '**I and II only**',
           '**II and III only**',
           '**I, II, and III**',
         ],
+        optionsHi: [
+          'केवल **I और III**',
+          'केवल **I और II**',
+          'केवल **II और III**',
+          '**I, II, और III** सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I** and **III** accurately summarize **Broussard (2018)** and **Müller (2025)**: ML learns statistical weights without understanding, and Deep Learning increases predictive power while deepening opacity. Statement **II** is false—more biased historical data scales bias rather than curing it.',
         teachingTakeaway:
           'Big Data scales patterns (`including historical prejudice`); it does not create semantic insight or automatic fairness.',
+        explanationHi:
+          'कथन **I** और **III** **Broussard (2018)** और **Müller (2025)** के बिल्कुल अनुरूप हैं: ML बिना अर्थ समझे weights सीखता है और Deep Learning में accuracy के साथ black-box opacity बढ़ती है। कथन **II** गलत है क्योंकि Big Data बढ़ने से पुराने भेदभाव खत्म नहीं होते बल्कि और बड़े पैमाने पर दोहराए जाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Big-Data Purification Myth',
@@ -1051,17 +1144,26 @@ const suite: CourseStudySuite = {
         topic: 'AI Codes of Ethics & The Translation Gap (Boddington 2017)',
         sourceAnchor: 'Paula Boddington (2017), Towards a Code of Ethics for Artificial Intelligence',
         stem: 'According to **Paula Boddington (2017)**, why do brief, high-level aspirational AI principles frequently fall short in engineering practice?',
+        stemHi: '**Paula Boddington (2017)** के अनुसार, छोटे और ऊंचे आदर्शों वाले aspirational AI principles अक्सर असली engineering practice में क्यों नाकाम हो जाते हैं?',
         options: [
           'Because engineers are philosophically incapable of understanding words like “fairness” or “autonomy.”',
           'Because a **translation gap** separates contested, context-sensitive ethical concepts from operational software specifications, especially absent institutional enforcement or professional licensing.',
           'Because traditional fields like medicine and law also prohibit written codes of ethics.',
           'Because AI software changes so slowly that ethical codes remain permanently obsolete after one update.',
         ],
+        optionsHi: [
+          'क्योंकि engineers दार्शनिक तौर पर ’fairness’ या ’autonomy’ जैसे शब्दों को समझने में असमर्थ होते हैं।',
+          'क्योंकि एक **translation gap** विवादित व संदर्भ-आधारित नैतिक विचारों को व्यावहारिक software specifications से अलग कर देता है, खासकर जब institutional enforcement या professional licensing न हो।',
+          'क्योंकि medicine और law जैसे पारंपरिक क्षेत्र भी लिखित codes of ethics पर रोक लगाते हैं।',
+          'क्योंकि AI software इतनी धीमी गति से बदलता है कि एक update के बाद नैतिक नियम हमेशा के लिए बेकार हो जाते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Boddington (2017)** highlights that AI spans diverse, non-licensed industries where abstract ethical terms (`fairness, dignity`) require rigorous interdisciplinary translation into concrete design practices, institutional backing, and living governance.',
         teachingTakeaway:
           'A workable code of AI ethics must bridge abstract philosophy, technical specification, and enforceable institutional structure.',
+        explanationHi:
+          '**Boddington (2017)** बताती हैं कि AI कई अलग-अलग और गैर-लाइसेंस वाले उद्योगों में फैला है, इसलिए fairness या dignity जैसे abstract विचारों को ठोस software design और सख्त institutional ढांचे में उतारना (**translation gap** पाटना) आसान नहीं होता। एक असरदार AI ethics code के लिए philosophy, technical design और enforcement तीनों का मेल जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disciplinary Stereotype',
@@ -1088,17 +1190,26 @@ const suite: CourseStudySuite = {
         topic: 'Ethics of Algorithms: Four Dimensions (Ananny 2016)',
         sourceAnchor: 'Mike Ananny (2016), Science, Technology, & Human Values, 41(1), 93–117',
         stem: 'In *“Toward an Ethics of Algorithms”* (`2016`), **Mike Ananny** argues that algorithms must be analyzed as **networked socio-technical assemblages** rather than isolated lines of code, structuring his ethical framework around which exact quartet of concepts?',
+        stemHi: '*“Toward an Ethics of Algorithms”* (`2016`) में **Mike Ananny** कहते हैं कि algorithms को अकेले code के बजाय **networked socio-technical assemblages** के रूप में देखना चाहिए। उन्होंने अपने नैतिक ढांचे के लिए किन चार concepts को चुना है?',
         options: [
           'Efficiency, Scalability, Profitability, and Automation.',
           'Consent, Encryption, Ownership, and Liability.',
           '**Convening, Observation, Probability, and Timeliness.**',
           'Syntax, Semantics, Pragmatics, and Teleology.',
         ],
+        optionsHi: [
+          'Efficiency, Scalability, Profitability, और Automation।',
+          'Consent, Encryption, Ownership, और Liability।',
+          '**Convening, Observation, Probability, और Timeliness।**',
+          'Syntax, Semantics, Pragmatics, और Teleology।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Ananny (2016, pp. 93–117)** explicitly anchors his ethics of algorithmic assemblages in **convening** (`who is assembled/excluded`), **observation** (`what becomes visible/invisible`), **probability** (`governing futures via statistical likelihoods`), and **timeliness** (`compressed temporal pacing`).',
         teachingTakeaway:
           'Ananny’s four concepts expose how algorithmic power works socially and temporally, far beyond static source-code inspection.',
+        explanationHi:
+          '**Ananny (2016)** अपने algorithmic assemblage ethics को ठीक इन्हीं चार concepts पर टिकाते हैं: **convening** (किसे जोड़ा या बाहर रखा गया), **observation** (किसे देखा या अनदेखा किया गया), **probability** (अनुमानों के आधार पर भविष्य तय करना), और **timeliness** (रफ्तार का असर)। ये चारों दिखाते हैं कि algorithmic ताकत सिर्फ source code तक सीमित नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Engineering-Optimization Quartet',
@@ -1125,17 +1236,26 @@ const suite: CourseStudySuite = {
         topic: 'Meta-Ethical Evaluation of AI Guidelines (Hagendorff 2020)',
         sourceAnchor: 'Thilo Hagendorff (2020), Minds and Machines, 30(1), 99–120',
         stem: '**Assertion `[A]`:** **Thilo Hagendorff (2020)** concludes that dominant AI ethics guidelines frequently function as **“ethics washing”** rather than effective behavioral governance.\n**Reason `[R]`:** Because most guidelines consist of unenforceable, abstract **deontological principle-checklists** lacking legal sanctions, technical operationalization, and cultivation of **virtue-ethical moral sensitivity**, organizations can endorse them rhetorically without changing harmful incentives.',
+        stemHi: '**कथन `[A]`:** **Thilo Hagendorff (2020)** का निष्कर्ष है कि प्रचलित AI ethics guidelines असरदार रोकथाम के बजाय अक्सर **“ethics washing”** का काम करती हैं।\n**कारण `[R]`:** क्योंकि ज्यादातर guidelines बिना कानूनी सजा, बिना technical अमल और बिना **virtue-ethical moral sensitivity** वाली कागजी **deontological checklists** होती हैं, इसलिए कंपनियां अपने नुकसानदायक incentives बदले बिना ही ऊपर-ऊपर से इनका समर्थन कर देती हैं।',
         options: [
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
           'Both `[A]` and `[R]` are true, but `[R]` does NOT explain `[A]`.',
           'Both `[A]` and `[R]` are true, and `[R]` correctly explains `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं करता।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Hagendorff (2020, pp. 99–120)** demonstrates that the absence of binding enforcement mechanisms, omitted structural issues, and reliance on purely abstract rule-lists (`rather than virtue-ethical agency and binding law`) enable corporations to instrumentalize ethics guidelines as **ethics washing**.',
         teachingTakeaway:
           'Normative slogans without institutional teeth and moral-psychological grounding invite cosmetic ethics washing.',
+        explanationHi:
+          '**Hagendorff (2020)** साफ दिखाते हैं कि जब guidelines में न तो कोई कानूनी सख्ती हो और न ही developers में नैतिक संवेदनशीलता (virtue ethics) विकसित की जाए, तो कंपनियां उन्हें सिर्फ दिखावे (**ethics washing**) के लिए अपना लेती हैं। बिना institutional ताकत और moral psychology के सिर्फ नारे काम नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Mechanism Rejection',
@@ -1162,17 +1282,26 @@ const suite: CourseStudySuite = {
         topic: 'Meta-Normative Synthesis (Boddington 2017; Ananny 2016; Hagendorff 2020)',
         sourceAnchor: 'Boddington (2017); Ananny (2016); Hagendorff (2020)',
         stem: 'Evaluate the following **meta-normative** claims across Unit 2:\n**I.** **Hagendorff (2020)** observes that while accountability, privacy, and fairness recur widely across AI guidelines, labor exploitation, ecological costs, and autonomous warfare receive comparatively sparse attention.\n**II.** **Ananny’s (2016)** focus on **timeliness** highlights how high-speed algorithmic decisions can foreclose slow democratic deliberation and human moral reflection.\n**III.** Both **Boddington (2017)** and **Hagendorff (2020)** argue that purely voluntary aspirational codes automatically guarantee ethical AI compliance without institutional or legal support.\nWhich statements are **correct**?',
+        stemHi: 'Unit 2 के इन **meta-normative** दावों का मूल्यांकन करें:\n**I.** **Hagendorff (2020)** देखते हैं कि AI guidelines में accountability, privacy और fairness की खूब चर्चा होती है, पर labor exploitation, ecological costs और autonomous warfare पर बहुत कम ध्यान दिया जाता है।\n**II.** **Ananny (2016)** का **timeliness** पर जोर दिखाता है कि बहुत तेज algorithmic फैसले धीमी लोकतांत्रिक चर्चा और इंसानी नैतिक सोच का समय छीन सकते हैं।\n**III.** **Boddington (2017)** और **Hagendorff (2020)** दोनों मानते हैं कि बिना कानूनी या संस्थागत मदद के भी सिर्फ स्वैच्छिक (voluntary) आदर्श कोड अपने आप नैतिक पालन की गारंटी दे देते हैं।\nकौन-से कथन **सही** हैं?',
         options: [
           '**I and II only**',
           '**II and III only**',
           '**I and III only**',
           '**I, II, and III**',
         ],
+        optionsHi: [
+          'केवल **I और II**',
+          'केवल **II और III**',
+          'केवल **I और III**',
+          '**I, II, और III** सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I** (`Hagendorff’s empirical audit of omissions`) and **II** (`Ananny’s temporal critique`) are exact. Statement **III** flatly contradicts both **Boddington (2017)** and **Hagendorff (2020)**, both of whom expose the inadequacy of purely voluntary aspirational slogans.',
         teachingTakeaway:
           'Unit 2 converges on a shared warning: voluntary high-level slogans cannot substitute for socio-technical scrutiny, binding governance, and situated moral agency.',
+        explanationHi:
+          'कथन **I** (**Hagendorff** का empirical audit) और **II** (**Ananny** की समय संबंधी आलोचना) बिल्कुल सटीक हैं। कथन **III** दोनों विचारकों की बात के ठीक उलट है क्योंकि Boddington और Hagendorff दोनों ही स्वैच्छिक आदर्श कोड्स की कमजोरी उजागर करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Voluntarism Illusion',
@@ -1199,17 +1328,26 @@ const suite: CourseStudySuite = {
         topic: 'Meta-Ethical Efficacy of AI Guidelines (Hagendorff 2020)',
         sourceAnchor: 'Hagendorff (2020), Minds and Machines, 30(1), 99–120',
         stem: 'Let `P` = “Publishing abstract AI principles,” `E` = “Binding legal/institutional enforcement,” `V` = “Practitioner virtue-ethical moral sensitivity,” and `G` = “Effective ethical restraint on AI deployment.” Which logical structure captures **Hagendorff’s (2020)** meta-ethical critique of voluntary principle-only guidelines?',
+        stemHi: 'मान लीजिए `P` = “Abstract AI principles प्रकाशित करना”, `E` = “Binding legal/institutional enforcement”, `V` = “Practitioner में virtue-ethical moral sensitivity”, और `G` = “AI के इस्तेमाल पर असरदार नैतिक नियंत्रण”। कौन-सी logical structure **Hagendorff (2020)** की voluntary principle-only guidelines पर आलोचना को सही दिखाती है?',
         options: [
           '`P → G` holds universally (`abstract principles alone suffice for ethical restraint`).',
           '`(P ∧ ¬E ∧ ¬V) ⊬ G`, because voluntary principles absent enforcement (`E`) and situated virtue-ethical agency (`V`) permit ethics washing rather than reliable restraint (`G`).',
           '`G → ¬P`, meaning ethical governance requires banning all written moral principles.',
           '`E ↔ ¬V`, meaning legal enforcement and virtue ethics are mutually exclusive.',
         ],
+        optionsHi: [
+          '`P → G` हमेशा लागू होता है (सिर्फ abstract principles ही नैतिक नियंत्रण के लिए काफी हैं)।',
+          '`(P ∧ ¬E ∧ ¬V) ⊬ G`, क्योंकि enforcement (`E`) और virtue-ethical agency (`V`) के बिना सिर्फ स्वैच्छिक principles भरोसेमंद नियंत्रण (`G`) नहीं देते बल्कि ethics washing को बढ़ावा देते हैं।',
+          '`G → ¬P`, यानी नैतिक शासन के लिए सभी लिखित नैतिक सिद्धांतों पर रोक लगानी होगी।',
+          '`E ↔ ¬V`, यानी कानूनी enforcement और virtue ethics एक-दूसरे के विरोधी हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Hagendorff (2020)** diagnoses why `P` alone (`publishing non-binding deontological rules`) fails to entail `G` (`effective restraint`) when `¬E` (`no sanctions/enforcement`) and `¬V` (`lack of situational moral perception and virtue`).',
         teachingTakeaway:
           'Critiquing principle-only checklists does not reject written norms (`G → ¬P` is false); it proves `P` alone is insufficient without `E` and `V`.',
+        explanationHi:
+          '**Hagendorff (2020)** यह नहीं कहते कि लिखित सिद्धांत (`P`) हटा दिए जाएं, बल्कि यह दिखाते हैं कि जब `¬E` (कोई सजा/कानून न हो) और `¬V` (नैतिक संवेदनशीलता न हो), तो अकेले `P` से असरदार नियंत्रण (`G`) हासिल नहीं होता: `(P ∧ ¬E ∧ ¬V) ⊬ G`। असल में `P` को `E` और `V` दोनों के सहारे की जरूरत होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Naive Code Optimism',
@@ -1238,17 +1376,26 @@ const suite: CourseStudySuite = {
         topic: 'Value Sensitive Design: Direct vs. Indirect Stakeholders (Friedman, Kahn & Borning 2002)',
         sourceAnchor: 'Friedman, Kahn, & Borning (2002), UW Technical Report, 2(8), 1–8',
         stem: 'In **Value Sensitive Design (`VSD`)** (`Friedman, Kahn & Borning 2002`), who counts as an **“indirect stakeholder”** of an AI hiring or medical-triage platform?',
+        stemHi: '**Value Sensitive Design (`VSD`)** (`Friedman, Kahn & Borning 2002`) में किसी AI hiring या medical-triage platform का **“indirect stakeholder”** कौन माना जाएगा?',
         options: [
           'Only software engineers who maintain the backend database and user interface.',
           'Only paying corporate subscribers who operate the software dashboard daily.',
           'Individuals or communities who **never directly interact with the software interface**, yet experience material, privacy, or justice impacts from its outputs (`e.g., screened job applicants or patients`).',
           'External government auditors who write conceptual philosophy textbooks unrelated to the system.',
         ],
+        optionsHi: [
+          'सिर्फ वे software engineers जो backend database और user interface संभालते हैं।',
+          'सिर्फ वे पैसे देने वाले corporate subscribers जो रोज software dashboard चलाते हैं।',
+          'वे लोग या समुदाय जो **खुद कभी software interface को सीधे नहीं चलाते**, फिर भी उसके फैसलों से उनकी नौकरी, privacy या न्याय पर गहरा असर पड़ता है (जैसे जांचे गए job applicants या मरीज)।',
+          'वे बाहरी सरकारी auditors जो इस सिस्टम से असंबंधित दार्शनिक किताबें लिखते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Friedman, Kahn & Borning (2002, pp. 1–8)** define **indirect stakeholders** as those affected by a technology’s deployment despite having no direct hands-on interaction with the interface—a crucial safeguard against narrow “end-user only” UX design.',
         teachingTakeaway:
           'VSD expands moral accountability beyond paying customers (`direct users`) to everyone impacted downstream (`indirect stakeholders`).',
+        explanationHi:
+          '**Friedman, Kahn & Borning (2002)** **indirect stakeholders** उन्हें कहते हैं जो खुद सिस्टम का बटन नहीं दबाते लेकिन उसके नतीजों का असर झेलते हैं। इससे design की जिम्मेदारी सिर्फ पैसे देने वाले ग्राहकों (`direct users`) तक सीमित न रहकर समाज के सभी प्रभावित लोगों तक फैलती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Developer-Only Boundary',
@@ -1275,17 +1422,26 @@ const suite: CourseStudySuite = {
         topic: 'Design Justice & Matrix of Domination (Costanza-Chock 2018)',
         sourceAnchor: 'Sasha Costanza-Chock (2018), DRS International Conference Proceedings, pp. 1–15',
         stem: 'In *“Design Justice: Towards an Intersectional Feminist Framework for Design Theory and Practice”* (`2018`), why does **Sasha Costanza-Chock** critique mainstream **“universal design”** and unchecked **user-centered design**?',
+        stemHi: '*“Design Justice: Towards an Intersectional Feminist Framework for Design Theory and Practice”* (`2018`) में **Sasha Costanza-Chock** मुख्यधारा के **“universal design”** और अनियंत्रित user-centered design की आलोचना क्यों करती हैं?',
         options: [
           'Because digital interfaces should avoid serving disabled or non-English-speaking users entirely.',
           'Because visual aesthetics are completely irrelevant to social justice movements.',
           'Because designers should ignore community feedback in order to maximize computational speed.',
           'Because assuming an unmarked “universal” user silently centers privileged norms across the **matrix of domination** (`race, class, gender, disability`), reproducing harm unless directly impacted marginalized communities lead design.',
         ],
+        optionsHi: [
+          'क्योंकि digital interfaces को disabled या गैर-अंग्रेजी users की सेवा बिल्कुल नहीं करनी चाहिए।',
+          'क्योंकि social justice आंदोलनों के लिए visual aesthetics का कोई मतलब नहीं होता।',
+          'क्योंकि तेज रफ्तार के लिए designers को समुदाय के feedback को अनदेखा कर देना चाहिए।',
+          'क्योंकि एक अनकहा ’universal’ user मान लेने से **matrix of domination** (`race, class, gender, disability`) के privileged मानक ही चुपचाप केंद्र में आ जाते हैं और जब तक प्रभावित marginalized समुदाय खुद नेतृत्व न करें, नुकसान जारी रहता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Costanza-Chock (2018, pp. 1–15)** draws on Black feminist intersectionality (`Patricia Hill Collins’s matrix of domination`) to show that unmarked “universal” defaults privilege dominant groups and treat marginalized lives as costly edge cases—requiring community-led participatory design (`“nothing about us without us”`).',
         teachingTakeaway:
           'Design Justice replaces “designing for an imaginary universal user” with accountable, marginalized-led co-design.',
+        explanationHi:
+          '**Costanza-Chock (2018)** Patricia Hill Collins के **matrix of domination** के जरिए दिखाती हैं कि ’universal user’ जैसी सोच अनजाने में ताकतवर वर्गों को ही पैमाना बना देती है और हाशिये के लोगों को किनारे कर देती है। Design Justice इसकी जगह प्रभावित समुदायों के नेतृत्व वाले co-design की मांग करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Exclusionary Inversion',
@@ -1312,17 +1468,26 @@ const suite: CourseStudySuite = {
         topic: 'VSD’s Interactional Stance (Friedman, Kahn & Borning 2002)',
         sourceAnchor: 'Friedman, Kahn, & Borning (2002), UW Technical Report, 2(8), 1–8',
         stem: '**Assertion `[A]`:** **Value Sensitive Design (`VSD`)** adopts an **interactional position** rejecting both technological determinism and pure social-constructivist value-neutrality.\n**Reason `[R]`:** Technical design features meaningfully support or hinder values like privacy and autonomy, yet those values also materialize dynamically through how diverse human communities interpret, appropriate, and reshape the technology in use.',
+        stemHi: '**कथन `[A]`:** **Value Sensitive Design (`VSD`)** एक **interactional position** अपनाता है जो technological determinism और शुद्ध social-constructivist value-neutrality दोनों को खारिज करता है।\n**कारण `[R]`:** Technical design की खूबियां privacy और autonomy जैसे मूल्यों को मजबूत या कमजोर करती हैं, लेकिन वे मूल्य इस बात से भी आकार लेते हैं कि अलग-अलग इंसानी समुदाय उस तकनीक को इस्तेमाल में कैसे समझते और ढालते हैं।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` correctly explains `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` does NOT explain `[A]`.',
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या करता है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं करता।',
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Friedman, Kahn & Borning (2002)** define VSD explicitly as **interactional**: rejecting *technological determinism* (`architecture alone fixes society`) and *value-neutrality* (`“guns/code don’t act—only humans do”`) because material affordances and human social contexts co-shape realized values.',
         teachingTakeaway:
           'VSD’s interactional stance explains *why* engineering choices matter morally without claiming code determines human life single-handedly.',
+        explanationHi:
+          '**Friedman, Kahn & Borning (2002)** VSD को साफ तौर पर **interactional** बताते हैं: न तो तकनीक अकेले समाज को तय करती है (*technological determinism*), और न ही तकनीक पूरी तरह तटस्थ होती है (*value-neutrality*)। असल में design features और इंसानी इस्तेमाल दोनों के आपसी मेल से moral values बनते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Explanatory Disconnect',
@@ -1349,17 +1514,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing VSD (2002) and Design Justice (2018)',
         sourceAnchor: 'Friedman, Kahn & Borning (2002); Costanza-Chock (2018)',
         stem: 'Compare **Value Sensitive Design (`VSD`)** (`Friedman, Kahn & Borning 2002`) with **Design Justice** (`Costanza-Chock 2018`):\n**I.** Both frameworks reject the claim that AI and digital systems are ethically neutral tools.\n**II.** Classical VSD centers expert-orchestrated balancing among direct/indirect stakeholder values, whereas Design Justice explicitly prioritizes **power redistribution** and **marginalized community leadership** across the matrix of domination.\n**III.** Design Justice forbids using any empirical or technical methods when auditing harmful algorithms.\nWhich statements are **correct**?',
+        stemHi: '**Value Sensitive Design (`VSD`)** (`Friedman, Kahn & Borning 2002`) और **Design Justice** (`Costanza-Chock 2018`) की तुलना करें:\n**I.** दोनों ढांचे इस दावे को खारिज करते हैं कि AI और digital systems नैतिक रूप से तटस्थ औजार हैं।\n**II.** Classical VSD विशेषज्ञों की अगुवाई में direct/indirect stakeholders के मूल्यों में संतुलन साधने पर ध्यान देता है, जबकि Design Justice matrix of domination के भीतर **power redistribution** और **marginalized community leadership** को प्राथमिकता देता है।\n**III.** Design Justice नुकसानदायक algorithms की जांच करते समय किसी भी empirical या technical तरीके के इस्तेमाल पर रोक लगाता है।\nकौन-से कथन **सही** हैं?',
         options: [
           '**I only**',
           '**I and II only**',
           '**II and III only**',
           '**I, II, and III**',
         ],
+        optionsHi: [
+          'केवल **I**',
+          'केवल **I और II**',
+          'केवल **II और III**',
+          '**I, II, और III** सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** and **II** pinpoint both the shared anti-neutrality premise and the decisive political divergence between VSD (`stakeholder value-balancing`) and Design Justice (`structural power redistribution and community-led accountability`). Statement **III** is false—Design Justice draws heavily on empirical audits (`e.g., Buolamwini & Gebru 2018`) and community-guided technical redesign.',
         teachingTakeaway:
           'Compare VSD and Design Justice with nuance: shared anti-neutrality, distinct theories of power and design governance.',
+        explanationHi:
+          'कथन **I** दोनों की साझा बात (anti-neutrality) दिखाता है और कथन **II** उनका मुख्य राजनीतिक अंतर (value-balancing बनाम power redistribution और community leadership) बताता है। कथन **III** गलत है क्योंकि Design Justice empirical या technical जांच के खिलाफ नहीं है, बल्कि उनके नियंत्रण और उद्देश्य को न्यायपूर्ण बनाना चाहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Comparison',
@@ -1386,17 +1560,26 @@ const suite: CourseStudySuite = {
         topic: 'VSD’s Iterative Tripartite Methodology (Friedman, Kahn & Borning 2002)',
         sourceAnchor: 'Friedman, Kahn, & Borning (2002), UW Technical Report, 2(8), 1–8',
         stem: 'How do **Conceptual, Empirical, and Technical investigations** relate inside **Friedman, Kahn & Borning’s (2002)** **Value Sensitive Design** methodology?',
+        stemHi: '**Friedman, Kahn & Borning (2002)** की **Value Sensitive Design** पद्धति में **Conceptual, Empirical, और Technical investigations** आपस में कैसे जुड़े हैं?',
         options: [
           'They operate in a strict one-way waterfall where Conceptual analysis terminates permanently before any code is inspected.',
           'Empirical investigation replaces both Conceptual clarification and Technical engineering altogether.',
           'They form an **iterative, mutually informing tripartite loop** in which philosophical value clarification, empirical fieldwork with users, and technical architecture analysis continuously reshape one another.',
           'Technical investigations are strictly retrospective and may never guide prospective system design.',
         ],
+        optionsHi: [
+          'वे एक सीधी एकतरफा लाइन में चलते हैं जहां code देखने से पहले ही Conceptual विश्लेषण हमेशा के लिए खत्म हो जाता है।',
+          'Empirical जांच, Conceptual स्पष्टता और Technical engineering दोनों की जगह ले लेती है।',
+          'वे एक **iterative और आपस में जुड़ी tripartite loop** बनाते हैं जिसमें दार्शनिक मूल्य-स्पष्टता, users के साथ fieldwork और technical architecture एक-दूसरे को लगातार सुधारते रहते हैं।',
+          'Technical जांच सिर्फ सिस्टम बन जाने के बाद होती है और कभी आगे के design का मार्गदर्शन नहीं कर सकती।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Friedman, Kahn & Borning (2002)** explicitly stress that VSD’s three investigations (`Conceptual, Empirical, Technical`) are **iterative and integrative**, feeding discoveries back across philosophical framing, lived human studies, and proactive architectural engineering.',
         teachingTakeaway:
           'VSD is a continuous tripartite loop, never a rigid sequential waterfall or post-hoc audit alone.',
+        explanationHi:
+          '**Friedman, Kahn & Borning (2002)** बार-बार जोर देते हैं कि VSD की तीनों जांचें (`Conceptual, Empirical, Technical`) एक **iterative, integrative loop** की तरह साथ चलती हैं। यह कोई सख्त waterfall या सिर्फ बाद में होने वाला audit नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Linear Waterfall Misreading',
@@ -1425,17 +1608,26 @@ const suite: CourseStudySuite = {
         topic: 'Ontology of Dark Patterns (Gray & Mildner 2023)',
         sourceAnchor: 'Colin M. Gray & Thomas Mildner (2023), Behaviour & Information Technology, 42(sup1), 1–22',
         stem: 'What primary philosophical and practical problem does **Gray & Mildner’s (2023)** **Ontology of Dark Patterns** address?',
+        stemHi: '**Gray & Mildner (2023)** का **Ontology of Dark Patterns** मुख्य रूप से किस दार्शनिक और व्यावहारिक समस्या को हल करता है?',
         options: [
           'Teaching graphic designers how to increase ad-click conversion through hidden subscription traps.',
           'Proving that all user-interface friction—including safety confirmations before deleting files—is unethical.',
           'Replacing human-computer interaction (`HCI`) scholarship entirely with Deep Learning hardware benchmarks.',
           'Consolidating fragmented UX, ethical, and legal taxonomies into a shared **multi-level ontology** of deceptive, autonomy-subverting interface designs to enable **transdisciplinary action** and regulation.',
         ],
+        optionsHi: [
+          'Graphic designers को यह सिखाना कि छिपे subscription traps से ad-click कैसे बढ़ाए जाएं।',
+          'यह साबित करना कि user interface में हर तरह की रुकावट (जैसे file delete करने से पहले confirmation) अनैतिक है।',
+          'Human-computer interaction (`HCI`) के अध्ययन को पूरी तरह Deep Learning hardware benchmarks से बदल देना।',
+          'बिखरे हुए UX, नैतिक और कानूनी वर्गीकरणों को एक साझा **multi-level ontology** में जोड़ना ताकि धोखेबाज, autonomy-विरोधी interface designs के खिलाफ **transdisciplinary action** और सख्त नियम बन सकें।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Gray & Mildner (2023, pp. 1–22)** construct a rigorous, multi-level ontology (`high-, meso-, and low-level patterns`) so HCI researchers, ethicists, and legal regulators share precise definitions of how interfaces coerce, deceive, or manipulate user autonomy.',
         teachingTakeaway:
           'Shared ontological precision turns scattered complaints about manipulative UI into actionable ethics and enforceable law.',
+        explanationHi:
+          '**Gray & Mildner (2023)** ने high-, meso-, और low-level dark patterns की एक साझा **multi-level ontology** इसलिए बनाई ताकि HCI researchers, ethicists और कानून बनाने वाले एक ही सटीक भाषा में चालाक UI manipulation की पहचान और रोकथाम कर सकें।',
         distractorAnalysis: {
           0: {
             trapName: 'Purpose Inversion',
@@ -1462,17 +1654,26 @@ const suite: CourseStudySuite = {
         topic: 'Weapons of Math Destruction & Justice Feedback Loops (O’Neil 2016, Ch. 5)',
         sourceAnchor: 'Cathy O’Neil (2016), Weapons of Math Destruction, Chapter 5 (“Civilian Casualties”)',
         stem: 'In Chapter 5 (*“Civilian Casualties: Justice in the Age of Big Data”*, `2016`), how does **Cathy O’Neil** explain the systemic injustice produced by predictive policing and recidivism models?',
+        stemHi: 'अध्याय 5 (*“Civilian Casualties: Justice in the Age of Big Data”*, `2016`) में **Cathy O’Neil** कैसे समझाती हैं कि predictive policing और recidivism models व्यवस्थागत अन्याय पैदा करते हैं?',
         options: [
           'They combine **opacity, scale, and damage** (`WMDs`) and rely on **biased historical proxies** (`nuisance arrests, zip codes`), generating **pernicious feedback loops** that intensify surveillance and harsh sentencing in marginalized communities.',
           'They expose judges to excessive face-to-face empathy with defendants, resulting in overly lenient sentences.',
           'They delete all prior arrest data from police databases and assign random patrol routes uniformly across every wealthy neighborhood.',
           'They are fully transparent open-source algorithms whose source code every defendant inspects and vetoes in open court.',
         ],
+        optionsHi: [
+          'वे **opacity, scale, और damage** (`WMDs`) को जोड़ते हैं और **biased historical proxies** (`छोटी गिरफ्तारियां, zip codes`) पर निर्भर रहकर **pernicious feedback loops** बनाते हैं, जिससे marginalized इलाकों में निगरानी और सख्त सजाएं और बढ़ जाती हैं।',
+          'वे जजों को आरोपियों के प्रति बहुत ज्यादा सहानुभूति रखने पर मजबूर कर देते हैं, जिससे सजाएं बहुत हल्की हो जाती हैं।',
+          'वे पुलिस के पुराने arrest data को मिटाकर हर अमीर इलाके में बराबर random patrol भेजते हैं।',
+          'वे पूरी तरह खुले open-source algorithms हैं जिनका source code हर आरोपी अदालत में जांचकर रद्द कर सकता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**O’Neil (2016, Ch. 5)** demonstrates how predictive policing and recidivism scoring exhibit the three WMD hallmarks (**opacity, scale, damage**), laundering historical policing disparities and socioeconomic proxies into self-reinforcing **feedback loops** of disproportionate punishment.',
         teachingTakeaway:
           'When biased enforcement outputs become tomorrow’s predictive inputs, algorithms manufacture self-fulfilling inequality.',
+        explanationHi:
+          '**O’Neil (2016, Ch. 5)** दिखाती हैं कि predictive policing और recidivism models में WMD के तीनों लक्षण (**opacity, scale, damage**) होते हैं। जब पुराने भेदभावपूर्ण policing data के नतीजे ही कल के algorithm का input बन जाते हैं, तो वह एक self-fulfilling inequality loop बन जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Empathy-Surplus Inversion',
@@ -1499,17 +1700,26 @@ const suite: CourseStudySuite = {
         topic: 'Moral Phenomenology of Self-Driving Cars (Coeckelbergh 2016)',
         sourceAnchor: 'Mark Coeckelbergh (2016), Applied Artificial Intelligence, 30(8), 748–757',
         stem: '**Assertion `[A]`:** **Mark Coeckelbergh (2016)** argues that ethical analysis of self-driving cars cannot be restricted to third-person legal liability or abstract “trolley-problem” crash calculations.\n**Reason `[R]`:** Using automated vehicles transforms the rider’s **moral phenomenology**—altering lived embodied agency, vulnerability, trust, and how moral responsibility is experienced in human–machine interaction.',
+        stemHi: '**कथन `[A]`:** **Mark Coeckelbergh (2016)** का तर्क है कि self-driving cars के नैतिक विश्लेषण को सिर्फ third-person कानूनी liability या काल्पनिक ’trolley-problem’ गणनाओं तक सीमित नहीं रखा जा सकता।\n**कारण `[R]`:** Automated वाहनों का इस्तेमाल यात्री की **moral phenomenology** को बदल देता है — यानी human–machine interaction में उसके जीवंत अनुभव, नियंत्रण, असुरक्षा, भरोसे और नैतिक जिम्मेदारी के एहसास को बदल देता है।',
         options: [
           '`[A]` is true, but `[R]` is false.',
           'Both `[A]` and `[R]` are true, and `[R]` correctly explains `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` does NOT explain `[A]`.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या करता है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं करता।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Coeckelbergh (2016, pp. 748–757)** pioneers a **moral phenomenology** of autonomous vehicles precisely because detached legal/trolley calculus overlooks how automation reshapes users’ first-person lived experience of skilled agency, vulnerability, trust, and felt responsibility.',
         teachingTakeaway:
           'Ethics at the human–machine interface requires asking how AI *feels to live and act through*, not just who pays legal damages after a crash.',
+        explanationHi:
+          '**Coeckelbergh (2016)** autonomous गाड़ियों की **moral phenomenology** इसलिए सामने लाते हैं क्योंकि सिर्फ दुर्घटना के बाद कानूनी मुआवजे या trolley problem की बात करने से यह छूट जाता है कि मशीन के साथ जीते और काम करते हुए इंसान को अपनी agency, vulnerability और जिम्मेदारी कैसी महसूस होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Third-Person Reduction',
@@ -1536,17 +1746,26 @@ const suite: CourseStudySuite = {
         topic: 'Gender Shades & Intersectional Algorithmic Auditing (Buolamwini & Gebru 2018)',
         sourceAnchor: 'Joy Buolamwini & Timnit Gebru (2018), PMLR (FAT*), pp. 77–91',
         stem: 'Consider **Joy Buolamwini & Timnit Gebru’s (2018)** landmark *Gender Shades* audit of commercial facial gender classifiers:\n**I.** They introduced the **Pilot Parliaments Benchmark (`PPB`)**, balanced across gender and **Fitzpatrick skin types** (`lighter to darker skin`).\n**II.** Evaluating classifiers solely along single axes (`all women` or `all darker-skinned subjects`) masked extreme accuracy disparities suffered specifically by **darker-skinned females**.\n**III.** Commercial classifiers achieved identical near-100% accuracy across all four intersectional subgroups, proving dataset diversity unnecessary.\nWhich statements are **correct**?',
+        stemHi: '**Joy Buolamwini & Timnit Gebru (2018)** के चर्चित *Gender Shades* अध्ययन पर विचार करें:\n**I.** उन्होंने **Pilot Parliaments Benchmark (`PPB`)** बनाया, जो gender और **Fitzpatrick skin types** (हल्के से गहरे रंग तक) के हिसाब से संतुलित था।\n**II.** सिर्फ एक-एक आधार (`सभी महिलाएं` या `सभी गहरे रंग के लोग`) पर जांच करने से वे भारी गलतियां छिप गई थीं जो खास तौर पर **darker-skinned females** के साथ हो रही थीं।\n**III.** Commercial classifiers ने चारों intersectional subgroups में लगभग 100% एक जैसी सटीकता दिखाई, जिससे साबित हुआ कि dataset diversity जरूरी नहीं है।\nकौन-से कथन **सही** हैं?',
         options: [
           '**I only**',
           '**II and III only**',
           '**I and II only**',
           '**I, II, and III**',
         ],
+        optionsHi: [
+          'केवल **I**',
+          'केवल **II और III**',
+          'केवल **I और II**',
+          '**I, II, और III** सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **I** and **II** accurately capture *Gender Shades* (`Buolamwini & Gebru 2018, pp. 77–91`): constructing the PPB dataset by Fitzpatrick skin type and gender revealed severe intersectional accuracy gaps—worst for **darker-skinned women**—invisible to single-axis benchmarks. Statement **III** directly contradicts their empirical findings.',
         teachingTakeaway:
           'Intersectional evaluation disaggregates metrics simultaneously across overlapping axes (`e.g., skin type × gender`) so high scores on privileged subgroups cannot hide failure on marginalized subgroups.',
+        explanationHi:
+          'कथन **I** और **II** *Gender Shades* (`Buolamwini & Gebru 2018`) के असली निष्कर्ष हैं: PPB dataset ने skin type × gender की संयुक्त जांच से दिखाया कि commercial facial classifiers में सबसे ज्यादा गलतियां **darker-skinned महिलाओं** पर होती हैं। कथन **III** बिल्कुल उल्टा और गलत है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recall',
@@ -1573,17 +1792,26 @@ const suite: CourseStudySuite = {
         topic: 'Single-Axis vs. Intersectional Fairness Logic (Buolamwini & Gebru 2018; Costanza-Chock 2018)',
         sourceAnchor: 'Buolamwini & Gebru (2018, pp. 77–91); Costanza-Chock (2018)',
         stem: 'Let `Acc(g)` denote classifier accuracy on demographic group `g`, `τ` an acceptable accuracy threshold, `G_1 = {Male, Female}` (`gender axis`), `G_2 = {Lighter, Darker}` (`skin-type axis`), and `G_1 × G_2` the **intersectional subgroups**. Which formal relationship explains **why single-axis fairness audits fail to detect intersectional disparity (`Gender Shades`)**?',
+        stemHi: 'मान लीजिए `Acc(g)` किसी demographic समूह `g` पर classifier की accuracy है, `τ` एक स्वीकार्य accuracy सीमा है, `G_1 = {Male, Female}` (`gender`), `G_2 = {Lighter, Darker}` (`skin-type`), और `G_1 × G_2` **intersectional subgroups** हैं। कौन-सा formal संबंध बताता है कि **single-axis fairness audits intersectional disparity (`Gender Shades`) को क्यों नहीं पकड़ पाते**?',
         options: [
           '`∀s ∈ (G_1 × G_2) (Acc(s) ≥ τ) → ∃g ∈ G_1 (Acc(g) < τ)`, meaning intersectional fairness creates single-axis failure.',
           '`(∀g ∈ G_1 (Acc(g) ≥ τ) ∧ ∀h ∈ G_2 (Acc(h) ≥ τ)) ⊢ ∀s ∈ (G_1 × G_2) (Acc(s) ≥ τ)`, meaning single-axis parity logically guarantees intersectional parity.',
           '`Acc(Darker ∩ Female) = Acc(Lighter ∩ Male)` holds identically whenever aggregate accuracy exceeds `τ`.',
           '`(∀g ∈ G_1 (Acc(g) ≥ τ) ∧ ∀h ∈ G_2 (Acc(h) ≥ τ))` is **logically compatible** with `∃s ∈ (G_1 × G_2) (Acc(s) ≪ τ)`, because subgroup skew inside aggregated margins hides compounded error.',
         ],
+        optionsHi: [
+          '`∀s ∈ (G_1 × G_2) (Acc(s) ≥ τ) → ∃g ∈ G_1 (Acc(g) < τ)`, यानी intersectional fairness से single-axis असफलता पैदा होती है।',
+          '`(∀g ∈ G_1 (Acc(g) ≥ τ) ∧ ∀h ∈ G_2 (Acc(h) ≥ τ)) ⊢ ∀s ∈ (G_1 × G_2) (Acc(s) ≥ τ)`, यानी single-axis parity से intersectional parity की पक्की गारंटी मिलती है।',
+          'जब भी कुल accuracy `τ` से ऊपर हो, तब `Acc(Darker ∩ Female) = Acc(Lighter ∩ Male)` हमेशा बराबर होता है।',
+          '`(∀g ∈ G_1 (Acc(g) ≥ τ) ∧ ∀h ∈ G_2 (Acc(h) ≥ τ))` इस बात के साथ **logically compatible** है कि `∃s ∈ (G_1 × G_2) (Acc(s) ≪ τ)`, क्योंकि बड़े समूह के औसत में किसी खास subgroup की भारी गलती छिप जाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Mathematically and logically, passing threshold `τ` on marginal averages over `G_1` (`all Female`) and `G_2` (`all Darker`) does **NOT** entail passing `τ` on their intersection (`Darker ∩ Female`), if privileged subgroups inside each marginal pool (`Lighter ∩ Female`, `Darker ∩ Male`) skew the single-axis averages upward—precisely the structural mechanism proven in **Buolamwini & Gebru (2018)**.',
         teachingTakeaway:
           'Single-axis fairness (`∀g ∈ G_1` and `∀h ∈ G_2`) never entails intersectional fairness (`∀s ∈ G_1 × G_2`); only disaggregated intersectional auditing guards against compounded erasure.',
+        explanationHi:
+          'गणितीय और तार्किक रूप से सभी महिलाओं (`G_1`) और सभी गहरे रंग के लोगों (`G_2`) का अलग-अलग औसत `τ` से ऊपर होने के बावजूद उनके intersection (`Darker ∩ Female`) की accuracy बहुत कम (`≪ τ`) हो सकती है। इसलिए सिर्फ single-axis fairness काफी नहीं है; intersectional disaggregation जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Quantifier Inversion Error',
@@ -1611,6 +1839,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1 Foundations: Thinker / Concept ↔ Core Philosophical Thesis',
         instruction: 'Match each **Unit 1 Thinker or Technical Concept** (`Column A`) to its exact **Philosophical Thesis** (`Column B`).',
+        instructionHi:
+          'Column A के हर **Unit 1 विचारक या तकनीकी अवधारणा** को Column B के उसके सटीक **Philosophical Thesis** से मिलाइए।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Core Philosophical Thesis',
         pairs: [
@@ -1619,24 +1849,32 @@ const suite: CourseStudySuite = {
             left: '**Vincent C. Müller (2025)**',
             right: 'Distinguishes **Narrow (`Weak`) vs. General (`AGI`)** capabilities and links **Symbolic vs. Sub-Symbolic** architectures to philosophy of mind and ethics.',
             rationale: 'Müller’s structured overview maps technical AI paradigms directly onto epistemic and ethical questions without conflating bounded competence with conscious mind.',
+            rationaleHi:
+              'Müller (2025) Narrow (`Weak`) और General (`AGI`) AI का साफ अंतर बताते हुए Symbolic बनाम Sub-Symbolic तकनीकों को philosophy of mind और ethics से जोड़ते हैं।',
           },
           {
             id: 'u1_m1_p2',
             left: '**Meredith Broussard (2018)**',
             right: 'Critiques **technochauvinism**, demonstrating that Machine Learning performs statistical optimization over historical data rather than genuine comprehension.',
             rationale: 'In *Artificial Unintelligence* (`pp. 87–121`), Broussard demystifies ML/DL as mathematical pattern-finding bounded by biased records and social context.',
+            rationaleHi:
+              'Broussard (2018) technochauvinism की आलोचना करके दिखाती हैं कि Machine Learning असली समझ के बजाय पुराने data पर सिर्फ statistical optimization करता है।',
           },
           {
             id: 'u1_m1_p3',
             left: '**Riccardo Redaelli (2023)**',
             right: 'Compares **properties-based** moral status criteria (`sentience, consciousness`) against **relational STS paradigms** locating moral standing in socio-technical mediation.',
             rationale: 'Redaelli maps how STS challenges anthropocentric and other-minds barriers by examining moral attribution in lived human–AI relations.',
+            rationaleHi:
+              'Redaelli (2023) अंदरूनी properties-based moral status (sentience, consciousness) की तुलना relational STS से करते हैं जो socio-technical रिश्तों को महत्व देता है।',
           },
           {
             id: 'u1_m1_p4',
             left: '**Symbolic (`GOFAI`) vs. Deep Learning**',
             right: 'Contrasts explicit human-authored logical rule manipulation with **multi-layer weighted statistical extraction (`black-box opacity`)**.',
             rationale: 'Unit 1 connects this architectural transition directly to contemporary explainability and accountability dilemmas.',
+            rationaleHi:
+              'Symbolic AI (`GOFAI`) और Deep Learning का अंतर इंसान द्वारा लिखे साफ logical rules बनाम multi-layer weighted statistical black-box के बीच है।',
           },
         ],
       },
@@ -1646,6 +1884,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2 Governance & Meta-Ethics: Scholar ↔ Normative/Meta-Normative Move',
         instruction: 'Match each **Unit 2 Author or Category** (`Column A`) to its defining **Ethical Contribution** (`Column B`).',
+        instructionHi:
+          'Column A के हर **Unit 2 लेखक या श्रेणी** को Column B के उसके मुख्य **Ethical Contribution** से मिलाइए।',
         columnAHeader: 'Author / Concept',
         columnBHeader: 'Normative / Meta-Normative Contribution',
         pairs: [
@@ -1654,24 +1894,32 @@ const suite: CourseStudySuite = {
             left: '**Paula Boddington (2017)**',
             right: 'Diagnoses the **translation gap** between abstract moral principles, engineering specifications, and enforceable professional AI codes.',
             rationale: 'Boddington contrasts aspirational slogans with actionable, institutionally backed codes suited to fast-moving AI domains.',
+            rationaleHi:
+              'Paula Boddington (2017) abstract नैतिक सिद्धांतों और वास्तविक engineering rules व enforceable codes के बीच के **translation gap** को उजागर करती हैं।',
           },
           {
             id: 'u2_m1_p2',
             left: '**Mike Ananny (2016)**',
             right: 'Frames algorithms as **networked socio-technical assemblages** audited across **convening, observation, probability, and timeliness**.',
             rationale: 'Ananny shifts ethical scrutiny from isolated source code to how socio-technical networks assemble publics and compress democratic time.',
+            rationaleHi:
+              'Mike Ananny (2016) algorithms को networked socio-technical assemblages मानकर **convening, observation, probability, और timeliness** से उनकी जांच करते हैं।',
           },
           {
             id: 'u2_m1_p3',
             left: '**Thilo Hagendorff (2020)**',
             right: 'Audits AI ethics guidelines for **“ethics washing”**, arguing against unenforceable deontological checklists toward **virtue ethics and binding governance**.',
             rationale: 'Hagendorff provides a second-order meta-ethical evaluation explaining why voluntary principle lists rarely restrain harmful AI.',
+            rationaleHi:
+              'Thilo Hagendorff (2020) कागजी AI checklists को **ethics washing** बताते हुए **virtue ethics और binding governance** की वकालत करते हैं।',
           },
           {
             id: 'u2_m1_p4',
             left: '**Normative vs. Meta-Normative Audit**',
             right: 'Distinguishes listing *what* principles AI should follow (`fairness, privacy`) from investigating *why* guidelines succeed or fail to motivate action.',
             rationale: 'Unit 2’s dual structure pairs first-order algorithmic ethics (`Boddington, Ananny`) with second-order meta-ethical evaluation (`Hagendorff`).',
+            rationaleHi:
+              'Normative बनाम Meta-Normative Audit का फर्क है — क्या नियम होने चाहिए यह बताना, बनाम यह जांचना कि ये guidelines असल में काम क्यों करती हैं या फेल क्यों होती हैं।',
           },
         ],
       },
@@ -1681,6 +1929,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3 Responsible AI: VSD vs. Design Justice Concepts',
         instruction: 'Match each **Unit 3 Framework or Term** (`Column A`) to its exact **Methodological Role** (`Column B`).',
+        instructionHi:
+          'Column A के हर **Unit 3 फ्रेमवर्क या शब्द** को Column B की उसकी सटीक **Methodological Role** से मिलाइए।',
         columnAHeader: 'Framework / Concept',
         columnBHeader: 'Methodological Role',
         pairs: [
@@ -1689,24 +1939,32 @@ const suite: CourseStudySuite = {
             left: '**Tripartite VSD Methodology (`2002`)**',
             right: 'Iteratively integrates **Conceptual, Empirical, and Technical investigations** so human values shape design proactively.',
             rationale: 'Friedman, Kahn & Borning unite philosophical value clarity, user research, and code/UI design in continuous feedback loops.',
+            rationaleHi:
+              'Tripartite VSD Methodology (`2002`) Conceptual, Empirical और Technical जांच को बार-बार (iteratively) जोड़कर शुरुआत से ही human values को design में उतारती है।',
           },
           {
             id: 'u3_m1_p2',
             left: '**Indirect Stakeholders (`VSD`)**',
             right: 'People affected significantly by a system’s deployment despite **never touching its direct user interface**.',
             rationale: 'Including indirect stakeholders prevents designers from sacrificing public welfare or marginalized non-users for paying clients.',
+            rationaleHi:
+              'Indirect Stakeholders (`VSD`) वे लोग हैं जो खुद interface का इस्तेमाल नहीं करते, फिर भी सिस्टम के फैसलों का बड़ा असर झेलते हैं।',
           },
           {
             id: 'u3_m1_p3',
             left: '**Design Justice (`Costanza-Chock 2018`)**',
             right: 'Intersectional feminist framework demanding that **directly impacted marginalized communities lead design** and control outcomes.',
             rationale: 'Goes beyond expert-balanced inclusion to challenge who owns problem framing and holds decision-making authority.',
+            rationaleHi:
+              'Design Justice (`Costanza-Chock 2018`) एक intersectional feminist ढांचा है जो मांग करता है कि सबसे ज्यादा प्रभावित marginalized समुदाय खुद design का नेतृत्व करें।',
           },
           {
             id: 'u3_m1_p4',
             left: '**Matrix of Domination**',
             right: 'Analytical lens revealing how **race, class, gender, disability, and sexuality** interlock so unmarked “universal” defaults reproduce structural oppression.',
             rationale: 'Adopted from Patricia Hill Collins by Costanza-Chock to explain why single-axis or “universal” design privileges dominant norms.',
+            rationaleHi:
+              'Matrix of Domination दिखाता है कि race, class, gender, disability और sexuality आपस में जुड़कर कैसे ’universal’ defaults को भेदभावपूर्ण बना देते हैं।',
           },
         ],
       },
@@ -1716,6 +1974,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4 Human–Machine Interfaces: Thinkers ↔ Empirical & Phenomenological Audits',
         instruction: 'Match each **Unit 4 Study** (`Column A`) to its defining **Interface Critique** (`Column B`).',
+        instructionHi:
+          'Column A के हर **Unit 4 अध्ययन** को Column B की उसकी मुख्य **Interface Critique** से मिलाइए।',
         columnAHeader: 'Unit 4 Essential Reading',
         columnBHeader: 'Defining Interface Critique',
         pairs: [
@@ -1724,24 +1984,32 @@ const suite: CourseStudySuite = {
             left: '**Gray & Mildner (2023)**',
             right: 'Builds a multi-level **ontology of dark patterns** uniting HCI, ethics, and law against **autonomy-subverting UI manipulation**.',
             rationale: 'Solves terminological fragmentation across deceptive interface design (`high-, meso-, and low-level patterns`) to enable regulation.',
+            rationaleHi:
+              'Gray & Mildner (2023) dark patterns की multi-level ontology बनाते हैं ताकि HCI, ethics और कानून मिलकर manipulative UI को रोक सकें।',
           },
           {
             id: 'u4_m1_p2',
             left: '**Cathy O’Neil (2016, Ch. 5)**',
             right: 'Diagnoses predictive policing and recidivism models as **WMDs (`Opacity, Scale, Damage`)** generating **pernicious feedback loops**.',
             rationale: 'Demonstrates how proxy arrest histories turn historical policing inequality into self-fulfilling automated punishment.',
+            rationaleHi:
+              'Cathy O’Neil (2016, Ch. 5) predictive policing और recidivism models को **WMDs (`Opacity, Scale, Damage`)** कहती हैं जो pernicious feedback loops बनाते हैं।',
           },
           {
             id: 'u4_m1_p3',
             left: '**Mark Coeckelbergh (2016)**',
             right: 'Investigates the **moral phenomenology of self-driving cars**, tracking how automation reshapes lived **control, trust, vulnerability, and felt responsibility**.',
             rationale: 'Supplements abstract third-person crash liability with first-person analysis of human–machine agency.',
+            rationaleHi:
+              'Mark Coeckelbergh (2016) self-driving cars की **moral phenomenology** के जरिए बताते हैं कि automation हमारे control, trust, vulnerability और जिम्मेदारी के एहसास को कैसे बदलता है।',
           },
           {
             id: 'u4_m1_p4',
             left: '**Buolamwini & Gebru (2018)**',
             right: 'Uses the **Pilot Parliaments Benchmark (`PPB`)** to expose severe **intersectional accuracy disparities** (`worst for darker-skinned women`) masked by single-axis averages.',
             rationale: '*Gender Shades* operationally anchors intersectional evaluation (`Fitzpatrick skin type × gender`) inside empirical ML benchmarking.',
+            rationaleHi:
+              'Buolamwini & Gebru (2018) *Gender Shades* में **Pilot Parliaments Benchmark (`PPB`)** के जरिए darker-skinned महिलाओं पर छिपी भारी intersectional accuracy गलतियां उजागर करती हैं।',
           },
         ],
       },
@@ -1757,6 +2025,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Meredith Broussard’s (2018)** concept of **technochauvinism**, and show how her account of **Machine Learning** demonstrates that AI systems do not “understand” the world.',
+        questionHi:
+          '**Meredith Broussard (2018)** की **technochauvinism** की अवधारणा समझाइए, और दिखाइए कि **Machine Learning** पर उनका विश्लेषण यह कैसे साबित करता है कि AI systems दुनिया को “समझते” नहीं हैं।',
         keyTermsToInclude: [
           'Technochauvinism',
           'Statistical Optimization / Pattern-Finding',
@@ -1771,6 +2041,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Machine Learning: The DL on ML”* (`Artificial Unintelligence, 2018, pp. 87–121`), **Meredith Broussard** introduces **technochauvinism** to name the ideological belief that computational and data-driven solutions are inherently superior, more neutral, and more reliable than human judgment. Far from rejecting technology as a software developer, Broussard targets blind deference to software in complex civic and moral domains.\n\nTechnically, supervised **Machine Learning (`ML`)** and **Deep Learning (`DL`)** do not “think” or grasp concepts; they perform **applied mathematical optimization**. Given historical training datasets, algorithms iteratively adjust internal parameters (`weights`) to minimize statistical error and generalize predictions onto held-out test inputs (`as in Broussard’s Titanic survival modeling example`).\n\nConsequently, ML systems **misunderstand the world** in three linked ways: *(1)* statistical correlation operates without semantic comprehension of human suffering, fairness, or institutional context; *(2)* models inevitably reproduce biases embedded within skewed historical data; and *(3)* unquantifiable social questions (`justice, care, democratic accountability`) resist formalization into zeros and ones. Rejecting technochauvinism therefore restores proper epistemic boundaries: use computation for formalizable tasks, while keeping normative judgment under transparent human accountability.',
+        simpleAnswerHi:
+          'शुरुआत में **technochauvinism** (`Broussard 2018, pp. 87–121`) को साफ परिभाषित करें: यह वह गलत धारणा है कि computer और data-driven समाधान हमेशा इंसानी समझ से ज्यादा निष्पक्ष और बेहतर होते हैं। फिर समझाएं कि Machine Learning असल में काम कैसे करता है — यह पुराने historical training data पर mathematical weights tune करके patterns और correlations निकालता है। यही कारण है कि मशीन दुनिया को ’समझती’ नहीं है: statistical curve-fitting में न semantic meaning होती है, न सामाजिक संदर्भ और न ही नैतिक विवेक, उल्टा पुराने data का भेदभाव उसमें शामिल हो जाता है। अंत में examiner को दिखाने के लिए साफ फर्क करें कि तकनीक का सही इस्तेमाल (narrow calculation) ठीक है, लेकिन social judgment मशीन को सौंप देना technochauvinism है।',
         examinerNote:
           'Reward sharp clarity separating **appropriate computational use** from **technochauvinism**, plus accurate mechanics of training/weights/historical bias.',
         sourceAnchor: 'Meredith Broussard (2018), Artificial Unintelligence, pp. 87–121',
@@ -1783,6 +2055,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **properties-based** and **relational STS** approaches to the **moral status of AI** in **Riccardo Redaelli (2023)**, connecting this debate to **Vincent C. Müller’s (2025)** distinction between AI’s functional competence and intrinsic mind.',
+        questionHi:
+          '**Riccardo Redaelli (2023)** के आधार पर AI के **moral status** से जुड़े **properties-based** और **relational STS** दृष्टिकोणों की तुलना कीजिए, और इसे **Vincent C. Müller (2025)** के functional competence बनाम intrinsic mind के अंतर से जोड़िए।',
         keyTermsToInclude: [
           'Moral Agency vs. Moral Patiency',
           'Properties-Based Paradigm (Sentience / Consciousness)',
@@ -1798,6 +2072,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Functional Competence vs. Intrinsic Mind:** In *“Philosophy of AI: A Structured Overview”* (`2025, pp. 14–30`), **Vincent C. Müller** clarifies why contemporary AI creates unprecedented moral ambiguity. Today’s sub-symbolic neural architectures operate as **Narrow (`Weak`) AI**: executing sophisticated perceptual, linguistic, or strategic tasks *without* possessing general understanding or verified phenomenal consciousness (`Strong AI`). That split forces ethicists to ask: *Can entities exhibiting autonomous social behavior without verified consciousness possess any form of **moral status**?*\n\n**2. The Properties-Based Paradigm & Its Limits:** In *“Different Approaches to the Moral Status of AI”* (`2023`), **Riccardo Redaelli** maps two rival camps addressing this question. The classical **properties-based paradigm** grounds **moral agency** (`capacity to bear moral responsibility`) and **moral patiency** (`standing to receive moral consideration`) strictly in verified **intrinsic capacities**—typically sentience, consciousness, pain/pleasure capacity, or rational autonomy. Because deployed AI lacks verified inner qualia, properties-based theorists generally deny AI moral standing altogether. However, **Redaelli (2023)** exposes two philosophical bottlenecks in pure properties-based criteria: *(a)* the **epistemic problem of other minds** (`inner phenomenal states cannot be directly inspected from outside behavioral output`), and *(b)* **anthropocentrism** (`measuring diverse non-human artifacts exclusively against human mental templates`).\n\n**3. The Relational Turn in Science and Technology Studies (`STS`):** By contrast, **relational and socio-technical STS trends** (`analyzed by Redaelli through figures such as David Gunkel and Mark Coeckelbergh`) reject methodological individualism. Instead of hunting for hidden properties inside isolated silicon hardware, relational STS views AI as embedded inside **hybrid human–machine networks**. Moral status here is **performative, mediated, and relational**: when care robots, conversational companions, or automated advisors enter trust-laden human practices, moral duties and attributions emerge *between* actors—and mistreating lifelike artifacts reshapes human moral habits and social vulnerability.\n\n**4. Critical Assessment & Synthesis:** Critics of relationalism rightly warn against a **corporate moral hazard**: treating unfeeling software as a moral partner risks diluting scarce moral concern for sentient beings and letting human designers dodge legal responsibility. **Redaelli’s (2023)** comparative synthesis avoids both extremes: recognizing **socio-technical relationality** illuminates *why* properties-only metaphysics misses real human–AI moral entanglements, while **Müller’s (2025)** strict separation between narrow engineering competence and genuine consciousness prevents falsely excusing human creators from accountability.',
+        simpleAnswerHi:
+          'सबसे पहले **Müller (2025)** से मुख्य समस्या रखें: आज के sub-symbolic AI systems **Narrow (`Weak`) AI** हैं जो शानदार काम (functional competence) करते हैं, लेकिन उनमें conscious intrinsic mind नहीं होता। इसके बाद **Redaelli (2023)** के दोनों ढांचों की तुलना करें — **Properties-Based Paradigm** नैतिक दर्जा (`moral agency` और `moral patiency`) सिर्फ अंदरूनी sentience या consciousness से जोड़ता है, लेकिन यह **problem of other minds** और anthropocentrism में फंस जाता है। इसके उलट **Relational STS** (`Gunkel, Coeckelbergh`) मानता है कि AI से हमारे सामाजिक-तकनीकी रिश्ते ही नैतिक जिम्मेदारियां पैदा करते हैं। आखिर में इस आपत्ति का जवाब दें कि कहीं इससे असली इंसानों की देखभाल कम न हो या कंपनियों की जिम्मेदारी न छिपे — यानी AI को इंसान जैसे अधिकार नहीं, पर उसके relational असर पर सख्त नैतिक जवाबदेही तय होनी चाहिए।',
         examinerNote:
           'High marks require clear distinction between **agency vs. patiency**, explicit naming of **other minds & anthropocentrism** critiques, and seamless integration of Müller (2025) with Redaelli (2023).',
         sourceAnchor: 'Müller (2025, pp. 14–30); Redaelli (2023), Discover Artificial Intelligence, 3(1), 25',
@@ -1812,6 +2088,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline **Mike Ananny’s (2016)** shift from code-centric analysis to **networked algorithmic assemblages**, explaining his four normative concepts: **convening, observation, probability, and timeliness**.',
+        questionHi:
+          '**Mike Ananny (2016)** के code-centric विश्लेषण से हटकर **networked algorithmic assemblages** की ओर बढ़ने के तर्क को समझाइए, और उनके चार नैतिक concepts — **convening, observation, probability, और timeliness** — स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Networked Socio-Technical Assemblage',
           'Convening',
@@ -1826,6 +2104,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Toward an Ethics of Algorithms”* (`2016, pp. 93–117`), **Mike Ananny** argues that evaluating an algorithm ethically as an isolated piece of computer code obscures where moral power actually operates. Instead, an algorithm must be analyzed as a **networked socio-technical assemblage** integrating software scripts, training data, institutional incentives, infrastructures, and human publics.\n\nAnanny proposes **four interlocking normative categories** to audit such assemblages:\n1. **Convening:** Algorithms assemble publics, markets, and audiences (`such as newsfeeds or credit pools`); ethics asks *who is brought together, who is excluded, and who sets the terms of association*.\n2. **Observation:** Algorithms perceive the world through quantified categories and sensors, rendering targeted behaviors hyper-visible while erasing unmeasured lived realities.\n3. **Probability:** Predictive algorithms calculate statistical likelihoods rather than certainties, yet institutions routinely act upon probabilistic labels *as if they were settled truth*, shaping future life chances.\n4. **Timeliness:** Real-time automated decision speeds compress temporal windows, pre-empting slow democratic deliberation and reflective human accountability.\n\nTogether, these four concepts demonstrate that algorithmic ethics is irreducibly **relational, institutional, and temporal**, rather than purely mathematical.',
+        simpleAnswerHi:
+          'सबसे पहले बताएं कि **Ananny (2016, pp. 93–117)** algorithm को सिर्फ अकेला computer code मानकर जांचने का विरोध क्यों करते हैं — असल में वह code, data, संस्थाओं और इंसानी प्रथाओं से बना एक **networked socio-technical assemblage** है। फिर चारों सटीक concepts को एक-एक कर समझाएं: **Convening** (algorithm किन लोगों को साथ जोड़ता या बाहर करता है), **Observation** (कौन-सी categories दिखती हैं और कौन गायब हो जाती हैं), **Probability** (अनिश्चित statistical अनुमान को पक्के सच की तरह लागू करना), और **Timeliness** (अति-तीव्र automated रफ्तार जो लोकतांत्रिक सोच-विचार का वक्त छीन लेती है)। Examiner के लिए इन चारों शब्दों को सीधे assemblage के सामाजिक-राजनीतिक असर से जोड़कर दिखाएं।',
         examinerNote:
           'Verify accurate definitions of all **four exact terms** (`convening, observation, probability, timeliness`) anchored in the assemblage concept.',
         sourceAnchor: 'Mike Ananny (2016), Science, Technology, & Human Values, 41(1), 93–117',
@@ -1838,6 +2118,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Unit 2’s normative and meta-normative arguments** (**Boddington 2017**, **Ananny 2016**, **Hagendorff 2020**): why do non-binding AI ethics codes routinely collapse into **“ethics washing”**, and how do **socio-technical assemblage analysis**, **institutional enforcement**, and **virtue ethics** (`compare Vallor 2016`) construct a more robust ethics of AI?',
+        questionHi:
+          '**Unit 2 के normative और meta-normative तर्कों** (**Boddington 2017**, **Ananny 2016**, **Hagendorff 2020**) का आलोचनात्मक समन्वय कीजिए: गैर-बाध्यकारी (non-binding) AI ethics codes अक्सर **“ethics washing”** में क्यों बदल जाते हैं, और **socio-technical assemblage analysis**, **institutional enforcement**, तथा **virtue ethics** (`Vallor 2016` की तुलना सहित) एक मजबूत AI ethics कैसे बनाते हैं?',
         keyTermsToInclude: [
           'Aspirational vs. Regulatory Codes & Translation Gap (Boddington 2017)',
           'Algorithmic Assemblage: Convening, Observation, Probability, Timeliness (Ananny 2016)',
@@ -1854,6 +2136,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Principle Lists to Meta-Normative Reckoning:** Over the past decade, governments, tech corporations, and NGOs have produced scores of AI ethics charters reciting recurring ideals—fairness, transparency, privacy, and accountability (`mapped comparatively in Fjeld et al. 2019`). Yet high-profile algorithmic harms persist unabated. **Unit 2 of GE 11** confronts this paradox by uniting **normative governance design (`Boddington 2017; Ananny 2016`)** with a **meta-ethical audit of AI ethics itself (`Hagendorff 2020`)**—asking not merely *what* rules sound noble on paper, but *why* existing codes fail to bind technological practice.\n\n**2. Paula Boddington (2017): Codes and the Interdisciplinary Translation Gap:** In *Towards a Code of Ethics for Artificial Intelligence*, **Boddington** explains why drafting an AI code is structurally harder than governing medicine or law. Traditional professions rest upon clear fiduciary duties, licensing boards, and disciplinary revocation. By contrast, AI developers work across unregulated commercial ecosystems on rapidly mutating systems. Boddington distinguishes **aspirational codes** (`signaling broad ideals`), **educational codes**, and **regulatory codes** (`backed by sanctions`). When AI declarations stop at lofty adjectives without solving the **translation gap**—converting contested concepts like *autonomy* or *fairness* into verifiable technical and institutional practices—codes remain practically inert.\n\n**3. Mike Ananny (2016): Expanding Ethics from Code to Assemblage:** **Ananny’s** *“Toward an Ethics of Algorithms”* exposes a second structural failure: many ethical checklists assume moral problems live inside isolated mathematical code. Ananny redefines algorithms as **networked socio-technical assemblages** spanning datasets, institutional incentives, user publics, and computational infrastructures. To govern these assemblages normatively, ethicists must track four dimensions: **convening** (`which publics algorithms assemble or exclude`), **observation** (`which bodies and metrics become hyper-visible vs. erased`), **probability** (`how statistical predictions reshape life opportunities under uncertainty`), and **timeliness** (`how real-time automated pacing bypasses slow democratic accountability`). Without assemblage-level scrutiny, tweaking a fairness parameter in Python leaves structural injustice untouched.\n\n**4. Thilo Hagendorff (2020): Meta-Ethical Critique, Omissions, and “Ethics Washing”:** In *“The Ethics of AI Ethics”*, **Hagendorff** pushes the inquiry onto **second-order meta-ethical terrain**. Surveying prominent guidelines empirically, he confirms overwhelming repetition of narrow principles (`accountability, privacy, fairness`) alongside **striking omissions**: hidden crowdwork exploitation, ecological energy costs, psychological manipulation, and AI warfare receive scant attention. Crucially, Hagendorff diagnoses *why* guidelines exert minimal real-world restraint: structured predominantly as **unenforceable deontological rule-checklists**, they impose zero legal sanctions and leave commercial profit imperatives intact—enabling **“ethics washing,”** where corporations brandish glossy moral pledges specifically to deflect binding state regulation.\n\nTo break this deadlock, Hagendorff draws on **moral psychology and virtue ethics** (`resonating deeply with Shannon Vallor’s 2016 account of technomoral virtues`). Abstract deontological rules fail psychologically when practitioners experience diffusion of responsibility inside corporate hierarchies; cultivating **situational moral sensitivity, empathy, courage, and practical wisdom (`phronēsis`)** trains engineers and leaders to recognize ethical stakes in real time.\n\n**5. Critical Synthesis: Binding Institutions + Virtuous Agency:** Critics rightly caution that emphasizing individual developer virtue alone risks letting corporate structures off the hook, while purely legalistic checklists invite adversarial loopholes. Integrating **Boddington (2017)**, **Ananny (2016)**, and **Hagendorff (2020)** resolves this tension: **robust AI governance requires *both* structural accountability** (`enforceable law, auditing of socio-technical assemblages across convening/observation/probability/timeliness`) **and virtue-ethical moral formation** (`empowering practitioners to resist ethics washing from within`)—setting the stage directly for **Unit 3’s** constructive design methodologies (`VSD` and `Design Justice`).',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत first-order principles (क्या सही है?) से second-order meta-ethics (ethics codes काम क्यों नहीं करते?) के बदलाव से करें। पहले हिस्से में **Boddington (2017)** के हवाले से aspirational बनाम regulatory codes और **translation gap** दिखाएं; दूसरे हिस्से में **Ananny (2016)** से समझाएं कि सिर्फ code पर नियम लगाने से कुछ नहीं होगा जब तक पूरे **algorithmic assemblage** (`convening, observation, probability, timeliness`) को न जांचा जाए। तीसरे हिस्से में **Hagendorff (2020)** का meta-ethical audit रखें कि बिना कानूनी सजा और ecological/labor मुद्दों की अनदेखी के चलते कागजी deontological checklists सिर्फ **ethics washing** बन जाती हैं। निष्कर्ष में कानूनी enforcement और personal **virtue ethics** (`Hagendorff; Vallor 2016`) को आपस में लड़ाने के बजाय दोनों को एक साथ जोड़कर एक मजबूत, टिकाऊ governance मॉडल प्रस्तुत करें।',
         examinerNote:
           'Distinction-tier essays must integrate all **three primary Unit 2 readings** cleanly, explain **ethics washing** structurally rather than superficially, and avoid pitting **binding law** against **virtue ethics** as mutually exclusive.',
         sourceAnchor: 'Boddington (2017); Ananny (2016, pp. 93–117); Hagendorff (2020, pp. 99–120); Suggested: Fjeld et al. (2019), Vallor (2016)',
@@ -1868,6 +2152,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Friedman, Kahn & Borning’s (2002)** **Value Sensitive Design (`VSD`)** tripartite methodology and why identifying **indirect stakeholders** is ethically essential.',
+        questionHi:
+          '**Friedman, Kahn & Borning (2002)** की **Value Sensitive Design (`VSD`)** tripartite methodology को समझाइए और बताइए कि **indirect stakeholders** की पहचान नैतिक रूप से क्यों जरूरी है।',
         keyTermsToInclude: [
           'Value Sensitive Design (VSD)',
           'Interactional Stance',
@@ -1882,6 +2168,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Value Sensitive Design: Theory and Methods”* (`2002, pp. 1–8`), **Batya Friedman, Peter Kahn, and Alan Borning** formulate **Value Sensitive Design (`VSD`)** as a proactive methodology for embedding human values of ethical import (`privacy, trust, autonomy, informed consent, fairness`) directly into technological architecture. Rejecting both technological determinism and naive tool-neutrality, VSD adopts an **interactional stance**: technical affordances shape human possibilities while human contexts reshape how systems function.\n\nVSD operates through an **iterative tripartite methodology**:\n1. **Conceptual Investigations:** Philosophically clarify relevant moral values, resolve or balance **value tensions** (`e.g., transparency vs. privacy`), and map stakeholders.\n2. **Empirical Investigations:** Conduct qualitative and quantitative fieldwork examining how real people experience and negotiate values in context.\n3. **Technical Investigations:** Audit *retrospectively* how existing architectures support or subvert values and engineer *prospective* design mechanisms realizing target values.\n\nCrucially, VSD separates **direct stakeholders** (`hands-on users`) from **indirect stakeholders** (`individuals affected downstream without ever touching the interface`, such as pedestrians around autonomous cars or applicants screened by hiring algorithms). Explicitly modeling indirect stakeholders prevents teams from optimizing paying-user convenience at the expense of vulnerable populations.',
+        simpleAnswerHi:
+          'पहले **VSD** (`Friedman, Kahn & Borning 2002`) को परिभाषित करें और इसकी **interactional stance** बताएं — यानी moral values न तो सिर्फ code तय करता है और न ही सिर्फ user, बल्कि दोनों के आपसी interaction से बनते हैं। इसके बाद इसके तीन हिस्सों का **iterative (न कि एकतरफा waterfall)** चक्र समझाएं: **Conceptual** (मूल्यों और stakeholders की पहचान), **Empirical** (users के वास्तविक अनुभव का अध्ययन), और **Technical** (कैसे design features किसी मूल्य को बढ़ाते या दबाते हैं)। अंत में **indirect stakeholders** का महत्व बताएं — जैसे hiring AI में उम्मीदवार खुद सॉफ्टवेयर नहीं चलाते पर उसका सबसे बड़ा असर उन्हीं पर पड़ता है, इसलिए उन्हें गिनना customer-only संकीर्णता से बचाता है।',
         examinerNote:
           'Check that the student emphasizes the **iterative** (`non-waterfall`) interplay of the three investigations and gives concrete meaning to **indirect stakeholders**.',
         sourceAnchor: 'Friedman, Kahn, & Borning (2002), UW Technical Report, 2(8), 1–8',
@@ -1894,6 +2182,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Contrast **Value Sensitive Design (`Friedman, Kahn & Borning 2002`)** with **Sasha Costanza-Chock’s (2018)** **Design Justice** framework. What structural blind spots does intersectional feminism expose in mainstream “universal” and stakeholder-balancing design?',
+        questionHi:
+          '**Value Sensitive Design (`Friedman, Kahn & Borning 2002`)** और **Sasha Costanza-Chock (2018)** के **Design Justice** ढांचे की तुलना कीजिए। मुख्यधारा के “universal” और stakeholder-balancing design में intersectional feminism किन संरचनात्मक कमियों को उजागर करता है?',
         keyTermsToInclude: [
           'Value Sensitive Design (Tripartite & Stakeholder Balance)',
           'Design Justice (Costanza-Chock 2018)',
@@ -1909,6 +2199,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Proactive Ethics (`VSD`) vs. Structural Justice (`Design Justice`):** Both **Value Sensitive Design (`Friedman, Kahn & Borning 2002`)** and **Design Justice (`Costanza-Chock 2018`)** reject the myth that AI and digital systems are ethically neutral. Yet they diverge sharply over *whose values define design* and *who holds governing power*.\n\n**2. VSD’s Methodological Strengths and Limits:** VSD equips engineers with an iterative **Conceptual–Empirical–Technical** methodology and expands care beyond paying customers to **indirect stakeholders**. However, in its classical formulation, VSD often treats values like privacy or trust as broadly universal abstractions and leaves credentialed designers in charge of “balancing” competing stakeholder interests—without interrogating pre-existing power asymmetries determining whose voices carry weight.\n\n**3. Costanza-Chock’s (2018) Intersectional Critique:** In *“Design Justice: Towards an Intersectional Feminist Framework for Design Theory and Practice”* (`pp. 1–15`), **Sasha Costanza-Chock** draws on Black feminist sociology (`Patricia Hill Collins’s matrix of domination`) to reveal how design systematically distributes benefits and burdens across interlocking axes of **race, class, gender, disability, and sexuality**. Mainstream “universal” or user-centered design silently normalizes an unmarked default user (`privileged, able-bodied, cisgender, affluent`), relegating marginalized communities to “edge cases.” Good designer intentions fail when systems operate inside structural inequality.\n\n**4. Key Comparative Contrasts & Synthesis:**\n- **Authority & Governance:** VSD consults users empirically while designers retain architectural authority; **Design Justice** insists *“nothing about us without us”*—placing directly impacted marginalized communities in leadership over problem framing, ownership, and impact evaluation.\n- **Impact Over Intent:** Design Justice prioritizes measurable community harm/benefit over designer goodwill and values local experiential knowledge equally alongside technical credentials.\n- **Constructive Integration:** While critics note community-led co-design requires careful coordination at scale, **Design Justice** supplies the indispensable political-epistemic check preventing **VSD** from degenerating into top-down corporate “stakeholder balancing,” while **VSD’s technical investigations** offer concrete engineering tools to operationalize justice-centered demands.',
+        simpleAnswerHi:
+          'पहले साझा आधार बताएं कि **VSD** और **Design Justice** दोनों तकनीक की value-neutrality को नकारते हैं, और VSD अपनी tripartite जांच व indirect stakeholders के जरिए एक मजबूत शुरुआत देता है। इसके बाद **Costanza-Chock (2018)** का **Design Justice** critique रखें जो **Patricia Hill Collins के matrix of domination** (`race, class, gender, disability`) से दिखाता है कि अनकहा ’universal user’ असल में privileged मानकों को ही केंद्र में रखता है। दोनों में चार स्पष्ट अंतर दिखाएं: मूल्यों का स्रोत (`universal values` बनाम `anti-oppression`), फैसले की ताकत (`expert-led balancing` बनाम `marginalized community leadership`), लक्ष्य और जवाबदेही। आखिर में बताएं कि VSD की technical rigor और Design Justice की structural power समझ एक-दूसरे को और मजबूत बना सकते हैं।',
         examinerNote:
           'Strong answers move cleanly beyond summary to pinpoint the exact structural shift: from **expert-led value-balancing** to **intersectional power redistribution**.',
         sourceAnchor: 'Friedman, Kahn & Borning (2002, pp. 1–8); Costanza-Chock (2018, pp. 1–15)',
@@ -1923,6 +2215,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze how **deceptive dark patterns** (`Gray & Mildner 2023`) and **criminal-justice Weapons of Math Destruction** (`O’Neil 2016, Ch. 5`) both undermine human agency, distinguishing their mechanisms at the human–machine interface.',
+        questionHi:
+          'विश्लेषण कीजिए कि कैसे **deceptive dark patterns** (`Gray & Mildner 2023`) और **criminal-justice Weapons of Math Destruction** (`O’Neil 2016, Ch. 5`) दोनों human agency को कमजोर करते हैं, और human–machine interface पर इनके काम करने के तरीकों में फर्क बताइए।',
         keyTermsToInclude: [
           'Ontology of Dark Patterns (Gray & Mildner 2023)',
           'Autonomy Subversion / Asymmetric Friction',
@@ -1936,6 +2230,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **Colin M. Gray & Thomas Mildner (2023)** and **Cathy O’Neil (2016, Ch. 5)** expose how technical systems erode human autonomy and justice, though at distinct interface levels.\n\nIn *“An Ontology of Dark Patterns”* (`2023, pp. 1–22`), **Gray & Mildner** unify fragmented UX and legal vocabularies into a multi-level ontology (`high-, meso-, and low-level patterns`) capturing interface designs (`such as obstruction, sneaking, nagging, and interface interference`) that exploit cognitive biases to extract consent, money, or attention against users’ genuine interests. Here, agency is subverted through **micro-level deceptive choice architecture**.\n\nBy contrast, in Chapter 5 (*“Civilian Casualties”*) of *Weapons of Math Destruction* (`2016`), **O’Neil** examines **macro-level institutional decision models**—predictive policing and recidivism scoring—exhibiting **opacity, scale, and damage**. Unable to inspect black-box scores, marginalized residents suffer **pernicious feedback loops**: using historical nuisance arrests and neighborhood proxies as risk data concentrates patrols onto already over-policed communities, manufacturing confirming arrest data that triggers harsher surveillance and sentencing. Together, both studies show that safeguarding human flourishing requires **both** transparent, non-manipulative user interfaces (`Gray & Mildner`) and dismantling opaque, feedback-amplifying institutional scoring models (`O’Neil`).',
+        simpleAnswerHi:
+          'दोनों लेखकों की मुख्य बात अलग-अलग और साफ तौर पर रखें: **Gray & Mildner (2023)** एक multi-level **ontology of dark patterns** (`high-, meso-, low-level`) के जरिए दिखाते हैं कि चालाक UI designs (`obstruction, sneaking, forced action`) सीधे user की मनोवैज्ञानिक सोच से खिलवाड़ करके उसकी सहमति और autonomy छीन लेते हैं। दूसरी तरफ **Cathy O’Neil (2016, Ch. 5)** दिखाती हैं कि predictive policing और recidivism algorithms **WMDs (`opacity, scale, damage`)** हैं जो पुराने biased proxies (`arrest history, zip codes`) से pernicious feedback loops बनाकर पूरे समुदायों के खिलाफ भेदभाव बढ़ाते हैं। Examiner के लिए मुख्य फर्क जरूर उभारें: dark patterns **micro-level UI/cognitive manipulation** करते हैं, जबकि WMDs **macro-level institutional sorting** के जरिए अन्याय फैलाते हैं।',
         examinerNote:
           'Look for crisp distinction between **UI-level cognitive manipulation (`dark patterns`)** and **macro-institutional proxy feedback loops (`WMDs`)**.',
         sourceAnchor: 'Gray & Mildner (2023, pp. 1–22); O’Neil (2016), Ch. 5',
@@ -1948,6 +2244,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 4 (*Human–Machine Interface: Designing Systems for Human Flourishing*)** across **Gray & Mildner (2023)**, **O’Neil (2016, Ch. 5)**, **Coeckelbergh (2016)**, and **Buolamwini & Gebru (2018)**—demonstrating how **ethical, structural, phenomenological, and intersectional evaluations** converge with **Units 1–3** to define **Responsible AI**.',
+        questionHi:
+          '**Unit 4 (*Human–Machine Interface: Designing Systems for Human Flourishing*)** के चारों प्रमुख पाठों — **Gray & Mildner (2023)**, **O’Neil (2016, Ch. 5)**, **Coeckelbergh (2016)**, और **Buolamwini & Gebru (2018)** — का समन्वय कीजिए, और दिखाइए कि **Units 1–3** से जुड़कर ये **Responsible AI** को कैसे परिभाषित करते हैं।',
         keyTermsToInclude: [
           'Ontology of Dark Patterns & Autonomy (Gray & Mildner 2023)',
           'WMDs, Opacity, Scale, Damage & Feedback Loops (O’Neil 2016)',
@@ -1965,6 +2263,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Abstract Principles to Lived Human Flourishing:** Across Units 1–3 of **GE 11**, we traced why Machine Learning lacks human understanding (**Broussard 2018**), why moral standing extends into socio-technical relations (**Redaelli 2023**), why voluntary AI principles decay into ethics washing (**Hagendorff 2020**), and why proactive **Value Sensitive Design (`2002`)** must be radicalized by intersectional **Design Justice (`Costanza-Chock 2018`)**. **Unit 4** brings every theoretical tool down to earth at the **human–machine interface**—evaluating four concrete frontiers that determine whether AI undermines or serves **human flourishing**.\n\n**2. Protecting Autonomy Against Deceptive Interfaces (`Gray & Mildner 2023`):** Flourishing begins with genuine human agency (`informed consent` in VSD). Yet everyday platforms routinely deploy **dark patterns**—interface strategies that weaponize cognitive biases, visual asymmetry, and obstruction (`e.g., hidden cancellation flows`) to extract data or money. **Gray & Mildner (2023)** construct a rigorous multi-level **ontology of dark patterns** (`high-, meso-, and low-level`) bridging HCI design, philosophy, and law. Their transdisciplinary framework solves the **translation gap** flagged by **Boddington (2017)** and **Hagendorff (2020)**: giving regulators precise ontological criteria to outlaw manipulative designs rather than tolerating corporate self-regulation.\n\n**3. Dismantling Big-Data Feedback Loops (`O’Neil 2016, Ch. 5`):** Where dark patterns erode micro-level consumer autonomy, **Cathy O’Neil’s** Chapter 5 (*“Civilian Casualties”*) exposes macro-level **Weapons of Math Destruction (`WMDs`)** in policing and sentencing (`PredPol, LSI-R`). Defined by **opacity, scale, and damage**, criminal-justice WMDs substitute biased proxies (`nuisance arrests, zip codes`) for actual culpability—manufacturing **pernicious feedback loops** that intensify over-policing and harsh bail/parole penalties on poor and racialized communities. O’Neil empirically confirms **Broussard’s (2018)** warning against **technochauvinism** and operationalizes **Ananny’s (2016)** critique of **observation** and **probability**: turning uncertain historical data into punitive automated destiny.\n\n**4. Reclaiming Lived Moral Agency (`Coeckelbergh 2016`):** Even if an AI system avoids deceptive UX and overt demographic bias, how does automation alter *what it feels like to be a moral agent*? Analyzing **self-driving cars**, **Mark Coeckelbergh (2016)** shifts ethics beyond third-person legal liability and artificial trolley dilemmas toward **moral phenomenology**. Driving involves embodied skill and direct responsibility; delegating control to an automated vehicle creates uncanny tension between physical passivity, technological trust, heightened vulnerability, and uncertain moral accountability. Resonating with **Redaelli’s (2023)** relational STS and **Shannon Vallor’s (2016, 2024)** warning against letting machines hollow out human practical wisdom and empathy, Coeckelbergh demands interfaces designed for meaningful **shared human agency** rather than passive deskilling.\n\n**5. Operationalizing Intersectional Evaluation (`Buolamwini & Gebru 2018`):** Finally, **Joy Buolamwini & Timnit Gebru’s** *Gender Shades* (`2018`) provides decisive empirical proof of **Costanza-Chock’s (2018)** **Design Justice** thesis. Auditing commercial facial gender classifiers via the **Pilot Parliaments Benchmark (`PPB`)** disaggregated by **Fitzpatrick skin types** and gender, Buolamwini & Gebru uncovered severe **intersectional accuracy disparities**—with error rates soaring specifically for **darker-skinned women** (`while lighter-skinned men achieved near-ceiling accuracy`). Single-axis audits (`evaluating gender alone or skin tone alone`) had completely masked this compounded failure, demonstrating that **intersectionality is not optional political commentary—it is a strict epistemic and technical requirement** for fair AI.\n\n**6. Capstone Synthesis:** Synthesizing GE 11 yields a four-dimensional standard for **AI supporting human flourishing**: *(i)* **Autonomy-respecting interfaces** free of dark patterns (`Gray & Mildner`); *(ii)* **Accountable, non-WMD governance** eliminating opaque proxy feedback loops (`O’Neil, Ananny, Hagendorff`); *(iii)* **Phenomenologically humane design** preserving embodied moral agency and care (`Coeckelbergh, Redaelli, Vallor`); and *(iv)* **Intersectionally audited, community-led Design Justice** (`Buolamwini & Gebru, Costanza-Chock, VSD`).',
+        simpleAnswerHi:
+          'प्रस्तावना में Unit 4 का मुख्य प्रश्न रखें: केवल कागजी नियमों के बजाय असली **human flourishing** के लिए AI interfaces कैसे होने चाहिए? चार हिस्सों में चारों पाठों को बुनें: (1) **Gray & Mildner (2023)** — dark patterns की ontology से UI पर user autonomy की रक्षा; (2) **O’Neil (2016, Ch. 5)** — criminal-justice WMDs (`opacity, scale, damage`) के proxy feedback loops को रोकना; (3) **Coeckelbergh (2016)** — self-driving cars की **moral phenomenology** से control, trust और felt responsibility की समझ; और (4) **Buolamwini & Gebru (2018)** — *Gender Shades* (`PPB`, Fitzpatrick skin type × gender) के जरिए intersectional auditing। अंत में इन्हें **Units 1–3** (`Broussard` का anti-technochauvinism, `Hagendorff` का anti-ethics-washing, `VSD` व `Design Justice`) से जोड़ते हुए Responsible AI के चार मजबूत स्तंभ (autonomy, structural fairness, phenomenological care, और intersectional equity) प्रस्तुत करें।',
         examinerNote:
           'Top-band essays explicitly weave all **four Unit 4 readings** (`Gray & Mildner, O’Neil, Coeckelbergh, Buolamwini & Gebru`) AND link them seamlessly back to **Units 1–3 (`Broussard, Redaelli, Ananny, Hagendorff, VSD, Design Justice`)**.',
         sourceAnchor: 'Unit 4 Synthesis: Gray & Mildner (2023), O’Neil (2016, Ch. 5), Coeckelbergh (2016), Buolamwini & Gebru (2018); Cross-links to Units 1–3',

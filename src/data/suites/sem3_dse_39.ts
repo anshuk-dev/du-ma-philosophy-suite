@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Skeptics argue that multiplying strands renders “dignity” fractured and redundant alongside existing notions of autonomy, honor, and rights.',
           counterReply:
             'Killmister replies that all three strands share a unified architecture—how **agency and status interact with dignitarian norms and respect**—capturing moral harms (`like public degradation`) missed by bare autonomy.',
+          simpleSummaryHi:
+            'Killmister (2020) बताते हैं कि आम भाषा और कानून में हम dignity को कभी जन्मजात और कभी न छिनने वाली (inalienable) कहते हैं, तो कभी कहते हैं कि किसी की dignity छिन गई या भंग हो गई। इस उलझन को सुलझाने के लिए वे तीन रूप अलग करते हैं: personal dignity और social dignity (जो norm-अनुसार चलने पर टिकी हैं), और status dignity (जो सिर्फ इंसान होने के नाते सबको बराबर मिलती है)।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Orthodox Kantians object that basal feelings belong to empirical psychology (`self-esteem`) rather than normative moral philosophy.',
           counterReply:
             'Dillon counters that **basal self-respect** concerns how one *experiences one’s fundamental moral worth and entitlement to belong*—directly enabling or crippling moral agency under systemic oppression.',
+          simpleSummaryHi:
+            'Dillon (1997) कहती हैं कि पारंपरिक Kantian सिद्धांत self-respect को सिर्फ दिमागी समझ (’मुझे पता है मेरे पास अधिकार हैं’) मान लेते हैं, लेकिन जाति, लिंग या नस्ल के शिकार लोग दिमागी तौर पर बराबरी मानते हुए भी अंदर से खुद को कमतर महसूस कर सकते हैं। इसलिए वे basal self-respect की अवधारणा लाती हैं—जो हमारे वजूद की एक गहरी, भावनात्मक और शारीरिक बुनियाद है।',
         },
       ],
       technicalLexicon: [
@@ -190,6 +194,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Analytic Dignity Theory (Suzy Killmister 2020)',
           literalMeaning: 'Standing conferred by membership in a recognized moral category.',
           technicalMeaning: 'Dignity grounded purely in **categorical membership** (such as humanity) rather than adherence to performance norms; generates non-negotiable claims to **recognition respect** from others.',
+          simpleMeaningHi:
+            'Status Dignity वह सम्मान है जो किसी काम या व्यवहार के बजाय केवल इंसान होने (categorical membership) से मिलता है, और यह दूसरों से recognition respect की मांग करता है।',
           contrastTerm: 'Personal / Social Dignity (Norm-Dependent)',
           sourceAnchor: 'Suzy Killmister (2020), Contours of Dignity, pp. 16–38',
         },
@@ -198,6 +204,8 @@ const suite: CourseStudySuite = {
           tradition: 'Norm-Governed Agency Theory (Suzy Killmister 2020)',
           literalMeaning: 'Standards whose fulfillment ennobles and whose breach disgraces.',
           technicalMeaning: 'Identity-constituting norms defining **personal dignity** (self-held standards) and **social dignity** (communal standards), tracking **appraisal respect** and vulnerability to degradation.',
+          simpleMeaningHi:
+            'Dignitarian Norms वे निजी (personal dignity) या सामाजिक (social dignity) मानदंड हैं जिनका पालन करने से सम्मान बढ़ता है और टूटने पर अपमान महसूस होता है।',
           contrastTerm: 'Status Dignity (Norm-Independent)',
           sourceAnchor: 'Suzy Killmister (2020), Contours of Dignity, pp. 16–38',
         },
@@ -206,6 +214,8 @@ const suite: CourseStudySuite = {
           tradition: 'Feminist & Moral Psychology (Robin S. Dillon 1997)',
           literalMeaning: 'Pre-reflective, foundational sense of one’s core worth.',
           technicalMeaning: 'Deeply embodied, largely implicit affective-cognitive bedrock of **how one experiences one’s basic value and entitlement to exist**, distinct from conscious propositional beliefs about rights.',
+          simpleMeaningHi:
+            'Basal Self-Respect अपने बुनियादी मूल्य और दुनिया में जगह होने का एक गहरा, अनकहा और भावनात्मक एहसास है, जो दिमागी तौर पर अधिकार जानने से अलग होता है।',
           contrastTerm: 'Purely Intellectual Recognition Belief',
           sourceAnchor: 'Robin S. Dillon (1997), Ethics 107(2): 226–249',
         },
@@ -214,6 +224,8 @@ const suite: CourseStudySuite = {
           tradition: 'Moral Philosophy (Stephen Darwall / Robin S. Dillon 1997)',
           literalMeaning: 'Respecting one’s status versus evaluating one’s moral merit or psychological confidence.',
           technicalMeaning: '**Recognition self-respect** honors one’s equal moral status as a person; **appraisal self-respect** esteems moral character; **self-esteem** is non-moral psychological self-liking based on traits like wealth or beauty.',
+          simpleMeaningHi:
+            'Recognition self-respect अपने बराबर के नैतिक दर्जे का सम्मान है, Appraisal self-respect अच्छे चरित्र की कद्र है, जबकि Self-esteem केवल अमीरी या रूप जैसी गैर-नैतिक चीजों से आने वाला आत्म-विश्वास है।',
           contrastTerm: 'Psychological Self-Esteem',
           sourceAnchor: 'Robin S. Dillon (1997), Ethics 107(2): 226–249',
         },
@@ -329,6 +341,8 @@ const suite: CourseStudySuite = {
             'Reductive materialists argue that humiliation is merely an ideological side-effect of economic class exploitation that disappears once wages equalize.',
           counterReply:
             'Guru responds that in caste-stratified societies, **ritualized humiliation** actively *organizes* labor hierarchy and persists even amid economic mobility, demanding direct political-ontological confrontation.',
+          simpleSummaryHi:
+            'Gopal Guru तर्क देते हैं कि humiliation को सिर्फ आर्थिक गरीबी या बराबरी वालों के बीच होने वाले आम ताने-बाने (insult) तक सीमित नहीं किया जा सकता। Humiliation एक ऐसा structural और ontological hurt है जो जाति या उपनिवेश जैसी ऊंच-नीच वाली व्यवस्था में किसी इंसान की इंसानियत को ही नीचा दिखाता है—और इसे खत्म करने के लिए ढांचागत बदलाव व राजनीतिक आत्म-दावेदारी दोनों जरूरी हैं।',
         },
         {
           id: 'u2_a2',
@@ -348,6 +362,8 @@ const suite: CourseStudySuite = {
             'Liberals object that consenting adults have a right to waive any claim they hold, and benevolent altruism is praiseworthy rather than vicious.',
           counterReply:
             'Hill distinguishes **sacrificing optional interests out of love or generosity** (`while knowing one has equal rights`) from **servility** (`believing one’s moral claims inherently count for less than others’`).',
+          simpleSummaryHi:
+            'Thomas E. Hill Jr. (1991) Kantian moral equality से तर्क देते हैं कि हर व्यक्ति एक end-in-itself है, इसलिए Uncle Tom, Deferential Wife या Self-Deprecator जैसे लोग—भले ही वे अपनी मर्जी से झुकें—अपनी बराबरी का हक छोड़ने के कारण servility के नैतिक दोष के दोषी हैं। वे स्पष्ट करते हैं कि जान बचाने के लिए बाहर से झुकाव दिखाना (tactical compliance) या विनम्रता (humility) servility नहीं है।',
         },
       ],
       technicalLexicon: [
@@ -356,6 +372,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Caste & Political Philosophy (Gopal Guru; Avishai Margalit 2009)',
           literalMeaning: 'Being pushed down to the dust (`humus`) in moral standing.',
           technicalMeaning: 'A structurally asymmetrical **assault on moral personhood** reducing a human being to sub-human status; presupposes the victim’s self-respect (`unlike non-conscious objects`) and differs from peer insult or pure poverty.',
+          simpleMeaningHi:
+            'Humiliation (Ontological Hurt) ऊंच-नीच वाली व्यवस्था में किसी इंसान की नैतिक हैसियत पर किया गया हमला है, जो आम बराबरी के ताने या गरीबी से बिल्कुल अलग है।',
           contrastTerm: 'Symmetrical Peer Insult / Material Poverty',
           sourceAnchor: 'Gopal Guru, "Introduction," Humiliation (OUP); Margalit (2009)',
         },
@@ -364,6 +382,8 @@ const suite: CourseStudySuite = {
           tradition: 'Moral Psychology (Gabriele Taylor 1985 / 1995)',
           literalMeaning: 'Exposure of the flawed self versus remorse for a forbidden deed.',
           technicalMeaning: '**Guilt** tracks a specific wrongful action (`remediable via reparation`); **shame** evaluates the **whole self** falling short of a cherished normative ideal under an actual or internalized observer gaze.',
+          simpleMeaningHi:
+            'Guilt किसी एक गलत काम पर होने वाला पछतावा है जिसे सुधारा जा सकता है, जबकि Shame किसी आदर्श पर खरा न उतरने पर अपने पूरे अस्तित्व की कमजोरी का एहसास है।',
           contrastTerm: 'Act-Centered Guilt',
           sourceAnchor: 'Gabriele Taylor (1995), in Dillon (Ed.), pp. 157–180',
         },
@@ -372,6 +392,8 @@ const suite: CourseStudySuite = {
           tradition: 'Character Ethics (Gabriele Taylor 1995)',
           literalMeaning: 'Wholeness and uncorrupted adherence to principled selfhood.',
           technicalMeaning: 'Coherence between one’s deeply endorsed moral standards and conduct (`refusing self-betrayal under pressure`), guarded by healthy **self-respect** and genuine **shame**—yet targeted directly by dehumanizing **atrocity**.',
+          simpleMeaningHi:
+            'Moral Integrity का मतलब अपने नैतिक सिद्धांतों पर अडिग रहना और दबाव में खुद से गद्दारी न करना है, जिसे स्वस्थ self-respect और सच्ची shame बचाकर रखते हैं।',
           contrastTerm: 'Shameless Self-Betrayal / Fragmentation',
           sourceAnchor: 'Gabriele Taylor (1995), pp. 157–180',
         },
@@ -380,6 +402,8 @@ const suite: CourseStudySuite = {
           tradition: 'Kantian Moral Philosophy (Thomas E. Hill Jr. 1991)',
           literalMeaning: 'Submissive posture denying one’s equal moral standing.',
           technicalMeaning: 'Moral vice of **failing to understand, value, or assert one’s equal basic moral rights** (`Uncle Tom, Deferential Wife, Self-Deprecator`), distinct from modest **humility** and external **tactical compliance**.',
+          simpleMeaningHi:
+            'Kantian Servility अपने बराबर के नैतिक अधिकारों को न समझना या उन्हें कम आंककर झुक जाना है (जैसे Deferential Wife), जो विनम्रता या जान बचाने के नाटक से अलग है।',
           contrastTerm: 'Virtuous Humility / Tactical Survival',
           sourceAnchor: 'Thomas E. Hill Jr. (1991), pp. 76–92',
         },
@@ -495,6 +519,8 @@ const suite: CourseStudySuite = {
             'Ideal-theory liberals argue that defining justice in abstract well-ordered societies suffices without delving into contingent racial or class history.',
           counterReply:
             'Moody-Adams counters that ignoring concrete racial and class distortions produces **blind prescriptions** that overlook how non-ideal oppression warps institutional mirrors.',
+          simpleSummaryHi:
+            'Moody-Adams (1995) कहती हैं कि self-respect हवा में नहीं बनता, बल्कि सामाजिक संस्थाओं और पहचान पर निर्भर करता है, जिन्हें racism और class भेदभाव बिगाड़ देते हैं। फिर भी Black और working-class समुदायों ने अपनी counter-cultures से मजबूत self-respect गढ़ा है, इसलिए दर्शन को एक साथ ढांचागत बाधाओं की निंदा और इन समुदायों के प्रतिरोध का सम्मान करना चाहिए।',
         },
         {
           id: 'u3_a2',
@@ -514,6 +540,8 @@ const suite: CourseStudySuite = {
             'Kantian individualists worry that grounding self-respect in relationality compromises a person’s independent boundary against exploitation.',
           counterReply:
             'Dillon responds that **relational self-respect** explicitly demands mutuality and rejects one-sided **servility**, strengthening rather than weakening resistance to patriarchal abuse.',
+          simpleSummaryHi:
+            'Dillon (1995) मुख्यधारा के दर्शन की आलोचना करती हैं कि वह self-respect को एक अकेले, शरीर से कटे, केवल तर्क करने वाले व्यक्ति की तरह देखता है, जिससे care और आपसी जुड़ाव की अनदेखी होती है। इसकी जगह वे एक feminist relational self-respect रखती हैं जो आपसी निर्भरता, शारीरिक गरिमा और पितृसत्ता के विरोध को जोड़ती है।',
         },
       ],
       technicalLexicon: [
@@ -522,6 +550,8 @@ const suite: CourseStudySuite = {
           tradition: 'Political Liberalism & Critical Race Critique (Rawls / Moody-Adams 1995)',
           literalMeaning: 'Institutional foundations supporting citizens’ confidence in their worth.',
           technicalMeaning: 'Public norms, legal rights, and associations enabling citizens to view their life-plans as worthwhile; **Moody-Adams** exposes how **race and class** corrupt these bases inside non-ideal societies.',
+          simpleMeaningHi:
+            'Social Bases of Self-Respect वे कानूनी अधिकार और सामाजिक माहौल हैं जो लोगों को खुद की कद्र करने का भरोसा देते हैं, जिन्हें जाति, नस्ल और वर्ग के भेदभाव बिगाड़ देते हैं।',
           contrastTerm: 'Purely Private Willpower',
           sourceAnchor: 'Moody-Adams (1995), in Dillon (Ed.), pp. 271–289',
         },
@@ -530,6 +560,8 @@ const suite: CourseStudySuite = {
           tradition: 'African-American & Critical Social Philosophy (Moody-Adams 1995)',
           literalMeaning: 'Alternative communal traditions affirming worth against dominant stigma.',
           technicalMeaning: 'Families, religious traditions, artistic canons, and solidarity networks built by racially or economically oppressed groups to sustain **autonomous self-respect** despite hostile mainstream institutions.',
+          simpleMeaningHi:
+            'Subaltern Counter-Cultures वे परिवार, कला और एकजुटता की परंपराएं हैं जिनके जरिए दबे हुए समुदाय बाहरी अपमान के बावजूद अपना स्वतंत्र self-respect जिंदा रखते हैं।',
           contrastTerm: 'Passive Victim Determinism',
           sourceAnchor: 'Moody-Adams (1995), pp. 271–289',
         },
@@ -538,6 +570,8 @@ const suite: CourseStudySuite = {
           tradition: 'Feminist Moral Philosophy (Robin S. Dillon 1995)',
           literalMeaning: 'Self-worth realized through embodied connection rather than atomistic isolation.',
           technicalMeaning: 'Feminist model integrating **interdependence, care, emotional voice, and bodily integrity** while resisting **internalized patriarchy** (`surpassing hyper-individualistic Kantian models`).',
+          simpleMeaningHi:
+            'Relational Self-Respect वह नारीवादी नजरिया है जो आत्म-सम्मान को अकेलेपन के बजाय आपसी देखभाल (care), शारीरिक गरिमा और पितृसत्ता के विरोध में देखता है।',
           contrastTerm: 'Atomistic Hyper-Individualism',
           sourceAnchor: 'Robin S. Dillon (1995), in Dillon (Ed.), pp. 290–310',
         },
@@ -546,6 +580,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Theory (Nancy Fraser 2003; vs. C. Taylor 1994 & Honneth 1996)',
           literalMeaning: 'Social arrangements enabling all members to interact as full peers.',
           technicalMeaning: 'Bivalent justice standard uniting **economic redistribution** (`class resources`) with **status-based recognition** (`removing institutionalized cultural subordination`), checking **culturalist reductionism**.',
+          simpleMeaningHi:
+            'Parity of Participation (Fraser) का मतलब ऐसा समाज जहाँ आर्थिक बंटवारे (redistribution) और सामाजिक दर्जे की पहचान (recognition) दोनों से सब बराबरी से हिस्सा ले सकें।',
           contrastTerm: 'Pure Identity Recognition Monism',
           sourceAnchor: 'Suggested: Nancy Fraser (2003); Charles Taylor (1994); Axel Honneth (1996)',
         },
@@ -661,6 +697,8 @@ const suite: CourseStudySuite = {
             'Traditionalists claim village custom maintained stable interdependence and that modern penal statutes automatically end caste atrocities.',
           counterReply:
             'Ambedkar demonstrates that **social boycotts and biased enforcement** convert paper rights into dead letters whenever caste hierarchy remains socially legitimized.',
+          simpleSummaryHi:
+            'Ambedkar (BAWS Vol. 5) दिखाते हैं कि भारतीय गाँवों में दलितों को बाहर एक अलग बस्ती (Indian Ghetto / vāḍā-cheri) में रखा जाता है और जाति के रिवाज सवर्ण हिंसा व social boycott को ’सही व्यवस्था’ मान लेते हैं, जिससे कानूनी अधिकार कागज पर ही रह जाते हैं। इसलिए असली गरिमा के लिए इस स्थानिक और आर्थिक घेराबंदी को तोड़ना जरूरी है।',
         },
         {
           id: 'u4_a2',
@@ -680,6 +718,8 @@ const suite: CourseStudySuite = {
             'Cultural nationalists object that attacking religious scriptures and caste traditions fractures anti-colonial national unity.',
           counterReply:
             'Periyar (`via Aloysius 2019`) replies that **“unity” built atop enforced *Śūdrahood*** is merely upper-caste domination disguising itself as nationhood.',
+          simpleSummaryHi:
+            'G. Aloysius (2019) Periyar के suyamariyātai (self-respect) आंदोलन को समझते हुए कहते हैं कि गैर-ब्राह्मण और दलित लोगों की असली गुलामी थोपे गए Śūdrahood और सामाजिक अपमान (camūka iḻivu) में है। केवल सत्ता बदलने वाला अभिजात्य राष्ट्रवाद जाति को बचाए रखता है, इसलिए धर्मग्रंथों और जन्म-आधारित ऊंच-नीच को नकारने वाला तर्कशील suyamariyātai ही सच्ची आधुनिकता है।',
         },
       ],
       technicalLexicon: [
@@ -688,6 +728,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Social & Spatial Philosophy (B. R. Ambedkar, BAWS Vol. 5)',
           literalMeaning: 'Segregated Dalit settlement stationed outside the caste-Hindu village.',
           technicalMeaning: 'Institutionally enforced **spatial apartheid** isolating Untouchables from shared wells, roads, and civic membership to sustain economic vulnerability and ritual hierarchy.',
+          simpleMeaningHi:
+            'The Indian Ghetto (Vāḍā / Cheri) भारतीय गाँव के बाहर दलितों की वह अलग-थलग बस्ती है जो छुआछूत, आर्थिक निर्भरता और जातिगत घेराबंदी को बनाए रखती है।',
           contrastTerm: 'Democratic Civic Commons / Maitrī',
           sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 19–26',
         },
@@ -696,6 +738,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Jurisprudence of Caste (B. R. Ambedkar, BAWS Vol. 5)',
           literalMeaning: 'Illegal violence and exclusion normalized as legitimate community order.',
           technicalMeaning: 'Normative inversion in which **upper-caste atrocities and collective economic-social boycotts** operate with de facto moral and administrative impunity while **Dalit self-respect** is treated as criminal insolence.',
+          simpleMeaningHi:
+            'Lawful Lawlessness & Social Boycott का मतलब है जब जाति के रिवाज दलितों के खिलाफ हिंसा और आर्थिक बहिष्कार को सही मान लें और उनके आत्म-सम्मान को अपराध बना दें।',
           contrastTerm: 'Constitutional Rule of Equal Law',
           sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 62–74',
         },
@@ -705,6 +749,8 @@ const suite: CourseStudySuite = {
           tradition: 'Dravidian Anti-Caste Rationalism (Periyar / G. Aloysius 2019)',
           literalMeaning: 'Autonomous self-worth grounded in human equality rather than birth.',
           technicalMeaning: 'Periyar’s radical philosophical and political ideal demanding **rejection of caste religion, priestly authority, and patriarchy** in favor of **critical rationalism and egalitarian modernity**.',
+          simpleMeaningHi:
+            'Suyamariyātai (Self-Respect) Periyar का वह क्रांतिकारी विचार है जो जन्म से मिलने वाले दर्जे, जातिगत धर्म और पितृसत्ता को नकारकर तर्क और बराबरी पर टिकता है।',
           contrastTerm: 'Positional Sanskritization / Submissive Reform',
           sourceAnchor: 'G. Aloysius (2019), Periyar and Modernity, pp. 13–42',
         },
@@ -714,6 +760,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Caste Critique of Modernity (G. Aloysius 2019)',
           literalMeaning: 'Imposed lower *varṇa* servitude and systemic social disgrace/degradation.',
           technicalMeaning: 'Structural condition of **birth-ascribed humiliation and civic inferiority** imposed on non-Brahmin and oppressed masses by Brahmanical ideology, serving as the target of Periyar’s **Self-Respect** rupture.',
+          simpleMeaningHi:
+            'Śūdrahood & Camūka Iḻivu का मतलब ब्राह्मणवादी व्यवस्था द्वारा गैर-ब्राह्मण और दलितों पर थोपी गई जन्मजात गुलामी और लगातार सामाजिक अपमान की स्थिति है।',
           contrastTerm: 'Suyamariyātai (Egalitarian Human Dignity)',
           sourceAnchor: 'G. Aloysius (2019), Periyar and Modernity, pp. 13–42',
         },
@@ -734,17 +782,26 @@ const suite: CourseStudySuite = {
         topic: 'Killmister (2020): Personal, Social, and Status Dignity',
         sourceAnchor: 'Suzy Killmister (2020), Contours of Dignity, pp. 16–38',
         stem: 'In Chapter 1 of *Contours of Dignity* (`2020, pp. 16–38`), how does **Suzy Killmister** distinguish **status dignity** from **personal dignity** and **social dignity**?',
+        stemHi: '*Contours of Dignity* (2020, pp. 16–38) के पहले अध्याय में Suzy Killmister status dignity को personal dignity और social dignity से कैसे अलग करती हैं?',
         options: [
           '**Status dignity** is grounded purely in **categorical membership** (e.g., being human) and requires recognition respect without depending on upholding behavioral norms, whereas **personal and social dignity** track adherence to **dignitarian norms**.',
           'Status dignity is earned exclusively through heroic moral achievements, whereas personal dignity belongs equally to newborn infants regardless of agency.',
           'Status dignity vanishes immediately whenever someone violates local dress codes, while social dignity remains completely indestructible under torture.',
           'Killmister treats personal, social, and status dignity as three identical synonyms for high psychological self-esteem.',
         ],
+        optionsHi: [
+          'Status dignity केवल categorical membership (जैसे इंसान होना) पर टिकी है और व्यवहार के नियमों पर निर्भर नहीं करती, जबकि personal और social dignity dignitarian norms के पालन से जुड़ी हैं।',
+          'Status dignity केवल बड़े नैतिक कारनामों से कमाई जाती है, जबकि personal dignity बिना किसी समझ के नवजात बच्चों में भी बराबर होती है।',
+          'कपड़ों के नियम तोड़ने पर status dignity तुरंत खत्म हो जाती है, जबकि यातना (torture) के दौरान भी social dignity को कोई नुकसान नहीं होता।',
+          'Killmister personal, social और status dignity तीनों को psychological self-esteem का ही एक नाम मानती हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact mastery of **Killmister (`2020, pp. 16–38`)**: **personal dignity** (`self-held norms`) and **social dignity** (`community-held norms`) are **norm-governed and fragile**, whereas **status dignity** rests on **categorical membership** (`e.g., humanity`) demanding **recognition respect** regardless of performance.',
         teachingTakeaway:
           '**Killmister (2020):** **Status dignity** = categorical membership (`recognition respect`); **Personal/Social dignity** = upholding **dignitarian norms** (`appraisal respect`).',
+        explanationHi:
+          'Killmister (2020) साफ करती हैं कि personal (निजी नियम) और social (सामाजिक नियम) dignity टूट सकती हैं, लेकिन status dignity इंसान होने के नाते हमेशा बराबर और non-negotiable रहती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Polarity Reversal (Status vs. Personal)',
@@ -777,17 +834,26 @@ const suite: CourseStudySuite = {
         topic: 'Dillon (1997): Basal Self-Respect vs. Intellectual Belief',
         sourceAnchor: 'Robin S. Dillon (1997), Ethics 107(2): 226–249',
         stem: 'Why does **Robin S. Dillon (`1997`)** introduce **“basal self-respect”** alongside Stephen Darwall’s **recognition** and **appraisal** self-respect?',
+        stemHi: 'Robin S. Dillon (1997) Stephen Darwall के recognition और appraisal self-respect के साथ ’basal self-respect’ की अवधारणा क्यों जोड़ती हैं?',
         options: [
           'To prove that infants and oppressed persons possess zero moral value until they pass formal logic exams.',
           'To capture the **pre-reflective, emotionally embodied bedrock sense of one’s fundamental worth and belonging**, explaining why victims of oppression may *intellectually affirm* equal rights yet still experience visceral feelings of worthlessness.',
           'To replace all Kantian duties of justice with purely biological temperament genetics.',
           'To argue that moral self-respect is identical to feeling cheerful about one’s wealth or physical attractiveness.',
         ],
+        optionsHi: [
+          'यह साबित करने के लिए कि बच्चों और दबे हुए लोगों में तब तक कोई नैतिक मूल्य नहीं होता जब तक वे formal logic की परीक्षा न पास करें।',
+          'अपने बुनियादी मूल्य और जुड़ाव के उस अनकहे, भावनात्मक और शारीरिक एहसास को पकड़ने के लिए, जो समझाता है कि क्यों भेदभाव के शिकार लोग दिमागी तौर पर बराबरी मानने के बाद भी अंदर से खुद को बेकार महसूस करते हैं।',
+          'न्याय के सभी Kantian कर्तव्यों को हटाकर उनकी जगह केवल जन्मजात स्वभाव और genetics को लाने के लिए।',
+          'यह तर्क देने के लिए कि moral self-respect और अपनी दौलत या सुंदरता पर खुश होना एक ही बात है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Spot-on reading of **Dillon (`1997, pp. 226–249`)**! Purely cognitivist Kantians cannot explain the **“oppression paradox”**—knowing one has equal rights (`recognition belief`) while emotionally inhabiting shame or inadequacy (`wounded basal self-respect`).',
         teachingTakeaway:
           '**Dillon (1997):** **Basal self-respect** explains how systemic oppression wounds self-worth emotionally below explicit beliefs.',
+        explanationHi:
+          'Dillon (1997) कहती हैं कि सिर्फ दिमाग से अधिकार जानना काफी नहीं है; oppression paradox को समझने के लिए भावनात्मक स्तर का basal self-respect समझना जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rationalist Gatekeeping Error',
@@ -820,17 +886,26 @@ const suite: CourseStudySuite = {
         topic: 'Distinguishing Self-Respect from Self-Esteem (Dillon 1997)',
         sourceAnchor: 'Robin S. Dillon (1997), Ethics 107(2): 226–249',
         stem: 'Consider three claims contrasting **self-respect** and **self-esteem (`Dillon 1997`)**:\n(I) **Self-esteem** is a psychological attitude of positive self-regard that can rest on morally neutral or even vicious traits (`like wealth, status vanity, or dominance`).\n(II) **Recognition self-respect** is inherently normative, grounded in appreciating one’s equal moral status and boundaries as a person.\n(III) Therefore, it is logically impossible for someone to have high **self-esteem** while lacking **moral self-respect**.\nWhich statements are accurate?',
+        stemHi: 'Self-respect और self-esteem (Dillon 1997) में फर्क करने वाले तीन कथनों पर विचार करें:\n(I) Self-esteem एक मनोवैज्ञानिक पसंद है जो दौलत, रुतबे के घमंड या दबदबे जैसी गैर-नैतिक या बुरी चीजों पर भी टिक सकती है।\n(II) Recognition self-respect पूरी तरह नैतिक (normative) है और एक व्यक्ति के रूप में अपनी बराबरी और सीमाओं को समझने पर टिका है।\n(III) इसलिए किसी इंसान में बहुत ज्यादा self-esteem होते हुए moral self-respect की कमी होना तार्किक रूप से असंभव है।\n\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`(I)` and `(II)` accurately capture **Dillon’s (`1997`)** core distinction (`Learning Outcome 1 of DSE 39`). `(III)` is false: an arrogant oppressor or corrupt profiteer can boast sky-high **self-esteem** while utterly lacking **moral/appraisal self-respect**!',
         teachingTakeaway:
           '**Key Distinction:** **High self-esteem ≠ Moral self-respect**; moral corruption inflates vanity while destroying ethical integrity.',
+        explanationHi:
+          '(I) और (II) Dillon (1997) के बिल्कुल सही बिंदु हैं। (III) गलत है क्योंकि एक घमंडी या भ्रष्ट व्यक्ति में भी बहुत ऊंची self-esteem हो सकती है, जबकि उसमें moral self-respect बिल्कुल न हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -863,17 +938,26 @@ const suite: CourseStudySuite = {
         topic: 'Honneth (1996) & Margalit (2009) on Institutional Recognition',
         sourceAnchor: 'Suggested: Axel Honneth (1996); Avishai Margalit (2009); Killmister (2020)',
         stem: 'Evaluate Assertion `[A]` and Reason `[R]`:\n**Assertion [A]:** According to **Avishai Margalit (`2009`)**, achieving a **“Decent Society”** is morally distinct from—and negatively prior to—merely designing a **“Just Society”**.\n**Reason [R]:** A society’s institutions might distribute formal economic shares cleanly yet still **humiliate** citizens by treating them as powerless, invisible, or subhuman—violating **status dignity** and damaging **basal/recognition self-respect**.',
+        stemHi: 'Assertion [A] और Reason [R] का मूल्यांकन करें:\nAssertion [A]: Avishai Margalit (2009) के अनुसार, एक ’Decent Society’ बनाना केवल एक ’Just Society’ बनाने से नैतिक रूप से अलग और उससे पहले जरूरी है।\nReason [R]: किसी समाज की संस्थाएं आर्थिक बंटवारा ठीक से करने के बाद भी नागरिकों को कमजोर या कमतर दिखाकर उनका अपमान (humiliate) कर सकती हैं, जिससे status dignity और self-respect को चोट पहुंचती है।',
         options: [
           '`[A]` is false because Margalit defines decency strictly as maximizing GDP growth.',
           'Both `[A]` and `[R]` are true, but `[R]` applies only to private family quarrels, not state institutions.',
           '`[A]` is true, but `[R]` is false because humiliation requires physical torture rather than institutional degradation.',
           'Both `[A]` and `[R]` are true, and `[R]` provides the exact philosophical rationale for `[A]`.',
         ],
+        optionsHi: [
+          '[A] गलत है क्योंकि Margalit decency को सिर्फ GDP बढ़ाने से जोड़ते हैं।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] केवल निजी पारिवारिक झगड़ों पर लागू होता है, सरकारी संस्थाओं पर नहीं।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि अपमान के लिए शारीरिक यातना जरूरी है, संस्थागत भेदभाव नहीं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का सटीक दार्शनिक कारण बताता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Margalit (`2009`, *The Decent Society*)** explicitly defines a decent society as one **whose institutions do not humiliate people**—establishing a negative baseline distinct from Rawlsian distributive justice (`and uniting cleanly with Killmister’s status dignity and Dillon’s political self-respect`).',
         teachingTakeaway:
           '**Margalit (2009):** **Decent Society** = institutions **never humiliate** (`negative priority over abstract distributive perfection`).',
+        explanationHi:
+          'Margalit (2009) साफ कहते हैं कि Decent Society वह है जिसकी संस्थाएं लोगों को humiliate न करें; यह बराबरी के किसी भी आर्थिक बंटवारे से पहले की बुनियादी शर्त है।',
         distractorAnalysis: {
           0: {
             trapName: 'Economistic Distortion',
@@ -906,17 +990,26 @@ const suite: CourseStudySuite = {
         topic: 'Deontic Independence of Status Dignity vs. Norm-Tracking Appraisal',
         sourceAnchor: 'Suzy Killmister (2020), pp. 16–38; Robin S. Dillon (1997)',
         stem: 'Let `H(x)` denote *“`x` is a human person”*, `N(x)` denote *“`x` succeeds in fulfilling local dignitarian norms”*, and `R(x)` denote *“`x` holds an enforceable moral claim to non-degrading recognition respect”*. Which formal expression captures **Killmister (`2020`)** and **Dillon (`1997`)** accurately?',
+        stemHi: 'मान लीजिए H(x) का मतलब है ’x एक इंसान है’, N(x) का मतलब है ’x स्थानीय dignitarian norms को पूरा करता है’, और R(x) का मतलब है ’x को बिना अपमान के recognition respect पाने का नैतिक अधिकार है’। इनमें से कौन-सा रूप Killmister (2020) और Dillon (1997) को सही दिखाता है?',
         options: [
           '`∀x (H(x) → R(x))` holds independently of `N(x)`, even though `N(x)` governs **personal/social dignity** and **appraisal self-respect**.',
           '`∀x (R(x) ↔ N(x))`, proving anyone failing community norms forfeits all human rights.',
           '`∀x (¬N(x) → ¬H(x))`, confirming social disgrace strips away biological humanity.',
           '`∃x (H(x) ∧ ¬R(x))` holds whenever a citizen suffers low psychological self-esteem.',
         ],
+        optionsHi: [
+          '∀x (H(x) → R(x)) हमेशा N(x) से स्वतंत्र होकर लागू होता है, भले ही N(x) personal/social dignity और appraisal self-respect को तय करे।',
+          '∀x (R(x) ↔ N(x)), जो साबित करता है कि सामाजिक नियम तोड़ने वाले के सभी मानवाधिकार खत्म हो जाते हैं।',
+          '∀x (¬N(x) → ¬H(x)), जो बताता है कि सामाजिक बदनामी से इंसान की इंसानियत ही खत्म हो जाती है।',
+          '∃x (H(x) ∧ ¬R(x)) तब होता है जब किसी नागरिक की psychological self-esteem कम हो।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Crisp formalization of Unit 1! **Status dignity** and **recognition self-respect** (`∀x (H(x) → R(x))`) attach categorically to personhood **independently of norm-performance `N(x)`**, whereas **personal/social dignity** and **appraisal respect** track `N(x)`.',
         teachingTakeaway:
           '**Formal Distinction:** **Recognition claim `R(x)`** follows categorical humanity `H(x)`, NOT performance `N(x)`.',
+        explanationHi:
+          'Status dignity और recognition respect का हक इंसान होने (H(x)) से जुड़ा है, न कि किसी सामाजिक या निजी प्रदर्शन (N(x)) पर खरा उतरने से।',
         distractorAnalysis: {
           1: {
             trapName: 'Meritocratic Reduction of Status',
@@ -953,17 +1046,26 @@ const suite: CourseStudySuite = {
         topic: 'Gopal Guru: Humiliation vs. Insult and Material Deprivation',
         sourceAnchor: 'Gopal Guru, "Introduction," Humiliation (OUP)',
         stem: 'According to **Gopal Guru’s** *"Introduction"* to *Humiliation*, what distinguishes **humiliation** from ordinary **insult** or pure **economic poverty**?',
+        stemHi: 'Gopal Guru के *Humiliation* के ’Introduction’ के अनुसार, कौन-सी बात humiliation को आम insult (ताने) या शुद्ध आर्थिक गरीबी से अलग करती है?',
         options: [
           'Humiliation happens only between aristocratic equals trading witty literary barbs.',
           'Humiliation is an **ontological hurt** rooted in **asymmetrical power structures (`like caste and colonialism`)** that degrades a human being’s **moral personhood**, presupposing the victim’s own dignitarian awareness.',
           'Humiliation disappears automatically the instant a victim receives a modest cash bonus without altering caste hierarchy.',
           'Humiliation requires the victim to possess zero capacity for self-respect or moral reflection.',
         ],
+        optionsHi: [
+          'Humiliation केवल बराबरी के अमीर लोगों के बीच मजेदार बहस में होता है।',
+          'Humiliation एक ontological hurt है जो जाति और उपनिवेश जैसी असमान सत्ता व्यवस्था में किसी इंसान की नैतिक इंसानियत को गिराता है, और इसमें पीड़ित के अंदर खुद के सम्मान की समझ होना जरूरी है।',
+          'जैसे ही किसी पीड़ित को जाति व्यवस्था बदले बिना थोड़ा पैसा मिलता है, humiliation अपने आप गायब हो जाता है।',
+          'Humiliation के लिए जरूरी है कि पीड़ित में self-respect या सोचने की कोई क्षमता ही न हो।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Gopal Guru** identifies humiliation as an **ontological hurt** operating across **structural asymmetry** (`unlike symmetrical insults`) and targeting **human personhood** (`unlike sheer income poverty`), paradoxically registering *only because* the victim holds latent **self-respect**.',
         teachingTakeaway:
           '**Gopal Guru:** **Humiliation** = structural **ontological hurt** against personhood, distinct from peer insult or pure income lack.',
+        explanationHi:
+          'Gopal Guru बताते हैं कि humiliation सत्ता की ऊंच-नीच में होने वाला एक ontological हमला है जो व्यक्ति के आत्म-सम्मान की समझ होने के कारण ही उसे भीतर तक चुभता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Symmetry Error',
@@ -996,17 +1098,26 @@ const suite: CourseStudySuite = {
         topic: 'Gabriele Taylor (1995): Shame vs. Guilt and Integrity',
         sourceAnchor: 'Gabriele Taylor (1995), in Dillon (Ed.), pp. 157–180',
         stem: 'In *"Shame, Integrity and Self Respect"* (`1995, pp. 157–180`), how does **Gabriele Taylor** differentiate **shame** from **guilt**, and connect genuine shame to **integrity**?',
+        stemHi: '*’Shame, Integrity and Self Respect’* (1995, pp. 157–180) में Gabriele Taylor shame और guilt में क्या अंतर करती हैं, और सच्ची shame को integrity से कैसे जोड़ती हैं?',
         options: [
           'Guilt evaluates one’s entire character as worthless, whereas shame only concerns minor parking fines.',
           'Genuine moral shame is identical to cowardice and proves an agent lacks all moral integrity.',
           '**Guilt** focuses on a specific wrongful **act** (`calling for repair`), whereas **shame** evaluates the **whole self** falling short of a cherished ideal under an actual or internalized observer’s gaze—meaning the capacity for principled shame guards **integrity and self-respect**.',
           'Taylor argues integrity requires abandoning all personal moral commitments whenever social pressure shifts.',
         ],
+        optionsHi: [
+          'Guilt पूरे चरित्र को बेकार बताता है, जबकि shame का संबंध केवल छोटे ट्रैफिक जुर्मानों से होता है।',
+          'सच्ची नैतिक shame कायरता के बराबर है और साबित करती है कि व्यक्ति में कोई integrity नहीं है।',
+          'Guilt किसी एक गलत काम पर केंद्रित होता है (जिसे सुधारा जा सकता है), जबकि shame किसी आदर्श से नीचे गिरने पर पूरे self को देखती है—इसलिए सिद्धांतवादी shame की क्षमता ही integrity और self-respect की रक्षा करती है।',
+          'Taylor का तर्क है कि सामाजिक दबाव बदलने पर व्यक्ति को अपने सारे निजी नैतिक सिद्धांत छोड़ देने चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact doctrine of **Gabriele Taylor (`1995, pp. 157–180`; *Pride, Shame, and Guilt*, `1985`)**: **guilt** is act-focused, **shame** is self-focused under a critical observer-perspective, and genuine **moral shame** presupposes committed standards (`integrity`) worth defending.',
         teachingTakeaway:
           '**Gabriele Taylor (1995):** **Guilt** = bad *act*; **Shame** = flawed *self* under moral gaze; authentic shame **guards integrity**.',
+        explanationHi:
+          'Gabriele Taylor (1995) के अनुसार guilt किसी गलत काम से जुड़ा है, जबकि shame पूरे self के मूल्यांकन से; इसलिए गलत करने पर लगने वाली सच्ची shame हमारी integrity को बचाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Act–Self Reversal',
@@ -1039,17 +1150,26 @@ const suite: CourseStudySuite = {
         topic: 'Thomas E. Hill Jr. (1991): Servility, Consent & Tactical Survival',
         sourceAnchor: 'Thomas E. Hill Jr. (1991), Autonomy and Self-Respect, pp. 76–92',
         stem: 'Which nuanced position does **Thomas E. Hill Jr.** defend in *"Servility and Self-Respect"* (`1991, pp. 76–92`) regarding the **Deferential Wife**, the **Uncle Tom**, and coerced obedience?',
+        stemHi: '*’Servility and Self-Respect’* (1991, pp. 76–92) में Thomas E. Hill Jr. Deferential Wife, Uncle Tom और दबाव में आज्ञा मानने के बारे में कौन-सा बारीक पक्ष रखते हैं?',
         options: [
           'If the Deferential Wife willingly consents to serve her husband, her attitude is morally admirable because consent always validates subordination.',
           'An enslaved person who externally feigns deference solely to escape lethal violence is just as morally servile as one who believes he deserves inferiority.',
           'Hill treats servility solely as a legal crime punishable by prison rather than a Kantian moral failure.',
           '**Servility is a moral vice even when voluntarily embraced** (`since no agent may waive equal moral standing in the Kantian community`), yet **prudential external compliance under threat** (`without internalizing inferiority`) is **NOT** servility.',
         ],
+        optionsHi: [
+          'अगर Deferential Wife अपनी मर्जी से पति की सेवा करने को तैयार है, तो उसका व्यवहार सराहनीय है क्योंकि सहमति हमेशा अधीनता को सही ठहराती है।',
+          'जो गुलाम केवल जान बचाने के लिए बाहर से झुकने का नाटक करता है, वह भी उतना ही servile है जितना वह जो खुद को सच में कमतर मानता है।',
+          'Hill servility को Kantian नैतिक गलती मानने के बजाय केवल जेल की सजा वाला एक कानूनी अपराध मानते हैं।',
+          'अपनी मर्जी से अपनाने पर भी servility एक नैतिक दोष है (क्योंकि कोई भी व्यक्ति Kantian समुदाय में अपनी बराबरी का दर्जा नहीं छोड़ सकता), लेकिन खतरे में जान बचाने के लिए बाहर से झुकना (tactical compliance) servility नहीं है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Two critical exam distinctions in **Hill (`1991, pp. 76–92`)**: **(1)** Voluntary consent cannot turn waiving one’s equal moral rights into a virtue; **(2)** Hill explicitly clears **tactical survival acting** (`putting on a submissive mask before violent power while keeping inner self-respect`) of the charge of servility!',
         teachingTakeaway:
           '**Hill (1991):** **Voluntary servility** = moral vice; **Tactical compliance under coercion** ≠ servility.',
+        explanationHi:
+          'Hill (1991) साफ फर्क करते हैं कि अंदर से खुद को कमतर मानकर बराबरी छोड़ना (भले ही स्वेच्छा से हो) नैतिक दोष है, जबकि हिंसा से बचने के लिए किया गया बाहरी नाटक servility नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Libertarian Consent Trap',
@@ -1082,17 +1202,26 @@ const suite: CourseStudySuite = {
         topic: 'Dehumanization and Atrocity (Kelman 1973; Oliver 2010; G. Taylor 1995)',
         sourceAnchor: 'Suggested: Kelman (1973); Oliver (2010); Gabriele Taylor (1995)',
         stem: 'Assess three claims on **atrocity, dehumanization, and integrity**:\n(I) **Herbert Kelman (`1973`)** argues that sanctioned massacres overcome moral restraint through **dehumanization**—stripping victims of both individual **identity** and membership in a caring human **community**.\n(II) **Sophie Oliver (`2010`)** shows that physical **degradation of the body (`perceiving the body as (in)human`)** weaponizes vulnerability and shame to violate human dignity.\n(III) According to **Gabriele Taylor (`1995`)**, **false/external shame** imposed by unjust atrocity or oppressive honor codes is indistinguishable from **authentic moral integrity**.\nWhich statements are correct?',
+        stemHi: 'अत्याचार, अमानवीकरण (dehumanization) और integrity पर तीन कथनों का मूल्यांकन करें:\n(I) Herbert Kelman (1973) बताते हैं कि बड़े पैमाने पर हत्याएं नैतिक रोक को dehumanization से पार करती हैं—पीड़ितों से उनकी व्यक्तिगत पहचान और मानवीय समुदाय दोनों छीनकर।\n(II) Sophie Oliver (2010) दिखाती हैं कि शरीर का अपमान करना (body as (in)human) कमजोरी और शर्म को हथियार बनाकर मानवीय गरिमा को तोड़ता है।\n(III) Gabriele Taylor (1995) के अनुसार, अत्याचार या दमनकारी मान-सम्मान के नियमों से थोपी गई झूठी शर्म और सच्ची moral integrity में कोई फर्क नहीं है।\n\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '`(I)` (`Kelman 1973`) and `(II)` (`Oliver 2010`) accurately state the Suggested Reading mechanisms of **dehumanization and bodily degradation**. `(III)` fails: oppressive **false shame** (`imposed by perpetrators or patriarchal honor`) destroys rather than expresses **authentic integrity**!',
         teachingTakeaway:
           '**Atrocity Mechanics:** **Kelman** (`loss of identity + community`) + **Oliver** (`body degraded as (in)human`) explain how perpetrators assault **Taylor’s integrity**.',
+        explanationHi:
+          'Kelman (1973) और Oliver (2010) के कथन बिल्कुल सही हैं। कथन (III) गलत है क्योंकि बाहर से थोपी गई झूठी शर्म व्यक्ति की सच्ची integrity को खत्म करती है, उसे बचाती नहीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Conflating Toxic & Moral Shame',
@@ -1125,17 +1254,26 @@ const suite: CourseStudySuite = {
         topic: 'Humility vs. Servility in Hill Jr. (1991)',
         sourceAnchor: 'Thomas E. Hill Jr. (1991), pp. 76–92',
         stem: 'Evaluate Assertion `[A]` and Reason `[R]` regarding **Thomas E. Hill Jr. (`1991`)**:\n**Assertion [A]:** Genuine **humility** is morally compatible with robust **self-respect**, whereas **servility** undermines self-respect.\n**Reason [R]:** Humility reflects realistic awareness of one’s **fallibility and non-superiority in personal merit** while affirming **equal basic moral rights**, whereas servility fails to recognize or value those **equal basic rights**.',
+        stemHi: 'Thomas E. Hill Jr. (1991) के संबंध में Assertion [A] और Reason [R] का मूल्यांकन करें:\nAssertion [A]: सच्ची विनम्रता (humility) मजबूत self-respect के साथ पूरी तरह चल सकती है, जबकि servility self-respect को कमजोर करती है।\nReason [R]: Humility में व्यक्ति अपनी कमियों को समझते हुए भी अपने बराबर के नैतिक अधिकारों को मानता है, जबकि servility उन्हीं बराबर के अधिकारों को पहचानने या कद्र करने से चूक जाती है।',
         options: [
           '`[A]` is true, but `[R]` is false because Hill calls humility an aristocratic vice.',
           'Both `[A]` and `[R]` are true, and `[R]` cleanly explains `[A]`.',
           '`[A]` is false because Hill demands arrogant boasting to avoid servility.',
           'Both `[A]` and `[R]` are false because humility and servility are identical attitudes.',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Hill विनम्रता को एक सामंती दोष मानते हैं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल साफ व्याख्या करता है।',
+          '[A] गलत है क्योंकि Hill कहते हैं कि servility से बचने के लिए घमंड से डींगें हांकना जरूरी है।',
+          '[A] और [R] दोनों गलत हैं क्योंकि humility और servility एक ही रवैये के दो नाम हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact Kantian precision from **Hill (`1991, pp. 76–92`)**! **Humility** (`no arrogance about talent/virtue`) leaves **equal basic moral standing** completely intact, whereas **servility** (`like the Self-Deprecator or Uncle Tom`) surrenders **basic moral equality**.',
         teachingTakeaway:
           '**Hill (1991):** **Humility** (`modesty about merit`) ≠ **Servility** (`surrendering equal moral rights`).',
+        explanationHi:
+          'Hill (1991) के अनुसार विनम्र होने का मतलब यह नहीं कि आप अपने बुनियादी मानवाधिकार छोड़ दें; servility में व्यक्ति अपनी बराबरी ही छोड़ देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Humility Misreading',
@@ -1172,17 +1310,26 @@ const suite: CourseStudySuite = {
         topic: 'Moody-Adams (1995): Race, Class & Social Construction of Self-Respect',
         sourceAnchor: 'Michele M. Moody-Adams (1995), in Dillon (Ed.), pp. 271–289',
         stem: 'In *"Race, Class and the Social Construction of Self-Respect"* (`1995, pp. 271–289`), what central corrective does **Michele M. Moody-Adams** bring to **John Rawls’s** account of the **social bases of self-respect**?',
+        stemHi: '*’Race, Class and the Social Construction of Self-Respect’* (1995, pp. 271–289) में Michele M. Moody-Adams, John Rawls के social bases of self-respect में कौन-सा मुख्य सुधार करती हैं?',
         options: [
           'She argues that self-respect is purely genetic and untouched by racism or poverty.',
           'She claims Black and working-class communities have zero capacity for self-respect until elite universities endorse them.',
           'She shows that **non-ideal racial and class hierarchies actively corrupt dominant institutional mirrors**, yet oppressed communities resist by building **autonomous subaltern counter-cultures of self-respect**.',
           'She concludes Rawls’s difference principle should be scrapped in favor of absolute laissez-faire capitalism.',
         ],
+        optionsHi: [
+          'वे तर्क देती हैं कि self-respect पूरी तरह जन्मजात (genetic) है और उस पर नस्लवाद या गरीबी का कोई असर नहीं पड़ता।',
+          'वे दावा करती हैं कि Black और working-class समुदायों में तब तक self-respect की कोई क्षमता नहीं होती जब तक बड़े विश्वविद्यालय उन्हें मान्यता न दें।',
+          'वे दिखाती हैं कि असल दुनिया की नस्ल और वर्ग की ऊंच-नीच मुख्यधारा की संस्थाओं को बिगाड़ देती है, फिर भी दबे हुए समुदाय अपने स्वतंत्र subaltern counter-cultures बनाकर self-respect बचाते हैं।',
+          'वे निष्कर्ष निकालती हैं कि मुक्त बाजार पूंजीवाद के लिए Rawls के difference principle को खत्म कर देना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact dual thesis of **Moody-Adams (`1995, pp. 271–289`)**: exposing how **racism and class contempt** damage Rawlsian public bases of self-respect while proving **marginalized communities forge resistant counter-traditions** sustaining agency.',
         teachingTakeaway:
           '**Moody-Adams (1995):** Oppression warps dominant mirrors, yet **subaltern counter-cultures** actively nourish resilient self-respect.',
+        explanationHi:
+          'Moody-Adams (1995) एक तरफ Rawls की आदर्श दुनिया की सीमा दिखाती हैं कि नस्ल और वर्ग सामाजिक आधार बिगाड़ते हैं, और दूसरी तरफ दबे समुदायों के प्रतिरोध की ताकत को भी उजागर करती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Asocial Atomism',
@@ -1215,17 +1362,26 @@ const suite: CourseStudySuite = {
         topic: 'Dillon (1995): Feminist Relational Conception of Self-Respect',
         sourceAnchor: 'Robin S. Dillon (1995), in Dillon (Ed.), pp. 290–310',
         stem: 'In *"Towards a Feminist Conception of Self-Respect"* (`1995, pp. 290–310`), what does **Robin S. Dillon** critique in dominant Western accounts of self-respect, and what replaces them?',
+        stemHi: '*’Towards a Feminist Conception of Self-Respect’* (1995, pp. 290–310) में Robin S. Dillon मुख्यधारा के पश्चिमी सिद्धांतों में किस बात की आलोचना करती हैं और उसकी जगह क्या रखती हैं?',
         options: [
           'She rejects all forms of women’s equality as unnatural.',
           'She claims care ethics requires women to practice silent self-sacrifice like Hill’s Deferential Wife.',
           'She reduces feminist self-respect purely to high-income corporate promotion.',
           'She critiques **hyper-individualistic, disembodied, rationalist models**, proposing a **relational, embodied, care-informed self-respect** that affirms interdependence while dismantling **internalized patriarchal subordination**.',
         ],
+        optionsHi: [
+          'वे महिलाओं की हर तरह की बराबरी को अप्राकृतिक बताकर खारिज करती हैं।',
+          'वे दावा करती हैं कि care ethics के लिए महिलाओं को Hill की Deferential Wife की तरह चुपचाप त्याग करना चाहिए।',
+          'वे नारीवादी self-respect को केवल बड़ी कंपनियों में ऊंचे पद और कमाई तक सीमित कर देती हैं।',
+          'वे अति-व्यक्तिवादी, शरीर से कटे और केवल तर्क वाले मॉडलों की आलोचना करती हैं, और एक relational, शारीरिक और देखभाल पर आधारित self-respect रखती हैं जो अंदरूनी पितृसत्ता को भी तोड़ता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Dillon (`1995, pp. 290–310`)** transforms self-respect from an **atomistic fortress** (`splitting reason from emotion and body`) into **relational, embodied agency**—honoring care and connection while fiercely opposing **patriarchal self-erasure**.',
         teachingTakeaway:
           '**Dillon (1995):** **Feminist self-respect** = **relational + embodied + anti-patriarchal** (`not atomistic warrior individualism`).',
+        explanationHi:
+          'Dillon (1995) अकेलेपन वाले व्यक्तिवादी मॉडल को बदलकर एक जुड़ाव और देखभाल वाले relational self-respect का प्रस्ताव देती हैं, जो महिलाओं को पितृसत्ता से लड़ने की ताकत देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Feminist Inversion',
@@ -1258,17 +1414,26 @@ const suite: CourseStudySuite = {
         topic: 'Evaluating Recognition Theories: Charles Taylor, Honneth & Nancy Fraser',
         sourceAnchor: 'Suggested: C. Taylor (1994); A. Honneth (1996); N. Fraser (2003)',
         stem: 'Evaluate three propositions comparing **recognition-based theories of dignity and justice (`Learning Outcome 3`)**:\n(I) **Charles Taylor (`1994`)** argues that **non-recognition or misrecognition** inflicts real harm by imprisoning groups in a distorted, demeaning mode of being.\n(II) **Nancy Fraser (`2003`)** abandons **Taylor’s “identity model”** in favor of a **“status model” of recognition** integrated with **economic redistribution** under **parity of participation**.\n(III) **Axel Honneth (`1996`)** claims economic exploitation has nothing to do with social recognition and belongs outside moral philosophy.\nWhich statements are accurate?',
+        stemHi: 'गरिमा और न्याय के recognition-आधारित सिद्धांतों की तुलना करने वाले तीन कथनों का मूल्यांकन करें:\n(I) Charles Taylor (1994) कहते हैं कि पहचान न मिलना (non-recognition) या गलत पहचान (misrecognition) समूहों को एक विकृत और अपमानजनक रूप में कैद करके असली नुकसान पहुंचाता है।\n(II) Nancy Fraser (2003) Taylor के ’identity model’ को छोड़कर ’status model’ अपनाती हैं और इसे parity of participation के तहत आर्थिक बंटवारे (redistribution) से जोड़ती हैं।\n(III) Axel Honneth (1996) दावा करते हैं कि आर्थिक शोषण का सामाजिक पहचान से कोई लेना-देना नहीं है और यह नैतिक दर्शन से बाहर की चीज है।\n\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '`(I)` (`Taylor 1994`) and `(II)` (`Fraser 2003`) are textbook-exact! `(III)` reverses **Honneth (`1996`)**: Honneth famously argues that even economic struggles express **a moral grammar of injured recognition** (`it is Fraser who insists material distribution cannot be reduced entirely to recognition`).',
         teachingTakeaway:
           '**Recognition Map:** **Taylor** (`dialogical misrecognition`); **Honneth** (`all conflicts = recognition`); **Fraser** (`status recognition + economic redistribution`).',
+        explanationHi:
+          '(I) और (II) बिल्कुल सही हैं। (III) गलत है क्योंकि Honneth (1996) तो खुद मानते हैं कि आर्थिक संघर्ष भी असल में टूटी हुई recognition के खिलाफ नैतिक लड़ाई ही हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Fraser–Honneth Swap in (III)',
@@ -1301,17 +1466,26 @@ const suite: CourseStudySuite = {
         topic: 'Fraser’s Critique of Culturalist Recognition Monism',
         sourceAnchor: 'Suggested: Nancy Fraser (2003), Redistribution or Recognition?',
         stem: 'Evaluate Assertion `[A]` and Reason `[R]`:\n**Assertion [A]:** **Nancy Fraser (`2003`)** warns that treating caste, race, or gender injustice purely as a problem of **cultural misrecognition** risks reifying group identities and leaving material class inequality intact.\n**Reason [R]:** Under Fraser’s **participatory parity** norm, justice requires dismantling *both* **institutionalized status subordination (`misrecognition`)** and **structural economic maldistribution (`resource inequality`)**.',
+        stemHi: 'Assertion [A] और Reason [R] का मूल्यांकन करें:\nAssertion [A]: Nancy Fraser (2003) चेतावनी देती हैं कि जाति, नस्ल या लिंग के अन्याय को केवल सांस्कृतिक पहचान (misrecognition) का मुद्दा मानने से समूह की पहचान जड़ हो सकती है और आर्थिक असमानता वैसी की वैसी बनी रह सकती है।\nReason [R]: Fraser के participatory parity नियम के तहत न्याय के लिए संस्थागत दर्जे की अधीनता और आर्थिक संसाधनों की असमानता दोनों को एक साथ खत्म करना जरूरी है।',
         options: [
           '`[A]` is false because Fraser rejects economic redistribution as outdated Marxism.',
           'Both `[A]` and `[R]` are true, and `[R]` accurately states Fraser’s bivalent justification for `[A]`.',
           '`[A]` is true, but `[R]` is false because participatory parity applies only to parliamentary voting.',
           'Both `[A]` and `[R]` are false because cultural stereotypes never affect economic participation.',
         ],
+        optionsHi: [
+          '[A] गलत है क्योंकि Fraser आर्थिक बंटवारे को पुराना मार्क्सवाद कहकर खारिज करती हैं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] के लिए Fraser के दोहरे न्याय का सटीक कारण बताता है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि participatory parity केवल संसद में वोट डालने पर लागू होती है।',
+          '[A] और [R] दोनों गलत हैं क्योंकि सांस्कृतिक रूढ़ियां कभी आर्थिक हिस्सेदारी पर असर नहीं डालतीं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact rendering of **Nancy Fraser (`2003`)**: **bivalent justice (`recognition + redistribution`)** avoids both **vulgar economism** and **culturalist identity-reification**, grounding both in **parity of participation**.',
         teachingTakeaway:
           '**Fraser (2003):** **Participatory parity** requires **both** economic redistribution **and** de-institutionalizing status subordination.',
+        explanationHi:
+          'Fraser (2003) bivalent justice की बात करती हैं: न केवल आर्थिक बदलाव काफी है और न केवल सांस्कृतिक पहचान; दोनों मिलकर ही बराबरी की हिस्सेदारी लाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Redistribution Inversion',
@@ -1344,17 +1518,26 @@ const suite: CourseStudySuite = {
         topic: 'Participatory Parity as Conjunctive Necessary Conditions',
         sourceAnchor: 'Nancy Fraser (2003); Michele M. Moody-Adams (1995); Robin S. Dillon (1995)',
         stem: 'Let `E(s)` mean *“Society `s` secures fair material redistribution”*, `K(s)` mean *“Society `s` dismantles institutionalized racial/gender/caste status subordination”*, and `P(s)` mean *“Society `s` achieves participatory parity for dignified self-respect”*. Which formal equivalence reflects **Unit 3’s synthesis (`Fraser 2003; Moody-Adams 1995; Dillon 1995`)**?',
+        stemHi: 'मान लीजिए E(s) का मतलब है ’समाज s सही आर्थिक बंटवारा पक्का करता है’, K(s) का मतलब है ’समाज s जाति/नस्ल/लिंग की संस्थागत अधीनता को खत्म करता है’, और P(s) का मतलब है ’समाज s सम्मानजनक self-respect के लिए participatory parity हासिल करता है’। Unit 3 के निचोड़ को इनमें से कौन-सा समीकरण दिखाता है?',
         options: [
           '`P(s) ↔ (E(s) ∧ ¬K(s))` — economic redistribution works best when patriarchal/racial status stays intact.',
           '`P(s) ↔ (K(s) ∧ ¬E(s))` — symbolic cultural praise without material resources guarantees dignity.',
           '`P(s) ↔ (E(s) ∧ K(s))` — **both** material-economic justice (`E`) **and** non-subordinating status/relational recognition (`K`) are jointly necessary for genuine participatory parity (`P`).',
           '`E(s) → K(s)` holds analytically, proving higher wages automatically erase racism and patriarchy.',
         ],
+        optionsHi: [
+          'P(s) ↔ (E(s) ∧ ¬K(s)) — आर्थिक बंटवारा तभी सबसे अच्छा काम करता है जब पितृसत्ता और नस्लभेद बने रहें।',
+          'P(s) ↔ (K(s) ∧ ¬E(s)) — बिना आर्थिक संसाधनों के केवल सांस्कृतिक तारीफ गरिमा की गारंटी देती है।',
+          'P(s) ↔ (E(s) ∧ K(s)) — सच्ची participatory parity (P) के लिए आर्थिक न्याय (E) और सम्मानजनक पहचान (K) दोनों का एक साथ होना जरूरी है।',
+          'E(s) → K(s) हमेशा सच है, जिससे साबित होता है कि ज्यादा मजदूरी अपने आप नस्लवाद और पितृसत्ता मिटा देती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Clean formal synthesis of Unit 3! **Participatory parity (`P`)** holds iff **both** **economic redistribution (`E`)** AND **dismantling status/patriarchal subordination (`K`)** hold (`E(s) ∧ K(s)`): neither pure cultural praise (`K ∧ ¬E`) nor pure class pay (`E ∧ ¬K`) suffices!',
         teachingTakeaway:
           '**Bivalent Logic:** `P(s) ↔ (E(s) ∧ K(s))` — **Redistribution (`E`)** and **Status Recognition (`K`)** are jointly necessary.',
+        explanationHi:
+          'Unit 3 का मुख्य सार यही है कि आर्थिक बंटवारे (E) और सामाजिक सम्मान (K) दोनों के बिना सच्ची participatory parity (P) पूरी नहीं हो सकती।',
         distractorAnalysis: {
           0: {
             trapName: 'Status-Neglect Error',
@@ -1391,17 +1574,26 @@ const suite: CourseStudySuite = {
         topic: 'Ambedkar (BAWS Vol. 5): “The Indian Ghetto—The Centre of Untouchability”',
         sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 19–26',
         stem: 'In *"The Indian Ghetto—The Centre of Untouchability"* (`BAWS Vol. 5, pp. 19–26`), what structural truth does **B. R. Ambedkar** expose through his metaphor of the **Indian Ghetto**?',
+        stemHi: '*’The Indian Ghetto—The Centre of Untouchability’* (BAWS Vol. 5, pp. 19–26) में B. R. Ambedkar ’Indian Ghetto’ के रूपक से कौन-सी ढांचागत सच्चाई उजागर करते हैं?',
         options: [
           'Traditional Indian villages were idyllic egalitarian republics free from spatial division.',
           'Dalit settlements outside villages were voluntary luxury retreats chosen for spiritual solitude.',
           'Spatial segregation existed only in European medieval cities and never in rural Hindu villages.',
           'Every Hindu village enforces **spatialized caste apartheid**, relegating Untouchables to a segregated outer perimeter (`vāḍā/cheri`) that institutionalizes ritual pollution, economic dependency, and denial of civic dignity.',
         ],
+        optionsHi: [
+          'पारंपरिक भारतीय गाँव किसी भी स्थानिक विभाजन से मुक्त आदर्श समतामूलक गणतंत्र थे।',
+          'गाँवों के बाहर दलित बस्तियाँ आध्यात्मिक एकांत के लिए अपनी मर्जी से चुने गए आरामदेह ठिकाने थे।',
+          'स्थानिक अलगाव केवल मध्ययुगीन यूरोपीय शहरों में था और ग्रामीण हिंदू गाँवों में कभी नहीं था।',
+          'हर हिंदू गाँव स्थानिक जातिगत रंगभेद लागू करता है, जिसमें अछूतों को बाहर एक अलग घेरे (vāḍā/cheri) में धकेल दिया जाता है जो शुद्धता-अशुद्धता, आर्थिक निर्भरता और नागरिक गरिमा से वंचित करने को पक्का करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Ambedkar (`BAWS Vol. 5, pp. 19–26`)** shatters romantic myths of the “village republic” by proving the **Dalit quarter outside the village** operates as an **Indian Ghetto**: compulsory spatial separation enforcing untouchability, poverty, and civic erasure.',
         teachingTakeaway:
           '**Ambedkar (BAWS Vol. 5, pp. 19–26):** The **Indian Ghetto** proves caste untouchability is **built into village geography itself**.',
+        explanationHi:
+          'Ambedkar गाँवों की आदर्शवादी छवि तोड़ते हैं और दिखाते हैं कि छुआछूत केवल मन की बात नहीं बल्कि गाँव के भूगोल (Indian Ghetto) में ही बसी हुई है।',
         distractorAnalysis: {
           0: {
             trapName: 'Gandhian/Nationalist Village Romanticism',
@@ -1434,17 +1626,26 @@ const suite: CourseStudySuite = {
         topic: 'Ambedkar (BAWS Vol. 5): “Why Lawlessness is Lawful”',
         sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 62–74',
         stem: 'What paradox does **B. R. Ambedkar** diagnose in *"Why Lawlessness is Lawful"* (`BAWS Vol. 5, pp. 62–74`)?',
+        stemHi: '*’Why Lawlessness is Lawful’* (BAWS Vol. 5, pp. 62–74) में B. R. Ambedkar किस विरोधाभास की पहचान करते हैं?',
         options: [
           'Caste custom morally legitimizes upper-caste violence and **collective social boycotts** against Untouchables as rightful “order,” while treating Dalit assertion of equal human dignity as a punishable offense—neutralizing formal legal protections.',
           'India lacked any written statutes whatsoever until 1990.',
           'Upper-caste villagers routinely enforced egalitarian constitutional rights against themselves.',
           'Social boycotts harmed dominant landlords far more severely than landless Untouchable laborers.',
         ],
+        optionsHi: [
+          'जातिगत रिवाज अछूतों के खिलाफ सवर्ण हिंसा और सामूहिक social boycotts को सही ’व्यवस्था’ मान लेते हैं, जबकि दलितों द्वारा बराबरी के सम्मान की मांग को दंडनीय अपराध समझा जाता है—जिससे कागजी कानून बेअसर हो जाते हैं।',
+          '1990 तक भारत में कोई भी लिखित कानून मौजूद ही नहीं था।',
+          'सवर्ण ग्रामीण नियमित रूप से खुद के ही खिलाफ संवैधानिक बराबरी के कानून लागू करते थे।',
+          'Social boycotts से भूमिहीन अछूत मजदूरों के बजाय बड़े जमींदारों को कहीं ज्यादा नुकसान होता था।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact core of **Ambedkar (`BAWS Vol. 5, pp. 62–74`)**: **lawlessness against Dalits becomes socially “lawful”** because dominant caste morality and biased local enforcement sanction **social boycotts and atrocities** whenever Dalits claim **dignity (`good clothes, water, education, equality`)**.',
         teachingTakeaway:
           '**Ambedkar (BAWS Vol. 5, pp. 62–74):** Unwritten **caste custom + social boycott** renders state law powerless unless **social democracy** breaks caste impunity.',
+        explanationHi:
+          'Ambedkar बताते हैं कि जब समाज और प्रशासन जाति के रिवाजों के साथ हों, तो दलितों के खिलाफ गैर-कानूनी हिंसा भी समाज में ’कानूनी’ और सही मान ली जाती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Literal Legal Vacuum Error',
@@ -1477,17 +1678,26 @@ const suite: CourseStudySuite = {
         topic: 'G. Aloysius (2019): Periyar’s Suyamariyātai & Critique of Śūdrahood',
         sourceAnchor: 'G. Aloysius (2019), Periyar and Modernity, pp. 13–42',
         stem: 'According to **G. Aloysius (`2019, pp. 13–42`)** in *Periyar and Modernity*, how does **Periyar’s** philosophy of **Self-Respect (*suyamariyātai*)** transform the condition of the subordinated masses?',
+        stemHi: 'G. Aloysius (2019, pp. 13–42) की किताब *Periyar and Modernity* के अनुसार, Periyar का Self-Respect (suyamariyātai) दर्शन दबे हुए लोगों की स्थिति को कैसे बदलता है?',
         options: [
           'It advises non-Brahmins to memorize Sanskrit Vedas and imitate priestly purity rituals to climb the *varṇa* ladder.',
           'It demands a **visceral, rationalist rupture from enforced *Śūdrahood* (`camūka iḻivu`)**, rejecting scriptural authority, caste religion, patriarchy, and upper-caste cultural nationalism in favor of **egalitarian human dignity**.',
           'It endorses British colonial racism as permanently superior to indigenous rational thought.',
           'It treats self-respect purely as silent inner meditation detached from marriage, gender, or public equality.',
         ],
+        optionsHi: [
+          'यह गैर-ब्राह्मणों को वर्ण की सीढ़ी चढ़ने के लिए संस्कृत वेद याद करने और पुजारियों की नकल करने की सलाह देता है।',
+          'यह थोपे गए Śūdrahood (camūka iḻivu) से एक गहरे, तर्कशील अलगाव की मांग करता है, जिसमें धर्मग्रंथों, जातिगत धर्म, पितृसत्ता और सवर्ण सांस्कृतिक राष्ट्रवाद को नकारकर बराबरी की मानवीय गरिमा अपनाई जाती है।',
+          'यह ब्रिटिश औपनिवेशिक नस्लवाद को हमेशा के लिए देसी तर्कशील सोच से बेहतर मानता है।',
+          'यह आत्म-सम्मान को केवल शादी, लिंग या सार्वजनिक बराबरी से कटे एक शांत भीतरी ध्यान तक सीमित रखता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Aloysius (`2019, pp. 13–42`)** frames Periyar’s ***suyamariyātai*** as the radical passage from **enforced *Śūdrahood* (*camūka iḻivu*)** to **anti-caste rationalist modernity**—attacking religious dogma, Brahmanical nationalism, and patriarchy at their roots.',
         teachingTakeaway:
           '**Aloysius (2019):** **Periyar’s *suyamariyātai*** = **anti-caste rationalist + anti-patriarchal rupture**, NOT Sanskritic imitation.',
+        explanationHi:
+          'Aloysius (2019) के अनुसार Periyar का suyamariyātai केवल सुधार नहीं बल्कि जातिगत गुलामी और धार्मिक अंधविश्वास को जड़ से नकारने वाली तर्कशील आधुनिकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sanskritization Conflation',
@@ -1520,17 +1730,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Ambedkar (BAWS Vol. 5) and Periyar (Aloysius 2019)',
         sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5; G. Aloysius (2019), pp. 13–42',
         stem: 'Assess three comparative claims linking **Ambedkar (`BAWS Vol. 5`)** and **Aloysius’s Periyar (`2019`)**:\n(I) Both **Ambedkar** and **Periyar** prove that caste oppression cannot be reduced to class poverty alone, because Brahmanical hierarchy institutionalizes **systemic humiliation (*camūka iḻivu*)** and civic erasure (**Indian Ghetto**).\n(II) Both expose how **uncontested cultural/religious norms** paralyze formal legal or political liberation—requiring **social democratization (`Ambedkar`)** and **rationalist anti-religious self-respect (`Periyar`)**.\n(III) Both argue that preserving sacred *Śāstras* and hereditary *varṇa* while banning physical violence achieves complete human dignity.\nWhich statements are accurate?',
+        stemHi: 'Ambedkar (BAWS Vol. 5) और Aloysius के Periyar (2019) को जोड़ने वाले तीन तुलनात्मक कथनों का मूल्यांकन करें:\n(I) Ambedkar और Periyar दोनों साबित करते हैं कि जातिगत उत्पीड़न को सिर्फ वर्ग की गरीबी नहीं कहा जा सकता, क्योंकि ब्राह्मणवादी व्यवस्था संस्थागत अपमान (camūka iḻivu) और नागरिक अलगाव (Indian Ghetto) पैदा करती है।\n(II) दोनों दिखाते हैं कि बिना सवाल किए माने जाने वाले सांस्कृतिक/धार्मिक नियम औपचारिक कानून या राजनीतिक आजादी को बेकार कर देते हैं—जिसके लिए सामाजिक लोकतंत्र (Ambedkar) और तर्कशील धर्म-विरोधी आत्म-सम्मान (Periyar) जरूरी हैं।\n(III) दोनों तर्क देते हैं कि शारीरिक हिंसा रोककर पवित्र शास्त्रों और जन्मजात वर्ण को बचाए रखने से पूरी मानवीय गरिमा मिल जाती है।\n\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`(I)` and `(II)` capture the deep philosophical alliance between **Ambedkar** and **Periyar** on caste dignity (`spatial/legal critique + rationalist anti-caste self-respect`). `(III)` contradicts both thinkers flatly: both insisted **sacred *varṇa* ideology itself** must be annihilated!',
         teachingTakeaway:
           '**Ambedkar–Periyar Convergence:** **Formal politics/law without dismantling Brahmanical *varṇa* norms** leaves graded indignity intact.',
+        explanationHi:
+          '(I) और (II) Ambedkar और Periyar के गहरे वैचारिक मेल को दिखाते हैं। (III) दोनों के बिल्कुल खिलाफ है क्योंकि दोनों ने वर्ण व्यवस्था और शास्त्रों की सत्ता को खत्म करने की मांग की थी।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Convergence',
@@ -1563,17 +1782,26 @@ const suite: CourseStudySuite = {
         topic: 'Periyar’s Critique of Brahmanical Nationalism (Aloysius 2019)',
         sourceAnchor: 'G. Aloysius (2019), Periyar and Modernity, pp. 13–42',
         stem: 'Evaluate Assertion `[A]` and Reason `[R]` based on **G. Aloysius (`2019`)**:\n**Assertion [A]:** Periyar’s **Self-Respect (*suyamariyātai*)** philosophy sharply contested mainstream Indian cultural nationalism during colonial modernity.\n**Reason [R]:** Selective valorization of **Brahmanical scriptures and caste-hierarchical traditions** inside mainstream nationalism threatened to transfer modern state machinery into **upper-caste hegemony**, perpetuating non-Brahmin and Dalit **Śūdrahood** under a nationalist banner.',
+        stemHi: 'G. Aloysius (2019) के आधार पर Assertion [A] और Reason [R] का मूल्यांकन करें:\nAssertion [A]: औपनिवेशिक आधुनिकता के दौरान Periyar के Self-Respect (suyamariyātai) दर्शन ने मुख्यधारा के भारतीय सांस्कृतिक राष्ट्रवाद का तीखा विरोध किया।\nReason [R]: मुख्यधारा के राष्ट्रवाद में ब्राह्मणवादी शास्त्रों और जाति-आधारित परंपराओं के चुनिंदा महिमामंडन से आधुनिक राज्य की ताकत सवर्ण वर्चस्व के हाथ में जाने का खतरा था, जिससे राष्ट्रवाद के नाम पर गैर-ब्राह्मणों और दलितों का Śūdrahood बना रहता।',
         options: [
           '`[A]` is false because Periyar endorsed upper-caste *varṇāśrama* nationalism unconditionally.',
           'Both `[A]` and `[R]` are true, but `[R]` pertains solely to medieval European feudalism.',
           '`[A]` is true, but `[R]` is false because colonial modernity completely eradicated caste hierarchy before 1900.',
           'Both `[A]` and `[R]` are true, and `[R]` articulates Aloysius’s exact historical-philosophical explanation for `[A]`.',
         ],
+        optionsHi: [
+          '[A] गलत है क्योंकि Periyar ने बिना शर्त सवर्ण वर्णाश्रम राष्ट्रवाद का समर्थन किया था।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] केवल मध्ययुगीन यूरोपीय सामंतवाद से जुड़ा है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि औपनिवेशिक आधुनिकता ने 1900 से पहले ही जातिगत ऊंच-नीच को पूरी तरह मिटा दिया था।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] के लिए Aloysius की सटीक ऐतिहासिक-दार्शनिक व्याख्या देता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Doctoral-level synthesis of **Aloysius (`2019, pp. 13–42`)**: colonial modernity did NOT erase caste—it selectively **modernized and institutionalized Brahmanical privilege**, explaining why Periyar demanded **social self-respect before/against elite nationalism**.',
         teachingTakeaway:
           '**Aloysius (2019):** **Political independence without anti-caste *suyamariyātai*** merely modernizes **Brahmanical hegemony**.',
+        explanationHi:
+          'Aloysius (2019) दिखाते हैं कि औपनिवेशिक दौर में जाति खत्म होने के बजाय सवर्ण राष्ट्रवाद के जरिए आधुनिक रूप में और मजबूत हो रही थी, इसलिए Periyar ने सामाजिक आत्म-सम्मान को प्राथमिकता दी।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Inversion',
@@ -1610,6 +1838,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Architecture of Dignity, Self-Respect & Recognition',
         instruction: 'Match each Unit 1 & Suggested concept (`Column A`) to its exact philosophical specification (`Column B`).',
+        instructionHi:
+          'Unit 1 के हर concept (Column A) को उसकी सटीक दार्शनिक व्याख्या (Column B) से मिलाएं।',
         columnAHeader: 'Concept / Theorist',
         columnBHeader: 'Philosophical Specification',
         pairs: [
@@ -1618,30 +1848,40 @@ const suite: CourseStudySuite = {
             left: 'Status Dignity (Killmister 2020)',
             right: 'Categorical membership (e.g., human standing) grounding recognition respect without behavioral tests',
             rationale: 'Unlike norm-tracking personal or social dignity, status dignity cannot be forfeited by failing performance standards.',
+            rationaleHi:
+              'Killmister के अनुसार Status Dignity केवल इंसान होने के नाते मिलती है और किसी व्यवहारिक परीक्षा पर निर्भर नहीं करती।',
           },
           {
             id: 'u1_m2',
             left: 'Personal & Social Dignity (Killmister 2020)',
             right: 'Adherence to self-held or communal “dignitarian norms” whose breach brings disgrace',
             rationale: 'Tracks norm-governed agency and appraisal respect, explaining how degradation wounds lived dignity.',
+            rationaleHi:
+              'Personal और Social Dignity निजी या सामाजिक नियमों के पालन से जुड़ी हैं, जिनके टूटने पर शर्मिंदगी होती है।',
           },
           {
             id: 'u1_m3',
             left: 'Basal Self-Respect (Dillon 1997)',
             right: 'Pre-reflective, emotionally embodied bedrock sense of fundamental worth and belonging',
             rationale: 'Explains why oppressed agents can hold explicit equality beliefs while suffering deep emotional self-doubt.',
+            rationaleHi:
+              'Dillon का Basal Self-Respect हमारे मूल्य का एक अनकहा, भावनात्मक एहसास है जो दबे लोगों में चोटिल हो सकता है।',
           },
           {
             id: 'u1_m4',
             left: 'Psychological Self-Esteem (vs. Dillon 1997)',
             right: 'Non-moral self-liking based on traits like wealth, looks, or social popularity',
             rationale: 'Can remain high in corrupt individuals who lack moral or appraisal self-respect.',
+            rationaleHi:
+              'Psychological Self-Esteem दौलत या लोकप्रियता से आने वाली गैर-नैतिक आत्म-पसंद है, जो नैतिकता के बिना भी हो सकती है।',
           },
           {
             id: 'u1_m5',
             left: 'The Decent Society (Margalit 2009)',
             right: 'Public order whose institutions do not humiliate citizens or strip human standing',
             rationale: 'Sets a negative institutional baseline prior to abstract distributive perfection.',
+            rationaleHi:
+              'Margalit की Decent Society वह है जिसकी संस्थाएं नागरिकों को अपमानित (humiliate) न करें।',
           },
         ],
       },
@@ -1651,6 +1891,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Humiliation, Shame, Integrity & Kantian Servility',
         instruction: 'Pair each moral-psychological phenomenon or figure (`Column A`) with its Unit 2 analysis (`Column B`).',
+        instructionHi:
+          'Column A के हर नैतिक-मनोवैज्ञानिक शब्द को Column B के Unit 2 विश्लेषण से मिलाएं।',
         columnAHeader: 'Concept / Archetype',
         columnBHeader: 'Analytical Core',
         pairs: [
@@ -1659,30 +1901,40 @@ const suite: CourseStudySuite = {
             left: 'Humiliation (Gopal Guru)',
             right: 'Structural ontological hurt degrading personhood across caste or colonial asymmetry',
             rationale: 'Cannot be reduced to peer-to-peer insult or pure economic poverty; presupposes victim’s dignitarian awareness.',
+            rationaleHi:
+              'Gopal Guru के अनुसार Humiliation जाति या उपनिवेश जैसी असमान व्यवस्था में इंसानियत पर किया गया ontological हमला है।',
           },
           {
             id: 'u2_m2',
             left: 'Shame vs. Guilt (Gabriele Taylor 1995)',
             right: 'Whole-self failure against a normative ideal under moral gaze vs. act-focused rule breach',
             rationale: 'Genuine shame guards personal integrity, unlike shamelessness or act-centered guilt.',
+            rationaleHi:
+              'Gabriele Taylor guilt को किसी एक काम से और shame को पूरे self के आदर्श से गिरने से जोड़ती हैं।',
           },
           {
             id: 'u2_m3',
             left: 'The Deferential Wife (Hill Jr. 1991)',
             right: 'Voluntary erasure of equal moral rights masquerading as devoted service',
             rationale: 'Demonstrates that servility remains a Kantian moral vice even absent external physical coercion.',
+            rationaleHi:
+              'Hill की Deferential Wife दिखाती है कि बिना बाहरी दबाव के भी स्वेच्छा से बराबरी छोड़ना servility का नैतिक दोष है।',
           },
           {
             id: 'u2_m4',
             left: 'Tactical Survival Compliance (Hill Jr. 1991)',
             right: 'Prudent outward deference before violent threat while preserving inner moral equality',
             rationale: 'Explicitly exempted by Hill from the moral defect of internalized servility.',
+            rationaleHi:
+              'हिंसक खतरे के सामने जान बचाने के लिए बाहर से झुकना (tactical compliance) Hill के अनुसार servility नहीं है।',
           },
           {
             id: 'u2_m5',
             left: 'Dehumanization in Atrocity (Kelman 1973; Oliver 2010)',
             right: 'Stripping identity, community, and bodily humanity to disable moral restraint and fracture integrity',
             rationale: 'Explains how systematic violence weaponizes bodily exposure and humiliation.',
+            rationaleHi:
+              'Kelman और Oliver दिखाते हैं कि हिंसा में पीड़ित की पहचान, समुदाय और शरीर की गरिमा छीनकर नैतिक रोक तोड़ी जाती है।',
           },
         ],
       },
@@ -1692,6 +1944,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Race, Class, Gender & Recognition Debates',
         instruction: 'Match each theorist (`Column A`) with their signature intervention in Unit 3 (`Column B`).',
+        instructionHi:
+          'Column A के हर विचारक को Column B में उनके Unit 3 के मुख्य योगदान से मिलाएं।',
         columnAHeader: 'Theorist',
         columnBHeader: 'Theoretical Intervention',
         pairs: [
@@ -1700,30 +1954,40 @@ const suite: CourseStudySuite = {
             left: 'Michele M. Moody-Adams (1995)',
             right: 'Exposes race/class distortion of Rawlsian social bases while highlighting subaltern counter-cultures',
             rationale: 'Rejects both ideal-theory blindness and passive victim determinism.',
+            rationaleHi:
+              'Moody-Adams दिखाती हैं कि नस्ल और वर्ग समाज के आधार बिगाड़ते हैं, पर दबे समुदाय अपनी counter-cultures से आत्म-सम्मान बचाते हैं।',
           },
           {
             id: 'u3_m2',
             left: 'Robin S. Dillon (1995)',
             right: 'Reconstructs self-respect as relational, embodied, and care-informed against atomistic individualism',
             rationale: 'Honors interdependence while equipping women to resist internalized patriarchal subordination.',
+            rationaleHi:
+              'Dillon अकेले व्यक्तिवाद के उलट care और जुड़ाव वाले relational self-respect को रखती हैं जो पितृसत्ता का विरोध करता है।',
           },
           {
             id: 'u3_m3',
             left: 'Charles Taylor (1994)',
             right: 'Dialogical identity harmed by cultural non-recognition or distorting misrecognition',
             rationale: 'Critiques difference-blind liberalism for imposing dominant cultural norms.',
+            rationaleHi:
+              'Charles Taylor बताते हैं कि गलत पहचान या अनदेखी किसी समूह की पहचान को विकृत करके नुकसान पहुंचाती है।',
           },
           {
             id: 'u3_m4',
             left: 'Axel Honneth (1996)',
             right: 'Three recognition spheres (love, legal rights, social esteem) forming moral grammar of social conflict',
             rationale: 'Reads even class conflicts as struggles against injured recognition.',
+            rationaleHi:
+              'Axel Honneth प्यार, कानूनी अधिकार और सामाजिक सम्मान के तीन दायरों को हर सामाजिक संघर्ष की नैतिक बुनियाद मानते हैं।',
           },
           {
             id: 'u3_m5',
             left: 'Nancy Fraser (2003)',
             right: 'Bivalent participatory parity uniting status recognition and economic redistribution',
             rationale: 'Prevents cultural identity politics from displacing structural class and caste redistribution.',
+            rationaleHi:
+              'Nancy Fraser की participatory parity में सांस्कृतिक पहचान और आर्थिक बंटवारा दोनों एक साथ जरूरी हैं।',
           },
         ],
       },
@@ -1733,6 +1997,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Ambedkar & Periyar on Anti-Caste Dignity',
         instruction: 'Match each primary-text category (`Column A`) to its structural anti-caste meaning (`Column B`).',
+        instructionHi:
+          'Column A के हर शब्द को Column B में उसके जाति-विरोधी अर्थ से मिलाएं।',
         columnAHeader: 'Anti-Caste Concept',
         columnBHeader: 'Philosophical & Political Meaning',
         pairs: [
@@ -1741,30 +2007,40 @@ const suite: CourseStudySuite = {
             left: 'The Indian Ghetto (Ambedkar, BAWS Vol. 5)',
             right: 'Spatialized caste apartheid confining Untouchables outside the touchable Hindu village',
             rationale: 'Refutes idyllic village-republic myths by locating untouchability in physical geography and dependency.',
+            rationaleHi:
+              'Ambedkar का Indian Ghetto गाँव के बाहर की उस अलग बस्ती को बताता है जो भूगोल में ही छुआछूत पक्की करती है।',
           },
           {
             id: 'u4_m2',
             left: 'Why Lawlessness is Lawful (Ambedkar, BAWS Vol. 5)',
             right: 'Customary impunity legitimizing upper-caste violence while criminalizing Dalit dignity',
             rationale: 'Shows why written equality laws remain hollow without transforming social morality.',
+            rationaleHi:
+              'Why Lawlessness is Lawful दिखाता है कि जातिगत रिवाजों के आगे लिखित कानून भी दलितों को सुरक्षा नहीं दे पाते।',
           },
           {
             id: 'u4_m3',
             left: 'Collective Social Boycott (Ambedkar)',
             right: 'Total denial of wages, goods, water, and passage enforcing submission without open riots',
             rationale: 'Functions as caste society’s quiet coercive sanction punishing Dalit self-assertion.',
+            rationaleHi:
+              'Collective Social Boycott में मजदूरी, पानी और रास्ता रोककर बिना दंगे के दलितों को दबाया जाता है।',
           },
           {
             id: 'u4_m4',
             left: 'Suyamariyātai (Periyar / Aloysius 2019)',
             right: 'Rationalist, anti-religious, anti-patriarchal self-respect breaking with caste hierarchy',
             rationale: 'Replaces scriptural obedience and Sanskritization with egalitarian modernity.',
+            rationaleHi:
+              'Periyar का Suyamariyātai धर्मग्रंथों और पितृसत्ता को नकारकर तर्क और बराबरी पर टिका आत्म-सम्मान है।',
           },
           {
             id: 'u4_m5',
             left: 'Enforced Śūdrahood / Camūka Iḻivu (Aloysius 2019)',
             right: 'Systemic social degradation inscribed into birth-rank and amplified under elite nationalism',
             rationale: 'Names the structural condition Periyar’s Self-Respect movement sought to abolish.',
+            rationaleHi:
+              'Enforced Śūdrahood / Camūka Iḻivu जन्म के आधार पर थोपी गई वह सामाजिक नीचता है जिसे Periyar खत्म करना चाहते थे।',
           },
         ],
       },
@@ -1782,6 +2058,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **recognition self-respect**, **appraisal self-respect**, and **basal self-respect** in **Robin S. Dillon (`1997`)**, clarifying why **self-respect** is not **psychological self-esteem**.',
+        questionHi:
+          'Robin S. Dillon (1997) के अनुसार recognition self-respect, appraisal self-respect और basal self-respect में फर्क करें, और साफ करें कि self-respect psychological self-esteem क्यों नहीं है।',
         keyTermsToInclude: [
           'Recognition self-respect (equal moral status)',
           'Appraisal/evaluative self-respect (character merit)',
@@ -1795,6 +2073,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Self-Respect: Moral, Emotional and Political"* (`Ethics 107(2): 226–249, 1997`), **Robin S. Dillon** expands Stephen Darwall’s two-part framework into a three-dimensional moral psychology. **Recognition self-respect** consists in appreciating and taking seriously one’s equal moral status as a person—claiming basic rights and refusing degrading treatment. **Appraisal (evaluative) self-respect**, by contrast, is a positive judgment about one’s own moral character and conduct measured against defensible ethical standards.\n\nDillon’s decisive innovation is **basal self-respect**: an implicit, emotionally charged, bodily felt sense of one’s fundamental value and entitlement to belong, formed early in relational and political life. Basal self-respect explains why victims of chronic racism or patriarchy may *intellectually* affirm equal rights (`recognition belief`) yet still feel viscerally unworthy. Finally, **self-respect differs sharply from self-esteem**: **self-esteem** is non-moral psychological confidence grounded in arbitrary traits like wealth, popularity, or power (`a ruthless tyrant can boast inflated self-esteem while possessing zero moral self-respect`), whereas **self-respect** is irreducibly normative and tied to human dignity.',
+        simpleAnswerHi:
+          'Dillon (1997) Darwall के दो हिस्सों वाले मॉडल को आगे बढ़ाकर तीन स्तर बताती हैं: (1) Recognition self-respect का मतलब खुद को दूसरों के बराबर नैतिक दर्जे का मानना और अपमान से इनकार करना है। (2) Appraisal self-respect अपने चरित्र और कर्मों के नैतिक मूल्यांकन से जुड़ा है। (3) Dillon का खास योगदान basal self-respect है—यह हमारे वजूद की एक गहरी, अनकही और भावनात्मक नींव है जो समझाती है कि क्यों उत्पीड़न के शिकार लोग दिमाग से बराबरी मानने के बाद भी भीतर से खुद को कमतर महसूस कर सकते हैं। अंत में, moral self-respect नैतिक मूल्यों पर टिका होता है, जबकि self-esteem केवल दौलत, रूप या लोकप्रियता से आने वाला मनोवैज्ञानिक आत्म-विश्वास है जो बुरे लोगों में भी ज्यादा हो सकता है।',
         examinerNote:
           'Must clearly articulate why **basal self-respect** solves the gap between intellectual rights-belief and internalized oppression.',
         sourceAnchor: 'Robin S. Dillon (1997), Ethics 107(2): 226–249',
@@ -1807,6 +2087,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain **Suzy Killmister’s (`2020, pp. 16–38`)** tripartite theory of **personal, social, and status dignity**. How does this architecture resolve apparent contradictions between **dignity as inalienable** and **dignity as vulnerable to violation**?',
+        questionHi:
+          'Suzy Killmister (2020, pp. 16–38) के personal, social और status dignity के तीन हिस्सों वाले सिद्धांत को समझाएं। यह ढांचा इस विरोधाभास को कैसे सुलझाता है कि dignity एक तरफ कभी न छिनने वाली (inalienable) है और दूसरी तरफ टूटने या छिनने लायक भी है?',
         keyTermsToInclude: [
           'Dignitarian norms (ennobling vs. disgraceful)',
           'Personal dignity (self-held norms & appraisal)',
@@ -1821,6 +2103,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Philosophers have long struggled with a sharp conceptual tension surrounding **human dignity**: international human rights declarations insist every human being possesses **inherent, inalienable dignity**, yet survivors of slavery, caste untouchability, or dehumanizing poverty regularly testify that oppressive institutions **violate or strip away dignity**—and ordinary moral language describes shameful betrayal as **“undignified.”** In Chapter 1 of *Contours of Dignity* (`2020, pp. 16–38`), **Suzy Killmister** resolves this paradox without abandoning dignity as a coherent philosophical category by mapping its **three distinct strands**.\n\n**1. Dignitarian Norms, Personal Dignity, and Social Dignity:** Killmister begins with **norm-governed agency**. Across social life, agents navigate **dignitarian norms**—standards tied to valued identities whose fulfillment is experienced as **ennobling** and whose violation feels **disgraceful or debasing**. **Personal dignity** tracks an individual’s adherence to *self-endorsed* dignitarian norms (`e.g., refusing to grovel or betray core ethical commitments`), aligning closely with **appraisal self-respect**. **Social dignity**, by contrast, tracks *communally shared* dignitarian norms (`such as norms governing bodily privacy, civic bearing, and social standing`), inviting **community appraisal respect**. Crucially, **both personal and social dignity are fragile and contingent**: forced stripping, public degradation, or personal moral cowardice genuinely compromises them.\n\n**2. Status Dignity (`Categorical Membership`):** However, **status dignity** works differently. It does *not* require meeting performance tests or obeying behavioral standards. Instead, **status dignity** consists purely in **membership in a recognized category**—prototypically **universal humanity**—which intrinsically calls for **recognition respect** and non-degrading treatment from others and institutions. Even a comatose patient, infant, or brutally oppressed victim retains undiminished **status dignity**.\n\n**3. Dissolving the Paradox (`Link to Margalit & Dillon`):** Once these three contours are separated, the paradox evaporates. When a tyrannical state subjects citizens to public humiliation (`Margalit 2009`), it **cannot erase their categorical status dignity**—which is precisely why the act remains a grave moral wrong—yet it simultaneously **assaults their social dignity**, attempts to coerce breaches of **personal dignity**, and wounds **basal self-respect (`Dillon 1997`)**. Killmister’s taxonomy thus preserves universal human inviolability while taking seriously the real-world fragility of lived dignity.',
+        simpleAnswerHi:
+          'दार्शनिकों के सामने हमेशा यह उलझन रही है कि मानवाधिकार कानून dignity को हमेशा के लिए अटल (inalienable) मानते हैं, लेकिन गुलामी या यातना झेलने वाले कहते हैं कि उनकी dignity छीन ली गई। Killmister (2020) इसे तीन हिस्सों में बांटकर सुलझाती हैं: (1) Personal dignity, जो हमारे खुद के चुने हुए मानदंडों से जुड़ी है; (2) Social dignity, जो समाज के तय मानदंडों पर चलती है; और (3) Status dignity, जो केवल इंसान होने के नाते सबको बराबर मिलती है। Personal और social dignity तो अपमान, गरीबी या यातना से घायल हो सकती हैं, लेकिन status dignity किसी व्यवहार पर निर्भर नहीं होने के कारण हमेशा अटल रहती है और दूसरों से सम्मान की मांग करती है।',
         examinerNote:
           'Reward sharp separation of **norm-tracking (`personal/social`)** vs. **category-based (`status`)** strands and explicit resolution of the inalienability paradox.',
         sourceAnchor: 'Suzy Killmister (2020), Contours of Dignity, pp. 16–38',
@@ -1833,6 +2117,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does **Gopal Guru** define **humiliation** as an **“ontological hurt”** rather than ordinary insult or economic deprivation?',
+        questionHi:
+          'Gopal Guru humiliation को आम ताने (insult) या आर्थिक गरीबी के बजाय एक ’ontological hurt’ क्यों कहते हैं?',
         keyTermsToInclude: [
           'Ontological hurt (targeting moral personhood)',
           'Structural power asymmetry (caste/colonialism)',
@@ -1846,6 +2132,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In his *"Introduction"* to *Humiliation* (`OUP`), **Gopal Guru** argues that **humiliation** cannot be reduced to casual **insult** or pure **economic poverty**. Ordinary insults frequently occur between social equals trading symmetrical barbs, bruising vanity without denying anyone’s humanity; likewise, material poverty describes resource scarcity that can exist even among respected peers. By contrast, **humiliation is an “ontological hurt”** rooted in **institutionalized power asymmetry** (`paradigmatically caste untouchability and colonial racism`), whereby dominant actors stage the victim’s reduction to **sub-human or polluted standing**.\n\nCrucially, Guru shows that animals or inanimate objects cannot be humiliated: humiliation cuts *precisely because* the victim possesses **dignitarian consciousness and self-respect**, registering the violent gap between their **innate moral worth** and their **forced degradation**. Consequently, economic wages alone never heal humiliation unless hierarchical norms are dismantled—and recognizing humiliation sparks **political self-assertion and moral awakening**.',
+        simpleAnswerHi:
+          'Gopal Guru बताते हैं कि humiliation को न तो बराबरी वालों के बीच होने वाले आम ताने (insult) से समझा जा सकता है और न ही सिर्फ पैसों की कमी (गरीबी) से। आम ताना दो बराबर लोगों के बीच होता है और केवल अहंकार को चोट पहुंचाता है, जबकि गरीबी सम्मानजनक लोगों में भी हो सकती है। इसके उलट humiliation एक ’ontological hurt’ है जो जाति या उपनिवेश जैसी असमान सत्ता व्यवस्था में किसी इंसान की पूरी इंसानियत को ही नीचा दिखाता है। खास बात यह है कि humiliation केवल तभी काम करता है जब पीड़ित के अंदर अपने सम्मान की समझ हो—यही जागरूकता बाद में राजनीतिक प्रतिरोध की ताकत बनती है।',
         examinerNote:
           'Ensure clear contrast across **peer insult**, **material poverty**, and **ontological hurt** with caste/colonial grounding.',
         sourceAnchor: 'Gopal Guru, "Introduction," Humiliation (Delhi: OUP)',
@@ -1858,6 +2146,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Unit 2 (*Humiliation, Shame, Atrocity*)** by examining how **Gopal Guru’s theory of humiliation**, **Gabriele Taylor’s (`1995`) account of shame and integrity**, and **Thomas E. Hill Jr.’s (`1991`) critique of servility** illuminate the moral and political dynamics of **degraded personhood and resistance**.',
+        questionHi:
+          'Unit 2 (Humiliation, Shame, Atrocity) को जोड़ते हुए जांचें कि कैसे Gopal Guru का humiliation का सिद्धांत, Gabriele Taylor (1995) का shame और integrity का विश्लेषण, और Thomas E. Hill Jr. (1991) की servility की आलोचना टूटी हुई इंसानियत और प्रतिरोध की नैतिक व राजनीतिक गतिशीलता को समझाते हैं।',
         keyTermsToInclude: [
           'Humiliation as ontological hurt (Gopal Guru; Margalit 2009; Statman 2000)',
           'Shame vs. Guilt & observer gaze (Gabriele Taylor 1995)',
@@ -1874,6 +2164,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Twin Assaults on Dignity (`External Degradation and Internal Self-Erasure`):** Understanding **human dignity** solely through serene ideals leaves philosophy helpless before the brutal reality of oppression. **Unit 2 (*Humiliation, Shame, Atrocity*)** investigates what happens when social structures, mass violence, and internalized deference attack personhood from **both outside and inside**. Uniting **Gopal Guru’s** anti-caste political phenomenology (*Humiliation*), **Gabriele Taylor’s (`1995, pp. 157–180`)** moral psychology of **shame and integrity** (`supplemented by Kelman 1973 and Oliver 2010`), and **Thomas E. Hill Jr.’s (`1991, pp. 76–92`)** Kantian critique of **servility**, Unit 2 reveals how **humiliation, weaponized shame, and servile self-devaluation** sustain social hierarchies—and why reclaiming **self-respect** is both a moral duty and a political act.\n\n**2. Humiliation as Ontological Hurt (`Gopal Guru; Margalit 2009; Statman 2000`):** In his *"Introduction"* to *Humiliation*, **Gopal Guru** rescues humiliation from trivializing reductions. Unlike **symmetrical insults** traded between status equals (`bruising pride`) or **pure economic poverty** (`lack of material goods`), **humiliation is an “ontological hurt”** inflicted across **asymmetrical power hierarchies**—paradigmatically **Indian caste untouchability** and **colonial racism**. When a dominant caste forces a Dalit to walk barefoot, drink from separate vessels, or perform degrading chores, the injury targets the victim’s **moral humanity**, attempting to stage their reduction from full personhood (`Killmister’s status dignity`) to polluted sub-humanity. Alongside **Avishai Margalit’s (`2009`)** characterization of institutional humiliation in an un-decent society and **Daniel Statman’s (`2000`)** link between humiliation and **injured self-respect**, Guru highlights a vital dialectical tension: **only a moral agent possessing self-respect can feel humiliated**! Because humiliation presupposes the victim’s awareness of a violent gap between **moral equality** and **social degradation**, naming humiliation politically transforms silent endurance into **collective anti-caste resistance**.\n\n**3. Shame, Integrity, and the Weaponization of Atrocity (`Gabriele Taylor 1995; Kelman 1973; Oliver 2010`):** While **humiliation** attacks from dominant external structures, **Gabriele Taylor (`1995, pp. 157–180`; *Pride, Shame, and Guilt*, `1985`)** turns inward to map **shame** and **moral integrity**. Taylor separates **guilt**—which focuses narrowly on having broken a specific moral rule (`“I committed a wrong act”` remediable through apology or reparation)—from **shame**, an emotion of **whole-self assessment** triggered when an agent views herself through an actual or internalized critical **observer gaze** and sees she has fallen short of her **cherished normative self-ideal**. Strikingly, Taylor defends genuine **moral shame as a guardian of integrity**: **integrity** requires refusing self-betrayal under social convenience, and **total shamelessness** signals a person who holds no principled boundaries left to defend.\n\nYet this very connection between **shame, bodily exposure, and self-respect** explains why **atrocity and dehumanization** are so devastating. As **Herbert Kelman (`1973`)** demonstrates, mass violence strips away moral restraint by **dehumanizing victims**—depriving them of individual **identity** and inclusion in a protective human **community**. **Sophie Oliver (`2010`)** deepens this insight by analyzing how perpetrators target **the victim’s body as “(in)human”**: through forced nudity, torture, or coerced violation of deeply held taboos, atrocity weaponizes **false, crushing shame** (`distinct from Taylor’s authentic integrity-shame`) specifically to shatter the survivor’s **basal self-respect (`Dillon 1997`)** and induce inner self-disintegration.\n\n**4. Servility as Internalized Moral Failure (`Thomas E. Hill Jr. 1991, pp. 76–92`):** Even without overt atrocity, oppressive orders survive smoothly when subordinated subjects *internalize* inferiority. In *"Servility and Self-Respect,"* **Thomas E. Hill Jr.** challenges the complacent assumption that extreme self-effacement is harmless modesty. Through three iconic characters—**the Uncle Tom** (`accepting racist subordination with fawning gratitude`), **the Deferential Wife** (`cheerfully erasing her own projects to serve her husband’s every whim`), and **the Self-Deprecator** (`obsessing over flaws while disclaiming due merit`)—Hill proves **servility is a genuine moral vice**. In Kantian ethics, every person holds **equal basic moral rights as an end-in-itself**—a standing that cannot be alienated like private consumer goods even via **voluntary consent**. Treating one’s own moral claims as inherently worth less than others’ distorts the entire moral community.\n\nCrucially, Hill draws two sharp conceptual boundaries preventing cruel misapplication: **(a) Humility ≠ Servility** (`realistic modesty about differential talent leaves equal basic rights intact`), and **(b) Tactical Compliance ≠ Servility** (`an oppressed worker or enslaved person feigning outward deference to survive lethal coercion preserves inner self-respect and incurs zero moral blame`).\n\n**5. Critical Synthesis (`From Degraded Personhood to Emancipation`):** Read together, **Guru, Taylor, and Hill** close every loophole used to excuse hierarchy. **Guru** shows why economic wages alone cannot cure **ontological humiliation**; **Taylor** (`with Kelman and Oliver`) explains how **atrocity** exploits bodily vulnerability to fracture **integrity** while authentic moral **shame** resists self-betrayal; and **Hill** warns that even peaceful **voluntary deference** destroys **Kantian equality** unless paired with **structural transformation (`Units 3–4`)** empowering agents to claim dignity openly.',
+        simpleAnswerHi:
+          'Unit 2 दिखाता है कि दमन केवल शारीरिक हिंसा से नहीं बल्कि बाहरी अपमान और भीतरी आत्म-समर्पण दोनों से काम करता है। पहले, Gopal Guru (और Margalit) बताते हैं कि कैसे humiliation ऊंच-नीच वाली व्यवस्था में इंसान की हैसियत पर हमला करता है। दूसरे, Gabriele Taylor (1995) guilt (किसी एक काम का पछतावा) और shame (पूरे self की कमजोरी) में फर्क करती हैं, और Kelman व Oliver के जरिए दिखता है कि कैसे अत्याचार शरीर और पहचान को कुचलकर इंसान की integrity तोड़ता है। तीसरे, Hill Jr. (1991) Uncle Tom और Deferential Wife के उदाहरणों से साबित करते हैं कि स्वेच्छा से अपनी बराबरी छोड़ना (servility) एक नैतिक दोष है—भले ही जान बचाने का नाटक (tactical compliance) इससे अलग हो। तीनों मिलकर दिखाते हैं कि गरिमा बचाने के लिए बाहरी ढांचे को तोड़ना और भीतरी आत्म-सम्मान जगाना दोनों जरूरी हैं।',
         examinerNote:
           '20-mark distinction requires integrating **Guru**, **G. Taylor (`with Kelman/Oliver`)**, and **Hill Jr. (`including Uncle Tom/Deferential Wife/Self-Deprecator + tactical compliance exemption`)** into a cohesive argument.',
         sourceAnchor: 'Gopal Guru (OUP); Gabriele Taylor (1995), pp. 157–180; Thomas E. Hill Jr. (1991), pp. 76–92',
@@ -1886,6 +2178,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Michele M. Moody-Adams’s (`1995, pp. 271–289`)** dual thesis on how **race and class** shape the **social construction of self-respect** without reducing marginalized communities to passive victims.',
+        questionHi:
+          'Michele M. Moody-Adams (1995, pp. 271–289) के इस दोहरे तर्क को समझाएं कि नस्ल और वर्ग किस तरह self-respect के सामाजिक निर्माण को प्रभावित करते हैं, बिना दबे हुए समुदायों को केवल लाचार शिकार माने।',
         keyTermsToInclude: [
           'Rawlsian social bases of self-respect',
           'Racial stigma & class meritocratic blame',
@@ -1899,6 +2193,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Race, Class and the Social Construction of Self-Respect"* (`1995, pp. 271–289`), **Michele M. Moody-Adams** challenges John Rawls’s abstract treatment of the **“social bases of self-respect”** by anchoring self-respect inside non-ideal structures of **racism and class inequality**. While Rawls rightly names self-respect a primary good, Moody-Adams shows that in deeply stratified societies, dominant cultural institutions project demeaning racial stereotypes and meritocratic class blame (`insinuating poverty reflects personal inferiority`), actively sabotaging public validation for marginalized groups.\n\nCrucially, however, Moody-Adams rejects **victim-determinism**—the fatalistic claim that warped dominant institutions inevitably crush oppressed minds into self-hatred. Because self-respect is socially constructed across *multiple* overlapping communities, subordinated Black and working-class groups cultivate **autonomous counter-cultures of self-respect** (`families, religious congregations, mutual-aid networks, and resistance memory`) that mirror genuine moral worth back to their members. Yet affirming subaltern resilience never absolves the state: justice still demands dismantling racial and class hierarchies across public institutions.',
+        simpleAnswerHi:
+          'Moody-Adams (1995) John Rawls के ’social bases of self-respect’ के आदर्शवादी विचार को असल दुनिया के नस्लवाद और वर्ग भेदभाव से जोड़ती हैं। वे दिखाती हैं कि कानूनी अधिकार होने के बाद भी नस्लीय और आर्थिक ऊंच-नीच समाज के आईने को बिगाड़ देती है, जिससे आत्म-सम्मान को चोट पहुंचती है। लेकिन साथ ही वे यह मानने से मना करती हैं कि दबे हुए लोग पूरी तरह लाचार होते हैं—Black और working-class समुदायों ने परिवार, कला और एकजुटता के जरिए अपने स्वतंत्र counter-cultures बनाकर मजबूत self-respect जिंदा रखा है। हालांकि, इस लचीलेपन की तारीफ करने का मतलब यह नहीं कि अन्यायपूर्ण संस्थाओं को सुधारने की जिम्मेदारी खत्म हो जाती है।',
         examinerNote:
           'Verify balance between **critique of Rawlsian ideal theory** and **subaltern agency (`rejecting passive determinism`)**.',
         sourceAnchor: 'Michele M. Moody-Adams (1995), in Dillon (Ed.), pp. 271–289',
@@ -1911,6 +2207,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine **Robin S. Dillon’s (`1995, pp. 290–310`)** **feminist conception of self-respect** alongside **Nancy Fraser’s (`2003`)** critique of pure recognition theories (`C. Taylor 1994; Honneth 1996`). How do these frameworks reshape our understanding of **gender, class, and race**?',
+        questionHi:
+          'Robin S. Dillon (1995, pp. 290–310) के नारीवादी self-respect के विचार को Nancy Fraser (2003) के शुद्ध पहचान सिद्धांतों (C. Taylor 1994; Honneth 1996) की आलोचना के साथ जांचें। ये ढांचे लिंग, वर्ग और नस्ल की हमारी समझ को कैसे बदलते हैं?',
         keyTermsToInclude: [
           'Critique of hyper-individualistic Kantian autonomy (Dillon 1995)',
           'Relational self-respect, care & bodily integrity',
@@ -1925,6 +2223,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Together, **Robin S. Dillon (`1995, pp. 290–310`)** and **Nancy Fraser (`2003`)** expose two complementary blind spots inside mainstream liberal theories of self-respect and recognition: **masculinist hyper-individualism** and **culturalist neglect of political economy**.\n\n**1. Dillon’s (`1995`) Feminist Relational Self-Respect:** In *"Towards a Feminist Conception of Self-Respect,"* **Dillon** critiques the dominant Western model depicting the self-respecting person as an **isolated, disembodied, purely rational rights-claimer** standing guard against intrusion. That hyper-individualistic ideal devalues **care work, emotional vulnerability, and interdependence**—traits historically coded feminine—while remaining blind to **internalized patriarchal conditioning** that trains women to confuse self-erasure with loving care (`echoing Hill’s Deferential Wife`). Dillon reconstructs self-respect **relationally**: human beings develop worth through **connectedness, bodily integrity (`against sexual objectification and violence`), emotional attentiveness, and collective consciousness-raising**. Crucially, **relationality does NOT endorse self-abnegation**; rather, healthy care requires recognizing one’s own equal moral standing inside relationships.\n\n**2. Evaluating Recognition Frameworks (`Taylor, Honneth, Fraser`):** Turning to macro-politics, **Charles Taylor (`1994`)** argues that **misrecognition** harms dialogical identity by trapping marginalized groups in demeaning mirrors, while **Axel Honneth (`1996`)** treats all social conflicts—across **love, legal rights, and social esteem**—as expressions of a moral grammar of recognition. **Nancy Fraser (`2003`)** delivers a sharp corrective: treating injustice solely through **Taylor’s cultural “identity model”** risks freezing group stereotypes (`essentialism`) while leaving **capitalist exploitation, unpaid care burdens, and caste-class poverty** untouched! Instead, Fraser anchors justice in **parity of participation**, uniting a **status model of recognition** (`dismantling institutionalized cultural norms marking women, racial minorities, or lower castes as inferior`) with **structural economic redistribution**.\n\n**3. Synthesis:** Integrating **Dillon (`1995`)** with **Fraser (`2003`)** yields a decisive normative standard: dismantling race, gender, class, and caste indignity requires **non-atomistic relational solidarity**, **status equality**, and **material resource parity** simultaneously.',
+        simpleAnswerHi:
+          'Dillon (1995) और Fraser (2003) उदारवादी सिद्धांतों की दो बड़ी कमियों को उजागर करती हैं: मर्दवादी अति-व्यक्तिवाद और आर्थिक राजनीति की अनदेखी। Dillon दिखाती हैं कि अकेले, शरीर से कटे व्यक्ति के बजाय self-respect को relational और देखभाल (care) पर आधारित होना चाहिए, जो आपसी जुड़ाव का सम्मान करे और अंदरूनी पितृसत्ता का विरोध करे (न कि खुद को कुर्बान करे)। वहीं Fraser, Taylor के identity model और Honneth के हर संघर्ष को केवल recognition मानने के तरीके से आगे बढ़कर bivalent justice रखती हैं: उनके अनुसार participatory parity के लिए सांस्कृतिक दर्जे की बराबरी (status recognition) और आर्थिक बंटवारा (redistribution) दोनों एक साथ जरूरी हैं।',
         examinerNote:
           'Ensure **Dillon’s relationality** is NOT conflated with passive self-sacrifice, and **Fraser’s status model** is cleanly distinguished from Taylor’s identity model.',
         sourceAnchor: 'Robin S. Dillon (1995), pp. 290–310; Suggested: Fraser (2003); C. Taylor (1994); Honneth (1996)',
@@ -1937,6 +2237,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **B. R. Ambedkar’s** central thesis in *"Why Lawlessness is Lawful"* (`BAWS Vol. 5, pp. 62–74`) and its connection to **“The Indian Ghetto” (`pp. 19–26`)**.',
+        questionHi:
+          'B. R. Ambedkar के लेख *’Why Lawlessness is Lawful’* (BAWS Vol. 5, pp. 62–74) के मुख्य तर्क और *’The Indian Ghetto’* (pp. 19–26) से उसके जुड़ाव को समझाएं।',
         keyTermsToInclude: [
           'Indian Ghetto (vāḍā/cheri spatial apartheid)',
           'Normative inversion (lawlessness treated as lawful custom)',
@@ -1950,6 +2252,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *BAWS Vol. 5*, **B. R. Ambedkar** pairs **spatial anatomy** (*“The Indian Ghetto—The Centre of Untouchability,”* `pp. 19–26`) with **customary jurisprudence** (*“Why Lawlessness is Lawful,”* `pp. 62–74`) to explain how caste crushes human dignity even alongside modern penal laws. First, every Hindu village banishes Untouchables into a segregated outer **Indian Ghetto (`vāḍā/cheri`)**—engineering civic exclusion and total economic dependency on touchable landlords.\n\nSecond, *"Why Lawlessness is Lawful"* exposes a chilling normative inversion: whenever Dalits exercise basic **self-respect**—wearing clean clothes, walking upright on public roads, or claiming equal water—dominant villagers treat these lawful human acts as criminal arrogance, retaliating with assault and **collective social boycotts** (`cutting off wages, shops, and passage`). Because local society and prejudiced officials view punishing Untouchables as rightful defense of **caste order**, illegal atrocities become **socially “lawful,”** proving written statutes fail without **social democracy** and structural independence.',
+        simpleAnswerHi:
+          'Ambedkar दिखाते हैं कि आधुनिक कानून होने के बावजूद भारत में जाति मानवीय गरिमा को कैसे कुचलती है। पहले, ’The Indian Ghetto’ (pp. 19–26) में वे बताते हैं कि हर हिंदू गाँव अछूतों को बाहर एक अलग बस्ती (vāḍā/cheri) में धकेलकर उन्हें आर्थिक रूप से लाचार और असुरक्षित बना देता है। इसी भौगोलिक कमजोरी का नतीजा ’Why Lawlessness is Lawful’ (pp. 62–74) में दिखता है: जाति के रिवाज सवर्ण हिंसा और सामूहिक social boycott को सही व्यवस्था मान लेते हैं, जबकि दलितों द्वारा बराबरी मांगने को अपराध समझा जाता है। जब समाज और स्थानीय अधिकारी भी इसी सोच के हों, तो कागजी कानून तब तक बेकार रहते हैं जब तक आर्थिक निर्भरता और जाति की नैतिकता न टूटे।',
         examinerNote:
           'Highlight the structural link between **spatial ghetto vulnerability (`pp. 19–26`)** and **customary impunity/social boycott (`pp. 62–74`)**.',
         sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 19–26, 62–74',
@@ -1962,6 +2266,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesizing **Unit 4 (`B. R. Ambedkar BAWS Vol. 5; G. Aloysius 2019 on Periyar`)** with the broader trajectory of **DSE 39 (`Killmister, Dillon, Guru, Hill, Moody-Adams, Fraser`)**, critically evaluate how an **anti-caste philosophy of human dignity and self-respect (*suyamariyātai*)** challenges both **Brahmanical social order** and **thin Western liberal individualism**.',
+        questionHi:
+          'Unit 4 (B. R. Ambedkar BAWS Vol. 5; Periyar पर G. Aloysius 2019) को DSE 39 के बाकी विचारकों (Killmister, Dillon, Guru, Hill, Moody-Adams, Fraser) के साथ जोड़कर मूल्यांकन करें कि कैसे एक जाति-विरोधी दर्शन और suyamariyātai ब्राह्मणवादी व्यवस्था और पतले पश्चिमी व्यक्तिवाद दोनों को चुनौती देते हैं।',
         keyTermsToInclude: [
           'The Indian Ghetto & Why Lawlessness is Lawful (Ambedkar BAWS Vol. 5)',
           'Periyar’s Suyamariyātai, rationalism & Śūdrahood / Camūka Iḻivu (Aloysius 2019)',
@@ -1979,6 +2285,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Abstract Dignity to the Anti-Caste Crucible:** Throughout **DSE 39**, one central question recurs: why do philosophical declarations of universal human dignity repeatedly fail those crushed by entrenched hierarchy? While **Unit 1 (`Killmister 2020; Dillon 1997`)** clarifies the moral architecture of dignity and self-respect, **Unit 2 (`Guru; G. Taylor; Hill Jr.`)** dissects humiliation, shame, and servility, and **Unit 3 (`Moody-Adams; Dillon 1995; Fraser 2003`)** embeds self-respect inside race, class, and gender structures, **Unit 4 (*Critical Caste Approach of Human Dignity*)** delivers the course’s sharpest structural test via **B. R. Ambedkar (*BAWS Vol. 5*, pp. 19–26, 62–74)** and **G. Aloysius’s (`2019, pp. 13–42`)** philosophical reconstruction of **E. V. Ramasamy “Periyar.”** Together, Ambedkar and Periyar expose both the **sacralized cruelty of the Brahmanical caste order** and the **naivety of thin Western legal-liberal individualism**.\n\n**2. Ambedkar: Spatial Apartheid and Customary Impunity (`BAWS Vol. 5, pp. 19–26, 62–74`):** Liberal theory often assumes that once a state adopts a constitution guaranteeing equal rights, remaining inequalities are merely lingering private prejudices. In **“The Indian Ghetto—The Centre of Untouchability” (`pp. 19–26`)**, **Ambedkar** demolishes both colonial-era romanticism praising the “idyllic Indian village republic” and naive legalism. Every traditional Hindu village enforces **spatialized apartheid**: the touchable **Savarna village** holds the civic commons, wells, temples, and land, while Untouchables are banished to an outer segregated perimeter (**“the Indian Ghetto” / `vāḍā` / `cheri`**). Far from mere economic housing scarcity, this spatial division translates **metaphysical purity and pollution** directly into survival vulnerability.\n\nIn **“Why Lawlessness is Lawful” (`pp. 62–74`)**, Ambedkar demonstrates how this ghettoized geography fuels **customary impunity**. Whenever Dalits assert ordinary **recognition self-respect (`Dillon 1997`)**—wearing clean attire, educating children, or refusing degrading *begār*—dominant castes treat basic human dignity as an intolerable breach of sacred order, unleashing physical violence and **collective social boycotts** (`denying wages, food shops, grazing, and passage`). Because local constables and magistrates frequently share upper-caste loyalties, **unwritten caste law renders criminal atrocity “lawful,” while turning constitutional equality into a dead letter**. Diagnosed through **Unit 2**, this is **Gopal Guru’s “ontological hurt”** institutionalized into geography—violating **Avishai Margalit’s (`2009`)** baseline of a **Decent Society** (`whose institutions never humiliate`) and assaulting **Killmister’s (`2020`) status and social dignity** simultaneously.\n\n**3. Aloysius on Periyar: *Suyamariyātai* as Anti-Caste Rationalist Modernity (`2019, pp. 13–42`):** Where Ambedkar dissects spatial-legal apartheid, **G. Aloysius (`2019`)** reconstructs **Periyar’s Self-Respect (*suyamariyātai*)** movement as an equally radical **epistemic and ideological revolution**. Periyar diagnosed the foundational trauma of non-Brahmin and Dalit masses as **enforced *Śūdrahood*** and **systemic social degradation (*camūka iḻivu*)**—a condition that colonial modernity did *not* abolish, but frequently **intensified** by selectively validating **Brahmanical scriptures and elites** inside modern state and nationalist arenas.\n\nPeriyar’s response—***suyamariyātai* (Self-Respect)**—broke decisively with two seductive dead ends: **(a) Positional Sanskritization** (`seeking minor respectability by imitating priestly rituals inside caste hierarchy`), and **(b) Upper-Caste Cultural Nationalism** (`demanding political sovereignty from Britain while preserving varṇa subordination and female subservience at home`). Instead, Periyar anchored human dignity in **uncompromising rationalism (*pakuṭṭaṟivu*)**, **anti-religious critique of inequality-sanctifying scriptures**, and **anti-patriarchal practice** (`exemplified by Self-Respect Marriages rejecting priests, dowry, and female servility`). For Periyar, **self-respect is never private inward pride**; it is a **visceral political rupture** declaring that no birth-rank or sacred text can outrank universal human reason and equality.\n\n**4. How Anti-Caste Philosophy Corrects Thin Liberal Individualism (`Units 1–3 Synthesis`):** Reading **Ambedkar and Periyar** back across **Units 1–3** exposes three critical weaknesses in standard Western liberal models of dignity:\n- **First (`Against Pure Cognitivism & Atomism`):** While **Thomas E. Hill Jr. (`1991`)** rightly condemns **servility** (`Uncle Tom, Deferential Wife`), pure Kantian individualism underestimates how **spatial ghettoization (`Ambedkar`)** and **sacralized *camūka iḻivu* (`Periyar`)** make individual rights-assertion lethally dangerous unless backed by **collective counter-cultures (`Moody-Adams 1995`)** and **structural empowerment**.\n- **Second (`Deepening Basal & Relational Self-Respect`):** **Robin S. Dillon’s (`1995; 1997`)** concepts of **basal** and **feminist relational self-respect** find powerful South Asian resonance in **Periyar’s** simultaneous assault on **caste and patriarchy**—proving emotional-bodily dignity and gender justice are inseparable from anti-caste liberation.\n- **Third (`Beyond Pure Cultural Recognition`):** Confirming **Nancy Fraser’s (`2003`)** critique of **Charles Taylor (`1994`)** and **Honneth (`1996`)**, anti-caste praxis shows that polite symbolic praise without **dismantling the Indian Ghetto (`land, wages, breaking social boycott`)** and **abolishing *Śūdrahood* ideology (`status parity`)** cannot achieve **participatory parity**.\n\n**5. Conclusion:** Synthesized across all four units, **DSE 39** establishes an uncompromising standard of **human dignity and self-respect**: dignity demands **status equality (`Killmister`)**, **non-humiliating institutions (`Guru, Margalit`)**, **embodied relational agency against servility (`Dillon, Hill`)**, **subaltern solidarity and bivalent redistribution (`Moody-Adams, Fraser`)**, and **anti-caste rationalist transformation (`Ambedkar, Periyar`)** capable of turning paper equality into lived human freedom.',
+        simpleAnswerHi:
+          'Unit 4 पूरे कोर्स को एक ठोस जमीन पर लाता है और पूछता है कि बराबरी के बड़े-बड़े दावे जातिगत ऊंच-नीच के आगे फेल क्यों हो जाते हैं। एक तरफ Ambedkar (BAWS Vol. 5) दिखाते हैं कि Indian Ghetto और सामाजिक बहिष्कार किस तरह कानून को बेअसर कर देते हैं; दूसरी तरफ Periyar (Aloysius 2019) का suyamariyātai आंदोलन थोपे गए Śūdrahood, धर्मग्रंथों और सवर्ण राष्ट्रवाद को नकारकर एक तर्कशील, बराबरी वाली आधुनिकता गढ़ता है। जब हम इन्हें Killmister की status dignity, Dillon के basal/relational self-respect, Guru के ontological hurt, Hill की servility-आलोचना, Moody-Adams की counter-cultures और Fraser के दोहरे न्याय से जोड़ते हैं, तो साफ होता है कि सच्ची मानवीय गरिमा के लिए आर्थिक-स्थानिक आजादी और सांस्कृतिक-धार्मिक क्रांति दोनों साथ चलनी चाहिए।',
         examinerNote:
           'Flagship 20-mark verdict rewards deep integration of **Ambedkar (`Indian Ghetto + Lawful Lawlessness`)** and **Aloysius’s Periyar (`suyamariyātai, Śūdrahood, rationalist critique of nationalism`)** explicitly critiquing **thin liberal individualism** via **Units 1–3**.',
         sourceAnchor: 'B. R. Ambedkar, BAWS Vol. 5, pp. 19–26, 62–74; G. Aloysius (2019), pp. 13–42; Full DSE 39 Synthesis',

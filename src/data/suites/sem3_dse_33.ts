@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             '**Coupling–Constitution Objection (`Adams & Aizawa`):** External notebooks or Tetris rotations merely *causally assist* internal brain cognition; causal coupling does not make props *constitutive parts* of the mind itself.',
           counterReply:
             '**Clark’s Parity & Functional Coupling Reply:** When external structures play the exact functional role of internal memory or working-space inside a tightly coupled loop (`e.g., Otto’s notebook or epistemic rotation`), restricting “cognition” rigidly to skin and skull reflects arbitrary **bioprejudice**, not principled science.',
+          simpleSummaryHi:
+            'Andy Clark (`1997`) कहते हैं कि जैविक दिमाग कम ऊर्जा में तेजी से काम करने के लिए **007 Principle** अपनाता है: वह दुनिया का पूरा नक्शा अंदर नहीं बनाता, बल्कि **action-oriented representations** रखता है और Tetris के टुकड़े घुमाने जैसे **epistemic actions** से बाहरी दुनिया को ही सहारे (*scaffolding*) के रूप में इस्तेमाल करता है। अगर Adams & Aizawa कहें कि बाहरी नोटबुक या स्क्रीन सिर्फ कारण-रूप से मदद करते हैं, तो Clark जवाब देते हैं कि जब बाहरी चीजें ठीक आंतरिक स्मृति वाली कार्यात्मक भूमिका निभाती हैं, तो वे खुद संज्ञानात्मक प्रणाली का हिस्सा होती हैं।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             '**Functionalism & Extended Mind (`Clark 1997/2006`):** Requiring wet biological autopoiesis commits **biological chauvinism**, implausibly excluding sophisticated artificial agents and obscuring neural computational mechanisms.',
           counterReply:
             '**Thompson (2011) Reply:** Life–mind continuity is not arbitrary chauvinism—it identifies **precarious self-production** as the physical condition under which *anything matters* to a system intrinsically (`non-derived intentionality`), whereas current AI has strictly *observer-relative* goals.',
+          simpleSummaryHi:
+            'Varela, Thompson & Rosch (`1991`) और Evan Thompson (`2011`) कहते हैं कि न तो पहले से तय बाहरी दुनिया को कॉपी करना (*objectivism*) सही है और न ही मन से सब कुछ गढ़ना (*subjectivism*)। जीवित प्राणी **autopoietic** और **precarious** (जो बिना लगातार प्रयास के नष्ट हो सकते हैं) होते हैं, इसलिए पर्यावरण के साथ उनकी **structural coupling** से ही अर्थ (*sense-making*) और दुनिया का सह-उद्भव (*śūnyatā*) होता है। अगर Clark इसे ’biological chauvinism’ कहें, तो Thompson जवाब देते हैं कि *precarious self-production* ही वह भौतिक शर्त है जिससे असली आंतरिक उद्देश्य पैदा होता है।',
         },
       ],
       technicalLexicon: [
@@ -213,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Physical world-altering action performed to simplify mental computation',
           technicalMeaning:
             '**Epistemic actions** (`e.g., rotating Tetris blocks on screen or rearranging Scrabble tiles`) modify external environments to reduce memory load or search time, exemplifying **external scaffolding** within the **leaky mind**.',
+          simpleMeaningHi:
+            '**Epistemic actions** (`जैसे Tetris के टुकड़े स्क्रीन पर घुमाना`) दिमाग की मेहनत और स्मृति का बोझ कम करने के लिए बाहरी दुनिया को बदलने वाली क्रियाएं हैं, जो **external scaffolding** का उदाहरण हैं—यह सीधे लक्ष्य वाले *pragmatic action* से अलग हैं।',
           contrastTerm: 'Pragmatic Action / Internal Central Planning',
           sourceAnchor: 'Andy Clark (1997), Being There, Ch. 3',
         },
@@ -222,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Minimalist neural encoding geared directly toward bodily action',
           technicalMeaning:
             'Internal representations that simultaneously specify world features and potential motor responses, obeying the **007 Principle** (`store only minimal task-relevant control cues rather than complete detached world-models`).',
+          simpleMeaningHi:
+            '**Action-Oriented Representation** दिमाग की वह किफायती कोडिंग है जो **007 Principle** (`सिर्फ उतना ही जानो जितना काम करने के लिए जरूरी है`) के तहत दुनिया का पूरा तटस्थ मॉडल बनाने के बजाय सीधे एक्शन के संकेत रखती है।',
           contrastTerm: 'Neutral Viewer-Independent World Model (SMPA)',
           sourceAnchor: 'Andy Clark (1997), Being There, Chs. 1–2',
         },
@@ -231,6 +239,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Bringing forth a world through mutual organism–environment co-history',
           technicalMeaning:
             '**Enaction** defines cognition as **perceptually guided action** and emergent recurrent sensorimotor patterns; **structural coupling** names reciprocal, non-instructive perturbation histories between autonomous organism and niche.',
+          simpleMeaningHi:
+            '**Enaction** संज्ञान को इंद्रियों के मार्गदर्शन में होने वाली क्रिया मानता है, और **structural coupling** स्वायत्त जीव व पर्यावरण के बीच आपसी सह-इतिहास को बताता है—जो न तो *objectivism* है और न *subjectivism*।',
           contrastTerm: 'Objectivist Representation / Subjectivist Projection',
           sourceAnchor: 'Varela, Thompson & Rosch (1991), Chs. 1 & 8',
         },
@@ -241,6 +251,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Emptiness of independent essence paired with self-maintaining vulnerability',
           technicalMeaning:
             '**Śūnyatā** (`VTR 1991 Ch. 8`) captures **groundlessness** (`no isolated objective world or subjective ego exists independently`); **precariousness** (`Thompson 2011`) denotes how autopoietic networks decay unless actively sustained, grounding **intrinsic sense-making**.',
+          simpleMeaningHi:
+            '**Śūnyatā** (`VTR 1991`) दिखाता है कि न तो कोई स्वतंत्र बाहरी दुनिया है और न ही कोई स्वतंत्र अहं; **precariousness** (`Thompson 2011`) बताती है कि *autopoietic* जीव लगातार आत्म-निर्माण न करें तो नष्ट हो जाते हैं।',
           contrastTerm: 'Cartesian Substance Dualism / Substrate-Neutral Functionalism',
           sourceAnchor: 'VTR (1991), Ch. 8; Evan Thompson (2011), "Radical Embodiment"',
         },
@@ -356,6 +368,8 @@ const suite: CourseStudySuite = {
             '**Dreaming, Imagery & Ventral Dissociation (`Clark 2006`; `Prinz 2008`):** Paralyzed patients, REM dreamers, and **Ebbinghaus/D.F. cases** show conscious vision diverging sharply from overt motor capacities.',
           counterReply:
             '**O’Regan & Noë:** Mastery of SMCs is **dispositional practical know-how** (`offline neural tuning preserves counterfactual readiness during dreams`), and conscious vision reflects **person-level exploratory contingencies** rather than sub-personal dorsal wrist reflexes.',
+          simpleSummaryHi:
+            'O’Regan & Noë (`2001`) और Noë (`2004`) **change blindness** और **inattentional blindness** से दिखाते हैं कि दिमाग के अंदर कोई हाई-रिज़ॉल्यूशन तस्वीर नहीं है; बल्कि दिमाग भौतिक दुनिया को ही **outside memory** की तरह इस्तेमाल करता है। टमाटर का पिछला हिस्सा न दिखने पर भी हमें उसकी मौजूदगी इसलिए महसूस होती है क्योंकि हम जानते हैं कि हिलने पर वह कैसे दिखेगा—यानी देखना **Sensorimotor Contingencies (`SMCs`)** की महारत है। सपनों या लकवे के मरीजों की आपत्ति पर वे कहते हैं कि *SMC* की महारत एक व्यावहारिक कौशल (*dispositional know-how*) है, न कि हर पल शारीरिक रूप से हिलना।',
         },
         {
           id: 'u2_a2',
@@ -375,6 +389,8 @@ const suite: CourseStudySuite = {
             '**Noë’s Personal-Level Reply:** Clark unfairly reduces SMCs to **sub-personal dorsal motor loops**; D.F. loses **conscious exploratory contingencies** (`evaluating, comparing, reporting`), so her loss still reflects impaired person-level sensorimotor mastery.',
           counterReply:
             '**Clark (2006):** Restricting “genuine SMCs” strictly to whatever tracks **ventral conscious awareness** risks circularity—conceding covertly that **ventral neural representations**, not motor action laws per se, fix the boundary of visual consciousness!',
+          simpleSummaryHi:
+            'Andy Clark (`2006`) **strong sensorimotor actionism** के खिलाफ दो दृश्य धाराओं (*two visual streams*) का सबूत रखते हैं: **Patient D.F.** को *ventral* नुकसान के कारण आकृतियों का चेतन ज्ञान नहीं है, फिर भी उसकी *dorsal* पकड़ बिल्कुल सही काम करती है; और *Ebbinghaus* भ्रम में *ventral* दृष्टि धोखा खाती है पर *dorsal* पकड़ सही आकार नापती है। साथ ही सूक्ष्म मोटर तालमेल अचेतन रहते हैं और REM सपने बिना हरकत के होते हैं। Noë के *person-level* जवाब पर Clark कहते हैं कि केवल चेतन *ventral* व्यवहार को ही असली *SMC* मान लेना बात को गोल घुमाना है।',
         },
       ],
       technicalLexicon: [
@@ -384,6 +400,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Lawful dependencies between bodily movement and sensory change',
           technicalMeaning:
             'Systematic, lawful rules governing how sensory stimulation varies with eye, head, and bodily movement (`visual apparatus SMCs + object SMCs`); practical **mastery of SMCs** constitutes visual consciousness.',
+          simpleMeaningHi:
+            '**Sensorimotor Contingencies (SMCs)** वे पक्के नियम हैं जो बताते हैं कि आंख, सिर या शरीर हिलाने से संवेदी अनुभव कैसे बदलता है; इन्हीं की व्यावहारिक महारत को *O’Regan & Noë* दृश्य चेतना कहते हैं।',
           contrastTerm: 'Internal Snapshot / Neural Retinotopic Picture',
           sourceAnchor: 'O’Regan & Noë (2001), BBS 24(5): 939–973',
         },
@@ -393,6 +411,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Using the physical environment itself instead of duplicating it inside memory',
           technicalMeaning:
             'The thesis that **change blindness** occurs because brains rely on the stable external scene as an **outside memory** probed on demand via rapid saccades rather than storing exhaustive inner representations.',
+          simpleMeaningHi:
+            '**World as Outside Memory** सिद्धांत बताता है कि **change blindness** इसलिए होती है क्योंकि दिमाग अंदर कोई पूरी फोटो नहीं रखता, बल्कि जरूरत पड़ने पर आंखों की गति से बाहरी दुनिया को ही पढ़ लेता है।',
           contrastTerm: 'Internal High-Resolution Scene Buffer',
           sourceAnchor: 'O’Regan & Noë (2001), BBS 24(5)',
         },
@@ -402,6 +422,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Virtual accessibility of hidden surfaces & viewpoint-relative appearance',
           technicalMeaning:
             '**Presence in absence** is experiencing occluded parts (`tomato’s back`) via virtual sensorimotor accessibility; **P-properties** (`elliptical appearance of a tilted plate`) are **objective relational spatial properties** linking object and viewpoint.',
+          simpleMeaningHi:
+            '**Presence in absence** का मतलब छिपे हुए हिस्सों (`जैसे टमाटर का पिछला भाग`) का वर्चुअल पहुंच के जरिए महसूस होना है, और **P-properties** (`तिरछी प्लेट का अंडाकार दिखना`) निजी *sense-data* नहीं बल्कि वस्तुनिष्ठ सापेक्षिक संबंध हैं।',
           contrastTerm: 'Amodal Neural Fill-In / Private Sense-Data',
           sourceAnchor: 'Alva Noë (2004), Action in Perception',
         },
@@ -411,6 +433,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Action-guiding parietal pathway vs. perception-guiding temporal pathway',
           technicalMeaning:
             'Anatomical division between **dorsal ("how/action")** processing guiding real-time reaching (`spared in D.F. and immune to Ebbinghaus illusion`) and **ventral ("what/perception")** processing supporting conscious object awareness.',
+          simpleMeaningHi:
+            '**Dorsal stream** वास्तविक समय में पकड़ने व एक्शन (’how’) को संभालती है (`जो D.F. में सुरक्षित है`), जबकि **ventral stream** वस्तु की चेतन पहचान (’what’) को संभालती है—यह केवल एक्शन वाले *Strong SMC* मॉडल को चुनौती देता है।',
           contrastTerm: 'Unitary Action-Only Vision (Strong SMC)',
           sourceAnchor: 'Andy Clark (2006), Psyche 12: 22–43',
         },
@@ -526,6 +550,8 @@ const suite: CourseStudySuite = {
             '**Mahon & Caramazza (2008) / Amodal Reply:** Adding abstract "conjunctive convergence hubs" and introspective abstractions begins looking functionally indistinguishable from **amodal semantic nodes** triggering downstream modal imagery.',
           counterReply:
             '**Barsalou (2003/2008):** Conjunctive hubs do *not* store standalone amodal dictionaries—they operate strictly as **indexing triggers** reactivating modal cortices, and **TMS/behavioral modality costs** show modal simulation operates *during* core semantic comprehension.',
+          simpleSummaryHi:
+            'Lawrence Barsalou (`2003`) दिखाते हैं कि आलोचकों ने **modal representations** को गलत तरीके से एक स्थिर पोलरॉइड फोटो समझ लिया है। असल में **Perceptual Symbol Systems (`PSS`)** में *selective attention* बार-बार आने वाले संवेदी-मोटर हिस्सों को निकालकर **simulators** बनाती है, जो टाइप-टोकन जुड़ाव और **situated conceptualizations** के जरिए अमूर्त श्रेणियां बना सकते हैं। यह कहने पर कि ’conjunctive hubs’ तो अमूर्त शब्दकोश जैसे दिखते हैं, Barsalou साफ करते हैं कि वे हब खुद कोई अमूर्त प्रतीक जमा नहीं करते, बल्कि केवल मोडल सिमुलेशन को जगाने वाले ट्रिगर हैं।',
         },
         {
           id: 'u3_a2',
@@ -545,6 +571,8 @@ const suite: CourseStudySuite = {
             '**Anti-Psychologism (`Fregean Platonism`):** Historical/bodily metaphors only describe *how human brains discover or learn* math; objective mathematical truths (`e.g., prime numbers`) hold independently of human bodies and gestures.',
           counterReply:
             '**Núñez (2006/2008):** Positing disembodied eternal truths outside human cognition explains nothing unless one specifies how biological minds access them; shared **pan-human sensorimotor invariants and inferential mappings** account fully for mathematics’ universality and rigor without Platonic realms.',
+          simpleSummaryHi:
+            'Rafael Núñez (`2006/2008`) **Mathematical Platonism** को खारिज करते हुए दिखाते हैं कि अंकगणित से लेकर कैलकुलस तक गणित शारीरिक **image schemas** (`Container, Source–Path–Goal`), **conceptual metaphors** और बोलने के साथ चलने वाले हाथों के इशारों (*gesture*) पर टिका है। अनंत (`∞, ℵ₀`) जैसी धारणाएं भी **Basic Metaphor of Infinity (`BMI`)** से बनती हैं। अगर प्लेटोवादी कहें कि शरीर तो सिर्फ खोजने का तरीका है और सत्य अमूर्त हैं, तो Núñez पूछते हैं कि बिना जैविक दिमाग के उन अनदेखे शाश्वत सत्यों तक पहुंचने का कोई वैज्ञानिक रास्ता कैसे बताया जा सकता है।',
         },
       ],
       technicalLexicon: [
@@ -554,6 +582,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Attention-extracted modal memory network generating context-specific simulations',
           technicalMeaning:
             'A non-amodal conceptual system where **simulators** (`conjunctive sensory-motor-introspective neural assemblies`) dynamically enact partial **simulations** supporting **type–token predication** and schematic **abstraction**.',
+          simpleMeaningHi:
+            '**Perceptual Symbol System (PSS)** में *selective attention* से बने **simulators** संदर्भ के अनुसार आंशिक सिमुलेशन रचते हैं और बिना अमूर्त *Mentalese* के ही श्रेणीबद्ध अमूर्तता को संभव बनाते हैं।',
           contrastTerm: 'Amodal Arbitrary Symbol / Holistic Camera Snapshot',
           sourceAnchor: 'Barsalou (2003), Phil. Trans. R. Soc. B 358',
         },
@@ -563,6 +593,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Multimodal simulation embedding a concept inside a concrete action setting',
           technicalMeaning:
             'The thesis that concepts are not context-free dictionary definitions (`"CHAIR"`), but dynamic **multimodal packages** combining object, bodily action, setting, and internal emotional/cognitive states.',
+          simpleMeaningHi:
+            '**Situated Conceptualization** मानती है कि कोई अवधारणा (`जैसे CHAIR`) संदर्भ-रहित शब्दकोश नहीं, बल्कि वस्तु, शारीरिक क्रिया, माहौल और भीतरी भाव का एक मल्टीमॉडल पैकेज है।',
           contrastTerm: 'Decontextualized Semantic Dictionary Entry',
           sourceAnchor: 'Barsalou (2003), Phil. Trans. R. Soc. B 358',
         },
@@ -572,6 +604,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Recurring bodily spatial pattern mapped structurally onto abstract domains',
           technicalMeaning:
             '**Image schemas** (`Container, Source–Path–Goal`) are pre-linguistic spatial skeletons from bodily interaction; **conceptual metaphors** preserve source-domain inferential logic inside abstract mathematics (`Arithmetic as Object Collection / Motion Along a Path`).',
+          simpleMeaningHi:
+            '**Image schemas** (`Container, Source–Path–Goal`) शरीर के स्थानिक अनुभव से बने बुनियादी ढांचे हैं, जिनके तर्क को **conceptual metaphors** गणित के अमूर्त क्षेत्रों में ले जाते हैं।',
           contrastTerm: 'Mathematical Platonism / Uninterpreted Formal Syntax',
           sourceAnchor: 'Rafael Núñez (2006/2008), "Embodied Mathematics"',
         },
@@ -581,6 +615,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conceptualizing unending steps as a completed destination & static graphs as moving',
           technicalMeaning:
             '**BMI** projects a **unique final resultant state** onto unending iterative processes to construct **actual infinity (`∞`, `ℵ₀`, limits)**; **fictive motion** construes static functions dynamically (`"the curve approaches zero"`), evidenced in **gesture**.',
+          simpleMeaningHi:
+            '**Basic Metaphor of Infinity (BMI)** अंतहीन प्रक्रिया पर एक अंतिम पूर्ण अवस्था थोपकर **actual infinity (`∞, ℵ₀`)** बनाती है, और **fictive motion** स्थिर ग्राफ को चलता हुआ (’the curve approaches zero’) दिखाती है।',
           contrastTerm: 'Potential Infinity (Unending Process Without End-State)',
           sourceAnchor: 'Rafael Núñez (2006/2008), "Embodied Mathematics"',
         },
@@ -696,6 +732,8 @@ const suite: CourseStudySuite = {
             '**Early Latency & TMS Causal Reply (`Barsalou 2008`; `Pulvermüller`):** Motor cortex activates somatotopically within **`~150–200 ms`** (`too rapid for slow post-lexical spread`), and **TMS disruption** over motor areas causally slows corresponding action-verb comprehension.',
           counterReply:
             '**Mahon & Caramazza (2008):** Rapid automatic **spreading activation** in highly interconnected cortical networks can occur inside 150 ms (`reflecting tight associative connectivity, not identity`), and mild RT slowdowns under TMS do not negate intact conceptual knowledge in apraxia.',
+          simpleSummaryHi:
+            'Bradford Mahon & Alfonso Caramazza (`2008`) तर्क देते हैं कि क्रिया वाले शब्द पढ़ते समय मोटर कॉर्टेक्स का सक्रिय होना मजबूत embodiment को साबित नहीं करता, क्योंकि यह किसी अमूर्त अवधारणा से नीचे की ओर बहने वाला **secondary spreading activation** हो सकता है। इसके अलावा **apraxia** के मरीज औजार इस्तेमाल करने या उसकी नकल करने में असमर्थ होने के बावजूद औजार को सही पहचानते और समझते हैं। इसलिए वे **Grounding by Interaction** का मॉडल देते हैं, जिसमें अमूर्त मूल अवधारणाएं संवेदी-मोटर प्रणाली के साथ जुड़कर समृद्ध होती हैं।',
         },
         {
           id: 'u4_a2',
@@ -715,6 +753,8 @@ const suite: CourseStudySuite = {
             '**Radical Modal & Enactive Reply (`Barsalou 2003`; `Chemero 2009`):** Natural language words are themselves *sensorimotor phonological/articulatory events*, and abstract concepts reduce to **situated event simulations + conceptual metaphors (`Núñez`)** without needing amodal symbols.',
           counterReply:
             '**Dove (2011):** While spoken words *enter* via sensorimotor channels, their **representational content** is **arbitrary and format-independent** relative to what they denote (`"justice"` shares zero perceptual properties with trials or laws)—precisely making them **dis-embodied** tools of abstract thought.',
+          simpleSummaryHi:
+            'Guy Dove (`2011`) **Representational Pluralism** की वकालत करते हैं: ठोस और परिस्थितिजन्य अवधारणाओं को तो संवेदी-मोटर सिमुलेशन अच्छे से संभालते हैं, लेकिन *justice, truth* या *infinity* जैसे अमूर्त विचारों और लचीलेपन के लिए यह तरीका कम पड़ जाता है। प्राकृतिक भाषा सीखने से हमें मनमाने और माध्यम-स्वतंत्र (**dis-embodied**) प्रतीक मिल जाते हैं। अगर *Barsalou* या *Chemero* कहें कि बोले गए शब्द भी तो ध्वनि-मोटर घटनाएं ही हैं, तो Dove जवाब देते हैं कि शब्द भले ही इंद्रियों से अंदर आएं, पर उनका अर्थ-रूप (*representational content*) अपनी भौतिक ध्वनि से स्वतंत्र और अमूर्त होता है।',
         },
       ],
       technicalLexicon: [
@@ -724,6 +764,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Downstream spillover of neural energy from an amodal concept into motor areas',
           technicalMeaning:
             'The rival hypothesis that motor/sensory cortex illumination during word or concept tasks reflects **post-conceptual cascade** *after* an amodal concept activates, rather than constitutive embodied meaning.',
+          simpleMeaningHi:
+            '**Secondary Spreading Activation** वह विरोधी व्याख्या है जिसके अनुसार क्रिया-शब्द पढ़ने पर मोटर कॉर्टेक्स का चमकना किसी अमूर्त अवधारणा के सक्रिय होने के *बाद* नीचे फैला हुआ असर है, न कि अवधारणा का मूल रूप।',
           contrastTerm: 'Constitutive Sensorimotor Simulation',
           sourceAnchor: 'Mahon & Caramazza (2008), J. Physiol. Paris 102: 59–70',
         },
@@ -733,6 +775,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Amodal conceptual representations enriched dynamically by sensory-motor systems',
           technicalMeaning:
             'Mahon & Caramazza’s middle-ground model retaining **abstract amodal concepts** at the core while explaining behavioral/fMRI embodiment effects via **bidirectional dynamic interaction** with perceptual-motor systems.',
+          simpleMeaningHi:
+            '**Grounding by Interaction** (`Mahon & Caramazza`) केंद्र में **abstract amodal concepts** को बनाए रखते हुए यह मानता है कि वे संवेदी-मोटर प्रणालियों के साथ दोतरफा संवाद से समृद्ध होते हैं।',
           contrastTerm: 'Strong / Radical Sensorimotor Reductionism',
           sourceAnchor: 'Mahon & Caramazza (2008), J. Physiol. Paris 102',
         },
@@ -742,6 +786,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Amodal, arbitrary symbolic format acquired through embodied language',
           technicalMeaning:
             'Symbols (`exemplified by internalized natural-language tokens`) whose **format is arbitrary and non-modal**, enabling abstract thought (`truth, justice`) while remaining **developmentally grounded in embodied linguistic experience**.',
+          simpleMeaningHi:
+            '**Dis-embodied Representation** (`Dove 2011`) ऐसे मनमाने और अमूर्त प्रतीक हैं (`जैसे प्राकृतिक भाषा के शब्द`) जो अमूर्त चिंतन संभव बनाते हैं, पर सीखे शारीरिक भाषा-अनुभव से ही जाते हैं—ये कार्टेशियन भूत नहीं हैं।',
           contrastTerm: 'Cartesian Un-embodied Mentalese / Pure Modal Simulation',
           sourceAnchor: 'Guy Dove (2011), Frontiers in Cognition 1, 242: 1–13',
         },
@@ -751,6 +797,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dual-format architecture combining modal and amodal representations',
           technicalMeaning:
             'The thesis that human cognition relies **both** on **embodied modal simulations** (`concrete/situated concepts`) **and** on **dis-embodied linguistic/amodal symbols** (`abstract, logical, flexible thought`).',
+          simpleMeaningHi:
+            '**Representational Pluralism** मानता है कि मानव चिंतन में ठोस विषयों के लिए **embodied modal simulations** और अमूर्त-तार्किक चिंतन के लिए **dis-embodied/amodal symbols** दोनों साथ काम करते हैं।',
           contrastTerm: 'Monistic Modalism / Monistic Amodalism',
           sourceAnchor: 'Guy Dove (2011), Frontiers in Cognition 1, 242',
         },
@@ -768,16 +816,25 @@ const suite: CourseStudySuite = {
         topic: 'Clark (1997): Epistemic Action vs. Pragmatic Action',
         sourceAnchor: 'Andy Clark (1997), Being There, Ch. 3',
         stem: 'In **Andy Clark’s (`1997`, Ch. 3)** analysis of Kirsh & Maglio’s Tetris players, why does rapidly tapping the rotate button to check how a falling zoid might fit count as an **epistemic action** rather than a purely **pragmatic action**?',
+        stemHi: '**Andy Clark (`1997`, Ch. 3)** द्वारा Kirsh & Maglio के Tetris खिलाड़ियों के विश्लेषण में, गिरते हुए टुकड़े को फिट देखने के लिए तेजी से रोटेट बटन दबाना **pragmatic action** के बजाय **epistemic action** क्यों है?',
         options: [
           'It physically alters the external display specifically to offload internal mental rotation and simplify cognitive search (`using world as scaffold`).',
           'It proves that expert Tetris players possess zero neural activity in visual cortex while playing.',
           'It reflects an ungrounded Cartesian calculation running strictly inside a detached central planner.',
           'It demonstrates that physical motion always slows down visual recognition compared to internal imagination.',
         ],
+        optionsHi: [
+          'यह आंतरिक मानसिक घुमाव का बोझ कम करने और संज्ञानात्मक खोज को आसान बनाने के लिए बाहरी डिस्प्ले को जानबूझकर बदलता है (`दुनिया को scaffold बनाकर`)।',
+          'यह साबित करता है कि माहिर Tetris खिलाड़ियों के विजुअल कॉर्टेक्स में खेलते समय शून्य न्यूरल गतिविधि होती है।',
+          'यह एक अलग-थलग केंद्रीय योजनाकार के भीतर चलने वाली बिना आधार वाली कार्टेशियन गणना को दिखाता है।',
+          'यह दर्शाता है कि शारीरिक गति हमेशा आंतरिक कल्पना की तुलना में दृश्य पहचान को धीमा करती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Clark (`1997 Ch. 3`)** distinguishes **pragmatic actions** (`physically moving closer to a task goal`) from **epistemic actions** (`altering the external environment to reduce internal memory load, perceptual search, or mental computation`—here rotating the block on screen rather than mentally).',
         teachingTakeaway: '**Epistemic Action (`Clark 1997`):** Changing the external world (`Tetris / Scrabble`) to make internal thought faster, simpler, and less error-prone.',
+        explanationHi:
+          'सही जवाब (A) है। **Clark (`1997`)** के अनुसार *epistemic actions* सीधे लक्ष्य की ओर बढ़ने के बजाय सोचने की प्रक्रिया को तेज और आसान बनाने के लिए बाहरी वातावरण में बदलाव करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Brain-Elimination Hyperbole',
@@ -804,16 +861,25 @@ const suite: CourseStudySuite = {
         topic: 'Varela, Thompson & Rosch (1991): Enaction & Śūnyatā',
         sourceAnchor: 'Varela, Thompson & Rosch (1991), The Embodied Mind, Ch. 8',
         stem: 'In **Chapter 8 of *The Embodied Mind* (`1991`)**, how do **Varela, Thompson, and Rosch** invoke the *Madhyamaka* Buddhist concept of ***śūnyatā*** (`emptiness / groundlessness`) to resolve the “chicken-and-egg” deadlock of realism versus idealism?',
+        stemHi: '***The Embodied Mind* (`1991`) के अध्याय 8** में **Varela, Thompson, और Rosch** यथार्थवाद बनाम आदर्शवाद के ’chicken-and-egg’ गतिरोध को सुलझाने के लिए *Madhyamaka* बौद्ध अवधारणा ***śūnyatā*** (`emptiness / groundlessness`) का उपयोग कैसे करते हैं?',
         options: [
           'By affirming that physical matter is an illusion projected solely by an eternal, self-subsistent Cartesian ego.',
           'By showing that neither a **pre-given objective world** nor a **pre-given subjective mind** possesses independent self-existence; both co-emerge dependently through **structural coupling**.',
           'By proving that classical digital computers already attain Buddhist enlightenment through syntactic rule-following.',
           'By defending strict naive realism in which color sensations copy mind-independent photon wavelengths identically.',
         ],
+        optionsHi: [
+          'यह मानकर कि भौतिक पदार्थ केवल एक शाश्वत, आत्मनिर्भर कार्टेशियन अहं द्वारा रचा गया भ्रम है।',
+          'यह दिखाकर कि न तो **पहले से तय वस्तुनिष्ठ दुनिया** और न ही **पहले से तय आत्मनिष्ठ मन** का स्वतंत्र अस्तित्व है; दोनों **structural coupling** के जरिए एक-दूसरे पर निर्भर होकर सह-उद्भव पाते हैं।',
+          'यह साबित करके कि क्लासिकल डिजिटल कंप्यूटर नियम-पालन के जरिए पहले ही बौद्ध ज्ञान प्राप्त कर चुके हैं।',
+          'कठोर भोले यथार्थवाद का बचाव करके जिसमें रंग की संवेदनाएं फोटॉन तरंगों की हूबहू नकल करती हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Varela, Thompson & Rosch (`1991 Ch. 8`)** trace a **Middle Way** between *objectivism* (`pre-given world recovered inside`) and *subjectivism* (`pre-given mind projecting outward`): **śūnyatā** signifies **groundlessness (`dependent co-origination`)**, where perceiver and perceived world are co-enacted through **structural coupling**.',
         teachingTakeaway: '**VTR (`1991 Ch. 8`):** **Enaction + Śūnyatā** = Middle Way avoiding *both* pre-given realism *and* solipsistic idealism.',
+        explanationHi:
+          'सही जवाब (B) है। **VTR (`1991 Ch. 8`)** *objectivism* और *subjectivism* के बीच एक ’Middle Way’ खोजते हैं, जहां *śūnyatā* का मतलब है स्वतंत्र आधार का न होना और मन-दुनिया का साथ-साथ बनना।',
         distractorAnalysis: {
           0: {
             trapName: 'Idealistic Ego Trap',
@@ -840,16 +906,25 @@ const suite: CourseStudySuite = {
         topic: 'Thompson (2011): Radical Embodiment vs. Functionalist Embodiment',
         sourceAnchor: 'Evan Thompson (2011), "Radical Embodiment"; Clark (1997)',
         stem: 'Evaluate the following propositions comparing **Evan Thompson’s (`2011`) *Radical Embodiment*** with **Andy Clark’s (`1997`) *Extended Functionalism***:\n1. **Thompson (`2011`)** holds that cognition depends constitutively on **autopoietic, operationally closed, precarious living organization** that generates intrinsic biological sense-making.\n2. **Thompson (`2011`)** argues that **operational closure** requires complete **thermodynamic isolation** (`zero exchange of energy or matter with the environment`).\n3. **Thompson (`2011`)** replaces the classical Cartesian **mind–body problem** with the **body–body problem** (`relating lived phenomenal body to the living autopoietic organism`).\n\nWhich are **CORRECT**?',
+        stemHi: '**Evan Thompson (`2011`) के *Radical Embodiment*** और **Andy Clark (`1997`) के *Extended Functionalism*** की तुलना करने वाले कथनों को परखें:\n1. **Thompson (`2011`)** मानते हैं कि संज्ञान **autopoietic, operationally closed, precarious** जीवित संगठन पर निर्भर करता है जो जैविक *sense-making* पैदा करता है।\n2. **Thompson (`2011`)** का तर्क है कि **operational closure** के लिए पूर्ण **thermodynamic isolation** (`पर्यावरण के साथ ऊर्जा या पदार्थ का शून्य आदान-प्रदान`) जरूरी है।\n3. **Thompson (`2011`)** क्लासिकल कार्टेशियन **mind–body problem** की जगह **body–body problem** (`अनुभूत शरीर को जीवित autopoietic जीव से जोड़ना`) रखते हैं।\nकौन-से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           '1 and 3 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 1 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **1** (`autopoietic precariousness & sense-making`) and **3** (`body–body problem`) accurately capture **Thompson (`2011`)**. Statement **2** commits the classic error of confusing **operational closure** (`recursive internal self-production`) with **thermodynamic closure/isolation** (`organisms MUST stay thermodynamically open to survive!`).',
         teachingTakeaway: '**Thompson (`2011`):** **Operational closure ≠ thermodynamic isolation** (`1` & `3` true; `2` false).',
+        explanationHi:
+          'सही जवाब (C) है। कथन 1 और 3 बिल्कुल सही हैं; कथन 2 गलत है क्योंकि *operational closure* का मतलब आंतरिक नेटवर्क का आत्म-निर्माण है, जबकि जीव ऊर्जा के मामले में थर्मोडायनामिक रूप से *open* रहते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Body–Body Reframing',
@@ -876,16 +951,25 @@ const suite: CourseStudySuite = {
         topic: 'Clark (1997) vs. Garzón & Keijzer (2011) / Thompson (2011): Minimal Cognition',
         sourceAnchor: 'Clark (1997); Thompson (2011); Garzón & Keijzer (2011)',
         stem: '**Assertion (`A`):** Under **Thompson’s (`2011`)** *Radical Embodiment* (`and Garzón & Keijzer’s 2011 analysis of plant cognition`), **intrinsic biological normativity (`sense-making`)** can exist in aneural organisms (`like single cells or plants`) without requiring neural symbols or classical central planners.\n**Reason (`R`):** Precarious **autopoietic self-production** makes survival constitutively dependent on adaptive environmental regulation, so even non-neural organisms transform neutral physical perturbations into meaningful viability values (`nourishment vs. threat`).',
+        stemHi: '**Assertion (`A`):** **Thompson (`2011`)** के *Radical Embodiment* (`और Garzón & Keijzer 2011 के पौधों के संज्ञान`) में न्यूरॉन रहित जीवों (`जैसे एकल कोशिकाओं या पौधों`) में भी बिना न्यूरल प्रतीकों के **intrinsic biological normativity (`sense-making`)** हो सकती है।\n**Reason (`R`):** अनिश्चित (**precarious**) *autopoietic* आत्म-निर्माण के कारण जीवित रहना अनुकूलन पर निर्भर होता है, इसलिए गैर-न्यूरल जीव भी तटस्थ भौतिक बदलावों को पोषण बनाम खतरे के सार्थक मूल्यों में बदल देते हैं।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
           'Both `A` and `R` are true, and `R` IS the correct explanation of `A`.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, लेकिन `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, लेकिन `R` गलत है।',
+          '`A` गलत है, लेकिन `R` सही है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की बिल्कुल सटीक व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both **A** and **R** are true, and **R** supplies the exact **autopoietic mechanism** explaining why **Thompson (`2011`)** (`and Garzón & Keijzer 2011` on minimal plant cognition) roots **intrinsic sense-making** in precarious living autonomy rather than exclusively in brains or symbolic computers.',
         teachingTakeaway: '**Life–Mind Continuity (`Thompson 2011`):** Precarious **autopoiesis + adaptivity** (`R`) explains why even aneural living systems exhibit **minimal sense-making (`A`)**.',
+        explanationHi:
+          'सही जवाब (D) है। Precarious *autopoiesis* ही वह कारण है जिससे जीवन और मन के बीच निरंतरता (`life–mind continuity`) बनती है और पौधे या कोशिकाएं भी न्यूनतम *sense-making* करती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Link',
@@ -912,16 +996,25 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Clark’s 007 Principle & Action-Oriented Representation',
         sourceAnchor: 'Andy Clark (1997), Being There, Chs. 1–2',
         stem: 'Let `A(x)` = “representation `x` directly encodes motor/environmental control parameters for task `T`”, `W(x)` = “`x` reconstructs a complete, viewer-independent model of the scene”, and `E(s)` = “system `s` obeys **Clark’s (`1997`) 007 Principle**”. Which schema best formalizes **Clark’s (`1997`)** design rule for biological brains?',
+        stemHi: 'मान लें `A(x)` = ’प्रतिनिधित्व `x` कार्य `T` के लिए सीधे मोटर/पर्यावरणीय नियंत्रण मापदंड रखता है’, `W(x)` = ’`x` दृश्य का एक पूरा, दर्शक-निरपेक्ष मॉडल बनाता है’, और `E(s)` = ’सिस्टम `s` **Clark (`1997`) के 007 Principle** का पालन करता है’। जैविक दिमागों के लिए Clark के इस नियम को कौन-सा रूप सबसे सही दिखाता है?',
         options: [
           '∀s (E(s) → ∃x (A(x) ∧ ¬W(x)))',
           '∀s (E(s) → ∀x (W(x) ∧ ¬A(x)))',
           '∀s (E(s) ↔ ∀x ¬A(x))',
           '∃s (W(s) ∧ E(s) ∧ ¬∃x A(x))',
         ],
+        optionsHi: [
+          '`∀s (E(s) → ∃x (A(x) ∧ ¬W(x)))` — क्रिया-केंद्रित संकेत, न कि पूरा विश्व-मॉडल',
+          '`∀s (E(s) → ∀x (W(x) ∧ ¬A(x)))` — केवल पूरा विश्व-मॉडल, कोई क्रिया-संकेत नहीं',
+          '`∀s (E(s) ↔ ∀x ¬A(x))` — क्रिया-केंद्रित संकेतों का पूरी तरह अभाव',
+          '`∃s (W(s) ∧ E(s) ∧ ¬∃x A(x))` — पूरा विश्व-मॉडल बिना किसी क्रिया-संकेत के',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Clark’s **007 Principle** (`know only as much as you need to get the job done`) prescribes **action-oriented representations** (`A(x)`) while eschewing costly, encyclopedic, viewer-independent inner world models (`¬W(x)`), cleanly expressed by **`∀s (E(s) → ∃x (A(x) ∧ ¬W(x)))`**.',
         teachingTakeaway: '**007 Principle (`Clark 1997`):** Maximize cheap **action-oriented cues (`A`)**, minimize redundant **full world-models (`¬W`)**.',
+        explanationHi:
+          'सही जवाब (A) है। **007 Principle** (’उतना ही जानो जितना काम करने के लिए जरूरी हो’) महंगे और पूरे विश्व-मॉडल (`¬W(x)`) से बचकर सस्ते **action-oriented cues (`A(x)`)** को अपनाने पर जोर देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Classical SMPA Formula',
@@ -950,16 +1043,25 @@ const suite: CourseStudySuite = {
         topic: 'O’Regan & Noë (2001): Change Blindness & World as Outside Memory',
         sourceAnchor: 'O’Regan & Noë (2001), BBS 24(5): 939–973',
         stem: 'According to **O’Regan & Noë (`2001`)**, what does the experimental phenomenon of **change blindness** (`failing to spot massive scene alterations across brief flickers`) primarily demonstrate about human vision?',
+        stemHi: '**O’Regan & Noë (`2001`)** के अनुसार **change blindness** (`हल्की झिलमिलाहट के बीच बड़े बदलाव न देख पाना`) का प्रयोग मुख्य रूप से मानव दृष्टि के बारे में क्या साबित करता है?',
         options: [
           'Human retinas are physically incapable of transducing color or shape outside the dead center of gaze.',
           'The brain does **not** maintain a rich, complete internal photograph of the visual scene; instead, it uses the physical **world as an outside memory** probed on demand via eye movements.',
           'Visual consciousness occurs strictly inside the dorsal parietal cortex without any retinal input.',
           'Blind people using white canes possess sharper foveal visual resolution than sighted observers.',
         ],
+        optionsHi: [
+          'मानव रेटिना दृष्टि के केंद्र के बाहर रंग या आकार को ग्रहण करने में शारीरिक रूप से असमर्थ हैं।',
+          'दिमाग दृश्य की कोई समृद्ध, पूरी आंतरिक तस्वीर **नहीं** रखता; इसके बजाय वह भौतिक **दुनिया को एक outside memory** की तरह इस्तेमाल करता है जिसे आंखों की गति से जरूरत पर परखा जाता है।',
+          'दृश्य चेतना बिना किसी रेटिनल इनपुट के केवल डोर्सल पैरिएटल कॉर्टेक्स के अंदर होती है।',
+          'सफेद छड़ी इस्तेमाल करने वाले दृष्टिहीन लोगों में देखने वालों से तेज फोवियल दृष्टि होती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**O’Regan & Noë (`2001`)** treat **change blindness** and **inattentional blindness** as decisive refutations of the internal-snapshot model: because visual detail stays reliably available out in the physical environment (`world as outside memory`), the brain stores only sparse pointers and queries details via **saccades**.',
         teachingTakeaway: '**Change Blindness (`O’Regan & Noë 2001`):** Proves **no internal photo-buffer** exists—the **world itself serves as outside memory**.',
+        explanationHi:
+          'सही जवाब (B) है। *Change blindness* यह दिखाती है कि अगर हमारे दिमाग में अंदर कोई पूरी तस्वीर सेव होती, तो हमें बदलाव तुरंत दिख जाता; इसके बजाय दुनिया खुद हमारी बाहर की मेमोरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Retinal Blindness Error',
@@ -986,16 +1088,25 @@ const suite: CourseStudySuite = {
         topic: 'Alva Noë (2004): Perceptual Presence & Perspectival P-Properties',
         sourceAnchor: 'Alva Noë (2004), Action in Perception',
         stem: 'In **Alva Noë’s (`2004`) *Action in Perception***, how are **perspectival properties (`P-properties`)**—such as the elliptical look of a tilted circular dinner plate—best characterized?',
+        stemHi: '**Alva Noë (`2004`) के *Action in Perception*** में **perspectival properties (`P-properties`)**—जैसे तिरछी गोल प्लेट का अंडाकार दिखना—को सबसे सही कैसे समझाया गया है?',
         options: [
           'As private, non-spatial mental paint (`sense-data`) located solely inside the perceiver’s visual cortex.',
           'As pathological visual hallucinations caused by dorsal-stream lesions.',
           'As **objective relational properties** (`the solid angle/shape the plate actually projects from a viewpoint`) whose lawful variation with movement constitutes **perceptual constancy**.',
           'As amodal linguistic labels attached to objects only after reading geometry textbooks.',
         ],
+        optionsHi: [
+          'निजी, गैर-स्थानिक मानसिक पेंट (`sense-data`) के रूप में जो केवल देखने वाले के विजुअल कॉर्टेक्स के अंदर होता है।',
+          'डोर्सल-स्ट्रीम की चोट से होने वाले विकृत दृश्य भ्रम के रूप में।',
+          '**वस्तुनिष्ठ संबंधपरक गुणों** (`किसी दृष्टिकोण से प्लेट वास्तव में जो कोण/आकार बनाती है`) के रूप में, जिनका गति के साथ नियमबद्ध बदलाव **perceptual constancy** बनाता है।',
+          'केवल ज्यामिति की किताबें पढ़ने के बाद वस्तुओं पर चिपकाए गए अमूर्त भाषाई लेबल के रूप में।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Noë (`2004`)** demystifies **perspectival appearance (`P-shape / P-size`)** by rejecting Lockean private *sense-data*: the tilted plate’s elliptical `P-shape` is an **objective relational spatial fact** between plate and vantage point. Grasping how `P-properties` transform lawfully under movement produces **perceptual constancy** (`seeing the plate simultaneously as circular and tilted`).',
         teachingTakeaway: '**Noë (`2004`):** **`P-properties`** = **objective viewpoint-relative relations**, NOT subjective inner sense-data!',
+        explanationHi:
+          'सही जवाब (C) है। **Noë (`2004`)** लॉक वाले निजी *sense-data* को खारिज करते हैं; अंडाकार *P-shape* प्लेट और देखने वाले की जगह के बीच एक असली वस्तुनिष्ठ स्थानिक संबंध है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sense-Datum Dualism',
@@ -1022,16 +1133,25 @@ const suite: CourseStudySuite = {
         topic: 'Clark (2006): Three Challenges for Sensorimotor Contingency Theory',
         sourceAnchor: 'Andy Clark (2006), "Vision as dance?", Psyche 12: 22–43',
         stem: 'Examine the following claims regarding **Andy Clark’s (`2006`) *“Vision as Dance?”*** critique of strong sensorimotor enactivism:\n1. **Patient D.F.** (`ventral-stream agnosia`) cannot consciously identify or match a slot’s orientation yet accurately posts a letter into it (`dorsal action intact`), showing **sensorimotor grasping mastery without corresponding conscious visual form**.\n2. In the **Ebbinghaus size-contrast illusion**, **ventral conscious perception** is fooled by surrounding circles while **dorsal grip aperture** tracks the target disk’s true size.\n3. **Clark (`2006`)** concludes that **all** forms of embodied cognition (`including Clark 1997`) must be abandoned in favor of pure Fodorian Mentalese.\n\nWhich are **CORRECT**?',
+        stemHi: 'मजबूत संवेदी-मोटर सक्रियतावाद के खिलाफ **Andy Clark (`2006`) के *’Vision as Dance?’*** के दावों को परखें:\n1. **Patient D.F.** (`ventral-stream agnosia`) किसी स्लॉट की दिशा को चेतन रूप से नहीं पहचान पाती, फिर भी उसमें चिट्ठी बिल्कुल सही डाल देती है (`dorsal action सुरक्षित`), जो बिना चेतन दृश्य रूप के संवेदी-मोटर महारत दिखाता है।\n2. **Ebbinghaus आकार-भ्रम** में **ventral चेतन धारणा** आसपास के गोलों से धोखा खाती है जबकि **dorsal पकड़** लक्ष्य डिस्क का सही आकार नापती है।\n3. **Clark (`2006`)** निष्कर्ष निकालते हैं कि शुद्ध Fodorian Mentalese के पक्ष में हर तरह के embodied cognition (`Clark 1997 सहित`) को छोड़ देना चाहिए।\nकौन-से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           '2 and 3 only',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 2 और 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`D.F. posting letters despite ventral agnosia`) and **2** (`Ebbinghaus ventral illusion vs. veridical dorsal grip`) accurately summarize **Clark’s (`2006`)** two-visual-streams challenge against strong SMC actionism. Statement **3** is false: Clark (`2006`) targets **strong sensorimotor identity (`"vision as dance"`)**, advocating an **embodied-plus-ventral-representation** hybrid rather than Fodorian Mentalese.',
         teachingTakeaway: '**Clark (`2006`):** **D.F. + Ebbinghaus (`1 & 2`)** challenge *Strong SMC Actionism*, NOT Clark’s own moderate embodiment (`3` false).',
+        explanationHi:
+          'सही जवाब (D) है। कथन 1 और 2 Clark की दो-धारा वाली मुख्य चुनौती को सही दिखाते हैं, जबकि 3 गलत है क्योंकि Clark अपने मध्यम embodiment को नहीं छोड़ते।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Ebbinghaus Evidence',
@@ -1058,16 +1178,25 @@ const suite: CourseStudySuite = {
         topic: 'Noë vs. Clark (2006) & Prinz (2008): Offline Imagery, Dreaming & Fine-Grained SMCs',
         sourceAnchor: 'O’Regan & Noë (2001); Clark (2006); Prinz (2008)',
         stem: '**Assertion (`A`):** **Andy Clark (`2006`)** and **Jesse Prinz (`2008`)** argue that **strong sensorimotor actionism** struggles to explain why micro-level motor adjustments (`e.g., millisecond dorsal grip calibrations`) remain unconscious while **REM dreaming and visual imagery** produce vivid visual phenomenology during bodily paralysis.\n**Reason (`R`):** If visual consciousness depended constitutively on **internal intermediate-level ventral cortical representations** (`shaped by, yet distinct from, overt motor loops`), both unconscious dorsal micro-SMCs and paralyzed offline visual dreaming become naturally intelligible.',
+        stemHi: '**Assertion (`A`):** **Andy Clark (`2006`)** और **Jesse Prinz (`2008`)** का तर्क है कि **strong sensorimotor actionism** यह समझाने में संघर्ष करता है कि सूक्ष्म मोटर समायोजन अचेतन क्यों रहते हैं जबकि **REM सपने और कल्पना** शारीरिक लकवे में भी जीवंत दृश्य अनुभव देते हैं।\n**Reason (`R`):** यदि दृश्य चेतना **आंतरिक मध्यवर्ती-स्तर के ventral कॉर्टिकल प्रतिनिधित्व** (`जो मोटर लूप से प्रभावित होने पर भी उससे अलग हैं`) पर निर्भर हो, तो अचेतन डोर्सल सूक्ष्म-SMCs और लकवे में ऑफलाइन सपने दोनों आसानी से समझ आ जाते हैं।',
         options: [
           'Both `A` and `R` are true, and `R` IS the correct explanation of `A`.',
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की बिल्कुल सटीक व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, लेकिन `R`, `A` की व्याख्या नहीं है।',
+          '`A` सही है, लेकिन `R` गलत है।',
+          '`A` गलत है, लेकिन `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both **A** (`Clark 2006`’s granularity/offline challenges + `Prinz 2008`’s consciousness critique) and **R** (`intermediate-level ventral representational correlates accounting for both offline imagery and dorsal separation`) are true, and **R** provides the exact neurocomputational explanation behind **A**.',
         teachingTakeaway: '**Clark (`2006`) + Prinz (`2008`):** Unconscious dorsal micro-SMCs + paralyzed dreaming favor **ventral/intermediate cortical representations** over pure motor identity.',
+        explanationHi:
+          'सही जवाब (A) है। Clark (`2006`) और Prinz (`2008`) दोनों दिखाते हैं कि ऑफलाइन कल्पना और अचेतन डोर्सल क्रियाओं को समझाने के लिए मध्यवर्ती कॉर्टिकल प्रतिनिधित्व की जरूरत पड़ती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Hypothesis',
@@ -1094,16 +1223,25 @@ const suite: CourseStudySuite = {
         topic: 'Modal-Counterfactual Structure of Dispositional SMCs (Noë 2004)',
         sourceAnchor: 'O’Regan & Noë (2001); Noë (2004), Action in Perception',
         stem: 'How does **Alva Noë (`2004`)** escape the absurd consequence *“freezing still for one second renders a perceiver blind”* (`given that overt motion M(x) is temporarily absent, ¬M(x)`)? Let `K(x)` = “perceiver `x` possesses **practical dispositional mastery (`know-how`)** of counterfactual sensorimotor laws `M → ΔS`”, and `V(x)` = “`x` enjoys visual perceptual experience”. Which conditional accurately models Noë’s position?',
+        stemHi: '**Alva Noë (`2004`)** इस बेतुके नतीजे से कैसे बचते हैं कि ’एक सेकंड के लिए स्थिर जम जाने से देखने वाला अंधा हो जाता है’ (`जब शारीरिक गति M(x) अस्थायी रूप से रुकी हो, ¬M(x)`)? मान लें `K(x)` = ’देखने वाले `x` के पास काउंटरफैक्चुअल संवेदी-मोटर नियमों `M → ΔS` की **व्यावहारिक कौशल महारत (`know-how`)** है’, और `V(x)` = ’`x` को दृश्य अनुभव हो रहा है’। Noë के पक्ष को कौन-सा रूप सही दिखाता है?',
         options: [
           '∀x (V(x) ↔ M(x))',
           '∀x (V(x) → K(x)) ∧ ∃x (V(x) ∧ ¬M(x))',
           '∀x (¬M(x) → ¬V(x))',
           '∀x (V(x) → ¬K(x))',
         ],
+        optionsHi: [
+          '`∀x (V(x) ↔ M(x))` — देखना और शारीरिक गति एक ही हैं',
+          '`∀x (V(x) → K(x)) ∧ ∃x (V(x) ∧ ¬M(x))` — देखने के लिए व्यावहारिक कौशल (`K`) जरूरी है, भले गति (`M`) अभी रुकी हो',
+          '`∀x (¬M(x) → ¬V(x))` — गति रुकते ही देखना बंद हो जाता है',
+          '`∀x (V(x) → ¬K(x))` — देखने के लिए किसी कौशल की जरूरत नहीं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Visual experience (`V`) requires **dispositional practical mastery (`K`)** of how sensory inputs *would* shift (`M → ΔS`) even when overt movement is currently paused (`¬M(x)`), cleanly formalized as **`∀x (V(x) → K(x)) ∧ ∃x (V(x) ∧ ¬M(x))`**.',
         teachingTakeaway: '**Dispositional SMC Mastery (`Noë 2004`):** Seeing requires **counterfactual know-how (`K`)**, NOT non-stop physical wriggling (`M`).',
+        explanationHi:
+          'सही जवाब (B) है। Noë के लिए देखने (`V`) हेतु इस बात की व्यावहारिक समझ (`K`) होना जरूरी है कि हिलने पर क्या बदलेगा, भले ही इस पल गति रुकी हो (`¬M(x)`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Caricatured Behaviorism',
@@ -1132,16 +1270,25 @@ const suite: CourseStudySuite = {
         topic: 'Barsalou (2003): Simulators vs. Holistic Mental Photographs',
         sourceAnchor: 'Lawrence W. Barsalou (2003), Phil. Trans. R. Soc. B 358: 1177–1187',
         stem: 'How does **Lawrence Barsalou (`2003`)** show that **Perceptual Symbol Systems (`PSS`)** achieve genuine **conceptual abstraction** *without* translating experiences into **amodal Mentalese symbols**?',
+        stemHi: '**Lawrence Barsalou (`2003`)** यह कैसे दिखाते हैं कि **Perceptual Symbol Systems (`PSS`)** अनुभवों को **amodal Mentalese प्रतीकों** में बदले बिना ही असली **वैचारिक अमूर्तता (conceptual abstraction)** हासिल कर लेते हैं?',
         options: [
           'By storing unanalyzed, high-resolution Polaroid-like holistic photographs of every single object ever seen.',
           'By deleting all sensory and motor cortices from human semantic memory after early infancy.',
           'By using **selective attention** to extract recurring **schematic modal components** into conjunctive **simulators** that bind **types to tokens** and generate **situated conceptualizations**.',
           'By proving that abstract concepts like *truth* and *justice* activate only primary visual cortex `V1` pixel grids.',
         ],
+        optionsHi: [
+          'देखी गई हर एक वस्तु की बिना विश्लेषण वाली हाई-रिज़ॉल्यूशन पोलरॉइड तस्वीरें जमा करके।',
+          'शुरुआती बचपन के बाद मानव सिमेंटिक मेमोरी से सभी संवेदी और मोटर कॉर्टेक्स हटाकर।',
+          '**selective attention** का उपयोग करके बार-बार आने वाले **योजनाबद्ध मोडल घटकों** को **simulators** में निकालकर, जो **types को tokens** से जोड़ते हैं और **situated conceptualizations** बनाते हैं।',
+          'यह साबित करके कि *सत्य* और *न्याय* जैसी अमूर्त अवधारणाएं केवल प्राथमिक विजुअल कॉर्टेक्स `V1` पिक्सेल ग्रिड को सक्रिय करती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Barsalou (`2003`)** explicitly contrasts **holistic mental recordings** (`rigid cameras`) with **schematic, attention-filtered perceptual symbols**: conjunctive **simulators** capture invariant sensory-motor-introspective frames supporting **type–token binding**, **categorical inference**, and context-tailored **situated conceptualizations**.',
         teachingTakeaway: '**Barsalou (`2003`):** **PSS** achieves abstraction via **attention-extracted schematic simulators + situated conceptualizations**, NOT holistic snapshots!',
+        explanationHi:
+          'सही जवाब (C) है। **Barsalou (`2003`)** स्पष्ट करते हैं कि *PSS* कोई स्थिर कैमरा फोटो नहीं है, बल्कि ध्यान से चुने गए योजनाबद्ध *simulators* हैं जो अमूर्तता और उत्पादकता दोनों देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Naive Picture-Theory Strawman',
@@ -1168,16 +1315,25 @@ const suite: CourseStudySuite = {
         topic: 'Núñez (2006/2008): Fictive Motion & Mathematical Gesture',
         sourceAnchor: 'Rafael E. Núñez (2006/2008), "Embodied Mathematics"',
         stem: 'In **Rafael Núñez’s (`2006/2008`)** empirical studies of working mathematicians, what do **expressions like *“the function approaches zero”*** paired with **synchronized mid-air hand gestures** reveal about mathematical cognition?',
+        stemHi: '**Rafael Núñez (`2006/2008`)** के गणितज्ञों पर किए गए अनुभवजन्य अध्ययनों में, **’the function approaches zero’ जैसे वाक्य** और **साथ चलने वाले हवा में हाथों के इशारे** गणितीय संज्ञान के बारे में क्या बताते हैं?',
         options: [
           'Mathematicians secretly believe real numbers physically walk across chalkboards when nobody is looking.',
           'Gesture is purely decorative nervousness with zero structural link to mathematical conceptual inference.',
           'Spontaneous gestures prove Mathematical Platonism by pointing literally into an immaterial realm of Forms.',
           'Even rigorous formal mathematics relies actively on bodily **image schemas (`Source–Path–Goal`)**, **conceptual metaphors**, and **fictive motion** rather than disembodied symbol pushing.',
         ],
+        optionsHi: [
+          'गणितज्ञ चुपचाप मानते हैं कि जब कोई नहीं देख रहा होता तब असली संख्याएं ब्लैकबोर्ड पर चलती हैं।',
+          'इशारे सिर्फ घबराहट की सजावट हैं जिनका गणितीय तर्क से कोई ढांचागत संबंध नहीं है।',
+          'सहज इशारे शाश्वत प्लेटोवादी रूपों की ओर इशारा करके Mathematical Platonism साबित करते हैं।',
+          'कठोर औपचारिक गणित भी अमूर्त प्रतीक चलाने के बजाय शारीरिक **image schemas (`Source–Path–Goal`)**, **conceptual metaphors**, और **fictive motion** पर सक्रिय रूप से निर्भर करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Núñez (`2006/2008`)** shows that dynamic expressions (`“approaches,” “oscillates,” “jumps”`) alongside real-time **co-speech mathematical gestures** expose **fictive motion** and **Source–Path–Goal image schemas** operating actively inside formal mathematical thought—even when `ε–δ` textbook definitions contain zero motion verbs!',
         teachingTakeaway: '**Núñez (`2006/2008`):** **Fictive motion + synchronized mathematical gesture** demonstrate active bodily metaphor inside formal calculus.',
+        explanationHi:
+          'सही जवाब (D) है। Núñez दिखाते हैं कि गणितज्ञों की भाषा (’approaches’, ’jumps’) और उनके हाथों के इशारे साबित करते हैं कि औपचारिक कैलकुलस के पीछे भी शारीरिक गति वाले रूपक काम करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Literalism Fallacy',
@@ -1204,16 +1360,25 @@ const suite: CourseStudySuite = {
         topic: 'Núñez (2006/2008): Arithmetic Metaphors & Basic Metaphor of Infinity (BMI)',
         sourceAnchor: 'Rafael E. Núñez (2006/2008), "Embodied Mathematics"',
         stem: 'Assess the following claims about **Núñez’s (`2006/2008`) Embodied Mathematics**:\n1. **Arithmetic as Object Collection** struggles naturally with **zero and negative numbers**, whereas **Arithmetic as Motion Along a Path** handles origin (`0`) and negative steps seamlessly.\n2. The **Basic Metaphor of Infinity (`BMI`)** maps the **unique final resultant state** of a bounded, completed process onto an **unending iterative process** to conceptualize **actual infinity (`∞`, `ℵ₀`)**.\n3. Embodied Mathematics reduces mathematical proof to arbitrary personal opinion (`claiming 2 + 2 = 5 is equally valid if someone feels like it`).\n\nWhich are **CORRECT**?',
+        stemHi: '**Núñez (`2006/2008`) की Embodied Mathematics** के बारे में इन दावों को परखें:\n1. **Arithmetic as Object Collection** शून्य और ऋणात्मक संख्याओं के साथ संघर्ष करता है, जबकि **Arithmetic as Motion Along a Path** शून्य (`0`) और पीछे के कदमों को आसानी से संभालता है।\n2. **Basic Metaphor of Infinity (`BMI`)** **actual infinity (`∞, ℵ₀`)** की कल्पना करने के लिए एक सीमित, पूर्ण प्रक्रिया की **अंतिम परिणामी अवस्था** को एक **अंतहीन पुनरावृत्त प्रक्रिया** पर लागू करती है।\n3. Embodied Mathematics गणितीय प्रमाण को मनमानी व्यक्तिगत राय बना देती है (’अगर किसी का मन करे तो 2 + 2 = 5 भी सही है’)।\nकौन-से कथन **सही** हैं?',
         options: [
           '1 and 2 only',
           'Only 2',
           '2 and 3 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1 और 2',
+          'केवल 2',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **1** (`Object Collection vs. Motion Along a Path`) and **2** (`BMI transforming potential into actual infinity`) accurately state **Núñez’s (`2006/2008`)** framework. Statement **3** is false: embodied mathematics explains **universal mathematical rigor and intersubjective constraint** via shared human biology and consistent metaphorical entailments—firmly rejecting arbitrary relativism!',
         teachingTakeaway: '**Núñez (`2006/2008`):** **Motion Along a Path (`1`) + BMI (`2`)** ground numbers and infinity; **arbitrary relativism (`3`) is false**.',
+        explanationHi:
+          'सही जवाब (A) है। कथन 1 और 2 Núñez के सिद्धांत को ठीक-ठीक रखते हैं, जबकि 3 गलत है क्योंकि शारीरिक आधार और साझा नियम गणित को मनमाना नहीं बल्कि सार्वभौमिक बनाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Grounding Metaphor Contrast',
@@ -1240,16 +1405,25 @@ const suite: CourseStudySuite = {
         topic: 'Barsalou (2003) & Núñez (2006/2008) vs. Chemero (2009) & Dreyfus (2002)',
         sourceAnchor: 'Barsalou (2003); Núñez (2006/2008); Dreyfus (2002); Chemero (2009)',
         stem: '**Assertion (`A`):** Although **Barsalou (`2003`)** and **Núñez (`2006/2008`)** reject classical amodal Mentalese, their frameworks remain **representationalist** compared to **Hubert Dreyfus (`2002`)** and **Anthony Chemero (`2009`)**.\n**Reason (`R`):** Both **Barsalou’s modal simulators** and **Núñez’s conceptual metaphor mappings** posit internal cognitive structures (`simulators, schemas, cross-domain projections`) mediating abstract thought, whereas **Dreyfus** and **Chemero’s Radical Embodied Cognitive Science** seek to explain adaptive behavior **without internal mental representations**.',
+        stemHi: '**Assertion (`A`):** यद्यपि **Barsalou (`2003`)** और **Núñez (`2006/2008`)** क्लासिकल अमूर्त Mentalese को नकारते हैं, पर **Hubert Dreyfus (`2002`)** और **Anthony Chemero (`2009`)** की तुलना में उनके ढांचे अभी भी **representationalist** हैं।\n**Reason (`R`):** Barsalou के मोडल *simulators* और Núñez के वैचारिक रूपक दोनों आंतरिक संज्ञानात्मक संरचनाएं मानते हैं, जबकि Dreyfus और Chemero का *Radical Embodied Cognitive Science* **बिना आंतरिक मानसिक प्रतिनिधित्व के** व्यवहार को समझाने की कोशिश करता है।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           'Both `A` and `R` are true, and `R` IS the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, लेकिन `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की बिल्कुल सटीक व्याख्या है।',
+          '`A` सही है, लेकिन `R` गलत है।',
+          '`A` गलत है, लेकिन `R` सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **A** and **R** are true, and **R** precisely explains the internal fault-line separating **moderate/representational embodiment (`Barsalou 2003; Núñez 2006/2008`)** from **radical anti-representational embodiment (`Dreyfus 2002; Chemero 2009`)**.',
         teachingTakeaway: '**Intra-Embodiment Split:** **Barsalou/Núñez** keep *embodied representations* (`simulators/metaphors`); **Dreyfus (`2002`) & Chemero (`2009`)** eliminate representations altogether.',
+        explanationHi:
+          'सही जवाब (B) है। Embodied cognition के भीतर यह एक बड़ा फर्क है: Barsalou/Núñez मोडल रूप में ही सही पर प्रतिनिधित्व (*representations*) रखते हैं, जबकि Dreyfus/Chemero उन्हें पूरी तरह हटा देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Explanation',
@@ -1276,16 +1450,25 @@ const suite: CourseStudySuite = {
         topic: 'Relational Structure of Barsalou’s Situated Conceptualization',
         sourceAnchor: 'Lawrence W. Barsalou (2003), Phil. Trans. R. Soc. B 358',
         stem: 'Let `Sim(c, s)` denote a dynamic **situated simulation** triggered for concept `c` (`e.g., CHAIR`) in context `s` (`e.g., office vs. airplane`), `D(c)` denote a single static, context-free dictionary representation, and `M(c, s)` denote multimodal inclusion of **agent action + physical setting + introspective state**. Which expression captures **Barsalou’s (`2003`)** thesis on **situated conceptualizations**?',
+        stemHi: 'मान लें `Sim(c, s)` किसी संदर्भ `s` में अवधारणा `c` के लिए बने गतिशील **situated simulation** को दर्शाता है, `D(c)` एक स्थिर संदर्भ-रहित शब्दकोश को, और `M(c, s)` **क्रिया + माहौल + आंतरिक भाव** के मल्टीमॉडल समावेश को। **Barsalou (`2003`)** के **situated conceptualizations** सिद्धांत को कौन-सा रूप दिखाता है?',
         options: [
           '∀c ∀s (Sim(c, s) = D(c))',
           '∀c (¬∃s M(c, s))',
           '∀c ∀s₁ ∀s₂ ((s₁ ≠ s₂) → (Sim(c, s₁) ≠ Sim(c, s₂) ∧ M(c, s₁) ∧ M(c, s₂)))',
           '∃c (D(c) ∧ ∀s ¬Sim(c, s))',
         ],
+        optionsHi: [
+          '`∀c ∀s (Sim(c, s) = D(c))` — हर स्थिति में एक ही स्थिर शब्दकोश अर्थ',
+          '`∀c (¬∃s M(c, s))` — किसी भी संदर्भ में मल्टीमॉडल सिमुलेशन नहीं',
+          '`∀c ∀s₁ ∀s₂ ((s₁ ≠ s₂) → (Sim(c, s₁) ≠ Sim(c, s₂) ∧ M(c, s₁) ∧ M(c, s₂)))` — अलग-अलग संदर्भों में अलग मल्टीमॉडल सिमुलेशन',
+          '`∃c (D(c) ∧ ∀s ¬Sim(c, s))` — केवल स्थिर शब्दकोश, कोई सिमुलेशन नहीं',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Under **Barsalou (`2003`)**, concepts are never static context-free entries (`D(c)`); across distinct contexts `s₁ ≠ s₂`, a simulator constructs **distinct situated conceptualizations** (`Sim(c, s₁) ≠ Sim(c, s₂)`) embedding multimodal **actions, settings, and introspective states (`M`)**.',
         teachingTakeaway: '**Situated Conceptualization (`Barsalou 2003`):** Same concept `c` generates **context-specific multimodal simulations** across distinct situations `s₁ ≠ s₂`.',
+        explanationHi:
+          'सही जवाब (C) है। Barsalou के अनुसार अलग-अलग स्थितियों (`s₁ ≠ s₂`) में एक ही अवधारणा `c` अलग-अलग मल्टीमॉडल सिमुलेशन (`Sim(c, s₁) ≠ Sim(c, s₂)`) रचती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Static Dictionary Identity',
@@ -1314,16 +1497,25 @@ const suite: CourseStudySuite = {
         topic: 'Mahon & Caramazza (2008): Secondary Spreading Activation Critique',
         sourceAnchor: 'Bradford Z. Mahon & Alfonso Caramazza (2008), J. Physiol. Paris 102: 59–70',
         stem: 'Why do **Bradford Mahon & Alfonso Caramazza (`2008`)** argue that fMRI studies showing **motor cortex activation during action-verb reading (`e.g., “kick”`)** fail to establish strong embodied cognition?',
+        stemHi: '**Bradford Mahon & Alfonso Caramazza (`2008`)** क्यों तर्क देते हैं कि क्रिया शब्द (’kick’) पढ़ते समय **मोटर कॉर्टेक्स सक्रियता** दिखाने वाले fMRI अध्ययन मजबूत embodied cognition को साबित करने में विफल रहते हैं?',
         options: [
           'Because motor cortex neurons cannot communicate anatomically with language regions.',
           'Because fMRI machines detect solely blood sugar levels in the liver rather than brain activity.',
           'Because action verbs like *“kick”* actually contain zero motor associations in human experience.',
           'Because motor activation could reflect **secondary spreading activation** cascading downstream *from* an **amodal conceptual representation**, rather than proving motor states *constitute* the concept.',
         ],
+        optionsHi: [
+          'क्योंकि मोटर कॉर्टेक्स न्यूरॉन्स भाषा क्षेत्रों के साथ शारीरिक रूप से संवाद नहीं कर सकते।',
+          'क्योंकि fMRI मशीनें दिमाग की गतिविधि के बजाय केवल लिवर में ब्लड शुगर के स्तर का पता लगाती हैं।',
+          'क्योंकि *’kick’* जैसे क्रिया शब्दों में मानव अनुभव में वास्तव में कोई मोटर जुड़ाव नहीं होता।',
+          'क्योंकि मोटर सक्रियता किसी **amodal conceptual representation** से नीचे की ओर बहने वाले **secondary spreading activation** को दर्शा सकती है, न कि यह साबित करती है कि मोटर अवस्थाएं ही अवधारणा बनाती हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Mahon & Caramazza (`2008`)** do not deny motor-cortex activation occurs; they show the data are **causally ambiguous**—consistent with **amodal concepts (`Grounding by Interaction`)** sending **secondary spreading activation** downward into sensory-motor areas after conceptual access.',
         teachingTakeaway: '**Mahon & Caramazza (`2008`):** Motor activation (`correlation`) ≠ conceptual constitution (`could be **secondary spreading activation** from an amodal core`).',
+        explanationHi:
+          'सही जवाब (D) है। Mahon & Caramazza (`2008`) डेटा को नहीं नकारते, बल्कि यह दिखाते हैं कि यह डेटा कारण-रूप से अस्पष्ट है और इसे *secondary spreading activation* से भी समझाया जा सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anatomical Isolation Myth',
@@ -1350,16 +1542,25 @@ const suite: CourseStudySuite = {
         topic: 'Mahon & Caramazza (2008): Apraxia Dissociation & Grounding by Interaction',
         sourceAnchor: 'Mahon & Caramazza (2008), J. Physiol. Paris 102: 59–70',
         stem: 'What critical neuropsychological evidence from **apraxia** do **Mahon & Caramazza (`2008`)** cite against strong sensorimotor embodiment, and what positive model do they propose in its place?',
+        stemHi: '**Mahon & Caramazza (`2008`)** मजबूत संवेदी-मोटर embodiment के खिलाफ **apraxia** से कौन-सा महत्वपूर्ण न्यूरल सबूत देते हैं, और इसके बदले में कौन-सा सकारात्मक मॉडल प्रस्तावित करते हैं?',
         options: [
           'Apraxic patients fail to physically pantomime or use tools (`impaired motor simulation`) while retaining **intact tool identification and conceptual comprehension**, motivating **Grounding by Interaction** (`amodal core enriched by sensory-motor interaction`).',
           'Apraxic patients instantly forget all abstract words like *justice* while retaining full ability to juggle hammers.',
           'Apraxic patients prove that the brain contains zero amodal representations and relies strictly on plant-like tropisms.',
           'Apraxic patients show that visual cortex `V1` produces mathematical proofs independently of the frontal lobes.',
         ],
+        optionsHi: [
+          'Apraxia के मरीज औजार इस्तेमाल करने या उसकी नकल करने (`बिगड़ा हुआ मोटर सिमुलेशन`) में विफल रहते हैं, फिर भी **औजार की सही पहचान और वैचारिक समझ** बनाए रखते हैं—जो **Grounding by Interaction** को प्रेरित करता है।',
+          'Apraxia के मरीज *न्याय* जैसे सभी अमूर्त शब्दों को तुरंत भूल जाते हैं जबकि हथौड़े उछालने की पूरी क्षमता रखते हैं।',
+          'Apraxia के मरीज साबित करते हैं कि दिमाग में कोई amodal प्रतिनिधित्व नहीं है और वह केवल पौधों जैसे ट्रॉपिज्म पर निर्भर है।',
+          'Apraxia के मरीज दिखाते हैं कि विजुअल कॉर्टेक्स `V1` फ्रंटल लोब से स्वतंत्र रूप से गणितीय प्रमाण बनाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Mahon & Caramazza (`2008`)** point to **ideomotor apraxia** (`where impaired tool use / motor production spares tool naming & conceptual knowledge`) as evidence that concepts cannot simply *be* motor simulations, proposing **Grounding by Interaction** (`abstract amodal core + dynamic sensory-motor enrichment`).',
         teachingTakeaway: '**Apraxia (`Mahon & Caramazza 2008`):** Impaired motor execution + spared tool concept ⇒ **Grounding by Interaction**.',
+        explanationHi:
+          'सही जवाब (A) है। *Apraxia* में मोटर क्रिया और वैचारिक समझ का अलग हो जाना दिखाता है कि अवधारणाएं केवल मोटर सिमुलेशन नहीं हैं; वे अमूर्त हैं और इंद्रियों-मोटर से संवाद (**Grounding by Interaction**) करती हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Reversed Dissociation',
@@ -1386,16 +1587,25 @@ const suite: CourseStudySuite = {
         topic: 'Guy Dove (2011): Representational Pluralism & “Dis-embodied” Cognition',
         sourceAnchor: 'Guy Dove (2011), Frontiers in Cognition 1, 242: 1–13',
         stem: 'Evaluate the following propositions regarding **Guy Dove’s (`2011`) *“On the Need for Embodied and Dis-embodied Cognition”***:\n1. **Dove (`2011`)** defends **Representational Pluralism**, arguing human cognition combines **embodied modal simulations** with **amodal, arbitrary (“dis-embodied”) linguistic representations**.\n2. Dove’s **“dis-embodied”** representations are innate Cartesian mental ghosts completely independent of bodily language acquisition.\n3. Dove contends that **natural language symbols** overcome the semantic inflexibility and imageability limits of pure modal simulation on abstract concepts like *truth* and *justice*.\n\nWhich are **CORRECT**?',
+        stemHi: '**Guy Dove (`2011`) के *’On the Need for Embodied and Dis-embodied Cognition’*** के बारे में इन कथनों पर विचार करें:\n1. **Dove (`2011`)** **Representational Pluralism** का बचाव करते हैं कि मानव संज्ञान **embodied modal simulations** और **amodal, मनमाने (’dis-embodied’) भाषाई प्रतिनिधित्वों** को जोड़ता है।\n2. Dove के **’dis-embodied’** प्रतिनिधित्व जन्मजात कार्टेशियन मानसिक भूत हैं जो शारीरिक भाषा सीखने से पूरी तरह स्वतंत्र हैं।\n3. Dove का तर्क है कि **प्राकृतिक भाषा के प्रतीक** *सत्य* और *न्याय* जैसी अमूर्त अवधारणाओं पर शुद्ध मोडल सिमुलेशन की सीमाओं को पार कर लेते हैं।\nकौन-से कथन **सही** हैं?',
         options: [
           'Only 1',
           '1 and 3 only',
           '2 and 3 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 1 और 3',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **1** (`Representational Pluralism`) and **3** (`dis-embodied linguistic symbols resolving abstract concept & flexibility limits`) accurately summarize **Dove (`2011`)**. Statement **2** is false: Dove deliberately writes **`dis-embodied`** (`with a hyphen`) to stress these amodal symbols are **acquired developmentally through embodied natural language**, NOT Cartesian ghosts!',
         teachingTakeaway: '**Dove (`2011`):** **Representational Pluralism (`1 & 3`)**; **“dis-embodied”** = amodal format learned via embodied language (`NOT Cartesianism, 2 false`).',
+        explanationHi:
+          'सही जवाब (B) है। कथन 1 और 3 बिल्कुल सही हैं; कथन 2 गलत है क्योंकि Dove का ’dis-embodied’ (हाइफन के साथ) शब्द शारीरिक भाषा-अधिगम से जुड़े अमूर्त प्रतीकों को बताता है, न कि कार्टेशियन द्वैतवाद को।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Abstract-Concept Rationale',
@@ -1422,16 +1632,25 @@ const suite: CourseStudySuite = {
         topic: 'Kiverstein & Miller (2015) vs. Mahon & Caramazza (2008): Whole-Brain Neural Reuse',
         sourceAnchor: 'Kiverstein & Miller (2015), "Radical Embodied Neuroscience"; Mahon & Caramazza (2008)',
         stem: '**Assertion (`A`):** **Julian Kiverstein & Mark Miller (`2015`)** argue that **radical embodied neuroscience** dissolves the stalemate between **Mahon & Caramazza’s (`2008`) localized amodal hubs** and **pure modal-cortex box theories**.\n**Reason (`R`):** Instead of assigning concepts to isolated static compartments (`either amodal box or motor box`) or splitting cognition cleanly from emotion, large-scale neural activity operates through **dynamic whole-brain neural reuse** coupled continuously to **organism–environment affordance landscapes**.',
+        stemHi: '**Assertion (`A`):** **Julian Kiverstein & Mark Miller (`2015`)** का तर्क है कि **radical embodied neuroscience** **Mahon & Caramazza (`2008`) के स्थानीय अमूर्त हब** और **शुद्ध मोटर-कॉर्टेक्स बॉक्स सिद्धांतों** के बीच के गतिरोध को खत्म कर देता है।\n**Reason (`R`):** अवधारणाओं को अलग-अलग स्थिर खानों में बांटने या भावना को संज्ञान से अलग करने के बजाय, दिमाग की गतिविधि **जीव-पर्यावरण affordance landscapes** से जुड़े **गतिशील पूरे-दिमाग के neural reuse** के माध्यम से काम करती है।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           'Both `A` and `R` are true, and `R` IS the correct explanation of `A`.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, लेकिन `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, लेकिन `R` गलत है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की बिल्कुल सटीक व्याख्या है।',
+          '`A` गलत है, लेकिन `R` सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both **A** and **R** are true, and **R** provides the exact neurodynamic framework (**whole-brain neural reuse + emotion–cognition integration + ecological affordances**) by which **Kiverstein & Miller (`2015`)** challenge static localization premises shared by both amodal and conservative modal theorists.',
         teachingTakeaway: '**Kiverstein & Miller (`2015`):** Replaces static *"amodal vs. motor box"* localization with **dynamic whole-brain neural reuse** embedded in organism–environment affordances.',
+        explanationHi:
+          'सही जवाब (C) है। Kiverstein & Miller (`2015`) दिमाग को ’अमूर्त बॉक्स बनाम मोटर बॉक्स’ में बांटने के बजाय पूरे दिमाग के लचीले उपयोग (*neural reuse*) और भावना-संज्ञान के मेल पर जोर देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Unlinked Claims',
@@ -1458,16 +1677,25 @@ const suite: CourseStudySuite = {
         topic: 'Taxonomic Comparison Across DSE 33 Representational Debates',
         sourceAnchor: 'Mahon & Caramazza (2008); Dove (2011); Barsalou (2003); Chemero (2009)',
         stem: 'Let `M` = “uses **modal sensorimotor simulations** constitutively”, `A` = “uses **amodal/dis-embodied representations** in core conceptual architecture”, and `R` = “posits **internal mental representations** in cognitive explanation”. Which formal assignment cleanly orders **(i) Mahon & Caramazza (`2008`)**, **(ii) Guy Dove (`2011`)**, **(iii) Barsalou (`2003`)**, and **(iv) Chemero (`2009`)**?',
+        stemHi: 'मान लें `M` = ’संवैधानिक रूप से **modal sensorimotor simulations** का उपयोग करता है’, `A` = ’मुख्य वैचारिक ढांचे में **amodal/dis-embodied representations** का उपयोग करता है’, और `R` = ’संज्ञानात्मक व्याख्या में **आंतरिक मानसिक प्रतिनिधित्व** मानता है’। **(i) Mahon & Caramazza (`2008`)**, **(ii) Guy Dove (`2011`)**, **(iii) Barsalou (`2003`)**, और **(iv) Chemero (`2009`)** का सही क्रम क्या है?',
         options: [
           '(i) `¬R ∧ ¬M`; (ii) `M ∧ ¬A`; (iii) `A ∧ ¬M`; (iv) `R ∧ M ∧ A`',
           '(i) `M ∧ ¬A`; (ii) `¬R`; (iii) `A ∧ ¬M`; (iv) `M ∧ A`',
           '(i) `R ∧ M ∧ A`; (ii) `¬M ∧ A`; (iii) `¬R`; (iv) `M ∧ ¬A`',
           '(i) `R ∧ A ∧ ¬M` *(constitutively)*; (ii) `R ∧ M ∧ A`; (iii) `R ∧ M ∧ ¬A`; (iv) `¬R ∧ ¬M ∧ ¬A`',
         ],
+        optionsHi: [
+          'क्रम: (i) `¬R ∧ ¬M`; (ii) `M ∧ ¬A`; (iii) `A ∧ ¬M`; (iv) `R ∧ M ∧ A`',
+          'क्रम: (i) `M ∧ ¬A`; (ii) `¬R`; (iii) `A ∧ ¬M`; (iv) `M ∧ A`',
+          'क्रम: (i) `R ∧ M ∧ A`; (ii) `¬M ∧ A`; (iii) `¬R`; (iv) `M ∧ ¬A`',
+          'क्रम: (i) `R ∧ A ∧ ¬M` *(संवैधानिक रूप से)*; (ii) `R ∧ M ∧ A`; (iii) `R ∧ M ∧ ¬A`; (iv) `¬R ∧ ¬M ∧ ¬A`',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D maps the four-way spectrum with surgical precision: **(i) Mahon & Caramazza (`2008`)** retain amodal cores (`R ∧ A ∧ ¬M` constitutively); **(ii) Dove (`2011`)** defends pluralism (`R ∧ M ∧ A`); **(iii) Barsalou (`2003`)** defends non-amodal modal simulation (`R ∧ M ∧ ¬A`); **(iv) Chemero (`2009`)** rejects internal representations entirely (`¬R ∧ ¬M ∧ ¬A`).',
         teachingTakeaway: '**DSE 33 Spectrum:** **Mahon/Caramazza (`A, ¬M`)** ↔ **Dove (`M ∧ A`)** ↔ **Barsalou (`M, ¬A`)** ↔ **Chemero (`¬R`)**.',
+        explanationHi:
+          'सही जवाब (D) है। यह DSE 33 के पूरे स्पेक्ट्रम को दिखाता है: Mahon & Caramazza (`A, ¬M`), Dove (`M ∧ A` बहुलवाद), Barsalou (`M, ¬A` मोडलवाद), और Chemero (`¬R` प्रतिनिधित्व-विरोधी)।',
         distractorAnalysis: {
           0: {
             trapName: 'Scrambled Assignments',
@@ -1495,6 +1723,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Foundations of Embodied & Enactive Cognition',
         instruction: 'Match each **Unit 1 theorist or text** (`Column A`) to its exact **signature concept or thesis** (`Column B`).',
+        instructionHi:
+          'Column A के प्रत्येक Unit 1 सिद्धांतकार या ग्रंथ को Column B में उसके सटीक मुख्य सिद्धांत से मिलाएं।',
         columnAHeader: 'Thinker / Text',
         columnBHeader: 'Signature Concept / Thesis',
         pairs: [
@@ -1503,30 +1733,40 @@ const suite: CourseStudySuite = {
             left: 'Andy Clark (1997, Chs. 1–3)',
             right: '007 Principle, action-oriented representations, epistemic action, and externally scaffolded “leaky mind”',
             rationale: 'Clark revises computationalism toward action-oriented brain–body–world scaffolding.',
+            rationaleHi:
+              '**Andy Clark (`1997`)** 007 Principle, action-oriented representations, epistemic action और बाहरी सहारे वाले ’leaky mind’ को सामने रखते हैं।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Varela, Thompson & Rosch (1991, Chs. 1 & 8)',
             right: 'Enaction as structural coupling bringing forth a world, bridging phenomenology and Buddhist śūnyatā',
             rationale: 'Steers a Middle Way between objectivist realism and subjectivist idealism.',
+            rationaleHi:
+              '**Varela, Thompson & Rosch (`1991`)** *enaction* को *structural coupling* से जोड़ते हैं और फेनोमेनोलॉजी व बौद्ध *śūnyatā* के बीच पुल बनाते हैं।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Evan Thompson (2011)',
             right: 'Radical Embodiment: precarious autopoietic autonomy, sense-making, and the phenomenological body–body problem',
             rationale: 'Contrasts living biological autonomy sharply with conservative/functionalist embodiment.',
+            rationaleHi:
+              '**Evan Thompson (`2011`)** *Radical Embodiment* में *precarious autopoietic autonomy*, *sense-making* और *body–body problem* की व्याख्या करते हैं।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Maurice Merleau-Ponty (1962) / Hubert Dreyfus (2002)',
             right: 'Lived bodily intentionality (Leib) and skilled coping “intelligence without representation”',
             rationale: 'Key phenomenological Suggested Readings grounding non-Cartesian bodily engagement.',
+            rationaleHi:
+              '**Maurice Merleau-Ponty (`1962`) / Hubert Dreyfus (`2002`)** जीवित शारीरिक इरादे (*Leib*) और बिना प्रतिनिधित्व वाले कुशल व्यवहार (*skilled coping*) को आधार देते हैं।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Garzón & Keijzer (2011)',
             right: 'Minimal cognition in aneural plants via adaptive root tropisms and physiological signaling',
             rationale: 'Tests life–mind continuity below nervous systems.',
+            rationaleHi:
+              '**Garzón & Keijzer (`2011`)** जड़ों के अनुकूलन और शारीरिक संकेतों के जरिए बिना न्यूरॉन वाले पौधों में न्यूनतम संज्ञान को परखते हैं।',
           },
         ],
       },
@@ -1536,6 +1776,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Sensorimotor Perception & Its Neuroscientific Challenges',
         instruction: 'Match each **Unit 2 concept or case** (`Column A`) to its exact **explanatory role** (`Column B`).',
+        instructionHi:
+          'Column A की प्रत्येक Unit 2 अवधारणा या मामले को Column B में उसकी सटीक व्याख्यात्मक भूमिका से मिलाएं।',
         columnAHeader: 'Concept / Case',
         columnBHeader: 'Explanatory Role in Unit 2',
         pairs: [
@@ -1544,30 +1786,40 @@ const suite: CourseStudySuite = {
             left: 'Sensorimotor Contingencies (O’Regan & Noë 2001)',
             right: 'Lawful couplings between bodily/eye movement and sensory change whose practical mastery constitutes seeing',
             rationale: 'Replaces internal cortical picture-building with skillful sensorimotor exploration.',
+            rationaleHi:
+              '**Sensorimotor Contingencies (`O’Regan & Noë 2001`)** शरीर/आंख की गति और संवेदी बदलाव के नियमबद्ध जुड़ाव हैं जिनकी महारत ही देखना है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'World as Outside Memory (O’Regan & Noë 2001)',
             right: 'Explains change blindness by showing the brain probes stable external scenes on demand via saccades',
             rationale: 'Refutes the claim that brains store rich high-resolution internal scene buffers.',
+            rationaleHi:
+              '**World as Outside Memory (`O’Regan & Noë 2001`)** *change blindness* को यह दिखाकर समझाता है कि दिमाग जरूरत पर बाहरी दृश्य को ही जांचता है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Presence in Absence & P-Properties (Noë 2004)',
             right: 'Virtual visual access to occluded surfaces plus objective viewpoint-relative spatial relations',
             rationale: 'Solves perceptual presence and constancy without inner sense-data or mental paint.',
+            rationaleHi:
+              '**Presence in Absence & P-Properties (`Noë 2004`)** छिपी सतहों तक वर्चुअल पहुंच और वस्तुनिष्ठ दृष्टिकोण-सापेक्ष स्थानिक संबंधों को समझाता है।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Patient D.F. & Ebbinghaus Illusion (Clark 2006)',
             right: 'Ventral-stream conscious perception dissociates from spared/veridical dorsal-stream motor grasping',
             rationale: 'Grounds Clark’s primary challenge against pure “vision as dance” sensorimotor identity.',
+            rationaleHi:
+              '**Patient D.F. & Ebbinghaus Illusion (`Clark 2006`)** दिखाते हैं कि चेतन *ventral* धारणा और सही *dorsal* मोटर पकड़ एक-दूसरे से अलग हो सकते हैं।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Jesse Prinz (2008, “Is Consciousness Embodied?”)',
             right: 'Distinguishes causal bodily shaping from cortical intermediate-level neural correlates of consciousness',
             rationale: 'Suggested Reading reinforcing Clark’s (`2006`) caution on offline/phenomenal consciousness.',
+            rationaleHi:
+              '**Jesse Prinz (`2008`)** शारीरिक कारण-प्रभाव को चेतना के मध्यवर्ती-स्तर के कॉर्टिकल न्यूरल सहसंबंधों से अलग करते हैं।',
           },
         ],
       },
@@ -1577,6 +1829,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Grounded Abstraction & Embodied Mathematics',
         instruction: 'Match each **Unit 3 mechanism** (`Column A`) to its exact **theoretical function** (`Column B`).',
+        instructionHi:
+          'Column A के प्रत्येक Unit 3 तंत्र को Column B में उसके सटीक सैद्धांतिक कार्य से मिलाएं।',
         columnAHeader: 'Unit 3 Mechanism',
         columnBHeader: 'Theoretical Function',
         pairs: [
@@ -1585,30 +1839,40 @@ const suite: CourseStudySuite = {
             left: 'Simulators & Type–Token Binding (Barsalou 2003)',
             right: 'Attention-extracted modal convergence networks enabling categorical predication without amodal symbols',
             rationale: 'Demonstrates schematic abstraction inside Perceptual Symbol Systems (`PSS`).',
+            rationaleHi:
+              '**Simulators & Type–Token Binding (`Barsalou 2003`)** ध्यान से निकले मोडल नेटवर्क हैं जो बिना अमूर्त प्रतीकों के श्रेणीबद्ध अमूर्तता देते हैं।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Situated Conceptualizations (Barsalou 2003)',
             right: 'Dynamic multimodal packages uniting object, bodily action, setting, and introspective states per context',
             rationale: 'Replaces rigid context-free semantic dictionary entries.',
+            rationaleHi:
+              '**Situated Conceptualizations (`Barsalou 2003`)** संदर्भ के अनुसार वस्तु, क्रिया, माहौल और भीतरी भाव को जोड़ने वाले गतिशील पैकेज हैं।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Image Schemas & Grounding Metaphors (Núñez 2006/2008)',
             right: 'Projecting bodily Source–Path–Goal and Container logic onto arithmetic, zero, and negative numbers',
             rationale: 'Explains mathematical structure without Platonist forms or arbitrary relativism.',
+            rationaleHi:
+              '**Image Schemas & Grounding Metaphors (`Núñez 2006/2008`)** शरीर के *Source–Path–Goal* और *Container* तर्क को अंकगणित, शून्य और ऋण संख्याओं पर लागू करते हैं।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Basic Metaphor of Infinity / BMI (Núñez 2006/2008)',
             right: 'Mapping a bounded process’s unique completed end-state onto unending iteration to yield ∞ and ℵ₀',
             rationale: 'Bridges potential infinity into actual completed infinity and calculus limits.',
+            rationaleHi:
+              '**Basic Metaphor of Infinity (`Núñez 2006/2008`)** किसी सीमित प्रक्रिया की अंतिम अवस्था को अंतहीन क्रम पर लागू करके `∞` और `ℵ₀` बनाती है।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Fictive Motion & Co-Speech Gesture (Núñez 2006/2008)',
             right: 'Dynamic spatial trajectories (“the curve approaches zero”) manifested in real-time mathematician hand motion',
             rationale: 'Provides empirical evidence of active embodied metaphor during formal mathematical reasoning.',
+            rationaleHi:
+              '**Fictive Motion & Co-Speech Gesture (`Núñez 2006/2008`)** गणितज्ञों की भाषा और हाथ की गति में दिखने वाले सक्रिय शारीरिक रूपक का सबूत देते हैं।',
           },
         ],
       },
@@ -1618,6 +1882,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Critiques, Pluralism & Radical Neurodynamics',
         instruction: 'Match each **Unit 4 position** (`Column A`) to its exact **critical thesis or evidence** (`Column B`).',
+        instructionHi:
+          'Column A के प्रत्येक Unit 4 पक्ष को Column B में उसके सटीक आलोचनात्मक सिद्धांत या सबूत से मिलाएं।',
         columnAHeader: 'Critique / Framework',
         columnBHeader: 'Core Argument / Evidence',
         pairs: [
@@ -1626,30 +1892,40 @@ const suite: CourseStudySuite = {
             left: 'Secondary Spreading Activation (Mahon & Caramazza 2008)',
             right: 'Motor fMRI activity during verb reading may cascade downstream from an amodal conceptual core',
             rationale: 'Exposes the correlation-vs.-constitution ambiguity in neuro-embodiment.',
+            rationaleHi:
+              '**Secondary Spreading Activation (`Mahon & Caramazza 2008`)** कहता है कि क्रिया-शब्द पढ़ते समय मोटर गतिविधि अमूर्त मूल से नीचे की ओर फैला असर हो सकती है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Apraxia & Grounding by Interaction (Mahon & Caramazza 2008)',
             right: 'Spared tool concepts despite lost tool use motivate amodal representations enriched by sensorimotor feedback',
             rationale: 'Preserves embodiment findings without reducing concepts to motor simulation.',
+            rationaleHi:
+              '**Apraxia & Grounding by Interaction (`Mahon & Caramazza 2008`)** दिखाता है कि औजार न चला पाने पर भी उसकी समझ बनी रहती है, जो अमूर्त मूल + संवेदी-मोटर संवाद को पुष्ट करता है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Dis-embodied Linguistic Symbols (Dove 2011)',
             right: 'Arbitrary, amodal tokens acquired via embodied language enabling abstractness and semantic flexibility',
             rationale: 'Backbone of Dove’s Representational Pluralism (`modal + dis-embodied`).',
+            rationaleHi:
+              '**Dis-embodied Linguistic Symbols (`Dove 2011`)** शारीरिक भाषा से सीखे गए मनमाने, अमूर्त टोकन हैं जो अमूर्तता और लचीलापन देते हैं।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Kiverstein & Miller (2015, Radical Embodied Neuroscience)',
             right: 'Whole-brain dynamic neural reuse and emotion–cognition integration dissolve localized-box debates',
             rationale: 'Reframes the Mahon & Caramazza vs. Barsalou localization dispute.',
+            rationaleHi:
+              '**Kiverstein & Miller (`2015`)** पूरे दिमाग के गतिशील *neural reuse* और भावना-संज्ञान के मेल से स्थानीय-बॉक्स वाली बहस को खत्म करते हैं।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Anthony Chemero (2009, Radical Embodied Cognitive Science)',
             right: 'Unites Gibsonian ecological affordances and dynamical systems to eliminate internal representations',
             rationale: 'Pushes anti-representationalism against both Dove (`2011`) and Clark (`1997/2006`).',
+            rationaleHi:
+              '**Anthony Chemero (`2009`)** गिब्सन के *ecological affordances* और डायनेमिकल सिस्टम को जोड़कर आंतरिक मानसिक प्रतिनिधित्व को पूरी तरह हटाते हैं।',
           },
         ],
       },
@@ -1664,6 +1940,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Andy Clark’s (`1997`, *Being There* Chs. 1–3)** concepts of **epistemic action**, **environmental scaffolding**, and the **007 Principle**, showing how they undermine classical central planning.',
+        questionHi:
+          '**Andy Clark (`1997`, *Being There* Chs. 1–3)** की **epistemic action**, **environmental scaffolding**, और **007 Principle** की अवधारणाओं को समझाएं और दिखाएं कि वे क्लासिकल केंद्रीय योजना को कैसे कमजोर करती हैं।',
         keyTermsToInclude: [
           'Classical SMPA (Sense–Model–Plan–Act)',
           '007 Principle & Action-Oriented Representation',
@@ -1678,6 +1956,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Being There* (`1997`, Chs. 1–3), **Andy Clark** challenges classical AI’s **Sense–Model–Plan–Act (`SMPA`)** paradigm—the assumption that intelligent agents must build rich, neutral, viewer-independent inner models before acting. Biological brains evolved under tight real-time and metabolic budgets, obeying Clark’s **007 Principle**: *know only as much as you need to get the job done, leaving the rest in the environment*. Accordingly, neural states typically operate as **action-oriented representations**—minimal control structures simultaneously encoding world features and motor affordances.\n\nCrucially, **Chapter 3** demonstrates how intelligence leaks beyond skin and skull (`the leaky mind`) through **environmental scaffolding** and **epistemic actions**. Unlike **pragmatic actions** (`moving an object closer to a physical goal`), an **epistemic action**—such as a Tetris player rapidly rotating falling shapes on screen before deciding where to place them—physically alters the external world specifically to **offload working memory and simplify internal search**. Combined with **stigmergy** (`termites building arches via mud cues`) and external tools (`notebooks, diagrams, language`), cognition emerges across coupled **brain–body–world loops** rather than inside an isolated central planner.',
+        simpleAnswerHi:
+          'सबसे पहले क्लासिकल *SMPA* (`Sense–Model–Plan–Act`) की तुलना **Clark (`1997`)** के जीवित दिमाग के मॉडल से करें: दिमाग हर चीज का पूरा नक्शा बनाने के बजाय **007 Principle** (’उतना ही जानो जितना काम के लिए जरूरी है’) पर चलता है। फिर **epistemic action** (`Kirsh & Maglio का Tetris घुमाना`) समझाएं—जो काम करने के बजाय सोचने का बोझ कम करने के लिए बाहरी दुनिया को बदलता है। अंत में **external scaffolding** (`कागज-कलम से गणित, भाषा के लेबल`) जोड़कर दिखाएं कि मन केवल खोपड़ी तक सीमित न रहकर *action-oriented representations* और पर्यावरण के साथ मिलकर काम करता है।',
         examinerNote:
           'Reward sharp distinction between **epistemic** and **pragmatic** action, plus accurate grounding of **action-oriented representations** (`Clark retains revised representations, unlike Dreyfus 2002`).',
         sourceAnchor: 'Andy Clark (1997), Being There, Chs. 1–3',
@@ -1690,6 +1970,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Compare **Varela, Thompson & Rosch’s (`1991`, Chs. 1 & 8)** *Enactive Structural Coupling* and **Evan Thompson’s (`2011`)** *Radical Embodiment* against **Andy Clark’s (`1997`)** *Extended Functionalist Embodiment*, evaluating how **autopoietic precariousness** and ***śūnyatā*** reshape the **mind–body problem**.',
+        questionHi:
+          '**Varela, Thompson & Rosch (`1991`, Chs. 1 & 8)** के *Enactive Structural Coupling* और **Evan Thompson (`2011`)** के *Radical Embodiment* की तुलना **Andy Clark (`1997`)** के *Extended Functionalist Embodiment* से करें, और मूल्यांकन करें कि **autopoietic precariousness** और ***śūnyatā*** **mind–body problem** को कैसे नया रूप देते हैं।',
         keyTermsToInclude: [
           'Fundamental Circularity & Lived Experience (Leib vs. Körper)',
           'Enaction, Structural Coupling & Bringing Forth a World',
@@ -1707,6 +1989,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Two Revolutions Within Embodied Cognition:** Unit 1 of **DSE 33** reveals that “embodied cognition” is not a single monolithic doctrine. While **Andy Clark (`1997`)**, **Francisco Varela, Evan Thompson & Eleanor Rosch (`1991`)**, and **Evan Thompson (`2011`)** unite against skull-bound classical cognitivism (`Sense–Model–Plan–Act`), they diverge sharply over *what* embodiment fundamentally requires: **functionalist computational offloading (`Clark`)** versus **precarious, self-producing living autonomy (`VTR 1991`; `Thompson 2011`)**.\n\n**2. Clark’s (`1997 Chs. 1–3`) Action-Oriented Extended Functionalism:** In *Being There*, **Andy Clark** portrays the brain as an opportunistic controller obeying the **007 Principle** (`storing only minimal task-relevant parameters`). Rather than constructing neutral encyclopedic world-models, neural systems compute **action-oriented representations** and leak outward into bodily motion and **environmental scaffolding**—exemplified by **epistemic actions** (`rotating Tetris pieces externally to reduce mental effort`), **stigmergy**, and notebooks. Crucially, however, Clark’s framework remains **computational-functionalist**: body and world count primarily as extra **representational and computational machinery**, leaving open in principle whether non-living silicon artifacts executing equivalent functional loops could think.\n\n**3. Varela, Thompson & Rosch (`1991 Chs. 1 & 8`): Enaction, Structural Coupling & *Śūnyatā*:** *The Embodied Mind* launches a far deeper phenomenological and ontological critique. In **Chapter 1**, **Varela, Thompson, and Rosch (`VTR`)** identify cognitive science’s **fundamental circularity**: researchers inevitably study mind from within lived conscious experience (`Merleau-Ponty’s 1962` lived body **`Leib`**), yet orthodox cognitive science erases subjectivity—motivating VTR’s disciplined integration of **phenomenology** and **Buddhist mindfulness (`śamatha–vipaśyanā`)**.\n\nIn **Chapter 8**, VTR define **Enaction** through two pillars: *(1)* perception consists in **perceptually guided action**, and *(2)* cognitive structures emerge from **recurrent sensorimotor patterns** enabling perceptually guided action. Through **structural coupling**, organism and niche mutually perturb and co-specify one another over evolutionary and developmental history—**bringing forth a world** (`exemplified by color vision, which matches neither raw wavelengths nor arbitrary private fantasies`). Rejecting the **“chicken-and-egg” deadlock** between **objectivism** (`a pre-given world mirrored inside`) and **subjectivism** (`a pre-given mind projecting outward`), VTR invoke **Nāgārjuna’s *śūnyatā*** (`emptiness of independent self-existence / svabhāva`): neither inner ego nor outer world holds an absolute metaphysical foundation; both arise co-dependently (**groundlessness**).\n\n**4. Thompson (`2011`): Radical Embodiment, Precariousness & the Body–Body Problem:** In *"Radical Embodiment"* (**2011**), **Evan Thompson** sharpens this enactive insight into an explicit critique of weak/functionalist embodiment. Genuine cognition requires **autonomous living organization (`autopoiesis`)**: a self-producing metabolic network whose components continually regenerate its own semi-permeable boundary (`operational closure`), while remaining **thermodynamically open** to continuous energy/matter flow.\n\nThe decisive hinge separating living minds from inert robots is **precariousness**: because an organism’s molecular constituents naturally decay outside active self-maintenance, its continued existence is constitutively at stake. Paired with **adaptivity**, precarious autonomy generates **intrinsic biological normativity (`sense-making`)**—transforming neutral molecules into nourishment or poison even in single cells (`or aneural plants, as **Garzón & Keijzer 2011** argue`). Consequently, **Thompson (`2011`)** dissolves the unsolvable Cartesian **mind–body problem** (`how non-physical mind interacts with dead mechanical matter`) into the **body–body problem**: clarifying how the **lived experiential body (`Leib`)** and the **living autopoietic organism (`Körper` understood dynamically)** constitute inseparable aspects of one autonomous life-process.\n\n**5. Critical Evaluation (`Chauvinism vs. Intrinsic Intentionality`):** Extended functionalists (`Clark 1997, 2006`) worry that tying cognition strictly to **wet autopoietic metabolism** risks **biological chauvinism**, arbitrarily excluding future robots or marginalizing detailed neural-stream analysis. **Thompson (`2011`)** counters decisively that life–mind continuity is principled, not chauvinistic: without **precarious self-maintenance**, artificial computers possess only **observer-relative (`derived`) goals** assigned by human programmers, whereas autopoietic organisms generate **intrinsic meaning (`non-derived sense-making`)** from the inside out—establishing why **Radical Embodiment** challenges not merely where cognition happens (`brain vs. world`), but *what* living mind fundamentally is.',
+        simpleAnswerHi:
+          'इस 20 अंकों के निबंध में दिखाएं कि embodied cognition एक जैसा नहीं है: **Clark (`1997`)** के लिए यह कार्यात्मक *scaffolding* (’leaky mind’ और 007 Principle) है, जबकि **VTR (`1991`)** और **Thompson (`2011`)** के लिए यह जीवित जीवन की **autopoietic precariousness** और **operational closure** (जो थर्मोडायनामिक रूप से खुला रहता है) पर टिका है। समझाएं कि *śūnyatā* कैसे वस्तुनिष्ठ और आत्मनिष्ठ दोनों चरम स्थितियों से बचकर *structural coupling* से मन और दुनिया का सह-उद्भव दिखाता है, और Thompson कैसे *mind–body problem* को *body–body problem* में बदलते हैं। अंत में Clark के ’biological chauvinism’ वाले आरोप और Thompson के *intrinsic normativity* वाले जवाब का संतुलित मूल्यांकन करें।',
         examinerNote:
           'Top-band essays clearly contrast **Clark’s functionalist scaffolding** against **VTR/Thompson’s autopoietic precariousness**, accurately explain **operational closure ≠ thermodynamic isolation**, and articulate **śūnyatā** and the **body–body problem**.',
         sourceAnchor: 'Clark (1997 Chs. 1–3); VTR (1991 Chs. 1 & 8); Thompson (2011); Suggested: Merleau-Ponty (1962), Garzón & Keijzer (2011)',
@@ -1719,6 +2003,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **O’Regan & Noë’s (`2001`) Sensorimotor Contingency (`SMC`) approach to vision** and explain how **Alva Noë (`2004`)** accounts for **perceptual presence (`presence in absence`)**.',
+        questionHi:
+          '**O’Regan & Noë (`2001`) के Sensorimotor Contingency (`SMC`) दृष्टिकोण** का सार लिखें और समझाएं कि **Alva Noë (`2004`)** **perceptual presence (`presence in absence`)** को कैसे समझाते हैं।',
         keyTermsToInclude: [
           'Laws of Sensorimotor Contingencies (SMCs)',
           'World as Outside Memory & Change Blindness',
@@ -1733,6 +2019,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"A Sensorimotor Approach to Vision and Visual Consciousness"* (`2001`), **J. Kevin O’Regan and Alva Noë** reject the classical orthodoxy that seeing consists in building a detailed internal visual picture inside the brain. Citing **change blindness** and **inattentional blindness**, they argue the brain stores minimal detail internally and relies on the physical **world as an outside memory** queried on demand via eye and head movements. Visual experience is an **enactive skill**: practical **mastery of the laws of sensorimotor contingencies (`SMCs`)**—the systematic rules governing how sensory inputs change with bodily movement (`distinct for vision versus hearing or touch`).\n\nIn *Action in Perception* (`2004`), **Alva Noë** applies this insight to **perceptual presence** (`presence in absence`) and **perceptual constancy**. We visually experience a whole tomato (`even though its back surface reflects zero light to our eyes`) or a whole cat behind a picket fence not via internal cortical fill-in, but through **virtual sensorimotor accessibility**: implicit practical knowledge of how moving our head or eyes brings hidden profiles into view. Similarly, **perspectival properties (`P-properties`, like a tilted plate’s elliptical profile)** are **objective relational spatial facts**; grasping their lawful covariance under bodily movement constitutes **perceptual constancy**.',
+        simpleAnswerHi:
+          '**O’Regan & Noë (`2001`)** के इस मुख्य तर्क से शुरू करें कि *change blindness* और *inattentional blindness* साबित करती हैं कि दिमाग अंदर कोई पूरा फोटो नहीं रखता, बल्कि दुनिया को **outside memory** की तरह पढ़ता है और देखना **SMCs** की व्यावहारिक महारत (`dispositional know-how`) है। इसके बाद **Noë (`2004`)** की **presence in absence** समझाएं: टमाटर का पिछला हिस्सा न दिखते हुए भी हमें इसलिए महसूस होता है क्योंकि हम जानते हैं कि हिलने पर वह कैसे दिखेगा। अंत में **perspectival properties (`P-properties`)** को निजी मानसिक पेंट के बजाय वस्तुनिष्ठ दृष्टिकोण-सापेक्ष संबंध बताकर स्पष्ट करें।',
         examinerNote:
           'Check that **SMC mastery** is correctly framed as **practical dispositional know-how**, and **P-properties** as **objective relational facts** rather than inner mental paint.',
         sourceAnchor: 'O’Regan & Noë (2001), BBS 24(5); Alva Noë (2004), Action in Perception',
@@ -1745,6 +2033,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically examine **Andy Clark’s (`2006`, *“Vision as Dance?”*) three challenges to Sensorimotor Contingency Theory**, focusing closely on **ventral/dorsal visual dissociation (`Patient D.F.` & `Ebbinghaus illusion`)** and **Noë’s possible counter-reply**.',
+        questionHi:
+          'Sensorimotor Contingency Theory पर **Andy Clark (`2006`, *’Vision as Dance?’*) की तीन चुनौतियों** की आलोचनात्मक जांच करें, विशेष रूप से **ventral/dorsal दृश्य अलगाव (`Patient D.F.` और `Ebbinghaus illusion`)** तथा **Noë के संभावित उत्तर** पर ध्यान देते हुए।',
         keyTermsToInclude: [
           'Weak vs. Strong Sensorimotor Actionism',
           'Milner & Goodale: Ventral (Perception) vs. Dorsal (Action) Streams',
@@ -1761,6 +2051,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Vision as Dance? Three Challenges for Sensorimotor Contingency"* (*Psyche* 12, **2006**), **Andy Clark** offers an influential internal critique of **O’Regan & Noë (`2001`)** and **Noë (`2004`)**. Far from retreating to disembodied cognitivism (`Clark 1997`), Clark distinguishes **weak SMC theory** (`bodily action dynamically aids visual sampling`) from **strong SMC actionism** (`visual consciousness IS nothing over and above practical mastery of sensorimotor laws`), pressing **three sharp empirical and philosophical challenges**.\n\n**1. Challenge One — The Two-Visual-Streams Dissociation (`Milner & Goodale`):** Primate visual neuroscience reveals two functionally distinct pathways: a **dorsal stream (`“vision-for-action”`, parietal)** guiding real-time reaching and grasping, and a **ventral stream (`“vision-for-perception”`, temporal)** supporting conscious object recognition and visual phenomenology. Two striking cases split motor skill cleanly from conscious seeing:\n- **Patient D.F. (`Visual Form Agnosia`):** Following ventral-stream damage, D.F. cannot consciously identify or match with her fingers whether a mail slot is vertical or tilted (`lost conscious form`), yet when asked to *post a letter*, her hand rotates **smoothly and accurately** into the slot (`intact dorsal SMCs`).\n- **The Ebbinghaus / Titchener Size-Contrast Illusion:** Surrounding large circles deceive **conscious ventral perception** into judging a center disk smaller—yet when subjects reach to pinch the disk, their **dorsal grip aperture** scales accurately to its **true physical size**.\nIn both cases, **skilled sensorimotor grasping (`dorsal`)** and **conscious visual experience (`ventral`)** dissociate doubly—refuting any simple identity between motor contingency mastery and visual awareness.\n\n**2. Challenges Two & Three — Motor Granularity and Neural Representations:** Second, **Clark (`2006`)** presses a **granularity mismatch**: human hands continually exploit millisecond-scale biomechanical sensorimotor laws (`fine grip-force adjustments`) that never appear in conscious visual phenomenology, whereas conscious color/shape perception stays stable across radically different motor strategies. Third (`echoed by **Jesse Prinz 2008**, Suggested`), **REM dreaming, visual imagery, and paralyzed perception** demonstrate that visual phenomenology persists offline—pointing squarely toward **internal ventral-stream neural representations** (`specialized cortical encodings`) as indispensable substrates of conscious experience.\n\n**3. Evaluation — Noë’s Counter-Reply and Clark’s Rejoinder:** **Noë (`2004/2006`)** counters vigorously that Clark caricatures SMCs by equating them with **sub-personal dorsal motor reflexes**. Conscious visual presence depends on **person-level, attention-poised exploratory contingencies** (`scrutinizing, comparing, and reporting`—capacities **D.F.** genuinely lacks!), not unconscious parietal grip circuits. Yet **Clark (`2006`)** notes a telling circularity risk: if “genuine visual SMCs” are defined retroactively as *whichever* couplings align with **ventral-stream conscious awareness**, then **ventral representational architecture**, rather than sensorimotor action itself, does the crucial explanatory work—motivating a balanced **sensorimotor-plus-ventral-representation** synthesis.',
+        simpleAnswerHi:
+          'सबसे पहले स्पष्ट करें कि **Clark (`2006`)** embodied cognition के खिलाफ नहीं हैं, बल्कि केवल *strong SMC actionism* पर सवाल उठाते हैं। उनकी तीन चुनौतियां क्रम से रखें: (1) **Two Visual Streams**—**Patient D.F.** में *ventral* नुकसान के बावजूद *dorsal* पकड़ सही रहना और *Ebbinghaus* भ्रम में दोनों धाराओं का अलग व्यवहार; (2) **Granularity**—सूक्ष्म मोटर समायोजन अचेतन रहते हैं; और (3) **Offline/Neural Representations** (`Prinz 2008` से जोड़ते हुए)—लकवे और REM सपनों में बिना गति के दृश्य अनुभव होना। अंत में *person-level* महारत वाला Noë का जवाब और Clark की यह जवाबी आपत्ति लिखें कि इससे तर्क गोल घूमने का खतरा है।',
         examinerNote:
           'Ensure accurate neuropsychological detail on **D.F. (`ventral loss / dorsal sparing`)** and **Ebbinghaus (`ventral fooled / dorsal veridical`)**, plus both **Noë’s personal-level reply** and **Clark’s rejoinder**.',
         sourceAnchor: 'Andy Clark (2006), Psyche 12: 22–43; Suggested: Prinz (2008)',
@@ -1773,6 +2065,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Lawrence Barsalou (`2003`)** defend the possibility of **conceptual abstraction within Perceptual Symbol Systems (`PSS`)** without reverting to **amodal Mentalese**?',
+        questionHi:
+          '**Lawrence Barsalou (`2003`)** **amodal Mentalese** पर लौटे बिना **Perceptual Symbol Systems (`PSS`)** के भीतर **वैचारिक अमूर्तता (conceptual abstraction)** की संभावना का बचाव कैसे करते हैं?',
         keyTermsToInclude: [
           'Holistic Recordings vs. Schematic Perceptual Symbols',
           'Selective Attention & Conjunctive Simulators',
@@ -1787,6 +2081,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Abstraction in Perceptual Symbol Systems"* (`2003`), **Lawrence Barsalou** dismantles the classical assumption that conceptual abstraction demands **amodal symbols** divorced from perception and action. Classical critics mistakenly equate modal representations with **holistic analog recordings** (`rigid camera photographs`). By contrast, a **Perceptual Symbol System (`PSS`)** uses **selective attention** to extract recurring schematic components across visual, motor, and **introspective (`emotional/cognitive`)** experience, encoding them inside **conjunctive association zones (`simulators`)**.\n\n**Barsalou (`2003`)** demonstrates three forms of **non-amodal abstraction**: *(1)* **Type–Token Categorical Binding**, where a schematic simulator (`e.g., CHAIR`) binds dynamically to perceived individuals to support predication and taxonomy; *(2)* **Schematic Interpretive Extraction**, compressing variable exemplars into productive frames capable of infinite recombination; and *(3)* **Situated Conceptualizations**, where concepts activate as context-tailored **multimodal simulations** integrating agent actions, physical settings, and internal goals—explaining empirical **modality-switching costs** and **action–sentence priming** that pure amodal dictionaries fail to predict.',
+        simpleAnswerHi:
+          'पहले क्लासिकल आलोचकों की आपत्ति बताएं कि वे मोडल प्रतिनिधित्व को एक कठोर और बिना कटे-छंटे कैमरा फोटो जैसा मान लेते हैं। फिर **Barsalou (`2003`)** का जवाब समझाएं: **selective attention** संवेदी-मोटर अनुभव से बार-बार आने वाले योजनाबद्ध हिस्सों को निकालकर **simulators** बनाती है। अंत में अमूर्तता के तीन रूप—**type–token categorical binding**, **schematic interpretive compression**, और **situated conceptualizations**—बताकर दिखाएं कि *PSS* बिना अमूर्त प्रतीकों के ही पूरी अमूर्तता दे सकता है।',
         examinerNote:
           'Verify clean distinction between **holistic camera photos** and **attention-extracted schematic simulators**, plus accurate mention of **situated conceptualizations**.',
         sourceAnchor: 'Lawrence W. Barsalou (2003), Phil. Trans. R. Soc. B 358: 1177–1187',
@@ -1799,6 +2095,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explicate **Rafael Núñez’s (`2006/2008`)** theory of **Embodied Mathematics**, detailing how **image schemas**, **conceptual metaphors**, **fictive motion**, **gesture**, and the **Basic Metaphor of Infinity (`BMI`)** challenge Mathematical Platonism.',
+        questionHi:
+          '**Rafael Núñez (`2006/2008`)** के **Embodied Mathematics** सिद्धांत की व्याख्या करें, और विस्तार से बताएं कि **image schemas**, **conceptual metaphors**, **fictive motion**, **gesture**, और **Basic Metaphor of Infinity (`BMI`)** Mathematical Platonism को कैसे चुनौती देते हैं।',
         keyTermsToInclude: [
           'Mathematical Platonism vs. Embodied Grounding',
           'Innate Subitizing & Image Schemas (Container, Source–Path–Goal)',
@@ -1814,6 +2112,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Embodied Mathematics"* (**2006/2008**, building with George Lakoff), **Rafael E. Núñez** challenges both **Mathematical Platonism** (`numbers inhabiting a transcendent, mind-independent realm`) and disembodied formalist symbol manipulation. Rather than hanging from Platonic skyhooks, formal mathematics—from elementary counting to transfinite set theory—is systematically constructed by finite human brains via **bodily image schemas**, **conceptual metaphors**, and **sensorimotor dynamics**.\n\n**1. Image Schemas and Arithmetic Grounding Metaphors:** Alongside innate small-number **subitizing** (`1–4`), human mathematics draws inferential logic from pre-linguistic **image schemas** (`Container` grounding set membership and inclusion; `Source–Path–Goal` grounding directed sequences and limits). **Conceptual metaphors** project concrete inferential structure onto numbers: **Arithmetic as Object Collection** maps addition onto piling physical objects (`intuitive for natural numbers, yet strained by zero or negatives`), whereas **Arithmetic as Motion Along a Path** maps numbers onto locations along a directed line—making **zero (`origin`)** and **negative numbers (`steps behind origin`)** seamlessly intelligible.\n\n**2. Fictive Motion and Co-Speech Gesture:** Crucially, **Núñez (`2006/2008`)** shows embodied metaphors operate *live* inside rigorous calculus and analysis. Even though formal `ε–δ` definitions describe strictly static sets of numbers, mathematicians routinely speak in **fictive motion** (*“the function climbs,” “the sequence approaches zero,” “the curve jumps”*) while producing **synchronized co-speech hand gestures** tracing dynamic paths in space—confirming that bodily spatial-motor reasoning actively drives mathematical conceptualization.\n\n**3. Grounding Actual Infinity (`The Basic Metaphor of Infinity / BMI`):** How can mortal organisms grasp **actual infinity (`∞`)**, **Cantor’s transfinite cardinals (`ℵ₀`)**, or **infinite series limits**? Núñez identifies the **Basic Metaphor of Infinity (`BMI`)**: the mind takes a **bounded, completed iterative process** (`containing a unique final resultant state`) and projects that completed end-state onto an **unending iterative process** (`potential infinity: 1, 2, 3, …`). This single conceptual mapping transforms endless motion into a **completed infinite object** (`ω`, `ℵ₀`, or the exact limit `1` of `1/2 + 1/4 + 1/8 + …`).\n\n**4. Reply to Anti-Psychologism:** Platonists object that metaphors describe *human psychology*, not *objective mathematical necessity*. **Núñez** replies that embodied mathematics is **not subjective relativism**: because all humans share universal physical environments, bodily constraints, and rigorous metaphor-consistency rules, mathematics remains **intersubjectively objective and universally valid**—grounded in human embodiment without requiring supernatural Platonic realms.',
+        simpleAnswerHi:
+          'शुरुआत **Mathematical Platonism** (शाश्वत अमूर्त संख्याएं) और खोखले औपचारिकवाद के विरोध से करें। फिर दिखाएं कि कैसे **image schemas (`Container, Source–Path–Goal`)** और अंकगणित के रूपक (`Object Collection` बनाम `Motion Along a Path` जो शून्य व ऋण संख्याएं समझाता है) गणित को शरीर से जोड़ते हैं। इसके बाद कैलकुलस की भाषा में **fictive motion** (`’the curve approaches zero’`) और गणितज्ञों के **co-speech gestures** का अनुभवजन्य सबूत दें। अंत में **BMI** से समझाएं कि अनंत (`∞, ℵ₀`) कैसे एक पूर्ण प्रक्रिया के रूपक से बनता है, और स्पष्ट करें कि यह मनमाना सापेक्षवाद नहीं है।',
         examinerNote:
           'Look for accurate breakdown of **Object Collection vs. Motion Along a Path**, **fictive motion + gesture**, **BMI (`potential → actual infinity`)**, and the **anti-relativism clarification**.',
         sourceAnchor: 'Rafael E. Núñez (2006/2008), "Embodied Mathematics"',
@@ -1826,6 +2126,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Mahon & Caramazza’s (`2008`)** critique of embodied cognition, highlighting **secondary spreading activation**, **apraxia evidence**, and their positive **Grounding by Interaction** hypothesis.',
+        questionHi:
+          'embodied cognition पर **Mahon & Caramazza (`2008`)** की आलोचना का सार लिखें—**secondary spreading activation**, **apraxia के सबूत**, और उनकी सकारात्मक **Grounding by Interaction** परिकल्पना को उजागर करते हुए।',
         keyTermsToInclude: [
           'Correlation vs. Constitution Ambiguity',
           'Secondary Spreading Activation',
@@ -1840,6 +2142,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"A Critical Look at Embodied Cognition"* (`2008`), **Bradford Mahon and Alfonso Caramazza** challenge strong sensorimotor theories on both inferential and neuropsychological grounds. First, observing premotor or sensory cortex activation when reading action words (`e.g., “kick”`) suffers from **causal underdetermination**: neural activity could reflect **secondary spreading activation** cascading downward *after* an **amodal concept** has already been accessed, rather than proving concepts *are* motor simulations. Second, patients with **ideomotor apraxia** exhibit severe deficits in physically using or pantomiming tools (`impaired motor simulation`) while preserving **intact conceptual recognition and naming** of those exact tools—a dissociation cutting against strong motor-reductionism.\n\nInstead of retreating to completely isolated Mentalese, Mahon & Caramazza propose **Grounding by Interaction**: core concepts remain **abstract and amodal**, yet they interact bidirectionally with sensory and motor systems (`giving concepts rich experiential grounding without collapsing concepts into motor pixels`). Embodied theorists counter using **`~150–200 ms` early somatotopic EEG/MEG onset** and **TMS disruption slowing verb processing**, keeping the empirical debate sharp.',
+        simpleAnswerHi:
+          '**Mahon & Caramazza (`2008`)** की मुख्य कार्यप्रणाली संबंधी आलोचना से शुरू करें: क्रिया-शब्द पढ़ते समय मोटर कॉर्टेक्स का सक्रिय होना कारण-रूप से अस्पष्ट है क्योंकि वह किसी अमूर्त अवधारणा से नीचे की ओर बहने वाला **secondary spreading activation** हो सकता है। इसके बाद **apraxia** का मजबूत सबूत दें, जहां मरीज औजार की मोटर नकल नहीं कर पाते पर औजार को पहचानने और समझने में पूरी तरह सक्षम रहते हैं। अंत में **Grounding by Interaction** समझाएं कि केंद्र में अमूर्त अवधारणाएं रहती हैं जो संवेदी-मोटर प्रणालियों के साथ संवाद से समृद्ध होती हैं।',
         examinerNote:
           'Reward precise explanation of **why apraxia splits motor simulation from conceptual comprehension** and accurate definition of **Grounding by Interaction**.',
         sourceAnchor: 'Bradford Z. Mahon & Alfonso Caramazza (2008), J. Physiol. Paris 102: 59–70',
@@ -1852,6 +2156,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the debate between **strong embodiment (`Varela, Thompson & Rosch 1991`; `Thompson 2011`; `Noë 2004`; `Barsalou 2003`; `Chemero 2009`)**, **amodal critiques (`Mahon & Caramazza 2008`)**, and **Representational Pluralism (`Guy Dove 2011`; `Clark 1997/2006`)**, integrating **Kiverstein & Miller’s (`2015`)** radical embodied neuroscience.',
+        questionHi:
+          '**strong embodiment (`VTR 1991`; `Thompson 2011`; `Noë 2004`; `Barsalou 2003`; `Chemero 2009`)**, **amodal critiques (`Mahon & Caramazza 2008`)**, और **Representational Pluralism (`Guy Dove 2011`; `Clark 1997/2006`)** के बीच की बहस का आलोचनात्मक मूल्यांकन करें, जिसमें **Kiverstein & Miller (`2015`)** के radical embodied neuroscience को भी शामिल करें।',
         keyTermsToInclude: [
           'Secondary Spreading Activation & Grounding by Interaction (Mahon & Caramazza 2008)',
           'Dis-embodied Linguistic Symbols & Representational Pluralism (Dove 2011)',
@@ -1869,6 +2175,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Central Architectural Reckoning of DSE 33:** Across Units 1–3, **Embodied–Enactive Cognition** mounted a sweeping challenge against skull-bound classical cognitivism: **Andy Clark (`1997`)** uncovered external scaffolding and action-oriented control; **Varela, Thompson & Rosch (`1991`)** and **Evan Thompson (`2011`)** rooted mind in precarious autopoietic structural coupling; **O’Regan & Noë (`2001`)** and **Noë (`2004`)** recast vision as mastery of sensorimotor contingencies; and **Barsalou (`2003`)** plus **Núñez (`2006/2008`)** scaled modal simulation and conceptual metaphor up to abstraction and transfinite mathematics. Yet **Unit 4** confronts this revolution with its toughest internal and external critiques: **do empirical data truly vindicate constitutive embodiment (`Mahon & Caramazza 2008`), and can a single modal/enactive format explain human abstract thought without **dis-embodied symbols (`Dove 2011`)** or **ventral representations (`Clark 2006`; `Prinz 2008`)**?**\n\n**2. Mahon & Caramazza (`2008`): Underdetermination, Apraxia & Grounding by Interaction:** **Bradford Mahon & Alfonso Caramazza (`2008`)** strike directly at neuro-embodiment’s signature evidence. When fMRI reveals somatotopic premotor activation during action-verb reading or behavioral priming reveals motor-compatibility effects, embodied theorists infer that concepts *are* sensorimotor simulations. Mahon & Caramazza expose a decisive **correlation-versus-constitution fallacy**: those exact neural activations could instead reflect **secondary spreading activation** cascading downstream *after* an **amodal, disembodied concept** has already been retrieved. Supporting this rival architecture, patients with **ideomotor apraxia** lose skilled motor tool-use and pantomime while retaining **intact conceptual comprehension and naming** of those tools. Crucially, Mahon & Caramazza do not revert to inert Mentalese; their **Grounding by Interaction** hypothesis pairs an **abstract amodal conceptual core** with rich bidirectional feedback from sensory-motor systems.\n\nAlthough embodied researchers reply forcefully with **ultra-early (`~150–200 ms`) somatotopic MEG/EEG latencies** and **TMS causal interference** slowing verb comprehension, Mahon & Caramazza demonstrate that *observing* sensorimotor involvement never automatically settles *representational format*.\n\n**3. Guy Dove (`2011`): Representational Pluralism & “Dis-embodied” Linguistic Symbols:** Seeking a principled synthesis between **Barsalou’s (`2003`) pure modalism** and **Mahon & Caramazza’s (`2008`) amodalism**, **Guy Dove (`2011`)** proposes **Representational Pluralism**. Dove concedes that concrete, manipulable concepts rely heavily on **embodied modal simulations**; however, he identifies two acute deficits when modal simulations try to go it alone: *(a)* **abstract concepts** (`justice, democracy, truth, prime numbers`) lack invariant sensory-motor profiles (`even with Barsalou’s introspective states or Núñez’s metaphors`), and *(b)* pure modal simulations risk **over-specificity**, hampering cross-contextual **semantic flexibility**.\n\nDove’s ingenious bridge is **“dis-embodied” cognition** (`hyphenated deliberately to distinguish it from ungrounded Cartesian Mentalese`): by acquiring **natural language** inside embodied social environments (`echoing Clark’s 1997 linguistic scaffolding`), humans internalize **arbitrary, amodal linguistic symbols** whose **representational format is independent of any single sensory modality**. Human intelligence therefore thrives on **dual formats working in concert**: **embodied modal simulations** (`grounding concrete situational detail`) plus **dis-embodied linguistic representations** (`delivering abstractness, negation, and combinatorial flexibility`). This pluralistic architecture harmonizes naturally with **Andy Clark’s (`2006`)** insistence on **ventral-stream representations** alongside dorsal sensorimotor loops, as well as **Jesse Prinz’s (`2008`)** caution that phenomenal consciousness requires intermediate-level cortical representations rather than literal extension into muscles.\n\n**4. Radical Embodied Pushback: Kiverstein & Miller (`2015`), Chemero (`2009`) & Thompson (`2011`):** Yet radical enactivists and ecological theorists refuse to accept Dove’s peaceful compromise quietly. **Anthony Chemero (`2009`, *Radical Embodied Cognitive Science*)** argues that debating *modal vs. amodal inner representations* (`Barsalou vs. Mahon/Dove`) perpetuates classical representationalism—urging instead **non-representational Gibsonian affordance dynamics** (`aligned with Dreyfus 2002`). Most pointedly, **Julian Kiverstein & Mark Miller (`2015`, *"Radical Embodied Neuroscience"*)** dismantle the static cortical localization assumptions underlying Mahon & Caramazza’s *“amodal core vs. peripheral motor box”* critique: citing widespread **whole-brain neural reuse** and **inseparable emotion–cognition integration**, they argue neural assemblies dynamically self-organize around whole-organism ecological affordances rather than housing fixed amodal dictionaries. Together with **Thompson’s (`2011`)** autopoietic sense-making (`and Garzón & Keijzer 2011` on minimal biological cognition), radical embodiment insists that even linguistic symbols remain embedded inside living normative agency.\n\n**5. Critical Synthesis:** Evaluating Units 1–4 as a whole reveals why **monistic extremes fail**. Pure skull-bound amodalism ignores pervasive sensorimotor coupling (`Clark 1997; Noë 2004; Barsalou 2003; Núñez 2006/2008`); yet pure anti-representationalism (`Chemero 2009`) struggles to explain **ventral/dorsal dissociations (`Clark 2006`)**, **apraxia (`Mahon & Caramazza 2008`)**, and high-level **abstract/offline reasoning (`Dove 2011`)**. The strongest contemporary synthesis retains **Thompson’s (`2011`) living enactive foundation** for intrinsic normativity and **Kiverstein & Miller’s (`2015`) dynamic whole-brain networks** while acknowledging **Dove’s (`2011`) Representational Pluralism**—recognizing that human minds achieve unmatched abstraction precisely by coupling **embodied sensorimotor simulation** with **culturally scaffolded linguistic symbols**.',
+        simpleAnswerHi:
+          'इस अंतिम 20 अंकों के निबंध में DSE 33 की पूरी बहस को एक साथ पिरोएं। पहले भाग में **Mahon & Caramazza (`2008`)** के *secondary spreading activation*, *apraxia* और *Grounding by Interaction* से मजबूत मोडलवाद की सीमाएं दिखाएं। दूसरे भाग में **Guy Dove (`2011`)** का **Representational Pluralism** रखें कि ठोस विचारों के लिए मोडल सिमुलेशन और अमूर्त विचारों (*truth, justice*) के लिए शारीरिक भाषा से सीखे गए *dis-embodied* प्रतीक दोनों जरूरी हैं। तीसरे भाग में **Chemero (`2009`)**, **Thompson (`2011`)** और **Kiverstein & Miller (`2015`)** के पूरे दिमाग वाले *neural reuse* व *affordance landscapes* से स्थिर खानों वाली बहस को तोड़ें, और अंत में एक संतुलित बहुलवादी निष्कर्ष दें।',
         examinerNote:
           'Top-band essays trace the exact dialectic across **Mahon & Caramazza (`2008`)**, **Dove (`2011`)**, **Barsalou (`2003`)**, **Clark (`2006`)**, and Suggested Readings (**Kiverstein & Miller 2015**, **Chemero 2009**, **Prinz 2008**, **Thompson 2011**), clarifying *dis-embodied ≠ Cartesian*!',
         sourceAnchor: 'Unit 4 Full Synthesis: Mahon & Caramazza (2008); Dove (2011); Suggested: Kiverstein & Miller (2015), Chemero (2009), Prinz (2008)',

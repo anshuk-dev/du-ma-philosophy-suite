@@ -167,6 +167,8 @@ const suite: CourseStudySuite = {
             'Naive Russellians (Salmon, Soames) reject P4 as a semantic fact: both reports are *semantically true* because Hammurabi stands in the belief relation to the singular proposition `⟨Venus, Visible-in-evening⟩`. P4 reflects only a *pragmatic* intuition—the false conversational implicature that Hammurabi would assent to the proposition under a *Phosphorus*-guise.',
           counterReply:
             'Fregeans and Hidden-Indexicalists reply that the intuitive truth-value divergence persists even in carefully isolated truth-value judgments, modal embeddings, and rational-action explanations, suggesting that guises or senses enter the **truth conditions** (*what is said*), not merely pragmatic implicatures.',
+          simpleSummaryHi:
+            'असल बात यह है कि अगर Naive Millianism (नाम का मतलब सिर्फ उसका referent है), Compositionality, और Hesperus = Phosphorus तीनों मान लिए जाएं, तो Substitution Salva Veritate से Hammurabi के दोनों belief reports का truth value एक ही होना चाहिए — लेकिन हमें साफ लगता है कि एक सच है और दूसरा गलत। इसी टकराव से Naive Millianism पर सवाल उठता है और Fregean Sinne या modes of presentation की ज़रूरत दिखती है। Naive Russellians (Salmon, Soames) कहते हैं कि दोनों reports semantically सच हैं और फर्क सिर्फ pragmatics का है, जबकि Fregeans और Hidden-Indexicalists जवाब देते हैं कि truth-value का यह फर्क modal और careful judgments में भी बना रहता है।',
         },
         {
           id: 'u1_ar2',
@@ -187,6 +189,8 @@ const suite: CourseStudySuite = {
             'This violates **semantic innocence** (Donald Davidson) and generates an **infinite hierarchy of senses** for iterated attitude reports (*“Mary believes that John believes that Hesperus is bright”*), since each additional embedding requires a distinct higher-order indirect sense.',
           counterReply:
             'Neo-Fregeans argue either that the hierarchy collapses cleanly above the first indirect level (since knowing the sense of a sense adds no new cognitive variation) or that non-innocent context-shifting is an empirical feature of natural-language intensional operators.',
+          simpleSummaryHi:
+            'Frege का तर्क यह है कि वाक्य का truth value (Bedeutung) उसके हिस्सों के referents पर निर्भर करता है, लेकिन ’Hammurabi believes that Hesperus is bright’ में ’Hesperus’ की जगह ’Phosphorus’ रखने से पूरे वाक्य का truth value बदल जाता है। इसलिए indirect speech (ungerade Rede) के अंदर शब्द अपने सामान्य referent के बजाय अपने customary sense (ungerade Bedeutung) को refer करते हैं, जिससे co-referential substitution रुक जाता है। Davidson इसे semantic innocence के खिलाफ बताते हैं और कहते हैं कि इससे senses की infinite hierarchy बनती है; Neo-Fregeans जवाब देते हैं कि पहले indirect level के बाद यह hierarchy collapse हो जाती है।',
         },
       ],
       technicalLexicon: [
@@ -197,6 +201,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sense; way of being given',
           technicalMeaning:
             'The objective, shareable cognitive route or mode of presentation by which an expression picks out its referent (*Bedeutung*). Two co-referential names like *Hesperus* and *Phosphorus* have the same *Bedeutung* but distinct *Sinne*.',
+          simpleMeaningHi:
+            'Sinn (Sense) वह objective और shareable तरीका (mode of presentation) है जिससे कोई नाम अपने referent (Bedeutung) तक पहुँचता है। इसी वजह से ’Hesperus’ और ’Phosphorus’ एक ही ग्रह को दिखाते हुए भी अलग cognitive मूल्य (cognitive value) रखते हैं, और यह निजी mental image (Vorstellung) से अलग होता है।',
           contrastTerm: 'Bedeutung (Reference) / Vorstellung (Subjective Mental Image)',
           sourceAnchor: 'Nelson, SEP (Fall 2024), §§1–3',
         },
@@ -207,6 +213,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Indirect or oblique reference',
           technicalMeaning:
             'The shifted semantic reference an expression acquires inside indirect discourse or propositional attitude reports (*ungerade Rede*): instead of referring to its ordinary object, it refers to its customary sense (*gewöhnlicher Sinn*).',
+          simpleMeaningHi:
+            'Ungerade Bedeutung का मतलब है indirect reference: जब कोई शब्द ’believes that...’ जैसे attitude report के अंदर आता है, तो वह अपने आम object (gewöhnliche Bedeutung) के बजाय अपने customary sense को refer करने लगता है।',
           contrastTerm: 'Gewöhnliche Bedeutung (Customary Reference)',
           sourceAnchor: 'Nelson, SEP (Fall 2024), §3',
         },
@@ -217,6 +225,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Not allowing reference to pass straight through',
           technicalMeaning:
             'A linguistic environment (typically created by attitude verbs like “believes that” or quotation) in which co-referential singular terms cannot be reliably substituted *salva veritate* and existential generalization into the clause may fail.',
+          simpleMeaningHi:
+            'Referential Opacity ऐसा भाषायी संदर्भ है (जैसे ’believes that’ या quotation के अंदर) जहाँ एक ही चीज के दो नाम आपस में बदलने से वाक्य का truth value बदल सकता है और existential generalization भी फेल हो सकता है। यह Referential Transparency के ठीक उलट है।',
           contrastTerm: 'Referential Transparency (Extensional Context)',
           sourceAnchor: 'Nelson, SEP (Fall 2024), §§1–2; Quine (1956)',
         },
@@ -226,6 +236,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'More fine-grained than intensional (world-based) equivalence',
           technicalMeaning:
             'The property of a linguistic context (such as “S believes that…”) in which even necessarily co-extensional or logically equivalent expressions (true at the exact same set of possible worlds) cannot be substituted *salva veritate*.',
+          simpleMeaningHi:
+            'Hyperintensionality का मतलब है ऐसा संदर्भ जो intensionality से भी ज्यादा बारीक हो — यानी ’S believes that...’ में वे वाक्य भी आपस में नहीं बदले जा सकते जो सभी possible worlds में एक साथ सच हों (जैसे logically equivalent गणितीय सत्य)।',
           contrastTerm: 'Intensionality (World-Sensitivity without Hyper-granularity)',
           sourceAnchor: 'Nelson, SEP (Fall 2024), §§2–4',
         },
@@ -354,6 +366,8 @@ const suite: CourseStudySuite = {
             'David Kaplan (1968) objects that quantifying in *is* fully intelligible once we interpret `∃x B(a, Fx)` via existential quantification over internal representations `α` that stand in the *representing* relation `R(α, x, a)` to `x`.',
           counterReply:
             'Quineans maintain that Kaplan’s `R(α, x, a)` relies heavily on vague psychological notions (“vividness”) and intensional/quotational machinery, confirming Quine’s thesis that *de re* belief lacks clean, extensional semantic boundaries.',
+          simpleSummaryHi:
+            'Quine समझाते हैं कि सामान्य notional belief reports (B(Ralph, p)) में referential opacity होती है, जबकि बाहरी quantifier (∃x B(Ralph, Fx)) सीधे object पर range करता है बिना इस पर निर्भर हुए कि उसे किस नाम से बुलाया गया। Ortcutt केस में अगर हम सीधे exportation कर दें तो Ralph के rational beliefs आपस में टकराते हुए दिखते हैं, इसलिए या तो belief context में quantifying in बेमतलब है या de re belief को triadic predicate के रूप में फिर से बनाना होगा। Kaplan कहते हैं कि vivid internal names R(α, x, a) के ज़रिए quantifying in पूरी तरह समझ में आता है, पर Quineans मानते हैं कि ’vividness’ और intensional machinery बहुत अस्पष्ट हैं।',
         },
         {
           id: 'u2_ar2',
@@ -374,6 +388,8 @@ const suite: CourseStudySuite = {
             'Saul Kripke (2011) challenges P4: perhaps *de re* belief reports in ordinary English *do* allow far wider exportation than Kaplan thinks, and the oddity of saying “Ralph believes of Ortcutt that he is a spy” stems from pragmatic misleadingness rather than semantic falsity.',
           counterReply:
             'Defenders of Kaplan insist that semantic *de re* truth requires genuine epistemic/causal contact with the object; otherwise the *de re* / *de dicto* distinction collapses into a trivial grammatical transformation of any true *de dicto* belief.',
+          simpleSummaryHi:
+            'Kaplan ’shortest spy’ उदाहरण से दिखाते हैं कि हर कोई यह साधारण de dicto बात मानता है कि ’the shortest spy is a spy’, लेकिन अगर Unrestricted Exportation मान लें तो बिना Ortcutt को जाने भी Ralph का Ortcutt के बारे में de re belief बन जाएगा। सीधे शब्दों में, किसी अजनबी के बारे में सिर्फ एक description जान लेने से उसके बारे में de re belief नहीं बनता, इसलिए exportation पर रोक जरूरी है: α को x को denote करना होगा, genetically x का होना होगा, और vivid होना होगा। Kripke (2011) इस पर सवाल उठाते हैं कि शायद आम अंग्रेजी में exportation ज्यादा खुला है और अजीबपन सिर्फ pragmatic है, पर Kaplan के समर्थक कहते हैं कि असली de re सच के लिए epistemic/causal contact जरूरी है।',
         },
       ],
       technicalLexicon: [
@@ -384,6 +400,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Of the dictum (proposition) vs. of the res (thing)',
           technicalMeaning:
             'The scope and semantic contrast between an attitude directed at a general proposition/description (*de dicto* / notional: `B(∃x Fx)`) and an attitude directed at a specific worldly individual (*de re* / relational: `∃x B(Fx)`).',
+          simpleMeaningHi:
+            'De Dicto (notional: B(∃x Fx)) का मतलब है किसी सामान्य proposition या description पर विश्वास, जबकि De Re (relational: ∃x B(Fx)) का मतलब है दुनिया के किसी खास व्यक्ति या वस्तु के बारे में सीधा विश्वास। यह De Se (अपने बारे में first-person विश्वास) से अलग है।',
           contrastTerm: 'De Se (First-Personal Self-Locating Attitude)',
           sourceAnchor: 'Quine (1956), pp. 177–187; Kaplan (1968)',
         },
@@ -393,6 +411,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Binding a variable inside an intensional/opaque clause from outside',
           technicalMeaning:
             'The logical operation `∃x O(...x...)` where an external quantifier binds a variable occurring inside the scope of a modal (`□`) or propositional-attitude (`Believes`) operator—expressing a *de re* claim.',
+          simpleMeaningHi:
+            'Quantifying In (∃x O(...x...)) वह logical प्रक्रिया है जिसमें बाहर लगा quantifier किसी modal (□) या belief operator के अंदर मौजूद variable को बांधता है ताकि de re दावा व्यक्त किया जा सके। यह narrow-scope notional quantification O(∃x ...x...) से अलग है।',
           contrastTerm: 'Notional / Narrow-Scope Quantification `O(∃x ...x...)`',
           sourceAnchor: 'Quine (1956); Kaplan (1968)',
         },
@@ -402,6 +422,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Moving a singular term out of an embedded clause to wide scope',
           technicalMeaning:
             'The inference rule moving from an internal *de dicto* report `B(a, F(t))` to an external *de re* report `∃x (x = t ∧ B(a, Fx))`. Restricted by Kaplan (via vividness and ‘of’-ness) to block the *shortest spy* paradox.',
+          simpleMeaningHi:
+            'Exportation वह नियम है जिससे हम अंदरूनी de dicto रिपोर्ट B(a, F(t)) से बाहरी de re रिपोर्ट ∃x (x = t ∧ B(a, Fx)) निकालते हैं। Kaplan इसे vividness और genetic ’of’-ness से सीमित करते हैं ताकि ’shortest spy’ जैसी अजीब दिक्कतें न आएं।',
           contrastTerm: 'Importation (collapsing wide scope into internal belief)',
           sourceAnchor: 'Quine (1956); Kaplan (1968); Kripke (2011)',
         },
@@ -411,6 +433,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A cognitively rich, causally anchored internal name',
           technicalMeaning:
             'Kaplan’s three-part relation under which internal expression `α` represents object `x` to agent `a`: `α` must (1) **denote** `x`, (2) be **genetically of** `x`, and (3) be **vivid** (cognitively rich and salient) for `a`.',
+          simpleMeaningHi:
+            'Kaplan का R(α, x, a) बताता है कि कोई अंदरूनी नाम α व्यक्ति a के लिए object x का असली representation कब बनता है: उसे x को denote करना होगा, genetically x से जुड़ा होना होगा, और vivid (दिमाग में स्पष्ट और समृद्ध) होना होगा — न कि ’the shortest spy’ जैसा साधारण tag।',
           contrastTerm: 'Non-vivid Descriptive Tag (e.g., “the shortest spy”)',
           sourceAnchor: 'Kaplan (1968), “Quantifying In,” §§7–9',
         },
@@ -540,6 +564,8 @@ const suite: CourseStudySuite = {
             'A Fregean might claim that *“Londres”* and *“London”* express different senses in Pierre’s mind, so *“London is pretty”* is not a faithful translation of Pierre’s French sentence, blocking PT (P2).',
           counterReply:
             'Kripke replies that standard French–English translation pairs *“Londres”* with *“London”* regardless of private speaker associations; moreover, the **Paderewski** case eliminates P2 (translation) altogether, proving the puzzle does not depend on cross-linguistic translation!',
+          simpleSummaryHi:
+            'Kripke के Pierre पैराडॉक्स में सिर्फ दो साधारण नियम लगते हैं — Disquotational Principle (DP) और Principle of Translation (PT) — बिना Millianism या दो अलग co-referential नामों के substitution के। Pierre फ्रेंच में ’Londres est jolie’ मानता है (जिसका अंग्रेजी अनुवाद ’London is pretty’ है) और बाद में लंदन में सीधे अंग्रेजी सीखकर ’London is not pretty’ मानता है, जिससे हम पर यह थोप दिया जाता है कि वह एक ही बात को सच और गलत दोनों मानता है। Fregeans कह सकते हैं कि Pierre के दिमाग में दोनों नामों के sense अलग हैं, पर Kripke का जवाब है कि सामान्य अनुवाद निजी विचारों पर नहीं चलता और Paderewski केस तो बिना अनुवाद के ही यही पहेली पैदा कर देता है।',
         },
         {
           id: 'u3_ar2',
@@ -559,6 +585,8 @@ const suite: CourseStudySuite = {
             'Descriptivists argue that Peter’s two uses of *“Paderewski”* actually function as two **homonymous names** with distinct descriptive senses (*“the Polish pianist”* vs. *“the Polish prime minister”*), violating DP’s no-ambiguity proviso.',
           counterReply:
             'Kripke counters that *“Paderewski”* is one public name referring to one historical person via one causal chain; treating every epistemic confusion as semantic homonymy destroys the distinction between linguistic ambiguity and factual ignorance.',
+          simpleSummaryHi:
+            'Direct Reference (Millianism) के आलोचक कहते थे कि विरोधाभासी belief reports की पहेली दो अलग co-referential नामों के substitution से आती है, लेकिन Kripke का Paderewski केस इसे खारिज कर देता है। इसमें Peter एक ही अंग्रेजी भाषा के एक ही नाम ’Paderewski’ को संगीत और राजनीति के दो संदर्भों में सुनकर DP के आधार पर विरोधाभासी beliefs रखता दिखता है — यहाँ न कोई अनुवाद है न दो अलग नामों की अदला-बदली। Descriptivists इसे दो homonymous names कहकर टालना चाहते हैं, पर Kripke कहते हैं कि यह एक ही public name है और हर confusion को नया नाम मानना गलत है।',
         },
       ],
       technicalLexicon: [
@@ -568,6 +596,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Reference unmediated by descriptive sense',
           technicalMeaning:
             'The semantic doctrine that the meaning/content contributed by a proper name (or indexical) to the proposition expressed by a sentence is strictly its **referent**, yielding singular propositions `⟨x, F⟩`.',
+          simpleMeaningHi:
+            'Direct Reference (Millianism) मानता है कि वाक्य के proposition में किसी proper name (या indexical) का एकमात्र योगदान उसका referent होता है, जिससे singular proposition ⟨x, F⟩ बनता है। इसमें Fregean Descriptivism की तरह बीच में कोई descriptive sense नहीं होता।',
           contrastTerm: 'Fregean Descriptivism / Sense-Mediated Reference',
           sourceAnchor: 'Kripke (1979), pp. 239–245',
         },
@@ -577,6 +607,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Removing quotation marks around an assented sentence to report belief',
           technicalMeaning:
             'The principle that if a normal, reflective speaker sincerely assents to an unambiguous, indexical-free sentence `“p”` of her language, then she believes that `p` (with a strengthened variant covering sincere dissent/non-assent).',
+          simpleMeaningHi:
+            'Disquotational Principle (DP) कहता है कि अगर कोई समझदार और ईमानदार वक्ता अपनी भाषा के स्पष्ट, indexical-free वाक्य ’p’ से सच्ची सहमति जताता है, तो वह मानता है कि p सच है। यह सीधे कोटेशन हटाकर belief रिपोर्ट करने का आधार है।',
           contrastTerm: 'Pragmatic / Metalogical Guise-Relativized Attribution',
           sourceAnchor: 'Kripke (1979), pp. 248–250',
         },
@@ -586,6 +618,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Faithful translation preserves truth',
           technicalMeaning:
             'The principle that if a sentence in language `L₁` expresses a truth in `L₁`, then any faithful translation of that sentence into language `L₂` expresses a truth in `L₂`—used in the Pierre puzzle to bridge *“Londres”* and *“London.”*',
+          simpleMeaningHi:
+            'Principle of Translation (PT) के अनुसार अगर भाषा L₁ का कोई वाक्य सच है, तो भाषा L₂ में उसका सही अनुवाद भी सच होगा। Pierre पहेली में यही नियम फ्रेंच ’Londres est jolie’ को अंग्रेजी ’London is pretty’ से जोड़ता है।',
           contrastTerm: 'Idiolect-Restricted / Non-Translational Reporting',
           sourceAnchor: 'Kripke (1979), pp. 250–255',
         },
@@ -595,6 +629,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Unconstrained inference from *de dicto* to *de re* belief',
           technicalMeaning:
             'The principle that whenever an agent believes that `t` is `F` (where `t` successfully denotes `x`), one may export `t` to report that the agent believes **of `x`** that it is `F`—without requiring Kaplanian vividness or special acquaintance.',
+          simpleMeaningHi:
+            'Unrestricted Exportation का मतलब है कि अगर कोई व्यक्ति मानता है कि t, F है (और t सचमुच x को दर्शाता है), तो हम बिना Kaplanian vividness या acquaintance की शर्त रखे सीधे कह सकते हैं कि वह x के बारे में मानता है कि वह F है।',
           contrastTerm: 'Restricted Exportation (Kaplanian Vividness / Acquaintance)',
           sourceAnchor: 'Kripke (2011), *Philosophical Troubles*, Vol. I',
         },
@@ -724,6 +760,8 @@ const suite: CourseStudySuite = {
             'Ofra Magidor (2015) objects that P2–P3 trade on an illicit double standard: if propositions are fine-grained (Fregean or structured *de re* propositions), the god *does* lack non-*de-se* propositions (e.g., *that g₁ lives on the tallest mountain* under a third-person or perceptual mode of presentation).',
           counterReply:
             'Lewisians respond that even if we feed the god fine-grained third-person propositions about `g₁` and `g₂` (including all descriptions of their minds and experiences), an objective gap remains unless the god locates *himself* (`I = g₁`) inside the centred world.',
+          simpleSummaryHi:
+            'David Lewis के Two Gods तर्क में दो सर्वज्ञ देवता एक ही world w में रहते हैं और दुनिया के हर true de dicto proposition को जानते हैं, फिर भी किसी को नहीं पता कि वह खुद कौन-सा देवता है। इसका मतलब है कि सिर्फ uncentred propositions को मान लेने से सारा ज्ञान या belief पूरा नहीं होता, इसलिए traditional propositionalism गलत है और belief असल में centred worlds ⟨w, t, x⟩ (properties) को खुद पर लागू (self-ascribe) करना है। Ofra Magidor कहती हैं कि fine-grained propositions से यह समस्या हल हो सकती है, पर Lewisians जवाब देते हैं कि third-person विवरण कितने भी बारीक हों, ’मैं कौन हूँ’ वाली first-person जानकारी उनसे नहीं निकलती।',
         },
         {
           id: 'u4_ar2',
@@ -743,6 +781,8 @@ const suite: CourseStudySuite = {
             'Centred-world defenders contend that *“I”* has a uniquely immediate link to intentional agency (Perry’s essential indexical) and immunity to error through misidentification that ordinary demonstratives (*“that”*) lack.',
           counterReply:
             'Magidor replies that agency depends on an intricate cluster of perceptual, motivational, and bodily dispositions—not a magic semantic property of centred worlds—and ordinary demonstratives (*“now,” “here,” “this body”*) exhibit analogous action-guiding immediacy.',
+          simpleSummaryHi:
+            'Ofra Magidor का parity argument कहता है कि ’मैं’ (de se) वाले विचारों में जो खास समस्याएं गिनाई जाती हैं — जैसे Two Gods की अनभिज्ञता, action motivation, या Heimson–Hume — वैसी ही समस्याएं आम de re और demonstrative (’that’) विचारों में भी होती हैं। जब आम de re और demonstrative guises को propositionalism के अंदर ही (Fregean modes या structured propositions से) संभाल लिया जाता है, तो de se के लिए अलग centred-world semantics बनाने की कोई जरूरत नहीं है। Centred-world के समर्थक कहते हैं कि ’I’ का सीधा संबंध agency से है, पर Magidor का जवाब है कि agency हमारी perceptual और bodily dispositions से आती है, किसी जादुई semantic property से नहीं।',
         },
       ],
       technicalLexicon: [
@@ -753,6 +793,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Concerning the self',
           technicalMeaning:
             'A first-personal, self-locating attitude (canonically expressed using “I” or indirect reflexive “he himself” / `PRO`) in which an agent attributes a property or condition directly to herself *as herself*.',
+          simpleMeaningHi:
+            'De Se Attitude ऐसा first-personal, self-locating विचार है (जिसे ’I’ या ’he himself’ / PRO से जताते हैं) जिसमें कोई व्यक्ति खुद को ’मैं’ के रूप में पहचानते हुए अपने ऊपर कोई गुण लागू करता है। यह सामान्य de dicto और third-person de re विश्वासों से अलग है।',
           contrastTerm: 'De Dicto (Propositional) / De Re (Third-Personal Object-Directed)',
           sourceAnchor: 'Lewis (1979), pp. 513–520',
         },
@@ -762,6 +804,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A possible world anchored on a specific agent and time',
           technicalMeaning:
             'An ordered pair `⟨w, x⟩` (or triple `⟨w, t, x⟩`) consisting of a possible world `w` and a designated individual/time-slice `x` (at `t`) inhabiting `w`. Sets of centred worlds represent **properties** and serve as the objects of *de se* attitudes.',
+          simpleMeaningHi:
+            'Centred World ⟨w, t, x⟩ ऐसा possible world w है जो किसी खास व्यक्ति x और समय t पर केंद्रित (anchored) होता है। Lewis के मॉडल में ऐसे centred worlds के sets properties को दर्शाते हैं और uncentred worlds के उलट de se विश्वासों के विषय बनते हैं।',
           contrastTerm: 'Uncentred Possible World `w` (representing a *de dicto* proposition)',
           sourceAnchor: 'Lewis (1979), pp. 531–535',
         },
@@ -771,6 +815,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Attributing a property to oneself',
           technicalMeaning:
             'Lewis’s unified definition of belief: to believe is not to stand in a relation to an abstract proposition, but to **self-ascribe a property** (narrowing down the set of centred worlds one might inhabit). *De dicto* and *de re* attitudes are special cases.',
+          simpleMeaningHi:
+            'Lewis के अनुसार belief का मतलब किसी abstract proposition से रिश्ता जोड़ना (Propositionalism) नहीं, बल्कि खुद पर किसी property को लागू करना (self-ascription) है — यानी उन centred worlds को सीमित करना जिनमें आप हो सकते हैं।',
           contrastTerm: 'Propositionalism (Belief as Relation to a Truth-Evaluable Proposition)',
           sourceAnchor: 'Lewis (1979), pp. 518–525',
         },
@@ -780,6 +826,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Denial that *de se* attitudes form a special semantic kind',
           technicalMeaning:
             'Magidor’s thesis that putatively special *de se* phenomena (Two Gods, action motivation, Heimson–Hume, `PRO`) reduce without remainder to ordinary *de dicto* / *de re* propositional attitudes grasped under standard Fregean or cognitive modes of presentation.',
+          simpleMeaningHi:
+            'Myth of the De Se Ofra Magidor का दावा है कि जिन घटनाओं को खास de se माना जाता है (Two Gods, action motivation, Heimson–Hume, PRO), वे असल में बिना centred-world semantics के ही सामान्य de dicto/de re propositions और guises से पूरी तरह समझाई जा सकती हैं।',
           contrastTerm: '*De Se* Irreducibility / Centred-World Semantics',
           sourceAnchor: 'Magidor (2015), pp. 249–283',
         },
@@ -796,17 +844,26 @@ const suite: CourseStudySuite = {
         topic: 'Frege’s Puzzle in Attitude Reports',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§1–3',
         stem: 'According to Michael Nelson’s SEP survey, why does Frege’s Puzzle become especially acute inside propositional attitude reports like “Hammurabi believed that Hesperus is visible in the evening” vs. “Hammurabi believed that Phosphorus is visible in the evening”?',
+        stemHi: 'Michael Nelson के SEP सर्वे के अनुसार, ’Hammurabi believed that Hesperus is visible in the evening’ बनाम ’Hammurabi believed that Phosphorus is visible in the evening’ जैसे propositional attitude reports में Frege’s Puzzle खास तौर पर तीखा क्यों हो जाता है?',
         options: [
           'Because Naive Millianism, Compositionality, and Substitutivity Salva Veritate jointly predict both reports must share the same truth value, yet intuitively one is true and the other is false.',
           'Because “Hesperus” and “Phosphorus” refer to two distinct celestial bodies at different times of day, making substitution empirically unsound.',
           'Because proper names inside “that”-clauses lose all semantic value and function strictly as meaningless syntactic place-holders.',
           'Because Hammurabi lacked any causal contact with Venus, preventing him from holding any belief whatsoever about either planet.',
         ],
+        optionsHi: [
+          'क्योंकि Naive Millianism, Compositionality, और Substitutivity Salva Veritate मिलकर कहते हैं कि दोनों reports का truth value एक ही होना चाहिए, जबकि सहज बुद्धि (intuition) से एक सच और दूसरा गलत लगता है।',
+          'क्योंकि ’Hesperus’ और ’Phosphorus’ दिन के अलग-अलग समय पर दो अलग खगोलीय पिंडों को refer करते हैं, जिससे substitution तथ्यात्मक रूप से गलत है।',
+          'क्योंकि ’that’-clauses के अंदर proper names अपना सारा semantic value खो देते हैं और सिर्फ बेमतलब syntactic place-holders बन जाते हैं।',
+          'क्योंकि Hammurabi का Venus के साथ कोई causal संपर्क नहीं था, जिससे वह किसी भी ग्रह के बारे में कोई belief नहीं रख सकता था।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Frege’s Puzzle generates an inconsistent triad: if a name’s sole semantic content is its referent (Millianism) and sentence content is compositional, then co-referential names like “Hesperus” and “Phosphorus” ought to substitute salva veritate inside belief reports—yet Hammurabi’s evening vs. morning beliefs diverge intuitively in truth value.',
         teachingTakeaway:
           'Frege’s Puzzle in attitude contexts pits Millianism + Compositionality + Substitutivity against our intuitive truth-value judgments.',
+        explanationHi:
+          'सही उत्तर (A) है क्योंकि Frege’s Puzzle एक inconsistent triad बनाता है: अगर नाम का मतलब सिर्फ उसका referent है (Millianism) और अर्थ compositional है, तो ’Hesperus’ और ’Phosphorus’ को बदलने पर truth value नहीं बदलना चाहिए, जबकि intuition उलटा कहता है। यही टकराव propositional attitude reports की मुख्य समस्या है।',
         distractorAnalysis: {
           1: {
             trapName: 'Referential Confusion Trap',
@@ -833,17 +890,26 @@ const suite: CourseStudySuite = {
         topic: 'Referential Opacity and Hyperintensionality',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§1–2',
         stem: 'Consider the following two statements about propositional attitude reports:\nAssertion [A]: Propositional attitude contexts created by verbs like “believes” are not merely intensional, but hyperintensional.\nReason [R]: Even necessarily co-extensional expressions or logically equivalent sentences (such as “2 + 2 = 4” and Fermat’s Last Theorem) cannot be freely substituted salva veritate inside “S believes that…”.\nChoose the correct option:',
+        stemHi: 'Propositional attitude reports के बारे में नीचे दिए दो कथनों पर विचार करें:\nAssertion [A]: ’believes’ जैसी क्रियाओं से बनने वाले propositional attitude contexts सिर्फ intensional नहीं, बल्कि hyperintensional होते हैं।\nReason [R]: यहाँ तक कि necessarily co-extensional या logically equivalent वाक्य भी (जैसे ’2 + 2 = 4’ और Fermat’s Last Theorem) ’S believes that...’ के अंदर salva veritate नहीं बदले जा सकते।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Hyperintensionality is defined precisely by sensitivity to distinctions finer than necessary (possible-worlds) equivalence. Because someone can believe “2 + 2 = 4” without believing every mathematical truth—even though both hold in all possible worlds—attitude contexts fail substitution of necessarily equivalents, making [R] the exact explanation of [A].',
         teachingTakeaway:
           'Intensionality = sensitive to contingency across worlds; Hyperintensionality = sensitive even among necessary equivalents.',
+        explanationHi:
+          'सही उत्तर (B) है। Hyperintensionality की परिभाषा ही यह है कि ऐसा संदर्भ possible-worlds equivalence से भी ज्यादा बारीक फर्क देखता है। कोई व्यक्ति ’2 + 2 = 4’ पर विश्वास कर सकता है बिना Fermat’s Last Theorem को जाने, भले ही दोनों हर possible world में सच हों।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Disconnect Trap',
@@ -870,17 +936,26 @@ const suite: CourseStudySuite = {
         topic: 'Fregean Shift vs. Naive Russellianism & Hidden Indexicals',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§3–5',
         stem: 'Which of the following statements accurately characterize the major competing theories of propositional attitude reports surveyed by Michael Nelson?\nI. On Frege’s view, an expression inside “S believes that…” refers to its customary sense (*ungerade Bedeutung*).\nII. On Naive Russellianism (Salmon/Soames), “Lois believes Superman flies” and “Lois believes Clark Kent flies” have different semantic truth values.\nIII. Hidden-indexical theories treat “believes” as a three-place relation involving an agent, a Russellian proposition, and a contextually supplied mode of presentation.\nSelect the correct combination:',
+        stemHi: 'Michael Nelson द्वारा सर्वे किए गए propositional attitude reports के प्रमुख सिद्धांतों के बारे में इनमें से कौन-से कथन सही हैं?\nI. Frege के अनुसार, ’S believes that...’ के अंदर कोई शब्द अपने customary sense (ungerade Bedeutung) को refer करता है।\nII. Naive Russellianism (Salmon/Soames) के अनुसार, ’Lois believes Superman flies’ और ’Lois believes Clark Kent flies’ के semantic truth values अलग-अलग होते हैं।\nIII. Hidden-indexical theories ’believes’ को तीन हिस्सों का रिश्ता मानती हैं: agent, Russellian proposition, और context से मिलने वाला mode of presentation।\nसही मेल चुनें:',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I and III are accurate: Frege holds that embedded expressions refer to their customary senses, and hidden-indexical theorists add a covert third argument place for modes of presentation/guises. Statement II is false: Naive Russellians insist that both reports express the *exact same* truth value (both true!) and explain the felt difference pragmatically.',
         teachingTakeaway:
           'Naive Russellians bite the semantic bullet (both reports are true) and offload guise differences onto pragmatics.',
+        explanationHi:
+          'सही उत्तर (C) है क्योंकि कथन I और III बिल्कुल सही हैं। कथन II गलत है क्योंकि Naive Russellians मानते हैं कि दोनों reports का semantic truth value एक ही (सच) होता है, और फर्क सिर्फ pragmatics की वजह से महसूस होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Russellian Conflation Trap',
@@ -907,17 +982,26 @@ const suite: CourseStudySuite = {
         topic: 'Failure of Leibniz’s Law and Existential Generalization in Opaque Contexts',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§1–2',
         stem: 'Let `B(s, φ)` denote “Subject `s` believes that `φ`.” Which pair of classical inference schemas BOTH characteristically fail when `B(s, ...)` creates a referentially opaque context?',
+        stemHi: 'मान लें B(s, φ) का अर्थ है ’Subject s believes that φ’ । जब B(s, ...) एक referentially opaque संदर्भ बनाता है, तो classical inference के कौन-से दो नियम खास तौर पर फेल हो जाते हैं?',
         options: [
           'Modus Ponens `(P, P → Q ⊢ Q)` and Universal Instantiation `(∀x Fx ⊢ Fa)` outside attitude scope',
           'Disjunction Introduction `(P ⊢ P ∨ Q)` and Double Negation Elimination `(¬¬P ⊢ P)` in extensional sentences',
           'Conjunction Simplification `(P ∧ Q ⊢ P)` and Modus Tollens `(P → Q, ¬Q ⊢ ¬P)` outside attitude scope',
           'Substitutivity of Identicals `(a = b, B(s, Fa) ⊢ B(s, Fb))` and Existential Generalization `(B(s, Fa) ⊢ ∃x B(s, Fx))`',
         ],
+        optionsHi: [
+          'Attitude scope के बाहर Modus Ponens (P, P → Q ⊢ Q) और Universal Instantiation (∀x Fx ⊢ Fa)',
+          'Extensional वाक्यों में Disjunction Introduction (P ⊢ P ∨ Q) और Double Negation Elimination (¬¬P ⊢ P)',
+          'Attitude scope के बाहर Conjunction Simplification (P ∧ Q ⊢ P) और Modus Tollens (P → Q, ¬Q ⊢ ¬P)',
+          'Substitutivity of Identicals (a = b, B(s, Fa) ⊢ B(s, Fb)) और Existential Generalization (B(s, Fa) ⊢ ∃x B(s, Fx))',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Referential opacity is canonically diagnosed by the failure of (1) Substitutivity of Identicals (Leibniz’s Law) inside the attitude operator—since `a = b` and `B(s, Fa)` do not guarantee `B(s, Fb)`—and (2) Existential Generalization from inside the operator, since believing something about Santa Claus or an unspecific detective description need not warrant `∃x B(s, Fx)`.',
         teachingTakeaway:
           'The two classic diagnostic tests for referential opacity are failure of Leibniz’s Law and failure of Existential Generalization.',
+        explanationHi:
+          'सही उत्तर (D) है। Referential opacity की दो क्लासिक पहचान यही हैं: Leibniz’s Law (Substitutivity of Identicals) का फेल होना और attitude के अंदर से Existential Generalization का फेल होना। ये दोनों नियम opaque contexts में काम नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: 'Extensional Rules Trap',
@@ -944,17 +1028,26 @@ const suite: CourseStudySuite = {
         topic: 'Davidson’s Semantic Innocence Objection to Frege',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §3',
         stem: 'In Nelson’s discussion of Frege’s indirect-reference solution, what is the primary charge leveled by Donald Davidson’s “semantic innocence” objection?',
+        stemHi: 'Frege के indirect-reference समाधान पर Nelson की चर्चा में, Donald Davidson के ’semantic innocence’ objection का मुख्य आरोप क्या है?',
         options: [
           'It is implausible that expressions change their ordinary semantic reference simply because they appear inside an attitude “that”-clause, and iterated embeddings generate an infinite hierarchy of indirect senses.',
           'Frege mistakenly holds that names have no sense in ordinary non-attitude sentences.',
           'Frege’s distinction between *Sinn* and *Bedeutung* reduces propositions to subjective mental images (*Vorstellungen*).',
           'Frege forbids the use of definite descriptions inside propositional attitude reports.',
         ],
+        optionsHi: [
+          'यह मानना अटपटा है कि सिर्फ attitude के ’that’-clause में आ जाने से शब्दों का सामान्य semantic reference बदल जाता है, और बार-बार embedding करने पर indirect senses की infinite hierarchy बन जाती है।',
+          'Frege गलती से मानते हैं कि सामान्य गैर-attitude वाक्यों में नामों का कोई sense नहीं होता।',
+          'Frege का Sinn और Bedeutung का फर्क propositions को निजी mental images (Vorstellungen) तक सीमित कर देता है।',
+          'Frege propositional attitude reports के अंदर definite descriptions के इस्तेमाल पर रोक लगाते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Davidson argued for “semantic innocence”: words in “that”-clauses ought to retain their ordinary meanings/referents rather than undergoing systematic reference-shifts. Moreover, Frege’s shift creates an infinite hierarchy of higher-order senses under iterated attitude verbs (“Alice believes that Bob believes that…”).',
         teachingTakeaway:
           'Semantic innocence = words keep their normal semantic values inside embedded “that”-clauses; Frege’s shift violates it.',
+        explanationHi:
+          'सही उत्तर (A) है। Davidson का ’semantic innocence’ सिद्धांत कहता है कि ’that’-clauses के अंदर भी शब्दों के सामान्य अर्थ और referents वही रहने चाहिए। Frege का reference-shift इस नियम को तोड़ता है और iterated attitude reports में senses की अनंत सीढ़ी (infinite hierarchy) खड़ा कर देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Frege Trap',
@@ -981,17 +1074,26 @@ const suite: CourseStudySuite = {
         topic: 'Notional (De Dicto) vs. Relational (De Re) Ambiguity',
         sourceAnchor: 'Quine (1956), “Quantifiers and Propositional Attitudes,” pp. 177–179',
         stem: 'In Quine’s (1956) famous contrast between notional and relational readings of “Ernest is hunting lions” or “Ralph believes someone is a spy,” what distinguishes the *de re* (relational) reading from the *de dicto* (notional) reading?',
+        stemHi: 'Quine (1956) के ’Ernest is hunting lions’ या ’Ralph believes someone is a spy’ के notional और relational अर्थों के फर्क में, de re (relational) अर्थ de dicto (notional) अर्थ से कैसे अलग है?',
         options: [
           'The *de re* reading asserts that the agent’s belief is always true, whereas the *de dicto* reading asserts it is false.',
           'The *de re* reading locates a real, specific individual outside the scope of the attitude verb (`∃x B(r, Sx)`), whereas the *de dicto* reading keeps the existential claim inside the attitude (`B(r, ∃x Sx)`) without committing to any particular object.',
           'The *de re* reading applies only to fictional objects, whereas the *de dicto* reading applies only to physical objects.',
           'The *de re* reading eliminates all quantifiers from natural language, whereas the *de dicto* reading introduces modal operators.',
         ],
+        optionsHi: [
+          'De re अर्थ कहता है कि agent का विश्वास हमेशा सच है, जबकि de dicto अर्थ कहता है कि वह गलत है।',
+          'De re अर्थ attitude verb के बाहर एक असली, खास व्यक्ति को रखता है (∃x B(r, Sx)), जबकि de dicto अर्थ existential दावे को attitude के अंदर ही रखता है (B(r, ∃x Sx)) किसी खास व्यक्ति से जुड़े बिना।',
+          'De re अर्थ सिर्फ काल्पनिक चीजों पर लागू होता है, जबकि de dicto अर्थ सिर्फ भौतिक चीजों पर।',
+          'De re अर्थ भाषा से सभी quantifiers हटा देता है, जबकि de dicto अर्थ modal operators जोड़ता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'On Quine’s relational (*de re*) reading, there exists a particular individual `x` such that Ralph believes `x` to be a spy (`∃x B(r, Sx)`). On the notional (*de dicto*) reading, Ralph merely believes the general existential proposition that espionage exists (`B(r, ∃x Sx)`), with no specific suspect in mind.',
         teachingTakeaway:
           '*De re* = wide-scope quantifier (`∃x B(Fx)`, relational); *De dicto* = narrow-scope quantifier (`B(∃x Fx)`, notional).',
+        explanationHi:
+          'सही उत्तर (B) है। Quine के अनुसार relational (de re) अर्थ में wide-scope quantifier होता है (∃x B(r, Sx)) जो किसी खास व्यक्ति की ओर इशारा करता है, जबकि notional (de dicto) अर्थ में narrow-scope quantifier (B(r, ∃x Sx)) सिर्फ यह सामान्य विश्वास दिखाता है कि कोई न कोई जासूस है।',
         distractorAnalysis: {
           0: {
             trapName: 'Factivity Trap',
@@ -1018,17 +1120,26 @@ const suite: CourseStudySuite = {
         topic: 'Scope Ambiguity with Definite Descriptions',
         sourceAnchor: 'Quine (1956); Kaplan (1968), “Quantifying In,” §§1–4',
         stem: 'Which pair of formulas accurately represents the **de dicto** (narrow-scope) vs. **de re** (wide-scope) Russellian readings of “Ralph believes that the shortest spy is a spy” (abbreviating `Ux` for “`x` is uniquely the shortest spy” and `Sx` for “`x` is a spy”)?',
+        stemHi: '’Ralph believes that the shortest spy is a spy’ के **de dicto** (narrow-scope) बनाम **de re** (wide-scope) Russellian अर्थों को कौन-सा फॉर्मूला जोड़ा सही दिखाता है (जहाँ Ux = ’x अकेला सबसे छोटा जासूस है’ और Sx = ’x जासूस है’)?',
         options: [
           '*De dicto*: `∃x (Ux ∧ B(r, Sx))`  |  *De re*: `B(r, ∃x (Ux ∧ Sx))`',
           '*De dicto*: `∀x (Ux → Sx)`  |  *De re*: `∃x ¬B(r, Sx)`',
           '*De dicto*: `B(r, ∃x (Ux ∧ Sx))`  |  *De re*: `∃x (Ux ∧ B(r, Sx))`',
           '*De dicto*: `B(r, S(r))`  |  *De re*: `B(r, ∀x Sx)`',
         ],
+        optionsHi: [
+          'De dicto: ∃x (Ux ∧ B(r, Sx))  |  De re: B(r, ∃x (Ux ∧ Sx)) (दोनों उलटे लिखे हैं)',
+          'De dicto: ∀x (Ux → Sx)  |  De re: ∃x ¬B(r, Sx) (गलत रूप)',
+          'De dicto: B(r, ∃x (Ux ∧ Sx))  |  De re: ∃x (Ux ∧ B(r, Sx)) (सही narrow बनाम wide scope)',
+          'De dicto: B(r, S(r))  |  De re: B(r, ∀x Sx) (असंबंधित रूप)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In the *de dicto* reading, the existential quantifier binding the unique shortest spy falls *inside* the belief operator: `B(r, ∃x (Ux ∧ Sx))`. In the *de re* reading, the quantifier takes *wide scope* outside the belief operator: `∃x (Ux ∧ B(r, Sx))`, meaning there is a specific actual person who is the shortest spy and whom Ralph believes to be a spy.',
         teachingTakeaway:
           'Scope of the description’s quantifier relative to `B(r, ...)` separates trivial *de dicto* truth from substantive *de re* belief.',
+        explanationHi:
+          'सही उत्तर (C) है। De dicto अर्थ में description का quantifier belief operator के अंदर (narrow scope) रहता है: B(r, ∃x (Ux ∧ Sx))। De re अर्थ में वही quantifier belief के बाहर (wide scope) आ जाता है: ∃x (Ux ∧ B(r, Sx))।',
         distractorAnalysis: {
           0: {
             trapName: 'Scope Reversal Trap',
@@ -1055,17 +1166,26 @@ const suite: CourseStudySuite = {
         topic: 'Kaplan’s Three Conditions for Representing an Object `R(α, x, a)`',
         sourceAnchor: 'Kaplan (1968), “Quantifying In,” §§7–9',
         stem: 'Consider the following two statements on David Kaplan’s (1968) theory of *de re* belief:\nAssertion [A]: According to Kaplan, for an internal mental name `α` to license a *de re* belief about `x` (`∃α [R(α, x, a) ∧ B(a, ⌜α is F⌝)]`), it is NOT sufficient that `α` simply denote `x` and be vividly imagined by `a`.\nReason [R]: `α` must also satisfy the genetic (“of”-ness) condition—meaning `x` itself must stand at the causal origin of `a`’s acquisition of `α`—which distinguishes a photograph or perceptual file of `x` from an accidental definite description like “the shortest spy.”\nChoose the correct option:',
+        stemHi: 'David Kaplan (1968) की de re belief थ्योरी पर नीचे दिए दो कथनों पर विचार करें:\nAssertion [A]: Kaplan के अनुसार, किसी अंदरूनी मानसिक नाम α से x के बारे में de re belief बनने के लिए (∃α [R(α, x, a) ∧ B(a, ⌜α is F⌝)]) सिर्फ यह काफी नहीं है कि α, x को denote करे और a के दिमाग में vivid हो।\nReason [R]: α को genetic (’of’-ness) शर्त भी पूरी करनी होगी — यानी a द्वारा α को हासिल करने के पीछे खुद x का causal हाथ होना चाहिए — जो असली तस्वीर या perception को ’the shortest spy’ जैसे संयोगी description से अलग करता है।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Kaplan’s representation relation `R(α, x, a)` requires all three conditions: (1) Denotation, (2) Genetic ‘of’-ness (causal/historical link from `x` to `α`), and (3) Vividness. Without genetic ‘of’-ness, someone could vividly daydream a description that accidentally denotes `x` without genuinely having a *de re* thought *of* `x`. Thus [R] directly explains [A].',
         teachingTakeaway:
           'Kaplan’s `R(α, x, a)` = Denotation + Genetic ‘Of’-ness + Vividness; missing any one blocks *de re* representation.',
+        explanationHi:
+          'सही उत्तर (D) है। Kaplan का representation relation R(α, x, a) तीनों शर्तों को जरूरी मानता है: Denotation, Genetic ’of’-ness (causal रिश्ता), और Vividness। अगर genetic ’of’-ness न हो, तो कोई भी किसी अजनबी की vivid कल्पना कर लेगा पर वह असली de re representation नहीं बनेगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Disconnect Trap',
@@ -1092,17 +1212,26 @@ const suite: CourseStudySuite = {
         topic: 'Quine’s Triadic Analysis and Ortcutt Diagnosis',
         sourceAnchor: 'Quine (1956), “Quantifiers and Propositional Attitudes,” pp. 180–187',
         stem: 'Evaluate the following statements about Quine’s (1956) treatment of the Ortcutt puzzle:\nI. Quine argues that quantifying into an opaque sentential operator (`∃x B(Ralph, Fx)`) faces a dilemma analogous to quantifying into quotation marks.\nII. Quine suggests reanalyzing relational belief as a triadic predicate `Believes(Ralph, Ortcutt, z(z is a spy))` relating believer, object, and attribute/intension.\nIII. Quine enthusiastically endorses intensional attributes as ontologically pristine entities with crisp identity conditions.\nSelect the correct combination:',
+        stemHi: 'Quine (1956) के Ortcutt पहेली के विश्लेषण के बारे में इन कथनों का मूल्यांकन करें:\nI. Quine कहते हैं कि opaque sentential operator में quantifying in (∃x B(Ralph, Fx)) वैसी ही दुविधा पैदा करता है जैसी quotation marks के अंदर quantify करने पर आती है।\nII. Quine सुझाते हैं कि relational belief को triadic predicate Believes(Ralph, Ortcutt, z(z is a spy)) की तरह फिर से लिखा जाए जो believer, object और attribute को जोड़ता है।\nIII. Quine intensional attributes को एकदम साफ-सुथरे और स्पष्ट पहचान वाले तत्व मानकर उनका पूरा समर्थन करते हैं।\nसही मेल चुनें:',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I and II accurately report Quine (1956): quantifying into an opaque operator resembles quantifying into quotation (`∃x (“x > 7”)`), so Quine proposes a triadic relational predicate taking an attribute/intension `z(z is a spy)`—or even better, a sentence/open-sentence—as its third relatum. Statement III is false: Quine famously distrusts intensions/attributes because they lack clear extensional identity criteria (“no entity without identity”).',
         teachingTakeaway:
           'Quine (1956) models *de re* belief via a triadic predicate taking attributes/open sentences, while remaining deeply skeptical of intensions.',
+        explanationHi:
+          'सही उत्तर (A) है। कथन I और II Quine (1956) की बात सही बताते हैं — वे quantifying in की तुलना quotation से करते हैं और triadic relational predicate सुझाते हैं। कथन III गलत है क्योंकि Quine खुद intensions/attributes के प्रति बहुत संदेह (skepticism) रखते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Quinean Intensionalism Trap',
@@ -1129,17 +1258,26 @@ const suite: CourseStudySuite = {
         topic: 'Kaplan’s Standard Names in Modal vs. Epistemic Contexts',
         sourceAnchor: 'Kaplan (1968), “Quantifying In,” §§4–6',
         stem: 'In Kaplan (1968), why does the concept of a “standard name” (such as the numeral `“9”`) resolve Quine’s modal puzzle (`∃x □(x > 7)` vs. `□(the number of planets > 7)`), yet prove insufficient by itself for *propositional attitude* (epistemic) contexts?',
+        stemHi: 'Kaplan (1968) में ’standard name’ (जैसे संख्या ’9’) का विचार Quine की modal पहेली (∃x □(x > 7) बनाम □(the number of planets > 7)) को तो सुलझा देता है, लेकिन propositional attitude (epistemic) संदर्भों के लिए अकेले काफी क्यों नहीं है?',
         options: [
           'Because numerals are purely fictional expressions without denotation in mathematics.',
           'Because standard names denote the same object across all possible worlds (fixing necessity), whereas in belief contexts an agent can fail to recognize two standard/rigid names or hold beliefs via perceptual non-standard names.',
           'Because Quine proves that `9 > 7` is actually contingent across possible worlds.',
           'Because Kaplan rejects all quantification into modal contexts while accepting it only for belief contexts.',
         ],
+        optionsHi: [
+          'क्योंकि संख्याएं गणित में सिर्फ काल्पनिक शब्द हैं जिनका कोई denotation नहीं होता।',
+          'क्योंकि standard names हर possible world में एक ही object को दर्शाते हैं (जिससे necessity सुलझ जाती है), लेकिन belief के संदर्भ में कोई व्यक्ति दो standard/rigid नामों को एक न पहचाने या perceptual non-standard नाम से belief रख सकता है।',
+          'क्योंकि Quine साबित करते हैं कि 9 > 7 असल में possible worlds में contingent है।',
+          'क्योंकि Kaplan modal संदर्भों में quantification को पूरी तरह खारिज करते हैं और इसे सिर्फ belief के लिए मानते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'A standard name like `“9”` denotes 9 necessarily across all possible worlds, validating `∃x □(x > 7)` (unlike `“the number of planets”`). However, belief is hyperintensional and agent-relative: someone may know `9` perceptually or under one name without knowing an arithmetical identity, and conversely may hold *de re* beliefs about ordinary individuals (like Ortcutt) who have no necessary “standard name” at all—requiring `R(α, x, a)` with genetic ‘of’-ness and vividness.',
         teachingTakeaway:
           'Standard/necessary names solve modal quantifying-in; epistemic quantifying-in requires the richer agent-relative relation `R(α, x, a)`.',
+        explanationHi:
+          'सही उत्तर (B) है। Standard name जैसे ’9’ हर possible world में 9 को ही दर्शाता है, इसलिए modal quantifying-in हल हो जाता है। लेकिन belief hyperintensional और agent-relative होता है, इसलिए वहाँ ज्यादा समृद्ध संबंध R(α, x, a) की जरूरत पड़ती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Formalist Misreading',
@@ -1166,17 +1304,26 @@ const suite: CourseStudySuite = {
         topic: 'Direct Reference vs. Fregean Sense',
         sourceAnchor: 'Kripke (1979), “A Puzzle About Belief,” pp. 239–245',
         stem: 'What is the defining semantic claim of **Direct Reference** (Millianism) regarding ordinary proper names like “Cicero” and “Tully”?',
+        stemHi: '’Cicero’ और ’Tully’ जैसे आम proper names के बारे में **Direct Reference** (Millianism) का मुख्य semantic दावा क्या है?',
         options: [
           'Proper names express a cluster of qualitative descriptions known by the speaker.',
           'Proper names shift their reference to their customary senses whenever embedded inside belief reports.',
           'The sole semantic contribution of a proper name to the proposition expressed by a sentence is its bearer (referent), without any mediating descriptive sense.',
           'Co-referential proper names can never appear in the same language without creating a syntactic contradiction.',
         ],
+        optionsHi: [
+          'Proper names वक्ता द्वारा जाने गए qualitative descriptions का समूह व्यक्त करते हैं।',
+          'Belief reports के अंदर आने पर proper names अपना reference बदलकर अपने customary senses पर ले जाते हैं।',
+          'किसी वाक्य के proposition में proper name का एकमात्र semantic योगदान उसका bearer (referent) होता है, बिना किसी बीच के descriptive sense के।',
+          'एक ही भाषा में co-referential proper names कभी साथ नहीं आ सकते क्योंकि इससे syntactic विरोध बनता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Direct Reference (Millianism) holds that proper names are mere tags whose semantic content is exhausted by their referent. Consequently, “Cicero was Roman” and “Tully was Roman” express the exact same singular proposition containing Cicero himself.',
         teachingTakeaway:
           'Direct Reference = referent-only semantic contribution (singular propositions `⟨x, F⟩`), no mediating Fregean *Sinn*.',
+        explanationHi:
+          'सही उत्तर (C) है। Direct Reference (Millianism) मानता है कि proper names सीधे tag की तरह काम करते हैं जिनका पूरा semantic content उनका referent होता है, जिससे singular proposition ⟨x, F⟩ बनता है और किसी Fregean Sinn की जरूरत नहीं होती।',
         distractorAnalysis: {
           0: {
             trapName: 'Cluster Descriptivism Trap',
@@ -1203,17 +1350,26 @@ const suite: CourseStudySuite = {
         topic: 'Kripke’s Paderewski Case',
         sourceAnchor: 'Kripke (1979), “A Puzzle About Belief,” pp. 265–269',
         stem: 'Consider the following two statements regarding Saul Kripke’s (1979) **Paderewski** case:\nAssertion [A]: The Paderewski case strengthens the Pierre puzzle by showing that the belief-attribution paradox arises even without invoking the Principle of Translation.\nReason [R]: Peter is a monolingual English speaker who encounters the single public name “Paderewski” in two separate contexts (music and politics) and sincerely assents both to “Paderewski had musical talent” and to “Paderewski had no musical talent,” triggering the paradox via the Disquotational Principle alone.\nChoose the correct option:',
+        stemHi: 'Saul Kripke (1979) के **Paderewski** केस पर नीचे दिए दो कथनों पर विचार करें:\nAssertion [A]: Paderewski केस Pierre पहेली को और मजबूत करता है क्योंकि यह दिखाता है कि Principle of Translation के बिना भी belief-attribution का विरोधाभास पैदा होता है।\nReason [R]: Peter सिर्फ अंग्रेजी बोलने वाला व्यक्ति है जो एक ही public नाम ’Paderewski’ को दो अलग संदर्भों (संगीत और राजनीति) में सुनकर ’Paderewski had musical talent’ और ’Paderewski had no musical talent’ दोनों से सच्ची सहमति जताता है, जिससे सिर्फ Disquotational Principle से ही पहेली बन जाती है।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In the Pierre case, Kripke needed both the Disquotational Principle (DP) and the Principle of Translation (PT) to connect *“Londres”* and *“London.”* In the Paderewski case, Peter operates wholly within English using one single name *“Paderewski”*, so DP alone produces `B(Peter, p) ∧ B(Peter, ¬p)`. Hence [R] directly explains [A].',
         teachingTakeaway:
           'Pierre uses DP + PT (French/English); Paderewski uses DP alone (1 English name)—eliminating translation as a scapegoat.',
+        explanationHi:
+          'सही उत्तर (D) है। Pierre केस में फ्रेंच और अंग्रेजी के बीच Principle of Translation (PT) की जरूरत थी, लेकिन Paderewski केस में Peter एक ही भाषा (अंग्रेजी) और एक ही नाम का उपयोग करता है, जिससे सिर्फ DP से ही पैराडॉक्स खड़ा हो जाता है और अनुवाद को दोष देने का रास्ता बंद हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Separation Trap',
@@ -1240,17 +1396,26 @@ const suite: CourseStudySuite = {
         topic: 'Philosophical Morals of Kripke (1979)',
         sourceAnchor: 'Kripke (1979), “A Puzzle About Belief,” pp. 255–275',
         stem: 'Which of the following accurately state the philosophical conclusions of Kripke’s “A Puzzle About Belief” (1979)?\nI. The paradox shows that apparent attributions of contradictory beliefs (`B(S, p) ∧ B(S, ¬p)`) to rational agents do not depend on substituting two distinct co-referential names.\nII. Kripke concludes that Direct Reference must be false and that every proper name must be synonymous with a Fregean definite description.\nIII. Kripke leaves the puzzle genuinely unresolved, arguing that our ordinary belief-reporting practices break down in Pierre/Paderewski scenarios.\nSelect the correct combination:',
+        stemHi: 'Kripke के ’A Puzzle About Belief’ (1979) के दार्शनिक निष्कर्षों के बारे में इनमें से कौन-से कथन सही हैं?\nI. यह पैराडॉक्स दिखाता है कि समझदार लोगों पर विरोधाभासी beliefs (B(S, p) ∧ B(S, ¬p)) थोपने की समस्या दो अलग co-referential नामों के substitution पर निर्भर नहीं है।\nII. Kripke निष्कर्ष निकालते हैं कि Direct Reference पक्का गलत है और हर proper name किसी Fregean definite description का पर्याय है।\nIII. Kripke इस पहेली को सचमुच अनसुलझा (aporetic) छोड़ते हैं और कहते हैं कि Pierre/Paderewski जैसे हालात में हमारी आम belief-reporting प्रथाएं टूटने लगती हैं।\nसही मेल चुनें:',
         options: [
           'I and III only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I and III are true: Kripke shows that the puzzle arises without Millian substitutivity of distinct names, and he explicitly leaves the puzzle as an unresolved aporia exposing limits of ordinary belief attribution. Statement II is the exact opposite of Kripke’s point: Kripke defends Direct Reference *against* hasty refutation by showing Fregeans/descriptivists face the exact same puzzle.',
         teachingTakeaway:
           'Kripke (1979) is aporetic: it shields Direct Reference from a cheap refutation without offering a tidy final solution.',
+        explanationHi:
+          'सही उत्तर (A) है। Kripke (1979) दिखाते हैं कि यह पहेली Millian substitution के बिना भी आती है (I) और इसे एक असली अनसुलझी पहेली के रूप में छोड़ते हैं (III)। वे Direct Reference को खारिज नहीं करते, इसलिए कथन II गलत है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Millian Inversion Trap',
@@ -1277,17 +1442,26 @@ const suite: CourseStudySuite = {
         topic: 'Kripke’s Disquotational Derivation and Substitutivity Independence',
         sourceAnchor: 'Kripke (1979), pp. 248–255; Kripke (2011)',
         stem: 'Let `Assent(s, “p”, L)` mean speaker `s` sincerely and reflectively assents to unambiguous, indexical-free sentence `“p”` in language `L`, and `Tr(L₁, “p”, L₂, “q”)` mean `“q”` in `L₂` faithfully translates `“p”` in `L₁`. Which logical structure captures Kripke’s derivation of Pierre’s paradox WITHOUT using any Substitutivity Principle (`a = b ⊢ B(s, Fa) ↔ B(s, Fb)`)?',
+        stemHi: 'मान लें Assent(s, ’p’, L) का मतलब है वक्ता s भाषा L में स्पष्ट वाक्य ’p’ से सच्ची सहमति जताता है, और Tr(L₁, ’p’, L₂, ’q’) का मतलब है L₂ का ’q’, L₁ के ’p’ का सही अनुवाद है। बिना किसी Substitutivity Principle के Kripke द्वारा Pierre पैराडॉक्स निकालने की सही तार्किक संरचना कौन-सी है?',
         options: [
           '`Assent(pierre, “Londres est jolie”, Fr) ∧ Assent(pierre, “London is not pretty”, En)` plus `Hesperus = Phosphorus ⊢ B(pierre, P) ∧ B(pierre, ¬P)`',
           '`DP: Assent(s, “p”, L) → B(s, p)` plus `PT: Tr(Fr, “Londres est jolie”, En, “London is pretty”)` plus `Assent(pierre, “London is not pretty”, En)` → `B(pierre, L) ∧ B(pierre, ¬L)`',
           '`Unrestricted Exportation: B(pierre, ∃!x Cx) → ∃x B(pierre, Cx)` applied to Paris',
           '`Necessitation: ⊢ p ⇒ ⊢ □p` applied to contingent truths about London',
         ],
+        optionsHi: [
+          'Assent(pierre, ’Londres est jolie’, Fr) ∧ Assent(pierre, ’London is not pretty’, En) के साथ Hesperus = Phosphorus ⊢ B(pierre, P) ∧ B(pierre, ¬P)',
+          'DP: Assent(s, ’p’, L) → B(s, p) के साथ PT: Tr(Fr, ’Londres est jolie’, En, ’London is pretty’) और Assent(pierre, ’London is not pretty’, En) → B(pierre, L) ∧ B(pierre, ¬L)',
+          'पेरिस पर लागू Unrestricted Exportation: B(pierre, ∃!x Cx) → ∃x B(pierre, Cx)',
+          'लंदन के आकस्मिक तथ्यों पर लागू Necessitation: ⊢ p ⇒ ⊢ □p',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Kripke’s derivation uses strictly (1) DP on French (`Assent(“Londres est jolie”)`), (2) PT translating French into English (`London is pretty`), and (3) DP on English (`Assent(“London is not pretty”)`), yielding `B(pierre, London is pretty) ∧ B(pierre, London is not pretty)` with zero appeal to co-referential name substitution.',
         teachingTakeaway:
           'Pierre’s derivation needs only DP + PT + factual assent—zero Millian substitution rule.',
+        explanationHi:
+          'सही उत्तर (B) है। Kripke का तर्क केवल तीन कदमों पर चलता है: फ्रेंच वाक्य पर DP, फ्रेंच से अंग्रेजी में PT, और अंग्रेजी वाक्य पर DP — इससे बिना किसी Millian substitution नियम के ही B(pierre, L) ∧ B(pierre, ¬L) निकल आता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mixed-Puzzle Trap',
@@ -1314,17 +1488,26 @@ const suite: CourseStudySuite = {
         topic: 'Unrestricted Exportation and Semantics vs. Pragmatics',
         sourceAnchor: 'Kripke (2011), “Unrestricted Exportation and Some Morals for the Philosophy of Language”',
         stem: 'In Kripke (2011), “Unrestricted Exportation and Some Morals for the Philosophy of Language,” how does Kripke challenge the Quine/Kaplan consensus against exporting descriptions like “the shortest spy”?',
+        stemHi: 'Kripke (2011) अपने लेख ’Unrestricted Exportation and Some Morals for the Philosophy of Language’ में ’the shortest spy’ जैसे descriptions को export करने के खिलाफ Quine/Kaplan की आम सहमति को कैसे चुनौती देते हैं?',
         options: [
           'He insists that “the shortest spy” is a logically proper name in Russell’s sense that requires direct sensory acquaintance.',
           'He argues that Kaplan’s *vividness* condition must be strengthened to require physical face-to-face meeting.',
           'He questions whether *de re* “believes of” reports actually require Kaplanian vividness/acquaintance, suggesting that apparent exportation failures may reflect *pragmatic* impropriety (omitting a relevant guise) rather than semantic falsity.',
           'He concludes that no English sentence can ever express a *de re* belief.',
         ],
+        optionsHi: [
+          'वे जोर देते हैं कि ’the shortest spy’ Russell के अर्थ में एक logically proper name है जिसे सीधे sensory acquaintance की जरूरत होती है।',
+          'वे कहते हैं कि Kaplan की vividness शर्त को और सख्त करके आमने-सामने की शारीरिक मुलाकात जरूरी करनी चाहिए।',
+          'वे सवाल उठाते हैं कि क्या de re ’believes of’ रिपोर्ट्स को सचमुच Kaplanian vividness/acquaintance चाहिए, और सुझाते हैं कि exportation की अजीबोगरीब झिझक semantic असत्यता के बजाय pragmatic अनुपयुक्तता (जरूरी guise छिपाने) से आती है।',
+          'वे निष्कर्ष निकालते हैं कि अंग्रेजी का कोई भी वाक्य कभी de re belief व्यक्त नहीं कर सकता।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Kripke (2011) challenges the standard view that *de re* belief reports require Kaplanian vividness or acquaintance. He probes whether ordinary *believes of* attributions license unrestricted (or far wider) exportation semantically, while the oddity of saying “Ralph believes of Ortcutt that he is a spy” (when Ralph only knows “the shortest spy is a spy”) stems from **pragmatic** norms against misleadingly omitting the descriptive guise.',
         teachingTakeaway:
           'Kripke (2011): Apparent barriers to *de re* exportation may be pragmatic conventions on omitting guises, not semantic acquaintance thresholds.',
+        explanationHi:
+          'सही उत्तर (C) है। Kripke (2011) पूछते हैं कि क्या ’believes of’ के लिए सचमुच Kaplanian acquaintance की semantic शर्त जरूरी है। वे सुझाते हैं कि unrestricted exportation शायद semantically ठीक हो, और ’shortest spy’ जैसी रिपोर्ट का अजीब लगना सिर्फ pragmatic कारणों (गुइज छोड़ देने) से हो सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Russellian Acquaintance Confusion',
@@ -1351,17 +1534,26 @@ const suite: CourseStudySuite = {
         topic: 'Lewis’s Distinction: De Re About Oneself vs. De Se',
         sourceAnchor: 'Lewis (1979), “Attitudes De Dicto and De Se,” pp. 513–525',
         stem: 'Why does David Lewis (1979) deny that a **de re** belief whose object happens to be oneself is automatically a **de se** belief?',
+        stemHi: 'David Lewis (1979) इस बात से क्यों इनकार करते हैं कि खुद अपने बारे में कोई **de re** belief अपने आप एक **de se** belief बन जाता है?',
         options: [
           'Because Lewis thinks *de re* belief does not exist in natural language.',
           'Because *de re* beliefs can only be held about physical objects other than human beings.',
           'Because *de se* beliefs are always false, whereas *de re* beliefs are always true.',
           'Because someone can believe *de re* of herself under a third-person guise (e.g., seeing herself on CCTV and thinking “That person’s pants are on fire”) without holding the *de se* belief “My pants are on fire.”',
         ],
+        optionsHi: [
+          'क्योंकि Lewis मानते हैं कि प्राकृतिक भाषा में de re belief होता ही नहीं है।',
+          'क्योंकि de re beliefs केवल इंसानों के अलावा बाकी भौतिक चीजों के बारे में हो सकते हैं।',
+          'क्योंकि de se beliefs हमेशा गलत होते हैं, जबकि de re beliefs हमेशा सच होते हैं।',
+          'क्योंकि कोई व्यक्ति तीसरे व्यक्ति के रूप (third-person guise) में खुद के बारे में de re belief रख सकता है (जैसे CCTV में खुद को देखकर सोचना ’उस आदमी की पैंट में आग लगी है’) बिना यह de se belief रखे कि ’मेरी पैंट में आग लगी है’।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'An amnesiac or shopper watching a security monitor can stand in an acquaintance relation to herself and form a *de re* belief about herself (`That shopper’s pants are on fire`) while failing to self-ascribe the property directly as “I” (`My pants are on fire`). Only when she grasps it under the relation of *identity* (first-personal self-ascription) is it *de se*.',
         teachingTakeaway:
           '*De re* about oneself (via a mirror/camera acquaintance relation) ≠ *De se* (self-ascription via identity).',
+        explanationHi:
+          'सही उत्तर (D) है। आईने या CCTV कैमरे में खुद को देखकर आप खुद से acquaintance के जरिए अपने बारे में de re belief बना सकते हैं (’उस आदमी की पैंट जल रही है’), लेकिन जब तक आप उसे खुद ’मैं’ के रूप में self-ascribe नहीं करते, वह de se belief नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Eliminativist Misreading',
@@ -1388,17 +1580,26 @@ const suite: CourseStudySuite = {
         topic: 'Centred Worlds and the Reduction of De Dicto to De Se',
         sourceAnchor: 'Lewis (1979), “Attitudes De Dicto and De Se,” pp. 531–538',
         stem: 'In David Lewis’s (1979) centred-world framework (where a centred world is an ordered pair `⟨w, x⟩` of world `w` and individual `x`), how is a traditional **de dicto** proposition `P` (a set of uncentred worlds) represented as an object of **de se** self-ascription?',
+        stemHi: 'David Lewis (1979) के centred-world ढांचे में (जहाँ centred world एक जोड़ा ⟨w, x⟩ है जिसमें world w और व्यक्ति x हैं), एक पारंपरिक **de dicto** proposition P (uncentred worlds का सेट) को **de se** self-ascription के विषय के रूप में कैसे दर्शाया जाता है?',
         options: [
           'As the empty set `∅`, since Lewis eliminates *de dicto* beliefs altogether.',
           'As the **inhabitation property** `{⟨w, x⟩ : x exists in w ∧ w ∈ P}`, so believing *de dicto* that `P` is just self-ascribing the property of inhabiting a `P`-world.',
           'As the singleton `{⟨w₀, Lewis⟩}` containing only the actual world centred on David Lewis.',
           'As a relation of causal acquaintance `R(x, P)` between an agent `x` and an uncentred proposition `P`.',
         ],
+        optionsHi: [
+          'खाली सेट ∅ के रूप में, क्योंकि Lewis de dicto beliefs को पूरी तरह खत्म कर देते हैं।',
+          '**Inhabitation property** {⟨w, x⟩ : x exists in w ∧ w ∈ P} के रूप में, ताकि P पर de dicto विश्वास करने का मतलब सिर्फ ऐसे world में रहने का गुण खुद पर लागू करना हो जहाँ P सच है।',
+          'केवल singleton {⟨w₀, Lewis⟩} के रूप में जिसमें सिर्फ David Lewis पर केंद्रित असली दुनिया हो।',
+          'व्यक्ति x और uncentred proposition P के बीच causal acquaintance के रिश्ते R(x, P) के रूप में।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Lewis reduces *de dicto* belief to *de se* belief by mapping every set of uncentred worlds `P` onto the **inhabitation property** `{⟨w, x⟩ : w ∈ P}` (inhabiting a world where `P` is true). Thus, every *de dicto* attitude is already a *de se* self-ascription of an inhabitation property—whereas irreducibly *de se* attitudes (like the Two Gods’ locations) pick out sets of centred worlds that vary *within* the same world `w`.',
         teachingTakeaway:
           'Lewis’s asymmetry: *De dicto* → *De se* (via inhabitation properties), NEVER *De se* → *De dicto*!',
+        explanationHi:
+          'सही उत्तर (B) है। Lewis हर uncentred proposition P को inhabitation property {⟨w, x⟩ : w ∈ P} में बदल देते हैं — यानी P को मानने का मतलब है खुद को P-world का निवासी मानना। इस तरह हर de dicto विश्वास de se में समा जाता है, लेकिन उलटा संभव नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Elimination vs. Reduction Trap',
@@ -1425,17 +1626,26 @@ const suite: CourseStudySuite = {
         topic: 'Heimson and Hume in Lewis (1979)',
         sourceAnchor: 'Lewis (1979), “Attitudes De Dicto and De Se,” pp. 524–526',
         stem: 'Consider the following two statements about Lewis’s **Heimson and Hume** example:\nAssertion [A]: Mad Heimson (who believes “I am David Hume”) and the historical David Hume share the exact same cognitive/belief state, even though Hume’s belief is true and Heimson’s is false.\nReason [R]: Both Heimson and Hume self-ascribe the very same **property**—namely, the property of *being David Hume* (`{⟨w, x⟩ : x = Hume in w}`)—which cannot be captured as a shared *de dicto* proposition.\nChoose the correct option:',
+        stemHi: 'Lewis के **Heimson and Hume** उदाहरण पर नीचे दिए दो कथनों पर विचार करें:\nAssertion [A]: पागल Heimson (जो मानता है ’मैं David Hume हूँ’) और ऐतिहासिक David Hume दोनों की मानसिक/विश्वास अवस्था (cognitive/belief state) बिल्कुल एक जैसी है, भले ही Hume का विश्वास सच और Heimson का गलत हो।\nReason [R]: Heimson और Hume दोनों खुद पर एक ही **property** — यानी David Hume होने की property ({⟨w, x⟩ : x = Hume in w}) — लागू (self-ascribe) करते हैं, जिसे किसी एक साझा de dicto proposition से नहीं पकड़ा जा सकता।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Lewis uses Heimson and Hume to show that what two agents share when both think “I am Hume” is not a *de dicto* proposition (no single proposition is true for Hume yet false for Heimson without making Heimson believe a necessary falsehood or an unacquainted *de re* falsehood). Instead, both self-ascribe the **property of being David Hume**, which Hume exemplifies and Heimson does not.',
         teachingTakeaway:
           'Heimson & Hume share a *property* (being David Hume), yielding identical *de se* self-ascription with opposite truth values.',
+        explanationHi:
+          'सही उत्तर (A) है। Heimson और Hume दोनों एक ही property (’David Hume होना’) खुद पर लागू करते हैं, इसलिए उनकी मानसिक अवस्था एक जैसी है, जबकि एक के लिए वह सच है और दूसरे के लिए गलत। कोई एक de dicto proposition यह काम नहीं कर सकता।',
         distractorAnalysis: {
           1: {
             trapName: 'Bridge-Blindness Trap',
@@ -1462,17 +1672,26 @@ const suite: CourseStudySuite = {
         topic: 'Ofra Magidor’s Critique in “The Myth of the De Se” (2015)',
         sourceAnchor: 'Magidor (2015), “The Myth of the De Se,” *Philosophical Perspectives* 29(1), 249–283',
         stem: 'Which of the following accurately reflect Ofra Magidor’s arguments in “The Myth of the De Se” (2015)?\nI. Magidor argues that the Two Gods case begs the question or overlooks ordinary *de re* ignorance (failing to connect a perceptual guise with a third-person proposition like `g₁ throws manna`).\nII. Magidor maintains that non-indexical *de re* attitudes—or standard propositions grasped under a first-person guise—can explain rational action without invoking centred worlds.\nIII. Magidor denies that ordinary speakers ever entertain first-person thoughts using the word “I.”\nSelect the correct combination:',
+        stemHi: 'Ofra Magidor के लेख ’The Myth of the De Se’ (2015) के तर्कों को इनमें से कौन-से कथन सही दर्शाते हैं?\nI. Magidor कहती हैं कि Two Gods केस या तो पहले से निष्कर्ष मान लेता है या आम de re अनभिज्ञता को नजरअंदाज करता है (perceptual guise को third-person proposition g₁ throws manna से न जोड़ पाना)।\nII. Magidor मानती हैं कि centred worlds के बिना भी सामान्य non-indexical de re attitudes या first-person guise में पकड़े गए propositions rational action की व्याख्या कर सकते हैं।\nIII. Magidor इस बात से ही इनकार करती हैं कि आम लोग कभी ’I’ शब्द का इस्तेमाल करके first-person विचार सोचते हैं।\nसही मेल चुनें:',
         options: [
           'I and III only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I and II capture Magidor’s core anti-exceptionalist strategy: she argues that Two Gods ignorance reduces to ordinary guise/Fregean ignorance and that action explanation does not require sui generis *de se* centred worlds. Statement III is false: Magidor obviously acknowledges first-person indexical thoughts; her “myth” thesis is that they do not constitute an irreducible semantic/metaphysical kind.',
         teachingTakeaway:
           'Magidor denies *de se exceptionalism* (irreducible centred-world semantics), NOT the everyday existence of “I”-thoughts.',
+        explanationHi:
+          'सही उत्तर (C) है। Magidor की रणनीति यही है कि Two Gods और action-explanation को सामान्य guise और propositionalism से समझाया जा सकता है (I और II)। वे रोजमर्रा के ’I’-thoughts के होने से इनकार नहीं करतीं, सिर्फ de se exceptionalism को खारिज करती हैं — इसलिए III गलत है।',
         distractorAnalysis: {
           0: {
             trapName: 'Straw-Man Literalism Trap',
@@ -1499,17 +1718,26 @@ const suite: CourseStudySuite = {
         topic: 'Magidor’s Parity Argument (De Se vs. De Hoc)',
         sourceAnchor: 'Magidor (2015), “The Myth of the De Se,” pp. 262–275',
         stem: 'In Magidor (2015), why does she compare Heimson–Hume (*“I am Hume”*) and the Bear case (*“I am being attacked”*) with ordinary demonstrative cases (*“That man is a spy”* or *“That cup is poisoned”*)?',
+        stemHi: 'Magidor (2015) Heimson–Hume (’I am Hume’) और Bear केस (’I am being attacked’) की तुलना आम demonstrative केसों (’That man is a spy’ या ’That cup is poisoned’) से क्यों करती हैं?',
         options: [
           'To prove that demonstratives like “that” must also be modeled as Lewisian centred worlds.',
           'To show that Frege’s Puzzle only applies to indexicals and never to proper names.',
           'To argue that first-person pronouns are rigid designators while demonstratives are non-rigid descriptions.',
           'To establish parity: phenomena claimed to prove *de se* irreducibility (shared cognitive role despite different truth values, or guise-dependent action) occur identically with ordinary *de re* / demonstrative attitudes—so no special *de se* semantics is warranted.',
         ],
+        optionsHi: [
+          'यह साबित करने के लिए कि ’that’ जैसे demonstratives को भी Lewis के centred worlds से मॉडल करना चाहिए।',
+          'यह दिखाने के लिए कि Frege’s Puzzle सिर्फ indexicals पर लागू होता है, proper names पर कभी नहीं।',
+          'यह तर्क देने के लिए कि first-person pronouns rigid designators हैं जबकि demonstratives non-rigid descriptions हैं।',
+          'Parity स्थापित करने के लिए: जिन बातों से de se की अलग सत्ता साबित की जाती है (अलग truth value के बावजूद समान cognitive role या guise पर आधारित action), वे हूबहू आम de re/demonstrative विचारों में भी होती हैं — इसलिए किसी खास de se semantics की जरूरत नहीं है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Magidor’s parity strategy turns the *de se* theorist’s arguments around: if sharing a cognitive character across different truth values forced us to abandon propositions for properties, we would have to do the exact same for *de hoc* demonstratives (“That person is happy” said by two speakers looking at different people). Since propositionalists handle demonstratives cleanly via modes of presentation/guises, they can handle *de se* cases identically.',
         teachingTakeaway:
           'Magidor’s parity test: whatever explains *de hoc* demonstratives (“that”) explains *de se* (“I”) without centred worlds.',
+        explanationHi:
+          'सही उत्तर (D) है। Magidor का parity test कहता है कि अगर ’I’ की वजह से हमें propositions छोड़कर properties माननी पड़तीं, तो ’that’ (de hoc) केसों में भी यही करना पड़ता। जो तंत्र आम demonstratives को संभालता है, वही ’I’ को भी संभाल लेगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Centred-Expansion Trap',
@@ -1536,6 +1764,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Frege’s Puzzle, Opacity & Attitude Semantics',
         instruction: 'Match each semantic concept or theory from Unit 1 (Michael Nelson SEP) with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 1 (Michael Nelson SEP) की हर semantic अवधारणा या सिद्धांत को उसकी सही दार्शनिक व्याख्या से मिलाएं।',
         columnAHeader: 'Concept / Theory',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1544,30 +1774,40 @@ const suite: CourseStudySuite = {
             left: 'Sinn (Mode of Presentation)',
             right: 'Objective cognitive route distinguishing “Hesperus” from “Phosphorus” despite identical reference',
             rationale: 'Frege splits semantic value into reference (*Bedeutung*) and objective sense (*Sinn*), explaining *Erkenntniswert* differences.',
+            rationaleHi:
+              'Frege अर्थ को reference (Bedeutung) और objective sense (Sinn) में बांटते हैं, जिससे ’Hesperus’ और ’Phosphorus’ का अलग cognitive मूल्य समझ आता है।',
           },
           {
             id: 'm1_p2',
             left: 'Ungerade Bedeutung',
             right: 'Shifted reference inside “believes that…” where expressions denote their customary senses',
             rationale: 'Preserves compositionality in indirect speech (*ungerade Rede*) while blocking co-referential substitution.',
+            rationaleHi:
+              'Ungerade Bedeutung में ’believes that...’ के अंदर शब्द अपने customary sense को refer करते हैं, जिससे compositionality बचती है और substitution रुकता है।',
           },
           {
             id: 'm1_p3',
             left: 'Hyperintensionality',
             right: 'Failure of substitution *salva veritate* even among necessarily equivalent expressions',
             rationale: 'Distinguishes belief contexts from merely modal-intensional contexts like necessity (`□`).',
+            rationaleHi:
+              'Hyperintensionality का मतलब है कि belief जैसे संदर्भ में necessarily equivalent शब्द भी आपस में बदले नहीं जा सकते, जो इसे सामान्य modal intensionality से अलग करता है।',
           },
           {
             id: 'm1_p4',
             left: 'Naive Russellianism',
             right: 'Holds substituted co-referential reports share semantic truth value; explains intuition pragmatically',
             rationale: 'Salmon & Soames defend Millian singular propositions by shifting guise-sensitivity to conversational implicature.',
+            rationaleHi:
+              'Naive Russellianism (Salmon, Soames) मानता है कि co-referential reports का semantic truth value एक ही रहता है और फर्क सिर्फ pragmatic implicature से आता है।',
           },
           {
             id: 'm1_p5',
             left: 'Hidden-Indexical Theory',
             right: 'Models “believes” as a 3-place relation: agent, Russellian proposition, and covert guise',
             rationale: 'Retains singular propositions while making contextually supplied modes of presentation semantically relevant.',
+            rationaleHi:
+              'Hidden-Indexical Theory ’believes’ को 3-place relation मानती है जिसमें agent, Russellian proposition और एक छिपा हुआ guise (mode of presentation) शामिल होता है।',
           },
         ],
       },
@@ -1577,6 +1817,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Quine (1956) & Kaplan (1968) on De Re / De Dicto',
         instruction: 'Match each Unit 2 concept or puzzle element with its precise role in Quine (1956) or Kaplan (1968).',
+        instructionHi:
+          'Unit 2 की हर अवधारणा या पहेली को Quine (1956) या Kaplan (1968) में उसकी सटीक भूमिका से मिलाएं।',
         columnAHeader: 'Term / Puzzle Element',
         columnBHeader: 'Role in Quine (1956) / Kaplan (1968)',
         pairs: [
@@ -1585,30 +1827,40 @@ const suite: CourseStudySuite = {
             left: 'Notional (*De Dicto*) Reading',
             right: 'Narrow-scope quantification `B(r, ∃x Sx)` requiring no specific existing individual',
             rationale: 'Explains hunting/believing without ontological commitment to a particular *res*.',
+            rationaleHi:
+              'Notional (De Dicto) reading में narrow-scope quantification B(r, ∃x Sx) होता है, जो किसी खास वास्तविक व्यक्ति के अस्तित्व की मांग नहीं करता।',
           },
           {
             id: 'm2_p2',
             left: 'Bernard J. Ortcutt',
             right: 'Seen by Ralph in brown hat (spy) and at beach (non-spy), exposing quantifying-in trouble',
             rationale: 'Quine’s flagship case demonstrating why naive exportation threatens rational consistency.',
+            rationaleHi:
+              'Bernard J. Ortcutt Quine का मशहूर उदाहरण है जहाँ Ralph एक ही आदमी को भूरी टोपी में जासूस और बीच पर गैर-जासूस मानता है, जिससे naive quantifying-in की दिक्कत उजागर होती है।',
           },
           {
             id: 'm2_p3',
             left: 'The Shortest Spy',
             right: 'Kaplan’s counterexample blocking unrestricted exportation from trivial *de dicto* beliefs',
             rationale: 'Prevents inferring a *de re* belief about a stranger merely from believing a tautological description.',
+            rationaleHi:
+              'The Shortest Spy Kaplan का counterexample है जो दिखाता है कि मामूली de dicto विश्वास से किसी अजनबी के बारे में de re belief निकालने (unrestricted exportation) को रोकना जरूरी है।',
           },
           {
             id: 'm2_p4',
             left: 'Genetic “Of”-ness',
             right: 'Causal/historical link from object `x` to mental name `α` (like a photograph of twin A)',
             rationale: 'Kaplan’s external condition ensuring `α` is genuinely *of* `x`, not an accidental descriptive match.',
+            rationaleHi:
+              'Genetic ’Of’-ness Kaplan की बाहरी causal/historical शर्त है जो सुनिश्चित करती है कि मानसिक नाम α सचमुच object x से आया है, सिर्फ संयोग से मेल नहीं खा रहा।',
           },
           {
             id: 'm2_p5',
             left: 'Vividness',
             right: 'Internal cognitive richness and salience of representation `α` in agent `a`’s mental economy',
             rationale: 'Kaplan’s degree-admitting internal condition completing `R(α, x, a)` alongside denotation and ‘of’-ness.',
+            rationaleHi:
+              'Vividness Kaplan की अंदरूनी शर्त है जो agent के दिमाग में representation α की मानसिक स्पष्टता और गहराई दिखाती है और R(α, x, a) को पूरा करती है।',
           },
         ],
       },
@@ -1618,6 +1870,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Kripke (1979 & 2011) on Direct Reference & Exportation',
         instruction: 'Match each principle, case, or thesis from Unit 3 with its exact function in Kripke (1979) or Kripke (2011).',
+        instructionHi:
+          'Unit 3 के हर नियम, उदाहरण या सिद्धांत को Kripke (1979) या Kripke (2011) में उसके सही काम से मिलाएं।',
         columnAHeader: 'Kripkean Principle / Case',
         columnBHeader: 'Exact Philosophical Function',
         pairs: [
@@ -1626,30 +1880,40 @@ const suite: CourseStudySuite = {
             left: 'Disquotational Principle (DP)',
             right: 'Sincere reflective assent to unambiguous `“p”` warrants attributing belief that `p`',
             rationale: 'Core pre-theoretical bridge principle driving both the Pierre and Paderewski puzzles.',
+            rationaleHi:
+              'Disquotational Principle (DP) कहता है कि स्पष्ट वाक्य ’p’ से सच्ची सहमति जताने पर मान लिया जाता है कि व्यक्ति p पर विश्वास करता है — यही Pierre और Paderewski दोनों पहेलियों की नींव है।',
           },
           {
             id: 'm3_p2',
             left: 'Principle of Translation (PT)',
             right: 'Connects Pierre’s French assent (*“Londres est jolie”*) to English (*“London is pretty”*)',
             rationale: 'Bridges two languages in Pierre’s paradox without invoking co-referential substitution in English.',
+            rationaleHi:
+              'Principle of Translation (PT) Pierre की फ्रेंच सहमति (’Londres est jolie’) को अंग्रेजी (’London is pretty’) से जोड़ता है, बिना अंग्रेजी में co-referential substitution किए।',
           },
           {
             id: 'm3_p3',
             left: 'Paderewski (Peter’s Case)',
             right: 'Derives `B(p) ∧ B(¬p)` using one single English name and DP alone (zero translation)',
             rationale: 'Eliminates translation and two-name substitution, proving the puzzle threatens all theories equally.',
+            rationaleHi:
+              'Paderewski (Peter का केस) बिना किसी अनुवाद और बिना दो अलग नामों के, सिर्फ एक अंग्रेजी नाम और DP से B(p) ∧ B(¬p) निकालकर दिखाता है कि यह पहेली सभी सिद्धांतों के लिए समान चुनौती है।',
           },
           {
             id: 'm3_p4',
             left: 'Millianism (Direct Reference)',
             right: 'Identifies a name’s semantic contribution strictly with its referent in a singular proposition',
             rationale: 'Kripke (1979) shields this view from quick refutation via Frege’s Puzzle.',
+            rationaleHi:
+              'Millianism (Direct Reference) नाम के semantic योगदान को सिर्फ उसके referent तक सीमित मानता है, और Kripke (1979) इसे Frege’s Puzzle से जल्दी खारिज होने से बचाते हैं।',
           },
           {
             id: 'm3_p5',
             left: 'Unrestricted Exportation (Kripke 2011)',
             right: 'Challenges acquaintance limits; attributes oddity of *shortest spy* *de re* reports to pragmatics',
             rationale: 'Re-evaluates Quine/Kaplan by shifting guise-omission constraints from semantics to conversational pragmatics.',
+            rationaleHi:
+              'Kripke (2011) का Unrestricted Exportation दृष्टिकोण acquaintance की सख्त शर्तों पर सवाल उठाता है और ’shortest spy’ जैसी रिपोर्ट की अजीबोगरीब ध्वनि को semantics के बजाय pragmatics से जोड़ता है।',
           },
         ],
       },
@@ -1659,6 +1923,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Lewis (1979) vs. Magidor (2015) on De Se Attitudes',
         instruction: 'Match each case or theoretical device from Unit 4 with its precise role in the Lewis–Magidor debate.',
+        instructionHi:
+          'Unit 4 के हर उदाहरण या तकनीकी उपकरण को Lewis–Magidor बहस में उसकी सटीक भूमिका से मिलाएं।',
         columnAHeader: 'Case / Theoretical Device',
         columnBHeader: 'Role in Lewis (1979) / Magidor (2015)',
         pairs: [
@@ -1667,30 +1933,40 @@ const suite: CourseStudySuite = {
             left: 'The Two Gods',
             right: 'Know every *de dicto* proposition in world `w`, yet lack self-locating *de se* knowledge',
             rationale: 'Lewis’s primary proof that uncentred possible-worlds propositions omit essential first-person content.',
+            rationaleHi:
+              'The Two Gods दोनों world w के हर de dicto proposition को जानते हैं फिर भी खुद की पहचान (de se) नहीं जानते — यह Lewis का मुख्य प्रमाण है कि uncentred propositions अधूरे हैं।',
           },
           {
             id: 'm4_p2',
             left: 'Centred World `⟨w, t, x⟩`',
             right: 'World paired with an individual and time, whose sets represent properties self-ascribed in belief',
             rationale: 'Replaces uncentred propositions as the formal semantic objects of attitudes in Lewis (1979).',
+            rationaleHi:
+              'Centred World ⟨w, t, x⟩ में दुनिया के साथ व्यक्ति और समय भी जुड़े होते हैं, जिनके sets उन properties को दिखाते हैं जिन्हें व्यक्ति belief में खुद पर लागू करता है।',
           },
           {
             id: 'm4_p3',
             left: 'Heimson & Hume',
             right: 'Self-ascribe the identical property (*being David Hume*) with opposite truth values',
             rationale: 'Illustrates shared cognitive state despite divergent truth without needing a shared *de dicto* proposition.',
+            rationaleHi:
+              'Heimson और Hume एक ही property (’David Hume होना’) खुद पर लागू करते हैं पर एक सच और दूसरा गलत है — यह दिखाता है कि एक जैसी मानसिक स्थिति के लिए साझा de dicto proposition जरूरी नहीं।',
           },
           {
             id: 'm4_p4',
             left: 'Inhabitation Property',
             right: 'Maps uncentred proposition `P` onto `{⟨w, x⟩ : w ∈ P}`, reducing *de dicto* to *de se*',
             rationale: 'Allows Lewis’s property-self-ascription model to subsume all ordinary *de dicto* beliefs.',
+            rationaleHi:
+              'Inhabitation Property किसी uncentred proposition P को {⟨w, x⟩ : w ∈ P} में बदलती है, जिससे Lewis के मॉडल में हर सामान्य de dicto belief भी de se बन जाता है।',
           },
           {
             id: 'm4_p5',
             left: 'Magidor’s Parity Strategy',
             right: 'Equates *de se* puzzles with ordinary *de re* / *de hoc* guise anomalies to defend propositionalism',
             rationale: 'Magidor’s (2015) core move arguing that the *de se* is not a sui generis semantic category.',
+            rationaleHi:
+              'Magidor की Parity Strategy दिखाती है कि de se की कथित खास पहेलियाँ आम de re / de hoc (demonstrative) guises में भी होती हैं, इसलिए de se कोई अलग semantic श्रेणी नहीं है।',
           },
         ],
       },
@@ -1703,6 +1979,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Explain why propositional attitude reports are said to be both *referentially opaque* and *hyperintensional*, illustrating with a clear example.',
+        questionHi:
+          'स्पष्ट करें कि propositional attitude reports को *referentially opaque* और *hyperintensional* दोनों क्यों कहा जाता है, एक साफ उदाहरण के साथ समझाएं।',
         keyTermsToInclude: [
           'Referential opacity',
           'Substitutivity salva veritate (Leibniz’s Law)',
@@ -1718,6 +1996,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'A linguistic context is **referentially transparent** when co-referential singular terms can be substituted *salva veritate* (preserving truth value, per Leibniz’s Law) and Existential Generalization holds validly. Propositional attitude verbs such as “believes,” “knows,” and “fears” create **referentially opaque** contexts because both principles break down inside their embedded “that”-clauses. For example, although *Hesperus = Phosphorus* (both name Venus), “Hammurabi believed that Hesperus is visible in the evening” can be true while “Hammurabi believed that Phosphorus is visible in the evening” appears false. Likewise, “Ponce de León sought the Fountain of Youth” does not entail `∃x` (Ponce de León sought `x`).\n\nCrucially, as Michael Nelson highlights in his SEP entry, attitude reports go beyond mere **intensionality** to **hyperintensionality**. Modal operators like “necessarily” (`□`) are *intensional*—sensitive to variations in extension across possible worlds—yet they allow substitution of necessarily equivalent expressions (since `□(2 + 2 = 4)` and `□(Fermat’s Last Theorem)` share the same truth value across all worlds). Belief contexts are **hyperintensional** because even necessarily co-extensional terms or logically equivalent sentences resist substitution inside “S believes that…”: a student can easily believe that `2 + 2 = 4` without believing a complex mathematical theorem. This hyperintensional granularity explains why simple possible-worlds semantics threatens an implausible **logical omniscience** and motivates structured-proposition theories (Fregean senses or Russellian complexes).',
+        simpleAnswerHi:
+          'सीधे शब्दों में, किसी भाषायी संदर्भ को referentially transparent तब कहते हैं जब एक ही चीज के दो नाम बदलने पर truth value न बदले (Leibniz’s Law) और Existential Generalization सही काम करे। लेकिन ’believes that’ जैसे propositional attitude verbs **referentially opaque** होते हैं क्योंकि ये दोनों नियम यहाँ टूट जाते हैं — जैसे ’Hesperus’ और ’Phosphorus’ दोनों Venus हैं, फिर भी ’Hammurabi believed Hesperus is visible in the evening’ सच हो सकता है और ’Phosphorus’ वाला वाक्य गलत। इसके अलावा, ये संदर्भ सिर्फ intensional (possible-world sensitive, जैसे □) नहीं बल्कि **hyperintensional** होते हैं, क्योंकि यहाँ वे वाक्य भी आपस में नहीं बदले जा सकते जो हर possible world में सच हों (जैसे ’2 + 2 = 4’ और Fermat’s Last Theorem)। उत्तर में Michael Nelson (SEP) के हवाले से opacity और hyperintensionality का फर्क साफ दिखाएं और logical omniscience की समस्या का भी हल्का जिक्र करें।',
         examinerNote:
           'Reward clear separation of (a) opacity (Leibniz’s Law + EG failure) and (b) hyperintensionality vs. mere modal intensionality, anchored in Nelson’s SEP examples.',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§1–2.',
@@ -1729,6 +2009,8 @@ const suite: CourseStudySuite = {
         length: 'Medium',
         marksLabel: '10 Marks · 400–600 words',
         question: 'Compare Frege’s indirect-reference (*ungerade Bedeutung*) solution to Frege’s Puzzle in attitude reports with the Naive Russellian pragmatic response.',
+        questionHi:
+          'Attitude reports में Frege’s Puzzle के लिए Frege के indirect-reference (*ungerade Bedeutung*) समाधान की तुलना Naive Russellian pragmatic जवाब से करें।',
         keyTermsToInclude: [
           'Sinn and Bedeutung',
           'Ungerade Bedeutung (indirect reference)',
@@ -1746,6 +2028,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Frege’s Puzzle in propositional attitude reports arises from a sharp clash among three plausible principles surveyed by Michael Nelson: (1) **Millianism** (a proper name’s sole semantic content is its referent); (2) **Compositionality** (sentence content is a function of constituent contents and syntax); and (3) **Substitutivity *salva veritate*** (swapping semantically identical expressions preserves truth value). Together, these imply that if “Lois believes that Superman can fly” is true, then “Lois believes that Clark Kent can fly” must also be true—clashing sharply with ordinary speaker intuitions.\n\n**Frege’s Indirect-Reference Solution** resolves the triad semantically by rejecting Millianism and introducing a two-tier semantics of **reference (*Bedeutung*)** and **sense (*Sinn*)**. In ordinary extensional contexts, *“Superman”* refers to Kal-El and expresses a flying-hero sense. Once embedded inside an indirect attitude context (*ungerade Rede*), however, expressions undergo a **reference shift**: each word ceases to refer to its customary object and instead takes its customary sense as its **indirect reference (*ungerade Bedeutung*)**. The embedded clause refers to the *Thought* (*Gedanke*) it normally expresses. Because `Sinn(Superman) ≠ Sinn(Clark Kent)`, the two embedded clauses refer to different Thoughts, blocking substitution while rescuing compositionality and honoring our intuition that one report is true and the other false. Yet Frege pays a steep price: Donald Davidson objects that this violates **semantic innocence** (words ought to keep their ordinary meanings when embedded) and forces an **infinite hierarchy of indirect senses** in nested reports (*“Jimmy believes that Lois believes…”*).\n\n**Naive Russellianism** (championed by Nathan Salmon and Scott Soames and reviewed by Nelson) takes the opposite horn: it preserves Millianism, compositionality, and semantic innocence, and **accepts Substitutivity *salva veritate*** as semantically valid! On this view, “Lois believes that Superman can fly” and “Lois believes that Clark Kent can fly” express the **exact same truth value**—both are semantically **true**, because Lois stands in the belief relation to the singular proposition `⟨Kal-El, Flying⟩`. How, then, do Naive Russellians explain why “Lois believes Clark Kent can fly” *sounds* false? They appeal to **pragmatics**: uttering the name *“Clark Kent”* conversationally implicates that Lois accepts that singular proposition *under a Clark-Kent guise* (way of taking the proposition). Because that pragmatic implicature is false, speakers mistakenly recoil from the report as semantically false.\n\n**Comparative Evaluation:** Frege’s account matches pre-theoretic truth-value judgments cleanly at the cost of semantic complexity and non-innocence; Naive Russellianism achieves an elegant, innocent semantics at the cost of declaring widespread speaker truth-value intuitions systematically mistaken—a tension that also motivates Hidden-Indexical compromise views (`Believes(S, p, m)`).',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत Frege’s Puzzle के तीन टकराने वाले सिद्धांतों (inconsistent triad) से करें: Millianism, Compositionality, और Substitutivity salva veritate। Frege इस पहेली को semantic shift से सुलझाते हैं — वे कहते हैं कि indirect speech (*ungerade Rede*) के अंदर शब्द अपने सामान्य referent के बजाय अपने customary sense (*ungerade Bedeutung*) को refer करते हैं, जिससे co-referential नाम बदलना रुक जाता है और truth-value का फर्क बच जाता है; हालांकि इस पर Davidson की semantic innocence और infinite hierarchy of senses जैसी आपत्तियाँ आती हैं। इसके उलट, Naive Russellians (Salmon, Soames) singular propositions ⟨x, F⟩ बचाए रखते हैं और ध्यान रखें कि वे **दोनों** reports (’Lois believes Superman flies’ और ’Clark Kent flies’) को semantically **सच** मानते हैं, जबकि गलत लगने की भावना को pragmatics (conversational implicature) के खाते में डालते हैं। आखिर में दोनों के बीच semantics और pragmatics के tradeoff का संतुलित मूल्यांकन करें।',
         examinerNote:
           'Full marks require accurately capturing that Naive Russellians treat *both* reports as semantically *true* (not false!) and explaining the role of *ungerade Bedeutung* accurately.',
         sourceAnchor: 'Nelson, “Propositional Attitude Reports,” SEP (Fall 2024), §§1–4.',
@@ -1757,6 +2041,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'State Quine’s (1956) Ortcutt puzzle and explain why it threatens unconstrained “quantifying in” for *de re* belief reports.',
+        questionHi:
+          'Quine (1956) की Ortcutt पहेली बताएं और समझाएं कि यह *de re* belief reports के लिए अनियंत्रित ’quantifying in’ के लिए खतरा क्यों है।',
         keyTermsToInclude: [
           'Bernard J. Ortcutt',
           'Notional vs. relational belief',
@@ -1771,6 +2057,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Quantifiers and Propositional Attitudes” (1956), W. V. Quine introduces **Bernard J. Ortcutt** to expose a deep flaw in unconstrained **quantifying in** (`∃x B(Ralph, Fx)`). Ralph glimpses a suspicious man in a brown hat and rationally believes he is a spy. Later, Ralph sees a distinguished gray-haired man at the beach—unbeknownst to Ralph, the very same Ortcutt—and rationally believes he is *not* a spy. If belief reports were referentially transparent to objects (*de re* relational belief) via naive exportation, we could simultaneously derive that Ralph believes **of Ortcutt** that he is a spy and believes **of Ortcutt** that he is not a spy.\n\nThis threatens unconstrained quantifying in on two fronts. First, it collapses a wholly rational believer’s cognitive life into apparent inconsistency (`B(Ralph, Spy(x)) ∧ B(Ralph, ¬Spy(x))`) because pure object-level quantification erases the two incompatible guises under which Ralph encounters Ortcutt. Second, Quine argues that binding a variable *across* an opaque sentential operator (`∃x B(r, Fx)`) is semantically unintelligible—analogous to quantifying into quotation marks (`∃x (“x > 7”)`). To salvage relational belief, Quine proposes rewriting it as a **triadic predicate** `Believes(Ralph, Ortcutt, z(z is a spy))` relating believer, object, and an attribute/intension—though Quine himself remains deeply skeptical of attributes for lacking clear identity conditions.',
+        simpleAnswerHi:
+          'Quine (1956) के Ortcutt उदाहरण में Ralph एक संदिग्ध भूरी टोपी वाले आदमी को देखकर मानता है कि वह जासूस है, और बाद में बीच पर एक सम्मानित सफेद बालों वाले आदमी को देखकर मानता है कि वह जासूस नहीं है — जबकि असल में दोनों एक ही व्यक्ति Bernard J. Ortcutt हैं। अगर हम बिना रोक-टोक के quantifying in या exportation लागू कर दें, तो नतीजा निकलेगा ∃x (x = Ortcutt ∧ B(Ralph, Spy(x)) ∧ B(Ralph, ¬Spy(x))), जिससे पूरी तरह समझदार Ralph एक साथ विरोधाभासी beliefs रखता हुआ दिखेगा। Quine का निष्कर्ष है कि opaque belief operators के अंदर बाहरी quantifier से variable बांधना quotation marks के अंदर quantify करने जैसा अटपटा है, इसलिए relational (de re) belief को सीधे sentential operator से नहीं चलाया जा सकता।',
         examinerNote:
           'Look for precise handling of the two encounters with Ortcutt and Quine’s analogy between opaque belief operators and quotation.',
         sourceAnchor: 'Quine (1956), “Quantifiers and Propositional Attitudes,” pp. 179–187.',
@@ -1782,6 +2070,8 @@ const suite: CourseStudySuite = {
         length: 'Long',
         marksLabel: '20 Marks · 900–1,200 words',
         question: 'Critically examine David Kaplan’s (1968) defence of “quantifying in” against W. V. Quine’s (1956) skepticism. How do *standard names*, *genetic ‘of’-ness*, and *vividness* rescue *de re* belief reports, and what vulnerabilities remain?',
+        questionHi:
+          'W. V. Quine (1956) के संदेहवाद के खिलाफ David Kaplan (1968) द्वारा ’quantifying in’ के बचाव का आलोचनात्मक परीक्षण करें। *standard names*, *genetic ’of’-ness*, और *vividness* किस तरह *de re* belief reports को बचाते हैं, और कौन-सी कमियां बाकी रह जाती हैं?',
         keyTermsToInclude: [
           'Notional vs. relational',
           'Bernard J. Ortcutt',
@@ -1802,6 +2092,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. The Problem of Quantifying In: Quine’s Challenge (1956)\nWhen we move from a **notional (*de dicto*)** report such as “Ralph believes that someone is a spy” (`B(r, ∃x Sx)`) to a **relational (*de re*)** report such as “There is someone whom Ralph believes to be a spy” (`∃x B(r, Sx)`), we perform what W. V. Quine calls **quantifying in**: binding a variable inside an attitude context from an external quantifier. In “Quantifiers and Propositional Attitudes” (1956), Quine contends that this operation is deeply problematic. Because propositional attitude verbs create **referentially opaque** contexts (blocking co-referential substitution), a variable sitting inside `B(r, ...)` cannot behave purely extensionally—any more than `∃x (“x contains three letters”)` makes sense across quotation marks.\n\nQuine reinforces this technical objection with the **Bernard J. Ortcutt** puzzle. Ralph observes a suspicious man in a brown hat and believes him a spy; later he observes a respected gray-haired citizen at the beach—in fact, the same Ortcutt—and believes him *not* to be a spy. If we allow unconstrained exportation from *de dicto* to *de re* (`B(r, Fa) → ∃x B(r, Fx)`), we must attribute to rational Ralph both `B(r, Spy(Ortcutt))` and `B(r, ¬Spy(Ortcutt))`. Worse still, someone who merely believes the triviality *“there are spies”* or *“the shortest spy is a spy”* would risk acquiring *de re* beliefs about total strangers. Quine’s proposed fix—recasting relational belief as a **triadic predicate** `Believes(Ralph, Ortcutt, z(z is a spy))`—forces us to quantify over **attributes/intensions**, which Quine rejects on ontological grounds for lacking extensional identity conditions.\n\n### 2. Kaplan’s Two-Stage Fregean Rescue (1968)\nIn “Quantifying In” (1968), David Kaplan rehabilitates *de re* quantification within a broadly Fregean representational framework. Crucially, Kaplan separates **modal** contexts from **epistemic/belief** contexts:\n\n- **Stage 1 (Modal Quantifying-In and Standard Names):** Quine famously worried about `∃x □(x > 7)` because `9 > 7` is necessary while *“the number of planets > 7”* is contingent. Kaplan answers by introducing **standard (necessary) names**—expressions such as the Arabic numeral `“9”` that denote the exact same object in every possible world (essentially rigid, non-contingent designators of mathematical objects). Quantifying into `□(...x...)` is intelligible because it amounts to saying there is an object `x` whose *standard name* `α` satisfies `□(⌜α > 7⌝)`.\n- **Stage 2 (Epistemic Quantifying-In and the Shortest Spy):** In belief contexts, however, standard names neither exist for ordinary contingent individuals like Ortcutt nor suffice to block absurd *de re* attributions. Consider Kaplan’s **Shortest Spy** argument: virtually every rational person believes *de dicto* that *the shortest spy is a spy* (`B(r, Spy(ιx Sx))`). If **Unrestricted Exportation** held (`B(r, F(t)) → ∃x (x = t ∧ B(r, Fx))`), then Ralph would automatically hold a *de re* belief *of* whichever stranger happens to be the shortest spy! Intuitively, Ralph has no *de re* belief about that stranger at all—otherwise counter-intelligence could locate spies merely by exporting trivial tautologies.\n\n### 3. The Representation Relation `R(α, x, a)`\nTo make quantifying into belief contexts intelligible while blocking the shortest-spy overgeneration, Kaplan defines `∃x B(a, Fx)` via existential quantification over an internal mental name or representation `α` (an expression in `a`’s conceptual repertoire) that stands in a special three-part **representation relation `R(α, x, a)`** (“`α` represents `x` to `a`”):\n`∃α [R(α, x, a) ∧ B(a, ⌜α is F⌝)]`.\n\nFor `α` to satisfy `R(α, x, a)`, three jointly necessary conditions must hold:\n1. **Denotation (Semantic Condition):** `α` must actually denote `x`. (Hallucinatory names like “Pegasus” or “Santa” denote nothing and therefore cannot ground *de re* beliefs about external things.)\n2. **Genetic “Of”-ness (Causal/External Condition):** `x` must play the appropriate causal-historical role in `a`’s acquisition of `α`. Kaplan illustrates this with photographs: a photo of identical twin A looks qualitatively indistinguishable from twin B, yet it is a picture **of** twin A because light from twin A caused the image. Similarly, a mental name `α` is *of* `x` only if `x` caused the mental file—immediately disqualifying descriptive accidents like *“the shortest spy”* or *“the first child born in the 22nd century,”* which denote their target purely by descriptive satisfaction without any causal link.\n3. **Vividness (Cognitive/Internal Condition):** `α` must be **vivid** for `a`—meaning it occupies a rich, image-like, central, and interconnected dossier in `a`’s cognitive life (the internal analogue of acquaintance, independent of whether `α` even denotes anything real!). A vivid mental file of a friend differs sharply from a thin, bare label learned second-hand.\n\n**How Kaplan Solves Ortcutt:** Because `R(α, x, a)` relativizes *de re* belief to *representations* `α`, Ralph’s mind suffers no contradiction. Ralph holds `B(Ralph, ⌜α₁ is a spy⌝)` using `α₁` (his vivid, causally anchored brown-hat representation of Ortcutt), and `B(Ralph, ⌜α₂ is not a spy⌝)` using `α₂` (his distinct vivid, causally anchored beach representation of Ortcutt). Both `α₁` and `α₂` represent Ortcutt to Ralph (`R(α₁, Ortcutt, Ralph)` and `R(α₂, Ortcutt, Ralph)`), cleanly explaining how a rational thinker can hold opposite beliefs *of* one person without endorsing `p ∧ ¬p`.\n\n### 4. Critical Evaluation and Remaining Vulnerabilities\nDespite its brilliance, Kaplan’s account faces three major challenges:\n- **Vagueness of Vividness:** Kaplan himself candidly admits that **vividness is a matter of degree**. How rich must my mental file of Aristotle, a briefly glimpsed passerby, or a minor historical figure be to cross the threshold from *de dicto* to *de re*? This makes truth conditions for *de re* reports contextually shifting and imprecise—ironically echoing Quine’s complaint that relational belief lacks sharp boundaries.\n- **Kripke’s (2011) Attack on Acquaintance Restrictions:** In “Unrestricted Exportation and Some Morals for the Philosophy of Language,” Saul Kripke questions whether ordinary English *believes-of* reports really obey Kaplan’s causal/vividness barriers. If a newspaper announces *“The winner of the lottery won $10 million,”* speakers often report *“She believes of the winner (John) that he won $10 million,”* even absent vivid acquaintance. Kripke suggests that the strangeness of *“Ralph believes of Ortcutt that he is a spy”* (in the shortest-spy case) may be **pragmatic**—misleadingly omitting the descriptive guise—rather than a semantic falsehood.\n- **Non-Descriptive Direct Reference:** Subsequent Direct Reference theorists argue that ordinary proper names function rigidly without Fregean descriptive senses, shifting focus from Kaplan’s Fregean `α`-representations toward singular propositions paired with pragmatic guises.\n\n### Conclusion\nKaplan (1968) remains the gold-standard Fregean defense of quantifying in. By uniting semantic denotation, external causal *‘of’-ness*, and internal *vividness* in `R(α, x, a)`, Kaplan defeats Quine’s Ortcutt paradox and blocks trivial exportation—even as his reliance on degree-vague vividness and acquaintance sets the stage for Kripke’s (1979, 2011) radical interventions.',
+        simpleAnswerHi:
+          'इस लंबे उत्तर को चार साफ हिस्सों में बांटें। पहले हिस्से में Quine (1956) की चुनौती रखें: notional (de dicto) बनाम relational (de re) scope का फर्क, belief opacity की quotation से तुलना, Ortcutt की विरोधाभासी पहेली, और triadic predicate का प्रस्ताव। दूसरे हिस्से में Kaplan (1968) का दो-चरणीय बचाव समझाएं: पहले modal logic में ’standard names’ (जैसे ’9’) से necessity वाली पहेली का हल, और फिर epistemic belief में ’shortest spy’ उदाहरण के जरिए unrestricted exportation पर रोक। तीसरे हिस्से में Kaplan के R(α, x, a) की तीनों शर्तें विस्तार से लिखें — Denotation (semantic), Genetic ’of’-ness (causal/तस्वीर जैसा रिश्ता), और Vividness (दिमाग में गहरा और स्पष्ट होना)। चौथे हिस्से में इसकी कमियां दिखाएं — जैसे vividness की अस्पष्टता, सीमावर्ती मामले, और Kripke (2011) की pragmatic चुनौती कि शायद आम भाषा में acquaintance की semantic बाधा जरूरी ही न हो। अंत में Quine और Kaplan दोनों की दार्शनिक देन का निष्कर्ष दें।',
         examinerNote:
           'Ensure balanced coverage of BOTH Quine (1956) and Kaplan (1968), explicitly naming all three conditions of `R(α, x, a)` and evaluating Kripke’s (2011) pragmatic pushback.',
         sourceAnchor: 'Quine (1956), pp. 177–187; Kaplan (1968), pp. 178–214; Kripke (2011).',
@@ -1813,6 +2105,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Explain why Kripke’s **Paderewski** case in “A Puzzle About Belief” (1979) is dialectically stronger than the **Pierre** (*Londres/London*) case.',
+        questionHi:
+          'समझाएं कि Kripke के ’A Puzzle About Belief’ (1979) में **Paderewski** केस, **Pierre** (*Londres/London*) केस से तार्किक रूप से ज्यादा मजबूत क्यों है।',
         keyTermsToInclude: [
           'Disquotational Principle (DP)',
           'Principle of Translation (PT)',
@@ -1828,6 +2122,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “A Puzzle About Belief” (1979), Saul Kripke first constructs the **Pierre** puzzle using two minimal rules: the **Disquotational Principle (DP)** (sincere reflective assent to `“p”` warrants attributing belief that `p`) and the **Principle of Translation (PT)** (faithful translation preserves truth). Pierre assents in French to *“Londres est jolie”* and later, living in an unattractive part of London without realizing `London = Londres`, assents in English to *“London is not pretty.”* Applying DP and PT forces us to say Pierre believes both `p` and `¬p`.\n\nHowever, a critic might try to rescue ordinary belief attribution by blaming **PT**—claiming that Pierre’s French *“Londres”* and English *“London”* cannot safely be translated into each other because they carry different subjective associations. Kripke’s **Paderewski** case closes that escape route completely. Peter, a monolingual English speaker, hears of Ignacy Jan Paderewski as a brilliant pianist and assents to *“Paderewski had musical talent.”* Later, hearing of Paderewski as Polish prime minister and assuming politicians lack musicality, he assents to *“Paderewski had no musical talent.”* Using **DP alone**—with **zero translation** and **zero substitution of two distinct names**—we still derive `B(Peter, p) ∧ B(Peter, ¬p)` for a wholly rational thinker. Thus, neither translation nor Direct Reference’s substitution of distinct names is the sole culprit behind belief paradoxes.',
+        simpleAnswerHi:
+          'Pierre की पहेली में Kripke को दो नियम इस्तेमाल करने पड़ते हैं — Disquotational Principle (DP) और Principle of Translation (PT), ताकि फ्रेंच ’Londres est jolie’ को अंग्रेजी ’London is pretty’ से जोड़ा जा सके। इसलिए कोई आलोचक PT पर सवाल उठाकर या फ्रेंच-अंग्रेजी के निजी अर्थों में फर्क बताकर Pierre केस से बचने की कोशिश कर सकता है। लेकिन Paderewski केस में Peter केवल अंग्रेजी बोलता है और एक ही public नाम ’Paderewski’ को संगीत और राजनीति के दो अलग संदर्भों में सुनकर विरोधाभासी beliefs जताता है, जिससे **बिना किसी अनुवाद (zero PT)** और **बिना दो अलग नामों के substitution के** केवल DP से ही B(p) ∧ B(¬p) निकल आता है। यही बात Paderewski केस को ज्यादा मजबूत बनाती है क्योंकि यह साबित करता है कि पहेली अनुवाद या Millian substitution की गलती नहीं है।',
         examinerNote:
           'Key point: Paderewski eliminates *both* PT (translation) and two-name substitution (*Hesperus/Phosphorus*), leaving DP alone.',
         sourceAnchor: 'Kripke (1979), “A Puzzle About Belief,” pp. 265–269.',
@@ -1839,6 +2135,8 @@ const suite: CourseStudySuite = {
         length: 'Medium',
         marksLabel: '10 Marks · 400–600 words',
         question: 'Analyze Kripke’s (2011) discussion of **Unrestricted Exportation** and explain its philosophical morals regarding *de re* belief and the semantics–pragmatics boundary.',
+        questionHi:
+          'Kripke (2011) की **Unrestricted Exportation** पर चर्चा का विश्लेषण करें और *de re* belief तथा semantics–pragmatics की सीमा के बारे में इसके दार्शनिक सबक समझाएं।',
         keyTermsToInclude: [
           'Unrestricted Exportation',
           'De dicto vs. de re',
@@ -1855,6 +2153,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'The **Exportation Principle** licenses moving from an internal *de dicto* belief report (“Ralph believes that `t` is `F`”) to an external *de re* report (“Ralph believes *of* `t` that it is `F`” / `∃x (x = t ∧ B(r, Fx))`). Following Quine (1956), David Kaplan (1968) argued forcefully that exportation must be **severely restricted**: if we could export freely from “Ralph believes that *the shortest spy* is a spy,” we would absurdly conclude that Ralph holds a *de re* belief *of* Ortcutt (the actual shortest spy) despite having zero causal or cognitive contact with him. Hence Kaplan restricted exportation via **genetic ‘of’-ness** and **vividness**.\n\nIn “Unrestricted Exportation and Some Morals for the Philosophy of Language” (2011), Saul Kripke subjects this orthodoxy to rigorous scrutiny. First, Kripke questions whether ordinary English *believes-of* attributions actually enforce Kaplanian vividness or Russellian acquaintance thresholds. Speakers routinely issue unproblematic *de re* reports about distant historical figures, unknown lottery winners, or future individuals (*“She believes of whoever wrote this anonymous manuscript—who turns out to be Maya—that she is brilliant”*), where vivid perceptual acquaintance is absent. Trying to draw a sharp semantic line between “acquainted enough for *de re*” and “mere descriptive *de dicto*” proves arbitrary and unstable.\n\nSecond, Kripke explores the radical possibility of **Unrestricted Exportation**—and draws deep morals about the **semantics–pragmatics boundary**. Suppose that semantically, whenever `t` denotes `x` and `A` believes `t` is `F`, `A` truly stands in a *believes-of* relation to `x` (`B(A, of x, F)`). Why, then, does reporting *“Ralph believes of Ortcutt that he is a spy”* sound bizarre or false when Ralph only believes *“the shortest spy is a spy”*? Kripke diagnoses this as a **pragmatic** defect, not a semantic falsity! In conversation, dropping the descriptive guise (*“under the description ‘the shortest spy’”*) violates Gricean expectations of relevance and informativeness: listeners naturally assume a bare *believes-of* report tracks normal, non-trivial acquaintance. Once the reporter explicitly restores the guise (*“Ralph believes of Ortcutt—namely, qua whoever is the shortest spy—that he is a spy”*), the intuitive discomfort largely evaporates.\n\n**Philosophical Moral:** Just as Kripke (1979) and Neo-Russellians argue that substitution resistance in Frege’s Puzzle reflects pragmatic conveyance of guises rather than semantic falsity, Kripke (2011) reveals that the celebrated *de re* / *de dicto* acquaintance barrier may itself be a pragmatic phenomenon governing *how* conversational contexts require us to report guises, rather than a deep metaphysical or epistemic divide built into the truth-conditional semantics of belief.',
+        simpleAnswerHi:
+          'पहले Exportation नियम (B(a, F(t)) → ∃x (x = t ∧ B(a, Fx))) की परिभाषा दें और बताएं कि Quine (1956) व Kaplan (1968) ने ’shortest spy’ जैसी अजीब रिपोर्ट रोकने के लिए इस पर vividness और acquaintance की सख्त सीमाएं क्यों लगाईं। फिर Kripke (2011) की चुनौती समझाएं: वे दिखाते हैं कि आम अंग्रेजी के ’believes of’ वाक्यों में कई बार acquaintance के बिना भी exportation स्वाभाविक लग सकता है। Kripke का मुख्य दार्शनिक सबक semantics और pragmatics के बंटवारे को लेकर है — शायद unrestricted exportation **semantically** सही हो, और ’shortest spy’ के बारे में de re रिपोर्ट का अजीब लगना केवल एक **pragmatic** नियम टूटने (जरूरी guise छिपाने) की वजह से हो। अंत में इसे Direct Reference और Frege’s Puzzle के व्यापक संदर्भ से जोड़ें।',
         examinerNote:
           'Emphasize Kripke’s shift from *semantic acquaintance barriers* (Kaplan) to *pragmatic norms on omitting guises* in natural language.',
         sourceAnchor: 'Kripke (2011), “Unrestricted Exportation and Some Morals for the Philosophy of Language,” *Philosophical Troubles*, Vol. I.',
@@ -1866,6 +2166,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Explain David Lewis’s (1979) **Two Gods** thought experiment and state what it is designed to prove about the objects of belief.',
+        questionHi:
+          'David Lewis (1979) के **Two Gods** thought experiment को समझाएं और बताएं कि यह belief के विषयों के बारे में क्या साबित करने के लिए बनाया गया है।',
         keyTermsToInclude: [
           'Two Gods',
           'De dicto omniscience',
@@ -1881,6 +2183,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Attitudes De Dicto and De Se” (1979), David Lewis imagines **two omniscient gods** inhabiting a single possible world `w`. One god lives atop the tallest mountain and throws down manna; the other lives atop the coldest mountain and throws down thunderbolts. Neither god is ignorant of any objective, third-personal truth: both know **every true *de dicto* proposition** about `w`—which mountains exist, what each god throws, and every physical and mental fact in the universe.\n\nYet Lewis points out a striking epistemic gap: neither god knows **which of the two gods he himself is**! The god on the tallest mountain does not know *“I live on the tallest mountain”* or *“I throw manna.”* If traditional propositionalism were true—identifying the objects of belief with **propositions** modeled as sets of uncentred possible worlds—then knowing every true proposition about `w` would leave nothing left to learn. The Two Gods prove that **all *de dicto* knowledge together fails to capture irreducibly *de se* (self-locating) knowledge**. Consequently, Lewis concludes that the objects of attitudes are **properties** (formally, sets of **centred worlds** `⟨w, t, x⟩`), and that believing consists in **self-ascribing** a property rather than merely endorsing an uncentred proposition.',
+        simpleAnswerHi:
+          'Lewis (1979) एक ही possible world w में रहने वाले दो सर्वज्ञ देवताओं की कल्पना करते हैं: एक सबसे ऊंचे पहाड़ पर बैठकर manna गिराता है और दूसरा सबसे ठंडे पहाड़ पर बैठकर बिजली (thunderbolts) गिराता है। दोनों देवता हर objective और third-personal सच जानते हैं — यानी उन्हें इस बारे में हर true de dicto proposition पता है कि कौन-सा possible world वास्तविक है। फिर भी दोनों में एक अहम अनभिज्ञता है: कोई भी देवता यह नहीं जानता कि वह खुद कौन-सा देवता है (self-locating *de se* ज्ञान)। चूंकि दोनों एक ही uncentred world w में रहते हैं, इसलिए uncentred possible worlds का कोई भी सेट उन्हें अलग नहीं कर सकता; इससे Lewis साबित करते हैं कि belief का विषय uncentred propositions नहीं, बल्कि **properties** (centred worlds के sets) हैं जिन्हें हम खुद पर self-ascribe करते हैं।',
         examinerNote:
           'Ensure the student clearly states *why* uncentred possible worlds cannot separate the two gods (they inhabit the *same* world `w`).',
         sourceAnchor: 'Lewis (1979), “Attitudes De Dicto and De Se,” pp. 520–521.',
@@ -1892,6 +2196,8 @@ const suite: CourseStudySuite = {
         length: 'Long',
         marksLabel: '20 Marks · 900–1,200 words',
         question: 'Evaluate the debate between David Lewis (1979) and Ofra Magidor (2015) on *de se* attitudes. Does Lewis’s centred-world model demonstrate that *de se* attitudes are irreducible, or is Magidor right that the *de se* is a philosophical “myth”?',
+        questionHi:
+          '*De se* attitudes पर David Lewis (1979) और Ofra Magidor (2015) की बहस का मूल्यांकन करें। क्या Lewis का centred-world मॉडल साबित करता है कि *de se* attitudes irreducible हैं, या Magidor सही कहती हैं कि *de se* एक दार्शनिक ’myth’ है?',
         keyTermsToInclude: [
           'Two Gods',
           'Heimson and Hume',
@@ -1913,6 +2219,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. From Propositionalism to *De Se* Exceptionalism\nFor decades, standard possible-worlds semantics modeled the object of belief as a **proposition**—a set of uncentred possible worlds separating worlds where the belief is true from worlds where it is false. In “Attitudes De Dicto and De Se” (1979), David Lewis mounts a revolutionary challenge to this picture, arguing that first-personal, self-locating (**de se**) attitudes break traditional propositionalism and require rebuilding all attitude semantics around **properties** and **centred worlds**. Over three decades later, Ofra Magidor’s “The Myth of the De Se” (2015) directly challenges this orthodoxy, contending that *de se* attitudes form no irreducible semantic or metaphysical kind.\n\n### 2. Lewis’s Case for Irreducible *De Se* Attitudes (1979)\nLewis deploys three classic cases to show that *de dicto* propositions—and even standard *de re* beliefs—leave out essential *de se* content:\n1. **The Two Gods:** Two gods inhabit the same world `w` (one on the tallest mountain throwing manna, the other on the coldest mountain throwing thunderbolts). Both know *every* true proposition about `w`, yet neither knows *which* god he himself is. Uncentred propositions cannot capture this self-locating ignorance because both gods live in the exact same world `w`.\n2. **Lingens & Action Cases:** An amnesiac like Rudolf Lingens can read a complete biography of himself and a complete map of Stanford’s library yet still not know *“I am Rudolf Lingens”* or *“I am in aisle five.”* Likewise, seeing oneself on a monitor and thinking *“That person’s pants are on fire”* (a *de re* belief about oneself!) fails to trigger the action motivated by *“My pants are on fire”* (*de se*).\n3. **Heimson and Hume:** Mad Heimson believes *“I am David Hume,”* just as Hume himself believed *“I am David Hume.”* Both appear to hold the same cognitive attitude, yet they cannot share a *de dicto* proposition (Hume’s is true, Heimson’s is false, and Heimson is not believing a necessary falsehood).\n\n**Lewis’s Centred-World Solution:** Lewis replaces propositions with **properties**, formally modeled as sets of **centred worlds** `⟨w, t, x⟩` (a world `w` anchored on an individual `x` at time `t`). Believing is **self-ascribing a property**: locating oneself among centred worlds. In this remarkably unified framework:\n- Heimson and Hume self-ascribe the **exact same property** (*being David Hume*: `{⟨w, x⟩ : x = Hume in w}`), true of Hume and false of Heimson.\n- **De dicto reduces to *de se***: every uncentred proposition `P` corresponds to the **inhabitation property** `{⟨w, x⟩ : w ∈ P}`—inhabiting a `P`-world.\n- **De re reduces to *de se***: `x` believes *de re* of `y` that `y` is `F` iff `x` bears a unique **acquaintance relation `R`** to `y` and self-ascribes *bearing `R` to a unique individual who is `F`*. Thus all attitudes become *de se* self-ascriptions.\n\n### 3. Magidor’s Critique: “The Myth of the De Se” (2015)\nIn “The Myth of the De Se” (2015), Ofra Magidor denies neither that people have first-person thoughts nor that “I” is an indexical. Rather, she attacks **de se exceptionalism**—the claim that *de se* attitudes constitute a sui generis category that refutes propositionalism. She systematically dismantles the four main pillars of the Lewis–Perry orthodoxy:\n\n1. **Refuting the Ignorance Argument (Two Gods / Lingens):** Why does the tallest-mountain god seem ignorant despite knowing “all non-*de-se* propositions”? Magidor spots a fatal dilemma. If propositions are coarse-grained sets of worlds, the god already knows `g₁` throws manna—so his ignorance of *“I am `g₁`”* is simply ignorance of an identification connecting two modes of presentation (`this perceiver = g₁`). Under fine-grained Fregean or structured *de re* propositions, the god **does** lack non-*de-se* propositions (such as *that `g₁` is on the tallest mountain* grasped under a perceptual guise). The Two Gods puzzle is structurally identical to Frege’s Puzzle (*Hesperus = Phosphorus*), not a uniquely *de se* phenomenon.\n2. **Refuting the Action-Explanation Argument:** Does rational action require *de se* belief? Magidor argues that **non-indexical *de re* beliefs** (or standard propositions grasped under a first-person guise) explain action perfectly well when paired with normal desires—and conversely, *de se* beliefs neither guarantee action (if an agent has abnormal desires or dissociative beliefs) nor outperform ordinary demonstrative beliefs (*“This body is being attacked by a bear”*).\n3. **Refuting Belief-Sharing & Parity with *De Hoc* Demonstratives (Heimson–Hume):** Magidor deploys a powerful **parity argument**. Two speakers in different rooms pointing at different men and saying *“That man is a spy”* (*de hoc*) share a cognitive character/functional role while expressing propositions with opposite truth values—just like Heimson and Hume! Yet theorists do not abandon propositions for *de hoc* demonstratives; they simply distinguish **semantic content** (truth-evaluable propositions) from **cognitive character/guise**. Treating “I” differently is an unmotivated double standard.\n4. **Linguistic Evidence (`PRO`):** Even seemingly obligatory *de se* constructions like *“John hopes [PRO to win]”* can be analyzed as ordinary *de re* attitudes about John held under a **self-acquaintance or first-person mode of presentation** inside standard propositional semantics.\n\n### 4. Critical Adjudication\nWho wins this debate? **Magidor’s critique scores decisive hits** against hasty *Two Gods* and *Heimson–Hume* arguments: she convincingly shows that coarse-grained possible-worlds semantics—not propositionalism *per se*—was the real source of Lewis’s paradoxes, and her *de hoc* parity argument exposes genuine over-inflation in centred-world semantics. Furthermore, Lewis’s own reduction of *de re* to *de se* inherits all the problems of Kaplanian **acquaintance** highlighted by Kripke (2011): we hold *de re* beliefs about unacquainted objects without rich acquaintance relations.\n\nYet **defenders of the *de se*** retain a formidable reply: does Magidor’s appeal to a **“first-person guise”** inside propositionalism secretly **re-import the *de se*** under a new label? After all, what makes a *first-person* mode of presentation uniquely immune to error through misidentification and intimately tied to agency if not its irreducibly self-locating role? Magidor counters that “I” is simply one indexical guise alongside “here,” “now,” and “this,” requiring no centred-world ontology.\n\n### Conclusion\nLewis (1979) transformed philosophy of mind and semantics by uniting *de dicto*, *de re*, and *de se* under property self-ascription over centred worlds. Magidor (2015) forces a profound reassessment: once we replace coarse-grained world-sets with fine-grained Fregean or structured *de re* propositions, the alleged rupture between third-personal propositions and first-personal thought largely dissolves—leaving the debate focused on whether “first-person guises” are merely one indexical tool among many or remain cognitively sui generis.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर को संतुलित और व्यवस्थित ढंग से चार भागों में लिखें। पहले भाग में Lewis (1979) के propositionalism के खिलाफ तीन मुख्य तर्क रखें: Two Gods (uncentred propositions की कमी), Lingens/Bear केस (action motivation के लिए ’I’ की जरूरत), और Heimson–Hume (समान मानसिक अवस्था पर अलग truth values)। दूसरे भाग में Lewis का formal ढांचा स्पष्ट करें — centred worlds ⟨w, t, x⟩, properties का self-ascription, inhabitation property के जरिए de dicto को de se में बदलना, और acquaintance के जरिए de re को समझाना। तीसरे भाग में Magidor (2015) का चार-सूत्रीय जवाब दें: Two Gods में सामान्य Fregean/guise अनभिज्ञता, बिना centred worlds के action explanation, Heimson–Hume की आम demonstratives (’that’) से parity, और भाषायी आंकड़ों (PRO) का साधारण विश्लेषण। चौथे भाग में आलोचनात्मक फैसला करें कि क्या Magidor का ’first-person guise’ सचमुच de se को खत्म करता है या उसे पिछले दरवाजे से वापस ले आता है, और दोनों पक्षों के मजबूत बिंदुओं को मिलाकर निष्कर्ष लिखें।',
         examinerNote:
           'Top-band essays must give full, fair exposition to BOTH Lewis’s formal centred-world reductions (*de dicto* via inhabitation, *de re* via acquaintance) AND Magidor’s four counter-arguments (especially the *de hoc* parity test and the “smuggling the *de se* back in” rejoinder).',
         sourceAnchor: 'Lewis (1979), pp. 513–543; Magidor (2015), pp. 249–283.',

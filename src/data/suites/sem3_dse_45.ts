@@ -164,6 +164,8 @@ const suite: CourseStudySuite = {
             'Consequentialists object that refusing to deceive or coerce even one person when doing so would prevent catastrophic harm to thousands (e.g., lying to a murderer or sacrificing one innocent hostage) turns deontological respect into reckless rule-fetishism.',
           counterReply:
             'Rachels (Chs. 9–10, 13) notes that while absolutism faces extreme emergency puzzles, Kant’s deeper insight remains indispensable for public life: institutional trust, human rights, and non-manipulative criminal justice (treating offenders as accountable moral agents rather than broken machines) depend on refusing to reduce citizens to disposable means.',
+          simpleSummaryHi:
+            'Immanuel Kant (Rachels Ch. 10) तर्क देते हैं कि केवल विवेकशील मनुष्यों का ही आंतरिक मूल्य (dignity) होता है, इसलिए किसी की सहमति के बिना उसे धोखे या दबाव से दूसरे के फायदे का औजार बनाना (**treating merely as a means**) गलत है—भले ही आपसी सहमति और पारदर्शिता से सेवा लेना (जैसे उचित वेतन देना) पूरी तरह नैतिक हो। जब परिणामवादी (consequentialists) कहते हैं कि हजारों लोगों की जान बचाने के लिए एक व्यक्ति से झूठ बोलना सही हो सकता है, तो Rachels समझाते हैं कि आपातकालीन अपवादों के बावजूद सार्वजनिक जीवन में Kant का यह सिद्धांत अनिवार्य है क्योंकि यह हर नागरिक के मूल अधिकारों की रक्षा करता है।',
         },
         {
           id: 'u1_arg2',
@@ -184,6 +186,8 @@ const suite: CourseStudySuite = {
             'Hard determinists reply that the “self” and its “rational character” are themselves causal products of prior genetics and childhood conditioning, so self-determination merely pushes external determinism one step further back.',
           counterReply:
             'Sinha argues that self-conscious reason is not a passive billiard ball merely transmitting earlier impacts: by reflecting on past habits, evaluating ideals, and deliberately redirecting attention, a moral agent progressively appropriates and transforms inherited tendencies into autonomous character.',
+          simpleSummaryHi:
+            'Jadunath Sinha (Ch. 20) तर्क देते हैं कि नैतिक जिम्मेदारी (’ought’ implies ’can’) तभी संभव है जब हमारा कर्म न तो बाहरी भौतिक कारणों से पूरी तरह मजबूर हो (**Hard Determinism**) और न ही बिना किसी कारण या चरित्र के अचानक हुआ हादसा हो (**Extreme Indeterminism**) — बल्कि वह हमारे अपने आत्म-चिंतनशील और तार्किक चरित्र से निकला **self-determinism** हो। जब hard determinists कहते हैं कि हमारा चरित्र भी तो बचपन और जीन से ही बना है, तो Sinha जवाब देते हैं कि सचेत मानव बुद्धि कोई निष्क्रिय बिलियर्ड बॉल नहीं है, बल्कि वह पुरानी आदतों पर विचार करके नए आदर्शों के अनुसार खुद को बदल सकती है।',
         },
       ],
       technicalLexicon: [
@@ -193,6 +197,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The bare essential core common to all sound moral theories',
           technicalMeaning:
             'Guiding one’s conduct by the **best available reasons** while giving **equal weight to the interests of every affected individual** (reason + impartiality).',
+          simpleMeaningHi:
+            '**Minimum Conception of Morality**: Rachels के अनुसार हर सही नैतिक सिद्धांत की बुनियादी शर्त है कि हम उपलब्ध सर्वोत्तम **तर्कों (reason)** से काम करें और हर प्रभावित व्यक्ति के हितों को बराबर महत्व (**impartiality**) दें।',
           contrastTerm: 'Moral Subjectivism / Arbitrary Group Partiality',
           sourceAnchor: 'Rachels & Rachels (2019), Ch. 1',
         },
@@ -202,6 +208,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Aimed plan (intentio) vs. moving emotional spring (motivum)',
           technicalMeaning:
             '**Motive** is the inner desire/feeling propelling an act; **Intention** is the entire willed plan encompassing the chosen **end**, the selected **means**, and **foreseen consequences**.',
+          simpleMeaningHi:
+            '**Intention vs. Motive**: Jadunath Sinha के अनुसार **Motive** काम करने की भीतरी इच्छा या भावना है, जबकि **Intention** वह पूरी सोची-समझी योजना है जिसमें चाहा गया लक्ष्य (**end**), चुना गया तरीका (**means**) और संभावित परिणाम शामिल होते हैं।',
           contrastTerm: 'Unforeseen Accidental Consequence / Bare Wish',
           sourceAnchor: 'Sinha (1973), A Manual of Ethics, Ch. 4',
         },
@@ -212,6 +220,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Common/universal duty vs. one’s own station/role duty',
           technicalMeaning:
             '**Sādhāraṇa dharma** comprises universal virtues binding all humans (truth, non-violence, non-stealing, compassion); **svadharma** designates specific vocational/civic duties attached to one’s station and role (*varṇāśrama* / public office).',
+          simpleMeaningHi:
+            '**Sādhāraṇa Dharma vs. Svadharma**: **Sādhāraṇa dharma** सभी मनुष्यों के लिए समान सार्वभौमिक कर्तव्य (सत्य, अहिंसा, करुणा) हैं, जबकि **svadharma** किसी व्यक्ति की अपनी भूमिका और पद से जुड़े विशिष्ट नागरिक व व्यावसायिक कर्तव्य हैं।',
           contrastTerm: 'Adharma (moral disorder) / Paradhama (appropriating another’s unsuited role)',
           sourceAnchor: 'Tiwari (1998), Ch. 8 & 10; Majumdar (2010)',
         },
@@ -222,6 +232,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Desireless action & holding-together/welfare of the world',
           technicalMeaning:
             '**Niṣkāma karma** is dedicated duty performed with equanimity (*samatva*) free of egoistic attachment to personal fruits; **lokasaṅgraha** is the social-cosmic welfare and moral stability toward which enlightened action is directed.',
+          simpleMeaningHi:
+            '**Niṣkāma Karma & Lokasaṅgraha**: **Niṣkāma karma** का अर्थ है फल की स्वार्थी आसक्ति छोड़कर समभाव (*samatva*) से अपना कर्तव्य करना, और **lokasaṅgraha** का अर्थ है समाज व विश्व के कल्याण और नैतिक स्थिरता के लिए कर्म करना।',
           contrastTerm: 'Sakāma Karma (egoistic fruit-seeking action) / Akarma (shirking duty)',
           sourceAnchor: 'Tiwari (1998), Ch. 10 (Bhagavad Gītā 2.47–48, 3.20–25)',
         },
@@ -338,6 +350,8 @@ const suite: CourseStudySuite = {
             'Rationalist philosophers object that treating moral attitudes as psychological defense mechanisms risks ignoring genuine normative reasons citizens offer for their views.',
           counterReply:
             'Katz preserves room for authentic normative commitment via the **Value-Expressive** and **Knowledge** functions, using functional psychology not to dismiss moral arguments, but to explain why genuinely rational arguments fail when ego-defense or material incentives quietly hijack public discourse.',
+          simpleSummaryHi:
+            'Daniel Katz (1960) दिखाते हैं कि एक ही जैसे दिखने वाले रवैये अलग-अलग मनोवैज्ञानिक जरूरतों को पूरा कर सकते हैं—जहाँ **knowledge function** वाले विचार सही तथ्यों से बदल जाते हैं, वहीं **ego-defensive function** वाले पूर्वाग्रह (जैसे अपनी असुरक्षा छिपाने के लिए दूसरों को दोष देना) तथ्यों से और ज्यादा जिद्दी हो जाते हैं; इसलिए सार्वजनिक अभियानों को एक जैसा उपदेश देने के बजाय पहले रवैये के कार्य को पहचानना होगा। जब तर्कवादी कहते हैं कि इससे नागरिकों के असली नैतिक तर्कों की अनदेखी होती है, तो Katz जवाब देते हैं कि उनकी प्रणाली में **Value-Expressive** और **Knowledge** कार्य भी हैं जो सच्ची नैतिक प्रतिबद्धता को पूरा सम्मान देते हैं।',
         },
         {
           id: 'u2_arg2',
@@ -358,6 +372,8 @@ const suite: CourseStudySuite = {
             'Carol Gilligan and virtue ethicists object that equating moral maturity exclusively with abstract Stage 6 justice marginalizes relational care, situational empathy, and habitual emotional virtue.',
           counterReply:
             'Kohlberg maintains that Stage 6 justice is not bloodless legalism—it relies on universal empathetic role-taking (“moral musical chairs”)—while contemporary public ethics integrates Kohlberg’s principled justice with Goleman’s EQ and care responsiveness.',
+          simpleSummaryHi:
+            'Lawrence Kohlberg (1981) तर्क देते हैं कि प्री-कन्वेंशनल (सजा-लालच) और कन्वेंशनल (Stage 4: केवल कानून-व्यवस्था मानना) नैतिकता अन्यायपूर्ण कानूनों की आलोचना करने में विफल रहती है, जबकि उच्च चरणों में दूसरों की जगह खुद को रखकर देखने (**reversibility & universalizability**) की क्षमता बढ़ती है—इसलिए **Post-conventional (Stages 5–6)** नैतिकता ही अधिकारियों को अन्यायपूर्ण कानून सुधारने की शक्ति देती है। जब Carol Gilligan कहती हैं कि अमूर्त न्याय पर जोर देने से देखभाल (care) की अनदेखी होती है, तो Kohlberg जवाब देते हैं कि Stage 6 में भी सभी के प्रति गहरी सहानुभूति (’moral musical chairs’) शामिल है।',
         },
       ],
       technicalLexicon: [
@@ -367,6 +383,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Protecting the ego from threatening internal truths',
           technicalMeaning:
             'The attitude function that shields self-image against repressed insecurity, guilt, or status anxiety through projection, rationalization, and out-group scapegoating; resistant to pure factual refutation.',
+          simpleMeaningHi:
+            '**Ego-Defensive Function**: Katz के अनुसार यह रवैयों का वह कार्य है जो दबी हुई असुरक्षा, अपराधबोध या डर से खुद की छवि को बचाने के लिए दूसरों पर दोष मढ़ता (projection/scapegoating) है—और केवल तथ्यों से नहीं बदलता।',
           contrastTerm: 'Knowledge Function / Value-Expressive Function',
           sourceAnchor: 'Katz, D. (1960), POQ 24(2): 163–204',
         },
@@ -376,6 +394,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Rigid mental mold (*stereos + typos*) vs. premature adverse judgment (*praejudicium*)',
           technicalMeaning:
             'A **stereotype** is a rigidified cognitive generalization about a group (often linked to cognitive economy / knowledge shortcuts); **prejudice** is an entrenched, typically negative affective-evaluative attitude resisting evidence (often powered by ego-defense).',
+          simpleMeaningHi:
+            '**Stereotype vs. Prejudice**: **Stereotype** किसी समूह के बारे में दिमाग में बनी एक जड़ मानसिक छवि है (जो जानकारी को सरल बनाने से आती है), जबकि **prejudice** बिना पूरे आधार के किसी के प्रति गहरी नकारात्मक भावना या पूर्वाग्रह है।',
           contrastTerm: 'Differentiated Evidence-Responsive Belief',
           sourceAnchor: 'Katz (1960); Unit 2 Topic 2',
         },
@@ -385,6 +405,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Moral reasoning beyond inherited social conventions',
           technicalMeaning:
             'Moral orientation differentiating universal ethical principles (Stage 6) and prior social-contract rights/utility (Stage 5) from blind obedience to positive laws (Stage 4) or peer approval (Stage 3).',
+          simpleMeaningHi:
+            '**Post-Conventional Morality (Stages 5–6)**: Kohlberg की नैतिक परिपक्वता का वह उच्च स्तर जो केवल समाज के बने-बनाए कानूनों (Stage 4) को आंख मूंदकर मानने के बजाय उन्हें मानवीय अधिकारों और सार्वभौमिक न्याय के सिद्धांतों पर परखता है।',
           contrastTerm: 'Pre-Conventional (S1–2) & Conventional (S3–4) Morality',
           sourceAnchor: 'Kohlberg, L. (1981), Essays on Moral Development, Vol. I, Part 3',
         },
@@ -394,6 +416,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Intelligent integration of emotion with reasoned agency',
           technicalMeaning:
             'The fivefold competency of **self-awareness, self-regulation, motivation, empathy, and social skill**; prevents acute limbic *amygdala hijacking* that overrides reflective moral judgment.',
+          simpleMeaningHi:
+            '**Emotional Intelligence & Amygdala Hijack**: Goleman के पाँच गुण (आत्म-जागरूकता, आत्म-नियमन, प्रेरणा, सहानुभूति, सामाजिक कौशल) जो भावनाओं को तर्क से जोड़ते हैं और अचानक गुस्से या डर के **amygdala hijack** को रोकते हैं।',
           contrastTerm: 'Purely Cognitive IQ / Impulsive Emotional Hijacking',
           sourceAnchor: 'Goleman, D. (1995), Emotional Intelligence, Parts 2 & 3',
         },
@@ -510,6 +534,8 @@ const suite: CourseStudySuite = {
             'Classical Weberian theorists warn that inviting bureaucrats to make explicit moral value judgments undermines democratic legitimacy, allowing unelected officials to substitute private conscience for elected law.',
           counterReply:
             'Sheeran clarifies that **ethical discretion operates *inside* constitutional accountability**, not above it: public values like impartiality and legality forbid partisan freelancing, while honest philosophical reasoning prevents administrators from hiding arbitrary bias behind “just following orders.”',
+          simpleSummaryHi:
+            'Patrick J. Sheeran दिखाते हैं कि संसद के बनाए कानून हमेशा सामान्य होते हैं और हर स्थिति का पहले से अंदाजा नहीं लगा सकते, इसलिए लोक सेवकों को अनिवार्य रूप से **administrative discretion** (विवेक) का इस्तेमाल करना पड़ता है, और हर चुनाव में न्याय, करुणा या दक्षता जैसे मूल्य शामिल होते हैं—अतः ’मूल्य-तटस्थ’ (value-neutral) नौकरशाही एक मिथक है। जब Weberian विचारक डरते हैं कि इससे बिना चुने हुए अधिकारी मनमानी करेंगे, तो Sheeran स्पष्ट करते हैं कि नैतिक विवेक संविधान की सीमा के *भीतर* काम करता है, और तटस्थता का नाटक करने के बजाय खुले नैतिक मानकों (impartiality, honesty, empathy) को मानने से ही जवाबदेही बढ़ती है।',
         },
         {
           id: 'u3_arg2',
@@ -530,6 +556,8 @@ const suite: CourseStudySuite = {
             'Market economists argue that once societies agree on an emission cap or social cost of carbon, market pricing achieves climate targets far more efficiently than preaching abstract “new values.”',
           counterReply:
             'Jamieson replies that *setting* the carbon cap, choosing the discount rate for future lives, and deciding global burden-sharing *already* presuppose the very ethical value commitments that technical economics cannot generate on its own.',
+          simpleSummaryHi:
+            'Dale Jamieson (1993) तर्क देते हैं कि हमारी पारंपरिक नैतिकता ’एक व्यक्ति द्वारा दूसरे को जानबूझकर तात्कालिक नुकसान पहुँचाने’ पर बनी है, लेकिन ग्लोबल वार्मिंग करोड़ों लोगों के अनजाने, बिखरे हुए और भावी पीढ़ियों को प्रभावित करने वाले कामों से पैदा होती है—और केवल आर्थिक cost-benefit गणित भी इसे हल नहीं कर सकता, इसलिए हमें **सार्वजनिक मूल्यों (public values) में बुनियादी बदलाव** लाना होगा। जब अर्थशास्त्री कहते हैं कि कार्बन प्राइसिंग से काम चल जाएगा, तो Jamieson जवाब देते हैं कि भविष्य की पीढ़ियों के जीवन की कीमत तय करना या वैश्विक बोझ बांटना पहले ही गहरे नैतिक फैसले हैं।',
         },
       ],
       technicalLexicon: [
@@ -539,6 +567,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Tested uprightness, honesty, and moral soundness (*probitas*)',
           technicalMeaning:
             'Strict adherence to the highest principles of integrity, incorruptibility, transparency, and fiduciary fidelity to public trust—demanding more than mere avoidance of technical illegality.',
+          simpleMeaningHi:
+            '**Probity in Governance**: शासन में परखी हुई ईमानदारी, निष्पक्षता, पारदर्शिता और जन-विश्वास के प्रति अटूट निष्ठा—जो केवल कानूनी तौर पर पकड़े जाने से बचने से कहीं आगे की नैतिक मांग है।',
           contrastTerm: 'Bare Legal Compliance / Corruptibility',
           sourceAnchor: 'Sheeran (2007), Chs. 5–6, 10; Course Keywords',
         },
@@ -548,6 +578,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sound judgment within statutory boundaries',
           technicalMeaning:
             'The unavoidable interpretive latitude exercised by public officials where laws leave gaps or competing priorities; requires principled public-value reasoning and transparent accountability to prevent arbitrary bias or corruption.',
+          simpleMeaningHi:
+            '**Administrative Discretion**: जहाँ कानून में अस्पष्टता हो या प्राथमिकताएँ टकराएँ, वहाँ लोक सेवकों द्वारा कानून की सीमा के भीतर किया जाने वाला विवेकपूर्ण निर्णय—जिसे मनमानी रोकने के लिए स्पष्ट सार्वजनिक मूल्यों और जवाबदेही की जरूरत होती है।',
           contrastTerm: 'Mechanical Value-Neutrality / Arbitrary Caprice',
           sourceAnchor: 'Sheeran (2007), Chs. 4 & 6',
         },
@@ -557,6 +589,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fairness across nations and across present vs. future generations',
           technicalMeaning:
             'The ethical demand to protect distant peoples and unborn generations from cumulative, non-localized climate harms rather than discounting their welfare in short-term economic cost-benefit calculations.',
+          simpleMeaningHi:
+            '**Intergenerational & Global Climate Justice**: दूर के देशों और अभी तक न जन्मी भावी पीढ़ियों को जलवायु संकट के नुकसान से बचाने की नैतिक मांग, ताकि अल्पकालिक आर्थिक मुनाफे के लिए उनके भविष्य को सस्ता न मान लिया जाए।',
           contrastTerm: 'Localized Individualist Harm Model / Pure Temporal Discounting',
           sourceAnchor: 'Jamieson, D. (1993), pp. 313–328',
         },
@@ -566,6 +600,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Respectful coexistence grounded in relational multiplicity',
           technicalMeaning:
             'An Indian pluralist model of toleration and human rights rooted in **multiplicity and interconnectedness of selves**, contrasting with atomistic liberal non-interference.',
+          simpleMeaningHi:
+            '**Interconnected Political Toleration**: Ashwani Peetush का भारतीय बहुलतावादी मॉडल जो अलग-अलग समुदायों के बीच उदासीन दूरी के बजाय उनके आपसी जुड़ाव और विविधता के सम्मान पर टिका है।',
           contrastTerm: 'Indifferent Atomistic Toleration / Cultural Homogenization',
           sourceAnchor: 'Peetush, A. (2015), pp. 205–228 (Suggested Reading)',
         },
@@ -682,6 +718,8 @@ const suite: CourseStudySuite = {
             'Shareholder-primacy theorists argue that managers are hired purely to maximize shareholder returns, so importing Aristotelian civic virtues compromises fiduciary efficiency.',
           counterReply:
             'Solomon replies that shareholders themselves are citizens inhabiting the same social world, and long-term enterprise value depends on public trust, employee loyalty, and social legitimacy rather than predatory short-termism.',
+          simpleSummaryHi:
+            'Robert C. Solomon (1993) अरिस्टोटल के आधार पर तर्क देते हैं कि कॉर्पोरेशन कोई अनैतिक मुनाफा कमाने वाली मशीन नहीं बल्कि एक मानवीय समुदाय है, जहाँ मुनाफा ठीक वैसे ही जीवन की शर्त है जैसे सांस लेना (उद्देश्य नहीं), इसलिए ’ऑफिस के बाहर ईमानदारी और भीतर निर्मम व्यापार’ वाला विभाजन (**role-morality divorce**) व्यवसाय के मूल आधार यानी भरोसे को नष्ट कर देता है। जब shareholder-primacy के समर्थक कहते हैं कि मैनेजर का काम सिर्फ मुनाफा बढ़ाना है, तो Solomon जवाब देते हैं कि शेयरधारक भी इसी समाज के नागरिक हैं और दीर्घकालिक व्यापारिक सफलता भी ईमानदारी और सद्गुणों पर ही टिकी होती है।',
         },
         {
           id: 'u4_arg2',
@@ -702,6 +740,8 @@ const suite: CourseStudySuite = {
             'Management critics warn that legitimizing whistleblowing encourages disloyal vigilantes, undermines team trust, and exposes proprietary trade secrets to competitors.',
           counterReply:
             'Naagarazan notes that requiring verified evidence and internal-channel exhaustion screens out frivolous vigilantes—while building genuinely receptive internal ethics ombudsmen removes the need for external leaks altogether.',
+          simpleSummaryHi:
+            'R. S. Naagarazan (Ch. 5) तर्क देते हैं कि पेशेवरों के पास विशेष तकनीकी ज्ञान होता है और उनकी सबसे बड़ी जिम्मेदारी जनता की सुरक्षा (paramountcy) है; इसलिए हालांकि कर्मचारियों से सामान्य वफादारी और गोपनीयता की उम्मीद की जाती है, लेकिन जब कोई संस्थान गंभीर जन-हानि या भ्रष्टाचार को अंदरूनी चेतावनी के बाद भी न रोके, तो पक्के सबूतों और बचाव की संभावना के साथ **external whistleblowing** पूरी तरह नैतिक है। जब प्रबंधक डरते हैं कि इससे टीम का भरोसा टूटेगा, तो Naagarazan जवाब देते हैं कि पक्के सबूत और अंदरूनी माध्यमों के पूरे इस्तेमाल की शर्तें फालतू शिकायतों को रोकती हैं और ईमानदार संस्थान खुद ही संवाद के रास्ते खुले रखते हैं।',
         },
       ],
       technicalLexicon: [
@@ -711,6 +751,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-governed moral reasoning in professional practice',
           technicalMeaning:
             'The skill and habit of thinking rationally and independently about ethical issues using normative, conceptual, and factual inquiry—resisting blind employer pressure or mere conformity.',
+          simpleMeaningHi:
+            '**Moral Autonomy (Professional)**: Naagarazan के अनुसार पेशेवर जीवन में नियोक्ता के दबाव या अंधी नकल के आगे झुकने के बजाय तथ्यों, अवधारणाओं और नैतिक सिद्धांतों के आधार पर स्वतंत्र रूप से सोचने और निर्णय लेने की क्षमता।',
           contrastTerm: 'Hired-Gun Compliance / Heteronomous Obedience',
           sourceAnchor: 'Naagarazan (2006), Ch. 2',
         },
@@ -720,6 +762,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Clash between secondary private interest and primary fiduciary duty',
           technicalMeaning:
             'A situation where personal, financial, or familial ties either impair (**actual**), could impair (**potential**), or reasonably seem to impair (**apparent**) impartial professional judgment; resolved via disclosure and recusal.',
+          simpleMeaningHi:
+            '**Conflict of Interest (Actual, Potential, Apparent)**: ऐसी स्थिति जहाँ निजी, वित्तीय या पारिवारिक हित पेशेवर निष्पक्षता को बिगाड़ते हैं (**actual**), बिगाड़ सकते हैं (**potential**), या बाहर से देखने वाले को संदेह पैदा करते हैं (**apparent**)—जिसे खुलासे और खुद को अलग करने (recusal) से सुलझाया जाता है।',
           contrastTerm: 'Disinterested Fiduciary Impartiality',
           sourceAnchor: 'Naagarazan (2006), Ch. 5; Sheeran (2007)',
         },
@@ -729,6 +773,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sounding an alarm on institutional misconduct',
           technicalMeaning:
             'Disclosure by an organization member of illegal, corrupt, or gravely unsafe practices to internal authorities (**internal**) or external regulators/public (**external**) when public safety overrides prima facie confidentiality.',
+          simpleMeaningHi:
+            '**Whistleblowing (Internal vs. External)**: संस्थान के भीतर हो रहे गैर-कानूनी या खतरनाक कामों को अंदरूनी अधिकारियों (**internal**) या गंभीर जन-खतरे की स्थिति में बाहरी नियामकों/जनता (**external**) के सामने लाना।',
           contrastTerm: 'Complicit Silence / Unverified Malicious Leaking',
           sourceAnchor: 'Naagarazan (2006), Ch. 5',
         },
@@ -738,6 +784,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Corporation as moral practice; Corporate Social Responsibility',
           technicalMeaning:
             'Solomon’s view of the firm as a human community uniting corporate roles with Aristotelian virtues, paired with **CSR**: integrating worker dignity, community welfare, and environmental sustainability into core operations.',
+          simpleMeaningHi:
+            '**Corporate Community & CSR**: Solomon का यह विचार कि कंपनी अरिस्टोटल के सद्गुणों से जुड़ा एक मानवीय समुदाय है, और **CSR** का मतलब है मुख्य व्यवसाय में ही मजदूरों की गरिमा, समाज कल्याण और पर्यावरण को शामिल करना।',
           contrastTerm: 'Amoral Shareholder Atomism / Role-Morality Divorce',
           sourceAnchor: 'Solomon (1993), pp. 201–221; Naagarazan (2006), Ch. 5',
         },
@@ -759,17 +807,26 @@ const suite: CourseStudySuite = {
         topic: 'Rachels’s Minimum Conception of Morality',
         sourceAnchor: 'Rachels & Rachels (2019), Ch. 1',
         stem: 'According to James and Stuart Rachels in *The Elements of Moral Philosophy* (Ch. 1), what constitutes the **minimum conception of morality**?',
+        stemHi: 'James और Stuart Rachels के *The Elements of Moral Philosophy* (Ch. 1) के अनुसार, **minimum conception of morality** क्या है?',
         options: [
           'Guiding one’s conduct by the best available reasons while giving equal weight to the interests of each individual affected',
           'Following the traditional customs and statutory laws of one’s community without questioning their rational basis',
           'Maximizing personal happiness first and helping strangers only when surplus resources remain',
           'Treating every human being identically in outcome regardless of guilt, merit, or special relationship',
         ],
+        optionsHi: [
+          'उपलब्ध सर्वोत्तम तर्कों के आधार पर आचरण करना और प्रत्येक प्रभावित व्यक्ति के हितों को बराबर महत्व देना',
+          'तार्किक आधार पर सवाल किए बिना अपने समुदाय के पारंपरिक रीति-रिवाजों और कानूनों का पालन करना',
+          'पहले व्यक्तिगत सुख को अधिकतम करना और केवल अतिरिक्त संसाधन बचने पर ही अजनबियों की मदद करना',
+          'अपराध, योग्यता या विशेष संबंध की परवाह किए बिना हर इंसान के साथ एक जैसा परिणाम वाला व्यवहार करना',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Chapter 1, Rachels & Rachels define the minimum conception of morality through two twin pillars: **reason** (acting on the best moral reasons rather than raw prejudice or feelings) and **impartiality** (counting each affected individual’s interests equally without arbitrary privileging).',
         teachingTakeaway:
           'Reason + Impartiality form the baseline shared across utilitarian, Kantian, contractarian, and virtue theories.',
+        explanationHi:
+          'Chapter 1 में Rachels & Rachels नैतिकता की न्यूनतम समझ को दो स्तंभों पर रखते हैं: **तर्क (reason)** यानी भावना या पूर्वाग्रह के बजाय सबसे अच्छे कारणों से काम करना, और **निष्पक्षता (impartiality)** यानी हर प्रभावित व्यक्ति के हित को बराबर गिनना।',
         distractorAnalysis: {
           1: {
             trapName: 'Cultural Relativism Conflation',
@@ -802,17 +859,26 @@ const suite: CourseStudySuite = {
         topic: 'Motive, Intention, and Means in Voluntary Action',
         sourceAnchor: 'Sinha, J. (1973), A Manual of Ethics, Ch. 4',
         stem: '**Assertion [A]:** In Jadunath Sinha’s analysis of voluntary action (*A Manual of Ethics*, Ch. 4), two agents aiming at the identical philanthropic end can still possess morally distinct intentions if one raises money honestly while the other embezzles public funds.\n**Reason [R]:** For Sinha, **intention** encompasses not merely the ultimate desired end, but also the **chosen means** and foreseen consequences, whereas **motive** designates the inner desire or feeling prompting action toward the end.',
+        stemHi: '**Assertion [A]:** Jadunath Sinha के स्वैच्छिक कर्म के विश्लेषण (*A Manual of Ethics*, Ch. 4) में, एक ही परोपकारी लक्ष्य रखने वाले दो लोगों के intentions नैतिक रूप से अलग हो सकते हैं अगर एक ईमानदारी से पैसा जुटाए और दूसरा गबन करे।\n**Reason [R]:** Sinha के लिए **intention** में न केवल अंतिम चाहा गया लक्ष्य, बल्कि **चुने गए साधन (means)** और संभावित परिणाम भी शामिल होते हैं, जबकि **motive** केवल वह भीतरी इच्छा है जो काम के लिए प्रेरित करती है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           '[A] is true, but [R] is false',
           '[A] is false, but [R] is true',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] गलत है, लेकिन [R] सही है',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both statements are true and logically connected: because Sinha defines **intention** as the complete cognitive plan covering **End + Means + Foreseen Consequences** (distinct from bare **motive**), adopting corrupt means (embezzlement) enters directly into the agent’s intention and corrupts its moral quality.',
         teachingTakeaway:
           'Motive = inner propelling desire; Intention = Desired End + Chosen Means + Foreseen Consequences.',
+        explanationHi:
+          'यहाँ [A] और [R] दोनों सही हैं और तार्किक रूप से जुड़े हैं: चूँकि Sinha **intention** में लक्ष्य + साधन + संभावित परिणाम तीनों को गिनते हैं, इसलिए गलत साधन (गबन) चुनने से पूरा intention ही दूषित हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Link Blindness',
@@ -845,17 +911,26 @@ const suite: CourseStudySuite = {
         topic: 'Indian Ethics: Dharma, Puruṣārthas, and Niṣkāma Karma',
         sourceAnchor: 'Tiwari (1998), Chs. 8 & 10; Majumdar (2010)',
         stem: 'Consider the following statements regarding classical Indian ethical thought (K. N. Tiwari, Chs. 8 & 10):\nI. *Sādhāraṇa dharma* comprises universal duties (such as truthfulness, non-violence, and compassion) binding on all human beings irrespective of social station.\nII. Within the *puruṣārtha* framework, *artha* (wealth/power) and *kāma* (desire/pleasure) are inherently sinful obstacles that must be eliminated from civic life.\nIII. *Niṣkāma karma* in the *Bhagavad Gītā* requires abandoning selfish attachment to personal fruits (*phalāsakti*) while continuing vigorous action for world-welfare (*lokasaṅgraha*).\nWhich of the above statements are correct?',
+        stemHi: 'शास्त्रीय भारतीय नैतिक चिंतन (K. N. Tiwari, Chs. 8 & 10) के बारे में इन कथनों पर विचार करें:\nI. *Sādhāraṇa dharma* में वे सार्वभौमिक कर्तव्य (जैसे सत्य, अहिंसा और करुणा) आते हैं जो सामाजिक पद की परवाह किए बिना सभी मनुष्यों पर लागू होते हैं।\nII. *Puruṣārtha* ढाँचे में *artha* (धन/शक्ति) और *kāma* (इच्छा/सुख) स्वभाव से ही पापी बाधाएँ हैं जिन्हें नागरिक जीवन से खत्म कर देना चाहिए।\nIII. *भगवद्गीता* में *niṣkāma karma* का अर्थ व्यक्तिगत फल की स्वार्थी आसक्ति (*phalāsakti*) छोड़कर विश्व-कल्याण (*lokasaṅgraha*) के लिए सक्रिय कर्म करना है।\nकौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I and III accurately capture Tiwari’s exposition of universal *sādhāraṇa dharma* vs. contextual *svadharma* and the *Gītā*’s synthesis of non-attached duty (*niṣkāma karma*) with civic welfare (*lokasaṅgraha*). Statement II is false: *artha* and *kāma* are recognized as legitimate human *puruṣārthas* when regulated by *dharma*.',
         teachingTakeaway:
           'Indian ethics integrates *artha* and *kāma* under *dharma* toward *mokṣa*, rejecting both hedonistic license and lazy world-flight.',
+        explanationHi:
+          'कथन I और III सही हैं। कथन II गलत है क्योंकि भारतीय परंपरा *dharma* के नियंत्रण में *artha* और *kāma* को जीवन के वैध और आवश्यक पुरुषार्थ मानती है, न कि कोई पाप।',
         distractorAnalysis: {
           0: {
             trapName: 'Ascetic Distortion of Puruṣārthas',
@@ -888,17 +963,26 @@ const suite: CourseStudySuite = {
         topic: 'Kant’s Respect for Persons vs. Utilitarianism',
         sourceAnchor: 'Rachels & Rachels (2019), Chs. 8, 9, 10',
         stem: 'In Rachels & Rachels’s comparison of Kantian ethics and Utilitarianism (*The Elements of Moral Philosophy*, Chs. 8–10), why does Kant reject using deception or framing an innocent person even when doing so maximizes overall happiness?',
+        stemHi: 'Rachels & Rachels की Kantian ethics और Utilitarianism की तुलना (*The Elements of Moral Philosophy*, Chs. 8–10) में, Kant किसी निर्दोष व्यक्ति को फँसाने या धोखा देने से इनकार क्यों करते हैं, भले ही इससे कुल खुशी बढ़ती हो?',
         options: [
           'Because framing an innocent person inevitably causes negative long-term social consequences that reduce net utility',
           'Because moral rules are mere conventions of one’s local culture that forbid perjury',
           'Because empirical inclinations naturally incline human beings toward sympathy rather than deceit',
           'Because rational beings possess intrinsic dignity as autonomous ends-in-themselves and must never be used merely as manipulative means',
         ],
+        optionsHi: [
+          'क्योंकि किसी निर्दोष को फँसाने से अनिवार्य रूप से लंबे समय में नकारात्मक परिणाम आते हैं जो उपयोगिता को कम करते हैं',
+          'क्योंकि नैतिक नियम किसी की स्थानीय संस्कृति के मात्र रिवाज हैं जो झूठ बोलने से मना करते हैं',
+          'क्योंकि अनुभवजन्य प्रवृत्तियाँ स्वाभाविक रूप से मनुष्यों को धोखे के बजाय सहानुभूति की ओर झुकाती हैं',
+          'क्योंकि विवेकशील प्राणियों में स्वायत्त साध्य (ends-in-themselves) के रूप में आंतरिक गरिमा होती है और उन्हें कभी भी केवल हेरफेर के साधन (means) के रूप में इस्तेमाल नहीं किया जा सकता',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In Chapter 10 (*“Kant and Respect for Persons”*), Kant grounds human dignity in rational **autonomy**. Deceiving, coercing, or framing an innocent person bypasses their rational consent and reduces them to a **mere instrument (*means*)** for others’ welfare—violating the Humanity Formulation of the Categorical Imperative regardless of utility calculations.',
         teachingTakeaway:
           'Deontology bars treating autonomous persons *merely* as means—separating Kant fundamentally from consequence-based utilitarianism.',
+        explanationHi:
+          'Chapter 10 में Kant मानव गरिमा को उसकी विवेकशील स्वायत्तता (autonomy) में रखते हैं। किसी व्यक्ति को धोखा देना या फँसाना उसकी सहमति के बिना उसे केवल एक औजार (mere means) बना देता है, जो कर्तव्यशास्त्र (deontology) में पूरी तरह वर्जित है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rule-Utilitarian Redescription',
@@ -931,17 +1015,26 @@ const suite: CourseStudySuite = {
         topic: 'Sinha on Self-Determinism vs. Determinism and Indeterminism',
         sourceAnchor: 'Sinha, J. (1973), A Manual of Ethics, Ch. 20',
         stem: 'Reconstruct Jadunath Sinha’s logical argument in *A Manual of Ethics* (Ch. 20) on moral freedom:\n- **P1:** Moral responsibility is intelligible iff the agent’s act is neither externally necessitated (*Hard Determinism*) nor an uncaused motiveless caprice (*Extreme Indeterminism*).\n- **P2:** Self-determinism holds that an act arises freely from within through the agent’s reflective rational character (*¬ExternalNecessitation ∧ ¬UncausedCaprice*).\nWhich conclusion follows validly under Sinha’s framework?',
+        stemHi: 'नैतिक स्वतंत्रता पर *A Manual of Ethics* (Ch. 20) में Jadunath Sinha के तार्किक तर्क का पुनर्निर्माण करें:\n- **P1:** नैतिक जिम्मेदारी तभी समझ में आती है जब कर्ता का काम न तो बाहरी रूप से मजबूर हो (*Hard Determinism*) और न ही बिना कारण की मनमौजी हो (*Extreme Indeterminism*)।\n- **P2:** Self-determinism मानता है कि काम भीतर से कर्ता के चिंतनशील तार्किक चरित्र से स्वतंत्र रूप से निकलता है (*¬ExternalNecessitation ∧ ¬UncausedCaprice*)।\nSinha के ढांचे में कौन-सा निष्कर्ष वैध है?',
         options: [
           'Self-determinism preserves moral responsibility by satisfying both negative conditions required for accountable agency',
           'Hard determinism secures moral responsibility whenever social laws reinforce external conditioning',
           'Extreme indeterminism (“liberty of indifference”) is the sole logical foundation of moral accountability',
           'Moral responsibility is an illusion because character itself negates freedom of choice',
         ],
+        optionsHi: [
+          'Self-determinism जवाबदेह कर्तापन के लिए आवश्यक दोनों नकारात्मक शर्तों को पूरा करके नैतिक जिम्मेदारी को सुरक्षित रखता है',
+          'जब भी सामाजिक कानून बाहरी दबाव को मजबूत करते हैं तो Hard determinism नैतिक जिम्मेदारी सुनिश्चित करता है',
+          'Extreme indeterminism (’उदासीनता की स्वतंत्रता’) नैतिक जवाबदेही का एकमात्र तार्किक आधार है',
+          'नैतिक जिम्मेदारी एक भ्रम है क्योंकि चरित्र खुद ही चुनाव की स्वतंत्रता को नकारता है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'From P1 (`Resp ↔ (¬ExtNec ∧ ¬UncausedCaprice)`) and P2 (`SelfDet → (¬ExtNec ∧ ¬UncausedCaprice)`), it follows validly that **self-determinism** satisfies the exact joint condition preserving moral responsibility while refuting both hard determinism and capricious indeterminism.',
         teachingTakeaway:
           'Sinha’s Ch. 20 steers between Hard Determinism (no ownership) and Indeterminism (randomness) via Self-Determinism.',
+        explanationHi:
+          'P1 और P2 से सीधे यह निष्कर्ष निकलता है कि **self-determinism** दोनों खतरों—बाहरी मजबूरी (hard determinism) और बेतरतीब अराजकता (indeterminism)—से बचकर नैतिक जिम्मेदारी को बचाए रखता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Compatibilist-Behaviorist Slip',
@@ -976,17 +1069,26 @@ const suite: CourseStudySuite = {
         topic: 'Components and Structure of Attitude',
         sourceAnchor: 'Katz, D. (1960), POQ 24(2): 163–204',
         stem: 'In Daniel Katz’s functional theory (*“The Functional Approach to the Study of Attitudes”*, 1960), what are the three classic dimensions integrated within an individual’s attitude toward an object or symbol?',
+        stemHi: 'Daniel Katz के कार्यात्मक सिद्धांत (*’The Functional Approach to the Study of Attitudes’*, 1960) में, किसी वस्तु या प्रतीक के प्रति व्यक्ति के रवैये (attitude) में जुड़े तीन शास्त्रीय आयाम क्या हैं?',
         options: [
           'Utilitarian, ego-defensive, and bureaucratic dimensions',
           'Affective (feeling), cognitive (belief), and behavioral (action-tendency) components',
           'Pre-conventional, conventional, and post-conventional structures',
           'Self-awareness, amygdala hijack, and social skill',
         ],
+        optionsHi: [
+          'Utilitarian, ego-defensive, और bureaucratic आयाम',
+          'Affective (भावना), cognitive (विश्वास), और behavioral (कर्म-प्रवृत्ति) घटक',
+          'Pre-conventional, conventional, और post-conventional संरचनाएँ',
+          'Self-awareness, amygdala hijack, और social skill',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Katz analyzes attitudes as predispositions to evaluate symbols/objects favorably or unfavorably, comprising **affective** (feelings/emotions toward the object), **cognitive** (beliefs/attributes ascribed to it), and **behavioral/conative** (action tendencies) components organized within broader belief/value systems.',
         teachingTakeaway:
           'Distinguish **components** of attitude (Affect–Cognition–Behavior) from **functions** of attitude (Utilitarian, Ego-Defensive, Value-Expressive, Knowledge).',
+        explanationHi:
+          'Katz के अनुसार किसी रवैये के तीन घटक होते हैं: **affective** (भावना), **cognitive** (विश्वास/समझ) और **behavioral** (काम करने की प्रवृत्ति)। ध्यान रहे कि ये घटक (components) हैं, जबकि Utilitarian, Ego-Defensive आदि रवैये के कार्य (functions) हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Functions-for-Components Swap',
@@ -1019,17 +1121,26 @@ const suite: CourseStudySuite = {
         topic: 'Katz’s Four Attitude Functions and Prejudice',
         sourceAnchor: 'Katz, D. (1960), POQ 24(2): 163–204',
         stem: 'According to Daniel Katz (1960), why does presenting clear factual counter-evidence frequently **fail** (and sometimes backfire) when attempting to dislodge deeply entrenched social prejudice or scapegoating?',
+        stemHi: 'Daniel Katz (1960) के अनुसार, गहरे जमे सामाजिक पूर्वाग्रहों या बलि का बकरा बनाने की प्रवृत्ति को हटाने में स्पष्ट तथ्यात्मक प्रमाण पेश करना अक्सर **विफल** (और कभी-कभी उल्टा) क्यों हो जाता है?',
         options: [
           'Because prejudice is strictly genetic and immune to any psychological intervention',
           'Because prejudice serves purely the *utilitarian* function of maximizing workplace bonuses',
           'Because hostile prejudice commonly serves the **ego-defensive function**, shielding fragile self-esteem from inner anxieties via projection and rationalization',
           'Because attitudes lack any cognitive component capable of processing factual data',
         ],
+        optionsHi: [
+          'क्योंकि पूर्वाग्रह पूरी तरह आनुवंशिक है और किसी भी मनोवैज्ञानिक हस्तक्षेप से नहीं बदलता',
+          'क्योंकि पूर्वाग्रह पूरी तरह कार्यस्थल पर बोनस बढ़ाने के *utilitarian* कार्य को पूरा करता है',
+          'क्योंकि शत्रुतापूर्ण पूर्वाग्रह आमतौर पर **ego-defensive function** की सेवा करता है, जो प्रक्षेपण और तर्कसंगतता के जरिए कमजोर आत्म-सम्मान को भीतरी चिंताओं से बचाता है',
+          'क्योंकि रवैयों में तथ्यात्मक डेटा को समझने वाला कोई संज्ञानात्मक घटक नहीं होता',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Katz (1960) demonstrates that while attitudes serving the **knowledge** function update when clearer facts arrive, **ego-defensive** attitudes (such as projection and out-group scapegoating) protect the ego from threatening internal truths; threatening facts trigger defensive backlash unless psychological threat is lowered and self-insight fostered.',
         teachingTakeaway:
           'Ego-defensive prejudice resists bare facts because its goal is protecting the ego, not mapping reality accurately.',
+        explanationHi:
+          'Katz (1960) दिखाते हैं कि जहाँ **knowledge** कार्य वाले रवैये नए तथ्यों से बदल जाते हैं, वहीं **ego-defensive** पूर्वाग्रह इंसान के अहंकार को बचाने के लिए होते हैं—इसलिए तथ्य दिखाने पर व्यक्ति उन्हें नकार देता है या और रक्षात्मक हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Biological Fatalism Trap',
@@ -1062,17 +1173,26 @@ const suite: CourseStudySuite = {
         topic: 'Kohlberg’s Structural Scoring and Stage 4 vs. Stage 5',
         sourceAnchor: 'Kohlberg, L. (1981), Essays on Moral Development, Vol. I, Part 3',
         stem: '**Assertion [A]:** On Kohlberg’s Heinz dilemma, a respondent who argues “Heinz should NOT steal the drug because stealing violates established law and society collapses if everyone breaks laws” demonstrates **Stage 4** (Law-and-Order) reasoning, whereas a respondent arguing “Heinz SHOULD steal because the universal human right to life outweighs property law” demonstrates **Post-conventional** reasoning.\n**Reason [R]:** Kohlberg classifies moral stages strictly by whether the respondent chooses “yes” or “no” on the dilemma rather than by the underlying justificatory structure of their reasoning.',
+        stemHi: '**Assertion [A]:** Kohlberg के Heinz dilemma पर, जो व्यक्ति कहता है ’Heinz को दवा नहीं चुरानी चाहिए क्योंकि चोरी करना कानून तोड़ता है और समाज बिखर जाएगा’, वह **Stage 4** (Law-and-Order) का तर्क देता है; जबकि जो कहता है ’जीवन का सार्वभौमिक अधिकार संपत्ति कानून से ऊपर है’, वह **Post-conventional** तर्क देता है।\n**Reason [R]:** Kohlberg नैतिक चरणों का वर्गीकरण तर्क की मूल संरचना के बजाय केवल इस आधार पर करते हैं कि व्यक्ति ने ’हाँ’ कहा या ’ना’।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
           '[A] is true, but [R] is false',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] सही है, लेकिन [R] गलत है',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] is completely true: Stage 4 treats positive social law as the decisive moral horizon, whereas Post-conventional Stages 5–6 subordinate statutory property laws to prior human rights and universal justice. [R] is **false**: Kohlberg famously scores **the structural reasoning (“why?”)**, NOT the surface yes/no choice—both “steal” and “do not steal” occur across multiple stages!',
         teachingTakeaway:
           'Kohlberg measures **moral reasoning structure**, never surface verdict; Stage 4 absolutizes law, Stage 5–6 evaluates law against universal rights.',
+        explanationHi:
+          '[A] पूरी तरह सही है क्योंकि Stage 4 कानून को अंतिम मानता है जबकि Stages 5–6 कानून को मानवीय अधिकारों पर परखते हैं। [R] **गलत** है क्योंकि Kohlberg कभी भी ’हाँ’ या ’ना’ के फैसले से नहीं, बल्कि उसके पीछे दिए गए **नैतिक कारण की संरचना** से चरण तय करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Verdict-Bias Oversight',
@@ -1105,17 +1225,26 @@ const suite: CourseStudySuite = {
         topic: 'Goleman’s Emotional Intelligence Domains in Public Life',
         sourceAnchor: 'Goleman, D. (1995), Emotional Intelligence, Parts 2 & 3',
         stem: 'Evaluate the following propositions regarding Daniel Goleman’s *Emotional Intelligence* (Parts 2 & 3):\nI. **Self-awareness** enables an administrator to recognize emerging bias, fear, or anger in real time before an “amygdala hijack” overrides reflective ethics.\nII. **Self-regulation** requires suppressing all moral emotions completely so public decisions resemble unfeeling arithmetic.\nIII. **Empathy** attunes leaders to others’ distress and serves as a psychological root of altruistic responsiveness and prejudice reduction.\nWhich statements accurately reflect Goleman’s framework?',
+        stemHi: 'Daniel Goleman की *Emotional Intelligence* (Parts 2 & 3) के बारे में इन कथनों का मूल्यांकन करें:\nI. **Self-awareness** एक प्रशासक को ’amygdala hijack’ द्वारा विवेक पर हावी होने से पहले ही उभरते पूर्वाग्रह, डर या गुस्से को पहचानने में मदद करती है।\nII. **Self-regulation** के लिए सभी नैतिक भावनाओं को पूरी तरह दबाना जरूरी है ताकि निर्णय संवेदनहीन गणित जैसे लगें।\nIII. **Empathy** नेताओं को दूसरों के दुख से जोड़ती है और परोपकार तथा पूर्वाग्रह कम करने की मनोवैज्ञानिक जड़ है।\nकौन-से कथन Goleman के ढांचे को सही दर्शाते हैं?',
         options: [
           'I and III only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I and III accurately represent Goleman’s Parts 2 & 3: meta-mood **self-awareness** checks limbic hijacking, and **empathy** anchors moral care and workplace sensitivity. Statement II is false: Goleman explicitly distinguishes healthy emotional **regulation** (proportionate, reflective channeling) from robotic emotional suppression.',
         teachingTakeaway:
           'Emotional intelligence integrates emotion with reason; it never demands cold suppression of all feeling.',
+        explanationHi:
+          'कथन I और III सही हैं। कथन II गलत है क्योंकि Goleman कभी भावनाओं को दबाकर मशीन बनने की बात नहीं करते, बल्कि भावनाओं और तर्क के स्वस्थ तालमेल की बात करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Stoic-Robot Conflation',
@@ -1148,17 +1277,26 @@ const suite: CourseStudySuite = {
         topic: 'Sufficiency vs. Necessity of EQ and Principled Reasoning',
         sourceAnchor: 'Kohlberg (1981), Part 3; Goleman (1995), Parts 2–3',
         stem: 'Consider a conceptual synthesis of Unit 2’s moral psychology:\n- **Premise 1:** Genuine ethical leadership in crisis requires *both* principled universal justice (*Kohlberg Stage 5–6*) and emotional self-regulation/empathy (*Goleman EQ*).\n- **Premise 2:** Tactical “social skill” and cold cognitive reading of others’ emotions without universal moral principles (*¬Principle*) can serve manipulative exploitation.\nWhich inference is strictly valid?',
+        stemHi: 'Unit 2 के नैतिक मनोविज्ञान के इस संश्लेषण पर विचार करें:\n- **Premise 1:** संकट में सच्चे नैतिक नेतृत्व के लिए सिद्धांतवादी सार्वभौमिक न्याय (*Kohlberg Stage 5–6*) और भावनात्मक आत्म-नियमन/सहानुभूति (*Goleman EQ*) दोनों जरूरी हैं।\n- **Premise 2:** बिना सार्वभौमिक नैतिक सिद्धांतों (*¬Principle*) के केवल चतुर ’social skill’ और दूसरों की भावनाओं को पढ़ना हेरफेर करने के काम आ सकता है।\nकौन-सा निष्कर्ष पूरी तरह वैध है?',
         options: [
           'High Emotional Intelligence alone is a sufficient condition for ethical public leadership',
           'Emotional Intelligence is a vital enabling condition for ethical leadership, yet **not sufficient** without normative moral principles',
           'Principled Stage 6 reasoning guarantees ethical action even during severe amygdala hijacking',
           'Because social skill can be misused, empathy and self-regulation are irrelevant to public ethics',
         ],
+        optionsHi: [
+          'केवल उच्च Emotional Intelligence ही नैतिक सार्वजनिक नेतृत्व के लिए पर्याप्त शर्त है',
+          'Emotional Intelligence नैतिक नेतृत्व के लिए एक महत्वपूर्ण सहायक शर्त है, लेकिन नैतिक सिद्धांतों के बिना **पर्याप्त नहीं** है',
+          'सिद्धांतवादी Stage 6 तर्क गंभीर amygdala hijack के दौरान भी नैतिक कर्म की गारंटी देता है',
+          'चूँकि social skill का दुरुपयोग हो सकता है, इसलिए सहानुभूति और आत्म-नियमन सार्वजनिक नैतिकता के लिए अप्रासंगिक हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'From P1 (`EthicalLead → (Principle ∧ EQ)`) and P2 (`(SocialSkill ∧ ¬Principle) → PossibleManipulation`), EQ alone is **necessary/enabling** (`EthicalLead → EQ`) yet **not sufficient** (`¬(EQ → EthicalLead)`) without normative ethical principles.',
         teachingTakeaway:
           'EQ empowers ethical agency in real time, while normative moral principles supply its moral direction—neither suffices alone.',
+        explanationHi:
+          'P1 और P2 से साफ पता चलता है कि EQ नैतिक नेतृत्व के लिए बहुत जरूरी (enabling/necessary) है, लेकिन बिना सही नैतिक सिद्धांतों के वह अकेले पर्याप्त (sufficient) नहीं है—दोनों एक-दूसरे के पूरक हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Sufficiency Fallacy',
@@ -1193,17 +1331,26 @@ const suite: CourseStudySuite = {
         topic: 'Public Values and Value-Laden Governance',
         sourceAnchor: 'Sheeran, P. J. (2007), Chs. 1, 4, 5, 6',
         stem: 'In Patrick J. Sheeran’s *Ethics in Public Administration: A Philosophical Approach* (Chs. 1, 4, 5), why is the classical doctrine of a strictly “value-neutral” bureaucracy philosophically untenable?',
+        stemHi: 'Patrick J. Sheeran के *Ethics in Public Administration: A Philosophical Approach* (Chs. 1, 4, 5) में, पूरी तरह ’मूल्य-तटस्थ’ (value-neutral) नौकरशाही का शास्त्रीय सिद्धांत दार्शनिक रूप से अमान्य क्यों है?',
         options: [
           'Because civil servants should openly campaign for the ruling political party’s electoral victory',
           'Because statutes in modern states are so short that administrators invent entire constitutions daily',
           'Because statutory mandates leave unavoidable **administrative discretion**, requiring officials to make normative value choices affecting public equity, accountability, and rights',
           'Because administrative efficiency renders moral categories like honesty and empathy obsolete',
         ],
+        optionsHi: [
+          'क्योंकि लोक सेवकों को सत्ताधारी राजनीतिक दल की चुनावी जीत के लिए खुलकर प्रचार करना चाहिए',
+          'क्योंकि आधुनिक राज्यों में कानून इतने छोटे होते हैं कि प्रशासक रोजाना नए संविधान गढ़ते हैं',
+          'क्योंकि कानूनी आदेशों में अपरिहार्य **administrative discretion** छूट जाता है, जिसके लिए अधिकारियों को सार्वजनिक न्याय, जवाबदेही और अधिकारों से जुड़े नैतिक चुनाव करने पड़ते हैं',
+          'क्योंकि प्रशासनिक दक्षता ईमानदारी और सहानुभूति जैसी नैतिक श्रेणियों को पुराना बना देती है',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Sheeran argues (Chs. 1 & 4) that administrative rules cannot exhaust concrete circumstances; hence **administrative discretion** is inevitable, and every choice regarding enforcement, priority, and interpretation embodies value commitments—demanding explicit grounding in integrity, impartiality, honesty, empathy, and accountability.',
         teachingTakeaway:
           'Political **non-partisanship** (impartiality) is required of civil servants, whereas **moral value-neutrality** is a dangerous myth.',
+        explanationHi:
+          'Sheeran (Chs. 1 & 4) बताते हैं कि कानून हर स्थिति को पहले से तय नहीं कर सकते, इसलिए **administrative discretion** अनिवार्य है और उसमें मूल्य शामिल होते हैं। सिविल सेवकों को राजनीतिक रूप से निष्पक्ष (non-partisan) रहना चाहिए, लेकिन नैतिक रूप से ’मूल्य-तटस्थ’ होना असंभव है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partisan Spoils Confusion',
@@ -1236,17 +1383,26 @@ const suite: CourseStudySuite = {
         topic: 'Corruptibility and Strengthening Ethical Governance',
         sourceAnchor: 'Sheeran, P. J. (2007), Chs. 4, 6, 10',
         stem: 'Examine the following claims regarding corruptibility and strengthening ethical conduct in public governance (Sheeran, Chs. 4, 6, 10):\nI. **Probity** in public life demands positive moral uprightness and fiduciary transparency, extending beyond merely avoiding criminal prosecution.\nII. Relying exclusively on ever-stricter punitive rules without ethical leadership or character formation often breeds compliance minimalism and “defensive bureaucracy.”\nIII. Collusive corruption (where public officials and private contractors mutually profit) is easily eliminated simply by waiting for individual bribes to be reported by victims.\nWhich of the above statements are correct?',
+        stemHi: 'लोक प्रशासन में भ्रष्टाचार और नैतिक आचरण को मजबूत करने (Sheeran, Chs. 4, 6, 10) से जुड़े इन दावों की जाँच करें:\nI. सार्वजनिक जीवन में **Probity** का अर्थ सकारात्मक नैतिक ईमानदारी और पारदर्शिता है, जो केवल आपराधिक मुकदमे से बचने से कहीं आगे है।\nII. बिना नैतिक नेतृत्व या चरित्र निर्माण के केवल सख्त दंडात्मक नियमों पर निर्भर रहने से अक्सर न्यूनतम अनुपालन और ’defensive bureaucracy’ बढ़ती है।\nIII. मिलीभगत वाले भ्रष्टाचार (collusive corruption, जहाँ अधिकारी और ठेकेदार दोनों कमाते हैं) को केवल पीड़ितों द्वारा रिश्वत की रिपोर्ट करने का इंतजार करके आसानी से खत्म किया जा सकता है।\nकौन-से कथन सही हैं?',
         options: [
           'I only',
           'II and III only',
           'I, II, and III',
           'I and II only',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'I, II, और III',
+          'केवल I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I and II accurately reflect Sheeran’s dual emphasis on **probity** (beyond bare legality) and combining external accountability with character/leadership (Ch. 10). Statement III is false: in **collusive corruption**, both contracting parties profit at the public’s diffuse expense, leaving no immediate complaining victim—making independent audits, transparency, and whistleblower protection essential.',
         teachingTakeaway:
           'Probity exceeds bare legality, and combating collusive corruption requires proactive transparency plus moral leadership.',
+        explanationHi:
+          'कथन I और II बिल्कुल सही हैं। कथन III गलत है क्योंकि मिलीभगत वाले भ्रष्टाचार (collusive corruption) में दोनों पक्षों को फायदा होता है, इसलिए कोई पीड़ित शिकायत करने नहीं आता—इसे रोकने के लिए सक्रिय पारदर्शिता और नैतिक नेतृत्व चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -1279,17 +1435,26 @@ const suite: CourseStudySuite = {
         topic: 'Jamieson on Individualist Ethics vs. Global Warming',
         sourceAnchor: 'Jamieson, D. (1993), “Ethics, Public Policy, and Global Warming”, pp. 313–328',
         stem: 'In *“Ethics, Public Policy, and Global Warming”* (1993), why does Dale Jamieson use the everyday example of “Jack intentionally stealing Jill’s bicycle”?',
+        stemHi: '*’Ethics, Public Policy, and Global Warming’* (1993) में Dale Jamieson ’Jack द्वारा जानबूझकर Jill की साइकिल चुराने’ का रोजमर्रा का उदाहरण क्यों देते हैं?',
         options: [
           'To contrast traditional individualist morality (identifiable agent intentionally causing localized immediate harm) with global climate change (diffuse, largely unintentional, collective, and intergenerational harm)',
           'To prove that global warming is morally trivial compared to everyday property crimes like theft',
           'To argue that carbon taxes should be replaced entirely by criminal prosecution of individual commuters',
           'To defend purely economic cost-benefit analysis as the sole rational tool for environmental policy',
         ],
+        optionsHi: [
+          'पारंपरिक व्यक्तिवादी नैतिकता (पहचाने जाने योग्य व्यक्ति द्वारा जानबूझकर किया गया स्थानीय तात्कालिक नुकसान) की तुलना वैश्विक जलवायु परिवर्तन (बिखरे हुए, अनजाने, सामूहिक और अंतर-पीढ़ी नुकसान) से करने के लिए',
+          'यह साबित करने के लिए कि चोरी जैसे रोजमर्रा के संपत्ति अपराधों की तुलना में ग्लोबल वार्मिंग नैतिक रूप से तुच्छ है',
+          'यह तर्क देने के लिए कि कार्बन टैक्स की जगह व्यक्तिगत यात्रियों पर आपराधिक मुकदमा चलाया जाना चाहिए',
+          'पर्यावरण नीति के एकमात्र तार्किक उपकरण के रूप में शुद्ध आर्थिक cost-benefit विश्लेषण का बचाव करने के लिए',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Jamieson (pp. 313–328) illustrates our inherited moral paradigm through simple individual harms (identifiable perpetrator, clear malicious intent, immediate local victim). Anthropogenic global warming shatters all four parameters—demanding collective, intergenerational **public values** rather than individualist blame or narrow cost-benefit economism.',
         teachingTakeaway:
           'Climate ethics breaks the “Jack steals Jill’s bike” individualist paradigm, requiring systemic public-value reform.',
+        explanationHi:
+          'Jamieson (1993) साइकिल चोरी के उदाहरण से दिखाते हैं कि हमारी पुरानी नैतिक समझ व्यक्तिवादी नुकसान के लिए बनी है, जबकि जलवायु संकट उस ढांचे को तोड़ देता है और सामूहिक सार्वजनिक मूल्यों की मांग करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Trivialization Inversion',
@@ -1322,17 +1487,26 @@ const suite: CourseStudySuite = {
         topic: 'Jamieson, Shastri, and Economic Cost-Benefit Limits',
         sourceAnchor: 'Jamieson, D. (1993), pp. 313–328; Shastri (2015)',
         stem: '**Assertion [A]:** Dale Jamieson argues that conventional cost-benefit analysis and pure managerial-technical fixes cannot alone resolve global warming policy without prior ethical transformation of public values.\n**Reason [R]:** Assigning monetary discount rates to future generations, pricing irreversible ecological losses, and distributing global burdens among unequal nations already presuppose normative value judgments that technical economics cannot supply on its own.',
+        stemHi: '**Assertion [A]:** Dale Jamieson तर्क देते हैं कि सार्वजनिक मूल्यों में पहले नैतिक बदलाव किए बिना पारंपरिक cost-benefit विश्लेषण और प्रबंधकीय उपाय अकेले ग्लोबल वार्मिंग नीति को हल नहीं कर सकते।\n**Reason [R]:** भावी पीढ़ियों के लिए मौद्रिक discount rates तय करना, अपरिवर्तनीय पारिस्थितिक नुकसानों की कीमत लगाना और असमान देशों के बीच वैश्विक बोझ बांटना पहले से ही ऐसे नैतिक मूल्य-निर्णयों को मानकर चलते हैं जिन्हें तकनीकी अर्थशास्त्र अपने दम पर नहीं दे सकता।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           '[A] is true, but [R] is false',
           '[A] is false, but [R] is true',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] गलत है, लेकिन [R] सही है',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are true and tightly linked: technical/economic models quietly smuggle in controversial ethical assumptions about intergenerational discounting, non-market nature, and global equity; hence Jamieson insists public policy must confront **public values** explicitly.',
         teachingTakeaway:
           'Economic climate models are value-laden, not value-free—confirming Jamieson’s call for explicit public-value deliberation.',
+        explanationHi:
+          'यहाँ [A] और [R] दोनों सही हैं और [R] ठीक समझाता है कि आर्थिक मॉडल भी मूल्य-तटस्थ नहीं होते—वे पहले से ही भावी पीढ़ियों और न्याय के बारे में नैतिक मान्यताएँ लेकर चलते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected-Truth Trap',
@@ -1365,17 +1539,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Cultural Public Ethics: Peetush & Prasad',
         sourceAnchor: 'Peetush (2015), pp. 205–228; Prasad (2010), pp. 5–32',
         stem: 'Synthesizing Suggested Readings for Unit 3:\n- **Ashwani Peetush (2015)** argues that democratic toleration in plural societies like India rests on *multiplicity and interconnectedness of selves*, rather than isolated atomistic non-interference.\n- **Rajendra Prasad (2010)** distinguishes *modes, norms, and levels of commitment* when applying ethics to concrete public realities.\nWhich policy posture strictly aligns with **both** thinkers?',
+        stemHi: 'Unit 3 की Suggested Readings का संश्लेषण:\n- **Ashwani Peetush (2015)** तर्क देते हैं कि भारत जैसे बहुलतावादी समाजों में लोकतांत्रिक सहिष्णुता अलग-थलग गैर-हस्तक्षेप के बजाय *आत्माओं की बहुलता और आपसी जुड़ाव* पर टिकी है।\n- **Rajendra Prasad (2010)** ठोस सार्वजनिक वास्तविकताओं पर नैतिकता लागू करते समय *modes, norms, और levels of commitment* में अंतर करते हैं।\nकौन-सी नीति दोनों चिंतकों से पूरी तरह मेल खाती है?',
         options: [
           'Enforcing total cultural uniformity so citizens no longer need toleration',
           'Treating all ethical norms as identical rigid absolutes detached from contextual levels of commitment',
           'Designing public institutions that protect minority rights through relational mutual recognition while calibrating civic norms to realistic yet aspirational levels of public commitment',
           'Restricting human rights discourse exclusively to private market contracts between atomistic individuals',
         ],
+        optionsHi: [
+          'पूर्ण सांस्कृतिक एकरूपता लागू करना ताकि नागरिकों को सहिष्णुता की आवश्यकता ही न रहे',
+          'सभी नैतिक मानदंडों को प्रतिबद्धता के प्रासंगिक स्तरों से अलग एक समान कठोर निरपेक्ष नियमों की तरह मानना',
+          'ऐसी सार्वजनिक संस्थाएँ बनाना जो आपसी संबंधपरक सम्मान के जरिए अल्पसंख्यक अधिकारों की रक्षा करें और नागरिक मानदंडों को यथार्थवादी पर आदर्श प्रतिबद्धता के स्तरों से जोड़ें',
+          'मानवाधिकार विमर्श को केवल अलग-थलग व्यक्तियों के बीच निजी बाजार अनुबंधों तक सीमित करना',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option C unites Peetush’s **interconnected pluralist toleration** (mutual recognition across diverse communities rather than atomistic indifference or forced uniformity) with Prasad’s **contextual calibration of modes, norms, and levels of commitment** in applied public ethics.',
         teachingTakeaway:
           'Public ethics in pluralist democracies combines relational toleration (Peetush) with calibrated normative commitment (Prasad).',
+        explanationHi:
+          'विकल्प (2) Peetush की आपसी जुड़ाव वाली सहिष्णुता और Prasad के यथार्थवादी व आदर्श प्रतिबद्धता के स्तरों (calibrated commitment) को बेहतरीन तरीके से जोड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Homogenization Fallacy',
@@ -1410,17 +1593,26 @@ const suite: CourseStudySuite = {
         topic: 'Three Modes of Professional Inquiry',
         sourceAnchor: 'Naagarazan, R. S. (2006), Ch. 2',
         stem: 'In R. S. Naagarazan’s *A Textbook on Professional Ethics and Human Values* (Ch. 2), clarifying the exact boundary between a lawful “hospitality gesture” and an unethical “bribe” primarily exemplifies which type of professional inquiry?',
+        stemHi: 'R. S. Naagarazan की *A Textbook on Professional Ethics and Human Values* (Ch. 2) में, एक वैध ’आतिथ्य भेंट’ (hospitality gesture) और अनैतिक ’रिश्वत’ (bribe) के बीच की सटीक सीमा स्पष्ट करना मुख्य रूप से किस प्रकार की जांच (inquiry) का उदाहरण है?',
         options: [
           'Factual (Descriptive) Inquiry',
           'Experimental Engineering Inquiry',
           'Astrological / Speculative Inquiry',
           'Conceptual Inquiry',
         ],
+        optionsHi: [
+          'तथ्यात्मक जाँच — Factual (Descriptive) Inquiry',
+          'प्रयोगात्मक इंजीनियरिंग जाँच — Experimental Engineering Inquiry',
+          'ज्योतिषीय या काल्पनिक जाँच — Astrological / Speculative Inquiry',
+          'वैचारिक / अवधारणात्मक जाँच — Conceptual Inquiry',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Naagarazan (Ch. 2) divides professional ethics analysis into three inquiries: **Normative** (what ought to be done), **Conceptual** (clarifying the exact meaning and boundaries of key ethical terms such as “safety,” “confidentiality,” or “bribe vs. gift”), and **Factual** (gathering empirical evidence on risk, intent, and institutional practices).',
         teachingTakeaway:
           'Defining boundaries of terms like “conflict of interest” or “bribe” = **Conceptual Inquiry**; checking facts = **Factual**; judging right/wrong = **Normative**.',
+        explanationHi:
+          'Naagarazan (Ch. 2) तीन तरह की जांच बताते हैं: **Normative** (क्या होना चाहिए), **Conceptual** (’रिश्वत’, ’सुरक्षा’ या ’conflict of interest’ जैसे शब्दों की सीमा और अर्थ स्पष्ट करना), और **Factual** (तथ्यों की जांच करना)।',
         distractorAnalysis: {
           0: {
             trapName: 'Factual-Data Confusion',
@@ -1453,17 +1645,26 @@ const suite: CourseStudySuite = {
         topic: 'Conflicts of Interest and Confidentiality Limits',
         sourceAnchor: 'Naagarazan, R. S. (2006), Chs. 2 & 5',
         stem: 'Consider these statements on workplace ethics (Naagarazan, Chs. 2 & 5):\nI. Even an **apparent** conflict of interest (where a professional acts honestly yet holds undisclosed family ties to a vendor) compromises workplace integrity and requires disclosure or recusal.\nII. Professional **confidentiality** is an absolute, unbreakable rule that forbids disclosing imminent lethal danger to innocent third parties.\nIII. **Codes of conduct** provide indispensable guidance, deterrence, and institutional backing for employees resisting unethical orders, yet cannot replace personal **moral autonomy**.\nWhich statements are correct?',
+        stemHi: 'कार्यस्थल की नैतिकता (Naagarazan, Chs. 2 & 5) पर इन कथनों पर विचार करें:\nI. एक **apparent** conflict of interest (जहाँ एक पेशेवर ईमानदारी से काम करता है पर किसी विक्रेता से उसके अघोषित पारिवारिक संबंध हैं) भी कार्यस्थल की अखंडता को कमजोर करता है और उसके लिए खुलासा या अलग हटना (recusal) जरूरी है।\nII. पेशेवर **confidentiality** एक ऐसा अटल नियम है जो निर्दोष तीसरे पक्ष को होने वाले आसन्न जानलेवा खतरे को उजागर करने से भी रोकता है।\nIII. **Codes of conduct** अनैतिक आदेशों का विरोध करने वाले कर्मचारियों को मार्गदर्शन, सुरक्षा और संस्थागत समर्थन देते हैं, लेकिन व्यक्तिगत **moral autonomy** की जगह नहीं ले सकते।\nकौन-से कथन सही हैं?',
         options: [
           'I and III only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+        ],
         correctIndex: 0,
         correctExplanation:
           'I and III are true: **apparent** conflicts erode public trust and demand transparent disclosure/recusal; **codes of conduct** support yet never replace **moral autonomy**. II is false: confidentiality is *prima facie* and yields when preventing grave, imminent harm to innocent lives.',
         teachingTakeaway:
           'Disclose/recuse even for *apparent* COI; treat confidentiality as *prima facie*; pair codes of conduct with *moral autonomy*.',
+        explanationHi:
+          'कथन I और III सही हैं। कथन II गलत है क्योंकि गोपनीयता (confidentiality) एक *prima facie* कर्तव्य है, जो किसी निर्दोष की जान बचाने जैसे बड़े सार्वजनिक कर्तव्य के आगे झुक जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Confidentiality Absolutism Trap',
@@ -1496,17 +1697,26 @@ const suite: CourseStudySuite = {
         topic: 'Solomon’s Aristotelian Approach to Corporate Ethics',
         sourceAnchor: 'Solomon, R. C. (1993), “Corporate roles, personal virtues”, pp. 201–221',
         stem: 'In *“Corporate roles, personal virtues: An Aristotelian approach to business ethics”* (1993), how does Robert C. Solomon characterize profitability and corporate identity?',
+        stemHi: '*’Corporate roles, personal virtues: An Aristotelian approach to business ethics’* (1993) में, Robert C. Solomon मुनाफे (profitability) और कॉर्पोरेट पहचान को कैसे चित्रित करते हैं?',
         options: [
           'Profitability is an unethical illusion that corporations must abolish in favor of state charity',
           'Profitability is a necessary sustaining condition of business (like breathing for life), NOT its sole ultimate purpose; corporations are human communities uniting corporate roles with personal virtues',
           'Corporate roles strictly override personal virtues, requiring managers to leave private honesty outside the office door',
           'Business ethics should adopt pure Benthamite hedonic calculus while rejecting Aristotelian character traits',
         ],
+        optionsHi: [
+          'मुनाफा एक अनैतिक भ्रम है जिसे निगमों को सरकारी दान के पक्ष में समाप्त कर देना चाहिए',
+          'मुनाफा व्यापार की एक आवश्यक जीवनदायी शर्त है (जैसे जीवन के लिए सांस लेना), न कि उसका एकमात्र अंतिम उद्देश्य; कॉर्पोरेशन मानवीय समुदाय हैं जो कॉर्पोरेट भूमिकाओं को व्यक्तिगत सद्गुणों से जोड़ते हैं',
+          'कॉर्पोरेट भूमिकाएँ व्यक्तिगत सद्गुणों से ऊपर हैं, इसलिए प्रबंधकों को निजी ईमानदारी ऑफिस के बाहर छोड़ देनी चाहिए',
+          'व्यावसायिक नैतिकता को अरिस्टोटल के गुणों को छोड़कर शुद्ध Benthamite सुख-गणना को अपनाना चाहिए',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Solomon (1993, pp. 201–221) famously compares profit to **breathing**: essential to stay alive, yet absurd to mistake for the *purpose* of life. Viewing firms as **Aristotelian communities**, he rejects “role-morality” divorce and integrates corporate roles with personal virtues (honesty, fairness, trustworthiness, care).',
         teachingTakeaway:
           'Solomon: Profit = oxygen (sustaining condition), not telos; Corporations = moral communities uniting roles and virtues.',
+        explanationHi:
+          'Solomon (1993) प्रसिद्ध रूप से मुनाफे की तुलना **सांस लेने (breathing/oxygen)** से करते हैं—यह जिंदा रहने के लिए जरूरी है पर जीने का मकसद नहीं। वे कंपनियों को अरिस्टोटल के सद्गुणों वाला समुदाय मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Business Caricature',
@@ -1539,17 +1749,26 @@ const suite: CourseStudySuite = {
         topic: 'Whistleblowing Justification Conditions',
         sourceAnchor: 'Naagarazan, R. S. (2006), Ch. 5',
         stem: '**Assertion [A]:** Under standard professional ethics (Naagarazan, Ch. 5), an engineer who immediately leaks unverified office rumors of minor budget waste to national newspapers without using internal review channels acts ethically as a courageous whistleblower.\n**Reason [R]:** Morally justified external whistleblowing ordinarily requires a **grave threat of public harm**, **documented factual evidence**, **exhaustion of accessible internal channels** (unless futile or urgent), and a reasonable prospect of preventing the harm.',
+        stemHi: '**Assertion [A]:** मानक पेशेवर नैतिकता (Naagarazan, Ch. 5) के तहत, एक इंजीनियर जो बिना अंदरूनी जांच तंत्र का इस्तेमाल किए दफ्तर की छोटी-मोटी बजट बर्बादी की अपुष्ट अफवाहें सीधे राष्ट्रीय अखबारों को लीक करता है, एक साहसी whistleblower के रूप में नैतिक काम करता है।\n**Reason [R]:** नैतिक रूप से जायज बाहरी whistleblowing के लिए आमतौर पर **गंभीर जन-हानि का खतरा**, **दस्तावेजी तथ्यात्मक सबूत**, **अंदरूनी माध्यमों का पूरा उपयोग** (जब तक वे बेकार या अत्यंत तात्कालिक न हों), और नुकसान रोकने की उचित संभावना जरूरी होती है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
           '[A] is true, but [R] is false',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] सही है, लेकिन [R] गलत है',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[R] states the exact four criteria governing justified external whistleblowing in Naagarazan Ch. 5. Precisely because those four safeguards (grave harm, verified evidence, internal exhaustion, efficacy) are violated in [A] (“minor waste,” “unverified rumors,” “skipping internal channels”), [A] is **false**.',
         teachingTakeaway:
           'Justified external whistleblowing is a disciplined last resort backed by verified evidence, not reckless leaking of rumors.',
+        explanationHi:
+          '[R] में Naagarazan (Ch. 5) की चारों सही शर्तें दी गई हैं। चूँकि [A] में इन चारों शर्तों (गंभीर खतरा, पक्के सबूत, अंदरूनी रास्ता) का उल्लंघन हुआ है, इसलिए [A] गलत और [R] सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Romanticized-Whistleblower Trap',
@@ -1582,17 +1801,26 @@ const suite: CourseStudySuite = {
         topic: 'Boxill & Boxill on Affirmative Action & Workplace CSR',
         sourceAnchor: 'Boxill & Boxill (2003), pp. 118–127; Naagarazan (2006), Ch. 5',
         stem: 'Integrating Bernard and Jan Boxill’s *“Affirmative Action”* (2003) with Naagarazan’s workplace ethics (Ch. 5), what distinguishes the **backward-looking** from the **forward-looking** ethical defense of affirmative action in professions and public institutions?',
+        stemHi: 'Bernard और Jan Boxill के *’Affirmative Action’* (2003) को Naagarazan की कार्यस्थल नैतिकता (Ch. 5) से जोड़ते हुए, पेशों और सार्वजनिक संस्थाओं में affirmative action के **backward-looking** और **forward-looking** नैतिक बचाव में क्या अंतर है?',
         options: [
           'Backward-looking arguments reject equal opportunity altogether, while forward-looking arguments forbid hiring qualified minority candidates',
           'Both arguments claim merit plays zero role in professional competence',
           'Backward-looking arguments focus strictly on corporate profits, while forward-looking arguments defend hereditary patronage',
           'Backward-looking arguments justify affirmative action as **compensation/rectification** for past systemic injustice, whereas forward-looking arguments justify it by **future societal benefits**—such as diverse perspectives, role models, and dismantling entrenched inequality',
         ],
+        optionsHi: [
+          'Backward-looking तर्क समान अवसर को पूरी तरह खारिज करते हैं, जबकि forward-looking तर्क योग्य अल्पसंख्यक उम्मीदवारों की भर्ती पर रोक लगाते हैं',
+          'दोनों तर्क दावा करते हैं कि पेशेवर क्षमता में योग्यता (merit) की कोई भूमिका नहीं होती',
+          'Backward-looking तर्क केवल कॉर्पोरेट मुनाफे पर ध्यान केंद्रित करते हैं, जबकि forward-looking तर्क वंशानुगत संरक्षण का बचाव करते हैं',
+          'Backward-looking तर्क अतीत के व्यवस्थित अन्याय के लिए **क्षतिपूर्ति/सुधार** के रूप में affirmative action को सही ठहराते हैं, जबकि forward-looking तर्क इसे **भविष्य के सामाजिक लाभों**—जैसे विविध दृष्टिकोण, रोल मॉडल और जड़ जमाई असमानता को खत्म करने—से सही ठहराते हैं',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Boxill & Boxill (2003, pp. 118–127) clearly distinguish **backward-looking** (compensatory/reparative justice for historical discrimination and its lingering handicaps) from **forward-looking** (creating inclusive institutions, epistemic diversity, mentorship role models, and equal future opportunity) arguments—addressing workplace equity alongside CSR.',
         teachingTakeaway:
           'Affirmative action debates turn on separating **compensatory rectification** (backward-looking) from **inclusive institutional utility/fairness** (forward-looking).',
+        explanationHi:
+          'Boxill & Boxill (2003) साफ अंतर करते हैं कि **backward-looking** तर्क पुराने ऐतिहासिक अन्याय की भरपाई (compensatory justice) पर टिका है, जबकि **forward-looking** तर्क भविष्य में एक समावेशी, विविध और निष्पक्ष समाज बनाने पर टिका है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Merit Strawman',
@@ -1630,6 +1858,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 1 Match: Foundations of Western & Indian Ethics',
         instruction:
           'Match each ethical concept or framework in Column A with its precise philosophical characterization in Column B.',
+        instructionHi:
+          'Column A की हर नैतिक अवधारणा या ढाँचे को Column B में उसके सटीक दार्शनिक विवरण से मिलाइए।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1639,6 +1869,8 @@ const suite: CourseStudySuite = {
             right: 'Guiding conduct by best reasons while counting each person’s interests impartially',
             rationale:
               'Rachels establishes reason + impartiality as the shared baseline across sound normative theories.',
+            rationaleHi:
+              '**Minimum Conception of Morality (Rachels Ch. 1)** का अर्थ है सर्वोत्तम तर्कों से चलना और हर व्यक्ति के हितों को निष्पक्ष रूप से बराबर गिनना।',
           },
           {
             id: 'u1_m1_p2',
@@ -1646,6 +1878,8 @@ const suite: CourseStudySuite = {
             right: 'Treating rational agents as autonomous ends-in-themselves, never merely as tools',
             rationale:
               'Grounds human dignity in rational autonomy, barring deceptive or manipulative instrumentalization.',
+            rationaleHi:
+              '**Respect for Persons (Rachels Ch. 10 / Kant)** विवेकशील मनुष्यों को स्वायत्त साध्य (ends-in-themselves) मानता है, न कि केवल इस्तेमाल का औजार।',
           },
           {
             id: 'u1_m1_p3',
@@ -1653,6 +1887,8 @@ const suite: CourseStudySuite = {
             right: 'Full willed plan (end + chosen means + foreseen effects) vs. propelling inner desire',
             rationale:
               'Explains why unethical means corrupt the agent’s moral intention even when the final goal sounds noble.',
+            rationaleHi:
+              '**Intention vs. Motive (Sinha Ch. 4)** पूरी सोची-समझी योजना (लक्ष्य + चुने साधन + संभावित असर) को काम की भीतरी इच्छा से अलग करता है।',
           },
           {
             id: 'u1_m1_p4',
@@ -1660,6 +1896,8 @@ const suite: CourseStudySuite = {
             right: 'Moral freedom as determination by one’s own reflective rational character',
             rationale:
               'Avoids both external mechanical fatalism (*hard determinism*) and random caprice (*indeterminism*).',
+            rationaleHi:
+              '**Self-Determinism (Sinha Ch. 20)** नैतिक स्वतंत्रता को अपने ही चिंतनशील तार्किक चरित्र द्वारा निर्धारित कर्म मानता है।',
           },
           {
             id: 'u1_m1_p5',
@@ -1667,6 +1905,8 @@ const suite: CourseStudySuite = {
             right: 'Equanimous duty freed of personal fruit-craving, aimed at world-welfare',
             rationale:
               'Synthesizes inner non-attachment (*samatva*) with active civic responsibility in the *Bhagavad Gītā*.',
+            rationaleHi:
+              '**Niṣkāma Karma & Lokasaṅgraha (Tiwari Ch. 10)** फल की लालसा से मुक्त समभाव कर्तव्य है जिसका लक्ष्य विश्व-कल्याण है।',
           },
         ],
       },
@@ -1677,6 +1917,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 2 Match: Attitudes, Kohlberg’s Stages & Emotional Intelligence',
         instruction:
           'Match each moral-psychological construct in Column A (Katz, Kohlberg, Goleman) with its exact diagnostic profile in Column B.',
+        instructionHi:
+          'Column A की हर नैतिक-मनोवैज्ञानिक अवधारणा (Katz, Kohlberg, Goleman) को Column B में उसकी सटीक पहचान से मिलाइए।',
         columnAHeader: 'Psychological Construct',
         columnBHeader: 'Operational Profile',
         pairs: [
@@ -1686,6 +1928,8 @@ const suite: CourseStudySuite = {
             right: 'Shielding fragile self-esteem via projection/prejudice; resists bare facts',
             rationale:
               'Threatening evidence often deepens ego-defense unless emotional threat is reduced and insight gained.',
+            rationaleHi:
+              '**Ego-Defensive Function (Katz 1960)** प्रक्षेपण और पूर्वाग्रह के जरिए कमजोर आत्म-सम्मान की रक्षा करता है और कोरे तथ्यों का विरोध करता है।',
           },
           {
             id: 'u2_m1_p2',
@@ -1693,6 +1937,8 @@ const suite: CourseStudySuite = {
             right: 'Providing cognitive order and predictability; includes revise-able stereotypes',
             rationale:
               'Unlike ego-defensive bigotry, knowledge-based misconceptions respond constructively to clear information.',
+            rationaleHi:
+              '**Knowledge Function (Katz 1960)** दिमाग को क्रम और स्पष्टता देता है और इसमें सुधार योग्य रूढ़ियाँ (stereotypes) शामिल होती हैं।',
           },
           {
             id: 'u2_m1_p3',
@@ -1700,6 +1946,8 @@ const suite: CourseStudySuite = {
             right: 'Affirming core personal ideals and self-identity through attitudes',
             rationale:
               'Shifts only when new actions or norms better align with the agent’s cherished central values.',
+            rationaleHi:
+              '**Value-Expressive Function (Katz 1960)** रवैयों के जरिए व्यक्ति के मुख्य आदर्शों और आत्म-पहचान को व्यक्त करता है।',
           },
           {
             id: 'u2_m1_p4',
@@ -1707,6 +1955,8 @@ const suite: CourseStudySuite = {
             right: 'Social-system law obedience vs. universally reversible principles of justice',
             rationale:
               'Conventional Stage 4 treats positive law as final; Post-conventional Stage 6 evaluates laws against human dignity.',
+            rationaleHi:
+              '**Stage 4 vs. Stage 6 (Kohlberg 1981)** सामाजिक कानून की आज्ञाकारिता बनाम सार्वभौमिक न्याय के सिद्धांतों के बीच का अंतर है।',
           },
           {
             id: 'u2_m1_p5',
@@ -1714,6 +1964,8 @@ const suite: CourseStudySuite = {
             right: 'Real-time meta-mood tracking and attunement to others’ moral distress',
             rationale:
               'Prevents limbic amygdala hijacking while transforming abstract rules into compassionate responsiveness.',
+            rationaleHi:
+              '**Self-Awareness & Empathy (Goleman 1995)** वास्तविक समय में भावनाओं की पहचान और दूसरों के दुख से जुड़ाव है जो amygdala hijack को रोकता है।',
           },
         ],
       },
@@ -1724,6 +1976,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 3 Match: Public Governance, Probity & Climate Policy',
         instruction:
           'Match each governance and policy concept in Column A with its exact anchor in Sheeran, Jamieson, Peetush, or Prasad.',
+        instructionHi:
+          'Column A की हर शासन और नीति अवधारणा को Sheeran, Jamieson, Peetush, या Prasad में उसके सटीक आधार से मिलाइए।',
         columnAHeader: 'Governance / Policy Concept',
         columnBHeader: 'Theoretical Anchor & Role',
         pairs: [
@@ -1733,6 +1987,8 @@ const suite: CourseStudySuite = {
             right: 'Unavoidable interpretive judgment in statutory gaps requiring explicit ethics',
             rationale:
               'Refutes mechanical “value-neutral” bureaucracy; discretion must be reasoned and publicly accountable.',
+            rationaleHi:
+              '**Administrative Discretion (Sheeran Chs. 1, 4)** कानूनी अंतरालों में अपरिहार्य विवेकपूर्ण निर्णय है जिसके लिए स्पष्ट नैतिकता की जरूरत होती है।',
           },
           {
             id: 'u3_m1_p2',
@@ -1740,6 +1996,8 @@ const suite: CourseStudySuite = {
             right: 'Positive moral uprightness and fiduciary trust exceeding bare legality',
             rationale:
               'Unites integrity, impartiality, honesty, empathy, and accountability against institutional corruptibility.',
+            rationaleHi:
+              '**Probity in Governance (Sheeran Chs. 5–6, 10)** केवल कानूनी बचाव से ऊपर उठकर सकारात्मक नैतिक ईमानदारी और जन-विश्वास का पालन है।',
           },
           {
             id: 'u3_m1_p3',
@@ -1747,6 +2005,8 @@ const suite: CourseStudySuite = {
             right: 'Exposes why individualist intentional-harm ethics breaks on global warming',
             rationale:
               'Climate change is diffuse, unintentional, collective, and intergenerational—demanding new public values.',
+            rationaleHi:
+              '**’Jack Steals Jill’s Bike’ Contrast (Jamieson 1993)** उजागर करता है कि व्यक्तिवादी नैतिकता ग्लोबल वार्मिंग पर क्यों विफल होती है।',
           },
           {
             id: 'u3_m1_p4',
@@ -1754,6 +2014,8 @@ const suite: CourseStudySuite = {
             right: 'Indian pluralist human-rights model rooted in relational multiplicity',
             rationale:
               'Surpasses cold atomistic non-interference by grounding toleration in shared civic interconnectedness.',
+            rationaleHi:
+              '**Interconnected Toleration (Peetush 2015)** आपसी जुड़ाव और बहुलता पर आधारित भारतीय मानवाधिकार और सहिष्णुता का मॉडल है।',
           },
           {
             id: 'u3_m1_p5',
@@ -1761,6 +2023,8 @@ const suite: CourseStudySuite = {
             right: 'Calibrating applied norms across minimal obligations and aspirational ideals',
             rationale:
               'Bridges abstract ethical principles to realistic, actionable policy commitments in public life.',
+            rationaleHi:
+              '**Levels of Commitment (Prasad 2010)** न्यूनतम दायित्वों और आदर्श लक्ष्यों के बीच व्यावहारिक मानदंडों को संतुलित करने का तरीका है।',
           },
         ],
       },
@@ -1771,6 +2035,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 4 Match: Professional Ethics, Workplace Dilemmas & CSR',
         instruction:
           'Match each workplace ethics concept in Column A with its precise operational criterion in Column B.',
+        instructionHi:
+          'Column A की हर कार्यस्थल नैतिकता अवधारणा को Column B में उसकी सटीक व्यावहारिक कसौटी से मिलाइए।',
         columnAHeader: 'Professional Ethics Term',
         columnBHeader: 'Criterion & Workplace Application',
         pairs: [
@@ -1780,6 +2046,8 @@ const suite: CourseStudySuite = {
             right: 'Independent reasoned moral judgment beyond blind employer conformity',
             rationale:
               'Supported by normative, conceptual, and factual inquiry; codes assist autonomy without replacing it.',
+            rationaleHi:
+              '**Moral Autonomy (Naagarazan Ch. 2)** नियोक्ता के अंधे दबाव से परे जाकर स्वतंत्र और तार्किक नैतिक निर्णय लेने की क्षमता है।',
           },
           {
             id: 'u4_m1_p2',
@@ -1787,6 +2055,8 @@ const suite: CourseStudySuite = {
             right: 'Undisclosed private tie creating reasonable suspicion of bias even without malice',
             rationale:
               'Public and professional trust demands visible impartiality via disclosure and recusal.',
+            rationaleHi:
+              '**Apparent Conflict of Interest (Naagarazan Ch. 5)** अघोषित निजी संबंध है जो बिना किसी दुर्भावना के भी पक्षपात का उचित संदेह पैदा करता है।',
           },
           {
             id: 'u4_m1_p3',
@@ -1794,6 +2064,8 @@ const suite: CourseStudySuite = {
             right: 'Last-resort disclosure backed by grave harm, hard evidence, and internal exhaustion',
             rationale:
               'Balances prima facie organizational loyalty against the paramount duty to protect public safety.',
+            rationaleHi:
+              '**Justified External Whistleblowing (Naagarazan Ch. 5)** गंभीर नुकसान, पक्के सबूत और अंदरूनी रास्तों के उपयोग के बाद अंतिम उपाय के रूप में किया गया खुलासा है।',
           },
           {
             id: 'u4_m1_p4',
@@ -1801,6 +2073,8 @@ const suite: CourseStudySuite = {
             right: 'Profit as oxygen (condition), not telos; uniting corporate roles with personal virtues',
             rationale:
               'Rejects amoral “role-morality” divorce via an Aristotelian model of shared organizational practice.',
+            rationaleHi:
+              '**Corporate Community & Virtue (Solomon 1993)** मुनाफे को ऑक्सीजन (शर्त) मानता है, उद्देश्य नहीं; और कॉर्पोरेट भूमिकाओं को व्यक्तिगत सद्गुणों से जोड़ता है।',
           },
           {
             id: 'u4_m1_p5',
@@ -1808,6 +2082,8 @@ const suite: CourseStudySuite = {
             right: 'Compensatory rectification of past exclusion vs. future inclusive institutional fairness',
             rationale:
               'Clarifies the dual moral logic supporting equitable representation in modern workplaces.',
+            rationaleHi:
+              '**Backward vs. Forward Affirmative Action (Boxill & Boxill 2003)** पुराने बहिष्कार की क्षतिपूर्ति बनाम भविष्य की समावेशी निष्पक्षता का अंतर है।',
           },
         ],
       },
@@ -1826,6 +2102,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish clearly between **motive** and **intention** in Jadunath Sinha’s *A Manual of Ethics* (Ch. 4), and explain why unethical **means** morally vitiate even a noble end.',
+        questionHi:
+          'Jadunath Sinha के *A Manual of Ethics* (Ch. 4) में **motive** और **intention** के बीच स्पष्ट अंतर कीजिए, और बताइए कि अनैतिक **means** (साधन) एक महान लक्ष्य को भी नैतिक रूप से कैसे दूषित कर देते हैं।',
         keyTermsToInclude: ['Voluntary action', 'Motive', 'Intention', 'Means and ends', 'Foreseen consequences'],
         answerOutline: [
           'Situate moral judgment strictly in **voluntary action** (Mental → Bodily → Consequence stages).',
@@ -1834,6 +2112,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *A Manual of Ethics* (Chapter 4), Jadunath Sinha establishes that moral judgment applies exclusively to **voluntary actions** of self-conscious rational agents—not involuntary reflexes or blind accidents. Analyzing the mental stage of volition, Sinha draws a decisive distinction between **motive** and **intention**.\n\nA **motive** is the internal emotional or desiderative spring that moves an agent to act toward a goal (such as compassion, ambition, or loyalty). **Intention**, by contrast, is far broader and cognitive: it comprises the complete willed plan—namely, the **desired end**, the **selected means** to realize that end, and all **foreseen collateral consequences**. Only entirely unforeseen accidents fall outside moral culpability.\n\nBecause the **means** are deliberately willed inside the agent’s **intention**, an unethical means directly corrupts the moral worth of the action regardless of how noble the ultimate goal appears. For example, two officials may share the identical motive of helping flood-hit citizens and the identical end of raising relief funds; yet if one collects lawful contributions while the other extorts bribes or falsifies accounts, their intentions—and moral guilt—differ radically. Thus Sinha refutes “the end justifies the means,” anticipating modern sustainability and governance ethics (cf. Shastri 2015) on ends–means moral unity.',
+        simpleAnswerHi:
+          'सबसे पहले स्पष्ट करें कि नैतिक निर्णय केवल चेतन **स्वैच्छिक कर्मों (voluntary actions)** पर लागू होता है, न कि अनैच्छिक प्रतिक्रियाओं पर। इसके बाद Sinha के अनुसार अंतर लिखें: **Motive** काम के पीछे की भीतरी इच्छा या भावना है, जबकि **Intention** पूरी सोची-समझी योजना है जिसमें चाहा गया लक्ष्य (**End**), चुना गया तरीका (**Chosen Means**) और संभावित परिणाम (**Foreseen Consequences**) तीनों शामिल होते हैं। अंत में सार्वजनिक जीवन का एक ठोस उदाहरण देकर दिखाएँ कि चूँकि साधन सीधे intention का हिस्सा होते हैं, इसलिए गलत साधन अपनाने से नेक लक्ष्य वाला काम भी अनैतिक हो जाता है।',
         examinerNote:
           'Credit exact inclusion of *End + Means + Foreseen Consequences* inside *Intention*, clear contrast with *Motive*, and a concrete governance/public-life example.',
         sourceAnchor: 'Sinha, J. (1973), A Manual of Ethics, Ch. 4',
@@ -1846,6 +2126,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Compare and evaluate how Western normative frameworks (Utilitarianism, Kantian Respect for Persons, and Virtue Ethics in Rachels & Rachels, Chs. 8–13) and Classical Indian Ethics (*Dharma*, *Puruṣārthas*, *Niṣkāma Karma*, and *Lokasaṅgraha* in Tiwari, Chs. 8 & 10) resolve conflicts between personal duty, public welfare, and moral character.',
+        questionHi:
+          'तुलना और मूल्यांकन कीजिए कि कैसे पश्चिमी मानक ढाँचे (Rachels & Rachels, Chs. 8–13 में Utilitarianism, Kantian Respect for Persons, और Virtue Ethics) तथा शास्त्रीय भारतीय नैतिकता (Tiwari, Chs. 8 & 10 में *Dharma*, *Puruṣārthas*, *Niṣkāma Karma*, और *Lokasaṅgraha*) व्यक्तिगत कर्तव्य, लोक कल्याण और नैतिक चरित्र के टकराव को सुलझाते हैं।',
         keyTermsToInclude: [
           'Minimum conception of morality',
           'Impartial utility vs. Dignity/Autonomy',
@@ -1863,6 +2145,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Core Architectural Problem of Public Ethics:** Every enduring ethical tradition must reconcile three demands that frequently collide in public life: **(i) impartial concern for collective welfare**, **(ii) inviolable respect for universal moral duties and human dignity**, and **(iii) inner cultivation of moral character**. Putting James and Stuart Rachels’s exposition of Western normative theories (*The Elements of Moral Philosophy*, Chs. 1, 8, 9, 10, 12, 13) into rigorous dialogue with K. N. Tiwari’s account of classical Indian ethics (*Classical Indian Ethical Thought*, Chs. 8 & 10) reveals both profound philosophical convergences and complementary corrective strengths.\n\n**2. The Western Trajectory: From Minimum Conception to Modest Pluralism (Rachels & Rachels):** Rachels begins (Ch. 1) by anchoring all genuine ethics in the **minimum conception of morality**: guiding conduct by the best reasons while giving equal weight to each affected individual’s interests (**impartiality**). Yet Western schools split sharply on how to operationalize this core: **(a) Utilitarianism (Ch. 8)** evaluates actions purely by impartial consequences—requiring public policies to maximize net happiness and minimize suffering without privileging elites. Its power lies in fearless social reform; its danger lies in sacrificing innocent minorities, breaking trust, or eroding personal justice when aggregate utility demands it. **(b) Kantian Deontology (Chs. 9–10)** counters consequentialism through the **Categorical Imperative**—testing maxims for universal consistency (Ch. 9) and grounding inviolable **respect for persons** in rational **autonomy** (Ch. 10). Because rational beings possess dignity rather than price, Kant bars deceiving, coercing, or framing individuals *merely as means* even for benevolent ends—yet strict rule absolutism struggles when duties themselves collide in crises. **(c) Virtue Ethics (Ch. 12)** shifts the center of gravity from isolated action-rules to enduring character excellences (*aretē*—courage, honesty, generosity, justice), explaining *why* moral motivation, friendship, and practical wisdom matter, though struggling to furnish crisp rules for adjudicating strangers’ competing rights. Consequently, in **Ch. 13**, Rachels advocates a **satisfactory pluralist / multiple-strategies theory** combining impartial welfare, autonomous respect, fair desert, and virtuous character.\n\n**3. The Classical Indian Synthesis: Dharma, Puruṣārthas, and Lokasaṅgraha (Tiwari):** Rather than fragmenting duty, welfare, and character into rival camps, Tiwari (Chs. 8 & 10) highlights an integral teleological-deontological architecture. First, Indian ethics pairs **sādhāraṇa dharma** (universal human duties—*ahiṃsā*, *satya*, *asteya*, purity, compassion—binding all regardless of station) with **svadharma** (role- and station-specific obligations matching one’s capacity and civic office). When acute crises pit narrow institutional custom against universal human preservation, M. Majumdar (2010) argues *sādhāraṇa dharma*’s mandate to prevent greater calamity acts as an overriding ethical check. Second, the four **puruṣārthas** (*dharma, artha, kāma, mokṣa*) refuse false war between material prosperity and morality: economic power (*artha*) and legitimate enjoyment (*kāma*) are affirmed as vital social goods **so long as they remain anchored in *dharma*** and oriented ultimately toward liberation from egoic bondage (*mokṣa*). Third, the *Bhagavad Gītā*’s twin ideals of **niṣkāma karma** and **lokasaṅgraha** address inner motivation and public consequence simultaneously: *niṣkāma karma* commands steadfast excellence in duty (*karmasu kauśalam*) with **equanimity (*samatva*)** free of possessive ego-attachment to personal reward (*phalāsakti*), while **lokasaṅgraha** directs that selfless action outward toward **holding society together and advancing collective welfare**.\n\n**4. Comparative Evaluation: Convergences and Tensions:** Three sharp philosophical insights emerge when we cross-examine both traditions:\n- **Kant vs. *Niṣkāma Karma*:** Both reject mercenary reward-chasing and demand acting from duty itself rather than selfish desire. However, whereas Kant’s autonomous agent wrestles anxiously with empirical inclination, the *Gītā*’s *karma-yogin* transforms desire itself through *samatva* and dedication to *lokasaṅgraha*—avoiding cold legalism while resisting selfish bias. Yet Kant’s explicit focus on **individual rational consent and universalizability** supplies a crucial critical safeguard against uncritical acceptance of hereditary *varṇa* distortions of *svadharma*.\n- **Utilitarianism vs. *Lokasaṅgraha*:** Both treat the welfare of all beings as morally decisive. Yet *lokasaṅgraha* never authorizes corrupt means (*adharma*) to boost aggregate pleasure—harmonizing with Jadunath Sinha’s insistence (Ch. 4) that unethical means enter *intention* and vitiate the act.\n- **Aristotelian Virtue vs. *Puruṣārtha*–Character Ethics:** Both recognize that statutes fail unless citizens cultivate habituated excellence (*hexis* / *śīla* / *sattva-śuddhi*). Indian ethics extends Aristotle’s civic horizon into ecological and spiritual self-transcendence (*mokṣa*), while Western social contract and rights theory sharpen institutional checks on administrative power.\n\n**5. Conclusion:** Neither tradition alone exhausts public ethics, yet together they converge on Rachels’s pluralist ideal: sound public life demands **impartial welfare (*lokasaṅgraha*/utility)** bounded by **inviolable dignity and universal *sādhāraṇa dharma***, executed by **selfless, virtuous agents** whose means remain as pure as their public ends.',
+        simpleAnswerHi:
+          'इस 20-अंक वाले निबंध की शुरुआत इस साझा चुनौती से करें कि हर नैतिक परंपरा को लोक कल्याण, सार्वभौमिक कर्तव्य और आंतरिक चरित्र में तालमेल बिठाना होता है। पहले भाग में **Rachels** के सभी अध्यायों (Ch. 1 का minimum conception, Ch. 8 का Utilitarianism, Chs. 9–10 का Kantian सम्मान और Chs. 12–13 का Virtue Ethics) को स्पष्ट करें। दूसरे भाग में **Tiwari** (Chs. 8 & 10) के जरिए *sādhāraṇa dharma* बनाम *svadharma*, *puruṣārtha* संतुलन, *niṣkāma karma* और *lokasaṅgraha* का विश्लेषण करें। तीसरे भाग में दोनों परंपराओं का संवाद कराएँ (Kant बनाम *niṣkāma karma*, Utilitarianism बनाम *lokasaṅgraha*) और निष्कर्ष दें कि श्रेष्ठ शासन के लिए अधिकारों, कल्याण और चरित्र तीनों का मेल जरूरी है।',
         examinerNote:
           '20-mark scripts must explicitly engage ALL specified chapters: Rachels (Chs. 1, 8, 9, 10, 12, 13) AND Tiwari (Chs. 8, 10) with accurate IAST and substantive comparative critique rather than parallel summaries.',
         sourceAnchor: 'Rachels & Rachels (2019), Chs. 1, 8, 9, 10, 12, 13; Tiwari (1998), Chs. 8 & 10; Majumdar (2010)',
@@ -1877,6 +2161,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Daniel Katz’s distinction between the **Knowledge function** and the **Ego-Defensive function** of attitudes (*POQ*, 1960), and show why this distinction matters for tackling stereotypes and prejudice.',
+        questionHi:
+          'Daniel Katz (1960) द्वारा दिए गए रवैयों के **Knowledge function** और **Ego-Defensive function** के अंतर को समझाइए, और दिखाएँ कि यह अंतर रूढ़ियों (stereotypes) और पूर्वाग्रह (prejudice) से निपटने में क्यों मायने रखता है।',
         keyTermsToInclude: ['Functional approach', 'Knowledge function', 'Ego-defensive function', 'Stereotypes vs. prejudice', 'Persuasion mismatch'],
         answerOutline: [
           'State Katz’s core premise: attitudes serve underlying psychological functions.',
@@ -1885,6 +2171,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Functional Approach to the Study of Attitudes”* (1960), Daniel Katz argues that changing an attitude depends less on its surface label than on diagnosing **which motivational need** it fulfills. Two of Katz’s four functions explain why stereotypes and prejudice behave very differently under public persuasion.\n\nThe **Knowledge function** satisfies the human need for cognitive structure, predictability, and a meaningful frame of reference. When overloaded by social complexity, minds rely on mental shortcuts—generating **stereotypes** (over-generalized group labels). Although inaccurate and unfair, attitudes rooted primarily in the knowledge function remain **evidence-responsive**: presenting clear, credible, non-threatening information can update the person’s cognitive map.\n\nBy contrast, the **Ego-Defensive function** protects the self from acknowledging internal insecurities, repressed guilt, or status anxiety through defense mechanisms like **projection and rationalization**. Deep-seated **prejudice and scapegoating** thrive here: demeaning an out-group artificially inflates fragile self-esteem. Crucially, bombarding an ego-defensive bigot with factual statistics **backfires**, triggering defensive denial because the facts threaten the ego’s armor. Effective ethical intervention must first lower psychological threat, foster empathetic self-insight, and dismantle permissive institutional scapegoating.',
+        simpleAnswerHi:
+          'पहले Katz का मुख्य सिद्धांत लिखें कि किसी रवैये को बदलने के लिए यह जानना जरूरी है कि वह किस मनोवैज्ञानिक जरूरत को पूरा कर रहा है। फिर दोनों कार्यों का सटीक अंतर स्पष्ट करें: **Knowledge function** दुनिया को समझने और व्यवस्था बनाने की जरूरत पूरी करता है (जिससे सरल *stereotypes* बनते हैं), जबकि **Ego-Defensive function** भीतरी असुरक्षा या अपराधबोध को छिपाने के लिए दूसरों पर दोष मढ़ता है (*prejudice*)। अंत में इसका व्यावहारिक महत्व बताएँ कि Knowledge वाले रवैये सही जानकारी और शिक्षा से सुधर जाते हैं, लेकिन Ego-Defensive पूर्वाग्रह तथ्यों से और भड़कते हैं—उन्हें कम करने के लिए सुरक्षित वातावरण और आत्म-चिंतन की जरूरत होती है।',
         examinerNote:
           'Reward sharp contrast between evidence-responsive *Knowledge* shortcuts and threat-resistant *Ego-Defensive* projection.',
         sourceAnchor: 'Katz, D. (1960), “The Functional Approach to the Study of Attitudes”, POQ 24(2): 163–204',
@@ -1897,6 +2185,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Lawrence Kohlberg’s six stages of moral development (*Essays on Moral Development*, Vol. I, Part 3) and evaluate how Daniel Goleman’s **Emotional Intelligence** (Parts 2 & 3) supplements cognitive moral reasoning in public life.',
+        questionHi:
+          'Lawrence Kohlberg के नैतिक विकास के छह चरणों (*Essays on Moral Development*, Vol. I, Part 3) का विश्लेषण कीजिए और मूल्यांकन कीजिए कि Daniel Goleman की **Emotional Intelligence** (Parts 2 & 3) सार्वजनिक जीवन में तार्किक नैतिक समझ की कमी को कैसे पूरा करती है।',
         keyTermsToInclude: [
           'Pre-conventional (Stages 1–2)',
           'Conventional (Stages 3–4)',
@@ -1913,6 +2203,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Kohlberg’s Six-Stage Cognitive-Developmental Architecture:** In *Essays on Moral Development*, Vol. I (Part 3), Lawrence Kohlberg demonstrates that moral maturity evolves through an invariant sequence of six structural stages across three levels—graded strictly by the **logical-moral justification (“why?”)** rather than a surface yes/no verdict:\n- **Level I — Pre-Conventional:** Morality is external and self-interested. **Stage 1** (*Punishment and Obedience*) equates right with avoiding physical penalty from superior power; **Stage 2** (*Instrumental Exchange*) treats fairness as calculated scratch-my-back reciprocity.\n- **Level II — Conventional:** Morality internalizes social norms. **Stage 3** (*Interpersonal Concordance*) seeks peer approval and loyalty inside close roles; **Stage 4** (*Social System / Law and Order*) upholds impartial statutory rules and institutional order as the ultimate moral horizon.\n- **Level III — Post-Conventional / Principled:** Moral reason distinguishes valid ethical principles from positive law. **Stage 5** (*Social Contract & Rights*) evaluates laws critically by prior human rights and democratic utility; **Stage 6** (*Universal Ethical Principles*) appeals to self-chosen, universally reversible justice and equal human dignity—empowering officials and citizens to resist unjust laws.\n\n**2. The Cognition–Action Gap in Real-World Public Life:** While Kohlberg explains *how* principled officials critique corrupt statutes, empirical psychology reveals an urgent gap: highly educated agents capable of Stage 5–6 abstract reasoning frequently capitulate to retaliatory anger, conformity pressure, or bureaucratic callousness during crises.\n\n**3. Goleman’s Emotional Intelligence as Moral Enabler (Parts 2 & 3):** Daniel Goleman (*Emotional Intelligence*, 1995, Parts 2–3) diagnoses and bridges this gap across five competencies. First, **self-awareness** detects rising bias, fear, or defensiveness in real time before a limbic **amygdala hijack** disables reflective prefrontal judgment. Second, **self-regulation** curbs vindictive impulses against critics or whistleblowers, enabling calm, principled composure. Third, **self-motivation** sustains ethical resilience amid slow institutional reform. Fourth, **empathy**—tuning into citizens’ lived suffering—prevents Stage 4–6 principles from degenerating into cold, detached legalism. Fifth, **social skill** transforms private integrity into collaborative, psychologically safe workplace cultures.\n\n**4. Synthesis:** Crucially, EQ is an **enabling capacity**, not a standalone moral standard—without Kohlberg’s principled justice, social skill can degenerate into smooth manipulation. Together, Kohlberg supplies the **normative moral compass**, while Goleman supplies the **emotional self-mastery and empathy** required to steer by that compass under pressure.',
+        simpleAnswerHi:
+          'पहले भाग में **Kohlberg** के तीन स्तरों और सभी छह चरणों को क्रम से स्पष्ट करें और बताएँ कि चरणों का मापन ’हाँ/ना’ के बजाय नैतिक तर्क के आधार (’क्यों?’) पर होता है—खासकर Stage 4 (कानून-व्यवस्था) से Stages 5–6 (सार्वभौमिक अधिकार और न्याय) की छलांग को उजागर करें। दूसरे भाग में कार्यान्वयन की कमी (implementation gap) दिखाएँ कि तनाव, गुस्से या डर में सही सोचने वाला व्यक्ति भी गलत कदम उठा सकता है। तीसरे भाग में **Goleman के 5 EQ गुणों** (self-awareness, self-regulation, empathy आदि) को जोड़ें और संतुलित निष्कर्ष दें कि EQ नैतिकता को लागू करने की ताकत देती है, पर दिशा तो नैतिक सिद्धांतों से ही मिलती है।',
         examinerNote:
           'Ensure accurate naming of all 6 Kohlberg stages, explicit contrast between Stage 4 and Stages 5–6, and balanced evaluation showing both EQ’s necessity and its dependence on normative justice.',
         sourceAnchor: 'Kohlberg (1981), Vol. I, Part 3; Goleman (1995), Parts 2 & 3',
@@ -1927,6 +2219,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does Patrick J. Sheeran (*Ethics in Public Administration*, Chs. 1, 4, 6) reject the doctrine of “value-neutral” administration, and how do **impartiality**, **empathy**, and **accountability** work together in exercising administrative discretion?',
+        questionHi:
+          'Patrick J. Sheeran (*Ethics in Public Administration*, Chs. 1, 4, 6) ’मूल्य-तटस्थ’ (value-neutral) प्रशासन के सिद्धांत को क्यों खारिज करते हैं, और प्रशासनिक विवेक (**administrative discretion**) के इस्तेमाल में **impartiality**, **empathy**, और **accountability** साथ मिलकर कैसे काम करते हैं?',
         keyTermsToInclude: ['Value-neutrality myth', 'Administrative discretion', 'Impartiality', 'Empathy', 'Accountability / Probity'],
         answerOutline: [
           'Explain why statutory generality makes **administrative discretion** unavoidable, refuting mechanical value-neutrality.',
@@ -1934,6 +2228,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Ethics in Public Administration: A Philosophical Approach* (Chs. 1, 4, 6), Patrick J. Sheeran dismantles the classical illusion that public administrators act as purely “value-neutral” technicians executing political orders. Because legislative statutes are written in general terms, officials face unavoidable **administrative discretion** whenever they allocate scarce welfare funds, prioritize enforcement, or interpret ambiguous clauses like “reasonable care” or “public interest.” Every such decision inherently privileges certain social values over others; pretending to be value-neutral merely conceals hidden biases from democratic scrutiny.\n\nResponsible discretion therefore requires uniting three foundational public values: **(1) Impartiality** ensures political non-partisanship and equal treatment without nepotism or fear/favor; **(2) Empathy** prevents impersonal rule-application from turning blind or cruel toward vulnerable citizens’ concrete distress; and **(3) Accountability** operationalizes **probity** by obligating officials to record transparent reasons and submit discretionary decisions to public, legal, and audit review. Together, they keep public power both humane and incorruptible.',
+        simpleAnswerHi:
+          'पहले स्पष्ट करें कि संसद के कानून सामान्य होते हैं, इसलिए लोक सेवकों के पास **administrative discretion** होना तय है—जो ’मूल्य-तटस्थ’ नौकरशाही के मिथक को तोड़ता है। यहाँ **राजनीतिक निष्पक्षता (non-partisanship)**, जो अनिवार्य है, और **नैतिक मूल्य-तटस्थता**, जो असंभव है, के बीच साफ अंतर करें। इसके बाद दिखाएँ कि कैसे **impartiality** (बिना पक्षपात के न्याय), **empathy** (गरीबों और पीड़ितों की मानवीय समझ) और **accountability** (पारदर्शी जवाबदेही) मिलकर प्रशासनिक विवेक को जनहित की दिशा में सुरक्षित रखते हैं।',
         examinerNote:
           'Look for crisp distinction between *political non-partisanship* (required) and *moral value-neutrality* (impossible/dangerous).',
         sourceAnchor: 'Sheeran, P. J. (2007), Chs. 1, 4, 5, 6',
@@ -1946,6 +2242,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine Dale Jamieson’s thesis in *“Ethics, Public Policy, and Global Warming”* (1993) that climate change exceeds traditional individualist ethics and economic management, and evaluate how his call for a **public-value paradigm shift** connects with Sheeran’s institutional probity and Shastri’s ends–means sustainability.',
+        questionHi:
+          '*’Ethics, Public Policy, and Global Warming’* (1993) में Dale Jamieson के इस सिद्धांत का आलोचनात्मक परीक्षण कीजिए कि जलवायु परिवर्तन पारंपरिक व्यक्तिवादी नैतिकता और आर्थिक प्रबंधन से परे है, और बताइए कि **सार्वजनिक मूल्यों में बदलाव** की उनकी मांग Sheeran की संस्थागत ईमानदारी से कैसे जुड़ती है।',
         keyTermsToInclude: [
           'Individualist harm paradigm',
           'Diffuse / intergenerational causation',
@@ -1963,6 +2261,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Climate Policy as a Crisis of Moral Vocabulary:** Public policy discussions routinely treat anthropogenic global warming as an engineering problem for climate modelers or a pricing problem for welfare economists. In his landmark essay *“Ethics, Public Policy, and Global Warming”* (*Applied Ethics: A Reader*, 1993, pp. 313–328), Dale Jamieson overturns this technocratic framing: climate change exposes a **structural failure in our inherited moral concepts and public values**. Reading Jamieson alongside Patrick J. Sheeran (*Ethics in Public Administration*, Chs. 1, 4–6, 10), M. Shastri (2015), and Ashwani Peetush (2015) illuminates how local governance probity must scale up to planetary and intergenerational justice.\n\n**2. Limits of Purely Managerial and Economic Fixes:** Jamieson first shows why treating climate policy purely as economic cost-benefit analysis (CBA) or geo-engineering management fails on its own terms. CBA assumes all gains and losses can be translated cleanly into monetary preferences and discounted over time. Yet global warming entails **irreversible ecological tipping points**, non-linear catastrophic risks, profound scientific uncertainty, and losses to priceless non-market realities—indigenous homelands, biodiversity, and the survival of **unborn future generations**. Choosing a discount rate that treats lives a century hence as negligible is not a neutral mathematical operation; it is a disguised, deeply contested **ethical value judgment**.\n\n**3. Collapse of the Individualist Harm Paradigm:** At the philosophical heart of his essay, Jamieson contrasts climate harm with everyday Western morality’s paradigm case: **“Jack intentionally steals Jill’s bicycle.”** Inherited ethics assigns responsibility smoothly whenever **(i) an identifiable individual acts, (ii) with clear intention, (iii) causing direct, immediate, localized harm, (iv) to an identifiable victim**. Anthropogenic climate change violates all four criteria at once: greenhouse emissions emerge as routine, largely unintentional by-products of billions of ordinary lives; causal chains disperse invisibly through planetary atmospheres; and grave consequences strike distant nations and unborn future generations decades or centuries later. Consequently, individualist ethics oscillates helplessly between paralyzing personal guilt and cynical fatalism (*“my single commute changes nothing”*).\n\n**4. The Imperative of a Public-Value Paradigm Shift:** Rather than surrendering to moral nihilism, Jamieson concludes that public policy must deliberately cultivate **new collective public values**: global and **intergenerational justice** (recognizing shared yet differentiated historical burdens), humility before complex ecological systems, non-anthropocentric respect for non-human nature, and institutional responsibility. Ethical transformation requires restructuring energy, transport, and legal norms so sustainable living becomes the shared civic default rather than a lonely private sacrifice.\n\n**5. Integration with Governance Probity and Cross-Cultural Sustainability:** Connecting Jamieson to **Sheeran (2007)** exposes why public-value transformation depends on **ethical public administration**: climate treaties, carbon funds, and green transitions fail immediately if regulatory agencies succumb to **corruptibility**, regulatory capture by extractive lobbies, or opaque discretion. Strengthening probity, transparent environmental impact audits, and whistleblower protections (Sheeran Chs. 6, 10) is thus the institutional backbone of climate justice. Equally, **M. Shastri (2015)** reinforces Jamieson by arguing that Sustainable Development Goals bind humanity to **ends–means moral coherence**—prosperity achieved through ecologically destructive means violates moral obligation itself—while **Peetush (2015)** shows how relational **interconnectedness** grounds cross-border solidarity better than atomistic nationalism.\n\n**6. Critical Evaluation:** Critics fairly warn that overstating the impotence of individual ethics can excuse consumer extravagance; virtuous citizens must still model restraint and vote conscientiously. Yet Jamieson’s decisive insight stands: private virtue without **collective public-value institutions** cannot stabilize a planetary commons. Ethics in public life must therefore bridge local integrity (Sheeran) with global, intergenerational stewardship (Jamieson).',
+        simpleAnswerHi:
+          'इस 20-अंक वाले निबंध की शुरुआत इससे करें कि जलवायु संकट केवल विज्ञान या अर्थशास्त्र नहीं बल्कि हमारी नैतिक शब्दावली का संकट है। पहले भाग में Jamieson की आर्थिक cost-benefit विश्लेषण और भविष्य के discount rates की आलोचना लिखें। दूसरे भाग में ’Jack द्वारा Jill की साइकिल चुराने’ वाले व्यक्तिवादी मॉडल की चार सीमाएँ (बिखरे कारण, अनजाना नुकसान, वैश्विक और अंतर-पीढ़ी असर) समझाएँ। तीसरे भाग में Jamieson के वैश्विक, अंतर-पीढ़ी और गैर-मानव-केंद्रित सार्वजनिक मूल्यों का प्रस्ताव रखें, और अंत में इसे **Sheeran की probity** तथा **Peetush/Prasad** के बहुलतावादी शासन से जोड़कर एकीकृत नीतिगत ढाँचा दें।',
         examinerNote:
           '20-mark essays must accurately articulate Jamieson’s 4-way contrast against individualist harm, his critique of CBA/discounting, AND thoughtfully integrate Unit 3 governance ethics (Sheeran) and Suggested Readings (Shastri / Peetush).',
         sourceAnchor: 'Jamieson, D. (1993), pp. 313–328; Sheeran (2007), Chs. 1, 4–6, 10; Shastri (2015); Peetush (2015)',
@@ -1977,6 +2277,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline the positive functions and inherent limitations of **codes of conduct** in R. S. Naagarazan’s *A Textbook on Professional Ethics and Human Values* (Chs. 2 & 5), explaining why they must be paired with **moral autonomy**.',
+        questionHi:
+          'R. S. Naagarazan की *A Textbook on Professional Ethics and Human Values* (Chs. 2 & 5) में **codes of conduct** के सकारात्मक कार्यों और उनकी सीमाओं को लिखिए, और बताइए कि उनके साथ **moral autonomy** का होना क्यों जरूरी है।',
         keyTermsToInclude: ['Codes of conduct', 'Inspiration & guidance', 'Support & deterrence', 'Limitations of codes', 'Moral autonomy'],
         answerOutline: [
           'List key positive roles (guidance, inspiration, employee support against pressure, deterrence/discipline, education, public trust).',
@@ -1985,6 +2287,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *A Textbook on Professional Ethics and Human Values* (Chs. 2 & 5), R. S. Naagarazan evaluates **professional codes of conduct** as vital yet incomplete instruments of workplace ethics.\n\nOn the positive side, codes serve six essential functions: **(1) Inspiration and Guidance** clarifying shared duties toward public safety and clients; **(2) Support**, giving vulnerable employees institutional backing to refuse unsafe or corrupt orders; **(3) Deterrence and Discipline** against fraud or negligence; **(4) Education** for trainees entering a profession; **(5) Mutual Trust** protecting the profession’s public credibility; and **(6) Shared Standards** for fair business/professional competition.\n\nHowever, Naagarazan warns against treating codes as moral autopilot because they carry clear **limitations**: their rules are necessarily general and vague, different clauses can conflict (e.g., confidentiality vs. public safety), rapid technological changes outpace static codes, and paper codes become hollow PR banners without enforcement. Therefore, professionals must cultivate **moral autonomy**—independent, reasoned ethical judgment across normative, conceptual, and factual inquiry—to interpret and apply codes faithfully in complex real-world dilemmas.',
+        simpleAnswerHi:
+          'पहले **codes of conduct** के सकारात्मक कार्य लिखें: वे पेशेवरों को मार्गदर्शन और प्रेरणा देते हैं, गलत दबाव के खिलाफ कर्मचारियों को **सहारा (support)** देते हैं, अनुशासन बनाए रखते हैं और जन-सुरक्षा को सर्वोपरि रखते हैं। फिर उनकी **सीमाएँ** बताएँ: वे बहुत सामान्य होते हैं, उनके नियम आपस में टकरा सकते हैं, वे नई तकनीकों के हर खतरे का अंदाजा नहीं लगा सकते और अक्सर उनका दंड कमजोर होता है। अंत में निष्कर्ष दें कि इन्हीं सीमाओं के कारण हर पेशेवर के पास स्वतंत्र तार्किक विवेक (**moral autonomy**) होना अनिवार्य है।',
         examinerNote:
           'Strong answers balance *both* positive roles (especially employee *support* and public *paramountcy*) and *limitations*, culminating in *moral autonomy*.',
         sourceAnchor: 'Naagarazan, R. S. (2006), Chs. 2 & 5',
@@ -1997,6 +2301,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Evaluate how Robert C. Solomon’s *“Corporate roles, personal virtues”* (1993) and R. S. Naagarazan’s analysis of **conflicts of interest, safety/risk, and CSR** (2006, Ch. 5) together dismantle the doctrine of “amoral corporate role-morality.”',
+        questionHi:
+          'मूल्यांकन कीजिए कि कैसे Robert C. Solomon का *’Corporate roles, personal virtues’* (1993) और R. S. Naagarazan का **conflicts of interest, safety/risk, और CSR** का विश्लेषण (2006, Ch. 5) मिलकर ’अनैतिक कॉर्पोरेट भूमिका-नैतिकता’ (amoral role-morality) के सिद्धांत को ध्वस्त करते हैं।',
         keyTermsToInclude: ['Role-morality divorce', 'Corporate community', 'Profit as oxygen', 'Aristotelian virtues', 'Conflicts of interest', 'Safety & CSR'],
         answerOutline: [
           'State the challenge of “amoral role-morality” / Friedmanite profit-only atomism in modern workplaces.',
@@ -2006,6 +2312,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Trap of Amoral Role-Morality:** A pervasive pathology in modern workplaces is the doctrine of **“amoral role-morality”**—the claim that while honesty, compassion, and fairness govern private family life, corporate or professional roles authorize ruthless instrumentalism (“business is business,” “I’m just maximizing shareholder returns”). Both Robert C. Solomon (*“Corporate roles, personal virtues: An Aristotelian approach to business ethics”*, 1993, pp. 201–221) and R. S. Naagarazan (*A Textbook on Professional Ethics and Human Values*, 2006, Ch. 5) dismantle this artificial split.\n\n**2. Solomon’s Aristotelian Community Model (1993):** Drawing on Aristotle’s civic ethics, Solomon diagnoses two root errors behind amoral business ideology: **atomistic individualism** (picturing firms as disconnected mercenaries) and **profit-instrumentalization** (treating profit as the exclusive purpose of enterprise). In reality, a corporation is a **human community** embedded in society whose daily survival depends on shared practices of trust, craftsmanship, and civic legitimacy. Solomon’s famous analogy captures the proper place of profit: **profitability is like breathing**—an indispensable sustaining condition of organizational life, **never** the whole meaning or moral *telos* of human work. Consequently, managers and employees thrive only when **corporate roles align with personal Aristotelian virtues**—honesty, fairness, trustworthiness, courage, and tough-minded care—rather than fracturing character into warring private and office masks.\n\n**3. Naagarazan’s Operational Workplace Architecture (Ch. 5):** While Solomon supplies the philosophical soul of organizational culture, Naagarazan operationalizes those virtues against recurring workplace temptations:\n- **Conflicts of Interest:** Protecting institutional fairness requires identifying and disclosing/recusing from **actual, potential, and apparent** conflicts—preventing secret vendor ties or gifts from corrupting judgment.\n- **Safety, Risk, and Informed Consent:** Rejecting hidden cost-cutting, Naagarazan insists professionals never impose concealed hazards on workers or consumers; “acceptable risk” demands transparent disclosure and **informed consent**.\n- **Corporate Social Responsibility (CSR) & Moral Leadership:** True CSR is not decorative charity tacked onto exploitative operations; it integrates fair labor practices, environmental stewardship (including global supply chains), and cyber/data ethics directly into core corporate strategy.\n\n**4. Synthesis:** Together, Solomon and Naagarazan show why ethical workplaces cannot run on cynicism or paper rules alone. Solomon’s Aristotelian virtue prevents compliance rules from decaying into mechanical loopholes, while Naagarazan’s concrete frameworks (conflicts of interest, safety transparency, whistleblowing protection, and CSR) give personal virtue institutional teeth—turning workplaces into communities worthy of public trust.',
+        simpleAnswerHi:
+          'पहले ’amoral role-morality’ की समस्या रखें जहाँ लोग निजी जीवन में ईमानदार रहते हैं पर दफ्तर या व्यापार में ’business is business’ कहकर नैतिकता छोड़ देते हैं। फिर **Solomon (1993)** का अरिस्टोटल-आधारित जवाब दें कि कंपनी एक मानवीय समुदाय है और मुनाफा जीवन का उद्देश्य नहीं बल्कि **सांस लेने (oxygen)** जैसी शर्त है—इसलिए भूमिका और सद्गुण अलग नहीं हो सकते। इसके बाद **Naagarazan (Ch. 5)** के ठोस नियमों को जोड़ें: actual, potential और apparent **conflicts of interest** का खुलासा/recusal, जन-सुरक्षा और वास्तविक **CSR**। अंत में दिखाएँ कि आंतरिक सद्गुण और बाहरी पेशेवर मानक मिलकर ही नैतिक कार्यस्थल बनाते हैं।',
         examinerNote:
           'Reward vivid deployment of Solomon’s “profit as breathing/oxygen” analogy alongside Naagarazan’s exact triple distinction of conflicts of interest and CSR.',
         sourceAnchor: 'Solomon, R. C. (1993), pp. 201–221; Naagarazan, R. S. (2006), Ch. 5',

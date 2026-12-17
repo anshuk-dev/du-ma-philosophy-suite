@@ -201,6 +201,8 @@ const suite: CourseStudySuite = {
             'What if going public will almost certainly fail to stop the harm while destroying the whistleblower’s livelihood and organizational trust (`the Standard Theory’s “reasonable chance of success” condition`)?',
           counterReply:
             'Davis (1996) replies that **avoiding complicity** is agent-centered moral integrity, not purely utilitarian outcome-optimization: even when entrenched power blocks immediate reform, refusing to lend one’s work and silence to wrongdoing remains morally required—which is precisely why **2nd ARC (2007)** and **OECD (2020)** mandate statutory **whistleblower protection mechanisms** so moral duty does not demand martyrdom.',
+          simpleSummaryHi:
+            'Michael Davis (`1996`) की **Complicity Theory** कहती है कि हर नैतिक व्यक्ति का कर्तव्य है कि वह किसी गंभीर गलत काम (`धोखाधड़ी, जन-सुरक्षा से खिलवाड़, भ्रष्टाचार`) में भागीदार न बने। जब किसी कर्मचारी का रोज़मर्रा का काम या उसकी चुप्पी संगठन के गलत काम को जारी रखने में मदद करती है, तो संगठन के प्रति वफ़ादारी उसे चुप रहने के लिए बाध्य नहीं कर सकती—इसलिए अंदरूनी रास्ते बंद होने पर सार्वजनिक whistleblowing कोई असाधारण वीरता नहीं, बल्कि complicity से बचने का सीधा नैतिक कर्तव्य है। आलोचक पूछते हैं कि अगर बाहर बोलने से नुकसान रुकने की उम्मीद न हो और नौकरी भी चली जाए तो क्या करें, जिस पर Davis जवाब देते हैं कि complicity से बचना अपनी नैतिक ईमानदारी का सवाल है, न कि केवल बाहरी परिणाम का गणित।',
         },
         {
           id: 'u1_a2',
@@ -219,6 +221,8 @@ const suite: CourseStudySuite = {
             'Over-regulating discretion through dense vigilance rules paralyzes honest civil servants (`defensive bureaucracy / policy paralysis`) out of fear of retrospective investigation.',
           counterReply:
             'Both **2nd ARC (2007)** and **OECD (2020)** distinguish **bona fide error of judgment** from **mala fide corruption**: integrity systems must shield honest, transparent decisions made in good faith while targeting undisclosed conflicts, collusive networks, and opacity.',
+          simpleSummaryHi:
+            'आधुनिक शासन में licensing, welfare या procurement जैसे कामों के लिए administrative discretion ज़रूरी होता है, क्योंकि हर परिस्थिति नियम में पहले से नहीं लिखी जा सकती। लेकिन अगर इस विवेकाधिकार के साथ monopoly और गोपनीयता जुड़ जाए, तो coercive व collusive corruption, nepotism और पक्षपात के रास्ते खुल जाते हैं—इसलिए केवल निजी चरित्र के भरोसे रहना काफ़ी नहीं है। आलोचक कहते हैं कि बहुत ज़्यादा निगरानी से ईमानदार अफसर डरकर फैसले लेने से कतराने लगेंगे (`policy paralysis`), जिसका जवाब **2nd ARC (`2007`)** और **OECD (`2020`)** यह कहकर देते हैं कि सिस्टम को नेक इरादे से हुई चूक (`bona fide error`) और जानबूझकर किए भ्रष्टाचार (`mala fide corruption`) में साफ फ़र्क करना चाहिए।',
         },
       ],
       technicalLexicon: [
@@ -229,6 +233,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'State of being whole, uncorrupted, and undivided in character.',
           technicalMeaning:
             'Consistent alignment of and adherence to shared ethical values, principles, and norms for upholding and prioritizing the **public interest over private gain** in the public sector (`OECD 2020`).',
+          simpleMeaningHi:
+            '**Public Integrity** (`OECD 2020`) का मतलब है सार्वजनिक सेवा में निजी स्वार्थ के बजाय हमेशा **जनहित (`public interest`)** को ऊपर रखने के लिए साझा नैतिक मूल्यों और सिद्धांतों पर लगातार टिके रहना। यह Corruption और दोहरेपन के ठीक उलट है।',
           contrastTerm: 'Corruption / Double-dealing',
           sourceAnchor: 'OECD (2020), Public Integrity Handbook; 2nd ARC (2007)',
         },
@@ -238,6 +244,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Collision between two competing stakes or loyalties.',
           technicalMeaning:
             'A situation (`actual, potential, or perceived`) where a public official’s private financial, familial, or personal interests could improperly influence the impartial performance of official duties.',
+          simpleMeaningHi:
+            '**Conflict of Interest** वह स्थिति (`actual, potential या perceived`) है जहाँ किसी सरकारी अधिकारी के निजी आर्थिक, पारिवारिक या व्यक्तिगत हित उसके आधिकारिक कर्तव्य के निष्पक्ष पालन को प्रभावित कर सकते हैं। इसका सही उपाय Impartiality और Recusal है।',
           contrastTerm: 'Impartiality / Recusal',
           sourceAnchor: 'OECD (2020); 2nd ARC (2007)',
         },
@@ -247,6 +255,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Moral partnership or sharing in a wrongful act.',
           technicalMeaning:
             'Davis’s thesis that an insider must reveal serious organizational wrongdoing not out of supererogatory heroism, but to avoid **contributing through silence and ongoing work** to a grave moral wrong.',
+          simpleMeaningHi:
+            'Michael Davis की **Complicity Theory of Whistleblowing** कहती है कि किसी कर्मचारी को गंभीर गलत काम उजागर करने की ज़िम्मेदारी किसी असाधारण वीरता के लिए नहीं, बल्कि इसलिए होती है ताकि वह चुप रहकर उस गलत काम में भागीदार न बने। यह Standard Theory के "loyalty बनाम heroism" विरोधाभास से अलग है।',
           contrastTerm: 'Standard Theory of Whistleblowing (Loyalty-vs.-Public-Good Paradox)',
           sourceAnchor: 'Michael Davis (1996), pp. 3–19',
         },
@@ -256,6 +266,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Standing outside party factions (`non-partisan`) and avoiding bias (`neutral`).',
           technicalMeaning:
             'Serving duly elected governments with equal professional rigor, objectivity, and fearless advice regardless of political party, while remaining anchored to constitutional equality and compassion rather than value-blind indifference.',
+          simpleMeaningHi:
+            '**Non-Partisanship & Neutrality** का अर्थ है किसी भी राजनीतिक दल के पक्ष में झुके बिना हर चुनी हुई सरकार को निष्पक्ष और निर्भीक पेशेवर सलाह देना, जबकि संवैधानिक बराबरी और करुणा के प्रति प्रतिबद्ध बने रहना। यह politicized bureaucracy और partisan patronage के उलट है।',
           contrastTerm: 'Politicized Bureaucracy / Partisan Patronage',
           sourceAnchor: '2nd ARC (2007); Sheeran (2007)',
         },
@@ -398,6 +410,8 @@ const suite: CourseStudySuite = {
             'Aspirational Codes of Ethics are vague and unenforceable—only concrete rules with penalties actually deter corrupt officials.',
           counterReply:
             'Rules deter only where monitoring exists; in low-visibility discretion, **OECD (2020)** shows values-based integrity training, ethical leadership, and **RTI/Citizen Charters** transform culture so rules are honored in spirit rather than gamed.',
+          simpleSummaryHi:
+            '**Code of Conduct** सख्त और दंडनीय नियमों की सूची होता है, लेकिन ये नियम हमेशा नए प्रशासनिक और तकनीकी बदलावों से पीछे रह जाते हैं। अगर शासन सिर्फ़ नियम-पालन पर टिक जाए, तो अधिकारी "जो साफ़-साफ़ मना नहीं है, वह जायज़ है" वाली loophole-seeking मानसिकता अपना लेते हैं, इसलिए **probity**, ईमानदारी और करुणा जैसे सकारात्मक मूल्यों को अंदर उतारने के लिए **Code of Ethics** ज़रूरी है। इस आपत्ति पर कि Code of Ethics अस्पष्ट और गैर-दंडनीय होता है, **OECD (`2020`)** दिखाता है कि जहाँ सीधी निगरानी संभव नहीं, वहाँ values-based integrity training और ethical leadership ही सही दिशा देते हैं।',
         },
         {
           id: 'u2_a2',
@@ -416,6 +430,8 @@ const suite: CourseStudySuite = {
             'During extreme public emergencies (`pandemics, war, famine`), insisting on absolute rights regardless of catastrophic consequences paralyzes governance.',
           counterReply:
             'Moderate rights theorists (`and Majumdar’s 2010 Sādhāraṇa Dharma debate`) treat rights as **stringent presumptive trumps** against ordinary utility trade-offs while recognizing threshold calamities where **public justification, proportionality, and non-discrimination** remain strictly binding.',
+          simpleSummaryHi:
+            'शुद्ध **act-utilitarian** नीति किसी भी सरकारी फैसले को केवल कुल फ़ायदे और नुकसान (`∑ benefits − ∑ harms`) से आँकती है। इसमें बड़ा खतरा यह है कि बहुसंख्यक के ज़्यादा लाभ के नाम पर किसी कमज़ोर अल्पसंख्यक की आज़ादी, रोज़ी-रोटी या due process के अधिकारों की बलि दी जा सकती है, जो लोकतांत्रिक बराबरी के ख़िलाफ़ है। इस आपत्ति पर कि महामारी या युद्ध जैसी आपात स्थितियों में निरपेक्ष अधिकारों पर अड़े रहना शासन को पंगु बना देगा, नरम rights theorists और **Majumdar (`2010`)** का **Sādhāraṇa Dharma** तर्क कहता है कि अधिकार सामान्य utility के ऊपर मज़बूत side-constraints हैं, जिन्हें केवल असाधारण महाविपत्ति में पारदर्शिता के साथ संतुलित किया जा सकता है।',
         },
       ],
       technicalLexicon: [
@@ -426,6 +442,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Proven moral soundness and rectitude.',
           technicalMeaning:
             'Comprehensive integrity in public life encompassing honesty, procedural fairness, transparency, stewardship of public trust, and proactive avoidance of both corruption and arbitrariness.',
+          simpleMeaningHi:
+            '**Probity** सार्वजनिक जीवन में केवल कानून से बच निकलने (`bare legalism`) से कहीं बड़ी चीज़ है—इसमें पूरी नैतिक ईमानदारी, प्रक्रियात्मक निष्पक्षता, पारदर्शिता, जन-विश्वास की रक्षा और मनमानी से दूर रहना शामिल है।',
           contrastTerm: 'Bare Legalism / Procedural Minimalism',
           sourceAnchor: '2nd ARC (2007); OECD (2020)',
         },
@@ -435,6 +453,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Value-charter (`ethos`) versus behavioral rulebook (`conduct`).',
           technicalMeaning:
             '**Code of Ethics** articulates broad, aspirational moral principles guiding discretionary judgment; **Code of Conduct** prescribes explicit, enforceable behavioral rules and prohibitions carrying disciplinary sanctions.',
+          simpleMeaningHi:
+            '**Code of Ethics** व्यापक और प्रेरक नैतिक सिद्धांत बताता है जो विवेकाधिकार में दिशा दिखाते हैं, जबकि **Code of Conduct** स्पष्ट और दंडनीय व्यवहार नियम तय करता है जिनके उल्लंघन पर अनुशासनात्मक कार्रवाई होती है।',
           contrastTerm: 'Unwritten Patronage Norms',
           sourceAnchor: '2nd ARC (2007); OECD (2020)',
         },
@@ -444,6 +464,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Public service pledge and statutory access to official records.',
           technicalMeaning:
             'Complementary demand-side governance mechanisms: **Citizen Charters** declare measurable service standards and grievance remedies, while **RTI** empowers citizens to inspect state files, breaking bureaucratic secrecy.',
+          simpleMeaningHi:
+            '**Citizen Charter** नागरिकों को सेवा के स्पष्ट मानक, समय-सीमा और शिकायत निवारण का भरोसा देता है, जबकि **Right to Information (RTI)** सरकारी फाइलों को देखने का कानूनी अधिकार देकर प्रशासनिक गोपनीयता (`Official Secrets Culture`) को तोड़ता है।',
           contrastTerm: 'Administrative Opacity / Official Secrets Culture',
           sourceAnchor: '2nd ARC (2007)',
         },
@@ -454,6 +476,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Universal/common moral duty (`sādhāraṇa`) versus role- or station-specific duty (`sva-dharma`).',
           technicalMeaning:
             'Normative distinction between **universal ethical obligations** binding all human beings (`e.g., preventing grave calamity, non-harm`) and **particular role-duties** tied to one’s social or institutional station—crucial in cross-cultural administrative dilemmas.',
+          simpleMeaningHi:
+            '**Sādhāraṇa Dharma** सभी मनुष्यों पर लागू होने वाला सार्वभौमिक नैतिक कर्तव्य है (`जैसे अहिंसा या बड़ी आपदा रोकना`), जबकि **Svadharma** किसी व्यक्ति की खास भूमिका या पद से जुड़ा कर्तव्य है। संकट में संकीर्ण नियम-पालन के बजाय इन दोनों का संतुलन ज़रूरी होता है।',
           contrastTerm: 'Narrow Role-Formalism',
           sourceAnchor: 'Majumdar (2010), pp. 293–313; Cross-Cultural Governance Ethics',
         },
@@ -596,6 +620,8 @@ const suite: CourseStudySuite = {
             'Shareholders bear residual financial risk because their return is not contractually fixed, and multi-stakeholder duties give managers vague discretion to evade accountability.',
           counterReply:
             'Employees, local communities, and creditors also bear unhedged firm-specific risks (`job loss, toxic blight, pension collapse`), and **Davies (2012)** shows transparent ESG metrics and independent board oversight make multi-stakeholder governance strictly auditable.',
+          simpleSummaryHi:
+            'कोई भी कंपनी सिर्फ़ शेयरधारकों के पैसे से नहीं चलती, बल्कि सार्वजनिक ढाँचे, कर्मचारियों की मेहनत, ग्राहकों के भरोसे और प्राकृतिक संसाधनों पर लगातार निर्भर रहती है। साथ ही कंपनी के फैसले छँटनी, प्रदूषण या खराब उत्पादों के ज़रिए उन लोगों पर भी भारी असर डालते हैं जिनका कोई कानूनी बचाव नहीं होता—इसलिए नैतिक ज़िम्मेदारी केवल शेयरधारकों तक सीमित न रहकर सभी **stakeholders** के प्रति होनी चाहिए। आलोचक कहते हैं कि शेयरधारक residual financial risk उठाते हैं और बहु-स्तरीय ज़िम्मेदारी प्रबंधकों को अस्पष्ट छूट दे देगी, जिस पर **Davies (`2012`)** का जवाब है कि कर्मचारी और स्थानीय समुदाय भी बड़ा जोखिम उठाते हैं और साफ governance standards से जवाबदेही तय की जा सकती है।',
         },
         {
           id: 'u3_a2',
@@ -614,6 +640,8 @@ const suite: CourseStudySuite = {
             'In developing economies, tight state–business coordination allegedly accelerates rapid infrastructure and industrial growth despite informal favors.',
           counterReply:
             '**Sharma (2011)** and **2nd ARC (2007)** demonstrate through major corporate scandals that crony-protected firms accumulate hidden debt, bypass safety/environmental standards, socialize losses onto taxpayers during bailouts, and corrupt democratic institutions long-term.',
+          simpleSummaryHi:
+            'निष्पक्ष पूँजी बाज़ार और लोकतांत्रिक शासन दोनों इस भरोसे पर चलते हैं कि नियम सबके लिए पारदर्शी और समान हैं। **Insider trading** गोपनीय कॉर्पोरेट जानकारी का निजी लाभ उठाता है और **crony capitalism** सरकारी लाइसेंस या छूट को राजनीतिक नज़दीकी से जोड़ता है, जिससे आम निवेशक और ईमानदार प्रतिस्पर्धी सिस्टम से भरोसा खो बैठते हैं। इस दावे पर कि विकासशील देशों में सरकार और चुनिंदा कंपनियों की नज़दीकी से तेज़ विकास होता है, **Sharma (`2011`)** और **2nd ARC (`2007`)** घोटालों के उदाहरण से दिखाते हैं कि crony संरक्षण वाली कंपनियाँ छिपा कर्ज़ बढ़ाती हैं और सुरक्षा नियम तोड़कर पूरी अर्थव्यवस्था को नुकसान पहुँचाती हैं।',
         },
       ],
       technicalLexicon: [
@@ -623,6 +651,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Steering (`Greek: kybernan`) of an incorporated body.',
           technicalMeaning:
             'The institutional framework of board leadership, internal controls, audit accountability, transparency, and ethical norms regulating how corporations are directed and controlled in the interest of shareholders and wider stakeholders.',
+          simpleMeaningHi:
+            '**Corporate Governance** वह संस्थागत ढाँचा है जिसमें बोर्ड का नेतृत्व, internal controls, स्वतंत्र audit, पारदर्शिता और नैतिक मानक मिलकर तय करते हैं कि कंपनी शेयरधारकों और समाज के हित में सही ढंग से चले। यह promoter autocracy और मनमाने प्रबंधन के ख़िलाफ़ है।',
           contrastTerm: 'Promoter Autocracy / Unchecked Managerialism',
           sourceAnchor: 'Fernando (2010), Chs. 1–2; Davies (2012)',
         },
@@ -632,6 +662,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Answerability to all parties holding a legitimate stake.',
           technicalMeaning:
             'The principle that corporate fiduciaries must weigh and answer for impacts on all groups vital to or affected by the firm (`employees, customers, suppliers, communities, environment, investors`), rather than treating shareholders as sole ends.',
+          simpleMeaningHi:
+            '**Stakeholder Accountability** यह सिद्धांत है कि कंपनी को केवल शेयरधारकों के मुनाफ़े तक सीमित न रहकर कर्मचारियों, ग्राहकों, आपूर्तिकर्ताओं, स्थानीय समुदाय और पर्यावरण पर पड़ने वाले हर असर की जवाबदेही लेनी चाहिए। यह संकीर्ण Shareholder Primacy के उलट है।',
           contrastTerm: 'Narrow Shareholder Primacy',
           sourceAnchor: 'Fernando (2010), Chs. 1–2; Davies (2012)',
         },
@@ -641,6 +673,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-regulatory ethical obligation of business toward society.',
           technicalMeaning:
             'Voluntary and/or statutorily guided commitment by businesses to behave ethically, protect ecological sustainability, and improve quality of life for employees, communities, and society beyond narrow profit extraction.',
+          simpleMeaningHi:
+            '**Corporate Social Responsibility (CSR)** कंपनियों की वह नैतिक और कानूनी प्रतिबद्धता है जिसमें वे केवल मुनाफ़ा कमाने से आगे बढ़कर पर्यावरण संरक्षण, कर्मचारियों की भलाई और समाज के जीवन-स्तर को बेहतर बनाती हैं—यह दिखावटी greenwashing से अलग है।',
           contrastTerm: 'Greenwashing / Narrow Profit-Only Externalization',
           sourceAnchor: 'Sharma (2011); Fernando (2010)',
         },
@@ -650,6 +684,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Favoritism-based capitalism (`cronies`) and privileged-information trading.',
           technicalMeaning:
             '**Crony capitalism** is collusive state–corporate patronage awarding contracts, licenses, or immunity outside fair competition; **insider trading** is illicit securities trading based on material, non-public corporate information in breach of fiduciary trust.',
+          simpleMeaningHi:
+            '**Crony Capitalism** सरकार और चुनिंदा कंपनियों की मिलीभगत है जिसमें निष्पक्ष प्रतिस्पर्धा के बाहर ठेके या छूट दी जाती हैं, जबकि **Insider Trading** गोपनीय और गैर-सार्वजनिक जानकारी के दम पर शेयरों में अवैध मुनाफ़ा कमाना है।',
           contrastTerm: 'Competitive Rule-of-Law Markets & Information Symmetry',
           sourceAnchor: 'Sharma (2011)',
         },
@@ -781,6 +817,8 @@ const suite: CourseStudySuite = {
             'Pure preference-utilitarian equal consideration ignores special democratic accountability (`an elected government owes primary fiduciary duty to its own citizens`) and individual rights constraints.',
           counterReply:
             'Singer (2011) notes that practical governance legitimately uses localized institutions as an efficient division of moral labor, yet national borders cannot license **harming outsiders (`climate pollution`)** or ignoring severe preventable suffering when assistance is affordable—while **Unit 2 rights-based floors** guard minorities against aggregation.',
+          simpleSummaryHi:
+            'Peter Singer (`2011`) कहते हैं कि नैतिक दृष्टिकोण अपनाने का मतलब है निजी स्वार्थ और गुटीय पक्षपात से ऊपर उठकर हर प्रभावित व्यक्ति के हित को बराबर वज़न देना। दौलत, देश, जाति, लिंग या भविष्य की पीढ़ी होने के अंतर से किसी के बुनियादी दर्द या ज़रूरत का नैतिक महत्व कम नहीं हो जाता, इसलिए लोक नीतियों को सीमाओं और पीढ़ियों के पार न्यायसंगत होना चाहिए। आलोचक कहते हैं कि चुनी हुई सरकार की पहली ज़िम्मेदारी अपने नागरिकों के प्रति होती है, जिस पर Singer जवाब देते हैं कि स्थानीय संस्थाएँ व्यावहारिक श्रम-विभाजन के लिए ठीक हैं, लेकिन राष्ट्रीय सीमाएँ दूसरों के गंभीर दुख की अनदेखी का बहाना नहीं बन सकतीं।',
         },
         {
           id: 'u4_a2',
@@ -799,6 +837,8 @@ const suite: CourseStudySuite = {
             'Even after gathering all facts and reasoning impartially, two conscientious observers (`e.g., utilitarian vs. rights theorist`) can still reach opposing conclusions on a dilemma.',
           counterReply:
             'Rachels (2007) acknowledges principled disagreement remains possible, yet the Minimum Conception eliminates **prejudice, factual falsehood, and self-serving bias**—narrowing conflict to transparent, publicly reviewable value trade-offs.',
+          simpleSummaryHi:
+            'कठिन शासन दुविधाओं में अक्सर स्वार्थी समूह नैतिकता को सिर्फ़ निजी पसंद या सांस्कृतिक आदत कहकर टाल देते हैं। **James Rachels (`2007`)** की **Minimum Conception of Morality** इसका खंडन करती है: सच्चा नैतिक निर्णय ठोस तथ्यों की जाँच और हर प्रभावित व्यक्ति के हितों पर निष्पक्ष तर्क (`impartial reason-giving`) से बनता है, जिससे रिश्वतखोरी या भाई-भतीजावाद जैसे पक्षपाती दावे टिक नहीं पाते। अगर कोई कहे कि तथ्य और निष्पक्षता के बाद भी एक utilitarian और एक rights theorist अलग नतीजे पर पहुँच सकते हैं, तो Rachels मानते हैं कि सैद्धांतिक मतभेद रह सकते हैं, फिर भी यह मानक पूर्वाग्रह, झूठे तथ्यों और खुले स्वार्थ को तुरंत बाहर कर देता है।',
         },
       ],
       technicalLexicon: [
@@ -808,6 +848,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Weighing like interests identically regardless of bearer.',
           technicalMeaning:
             'Singer’s core normative principle requiring that in moral deliberation, an interest (`e.g., avoiding pain, securing shelter`) receives equal weight regardless of whose interest it is—distinct from mechanical equal treatment.',
+          simpleMeaningHi:
+            'Peter Singer का **Equal Consideration of Interests** कहता है कि नैतिक फैसले में समान हित (`जैसे दर्द से बचना या भोजन पाना`) को बराबर महत्व मिलना चाहिए, चाहे वह किसी भी व्यक्ति का हो—यह यांत्रिक एक जैसे बर्ताव (`identical treatment`) से अलग है।',
           contrastTerm: 'Parochial Partiality / Temporal & Group Discrimination',
           sourceAnchor: 'Peter Singer (2011), Practical Ethics',
         },
@@ -817,6 +859,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Baseline shared core of any defensible moral theory.',
           technicalMeaning:
             'Rachels’s characterization of morality as the effort to guide one’s conduct by **reason**—doing what there are the best reasons for doing—while giving **equal weight to the interests of each individual affected**.',
+          simpleMeaningHi:
+            'James Rachels की **Minimum Conception of Morality** के मुताबिक नैतिकता का बुनियादी मतलब है **तर्क (`reason`)** के आधार पर काम करना और हर प्रभावित व्यक्ति के हितों को बराबर महत्व देना, न कि अंधी भावना या स्वार्थ से चलना।',
           contrastTerm: 'Emotivism / Arbitrary Dogma / Self-Interest',
           sourceAnchor: 'James Rachels (2007), The Right Thing to Do',
         },
@@ -826,6 +870,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Forced choice between two competing moral horns (`Greek: di-lemma`).',
           technicalMeaning:
             'A conflict where every available option breaches or compromises a genuine moral duty (`right vs. right`), leaving justified **moral residue** (`regret, duty of transparency, repair`) rather than clean absolution.',
+          simpleMeaningHi:
+            '**Ethical Dilemma** तब आता है जब दो सच्चे नैतिक कर्तव्य आपस में टकराएँ (`right vs. right`) और किसी एक को चुनने पर **moral residue** (`खेद, पारदर्शिता और सुधार की ज़िम्मेदारी`) बचता है; यह सीधे स्वार्थ के लालच (`Moral Temptation`) से अलग है।',
           contrastTerm: 'Moral Temptation (`Right vs. Selfish Wrong`)',
           sourceAnchor: 'Rachels (2007); Majumdar (2010)',
         },
@@ -835,6 +881,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Coherence between moral goals and methods; fairness across generations.',
           technicalMeaning:
             'The dual requirement that public policy goals (`such as Sustainable Development Goals`) be pursued only through morally justifiable means (`Shastri 2015`) and weigh the environmental and economic rights of **future generations** (`Jamieson 1993; Singer 2011`).',
+          simpleMeaningHi:
+            '**Ends–Means Relation** का मतलब है कि अच्छे लक्ष्य (`जैसे Sustainable Development Goals`) केवल नैतिक साधनों से ही हासिल किए जाने चाहिए (`Shastri 2015`), और **Intergenerational Equity** कहती है कि आज की नीतियों में भविष्य की पीढ़ियों के पर्यावरण व आर्थिक अधिकारों का भी ध्यान रखा जाए।',
           contrastTerm: 'Machiavellian Instrumentalism & Temporal Discounting',
           sourceAnchor: 'Shastri (2015, pp. 24–31); Jamieson (1993, pp. 313–328)',
         },
@@ -855,17 +903,26 @@ const suite: CourseStudySuite = {
         topic: 'Foundational values: non-partisanship vs. neutrality and compassion',
         sourceAnchor: 'Government of India (2007), 2nd ARC Report; Sheeran (2007)',
         stem: 'In public administration ethics (`2nd ARC 2007; Sheeran 2007`), how does **non-partisanship** relate to **neutrality** and **compassion**?',
+        stemHi: 'लोक प्रशासन नैतिकता (`2nd ARC 2007; Sheeran 2007`) में **non-partisanship** का संबंध **neutrality** और **compassion** से कैसे जुड़ता है?',
         options: [
           'Non-partisanship requires political impartiality toward competing parties while remaining anchored to constitutional justice and active compassion toward the vulnerable.',
           'Non-partisanship requires total moral indifference to whether public policies harm or help marginalized citizens.',
           'Neutrality means civil servants must publicly campaign for whichever party wins an election in order to show loyalty.',
           'Compassion authorizes administrators to ignore statutory equality whenever a personal acquaintance requests help.',
         ],
+        optionsHi: [
+          'Non-partisanship राजनीतिक दलों के प्रति निष्पक्षता माँगता है, जबकि अधिकारी को संवैधानिक न्याय और कमज़ोर वर्गों के प्रति सक्रिय करुणा से जोड़े रखता है।',
+          'Non-partisanship का मतलब है इस बात से पूरी तरह उदासीन रहना कि सरकारी नीतियाँ हाशिए के नागरिकों को फायदा पहुँचा रही हैं या नुकसान।',
+          'Neutrality का अर्थ है कि चुनाव जीतने वाली किसी भी पार्टी के लिए सिविल सेवकों को वफ़ादारी दिखाने हेतु सार्वजनिक प्रचार करना चाहिए।',
+          'Compassion अधिकारियों को अधिकार देता है कि जब कोई निजी परिचित मदद माँगे तो वे कानूनी समानता को अनदेखा कर दें।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Non-partisanship** insulates the civil service from partisan political alignment—providing objective advice to any duly elected government—without degenerating into moral apathy, because **compassion** and **constitutional justice** still govern lawful discretion (`2nd ARC 2007; Sheeran 2007`).',
         teachingTakeaway:
           '**Impartial toward political parties (`non-partisanship`) ≠ indifferent toward human suffering or constitutional values (`compassion & justice`).**',
+        explanationHi:
+          '**Non-partisanship** सिविल सेवा को दलीय राजनीति से अलग रखकर हर चुनी हुई सरकार को निष्पक्ष सलाह देने में मदद करता है, लेकिन इसका मतलब नैतिक उदासीनता नहीं है। **Compassion** और संवैधानिक न्याय अधिकारी को कमज़ोर नागरिकों के प्रति संवेदनशील बनाए रखते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Weberian Value-Blindness Caricature',
@@ -892,17 +949,26 @@ const suite: CourseStudySuite = {
         topic: 'Michael Davis (1996) — Complicity Theory vs. Standard Theory of whistleblowing',
         sourceAnchor: 'Michael Davis (1996), “Some paradoxes of whistleblowing”, pp. 3–19',
         stem: 'In *“Some Paradoxes of Whistleblowing”* (`1996`), what core shift does **Michael Davis** propose against the **Standard Theory** of whistleblowing?',
+        stemHi: '*"Some Paradoxes of Whistleblowing"* (`1996`) में **Michael Davis**, whistleblowing की **Standard Theory** के ख़िलाफ़ कौन-सा बड़ा बदलाव प्रस्तावित करते हैं?',
         options: [
           'He argues whistleblowing is morally permissible only if internal complaints are banned and external publicity guarantees 100% policy reversal.',
           'He replaces the tragedy of “loyalty vs. heroism” with **Complicity Theory**: insiders must blow the whistle to avoid morally participating in serious organizational wrongdoing.',
           'He contends organizational loyalty unconditionally overrides public safety whenever an employee signed a non-disclosure agreement.',
           'He limits justified whistleblowing exclusively to financial embezzlement, excluding safety or environmental hazards.',
         ],
+        optionsHi: [
+          'वे कहते हैं कि whistleblowing तभी नैतिक है जब अंदरूनी शिकायतों पर रोक हो और बाहर बोलने से 100% नीति बदलने की गारंटी हो।',
+          'वे "loyalty बनाम heroism" की उलझन की जगह **Complicity Theory** रखते हैं: गंभीर गलत काम में नैतिक रूप से शामिल होने से बचने के लिए अंदरूनी व्यक्ति को आवाज़ उठानी चाहिए।',
+          'वे तर्क देते हैं कि अगर कर्मचारी ने non-disclosure agreement साइन किया है, तो संगठन के प्रति वफ़ादारी हमेशा जन-सुरक्षा से ऊपर होती है।',
+          'वे उचित whistleblowing को केवल आर्थिक गबन तक सीमित रखते हैं और सुरक्षा या पर्यावरण के खतरों को बाहर कर देते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Davis (1996)** argues the Standard Theory creates paradoxes by treating whistleblowing as disloyal heroism gated by likely success; on his **Complicity Theory**, remaining silent while one’s work contributes to serious moral wrong makes the insider **complicit**, grounding a direct duty to speak up.',
         teachingTakeaway:
           '**Davis (1996):** Whistleblowing is not supererogatory betrayal of loyalty—it is **refusing complicity in serious organizational wrongdoing**.',
+        explanationHi:
+          '**Davis (`1996`)** बताते हैं कि Standard Theory whistleblowing को वफ़ादारी से गद्दारी और भारी जोखिम भरी वीरता मानकर विरोधाभास पैदा करती है। उनकी **Complicity Theory** कहती है कि जब आपकी चुप्पी और काम किसी गंभीर गलत काम को आगे बढ़ाए, तो बोलना complicity से बचने का सीधा कर्तव्य है।',
         distractorAnalysis: {
           0: {
             trapName: 'Standard Theory Hyper-Restriction',
@@ -929,17 +995,26 @@ const suite: CourseStudySuite = {
         topic: 'Conflict of interest without proven bribery',
         sourceAnchor: 'OECD (2020), Public Integrity Handbook; 2nd ARC (2007)',
         stem: 'Evaluate the Assertion and Reason regarding **Conflict of Interest**:\n**Assertion [A]:** A public official who participates in awarding a state contract to her spouse’s firm violates integrity norms even if she genuinely believes the bid was the best and took no kickback.\n**Reason [R]:** Under OECD (`2020`) and 2nd ARC (`2007`) frameworks, actual, potential, and perceived conflicts of interest erode public trust and require proactive disclosure and recusal.',
+        stemHi: '**Conflict of Interest** के बारे में इस Assertion और Reason का मूल्यांकन करें:\n**Assertion [A]:** यदि कोई सरकारी अधिकारी अपने जीवनसाथी की कंपनी को ठेका देने की प्रक्रिया में भाग लेती है, तो वह तब भी integrity नियमों का उल्लंघन करती है जब उसे सचमुच लगे कि बोली सबसे अच्छी थी और उसने कोई रिश्वत न ली हो।\n**Reason [R]:** OECD (`2020`) और 2nd ARC (`2007`) के ढाँचों के तहत actual, potential और perceived conflicts of interest जन-विश्वास को नुकसान पहुँचाते हैं और इनके लिए समय पर disclosure व recusal ज़रूरी है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, because integrity is violated only when substandard goods are delivered.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, क्योंकि integrity का उल्लंघन तभी होता है जब घटिया सामान की आपूर्ति हो।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'A **conflict of interest** is a structural condition (`actual, potential, or perceived`) compromising or visibly threatening impartiality (`OECD 2020; 2nd ARC 2007`), regardless of whether cash changed hands—making disclosure and recusal mandatory.',
         teachingTakeaway:
           '**Conflict of interest ≠ completed bribery:** Structural entanglement without disclosure/recusal already breaches **public integrity**.',
+        explanationHi:
+          '**Conflict of interest** केवल रिश्वत लेने तक सीमित नहीं है—यह एक संरचनात्मक स्थिति (`actual, potential या perceived`) है जो निष्पक्षता पर सवाल खड़ा करती है। इसलिए **OECD (`2020`)** और **2nd ARC (`2007`)** बिना रिश्वत के भी disclosure और recusal को अनिवार्य मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Explanation Trap',
@@ -966,17 +1041,26 @@ const suite: CourseStudySuite = {
         topic: 'Coercive vs. collusive corruption and whistleblower protection',
         sourceAnchor: '2nd ARC (2007); OECD (2020)',
         stem: 'Consider the following statements grounded in **2nd ARC (2007)** and **OECD (2020)**:\n**I.** In **collusive corruption**, both the bribe-giver and the public official profit jointly at the expense of the public exchequer, reducing spontaneous victim complaints.\n**II.** **Rule of law** requires that administrative discretion be unbounded so officials can reward loyal allies flexibly.\n**III.** Effective **whistleblower protection** shields identity and blocks workplace retaliation so moral dissent does not require personal ruin.\nWhich of the statements above are **correct**?',
+        stemHi: '**2nd ARC (`2007`)** और **OECD (`2020`)** पर आधारित इन कथनों पर विचार करें:\n**I.** **Collusive corruption** में रिश्वत देने वाला और सरकारी अधिकारी दोनों मिलकर सरकारी खजाने के नुकसान पर फायदा कमाते हैं, जिससे शिकायत करने वाला कोई तुरंत पीड़ित सामने नहीं आता।\n**II.** **Rule of law** माँग करता है कि प्रशासनिक विवेकाधिकार पर कोई सीमा न हो ताकि अधिकारी वफ़ादार साथियों को खुलकर इनाम दे सकें।\n**III.** प्रभावी **whistleblower protection** पहचान छिपाकर और दफ़्तरी बदले की कार्रवाई रोककर यह सुनिश्चित करता है कि सच बोलने पर व्यक्ति का जीवन बर्बाद न हो।\nऊपर दिए गए कथनों में से कौन-से **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I only',
           'I and III only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I',
+          'केवल I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I** (`collusive corruption hides mutual enrichment without an immediate complainant`) and **III** (`anti-retaliation & identity safeguards`) are core insights of **2nd ARC (2007)** and **OECD (2020)**; Statement **II** inverts **rule of law**, which constrains discretion under impartial rules.',
         teachingTakeaway:
           '**Collusive corruption** lacks an immediate complaining victim (`unlike coercive extortion`), making **whistleblower protection and transparency** indispensable.',
+        explanationHi:
+          'कथन **I** (`collusive corruption में दोनों पक्षों को लाभ होने से शिकायतकर्ता नहीं होता`) और **III** (`whistleblower की पहचान व सुरक्षा`) **2nd ARC (`2007`)** और **OECD (`2020`)** के प्रमुख बिंदु हैं। कथन **II** गलत है क्योंकि rule of law मनमाने विवेकाधिकार को सीमित करता है, बढ़ाता नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Discretionary Patronage Trap',
@@ -1003,17 +1087,26 @@ const suite: CourseStudySuite = {
         topic: 'Deontic structure of Davis’s Complicity Principle',
         sourceAnchor: 'Michael Davis (1996), pp. 3–19',
         stem: 'Let `W(x)` = “insider `x`’s ongoing role contributes to serious wrong `G`”, `S(x)` = “`x` remains silent”, `C(x)` = “`x` is morally complicit in `G`”, and `O(φ)` = “it is morally obligatory that `φ`”.\nGiven **Michael Davis’s (1996)** Complicity Principle:\n1. `∀x ((W(x) ∧ S(x)) → C(x))`\n2. `∀x O(¬C(x))` (`every agent is obligated not to be complicit in serious wrong`)\n3. For engineer `a`, `W(a)` holds (`silence enables unsafe bridge approval`).\nWhich deontic conclusion follows validly under standard closure of obligation (`O(¬(W(a) ∧ S(a)))` given fixed `W(a)` unless exited/spoken)?',
+        stemHi: 'मान लें `W(x)` = "अंदरूनी व्यक्ति `x` का जारी काम गंभीर गलत काम `G` में मदद कर रहा है", `S(x)` = "`x` चुप रहता है", `C(x)` = "`x` गंभीर गलत काम `G` में नैतिक रूप से complicit है", और `O(φ)` = "यह नैतिक रूप से अनिवार्य है कि `φ`"।\n**Michael Davis (`1996`)** के Complicity Principle के अनुसार:\n1. `∀x ((W(x) ∧ S(x)) → C(x))`\n2. `∀x O(¬C(x))` (`हर व्यक्ति का कर्तव्य है कि वह गंभीर गलत काम में complicit न हो`)\n3. इंजीनियर `a` के लिए `W(a)` सच है (`उसकी चुप्पी असुरक्षित पुल को मंज़ूरी दिलाती है`)।\nदायित्व के मानक तार्किक नियम से कौन-सा deontic निष्कर्ष सही निकलता है?',
         options: [
           'Given `W(a)` (`ongoing contribution unless speaking up`), `a` is morally obligated not to remain silent (`O(¬S(a))`—blowing the whistle to avoid complicity).',
           'Because `O(¬C(a))` holds, `a` is automatically excused from complicity even if `S(a)` remains true.',
           'Whenever `¬S(a)` fails to stop `G` (`external outcome fails`), `O(¬S(a))` becomes logically false.',
           'Organizational loyalty entails `O(S(a))`, proving `C(a)` is morally praiseworthy.',
         ],
+        optionsHi: [
+          '`W(a)` के सच होने पर, `a` का नैतिक कर्तव्य है कि वह चुप न रहे (`O(¬S(a))`—यानी complicity से बचने के लिए whistle blow करे)।',
+          'चूँकि `O(¬C(a))` सच है, इसलिए `S(a)` सच होने पर भी `a` अपने-आप complicity से बरी हो जाता है।',
+          'जब भी `¬S(a)` बाहरी नुकसान `G` को रोक न पाए, तो `O(¬S(a))` तार्किक रूप से गलत हो जाता है।',
+          'संगठन के प्रति वफ़ादारी से `O(S(a))` निकलता है, जिससे `C(a)` नैतिक रूप से सराहनीय साबित होता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'From `(W(a) ∧ S(a)) → C(a)` and `O(¬C(a))`, contraposition plus fixed participation `W(a)` yields `O(¬S(a))`: **to avoid forbidden complicity, `a` must not remain silent** (`Davis 1996`).',
         teachingTakeaway:
           '**Contrapositive of Complicity:** `(Contribution ∧ Silence) → Complicity`, plus `Duty(¬Complicity)` ⊢ **`Duty(¬Silence)`** whenever ongoing work contributes to serious wrong.',
+        explanationHi:
+          '`(W(a) ∧ S(a)) → C(a)` और `O(¬C(a))` से, चूँकि `W(a)` मौजूद है, इसलिए complicity से बचने का एकमात्र रास्ता है `O(¬S(a))`—अर्थात चुप न रहना। यही Davis (`1996`) के Complicity सिद्धांत का मूल तार्किक निचोड़ है।',
         distractorAnalysis: {
           1: {
             trapName: 'Deontic Wishful-Thinking Fallacy',
@@ -1044,17 +1137,26 @@ const suite: CourseStudySuite = {
         topic: 'Meaning and scope of probity vs. mere legality',
         sourceAnchor: '2nd ARC (2007); Sheeran (2007); OECD (2020)',
         stem: 'Which characterization best captures the **meaning and scope of probity** in democratic governance (`2nd ARC 2007`)?',
+        stemHi: 'लोकतांत्रिक शासन (`2nd ARC 2007`) में **probity** के अर्थ और दायरे को कौन-सा विवरण सबसे सही ढंग से बताता है?',
         options: [
           'Strict adherence to criminal law alone, leaving discretionary favoritism unexamined.',
           'Complete moral uprightness, procedural fairness, transparency, and faithful stewardship of public trust beyond bare legal compliance.',
           'Maximizing administrative speed by bypassing citizen consultation and audit trails.',
           'Delegating all ethical decisions to automated software so officials bear zero moral accountability.',
         ],
+        optionsHi: [
+          'केवल आपराधिक कानून का सख्त पालन करना, और विवेकाधीन पक्षपात पर कोई ध्यान न देना।',
+          'केवल कानूनी औपचारिकता से आगे बढ़कर पूरी नैतिक ईमानदारी, प्रक्रियात्मक निष्पक्षता, पारदर्शिता और जन-विश्वास की सच्ची देखभाल।',
+          'नागरिक परामर्श और audit trails को छोड़कर प्रशासनिक रफ़्तार को अधिकतम करना।',
+          'सभी नैतिक फैसले automated software को सौंप देना ताकि अधिकारियों की कोई नैतिक जवाबदेही न रहे।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Probity** (`2nd ARC 2007; OECD 2020`) signifies positive ethical rectitude, trustworthiness, transparent procedures, and faithful stewardship of public office—not merely avoiding criminal prosecution.',
         teachingTakeaway:
           '**Probity = Positive uprightness & public trustworthiness**, far wider than “not getting caught breaking a statute.”',
+        explanationHi:
+          '**Probity** (`2nd ARC 2007; OECD 2020`) का अर्थ केवल कानून तोड़ने से बचना या पकड़े न जाना नहीं है। इसका मतलब है सकारात्मक नैतिक सीधापन, निष्पक्ष प्रक्रिया, पारदर्शिता और जनता के भरोसे की ईमानदार रखवाली।',
         distractorAnalysis: {
           0: {
             trapName: 'Bare Legalism Reduction',
@@ -1081,17 +1183,26 @@ const suite: CourseStudySuite = {
         topic: 'Instruments of ethical governance: Code of Ethics, Code of Conduct, Citizen Charter, RTI, E-Governance',
         sourceAnchor: '2nd ARC (2007); OECD (2020)',
         stem: 'Assess the following claims about **instruments of ethical governance**:\n**I.** A **Code of Ethics** sets broad, aspirational public values, whereas a **Code of Conduct** states concrete, enforceable behavioral rules.\n**II.** **Citizen Charters** transform citizens from passive supplicants into service recipients with declared timelines and grievance mechanisms.\n**III.** **RTI** institutionalizes a presumption of openness, while **E-Governance** creates digital audit trails that reduce discretionary middlemen.\nWhich statements are **accurate**?',
+        stemHi: '**नैतिक शासन के उपकरणों (`instruments of ethical governance`)** के बारे में इन दावों का आकलन करें:\n**I.** **Code of Ethics** व्यापक, प्रेरक सार्वजनिक मूल्य तय करता है, जबकि **Code of Conduct** ठोस और दंडनीय व्यवहार नियम बताता है।\n**II.** **Citizen Charters** नागरिकों को लाचार याचक के बजाय स्पष्ट समय-सीमा और शिकायत निवारण के अधिकार वाले सेवा-प्राप्तकर्ता बनाते हैं।\n**III.** **RTI** खुलेपन की व्यवस्था स्थापित करता है, जबकि **E-Governance** डिजिटल audit trails बनाकर बिचौलियों और मनमानी को कम करता है।\nइनमें से कौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I, II, and III',
           'I and III only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III सभी',
+          'केवल I और III',
+        ],
         correctIndex: 2,
         correctExplanation:
           'All three statements accurately capture how **Code of Ethics, Code of Conduct, Citizen Charters, RTI, and E-Governance** operate as mutually reinforcing pillars of probity and accountability (`2nd ARC 2007; OECD 2020`).',
         teachingTakeaway:
           'Governance mechanisms work as an **ecosystem**: **values (`Code of Ethics`) + rules (`Code of Conduct`) + standards (`Citizen Charter`) + openness (`RTI`) + auditability (`E-Governance`)**.',
+        explanationHi:
+          'तीनों कथन सही हैं क्योंकि **Code of Ethics**, **Code of Conduct**, **Citizen Charters**, **RTI** और **E-Governance** एक-दूसरे के पूरक ecosystem की तरह काम करते हैं (`2nd ARC 2007; OECD 2020`)। ये मूल्य, नियम, सेवा-मानक, पारदर्शिता और डिजिटल जवाबदेही को एक साथ जोड़ते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omission of Transparency/Digital Mechanisms',
@@ -1118,17 +1229,26 @@ const suite: CourseStudySuite = {
         topic: 'Utilitarian vs. rights-based policy ethics',
         sourceAnchor: 'Sheeran (2007); Peetush (2015)',
         stem: 'Examine the Assertion and Reason on **Policy Ethics**:\n**Assertion [A]:** A public policy maximizing aggregate economic utility can still be morally unjustifiable under a rights-based governance framework.\n**Reason [R]:** Rights-based policy ethics treats fundamental human dignity, due process, and non-discrimination as moral side-constraints that cannot be overridden merely to boost majority welfare.',
+        stemHi: '**Policy Ethics** पर इस Assertion और Reason की जाँच करें:\n**Assertion [A]:** कुल आर्थिक utility को अधिकतम करने वाली लोक नीति भी rights-based governance के ढाँचे में नैतिक रूप से अनुचित हो सकती है।\n**Reason [R]:** Rights-based policy ethics बुनियादी मानवीय गरिमा, due process और गैर-भेदभाव को ऐसे moral side-constraints मानता है जिन्हें केवल बहुसंख्यक कल्याण बढ़ाने के लिए नहीं कुचला जा सकता।',
         options: [
           '[A] is true, but [R] is false because rights-based ethics rejects all consideration of human welfare.',
           '[A] is false, because democratic governments must always obey pure utilitarian cost–benefit totals.',
           'Both [A] and [R] are true, but [R] does not explain [A].',
           'Both [A] and [R] are true, and [R] directly explains [A].',
         ],
+        optionsHi: [
+          '[A] सही है, पर [R] गलत है क्योंकि rights-based ethics मानवीय कल्याण के हर विचार को खारिज करता है।',
+          '[A] गलत है, क्योंकि लोकतांत्रिक सरकारों को हमेशा शुद्ध utilitarian cost–benefit जोड़ का पालन करना होता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं करता।',
+          '[A] और [R] दोनों सही हैं, और [R] सीधे [A] की व्याख्या करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Rights-based policy ethics** (`Sheeran 2007; Peetush 2015`) imposes deontological constraints protecting vulnerable individuals and minorities from being sacrificed to aggregate majoritarian utility—directly explaining why a high-utility policy can still be unjust.',
         teachingTakeaway:
           '**Utilitarianism** evaluates net totals; **Rights-based ethics** guards individual thresholds (`“No minority sacrificed purely for majority gain”`).',
+        explanationHi:
+          '**Rights-based policy ethics** (`Sheeran 2007; Peetush 2015`) यह सीमा तय करता है कि कुल आर्थिक लाभ या बहुसंख्यक सुविधा के नाम पर किसी कमज़ोर व्यक्ति या अल्पसंख्यक के बुनियादी अधिकार नहीं छीने जा सकते। इसलिए उच्च utility वाली नीति भी अधिकारों का हनन करने पर अनैतिक मानी जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Welfare Caricature of Rights',
@@ -1155,17 +1275,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-cultural governance ethics: Indian toleration & Sādhāraṇa Dharma vs. Svadharma',
         sourceAnchor: 'Peetush (2015, pp. 205–228); Majumdar (2010, pp. 293–313)',
         stem: 'In DSE 69’s cross-cultural governance readings (**Peetush 2015; Majumdar 2010**), how do **interconnectedness** and the **Sādhāraṇa Dharma vs. Svadharma** debate enrich public ethics?',
+        stemHi: 'DSE 69 के cross-cultural governance पाठों (**Peetush 2015; Majumdar 2010**) में **interconnectedness** और **Sādhāraṇa Dharma बनाम Svadharma** की बहस सार्वजनिक नैतिकता को कैसे समृद्ध करती है?',
         options: [
           'They illuminate how pluralistic political toleration (`Peetush`) and universal duties to prevent grave calamity (`Sādhāraṇa Dharma`, `Majumdar`) can ground human rights and moral overrides across cultural traditions.',
           'They prove Indian philosophy rejects universal human moral obligations in favor of rigid hereditary role-exclusivism.',
           'They argue cross-cultural ethics requires abolishing all institutional accountability in favor of private intuition.',
           'They claim Western and Indian governance concepts share zero common normative vocabulary.',
         ],
+        optionsHi: [
+          'वे दिखाते हैं कि बहुलतावादी राजनीतिक सहिष्णुता (`Peetush`) और गंभीर आपदा रोकने के सार्वभौमिक कर्तव्य (`Sādhāraṇa Dharma`, `Majumdar`) अलग-अलग सांस्कृतिक परंपराओं में मानवाधिकारों और नैतिक प्राथमिकताओं को मज़बूत आधार दे सकते हैं।',
+          'वे साबित करते हैं कि भारतीय दर्शन सार्वभौमिक नैतिक कर्तव्यों को नकारकर कठोर वंशानुगत भूमिकाओं का समर्थन करता है।',
+          'वे तर्क देते हैं कि cross-cultural ethics के लिए निजी अंतर्ज्ञान के पक्ष में सभी संस्थागत जवाबदेही खत्म कर देनी चाहिए।',
+          'वे दावा करते हैं कि पश्चिमी और भारतीय शासन अवधारणाओं में कोई भी साझा नैतिक शब्दावली नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Peetush (2015)** draws on multiplicity, self, and interconnectedness to articulate deep Indian political toleration supporting human rights, while **Majumdar (2010)** analyzes how universal **Sādhāraṇa Dharma** (`preventing greater calamity`) interacts with station-specific **Svadharma**.',
         teachingTakeaway:
           '**Cross-cultural governance ethics** bridges universal human-rights/integrity norms with indigenous moral categories (`interconnectedness, Sādhāraṇa Dharma`) without collapsing into relativism.',
+        explanationHi:
+          '**Peetush (`2015`)** भारतीय परंपरा में बहुलता और आपसी जुड़ाव (`interconnectedness`) के ज़रिए मानवाधिकार व राजनीतिक सहिष्णुता का आधार दिखाते हैं, जबकि **Majumdar (`2010`)** बताते हैं कि संकट में सार्वभौमिक **Sādhāraṇa Dharma** संकीर्ण भूमिका-नियम (`Svadharma`) से ऊपर उठकर जन-कल्याण की रक्षा कर सकता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Svadharma-Only Distortion',
@@ -1192,17 +1321,26 @@ const suite: CourseStudySuite = {
         topic: 'Tripartite accountability and insufficiency of legal compliance',
         sourceAnchor: 'Sheeran (2007); 2nd ARC (2007); OECD (2020)',
         stem: 'Let `L(x)` = “policy action `x` satisfies statutory legal rules”, `M(x)` = “`x` passes moral accountability (`impartial justice & compassion`)”, `I(x)` = “`x` satisfies institutional audit/oversight”, and `P(x)` = “`x` exemplifies full **probity**”.\nGiven `P(x) ↔ (L(x) ∧ M(x) ∧ I(x))`, suppose an administrator executes a strictly lawful order (`L(a)`) approved internally (`I(a)`) that deliberately exploits a statutory loophole to deny famine rations to undocumented migrants (`¬M(a)`).\nWhat follows rigorously?',
+        stemHi: 'मान लें `L(x)` = "नीतिगत कार्रवाई `x` कानूनी नियमों को पूरा करती है", `M(x)` = "`x` नैतिक जवाबदेही (`निष्पक्ष न्याय और करुणा`) पर खरी उतरती है", `I(x)` = "`x` संस्थागत audit/निगरानी से पास होती है", और `P(x)` = "`x` पूर्ण **probity** का उदाहरण है"।\nयदि `P(x) ↔ (L(x) ∧ M(x) ∧ I(x))` हो, और कोई अधिकारी एक पूरी तरह कानूनी आदेश (`L(a)`) को अंदरूनी मंज़ूरी (`I(a)`) के साथ लागू करते हुए कानूनी खामी का फायदा उठाकर बिना दस्तावेज़ वाले प्रवासियों को अकाल राशन देने से इनकार कर दे (`¬M(a)`), तो तार्किक रूप से क्या निष्कर्ष निकलता है?',
         options: [
           '`L(a) ∧ I(a)` entails `P(a)` because statutory legality suffices for public probity.',
           '`¬P(a)` follows (`probity fails despite legality and internal clearance`), exposing why legal/institutional compliance cannot replace **moral accountability**.',
           '`M(a)` must hold automatically whenever `L(a)` holds.',
           '`I(a)` contradicts `L(a)` logically in every administrative state.',
         ],
+        optionsHi: [
+          '`L(a) ∧ I(a)` से `P(a)` सिद्ध होता है क्योंकि सार्वजनिक probity के लिए कानूनी वैधता ही पर्याप्त है।',
+          '`¬P(a)` निकलता है (`कानूनी और अंदरूनी मंज़ूरी के बावजूद probity विफल है`), जो दिखाता है कि कानूनी और संस्थागत पालन **नैतिक जवाबदेही** की जगह नहीं ले सकता।',
+          'जब भी `L(a)` सच होता है तो `M(a)` अपने-आप सच हो जाता है।',
+          'हर प्रशासनिक राज्य में `I(a)` तार्किक रूप से `L(a)` का विरोध करता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Since `P(a) ↔ (L(a) ∧ M(a) ∧ I(a))` and `¬M(a)` holds, the conjunction `(L(a) ∧ M(a) ∧ I(a))` is false—hence **`¬P(a)`**, proving formally why **legal and procedural compliance alone cannot secure probity** (`Course Outcome 4; 2nd ARC 2007; Sheeran 2007`).',
         teachingTakeaway:
           '**Probity = Moral ∧ Legal ∧ Institutional accountability.** Failing **any** conjunct (`even while remaining strictly legal!`) falsifies probity.',
+        explanationHi:
+          'चूँकि `P(a) ↔ (L(a) ∧ M(a) ∧ I(a))` है और यहाँ `¬M(a)` सच है, इसलिए पूरा संयोग असत्य हो जाता है और **`¬P(a)`** निकलता है। इससे साफ दिखता है कि केवल कानूनी या प्रक्रियात्मक औपचारिकता पूरी करना सच्ची **probity** की गारंटी नहीं देता।',
         distractorAnalysis: {
           0: {
             trapName: 'Sufficiency-of-Law Fallacy',
@@ -1233,17 +1371,26 @@ const suite: CourseStudySuite = {
         topic: 'Shareholder primacy vs. stakeholder accountability',
         sourceAnchor: 'A. C. Fernando (2010), Chs. 1–2; Adrian Davies (2012)',
         stem: 'How does the **Stakeholder Accountability** model of corporate governance (`Fernando 2010 Chs. 1–2; Davies 2012`) differ from pure **Shareholder Primacy**?',
+        stemHi: 'कॉर्पोरेट गवर्नेंस का **Stakeholder Accountability** मॉडल (`Fernando 2010 Chs. 1–2; Davies 2012`) शुद्ध **Shareholder Primacy** से कैसे अलग है?',
         options: [
           'It prohibits corporations from earning profits or paying dividends to equity investors.',
           'It transfers legal ownership of factories directly to outside suppliers and NGOs.',
           'It holds boards accountable for fairly balancing impacts on all legitimate stakeholders (`employees, customers, communities, environment, and shareholders`) rather than treating equity returns as the sole corporate end.',
           'It abolishes independent audits and regulatory compliance in favor of voluntary goodwill.',
         ],
+        optionsHi: [
+          'यह कंपनियों को मुनाफ़ा कमाने या शेयरधारकों को लाभांश (`dividends`) देने से रोकता है।',
+          'यह कारखानों का कानूनी मालिकाना हक सीधे बाहरी आपूर्तिकर्ताओं और NGOs को सौंप देता है।',
+          'यह कंपनी के बोर्ड को केवल शेयर-लाभ तक सीमित न रखकर सभी वैध stakeholders (`कर्मचारियों, ग्राहकों, समुदायों, पर्यावरण और शेयरधारकों`) पर पड़ने वाले प्रभावों के संतुलित और निष्पक्ष निर्वहन के लिए जवाबदेह मानता है।',
+          'यह स्वैच्छिक सद्भावना के नाम पर स्वतंत्र audit और नियामक पालन को खत्म कर देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Stakeholder accountability** (`Fernando 2010; Davies 2012`) includes shareholders while insisting corporations must also account fairly to employees, consumers, suppliers, local communities, and the environment whose resources sustain the firm.',
         teachingTakeaway:
           '**Stakeholder model ≠ anti-profit:** It integrates **shareholders** into a wider web of fair, sustainable corporate accountability.',
+        explanationHi:
+          '**Stakeholder accountability** (`Fernando 2010; Davies 2012`) मुनाफ़ा-विरोधी नहीं है; इसमें शेयरधारक भी शामिल हैं। फ़र्क यह है कि बोर्ड को कर्मचारियों, उपभोक्ताओं, समाज और पर्यावरण के प्रति भी अपनी नैतिक और दीर्घकालिक ज़िम्मेदारी निभानी होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Profit Strawman',
@@ -1270,17 +1417,26 @@ const suite: CourseStudySuite = {
         topic: 'Corporate frauds, insider trading & corporate scandals',
         sourceAnchor: 'J. P. Sharma (2011); A. C. Fernando (2010); Adrian Davies (2012)',
         stem: 'Drawing on **J. P. Sharma (2011)** and **Adrian Davies (2012)**, why is **insider trading** condemned in corporate governance even when the corporate insider does not falsify public financial statements?',
+        stemHi: '**J. P. Sharma (`2011`)** और **Adrian Davies (`2012`)** के अनुसार, कॉर्पोरेट गवर्नेंस में **insider trading** की निंदा तब भी क्यों की जाती है जब कंपनी का अंदरूनी व्यक्ति सार्वजनिक वित्तीय खातों में कोई जालसाज़ी न करे?',
         options: [
           'Because only institutional hedge funds, never individual executives, are permitted to own company shares.',
           'Because insider trading always lowers short-term stock volatility.',
           'Because trading on material, non-public information is ethically neutral unless the firm files for bankruptcy.',
           'Because it breaches **fiduciary trust** (`misappropriating confidential corporate information`) and destroys **information symmetry and market fairness** for ordinary investors.',
         ],
+        optionsHi: [
+          'क्योंकि कंपनी के शेयर रखने की अनुमति केवल संस्थागत hedge funds को होती है, व्यक्तिगत अधिकारियों को नहीं।',
+          'क्योंकि insider trading हमेशा अल्पकालिक शेयर बाज़ार की अस्थिरता को कम कर देता है।',
+          'क्योंकि गोपनीय जानकारी पर व्यापार करना तब तक नैतिक रूप से तटस्थ है जब तक कंपनी दिवालिया न हो जाए।',
+          'क्योंकि यह **fiduciary trust** को तोड़ता है (`गोपनीय कॉर्पोरेट जानकारी का निजी दुरुपयोग`) और आम निवेशकों के लिए **information symmetry व बाज़ार की निष्पक्षता** को नष्ट करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Insider trading** misuses privileged, non-public information entrusted for corporate duties (`fiduciary breach`) and rigs capital markets against outside investors (`Sharma 2011; Fernando 2010`), eroding market confidence.',
         teachingTakeaway:
           '**Insider trading = fiduciary betrayal + rigged information asymmetry**, corrupting capital markets even without forged balance sheets.',
+        explanationHi:
+          '**Insider trading** में अंदरूनी अधिकारी कंपनी के काम के लिए सौंपी गई गोपनीय जानकारी का निजी लाभ उठाकर fiduciary विश्वास तोड़ता है (`Sharma 2011; Fernando 2010`)। इससे बाज़ार में जानकारी की असमानता पैदा होती है और आम निवेशकों का भरोसा टूटता है, भले ही बैलेंस शीट में जालसाज़ी न हुई हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Employee-Ownership Prohibition Myth',
@@ -1307,17 +1463,26 @@ const suite: CourseStudySuite = {
         topic: 'CSR, regulatory compliance, and crony capitalism',
         sourceAnchor: 'Sharma (2011); Fernando (2010); Davies (2012)',
         stem: 'Evaluate the following propositions on **Unit 3 (`Corporate Governance and Ethics`)**:\n**I.** **CSR** cannot ethically excuse fraud, unsafe labor, or pollution inside a company’s core business operations (`“greenwashing”`).\n**II.** **Crony capitalism** thrives where state officials grant selective licenses, credit, or regulatory immunity to politically favored firms, subverting both market competition and democratic rule of law.\n**III.** **Regulatory compliance** alone guarantees ethical business culture because statutory checklists cover every conceivable moral dilemma.\nWhich combination is **correct**?',
+        stemHi: '**Unit 3 (`Corporate Governance and Ethics`)** के इन कथनों का मूल्यांकन करें:\n**I.** **CSR** किसी कंपनी के मुख्य कारोबार में होने वाली धोखाधड़ी, असुरक्षित श्रम या प्रदूषण को नैतिक रूप से सही नहीं ठहरा सकता (`"greenwashing"`)।\n**II.** **Crony capitalism** तब पनपता है जब सरकारी अधिकारी राजनीतिक रूप से पसंदीदा कंपनियों को चुनिंदा लाइसेंस, कर्ज़ या कानूनी ढील देते हैं, जिससे बाज़ार की प्रतिस्पर्धा और लोकतांत्रिक कानून का शासन दोनों कमज़ोर पड़ते हैं।\n**III.** अकेला **regulatory compliance** नैतिक कारोबारी संस्कृति की गारंटी देता है क्योंकि कानूनी चेकलिस्ट हर संभावित नैतिक दुविधा को पहले से कवर कर लेती हैं।\nकौन-सा विकल्प **सही** है?',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I** (`ethics in core operations cannot be bought off via peripheral CSR`) and **II** (`crony capitalism as collusive state–corporate capture`) are central to **Sharma (2011)** and **Fernando (2010)**; Statement **III** is false because bare compliance breeds box-ticking minimalism (`Davies 2012`).',
         teachingTakeaway:
           '**Ethical business (`core`) + genuine CSR + anti-cronyism** cannot be reduced to legalistic **compliance checklists**.',
+        explanationHi:
+          'कथन **I** (`बाहरी CSR से मुख्य कारोबार की अनैतिकता नहीं ढकी जा सकती`) और **II** (`crony capitalism से प्रतिस्पर्धा व rule of law का क्षरण`) **Sharma (`2011`)** और **Fernando (`2010`)** के प्रमुख निष्कर्ष हैं। कथन **III** गलत है क्योंकि महज़ कानूनी चेकलिस्ट नैतिक संस्कृति की जगह नहीं ले सकती।',
         distractorAnalysis: {
           1: {
             trapName: 'Compliance-Checklist Illusion',
@@ -1344,17 +1509,26 @@ const suite: CourseStudySuite = {
         topic: 'Aristotelian virtue ethics in corporate roles (`Solomon 1993`) & board culture (`Davies 2012`)',
         sourceAnchor: 'Davies (2012); Fernando (2010); Suggested: R. C. Solomon (1993, pp. 201–221)',
         stem: 'Consider the Assertion and Reason on **Corporate Roles and Virtues**:\n**Assertion [A]:** Viewing corporations strictly through ruthless “survival-of-the-fittest” metaphors undermines sustainable corporate governance (`Solomon 1993; Fernando 2010`).\n**Reason [R]:** Corporations function as human moral communities (`Aristotelian polis-like associations`) whose long-term flourishing depends on role-embedded personal virtues such as trustworthiness, fairness, and integrity.',
+        stemHi: '**कॉर्पोरेट भूमिकाओं और सद्गुणों (`Corporate Roles and Virtues`)** पर इस Assertion और Reason पर विचार करें:\n**Assertion [A]:** कंपनियों को केवल निर्दयी "survival-of-the-fittest" के जंगल-नियम से देखना टिकाऊ कॉर्पोरेट गवर्नेंस को कमज़ोर करता है (`Solomon 1993; Fernando 2010`)।\n**Reason [R]:** कंपनियाँ मानवीय नैतिक समुदायों (`Aristotelian polis-like associations`) की तरह काम करती हैं जिनका दीर्घकालिक विकास भरोसे, निष्पक्षता और ईमानदारी जैसे भूमिका-आधारित सद्गुणों पर निर्भर करता है।',
         options: [
           'Both [A] and [R] are true, but [R] is unrelated to [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false because Aristotle forbade all commerce.',
           '[A] is false, because corporate ethics depends solely on external police fines.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R] का [A] से कोई संबंध नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, पर [R] गलत है क्योंकि अरस्तू ने हर तरह के व्यापार पर रोक लगाई थी।',
+          '[A] गलत है, क्योंकि कॉर्पोरेट नैतिकता केवल बाहरी पुलिस जुर्माने पर टिकी होती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**R. C. Solomon (1993)** (`complementing Fernando 2010 & Davies 2012`) applies Aristotelian virtue ethics to business, showing that corporations rely on trust, cooperation, and role virtues rather than amoral jungle warfare—directly explaining why ruthless metaphors erode governance.',
         teachingTakeaway:
           '**Solomon (1993):** Business is a **moral community** sustained by **corporate roles + personal virtues**, not an amoral Darwinian jungle.',
+        explanationHi:
+          '**R. C. Solomon (`1993`)** अरस्तू की virtue ethics को व्यापार पर लागू करते हुए दिखाते हैं कि कंपनियाँ कोई क्रूर जंगल नहीं बल्कि मानवीय सहयोग के नैतिक समुदाय हैं। भरोसे, ईमानदारी और निष्पक्षता के बिना कोई भी कॉर्पोरेट संस्थान लंबे समय तक टिकाऊ नहीं रह सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Causal Link',
@@ -1381,17 +1555,26 @@ const suite: CourseStudySuite = {
         topic: 'The Agency Problem and independent board governance (`Fernando 2010; Davies 2012`)',
         sourceAnchor: 'A. C. Fernando (2010), Chs. 1–2; Adrian Davies (2012)',
         stem: 'Why do **Fernando (2010, Chs. 1–2)** and **Davies (2012)** treat **board independence and audit-committee integrity** as decisive structural remedies to corporate governance failure?',
+        stemHi: '**Fernando (`2010, Chs. 1–2`)** और **Davies (`2012`)** कॉर्पोरेट गवर्नेंस की विफलता को रोकने के लिए **board independence** और **audit-committee integrity** को निर्णायक संरचनात्मक उपाय क्यों मानते हैं?',
         options: [
           'Because independent directors run daily factory assembly lines faster than CEOs.',
           'Because independent boards eliminate the need for any stakeholder communication or CSR.',
           'Because separation of ownership and control creates an **agency problem** (`risk of managerial self-dealing or dominant-promoter capture`) that only autonomous oversight, transparent auditing, and accountability can check.',
           'Because independent directors are legally exempt from fiduciary duty toward minority shareholders.',
         ],
+        optionsHi: [
+          'क्योंकि स्वतंत्र निदेशक CEO से ज़्यादा तेज़ी से रोज़ाना फैक्ट्री की असेंबली लाइन चलाते हैं।',
+          'क्योंकि स्वतंत्र बोर्ड होने के बाद stakeholder संवाद या CSR की कोई ज़रूरत नहीं रहती।',
+          'क्योंकि स्वामित्व और नियंत्रण के अलगाव से **agency problem** (`प्रबंधकीय स्वार्थ या प्रमुख प्रवर्तक द्वारा कब्ज़े का खतरा`) पैदा होता है, जिसे केवल स्वतंत्र निगरानी, पारदर्शी audit और जवाबदेही से रोका जा सकता है।',
+          'क्योंकि स्वतंत्र निदेशकों को अल्पसंख्यक शेयरधारकों के प्रति fiduciary कर्तव्य से कानूनी छूट होती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'When managers or controlling promoters wield vast capital without independent checks (**agency/promoter problem**), accounting fraud and self-dealing flourish; **independent directors and audit integrity** restore accountability and transparency (`Fernando 2010; Davies 2012`).',
         teachingTakeaway:
           '**Corporate governance structure (`independent boards & audit integrity`)** exists to resolve the **agency & dominant-promoter problem**.',
+        explanationHi:
+          'जब कंपनी के मालिक (`शेयरधारक`) और रोज़मर्रा के प्रबंधक या controlling promoter अलग होते हैं, तो **agency problem** और स्वार्थ-संधि का खतरा बढ़ जाता है। स्वतंत्र निदेशक और ईमानदार audit committee इस शक्ति पर संतुलन रखकर धोखाधड़ी रोकते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Operational-Management Confusion',
@@ -1422,17 +1605,26 @@ const suite: CourseStudySuite = {
         topic: 'Peter Singer (2011) — Equal Consideration of Interests vs. identical treatment',
         sourceAnchor: 'Peter Singer (2011), Practical Ethics (3rd ed.)',
         stem: 'In *Practical Ethics* (`2011`), what does **Peter Singer’s Principle of Equal Consideration of Interests** actually require in ethical decision-making?',
+        stemHi: '*Practical Ethics* (`2011`) में **Peter Singer** का **Principle of Equal Consideration of Interests** नैतिक निर्णय में असल में क्या माँगता है?',
         options: [
           'Distributing identical material goods and identical legal rules to every human being regardless of differing needs.',
           'Prioritizing the interests of one’s own citizens or kin unconditionally over everyone else’s basic survival.',
           'Rejecting factual evidence whenever emotions favor a popular policy.',
           'Giving **equal moral weight to the comparable interests of every affected being**, which often justifies *different treatment* tailored to actual needs.',
         ],
+        optionsHi: [
+          'अलग-अलग ज़रूरतों की परवाह किए बिना हर इंसान को एक जैसी भौतिक वस्तुएँ और एक जैसे कानून बाँटना।',
+          'हर स्थिति में अपने नागरिकों या रिश्तेदारों के हितों को दूसरों के बुनियादी जीवन से ऊपर रखना।',
+          'जब भावनाएँ किसी लोकप्रिय नीति के पक्ष में हों, तो ठोस तथ्यों को खारिज कर देना।',
+          'हर प्रभावित जीव के **समान स्तर के हितों को बराबर नैतिक वज़न** देना, जिसके कारण अक्सर वास्तविक ज़रूरतों के हिसाब से *अलग व्यवहार* करना ज़रूरी होता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Singer (2011)** insists **equal consideration of interests** means weighting every affected being’s comparable interests equally (`“an interest is an interest”`), which frequently demands **differentiated treatment** (`e.g., greater medical care for the gravely ill`) rather than mechanical uniformity.',
         teachingTakeaway:
           '**Singer (2011):** **Equal consideration (`equal moral weight`) ≠ identical treatment (`same external bundle`)**.',
+        explanationHi:
+          '**Singer (`2011`)** स्पष्ट करते हैं कि **equal consideration of interests** का मतलब सबको यांत्रिक रूप से एक जैसी चीज़ देना (`identical treatment`) नहीं है। इसका मतलब है हर प्रभावित व्यक्ति के बराबर हित को बराबर नैतिक महत्व देना—इसलिए ज़रूरतमंद को ज़्यादा चिकित्सा या मदद देना इसी सिद्धांत के अनुरूप है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanical Egalitarianism Confusion',
@@ -1459,17 +1651,26 @@ const suite: CourseStudySuite = {
         topic: 'James Rachels (2007) — Minimum Conception of Morality in dilemmas',
         sourceAnchor: 'James Rachels (Ed.) (2007), The Right Thing to Do (4th ed.)',
         stem: 'Evaluate the Assertion and Reason based on **James Rachels (2007)**:\n**Assertion [A]:** Ethical conflict resolution in public governance cannot rest simply on citing traditional custom or personal feelings.\n**Reason [R]:** Under Rachels’s **Minimum Conception of Morality**, conscientious moral judgment requires guiding conduct by **impartial reason**—verifying facts and giving equal consideration to every affected person’s interests.',
+        stemHi: '**James Rachels (`2007`)** के आधार पर इस Assertion और Reason का मूल्यांकन करें:\n**Assertion [A]:** लोक शासन में नैतिक विवादों का समाधान केवल पारंपरिक रीति-रिवाज़ या निजी भावनाओं के हवाले से नहीं किया जा सकता।\n**Reason [R]:** Rachels की **Minimum Conception of Morality** के अनुसार, सच्चे नैतिक निर्णय के लिए **निष्पक्ष तर्क (`impartial reason`)** से चलना ज़रूरी है—यानी तथ्यों की जाँच करना और हर प्रभावित व्यक्ति के हितों को बराबर महत्व देना।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is unrelated to [A].',
           '[A] is true, but [R] is false because Rachels reduces morality to personal emotion.',
           '[A] is false, because cultural custom is always infallible in public administration.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, पर [R] का [A] से कोई संबंध नहीं है।',
+          '[A] सही है, पर [R] गलत है क्योंकि Rachels नैतिकता को निजी भावना तक सीमित करते हैं।',
+          '[A] गलत है, क्योंकि लोक प्रशासन में सांस्कृतिक परंपरा हमेशा अचूक होती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Rachels (2007)** defines the **Minimum Conception of Morality** as guiding action by **best reasons** and **impartial concern** for all affected individuals—directly explaining why unexamined custom or subjective feelings cannot settle public ethical dilemmas.',
         teachingTakeaway:
           '**Rachels (2007):** Morality’s bedrock is **Reason (`facts + logic`) + Impartiality (`equal concern for all affected`)**.',
+        explanationHi:
+          '**Rachels (`2007`)** नैतिकता के न्यूनतम आधार को **best reasons** और हर प्रभावित व्यक्ति के प्रति **impartiality** के रूप में परिभाषित करते हैं। यही सीधे समझाता है कि केवल पुरानी आदत या निजी पसंद से शासन के कठिन नैतिक विवाद नहीं सुलझाए जा सकते।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Reason Trap',
@@ -1496,17 +1697,26 @@ const suite: CourseStudySuite = {
         topic: 'Climate ethics (`Jamieson 1993`), affirmative action (`Boxill & Boxill 2003`), and SDG ends–means (`Shastri 2015`)',
         sourceAnchor: 'Jamieson (1993); Boxill & Boxill (2003); Shastri (2015); Singer (2011)',
         stem: 'Consider three applied case claims from Unit 4’s reading orbit:\n**I.** **Dale Jamieson (1993)** notes that global warming resists simple individual-blame models because aggregate everyday emissions cause diffuse, long-range planetary harm requiring collective public policy ethics.\n**II.** **Boxill & Boxill (2003)** show affirmative action debates turn on both **backward-looking compensatory justice** and **forward-looking social equality**.\n**III.** **M. Shastri (2015)** argues that for Sustainable Development Goals, any corrupt or exploitative **means** is justified so long as GDP rises.\nWhich statements are **correct**?',
+        stemHi: 'Unit 4 के व्यावहारिक मामलों से जुड़े इन तीन कथनों पर विचार करें:\n**I.** **Dale Jamieson (`1993`)** बताते हैं कि global warming साधारण व्यक्तिगत दोष के मॉडल में फिट नहीं बैठता, क्योंकि रोज़मर्रा के सामूहिक उत्सर्जन से व्यापक और दीर्घकालिक नुकसान होता है जिसके लिए सामूहिक लोक नीति नैतिकता ज़रूरी है।\n**II.** **Boxill & Boxill (`2003`)** दिखाते हैं कि affirmative action की बहस में अतीत के अन्याय की भरपाई (`backward-looking compensatory justice`) और भविष्य की सामाजिक बराबरी (`forward-looking social equality`) दोनों तर्क शामिल होते हैं।\n**III.** **M. Shastri (`2015`)** तर्क देते हैं कि Sustainable Development Goals के लिए जब तक GDP बढ़े, तब तक किसी भी भ्रष्ट या शोषणकारी **साधन (`means`)** को अपनाना जायज़ है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and III only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** (`Jamieson 1993` on diffuse climate causation) and **II** (`Boxill & Boxill 2003` on dual justifications for affirmative action) are accurate; Statement **III** directly inverts **Shastri (2015)**, who insists ethical **means** are integral to sustainable **ends**.',
         teachingTakeaway:
           '**Applied Governance Cases:** Climate demands **collective/intergenerational ethics (`Jamieson/Singer`)**; affirmative action weighs **compensatory + forward equality (`Boxill & Boxill`)**; SDGs reject **ends-justify-corrupt-means (`Shastri`)**.',
+        explanationHi:
+          'कथन **I** (`Jamieson 1993` का जलवायु नैतिकता विश्लेषण) और **II** (`Boxill & Boxill 2003` का affirmative action ढाँचा) बिल्कुल सही हैं। कथन **III** गलत है क्योंकि **Shastri (`2015`)** ज़ोर देते हैं कि टिकाऊ विकास के लक्ष्य केवल नैतिक और गैर-भ्रष्ट साधनों से ही पूरे किए जा सकते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Machiavellian SDG Trap',
@@ -1533,17 +1743,26 @@ const suite: CourseStudySuite = {
         topic: 'Moral dilemma structure vs. moral temptation and moral residue',
         sourceAnchor: 'Rachels (2007); Majumdar (2010); Shastri (2015)',
         stem: 'Let `D₁` and `D₂` represent two prima facie public duties (`e.g., D₁ = “follow standard 21-day tender rule”`, `D₂ = “deliver emergency flood rations tonight to save lives”`). In an emergency where `¬◇(D₁ ∧ D₂)` (`both cannot be jointly fulfilled`), an official satisfies `D₂` via transparent emergency protocol while breaching `D₁`.\nWhich formal diagnosis accurately captures a **genuine ethical dilemma (`with moral residue`)** rather than mere **moral temptation**?',
+        stemHi: 'मान लें `D₁` और `D₂` दो prima facie सार्वजनिक कर्तव्य हैं (`जैसे D₁ = "21 दिन की मानक टेंडर प्रक्रिया अपनाना"`, `D₂ = "जान बचाने के लिए आज रात बाढ़ राशन पहुँचाना"`)। ऐसी आपात स्थिति में जहाँ `¬◇(D₁ ∧ D₂)` (`दोनों एक साथ संभव नहीं`), एक अधिकारी पारदर्शी आपात प्रोटोकॉल के तहत `D₂` पूरा करता है और `D₁` को छोड़ता है।\nकौन-सा विश्लेषण मात्र **moral temptation** के बजाय **सच्चे ethical dilemma (`with moral residue`)** को सही ढंग से पकड़ता है?',
         options: [
           'Because `D₂` overrides `D₁` in the emergency, `D₁` ceases to exist as a valid institutional norm forever (`zero moral residue`).',
           'Because `¬◇(D₁ ∧ D₂)`, the official faces no moral norm at all and may award emergency contracts secretly to relatives.',
           'Both `O(D₁)` and `O(D₂)` hold prima facie, `¬◇(D₁ ∧ D₂)` forces overriding `D₁` under **Sādhāraṇa Dharma / proportionality**, leaving **moral residue (`duty of transparent disclosure, audit, and restoring rule-of-law`)**.',
           'A genuine dilemma occurs only when an official chooses between public duty `D₁` and a private cash bribe `B`.',
         ],
+        optionsHi: [
+          'चूँकि आपात स्थिति में `D₂`, `D₁` से ऊपर है, इसलिए `D₁` एक वैध संस्थागत नियम के रूप में हमेशा के लिए समाप्त हो जाता है (`zero moral residue`)।',
+          'चूँकि `¬◇(D₁ ∧ D₂)` है, इसलिए अधिकारी पर कोई नैतिक नियम लागू नहीं होता और वह चुपचाप रिश्तेदारों को आपात ठेके दे सकता है।',
+          '`O(D₁)` और `O(D₂)` दोनों prima facie लागू हैं; `¬◇(D₁ ∧ D₂)` की स्थिति में **Sādhāraṇa Dharma / proportionality** के तहत `D₁` को लाँघने पर भी **moral residue (`पारदर्शी घोषणा, audit और नियम-बहाली की ज़िम्मेदारी`)** बना रहता है।',
+          'सच्चा dilemma तभी होता है जब अधिकारी को सार्वजनिक कर्तव्य `D₁` और निजी रिश्वत `B` में से चुनना पड़े।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In a true **ethical dilemma** (`prima facie O(D₁) ∧ O(D₂)` with `¬◇(D₁ ∧ D₂)`), overriding a procedural duty to prevent calamity (`Sādhāraṇa Dharma`, `Majumdar 2010`) does *not* erase institutional accountability—leaving **moral residue** discharged through transparency, proportionality, and post-crisis audit.',
         teachingTakeaway:
           '**Genuine Dilemma (`O(D₁) ∧ O(D₂) ∧ ¬◇(D₁ ∧ D₂)`)** ≠ **Temptation (`Duty vs. Bribe`)**: overriding `D₁` leaves **moral residue (`transparency & repair`)**.',
+        explanationHi:
+          'सच्चे **ethical dilemma** (`O(D₁) ∧ O(D₂)` और `¬◇(D₁ ∧ D₂)`) में दो वास्तविक कर्तव्य टकराते हैं। जन-सुरक्षा (`Sādhāraṇa Dharma`, `Majumdar 2010`) के लिए सामान्य टेंडर नियम को अस्थायी रूप से छोड़ने पर भी प्रक्रियागत जवाबदेही खत्म नहीं होती—बल्कि **moral residue** के रूप में पारदर्शिता, लिखित कारण और बाद के audit का दायित्व बना रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Zero-Residue Erasure Fallacy',
@@ -1570,17 +1789,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-course synthesis: ethical reasoning vs. legalistic compliance in case resolution',
         sourceAnchor: 'Singer (2011); Rachels (2007); Prasad (2010); 2nd ARC (2007)',
         stem: 'Across Units 1–4 of **DSE 69**, when an administrator resolves a high-stakes governance case (`e.g., hazardous industrial siting backed by technically valid permits`), which decision protocol best fulfills the course’s learning outcomes?',
+        stemHi: '**DSE 69** की Units 1–4 के अनुसार, जब कोई प्रशासक किसी गंभीर शासन मामले (`जैसे तकनीकी रूप से वैध परमिट वाले खतरनाक कारखाने की स्थापना`) को सुलझाता है, तो कौन-सा निर्णय तरीका पाठ्यक्रम के सीखने के लक्ष्यों को सबसे बेहतर पूरा करता है?',
         options: [
           'Accept the valid permit uncritically because regulatory compliance exhausts administrative responsibility.',
           'Leak confidential files anonymously to partisan rivals while ignoring internal safety audits and factual verification.',
           'Defer exclusively to the highest-paying corporate stakeholder’s economic forecast.',
           'Combine **factual/stakeholder analysis (`Rachels 2007`)**, **equal consideration & rights floors (`Singer 2011; Sheeran 2007`)**, **conflict-of-interest/RTI transparency (`2nd ARC 2007; OECD 2020`)**, and **documented institutional accountability**.',
         ],
+        optionsHi: [
+          'वैध परमिट को बिना सवाल स्वीकार कर लेना क्योंकि कानूनी औपचारिकता से प्रशासनिक ज़िम्मेदारी पूरी हो जाती है।',
+          'आंतरिक सुरक्षा audit और तथ्यों की जाँच छोड़कर गोपनीय फाइलें गुमनाम रूप से राजनीतिक विरोधियों को लीक कर देना।',
+          'केवल सबसे ज़्यादा पैसा लगाने वाले कॉर्पोरेट पक्ष के आर्थिक अनुमान को अंतिम मान लेना।',
+          '**तथ्य व stakeholder विश्लेषण (`Rachels 2007`)**, **equal consideration व अधिकार-सीमाएँ (`Singer 2011; Sheeran 2007`)**, **conflict-of-interest/RTI पारदर्शिता (`2nd ARC 2007; OECD 2020`)**, और **लिखित संस्थागत जवाबदेही** को एक साथ जोड़ना।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'DSE 69 integrates **philosophical reasoning** (`Rachels’s impartial facts/reasons, Singer’s equal consideration, rights-based limits`) with **institutional integrity mechanisms** (`conflict disclosure, RTI, independent audit, ethical leadership`) rather than stopping at bare permit legality.',
         teachingTakeaway:
           '**DSE 69 Mastery Formula:** **Impartial Moral Reasoning (`Unit 4`) + Rights/Utilitarian Audit (`Unit 2`) + Stakeholder/Anti-Crony Scrutiny (`Unit 3`) + Integrity & Transparency Safeguards (`Unit 1`)**.',
+        explanationHi:
+          'DSE 69 का पूरा सार नैतिक दर्शन (`Rachels के निष्पक्ष तथ्य व तर्क, Singer का equal consideration, rights-based सीमाएँ`) और संस्थागत ईमानदारी के उपकरणों (`conflict disclosure, RTI, स्वतंत्र audit`) को एक साथ जोड़ने में है। केवल वैध परमिट या गुप्त लीक से सच्चा नैतिक शासन नहीं बनता।',
         distractorAnalysis: {
           0: {
             trapName: 'Procedural Legalism Trap',
@@ -1611,6 +1839,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Public Values, Pathologies & Whistleblowing',
         instruction: 'Match each governance concept or thesis in Column A with its exact analytical characterization in Column B.',
+        instructionHi:
+          'Column A की प्रत्येक शासन अवधारणा या सिद्धांत को Column B में उसकी सटीक व्याख्या से मिलाएँ।',
         columnAHeader: 'Concept / Thesis',
         columnBHeader: 'Analytical Characterization',
         pairs: [
@@ -1619,24 +1849,32 @@ const suite: CourseStudySuite = {
             left: 'Michael Davis (1996): Complicity Theory',
             right: 'Insiders must blow the whistle to avoid morally participating through silence in serious organizational wrongdoing',
             rationale: 'Replaces the Standard Theory’s “loyalty vs. heroism” paradox with an agent-centered duty of non-complicity (`Davis 1996, pp. 3–19`).',
+            rationaleHi:
+              'Michael Davis (`1996`) की **Complicity Theory** कहती है कि कर्मचारी को गंभीर गलत काम में चुप्पी से भागीदार बनने से बचने के लिए whistle blow करना चाहिए, न कि किसी विरोधाभासी वीरता के लिए।',
           },
           {
             id: 'u1_p2',
             left: 'Collusive Corruption (`2nd ARC 2007`)',
             right: 'Bribe-giver and official jointly profit from public loss, leaving no immediate complaining victim',
             rationale: 'Unlike coercive extortion (`where citizens complain`), collusive deals (`rigged tenders/licenses`) hide behind mutual secrecy.',
+            rationaleHi:
+              '**Collusive Corruption (`2nd ARC 2007`)** में रिश्वत देने वाला और अधिकारी दोनों मिलकर जन-नुकसान पर फायदा उठाते हैं, इसलिए इसमें ज़बरदस्ती वसूली के उलट कोई तुरंत शिकायतकर्ता नहीं होता।',
           },
           {
             id: 'u1_p3',
             left: 'Conflict of Interest (`OECD 2020`)',
             right: 'Actual, potential, or perceived clash between public duty and private interest requiring disclosure and recusal',
             rationale: 'Integrity standards prohibit unaddressed structural conflicts even when no bribe has changed hands.',
+            rationaleHi:
+              '**Conflict of Interest (`OECD 2020`)** सार्वजनिक कर्तव्य और निजी हित का वास्तविक, संभावित या दिखने वाला टकराव है, जिसके लिए बिना रिश्वत के भी disclosure और recusal अनिवार्य है।',
           },
           {
             id: 'u1_p4',
             left: 'Non-Partisanship & Compassion',
             right: 'Providing fearless, party-neutral professional advice while keeping humane sensitivity toward vulnerable citizens',
             rationale: 'Prevents administrative neutrality from collapsing into partisan servility or bureaucratic callousness (`2nd ARC 2007; Sheeran 2007`).',
+            rationaleHi:
+              '**Non-Partisanship & Compassion** का अर्थ है दलीय पक्षपात के बिना निर्भीक पेशेवर सलाह देना और साथ ही कमज़ोर नागरिकों के प्रति मानवीय संवेदनशीलता बनाए रखना।',
           },
         ],
       },
@@ -1646,6 +1884,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Probity, Governance Instruments & Policy Ethics',
         instruction: 'Match each Unit 2 mechanism or ethical framework in Column A with its core function in Column B.',
+        instructionHi:
+          'Column A के प्रत्येक Unit 2 उपकरण या नैतिक ढाँचे को Column B में उसके मुख्य कार्य से मिलाएँ।',
         columnAHeader: 'Instrument / Framework',
         columnBHeader: 'Governance Role',
         pairs: [
@@ -1654,24 +1894,32 @@ const suite: CourseStudySuite = {
             left: 'Code of Ethics vs. Code of Conduct',
             right: 'Aspirational moral values guiding judgment paired with explicit, sanctionable behavioral rules',
             rationale: 'Bridges internal moral ethos with enforceable administrative discipline (`2nd ARC 2007; OECD 2020`).',
+            rationaleHi:
+              '**Code of Ethics vs. Code of Conduct** निर्णय में दिशा दिखाने वाले प्रेरक नैतिक मूल्यों को स्पष्ट, दंडनीय व्यवहार नियमों से जोड़ता है (`2nd ARC 2007; OECD 2020`)।',
           },
           {
             id: 'u2_p2',
             left: 'Citizen Charter & RTI',
             right: 'Publicly committed service timelines coupled with statutory citizen access to official records',
             rationale: 'Shifts governance from bureaucratic secrecy and patronage to demand-side accountability (`2nd ARC 2007`).',
+            rationaleHi:
+              '**Citizen Charter & RTI** सेवा की घोषित समय-सीमा और सरकारी रिकॉर्ड देखने के कानूनी अधिकार के ज़रिए प्रशासन को गोपनीयता से निकालकर नागरिकों के प्रति जवाबदेह बनाते हैं।',
           },
           {
             id: 'u2_p3',
             left: 'Rights-Based Policy Ethics',
             right: 'Treats human dignity and minority entitlements as side-constraints limiting aggregate utility trade-offs',
             rationale: 'Prevents majoritarian welfare calculations from sacrificing vulnerable individuals (`Sheeran 2007; Peetush 2015`).',
+            rationaleHi:
+              '**Rights-Based Policy Ethics** मानवीय गरिमा और अल्पसंख्यक अधिकारों को ऐसी सीमाएँ मानता है जिन्हें कुल बहुसंख्यक लाभ के नाम पर तोड़ा नहीं जा सकता (`Sheeran 2007; Peetush 2015`)।',
           },
           {
             id: 'u2_p4',
             left: 'Sādhāraṇa Dharma vs. Svadharma (`Majumdar 2010`)',
             right: 'Universal moral duty to prevent grave calamity balanced against station- or role-specific obligations',
             rationale: 'Illuminates cross-cultural crisis ethics when narrow procedural duties collide with urgent public rescue (`Majumdar 2010, pp. 293–313`).',
+            rationaleHi:
+              '**Sādhāraṇa Dharma vs. Svadharma (`Majumdar 2010`)** गंभीर आपदा रोकने के सार्वभौमिक कर्तव्य और पद-आधारित भूमिका कर्तव्य के बीच संतुलन को स्पष्ट करता है।',
           },
         ],
       },
@@ -1681,6 +1929,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Corporate Governance, CSR & Corporate Pathologies',
         instruction: 'Match each corporate governance concept in Column A with its accurate definition in Column B.',
+        instructionHi:
+          'Column A की प्रत्येक कॉर्पोरेट गवर्नेंस अवधारणा को Column B में उसकी सटीक परिभाषा से मिलाएँ।',
         columnAHeader: 'Corporate Ethics Concept',
         columnBHeader: 'Definition / Diagnosis',
         pairs: [
@@ -1689,24 +1939,32 @@ const suite: CourseStudySuite = {
             left: 'Stakeholder Accountability (`Fernando 2010; Davies 2012`)',
             right: 'Balancing fiduciary duties toward investors alongside fair obligations to employees, consumers, communities, and environment',
             rationale: 'Corrects narrow shareholder primacy by recognizing broad societal co-creation and externalized risks.',
+            rationaleHi:
+              '**Stakeholder Accountability (`Fernando 2010; Davies 2012`)** निवेशकों के साथ-साथ कर्मचारियों, ग्राहकों, समुदायों और पर्यावरण के प्रति संतुलित जवाबदेही पर ज़ोर देता है।',
           },
           {
             id: 'u3_p2',
             left: 'Corporate Social Responsibility (`Sharma 2011`)',
             right: 'Integrating social and ecological stewardship beyond statutory minimums without using philanthropy to mask core-business harm',
             rationale: 'Distinguishes authentic triple-bottom-line responsibility from superficial “greenwashing.”',
+            rationaleHi:
+              '**Corporate Social Responsibility (`Sharma 2011`)** कानूनी न्यूनतम सीमा से आगे सामाजिक व पर्यावरणीय दायित्व निभाने की बात करता है, न कि मुख्य कारोबार की खामियाँ छिपाने वाले greenwashing की।',
           },
           {
             id: 'u3_p3',
             left: 'Insider Trading',
             right: 'Trading securities on material, non-public information in breach of fiduciary trust and market fairness',
             rationale: 'Damages capital-market integrity and exploits retail investors through asymmetric privileged access (`Sharma 2011`).',
+            rationaleHi:
+              '**Insider Trading** गोपनीय और गैर-सार्वजनिक जानकारी पर शेयर खरीद-बिक्री करके fiduciary भरोसे और बाज़ार की निष्पक्षता को तोड़ता है (`Sharma 2011`)।',
           },
           {
             id: 'u3_p4',
             left: 'Crony Capitalism',
             right: 'Collusive nexus of state officials and favored firms securing licenses, credit, or immunity outside fair competition',
             rationale: 'Betrays both competitive markets and democratic rule of law (`Sharma 2011; Fernando 2010`).',
+            rationaleHi:
+              '**Crony Capitalism** सरकारी अधिकारियों और चुनिंदा कंपनियों की मिलीभगत है, जो निष्पक्ष प्रतिस्पर्धा और लोकतांत्रिक कानून दोनों को चोट पहुँचाती है (`Sharma 2011; Fernando 2010`)।',
           },
         ],
       },
@@ -1716,6 +1974,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Applied Moral Theory & Governance Case Frontiers',
         instruction: 'Match each thinker or applied case theme in Column A with its defining ethical principle in Column B.',
+        instructionHi:
+          'Column A के प्रत्येक विचारक या व्यावहारिक विषय को Column B में उसके मुख्य नैतिक सिद्धांत से मिलाएँ।',
         columnAHeader: 'Thinker / Case Theme',
         columnBHeader: 'Core Moral Principle',
         pairs: [
@@ -1724,24 +1984,32 @@ const suite: CourseStudySuite = {
             left: 'Peter Singer (2011): Practical Ethics',
             right: 'Equal consideration of comparable interests across social groups, borders, and generations (`distinct from identical treatment`)',
             rationale: 'Anchors impartial applied ethics in universalizable weight for suffering and well-being.',
+            rationaleHi:
+              'Peter Singer (`2011`) का *Practical Ethics* सामाजिक समूहों, सीमाओं और पीढ़ियों के पार समान हितों को बराबर नैतिक वज़न (`equal consideration`) देने की माँग करता है।',
           },
           {
             id: 'u4_p2',
             left: 'James Rachels (2007): Minimum Conception',
             right: 'Guiding conduct by impartial reason—checking facts and weighing every affected person’s interests fairly',
             rationale: 'Provides the rational baseline against emotivism, prejudice, and uncritical custom.',
+            rationaleHi:
+              'James Rachels (`2007`) की **Minimum Conception** तथ्यों की जाँच और हर प्रभावित व्यक्ति के हित पर निष्पक्ष तर्क को नैतिकता का बुनियादी मानक बताती है।',
           },
           {
             id: 'u4_p3',
             left: 'Dale Jamieson (1993): Global Warming Policy',
             right: 'Diffuse collective emissions strain individual-blame paradigms and require global institutional responsibility',
             rationale: 'Explains why climate governance cannot rely on purely local or short-term cost–benefit inertia (`Jamieson 1993, pp. 313–328`).',
+            rationaleHi:
+              'Dale Jamieson (`1993`) दिखाते हैं कि global warming का बिखरा हुआ सामूहिक कारण व्यक्तिगत दोष के मॉडल से परे जाकर वैश्विक संस्थागत ज़िम्मेदारी माँगता है।',
           },
           {
             id: 'u4_p4',
             left: 'M. Shastri (2015): SDGs & Moral Obligation',
             right: 'Ethical, participatory, and non-corrupt means are constitutive of genuinely sustainable development ends',
             rationale: 'Rejects developmental instrumentalism that sacrifices justice and ecological integrity for raw output (`Shastri 2015, pp. 24–31`).',
+            rationaleHi:
+              'M. Shastri (`2015`) बताते हैं कि टिकाऊ विकास (`SDGs`) केवल नैतिक, सहभागी और भ्रष्टाचार-मुक्त साधनों से ही सार्थक बनता है, न कि केवल आर्थिक आँकड़ों के लिए न्याय की बलि देकर।',
           },
         ],
       },
@@ -1759,6 +2027,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Michael Davis’s (1996)** **Complicity Theory of Whistleblowing**, showing how it resolves the paradoxes of the **Standard Theory** and why institutional protection mechanisms remain necessary.',
+        questionHi:
+          '**Michael Davis (`1996`)** की **Complicity Theory of Whistleblowing** को समझाइए, और बताइए कि यह **Standard Theory** के विरोधाभासों को कैसे सुलझाती है तथा संस्थागत सुरक्षा तंत्र क्यों ज़रूरी रहते हैं।',
         keyTermsToInclude: [
           'Standard Theory (Loyalty vs. Public Harm Paradox)',
           'Complicity Theory (Avoiding Moral Participation)',
@@ -1772,6 +2042,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Some Paradoxes of Whistleblowing”* (`1996, pp. 3–19`), **Michael Davis** challenges the **Standard Theory**, which portrays whistleblowing as a tragic breach of organizational loyalty justified only as an extraordinary last resort with high likelihood of preventing public harm. Davis argues this generates paradoxes by treating truth-telling employees as presumptive traitors and excusing complicit silence whenever entrenched superiors appear too powerful to reform.\n\nDavis’s alternative **Complicity Theory** grounds whistleblowing in basic moral integrity rather than supererogatory heroism. Whenever *(1)* disclosed facts derive from one’s organizational work, *(2)* membership is voluntary, *(3)* the organization is committing a **serious moral wrong** (`e.g., unsafe engineering, fraud, corruption`), and *(4)* one’s continued silent work contributes to that wrong, speaking up becomes a **direct duty to avoid moral complicity**. Genuine loyalty cannot obligate participation in crime.\n\nCrucially, because moral duty does not eliminate real-world retaliation (`dismissal, harassment, career ruin`), **2nd ARC (2007)** and **OECD (2020)** reinforce Davis’s moral duty with **whistleblower protection mechanisms**—confidential disclosures, identity shielding, independent oversight, and strict anti-retaliation sanctions.',
+        simpleAnswerHi:
+          'पारंपरिक **Standard Theory** whistleblowing को संगठन के प्रति वफ़ादारी तोड़ने वाले एक बेहद जोखिम भरे और असाधारण काम की तरह देखती है, जो तभी जायज़ है जब सार्वजनिक नुकसान रोकने की पक्की संभावना हो। *"Some Paradoxes of Whistleblowing"* (`1996`) में **Michael Davis** कहते हैं कि यह नज़रिया सच बोलने वाले ईमानदार कर्मचारी को ही संदिग्ध गद्दार बना देता है। इसकी जगह Davis **Complicity Theory** रखते हैं: अगर किसी कर्मचारी का काम और उसकी चुप्पी संगठन के किसी गंभीर गलत काम को आगे बढ़ा रही है, तो उसे आवाज़ इसलिए उठानी चाहिए ताकि वह खुद उस अनैतिक काम में भागीदार (`complicit`) न बने—भले ही बाहरी सुधार की सौ फ़ीसदी गारंटी न हो। फिर भी, चूँकि अकेले कर्मचारी पर नौकरी खोने या बदले की कार्रवाई का बड़ा खतरा रहता है, इसलिए **2nd ARC (`2007`)** और **OECD (`2020`)** गोपनीय शिकायत चैनलों और सख्त anti-retaliation कानूनों को ज़रूरी मानते हैं।',
         examinerNote:
           'Ensure crisp contrast between **avoiding personal complicity (`Davis 1996`)** and **external likelihood-of-success conditions (`Standard Theory`)**.',
         sourceAnchor: 'Michael Davis (1996), pp. 3–19; 2nd ARC (2007); OECD (2020)',
@@ -1784,6 +2056,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically analyze **corruption (`coercive vs. collusive`), nepotism, and conflict of interest** in public administration (`2nd ARC 2007; OECD 2020`), and show how foundational civil-service values (**integrity, neutrality, non-partisanship, compassion**) counteract them.',
+        questionHi:
+          'लोक प्रशासन में **भ्रष्टाचार (`coercive बनाम collusive`)**, **नेपोटिज़्म (`nepotism`)** और **conflict of interest** (`2nd ARC 2007; OECD 2020`) का आलोचनात्मक विश्लेषण कीजिए, और दिखाइए कि सिविल सेवा के मूल मूल्य (**integrity, neutrality, non-partisanship, compassion**) इनका मुकाबला कैसे करते हैं।',
         keyTermsToInclude: [
           'Coercive vs. Collusive Corruption (2nd ARC 2007)',
           'Actual, Potential & Perceived Conflict of Interest (OECD 2020)',
@@ -1797,6 +2071,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Democratic governance rests on a fiduciary compact: public authority exists solely to advance **rule of law, transparency, justice, and equality**, never private enrichment. Yet administrative discretion routinely faces three interlocking pathologies identified in the **2nd ARC Report (2007)** and **OECD Public Integrity Handbook (2020)**: **corruption, nepotism, and conflict of interest**.\n\n**1. Anatomy of Governance Pathologies:** **Corruption**—the abuse of entrusted public power for private gain—operates in two distinct modes (`2nd ARC 2007`). **Coercive corruption** extorts bribes from ordinary citizens seeking lawful entitlements (`permits, certificates, welfare`), disproportionately harming the poor. **Collusive corruption**, even more corrosive, unites official and private actor in shared illicit gain (`rigged procurement, land-use manipulation, tax evasion`); because both parties profit, neither files a complaint, masking systemic theft. **Nepotism** replaces impartial merit and **equality** with kinship or loyalist patronage in appointments and contracts. Meanwhile, a **conflict of interest** (`OECD 2020`) occurs wherever private financial, familial, or personal stakes overlap with official duties. Crucially, **actual, potential, and perceived conflicts** all damage public trust even without proven bribery—demanding proactive disclosure and mandatory recusal.\n\n**2. Foundational Civil-Service Values as Normative Counterweights:** Laws alone cannot police every discretionary choice; internalizing core values (`2nd ARC 2007; Sheeran 2007`) provides the necessary moral anchor. **Integrity** (`wholeness`) aligns public duty above private gain, immunizing officials against collusive temptation. **Non-partisanship** insulates administration from party patronage—delivering objective, fearless counsel to whichever government holds democratic mandate—while **neutrality** ensures even-handed treatment across social groups without nepotistic bias. Crucially, **Sheeran (2007)** and **2nd ARC (2007)** pair neutrality with **compassion** so impartiality never hardens into callous indifference toward marginalized citizens seeking lawful relief.\n\n**3. Institutional–Virtue Synthesis:** Pure moral exhortation fails under unchecked monopoly discretion, just as mechanical rules fail without virtuous character. Durable ethical governance therefore couples **personal integrity and compassion** with **rule-of-law limits, asset/conflict disclosures, transparent criteria, and whistleblower protection** (`Davis 1996`).',
+        simpleAnswerHi:
+          'लोकतांत्रिक शासन जन-विश्वास पर टिका होता है, लेकिन अनियंत्रित प्रशासनिक विवेकाधिकार तीन बड़ी बीमारियाँ पैदा करता है जिन्हें **2nd ARC (`2007`)** और **OECD (`2020`)** रेखांकित करते हैं: **corruption**, **nepotism** (`योग्यता के बजाय रिश्तेदारी को तरजीह`) और **conflict of interest** (`निजी हित और सरकारी कर्तव्य का वास्तविक, संभावित या दिखने वाला टकराव—भले ही रिश्वत न ली गई हो`)। भ्रष्टाचार में **coercive corruption** (`जहाँ आम नागरिक से काम के बदले जबरन पैसा वसूला जाता है`) और **collusive corruption** (`जहाँ अधिकारी और ठेकेदार/रिश्वतदाता दोनों मिलकर सरकारी खजाने को लूटते हैं और कोई शिकायतकर्ता नहीं होता`) का फ़र्क साफ रखें। इनका मुकाबला करने के लिए सिविल सेवा के बुनियादी मूल्य एक साथ काम करते हैं: **Integrity** निजी लाभ के ऊपर जनहित को रखती है और conflict of interest में recusal कराती है; **Neutrality** व **Non-partisanship** दलीय दबाव के बिना कानून के अनुसार निष्पक्ष सलाह सुनिश्चित करते हैं; और **Compassion** (`Sheeran 2007`) नियम-पालन को संवेदनहीन नहीं होने देती। अंत में जोड़ें कि व्यक्तिगत सद्गुणों को RTI, पारदर्शी टेंडर और whistleblower सुरक्षा जैसी संस्थागत व्यवस्थाओं का सहारा चाहिए।',
         examinerNote:
           'Reward answers that distinguish **coercive vs. collusive corruption** accurately and treat **conflict of interest (`actual/potential/perceived`)** as distinct from completed bribery.',
         sourceAnchor: 'Government of India (2007), 2nd ARC Report; Sheeran (2007); OECD (2020)',
@@ -1809,6 +2085,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish clearly between a **Code of Ethics** and a **Code of Conduct** in public governance (`2nd ARC 2007; OECD 2020`), and explain why both are needed to sustain **probity**.',
+        questionHi:
+          'लोक शासन (`2nd ARC 2007; OECD 2020`) में **Code of Ethics** और **Code of Conduct** के बीच स्पष्ट अंतर बताइए, और समझाइए कि **probity** को बनाए रखने के लिए दोनों क्यों ज़रूरी हैं।',
         keyTermsToInclude: [
           'Code of Ethics (Aspirational / Values-Based)',
           'Code of Conduct (Rule-Based / Enforceable Sanctions)',
@@ -1822,6 +2100,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **2nd ARC (2007)** and **OECD (2020)** integrity frameworks, a **Code of Ethics** and a **Code of Conduct** perform distinct yet complementary functions. A **Code of Ethics** is *aspirational and principle-based*: it articulates foundational public values—such as integrity, impartiality, compassion, transparency, and stewardship—guiding civil servants across unforeseen moral grey zones where mechanical rules fall silent. By contrast, a **Code of Conduct** is *prescriptive, specific, and enforceable*: it lists explicit do’s and don’ts (`e.g., gift limits, asset declarations, recusal rules, cooling-off restrictions`) backed by clear disciplinary sanctions.\n\nRelying on a **Code of Conduct** alone encourages minimalist **loophole-seeking** (“anything not expressly banned is permitted”), hollowing out **probity** into bare legalism. Conversely, relying solely on an aspirational **Code of Ethics** without enforceable conduct rules leaves citizens unprotected against overt conflicts of interest. Pairing both ensures a **mandatory legal–institutional floor** (`Code of Conduct`) anchored by an **elevated moral ceiling** (`Code of Ethics`), nurturing authentic **probity** across public office.',
+        simpleAnswerHi:
+          '**2nd ARC (`2007`)** और **OECD (`2020`)** के ढाँचे में **Code of Ethics** और **Code of Conduct** अलग लेकिन एक-दूसरे के पूरक हैं। **Code of Ethics** प्रेरक और सिद्धांत-आधारित होता है—यह ईमानदारी, निष्पक्षता, करुणा और जनसेवा जैसे व्यापक नैतिक मूल्य बताता है जो नई या अस्पष्ट परिस्थितियों में अधिकारी का मार्गदर्शन करते हैं। इसके विपरीत **Code of Conduct** स्पष्ट, नियम-आधारित और दंडनीय आचार संहिता है जो बताती है कि क्या करना है और क्या मना है (`जैसे उपहार स्वीकार करना या निजी व्यापार`), और उल्लंघन पर अनुशासनात्मक कार्रवाई तय करती है। अकेले Code of Conduct से अधिकारी "कानूनी खामियाँ खोजने" (`loophole-hunting`) लगते हैं, जबकि अकेला Code of Ethics बिना दंड के अस्पष्ट रह सकता है। इसलिए सच्ची **probity** के लिए कानूनी निचली सीमा (`Code of Conduct`) और ऊँचे नैतिक आदर्श (`Code of Ethics`) दोनों का साथ होना अनिवार्य है।',
         examinerNote:
           'Verify crisp contrast (`aspirational principles vs. sanctionable behavioral rules`) and explicit connection to **probity**.',
         sourceAnchor: '2nd ARC (2007); OECD (2020)',
@@ -1834,6 +2114,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine the meaning of **probity** and tripartite **administrative accountability (`moral, legal, institutional`)**, evaluating how **Citizen Charters, RTI, and E-Governance** interact with **utilitarian vs. rights-based policy ethics** and **cross-cultural governance norms** (`2nd ARC 2007; Sheeran 2007; OECD 2020; Peetush 2015; Majumdar 2010`).',
+        questionHi:
+          '**Probity** के अर्थ और त्रिस्तरीय **प्रशासनिक जवाबदेही (`moral, legal, institutional`)** की जाँच कीजिए, तथा मूल्यांकन कीजिए कि **Citizen Charters, RTI और E-Governance**, **utilitarian बनाम rights-based policy ethics** और **cross-cultural governance norms** (`2nd ARC 2007; Sheeran 2007; OECD 2020; Peetush 2015; Majumdar 2010`) के साथ कैसे जुड़ते हैं।',
         keyTermsToInclude: [
           'Probity (Positive Uprightness Beyond Non-Bribery)',
           'Moral, Legal & Institutional Accountability',
@@ -1850,6 +2132,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction — From Public Values to Institutional Probity:** While Unit 1 identifies the virtues and pathologies of public office, Unit 2 of **DSE 69** asks how democratic states institutionalize trustworthy governance. **Probity** (`2nd ARC 2007`) reaches far beyond merely avoiding criminal bribery: it signifies holistic **uprightness, procedural fairness, open stewardship of public funds, and responsive service to citizens**. Without institutional mechanisms and coherent policy ethics, integrity remains fragile personal heroism.\n\n**2. Tripartite Administrative Accountability (`Moral, Legal, Institutional`):** **Sheeran (2007)**, **2nd ARC (2007)**, and **OECD (2020)** distinguish three mutually reinforcing accountability circuits:\n- **Legal Accountability** binds officials to statutes, administrative law, and judicial review (`ultra vires` checks, anti-corruption prosecution). Yet law inevitably lags novel abuses and catches misconduct only retrospectively.\n- **Institutional Accountability** operates horizontally (`independent auditors, vigilance commissions, parliamentary committees`) and vertically (`citizen oversight, social audits`). Its key hazard in large bureaucracies is the **“problem of many hands”**, where collective file-movement masks individual responsibility.\n- **Moral Accountability (`Sheeran 2007`)** answers precisely this gap: each administrator remains an autonomous moral agent obligated to ask not merely *“Is this technically permitted?”* but *“Is this fair, humane, and publicly justifiable to affected citizens?”* Requiring written **speaking orders** prevents moral accountability from dissolving into anonymous procedure.\n\n**3. Instruments of Ethical Governance (`Codes, Charters, RTI, E-Governance`):** To operationalize probity, states pair **Codes of Ethics** (`aspirational values`) and **Codes of Conduct** (`enforceable rules`) with three demand- and process-side instruments (`2nd ARC 2007; OECD 2020`). **Citizen Charters** redefine citizens as rights-bearing recipients entitled to measurable service timelines and grievance redressal. The **Right to Information (`RTI`)** dismantles colonial administrative secrecy by establishing a statutory presumption of openness—empowering citizens, media, and auditors to expose nepotism and collusive deals. **E-Governance** digitizes workflows, creates immutable audit trails, minimizes face-to-face middlemen, and narrows opportunities for coercive bribery.\n\nHowever, **2nd ARC (2007)** and **OECD (2020)** warn against naive technocracy: Citizen Charters fail when lacking binding remedies; RTI stalls if applicants face intimidation without whistleblower protection; and E-Governance risks deepening the **digital divide** or concealing biased algorithms unless designed inclusively and paired with human accountability.\n\n**4. Policy Ethics (`Utilitarian vs. Rights-Based`) & Cross-Cultural Governance:** Institutional tools still require normative direction when policies generate hard trade-offs (`Sheeran 2007`). **Utilitarian policy ethics** evaluates laws by net aggregate welfare (`e.g., cost–benefit public health or infrastructure triage`), rightly forcing administrators to care about real consequences and scarce budgets. Yet unconstrained aggregation can sacrifice displaced rural communities or minority rights whenever majority gains look larger. **Rights-based policy ethics** therefore installs **inviolable dignity, consent, and non-discrimination as moral side-constraints**, ensuring aggregate efficiency never tramples basic human entitlements.\n\nFinally, **cross-cultural governance ethics** rejects both moral relativism (`excusing patronage as “tradition”`) and uncritical Western monoculture. **Ashwani Peetush (2015, pp. 205–228)** demonstrates how Indian traditions of **multiplicity, self, and interconnectedness** furnish deep normative resources for human rights and political toleration beyond thin procedural neutrality. Complementarily, **M. Majumdar (2010, pp. 293–313)** explores the classical tension between **Sādhāraṇa Dharma** (`universal moral obligation to prevent greater calamity`) and **Svadharma** (`particular role-duties`), offering a rich cross-cultural vocabulary for officials navigating crisis overrides.\n\n**5. Conclusion:** Authentic **probity** emerges only where **moral, legal, and institutional accountability** reinforce one another (`via Codes, Citizen Charters, RTI, and inclusive E-Governance`), guiding public policy through **rights-bounded utilitarian care** and **cross-culturally rooted democratic integrity**.',
+        simpleAnswerHi:
+          'इस दीर्घ उत्तर को चार स्पष्ट हिस्सों में बाँटें। शुरुआत में **probity** (`2nd ARC 2007`) को केवल रिश्वत से बचने से ऊपर उठाकर पूर्ण नैतिक सीधापन, पारदर्शिता और जन-विश्वास की रखवाली के रूप में परिभाषित करें। पहले हिस्से में तीन तरह की जवाबदेही समझाएँ: **moral accountability** (`अंतरात्मा और सार्वजनिक नैतिक औचित्य`), **legal accountability** (`कानून व न्यायिक समीक्षा`), और **institutional accountability** (`संसद, CAG, सतर्कता आयोग और आंतरिक audit`)—और दिखाएँ कि कोई एक भी कमजोर होने पर probity अधूरी रहती है। दूसरे हिस्से में पाँचों उपकरणों का मूल्यांकन करें: **Code of Ethics & Conduct**, **Citizen Charters** (`समयबद्ध सेवा मानक`), **RTI** (`प्रशासनिक खुलेपन का अधिकार`), और **E-Governance** (`डिजिटल audit trail और बिचौलियों में कमी`), साथ ही उनकी सीमाएँ (`जैसे डिजिटल divide या औपचारिकता`) भी बताएँ। तीसरे हिस्से में **Utilitarian (`कुल लाभ`)** बनाम **Rights-based policy ethics (`मानवाधिकार की मज़बूत सीमाएँ`, `Sheeran 2007`)** की तुलना करें, और **Peetush (`2015`)** की भारतीय बहुलतावादी सहिष्णुता व **Majumdar (`2010`)** के **Sādhāraṇa Dharma बनाम Svadharma** विमर्श से जोड़ें। निष्कर्ष में दिखाएँ कि संस्थागत औज़ार, अधिकार-आधारित नीति और सांस्कृतिक नैतिक चेतना मिलकर लोकतांत्रिक शासन को सच्ची वैधता देते हैं।',
         examinerNote:
           'Top marks require weaving *all* Unit 2 subtopics into one coherent argument—probity, 3 accountability modes, all 5 instruments (`including pitfalls`), utilitarian vs. rights clash, and cross-cultural ethics (`Peetush / Majumdar`).',
         sourceAnchor: '2nd ARC (2007); Sheeran (2007); OECD (2020); Peetush (2015); Majumdar (2010)',
@@ -1862,6 +2146,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Shareholder Primacy** with **Stakeholder Accountability** in **A. C. Fernando (2010, Chs. 1–2)** and **Adrian Davies (2012)**, explaining how the **Agency Problem** threatens corporate governance.',
+        questionHi:
+          '**A. C. Fernando (`2010, Chs. 1–2`)** और **Adrian Davies (`2012`)** के संदर्भ में **Shareholder Primacy** और **Stakeholder Accountability** की तुलना कीजिए, और समझाइए कि **Agency Problem** कॉर्पोरेट गवर्नेंस के लिए कैसे खतरा बनता है।',
         keyTermsToInclude: [
           'Agency Problem (Separation of Ownership & Control)',
           'Shareholder Primacy vs. Stakeholder Accountability',
@@ -1875,6 +2161,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Modern corporations separate dispersed equity ownership from day-to-day executive control, generating the classic **Agency Problem** (`Fernando 2010, Chs. 1–2`): professional managers (`or dominant controlling promoters`) may prioritize personal compensation, empire-building, or short-term stock manipulation over long-term institutional health. Two rival normative models respond to this governance challenge.\n\n**Shareholder Primacy** restricts fiduciary duty solely to maximizing financial returns for equity owners within bare statutory limits. Critics (`Fernando 2010; Davies 2012`) demonstrate that narrow profit-only focus incentivizes **externalizing costs** onto workers, consumers, and ecosystems while encouraging short-termism. By contrast, **Stakeholder Accountability** recognizes that corporate value depends on a cooperative web—investors, employees, customers, suppliers, local communities, and the natural environment—requiring boards to balance competing moral claims fairly.\n\nTo prevent multi-stakeholder responsibility from turning into vague managerial discretion, **Fernando (2010)** and **Davies (2012)** anchor governance in four pillars—**Fairness, Transparency, Accountability, and Responsibility**—enforced through independent non-executive directors, rigorous audit committees, and transparent stakeholder reporting.',
+        simpleAnswerHi:
+          'आधुनिक कंपनियों में मालिकाना हक (`बिखरे हुए शेयरधारक`) और रोज़मर्रा का प्रबंधन (`पेशेवर मैनेजर या प्रमुख प्रवर्तक`) अलग-अलग हाथों में होता है, जिससे **Agency Problem** (`Fernando 2010, Chs. 1–2`) पैदा होता है—यानी प्रबंधक कंपनी के दीर्घकालिक हित के बजाय अपने वेतन, अधिकार या अल्पकालिक शेयर उछाल को तरजीह दे सकते हैं। इस समस्या पर दो प्रमुख दृष्टिकोण सामने आते हैं: **Shareholder Primacy** मानता है कि कानून के दायरे में रहकर शेयरधारकों का मुनाफ़ा बढ़ाना ही कंपनी का मुख्य लक्ष्य है। इसके विपरीत **Stakeholder Accountability** (`Fernando 2010; Davies 2012`) कहता है कि चूँकि कंपनी कर्मचारियों, ग्राहकों, समाज और पर्यावरण के सहयोग से चलती है और उन पर भारी असर डालती है, इसलिए बोर्ड को इन सभी पक्षों के हितों का संतुलन रखना चाहिए। इस खतरे को रोकने के लिए दोनों लेखक स्वतंत्र निदेशकों, पारदर्शी वित्तीय रिपोर्टिंग, मजबूत audit committees और नैतिक कॉर्पोरेट संस्कृति पर ज़ोर देते हैं।',
         examinerNote:
           'Check for accurate explanation of the **Agency Problem** alongside balanced treatment of **Shareholder vs. Stakeholder** accountability.',
         sourceAnchor: 'A. C. Fernando (2010), Chs. 1–2; Adrian Davies (2012)',
@@ -1887,6 +2175,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze how **corporate frauds, insider trading, and crony capitalism** (`Sharma 2011; Fernando 2010; Davies 2012`) expose the limits of bare regulatory compliance, and evaluate the role of **CSR and ethical business practices** in restoring corporate integrity.',
+        questionHi:
+          'विश्लेषण कीजिए कि **कॉर्पोरेट घोटाले, insider trading और crony capitalism** (`Sharma 2011; Fernando 2010; Davies 2012`) मात्र कानूनी अनुपालन (`regulatory compliance`) की सीमाओं को कैसे उजागर करते हैं, और कॉर्पोरेट ईमानदारी बहाल करने में **CSR तथा नैतिक कारोबारी व्यवहार** की भूमिका का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Corporate Accounting Fraud & Auditor Capture (Sharma 2011)',
           'Insider Trading (Fiduciary Breach & Market Asymmetry)',
@@ -1901,6 +2191,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Major corporate scandals analyzed by **J. P. Sharma (2011)**, **A. C. Fernando (2010)**, and **Adrian Davies (2012)** reveal that corporate misconduct is rarely an isolated “bad apple” accident—it stems from systemic breakdowns across boards, auditors, markets, and state regulators.\n\n**1. Anatomy of Three Corporate Pathologies:** First, **corporate frauds** (`inflated revenues, off-balance-sheet liabilities, siphoned funds`) succeed when dominant promoters or CEOs capture compliant boards and co-opt external auditors, destroying financial **transparency**. Second, **insider trading**—buying or selling securities using material, non-public information—violates both **fiduciary duty** (`misappropriating confidential corporate knowledge`) and **market fairness**, driving ordinary investors out of rigged capital markets (`Sharma 2011`). Third, **crony capitalism** links corporate excess directly to Unit 1’s **collusive corruption**: politically connected conglomerates secure preferential credit, natural resources, bailouts, or regulatory immunity in exchange for illicit patronage—crushing honest enterprise and subverting democratic **rule of law**.\n\n**2. Limits of Minimalist Compliance:** One might assume tighter statutory checklists suffice. Yet **Davies (2012)** and **Sharma (2011)** warn against **“box-ticking” compliance**: firms routinely satisfy paperwork formally while exploiting accounting loopholes, hiding debt in subsidiaries, or lobbying to weaken regulators. Similarly, **Corporate Social Responsibility (`CSR`)** degenerates into cynical **greenwashing** whenever firms donate minor sums to charity while engaging in fraud, unsafe labor, or ecological destruction inside core operations.\n\n**3. Restoring Corporate Integrity:** Genuine reform requires three interlocking shifts: *(a)* **Ethical Core Operations + Authentic CSR** (`Sharma 2011`), embedding honesty, fair wages, and ecological stewardship directly into how profit is earned; *(b)* **Structural Best Practices (`Davies 2012`)**, including truly independent audit committees, auditor rotation, protected corporate whistleblowers (`Unit 1`), and transparent beneficial-ownership disclosure to deter **crony capitalism**; and *(c)* **Virtuous Corporate Culture (`Solomon 1993`)**, cultivating fairness and trustworthiness as defining professional excellences rather than amoral “survival-of-the-fittest” ruthlessness.',
+        simpleAnswerHi:
+          '**J. P. Sharma (`2011`)**, **A. C. Fernando (`2010`)** और **Adrian Davies (`2012`)** दिखाते हैं कि बड़े कॉर्पोरेट घोटाले किसी एक व्यक्ति की गलती नहीं, बल्कि बोर्ड, ऑडिटर और नियामक तंत्र की संरचनात्मक विफलता से होते हैं। तीन प्रमुख विकृतियों को स्पष्ट करें: **corporate frauds** (`आय बढ़ा-चढ़ाकर दिखाना और निवेशकों से धोखा`), **insider trading** (`गोपनीय जानकारी से अनुचित शेयर लाभ उठाकर fiduciary भरोसा तोड़ना`), और **crony capitalism** (`सरकारी अफसरों व चुनिंदा कंपनियों की मिलीभगत—जो सीधे Unit 1 के collusive corruption से जुड़ती है`)। ये मामले साबित करते हैं कि केवल "tick-the-box" **regulatory compliance** काफ़ी नहीं है क्योंकि कानून की खामियाँ आसानी से खोजी जा सकती हैं। इसके बाद मुख्य कारोबार में नैतिक आचरण (`ईमानदार लेखा-जोखा, सुरक्षित श्रम, निष्पक्ष बाज़ार`) और **CSR** में स्पष्ट अंतर करें—दिखाएँ कि बाहरी परोपकार या **greenwashing** से मुख्य कारोबार की अनैतिकता नहीं धुली जा सकती। निष्कर्ष में स्वतंत्र बोर्ड निगरानी, whistleblower सुरक्षा और **Solomon (`1993`)** जैसी नैतिक कॉर्पोरेट संस्कृति को स्थायी समाधान के रूप में रखें।',
         examinerNote:
           'Look for explicit links between **crony capitalism (`Unit 3`)** and **collusive corruption (`Unit 1`)**, plus sharp distinction between **core business ethics** and **CSR greenwashing**.',
         sourceAnchor: 'J. P. Sharma (2011); A. C. Fernando (2010); Adrian Davies (2012); R. C. Solomon (1993)',
@@ -1913,6 +2205,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the difference between a **moral temptation** and a genuine **ethical dilemma** in public administration, and outline a structured conflict-resolution protocol drawing on **Rachels (2007)** and **Singer (2011)**.',
+        questionHi:
+          'लोक प्रशासन में **moral temptation** और सच्चे **ethical dilemma** के बीच अंतर स्पष्ट कीजिए, और **Rachels (`2007`)** व **Singer (`2011`)** के आधार पर एक संरचित conflict-resolution तरीका बताइए।',
         keyTermsToInclude: [
           'Moral Temptation (Right vs. Selfish Wrong)',
           'Ethical Dilemma (Clash of Prima Facie Duties & Moral Residue)',
@@ -1926,6 +2220,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In applied governance ethics, a **moral temptation** is a conflict between an unmistakable public duty and private self-interest (`e.g., accepting a bribe or favoring a relative`); its resolution demands moral courage and integrity, not philosophical subtlety. By contrast, a genuine **ethical dilemma** arises when **two valid moral obligations collide** (`e.g., strict 21-day tender compliance vs. immediate emergency flood relief; or protecting whistleblower anonymity vs. full disclosure`), so any action leaves **moral residue**.\n\nDrawing on **James Rachels (2007)** and **Peter Singer (2011)**, administrators resolve dilemmas through a disciplined four-step protocol: *(1)* **Verify empirical facts** and identify all affected stakeholders (`Rachels’s Minimum Conception`); *(2)* **Search for integrative options** dissolving false binaries (`e.g., fast-track emergency aid with mandatory post-facto RTI audit`); *(3)* Apply **impartial reason and equal consideration of interests (`Singer 2011`)** alongside rights floors, prioritizing urgent life-saving duties (`echoing Sādhāraṇa Dharma, Majumdar 2010`) with **least-harmful proportionality**; and *(4)* **Record written reasons transparently** so necessary exceptions never normalize corruption.',
+        simpleAnswerHi:
+          'शासन में **moral temptation** तब होती है जब एक तरफ़ साफ़ सरकारी कर्तव्य हो और दूसरी तरफ़ निजी स्वार्थ (`जैसे रिश्वत लेना या रिश्तेदार को लाभ पहुँचाना`)—यहाँ दार्शनिक उलझन नहीं, बल्कि नैतिक साहस की परीक्षा होती है। इसके उलट सच्चा **ethical dilemma** तब आता है जब **दो वास्तविक नैतिक कर्तव्य आपस में टकराएँ** (`जैसे सामान्य 21-दिन की टेंडर प्रक्रिया बनाम बाढ़ पीड़ितों की जान बचाने के लिए तुरंत राशन खरीदना`), जहाँ एक को चुनने पर दूसरे के उल्लंघन का **moral residue** (`पारदर्शिता और सुधार की ज़िम्मेदारी`) बचता है। ऐसी दुविधा सुलझाने के लिए एक चरणबद्ध तरीका अपनाना चाहिए: पहले सभी तथ्यों और विकल्पों की निष्पक्ष जाँच करें (`Rachels 2007`); फिर **Singer (`2011`)** के **equal consideration of interests** से हर प्रभावित पक्ष के हित तौलें और rights-based सीमाएँ देखें; फिर ऐसा रास्ता चुनें जो कम से कम नुकसान करे; और अंत में निर्णय के कारण लिखित, पारदर्शी व audit के लिए खुले रखें।',
         examinerNote:
           'Verify sharp distinction between **temptation** and **right-vs.-right dilemma (`moral residue`)** plus clear citation of **Rachels (2007)** and **Singer (2011)**.',
         sourceAnchor: 'James Rachels (2007); Peter Singer (2011); Majumdar (2010)',
@@ -1938,6 +2234,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Peter Singer’s (2011)** *Practical Ethics* and **James Rachels’s (2007)** *The Right Thing to Do* across **DSE 69’s complete governance arc (`Units 1–4`)**, illustrating how **ethical decision-making and conflict resolution** handle hard policy cases such as **climate governance (`Jamieson 1993`)**, **affirmative action (`Boxill & Boxill 2003`)**, and **sustainable development (`Shastri 2015`)**.',
+        questionHi:
+          '**Peter Singer (`2011`)** के *Practical Ethics* और **James Rachels (`2007`)** के *The Right Thing to Do* का समन्वय **DSE 69 के पूरे शासन ढाँचे (`Units 1–4`)** में कीजिए, और दिखाइए कि **नैतिक निर्णय-प्रक्रिया व conflict resolution** कैसे **जलवायु शासन (`Jamieson 1993`)**, **affirmative action (`Boxill & Boxill 2003`)** और **टिकाऊ विकास (`Shastri 2015`)** जैसे कठिन नीतिगत मामलों को हल करते हैं।',
         keyTermsToInclude: [
           'Rachels (2007): Minimum Conception (Impartial Reason & Facts)',
           'Singer (2011): Equal Consideration of Interests (≠ Equal Treatment)',
@@ -1954,6 +2252,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction — Why Governance Needs Applied Moral Philosophy:** Across Units 1–3 of **DU DSE 69**, one recurring lesson emerges: **statutory legality and bureaucratic procedure cannot substitute for ethical reasoning**. Corrupt officials hide behind formal permits; crony capitalists exploit regulatory loopholes; and administrators face genuine **ethical dilemmas** where rules conflict or fall silent. **Unit 4** supplies the normative methodology—anchored by **James Rachels (2007)** and **Peter Singer (2011)**—to evaluate policies rigorously and resolve hard governance conflicts.\n\n**2. Rachels’s Minimum Conception & Singer’s Equal Consideration:** In *The Right Thing to Do* (`2007`), **James Rachels** articulates a **Minimum Conception of Morality**: moral decision-making requires guiding action by **the best reasons**, grounded in **accurate empirical facts** and **impartial consideration of every affected person’s interests**. This immediately rules out nepotism, partisan prejudice, and uncritical appeal to “how files have always been processed.”\n\n**Peter Singer** (*Practical Ethics*, `2011`) sharpens impartiality into the **Principle of Equal Consideration of Interests**: an interest (`in avoiding suffering, securing health, or living with dignity`) carries identical moral weight regardless of whose interest it is—crossing borders, social hierarchies, and generations. Crucially, Singer distinguishes **equal consideration** from **identical treatment**: treating a flooded slum and an affluent dry suburb identically with pumps violates equal consideration because the *severity of vital interests* differs radically.\n\n**3. Connecting Unit 4 to the Full Governance Arc (`Units 1–3`):** Applied moral theory illuminates every mechanism studied earlier:\n- **Unit 1 (`Integrity & Whistleblowing`):** Rachels’s impartiality exposes **conflicts of interest (`OECD 2020`)** as failures of universalizable public trust, while reinforcing **Michael Davis’s (1996)** **Complicity Theory**—an insider cannot claim “neutrality” while enabling serious public harm.\n- **Unit 2 (`Probity & Policy Ethics`):** Where **Singer’s** consequentialist equal consideration sharpens public-budget triage (`maximizing welfare transparently`), **Unit 2’s rights-based policy ethics (`Sheeran 2007; Peetush 2015`)** supplies indispensable **side-constraints**, preventing aggregate utility from sacrificing vulnerable minorities—supported institutionally by **Citizen Charters, RTI, and E-Governance** (`2nd ARC 2007`).\n- **Unit 3 (`Corporate Power`):** Equal consideration and Rachels’s impartial reason dismantle narrow shareholder primacy (`Fernando 2010; Davies 2012`), proving workers, communities, and ecosystems bear legitimate moral claims (`stakeholder accountability`) and condemning **insider trading and crony capitalism (`Sharma 2011`)** as rigged violations of fairness.\n\n**4. Resolving Three Applied Governance Frontiers:**\n- **Global Climate Policy (`Jamieson 1993; Singer 2011`):** **Dale Jamieson (1993, pp. 313–328)** notes that anthropogenic global warming defies classic local blame because millions of routine emissions aggregate across borders and centuries. Applying **Singer’s equal consideration** prohibits discounting **distant nations and future generations**; ethical governance therefore requires fair international carbon-budgeting, transparent environmental regulation, and resisting corporate climate lobbying (`Unit 3`).\n- **Affirmative Action (`Boxill & Boxill 2003, pp. 118–127`):** Rigid procedural formalism treats current test scores as neutral merit, ignoring historical exclusion. **Boxill & Boxill (2003)** evaluate both **backward-looking compensatory justice** (`redressing past structural discrimination`) and **forward-looking equality** (`building inclusive institutions`), showing how substantive **equality (`Unit 1`)** can justify targeted affirmative action when designed transparently and audited against elite capture.\n- **Sustainable Development Goals & Ends–Means Integrity (`Shastri 2015, pp. 24–31`):** **M. Shastri (2015)** argues that sustainable development is a moral obligation forbidding corrupt, coercive, or ecologically destructive **means** even in the name of growth **ends** (`echoing Gandhi’s ends–means unity and Prasad’s 2010 levels of moral commitment`). Whenever urgent crises create **right-vs.-right dilemmas** (`Majumdar 2010`: *Sādhāraṇa Dharma* overriding routine *Svadharma*), officials must choose the **least-infringing, proportional option** and record **written transparency** to manage **moral residue**.\n\n**5. Conclusion:** Synthesizing **Rachels’s impartial reason**, **Singer’s equal consideration**, **rights-based dignity floors**, and **institutional probity (`RTI, independent boards, whistleblower protection`)** transforms ethics in governance from abstract preaching into accountable, humane public action.',
+        simpleAnswerHi:
+          'इस समग्र उत्तर में दिखाएँ कि Unit 4 का व्यावहारिक नीतिशास्त्र ही Units 1–3 के पूरे शासन ढाँचे का दार्शनिक इंजन है, क्योंकि अकेले कानून या प्रक्रिया से हर नैतिक दुविधा हल नहीं होती। पहले हिस्से में **Rachels (`2007`)** की **Minimum Conception of Morality** (`सही तथ्य + निष्पक्ष तर्क`) और **Singer (`2011`)** के **Equal Consideration of Interests** (`समान हित को बराबर वज़न, जो ज़रूरत के हिसाब से अलग व्यवहार की अनुमति देता है`) को स्पष्ट करें। दूसरे हिस्से में इन्हें Units 1–3 से जोड़ें: यही निष्पक्ष तर्क लोक सेवा में nepotism और conflict of interest (`2nd ARC; OECD`) को काटता है, Davis (`1996`) के whistleblowing और Unit 2 के rights-based probity को मज़बूत करता है, और Unit 3 में crony capitalism व shareholder संकीर्णता के ख़िलाफ़ stakeholder न्याय (`Fernando; Sharma; Davies`) को आधार देता है। तीसरे हिस्से में तीनों applied मामलों पर इन्हें लागू करें: **(a) जलवायु नीति (`Jamieson 1993; Singer 2011`)** में बिखरे उत्सर्जन और भविष्य की पीढ़ियों के प्रति समान विचार; **(b) Affirmative Action (`Boxill & Boxill 2003`)** में अतीत की क्षतिपूर्ति और भविष्य की सामाजिक बराबरी का संतुलन; और **(c) Sustainable Development Goals (`Shastri 2015`)** में नैतिक साधनों और सहभागी न्याय की अनिवार्यता। निष्कर्ष में एक एकीकृत **Ethical Governance Matrix** प्रस्तुत करें जो निष्पक्ष तर्क, अधिकारों की सुरक्षा और पारदर्शी संस्थाओं को साथ जोड़ता है।',
         examinerNote:
           'Distinction-grade synthesis explicitly connects **Rachels (2007)** and **Singer (2011)** back to **Units 1–3 (`2nd ARC, Davis, Sheeran, OECD, Fernando, Sharma, Davies`)** AND applies them substantively to **Jamieson, Boxill & Boxill, and Shastri**.',
         sourceAnchor: 'Full DSE 69 Synthesis: Singer (2011), Rachels (2007), 2nd ARC (2007), Sheeran (2007), OECD (2020), Davis (1996), Fernando (2010), Sharma (2011), Davies (2012), Jamieson (1993), Boxill & Boxill (2003), Shastri (2015)',

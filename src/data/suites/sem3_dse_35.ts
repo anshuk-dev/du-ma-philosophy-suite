@@ -162,6 +162,8 @@ const suite: CourseStudySuite = {
             'Moral Externalists and Anti-Humean Rationalists (`Michael Smith, Thomas Nagel, Russ Shafer-Landau`) reject P2 (`arguing rational recognition of a practical reason can generate motivation`) or weaken P1 (`arguing amoralists grasp moral truths without feeling moved`).',
           counterReply:
             'Humeans reply that apparent cases of “reason motivating” covertly presuppose a standing background desire (e.g., to act rationally or care for one’s future), and genuine amoralists use moral words merely in an “inverted-commas” sociological sense.',
+          simpleSummaryHi:
+            'Hume का कहना है कि नैतिक फैसले हमारे कामों और भावनाओं को सीधे प्रभावित करते हैं (Motivational Internalism), जबकि शुद्ध reason सिर्फ विचारों के रिश्ते या तथ्यों को खोजती है और खुद से कोई इच्छा या एक्शन पैदा नहीं कर सकती (motivationally inert)। इसलिए नैतिक फर्क reason से नहीं, बल्कि भावना (sentiment) से निकलते हैं। अगर anti-Humean rationalists (जैसे Smith, Nagel, Shafer-Landau) कहें कि तर्क भी सीधे प्रेरित कर सकता है, तो Humeans जवाब देते हैं कि वहां भी पीछे कोई न कोई background desire (जैसे सही काम करने की चाहत) छिपी होती है।',
         },
         {
           id: 'u1_a2',
@@ -181,6 +183,8 @@ const suite: CourseStudySuite = {
             'Hale and van Roojen object that failing to keep one’s attitudes consistent with a higher-order disapproval is merely *moral hypocrisy* or pragmatic clash, not *semantic/logical validity* (since `B!(p)` and `¬B!(q)` aren’t truth-functional contradictions).',
           counterReply:
             'Quasi-realists respond that semantic meaning itself is exhaustively determined by inferential/commitment roles (tying logic directly to permissible combinations of states of mind rather than exclusively to representational truth-tables).',
+          simpleSummaryHi:
+            'Frege–Geach argument दिखाता है कि अगर "wrong" का मतलब सिर्फ एक भावनात्मक नारा ("Boo!") है, तो "अगर झूठ बोलना गलत है..." जैसे unasserted if-clauses में वह अर्थ गायब हो जाता है और moral modus ponens टूट जाता है। Simon Blackburn अपनी **Quasi-Realism** में इसे ऐसे बचाते हैं कि moral conditionals एक higher-order attitude (एक खास संवेदनशीलता का समर्थन) दिखाते हैं; इसलिए नियम मानकर भी निष्कर्ष से मुकरना अपनी ही व्यावहारिक प्रतिबद्धता में टकराव पैदा करता है। Hale और van Roojen इसे सिर्फ पाखंड (hypocrisy) कहते हैं, जिस पर quasi-realists जवाब देते हैं कि अर्थ खुद inferential commitments से ही तय होता है।',
         },
       ],
       technicalLexicon: [
@@ -189,6 +193,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytic Metaethics (Hume, Ayer, Blackburn)',
           literalMeaning: 'Not yielding knowledge or belief.',
           technicalMeaning: 'The semantic-psychological thesis that moral utterances do not express truth-apt cognitive beliefs describing moral facts, but rather non-cognitive conative states (emotions, desires, commitments, norms).',
+          simpleMeaningHi:
+            '**Non-Cognitivism** वह सिद्धांत है जिसके अनुसार नैतिक वाक्य किसी तथ्य के बारे में सच या झूठ होने वाले beliefs नहीं बताते, बल्कि हमारी भावनाओं, इच्छाओं या प्रतिबद्धताओं को प्रकट करते हैं।',
           contrastTerm: 'Moral Cognitivism',
           sourceAnchor: 'Unit 1: Ayer (2007), pp. 18–24; Blackburn (2006), pp. 349–360',
         },
@@ -197,6 +203,8 @@ const suite: CourseStudySuite = {
           tradition: 'Empiricist Moral Philosophy (David Hume)',
           literalMeaning: 'Sharp blade severing descriptive “is” from prescriptive “ought.”',
           technicalMeaning: 'The logical-metaethical thesis that no purely descriptive set of non-moral premises (`is`) can by itself deductively entail a normative moral conclusion (`ought`).',
+          simpleMeaningHi:
+            '**Is–Ought Guillotine** (Hume’s Law) वह तार्किक नियम है कि केवल तथ्यात्मक ("is") वाक्यों से कभी भी नैतिक आदेश वाले ("ought") निष्कर्ष को सीधे deduce नहीं किया जा सकता।',
           contrastTerm: 'Ethical Naturalism / Institutional Derivation (`Searle`)',
           sourceAnchor: 'Unit 1: Hume (2007), Treatise III.1.1, pp. 16–17',
         },
@@ -205,6 +213,8 @@ const suite: CourseStudySuite = {
           tradition: 'Logical Positivism (A. J. Ayer)',
           literalMeaning: 'Meaning grounded in emotional expression.',
           technicalMeaning: 'Ayer’s non-cognitivist view that moral terms add no factual content to propositions, serving purely to express the speaker’s feelings and evince similar attitudes/actions in hearers.',
+          simpleMeaningHi:
+            'Ayer का **Emotivism** (Boo–Hurrah Theory) कहता है कि नैतिक शब्द कोई तथ्य नहीं जोड़ते, बल्कि सिर्फ बोलने वाले की भावना जताते हैं और सुनने वाले में वैसी ही भावना जगाते हैं; यह Speaker Subjectivism से अलग है।',
           contrastTerm: 'Speaker Subjectivism (`“X is good” = “I approve X”`)',
           sourceAnchor: 'Unit 1: Ayer (2007), pp. 18–24',
         },
@@ -213,6 +223,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Expressivism (Simon Blackburn)',
           literalMeaning: '“As-if” Realism.',
           technicalMeaning: 'The projectivist enterprise that begins with purely non-cognitive attitudes (`anti-realist metaphysics`) yet constructs semantic and logical tools earning the right to moral truth, conditionals, and objectivity-talk.',
+          simpleMeaningHi:
+            '**Quasi-Realism** (Blackburn) गैर-तथ्यात्मक रवैयों (anti-realist) से शुरू होकर भी ऐसे तार्किक और भाषाई नियम बनाती है जिससे हम नैतिक सच और तर्क के "as-if" realist ढंग से बात कर सकें।',
           contrastTerm: 'Moral Error Theory (`Mackie`) & Robust Moral Realism',
           sourceAnchor: 'Unit 1: Blackburn (2006), pp. 349–360',
         },
@@ -328,6 +340,8 @@ const suite: CourseStudySuite = {
             'Moral Realists (`Audi 2023, Antony & Garcia 2023, McDowell 2007`) challenge P1 (`naturalists deny morality presupposes non-natural magic`), P2 (`secondary-quality or rational-reasons views avoid weird magnets`), and P3 (`rational reflection explains moral knowledge without a mystical sixth sense`).',
           counterReply:
             'Mackie rejoins that if naturalists strip morality of categorical, desire-independent authority (`P1`), they change the subject from real morality to mere descriptive sociology or hypothetical prudence.',
+          simpleSummaryHi:
+            'J. L. Mackie का तर्क है कि हमारे आम नैतिक दावे ऐसी **objective prescriptivity** (दुनिया में मौजूद ऐसे तथ्य जो अपने आप हमें कुछ करने का आदेश दें) का दावा करते हैं। लेकिन ऐसी चीजें **metaphysically queer** (तथ्य और आदेश का अजीब मेल) और **epistemologically queer** (बिना किसी वैज्ञानिक इंद्रिय के सिर्फ अजीब intuition से जानी जाने वाली) होंगी, इसलिए दुनिया में ऐसी कोई चीज नहीं है और सारे सकारात्मक नैतिक दावे गलत हैं (**Moral Error Theory**)। Realists (Audi, McDowell) इसे नकारते हैं, जिस पर Mackie कहते हैं कि अगर आप नैतिकता से उसकी categorical authority छीन लेंगे, तो आप विषय ही बदल देंगे।',
         },
         {
           id: 'u2_a2',
@@ -347,6 +361,8 @@ const suite: CourseStudySuite = {
             'Moral Rationalists (`Kant, Shafer-Landau, Smith`) reject P1 and P3: moral obligations provide *external categorical reasons* that apply to Hitler *even if* his actual psychology lacks empathy or contractarian willingness.',
           counterReply:
             'Harman replies that calling Hitler “evil” or a “monster” captures universal horror cleanly without abusing the practical action-guiding grammar of “S ought not to have done A,” which presupposes an accessible internal reason.',
+          simpleSummaryHi:
+            'Gilbert Harman का तर्क है कि जब हम कहते हैं "S को A करना चाहिए" (**inner judgment**), तो इसका मतलब है कि S के पास एक साझा समझौते (**implicit bargaining agreement**) से आने वाला motivating reason है। लेकिन Hitler या कोई पेशेवर हत्यारा ऐसे समझौते के बाहर हैं और उनके पास ऐसी कोई अंदरूनी प्रेरणा नहीं होती; इसलिए नैतिक "ought" सिर्फ साझा समझौतों के सापेक्ष ही सच होते हैं (**Moral Relativism**)। Rationalists के इस objection पर कि Hitler पर भी बाहरी नैतिक नियम लागू होते हैं, Harman कहते हैं कि हम Hitler को "evil" या "monster" कहकर पूरी निंदा कर सकते हैं, बस "ought" के तकनीकी व्याकरण का गलत इस्तेमाल नहीं करना चाहिए।',
         },
       ],
       technicalLexicon: [
@@ -355,6 +371,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Realist Cognitivism (J. L. Mackie)',
           literalMeaning: 'Theory that ordinary moral discourse rests on a fundamental mistake.',
           technicalMeaning: 'The metaethical combination of Moral Cognitivism (`moral claims are truth-apt assertions about objective values`) and Ontological Anti-Realism (`no objective prescriptive values exist`), entailing all positive moral claims are false.',
+          simpleMeaningHi:
+            '**Moral Error Theory** (Mackie) मानती है कि हमारे आम नैतिक वाक्य objective सच का दावा तो करते हैं (Cognitivism), लेकिन दुनिया में ऐसे कोई objective मूल्य मौजूद नहीं हैं (Anti-Realism), इसलिए सारे सकारात्मक नैतिक दावे गलत हैं।',
           contrastTerm: 'Quasi-Realism (`Blackburn`) & Moral Realism (`Moore, Smith`)',
           sourceAnchor: 'Unit 2: Mackie (2007), pp. 25–35',
         },
@@ -363,6 +381,8 @@ const suite: CourseStudySuite = {
           tradition: 'Mackie’s Metaethical Metaphysics',
           literalMeaning: 'Built-in, mind-independent action-guidingness.',
           technicalMeaning: 'The putative property of being both an objective mind-independent fact in the world AND intrinsically magnetic/action-guiding (“to-be-pursuedness”) for any rational agent regardless of desires.',
+          simpleMeaningHi:
+            '**Objective Prescriptivity** का मतलब किसी वस्तु या तथ्य के अंदर खुद-ब-खुद मौजूद वह जादुई आदेश देने वाली ताकत है जो किसी भी तार्किक इंसान को उसकी इच्छाओं के बिना भी काम करने को बाध्य करे।',
           contrastTerm: 'Humean Projection / Hypothetical Imperative (`Foot`)',
           sourceAnchor: 'Unit 2: Mackie (2007), pp. 29–35',
         },
@@ -371,6 +391,8 @@ const suite: CourseStudySuite = {
           tradition: 'Mackie’s Anti-Realism',
           literalMeaning: 'Argument from ontological and epistemic strangeness.',
           technicalMeaning: 'Mackie’s two-pronged critique claiming objective values would be (1) metaphysically bizarre (`fact + imperative + mysterious supervenience`) and (2) epistemologically unknowable without a dubious special faculty of intuition.',
+          simpleMeaningHi:
+            '**Argument from Queerness** (Mackie) के दो हिस्से हैं: objective मूल्य (1) तत्वमीमांसा की दृष्टि से अजीब (तथ्य+आदेश) होंगे और (2) ज्ञान के लिहाज से अजीब होंगे क्योंकि उन्हें जानने के लिए कोई खास छठी इंद्रिय चाहिए होगी।',
           contrastTerm: 'Epistemic Intuitionism (`Moore, Audi`) & Ethical Naturalism',
           sourceAnchor: 'Unit 2: Mackie (2007), pp. 32–35',
         },
@@ -379,6 +401,8 @@ const suite: CourseStudySuite = {
           tradition: 'Moral Relativism (Gilbert Harman)',
           literalMeaning: 'Moral evaluations addressed inside an agent’s motivational circle.',
           technicalMeaning: 'Moral `ought` or `wrong-of-S` judgments attributing internal motivating reasons to the agent (`distinguished from external evaluations like “Hitler was evil”`), whose logical form implicitly indexes a shared bargaining agreement.',
+          simpleMeaningHi:
+            'Harman के **Inner Judgments** ("S को A करना चाहिए") वे नैतिक फैसले हैं जो मानकर चलते हैं कि S हमारे ही साझा समझौते के दायरे में है और उसके पास अंदरूनी प्रेरणा है; यह "Hitler was evil" जैसे सामान्य मूल्यांकन से अलग हैं।',
           contrastTerm: 'General Evaluative Judgments / Categorical Moral Absolutism',
           sourceAnchor: 'Unit 2: Harman (2007), pp. 41–50',
         },
@@ -493,6 +517,8 @@ const suite: CourseStudySuite = {
             'Synthetic Naturalists (`Antony & Garcia 2023, Boyd, Brink`) argue Moore conflates **analytic synonymy** with **metaphysical property identity**: “Is H₂O really water?” was conceptually open before modern chemistry, yet water IS identical to H₂O *a posteriori*.',
           counterReply:
             'Neo-Mooreans (`Parfit, Enoch`) reply that even *a posteriori* identities require both terms to sit within the same descriptive domain; identifying a **normative** property (`ought/good`) with a purely **descriptive** natural fact collapses normative force into trivial tautology.',
+          simpleSummaryHi:
+            'G. E. Moore की **Open Question Argument (OQA)** कहती है कि अगर "good" का अर्थ किसी प्राकृतिक या आध्यात्मिक गुण N (जैसे सुख या ईश्वर की इच्छा) के बिल्कुल बराबर होता, तो "क्या N अच्छा है?" पूछना "क्या अविवाहित पुरुष कुंवारा है?" जैसा बेमतलब सवाल होता। लेकिन यह सवाल हमेशा खुला और सार्थक रहता है, इसलिए "good" को किसी भी N से परिभाषित नहीं किया जा सकता (ऐसा करना **Naturalistic Fallacy** है) और यह एक सरल non-natural गुण है। Synthetic Naturalists (Antony & Garcia) कहते हैं कि Moore ने शब्दों के पर्याय (analytic synonymy) को गुणों की असली एकता (metaphysical identity, जैसे water = H₂O) समझ लिया, जिस पर neo-Mooreans कहते हैं कि एक ही दायरे के गुणों में ही ऐसी एकता संभव है।',
         },
         {
           id: 'u3_a2',
@@ -512,6 +538,8 @@ const suite: CourseStudySuite = {
             '**Moral Twin Earth (`Horgan & Timmons`)**: If Earthlings’ word “good” causally tracks consequentialist natural clusters while Twin-Earthlings’ “good” tracks deontological clusters, causal-reference semantics implies they talk past each other rather than genuinely disagreeing morally.',
           counterReply:
             'Naturalists (`Antony & Garcia 2023`) refine functional/teleological reference constraints (`pointing to shared human practical roles of morality`) or adopt analytic-functionalist hybrids (`Smith`) to preserve genuine moral disagreement.',
+          simpleSummaryHi:
+            'Antony & Garcia (2023) के अनुसार **Synthetic / Cornell Naturalism** मानती है कि जैसे विज्ञान खोजता है कि heat असल में molecular kinetic energy है, वैसे ही नैतिक गुण भी बिना dictionary synonymy के *a posteriori* रूप से प्राकृतिक गुणों के समूह से एक हो सकते हैं। चूंकि "systemic injustice" जैसी बातें क्रांति जैसी वास्तविक घटनाओं को समझाने में causal भूमिका निभाती हैं, इसलिए यह दृष्टिकोण Mackie की queerness और Moore की OQA दोनों से बचकर objective moral realism को बचा लेता है। **Moral Twin Earth** के इस objection पर कि अलग ग्रहों के लोग अलग गुणों की बात करके एक-दूसरे से असहमत नहीं हो पाएंगे, naturalists साझा मानवीय व्यावहारिक भूमिकाओं का हवाला देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -520,6 +548,8 @@ const suite: CourseStudySuite = {
           tradition: 'Moorean Realism (G. E. Moore; later Audi, Shafer-Landau)',
           literalMeaning: 'Realism holding moral properties are not natural properties.',
           technicalMeaning: 'The metaethical thesis that objective moral truths and properties (`such as Moore’s simple “good”`) exist mind-independently, yet are irreducible to—and ontologically distinct from—empirical/scientific natural properties.',
+          simpleMeaningHi:
+            '**Ethical Non-Naturalism** मानती है कि objective नैतिक सच और गुण (जैसे Moore का सरल "good") मौजूद तो हैं, लेकिन वे विज्ञान या प्रकृति के किसी भी empirical गुण में बदले नहीं जा सकते।',
           contrastTerm: 'Ethical Naturalism (`Antony & Garcia 2023`)',
           sourceAnchor: 'Unit 3: Moore (2007), pp. 58–61',
         },
@@ -528,6 +558,8 @@ const suite: CourseStudySuite = {
           tradition: 'G. E. Moore’s *Principia Ethica*',
           literalMeaning: 'Mistake of identifying “good” with a non-good property.',
           technicalMeaning: 'Moore’s name for the error of defining the simple, unanalyzable property `good` in terms of any other natural (`pleasure, survival`) or metaphysical (`God’s will`) property—confusing what *possesses* goodness with goodness itself.',
+          simpleMeaningHi:
+            '**Naturalistic Fallacy** (Moore) का मतलब है सरल और अपरिभाष्य गुण "good" को किसी दूसरे प्राकृतिक (जैसे सुख) या आध्यात्मिक (जैसे ईश्वर की इच्छा) गुण के बराबर मान लेने की भूल करना।',
           contrastTerm: 'Synthetic Property Identity (`Water = H₂O`)',
           sourceAnchor: 'Unit 3: Moore (2007), pp. 58–61',
         },
@@ -536,6 +568,8 @@ const suite: CourseStudySuite = {
           tradition: 'G. E. Moore’s Semantic Methodology',
           literalMeaning: 'Test asking whether “Is N good?” remains open.',
           technicalMeaning: 'Moore’s argument that because “X is N, but is X good?” stays intelligible and open for every candidate definition N (unlike closed “Is an unmarried man a bachelor?”), `good` cannot be analytically defined by N.',
+          simpleMeaningHi:
+            '**Open Question Argument (OQA)** यह जांच है कि चूंकि हर प्रस्तावित परिभाषा N के लिए "X में N है, पर क्या X अच्छा है?" सवाल हमेशा खुला रहता है, इसलिए "good" को N से परिभाषित नहीं किया जा सकता।',
           contrastTerm: 'A Posteriori Property Identity / Paradox of Analysis',
           sourceAnchor: 'Unit 3: Moore (2007), pp. 60–61',
         },
@@ -544,6 +578,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Naturalist Realism (Antony & Garcia 2023)',
           literalMeaning: 'Naturalism grounded in empirical (`synthetic`) rather than definitional (`analytic`) identity.',
           technicalMeaning: 'The view that moral properties are identical to—or constituted by—complex natural properties (`like biological health or homeostatic flourishing clusters`), discovered *a posteriori* rather than by conceptual synonymy.',
+          simpleMeaningHi:
+            '**Synthetic Ethical Naturalism** (Cornell Realism) मानती है कि नैतिक गुण जटिल प्राकृतिक गुणों (जैसे मानवीय खुशहाली) के बराबर हैं, लेकिन यह बराबरी शब्दकोश से नहीं बल्कि अनुभव (*a posteriori*, जैसे water = H₂O) से जानी जाती है।',
           contrastTerm: 'Analytic Naturalism & Moorean Non-Naturalism',
           sourceAnchor: 'Unit 3: Antony & Garcia (2023), pp. 249–276',
         },
@@ -660,6 +696,8 @@ const suite: CourseStudySuite = {
             '**Failure of Convergence (`Williams / Mackie`)**: Fully informed, internally consistent agents with radically different core temperaments (`e.g., pure egoist vs. impartial altruist`) need not converge on identical desires—collapsing Smith’s analysis into Relativism.',
           counterReply:
             'Smith defends conceptual rationalism: substantive moral inquiry presupposes that genuine normative reasons are universal (`non-arbitrary`), meaning rational reflection under full information pressures coherent agents toward shared moral principles.',
+          simpleSummaryHi:
+            'Michael Smith "The Moral Problem" की तीन उलझी हुई बातों—(1) Moral Objectivity, (2) Motivational Internalism, और (3) Humean psychology (belief और desire अलग हैं)—को एक साथ सुलझाते हैं। वे **Advice Model** देते हैं: "A सही है" का मतलब है कि मेरा पूरी तरह से तार्किक और जानकार रूप (fully rational self) चाहेगा कि मेरा आज का अधूरा रूप A करे; ऐसे में अगर कोई व्यावहारिक कमजोरी न हो, तो यह belief अपने आप प्रेरणा पैदा करता है। Williams और Mackie के इस objection पर कि पूरी तरह तार्किक लोग भी अलग-अलग इच्छाओं पर पहुंच सकते हैं, Smith कहते हैं कि नैतिक तर्क अपने आप में सार्वभौम कारणों के मिलन (convergence) की उम्मीद करता है।',
         },
         {
           id: 'u4_a2',
@@ -679,6 +717,8 @@ const suite: CourseStudySuite = {
             '**Causal Exclusion / Epiphenomenalism (`Naturalist & Error-Theorist Critique`)**: If non-reductive moral properties are distinct from their natural physical grounds, the physical base alone suffices causally to explain every human brain state and moral belief—rendering the moral property causally idle.',
           counterReply:
             'Audi responds that grounded moral properties are not rival physical causes competing with neurons; rather, they constitutively explain *why* those natural facts constitute normative reasons to which rational agents respond.',
+          simpleSummaryHi:
+            'Harman ने कहा था कि नैतिक तथ्यों को तभी माना जाए जब वे हमारे अनुभवों को समझाने में जरूरी हों। Robert Audi (2023) इसके खिलाफ **Explanatory Pluralism** रखते हैं: असली व्याख्या सिर्फ भौतिक धक्का-मुक्की (physical causation) तक सीमित नहीं है, बल्कि उसमें rational, intentional और grounded-base व्याख्याएं भी शामिल हैं। चूंकि अन्याय या क्रूरता जैसे नैतिक गुण प्राकृतिक गुणों में मजबूती से टिके (grounded) होते हैं और मानव व्यवहार को समझाते हैं, इसलिए वे Harman की परीक्षा पास करते हैं। Causal exclusion के objection पर Audi कहते हैं कि नैतिक गुण neurons से मुकाबला नहीं करते, बल्कि वे यह समझाते हैं कि वे प्राकृतिक गुण नैतिक रूप से क्यों मायने रखते हैं।',
         },
       ],
       technicalLexicon: [
@@ -687,6 +727,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Metaethics (Michael Smith)',
           literalMeaning: 'Three-way tension in moral philosophy.',
           technicalMeaning: 'The apparent inconsistency among (1) Moral Objectivity (`Cognitivism`), (2) Practical Motivational Internalism, and (3) The Humean Theory of Motivation (`beliefs and desires as distinct existences`).',
+          simpleMeaningHi:
+            '**The Moral Problem Triad** (Michael Smith) तीन बातों का टकराव है: (1) नैतिकता का objective होना, (2) सही मानने पर काम करने की प्रेरणा मिलना (Internalism), और (3) प्रेरणा के लिए belief के साथ अलग desire का जरूरी होना (Humeanism)।',
           contrastTerm: 'Motivational Externalism (`Brink`) & Anti-Humeanism (`McDowell`)',
           sourceAnchor: 'Unit 4: Smith (2007), pp. 63–68',
         },
@@ -695,6 +737,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytic Moral Rationalism (Michael Smith)',
           literalMeaning: 'Rightness defined by idealized rational desires.',
           technicalMeaning: 'Smith’s Advice-Model thesis that normative rightness consists in what all fully informed, coherent (`fully rational`) agents would converge in desiring their actual non-ideal selves to do.',
+          simpleMeaningHi:
+            'Smith का **Dispositional / Rational-Convergence Realism** (Advice Model) कहता है कि सही काम वह है जिसे हमारे पूरी तरह जानकार और तार्किक रूप चाहेंगे कि हमारा आज का अधूरा रूप करे।',
           contrastTerm: 'Example Model & Radical Moral Relativism (`Harman`)',
           sourceAnchor: 'Unit 4: Smith (2007), pp. 65–68',
         },
@@ -703,6 +747,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Moral Realism & Intuitionism (Robert Audi 2023)',
           literalMeaning: 'Recognition of multiple legitimate modes of explanation.',
           technicalMeaning: 'Audi’s thesis against Harman that genuine explanation extends beyond narrow efficient physical causation to include rational, intentional, normative, and grounded-base explanations in which moral facts participate.',
+          simpleMeaningHi:
+            'Robert Audi का **Explanatory Pluralism** कहता है कि असली व्याख्या सिर्फ भौतिक धक्का-मुक्की तक सीमित नहीं है, बल्कि इसमें तार्किक और नैतिक व्याख्याएं भी पूरी तरह वैध हैं।',
           contrastTerm: 'Causal-Scientistic Reductionism (`Harman’s Explanatory Test`)',
           sourceAnchor: 'Unit 4: Audi (2023), pp. 456–474',
         },
@@ -711,6 +757,8 @@ const suite: CourseStudySuite = {
           tradition: 'Sensibility Theory (John McDowell)',
           literalMeaning: 'Values modeled on colors (`response-dependent properties`).',
           technicalMeaning: 'McDowell’s non-reductive realism arguing moral values (`like redness`) are genuine objective properties in the world understood essentially in terms of their disposition to merit appropriate human responses.',
+          simpleMeaningHi:
+            'McDowell का **Secondary-Quality Moral Realism** नैतिक मूल्यों को रंगों (जैसे लाल रंग) जैसा मानता है—वे दुनिया के असली गुण हैं जिन्हें सही मानवीय प्रतिक्रिया के संदर्भ में समझा जाता है।',
           contrastTerm: 'Mackie’s Lockean Error Theory & Reductive Physicalism',
           sourceAnchor: 'Unit 4 Suggested Reading: McDowell (2007)',
         },
@@ -730,17 +778,26 @@ const suite: CourseStudySuite = {
         topic: 'David Hume — Reason, Passions & Motivation',
         sourceAnchor: 'Hume (2007), Treatise II.3.3 & III.1.1, pp. 8–17',
         stem: 'In *A Treatise of Human Nature* (`Shafer-Landau 2007, pp. 8–17`), why does **David Hume** deny that moral distinctions are derived from reason alone?',
+        stemHi: '*A Treatise of Human Nature* (`Shafer-Landau 2007, pp. 8–17`) में **David Hume** यह क्यों नकारते हैं कि नैतिक भेद केवल तर्क (reason) से निकलते हैं?',
         options: [
           'Because pure reason deals strictly with demonstrative relations or empirical facts and is motivationally inert, whereas moral judgments actively influence the will and actions.',
           'Because human beings lack any rational capacity to judge causal means-to-ends relations or detect factual errors in everyday life.',
           'Because moral terms are literal grammatical nonsense whose utterance fails every logical criterion of the Vienna Circle.',
           'Because moral obligations are derived exclusively from implicit social-bargaining contracts agreed among rational egoists.',
         ],
+        optionsHi: [
+          'क्योंकि शुद्ध तर्क केवल विचारों के संबंधों या तथ्यों को देखता है और प्रेरणा के मामले में निष्क्रिय है, जबकि नैतिक फैसले इच्छा और कर्म को सीधे प्रभावित करते हैं।',
+          'क्योंकि इंसानों में रोजमर्रा के जीवन में कारण-कार्य संबंध समझने या तथ्यात्मक गलतियां पकड़ने की कोई तार्किक क्षमता नहीं होती।',
+          'क्योंकि नैतिक शब्द व्याकरण की दृष्टि से बिल्कुल बकवास हैं और Vienna Circle के हर तार्किक नियम में फेल होते हैं।',
+          'क्योंकि नैतिक दायित्व केवल स्वार्थी लोगों के बीच हुए गुप्त सामाजिक समझौतों से निकलते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hume argues that reason discovers only relations of ideas (`mathematics/logic`) or matters of fact (`empirical truth`), remaining **motivationally passive**. Since morals excite passions and produce or prevent actions directly, reason alone—the *“slave of the passions”*—cannot originate moral distinctions.',
         teachingTakeaway:
           '**Hume’s Motivation Argument:** Moral judgments move us directly → Pure reason never moves us without passion → Morals spring from sentiment, not pure reason.',
+        explanationHi:
+          'Hume दिखाते हैं कि reason केवल *relations of ideas* (गणित/तर्क) या *matters of fact* को खोजती है, और खुद से कोई एक्शन शुरू नहीं कर सकती। चूंकि नैतिकता हमें सीधे प्रेरित करती है और कर्म कराती है, इसलिए वह शुद्ध तर्क से नहीं बल्कि भावना (sentiment) से निकलती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Exaggerated Irrationalism Trap',
@@ -767,17 +824,26 @@ const suite: CourseStudySuite = {
         topic: 'A. J. Ayer — Emotivism vs. Speaker Subjectivism',
         sourceAnchor: 'Ayer (2007), "A Critique of Ethics," pp. 18–24',
         stem: 'How does **A. J. Ayer’s Emotivism** (`2007, pp. 18–24`) differ crucially from classical **Speaker Subjectivism** (`“X is wrong” = “I disapprove of X”`)?',
+        stemHi: '**A. J. Ayer का Emotivism** (`2007, pp. 18–24`) पारंपरिक **Speaker Subjectivism** (`“X is wrong” = “I disapprove of X”`) से किस अहम बिंदु पर अलग है?',
         options: [
           'Emotivism holds that moral sentences assert empirically verifiable sociological generalizations about majority approval.',
           'Subjectivism treats moral sentences as truth-apt autobiographical reports about the speaker’s feelings, whereas Emotivism holds they express feelings directly without asserting any truth-apt proposition.',
           'Subjectivism commits the speaker to objective prescriptivity, whereas Emotivism posits simple non-natural properties.',
           'Emotivism claims moral disagreement is impossible, whereas Subjectivism proves moral arguments are deductively valid.',
         ],
+        optionsHi: [
+          'Emotivism मानता है कि नैतिक वाक्य बहुमत की राय के बारे में जांचने योग्य समाजशास्त्रीय दावे करते हैं।',
+          'Subjectivism नैतिक वाक्यों को बोलने वाले की भावनाओं की सच या झूठ होने वाली आत्मकथा मानता है, जबकि Emotivism कहता है कि वे बिना कोई तथ्य बताए सीधे भावना प्रकट करते हैं।',
+          'Subjectivism बोलने वाले को objective prescriptivity से बांधता है, जबकि Emotivism सरल non-natural गुण मानता है।',
+          'Emotivism दावा करता है कि नैतिक असहमति असंभव है, जबकि Subjectivism नैतिक तर्कों को deductively valid साबित करता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'On **Speaker Subjectivism**, saying *“Stealing is wrong”* states a factual proposition (*“I disapprove of stealing”*) that is **true** if I really have that feeling. **Ayer’s Emotivism** rejects this: moral words assert **nothing factual at all**—not even about the speaker’s own mind—functioning instead like expressive exclamations (`Boo!`) that are neither true nor false.',
         teachingTakeaway:
           '**Ayer vs. Subjectivism:** Reporting a feeling (`“I dislike X”` = Cognitivist Subjectivism, truth-apt) ≠ Expressing a feeling (`“Ugh, X!”` = Non-Cognitivist Emotivism, non-truth-apt).',
+        explanationHi:
+          'Speaker Subjectivism में "चोरी गलत है" कहने का मतलब है "मैं चोरी को नापसंद करता हूं"—जो एक तथ्यात्मक बयान है और सच या झूठ हो सकता है। Ayer का Emotivism इसे नकारता है: नैतिक शब्द कोई तथ्य नहीं बताते, बल्कि "छिः!" या "वाह!" की तरह सीधे भावना जताते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Cultural Relativism Conflation',
@@ -804,17 +870,26 @@ const suite: CourseStudySuite = {
         topic: 'Simon Blackburn — The Frege–Geach Problem',
         sourceAnchor: 'Blackburn (2006), "The Frege–Geach Problem," pp. 349–360',
         stem: 'Consider the valid argument:\n`P1:` Lying is wrong.\n`P2:` If lying is wrong, getting your brother to lie is wrong.\n`C:` Therefore, getting your brother to lie is wrong.\nWhy does **Geach’s embedding objection** threaten pure Ayerian Emotivism—and how does **Simon Blackburn’s (2006) Quasi-Realism** answer it?',
+        stemHi: 'इस वैध तर्क पर विचार करें:\n`P1:` झूठ बोलना गलत है।\n`P2:` अगर झूठ बोलना गलत है, तो भाई से झूठ बुलवाना भी गलत है।\n`C:` इसलिए, भाई से झूठ बुलवाना गलत है।\n**Geach की embedding objection** शुद्ध Ayerian Emotivism के लिए खतरा क्यों है—और **Simon Blackburn (2006) की Quasi-Realism** इसका जवाब कैसे देती है?',
         options: [
           'Pure emotivism denies modus ponens exists in descriptive science; Blackburn introduces non-natural moral truth-makers for P2.',
           'Pure emotivism treats P2 as asserting an objective conditional fact; Blackburn abandons non-cognitivism to adopt Mackie’s Error Theory.',
           'Pure emotivism equates “wrong” with an asserted speech-act (`Boo!`) that disappears inside unasserted if-clauses (`causing equivocation`); Blackburn construes P2 as expressing a higher-order attitude linking disapproval of lying to disapproval of abetting.',
           'Pure emotivism makes P1 false by definition; Blackburn shows P1 is analytically true under Hume’s Is–Ought rule.',
         ],
+        optionsHi: [
+          'शुद्ध emotivism विज्ञान में modus ponens को नकारता है; Blackburn P2 के लिए non-natural नैतिक तथ्य ले आते हैं।',
+          'शुद्ध emotivism P2 को एक objective शर्त मानता है; Blackburn non-cognitivism छोड़कर Mackie की Error Theory अपना लेते हैं।',
+          'शुद्ध emotivism "wrong" को एक प्रकट की गई भावना (`Boo!`) मानता है जो unasserted if-clauses में गायब हो जाती है; Blackburn P2 को एक higher-order attitude मानते हैं जो दो नापसंदगियों को आपस में जोड़ती है।',
+          'शुद्ध emotivism परिभाषा से P1 को गलत बनाता है; Blackburn दिखाते हैं कि P1 Hume के Is–Ought नियम से अपने आप सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **P2**, the speaker does *not* assert *“Lying is wrong”* (`nor express Boo!(lying)`), so if *“wrong”* meant expressive force only when asserted, the argument would equivocate. **Blackburn (2006)** resolves this via a **higher-order sensibility endorsement (`H!(B!(p) → B!(q))`)**: anyone affirming P1 and P2 while refusing C exhibits a fractured, practically inconsistent set of commitments.',
         teachingTakeaway:
           '**Frege–Geach Fix (`Blackburn`):** Unasserted conditionals express **attitudes toward combinations of attitudes**, turning invalid moral inference into a **clash of commitments**.',
+        explanationHi:
+          'P2 में बोलने वाला यह दावा नहीं कर रहा कि "झूठ बोलना गलत है", इसलिए वहां `Boo!` वाला अर्थ लागू नहीं होता और तर्क में शब्द का अर्थ बदल जाता है (equivocation)। Blackburn (2006) दिखाते हैं कि P2 एक higher-order sensibility को दर्शाता है जो इन दो रवैयों के मेल को जरूरी मानता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Realist Truth-Maker Trap',
@@ -841,17 +916,26 @@ const suite: CourseStudySuite = {
         topic: 'Ayer’s Verificationism & Pure Value Disputes',
         sourceAnchor: 'Ayer (2007), pp. 18–24',
         stem: '**Assertion `[A]`:** According to A. J. Ayer (2007), whenever two people appear to engage in an ethical argument, they are actually disputing non-moral factual questions (`e.g., motives or empirical consequences`) rather than pure ethical values.\n**Reason `[R]`:** Ayer holds that pure ethical terms lack cognitive content completely, leaving no truth-apt value proposition over which rational argument can adjudicate once all empirical facts are agreed.',
+        stemHi: '**Assertion `[A]`:** A. J. Ayer (2007) के अनुसार, जब भी दो लोग नैतिक बहस करते दिखते हैं, तो वे असल में शुद्ध नैतिक मूल्यों के बजाय गैर-नैतिक तथ्यों (`जैसे इरादे या परिणाम`) पर विवाद कर रहे होते हैं।\n**Reason `[R]`:** Ayer मानते हैं कि शुद्ध नैतिक शब्दों में कोई तथ्यात्मक अर्थ ही नहीं होता, इसलिए सारे तथ्य मान लिए जाने के बाद ऐसा कोई truth-apt मूल्य नहीं बचता जिस पर तार्किक बहस हो सके।',
         options: [
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, and `[R]` is true.',
           'Both `[A]` and `[R]` are false.',
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, और `[R]` सही है।',
+          '`[A]` और `[R]` दोनों गलत हैं।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *"A Critique of Ethics"* (`pp. 22–24`), Ayer explicitly faces the objection *“Wait—if ethics is just emotion, why do we argue morally?”* His striking answer is `[A]`: every genuine moral debate turns out to argue over **empirical facts** (`“Did he intend harm?”`, `“Will this policy cause suffering?”`), because `[R]` pure evaluative terms express non-cognitive attitudes rather than disputable truths.',
         teachingTakeaway:
           '**Ayer’s Debate Claim:** Apparent moral arguments = **factual disagreements** resting on shared background moral sensibilities; if pure values still clash after full facts, argument halts (`“Boo!” vs. “Hurrah!”`).',
+        explanationHi:
+          'दोनों कथन बिल्कुल सही हैं और आपस में जुड़े हैं। Ayer (pp. 22–24) समझाते हैं कि हर असली नैतिक बहस तथ्यों पर टिकी होती है; अगर सारे तथ्य मान लेने के बाद भी दो लोगों के मूल्य टकराएं, तो वहां तर्क खत्म हो जाता है और सिर्फ भावनात्मक अपील बचती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Reason-Rejection Error',
@@ -878,17 +962,26 @@ const suite: CourseStudySuite = {
         topic: 'Classical Non-Cognitivism vs. Quasi-Realism',
         sourceAnchor: 'Hume (2007); Ayer (2007); Blackburn (2006)',
         stem: 'Which of the following statements are **TRUE** across Unit 1 (`Hume, Ayer, Blackburn`)?\n`I.` Hume’s *Is–Ought* passage observes that moral writers routinely shift illicitly from descriptive `is`-claims to prescriptive `ought`-claims without explaining the deduction.\n`II.` Ayer agrees with G. E. Moore that moral goodness cannot be analytically defined in natural empirical terms (`such as pleasure or social approval`).\n`III.` Blackburn’s Quasi-Realism abandons projectivism in order to posit mind-independent moral properties that explain our feelings.',
+        stemHi: 'Unit 1 (`Hume, Ayer, Blackburn`) के बारे में इनमें से कौन से कथन **सही** हैं?\n`I.` Hume का *Is–Ought* अंश बताता है कि नैतिक लेखक अक्सर बिना कारण बताए वर्णनात्मक `is` से आदेशात्मक `ought` पर कूद जाते हैं।\n`II.` Ayer, G. E. Moore से सहमत हैं कि नैतिक अच्छाई को सुख या सामाजिक स्वीकृति जैसे प्राकृतिक शब्दों में परिभाषित नहीं किया जा सकता।\n`III.` Blackburn की Quasi-Realism projectivism को छोड़कर मन से स्वतंत्र नैतिक गुणों को मान लेती है।',
         options: [
           '`I` and `II` only',
           '`II` and `III` only',
           '`I` and `III` only',
           '`I`, `II`, and `III`',
         ],
+        optionsHi: [
+          'केवल `I` और `II`',
+          'केवल `II` और `III`',
+          'केवल `I` और `III`',
+          '`I`, `II`, और `III`',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statement `I` accurately reports Hume’s *Treatise* III.1.1 observation. Statement `II` is a subtle textual gem: Ayer (`2007, pp. 18–20`) explicitly endorses Moore’s anti-naturalist point that *“good”* isn’t synonymous with empirical approval or pleasure (`before rejecting Moore’s non-naturalism via verificationism!`). Statement `III` is **false**: Quasi-Realism remains squarely **projectivist/anti-realist** metaphysically, earning realist *talk* without positing mind-independent moral properties.',
         teachingTakeaway:
           '**Unit 1 Nuance:** Ayer *agrees* with Moore’s critique of reductive naturalism (`no factual synonymy`), yet *diverges* into Emotivism; Blackburn earns realist discourse *without* dropping projectivism.',
+        explanationHi:
+          'कथन I Hume के प्रसिद्ध नियम को सही बताता है। कथन II भी सही है क्योंकि Ayer (pp. 18–20) Moore की इस बात से सहमत हैं कि "good" किसी प्राकृतिक गुण का पर्याय नहीं है (बस वे इससे Emotivism निकालते हैं)। कथन III गलत है क्योंकि Blackburn बिना किसी बाहरी नैतिक गुण को माने ही realist भाषा बचाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Quasi-Realism Literalism',
@@ -919,17 +1012,26 @@ const suite: CourseStudySuite = {
         topic: 'J. L. Mackie — Error Theory Taxonomy',
         sourceAnchor: 'Mackie (2007), "The Subjectivity of Values," pp. 25–35',
         stem: 'Which combination of metaethical theses accurately defines **J. L. Mackie’s Moral Error Theory** (`2007, pp. 25–35`)?',
+        stemHi: 'इनमें से कौन सा मेल **J. L. Mackie की Moral Error Theory** (`2007, pp. 25–35`) को सटीक रूप से परिभाषित करता है?',
         options: [
           'Non-Cognitivism (`moral utterances lack truth-values`) + Ontological Anti-Realism.',
           'Moral Cognitivism (`moral judgments make truth-apt assertions about objective prescriptivity`) + Ontological Anti-Realism (`no objective values exist, making all positive moral claims false`).',
           'Moral Realism (`objective values exist`) + Epistemic Skepticism (`we can never know which ones are true`).',
           'Speaker Subjectivism + Cultural Relativism (`positive moral claims are true relative to local approval`).',
         ],
+        optionsHi: [
+          'Non-Cognitivism (`नैतिक वाक्यों में सच-झूठ नहीं होता`) + Ontological Anti-Realism।',
+          'Moral Cognitivism (`नैतिक फैसले objective prescriptivity का सच-झूठ वाला दावा करते हैं`) + Ontological Anti-Realism (`कोई objective मूल्य नहीं हैं, इसलिए सारे सकारात्मक नैतिक दावे गलत हैं`)।',
+          'Moral Realism (`objective मूल्य मौजूद हैं`) + Epistemic Skepticism (`हम उन्हें कभी जान नहीं सकते`)।',
+          'Speaker Subjectivism + Cultural Relativism (`सकारात्मक नैतिक दावे स्थानीय स्वीकृति के सापेक्ष सच हैं`)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Mackie’s **Error Theory** pairs **semantic Cognitivism** (`ordinary moral talk really purports to state objective, intrinsically prescriptive facts`) with **metaphysical Anti-Realism** (`no such queer objective values exist in reality`), yielding the radical verdict that **all affirmative first-order moral assertions are systematically FALSE**.',
         teachingTakeaway:
           '**Error Theory Formula:** **Cognitivism** (`truth-apt claims`) **+** **Anti-Realism** (`zero moral facts`) **= Systematic Falsity** of positive moral claims.',
+        explanationHi:
+          'Mackie की Error Theory दो चीजों का मेल है: भाषा के स्तर पर **Cognitivism** (हमारी आम नैतिक भाषा सच में objective आदेशों का दावा करती है) और अस्तित्व के स्तर पर **Anti-Realism** (दुनिया में ऐसे कोई मूल्य नहीं हैं)। नतीजतन, सारे सकारात्मक नैतिक बयान व्यवस्थित रूप से गलत (false) साबित होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Non-Cognitivism Conflation',
@@ -956,17 +1058,26 @@ const suite: CourseStudySuite = {
         topic: 'Mackie — Relativity vs. Queerness Arguments',
         sourceAnchor: 'Mackie (2007), pp. 30–35',
         stem: 'Why does **J. L. Mackie** (`2007, pp. 30–32`) insist that his **Argument from Relativity** is NOT simply the naive claim *“People disagree, therefore there is no truth”*?',
+        stemHi: '**J. L. Mackie** (`2007, pp. 30–32`) इस बात पर जोर क्यों देते हैं कि उनका **Argument from Relativity** केवल यह सीधा दावा नहीं है कि *“लोग असहमत हैं, इसलिए कोई सच नहीं है”*?',
         options: [
           'Because he argues moral disagreement proves every culture’s moral code is equally true.',
           'Because he claims scientific disagreements are caused solely by subjective ways of life while moral disagreements are resolved empirically.',
           'Because scientific disagreement is best explained as imperfect inquiry into an objective physical world, whereas radical moral variation directly reflects diverse established ways of life (`making social projection the best explanation`).',
           'Because he proves mathematically that at least two cultures hold logically contradictory definitions of the word “good.”',
         ],
+        optionsHi: [
+          'क्योंकि उनका तर्क है कि नैतिक असहमति साबित करती है कि हर संस्कृति का नैतिक नियम बराबर सच है।',
+          'क्योंकि वे दावा करते हैं कि वैज्ञानिक असहमति केवल जीवनशैली से आती है जबकि नैतिक असहमति प्रयोगों से सुलझती है।',
+          'क्योंकि वैज्ञानिक असहमति को एक बाहरी भौतिक दुनिया की अधूरी खोज के रूप में समझाया जा सकता है, जबकि गहरी नैतिक विविधता सीधे अलग-अलग जीवनशैलियों को दिखाती है (`जिससे सामाजिक प्रक्षेपण सबसे अच्छी व्याख्या बनती है`)।',
+          'क्योंकि वे गणितीय रूप से साबित करते हैं कि कम से कम दो संस्कृतियों में "good" की परिभाषा तार्किक रूप से विरोधी है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Mackie anticipates the obvious objection (`“Scientists disagree too!”`) by making his Argument from Relativity an **inference to the best explanation**: in science, disagreement stems from incomplete evidence about a shared external reality, whereas moral codes track and reinforce pre-existing **different ways of life**—making projection far more plausible than defective moral intuition.',
         teachingTakeaway:
           '**Mackie’s Relativity Move:** It isn’t bare disagreement (`quantity`), it’s **explanatory asymmetry** (`moral codes reflect ways of life rather than tracking independent moral facts`).',
+        explanationHi:
+          'Mackie जानते हैं कि वैज्ञानिक भी असहमत होते हैं, इसलिए वे "inference to the best explanation" का इस्तेमाल करते हैं। विज्ञान में असहमति एक साझा सच की अधूरी जानकारी से होती है, जबकि नैतिकता में यह असल जीवनशैलियों और परंपराओं की उपज (social projection) दिखती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Normative Relativism Trap',
@@ -993,17 +1104,26 @@ const suite: CourseStudySuite = {
         topic: 'Mackie — Two Strands of Queerness',
         sourceAnchor: 'Mackie (2007), pp. 32–35',
         stem: 'In **Mackie’s Argument from Queerness** (`2007, pp. 32–35`), what specifically constitutes the **metaphysical strand** (`as distinct from the epistemological strand`)?',
+        stemHi: '**Mackie के Argument from Queerness** (`2007, pp. 32–35`) में **metaphysical पक्ष** (`epistemological पक्ष से अलग`) खास तौर पर किससे बनता है?',
         options: [
           'That knowing objective values would require a mysterious sixth-sense faculty of moral intuition unrelated to our five empirical senses.',
           'That ordinary speakers fail to use moral sentences in deductive modus ponens arguments.',
           'That moral properties would vary uncontrollably across every 100 years of human history.',
           'That objective values would be bizarre entities combining factual existence with built-in action-guidingness (`objective prescriptivity`) and a mysterious supervenience link to natural properties.',
         ],
+        optionsHi: [
+          'कि objective मूल्यों को जानने के लिए पांचों इंद्रियों से अलग एक रहस्यमयी छठी इंद्रिय (moral intuition) चाहिए होगी।',
+          'कि आम बोलने वाले नैतिक वाक्यों का उपयोग deductive modus ponens तर्कों में नहीं कर पाते।',
+          'कि नैतिक गुण मानव इतिहास के हर 100 साल में अनियंत्रित रूप से बदलते रहेंगे।',
+          'कि objective मूल्य ऐसी अजीब चीजें होंगी जिनमें तथ्यात्मक अस्तित्व के साथ-साथ अंदरूनी आदेश देने की शक्ति (`objective prescriptivity`) और प्राकृतिक गुणों से एक रहस्यमयी supervenience जुड़ा होगा।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Mackie divides Queerness into two halves: **(1) Metaphysical Queerness**—objective values would possess intrinsic *“to-be-pursuedness”* (`objective prescriptivity`) utterly unlike ordinary physical facts, plus an inexplicable **supervenience (“because”) relation** tying natural cruelty to non-natural wrongness; and **(2) Epistemological Queerness**—detecting such properties would demand a mysterious **special intuition faculty**.',
         teachingTakeaway:
           '**Two Strands of Queerness:** **Metaphysical** = *fact-plus-command (`objective prescriptivity`) + mysterious supervenience*; **Epistemological** = *dubious faculty of moral intuition*.',
+        explanationHi:
+          'Mackie Queerness को दो भागों में बांटते हैं: (1) **Metaphysical Queerness**, जिसमें objective मूल्य तथ्य और आदेश का अजीब मेल होते हैं और प्राकृतिक गुणों पर रहस्यमयी ढंग से टिके रहते हैं; और (2) **Epistemological Queerness**, यानी उन्हें जानने के लिए एक संदिग्ध छठी इंद्रिय की जरूरत।',
         distractorAnalysis: {
           0: {
             trapName: 'Epistemological-for-Metaphysical Swap',
@@ -1030,17 +1150,26 @@ const suite: CourseStudySuite = {
         topic: 'Gilbert Harman — Inner Judgments & Logical Form',
         sourceAnchor: 'Harman (2007), "Moral Relativism Defended," pp. 41–50',
         stem: 'According to **Gilbert Harman’s (2007)** *"Moral Relativism Defended"* (`pp. 41–50`), why is it **conceptually inappropriate** to make an **inner judgment** such as *“Hitler ought not to have ordered those killings”* (`even though we rightly call Hitler “evil”`)?',
+        stemHi: '**Gilbert Harman (2007)** के *“Moral Relativism Defended”* (`pp. 41–50`) के अनुसार, *“Hitler को वे हत्याएं नहीं करनी चाहिए थीं”* जैसा **inner judgment** देना **संकल्पनात्मक रूप से अनुचित** क्यों है (`भले ही हम Hitler को “evil” सही कहते हैं`)?',
         options: [
           'Because inner `ought`-judgments implicitly presuppose motivating reasons grounded in an implicit agreement shared by BOTH the speaker and the agent (`Hitler`), which Hitler wholly lacked.',
           'Because Harman maintains that genocide is morally permissible inside all non-Western societies.',
           'Because all moral sentences lack truth-values completely under Harman’s logical-positivist semantics.',
           'Because only supernatural divine commands can validate inner judgments about heads of state.',
         ],
+        optionsHi: [
+          'क्योंकि inner `ought`-फैसले बोलने वाले और करने वाले (`Hitler`) दोनों के बीच साझा समझौते से आने वाले motivating reasons को मानकर चलते हैं, जो Hitler में बिल्कुल नहीं थे।',
+          'क्योंकि Harman मानते हैं कि गैर-पश्चिमी समाजों में नरसंहार नैतिक रूप से जायज है।',
+          'क्योंकि Harman के logical-positivist अर्थशास्त्र में सारे नैतिक वाक्यों में सच-झूठ होता ही नहीं।',
+          'क्योंकि केवल अलौकिक ईश्वरीय आदेश ही राष्ट्राध्यक्षों के बारे में inner judgments को सही ठहरा सकते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Harman distinguishes **general evaluative judgments** (`“Hitler was evil / a monster”`—perfectly appropriate!) from **inner judgments** (`“S ought / ought not to do A”`). Inner judgments imply **S had internal motivating reasons** rooted in an **implicit socio-bargaining agreement** shared with the speaker. Because Hitler (`or a hardened Murder Inc. assassin`) falls completely outside that motivational bargain, inner `ought`-judgments misfire.',
         teachingTakeaway:
           '**Harman’s Core Distinction:** **“Hitler was evil”** (`general judgment` = valid) ≠ **“Hitler ought not to have done it”** (`inner judgment` = requires shared motivational agreement).',
+        explanationHi:
+          'Harman **general evaluative judgments** ("Hitler बुरा/राक्षस था"—जो बिल्कुल सही है) और **inner judgments** ("S को A करना चाहिए") में फर्क करते हैं। Inner judgment मानता है कि S के पास हमारे साझा नैतिक समझौते वाली अंदरूनी प्रेरणा थी, जो Hitler जैसे बाहरी व्यक्ति पर लागू नहीं होती।',
         distractorAnalysis: {
           1: {
             trapName: 'Vulgar “Anything Goes” Caricature',
@@ -1067,17 +1196,26 @@ const suite: CourseStudySuite = {
         topic: 'Logical Form of Moral Relativism vs. Error Theory',
         sourceAnchor: 'Mackie (2007); Harman (2007)',
         stem: 'Evaluate the following claims comparing **Unit 2** thinkers **J. L. Mackie** and **Gilbert Harman**:\n`I.` Harman analyzes inner moral `ought`-claims (`“S ought to do A”`) as having a hidden **relational logical form** (`analogous to “tall” or “velocity relative to a frame of reference”`).\n`II.` On Harman’s implicit-bargaining account, a moral duty *not to harm* others tends to be stronger than a positive duty *to help* strangers because compromise favors mutual non-interference among unequal bargainers.\n`III.` Mackie agrees with Harman that inner moral judgments are routinely TRUE once indexed to local social agreements.',
+        stemHi: '**Unit 2** के चिंतकों **J. L. Mackie** और **Gilbert Harman** की तुलना करने वाले इन दावों का मूल्यांकन करें:\n`I.` Harman inner `ought`-दावों (`“S ought to do A”`) का विश्लेषण एक छिपे हुए **relational logical form** (`जैसे “लंबा” या किसी फ्रेम के सापेक्ष गति`) के रूप में करते हैं।\n`II.` Harman के implicit-bargaining सिद्धांत में दूसरों को नुकसान न पहुंचाने का कर्तव्य अजनबियों की मदद करने के कर्तव्य से ज्यादा मजबूत होता है, क्योंकि समझौता आपसी गैर-दखल को तरजीह देता है।\n`III.` Mackie, Harman से सहमत हैं कि स्थानीय सामाजिक समझौतों से जुड़ने पर inner moral judgments आमतौर पर सच (TRUE) होते हैं।',
         options: [
           '`I` and `III` only',
           '`I` and `II` only',
           '`II` and `III` only',
           '`I`, `II`, and `III`',
         ],
+        optionsHi: [
+          'केवल `I` और `III`',
+          'केवल `I` और `II`',
+          'केवल `II` और `III`',
+          '`I`, `II`, और `III`',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements `I` and `II` are core insights directly from **Harman (`2007, pp. 41–50`)**: inner `ought`-statements carry relational logical form indexed to implicit agreements, and bargaining dynamics help explain why negative prohibitions against harming are stricter than positive duties to aid. Statement `III` is **false**: **Mackie** rejects Harman’s relational semantics—insisting ordinary moral language claims **non-relational objective prescriptivity**, rendering affirmative moral claims **false (`Error Theory`)**!',
         teachingTakeaway:
           '**Mackie vs. Harman:** **Harman** saves truth by relativizing moral logical form to agreements (`Relativism`); **Mackie** insists ordinary moral language aims at *absolute* prescriptivity and misses (`Error Theory`).',
+        explanationHi:
+          'कथन I और II Harman (2007, pp. 41–50) के मुख्य विचार हैं। कथन III गलत है क्योंकि Mackie का मानना है कि हमारी आम नैतिक भाषा सापेक्ष समझौतों की नहीं बल्कि *absolute* prescriptivity का दावा करती है, और इसीलिए वह Error Theory में फेल होकर झूठी साबित होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Relativizing Mackie Trap',
@@ -1108,17 +1246,26 @@ const suite: CourseStudySuite = {
         topic: 'G. E. Moore — Naturalistic Fallacy & “Good” vs. “The Good”',
         sourceAnchor: 'Moore (2007), "The Subject Matter of Ethics," pp. 58–61',
         stem: 'In *"The Subject Matter of Ethics"* (`Shafer-Landau 2007, pp. 58–61`), what exactly does **G. E. Moore** diagnose as the **Naturalistic Fallacy**?',
+        stemHi: '*“The Subject Matter of Ethics”* (`Shafer-Landau 2007, pp. 58–61`) में **G. E. Moore** बिल्कुल ठीक किसे **Naturalistic Fallacy** बताते हैं?',
         options: [
           'Claiming that empirical science can teach us which concrete things (`like pleasure or beauty`) possess goodness.',
           'Attempting to explain what the word “yellow” means to someone who has normal color vision.',
           'Identifying or defining the simple, unanalyzable property `good` in terms of any other natural (`e.g., pleasure`) or metaphysical/supernatural (`e.g., God’s will`) property.',
           'Denying that right actions are those that maximize intrinsic value in the universe.',
         ],
+        optionsHi: [
+          'यह दावा करना कि विज्ञान हमें सिखा सकता है कि कौन सी ठोस चीजें (`जैसे सुख या सुंदरता`) अच्छाई रखती हैं।',
+          'सामान्य दृष्टि वाले किसी व्यक्ति को यह समझाने की कोशिश करना कि "yellow" शब्द का क्या मतलब है।',
+          'सरल, अपरिभाष्य गुण `good` को किसी अन्य प्राकृतिक (`जैसे सुख`) या आध्यात्मिक/अलौकिक (`जैसे ईश्वर की इच्छा`) गुण के बराबर मान लेना या परिभाषित करना।',
+          'इस बात से इनकार करना कि सही काम वे हैं जो ब्रह्मांड में आंतरिक मूल्य को अधिकतम करते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'For Moore, **`good`** is a simple, indefinable, non-natural property (`analogous to the simple sensory property “yellow”`). Confusing `good` itself with *any* property of things that happen to be good—whether empirical (`pleasure, survival`) or supernatural (`God’s command, Hegelian Absolute`)—commits the **Naturalistic Fallacy**.',
         teachingTakeaway:
           '**Moore’s Warning:** Saying *“Pleasure is good”* (`synthetic attribution`) is fine; saying *“Good MEANS pleasure”* (`analytic/metaphysical identity`) commits the **Naturalistic Fallacy**—even for *supernatural* properties!',
+        explanationHi:
+          'Moore के लिए `good` एक सरल, अपरिभाष्य, non-natural गुण है (बिल्कुल "yellow" रंग की तरह)। जो चीजें अच्छी हैं (जैसे सुख या ईश्वरीय आदेश), उन्हीं को खुद `good` का अर्थ या परिभाषा मान लेना Naturalistic Fallacy है—और यह गलती प्राकृतिक व अलौकिक दोनों परिभाषाओं पर लागू होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Confusing “Good” with “The Good”',
@@ -1145,17 +1292,26 @@ const suite: CourseStudySuite = {
         topic: 'G. E. Moore — Open Question Argument',
         sourceAnchor: 'Moore (2007), pp. 60–61',
         stem: 'How does **G. E. Moore’s Open Question Argument (`OQA`)** attempt to defeat every proposed naturalistic definition `N` of `“good”` (`e.g., “pleasant” or “what we desire to desire”`)?',
+        stemHi: '**G. E. Moore का Open Question Argument (`OQA`)** `“good”` की हर प्रस्तावित प्राकृतिक परिभाषा `N` (`जैसे “सुखद” या “जिसे हम चाहना चाहते हैं”`) को कैसे हराने की कोशिश करता है?',
         options: [
           'By proving that the word “good” changes its meaning randomly in every speaker’s mouth.',
           'By showing empirically that no human being has ever actually felt pleasure while acting morally.',
           'By appealing to Mackie’s Argument from Queerness to demonstrate natural properties lack motivational force.',
           'By showing that while true analytic definitions render “Is N N?” trivially closed, “Granted X is N, is X really good?” always remains an intelligible, substantive open question.',
         ],
+        optionsHi: [
+          'यह साबित करके कि "good" शब्द हर बोलने वाले के मुंह में बेतरतीब ढंग से अपना अर्थ बदलता है।',
+          'यह दिखाकर कि नैतिक रूप से काम करते समय किसी इंसान ने कभी सुख महसूस नहीं किया।',
+          'यह दिखाने के लिए Mackie के Argument from Queerness का सहारा लेकर कि प्राकृतिक गुणों में प्रेरक शक्ति नहीं होती।',
+          'यह दिखाकर कि असली पर्यायवाची परिभाषाएं “क्या N, N है?” को एकदम बंद और बेमतलब बना देती हैं, जबकि “मान लिया X, N है, पर क्या X सच में अच्छा है?” हमेशा एक सार्थक खुला सवाल बना रहता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Moore’s **OQA** tests synonymy: if `“good”` meant `“what we desire to desire”` (`N`), then asking *“Is what we desire to desire good?”* would collapse into the trivial closed question *“Is what we desire to desire what we desire to desire?”* Because the former question stays genuinely **open** (`a real, non-trivial inquiry`), `“good”` cannot share the same meaning as `N`.',
         teachingTakeaway:
           '**OQA Test:** *“Is an unmarried adult male a bachelor?”* = **Closed** (`synonymous`). *“Is N good?”* = **Open** (`not synonymous`) → `good ≠ N`!',
+        explanationHi:
+          'Moore की OQA शब्दों के पर्याय (synonymy) की जांच करती है: अगर "good" का ठीक मतलब N होता, तो "क्या N अच्छा है?" पूछना "क्या कुंवारा पुरुष अविवाहित है?" जैसा बेमतलब (closed) होता। चूंकि यह सवाल हमेशा सार्थक और खुला (open) रहता है, इसलिए `good ≠ N`।',
         distractorAnalysis: {
           0: {
             trapName: 'Semantic Chaos Trap',
@@ -1182,17 +1338,26 @@ const suite: CourseStudySuite = {
         topic: 'Antony & Garcia (2023) — Synthetic Naturalism vs. Moore’s OQA',
         sourceAnchor: 'Antony & Garcia (2023), "Ethical Naturalism: Problems and Prospects," pp. 249–276',
         stem: 'How do **Synthetic / Cornell Ethical Naturalists** (`discussed in Louise Antony & Ernesto V. Garcia 2023`) neutralize **G. E. Moore’s Open Question Argument (`OQA`)**?',
+        stemHi: '**Synthetic / Cornell Ethical Naturalists** (`जिन्हें Louise Antony & Ernesto V. Garcia 2023 में जांचा गया है`) **G. E. Moore के Open Question Argument (`OQA`)** को कैसे बेअसर करते हैं?',
         options: [
           'By distinguishing conceptual/analytic synonymy (`which OQA tests`) from *a posteriori* metaphysical property identity (`where “good” can pick out the same natural property N just as “water” picks out H₂O despite “Is H₂O water?” sounding open`).',
           'By agreeing with Ayer that “good” is a meaningless emotional exclamation lacking any reference to properties.',
           'By conceding that moral properties are non-natural Platonic forms discovered solely by pure Cartesian intuition.',
           'By proving empirically through dictionary surveys that “good” and “pleasant” are strict linguistic synonyms.',
         ],
+        optionsHi: [
+          'संकल्पनात्मक पर्यायवाची (`जिसे OQA जांचती है`) और *a posteriori* तात्विक गुण एकता (`जहां “good” उसी तरह एक प्राकृतिक गुण N को चुन सकता है जैसे “water” H₂O को चुनता है, भले ही “क्या H₂O पानी है?” खुला लगे`) के बीच फर्क करके।',
+          'Ayer से सहमत होकर कि "good" एक अर्थहीन भावनात्मक उद्गार है जिसका किसी गुण से कोई संबंध नहीं है।',
+          'यह मानकर कि नैतिक गुण गैर-प्राकृतिक Platonic रूप हैं जिन्हें केवल शुद्ध Cartesian अंतर्ज्ञान से जाना जाता है।',
+          'शब्दकोश सर्वेक्षणों के जरिए यह साबित करके कि "good" और "pleasant" बिल्कुल एक ही शब्द हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Following post-Kripkean semantics (`Boyd, Brink, Sturgeon`, assessed by **Antony & Garcia 2023**), **Synthetic Ethical Naturalism** grants that `“good”` isn’t *analytically synonymous* with any natural predicate (`so OQA’s question sounds open`). Yet **metaphysical identity does NOT require analytic synonymy**: `“Is H₂O water?”` or `“Is mean molecular kinetic energy heat?”` sounded open before modern chemistry, yet **`water = H₂O`** holds *a posteriori*!',
         teachingTakeaway:
           '**Synthetic Naturalism’s Master Move:** **Conceptual non-synonymy (`OQA`) ≠ Metaphysical distinctness** (`Water = H₂O`, `Heat = Kinetic Energy`, `Good = Natural Flourishing Cluster`).',
+        explanationHi:
+          'Synthetic Ethical Naturalism मानती है कि "good" किसी प्राकृतिक शब्द का dictionary पर्याय नहीं है (इसलिए OQA का सवाल खुला लगता है), लेकिन फिर भी वास्तविक दुनिया में "good" उसी तरह एक प्राकृतिक गुण समूह के बराबर हो सकता है जैसे "water" और "H₂O" अनुभव से एक साबित होते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Non-Cognitivist Retreat',
@@ -1219,17 +1384,26 @@ const suite: CourseStudySuite = {
         topic: 'Antony & Garcia (2023) — Moral Twin Earth & Normative Prospects',
         sourceAnchor: 'Antony & Garcia (2023), pp. 249–276',
         stem: '**Assertion `[A]`:** Horgan and Timmons’s **Moral Twin Earth** thought experiment poses a serious challenge to causal-reference **Cornell Ethical Naturalism** (`examined by Antony & Garcia 2023`).\n**Reason `[R]`:** If moral terms fix their reference strictly by causal interaction with local natural property clusters (`Earthlings tracking consequentialist welfare vs. Twin-Earthlings tracking deontological rights`), causal-reference semantics implies the two planets are **talking past each other (`equivocating`)** rather than genuinely disagreeing over morality.',
+        stemHi: '**Assertion `[A]`:** Horgan और Timmons का **Moral Twin Earth** विचार प्रयोग causal-reference वाली **Cornell Ethical Naturalism** (`जिसे Antony & Garcia 2023 ने जांचा है`) के सामने एक गंभीर चुनौती रखता है।\n**Reason `[R]`:** अगर नैतिक शब्दों का संदर्भ केवल स्थानीय प्राकृतिक गुण समूहों के साथ causal संपर्क से तय होता है (`पृथ्वी वाले कल्याण के गुणों से और Twin-Earth वाले कर्तव्य के गुणों से जुड़ते हैं`), तो यह सिद्धांत बताता है कि दोनों ग्रह नैतिकता पर असली असहमति रखने के बजाय **अलग-अलग विषयों पर बात कर रहे हैं (`equivocating`)**।',
         options: [
           '`[A]` is true, but `[R]` is false.',
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
           '`[A]` is false, and `[R]` is true.',
           'Both `[A]` and `[R]` are false.',
         ],
+        optionsHi: [
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+          '`[A]` गलत है, और `[R]` सही है।',
+          '`[A]` और `[R]` दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In **Moral Twin Earth** (`Horgan & Timmons`), Earthlings’ moral use is causally regulated by a *utilitarian* natural cluster while Twin-Earthlings’ use is regulated by a *Kantian* cluster—yet both societies use *“good/right”* with identical action-guiding practical roles. Standard causal-reference theory (`like Putnam’s Twin Earth XYZ vs. H₂O`) wrongly predicts they merely talk past each other (`[R]`), threatening genuine normative disagreement (`[A]`).',
         teachingTakeaway:
           '**Moral Twin Earth (`Horgan & Timmons`):** Unlike `water` vs. `XYZ` (`mere ambiguity`), Earth and Moral Twin Earth seem to **genuinely disagree** morally—forcing naturalists (`Antony & Garcia 2023`) to refine reference beyond crude local causal tracking.',
+        explanationHi:
+          'दोनों कथन सही हैं और [R], [A] का सटीक कारण है। Moral Twin Earth दिखाता है कि अगर नैतिक शब्दों का मतलब सिर्फ स्थानीय प्राकृतिक कारणों से बंधा हो, तो दो अलग नैतिक सिद्धांतों वाले ग्रहों के बीच असली नैतिक बहस ही नहीं हो पाएगी—जो हमारी सहज समझ के खिलाफ है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recall Trap',
@@ -1256,17 +1430,26 @@ const suite: CourseStudySuite = {
         topic: 'Reductive vs. Non-Reductive Naturalism & Non-Naturalism',
         sourceAnchor: 'Moore (2007); Antony & Garcia (2023)',
         stem: 'Which of the following accurately distinguish the positions in **Unit 3 (`Moral Realism and Its Varieties`)**?\n`I.` Both Moorean Non-Naturalism and Ethical Naturalism (`Antony & Garcia 2023`) affirm **Moral Realism** (`objective, mind-independent moral truths exist`).\n`II.` Non-reductive naturalism holds that moral properties are constituted/realized within the natural world (`analogous to biological or economic kinds`) without necessarily reducing to a single simple predicate of physics.\n`III.` Moore argued that theological ethics (`defining “good” as “commanded by God”`) escapes the Naturalistic Fallacy because God is supernatural.',
+        stemHi: '**Unit 3 (`Moral Realism and Its Varieties`)** की स्थितियों के बीच इनमें से कौन से कथन सही फर्क करते हैं?\n`I.` Moorean Non-Naturalism और Ethical Naturalism (`Antony & Garcia 2023`) दोनों **Moral Realism** (`मन से स्वतंत्र objective नैतिक सच मौजूद हैं`) को मानते हैं।\n`II.` Non-reductive naturalism मानता है कि नैतिक गुण भौतिकी के किसी एक सरल नियम में सिमटे बिना प्राकृतिक दुनिया में (`जैविक या आर्थिक प्रकारों की तरह`) रचे-बसे हैं।\n`III.` Moore ने तर्क दिया कि धार्मिक नीतिशास्त्र (`“good” को “ईश्वर के आदेश” के रूप में परिभाषित करना`) Naturalistic Fallacy से बच जाता है क्योंकि ईश्वर अलौकिक हैं।',
         options: [
           '`I` and `III` only',
           '`II` and `III` only',
           '`I` and `II` only',
           '`I`, `II`, and `III`',
         ],
+        optionsHi: [
+          'केवल `I` और `III`',
+          'केवल `II` और `III`',
+          'केवल `I` और `II`',
+          '`I`, `II`, और `III`',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`I` is true: Unit 3 explores two rival *varieties* of Moral Realism (`Non-Naturalism vs. Naturalism`). `II` is true: **Antony & Garcia (2023)** highlight **multiple realizability** and non-reductive physical constitution as vital options for Ethical Naturalism. `III` is **false**: Moore explicitly emphasizes in *Principia Ethica* that metaphysical/theological ethics (`equating “good” with God’s will or the Absolute`) ALSO commits the **Naturalistic Fallacy** (`which he warns is equally a “metaphysical” fallacy`)!',
         teachingTakeaway:
           '**Moore’s Wide Net:** **Naturalistic Fallacy** catches *both* empirical naturalists (`pleasure, survival`) *and* metaphysical/theological definers (`God’s command`)!',
+        explanationHi:
+          'कथन I और II बिल्कुल सही हैं। कथन III गलत है क्योंकि Moore साफ कहते हैं कि "good" को चाहे प्राकृतिक गुण (सुख) से जोड़ें या अलौकिक/ईश्वरीय आदेश से, दोनों ही स्थितियों में **Naturalistic Fallacy** होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal “Naturalistic” Word Trap',
@@ -1297,17 +1480,26 @@ const suite: CourseStudySuite = {
         topic: 'Michael Smith — “The Moral Problem” Triad',
         sourceAnchor: 'Smith (2007), "Realism," pp. 63–68',
         stem: 'Which **three** individually plausible theses generate **Michael Smith’s (2007)** *“Moral Problem”* triad (`pp. 63–68`)?',
+        stemHi: 'कौन से **तीन** अलग-अलग सही लगने वाले सिद्धांत **Michael Smith (2007)** की *“Moral Problem”* वाली त्रयी (`pp. 63–68`) को जन्म देते हैं?',
         options: [
           '(1) Emotivism, (2) Error Theory, and (3) Moral Relativism.',
           '(1) Moorean Indefinability, (2) Ethical Egoism, and (3) Divine Command Theory.',
           '(1) Explanatory Pluralism, (2) Moral Twin Earth, and (3) The Frege–Geach Conditional.',
           '(1) Moral Objectivity (`Cognitivism/Realism`), (2) Practical Motivational Internalism, and (3) The Humean Theory of Motivation (`beliefs alone never entail desires`).',
         ],
+        optionsHi: [
+          '(1) Emotivism, (2) Error Theory, और (3) Moral Relativism।',
+          '(1) Moorean Indefinability, (2) Ethical Egoism, और (3) Divine Command Theory।',
+          '(1) Explanatory Pluralism, (2) Moral Twin Earth, और (3) The Frege–Geach Conditional।',
+          '(1) Moral Objectivity (`Cognitivism/Realism`), (2) Practical Motivational Internalism, और (3) The Humean Theory of Motivation (`केवल विश्वास कभी इच्छा पैदा नहीं करते`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Michael Smith frames metaethics around the apparent inconsistency of **(1) Objectivity** (`moral judgments express truth-apt beliefs about facts`), **(2) Practicality / Motivational Internalism** (`judging right reliably motivates, ceteris paribus`), and **(3) Humeanism** (`beliefs and desires are distinct existences; motivation always requires an independent desire`). Smith’s **dispositional rational-convergence realism** preserves all three together!',
         teachingTakeaway:
           '**Smith’s Triad:** `Objectivity` (`Realism`) + `Practicality` (`Internalism`) + `Humeanism` (`Belief ≠ Desire`)—Smith refuses to drop *any* of the three!',
+        explanationHi:
+          'Michael Smith मेटाएथिक्स की केंद्रीय पहेली इन तीन बातों के टकराव में देखते हैं: नैतिक फैसले सच वाले beliefs हैं (Objectivity), वे हमें काम करने को प्रेरित करते हैं (Internalism), और बिना स्वतंत्र desire के कोई belief प्रेरित नहीं कर सकता (Humeanism)। Smith इनमें से किसी को छोड़े बिना तीनों को सुलझाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Realist Catalogue Trap',
@@ -1334,17 +1526,26 @@ const suite: CourseStudySuite = {
         topic: 'Michael Smith — Advice Model vs. Example Model',
         sourceAnchor: 'Smith (2007), pp. 65–68',
         stem: 'Why does **Michael Smith (2007)** analyze *“It is right for me to do A in circumstances C”* via the **Advice Model** (`what my fully rational self would desire my actual self do in C`) rather than the **Example Model** (`what my fully rational self would do in C`)?',
+        stemHi: '**Michael Smith (2007)** *“परिस्थिति C में मेरे लिए A करना सही है”* का विश्लेषण **Example Model** (`मेरा पूरी तरह तार्किक रूप C में क्या करेगा`) के बजाय **Advice Model** (`मेरा पूरी तरह तार्किक रूप मेरे आज के रूप से C में क्या करवाना चाहेगा`) से क्यों करते हैं?',
         options: [
           'Because a fully rational self would never even enter certain flawed emotional states (`e.g., blinded by rage after losing a game`), so we need her *advice* about what our flawed actual self should do (`e.g., walk away calmly`) rather than copying what she’d do.',
           'Because the Example Model collapses straight into A. J. Ayer’s non-cognitive Emotivism.',
           'Because fully rational selves lack any desires whatsoever under Smith’s Humean psychology.',
           'Because the Advice Model allows moral truth to vary arbitrarily from one culture’s bargaining agreement to another.',
         ],
+        optionsHi: [
+          'क्योंकि एक पूरी तरह तार्किक रूप कभी कुछ गलत भावनात्मक अवस्थाओं (`जैसे खेल हारने के बाद गुस्से से अंधा होना`) में जाएगा ही नहीं, इसलिए हमें उसकी नकल करने के बजाय उसकी *सलाह* चाहिए कि हमारा अधूरा आज का रूप क्या करे (`जैसे चुपचाप वहां से चला जाए`)।',
+          'क्योंकि Example Model सीधे A. J. Ayer के गैर-तथ्यात्मक Emotivism में गिर जाता है।',
+          'क्योंकि Smith के Humean मनोविज्ञान में पूरी तरह तार्किक रूपों की कोई इच्छा ही नहीं होती।',
+          'क्योंकि Advice Model नैतिक सच को हर संस्कृति के समझौते के हिसाब से बदलने की छूट देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Smith’s famous **Squash Match** illustration shows why the **Example Model** fails: if I lose badly and feel violent anger, my *fully rational* self wouldn’t feel irrational rage at all—she’d shake hands graciously! Yet what is *right* for angry me right now might be *walking straight to the locker room before snapping*. Hence rightness tracks what my idealized rational self would **advise/desire** my non-ideal actual self to do (`Advice Model`).',
         teachingTakeaway:
           '**Smith’s Advice Model:** *Don’t ask “What would Saint/Ideal-Me do?”* (she wouldn’t be in my angry mess!)—ask **“What would Ideal-Me desire Messy-Me to do right now?”**',
+        explanationHi:
+          'Smith के प्रसिद्ध Squash Match उदाहरण में, गुस्से से पागल हारने वाला खिलाड़ी यह नहीं पूछ सकता कि "संत/आदर्श मैं क्या करेगा?" (क्योंकि आदर्श मैं कभी इतना पागल होगा ही नहीं!)। इसके बजाय उसे पूछना होगा कि "आदर्श मैं इस गुस्सैल मुझे अभी क्या करने की सलाह देगा?"—यही Advice Model है।',
         distractorAnalysis: {
           1: {
             trapName: 'Emotivism Misattribution',
@@ -1371,17 +1572,26 @@ const suite: CourseStudySuite = {
         topic: 'Robert Audi (2023) — Explanatory Roles & Harman’s Challenge',
         sourceAnchor: 'Audi (2023), "The Explanatory Roles of Moral Facts and the Case for Moral Realism," pp. 456–474',
         stem: 'How does **Robert Audi (2023)** answer **Gilbert Harman’s explanatory challenge** (`that moral facts seem explanatorily idle compared to physical and psychological facts`)?',
+        stemHi: '**Robert Audi (2023)** **Gilbert Harman की explanatory challenge** (`कि भौतिक और मानसिक तथ्यों की तुलना में नैतिक तथ्य व्याख्या में बेकार लगते हैं`) का जवाब कैसे देते हैं?',
         options: [
           'By conceding that moral facts have zero explanatory roles and retreating to Moral Fictionalism.',
           'By defending **Explanatory Pluralism**: showing that legitimate explanation goes beyond physical-causal mechanics to include **rational, intentional, and normative explanations**, in which moral facts (`grounded in natural properties`) play indispensable roles.',
           'By adopting reductive behaviorism so “wrongness” literally means “neuron firing pattern #42.”',
           'By asserting that moral intuition is an infallible sixth sense comparable to X-ray vision.',
         ],
+        optionsHi: [
+          'यह मानकर कि नैतिक तथ्यों की कोई व्याख्यात्मक भूमिका नहीं है और Moral Fictionalism अपनाकर।',
+          '**Explanatory Pluralism** का बचाव करके: यह दिखाकर कि वैध व्याख्या केवल भौतिक-कारण तंत्र से आगे **rational, intentional और normative व्याख्याओं** तक जाती है, जिनमें (`प्राकृतिक गुणों पर टिके`) नैतिक तथ्य जरूरी भूमिका निभाते हैं।',
+          'Reductive behaviorism अपनाकर ताकि "wrongness" का शाब्दिक अर्थ "neuron firing pattern #42" बन जाए।',
+          'यह दावा करके कि नैतिक अंतर्ज्ञान X-ray दृष्टि जैसा एक अचूक छठा इंद्रिय बोध है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Audi (`2023, pp. 456–474`) diagnoses Harman’s test as **scientistic (`overly narrow`)**: restricting explanation solely to physical efficient causation ignores how **rational, intentional, and normative reasons** explain human conduct, deliberation, and institutions (`just as logical/mathematical facts explain reasoning`). Moral properties—**non-reductive yet tightly grounded in natural properties**—exercise genuine explanatory roles supporting **Moral Realism**.',
         teachingTakeaway:
           '**Audi’s (2023) Counter-Move:** Harman treats physical causation as the *only* explanation; **Explanatory Pluralism** restores **rational, intentional, and grounded-moral explanations**.',
+        explanationHi:
+          'Audi (2023, pp. 456–474) Harman की शर्त को बहुत संकीर्ण (scientistic) बताते हैं। जब हम समझते हैं कि व्याख्या में तार्किक, इरादतन और मूल्य-आधारित कारण भी आते हैं, तो प्राकृतिक गुणों में टिके हुए नैतिक तथ्य मानव व्यवहार की पूरी और वैध व्याख्या करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Fictionalist Surrender Trap',
@@ -1408,17 +1618,26 @@ const suite: CourseStudySuite = {
         topic: 'Suggested Readings Bridge — McDowell vs. Mackie on Secondary Qualities',
         sourceAnchor: 'McDowell (2007), "Values and Secondary Qualities"; Mackie (2007)',
         stem: 'Both **J. L. Mackie (Unit 2)** and **John McDowell (Unit 4 Suggested Reading)** compare moral values to **secondary qualities (`like colors`)**. What is the decisive difference between them?',
+        stemHi: '**J. L. Mackie (Unit 2)** और **John McDowell (Unit 4 Suggested Reading)** दोनों नैतिक मूल्यों की तुलना **secondary qualities (`जैसे रंग`)** से करते हैं। इन दोनों के बीच निर्णायक अंतर क्या है?',
         options: [
           'Mackie holds colors are objective primary qualities in physics, whereas McDowell claims colors are hallucinations.',
           'McDowell holds moral values are non-cognitive `Hurrah!` expressions, whereas Mackie adopts Cornell Naturalism.',
           'Mackie treats secondary qualities as subjective mental projections falsely objectified (`supporting Error Theory`), whereas McDowell treats secondary qualities as genuine, irreducible response-dependent properties in the world (`supporting Moral Realism`).',
           'Both agree completely that colors and values exist only inside isolated individual minds, proving Moral Relativism.',
         ],
+        optionsHi: [
+          'Mackie मानते हैं कि रंग भौतिकी के objective primary qualities हैं, जबकि McDowell रंगों को मतिभ्रम बताते हैं।',
+          'McDowell मानते हैं कि नैतिक मूल्य गैर-तथ्यात्मक `Hurrah!` उद्गार हैं, जबकि Mackie Cornell Naturalism अपनाते हैं।',
+          'Mackie secondary qualities को मन के गलत ढंग से थोपे गए प्रक्षेपण मानते हैं (`जो Error Theory को समर्थन देता है`), जबकि McDowell उन्हें दुनिया में मौजूद असली, प्रतिक्रिया-निर्भर गुण मानते हैं (`जो Moral Realism को समर्थन देता है`)।',
+          'दोनों पूरी तरह सहमत हैं कि रंग और मूल्य केवल अलग-थलग निजी मनों के भीतर रहते हैं, जो Moral Relativism साबित करता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Mackie** adopts a Lockean subjectivist view of secondary qualities: naive speakers project redness/wrongness onto bare matter and mistake their projections for objective features (`Error Theory`). **McDowell (`2007`)** rejects that bifurcation: being red (`or morally shameful/noble`) IS a **real, objective property of things in the world**, understood essentially as meriting/eliciting characteristic human experiential responses—yielding **non-reductive Sensibility Realism**.',
         teachingTakeaway:
           '**Color Analogy Split:** **Mackie** (`Lockean subjective projection → Error Theory`) vs. **McDowell** (`merit/response-dependent worldliness → Secondary-Quality Realism`).',
+        explanationHi:
+          'Mackie रंगों की तरह मूल्यों को भी मन का एक सब्जेक्टिव प्रक्षेपण (Lockean projection) मानते हैं जिसे हम गलती से बाहरी दुनिया में देख लेते हैं (Error Theory)। इसके उलट McDowell (2007) उन्हें दुनिया के ऐसे असली गुण मानते हैं जो सही मानवीय प्रतिक्रिया के योग्य होने (merit) के रूप में मौजूद हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Physics Reversal Trap',
@@ -1445,17 +1664,26 @@ const suite: CourseStudySuite = {
         topic: 'Status of Morality — Foot, Horwich, Smith & Audi Synthesis',
         sourceAnchor: 'Smith (2007); Audi (2023); Foot (2007); Horwich (2023); Foster & Schroeder (2023)',
         stem: 'Which of the following statements accurately characterize **Unit 4** and its **Suggested Readings**?\n`I.` **Philippa Foot (2007)** argues that moral obligations function like **hypothetical imperatives** (`analogous to club rules or etiquette`), challenging Kantian assumptions of mysterious categorical authority.\n`II.` **Paul Horwich (2023)** applies **truth-deflationism** to dissolve inflationary metaphysical disputes over moral truth-makers, prompting debates (`Foster & Schroeder 2023`) over how to define **Moral Realism** cleanly against minimalism.\n`III.` Both **Michael Smith (2007)** and **Robert Audi (2023)** conclude that moral realism is impossible unless moral properties reduce analytically to evolutionary survival fitness.',
+        stemHi: '**Unit 4** और उसकी **Suggested Readings** के बारे में इनमें से कौन से कथन सटीक हैं?\n`I.` **Philippa Foot (2007)** तर्क देती हैं कि नैतिक दायित्व **hypothetical imperatives** (`जैसे क्लब के नियम या शिष्टाचार`) की तरह काम करते हैं, जो Kant की रहस्यमयी categorical authority को चुनौती देते हैं।\n`II.` **Paul Horwich (2023)** नैतिक truth-makers पर भारी-भरकम तात्विक विवादों को सुलझाने के लिए **truth-deflationism** लागू करते हैं।\n`III.` **Michael Smith (2007)** और **Robert Audi (2023)** दोनों निष्कर्ष निकालते हैं कि नैतिक यथार्थवाद तब तक असंभव है जब तक नैतिक गुण विकासवादी अस्तित्व (evolutionary survival) में न बदल जाएं।',
         options: [
           '`I` and `III` only',
           '`II` and `III` only',
           '`I`, `II`, and `III`',
           '`I` and `II` only',
         ],
+        optionsHi: [
+          'केवल `I` और `III`',
+          'केवल `II` और `III`',
+          '`I`, `II`, और `III`',
+          'केवल `I` और `II`',
+        ],
         correctIndex: 3,
         correctExplanation:
           '`I` accurately summarizes Foot’s famous paper *"Morality as a System of Hypothetical Imperatives."* `II` accurately captures **Horwich’s (2023)** *"Deflationary Metaethics"* alongside **Foster & Schroeder’s (2023)** *"Defining Moral Realism"* (`addressing the problem of Creeping Minimalism`). `III` is **false**: **Audi (2023)** explicitly defends **non-reductive** moral realism (`never reducing moral properties to evolutionary fitness!`), and **Smith (2007)** analyzes rightness via **rational desire convergence**, not evolutionary survival fitness.',
         teachingTakeaway:
           '**Unit 4 Map:** **Foot** (`Hypothetical Imperatives`), **Horwich** (`Deflationism`), **Smith** (`Rational Convergence`), **Audi** (`Non-Reductive Explanatory Pluralism`).',
+        explanationHi:
+          'कथन I Philippa Foot के प्रसिद्ध लेख और कथन II Horwich के deflationism को बिल्कुल सही दिखाते हैं। कथन III गलत है क्योंकि न तो Smith और न ही Audi नैतिकता को evolutionary survival में सीमित करते हैं (Audi तो खासकर non-reductive realism के पक्षधर हैं)।',
         distractorAnalysis: {
           0: {
             trapName: 'Darwinian Reduction Trap',
@@ -1486,6 +1714,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Varieties of Moral Non-Cognitivism',
         instruction: 'Match each **Unit 1 Thinker / Problem** (`Column A`) with its defining **Metaethical Doctrine or Solution** (`Column B`).',
+        instructionHi:
+          'प्रत्येक **Unit 1 चिंतक / समस्या** (`Column A`) को उसके सही **Metaethical सिद्धांत या समाधान** (`Column B`) से मिलाएं।',
         columnAHeader: 'Thinker / Problem',
         columnBHeader: 'Core Non-Cognitivist Thesis',
         pairs: [
@@ -1494,24 +1724,32 @@ const suite: CourseStudySuite = {
             left: 'David Hume (Treatise II.3.3 & III.1.1)',
             right: 'Reason is motivationally inert (“slave of the passions”); no `ought` follows validly from bare `is` premises',
             rationale: 'Hume’s Motivation Argument and Is–Ought Guillotine (`2007, pp. 8–17`) ground moral distinctions in sentiment rather than pure reason.',
+            rationaleHi:
+              'Hume का Motivation Argument और Is–Ought Guillotine (`2007, pp. 8–17`) नैतिक भेदों को शुद्ध तर्क के बजाय भावना पर आधारित करते हैं।',
           },
           {
             id: 'u1_p2',
             left: 'A. J. Ayer (“A Critique of Ethics”)',
             right: 'Verificationist Emotivism: pure moral predicates express and evince feelings without asserting truth-apt facts',
             rationale: 'Applying Logical Positivism (`2007, pp. 18–24`), Ayer distinguishes emotive expression from autobiographical Speaker Subjectivism.',
+            rationaleHi:
+              'Logical Positivism का उपयोग करते हुए Ayer (`2007, pp. 18–24`) भावनात्मक अभिव्यक्ति (Emotivism) को आत्मकथात्मक Subjectivism से अलग करते हैं।',
           },
           {
             id: 'u1_p3',
             left: 'Peter Geach (Embedding Objection)',
             right: 'Pure emotivism equivocates when moral clauses appear unasserted inside conditional antecedents (`“If lying is wrong...”`)',
             rationale: 'Because a speaker uttering `“If p is wrong, q is wrong”` does not assert `Boo!(p)`, classical emotivism breaks moral modus ponens.',
+            rationaleHi:
+              'क्योंकि "अगर p गलत है, तो q गलत है" कहने वाला `Boo!(p)` का दावा नहीं कर रहा होता, इसलिए शुद्ध emotivism moral modus ponens को तोड़ देता है।',
           },
           {
             id: 'u1_p4',
             left: 'Simon Blackburn (Quasi-Realism)',
             right: 'Higher-order attitudes toward linked sensibilities (`H!(B!(p) → B!(q))`) preserve validity & realist talk on projectivism',
             rationale: 'Blackburn (`2006, pp. 349–360`) explains invalid moral reasoning as a fractured practical commitment without invoking moral facts.',
+            rationaleHi:
+              'Blackburn (`2006, pp. 349–360`) बिना किसी नैतिक तथ्य को माने ही higher-order attitudes के जरिए गलत नैतिक तर्क को प्रतिबद्धताओं का टकराव दिखाते हैं।',
           },
         ],
       },
@@ -1521,6 +1759,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Error Theory & Logical Form of Moral Relativism',
         instruction: 'Match each **Unit 2 Concept or Argument** (`Column A`) with its exact **Analytical Function** (`Column B`).',
+        instructionHi:
+          'प्रत्येक **Unit 2 अवधारणा या तर्क** (`Column A`) को उसके सटीक **विश्लेषणात्मक कार्य** (`Column B`) से मिलाएं।',
         columnAHeader: 'Unit 2 Concept / Argument',
         columnBHeader: 'Exact Metaethical Function',
         pairs: [
@@ -1529,24 +1769,32 @@ const suite: CourseStudySuite = {
             left: 'J. L. Mackie’s Moral Error Theory',
             right: 'Cognitivism + Ontological Anti-Realism: affirmative moral claims assert objective prescriptivity and are all systematically false',
             rationale: 'Unlike Ayer’s non-cognitivism, Mackie (`2007, pp. 25–35`) holds ordinary moral assertions are truth-apt—and universally mistaken.',
+            rationaleHi:
+              'Ayer के non-cognitivism के उलट, Mackie (`2007, pp. 25–35`) मानते हैं कि आम नैतिक दावे सच-झूठ की श्रेणी में आते हैं—और सब के सब गलत हैं।',
           },
           {
             id: 'u2_p2',
             left: 'Mackie’s Argument from Queerness',
             right: 'Twin critique targeting (a) metaphysical “to-be-pursuedness” + supervenience and (b) dubious special intuition faculties',
             rationale: 'Divides cleanly into metaphysical queerness and epistemological queerness (`pp. 32–35`).',
+            rationaleHi:
+              'Mackie का Argument from Queerness (`pp. 32–35`) साफ तौर पर metaphysical और epistemological दो हिस्सों में बंटता है।',
           },
           {
             id: 'u2_p3',
             left: 'Gilbert Harman’s “Inner Judgments”',
             right: 'Relational `ought`-claims (`Ought(S, A, R)`) attributing internal motivating reasons grounded in a shared bargaining agreement',
             rationale: 'Harman (`2007, pp. 41–50`) restricts inner judgments to shared motivational circles, exempting extreme outsiders like Murder Inc.',
+            rationaleHi:
+              'Harman (`2007, pp. 41–50`) inner judgments को साझा प्रेरणा के दायरे तक सीमित रखते हैं, जिससे Murder Inc. जैसे बाहरी लोग बाहर रहते हैं।',
           },
           {
             id: 'u2_p4',
             left: 'Harman’s General Evaluative Judgments',
             right: 'External assessments (`“Hitler was evil”`) that apply legitimately even without a shared motivational agreement',
             rationale: 'Crucial primary-text safeguard showing Harman’s Moral Relativism does not forbid calling Hitler evil.',
+            rationaleHi:
+              'यह प्राथमिक पाठ की अहम सुरक्षा है जो दिखाती है कि Harman का Moral Relativism Hitler को "evil" कहने से नहीं रोकता।',
           },
         ],
       },
@@ -1556,6 +1804,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Varieties of Moral Realism',
         instruction: 'Match each **Unit 3 Position or Objection** (`Column A`) with its **Signature Claim** (`Column B`).',
+        instructionHi:
+          'प्रत्येक **Unit 3 स्थिति या आपत्ति** (`Column A`) को उसके **मुख्य दावे** (`Column B`) से मिलाएं।',
         columnAHeader: 'Realist Position / Test',
         columnBHeader: 'Core Argument / Mechanism',
         pairs: [
@@ -1564,24 +1814,32 @@ const suite: CourseStudySuite = {
             left: 'G. E. Moore’s Ethical Non-Naturalism',
             right: '`“Good”` is a simple, indefinable, non-natural property analogous to the simple quality `“yellow”`',
             rationale: 'Presented in *Principia Ethica* (`Shafer-Landau 2007, pp. 58–61`), separating `good` from `the good`.',
+            rationaleHi:
+              '*Principia Ethica* (`Shafer-Landau 2007, pp. 58–61`) में Moore `good` (गुण) और `the good` (अच्छी चीजों) को अलग करते हैं।',
           },
           {
             id: 'u3_p2',
             left: 'Naturalistic Fallacy (Moore)',
             right: 'Error of defining `good` as identical to any natural (`pleasure`) or metaphysical/theological (`God’s will`) property',
             rationale: 'Moore emphasizes the fallacy applies equally to natural and supernatural definitions (`never merely empirical science`).',
+            rationaleHi:
+              'Moore जोर देते हैं कि Naturalistic Fallacy केवल प्राकृतिक विज्ञान ही नहीं, बल्कि ईश्वर की इच्छा जैसी अलौकिक परिभाषाओं पर भी बराबर लागू होती है।',
           },
           {
             id: 'u3_p3',
             left: 'Antony & Garcia (2023) — Synthetic Naturalism',
             right: 'Bypassing Moore’s OQA via *a posteriori* property identities (`like water = H₂O`), linking moral terms to natural kinds',
             rationale: 'Cornell/Synthetic naturalism (`2023, pp. 249–276`) distinguishes conceptual synonymy from metaphysical property identity.',
+            rationaleHi:
+              'Cornell/Synthetic naturalism (`2023, pp. 249–276`) शब्दों के पर्याय और तात्विक गुण एकता में फर्क करके OQA को पार कर जाती है।',
           },
           {
             id: 'u3_p4',
             left: 'Moral Twin Earth (Horgan & Timmons)',
             right: 'Objection that pure causal-reference naturalism turns genuine moral disagreement across planets into mere equivocation',
             rationale: 'A premier contemporary challenge to Cornell Realism analyzed by Antony & Garcia (`2023`).',
+            rationaleHi:
+              'Moral Twin Earth (Horgan & Timmons) Antony & Garcia (`2023`) द्वारा जांची गई Cornell Realism की एक प्रमुख समकालीन चुनौती है।',
           },
         ],
       },
@@ -1591,6 +1849,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Status of Morality, Objectivity & Explanation',
         instruction: 'Match each **Unit 4 / Suggested-Reading Thinker** (`Column A`) with their **Distinctive Metaethical Contribution** (`Column B`).',
+        instructionHi:
+          'प्रत्येक **Unit 4 / Suggested-Reading चिंतक** (`Column A`) को उनके **विशिष्ट Metaethical योगदान** (`Column B`) से मिलाएं।',
         columnAHeader: 'Thinker',
         columnBHeader: 'Account of Moral Status & Realism',
         pairs: [
@@ -1599,24 +1859,32 @@ const suite: CourseStudySuite = {
             left: 'Michael Smith (2007 — “Realism”)',
             right: 'Solves the Objectivity–Internalism–Humeanism triad via Advice-Model rational-convergence realism',
             rationale: 'Rightness = what fully informed, coherent agents would converge in desiring their actual non-ideal selves to do (`pp. 63–68`).',
+            rationaleHi:
+              'Michael Smith (`2007, pp. 63–68`) Advice Model के जरिए Objectivity, Internalism और Humeanism की त्रयी को सुलझाते हैं।',
           },
           {
             id: 'u4_p2',
             left: 'Robert Audi (2023)',
             right: 'Explanatory Pluralism: grounded moral facts play genuine rational, intentional, and normative explanatory roles',
             rationale: 'Rebuts Harman’s physicalist explanatory test while defending non-reductive Intuitionist Realism (`pp. 456–474`).',
+            rationaleHi:
+              'Robert Audi (`2023, pp. 456–474`) Explanatory Pluralism के जरिए Harman की भौतिकवादी परीक्षा का जवाब देकर non-reductive realism बचाते हैं।',
           },
           {
             id: 'u4_p3',
             left: 'Philippa Foot (2007)',
             right: 'Morality operates as a system of hypothetical imperatives (`like etiquette`), independent of Kantian categorical magic',
             rationale: 'Key Unit 4 Suggested Reading questioning whether moral reasons bind agents regardless of all ends.',
+            rationaleHi:
+              'Philippa Foot (`2007`) सवाल उठाती हैं कि क्या नैतिक कारण बिना किसी उद्देश्य के भी लोगों को बाध्य करते हैं, और उन्हें शिष्टाचार जैसे hypothetical imperatives मानती हैं।',
           },
           {
             id: 'u4_p4',
             left: 'John McDowell (2007) / Paul Horwich (2023)',
             right: 'Values as real response-dependent secondary qualities (`McDowell`) vs. truth-deflationist dissolution (`Horwich`)',
             rationale: 'Both appear in Unit 4 Suggested Readings mapping non-reductive realism and deflationary anti-inflationism.',
+            rationaleHi:
+              'John McDowell (`2007`) मूल्यों को रंगों जैसा वास्तविक गुण बताते हैं, जबकि Paul Horwich (`2023`) truth-deflationism से विवाद खत्म करते हैं।',
           },
         ],
       },
@@ -1634,6 +1902,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **David Hume’s Motivation Argument** (`“reason is the slave of the passions”`) and his **Is–Ought Guillotine** (`2007, pp. 8–17`), clarifying why pure reason still retains an indirect role in moral life.',
+        questionHi:
+          '**David Hume के Motivation Argument** (`“reason is the slave of the passions”`) और **Is–Ought Guillotine** (`2007, pp. 8–17`) को समझाएं, और स्पष्ट करें कि नैतिक जीवन में शुद्ध तर्क की अप्रत्यक्ष भूमिका क्यों बनी रहती है।',
         keyTermsToInclude: [
           'Demonstrative Relations vs. Matters of Fact',
           'Motivational Inertness of Reason',
@@ -1647,6 +1917,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *A Treatise of Human Nature* (`Shafer-Landau 2007, pp. 8–17`), **David Hume** mounts a foundational anti-rationalist argument that shapes modern non-cognitivism. First, Hume restricts **reason** strictly to discovering either *relations of ideas* (`abstract mathematics/logic`) or *matters of fact* (`empirical causal connections`). Neither domain generates impulses of its own; pure reason is motivationally inert and *“is, and ought only to be the slave of the passions.”* Because a passion is an **original existence** rather than a truth-apt representation, reason never directly opposes a passion except indirectly—by exposing false factual assumptions (`e.g., showing this cup holds poison`) or inefficient means.\n\nSecond, Hume notes that **morality exerts an immediate practical influence on human actions and affections**. Since an inert faculty cannot by itself originate an active principle, **moral distinctions cannot be derived from reason**; they arise from felt **sentiments of approval and disapproval**. Finally, in his famous **Is–Ought Guillotine** (`Treatise III.1.1`), Hume warns against sliding from descriptive statements (`is / is not`) to normative prescriptions (`ought / ought not`) without justifying how a wholly new normative relation could deductively follow from purely factual premises.',
+        simpleAnswerHi:
+          '*A Treatise of Human Nature* (`pp. 8–17`) में David Hume तर्क देते हैं कि नैतिक भेद शुद्ध तर्क से नहीं निकलते। उनका **Motivation Argument** कहता है कि तर्क केवल *relations of ideas* (गणित/तर्क) या *matters of fact* (तथ्यों) को देखता है और खुद से कोई इच्छा या काम पैदा नहीं कर सकता; लेकिन नैतिक फैसले हमारे कर्मों को सीधे चलाते हैं, इसलिए उनका आधार भावना (sentiment) है। फिर भी तर्क अप्रत्यक्ष रूप से काम आता है—वह तथ्यों की गलतियां या लक्ष्य पाने के सही साधन बता सकता है। साथ ही, **Is–Ought Guillotine** चेतावनी देती है कि बिना कारण बताए केवल तथ्यात्मक `is`-कथनों से कभी नैतिक `ought`-निष्कर्ष नहीं निकाला जा सकता।',
         examinerNote:
           'Award full marks when students clearly state reason’s *indirect* factual/means-end role (`avoiding crude irrationalism`) alongside the exact Motivation Argument and Is–Ought Gap.',
         sourceAnchor: 'David Hume (2007), Shafer-Landau (Ed.), pp. 8–17',
@@ -1659,6 +1931,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace the evolution of non-cognitivism from **A. J. Ayer’s Emotivism** (`2007, pp. 18–24`) to **Simon Blackburn’s Quasi-Realism** (`2006, pp. 349–360`), demonstrating how Blackburn addresses the **Frege–Geach Problem** and where critics still press him.',
+        questionHi:
+          '**A. J. Ayer के Emotivism** (`2007, pp. 18–24`) से **Simon Blackburn के Quasi-Realism** (`2006, pp. 349–360`) तक non-cognitivism के विकास को समझाएं, और दिखाएं कि Blackburn **Frege–Geach Problem** का हल कैसे करते हैं व आलोचक अभी भी उन्हें कहां घेरते हैं।',
         keyTermsToInclude: [
           'Verification Criterion & Pure Emotivism',
           'Subjectivism vs. Emotivism',
@@ -1673,6 +1947,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Early twentieth-century non-cognitivism begins starkly with **A. J. Ayer’s** *"A Critique of Ethics"* (`2007, pp. 18–24`). Deploying Logical Positivism’s **Verification Criterion**, Ayer contends that normative sentences (`“Stealing money is wrong”`) are neither analytically true nor empirically testable. Rejecting **Speaker Subjectivism** (`which makes moral claims true factual reports about one’s own psychology`) and **Moorean Intuitionism** (`unverifiable non-natural facts`), Ayer concludes that moral predicates add zero factual content: they purely **express** the speaker’s emotional disapproval and aim to **evoke** like feelings (`Emotivism`), leaving genuine moral debate confined to empirical consequences.\n\nHowever, **Peter Geach** exposed a fatal semantic flaw in bare emotivism—the **Frege–Geach Problem**. In a valid inference (`P1: Tormenting cats is wrong; P2: If tormenting cats is wrong, getting your little brother to do it is wrong; ⊢ C: Getting your little brother to do it is wrong`), the embedded clause inside `P2` is **unasserted** (`the speaker need not disapprove of tormenting cats`). If *“wrong”* meant `Boo!` only when asserted, the argument would commit the fallacy of equivocation.\n\n**Simon Blackburn’s (2006) Quasi-Realism** (`pp. 349–360`) rescues expressivism from within a **projectivist** framework. Instead of grounding `P2` in moral truth-tables, Blackburn models `“If p is wrong, q is wrong”` as expressing a **higher-order attitude (`H!`) endorsing a linked sensibility**: disapproving anyone who holds `B!(p)` (`disapproval of tormenting`) while failing to hold `B!(q)` (`disapproval of abetting`). Accepting `P1` and `P2` yet denying `C` displays a **fractured, practically incoherent sensibility**, explaining deductive moral validity without positing moral facts. Critics (**Bob Hale, Mark van Roojen**) object that clashing attitudes resemble *moral hypocrisy* rather than strict *logical contradiction*, while **Creeping Minimalism (`Horwich 2023`)** asks what remains of anti-realism once quasi-realists embrace minimalist moral truth—making Blackburn’s program one of metaethics’ most dynamic battlegrounds.',
+        simpleAnswerHi:
+          'A. J. Ayer (`2007, pp. 18–24`) Logical Positivism के आधार पर कहते हैं कि नैतिक वाक्य न तो परिभाषा से सच होते हैं और न ही प्रयोग से जांचे जा सकते हैं; वे Speaker Subjectivism की तरह भावना की रिपोर्ट नहीं करते, बल्कि सीधे भावना प्रकट करते हैं (**Emotivism**)। लेकिन **Frege–Geach Problem** दिखाती है कि "अगर झूठ बोलना गलत है..." जैसे unasserted वाक्यों में भावनात्मक उद्गार (`Boo!`) गायब हो जाता है और तार्किक निष्कर्ष टूट जाता है। **Simon Blackburn (`2006`)** अपनी **Quasi-Realism** में इसे सुलझाते हैं: वे कहते हैं कि ऐसे शर्तिया वाक्य दो रवैयों को जोड़ने वाले एक *higher-order attitude* को दिखाते हैं, जिससे बिना नैतिक तथ्यों को माने ही तर्क और सच जैसी भाषा बच जाती है। हालांकि Hale और van Roojen जैसे आलोचक पूछते हैं कि रवैयों में यह तालमेल तार्किक सच है या सिर्फ व्यावहारिक संगति।',
         examinerNote:
           'Strong answers contrast **Speaker Subjectivism** vs. **Ayerian Emotivism**, write out the exact embedded modus ponens, and explain Blackburn’s higher-order commitment logic cleanly.',
         sourceAnchor: 'A. J. Ayer (2007), pp. 18–24; Simon Blackburn (2006), pp. 349–360',
@@ -1685,6 +1961,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why is **J. L. Mackie’s Moral Error Theory** (`2007, pp. 25–35`) classified as **Cognitivist Anti-Realism**, and how do his **Argument from Relativity** and **Argument from Queerness** jointly support it?',
+        questionHi:
+          '**J. L. Mackie की Moral Error Theory** (`2007, pp. 25–35`) को **Cognitivist Anti-Realism** क्यों कहा जाता है, और उनके **Argument from Relativity** व **Argument from Queerness** मिलकर इसका समर्थन कैसे करते हैं?',
         keyTermsToInclude: [
           'Moral Cognitivism (`Truth-Apt Presupposition`)',
           'Objective Prescriptivity (`To-Be-Pursuedness`)',
@@ -1698,6 +1976,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Subjectivity of Values"* (`2007, pp. 25–35`), **J. L. Mackie** defends **Moral Error Theory**, famously opening with *“There are no objective values.”* Crucially, Mackie is a **Cognitivist**: he agrees with realists that ordinary moral assertions genuinely attempt to describe mind-independent, intrinsically action-guiding properties (**objective prescriptivity**). Yet because nothing in reality possesses built-in *“to-be-pursuedness,”* **all affirmative moral judgments are systematically false** (`Ontological Anti-Realism`).\n\nMackie supports this radical conclusion with two pillars. First, the **Argument from Relativity** notes radical diversity across cultural moral codes (`e.g., marriage, property, honor`). Unlike scientific disputes—which converge over shared empirical reality—moral differences reflect **pre-existing local ways of life**, better explained by human projection than flawed perception of objective values. Second, the **Argument from Queerness** mounts a dual critique: **metaphysically**, objective values would be bizarre *fact-plus-command* hybrids linked inexplicably via supervenience to natural facts; **epistemologically**, detecting them would require a mysterious non-empirical faculty of **moral intuition**.',
+        simpleAnswerHi:
+          'J. L. Mackie (`2007, pp. 25–35`) को **Cognitivist Anti-Realist** इसलिए कहा जाता है क्योंकि वे मानते हैं कि हमारी आम नैतिक भाषा सच में **objective prescriptivity** (मन से स्वतंत्र, आदेश देने वाले मूल्यों) का दावा करती है (**Cognitivism**), लेकिन दुनिया में ऐसी कोई चीज मौजूद ही नहीं है (**Anti-Realism**), इसलिए सारे सकारात्मक नैतिक दावे गलत हैं। इसके समर्थन में **Argument from Relativity** दिखाता है कि नैतिक नियमों की गहरी विविधता किसी साझा सच की खोज के बजाय अलग-अलग जीवनशैलियों का नतीजा है। वहीं **Argument from Queerness** के दो हिस्से हैं: ऐसे मूल्य तत्वमीमांसा की दृष्टि से अजीब (तथ्य+आदेश) होंगे और उन्हें जानने के लिए ज्ञान की एक अजीब छठी इंद्रिय चाहिए होगी।',
         examinerNote:
           'Verify strict separation between **Non-Cognitivism (`neither true nor false`)** and **Error Theory (`truth-apt yet systematically false`)**, plus both strands of Queerness.',
         sourceAnchor: 'J. L. Mackie (2007), Shafer-Landau (Ed.), pp. 25–35',
@@ -1710,6 +1990,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **Gilbert Harman’s defense of Moral Relativism** (`2007, pp. 41–50`) through his logical-form analysis of **inner judgments** and **implicit bargaining agreements**, comparing his solution to **J. L. Mackie’s Error Theory** (`2007, pp. 25–35`) and **Absolutist/Realist criticisms**.',
+        questionHi:
+          '**inner judgments** और **implicit bargaining agreements** के तार्किक विश्लेषण के जरिए **Gilbert Harman के Moral Relativism** (`2007, pp. 41–50`) का आलोचनात्मक मूल्यांकन करें, और इसकी तुलना **J. L. Mackie की Error Theory** व **Absolutist/Realist आलोचनाओं** से करें।',
         keyTermsToInclude: [
           'Inner Judgments vs. General Evaluative Judgments',
           'Relational Logical Form (`Ought(S, A, R)`)',
@@ -1726,6 +2008,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Two Anti-Absolutist Paths in Unit 2**\nBoth **J. L. Mackie** (`2007, pp. 25–35`) and **Gilbert Harman** (`2007, pp. 41–50`) reject the existence of Platonic or Kantian objective moral laws binding every rational being across history. Yet they diverge sharply over **what ordinary moral sentences mean**. Mackie holds that moral discourse presupposes *absolute objective prescriptivity*, forcing us into **Error Theory** (`all positive moral claims are false`). By contrast, Harman rescues moral truth from error by uncovering a hidden **relational logical form** inside everyday moral language—yielding a sophisticated defense of **Moral Relativism**.\n\n**2. Harman’s Analysis of “Inner Judgments” and Implicit Agreements**\nHarman’s breakthrough in *"Moral Relativism Defended"* targets **inner judgments**—judgments asserting that an agent `S` *morally ought* (`or ought not`) to do `A`, or that *it was right/wrong of S* to do `A`. Crucially, Harman distinguishes inner judgments from **general evaluative claims** such as *“That earthquake was a terrible tragedy”* or *“Hitler was an evil monster.”* We can call Hitler *evil* without presupposing anything about Hitler’s own psychology; an **inner judgment**, however, carries two strict conceptual implications: **(a)** the agent `S` currently possesses **internal motivating reasons** capable of moving her toward or away from `A`, and **(b)** the speaker **endorses and shares those motivating reasons**.\n\nJust as statements of physical velocity (`“The train moves at 60 mph”`) appear absolute on the surface yet logically presuppose a reference frame (`relative to the earth`), Harman argues that inner judgments have the relational logical form **`Ought(S, A, R)`**—true only **relative to an implicit socio-bargaining agreement `R`** whose norms bind both speaker and agent. Why do moral frameworks exist? Through **implicit mutual compromise** among interacting people (`e.g., “I won’t harm you if you don’t harm me”`). This bargaining model strikingly explains everyday moral asymmetries: why negative prohibitions against **harming** others look far stricter than positive duties to **help** strangers (`everyone benefits from mutual non-interference, whereas wealthy actors resist heavy mutual-aid bargains`), and why moral rules historically shifted as marginalized groups gained bargaining power.\n\n**3. Harman vs. Mackie: Saving Truth vs. Preserving Categorical Grammar**\nWhere does Harman collide with **Mackie**? Consider an unrepentant **Murder Inc.** contract killer or **Hitler**, whose actual motivational set lacks any commitment against murdering outsiders. Harman insists it sounds linguistically odd to utter an inner judgment (*“Hitler ought not to have done that”*) because Hitler had zero internal reason tied to our moral bargain—though calling him *“evil”* remains completely apt. **Mackie**, conversely, argues ordinary speakers *do* mean to issue non-relational categorical condemnations against Hitler (`claiming objective prescriptivity`); precisely because speakers intend categorical authority that does not exist, Mackie convicts ordinary moral language of **systematic error** rather than implicit relativism.\n\n**4. Critical Objections & Assessment**\nHarman’s relativism faces three formidable realist objections:\n- **The Moral Monster Paradox:** Moral rationalists argue that if Hitler cared nothing for human life, that callousness makes him *more* blameworthy, not *immune* to moral `oughts`; ordinary speakers reject shrinking `“ought”` merely to what a villain already cares about.\n- **The Moral Reformer’s Dilemma:** Inside an entrenched slaveholding society whose implicit bargain permits slavery, how can a courageous abolitionist truthfully declare *“Slaveholders ought to abolish slavery”* if `ought` tracks prevailing motivational agreements?\n- **Exclusion of Non-Bargainers:** Infants, future generations, and non-human animals possess zero bargaining power; grounding moral duties solely in mutual compromise risks leaving the most vulnerable outside direct moral protection.\n\n**5. Verdict**\nHarman brilliantly exposes the connection between moral `ought`-judgments and practical motivation, avoiding Mackie’s sweeping Error Theory. Yet realists (`Units 3–4: Moore, Smith, Audi`) counter persuasively that genuine moral authority rests on **objective normative reasons** rather than contingent local compromises—setting up the realist counter-offensive in Unit 3.',
+        simpleAnswerHi:
+          'Gilbert Harman (`2007, pp. 41–50`) और J. L. Mackie दोनों निरपेक्ष (absolute) नैतिक नियमों को नकारते हैं, लेकिन आम नैतिक भाषा के अर्थ पर अलग रास्ता चुनते हैं। Harman कहते हैं कि **inner judgments** ("S को A करना चाहिए") का तार्किक रूप सापेक्ष (relational) होता है—वे मानकर चलते हैं कि S और बोलने वाले के बीच एक **implicit bargaining agreement** है जिससे S को अंदरूनी प्रेरणा मिलती है। इसलिए Hitler जैसे बाहरी लोगों को हम "evil" (सामान्य मूल्यांकन) तो कह सकते हैं, पर "ought not" नहीं कह सकते। जहां Mackie मानते हैं कि आम भाषा निरपेक्ष दावा करके गलत हो जाती है (**Error Theory**), वहीं Harman सापेक्ष रूप मानकर नैतिक सच को बचाते हैं (**Relativism**)। हालांकि, Absolutist आलोचक सवाल उठाते हैं कि क्या इससे सामाजिक सुधारकों के दावे कमजोर नहीं पड़ते।',
         examinerNote:
           'Top-band essays carefully separate **inner judgments** from **general evaluations (`“Hitler was evil”`)**, contrast Harman’s relational semantics directly with Mackie’s Error Theory, and tackle the Reformer & Moral Monster objections.',
         sourceAnchor: 'Gilbert Harman (2007), pp. 41–50; J. L. Mackie (2007), pp. 25–35',
@@ -1738,6 +2022,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **G. E. Moore’s Open Question Argument (`OQA`)** (`2007, pp. 58–61`) and explain why Moore accuses both **hedonistic naturalists** and **theological ethicists** of committing the **Naturalistic Fallacy**.',
+        questionHi:
+          '**G. E. Moore के Open Question Argument (`OQA`)** (`2007, pp. 58–61`) को फिर से प्रस्तुत करें और समझाएं कि Moore **hedonistic naturalists** और **theological ethicists** दोनों पर **Naturalistic Fallacy** करने का आरोप क्यों लगाते हैं।',
         keyTermsToInclude: [
           'Simple Indefinable Property (`“Yellow”` Analogy)',
           'Analytic Definition vs. Open Question',
@@ -1751,6 +2037,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Subject Matter of Ethics"* (`Shafer-Landau 2007, pp. 58–61`), **G. E. Moore** argues that **`good`** (`intrinsic value`) is a **simple, unanalyzable, non-natural property**—comparable to the simple sensory quality **`yellow`**, which cannot be defined by physical light-wave equations. To prove `good` is indefinable, Moore advances the **Open Question Argument (`OQA`)**: if `“good”` were analytically synonymous with any proposed property `N` (`e.g., “pleasure”` or *“what we desire to desire”*), then asking *“Granted X is N, is X good?”* would be as trivial and **closed** as asking *“Is an unmarried man a bachelor?”* Yet for *every* candidate `N`, asking *“Is N good?”* remains genuinely **open and intelligible**—proving `“good”` cannot share the meaning of `N`.\n\nMistaking any property of **“the good”** (`things that are good`) for an identity definition of **`“good”`** itself commits the **Naturalistic Fallacy**. Crucially, Moore stresses this fallacy applies **not only to empirical naturalism** (`Mill’s pleasure, Spencer’s evolution`), **but equally to metaphysical/theological ethics** (`defining “good” as “commanded by God”`—asking *“God commands X, yet is X good?”* stays equally open!).',
+        simpleAnswerHi:
+          'G. E. Moore (`2007, pp. 58–61`) कहते हैं कि `good` (आंतरिक मूल्य) एक सरल, अपरिभाष्य, non-natural गुण है—बिल्कुल `yellow` रंग की तरह—जिसे अच्छी चीजों (`the good`) से अलग समझना चाहिए। इसे साबित करने के लिए वे **Open Question Argument (`OQA`)** देते हैं: अगर "good" का अर्थ किसी गुण N के बराबर होता, तो "क्या N अच्छा है?" पूछना "क्या कुंवारा अविवाहित है?" जैसा बंद (closed) सवाल होता। लेकिन सुख या ईश्वर की इच्छा जैसे हर N के लिए यह सवाल हमेशा खुला (open) और सार्थक रहता है। इसलिए `good` को किसी प्राकृतिक (जैसे सुख) या अलौकिक (जैसे ईश्वर का आदेश) गुण से परिभाषित करना **Naturalistic Fallacy** है।',
         examinerNote:
           'Explicitly include the closed (`bachelor`) vs. open (`pleasure/God’s will`) comparison and clarify that *supernatural* definitions also commit the Naturalistic Fallacy.',
         sourceAnchor: 'G. E. Moore (2007), Shafer-Landau (Ed.), pp. 58–61',
@@ -1763,6 +2051,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine how **Louise Antony & Ernesto V. Garcia (2023)** (`pp. 249–276`) defend **Ethical Naturalism** against **Moore’s Open Question Argument** and **Mackie’s Queerness**, and evaluate the chief contemporary challenges facing naturalist realism (**Moral Twin Earth** and **Normativity**).',
+        questionHi:
+          'जांचें कि **Louise Antony & Ernesto V. Garcia (2023)** (`pp. 249–276`) **Ethical Naturalism** को **Moore की Open Question Argument** और **Mackie की Queerness** से कैसे बचाते हैं, और naturalist realism के सामने खड़ी दो बड़ी चुनौतियों (**Moral Twin Earth** और **Normativity**) का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Analytic vs. Synthetic (`Cornell`) Naturalism',
           'A Posteriori Property Identity (`Water = H₂O`)',
@@ -1777,6 +2067,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Ethical Naturalism: Problems and Prospects"* (`Oxford Handbook of Moral Realism`, 2023, pp. 249–276), **Louise Antony and Ernesto V. Garcia** offer a rigorous defense of **Ethical Naturalism**—the thesis that moral properties (`goodness, justice, wrongness`) are genuine, objective **natural properties** continuous with empirical inquiry. Doing so promises a decisive dual victory over **Mackie’s Queerness (`Unit 2`)** and **Moore’s Non-Naturalism (`Unit 3`)**: if moral properties belong to the natural world, we need neither queer magnetic imperatives nor mysterious non-natural intuition faculties.\n\n**1. Escaping Moore’s Open Question Argument:** Antony & Garcia distinguish **Analytic Naturalism** (`attempting conceptual definitions of moral words`) from **Synthetic / *A Posteriori* Naturalism (`Cornell Realism`: Boyd, Brink, Sturgeon)**. Drawing on Kripke–Putnam semantics, synthetic naturalists concede Moore’s observation that `“good”` is not *synonymous* with any natural predicate. Yet **property identity does not require conceptual synonymy**: before modern chemistry, *“Is H₂O really water?”* felt completely open—yet **`water = H₂O`** holds *a posteriori*. Likewise, moral terms can refer causally to complex **homeostatic natural property clusters** (`e.g., human flourishing, fair cooperation`), whether **reductively** or **non-reductively** (`via multiple physical realization`).\n\n**2. Contemporary Challenges:** Despite these strengths, Antony & Garcia confront two formidable objections. First, **Moral Twin Earth (`Horgan & Timmons`)** tests causal-reference semantics: if Earthlings’ moral language tracks utilitarian welfare clusters while Twin-Earthlings’ tracks Kantian duty clusters, naive causal reference predicts they merely talk past each other (`like H₂O vs. XYZ`) rather than having genuine moral disagreement. Second, non-naturalists (`Parfit, Enoch`) press the **Normativity (`“Just Too Different”`) Objection**: `water` and `H₂O` are both *descriptive*, whereas identifying **normative** facts (`what we ought to do`) with descriptive natural facts allegedly drains morality of its reason-giving authority. Antony & Garcia argue refined functional-explanatory naturalism remains a compelling, parsimonious realist program.',
+        simpleAnswerHi:
+          'Louise Antony और Ernesto V. Garcia (2023) **Synthetic / Cornell Ethical Naturalism** का बचाव करते हैं, जो नैतिक गुणों को प्रकृति का ही हिस्सा मानती है। इससे **Mackie की Queerness** अपने आप खत्म हो जाती है क्योंकि नैतिक गुण विज्ञान की दुनिया से बाहर कोई जादुई चीज नहीं रहते। **Moore की OQA** का जवाब यह है कि शब्दों का पर्याय (analytic synonymy) न होने पर भी दो गुण *a posteriori* रूप से एक हो सकते हैं, जैसे `water = H₂O`। हालांकि उनके सामने दो बड़ी चुनौतियां हैं: पहला, **Moral Twin Earth**, जहां अलग-अलग प्राकृतिक गुणों से जुड़ने पर दो ग्रहों के बीच असली नैतिक बहस के बजाय शब्दों का भ्रम पैदा होता है; और दूसरा, **Normativity**, यानी केवल प्राकृतिक तथ्य हमें काम करने के लिए नैतिक रूप से बाध्य कैसे कर सकते हैं।',
         examinerNote:
           'High-scoring answers explicitly articulate the **`water = H₂O` synthetic-identity distinction** (`refuting OQA without analytic synonymy`) and contrast **Moral Twin Earth** with **Normativity**.',
         sourceAnchor: 'Louise Antony & Ernesto V. Garcia (2023), Oxford Handbook of Moral Realism, pp. 249–276',
@@ -1789,6 +2081,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'State **Michael Smith’s (2007)** **“Moral Problem”** triad (`pp. 63–68`) and explain how his distinction between **normative reasons** and **motivating reasons** (`via the Advice Model`) attempts to solve it.',
+        questionHi:
+          '**Michael Smith (2007)** की **“Moral Problem”** त्रयी (`pp. 63–68`) बताएं और समझाएं कि **normative reasons** व **motivating reasons** के बीच उनका फर्क (**Advice Model** के जरिए) इसे कैसे सुलझाता है।',
         keyTermsToInclude: [
           'Moral Objectivity (`Cognitivism`)',
           'Practical Motivational Internalism',
@@ -1803,6 +2097,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Realism"* (`Shafer-Landau 2007, pp. 63–68`), **Michael Smith** argues that the central puzzle of metaethics—*The Moral Problem*—stems from three deeply plausible yet apparently incompatible claims: **(1) Moral Objectivity** (`moral judgments express truth-apt beliefs about objective facts`), **(2) Practicality / Motivational Internalism** (`judging an action right reliably motivates, absent practical irrationality like depression`), and **(3) The Humean Theory of Motivation** (`beliefs alone never motivate without an independent desire`).\n\nSmith preserves all three together by separating **motivating reasons** (`psychological belief + desire pairs producing action`) from **normative reasons** (`justifying facts`). Analyzing `“A is right”` via his **Advice Model**, Smith proposes that rightness is an objective dispositional fact about **what our fully rational, fully informed selves would converge in desiring our actual non-ideal selves to do** (`avoiding the Example Model trap, since an ideal self wouldn’t share our messy anger after losing a squash match`). Because rational coherence disposes non-depressed agents to align desires with what they believe their rational selves would advise, **belief in objective moral facts reliably tracks motivation without violating Humean psychology**.',
+        simpleAnswerHi:
+          'Michael Smith (`2007, pp. 63–68`) बताते हैं कि मेटाएथिक्स की मुख्य समस्या तीन सही लगने वाली बातों के टकराव में है: (1) Moral Objectivity (नैतिक फैसले सच वाले beliefs हैं), (2) Motivational Internalism (सही मानने पर काम करने की प्रेरणा मिलती है), और (3) Humean Psychology (प्रेरणा के लिए belief के साथ एक अलग desire चाहिए)। इसे सुलझाने के लिए Smith **motivating reasons** (belief + desire) को **normative reasons** (यह belief कि मेरा पूरी तरह तार्किक रूप मेरे आज के रूप से क्या करवाना चाहेगा—**Advice Model**) से अलग करते हैं। वे Example Model की जगह Advice Model इसलिए चुनते हैं क्योंकि गुस्से जैसी कमजोर हालत में हमें आदर्श रूप की नकल नहीं, उसकी सलाह चाहिए होती है; और तार्किक सुसंगतता होने पर यह belief अपने आप सही desire पैदा कर देता है।',
         examinerNote:
           'Ensure crystal clarity on the **3-part triad** and why the **Advice Model** (`not Example Model`) handles non-ideal situations like the squash-match rage.',
         sourceAnchor: 'Michael Smith (2007), Shafer-Landau (Ed.), pp. 63–68',
@@ -1815,6 +2111,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesizing **DSE 35 (`Units 1–4`)**, critically assess whether **Moral Realism** can secure **ethical objectivity** and survive **Harman’s explanatory challenge**—comparing **Michael Smith’s (2007)** dispositional rational-convergence reduction (`pp. 63–68`) with **Robert Audi’s (2023)** explanatory-pluralist non-reductive realism (`pp. 456–474`), and situating **Foot, McDowell, and Horwich**.',
+        questionHi:
+          '**DSE 35 (`Units 1–4`)** को जोड़ते हुए आलोचनात्मक आकलन करें कि क्या **Moral Realism** **नैतिक वस्तुनिष्ठता (objectivity)** को बचा सकती है और **Harman की explanatory challenge** से पार पा सकती है—जिसमें **Michael Smith (2007)** के rational-convergence सिद्धांत की तुलना **Robert Audi (2023)** के explanatory-pluralist non-reductive realism से करें, और **Foot, McDowell व Horwich** की स्थिति भी स्पष्ट करें।',
         keyTermsToInclude: [
           'Non-Cognitivism (`Hume, Ayer, Blackburn`) & Error Theory (`Mackie`)',
           'Smith’s Dispositional Rational-Convergence Realism',
@@ -1831,6 +2129,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Twin Challenges Facing Moral Realism**\nAcross **DSE 35**, Moral Realism confronts two overarching tests formulated by anti-realists in Units 1 and 2. First, the **objectivity–motivation test** (`Hume, Blackburn, Mackie`): if moral facts are objective external truths, how do they reliably move rational agents without violating Humean psychology or invoking Mackie’s queer *“magnetic”* prescriptivity? Second, the **reduction–explanation test** (`Harman, Moore, Antony & Garcia`): must objective moral facts reduce to natural empirical properties (`Smith, Cornell Naturalism`), or can non-reductive moral facts play genuine explanatory roles against **Gilbert Harman’s** scientific challenge (`Audi 2023`)?\n\n**2. Michael Smith (2007): Objectivity via Dispositional Rational Convergence**\nIn *"Realism"* (`pp. 63–68`), **Michael Smith** answers the objectivity–motivation challenge while embracing **analytic/dispositional reduction**. Confronting *The Moral Problem* triad (`Objectivity + Motivational Internalism + Humean Belief-Desire Psychology`), Smith analyzes moral rightness as a **dispositional fact about idealized rational convergence**: `A` is right iff **all fully informed, logically coherent agents would converge in desiring their actual non-ideal selves to do `A`** (`the Advice Model`). This reconciles realism with Humeanism cleanly: moral judgments express cognitive beliefs (`Objectivity`), yet rational coherence disposes non-depressed agents to match desires to ideal advice (`Internalism`) without collapsing beliefs into desires (`Humeanism`).\n\nYet Smith’s reduction carries a crucial vulnerability: **the Convergence Doubt**. What guarantees that two maximally informed, coherent agents starting from sharply different basic temperaments—say, a compassionate humanitarian and a cool rational egoist—*must* converge on identical desires? If ideal desires diverge, Smith’s dispositional analysis slides back toward **Harman’s Moral Relativism**; if convergence holds only because substantive moral constraints were built into “rationality,” the naturalistic reduction risks circularity.\n\n**3. Robert Audi (2023): Explanatory Pluralism Against Harman’s Challenge**\nWhere Smith pursues dispositional reduction, **Robert Audi** (`2023, pp. 456–474`) mounts a powerful **non-reductive realist** defense against **Gilbert Harman’s Explanatory Test** (`“Moral facts don’t help explain observations—only our psychological upbringing does”`). Audi exposes Harman’s hidden **scientistic bias**: restricting legitimate explanation exclusively to physical efficient causation ignores how **rational, intentional, and normative explanations** work across logic, mathematics, and human agency. When a whistle-blower risks her career because a policy is unjust, the **grounded moral fact of injustice**—tightly dependent on natural facts of cruelty or deception, yet not identical to bare physics—genuinely explains her rational deliberation, action, and institutional critique (**Explanatory Pluralism**). Coupled with reflective **epistemic intuitionism** (`self-evident prima facie moral principles`), Audi shields Moral Realism from Mackie’s charge of mystical intuition without sacrificing irreducible normativity—though **Cornell Naturalists (`Antony & Garcia 2023`)** still press the **causal-exclusion worry** (`whether non-reductive properties remain causally redundant beneath their natural bases`).\n\n**4. Mapping the Surrounding Frontiers: Foot, McDowell, and Horwich**\nThe course’s Suggested Readings sharpen Unit 4’s remaining fault lines:\n- **Philippa Foot (2007)** challenges Kantian categorical objectivity directly in *"Morality as a System of Hypothetical Imperatives,"* arguing moral rules exert genuine reason-giving force only conditionally on agents’ caring ends (`echoing Hume and Harman against Smith’s universalism`).\n- **John McDowell (2007)** (*"Values and Secondary Qualities"*) models objective values on **colors (`response-dependent worldliness`)**, showing against Mackie that values need not be independent of human sensibilities to be objective—and against physical reduction that values are visible only from within an educated moral sensibility.\n- **Paul Horwich (2023)** (*"Deflationary Metaethics"*) applies semantic truth-deflationism (`“‘P’ is true ↔ P”`) to dissolve heavy metaphysical battles altogether, prompting **Foster & Schroeder (2023)** to warn that careless deflationism blurs **Blackburn’s Quasi-Realism** indistinguishably into **Moral Realism** (*Creeping Minimalism*).\n\n**5. Capstone Verdict**\nComparing the architecture of DSE 35, neither naive physical reduction nor bare non-cognitive emotivism captures moral life whole. **Smith’s** Advice Model brilliantly reconciles Humean psychology with rational objectivity where convergence holds, while **Audi’s (2023) Explanatory Pluralism** decisively breaks Harman’s physicalist monopoly—demonstrating that moral facts, grounded in natural human realities yet irreducible in their normative authority, remain philosophically indispensable to understanding human reason and action.',
+        simpleAnswerHi:
+          'Units 1 और 2 में Hume, Mackie और Harman ने Moral Realism के सामने दो बड़ी परीक्षाएं रखीं: नैतिक तथ्य हमें प्रेरित कैसे करते हैं (objectivity–motivation) और वे दुनिया की व्याख्या में जरूरी कैसे हैं (Harman’s test)। Unit 4 में **Michael Smith (2007)** अपने dispositional **Advice Model** के जरिए Humean मनोविज्ञान के भीतर ही नैतिक वस्तुनिष्ठता और प्रेरणा को जोड़ते हैं, हालांकि Williams जैसे आलोचक पूछते हैं कि क्या सारे तार्किक लोग वाकई एक ही बात पर सहमत होंगे। दूसरी ओर **Robert Audi (2023)** **Explanatory Pluralism** के जरिए Harman को जवाब देते हैं कि वैध व्याख्या सिर्फ भौतिक धक्का-मुक्की नहीं बल्कि तार्किक और नैतिक कारणों को भी मानती है। इसी कैनवास पर **Philippa Foot** नैतिकता को hypothetical imperatives मानती हैं, **John McDowell** मूल्यों को रंगों जैसी वास्तविक secondary qualities कहते हैं, और **Paul Horwich** truth-deflationism से इस भारी तात्विक विवाद को हल्का करते हैं।',
         examinerNote:
           'First-class comprehensive essays weave Unit 1–2 anti-realist challenges directly into Unit 4, accurately distinguish **Smith’s dispositional reduction (`Advice Model`)** from **Audi’s non-reductive Explanatory Pluralism**, and integrate **Foot, McDowell, and Horwich** seamlessly.',
         sourceAnchor: 'Full DSE 35 Synthesis: Hume, Ayer, Blackburn, Mackie, Harman, Moore, Antony & Garcia (2023), Smith (2007), Audi (2023), Foot, McDowell, Horwich',

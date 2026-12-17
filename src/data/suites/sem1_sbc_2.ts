@@ -184,6 +184,8 @@ const suite: CourseStudySuite = {
             'Emotivist and pragmatist critics worry sharp separation ignores how factual claims themselves often nudge attitudes (`e.g. stating innocent casualties naturally shifts moral horror`).',
           counterReply:
             'Copi & Cohen explicitly affirm mixed multi-functional discourse (`one sentence carrying informative + expressive duties together`), arguing analytical separation prevents disguised emotional propaganda from masquerading as deductive proof.',
+          simpleSummaryHi:
+            'Copi और Cohen का कहना है कि रोज़मर्रा के वाक्यों में grammar और असल मकसद अलग हो सकते हैं—जैसे सवाल या बयान की शक्ल में भी कोई आदेश (`Directive`) या भावना (`Expressive`) छिपी हो सकती है। असल बात यह है कि सिर्फ `Informative discourse` ही सच या झूठ होता है, और विवाद अक्सर या तो तथ्यों (`Belief`) पर होता है या फिर पसंद-मूल्यों (`Attitude`) पर। कुछ आलोचक कहते हैं कि तथ्य वाले वाक्य भी भावनाएं भड़काते हैं, जिस पर Copi & Cohen मानते हैं कि एक वाक्य में कई काम एक साथ हो सकते हैं, इसलिए पहले भाषा को तटस्थ बनाकर झगड़े की असली जड़ पकड़नी चाहिए।',
         },
         {
           id: 'u1_a2',
@@ -203,6 +205,8 @@ const suite: CourseStudySuite = {
             'Students sometimes flag true chemical transfers (`"Every brick weighs <10kg → no wait, every atom is copper → statue is copper"`) as automatic Composition fallacies.',
           counterReply:
             'Clarifying homogeneous composition (`color/material`) vs. emergent relational/magnitude properties (`mass/teamwork/harmony`) eliminates mechanical mislabeling cleanly.',
+          simpleSummaryHi:
+            'यह तर्क समझाता है कि किसी पूरे समूह या वस्तु (`Whole`) के कई गुण—जैसे कुल वज़न, ऑर्केस्ट्रा का संगीत, या मुनाफा—उसके हिस्सों की आपसी बनावट पर निर्भर करते हैं, इसलिए `"all"` या `"every"` को `distributive` (हर एक अलग) से `collective` (सब मिलकर) मान लेने पर `Composition` या `Division` fallacy होती है। हालांकि कुछ छात्र हर part–whole ट्रांसफर को गलत मान लेते हैं, लेकिन नियम साफ है: `"हर ईंट लाल है → पूरी दीवार लाल है"` जैसे एकसमान (`homogeneous`) भौतिक गुण बिना किसी गलती के ट्रांसफर होते हैं, जबकि संगठन या मात्रा वाले गुण नहीं।',
         },
       ],
       technicalLexicon: [
@@ -211,6 +215,8 @@ const suite: CourseStudySuite = {
           tradition: 'Informal Logic & Philosophy of Language (Copi & Cohen Ch. 2)',
           literalMeaning: 'Three core pragmatic uses of human utterances.',
           technicalMeaning: 'Informative affirms/denies truth-valuable facts; Expressive vents or evokes feeling without truth-value; Directive commands or prevents overt action (`often disguised under declarative/interrogative grammar`).',
+          simpleMeaningHi:
+            'इंसानी भाषा के तीन मुख्य काम हैं: सच-झूठ बताने वाला `Informative`, भावना जताने वाला `Expressive`, और काम करने/रोकने को कहने वाला `Directive`—और ये अक्सर सामान्य व्याकरण के रूप (`grammatical form`) से बिल्कुल अलग दिख सकते हैं।',
           contrastTerm: 'Superficial Grammatical Sentence Form',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 2)',
         },
@@ -219,6 +225,8 @@ const suite: CourseStudySuite = {
           tradition: 'Applied Critical Reasoning (Copi & Cohen Ch. 2)',
           literalMeaning: 'Apparent conflict caused strictly by equivocal definitions vs. real clashes.',
           technicalMeaning: 'Genuine disputes split across factual **Belief** (`cured via empirical evidence`) or evaluative **Attitude** (`addressed via persuasion`); **Merely Verbal Disputes** dissolve instantaneously once ambiguous words (`"sound"`, `"wealthy"`) get defined cleanly.',
+          simpleMeaningHi:
+            'असली विवाद या तो तथ्यों (`Belief`) का होता है या मूल्यों/पसंद (`Attitude`) का, जबकि `Merely Verbal Dispute` सिर्फ किसी शब्द के दोहरे मतलब की उलझन से पैदा होता है जो शब्द साफ करते ही खत्म हो जाता है।',
           contrastTerm: 'Empirical Belief Disagreement',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 2)',
         },
@@ -227,6 +235,8 @@ const suite: CourseStudySuite = {
           tradition: 'Fallacies of Ambiguity (Copi & Cohen Ch. 3)',
           literalMeaning: 'Word-meaning ambiguity versus sentence-grammar ambiguity.',
           technicalMeaning: 'Equivocation covertly shifts between two dictionary senses of a single word (`"law"`, `"right"`); Amphiboly stems from clumsy grammatical syntax (`dangling modifiers`) yielding two incompatible structural readings.',
+          simpleMeaningHi:
+            'जब एक ही शब्द (`जैसे "law" या "man"`) के दो अलग अर्थों में हेरफेर हो तो वह `Equivocation` है, और जब वाक्य की अजीब बनावट (`grammar`) से दो अलग मतलब निकलें तो वह `Amphiboly` कहलाती है (जो बोलने के ज़ोर वाले `Accent` fallacy से अलग है)।',
           contrastTerm: 'Accent / Selective Emphasis Fallacy',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         },
@@ -235,6 +245,8 @@ const suite: CourseStudySuite = {
           tradition: 'Fallacies of Relevance (Copi & Cohen Ch. 3)',
           literalMeaning: 'Begging the question vs. missing the exact conclusion at issue.',
           technicalMeaning: 'Petitio Principii assumes the unproven conclusion covertly inside synonymous premises (`circularity`); Ignoratio Elenchi proves a wholly separate appealing thesis while pretending to prove the specific disputed point.',
+          simpleMeaningHi:
+            '`Petitio Principii` (`Begging the Question`) में निष्कर्ष को ही शब्दों का हेरफेर करके पहले से सच मान लिया जाता है (`गोल-गोल घूमना`), जबकि `Ignoratio Elenchi` में कोई बिल्कुल अलग अच्छी बात साबित करके असली मुद्दे को टाल दिया जाता है।',
           contrastTerm: 'Valid Deductive Demonstration',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         },
@@ -481,6 +493,8 @@ const suite: CourseStudySuite = {
             'Strict Bayesians argue `Subjective credence` coherence covers every case (`treating symmetric dice and long-run mortality simply as prior/likelihood inputs`), rendering three rival definitions unnecessary.',
           counterReply:
             'Copi & Cohen show pedagogical clarity still benefits from checking *physical symmetry* (`A Priori`) and *empirical frequencies* (`actuarial evidence`) directly rather than treating arbitrary personal whims as equal to observed hospital rates.',
+          simpleSummaryHi:
+            'Copi और Cohen तीनों मुख्य probability विचारों की जांच करते हैं: `A Priori` नियम (`k/n`) साफ पासे या सिक्के की बराबरी (`symmetry`) पर चलता है पर झुके हुए (`loaded`) वास्तविक मामलों में फेल होता है; `Relative Frequency` बीमा और आंकड़ों में बेहतरीन है पर अनोखी एक बार होने वाली घटनाओं में अटकती है; और `Subjective` भरोसा एक बार की अनिश्चितता संभालता है। कट्टर Bayesians कहते हैं कि `Subjective credence` अकेले सब संभाल लेती है, लेकिन Copi & Cohen दिखाते हैं कि तर्क की स्पष्टता के लिए हमें मौके के हिसाब से तीनों को समझदारी से इस्तेमाल करना चाहिए।',
         },
         {
           id: 'u2_a2',
@@ -500,6 +514,8 @@ const suite: CourseStudySuite = {
             'Casino gamblers claim tiny entertainment utility ("dreaming all week about ₹1 crore for ₹100") justifies negative-EV lottery tickets just like insurance peace of mind.',
           counterReply:
             'Paying ₹100 consciously *purely as cheap entertainment* differs sharply from falsely calculating a positive financial investment (`understanding Expected Value blocks mistaken greed/false hopes`)!',
+          simpleSummaryHi:
+            'यह argument समझाता है कि लॉटरी और घर की आग के बीमा (`fire insurance`)—दोनों का गणितीय `Expected Value` (`EV`) नेगेटिव होता है, फिर भी बीमा कराना समझदारी है जबकि लॉटरी पर पैसा लगाना नहीं। ऐसा इसलिए क्योंकि पैसे की `Diminishing Marginal Utility` होती है: थोड़ा प्रीमियम देने से जीवन नहीं उजड़ता, लेकिन ₹80 लाख का घर जलने की भरपाई हम खुद नहीं कर सकते, जबकि ₹1,500 के सस्ते फोन की महँगी वारंटी न लेने से कोई तबाही नहीं आती। अगर कोई कहे कि लॉटरी से हफ्ते भर करोड़पति बनने का सपना देखने का मज़ा मिलता है, तो जवाब है कि मनोरंजन के लिए ₹100 खर्च करना अलग बात है और उसे मुनाफे का निवेश समझना अलग।',
         },
       ],
       technicalLexicon: [
@@ -508,6 +524,8 @@ const suite: CourseStudySuite = {
           tradition: 'Inductive Logic & Probability (Copi & Cohen Ch. 14)',
           literalMeaning: 'Pre-trial symmetric outcome ratios vs. empirical long-run proportions.',
           technicalMeaning: 'A Priori assigns k/n via equipossible symmetry (`fair coins/dice`); Relative Frequency observes actual empirical hit ratio lim (f/n) over trials (`loaded dice, mortality tables, weather`).',
+          simpleMeaningHi:
+            'बराबरी के हिसाब से पहले लगाया गया अनुमान `A Priori Probability` (`k/n`) है, और लंबे समय के असल प्रयोगों या आंकड़ों से निकला अनुपात `Relative Frequency Probability` (`lim f/n`) है—जो व्यक्तिगत `Subjective Credence` से अलग हैं।',
           contrastTerm: 'Subjective Coherent Credence',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         },
@@ -516,6 +534,8 @@ const suite: CourseStudySuite = {
           tradition: 'Probability Reasoning (Copi Ch. 14)',
           literalMeaning: 'False belief memoryless independent trials "balance out" shortly.',
           technicalMeaning: 'Assuming that after 6 consecutive Heads on a fair coin, Tails becomes "overdue" (`>50%`), confusing independent trials with without-replacement pool depletion.',
+          simpleMeaningHi:
+            'अगर साफ सिक्का लगातार 6 बार Heads दे दे और कोई सोचे कि अब Tails ’बाकी’ (`overdue`) है, तो यह `Gambler’s Fallacy` है—क्योंकि स्वतंत्र उछालों में कोई याददाश्त नहीं होती, जबकि `Dependent Adjustment` बिना वापस रखे गए पूल में होता है।',
           contrastTerm: 'Dependent Conditional Adjustment P(B | A)',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         },
@@ -524,6 +544,8 @@ const suite: CourseStudySuite = {
           tradition: 'Probability Calculus (Copi Ch. 14)',
           literalMeaning: 'Cannot co-occur simultaneously vs. occurrence does not shift odds.',
           technicalMeaning: 'Mutually Exclusive means P(A ∧ B) = 0 (`using pure addition P(A)+P(B)`); Independent means P(A ∧ B) = P(A)P(B) (`actually maximal dependence marks exclusive events when probabilities > 0!`).',
+          simpleMeaningHi:
+            '`Mutually Exclusive` का मतलब है दोनों घटनाएँ एक साथ नहीं हो सकतीं (`P(A ∧ B) = 0`), जबकि `Independent` का अर्थ है एक के होने से दूसरे की संभावना नहीं बदलती (`P(A ∧ B) = P(A)P(B)`); यानी गैर-शून्य `exclusive` घटनाएँ असल में सबसे ज़्यादा `dependent` होती हैं।',
           contrastTerm: 'General Inclusion–Exclusion Disjunction',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         },
@@ -532,6 +554,8 @@ const suite: CourseStudySuite = {
           tradition: 'Inductive Decision Calculus (Copi Ch. 14)',
           literalMeaning: 'Probability-weighted average monetary return per trial.',
           technicalMeaning: 'Computed via Σ P(Outcomeᵢ) × Payoffᵢ (`minus cost`); isolates negative house edges (`lotteries/trivial warranties`) vs. rare utility defense against catastrophic insurance losses.',
+          simpleMeaningHi:
+            'हर संभावित नतीजे और उसकी रकम के गुणा का जोड़ `Expected Value (EV)` (`Σ P(Outcomeᵢ) × Payoffᵢ`) है—जो छोटे दांव में नेगेटिव घाटा दिखाता है, हालांकि बड़ी तबाही से बचने के बीमा में `Marginal Utility` ज़्यादा मायने रखती है।',
           contrastTerm: 'Marginal Utility of Catastrophic Protection',
           sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         },
@@ -550,17 +574,26 @@ const suite: CourseStudySuite = {
         topic: 'Copi & Cohen (Ch. 2): Grammatical Form vs. Linguistic Function',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 2)',
         stem: 'On a chilly evening in a crowded classroom, a professor looks directly at a student near an open window and asks sharply, *"Isn’t that freezing draft pouring right onto your neck?"* Under **Copi & Cohen’s (Ch. 2)** analysis, what is the mismatch here?',
+        stemHi: 'ठंडी शाम में भरी क्लास में एक प्रोफेसर खुली खिड़की के पास बैठे छात्र को देखकर तीखे स्वर में पूछते हैं, *"क्या तुम्हारी गर्दन पर सीधी बर्फीली हवा नहीं लग रही?"* **Copi & Cohen (Ch. 2)** के मुताबिक यहाँ भाषा में क्या बेमेलपन है?',
         options: [
           'Superficially its **grammatical form is Interrogative** (`a question`), yet its **actual discourse function is primarily Directive (`"Close the window!"`) + Expressive** rather than a detached meteorological inquiry.',
           'It functions purely Informative because it wears a question mark at the end.',
           'Because questions never exist inside everyday human language.',
           'Because only Imperative verbs (`"Shut!"`) can ever serve a Directive function in English.',
         ],
+        optionsHi: [
+          'ऊपर से इसकी **grammatical form Interrogative** (`सवाल`) है, लेकिन इसका **असली discourse function मुख्य रूप से Directive (`"खिड़की बंद करो!"`) + Expressive** है, न कि मौसम की सामान्य जानकारी लेना।',
+          'क्योंकि इसके अंत में प्रश्नवाचक चिन्ह लगा है, इसलिए यह पूरी तरह Informative वाक्य है।',
+          'क्योंकि रोज़मर्रा की इंसानी भाषा में असली सवाल कभी मौजूद ही नहीं होते।',
+          'क्योंकि अंग्रेज़ी में केवल Imperative क्रियाएं (`"बंद करो!"`) ही Directive का काम कर सकती हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Classic **Copi Ch. 2** rule: **Grammatical Form (`Declarative, Interrogative, Imperative, Exclamatory`) ≠ Functional Intent (`Informative, Expressive, Directive`)**! Polite questions (`"Could you pass the salt?"`) and crisp declaratives (`"You will leave now"`) perform **Directive** functions cleanly underneath non-imperative grammar.',
         teachingTakeaway:
           '**Copi Ch. 2 Golden Rule:** Judge sentences by **what real pragmatic work they do** (`Inform, Express, Direct`), NEVER purely by question marks or periods!',
+        explanationHi:
+          'यह `Copi Ch. 2` का बुनियादी नियम है कि **Grammatical Form ≠ Functional Intent**। विनम्र सवाल (`"क्या आप नमक पास करेंगे?"`) या तीखे सवाल अक्सर असली काम **Directive** यानी कुछ करवाने का करते हैं, इसलिए हमेशा चिन्ह के बजाय वाक्य का असली उद्देश्य देखना चाहिए।',
         distractorAnalysis: {
           1: {
             trapName: 'Surface-Punctuation Trap',
@@ -593,17 +626,26 @@ const suite: CourseStudySuite = {
         topic: 'Copi & Cohen (Ch. 2): Disagreement in Belief vs. Attitude',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 2)',
         stem: 'Suppose Ananya and Kabir **both agree completely** that high-speed bullet trains slash highway carbon emissions by 65%, **yet Ananya favors building the rail line while Kabir opposes it vehemently** (`prioritizing rural heritage farmland preservation`). Under **Copi & Cohen (Ch. 2)**, what exact dispute separates them?',
+        stemHi: 'मान लें अनन्या और कबीर **दोनों इस बात पर पूरी तरह सहमत हैं** कि बुलेट ट्रेन हाईवे के कार्बन उत्सर्जन को 65% कम कर देगी, **फिर भी अनन्या रेल लाइन बनाने के पक्ष में है और कबीर ग्रामीण खेती की ज़मीन बचाने के लिए इसका सख्त विरोध करता है**। **Copi & Cohen (Ch. 2)** के अनुसार इनके बीच ठीक कौन सा विवाद है?',
         options: [
           'Disagreement in Belief combined with Agreement in Attitude.',
           '**Agreement in Belief (`shared facts`) paired with Disagreement in Attitude (`competing value priorities`)**—so stacking identical emission charts won’t settle it without ethical/evaluative persuasion.',
           'Purely a Merely Verbal Dispute over how the word "train" is spelled.',
           'Total Agreement in both Belief and Attitude.',
         ],
+        optionsHi: [
+          'Disagreement in Belief के साथ Agreement in Attitude।',
+          '**Agreement in Belief (`एक जैसे तथ्य मानना`) के साथ Disagreement in Attitude (`अलग-अलग मूल्य प्राथमिकताएं`)**—इसलिए वही आंकड़े बार-बार दिखाने से यह झगड़ा नहीं सुलझेगा, बल्कि नैतिक/मूल्यपरक बातचीत चाहिए।',
+          'केवल एक Merely Verbal Dispute कि ’ट्रेन’ की स्पेलिंग क्या है।',
+          'Belief और Attitude दोनों में पूरी तरह सहमति।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Diagnosing the **four Belief–Attitude combinations (`Copi Ch. 2`)** cleanly clarifies why factual graphs stall attitude clashes: Ananya and Kabir share the exact factual **Belief** (`-65% carbon`), yet diverge in **Attitude** (`carbon cuts vs. village land priority`), demanding value dialogue rather than repeating identical numbers!',
         teachingTakeaway:
           '**Same Facts, Opposite Verdict:** `Agreement in Belief + Disagreement in Attitude` → Shift from raw spreadsheets to **value dialogue / persuasion**!',
+        explanationHi:
+          'दोनों के पास `-65%` कार्बन का एक ही तथ्य (`Agreement in Belief`) है, लेकिन एक कार्बन कटौती को ऊपर रखता है और दूसरा ग्रामीण विरासत को (`Disagreement in Attitude`)। ऐसे मामलों में और ज़्यादा चार्ट दिखाने से बात नहीं बनती, बल्कि प्राथमिकताओं पर संवाद करना पड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Axis Swap',
@@ -636,17 +678,26 @@ const suite: CourseStudySuite = {
         topic: 'Fallacies of Relevance: Complex Question & Ad Hominem',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         stem: 'Identify the **two exact Fallacies of Relevance** demonstrated in these paired sentences:\n*(A)* Cross-examiner: **"Answer strictly YES or NO: Have you finally stopped forging clinic expense receipts?"**\n*(B)* Debater: **"Why listen to Dr. Rao’s proof against smoking when Dr. Rao himself smokes two packs daily?!"**',
+        stemHi: 'इन दोनों वाक्यों में छिपे **दो सटीक Fallacies of Relevance** पहचानें:\n*(A)* वकील की जिरह: **"सिर्फ हाँ या ना में जवाब दो: क्या तुमने आखिरकार क्लिनिक की नकली रसीदें बनाना बंद कर दिया है?"**\n*(B)* बहस करने वाला: **"धूम्रपान के खिलाफ डॉ. राव के सबूत क्यों सुनें जब डॉ. राव खुद रोज़ दो पैकेट सिगरेट पीते हैं?!"**',
         options: [
           '(A) Amphiboly; (B) Fallacy of Division.',
           '(A) Appeal to Force (*Ad Baculum*); (B) False Cause (*Post Hoc*).',
           '(A) **Complex Question** (`trapping respondent inside an unproven accusation`); (B) ***Ad Hominem* Circumstantial (`Tu Quoque`)** (`pointing out speaker’s inconsistency rather than refuting her valid evidence`).',
           '(A) Valid Deductive Deduction; (B) Equivocation.',
         ],
+        optionsHi: [
+          '(A) Amphiboly; (B) Fallacy of Division।',
+          '(A) Appeal to Force (*Ad Baculum*); (B) False Cause (*Post Hoc*)।',
+          '(A) **Complex Question** (`गवाह को बिना साबित हुए आरोप में फँसाना`); (B) ***Ad Hominem* Circumstantial (`Tu Quoque`)** (`सबूत काटने के बजाय वक्ता का दोगलापन गिनवाना`)।',
+          '(A) Valid Deductive Deduction; (B) Equivocation।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Verbatim **Copi Ch. 3**: *(A)* **Complex Question** sneaks an unestablished premise (`"you used to forge receipts"`) beneath a forced binary trap (`remedied by splitting the implied question directly: "I never forged receipts!"`); *(B)* ***Ad Hominem Tu Quoque*** ("you too / hypocrisy!") deflects objective health evidence by pointing to Dr. Rao’s personal habit (`even if Rao smokes, medical data on tar/cancer stands valid!`).',
         teachingTakeaway:
           '**Spotlight:** **"Stopped cheating yet?"** = `Complex Question` | **"You do it too!"** (`hypocrisy`) = `Ad Hominem Tu Quoque`!',
+        explanationHi:
+          '`Copi Ch. 3` के मुताबिक *(A)* में **Complex Question** है क्योंकि ’हाँ’ या ’ना’ दोनों बोलने पर यह मान लिया जाएगा कि आप पहले फर्जी रसीद बनाते थे (इसका हल सवाल को तोड़कर जवाब देना है)। *(B)* में ***Ad Hominem Tu Quoque*** है क्योंकि डॉ. राव के खुद पीने से उनके वैज्ञानिक सबूत गलत नहीं हो जाते।',
         distractorAnalysis: {
           0: {
             trapName: 'Ambiguity Mix-Up',
@@ -679,17 +730,26 @@ const suite: CourseStudySuite = {
         topic: 'Fallacies of Ambiguity: Equivocation vs. Amphiboly',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         stem: 'Examine the ancient Oracle’s prophecy given to King Croesus: **"If Croesus goes to war against Persia, he will destroy a mighty empire"** (`letting Croesus assume it means Persia’s, whereas his own empire fell!`) versus **"Only **man** is rational; no **woman** is a **man**; therefore no woman is rational!"** Which pair names these two Ambiguity fallacies cleanly?',
+        stemHi: 'राजा Croesus को मिली पुरानी भविष्यवाणी—**"अगर Croesus पर्सिया से युद्ध करेगा, तो वह एक महान साम्राज्य को नष्ट कर देगा"** (जिससे Croesus को लगा कि पर्सिया हारेगा, जबकि उसका खुद का राज्य बर्बाद हो गया!)—बनाम **"केवल `man` तार्किक है; कोई `woman` एक `man` नहीं है; इसलिए कोई महिला तार्किक नहीं है!"** इन दो **Ambiguity fallacies** के सही नाम कौन सी जोड़ी बताती है?',
         options: [
           'First = Composition; Second = Appeal to Ignorance.',
           'First = Accent; Second = Complex Question.',
           'First = Begging the Question; Second = Division.',
           'First = **Amphiboly** (`syntactic structural ambiguity across a statement`); Second = **Equivocation** (`shifting lexical senses of "man" between *humanity* and *adult male*`).',
         ],
+        optionsHi: [
+          'पहला = Composition; दूसरा = Appeal to Ignorance।',
+          'पहला = Accent; दूसरा = Complex Question।',
+          'पहला = Begging the Question; दूसरा = Division।',
+          'पहला = **Amphiboly** (`पूरे वाक्य की व्याकरणिक बनावट से दोहरा अर्थ निकलना`); दूसरा = **Equivocation** (`’man’ शब्द का मतलब ’इंसान’ से बदलकर ’पुरुष’ कर देना`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Text-book classic **Copi Ch. 3** pairs! Croesus’s oracle creates **grammatical syntactic double-meaning (`Amphiboly`)** (`"destroy a mighty empire"` could grammatically reference Cyrus’s *or* Croesus’s!). Meanwhile `"Only man is rational..."` shifts one word (**"man"**) covertly from *species Homo sapiens* (`Premise 1`) onto *gender male* (`Premise 2`)—**Equivocation**!',
         teachingTakeaway:
           '**Ambiguity Check:** Croesus/sloppy sentence structure = **Amphiboly**; Shifting word-meaning (`"man"`, `"end"`, `"pen"`) = **Equivocation**!',
+        explanationHi:
+          'Croesus की भविष्यवाणी में वाक्य की संरचना (`Amphiboly`) से साफ नहीं होता कि कौन सा महान साम्राज्य नष्ट होगा। वहीं दूसरे उदाहरण में एक ही शब्द `’man’` के दो अलग शब्दकोशीय अर्थों के बीच चुपके से बदलाव (`Equivocation`) किया गया है।',
         distractorAnalysis: {
           0: {
             trapName: 'Random Mismatch',
@@ -722,17 +782,26 @@ const suite: CourseStudySuite = {
         topic: 'Composition vs. Division Fallacies (`Parts ↔ Whole / Distributive ↔ Collective`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         stem: 'Identify this widespread macroeconomic fallacy: *"Because **each individual citizen** spends vastly less on groceries than **every automobile company** spends on steel, **total household food spending (`all citizens collectively`)** is vastly smaller than total car steel spending."* Which ambiguity fallacy commits that error?',
+        stemHi: 'इस मशहूर आर्थिक गलतफहमी को पहचानें: *"चूंकि **हर एक आम नागरिक** राशन पर उतना खर्च नहीं करता जितना कि **एक ऑटोमोबाइल कंपनी** स्टील पर खर्च करती है, इसलिए **सभी घरों का कुल राशन खर्च (`all citizens collectively`)** कुल कार-स्टील खर्च से बहुत कम है।"* यहाँ कौन सा ambiguity fallacy है?',
         options: [
           '**Fallacy of Composition** (`shifting illicitly from individual *distributive* members up to the *collective whole*`, `just as claiming each brick is light so a brick skyscraper is light`).',
           'Fallacy of Division (`transferring a collective whole’s trait down to a tiny part`).',
           'Appeal to Force (*Ad Baculum*).',
           'Fallacy of Ignorance (*Ad Ignorantiam*).',
         ],
+        optionsHi: [
+          '**Fallacy of Composition** (`अकेले व्यक्तियों के गुण यानी *distributive* बात को गलत तरीके से पूरे समूह यानी *collective whole* पर लागू कर देना`)।',
+          'Fallacy of Division (पूरे समूह के गुण को एक छोटे हिस्से पर थोपना)।',
+          'Appeal to Force (*Ad Baculum*)।',
+          'Fallacy of Ignorance (*Ad Ignorantiam*)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Classic **Composition (`Distributive → Collective`)** in **Copi Ch. 3** (`also famous via "buses pollute less than cars individually, vs. all cars collectively"`!): what holds true of *one isolated citizen* (`distributively`) reverses dramatically when millions are **summed together collectively**!',
         teachingTakeaway:
           '**Direction Rule:** **Individual/Part → Collective/Whole** = `Composition`; **Collective/Whole → Individual/Part** = `Division`!',
+        explanationHi:
+          'एक अकेली कार कंपनी बेशक एक अकेले परिवार से ज़्यादा खर्च करती है (`distributive`), लेकिन करोड़ों परिवार मिलकर राशन पर बहुत बड़ा खर्च करते हैं (`collective`)। भाग या व्यक्ति से पूरे समूह पर गलत छलांग लगाना ही **Fallacy of Composition** (`Copi Ch. 3`) है।',
         distractorAnalysis: {
           1: {
             trapName: 'Direction Reversal',
@@ -765,17 +834,26 @@ const suite: CourseStudySuite = {
         topic: 'Legal Burden of Proof Exception to Ad Ignorantiam (`Copi Ch. 3`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         stem: 'When a criminal defense attorney concludes cleanly: *"The prosecution produced zero valid evidence proving Mr. Sen robbed the bank; therefore under criminal law the jury **must pronounce Mr. Sen legally Not Guilty**,"* why is this **NOT** an instance of the ***Ad Ignorantiam* fallacy** (`Copi Ch. 3`)?',
+        stemHi: 'जब कोई बचाव पक्ष का वकील निष्कर्ष निकालता है: *"अभियोजन पक्ष Mr. Sen के बैंक लूटने का कोई भी पुख्ता सबूत पेश नहीं कर सका; इसलिए कानून के तहत जूरी को **Mr. Sen को कानूनी रूप से Not Guilty घोषित करना ही होगा**"*—तो यह ***Ad Ignorantiam* fallacy** क्यों **नहीं** है (`Copi Ch. 3`)?',
         options: [
           'Because criminal courts automatically jail everyone without trials.',
           'Because inside criminal law (and safety clearances), an intentional institutional **Burden of Proof (`presumption of innocence`)** mandates acquittal when guilt stays unproven—claiming legal *status (`Not Guilty`)*, NOT infallible factual certainty.',
           'Because bank robberies count strictly as Fallacies of Composition.',
           'Because Copi & Cohen claim *Ad Ignorantiam* only applies to poetry.',
         ],
+        optionsHi: [
+          'क्योंकि आपराधिक अदालतें बिना मुकदमे के सबको जेल भेज देती हैं।',
+          'क्योंकि आपराधिक कानून में जानबूझकर तय किए गए **Burden of Proof (`presumption of innocence`)** के तहत सबूत न होने पर ’कानूनी रूप से निर्दोष’ (`Not Guilty`) मानना नियम है—यह कोई अचूक तथ्य नहीं बल्कि कानूनी दर्जे का फैसला है।',
+          'क्योंकि बैंक लूट के मामले हमेशा Fallacy of Composition माने जाते हैं।',
+          'क्योंकि Copi & Cohen के हिसाब से *Ad Ignorantiam* सिर्फ कविता पर लागू होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Crucial **Copi & Cohen (`Ch. 3`) subtlety**! Outside specialized burdens (`like "innocent until proven guilty"` or *"if rigorous security screening found zero clearance proof after exhaustive search, deny top-secret nuclear key"*), arguing `"not disproven → true"` IS fallacious *Ad Ignorantiam*. Inside criminal law, however, **"Not Guilty"** marks a moral-legal safeguard preventing false imprisonment rather than asserting cosmic proof of innocence!',
         teachingTakeaway:
           '**Copi Ch. 3 Exception:** Criminal **Presumption of Innocence (`Burden of Proof`)** justifies legal `"Not Guilty"` cleanly without committing *Ad Ignorantiam*!',
+        explanationHi:
+          '`Copi Ch. 3` का यह खास अपवाद है: आम बहस में सबूत न होने से किसी बात को सच या झूठ मान लेना *Ad Ignorantiam* होता है, लेकिन अदालत (`innocent until proven guilty`) या सुरक्षा जांच में **Burden of Proof** साफ तय होने से बरी करना बिल्कुल जायज़ और तार्किक होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Factual Absurdity',
@@ -808,17 +886,26 @@ const suite: CourseStudySuite = {
         topic: 'Begging the Question (`Petitio Principii`) vs. Ignoratio Elenchi (`Irrelevant Conclusion`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 3)',
         stem: 'How does **Begging the Question (*Petitio Principii*)** differ cleanly from **Irrelevant Conclusion (*Ignoratio Elenchi*)** in **Copi & Cohen (Ch. 3)**?',
+        stemHi: '**Copi & Cohen (Ch. 3)** में **Begging the Question (*Petitio Principii*)** और **Irrelevant Conclusion (*Ignoratio Elenchi*)** के बीच ठीक क्या अंतर है?',
         options: [
           'Both describe grammatical punctuation ambiguities on billboards.',
           'In *Ignoratio Elenchi*, an argument proves a circular synonym identically, whereas *Petitio Principii* shifts onto a totally separate topic.',
           'In ***Petitio Principii* (`Begging the Question`)**, an unproven conclusion gets smuggled circularly straight inside the starting premise (`disguised by synonyms`), whereas in ***Ignoratio Elenchi* (`Irrelevant Conclusion`)**, the speaker offers strong support for an *unrelated point* while pretending it settles the specific issue at stake.',
           'There is zero distinction—both are alternative Latin names for *Ad Baculum*.',
         ],
+        optionsHi: [
+          'दोनों ही होर्डिंग पर लिखे विराम-चिन्हों की गलतियों के नाम हैं।',
+          '*Ignoratio Elenchi* में तर्क बिल्कुल गोल-गोल घूमता है, जबकि *Petitio Principii* में विषय पूरी तरह बदल जाता है।',
+          '***Petitio Principii* (`Begging the Question`)** में बिना साबित हुए निष्कर्ष को ही पर्यायवाची शब्दों में लपेटकर शुरुआती premise बना दिया जाता है, जबकि ***Ignoratio Elenchi* (`Irrelevant Conclusion`)** में वक्ता किसी *दूसरे* आकर्षक मुद्दे को साबित करके दिखाता है जैसे विवादित मुद्दा हल हो गया हो।',
+          'इनमें कोई अंतर नहीं है—दोनों *Ad Baculum* के ही दूसरे लैटिन नाम हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Copi Ch. 3** separation: **Petitio Principii** turns inward in an empty circle (*"Free speech is vital because unrestricted open utterance is indispensable"*); **Ignoratio Elenchi** marches smartly toward the *wrong target* (*"Housing poverty ruins families, therefore our specific badly-drafted zoning bill must pass immediately!"* — proving housing matters, missing why *this specific bill* works!).',
         teachingTakeaway:
           '**Circular vs. Wrong Target:** **Begging the Question** = Premise secretly *IS* Conclusion (`circle`); **Irrelevant Conclusion** = Proves *different* attractive thesis!',
+        explanationHi:
+          '**Petitio Principii** एक बंद घेरे में घूमता है (`’बोलने की आज़ादी ज़रूरी है क्योंकि खुला बोलना अनिवार्य है’`)। इसके उलट **Ignoratio Elenchi** किसी दूसरे सही दिखने वाले निशाने पर तीर चलाता है (`जैसे घर देने के बिल पर बहस करने के बजाय सिर्फ यह साबित करना कि हर इंसान को छत चाहिए`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Ambiguity Confusion',
@@ -851,17 +938,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Verification: Emotive Load, Accent & Homogeneous Composition',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Chs. 2–3)',
         stem: 'Assess three nuanced statements across **Unit 1 (`Copi & Cohen Chs. 2–3`)**:\n(I) Translating emotionally charged political slogans (*"obstinate traitor"* vs. *"principled hero"*) into emotively neutral descriptions helps uncover whether a dispute actually involves **Belief facts** or **Attitude values**.\n(II) Inferring `"Every brick in this wall is red, therefore the whole wall is red"` commits an invalid **Fallacy of Composition**, because *zero* physical properties ever transfer validly from parts to wholes.\n(III) Cropping a film critic’s sentence *"If you hate clever comedy, skip this film—it’s pure trash for cynics... `a masterpiece`? Hardly!"* into a poster blurb screaming **"...A MASTERPIECE!"** commits the **Fallacy of Accent**.\nWhich claims are accurate?',
+        stemHi: '**Unit 1 (`Copi & Cohen Chs. 2–3`)** के इन तीन सूक्ष्म कथनों की जांच करें:\n(I) भावनात्मक राजनीतिक शब्दों (*’अड़ियल गद्दार’* बनाम *’सिद्धांतवादी नायक’*) को तटस्थ भाषा में बदलने से यह साफ दिख जाता है कि विवाद **Belief के तथ्यों** का है या **Attitude के मूल्यों** का।\n(II) यह कहना कि `’इस दीवार की हर ईंट लाल है, इसलिए पूरी दीवार लाल है’` एक अमान्य **Fallacy of Composition** है, क्योंकि हिस्सों का *कोई भी* भौतिक गुण कभी पूरे हिस्से में नहीं जा सकता।\n(III) किसी फिल्म समीक्षक के वाक्य *"अगर आपको अच्छी कॉमेडी पसंद है तो यह फिल्म छोड़ें... इसे `a masterpiece` कहें? कतई नहीं!"* को काटकर पोस्टर पर **"...A MASTERPIECE!"** छाप देना **Fallacy of Accent** है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(III) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) accurately express **Copi Ch. 2** (`neutralizing emotive coloring`) and **Ch. 3** (`Fallacy of Accent` including distorted out-of-context selective quotation!). Statement (II) stumbles on Copi’s classic boundary: **"Every brick is red → wall is red"** (`homogenous physical inheritance`) is completely **valid**, whereas **weight, low cost, or artistic excellence** fail Composition!',
         teachingTakeaway:
           '**Homogeneous Inheritance Check:** `All atoms gold → Ring gold` (`VALID`) vs. `All parts cheap/light → Machine cheap/light` (**COMPOSITION ERROR**); **Accent** covers cropped selective quotes too!',
+        explanationHi:
+          'कथन (I) और (III) बिल्कुल सही हैं (`Copi Ch. 2` भावनात्मक रंग हटाना और `Ch. 3` संदर्भ से काटकर छापने वाला **Accent** fallacy)। कथन (II) गलत है क्योंकि रंग या धातु (`हर ईंट लाल है → दीवार लाल है`) जैसे **homogeneous** गुण हिस्सों से पूरे पर बिल्कुल सही ढंग से लागू होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Selective-Quote Accent',
@@ -896,17 +992,26 @@ const suite: CourseStudySuite = {
         topic: 'Copi & Cohen (Ch. 14): Three Theories of Probability',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'Why does **Relative Frequency Theory** serve life-insurance actuaries better than the **Classical *A Priori* Theory**, whereas **Subjective Theory** bridges unique one-time historical bets (`Copi Ch. 14`)?',
+        stemHi: 'जीवन बीमा (`life-insurance`) करने वालों के लिए **Classical *A Priori* Theory** के बजाय **Relative Frequency Theory** क्यों बेहतर है, जबकि अनोखे एक-बार के दांव में **Subjective Theory** काम आती है (`Copi Ch. 14`)?',
         options: [
           'Because Classical *A Priori* theory forbids counting anything above 6.',
           'Because human mortality (or weighted crooked dice) lacks equal *a priori* symmetry (demanding **Relative Frequency** tallies over large real samples), whereas unique non-repeatable forecasts (“Will Team A win Tuesday’s rain-shortened match?”) lack infinite trial repetitions (requiring **Subjective** coherent odds).',
           'Because Relative Frequency proves single unique events happen infinitely many times in reality.',
           'Because Subjective probability lets gamblers invent random math where P(E) = 4.5 > 1.',
         ],
+        optionsHi: [
+          'क्योंकि Classical *A Priori* theory 6 से ऊपर कोई भी गिनती करने से मना करती है।',
+          'क्योंकि इंसानी उम्र या झुके हुए पासे में बराबर `a priori` समरूपता नहीं होती (वहाँ बड़े वास्तविक आंकड़ों की **Relative Frequency** चाहिए), जबकि अनोखी न दोहराई जाने वाली घटनाओं (’मंगलवार के बारिश वाले मैच में टीम A जीतेगी?’) में अनंत ट्रायल नहीं होते (वहाँ सुसंगत **Subjective** दांव चाहिए)।',
+          'क्योंकि Relative Frequency साबित करती है कि एक अकेली अनोखी घटना असल में अनंत बार होती है।',
+          'क्योंकि Subjective probability जुआरियों को P(E) = 4.5 > 1 मानने की आज़ादी देती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Cleanest summary of **Copi Ch. 14**: *A Priori* fails asymmetric real hazards (`loaded dice, age health`); *Relative Frequency* shines on actuarial statistics yet struggles with unique **single-case events**; *Subjective* measures coherent personal betting degrees constrained strictly to [0,1] (`avoiding Dutch Book self-contradiction`).',
         teachingTakeaway:
           '**Three Contexts (`Copi Ch. 14`):** `Symmetric games` = A Priori | `Actuarial/Loaded data` = Relative Frequency | `Unique one-time choices` = Subjective credence.',
+        explanationHi:
+          '`Copi Ch. 14` का पूरा सार यही है: **A Priori** आदर्श समरूपता (`coins/dice`) में चलता है; **Relative Frequency** असली दुनिया के बड़े आंकड़ों (`mortality tables`) में चमकती है; और **Subjective** अनोखे सिंगल-केस दांवों में काम आती है—बस नियम यही है कि `Subjective` दांव भी आपसी गणितीय सुसंगति (`0 से 1`) में रहने चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Arithmetic Claim',
@@ -939,17 +1044,26 @@ const suite: CourseStudySuite = {
         topic: 'Dependent Conjunction (`Without Replacement`, Copi Ch. 14)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'A clean urn holds **4 White marbles and 6 Black marbles (`10 total`)**. If two marbles are drawn sequentially **WITHOUT replacement**, what is the exact probability that **BOTH drawn marbles are White**?',
+        stemHi: 'एक साफ कलश में **4 सफेद कंचे और 6 काले कंचे (कुल 10)** हैं। अगर एक के बाद एक दो कंचे **बिना वापस रखे (`WITHOUT replacement`)** निकाले जाएं, तो **दोनों कंचों के सफेद होने** की ठीक क्या संभावना है?',
         options: [
           '4/10 × 4/10 = 16/100 (`treating draws as independent`).',
           '4/10 + 3/9 = 66/90 (`adding instead of multiplying`).',
           '4/10 × 3/9 = 12/90 = 2/15 (`applying the Dependent Conjunction Rule P(A) × P(B | A)`).',
           '1 - 6/10 = 4/10.',
         ],
+        optionsHi: [
+          '4/10 × 4/10 = 16/100 (दोनों को स्वतंत्र मानकर)।',
+          '4/10 + 3/9 = 66/90 (गुणा के बजाय जोड़कर)।',
+          '4/10 × 3/9 = 12/90 = 2/15 (**Dependent Conjunction Rule `P(A) × P(B | A)`** लगाकर)।',
+          'केवल 1 - 6/10 = 4/10।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Check every step cleanly (`Copi Ch. 14`): Draw 1 White probability = **4/10**. Because Draw 1 is **NOT replaced**, Draw 2 faces only **3 remaining Whites out of 9 remaining marbles**: P(W₂ | W₁) = 3/9. Dependent Conjunction multiplies 4/10 × 3/9 = 12/90 = 2/15 (`~13.3%`, NOT `16%`!).',
         teachingTakeaway:
           '**Without Replacement Check:** Shrink BOTH numerator (`if same target color`) AND denominator (`10 → 9`) on the second fraction before multiplying!',
+        explanationHi:
+          'पहली बार सफेद निकलने की संभावना `4/10` है। चूंकि पहला कंचा वापस नहीं रखा गया, इसलिए दूसरी बार बचे हुए `9` कंचों में से केवल `3` सफेद बचे (`3/9`)। दोनों के होने की संभावना गुणा से निकलेगी: `4/10 × 3/9 = 12/90 = 2/15`।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed "Without Replacement"',
@@ -982,17 +1096,26 @@ const suite: CourseStudySuite = {
         topic: 'General Disjunction Rule (`Overlapping Events`, Copi Ch. 14)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'Suppose from a standard **52-card deck** (`4 Queens, 13 Hearts`), you draw a single card cleanly. What is the probability of drawing a **Queen OR a Heart**?',
+        stemHi: 'ताश की एक सामान्य **52 पत्तों की गड्डी (`4 Queens`, `13 Hearts`)** में से एक पत्ता निकालने पर **Queen या Heart** आने की क्या संभावना है?',
         options: [
           '4/52 + 13/52 = 17/52 (`forgetting overlap`).',
           '4/52 × 13/52 = 1/52 (`probability of Queen of Hearts only`).',
           '17/52 + 1/52 = 18/52.',
           '4/52 + 13/52 - 1/52 = 16/52 = 4/13 (`subtracting Queen of Hearts once via General Disjunction`).',
         ],
+        optionsHi: [
+          '4/52 + 13/52 = 17/52 (दोहरे पत्ते को घटाना भूलकर)।',
+          '4/52 × 13/52 = 1/52 (केवल Queen of Hearts की संभावना)।',
+          '17/52 + 1/52 = 18/52।',
+          '4/52 + 13/52 - 1/52 = 16/52 = 4/13 (**General Disjunction** के तहत Queen of Hearts को एक बार घटाकर)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Classic **General Disjunction Rule (`Copi Ch. 14`)**: Are `"Queen"` and `"Heart"` mutually exclusive? **NO!** Because the **Queen of Hearts (`1/52`)** belongs to *both*, simply adding 4/52 + 13/52 double-counts that single card! Subtracting the intersection once gives 4/52 + 13/52 - 1/52 = 16/52 = 4/13.',
         teachingTakeaway:
           '**No Double-Counting:** `P(A ∨ B) = P(A) + P(B) - P(A ∧ B)` whenever two sets can share an overlapping card or outcome!',
+        explanationHi:
+          '`Queen` और `Heart` आपस में `mutually exclusive` नहीं हैं क्योंकि `Queen of Hearts` (`1/52`) दोनों समूहों में गिनी जाती है। इसलिए **General Disjunction Rule** `P(A ∨ B) = P(A) + P(B) - P(A ∧ B)` से उस एक ओवरलैप को एक बार घटाने पर सही जवाब `16/52 = 4/13` आता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Double-Count Error',
@@ -1025,17 +1148,26 @@ const suite: CourseStudySuite = {
         topic: 'Negation & "At Least One" Shortcut (`Copi Ch. 14`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'If you roll a fair six-sided die **twice independently**, what is the exact probability of getting **AT LEAST ONE `6`**?',
+        stemHi: 'अगर आप एक साफ छह-पहलू वाले पासे को **दो बार स्वतंत्र रूप से** फेंकते हैं, तो **कम से कम एक बार `6`** आने की सटीक संभावना क्या है?',
         options: [
           '1 - (5/6 × 5/6) = 1 - 25/36 = 11/36 (`also equal to 1/6 + 1/6 - 1/36`).',
           '1/6 + 1/6 = 12/36 = 1/3 (`ignoring double-six overlap`).',
           '1/6 × 1/6 = 1/36 (`both sixes`).',
           '25/36.',
         ],
+        optionsHi: [
+          '1 - (5/6 × 5/6) = 1 - 25/36 = 11/36 (जो 1/6 + 1/6 - 1/36 के भी बराबर है)।',
+          '1/6 + 1/6 = 12/36 = 1/3 (दोनों बार 6 आने के ओवरलैप को भूलकर)।',
+          '1/6 × 1/6 = 1/36 (दोनों बार 6 आना)।',
+          'केवल 25/36।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Check BOTH matching ways cleanly (`Copi Ch. 14`)! *(1) Complement Rule:* **"At least one 6"** = NOT **"Zero 6s both times"** ⇒ 1 - (5/6 × 5/6) = 1 - 25/36 = 11/36! *(2) General Disjunction check:* 1/6 + 1/6 - (1/6 × 1/6) = 12/36 - 1/36 = 11/36! Notice 1/3 (`12/36`) double-counts rolling snake-eyes `(6, 6)`!',
         teachingTakeaway:
           '**At-Least-One Shortcut:** Compute `1 - P(Zero hits every round)`—never forget `(6,6)` overlap makes two rolls **`11/36`**, NOT `12/36`!',
+        explanationHi:
+          '’कम से कम एक 6’ निकालने का सबसे आसान रास्ता **Complement Rule** है: `1 - P(एक भी 6 न आना)`। एक भी `6` न आने की संभावना `5/6 × 5/6 = 25/36` है, इसलिए `1 - 25/36 = 11/36`—वरना सीधे जोड़ने पर `(6,6)` दो बार गिनने की गलती होकर `12/36` आ जाएगा।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed (6,6) Overlap',
@@ -1068,17 +1200,26 @@ const suite: CourseStudySuite = {
         topic: 'Gambler’s Fallacy on Independent Coins (`Copi Ch. 14`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'After a verified **fair coin** lands **Heads 7 times straight**, a bettor rushes all-in on **Tails for Flip #8**, shouting *"The Law of Averages guarantees Tails MUST catch up right now!"* Why does **Copi & Cohen’s Probability Calculus (`Ch. 14`)** expose this as the **Gambler’s Fallacy**?',
+        stemHi: 'एक जांचे हुए **निष्पक्ष सिक्के** पर लगातार **7 बार Heads** आने के बाद एक जुआरी **8वें उछाल पर Tails** पर सारा पैसा लगा देता है और कहता है, *"औसत का नियम (`Law of Averages`) पक्का करता है कि अब Tails बराबर करने आएगा ही!"* **Copi & Cohen (`Ch. 14`)** इसे **Gambler’s Fallacy** क्यों कहते हैं?',
         options: [
           'Because coins secretly wear out on the Heads face after 5 flips.',
           'Because Flip #8 genuinely becomes **99% Tails** automatically to balance history.',
           'Because each toss of a fair coin is strictly **independent** (`metal coins possess zero memory of past outcomes`): **Flip #8 stays exact P(Tails) = 0.5** (`large-number equilibrium dilutes early streaks over millions of flips rather than magically tilting the next coin!`).',
           'Because Tails becomes **0%** likely once 7 Heads occur.',
         ],
+        optionsHi: [
+          'क्योंकि 5 बार उछालने के बाद सिक्के का Heads वाला हिस्सा चुपके से घिस जाता है।',
+          'क्योंकि पुराना हिसाब बराबर करने के लिए 8वें उछाल में सच में 99% Tails आता है।',
+          'क्योंकि निष्पक्ष सिक्के का हर उछाल पूरी तरह **independent** होता है (धातु के सिक्के को पिछला नतीजा याद नहीं रहता): **8वें उछाल में भी `P(Tails) = 0.5` ही रहेगा** (`Law of Large Numbers` लाखों उछालों में शुरुआती फर्क को हल्का करता है, न कि अगले सिक्के को मोड़ता है)।',
+          'क्योंकि 7 बार Heads आने के बाद Tails आने की संभावना 0% हो जाती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Beautiful **Ch. 14 clarification**: the *Law of Large Numbers* says **relative proportion** (`Heads ÷ Total`) approaches 0.5 as N → ∞ via *dilution* (`adding millions of 50/50 tosses swamps an initial +7 gap`!), **NEVER** by forcing Flip #8 above 0.50! Independence means P(T₈ | H₁...H₇) = P(T₈) = 0.5.',
         teachingTakeaway:
           '**Coins Have Zero Memory:** Law of Large Numbers works by **long-run dilution**, NEVER magical cosmic balancing on Flip #8 (P = 0.50)!',
+        explanationHi:
+          'यह `Ch. 14` की बहुत सुंदर बात है: *Law of Large Numbers* का मतलब यह नहीं कि अगला सिक्का पुरानी कसर पूरी करेगा, बल्कि लाखों `50/50` उछाल जुड़ने से शुरुआती `+7` का अंतर खुद-ब-खुद नगण्य (`dilute`) हो जाता है। सिक्के की कोई याददाश्त नहीं होती, इसलिए 8वीं बार भी संभावना `0.50` ही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Physical Myth',
@@ -1111,17 +1252,26 @@ const suite: CourseStudySuite = {
         topic: 'Expected Value Calculation (`Copi Ch. 14`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'A carnival spinner has **4 equally likely sections**: landing on **Gold (`1/4`) pays ₹200 gross (`ticket cost was ₹60`)**; landing on **Silver (`1/4`) pays ₹40 gross (`refunding part of ticket`)**; landing on either **Gray section (`2/4`) pays ₹0**. What is the **Net Expected Value (`EV`)** of playing one spin?',
+        stemHi: 'एक मेले के चरखे में **4 बराबर हिस्से** हैं: **Gold (`1/4`) आने पर कुल ₹200 मिलते हैं (`टिकट ₹60 का था`)**; **Silver (`1/4`) आने पर कुल ₹40 मिलते हैं**; और किसी भी **Gray हिस्से (`2/4`) पर ₹0** मिलते हैं। एक बार खेलने का **Net Expected Value (`EV`)** क्या है?',
         options: [
           '+₹20 per spin (`favorable profit for player`).',
           '+₹60 per spin (`break-even`).',
           '+₹240 per spin.',
           '**0 (`exactly break-even / "fair game"`)**: Gross return = 1/4(200) + 1/4(40) + 2/4(0) = 50 + 10 = ₹60; subtracting the ₹60 ticket cost yields **Net `EV` = ₹0**!',
         ],
+        optionsHi: [
+          '+₹20 प्रति खेल (खिलाड़ी के लिए पक्का मुनाफा)।',
+          '+₹60 प्रति खेल (ना फायदा ना नुकसान)।',
+          '+₹240 प्रति खेल।',
+          '**₹0 (बिल्कुल बराबर / `’fair game’`)**: कुल वापसी = `1/4(200) + 1/4(40) + 2/4(0) = 50 + 10 = ₹60`; इसमें से ₹60 की टिकट घटाने पर **Net `EV` = ₹0**!',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Verify cleanly via **both methods (`Copi Ch. 14`)**: *(1) Gross minus Cost:* (0.25 × 200) + (0.25 × 40) + (0.50 × 0) = 50 + 10 = ₹60, minus ₹60 ticket = **₹0**. *(2) Net Cash Directly:* (0.25 × +140) + (0.25 × -20) + (0.50 × -60) = +35 - 5 - 30 = ₹0! Thus mathematically it is an exact **fair break-even game**!',
         teachingTakeaway:
           '**EV Consistency Check:** `Gross Expected Prize − Ticket Cost` ALWAYS equals `Direct Weighted Net Profit/Loss` (50+10-60 = +35-5-30 = ₹0)!',
+        explanationHi:
+          'इसे दोनों तरीकों से जांच सकते हैं (`Copi Ch. 14`): औसत इनाम `50 + 10 + 0 = ₹60` मिला और टिकट भी `₹60` का था, तो शुद्ध लाभ `60 - 60 = ₹0`। या सीधे शुद्ध नकद जोड़ें: `(0.25 × +140) + (0.25 × -20) + (0.50 × -60) = +35 - 5 - 30 = ₹0`।',
         distractorAnalysis: {
           0: {
             trapName: 'Arithmetic Slip',
@@ -1154,17 +1304,26 @@ const suite: CourseStudySuite = {
         topic: 'Negative EV: Why House Fire Insurance Differs From Lotteries (`Copi Ch. 14`)',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'Both state lotteries and private home-fire insurance carry **negative mathematical Expected Value** (`paying back less aggregate cash than premiums/tickets collected`). Why do **Copi & Cohen (`Ch. 14`)** consider buying fire insurance **rational** while buying negative-EV lottery investments is generally mathematically unwise?',
+        stemHi: 'सरकारी लॉटरी और घर की आग का निजी बीमा—दोनों का गणितीय **Expected Value नेगेटिव** होता है (मतलब कुल मिलाकर प्रीमियम/टिकट से कम पैसा वापस मिलता है)। फिर भी **Copi & Cohen (`Ch. 14`)** आग का बीमा खरीदना **rational** और लॉटरी में निवेश करना गलत क्यों मानते हैं?',
         options: [
           'Because of **asymmetric catastrophic utility**: paying a tiny predictable annual insurance fee eliminates **financially fatal un-absorbable ruin** (`burning an ₹80L home`), whereas risking rent money on negative-EV lotteries erodes wealth predictably with vanishingly slim payoff.',
           'Because fire insurance always pays 100% positive cash profits back to every policyholder yearly.',
           'Because lottery probabilities never add cleanly up to 1.0.',
           'Because casinos automatically reimburse losing players via Expected Value laws.',
         ],
+        optionsHi: [
+          'क्योंकि यहाँ **asymmetric catastrophic utility** काम करती है: छोटा-सा सालाना बीमा प्रीमियम देकर हम **पूरी आर्थिक तबाही (`₹80 लाख का घर जलना`)** से बच जाते हैं, जबकि नेगेटिव-EV लॉटरी में किराए के पैसे फूँकने से धीरे-धीरे संपत्ति घटती है और जीतने की उम्मीद न के बराबर होती है।',
+          'क्योंकि आग का बीमा हर पॉलिसीधारक को हर साल 100% मुनाफा वापस देता है।',
+          'क्योंकि लॉटरी की संभावनाएं जोड़ने पर कभी 1.0 के बराबर नहीं आतीं।',
+          'क्योंकि कैसीनो हारने वाले खिलाड़ियों को Expected Value के नियम से पैसे लौटा देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Deep **Ch. 14 wisdom**: straight linear rupee `EV` evaluates tiny bets accurately (`avoiding overpriced gadget warranties you easily afford replacing`), **yet breaks down near total survival ruin (`insurance`)**! Paying a comfortable ₹3,000 protects against losing a whole unreplaceable home (`diminishing marginal utility of wealth`), making asymmetric **ruin-protection** completely rational!',
         teachingTakeaway:
           '**Insurance vs. Gamblers:** **Diminishing Marginal Utility** justifies **negative-EV insurance against *catastrophic ruin***, yet never justifies habitual negative-EV gambling or trivial extended warranties!',
+        explanationHi:
+          'सीधा रुपये वाला `EV` छोटे दांव (जैसे सस्ते फोन की महँगी वारंटी से बचने) के लिए ठीक है, लेकिन जब बात पूरी बर्बादी से बचने की हो तो `Diminishing Marginal Utility` लागू होती है। छोटे से नुकसान (`प्रीमियम`) के बदले बहुत बड़ी अनिश्चित तबाही टालना बिल्कुल समझदारी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Profit Error',
@@ -1197,17 +1356,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 2 Complete Audit: Independence, Mutual Exclusivity & Calculus',
         sourceAnchor: 'Copi & Cohen, Introduction to Logic (Ch. 14)',
         stem: 'Assess three rigorous probability truths from **Copi & Cohen Chapter 14**:\n(I) Two possible outcomes (P(A) > 0, P(B) > 0) that are **Mutually Exclusive** (`cannot occur together`, so P(A ∧ B) = 0) are **strongly DEPENDENT**—never independent (`since knowing A occurred instantaneously forces B’s odds down to 0`!).\n(II) If two independent events hold P(A) = 0.5 and P(B) = 0.5, then P(A ∨ B) = 1.0.\n(III) Using the **Principle of Indifference** indiscriminately on crooked asymmetric probabilities (`"either aliens exist or they don’t = 50%"`) abuses Classical *A Priori* probability.\nWhich statements are valid?',
+        stemHi: '**Copi & Cohen Chapter 14** से जुड़े इन तीन सटीक probability कथनों को जांचें:\n(I) दो संभव घटनाएं (`P(A) > 0, P(B) > 0`) जो **Mutually Exclusive** हों (`एक साथ नहीं हो सकतीं`, यानी `P(A ∧ B) = 0`), वे हमेशा **पूरी तरह DEPENDENT** होती हैं—कभी independent नहीं (क्योंकि `A` के होते ही `B` की संभावना तुरंत `0` हो जाती है!)।\n(II) अगर दो स्वतंत्र घटनाओं में `P(A) = 0.5` और `P(B) = 0.5` हो, तो `P(A ∨ B) = 1.0` होगा।\n(III) बेईमान या असमान मामलों (`"या तो एलियंस हैं या नहीं = 50%"`) पर बिना सोचे-समझे **Principle of Indifference** लगाना Classical *A Priori* probability का दुरुपयोग है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (III) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (III)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (III) state crystal-clear **Ch. 14 mastery** (`Mutually Exclusive >0 events are mathematically maximally dependent, NEVER independent; naive 50/50 guessing abuses Classical Indifference`). Statement (II) fails cleanly on the **General Disjunction overlap**: P(A ∨ B) = 0.5 + 0.5 - (0.5 × 0.5) = 0.75, NOT `1.0` (`double-counting coin-toss pairs`!).',
         teachingTakeaway:
           '**Ch. 14 Acid Test:** `Mutually Exclusive` (P(A∧ B)=0) ≠ `Independent` (P(A∧ B)=P(A)P(B)); `0.5 OR 0.5` independent = **0.75**!',
+        explanationHi:
+          '(I) और (III) बिल्कुल सही हैं: शून्य से बड़ी `Mutually Exclusive` घटनाएं अधिकतम `dependent` होती हैं, और बिना समरूपता के `50/50` मान लेना *Principle of Indifference* की गलती है। कथन (II) गलत है क्योंकि स्वतंत्र घटनाओं के लिए `0.5 + 0.5 - (0.5 × 0.5) = 0.75` आता है, न कि `1.0`!',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Indifference Check',
@@ -1241,6 +1409,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Language Disputes & Informal Fallacies (Copi & Cohen Chs. 2–3)',
         instruction: 'Match each Copi & Cohen language concept or fallacy accurately with its diagnostic key.',
+        instructionHi:
+          'Copi & Cohen की हर भाषाई अवधारणा या fallacy को उसकी पहचान से मिलाएं।',
         columnAHeader: 'Term / Fallacy',
         columnBHeader: 'Diagnostic Characterization',
         pairs: [
@@ -1249,30 +1419,40 @@ const suite: CourseStudySuite = {
             left: 'Agreement in Belief + Attitude Clash',
             right: 'Both speakers accept identical empirical statistics yet split sharply over policy priorities',
             rationale: 'Cannot be settled solely by printing more charts; requires ethical value persuasion.',
+            rationaleHi:
+              'जब दोनों पक्ष एक ही तथ्य और आंकड़े मानते हों लेकिन नीति या मूल्यों पर भिड़ें (`Agreement in Belief + Attitude Clash`), तो सिर्फ और चार्ट छापने से विवाद नहीं सुलझता।',
           },
           {
             id: 'p2',
             left: 'Equivocation vs. Amphiboly',
             right: 'Shifting dictionary meanings of one word versus grammatical syntax creating structural ambiguity',
             rationale: 'Two primary ambiguity traps distinguishing wordplay from Croesus-style sentences.',
+            rationaleHi:
+              'एक शब्द के दो मतलब बदलना `Equivocation` है, और वाक्य के व्याकरण से दोहरा अर्थ निकलना (`Croesus` जैसा) `Amphiboly` कहलाता है।',
           },
           {
             id: 'p3',
             left: 'Composition vs. Division',
             right: 'Confusing distributive traits of individual parts with collective properties of organized wholes',
             rationale: 'Fails unless attributes inherit homogeneously regardless of scale and structure.',
+            rationaleHi:
+              'अकेले हिस्सों और पूरे समूह के गुणों को मिलाना `Composition` या `Division` है—यह तभी सही होता है जब गुण बिना संरचना बदले एक जैसा (`homogeneous`) रहे।',
           },
           {
             id: 'p4',
             left: 'Complex Question & Ad Hominem Tu Quoque',
             right: 'Sneaking unproven guilt inside yes/no framing versus deflecting proof via speaker hypocrisy',
             rationale: 'Fallacies of Relevance solved by dividing questions and checking premise validity.',
+            rationaleHi:
+              '’क्या तुमने चोरी छोड़ी?’ जैसा `Complex Question` और ’तुम भी तो करते हो!’ वाला `Tu Quoque`—दोनों सवाल तोड़कर और सबूत अलग रखकर सुलझाए जाते हैं।',
           },
           {
             id: 'p5',
             left: 'Ignoratio Elenchi (Irrelevant Conclusion)',
             right: 'Proving a separate sympathetic claim strongly while falsely claiming it proves the bill at issue',
             rationale: 'Premises carry genuine weight on the wrong target while missing the exact conclusion.',
+            rationaleHi:
+              'असली विवादित निष्कर्ष छोड़कर किसी दूसरी अच्छी लगने वाली बात को साबित कर देना `Ignoratio Elenchi` (`Irrelevant Conclusion`) है।',
           },
         ],
       },
@@ -1282,6 +1462,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Probability Theories, Calculus & Expected Value (Copi Ch. 14)',
         instruction: 'Match each Unit 2 rule or paradox cleanly with its exact mathematical characterization.',
+        instructionHi:
+          'Unit 2 के हर गणितीय नियम या विरोधाभास को उसकी सटीक परिभाषा से मिलाएं।',
         columnAHeader: 'Rule / Concept',
         columnBHeader: 'Mathematical & Epistemic Meaning',
         pairs: [
@@ -1290,30 +1472,40 @@ const suite: CourseStudySuite = {
             left: 'Dependent Conjunction (Without Replacement)',
             right: 'Multiplies first draw odds by conditional updated second-draw odds after shrinking sample pool',
             rationale: 'Ensures both numerator and denominator reflect the unreturned previous item.',
+            rationaleHi:
+              'बिना वापस रखे (`Dependent Conjunction`) में दूसरे ड्रॉ की संभावना बदल जाती है क्योंकि कुल संख्या और लक्ष्य दोनों घट सकते हैं।',
           },
           {
             id: 'p2',
             left: 'General Disjunction Formula',
             right: 'Adds individual probabilities and subtracts joint overlap once to eliminate double-counting',
             rationale: 'Prevents miscounting cards like Queen of Hearts or twin coin Heads.',
+            rationaleHi:
+              '`General Disjunction Formula` में दोनों संभावनाएं जोड़कर एक बार ओवरलैप (`P(A ∧ B)`) घटाते हैं ताकि `Queen of Hearts` जैसी गिनती दो बार न हो।',
           },
           {
             id: 'p3',
             left: 'Complement Rule for At Least One',
             right: 'Subtracts the probability of zero hits across all trials from total certainty 1.0',
             rationale: 'Yields clean exact odds (1 - (5/6)^n) far faster than tangled manual union sums.',
+            rationaleHi:
+              'कम से कम एक सफलता निकालने का तेज़ तरीका `Complement Rule` है, जहाँ `1.0` में से सभी प्रयासों में असफल रहने की संभावना घटा देते हैं।',
           },
           {
             id: 'p4',
             left: 'Gambler’s Fallacy',
             right: 'Expects independent fair coin flips to switch toward Tails simply to average out prior streaks',
             rationale: 'Forgets the Law of Large Numbers operates by long-run dilution rather than memory.',
+            rationaleHi:
+              'पिछली हार-जीत देखकर यह उम्मीद लगाना कि अगला स्वतंत्र सिक्का हिसाब बराबर करेगा `Gambler’s Fallacy` है—सिक्कों में कोई याददाश्त नहीं होती।',
           },
           {
             id: 'p5',
             left: 'Rational Negative-EV Insurance',
             right: 'Accepts minor predictable net cost strictly to shield against financially fatal catastrophic ruin',
             rationale: 'Distinguishes asymmetric house-fire protection from trivial gadget warranties or lotteries.',
+            rationaleHi:
+              'नेगेटिव `EV` के बावजूद मामूली प्रीमियम देकर घर जलने जैसी बड़ी बर्बादी टालना समझदारी है, जो सस्ते सामान की वारंटी या लॉटरी से अलग है।',
           },
         ],
       },
@@ -1328,6 +1520,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Copi & Cohen’s (Ch. 2)** distinction between **Disagreement in Belief**, **Disagreement in Attitude**, and **Merely Verbal Disputes**, showing how each type must be resolved.',
+        questionHi:
+          '**Copi & Cohen (`Ch. 2`)** के अनुसार **Disagreement in Belief**, **Disagreement in Attitude**, और **Merely Verbal Disputes** के बीच फर्क समझाएं और दिखाएं कि हर एक को कैसे सुलझाया जाता है।',
         keyTermsToInclude: [
           'Informative vs. Expressive/Directive',
           'Disagreement in Belief (factual evidence)',
@@ -1342,6 +1536,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 2 of *Introduction to Logic*, **Copi & Cohen** clarify everyday arguments by mapping disputes along **two independent axes**: **Belief** (`factual disagreement over what IS the case`) and **Attitude** (`evaluative approval/opposition favoring what OUGHT to be done`).\n\n1. **Disagreement in Belief (`with Shared Attitude`):** Two citizens both want zero urban smog (*shared attitude*), yet disagree factually over whether metro rails cut carbon faster than electric buses (*belief*)—resolved decisively by **gathering empirical data and statistics**.\n2. **Agreement in Belief + Disagreement in Attitude:** Crucially, opponents frequently agree 100% on empirical facts (`e.g. "this mine clears 500 forest acres and employs 400 families"`) while clashing fiercely on values (`forest preservation vs. short-term jobs`). Repeating identical factual charts settles nothing here; dialogue requires **persuasive engagement with moral values**.\n3. **Merely Verbal Disputes:** Finally, where disagreement rests purely on shifting ambiguous terminology (*"Did an unheard falling tree in an empty jungle produce sound?"* — shifting `"sound"` between air-pressure vibrations vs. conscious hearing), **defining both senses clearly dissolves the entire fake clash instantaneously**.',
+        simpleAnswerHi:
+          'Copi और Cohen विवादों को दो अलग धुरियों पर रखते हैं: **Belief** (तथ्य क्या है) और **Attitude** (क्या होना चाहिए—पसंद/नापसंद)। अगर दो लोग लक्ष्य पर सहमत हैं पर तथ्यों पर लड़ें (`Disagreement in Belief`), तो वह अनुभवजन्य सबूतों से हल होता है; वहीं जब तथ्य एक हों पर मूल्य टकराएं (`Agreement in Belief + Disagreement in Attitude`, जैसे पर्यावरण बनाम उद्योग), तो आंकड़ों के बजाय नैतिक संवाद चाहिए। इनके अलावा **Merely Verbal Dispute** केवल किसी एक शब्द के दो अलग मतलब समझने से पैदा होता है (जैसे ’जंगल में गिरा पेड़ आवाज़ करता है या नहीं’), जो शब्द की परिभाषा साफ करते ही तुरंत खत्म हो जाता है। परीक्षा में तीनों के साफ उदाहरण लिखने पर पूरे अंक मिलते हैं।',
         examinerNote:
           'Credit clear illustration of **all three cases** (`Belief, Attitude despite shared Belief, and Merely Verbal ambiguity cure`).',
         sourceAnchor: 'Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 2)',
@@ -1354,6 +1550,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Contrast **Equivocation vs. Amphiboly** and **Composition vs. Division** (`Copi & Cohen Ch. 3`), explaining **which part–whole deductions remain valid** and why **`every` / `all` collective shifts** deceive everyday economic and social arguments.',
+        questionHi:
+          '**Equivocation बनाम Amphiboly** और **Composition बनाम Division** (`Copi & Cohen Ch. 3`) की तुलना करें, और समझाएं कि **कौन से part–whole अनुमान सही रहते हैं** और **`every` / `all` का सामूहिक बदलाव** आर्थिक व सामाजिक बहसों को कैसे भटकाता है।',
         keyTermsToInclude: [
           'Equivocation (lexical word sense shift)',
           'Amphiboly (syntactic grammar ambiguity)',
@@ -1368,6 +1566,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Chapter 3 of **Copi & Cohen** exposes how **Fallacies of Ambiguity** hide invalid leaps beneath identical spelling or neat grammar.\n\n**1. Equivocation vs. Amphiboly:** Both abuse multiple meanings yet stem from distinct linguistic sources. **Equivocation** pivots secretly upon **two lexical dictionary senses of a single term** (`"Only man [Homo sapiens] is rational; no woman is a man [male]; therefore no woman is rational!"`, or shifting relative adjectives like `"a huge flea"`). **Amphiboly**, conversely, arises from **ambiguous sentence grammar** (`e.g. "I photographed the thief wearing sunglasses"` or the Croesus oracle *"You will destroy a mighty empire"*—whose?!), leaving syntactic scope indeterminate.\n\n**2. Composition & Division (`Distributive` ↔ `Collective` Shifts):** **Composition** slides illegitimately from **isolated parts (or distributive members)** onto the **structured whole (or collective total)**—e.g. claiming because *each star striker plays brilliantly*, their uncoordinated roster automatically plays winning team football; or claiming because *each individual runner can break the tape first* (`distributively true`), *every runner can simultaneously win first place (`collectively impossible!`)*! **Division** commits the opposite fallacy (`claiming wealthy DU university means every freshman personally owns millions`).\n\n**3. When Part–Whole Moves Hold Validly:** Crucially, Copi & Cohen guard against mechanical over-flagging: **homogeneous additive traits** like color or chemical purity (*"Every brick in this wall is red → the wall is red"*) transfer cleanly *without* fallacy; invalidity enters strictly where **organization, emergence, or collective scale transformations** intervene.',
+        simpleAnswerHi:
+          'दोनों ही **Ambiguity fallacies** हैं, पर **Equivocation** एक ही शब्द के दो dictionary अर्थों के बीच फिसलता है (`"man"` या `"end"`), जबकि **Amphiboly** पूरे वाक्य की ढीली व्याकरण से दोहरा अर्थ बनाती है (`जैसे Croesus की भविष्यवाणी`)। इसी तरह **Composition** में हिस्सों (`distributive`) से पूरे समूह (`collective`) पर गलत छलांग लगाई जाती है, और **Division** में समूह से हिस्से पर—जैसे ’हर नागरिक कम खर्च करता है’ से ’पूरा देश कम खर्च करता है’ मान लेना। ध्यान रहे कि एकसमान भौतिक गुण (`’हर ईंट लाल है → पूरी दीवार लाल है’`) सही रूप से आगे बढ़ते हैं, जबकि वज़न, कीमत या सामूहिक असर (`paradox of thrift`) नहीं। इसलिए परीक्षा में `distributive vs. collective` बदलाव और `red wall` वाला वैध अपवाद साफ लिखें।',
         examinerNote:
           'Make sure both the **Distributive vs. Collective shift** and the **valid homogeneous-trait contrast (`red wall`)** appear crisply.',
         sourceAnchor: 'Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 3)',
@@ -1380,6 +1580,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish the **Three Conceptions of Probability** in **Copi & Cohen (`Ch. 14`)**, explaining the major weakness of each AND why **Mutually Exclusive events** (`P > 0`) are **never Independent**.',
+        questionHi:
+          '**Copi & Cohen (`Ch. 14`)** में बताई गई **Probability की तीन अवधारणाओं** में फर्क करें, हर एक की मुख्य कमज़ोरी बताएं, और साबित करें कि **Mutually Exclusive घटनाएं (`P > 0`) कभी Independent क्यों नहीं होतीं**।',
         keyTermsToInclude: [
           'Classical A Priori (Equipossibility & Indifference circularity)',
           'Relative Frequency (Empirical long-run vs. Single-Case problem)',
@@ -1392,6 +1594,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Chapter 14**, **Copi & Cohen** examine **three complementary concepts of probability**:\n1. **Classical *A Priori* Theory:** Computes favorable outcomes/equipossible outcomes from symmetry (`fair dice/cards`). **Flaw:** Relies circularly on `"equipossibility"` (*Principle of Indifference*), failing hopelessly on weighted dice or health risks.\n2. **Relative Frequency Theory:** Anchors probability empirically as long-run proportion observed over trials (`insurance tables`). **Flaw:** Struggles assigning clear sense to unique non-repeatable single trials (`tomorrow’s match`).\n3. **Subjective Theory:** Defines probability as calibrated rational degree of belief constrained against guaranteed betting loss (**Dutch Book coherence**), fitting unique forecasts seamlessly while still adhering to formal calculus rules.\n\n**Exclusive ≠ Independent Proof:** Many beginners confuse `"Mutually Exclusive"` (`P(A ∧ B) = 0`) with `"Independent"` (`P(A ∧ B) = P(A) · P(B)`). In fact, **any two possible (P>0) mutually exclusive events are maximally *DEPENDENT***: because A and B cannot co-occur, knowing A happened (`rolling 1 on a die`) immediately crashes P(B | A) down to **0**, whereas P(A)P(B) > 0!',
+        simpleAnswerHi:
+          '`Copi Ch. 14` में तीन अवधारणाएं हैं: (1) **Classical *A Priori*** समरूपता (`k/n`) पर टिकती है, पर बेईमान पासे या असली खतरों पर circular *Indifference* के कारण फेल होती है; (2) **Relative Frequency** बड़े वास्तविक आंकड़ों (`actuarial data`) को नापती है, पर अनोखी एक-बार की घटना पर अटकती है; (3) **Subjective** व्यक्तिगत सुसंगत भरोसे को नापती है, पर मनमानी नहीं चलती। रही बात `Mutually Exclusive` घटनाओं (`P(A) > 0, P(B) > 0`, साथ होने की संभावना `P(A ∧ B) = 0`) की, तो वे कभी **Independent** नहीं हो सकतीं क्योंकि `Independent` के लिए `P(A ∧ B) = P(A)P(B) > 0` होना ज़रूरी है—जबकि यहाँ `A` के होते ही `B` की संभावना गिरकर `0` हो जाती है। तीनों की कमज़ोरी और यह साफ समीकरण `0 ≠ P(A)P(B)` उत्तर में ज़रूर लिखें।',
         examinerNote:
           'Reward clean contrast across **all 3 theories + exact algebra proving Exclusive (=0) ≠ Independent (>0)**.',
         sourceAnchor: 'Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14)',
@@ -1404,6 +1608,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Demonstrate how **Copi & Cohen’s informal logic (`Unit 1`, Chs. 2–3)** and **quantitative Probability Calculus + Expected Value (`Unit 2`, Ch. 14)** together form an integrated toolkit for **Everyday Reasoning**—walking cleanly through solved real-world examples of **dispute analysis, fallacy neutralization, conditional conjunction/disjunction, Gambler’s Fallacy correction, and Expected Value vs. insurance utility**.',
+        questionHi:
+          'दिखाएं कि कैसे **Copi & Cohen का informal logic (`Unit 1`, Chs. 2–3)** और **Probability Calculus + Expected Value (`Unit 2`, Ch. 14)** मिलकर **Everyday Reasoning** का एक संपूर्ण टूलकिट बनाते हैं—जिसमें **विवाद विश्लेषण, fallacy हटाना, conjunction/disjunction के हल किए सवाल, Gambler’s Fallacy, और Expected Value बनाम बीमा utility** शामिल हों।',
         keyTermsToInclude: [
           'Grammatical Form vs. Pragmatic Function & Emotive Neutrality',
           'Belief vs. Attitude vs. Merely Verbal Resolution',
@@ -1421,6 +1627,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Why Words and Numbers Belong Together:** Real-life persuasion never hands citizens isolated formal equations; advertisers, politicians, lawyers, and news feeds wrap risky mathematical claims inside emotionally charged grammar and subtle fallacies! **DU SBC 2 (*Copi & Cohen, Chapters 2, 3, and 14*)** creates one seamless everyday-reasoning defense pairing **linguistic–fallacy diagnostics (`Unit 1`)** directly with **probability & Expected Value arithmetic (`Unit 2`)**.\n\n**2. Step I — Disarming Linguistic & Dispute Traps (`Ch. 2`):**\nEffective analysis starts before calculating anything by asking *what work utterances actually do*: *"Isn’t your street tax wasteful?!"* wears Interrogative grammar while acting **Expressively + Directively**. Stripping **Emotive Load** (`translating "pig-headed squandering" into neutral "proposed ₹2 Cr outlay"`) exposes **what kind of clash exists**:\n- **Disagreement in Belief:** Empirical dispute (`"Will traffic fall?"`) → handed straight to **Unit 2 relative-frequency data**!\n- **Disagreement in Attitude:** Evaluative dispute despite identical shared facts (`"Cut commute time vs. save heritage banyans"`) → addressed via transparent moral negotiation.\n- **Merely Verbal Clash:** Unpacked simply by separating equivocal word definitions.\n\n**3. Step II — Auditing Relevance & Ambiguity Without Over-Shooting (`Ch. 3`):**\nNext, disciplined reasoners check premises for **Relevance** and **Ambiguity** while honoring Copi & Cohen’s critical exceptions:\n- *Relevance Checks:* Reject **Complex Questions** (`splitting hidden presuppositions`), ***Ad Hominem Tu Quoque*** (`hypocrisy doesn’t invalidate facts`), **False Cause (*Post Hoc*)**, circular **Petitio Principii**, threats (**Ad Baculum**), and off-target **Ignoratio Elenchi**—while recognizing that criminal **Presumption of Innocence (`Burden of Proof` acquitting absent guilty evidence)** is legal protection, **not** fallacious *Ad Ignorantiam*!\n- *Ambiguity Checks:* Distinguish lexical **Equivocation** (`"man"` = humanity vs. male) from grammatical **Amphiboly** (`Croesus oracle`), watch quote-cropping (**Accent**), and block invalid **Composition/Division** (`"every ticket can win → all buyers win together"` vs. valid homogeneous color `"every red brick → red wall"`).\n\n**4. Step III — Quantitative Risk Discipline (`Probability Calculus & Expected Value`, Ch. 14):**\nOnce claims survive linguistic scrutiny, **Chapter 14** prevents statistical traps across four concrete calculations:\n- **Dependent Draws (`Without Replacement`):** Drawing **two Aces sequentially** without returning Card 1 multiplies dependent odds: 4/52 × 3/51 = 1/221 (`forgetting pool shrinkage yields false 1/169`).\n- **General Disjunction (`Never Double-Count`):** Drawing **Queen OR Heart** adds 4/52 + 13/52 and subtracts the shared Queen of Hearts once: 16/52 = 4/13; similarly, rolling **at least one 6 in two dice rolls** uses 1 - (5/6)² = 11/36 (`catching the (6,6) overlap missed by 12/36!`).\n- **Curing the Gambler’s Fallacy:** On independent fair coins, **Flip #8 after 7 Heads remains 50/50**—probability tracks memoryless independence rather than mythical balancing.\n- **Expected Value & Rational Ruin Hedging:** Suppose 1,000 raffle tickets sell at ₹100 for a single ₹50,000 phone: Net EV = 1/1000(49900) + 999/1000(-100) = -₹50 per ticket! Understanding negative `EV` stops foolish gambling and overpriced small-gadget extended warranties—yet crucially **Copi Ch. 14** explains why **negative-EV fire/health insurance remains wholly rational**: because an un-absorbable ₹80 lakh catastrophic ruin dwarfs minor predictable premiums (**marginal utility of wealth**).\n\n**5. Unified Verdict:** Putting **Chs. 2, 3, and 14** together trains complete everyday autonomy: decode pragmatic grammar and emotive spin, filter relevance and ambiguity traps charitably, compute true joint/disjoint odds, and reserve asymmetric caution strictly against catastrophic life risks rather than commercial illusions.',
+        simpleAnswerHi:
+          'असली दुनिया में विज्ञापन, राजनीति और मीडिया कभी सीधे समीकरण नहीं देते, बल्कि जोखिम वाले दावों को भावनात्मक भाषा और fallacies में लपेटकर परोसते हैं—इसलिए शब्दों और संख्याओं दोनों की समझ एक साथ चाहिए। सबसे पहले **Ch. 2–3** की मदद से भावनात्मक रंग हटाएं, grammar से असली मकसद पहचानें, `Belief vs. Attitude` अलग करें और `Complex Question`, `Tu Quoque`, `Composition` या `Petitio Principii` जैसे जाल पकड़ें। इसके बाद **Ch. 14** के गणित से दावों को तौलें: जैसे बिना वापस रखे दो इक्कों की संभावना `4/52 × 3/51 = 1/221`, `Queen या Heart` के लिए `16/52 = 4/13`, दो पासों पर कम से कम एक `6` के लिए `1 - 25/36 = 11/36`, और `Gambler’s Fallacy` में सिक्के की शून्य याददाश्त। अंत में दिखाएं कि कैसे `EV` (`जैसे -₹50 raffle`) छोटे लालच से बचाता है, जबकि `Diminishing Marginal Utility` भारी नुकसान टालने वाले बीमा को तर्कसंगत बनाती है; परीक्षा में इन सभी संख्यात्मक उदाहरणों को स्टेप-बाय-स्टेप लिखना बहुत प्रभावशाली होता है।',
         examinerNote:
           'Ensure **explicit solved numerical demonstrations** appear cleanly for Conjunction (`1/221`), Disjunction (`4/13` & `11/36`), and Raffle `EV` (`-₹50`) alongside **Unit 1’s language/fallacy precision**.',
         sourceAnchor: 'Irving M. Copi & Carl Cohen, Introduction to Logic (Chs. 2, 3, 14)',

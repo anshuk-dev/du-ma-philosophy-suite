@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Marxian, Freudian, and Darwinian determinists object that socioeconomic class, unconscious drives, and evolutionary instincts pre-structure human desires before conscious reflection ever occurs.',
           counterReply:
             'Existentialists (`Flynn 2006, Chs. 1–4`) reply via **situated freedom (`facticity`)**: biological, psychic, and economic forces constrain our *options* (`what is given`), yet they never mechanically fix our *evaluative stance* (`the meaning we confer on those limits or our collective struggle to transform them`).',
+          simpleSummaryHi:
+            'Existentialists (Flynn 2006) कहते हैं कि इंसान पहले से किसी तय सांचे या cosmic blueprint के बिना दुनिया में आता है, और न चुनना भी एक चुनाव ही है, इसलिए हम अपनी पसंद और मूल्यों के खुद जिम्मेदार होते हैं। Marxian, Freudian या Darwinian determinists के इस विरोध पर कि परिस्थितियाँ सब तय करती हैं, existentialists situated freedom (facticity) का जवाब देते हैं कि हालात हमारे विकल्प सीमित कर सकते हैं, लेकिन उन पर हमारा रवैया तय नहीं कर सकते।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Existentialists and liberal individualists object that even in a non-exploitative socialist society, individuals still confront mortality, grief, guilt, and personal choice—meaning economic reform cannot abolish existential anguish.',
           counterReply:
             'Marxian theorists respond that while finite grief remains, **abolishing alienated labor** removes artificial social dehumanization so humans finally face genuine human problems rather than market-driven servitude.',
+          simpleSummaryHi:
+            'Marx (Ch. 9) कहते हैं कि इंसान की असली प्रकृति (species-being) आजादी से और मिलजुलकर रचनात्मक काम करने में है, लेकिन पूंजीवादी मजदूरी में काम बिकाऊ चीज बन जाता है जिससे मजदूर अपने उत्पाद, काम, मानवीय सार और साथियों से कट (fourfold alienation) जाता है। व्यक्तिगत दुख तो हमेशा रहेंगे, पर इस बाहरी शोषण को मिटाए बिना आधुनिक खालीपन दूर नहीं हो सकता।',
         },
       ],
       technicalLexicon: [
@@ -190,6 +194,8 @@ const suite: CourseStudySuite = {
           tradition: 'Existentialism (Sartre; Flynn 2006, Chs. 1–4)',
           literalMeaning: 'Existence comes prior to defining nature',
           technicalMeaning: 'Human beings first appear in the world as concrete, choosing consciousness and only subsequently forge who they are (`essence`) through free projects, responsibility, and self-interpretation.',
+          simpleMeaningHi:
+            'Existence Precedes Essence का मतलब है कि इंसान पहले दुनिया में आता है और बाद में अपने स्वतंत्र चुनावों और जिम्मेदारी से खुद अपनी पहचान (essence) गढ़ता है।',
           contrastTerm: 'Essentialism / Teleological human nature',
           sourceAnchor: 'Thomas Flynn (2006), Existentialism: A Very Short Introduction, Chs. 1–4',
         },
@@ -199,6 +205,8 @@ const suite: CourseStudySuite = {
           tradition: 'Marxian Theory of Human Nature (Marx; Stevenson et al. 2012, Ch. 9)',
           literalMeaning: 'Species-essence / Estrangement',
           technicalMeaning: '`Gattungswesen` is humanity’s capacity for free, conscious, cooperative creative production; `Entfremdung` is the structural fourfold estrangement (`from product, labor act, species-being, and others`) under capitalist wage labor.',
+          simpleMeaningHi:
+            'Gattungswesen (Species-Being) इंसान की मिलजुलकर रचनात्मक काम करने की क्षमता है, जिसे पूंजीवाद उत्पाद, काम, सार और समाज से चार तरह के अलगाव (Entfremdung) में तोड़ देता है।',
           contrastTerm: 'Unalienated cooperative praxis',
           sourceAnchor: 'Stevenson, Haberman & Wright (2012), Ch. 9',
         },
@@ -208,6 +216,8 @@ const suite: CourseStudySuite = {
           tradition: 'Freudian Psychoanalysis (Freud; Stevenson et al. 2012, Ch. 10)',
           literalMeaning: 'The It, the I, the Over-I / Pushing down',
           technicalMeaning: 'The unconscious pleasure-seeking **id**, reality-mediating **ego**, and internalized moralizing **superego** clash continuously; unacceptable drives are pushed out of conscious awareness via **repression**, resurfacing in dreams and symptoms.',
+          simpleMeaningHi:
+            'Freud के अनुसार सुख चाहने वाला अचेतन Id, हकीकत संभालने वाला Ego और नैतिक नियमों वाला Superego आपस में टकराते रहते हैं, और दबी हुई इच्छाएं (repression) सपनों व भूलों में बाहर आती हैं।',
           contrastTerm: 'Sublimation / Conscious ego-integration',
           sourceAnchor: 'Stevenson, Haberman & Wright (2012), Ch. 10',
         },
@@ -216,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Darwinian Biology & Philosophy of Human Nature (Stevenson et al. 2012, Ch. 12)',
           literalMeaning: 'Differential survival/reproduction without teleological design',
           technicalMeaning: 'Heritable variation plus differential reproductive success explains human anatomy, emotions, and social instincts as continuous with animal evolution—requiring no supernatural teleology yet distinct from normative Social Darwinism.',
+          simpleMeaningHi:
+            'Darwinian Naturalism मानता है कि बिना किसी दैवीय प्लान के variation और survival से मानवीय गुण विकसित हुए हैं—लेकिन इसका मतलब क्रूर Social Darwinism नहीं है।',
           contrastTerm: 'Special creation / Teleological essentialism',
           sourceAnchor: 'Stevenson, Haberman & Wright (2012), Ch. 12',
         },
@@ -331,6 +343,8 @@ const suite: CourseStudySuite = {
             'Critical psychologists and existentialists object that focusing on “positive traits” and “learned optimism” risks trivializing deep existential tragedy (`death, systemic injustice`) into individualistic self-help.',
           counterReply:
             'Seligman & Csikszentmihalyi (`2000`) reply that positive psychology explicitly includes **tragic resilience, courage, and civic responsibility**—it seeks empirical rigor about *what makes life worth living* alongside, never instead of, studying human suffering.',
+          simpleSummaryHi:
+            'Seligman & Csikszentmihalyi (2000) कहते हैं कि केवल बीमारी ठीक करके इंसान को शून्य (baseline zero) पर लाना काफी नहीं है; मनोविज्ञान को बीमारी के मॉडल से आगे बढ़कर खुशी, ताकत और अच्छे संस्थानों का भी वैज्ञानिक अध्ययन करना चाहिए। दुख को हल्का समझने के आरोप पर वे साफ करते हैं कि positive psychology साहस, resilience और नागरिक जिम्मेदारी को भी बराबर महत्व देती है।',
         },
         {
           id: 'u2_a2',
@@ -350,6 +364,8 @@ const suite: CourseStudySuite = {
             'Hard-nosed behaviorists and orthodox Freudians argue that humans lack any benign “actualizing tendency”—without strict external conditioning or superego restraint, raw aggression and selfishness dominate.',
           counterReply:
             'Rogers (`1961`) and Maslow (`1968`) counter from clinical observation that destructive cruelty is itself a **secondary reaction to thwarted basic needs and conditional rejection**, whereas deeply accepted persons naturally exhibit empathy and social responsibility.',
+          simpleSummaryHi:
+            'Rogers (1961) और Maslow (1968) कहते हैं कि हर इंसान में विकास की स्वाभाविक प्रवृत्ति होती है, लेकिन बाहरी शर्तों (conditions of worth) के डर से लोग खुद को दबा लेते हैं; जब उन्हें unconditional positive regard और सुरक्षा मिलती है, तभी वे खुलकर आत्म-विकास कर पाते हैं। Behaviorists और Freudians के इस शक पर कि इंसान स्वार्थी होता है, वे कहते हैं कि क्रूरता बुनियादी जरूरतों के दबने से पैदा होने वाली प्रतिक्रिया है।',
         },
       ],
       technicalLexicon: [
@@ -359,6 +375,8 @@ const suite: CourseStudySuite = {
           tradition: 'Positive Psychology (Csikszentmihalyi; Seligman & Csikszentmihalyi 2000)',
           literalMeaning: 'Self-goaled / intrinsically rewarding absorption',
           technicalMeaning: 'Optimal state of effortless, focused engagement occurring when **high personal skill matches high situational challenge**, characterized by clear feedback, merged action-awareness, and temporary loss of anxious ego-monitoring.',
+          simpleMeaningHi:
+            'Flow वह मग्न अवस्था है जब बड़ी चुनौती और ऊंचे कौशल का मिलन होता है, जिससे ध्यान पूरी तरह रम जाता है और समय व चिंता का एहसास मिट जाता है।',
           contrastTerm: 'Apathy / Boredom / Challenge-induced anxiety',
           sourceAnchor: 'Seligman & Csikszentmihalyi (2000), American Psychologist 55: 33–45',
         },
@@ -367,6 +385,8 @@ const suite: CourseStudySuite = {
           tradition: 'Person-Centered Humanistic Psychology (Carl Rogers 1961)',
           literalMeaning: 'Non-judgmental acceptance + transparent genuineness',
           technicalMeaning: '**Unconditional positive regard** accepts a person’s subjective worth and feelings without imposing **conditions of worth**; **congruence** aligns internal felt experience, conscious awareness, and outward communication.',
+          simpleMeaningHi:
+            'Unconditional Positive Regard का मतलब बिना किसी शर्त के व्यक्ति को स्वीकार करना है, जिससे वह अपने भीतरी अनुभव और बाहरी व्यवहार में सच्चाई (congruence) ला पाता है।',
           contrastTerm: 'Conditions of worth / Defensive incongruence',
           sourceAnchor: 'Carl Rogers (1961), On Becoming a Person',
         },
@@ -375,6 +395,8 @@ const suite: CourseStudySuite = {
           tradition: 'Humanistic / Being Psychology (Abraham Maslow 1968)',
           literalMeaning: 'Deficiency needs vs. Being-values',
           technicalMeaning: '**D-needs** (`physiological, safety, love, esteem`) motivate via lack and cease upon satisfaction; **B-values** (`truth, beauty, wholeness, justice`) motivate growth and self-actualization via intrinsic fullness (**B-cognition**).',
+          simpleMeaningHi:
+            'D-Needs (कमी की जरूरतें, जैसे भूख या सुरक्षा) पूरा होने पर शांत हो जाती हैं, जबकि B-Values (सत्य, सुंदरता, न्याय) जुड़ने पर जीवन के उत्साह को और बढ़ाते हैं।',
           contrastTerm: 'Metapathology (value-starvation)',
           sourceAnchor: 'Abraham Maslow (1968), Toward a Psychology of Being',
         },
@@ -383,6 +405,8 @@ const suite: CourseStudySuite = {
           tradition: 'Humanistic Psychology (Maslow 1968; Rogers 1961)',
           literalMeaning: 'Realizing latent potential / Moment of transcendent awe',
           technicalMeaning: 'An ongoing directional process of realizing one’s creative and moral capacities beyond conformity, punctuated by **peak experiences**—transient moments of non-instrumental wonder, unity, and ego-transcendence.',
+          simpleMeaningHi:
+            'Self-Actualization अपनी रचनात्मक और नैतिक क्षमताओं को लगातार निखारने की प्रक्रिया है, जिसमें कभी-कभी गहरे विस्मय और एकता के Peak Experiences आते हैं।',
           contrastTerm: 'The Jonah Complex (fear of one’s own greatness)',
           sourceAnchor: 'Abraham Maslow (1968), Toward a Psychology of Being',
         },
@@ -498,6 +522,8 @@ const suite: CourseStudySuite = {
             'Materialist and sociological critics object that treating biological limits as mere “mental illusions” ignores real economic scarcity and bodily vulnerability that constrain ordinary beings.',
           counterReply:
             'Bach (`1970`) clarifies via Jonathan’s painful crashes and grueling practice that **freedom is earned through relentless discipline, never wishful fantasy**, and the higher realm explicitly mandates returning to serve Earth-bound flyers.',
+          simpleSummaryHi:
+            'Richard Bach (1970) की कहानी में Breakfast Flock उड़ने को सिर्फ पेट भरने का जरिया मानता है, जबकि Jonathan मानता है कि हर किसी में सीमाओं से परे जाने की क्षमता है और असली बाधा सामाजिक डर है। इस बात पर कि क्या यह शरीर की सीमाओं को नजरअंदाज करता है, Bach Jonathan की कड़ी मेहनत और बार-बार गिरने से दिखाते हैं कि आजादी कोरी कल्पना नहीं बल्कि कठोर अनुशासन और लौटकर दूसरों को सिखाने के प्यार से मिलती है।',
         },
         {
           id: 'u3_a2',
@@ -517,6 +543,8 @@ const suite: CourseStudySuite = {
             'Orthodox religious traditions object that dismissing doctrine invites reckless indulgence in *saṃsāra*, leaving seekers lost in greed without the protective discipline of a community (`saṅgha`) or teacher.',
           counterReply:
             'Hesse (`1951`) shows Siddhartha nearly destroying himself in worldly excess—precisely proving that *saṃsāra* brings genuine pain—yet demonstrates that **humble personal collapse and Vasudeva’s silent listening** awaken deeper compassion than rigid rule-keeping ever gave Govinda.',
+          simpleSummaryHi:
+            'Hesse (1951) के *Siddhartha* में किताबें और उपदेश एकतरफा होते हैं—यहाँ तक कि खुद बुद्ध (Gotama) भी शब्दों से अपना अनुभव दूसरे को नहीं दे सकते। इसलिए हर साधक को खुद जीवन और saṃsāra के अनुभव से गुजरकर सीधे सच को जानना होता है। भटक जाने के डर पर Hesse दिखाते हैं कि saṃsāra की ठोकरें ही अहंकार तोड़कर नदी की तरह समग्र करुणा और समझ पैदा करती हैं।',
         },
       ],
       technicalLexicon: [
@@ -525,6 +553,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophical Allegory (Richard Bach 1970)',
           literalMeaning: 'Survival-bound conformity vs. self-transcending mastery',
           technicalMeaning: 'The **Breakfast Flock** symbolizes herd mentality reducing life to food, habit, and fear of exile; **flight** reifies disciplined spiritual freedom that breaks false mental limits and culminates in compassionate teaching.',
+          simpleMeaningHi:
+            'Breakfast Flock केवल पेट भरने और भीड़ के डर में जीने का प्रतीक है, जबकि Jonathan की Flight कड़े अनुशासन से मिली आध्यात्मिक आजादी और करुणा को दिखाती है।',
           contrastTerm: 'Outcast freedom & compassionate return',
           sourceAnchor: 'Richard Bach (1970), Jonathan Livingston Seagull',
         },
@@ -534,6 +564,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Renunciant Tradition (Hesse 1951)',
           literalMeaning: 'One who strives / Wandering ascetic',
           technicalMeaning: 'Severe bodily mortification and sensory withdrawal practiced by Siddhartha to extinguish the ego (`ātman/self`); Hesse shows it yields only temporary anesthesia rather than permanent non-dual realization.',
+          simpleMeaningHi:
+            'Śramaṇa (Samana) तपस्या में शरीर को सुखाकर और इंद्रियों को दबाकर अहंकार मिटाने की कोशिश की जाती है, जो Hesse के अनुसार केवल अस्थायी सुन्नपन देती है।',
           contrastTerm: 'Middle Way / Holistic integration',
           sourceAnchor: 'Hermann Hesse (1951), Siddhartha',
         },
@@ -543,6 +575,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Philosophy & Hesse’s Literary Dialectics (1951)',
           literalMeaning: 'Wandering / Cycle of worldly existence and craving',
           technicalMeaning: 'The domain of desire, commerce, romantic attachment, pride, and grief (`Kamala, Kamaswami, Siddhartha’s son`) that Siddhartha enters deliberately—discovering both its intoxicating emptiness and its irreplaceable human compassion.',
+          simpleMeaningHi:
+            'Saṃsāra इच्छा, व्यापार, मोह और दुख की दुनिया है, जिसमें उतरकर ही Siddhartha उसका खोखलापन और मानवीय करुणा का असली सबक सीखता है।',
           contrastTerm: 'Nirvāṇa (often falsely dualized against saṃsāra)',
           sourceAnchor: 'Hermann Hesse (1951), Siddhartha',
         },
@@ -552,6 +586,8 @@ const suite: CourseStudySuite = {
           tradition: 'Hesse’s Non-Dual Synthesis (1951)',
           literalMeaning: 'Sacred syllable of cosmic wholeness',
           technicalMeaning: 'Vasudeva’s river reveals that linear time (`past, present, future`) is illusory: all voices of joy and sorrow coexist now inside the unitary resonance **`Om`**, reconciling *saṃsāra* and *nirvāṇa* in compassionate love.',
+          simpleMeaningHi:
+            'Vasudeva की नदी दिखाती है कि समय (भूत, वर्तमान, भविष्य) एक भ्रम है और सुख-दुख की सारी आवाजें एक साथ ’Om’ की समग्र गूंज में मिली हुई हैं।',
           contrastTerm: 'One-sided verbal concepts / Future-fixated seeking',
           sourceAnchor: 'Hermann Hesse (1951), Siddhartha',
         },
@@ -667,6 +703,8 @@ const suite: CourseStudySuite = {
             'Contemplative traditions and cognitive therapists object that without disciplined practices (`meditation, breath focus, cognitive reframing`), untrained minds remain helplessly swept away by habitual reactivity.',
           counterReply:
             'Krishnamurti (`1969, Chs. 1–2`) replies that **attention (`watching reactivity directly without judging or escaping`)** is neither sluggish passivity nor mechanical drill—unlike habit-forming techniques that merely lull the mind into conditioned quietness.',
+          simpleSummaryHi:
+            'Krishnamurti (1969) कहते हैं कि हमारा मनोवैज्ञानिक विचार (’the known’) पुरानी यादों और डर से बना है, और अंदर बैठा हुआ जो ’observer’ गुस्से या डर को काबू करने की कोशिश करता है, वह खुद भी उसी विचार का हिस्सा है। इसलिए प्रयास और ध्यान की विधियाँ भी भीतर का झगड़ा बढ़ाती हैं; सच्ची शांति केवल बिना किसी चुनाव के सीधे देखने (choiceless awareness) से आती है।',
         },
         {
           id: 'u4_a2',
@@ -686,6 +724,8 @@ const suite: CourseStudySuite = {
             'Orthodox Zen scholars and Jungians object that **psychoanalytic derepression** stays trapped inside historical personal memory and symbolic ego-work, whereas **satori** transcends psychological categories entirely.',
           counterReply:
             'Fromm (`1957, Ch. 6`) acknowledges that **clinical psychoanalysis seldom reaches full *satori***, yet maintains that dismantling narcissistic defenses and social illusions prepares modern Western minds for the very directness Zen exemplifies.',
+          simpleSummaryHi:
+            'Fromm (1957) कहते हैं कि हर समाज अपनी भाषा और वर्जनाओं के एक social filter से इंसान की सच्चाई को दबा देता है, जिससे बेचैनी पैदा होती है। जहाँ आम मनोचिकित्सा केवल कामचलाऊ राहत देती है, वहीं humanistic psychoanalysis और Zen Buddhism मिलकर इस पर्दे को हटाने और अहंकार के अलगाव को मिटाने की दिशा में काम करते हैं, भले ही पूर्ण satori के लिए और गहरा बदलाव चाहिए।',
         },
       ],
       technicalLexicon: [
@@ -694,6 +734,8 @@ const suite: CourseStudySuite = {
           tradition: 'Krishnamurti’s Inquiry (Krishnamurti 1969, Chs. 1–2)',
           literalMeaning: 'Past psychological accumulation governing present perception',
           technicalMeaning: 'Accumulated cultural beliefs, religious authorities, memory-based hurts, and egoic comparisons (`distinct from healthy technical/scientific knowledge`) that lock consciousness into repetitive conflict and block fresh perception.',
+          simpleMeaningHi:
+            'Conditioning & ’The Known’ पुरानी यादें, धार्मिक मान्यताएं और तुलनाएं हैं (वैज्ञानिक ज्ञान से अलग) जो वर्तमान को देखने के बजाय मन को दोहराव और संघर्ष में बांधे रखती हैं।',
           contrastTerm: 'Freedom / Unconditioned choiceless awareness',
           sourceAnchor: 'J. Krishnamurti (1969), Freedom from the Known, Chs. 1–2',
         },
@@ -702,6 +744,8 @@ const suite: CourseStudySuite = {
           tradition: 'Krishnamurti’s Inquiry (Krishnamurti 1969, Ch. 2)',
           literalMeaning: 'Collapse of the inner thinker–thought duality',
           technicalMeaning: 'The realization that the censoring “I” (`observer`) fighting anger, fear, or boredom is not an independent spiritual entity, but merely another fragment of conditioned thought—ending inward division upon direct insight.',
+          simpleMeaningHi:
+            '’The Observer Is the Observed’ का मतलब है कि अंदर जो ’मैं’ गुस्से या डर से लड़ रहा है, वह भी विचार का ही टुकड़ा है—यह दिखते ही भीतरी युद्ध रुक जाता है।',
           contrastTerm: 'Dualistic self-control / Inner fragmentation',
           sourceAnchor: 'J. Krishnamurti (1969), Freedom from the Known, Ch. 2',
         },
@@ -711,6 +755,8 @@ const suite: CourseStudySuite = {
           tradition: 'Zen Buddhism (Suzuki & Jung 1948, Chs. 2, 6, 7)',
           literalMeaning: 'Sudden awakening / Understanding',
           technicalMeaning: 'Direct, alogical, non-dual intuitive breakthrough into reality’s living suchness (`tathatā`), marked by self-certifying clarity and joyful affirmation of ordinary everyday existence rather than world-denying trance.',
+          simpleMeaningHi:
+            'Satori तर्क से परे अचानक होने वाला ऐसा सीधा बोध है जो दुनिया से भागने के बजाय रोजमर्रा की साधारण जिंदगी को ही नई स्पष्टता और खुशी से भर देता है।',
           contrastTerm: 'Conceptual intellectualization / Blind ignorance (avidyā)',
           sourceAnchor: 'D. T. Suzuki & C. G. Jung (1948), An Introduction to Zen Buddhism, Ch. 6',
         },
@@ -720,6 +766,8 @@ const suite: CourseStudySuite = {
           tradition: 'Zen & Humanistic Psychoanalysis (Suzuki 1948, Ch. 7; Fromm 1957, Chs. 4–6)',
           literalMeaning: 'Public case / Dissolving the social filter',
           technicalMeaning: 'A **`kōan`** is a paradoxical Zen problem shattering dualistic intellect to precipitate *satori*; **radical derepression (`Fromm`)** dismantles society’s linguistic/logical filter so the full unconscious truth enters open awareness.',
+          simpleMeaningHi:
+            'Kōan एक पहेली है जो तार्किक दिमाग को थकाकर satori लाती है, और Fromm का Radical Derepression समाज के लगाए हुए मानसिक पर्दे को हटाकर सच्चा बोध जगाता है।',
           contrastTerm: 'Social conformity / Neurotic symptom-adjustment',
           sourceAnchor: 'Suzuki & Jung (1948), Ch. 7; Erich Fromm (1957), Chs. 4–6',
         },
@@ -740,17 +788,26 @@ const suite: CourseStudySuite = {
         topic: 'Existentialism: Existence Precedes Essence & Subjectivity (Flynn 2006)',
         sourceAnchor: 'Thomas Flynn (2006), Existentialism: A Very Short Introduction, Chs. 1–4',
         stem: 'According to Thomas Flynn’s (2006, Chs. 1–4) exposition of existentialist philosophy, what does the foundational slogan “existence precedes essence” signify for human meaning?',
+        stemHi: 'Thomas Flynn (2006, Chs. 1–4) के existentialist दर्शन के अनुसार, ’existence precedes essence’ का बुनियादी नारा मानवीय अर्थ के लिए क्या दर्शाता है?',
         options: [
           'Human beings first exist concretely in a situation without a pre-written cosmic blueprint and subsequently define who they are through free, responsible choices.',
           'Human beings possess an eternal biological and rational essence fixed prior to birth that they must passively obey to achieve happiness.',
           'Empirical facts and logical truths are purely subjective inventions that change whenever an individual feels differently.',
           'Human existence is completely meaningless unless validated by an external religious hierarchy or scientific consensus.',
         ],
+        optionsHi: [
+          'इंसान पहले बिना किसी पूर्व-लिखित ब्रह्मांडीय खाके के एक ठोस स्थिति में आता है और बाद में स्वतंत्र, जिम्मेदार चुनावों के जरिए अपनी पहचान गढ़ता है।',
+          'इंसान में जन्म से पहले ही एक शाश्वत जैविक और तार्किक सार तय होता है जिसका पालन करके ही वे खुश रह सकते हैं।',
+          'तथ्य और तार्किक सत्य पूरी तरह मनगढ़ंत हैं जो किसी व्यक्ति के मूड के साथ बदल जाते हैं।',
+          'मानव जीवन तब तक पूरी तरह अर्थहीन है जब तक कोई धार्मिक संस्था या वैज्ञानिक सहमति उस पर मुहर न लगा दे।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Flynn (2006, Chs. 1–4) explains Sartre’s inversion of classical essentialism: unlike artifacts designed before production, humans first exist and forge their defining identity (`essence`) through free, accountable projects.',
         teachingTakeaway:
           'Existence precedes essence rejects pre-given teleological scripts while grounding personal responsibility (`not arbitrary relativism`).',
+        explanationHi:
+          'Flynn (2006) Sartre का मुख्य विचार समझाते हैं कि किसी औजार की तरह इंसान पहले से तय उद्देश्य लेकर नहीं आता, बल्कि खुद अपने कर्मों से अपना अर्थ बनाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Classical Essentialism Reversal',
@@ -777,17 +834,26 @@ const suite: CourseStudySuite = {
         topic: 'Marxian Theory of Human Nature (Stevenson et al. 2012, Ch. 9)',
         sourceAnchor: 'Stevenson, Haberman & Wright (2012), Twelve Theories of Human Nature, Ch. 9 (Marx)',
         stem: 'In Stevenson, Haberman & Wright’s (2012, Ch. 9) analysis of Karl Marx, what constitutes humanity’s distinctive “species-being” (`Gattungswesen`), and how does capitalist wage labor distort it?',
+        stemHi: 'Stevenson, Haberman & Wright (2012, Ch. 9) के Karl Marx के विश्लेषण में, इंसान की खास ’species-being’ (Gattungswesen) क्या है और पूंजीवादी मजदूरी इसे कैसे विकृत करती है?',
         options: [
           'Species-being is an unconscious libidinal instinct for pleasure, which industrial civilization represses into neurotic guilt.',
           'Species-being is humanity’s capacity for free, conscious, cooperative creative labor, which capitalism fractures through fourfold alienation from product, activity, essence, and fellow humans.',
           'Species-being is differential reproductive fitness, which modern welfare institutions artificially suspend.',
           'Species-being is solitary existential anguish before mortality, which collective labor unions permanently abolish.',
         ],
+        optionsHi: [
+          'Species-being सुख की एक अचेतन इच्छा है, जिसे औद्योगिक सभ्यता अपराधबोध में बदल देती है।',
+          'Species-being इंसान की स्वतंत्र, सचेत और सहयोगी रचनात्मक श्रम की क्षमता है, जिसे पूंजीवाद उत्पाद, गतिविधि, सार और साथियों से चार तरह के अलगाव (alienation) में तोड़ देता है।',
+          'Species-being प्रजनन की अलग-अलग क्षमता है, जिसे आधुनिक कल्याणकारी संस्थाएं रोक देती हैं।',
+          'Species-being मृत्यु के सामने अकेले होने की पीड़ा है, जिसे मजदूर संघ हमेशा के लिए खत्म कर देते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In Ch. 9, Marx defines humans via creative social praxis (`Gattungswesen`): under capitalist private ownership, workers become alienated from their products, the act of production, their communal species-being, and other workers.',
         teachingTakeaway:
           'Marxian alienation is a structural estrangement from creative control and community—not merely low monetary income.',
+        explanationHi:
+          'Marx (Ch. 9) के अनुसार इंसान की पहचान रचनात्मक सामाजिक काम से है, जिसे पूंजीवाद चार स्तरों पर पराया (alienated) बना देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Freudian Drive Substitution',
@@ -814,17 +880,26 @@ const suite: CourseStudySuite = {
         topic: 'Freudian Perspective on Human Nature (Stevenson et al. 2012, Ch. 10)',
         sourceAnchor: 'Stevenson, Haberman & Wright (2012), Twelve Theories of Human Nature, Ch. 10 (Freud)',
         stem: '**Assertion [A]:** According to Freud’s theory of human nature (`Ch. 10`), conscious human choices and moral ideals are never wholly autonomous from unconscious instinctual forces.\n**Reason [R]:** Under psychic determinism, the reality-mediating `ego` and internalized moral `superego` operate alongside the unconscious pleasure-seeking `id`, with repressed wishes resurfacing through dreams, slips, and neurotic symptoms.\n\nChoose the correct option:',
+        stemHi: 'Assertion [A]: Freud के मानवीय स्वभाव के सिद्धांत (Ch. 10) के अनुसार, सचेत मानवीय चुनाव और नैतिक आदर्श अचेतन शक्तियों से कभी पूरी तरह स्वतंत्र नहीं होते।\nReason [R]: Psychic determinism के तहत, ego और नैतिक superego अचेतन id के साथ काम करते हैं, और दबी हुई इच्छाएं सपनों, जुबान फिसलने और मानसिक लक्षणों के रूप में बाहर आती हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both [A] and [R] accurately represent Freud’s Ch. 10 account: conscious autonomy is bounded because psychic determinism links conscious thoughts and symptoms to unconscious `id` drives and `ego–superego` conflict.',
         teachingTakeaway:
           'Freudian psychic determinism treats dreams, parapraxes (`slips`), and symptoms as meaningful expressions of unconscious dynamics.',
+        explanationHi:
+          'Freud (Ch. 10) के अनुसार हमारा चेतन मन अचेतन इच्छाओं और id-ego-superego के संघर्ष से गहराई से प्रभावित रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Explanation Trap',
@@ -851,17 +926,26 @@ const suite: CourseStudySuite = {
         topic: 'Darwinian Human Nature & Common Fallacies (Stevenson et al. 2012, Ch. 12)',
         sourceAnchor: 'Stevenson, Haberman & Wright (2012), Twelve Theories of Human Nature, Ch. 12 (Darwin)',
         stem: 'Consider the following statements regarding the Darwinian perspective on human nature (`Stevenson, Haberman & Wright 2012, Ch. 12`):\nI. Natural selection operates through heritable variation and differential reproductive success without requiring a pre-ordained cosmic teleological blueprint.\nII. Human cognitive, emotional, and social capacities stand in evolutionary continuity with non-human animals.\nIII. Evolutionary accounts of kin selection and reciprocal altruism attempt to explain how cooperative behavior can evolve naturally.\nIV. Darwinian biology logically entails Social Darwinism—namely, that leaving the weak to perish is morally obligatory.\n\nWhich of the above statements are **correct**?',
+        stemHi: 'मानवीय स्वभाव पर Darwinian नजरिए (Stevenson, Haberman & Wright 2012, Ch. 12) के बारे में इन कथनों पर विचार करें:\nI. Natural selection बिना किसी तय ब्रह्मांडीय लक्ष्य के heritable variation और प्रजनन सफलता से काम करता है।\nII. इंसान की सोचने, महसूस करने और सामाजिक क्षमताओं का दूसरे जानवरों के विकास से सीधा जुड़ाव है।\nIII. Kin selection और reciprocal altruism यह समझाने की कोशिश करते हैं कि सहयोग का व्यवहार प्राकृतिक रूप से कैसे विकसित हुआ।\nIV. Darwinian biology से तार्किक रूप से Social Darwinism निकलता है—यानी कमजोरों को मरने के लिए छोड़ देना नैतिक कर्तव्य है।\n\nकौन-से कथन सही हैं?',
         options: [
           'I and IV only',
           'II and IV only',
           'I, II, III, and IV',
           'I, II, and III only',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल II और IV',
+          'I, II, III, और IV',
+          'केवल I, II, और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I, II, and III faithfully capture Darwinian naturalism in Ch. 12. Statement IV commits the naturalistic (`Is–Ought`) fallacy by conflating descriptive evolutionary mechanisms with Spencer’s cruel Social Darwinist ideology.',
         teachingTakeaway:
           'Always separate Darwin’s descriptive science (`natural selection, continuity, evolved cooperation`) from normative Social Darwinism.',
+        explanationHi:
+          'I, II और III Darwin के वैज्ञानिक विचार हैं। कथन IV गलत है क्योंकि वैज्ञानिक विवरण से क्रूर नैतिक नियम (Social Darwinism) निकालना एक तार्किक गलती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Social Darwinist Confusion',
@@ -888,17 +972,26 @@ const suite: CourseStudySuite = {
         topic: 'Situated Freedom vs. Hard Determinism (Flynn 2006)',
         sourceAnchor: 'Thomas Flynn (2006), Existentialism: A Very Short Introduction, Chs. 1–4',
         stem: 'Let `F(x)` mean “`x` exercises situated freedom in evaluating a situation,” `C(x)` mean “`x` faces biological/economic constraints (`facticity`),” and `D(x)` mean “`x`’s evaluative stance is mechanically determined without responsibility.” Which symbolic statement accurately represents the existentialist rebuttal (`Flynn 2006, Chs. 1–4`) to hard determinism?',
+        stemHi: 'मान लीजिए F(x) का मतलब है ’x स्थिति को आंकने में situated freedom का इस्तेमाल करता है’, C(x) का मतलब है ’x जैविक/आर्थिक सीमाओं (facticity) का सामना करता है’, और D(x) का मतलब है ’x का रुख बिना किसी जिम्मेदारी के मशीनी रूप से तय है’। कठोर नियतिवाद के खिलाफ existentialist जवाब (Flynn 2006) को कौन-सा प्रतीक सही दिखाता है?',
         options: [
           '∀x [C(x) ∧ ¬(C(x) → D(x)) ∧ (F(x) ∨ ¬F(x))] — acknowledging concrete constraints does NOT entail mechanical determinism (`C(x) ⊬ D(x)`), leaving evaluative responsibility intact.',
           '∀x [C(x) → D(x)] — wherever economic or biological constraints exist, human responsibility completely vanishes.',
           '∀x [F(x) → ¬C(x)] — genuine existential freedom requires the total absence of bodily, historical, or economic limits.',
           '∃x [D(x) ∧ F(x)] — an agent’s stance can simultaneously be mechanically forced without responsibility and freely chosen in good faith.',
         ],
+        optionsHi: [
+          '∀x [C(x) ∧ ¬(C(x) → D(x)) ∧ (F(x) ∨ ¬F(x))] — ठोस सीमाओं को मानने का मतलब मशीनी नियतिवाद नहीं है (C(x) ⊬ D(x)), जिससे चुनाव की जिम्मेदारी बची रहती है।',
+          '∀x [C(x) → D(x)] — जहाँ भी आर्थिक या जैविक सीमाएं होती हैं, इंसान की जिम्मेदारी पूरी तरह खत्म हो जाती है।',
+          '∀x [F(x) → ¬C(x)] — सच्ची आजादी के लिए शारीरिक, ऐतिहासिक या आर्थिक सीमाओं का पूरी तरह न होना जरूरी है।',
+          '∃x [D(x) ∧ F(x)] — किसी व्यक्ति का रुख एक ही समय में बिना जिम्मेदारी के मजबूर भी हो सकता है और आजादी से चुना हुआ भी।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Existentialists (`Flynn 2006`) reject the deterministic inference `C(x) → D(x)`: material facticity constrains available options without mechanically dictating how consciousness interprets or takes up its situation (`C(x) ⊬ D(x)`).',
         teachingTakeaway:
           'Constraint (`facticity`) ≠ mechanical coercion of meaning (`determinism`); freedom is always *situated*, never omnipotent.',
+        explanationHi:
+          'Existentialists मानते हैं कि सीमाएं (facticity) हमारे विकल्प जरूर कम करती हैं, पर वे हमारे सोचने और चुनने की आजादी को मशीनी रूप से खत्म नहीं करतीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Hard Determinist Inference',
@@ -929,17 +1022,26 @@ const suite: CourseStudySuite = {
         topic: 'Basic Tenets of Positive Psychology (Seligman & Csikszentmihalyi 2000)',
         sourceAnchor: 'Seligman & Csikszentmihalyi (2000), “Positive Psychology: An Introduction”, American Psychologist 55: 33–45',
         stem: 'What fundamental corrective did Martin Seligman and Mihaly Csikszentmihalyi (2000) propose in launching Positive Psychology?',
+        stemHi: 'Positive Psychology की शुरुआत करते हुए Martin Seligman और Mihaly Csikszentmihalyi (2000) ने कौन-सा बुनियादी सुधार प्रस्तावित किया?',
         options: [
           'Replacing clinical therapy for trauma and mental disorders entirely with positive affirmations and wishful optimism.',
           'Expanding psychology beyond an exclusive disease-repair model to empirically study valued subjective experiences, positive character strengths, and civic institutions that foster human flourishing.',
           'Abandoning scientific empirical methodology in favor of pure literary intuition and Zen paradoxes.',
           'Proving that material wealth and hedonic comfort are the sole reliable predictors of life satisfaction.',
         ],
+        optionsHi: [
+          'मानसिक रोगों की चिकित्सा को पूरी तरह हटाकर उसकी जगह केवल सकारात्मक बातों और कोरी उम्मीदों को लाना।',
+          'मनोविज्ञान को केवल बीमारी-सुधार मॉडल से आगे बढ़ाकर सुखद अनुभवों, चारित्रिक ताकतों और लोगों को आगे बढ़ाने वाली संस्थाओं का वैज्ञानिक अध्ययन करना।',
+          'वैज्ञानिक तरीकों को छोड़कर केवल साहित्यिक कल्पना और Zen पहेलियों को अपनाना।',
+          'यह साबित करना कि दौलत और शारीरिक आराम ही जीवन की संतुष्टि के एकमात्र भरोसेमंद कारण हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Seligman & Csikszentmihalyi (2000, pp. 33–45) critique post-WWII psychology’s exclusive focus on pathology (`victimology`) and outline three scientific pillars of flourishing—subjective experience, individual traits, and positive institutions—to complement clinical repair.',
         teachingTakeaway:
           'Positive psychology supplements (`never replaces`) pathology research by studying what makes normal life thriving and resilient.',
+        explanationHi:
+          'Seligman & Csikszentmihalyi (2000) बीमारी के इलाज को बंद नहीं करते, बल्कि उसके साथ-साथ इंसान की ताकतों और खुशहाली के विज्ञान को जोड़ने की बात करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: '“Toxic Positivity” Caricature',
@@ -966,17 +1068,26 @@ const suite: CourseStudySuite = {
         topic: 'Mechanics of Flow (Seligman & Csikszentmihalyi 2000)',
         sourceAnchor: 'Seligman & Csikszentmihalyi (2000), American Psychologist 55: 33–45',
         stem: '**Assertion [A]:** In positive psychology, Csikszentmihalyi’s `flow` (`autotelic experience`) differs sharply from passive relaxation or effortless leisure.\n**Reason [R]:** `Flow` arises precisely when high situational challenge meets high personal skill, demanding total absorption, clear feedback, and effortful engagement that quiets anxious self-consciousness.\n\nChoose the correct option:',
+        stemHi: 'Assertion [A]: Positive psychology में Csikszentmihalyi का ’flow’ (autotelic experience) निष्क्रिय आराम या बिना मेहनत के खाली बैठने से बिल्कुल अलग है।\nReason [R]: Flow ठीक तब पैदा होता है जब बड़ी चुनौती का सामना ऊंचे व्यक्तिगत कौशल से होता है, जिसमें पूरा ध्यान लगता है और चिंतित आत्म-चेतना शांत हो जाती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both [A] and [R] are accurate, and [R] directly explains [A]: passive leisure lacks the high-challenge/high-skill balance needed to generate `flow` (`which produces apathy or boredom instead`).',
         teachingTakeaway:
           'Flow (`autotelic absorption`) occurs in the high-challenge × high-skill channel—not passive comfort.',
+        explanationHi:
+          'निष्क्रिय आराम में न बड़ी चुनौती होती है न कौशल का इस्तेमाल; flow तभी आता है जब दोनों ऊंचे स्तर पर हों और व्यक्ति पूरी तरह काम में डूब जाए।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Link',
@@ -1003,17 +1114,26 @@ const suite: CourseStudySuite = {
         topic: 'Unconditional Acceptance & Congruence (Carl Rogers 1961)',
         sourceAnchor: 'Carl R. Rogers (1961), On Becoming a Person',
         stem: 'In Carl Rogers’s *On Becoming a Person* (1961), how do “conditions of worth” block authentic selfhood, and how does “unconditional positive regard” restore growth?',
+        stemHi: 'Carl Rogers की किताब *On Becoming a Person* (1961) में ’conditions of worth’ सच्चे आत्म-विकास को कैसे रोकती हैं, और ’unconditional positive regard’ विकास को कैसे बहाल करती है?',
         options: [
           'Conditions of worth stimulate competitive Darwinian striving, whereas unconditional positive regard eliminates all personal standards and effort.',
           'Conditions of worth awaken the Superego’s healthy conscience, whereas unconditional positive regard indulges raw Id impulses.',
           'Conditions of worth arise from economic scarcity, whereas unconditional positive regard requires abolishing private property.',
           'Conditions of worth compel individuals to distrust their own organismic valuing process to win approval (`creating incongruence`), whereas unconditional positive regard offers safe acceptance that lets defensive masks drop.',
         ],
+        optionsHi: [
+          'Conditions of worth स्वस्थ प्रतिस्पर्धा जगाती हैं, जबकि unconditional positive regard सारे व्यक्तिगत मानकों और मेहनत को खत्म कर देती है।',
+          'Conditions of worth Superego के अच्छे विवेक को जगाती हैं, जबकि unconditional positive regard कच्ची Id इच्छाओं को बढ़ावा देती है।',
+          'Conditions of worth आर्थिक कमी से पैदा होती हैं, जबकि unconditional positive regard के लिए निजी संपत्ति खत्म करनी पड़ती है।',
+          'Conditions of worth लोगों को दूसरों की मंजूरी पाने के लिए अपनी भीतरी समझ पर शक करने को मजबूर करती हैं, जबकि unconditional positive regard ऐसा सुरक्षित स्वीकार देती है जिससे बनावटी मुखौटे उतर जाते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Rogers (1961) shows that conditional affection forces children to introject external standards over their authentic **organismic valuing process**, producing **incongruence**. **Unconditional positive regard** (`paired with congruence and empathy`) dissolves defensiveness so genuine self-change becomes possible.',
         teachingTakeaway:
           'Rogers’s paradox: “When I accept myself just as I am, then I can change.”',
+        explanationHi:
+          'Rogers (1961) बताते हैं कि शर्तों के साथ मिलने वाला प्यार हमें अपनी सच्ची भावनाओं से दूर कर देता है, जबकि बिना शर्त स्वीकार मिलने पर इंसान फिर से खुलकर विकसित होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Permissiveness Confusion',
@@ -1040,17 +1160,26 @@ const suite: CourseStudySuite = {
         topic: 'D-Needs, B-Values & Self-Actualization (Abraham Maslow 1968)',
         sourceAnchor: 'Abraham H. Maslow (1968), Toward a Psychology of Being',
         stem: 'Evaluate the following statements about Abraham Maslow’s *Toward a Psychology of Being* (`1968`):\nI. Deficiency needs (`D-needs`: physiological, safety, belonging, esteem) are driven by painful lack and cease motivating once satisfied.\nII. Being-values (`B-values`: truth, beauty, wholeness, justice) heighten vitality rather than extinguishing motivation upon engagement.\nIII. “Peak experiences” involve non-instrumental `B-cognition` marked by wonder and temporary transcendence of narrow ego-anxiety.\nIV. The “Jonah Complex” refers to the biological instinct for competitive aggression against weaker peers.\n\nWhich statements are **correct**?',
+        stemHi: 'Abraham Maslow की *Toward a Psychology of Being* (1968) के बारे में इन कथनों का मूल्यांकन करें:\nI. Deficiency needs (D-needs: शारीरिक, सुरक्षा, प्यार, सम्मान) किसी कमी से पैदा होती हैं और पूरा होने पर प्रेरित करना बंद कर देती हैं।\nII. Being-values (B-values: सत्य, सुंदरता, समग्रता, न्याय) जुड़ने पर प्रेरणा खत्म करने के बजाय जीवन का उत्साह बढ़ाते हैं।\nIII. ’Peak experiences’ में विस्मय और संकीर्ण अहंकार की चिंता से थोड़ी देर के लिए ऊपर उठना शामिल होता है।\nIV. ’Jonah Complex’ का मतलब कमजोर साथियों के खिलाफ आक्रामक प्रतिस्पर्धा की जैविक प्रवृत्ति है।\n\nकौन-से कथन सही हैं?',
         options: [
           'I, II, and III only',
           'I and IV only',
           'II and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II, और III',
+          'केवल I और IV',
+          'केवल II और III',
+          'I, II, III, और IV',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and III accurately summarize Maslow (1968). Statement IV is false: the **Jonah Complex** is not competitive aggression, but **the fear of one’s own greatness and highest possibilities** (`shrinking away from self-actualization`).',
         teachingTakeaway:
           'D-needs extinguish on satisfaction; B-values deepen on engagement; the **Jonah Complex** is fleeing one’s own highest potential.',
+        explanationHi:
+          'I, II और III Maslow (1968) के सही बिंदु हैं। IV गलत है क्योंकि Jonah Complex का मतलब अपनी ही महानता और ऊंची क्षमताओं से डरकर पीछे हटना है।',
         distractorAnalysis: {
           1: {
             trapName: 'Jonah Complex Misdefinition',
@@ -1077,17 +1206,26 @@ const suite: CourseStudySuite = {
         topic: 'Subtle Nuances in Rogers (1961) & Maslow (1968)',
         sourceAnchor: 'Carl Rogers (1961); Abraham Maslow (1968)',
         stem: 'Which statement exposes the **most accurate expert correction** to a common textbook misunderstanding of Maslow (1968) and Rogers (1961)?',
+        stemHi: 'कौन-सा कथन Maslow (1968) और Rogers (1961) के बारे में एक आम किताबी गलतफहमी को सबसे सटीक ढंग से सुधारता है?',
         options: [
           'Both Rogers and Maslow prove that human beings must satisfy 100% of physiological and esteem needs before any moral or artistic aspiration can emerge.',
           'Neither Rogers’s “fully functioning person” nor Maslow’s “self-actualizer” is a static, ego-obsessed state of perfection; both describe ongoing growth processes characterized by openness, spontaneity, and problem-centered devotion beyond the ego.',
           'Maslow insisted that peak experiences permanently eliminate ordinary human suffering and replace all D-needs forever.',
           'Rogers defined unconditional positive regard as agreeing verbally with every belief a client holds to avoid conflict.',
         ],
+        optionsHi: [
+          'Rogers और Maslow दोनों साबित करते हैं कि कोई भी नैतिक या कलात्मक इच्छा तभी उभर सकती है जब 100% शारीरिक और सम्मान की जरूरतें पूरी हो जाएं।',
+          'न तो Rogers का ’fully functioning person’ और न ही Maslow का ’self-actualizer’ कोई जड़ या आत्म-मुग्ध पूर्णता है; दोनों खुलापन, सहजता और अहंकार से परे समस्याओं को सुलझाने की एक निरंतर चलने वाली प्रक्रिया हैं।',
+          'Maslow ने जोर दिया कि peak experiences हमेशा के लिए साधारण इंसानी दुख को खत्म कर देते हैं और सारी D-needs की जगह ले लेते हैं।',
+          'Rogers ने unconditional positive regard को झगड़े से बचने के लिए मुवक्किल की हर बात में हां मिलाने के रूप में परिभाषित किया।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both Rogers (`“the good life is a process, not a state of being”`) and Maslow (`1968`, noting self-actualizers are **problem-centered** rather than ego-obsessed, and needs overlap rather than following rigid lockstep) reject narcissistic static perfectionism.',
         teachingTakeaway:
           'Humanistic self-actualization is **dynamic and self-transcending**, not rigid lockstep or self-centered vanity.',
+        explanationHi:
+          'दोनों विचारक आत्म-विकास को एक मंजिल नहीं बल्कि लगातार चलने वाली प्रक्रिया मानते हैं जो इंसान को अहंकार के बजाय दुनिया की समस्याओं से जोड़ती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rigid Pyramid Myth',
@@ -1118,17 +1256,26 @@ const suite: CourseStudySuite = {
         topic: 'Spiritual Freedom Through Flight: Jonathan Livingston Seagull (Bach 1970)',
         sourceAnchor: 'Richard Bach (1970), Jonathan Livingston Seagull (Macmillan)',
         stem: 'In Richard Bach’s *Jonathan Livingston Seagull* (1970), what philosophical contrast does Jonathan’s passion for flying represent against the “Breakfast Flock”?',
+        stemHi: 'Richard Bach की *Jonathan Livingston Seagull* (1970) में ’Breakfast Flock’ के मुकाबले Jonathan का उड़ने का जुनून किस दार्शनिक अंतर को दिखाता है?',
         options: [
           'Technical aerospace engineering versus ancient mythological superstition.',
           'Biological survival of the strongest predator versus altruistic self-sacrifice.',
           'Existential pursuit of perfection, spiritual freedom, and self-transcendence versus utilitarian conformity reduced to bare survival.',
           'Solitary romantic escapism that permanently rejects teaching or caring for other creatures.',
         ],
+        optionsHi: [
+          'तकनीकी एयरोस्पेस इंजीनियरिंग बनाम प्राचीन पौराणिक अंधविश्वास।',
+          'सबसे ताकतवर शिकारी के बचने का नियम बनाम निस्वार्थ बलिदान।',
+          'केवल पेट भरने तक सीमित उपयोगितावादी भीड़ की नकल के मुकाबले पूर्णता, आध्यात्मिक आजादी और खुद से आगे बढ़ने की अस्तित्ववादी खोज।',
+          'अकेला रोमांटिक पलायनवाद जो हमेशा के लिए दूसरों को सिखाने या उनकी परवाह करने से इनकार करता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'The Breakfast Flock treats flying solely as a chore for food scraps, banishing Jonathan when he seeks excellence for its own sake; flying reifies spiritual freedom and breaking self-imposed limits (`Bach 1970`).',
         teachingTakeaway:
           'Jonathan’s flight symbolizes disciplined self-transcendence beyond utilitarian herd conformity (`echoing Nietzsche/existential authenticity`).',
+        explanationHi:
+          'Breakfast Flock उड़ने को केवल मछली पाने का जरिया मानता है, जबकि Jonathan उसे अपनी सीमाएं तोड़कर आध्यात्मिक आजादी पाने का रास्ता बनाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Aviation Trap',
@@ -1155,17 +1302,26 @@ const suite: CourseStudySuite = {
         topic: 'Chiang’s Lesson & Jonathan’s Return (Bach 1970)',
         sourceAnchor: 'Richard Bach (1970), Jonathan Livingston Seagull',
         stem: 'In Parts Two and Three of *Jonathan Livingston Seagull* (1970), what decisive realizations complete Jonathan’s spiritual journey under Elder Chiang and upon returning to Earth?',
+        stemHi: '*Jonathan Livingston Seagull* (1970) के दूसरे और तीसरे भाग में, Elder Chiang के पास और धरती पर लौटकर Jonathan की आध्यात्मिक यात्रा को कौन-से बड़े बोध पूरा करते हैं?',
         options: [
           'Heaven is a distant star reachable only by physically faster wingbeats, and outcasts deserve permanent contempt.',
           'Disciplined practice is unnecessary once a gull memorizes Elder Chiang’s sacred scripture.',
           'Jonathan accepts worship from Fletcher Lynd Seagull as the divine “Son of the Great Gull” to rule the Flock.',
           'Heaven is not a place or time but perfection of being beyond self-imposed mental limits, and true freedom fulfills itself through compassionate love in returning to teach others—while refusing idol-worship.',
         ],
+        optionsHi: [
+          'स्वर्ग एक दूर का तारा है जहाँ केवल तेज पंख फड़फड़ाकर पहुंचा जा सकता है, और बहिष्कृत पक्षी हमेशा तिरस्कार के लायक हैं।',
+          'एक बार कोई पक्षी Elder Chiang का पवित्र ग्रंथ याद कर ले तो कड़े अभ्यास की कोई जरूरत नहीं रहती।',
+          'Jonathan भीड़ पर राज करने के लिए Fletcher से खुद को भगवान के रूप में पूजे जाने को स्वीकार कर लेता है।',
+          'स्वर्ग कोई जगह या समय नहीं बल्कि मानसिक सीमाओं से परे अस्तित्व की पूर्णता है, और सच्ची आजादी दूसरों को सिखाने के लिए करुणापूर्वक लौटने में पूरी होती है—वह भी मूर्ति-पूजा को नकारते हुए।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Elder Chiang teaches Jonathan that heaven is perfection (`moving at thought-speed when false limits fall`), yet Jonathan returns to Earth to share that freedom with Fletcher and the Outcasts—explicitly rejecting personal deification so every gull learns their own limitless nature.',
         teachingTakeaway:
           'Bach unites **Chiang’s non-local perfection** with **compassionate return** and **anti-authoritarian pedagogy**.',
+        explanationHi:
+          'Bach दिखाते हैं कि स्वर्ग मन की सीमाओं से परे पूर्णता है, लेकिन यह यात्रा तभी पूरी होती है जब Jonathan अहंकार और पूजा से बचते हुए प्यार से दूसरों को सिखाने लौटता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Spatial Heaven Literalism',
@@ -1192,17 +1348,26 @@ const suite: CourseStudySuite = {
         topic: 'Siddhartha’s Encounter with Gotama (Hesse 1951)',
         sourceAnchor: 'Hermann Hesse (1951), Siddhartha (New Directions)',
         stem: '**Assertion [A]:** In Hermann Hesse’s *Siddhartha* (1951), Siddhartha deeply reveres Gotama the Buddha’s awakened peace yet politely declines to join his *saṅgha* as a disciple.\n**Reason [R]:** Siddhartha recognizes that while a teacher can communicate conceptual doctrines and rules, no verbal teaching can transmit the unrepeatable, lived experience of awakening itself.\n\nChoose the correct option:',
+        stemHi: 'Assertion [A]: Hermann Hesse के *Siddhartha* (1951) में, Siddhartha बुद्ध (Gotama) की शांत प्रबुद्धता का गहरा सम्मान करता है लेकिन विनम्रता से उनके संघ में शामिल होने से मना कर देता है।\nReason [R]: Siddhartha समझता है कि एक गुरु सिद्धांत और नियम तो सिखा सकता है, लेकिन कोई भी शब्द ज्ञानोदय के सीधे, निजी अनुभव को दूसरे तक नहीं पहुंचा सकता।',
         options: [
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is false, but [R] is true.',
           '[A] is true, but [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Siddhartha’s dialogue with Gotama is the hinge of Hesse’s novel (`1951`): he honors Gotama’s personal enlightenment (`[A]`) while explaining directly to him why **no one finds salvation through a doctrine (`[R]`)**, unlike Govinda who remains bound to discipleship.',
         teachingTakeaway:
           'Hesse distinguishes **authentic realization (`untransferable`)** from **conceptual doctrine (`inherently one-sided and secondhand`)**.',
+        explanationHi:
+          'Hesse (1951) में Gotama और Siddhartha का संवाद यही बताता है कि मुक्ति किसी किताब या सिद्धांत से नहीं बल्कि खुद के जिए हुए अनुभव से मिलती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Causal Disconnect Error',
@@ -1229,17 +1394,26 @@ const suite: CourseStudySuite = {
         topic: 'The Full Circle of Siddhartha: Saṃsāra & Vasudeva’s River (Hesse 1951)',
         sourceAnchor: 'Hermann Hesse (1951), Siddhartha (New Directions)',
         stem: 'Consider the following statements on the spiritual arc of Hesse’s *Siddhartha* (`1951`):\nI. Extreme *śramaṇa* (`Samana`) self-mortification only numbs the ego temporarily, like an escape into intoxication, without dissolving craving permanently.\nII. Entering *saṃsāra* through Kamala, Kamaswami’s commerce, and heartbreak over his own son teaches Siddhartha humility and unconditional human compassion.\nIII. Listening with Vasudeva to the river reveals that time is an illusion and all joyful and sorrowful voices coexist in the unified syllable `Om`.\nIV. In his final message to Govinda, Siddhartha concludes that sensory *saṃsāra* must be despised as pure evil while awaiting a future *nirvāṇa* after death.\n\nWhich statements are **correct**?',
+        stemHi: 'Hesse के *Siddhartha* (1951) की आध्यात्मिक यात्रा के बारे में इन कथनों पर विचार करें:\nI. कठोर śramaṇa (Samana) तपस्या नशे की तरह अहंकार को केवल थोड़ी देर के लिए सुन्न करती है, पर तृष्णा को जड़ से नहीं मिटाती।\nII. Kamala, Kamaswami के व्यापार और अपने बेटे के दुख के जरिए saṃsāra में उतरना Siddhartha को विनम्रता और सच्ची मानवीय करुणा सिखाता है।\nIII. Vasudeva के साथ नदी को सुनने से पता चलता है कि समय एक भ्रम है और सुख-दुख की सभी आवाजें एक साथ ’Om’ में गूंजती हैं।\nIV. Govinda को अपने आखिरी संदेश में Siddhartha कहता है कि इंद्रियों वाले saṃsāra से नफरत करनी चाहिए और मरने के बाद के nirvāṇa का इंतजार करना चाहिए।\n\nकौन-से कथन सही हैं?',
         options: [
           'I and III only',
           'I, II, and III only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II, और III',
+          'केवल II और IV',
+          'I, II, III, और IV',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I, II, and III trace Hesse’s exact dialectic (`Samana critique → necessary descent into saṃsāra → Vasudeva’s timeless river`). Statement IV flatly contradicts Siddhartha’s climax, where he affirms **love for every stone and moment of *saṃsāra* here and now**.',
         teachingTakeaway:
           '*Siddhartha* culminates in **immanent reconciliation** (`love of the world as already whole`), not post-mortem world-hatred.',
+        explanationHi:
+          'I, II और III उपन्यास के सही पड़ाव हैं। कथन IV गलत है क्योंकि अंत में Siddhartha इस दुनिया के हर कण और पल से प्रेम करना सीख जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ascetic Neglect of Saṃsāra',
@@ -1266,17 +1440,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparative Literary Meaning: Bach (1970) vs. Hesse (1951)',
         sourceAnchor: 'Richard Bach (1970), Jonathan Livingston Seagull; Hermann Hesse (1951), Siddhartha',
         stem: 'When comparing *Jonathan Livingston Seagull* (`Bach 1970`) and *Siddhartha* (`Hesse 1951`) on the paradox of spiritual seeking and communication, which synthesis is **most philosophically accurate**?',
+        stemHi: 'आध्यात्मिक खोज और संवाद के विरोधाभास पर *Jonathan Livingston Seagull* (Bach 1970) और *Siddhartha* (Hesse 1951) की तुलना करने पर कौन-सा निष्कर्ष सबसे सही है?',
         options: [
           'Bach endorses strict obedience to elder social councils, whereas Hesse endorses lifelong obedience to Gotama’s monastic rules.',
           'Both works argue that language and systematic philosophy are completely sufficient to guarantee spiritual liberation without personal experience.',
           'Both works critique secondhand conformity and show that realization surpasses verbal dogma (`Jonathan refusing deification; Siddhartha telling Govinda words are one-sided`), while differing in emphasis: Bach dramatizes vertical mastery returning in compassionate pedagogy, whereas Hesse dramatizes circular immersion in saṃsāra culminating in Vasudeva’s silent listening.',
           'Bach promotes effortless wishful thinking without practice, whereas Hesse promotes permanent hatred of worldly love and family life.',
         ],
+        optionsHi: [
+          'Bach बड़े सामाजिक परिषदों की कड़ी आज्ञा मानने का समर्थन करते हैं, जबकि Hesse Gotama के मठ के नियमों का आजीवन पालन करने की वकालत करते हैं।',
+          'दोनों रचनाएं कहती हैं कि बिना निजी अनुभव के केवल भाषा और दर्शन ही आध्यात्मिक मुक्ति दिलाने के लिए काफी हैं।',
+          'दोनों रचनाएं अंधी नकल की आलोचना करती हैं और दिखाती हैं कि बोध शब्दों से परे है, लेकिन जोर में फर्क है: Bach ऊंची उड़ान के बाद करुणा से लौटने को दिखाते हैं, जबकि Hesse saṃsāra में उतरकर Vasudeva की नदी के मौन बोध को दिखाते हैं।',
+          'Bach बिना अभ्यास के कोरी कल्पना को बढ़ावा देते हैं, जबकि Hesse पारिवारिक जीवन और सांसारिक प्यार से हमेशा की नफरत सिखाते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option C captures both the deep convergence (`anti-dogmatism, experiential transformation, culminating in love/compassion`) and the structural contrast (`Bach’s vertical aerodynamic mastery + return vs. Hesse’s circular immersion + river receptivity`).',
         teachingTakeaway:
           'Bach (`transcend + return in love`) and Hesse (`descend into saṃsāra + awaken in river’s present wholeness`) offer complementary literary blueprints of meaning.',
+        explanationHi:
+          'दोनों ही किताबें उधार के सिद्धांतों को नकारती हैं और प्रेम/करुणा तक पहुंचती हैं, बस एक का रास्ता अनुशासन व वापसी का है तो दूसरे का जीवन-चक्र में डूबकर जागने का।',
         distractorAnalysis: {
           0: {
             trapName: 'Conformity Inversion',
@@ -1307,17 +1490,26 @@ const suite: CourseStudySuite = {
         topic: 'Freedom from the Known & Conditioning (Krishnamurti 1969, Chs. 1–2)',
         sourceAnchor: 'J. Krishnamurti (1969), Freedom from the Known, Chs. 1–2',
         stem: 'In *Freedom from the Known* (`1969, Chs. 1–2`), what does J. Krishnamurti mean by urging us to be free from “the known,” and what kind of knowledge does he NOT reject?',
+        stemHi: '*Freedom from the Known* (1969, Chs. 1–2) में J. Krishnamurti के इस आग्रह का क्या मतलब है कि हमें ’the known’ से आजाद होना चाहिए, और वे किस तरह के ज्ञान को खारिज नहीं करते?',
         options: [
           'He demands erasing scientific, linguistic, and practical memory completely so humans return to pre-verbal infancy.',
           'He urges replacing Western scientific traditions with strict adherence to ancient Indian scriptures and gurus.',
           'He claims human beings should follow whatever social convention maximizes economic security and tribal harmony.',
           'He exposes **psychological conditioning** (`stored hurts, status-seeking, inherited beliefs, and authority`) as repetitive conflict, while affirming **technical/factual knowledge** needed for daily living.',
         ],
+        optionsHi: [
+          'वे वैज्ञानिक, भाषाई और व्यावहारिक याददाश्त को पूरी तरह मिटाने की मांग करते हैं ताकि इंसान बिना शब्दों वाले बचपन में लौट जाए।',
+          'वे पश्चिमी विज्ञान की जगह प्राचीन भारतीय ग्रंथों और गुरुओं के कड़े पालन को लाने का आग्रह करते हैं।',
+          'वे दावा करते हैं कि इंसानों को हर उस सामाजिक रिवाज का पालन करना चाहिए जिससे आर्थिक सुरक्षा मिले।',
+          'वे मनोवैज्ञानिक कंडीशनिंग (पुरानी चोटें, रुतबे की चाह, उधार की मान्यताएं और सत्ता) को लगातार संघर्ष की जड़ बताते हैं, जबकि रोजमर्रा के जीवन के लिए जरूरी तकनीकी और तथ्यात्मक ज्ञान को स्वीकार करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Krishnamurti (`1969, Chs. 1–2`) carefully distinguishes **factual/technological knowledge** (`essential for driving, language, science`) from **psychological accumulation (“the known”)**—conditioned fear, comparison, and secondhand spiritual authority that block present freedom.',
         teachingTakeaway:
           'Krishnamurti critiques **psychological time and conditioning**, never practical or scientific competence.',
+        explanationHi:
+          'Krishnamurti (1969) साफ करते हैं कि गाड़ी चलाने या विज्ञान के लिए जरूरी तथ्यात्मक ज्ञान तो चाहिए, पर मन को बांधने वाले मनोवैज्ञानिक बोझ (’the known’) से मुक्ति जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Amnesia Caricature',
@@ -1344,17 +1536,26 @@ const suite: CourseStudySuite = {
         topic: '“The Observer Is the Observed” (Krishnamurti 1969, Ch. 2)',
         sourceAnchor: 'J. Krishnamurti (1969), Freedom from the Known, Ch. 2',
         stem: 'Krishnamurti (`1969, Ch. 2`) argues that willpower-based inner suppression fails to bring silence. Let `O` denote the censoring “observer” (`idealizing ego`), `E` denote the unwanted emotion (`“the observed”`, e.g., anger/fear), and `T` denote “conditioned thought/memory.” Which formal diagnosis captures Krishnamurti’s insight?',
+        stemHi: 'Krishnamurti (1969, Ch. 2) कहते हैं कि इच्छाशक्ति से दबाने पर शांति नहीं मिलती। मान लीजिए O का मतलब है सेंसर करने वाला ’observer’, E का मतलब है अनचाही भावना (’the observed’, जैसे गुस्सा), और T का मतलब है ’conditioned thought/memory’। कौन-सा सूत्र उनकी बात को सही पकड़ता है?',
         options: [
           'Since `(O ∈ T) ∧ (E ∈ T)` and the illusion of `O ≠ E` sustains conflict, direct awareness realizing `O = E` (`observer IS observed`) collapses inner division without effortful suppression.',
           'Since `O ∉ T` (`the observer is an eternal pure soul untouched by memory`), `O` must use strict meditative force to destroy `E`.',
           'Since `E ∉ T`, anger is purely biological and can only be removed by pharmacological sedation.',
           'Since `O ≠ E` permanently, inner war is the highest form of spiritual discipline.',
         ],
+        optionsHi: [
+          'चूंकि (O ∈ T) ∧ (E ∈ T) और O ≠ E का भ्रम ही संघर्ष को जिंदा रखता है, इसलिए सीधे यह देख लेना कि O = E (observer ही observed है) बिना किसी जोर-जबरदस्ती के भीतरी बंटवारे को खत्म कर देता है।',
+          'चूंकि O ∉ T (observer यादों से अछूती एक शाश्वत शुद्ध आत्मा है), इसलिए O को ध्यान के बल से E को नष्ट कर देना चाहिए।',
+          'चूंकि E ∉ T, गुस्सा पूरी तरह जैविक है और इसे केवल दवाओं से शांत किया जा सकता है।',
+          'चूंकि O ≠ E हमेशा के लिए सच है, इसलिए भीतरी युद्ध ही आध्यात्मिक अनुशासन का सबसे ऊंचा रूप है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Ch. 2, Krishnamurti dismantles the illusion that the censoring “I” (`O`) stands outside conditioned thought (`T`): both the judge and the judged emotion belong to conditioned thought (`O = E`). Seeing this identity directly ends the conflict between controller and controlled.',
         teachingTakeaway:
           'When `Observer = Observed` is seen directly (`choiceless awareness`), the war between “what is” and “what should be” ceases.',
+        explanationHi:
+          'Krishnamurti दिखाते हैं कि सुधारने वाला ’मैं’ (O) और गुस्सा (E) दोनों एक ही कंडीशंड विचार (T) के हिस्से हैं; यह सच दिखते ही भीतर की लड़ाई शांत हो जाती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Dualistic Pure-Soul Controller',
@@ -1381,17 +1582,26 @@ const suite: CourseStudySuite = {
         topic: 'Basics of Zen Existence: Satori & Kōan (Suzuki & Jung 1948, Chs. 2, 6, 7)',
         sourceAnchor: 'D. T. Suzuki & C. G. Jung (1948), An Introduction to Zen Buddhism, Chs. 2, 6, 7',
         stem: 'Evaluate the following statements about Zen Buddhism as presented in *An Introduction to Zen Buddhism* (`Suzuki & Jung 1948, Chs. 2, 6, 7`):\nI. *Satori* is an alogical, sudden intuitive insight that transforms one’s perception of everyday life rather than inducing blank, world-denying trance.\nII. A *kōan* (`such as “What is the sound of one hand?”`) functions to exhaust dualistic, conceptual intellect so a non-dual breakthrough can occur.\nIII. Zen prioritizes direct, living realization beyond blind dependence on scripture and syllogistic dogma.\nIV. *Satori* requires permanently abandoning ordinary activities like eating, working, and conversing.\n\nWhich statements are **correct**?',
+        stemHi: '*An Introduction to Zen Buddhism* (Suzuki & Jung 1948, Chs. 2, 6, 7) में बताए गए Zen Buddhism के बारे में इन कथनों का मूल्यांकन करें:\nI. Satori एक तर्क-परे, अचानक होने वाली अंतर्दृष्टि है जो किसी खाली समाधि के बजाय रोजमर्रा के जीवन को देखने का नजरिया बदल देती है।\nII. Kōan (जैसे ’एक हाथ की ताली की आवाज क्या है?’) का काम तार्किक बुद्धि को थकाना है ताकि एक अद्वैत बोध घट सके।\nIII. Zen शास्त्रों और तर्कों पर अंधी निर्भरता के बजाय सीधे, जीवंत बोध को प्राथमिकता देता है।\nIV. Satori के लिए खाने, काम करने और बात करने जैसी साधारण गतिविधियों को हमेशा के लिए छोड़ना जरूरी है।\n\nकौन-से कथन सही हैं?',
         options: [
           'I and IV only',
           'I, II, and III only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल I, II, और III',
+          'केवल II और IV',
+          'I, II, III, और IV',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I, II, and III summarize Suzuki’s Chs. 2, 6, and 7 accurately (`alogical intuitive insight, kōan shattering intellect, direct pointing beyond scripture`). Statement IV is false because **affirmation of ordinary everyday existence** is a defining mark of *satori*.',
         teachingTakeaway:
           'Zen *satori* is **everyday-life affirmation (`chop wood, carry water`)**, never quietistic withdrawal or dead trance.',
+        explanationHi:
+          'I, II और III Suzuki के सही विचार हैं। कथन IV गलत है क्योंकि Zen satori साधारण दैनिक जीवन से भागने के बजाय उसे ही पूरी जीवंतता से जीने का नाम है।',
         distractorAnalysis: {
           0: {
             trapName: 'Quietistic Withdrawal Stereotype',
@@ -1418,17 +1628,26 @@ const suite: CourseStudySuite = {
         topic: 'Psychoanalysis vs. Zen Derepression (Erich Fromm 1957, Chs. 4–6)',
         sourceAnchor: 'Erich Fromm (1957), Psychoanalysis and Zen Buddhism, Chs. 4–6',
         stem: '**Assertion [A]:** Erich Fromm (`1957, Chs. 4–6`) argues that humanistic psychoanalysis and Zen Buddhism converge on dismantling repression caused by society’s “social filter,” yet Zen aims at a more radical transformation than ordinary clinical cure.\n**Reason [R]:** While conventional psychoanalysis often stops at partial derepression to restore social adjustment (`relieving neurotic symptoms`), Zen *satori* seeks total derepression—dissolving the subject–object split and overcoming alienation from reality itself.\n\nChoose the correct option:',
+        stemHi: 'Assertion [A]: Erich Fromm (1957, Chs. 4–6) तर्क देते हैं कि humanistic psychoanalysis और Zen Buddhism दोनों समाज के ’social filter’ से होने वाले दमन को तोड़ने पर सहमत हैं, फिर भी Zen आम इलाज से कहीं बड़े बदलाव का लक्ष्य रखता है।\nReason [R]: जहाँ पारंपरिक मनोचिकित्सा अक्सर लक्षणों से राहत देकर समाज में ढलने तक रुक जाती है, वहीं Zen satori पूर्ण derepression चाहता है—जिससे विषय-वस्तु (subject-object) का बंटवारा ही खत्म हो जाए।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In Chs. 4–6, Fromm critiques the “pathology of normalcy” created by society’s linguistic/logical **social filter** (`[A]`) and explains that whereas standard therapy stops at functional social adjustment, Zen *satori* pushes derepression to full non-dual awakening (`[R]`).',
         teachingTakeaway:
           'Fromm bridges West and East via **derepression**: dismantling the **social filter** (`language, logic, taboos`) toward non-dual well-being.',
+        explanationHi:
+          'Fromm (1957) दिखाते हैं कि दोनों ही दबे हुए सच को बाहर लाते हैं, लेकिन Zen केवल कामचलाऊ सामाजिक फिटनेस के बजाय पूरे अहंकार के अलगाव को मिटाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Structural Link Blindness',
@@ -1455,17 +1674,26 @@ const suite: CourseStudySuite = {
         topic: 'Jung’s Warning & East–West Dialogue (Suzuki & Jung 1948; Fromm 1957)',
         sourceAnchor: 'D. T. Suzuki & C. G. Jung (1948), Foreword & Chs. 2, 6, 7; Erich Fromm (1957), Chs. 4–6',
         stem: 'Which nuanced insight captures **C. G. Jung’s (1948) psychological dialogue with D. T. Suzuki** on Zen *satori* alongside **Erich Fromm’s (1957)** humanistic approach?',
+        stemHi: 'Erich Fromm (1957) के मानवतावादी दृष्टिकोण के साथ-साथ Zen satori पर D. T. Suzuki के साथ C. G. Jung (1948) के मनोवैज्ञानिक संवाद को कौन-सा कथन सबसे सही दिखाता है?',
         options: [
           'Jung claimed Westerners can instantly attain *satori* merely by imitating Japanese meditation postures and abandoning Western psychology.',
           'Jung argued *satori* is an ordinary Freudian hysterical hallucination caused by repressed Oedipal guilt.',
           'Jung rejected any meaningful parallel between Zen awakening and Western analytical psychology, calling *satori* purely superstitious.',
           'Jung recognized *satori* as a profound breakthrough into psychic wholeness (`paralleling individuation and overcoming ego-isolation`), while cautioning Westerners against superficial imitation of Eastern forms without genuinely confronting their own unconscious shadow.',
         ],
+        optionsHi: [
+          'Jung ने दावा किया कि पश्चिमी लोग केवल जापानी ध्यान मुद्राओं की नकल करके और पश्चिमी मनोविज्ञान छोड़कर तुरंत satori पा सकते हैं।',
+          'Jung ने तर्क दिया कि satori दबे हुए Oedipal अपराधबोध से पैदा होने वाला एक साधारण मानसिक भ्रम है।',
+          'Jung ने Zen बोध और पश्चिमी मनोविज्ञान के बीच किसी भी समानता को खारिज करते हुए satori को कोरा अंधविश्वास कहा।',
+          'Jung ने satori को मानसिक समग्रता (individuation जैसा) की एक गहरी छलांग माना, लेकिन पश्चिमी लोगों को आगाह किया कि वे अपने अचेतन की ईमानदार जांच किए बिना पूर्वी तरीकों की ऊपरी नकल न करें।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In his celebrated Foreword to Suzuki’s *An Introduction to Zen Buddhism* (`1948`), Jung honors *satori* as an authentic transformation of consciousness comparable to **individuation**, yet famously warns Westerners not to ape Eastern techniques superficially as an escape from Western psychological integration.',
         teachingTakeaway:
           'True East–West dialogue (`Jung 1948; Fromm 1957`) respects Zen’s depth while insisting on honest psychological integration rather than exotic imitation.',
+        explanationHi:
+          'Jung (1948) Zen की गहराई का सम्मान करते हैं, लेकिन चेतावनी देते हैं कि बिना अपने भीतरी अंधेरे का सामना किए किसी दूसरी संस्कृति के तरीकों की नकल करना बेकार है।',
         distractorAnalysis: {
           0: {
             trapName: 'Exotic Imitation Trap',
@@ -1496,6 +1724,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Existentialism & Three Theories of Human Nature',
         instruction: 'Match each thinker/concept in Column A with its defining philosophical thesis in Column B.',
+        instructionHi:
+          'Column A के हर विचारक/concept को Column B के उसके मुख्य दार्शनिक सिद्धांत से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Core Philosophical Thesis',
         pairs: [
@@ -1504,30 +1734,40 @@ const suite: CourseStudySuite = {
             left: 'Thomas Flynn (2006) — Existentialism',
             right: 'Existence precedes essence: humans forge meaning through subjective commitment, anguish, and authenticity',
             rationale: 'Flynn (`Chs. 1–4`) synthesizes existentialism’s anti-essentialist priority of lived choice and responsibility.',
+            rationaleHi:
+              'Flynn (2006) के अनुसार existentialism में व्यक्ति पहले आता है और अपनी पसंद व जिम्मेदारी से अर्थ बनाता है।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Karl Marx (`Ch. 9`) — Gattungswesen',
             right: 'Humans are cooperative creative producers whose essence is fractured by fourfold alienation under wage labor',
             rationale: 'Stevenson et al. (`Ch. 9`) show how capitalist commodification alienates workers from product, activity, species-being, and peers.',
+            rationaleHi:
+              'Marx (Ch. 9) दिखाते हैं कि पूंजीवादी मजदूरी इंसान की सहयोगी रचनात्मक प्रकृति (Gattungswesen) को चार तरह से पराया बनाती है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Sigmund Freud (`Ch. 10`) — Tripartite Psyche',
             right: 'Conscious ego mediates between unconscious id drives and internalized superego norms under psychic determinism',
             rationale: 'Stevenson et al. (`Ch. 10`) trace neurosis and civilization to repressed drives (`Eros/Thanatos`) and intrapsychic conflict.',
+            rationaleHi:
+              'Freud (Ch. 10) में ego अचेतन id की इच्छाओं और superego के नियमों के बीच झूलता रहता है।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Charles Darwin (`Ch. 12`) — Natural Selection',
             right: 'Biological variation and differential reproductive success explain human traits without cosmic teleology',
             rationale: 'Stevenson et al. (`Ch. 12`) anchor evolutionary continuity and evolved altruism while rejecting Social Darwinism.',
+            rationaleHi:
+              'Darwin (Ch. 12) बिना किसी दैवीय योजना के variation और selection से मानवीय गुणों का विकास समझाते हैं।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Mauvaise Foi (Bad Faith)',
             right: 'Self-deception pretending one’s fixed temperament or social role removes free responsibility',
             rationale: 'Existentialists (`Flynn 2006`) expose deterministic excuses as fleeing the anguish of freedom.',
+            rationaleHi:
+              'Mauvaise Foi (Bad Faith) का मतलब अपनी आजादी की जिम्मेदारी से बचने के लिए स्वभाव या समाज का बहाना बनाना है।',
           },
         ],
       },
@@ -1537,6 +1777,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Positive & Humanistic Psychology Concepts',
         instruction: 'Match each Unit 2 concept or theorist in Column A with its exact psychological mechanism in Column B.',
+        instructionHi:
+          'Unit 2 के हर concept या विचारक को Column B की उसकी सही मनोवैज्ञानिक प्रक्रिया से मिलाएं।',
         columnAHeader: 'Theorist / Term',
         columnBHeader: 'Psychological Mechanism',
         pairs: [
@@ -1545,30 +1787,40 @@ const suite: CourseStudySuite = {
             left: 'Seligman & Csikszentmihalyi (2000)',
             right: 'Three-pillar science of flourishing (`subjective experience, character traits, civic institutions`) beyond pathology',
             rationale: 'Their 2000 *American Psychologist* manifesto shifts psychology from disease-only repair to strengths and optimal functioning.',
+            rationaleHi:
+              'Seligman & Csikszentmihalyi (2000) मनोविज्ञान को केवल बीमारी से आगे बढ़ाकर तीन स्तंभों पर खुशहाली का विज्ञान बनाते हैं।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Flow (`Autotelic Experience`)',
             right: 'Effortless, ego-quiet absorption occurring when high personal skill meets high situational challenge',
             rationale: 'Distinguished from passive hedonic leisure (`which lacks skill-challenge stretch`) and anxiety (`challenge > skill`).',
+            rationaleHi:
+              'Flow वह मग्न अवस्था है जब बड़ी चुनौती और ऊंचा कौशल मिलते हैं, जिससे अहंकार की चिंता शांत हो जाती है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Carl Rogers (1961) — Unconditional Positive Regard',
             right: 'Non-judgmental acceptance dissolving introjected conditions of worth so organismic valuing resumes',
             rationale: 'Together with congruence and empathy, unconditional acceptance enables becoming a **fully functioning person**.',
+            rationaleHi:
+              'Rogers (1961) की Unconditional Positive Regard बाहरी शर्तों को हटाकर व्यक्ति को अपने असली अनुभव से जोड़ती है।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Abraham Maslow (1968) — D-Needs vs. B-Values',
             right: 'Deficit motivations extinguished upon satisfaction versus Being-values (`truth, beauty, wholeness`) that deepen vitality',
             rationale: 'Distinguishes instrumental deficit-striving (`D-cognition`) from growth-oriented appreciation (`B-cognition`).',
+            rationaleHi:
+              'Maslow (1968) में D-needs पूरा होने पर रुक जाती हैं, जबकि B-values जुड़ने पर जीवन को और गहरा करते हैं।',
           },
           {
             id: 'u2_m1_p5',
             left: 'The Jonah Complex (`Maslow 1968`)',
             right: 'Fear of one’s own highest capacities and greatness that sabotages self-actualization',
             rationale: 'Explains why individuals shrink back into safe mediocrity even when D-needs are met.',
+            rationaleHi:
+              'Jonah Complex का मतलब अपनी ही सबसे ऊंची क्षमताओं और महानता से डरकर औसत दर्जे में छिप जाना है।',
           },
         ],
       },
@@ -1578,6 +1830,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Narrative Symbols & Philosophical Stations in Bach & Hesse',
         instruction: 'Match each literary figure or symbol in Column A with its philosophical role in Column B.',
+        instructionHi:
+          'Column A के हर साहित्यिक पात्र या प्रतीक को Column B के उसके दार्शनिक रोल से मिलाएं।',
         columnAHeader: 'Literary Element',
         columnBHeader: 'Philosophical Significance',
         pairs: [
@@ -1586,30 +1840,40 @@ const suite: CourseStudySuite = {
             left: 'The Breakfast Flock (`Bach 1970`)',
             right: 'Utilitarian herd conformity reducing flight strictly to scavenging food and fearing exile',
             rationale: 'Represents conventional survival-bound existence that Jonathan transcends through disciplined flight.',
+            rationaleHi:
+              'Breakfast Flock केवल खाना ढूंढने और बहिष्कार से डरने वाली उपयोगितावादी भीड़ की नकल का प्रतीक है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Elder Chiang & Jonathan’s Return (`Bach 1970`)',
             right: 'Perfection beyond space-time limits fulfilled through compassionate return to teach Earth-bound outcasts',
             rationale: 'Shows Bach’s spiritual freedom is completed in love (`teaching Fletcher`) while rejecting guru idol-worship.',
+            rationaleHi:
+              'Elder Chiang समय-स्थान से परे पूर्णता सिखाते हैं, जो Jonathan के धरती पर लौटकर सिखाने के प्यार में पूरी होती है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Gotama vs. Siddhartha (`Hesse 1951`)',
             right: 'Honoring an enlightened teacher’s peace while refusing secondhand doctrine that cannot replace direct realization',
             rationale: 'Marks the pivot separating Govinda’s faithful discipleship from Siddhartha’s autonomous plunge into life.',
+            rationaleHi:
+              'Gotama से मिलकर Siddhartha गुरु का सम्मान तो करता है, पर उधार के सिद्धांतों के बजाय खुद का अनुभव चुनता है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Kamala, Kamaswami & The Son (`Hesse 1951`)',
             right: 'Worldly *saṃsāra* exposing greed and pride while teaching raw vulnerability and fatherly compassion',
             rationale: 'Completes Siddhartha’s full circle beyond sterile asceticism into lived human solidarity.',
+            rationaleHi:
+              'Kamala, Kamaswami और बेटे का अनुभव Siddhartha का अहंकार तोड़कर उसमें सच्ची मानवीय करुणा जगाता है।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Vasudeva & The River (`Hesse 1951`)',
             right: 'Silent listening revealing timeless simultaneity (`Om`) where *saṃsāra* and *nirvāṇa* unite in love',
             rationale: 'Dissolves one-sided verbal dualisms and anxious future-seeking into present wholeness.',
+            rationaleHi:
+              'Vasudeva की नदी दिखाती है कि समय के पार ’Om’ की गूंज में saṃsāra और nirvāṇa एक ही हैं।',
           },
         ],
       },
@@ -1619,6 +1883,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Deconditioning, Depth Psychology & Zen Awakening',
         instruction: 'Match each spiritual-psychological concept in Column A with its exact theoretical characterization in Column B.',
+        instructionHi:
+          'Column A के हर आध्यात्मिक-मनोवैज्ञानिक concept को Column B की उसकी सटीक व्याख्या से मिलाएं।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Theoretical Characterization',
         pairs: [
@@ -1627,30 +1893,40 @@ const suite: CourseStudySuite = {
             left: 'The Known (`Krishnamurti 1969`)',
             right: 'Psychological memory, cultural conditioning, and spiritual authority blocking fresh present awareness',
             rationale: 'Separated sharply from practical/technical memory; liberation requires seeing conditioning without method.',
+            rationaleHi:
+              'Krishnamurti का ’The Known’ वह मनोवैज्ञानिक याददाश्त और कंडीशनिंग है जो वर्तमान को ताजगी से देखने से रोकती है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Observer Is the Observed (`Krishnamurti 1969`)',
             right: 'Collapse of the illusory inner censor fighting emotion, ending conflict in unmanufactured silence',
             rationale: 'Since the controller is made of conditioned thought, observing without division dissolves inner noise.',
+            rationaleHi:
+              'Observer Is the Observed का मतलब है कि भावना से लड़ने वाला सेंसर खुद विचार का ही हिस्सा है, यह दिखते ही संघर्ष रुकता है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Satori (`Suzuki 1948`)',
             right: 'Sudden, alogical, non-dual awakening transforming ordinary everyday life rather than inducing blank trance',
             rationale: 'Ch. 6 characterizes *satori* by intuitive clarity, authoritativeness, momentariness, and affirmation of life.',
+            rationaleHi:
+              'Suzuki (1948) के अनुसार Satori तर्क से परे अचानक होने वाला बोध है जो साधारण जीवन को ही रोशन करता है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Kōan (`Suzuki 1948`)',
             right: 'Paradoxical problem exhausting rationalizing intellect until egoic dualism shatters',
             rationale: 'Ch. 7 shows how *kōans* block conceptual evasion to precipitate direct *satori*.',
+            rationaleHi:
+              'Kōan एक ऐसी पहेली है जो तार्किक दिमाग को थकाकर द्वैत को तोड़ती है और सीधे satori की ओर ले जाती है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Social Filter & Derepression (`Fromm 1957`)',
             right: 'Language, logic, and taboos repressing full humanity, which humanistic therapy and Zen progressively dismantle',
             rationale: 'Chs. 4–6 bridge psychoanalysis and Zen via overcoming alienation and the subject–object split.',
+            rationaleHi:
+              'Fromm (1957) बताते हैं कि भाषा और वर्जनाओं का social filter इंसान को दबाता है, जिसे therapy और Zen हटाते हैं।',
           },
         ],
       },
@@ -1667,6 +1943,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Explain what existentialism means by “existence precedes essence,” and clarify why existential “subjectivity” (`Flynn 2006, Chs. 1–4`) does not imply arbitrary moral relativism.',
+        questionHi:
+          'अस्तित्ववाद में ’existence precedes essence’ का क्या मतलब है, और स्पष्ट करें कि अस्तित्ववादी ’subjectivity’ (Flynn 2006, Chs. 1–4) का मतलब मनमाना moral relativism क्यों नहीं है।',
         keyTermsToInclude: [
           'Existence precedes essence',
           'Subjectivity / inward appropriation',
@@ -1681,6 +1959,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Existentialism: A Very Short Introduction* (`2006, Chs. 1–4`), **Thomas Flynn** explains Sartre’s core thesis **“existence precedes essence”** as a direct inversion of classical metaphysics. Whereas a crafted tool (`like a paper-knife`) has a pre-established design (`essence`) before existing, human beings first appear in the world as concrete consciousnesses and **define who they become through free choices and projects**. There is no pre-written cosmic script excusing our actions—leading to **anguish** before responsibility and tempting us into **bad faith (`mauvaise foi`)** or crowd conformity (`das Man`).\n\nCrucially, existential **subjectivity** does not mean “whatever I wish is true.” First, following Kierkegaard, subjectivity means that existential truths (`how to live, commit, and die`) remain empty abstractions unless personally appropriated in inwardness—without denying empirical or logical facts. Second, Sartre insists that in choosing for myself, **I legislate an image of humanity for all** (`Existentialism is a Humanism`). Because I am radically accountable for every act and cannot hide behind excuses, existential subjectivity demands stricter responsibility than comfortable relativism.',
+        simpleAnswerHi:
+          'Flynn (2006, Chs. 1–4) बताते हैं कि किसी चाकू या मेज की तरह इंसान पहले से तय उद्देश्य (essence) लेकर पैदा नहीं होता, बल्कि वह पहले दुनिया में आता है (existence) और बाद में अपने चुनावों से अपनी पहचान गढ़ता है। यहाँ ’subjectivity’ का मतलब यह नहीं कि जो मन में आए वह सही है (anything goes relativism)। बल्कि Kierkegaard की आंतरिक निष्ठा और Sartre की वैश्विक जिम्मेदारी दिखाती है कि जब हम कोई चुनाव करते हैं तो पूरी मानवता के लिए एक उदाहरण रखते हैं, और परिस्थितियों का बहाना बनाना (bad faith) अपनी जिम्मेदारी से भागना है।',
         examinerNote:
           'Award full credit for explicitly distinguishing **existential subjectivity (`lived commitment + universal responsibility`)** from **epistemic or “anything goes” relativism**, citing `Flynn (2006, Chs. 1–4)`.',
         sourceAnchor: 'Thomas Flynn (2006), Existentialism: A Very Short Introduction, Chs. 1–4',
@@ -1692,6 +1972,8 @@ const suite: CourseStudySuite = {
         length: 'Long',
         marksLabel: '20 Marks · 900–1,200 words',
         question: 'Critically evaluate how **Marx (Ch. 9), Freud (Ch. 10), and Darwin (Ch. 12)** in *Twelve Theories of Human Nature* (`Stevenson, Haberman & Wright 2012`) challenge existentialist claims of radical human freedom and self-authored meaning (`Flynn 2006, Chs. 1–4`). Can existentialism survive their critique?',
+        questionHi:
+          '*Twelve Theories of Human Nature* (Stevenson, Haberman & Wright 2012) में Marx (Ch. 9), Freud (Ch. 10) और Darwin (Ch. 12) किस तरह अस्तित्ववाद की आजादी और खुद के गढ़े अर्थ (Flynn 2006) को चुनौती देते हैं? क्या अस्तित्ववाद उनकी आलोचना के बाद भी टिक सकता है?',
         keyTermsToInclude: [
           'Existence precedes essence & situated freedom',
           'Species-being (`Gattungswesen`) & fourfold alienation',
@@ -1709,6 +1991,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Framing the Unit 1 Tension\nThe central philosophical drama of Unit 1 pits **existentialism’s insistence on radical subjective freedom** (`Thomas Flynn 2006, Chs. 1–4`) against **three towering naturalistic and historical critiques of human autonomy** reconstructed by **Stevenson, Haberman & Wright (2012)**: **Karl Marx (`Ch. 9`)**, **Sigmund Freud (`Ch. 10`)**, and **Charles Darwin (`Ch. 12`)**. While existentialism places meaning inside free self-definition, Marx, Freud, and Darwin reveal deep economic, unconscious, and evolutionary forces shaping human consciousness from beneath.\n\n### 2. Existentialism’s Core Claim (`Flynn 2006, Chs. 1–4`)\nFor existentialists (`Kierkegaard, Heidegger, Sartre, Beauvoir`), **existence precedes essence**: humans lack an antecedent blueprint (`human nature`) dictating purpose. Meaning arises solely when an individual steps out of anonymous crowd drift (`Heidegger’s das Man`) and owns their concrete choices amid **anguish (`Angst`)**. To blame class, temperament, or upbringing for present cowardice constitutes **bad faith (`mauvaise foi`)**—treating free consciousness as an inert physical object.\n\n### 3. The Three Challenges to Radical Autonomy (`Stevenson et al. 2012`)\n**(a) Karl Marx (`Ch. 9` — The Economic Basis of Human Nature):** Marx counters that consciousness never floats above material conditions (`social being determines consciousness`). Humanity’s **species-being (`Gattungswesen`)**—free, cooperative, creative transformation of nature—is structurally mutilated under capitalism through **fourfold alienation**: estrangement from the **product**, the **act of production**, **human essence**, and **other workers**. Telling an exhausted assembly-line worker to invent authentic meaning privately ignores the material structures reproducing powerlessness (`false consciousness`).\n\n**(b) Sigmund Freud (`Ch. 10` — The Unconscious Basis of Mind):** Freud undermines existentialism’s faith in lucid self-reflection (`psychic determinism`). Beneath conscious choice, the pleasure-seeking **id**, reality-testing **ego**, and punitive **superego** wage perpetual conflict. Repressed childhood traumas and instinctual drives (`Eros` and `Thanatos`) silently steer seemingly “free” decisions, resurfacing in dreams, slips, and neuroses.\n\n**(c) Charles Darwin (`Ch. 12` — Evolutionary Naturalism):** Darwin strips away cosmic exceptionalism: *Homo sapiens* evolved via **heritable variation and differential reproductive success (`natural selection`)** in full continuity with animals. Emotions, kinship sympathy, and status-striving evolved as adaptive survival mechanisms—suggesting that our hunger for “transcendent meaning” may reflect evolved social instincts rather than metaphysical freedom. (`Yet Stevenson et al. stress that Darwinism never implies Social Darwinism, which commits the Is–Ought fallacy`).\n\n### 4. Critical Evaluation: Can Existentialism Survive?\nA naive caricature of unlimited Sartrean willpower *cannot* survive Marx, Freud, and Darwin: humans are undeniably embodied primates shaped by unconscious defenses and class relations. However, **mature existentialism (`Flynn 2006, Chs. 1–4; Beauvoir; later Sartre`) survives by redefining freedom as *situated freedom***:\n- **Against Darwinian Reductionism:** Darwin actually *confirms* existentialism’s anti-essentialist premise—nature has **no pre-written cosmic teleology**! Moreover, knowing *how* our brains evolved does not dictate *what values* we ought to endorse (`Hume’s Is–Ought gap`).\n- **Against Freudian Fatalism:** Even acknowledging unconscious defenses (`Ch. 10`), therapy itself presupposes that bringing unconscious patterns into **reflective awareness** restores agency (`Sartre’s critique of mechanical censorship`).\n- **In Dialogue with Marx:** Later existentialists (`Sartre, Beauvoir`) integrate Marxian structural realism: biological, psychic, and economic forces define our **facticity (`situation`)**, yet never mechanically determine how we interpret, resist, or transform those conditions through collective praxis.\n\n### 5. Conclusion\nMarx, Freud, and Darwin decisively cure existentialism of disembodied individualism, forcing philosophy to respect material labor, unconscious trauma, and evolutionary biology. Yet existentialism remains indispensable: **economics, drives, and genes map our constraints (`facticity`), never our ultimate existential meaning—which still demands courageous, responsible human choice**. ',
+        simpleAnswerHi:
+          'Unit 1 में एक तरफ अस्तित्ववाद की स्वतंत्र चुनाव वाली सोच (Flynn 2006) है और दूसरी तरफ इंसान को बाहरी या भीतरी शक्तियों से बंधा दिखाने वाले तीन बड़े विचारक हैं। Marx (Ch. 9) दिखाते हैं कि पूंजीवादी मजदूरी इंसान को चार स्तरों पर पराया (alienated) बनाती है; Freud (Ch. 10) कहते हैं कि अचेतन इच्छाएं और id-ego-superego का टकराव हमारे चेतन फैसलों को चलाता है; और Darwin (Ch. 12) बिना किसी दैवीय उद्देश्य के विकासवादी जुड़ाव दिखाते हैं (हालांकि Social Darwinism इससे नहीं निकलता)। अस्तित्ववाद इनके सामने टिक सकता है क्योंकि वह ’situated freedom’ (facticity) मानता है: आर्थिक, मानसिक या जैविक सीमाएं हमारे विकल्प सीमित जरूर करती हैं, पर हम उन हालात को क्या अर्थ देते हैं, इसकी जिम्मेदारी फिर भी हमारी ही रहती है।',
         examinerNote:
           'Top-band essays integrate all 4 readings cleanly, distinguish **Darwinian naturalism from Social Darwinism**, specify **Marx’s 4-fold alienation** and **Freud’s tripartite determinism**, and resolve the clash via **situated freedom (`facticity vs. evaluative response`)**.',
         sourceAnchor: 'Flynn (2006), Chs. 1–4; Stevenson, Haberman & Wright (2012), Chs. 9, 10, 12',
@@ -1720,6 +2004,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Distinguish **Deficiency needs (`D-needs`)** from **Being-values (`B-values`)** in Abraham Maslow’s *Toward a Psychology of Being* (`1968`), and explain what Maslow means by the **Jonah Complex**.',
+        questionHi:
+          'Abraham Maslow की *Toward a Psychology of Being* (1968) में Deficiency needs (D-needs) और Being-values (B-values) में फर्क करें, और समझाएं कि Maslow का Jonah Complex से क्या मतलब है।',
         keyTermsToInclude: [
           'D-needs / D-cognition',
           'B-values / B-cognition',
@@ -1734,6 +2020,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Toward a Psychology of Being* (`1968`), **Abraham Maslow** separates human motivation into **Deficiency needs (`D-needs`)** and **Being-values (`B-values`)**. **D-needs** (`physiological survival, safety, love/belonging, and esteem`) arise from painful lack (`like hunger or loneliness`): once satisfied, tension subsides and motivation ceases. Under D-motivation, perception stays **D-cognition**—treating people and things instrumentally as tools to fill one’s deficit. By contrast, **growth motivation (`self-actualization`)** pursues intrinsic **B-values** (`truth, beauty, goodness, wholeness, justice, aliveness`). Far from extinguishing upon satisfaction, B-values **heighten vitality and wonder**, opening **B-cognition** (`non-judgmental appreciation of reality in its own right`). Neglecting B-values even after material comfort is won produces **metapathologies** (`cynicism, apathy, existential boredom`).\n\nParadoxically, humans often resist this higher growth through the **Jonah Complex**—the **fear of one’s own greatness**. Just as the biblical Jonah fled his prophetic calling, individuals shrink away from their highest creative or moral possibilities out of awe, humility, or fear of heavy responsibility—preferring comfortable mediocrity over self-actualization.',
+        simpleAnswerHi:
+          'Maslow (1968) मानवीय प्रेरणा को दो हिस्सों में बांटते हैं: (1) Deficiency needs (D-needs: भूख, सुरक्षा, प्यार, सम्मान), जो किसी कमी से पैदा होती हैं और एक बार पूरी हो जाने पर शांत हो जाती हैं; इनमें नजरिया काम निकालने (D-cognition) वाला होता है। (2) Being-values (B-values: सत्य, सुंदरता, न्याय, समग्रता), जो कमी से नहीं बल्कि विकास की चाह से जुड़ते हैं और मिलने पर उत्साह को और बढ़ाते हैं (B-cognition); इनकी कमी से जीवन में खालीपन (metapathology) आता है। आगे, Jonah Complex का मतलब किसी के खिलाफ आक्रामकता नहीं, बल्कि खुद अपनी सबसे बड़ी संभावनाओं और महानता से डरकर सुरक्षित औसत दर्जे में छिप जाना है।',
         examinerNote:
           'Ensure students contrast **extinction vs. intensification** of motivation (`D vs. B`) and define **Jonah Complex** accurately as *fearing one’s own potential*, not aggression.',
         sourceAnchor: 'Abraham H. Maslow (1968), Toward a Psychology of Being',
@@ -1745,6 +2033,8 @@ const suite: CourseStudySuite = {
         length: 'Medium',
         marksLabel: '10 Marks · 400–600 words',
         question: 'Analyze how **Seligman & Csikszentmihalyi’s (2000)** Positive Psychology and **Carl Rogers’s (1961)** Person-Centered Psychology converge and differ in explaining human flourishing and meaning.',
+        questionHi:
+          'मानवीय विकास और अर्थ को समझाने में Seligman & Csikszentmihalyi (2000) की Positive Psychology और Carl Rogers (1961) की Person-Centered Psychology कहाँ मिलती हैं और कहाँ अलग होती हैं?',
         keyTermsToInclude: [
           'Disease model vs. three pillars',
           'Flow (`autotelic experience`)',
@@ -1760,6 +2050,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Shared Revolt Against the Pathology-Only Model\nBoth **Seligman & Csikszentmihalyi (2000)** and **Carl Rogers (1961)** reject reducing psychology to the repair of broken neuroses. In *“Positive Psychology: An Introduction”*, Seligman & Csikszentmihalyi observe that post-WWII psychology excelled at moving suffering people from negative distress back toward neutral baseline (`−8 → 0`), yet ignored what elevates life into genuine thriving (`0 → +8`). Decades earlier, **Rogers’s *On Becoming a Person* (`1961`)** similarly grounded psychotherapy not in diagnostic symptom-fixing, but in releasing an innate **actualizing tendency** toward becoming a **fully functioning person**.\n\n### 2. Positive Psychology: Three Pillars & Flow (`2000`)\nSeligman & Csikszentmihalyi anchor flourishing on **three empirical pillars**: *(1)* **valued subjective experiences** (`contentment, hope, optimism, flow`), *(2)* **positive individual traits** (`courage, perseverance, wisdom, capacity for love`), and *(3)* **positive civic institutions** (`responsibility, altruism, tolerance`). Crucially, **Csikszentmihalyi’s *flow*** shows that deep engagement is **autotelic** (`intrinsically rewarding`), emerging where **high personal skill meets high challenge**—not in passive pleasure. Meaning grows through disciplined absorption and virtue that simultaneously buffer individuals against despair.\n\n### 3. Rogers: Relational Acceptance & Organismic Valuing (`1961`)\nWhile Positive Psychology emphasizes measurable traits and activity-engagement, **Rogers (`1961`)** focuses on **interpersonal phenomenology** and **self-alienation**. Children lose touch with their natural **organismic valuing process** when caregivers impose **conditions of worth** (*“You are lovable only if you hide anger or conform”*), creating **incongruence** between felt reality and social mask. Rogers argues that growth resumes inside a climate of **congruence (`genuineness`)**, **accurate empathy**, and **unconditional positive regard**. Paradoxically, *when a person feels wholly accepted as they are, defensiveness drops and authentic transformation begins* (`openness to experience, existential living, organismic trust`).\n\n### 4. Convergence, Divergence & Critical Evaluation\n**Convergences:** Both reject passive hedonism (`flourishing ≠ couch comfort`), view humans as naturally capable of constructive growth, and treat meaning as dynamic process rather than static perfection.\n\n**Divergences:** Methodologically, **Seligman & Csikszentmihalyi (`2000`)** champion **quantitative empirical science** (`measuring traits, flow states, and learned optimism`), whereas **Rogers (`1961`)** relies on **clinical phenomenology and relational presence**, warning against reducing persons to psychometric objects. Conversely, critics note that Rogers’s trust in benign organismic growth can understate systemic social oppression (`Marx`) or dark aggression (`Freud`), while Positive Psychology risks sliding into superficial “optimism” unless grounded in Rogers’s deep emotional honesty. Together, they supply complementary halves of Unit 2: **relational safety (`Rogers`) frees the human capacity for engaged, virtuous flourishing (`Seligman & Csikszentmihalyi`)**. ',
+        simpleAnswerHi:
+          'दोनों ही मनोविज्ञान को केवल मानसिक रोग ठीक करने (−8 से 0 तक लाने) के बजाय इंसान को आगे बढ़ाने (0 से +8 तक ले जाने) पर जोर देते हैं। Seligman & Csikszentmihalyi (2000) सकारात्मक अनुभवों (जैसे flow), चारित्रिक ताकतों और अच्छी संस्थाओं का वैज्ञानिक और आंकड़ों वाला अध्ययन करते हैं। वहीं Carl Rogers (1961) चिकित्सीय रिश्ते के जरिए यह दिखाते हैं कि unconditional positive regard, सच्चाई (congruence) और सहानुभूति कैसे व्यक्ति के भीतर की विकास क्षमता को जगाते हैं। फर्क बस पद्धति का है—एक तरफ प्रयोग और मापन है तो दूसरी तरफ व्यक्ति के भीतरी अनुभव (phenomenology) पर जोर—पर दोनों ही इंसान की सार्थक क्षमता पर भरोसा करते हैं।',
         examinerNote:
           'Reward essays that clearly link **Rogers’s relational conditions (`congruence + unconditional positive regard`)** with **Positive Psychology’s three pillars and *flow*** while noting their methodological contrast (`clinical phenomenology vs. empirical trait science`).',
         sourceAnchor: 'Seligman & Csikszentmihalyi (2000), pp. 33–45; Carl Rogers (1961)',
@@ -1771,6 +2063,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'How does Richard Bach’s *Jonathan Livingston Seagull* (`1970`) use the metaphor of flying to depict spiritual freedom, and why is Jonathan’s **return to the Outcasts** philosophically essential?',
+        questionHi:
+          'Richard Bach की *Jonathan Livingston Seagull* (1970) आध्यात्मिक आजादी दिखाने के लिए उड़ने के रूपक का इस्तेमाल कैसे करती है, और Jonathan का बहिष्कृत पक्षियों (Outcasts) के पास लौटना दार्शनिक रूप से क्यों जरूरी है?',
         keyTermsToInclude: [
           'Breakfast Flock',
           'Outcast / discipline',
@@ -1785,6 +2079,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Jonathan Livingston Seagull* (`1970`), **Richard Bach** reifies spiritual freedom through the physical metaphor of **disciplined flight**. For the **Breakfast Flock**, flying is a dull utilitarian chore strictly for scavenging fish scraps; questioning that dogma earns Jonathan exile as an **Outcast**. Yet Jonathan embraces lonely discipline—enduring painful crashes to master speed and grace—symbolizing the existential courage to choose authentic self-transcendence over herd conformity.\n\nIn Part Two, **Elder Chiang** reveals that heaven is neither a distant place nor future time, but **perfection of being** (`moving at thought-speed once illusory mental limitations fall away`). Crucially, however, Bach refuses to end the story in solitary celestial bliss. In **Part Three**, Jonathan realizes that **true freedom culminates in love**, returning to Earth to teach **Fletcher Lynd Seagull** and other outcasts—while fiercely rejecting attempts to worship him as a divine “Son of the Great Gull.” Without this compassionate return and anti-authoritarian pedagogy, spiritual freedom would degenerate into aloof elitism.',
+        simpleAnswerHi:
+          'Bach (1970) में उड़ान आध्यात्मिक आजादी और खुद की सीमाएं तोड़ने का प्रतीक है। Breakfast Flock उड़ने को केवल मछली के टुकड़े बटोरने का जरिया मानता है, जबकि Jonathan बार-बार गिरकर और कड़ी मेहनत से पूर्णता खोजता है। Elder Chiang से वह सीखता है कि स्वर्ग कोई जगह नहीं बल्कि मानसिक सीमाओं से परे होना है। लेकिन कहानी केवल व्यक्तिगत मोक्ष पर खत्म नहीं होती: तीसरे भाग में Jonathan अपने जैसे Outcasts और Fletcher को सिखाने वापस लौटता है और खुद को भगवान मानकर पूजे जाने से मना करता है—यह दिखाते हुए कि सच्ची आजादी पलायन में नहीं बल्कि करुणा और बराबरी से दूसरों को जगाने में पूरी होती है।',
         examinerNote:
           'Full marks require addressing **both** the flight-vs.-Flock metaphor **and** the philosophical necessity of Part Three’s compassionate return (`refusing idol-worship`).',
         sourceAnchor: 'Richard Bach (1970), Jonathan Livingston Seagull',
@@ -1796,6 +2092,8 @@ const suite: CourseStudySuite = {
         length: 'Medium',
         marksLabel: '10 Marks · 400–600 words',
         question: 'Trace the spiritual dialectic of Hermann Hesse’s *Siddhartha* (`1951`) from Brahmin orthodoxy through Gotama and worldly *saṃsāra* to Vasudeva’s river. Why does Siddhartha insist that **“wisdom is not communicable”**?',
+        questionHi:
+          'Hermann Hesse के *Siddhartha* (1951) के आध्यात्मिक सफर को ब्राह्मण कर्मकांड से लेकर Gotama, सांसारिक जीवन और Vasudeva की नदी तक समझाइए। Siddhartha यह क्यों कहता है कि ’wisdom is not communicable’?',
         keyTermsToInclude: [
           'Brahmin ritual & Śramaṇa (`Samana`) asceticism',
           'Gotama (`doctrine vs. awakening`)',
@@ -1810,6 +2108,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. From Borrowed Piety to Autonomous Departure\nHermann Hesse’s *Siddhartha* (`1951`) dramatizes the quest for spiritual liberation not as linear ascent, but as a **full existential circle**. In Part One, young Siddhartha exhausts **Brahmin ritualism** (`seeing elders cleanse guilt daily without permanently realizing Ātman`) and **extreme *śramaṇa* (`Samana`) asceticism** (`discovering that fasting and self-torture merely numb the ego temporarily, like intoxication`). The decisive pivot arrives when Siddhartha meets **Gotama the Buddha**: while his friend **Govinda** joins the *saṅgha*, Siddhartha honors Gotama’s genuine enlightenment yet refuses discipleship—arguing that **no one attains liberation through a doctrine**, since Gotama’s peace arose from his own unrepeatable realization.\n\n### 2. The Necessary Descent into *Saṃsāra*\nDetermined to learn directly from lived existence rather than flee it, Siddhartha enters **worldly *saṃsāra***—learning erotic love from **Kamala** and commerce from **Kamaswami**. Initially detached, he gradually succumbs to greed, gambling, and spiritual numbness until despair brings him to the river’s brink (`where the primal syllable Om saves him`). Yet his education in *saṃsāra* finishes only when **fatherly love and heartbreak over his rebellious son** shatter his remaining ascetic pride, awakening tender compassion for ordinary suffering mortals.\n\n### 3. Vasudeva’s River & Why Wisdom Cannot Be Communicated\nBeside the ferryman **Vasudeva**—who teaches by silent listening—Siddhartha discovers that **linear time is an illusion**: river water exists simultaneously at source, rapids, and ocean, merging every human voice of joy and grief into **unity (`Om`)**. When elderly Govinda seeks one final doctrine, Siddhartha explains **why “wisdom is not communicable”**: **every verbal proposition is inherently one-sided** (`asserting “saṃsāra is illusion” suppresses its counterpart, “this stone is already divine”`). Knowledge can be taught in words, but **wisdom is lived, non-dual wholeness**. When seeking stops, **love** embraces *saṃsāra* and *nirvāṇa* alike as present perfection.',
+        simpleAnswerHi:
+          'Hesse (1951) का *Siddhartha* एक सीधे रास्ते के बजाय जीवन के पूरे चक्र की यात्रा है। पहले वह ब्राह्मण कर्मकांड और कठोर Samana तपस्या से गुजरता है, फिर बुद्ध (Gotama) का सम्मान करते हुए भी उनके संघ में नहीं जाता क्योंकि कोई दूसरा अपना बोध शब्दों से नहीं दे सकता। इसके बाद वह Kamala, व्यापार और बेटे के मोह (saṃsāra) में उतरता है, जहाँ की ठोकरें उसका अहंकार तोड़कर करुणा जगाती हैं। अंत में Vasudeva के साथ नदी को सुनकर उसे समय से परे ’Om’ की एकता का एहसास होता है। वह Govinda से कहता है कि ज्ञान शब्दों में नहीं बांधा जा सकता क्योंकि हर शब्द एकतरफा होता है—सच केवल खुद जीकर और इस दुनिया से प्यार करके ही जाना जाता है।',
         examinerNote:
           'Look for accurate plot–philosophy mapping (`Gotama ≠ Siddhartha`; `Govinda’s restlessness vs. Vasudeva’s listening`) and a crisp explanation of **one-sided verbal propositions vs. non-dual love**.',
         sourceAnchor: 'Hermann Hesse (1951), Siddhartha',
@@ -1821,6 +2121,8 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250 words',
         question: 'Explain J. Krishnamurti’s claim in *Freedom from the Known* (`1969, Chs. 1–2`) that **“the observer is the observed,”** and show how this insight bears on attaining genuine inner silence.',
+        questionHi:
+          '*Freedom from the Known* (1969, Chs. 1–2) में J. Krishnamurti के इस दावे को समझाएं कि ’the observer is the observed’, और दिखाएं कि यह बोध सच्ची भीतरी शांति पाने से कैसे जुड़ता है।',
         keyTermsToInclude: [
           'Psychological conditioning (`the known`)',
           'Observer vs. observed',
@@ -1835,6 +2137,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Freedom from the Known* (`1969, Chs. 1–2`), **J. Krishnamurti** diagnoses human conflict as the product of **psychological conditioning (“the known”)**—stored hurts, comparisons, ideals, and borrowed authorities (`distinct from indispensable technical/factual knowledge`). Normally, when anger, fear, or jealousy arises, we divide experience into two camps: an inner **“observer” (`the censoring “I” or spiritual ideal`)** trying to suppress, judge, or escape **“the observed” (`the painful emotion`)**.\n\nKrishnamurti shatters this duality with the insight that **“the observer is the observed.”** The judging “I” pretending to stand above anger is not an independent pure soul; it is itself **constructed out of yesterday’s conditioned memory and learned ideals**. When one fragment of conditioned thought wages war on another fragment, division and psychological noise multiply—rendering willpower-based meditation techniques fruitless. When you watch conditioning directly without judgment, comparison, or escape (**choiceless awareness**), the illusory controller collapses into what is; conflict ends immediately, giving rise to **unmanufactured silence**.',
+        simpleAnswerHi:
+          'Krishnamurti (1969, Chs. 1–2) तथ्यात्मक/तकनीकी ज्ञान को तो जरूरी मानते हैं, लेकिन मनोवैज्ञानिक कंडीशनिंग (’the known’—यादें, डर, आदर्श) को दुख की जड़ बताते हैं। जब गुस्सा या डर उठता है, तो हम मन को दो हिस्सों में बांट लेते हैं: एक सेंसर करने वाला ’observer’ (मैं) जो उस भावना (’the observed’) को दबाना या बदलना चाहता है। Krishnamurti दिखाते हैं कि सुधारने की कोशिश करने वाला यह observer भी उन्हीं पुरानी यादों और विचारों से बना है—यानी observer ही observed है। जब कोई व्यक्ति बिना किसी चुनाव या दबाव के इस एकता को सीधे देख लेता है, तो भीतर का युद्ध अपने आप रुक जाता है और बिना बनाए सच्ची शांति उभरती है।',
         examinerNote:
           'Reward precise separation of **practical memory vs. psychological conditioning** and clear articulation of **why fighting emotion perpetuates noise**.',
         sourceAnchor: 'J. Krishnamurti (1969), Freedom from the Known, Chs. 1–2',
@@ -1846,6 +2150,8 @@ const suite: CourseStudySuite = {
         length: 'Long',
         marksLabel: '20 Marks · 900–1,200 words',
         question: 'Synthesize **J. Krishnamurti (`1969, Chs. 1–2`)**, **D. T. Suzuki & C. G. Jung (`1948, Chs. 2, 6, 7`)**, and **Erich Fromm (`1957, Chs. 4–6`)** on how conditioned egoic structures obstruct authentic stillness and how Eastern Zen and Western depth psychology approach liberation.',
+        questionHi:
+          'J. Krishnamurti (1969, Chs. 1–2), D. T. Suzuki & C. G. Jung (1948, Chs. 2, 6, 7) और Erich Fromm (1957, Chs. 4–6) को जोड़कर बताएं कि कैसे कंडीशंड अहंकार सच्ची शांति में बाधा बनता है और पूर्वी Zen व पश्चिमी गहराई वाला मनोविज्ञान मुक्ति की ओर कैसे बढ़ते हैं।',
         keyTermsToInclude: [
           'Conditioning & “the known”',
           'Observer is the observed',
@@ -1862,6 +2168,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. From Ego-Strengthening to Ego-Dissolution\nWhile Unit 1 strengthens individual choice and Unit 2 cultivates psychological health, **Unit 4 (*Spiritualism*)** interrogates a deeper encumbrance: **what if the anxious ego-seeker itself is the primary obstacle to stillness?** Bringing together **J. Krishnamurti (`1969`)**, **D. T. Suzuki & C. G. Jung (`1948`)**, and **Erich Fromm (`1957`)**, Unit 4 stages a rigorous East–West dialogue on dismantling conditioned illusions to attain unencumbered clarity.\n\n### 2. Krishnamurti: Deconditioning Without Method (`1969, Chs. 1–2`)\nKrishnamurti begins with radical iconoclasm: **truth cannot be reached through authorities, traditions, or repetitive meditation methods**, because every method merely strengthens the mechanical habit-mind (`“the known”`). Separating practical technical knowledge from **psychological conditioning** (`stored prestige, fear, and comparison`), he demonstrates that inner battle stems from splitting consciousness into a censoring **“observer”** and an unwanted **“observed.”** Realizing directly that **“the observer is the observed”** dissolves the effortful controller, leaving **choiceless awareness** and **unmanufactured silence**.\n\n### 3. Suzuki & Jung: Zen *Kōan*, *Satori*, and Individuation (`1948, Chs. 2, 6, 7`)\nWhere Krishnamurti rejects traditional form altogether, **D. T. Suzuki** expounds **Zen Buddhism** as a fiercely pragmatic lineage aiming at **direct, non-conceptual penetration into living reality**. In **Ch. 7**, the paradoxical ***kōan*** (`e.g., “What is the sound of one hand?”`) corners the dualistic, syllogistic intellect until rationalizing evasion collapses. That breakthrough triggers ***satori* (`Ch. 6`)**—characterized by **alogical directness, intuitive authoritativeness, momentariness, and joyful affirmation of everyday existence** (`never world-denying blank trance`).\n\nIn his Foreword, **C. G. Jung** translates *satori* into Western depth psychology: it resembles a dramatic **unconscious breakthrough into psychic wholeness (`individuation`)**, liberating consciousness from narrow ego-isolation. Yet Jung sounds a crucial cross-cultural warning: **Westerners cannot achieve authentic *satori* by superficially mimicking Japanese postures or discarding their own Western psychological shadow**; genuine transformation requires patient confrontation with one’s actual psyche.\n\n### 4. Erich Fromm: The Social Filter & Radical Derepression (`1957, Chs. 4–6`)\n**Erich Fromm** completes the East–West bridge in *Psychoanalysis and Zen Buddhism*. In **Ch. 4**, true **well-being** means productive relatedness and love—never comfortable conformity to an alienated society (`“the pathology of normalcy”`). In **Ch. 5**, Fromm explains *why* humanity lives alienated: every culture installs a **social filter** (`language, formal logic, and cultural taboos`) that represses vast dimensions of human awareness threatening social consensus. Consequently, **Ch. 6** contrasts **conventional Freudian therapy**—which settles for partial derepression to restore social adjustment—against **humanistic psychoanalysis and Zen**, both seeking **radical derepression** (`making the unconscious conscious`) until the **subject–object split** yields to **satori’s directness**.\n\n### 5. Critical Synthesis: Tension Over Method vs. Immediacy\nA genuine philosophical tension remains within Unit 4:\n- **Fromm (`1957`) & Suzuki (`1948`)** see structured discipline—therapeutic self-analysis (`dismantling narcissistic defenses`) or Zen *kōan* training—as vital preparation for breaking egoic illusions.\n- **Krishnamurti (`1969`)** counters that gradual “preparation” easily becomes an alibi postponing direct insight right now (`method = conditioning in disguise`).\n\nYet read together, their visions converge on a single liberating horizon: **clinical therapy (`Fromm`) and *kōan* shock (`Suzuki`) strip away neurotic and cultural filters until one stands where Krishnamurti begins—seeing reality freshly without the dividing ego, in unencumbered stillness and ordinary-world compassion**. ',
+        simpleAnswerHi:
+          'Unit 4 इस सवाल से जूझता है कि अगर खुद खोजने वाला अहंकार ही समस्या हो तो शांति कैसे मिले? Krishnamurti (1969) हर गुरु, विधि और प्रयास को नकारते हैं क्योंकि वे मन की कंडीशनिंग से ही आते हैं, और choiceless awareness में observer-observed का भेद मिटाते हैं। वहीं Suzuki (1948) दिखाते हैं कि Zen में kōan जैसी पहेलियाँ तार्किक बुद्धि को थकाकर अचानक satori (सीधा बोध) लाती हैं जो रोजमर्रा की जिंदगी को ही रोशन करता है—जिस पर Jung पश्चिमी लोगों को ऊपरी नकल के बजाय अपने अचेतन का सामना करने की चेतावनी देते हैं। Fromm (1957) इन दोनों को जोड़ते हुए बताते हैं कि समाज के बनाए social filter को हटाकर (derepression) ही इंसान अहंकार के अलगाव से निकलकर पूरी वास्तविकता से जुड़ सकता है।',
         examinerNote:
           'This flagship 20-mark synthesis requires weaving **all three prescribed Unit 4 texts** accurately, highlighting **Jung’s anti-imitation warning (`1948`)**, **Fromm’s social filter & partial-vs.-total derepression (`1957`)**, and the **dialectical tension between Zen/therapeutic method and Krishnamurti’s methodless immediacy (`1969`)**.',
         sourceAnchor: 'Krishnamurti (1969), Chs. 1–2; Fromm (1957), Chs. 4–6; Suzuki & Jung (1948), Chs. 2, 6, 7',

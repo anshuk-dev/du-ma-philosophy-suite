@@ -177,6 +177,8 @@ const suite: CourseStudySuite = {
             'Spectatorship studies (Stacey 1994; Hollinger 1998) object that empirical audiences resist and negotiate screen positions—many female viewers derive genuine desire and empowerment from female stars rather than passively adopting a male ego ideal.',
           counterReply:
             'Mulvey’s 1975 argument analyzes **textual and apparatus inscription** (`how the film form positions an ideal spectator`), not an absolute claim that real audience members are robotic dupes—and her 1991 *Afterthoughts* explicitly addresses female spectators’ oscillating agency.',
+          simpleSummaryHi:
+            'Laura Mulvey (1975) दिखाती हैं कि classical Hollywood narrative cinema दो मनोविश्लेषणात्मक प्रवृत्तियों पर चलता है — Freud का active scopophilic objectification और Lacan के Mirror Stage से उपजा narcissistic ego-ideal identification। पितृसत्तात्मक ढांचे में देखने की सक्रिय भूमिका और कहानी का नियंत्रण पुरुष को दिया जाता है, जबकि स्त्री को निष्क्रिय प्रदर्शन (’to-be-looked-at-ness’) बना दिया जाता है, और illusionist editing कैमरे व दर्शक की नजर को पुरुष नायक की नजर के पीछे छिपाकर ’male gaze’ रचती है। Stacey (1994) और Hollinger (1998) जैसे दर्शक-अध्ययन आलोचक कहते हैं कि असली महिला दर्शक इससे अलग आनंद और प्रतिरोध निकाल लेती हैं, जिस पर Mulvey का जवाब है कि उनका तर्क वास्तविक दर्शकों के बजाय cinematic text और apparatus की संरचनात्मक बनावट का विश्लेषण है।',
         },
         {
           id: 'u1_a2',
@@ -196,6 +198,8 @@ const suite: CourseStudySuite = {
             'Queer and intersectional critics (**Hollinger 1998; hooks 1992**) object that equating all activity with “masculinity” uncritically preserves Freud’s sexist binary and erases both lesbian desire and Black women’s critical refusal of identification.',
           counterReply:
             'Mulvey concedes the restlessness of this metaphor—she uses Freud diagnostically to explain *why patriarchal culture leaves women no straight active grammar*, not to endorse “active = male” as biologically eternal.',
+          simpleSummaryHi:
+            'Mulvey (1991) अपने ’Afterthoughts’ में Freud की इस बात का सहारा लेती हैं कि लड़की के बचपन में सामाजिक दमन से पहले एक सक्रिय ’phallic phase’ होता है। चूंकि मुख्यधारा का सिनेमा सक्रियता और नायकत्व को सिर्फ पुरुष-केंद्रित बनाता है — और *Duel in the Sun* में Pearl Chavez जैसी महिला के केंद्र में आने पर भी उसकी सक्रिय इच्छा पितृसत्तात्मक घरेलू ढांचे से टकराकर टूट जाती है — इसलिए महिला दर्शक सक्रिय आनंद लेने के लिए अस्थायी रूप से पुरुष नायक के नजरिए से जुड़ती है (’trans-sex identification’ या metaphorical transvestitism)। Hollinger (1998) और hooks (1992) इस पर आपत्ति उठाते हैं कि हर सक्रियता को ’मर्दाना’ मानना Freud के पूर्वाग्रह को दोहराता है, जिस पर Mulvey कहती हैं कि वे Freud को पितृसत्तात्मक संस्कृति की कमी उजागर करने के लिए एक diagnostic औजार के रूप में इस्तेमाल कर रही हैं।',
         },
       ],
       technicalLexicon: [
@@ -206,6 +210,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Love of looking; pleasure derived from looking at another person as an erotic object.',
           technicalMeaning:
             'Active visual drive in cinema heightened by the darkened auditorium and illuminated screen, producing voyeuristic control over passive screen figures.',
+          simpleMeaningHi:
+            'Scopophilia का अर्थ है देखने का आनंद — किसी दूसरे व्यक्ति को erotic object बनाकर देखने की सक्रिय प्रवृत्ति, जिसे अंधेरे थिएटर और चमकते परदे की बनावट और तेज कर देती है। यह Narcissistic Ego-Ideal Identification से अलग है।',
           contrastTerm: 'Narcissistic Ego-Ideal Identification',
           sourceAnchor: 'Mulvey (1975), Screen, 16(3), pp. 8–10',
         },
@@ -215,6 +221,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'State of existing primarily as an object of visual display.',
           technicalMeaning:
             'The structural coding of the female figure in classical cinema as passive icon/spectacle whose erotic presence interrupts linear narrative action.',
+          simpleMeaningHi:
+            'To-Be-Looked-At-Ness वह संरचनात्मक स्थिति है जिसमें classical cinema की स्त्री को एक निष्क्रिय दृश्य-वस्तु (spectacle/icon) के रूप में गढ़ा जाता है, जिसकी उपस्थिति कहानी की गति रोकती है — यह सक्रिय पुरुष नायक (’bearer of the look’) के ठीक उलट है।',
           contrastTerm: 'Active Bearer of the Look (Male Protagonist)',
           sourceAnchor: 'Mulvey (1975), Screen, 16(3), p. 11',
         },
@@ -224,6 +232,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Replacing a feared lack with an overvalued visual substitute.',
           technicalMeaning:
             'Male unconscious defense against castration anxiety that overbuilds the female body’s surface beauty (`e.g. Sternberg’s Dietrich`) into a self-sufficient icon, freezing narrative flow.',
+          simpleMeaningHi:
+            'Fetishistic Scopophilia castration anxiety से बचने का वह तरीका है जिसमें स्त्री के शरीर की बाहरी सुंदरता को (जैसे Sternberg की Dietrich) एक मुकम्मल सौंदर्य-मूर्ति बना दिया जाता है जिससे कहानी थम जाती है; इसके उलट Sadistic Voyeurism (जैसे Hitchcock) जांच और सजा के जरिए कहानी आगे बढ़ाता है।',
           contrastTerm: 'Sadistic Voyeurism (`e.g. Hitchcock`)',
           sourceAnchor: 'Mulvey (1975), Screen, 16(3), pp. 13–14',
         },
@@ -233,6 +243,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cross-gender psychic alignment during spectatorship.',
           technicalMeaning:
             'The female spectator’s temporary adoption of the active masculine point of view—reactivating Freud’s repressed phallic phase (“metaphorical transvestitism”) to access narrative agency.',
+          simpleMeaningHi:
+            'Trans-Sex Identification (Mulvey 1991) महिला दर्शक द्वारा सक्रिय पुरुष नायक के नजरिए को अस्थायी रूप से अपनाने की प्रक्रिया है, जिसमें Freud का pre-Oedipal phallic phase जागता है (’metaphorical transvestitism’)। यह bell hooks के Oppositional Gaze से अलग है।',
           contrastTerm: 'Oppositional Gaze (`bell hooks 1992`)',
           sourceAnchor: 'Mulvey (1991), Visual and Other Pleasures, pp. 29–38',
         },
@@ -362,6 +374,8 @@ const suite: CourseStudySuite = {
             'Avant-garde purists (early Mulvey) object that using dominant Hollywood genres risks soothing spectators back into uncritical voyeuristic consumption.',
           counterReply:
             'Johnston shows through Dorothy Arzner and Ida Lupino that internal irony, self-conscious performance, and fractured endings actively **de-naturalize** studio codes precisely while holding the audience’s engagement.',
+          simpleSummaryHi:
+            'Claire Johnston (1973) Roland Barthes के ’myth’ सिद्धांत से समझाती हैं कि पितृसत्तात्मक सिनेमा में ’woman’ वास्तविक स्त्रियों का आईना नहीं, बल्कि एक खाली ideological sign (’non-male’) है जिसमें पुरुष कल्पनाएं भर दी जाती हैं। वे naive documentary ’realism’ को खारिज करती हैं क्योंकि वह कैमरे को तटस्थ खिड़की दिखाकर बनी हुई ideology को छिपा लेता है, और दूसरी तरफ मनोरंजन व कहानी को पूरी तरह छोड़ने से जन-दर्शक केवल पितृसत्तात्मक कमर्शियल सिनेमा के हवाले रह जाते हैं। इसलिए Johnston **counter-cinema** का रास्ता देती हैं जो entertainment और politics तथा fiction और critique को जोड़कर भीतर से पितृसत्तात्मक मिथकों को तोड़े; avant-garde purists कहते हैं कि Hollywood genres इस्तेमाल करने से पुराना voyeurism लौट सकता है, पर Johnston Dorothy Arzner और Ida Lupino के उदाहरण से दिखाती हैं कि भीतरी व्यंग्य और टूटे हुए अंत ideology को उजागर कर देते हैं।',
         },
         {
           id: 'u2_a2',
@@ -381,6 +395,8 @@ const suite: CourseStudySuite = {
             'Semiotic/psychoanalytic feminists (`Johnston 1973; Mulvey 1975`) object that emotional solidarity with suffering heroines reconciles women to patriarchal martyrdom rather than dismantling cinema’s male gaze.',
           counterReply:
             'Haskell maintains that ignoring historical star power and real audience resonance turns theory elitist and blinds critics to how modern cinema actually worsened women’s screen erasure.',
+          simpleSummaryHi:
+            'Molly Haskell (2016) 1930s–1940s की Hollywood ’woman’s films’ का गहरा ऐतिहासिक मूल्यांकन करती हैं: हालांकि उनकी कहानियाँ त्याग, पीड़ा, प्रेम-चयन और स्त्री-प्रतिस्पर्धा जैसे रूढ़िवादी ढांचों में बंधी थीं, फिर भी उन्होंने सशक्त महिला सितारों को सिनेमा के भावनात्मक केंद्र में रखा और महिलाओं की असली उलझनों को आवाज दी। इसके उलट, 1960 के दशक के बाद महिलाओं के मुक्ति आंदोलन की प्रतिक्रिया में male buddy films ने महिला नायिकाओं को हाशिए पर धकेल दिया और परदे पर यौन हिंसा बढ़ी (’from reverence to rape’)। Johnston और Mulvey जैसे आलोचक कह सकते हैं कि पीड़ित नायिकाओं के प्रति सहानुभूति स्त्रियों को पितृसत्ता से समझौता सिखाती है, लेकिन Haskell जवाब देती हैं कि ऐतिहासिक star power और महिला दर्शकों की असली प्रतिक्रिया को अनदेखा करना सिद्धांत को अभिजात्य (elitist) बना देता है।',
         },
       ],
       technicalLexicon: [
@@ -390,6 +406,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Oppositional filmmaking working against dominant mainstream cinema.',
           technicalMeaning:
             'Feminist cinematic practice that rejects both naive documentary realism and joyless propaganda, subverting dominant fictional/genre conventions from within to rupture patriarchal myths.',
+          simpleMeaningHi:
+            'Counter-Cinema (Claire Johnston 1973) वह नारीवादी फिल्म-निर्माण रणनीति है जो न तो naive documentary realism अपनाती है और न नीरस प्रचार, बल्कि मुख्यधारा की कहानियों और genres के भीतर से ही पितृसत्तात्मक मिथकों को तोड़ती है।',
           contrastTerm: 'Bourgeois Ideology of Realism',
           sourceAnchor: 'Johnston (1973), Notes on Women’s Cinema (SEFT)',
         },
@@ -399,6 +417,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Female image emptied of real lived subjectivity.',
           technicalMeaning:
             'In patriarchal cinema, “woman” signifies merely “non-male” (`lack/Other`), serving as a blank cultural myth onto which male desire and fear are projected.',
+          simpleMeaningHi:
+            'Woman as Myth / Negative Sign (Barthes/Johnston) का मतलब है कि पितृसत्तात्मक सिनेमा में ’woman’ वास्तविक स्त्रियों की जीवंत सत्ता नहीं दिखाती, बल्कि केवल ’non-male’ (कमी/Other) का खाली संकेत बन जाती है जिस पर पुरुष इच्छाएं व डर थोपे जाते हैं।',
           contrastTerm: 'Woman as Historical Subject',
           sourceAnchor: 'Johnston (1973), Notes on Women’s Cinema (SEFT)',
         },
@@ -408,6 +428,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Melodramas made specifically for female audiences (`1930s–1940s`).',
           technicalMeaning:
             'Hollywood genre structured around female sacrifice, affliction, choice, and competition—ambivalently blending conservative endings with powerful female star agency.',
+          simpleMeaningHi:
+            'The Woman’s Film 1930s–1940s की वे Hollywood melodramas हैं जो खास महिला दर्शकों के लिए बनी थीं और त्याग, पीड़ा, चयन व प्रतिस्पर्धा के इर्द-गिर्द घूमती थीं — इनमें रूढ़िवादी अंत के साथ सशक्त महिला सितारों की केंद्रीयता भी थी, जो 1960 के बाद के male buddy backlash से अलग है।',
           contrastTerm: 'Post-1960s Male Buddy Film / Backlash Cinema',
           sourceAnchor: 'Haskell (2016), From Reverence to Rape, pp. 153–188',
         },
@@ -417,6 +439,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Movement from idolizing purity to brutalizing autonomy.',
           technicalMeaning:
             'Haskell’s historical thesis that Hollywood’s patriarchal pedestal (“reverence” for sacrificial virgins/mothers) flipped into misogynistic violence (“rape” and erasure) when women demanded real-world equality.',
+          simpleMeaningHi:
+            'Reverence vs. Rape Continuum Molly Haskell की ऐतिहासिक थीसिस है कि जब महिलाओं ने असल दुनिया में बराबरी मांगी, तो Hollywood का पुराना पितृसत्तात्मक सम्मान (’reverence’ — त्यागी माँ/पत्नी की पूजा) पलटकर स्त्री-विरोधी हिंसा (’rape’ और हाशिएकरण) में बदल गया।',
           contrastTerm: 'Egalitarian Humanist Representation',
           sourceAnchor: 'Haskell (2016), From Reverence to Rape, pp. 153–188',
         },
@@ -546,6 +570,8 @@ const suite: CourseStudySuite = {
             'Universal psychoanalytic theorists might claim that cinematic apparatus operates primarily at the pre-verbal level of sexual difference (`Oedipal/Mirror Stage`) prior to historical racial categories.',
           counterReply:
             'hooks demonstrates that racialized power structures *already* organize what counts as desirable, visible, or “human” on the screen mirror—making “race-neutral psychoanalysis” a theoretical fiction that hides whiteness.',
+          simpleSummaryHi:
+            'bell hooks (1992) दिखाती हैं कि गुलामी और श्वेत वर्चस्व के दौर में अश्वेत लोगों को आंख मिलाकर देखने पर हिंसक सजा मिलती थी, जिसने देखने के कार्य को ही राजनीतिक प्रतिरोध का क्षेत्र बना दिया। मुख्यधारा की श्वेत नारीवादी फिल्म थ्योरी (Mulvey, Doane) ने ’woman’ को बिना कहे सिर्फ श्वेत स्त्री मान लिया और इस बात को अनदेखा किया कि Hollywood अश्वेत महिलाओं को या तो मिटा देता है या नस्लवादी व्यंग्यचित्र बना देता है। इसलिए श्वेत आदर्शों या अपमानजनक छवियों से जुड़ने से इनकार करते हुए अश्वेत महिला दर्शक **oppositional gaze** विकसित करती हैं — वे निष्क्रिय पहचान तोड़ती हैं और स्वतंत्र Black women’s cinema (जैसे Julie Dash) की ओर बढ़ती हैं; अगर universal psychoanalytic theorists कहें कि cinematic apparatus पहले से सिर्फ sexual difference पर चलता है, तो hooks जवाब देती हैं कि नस्लीय सत्ता पहले ही तय कर देती है कि परदे के आईने में कौन सुंदर या ’मानव’ दिखेगा।',
         },
         {
           id: 'u3_a2',
@@ -565,6 +591,8 @@ const suite: CourseStudySuite = {
             'Radical queer critics object that mainstream commercial cinema achieves cross-audience appeal only by muting explicit lesbian sexuality into safe, heteronormative “friendship.”',
           counterReply:
             'Hollinger concedes the danger of commercial containment (`contrasting Fried Green Tomatoes with Desert Hearts`), yet argues that dismissing all mainstream works misses how popular visibility actively reshapes female cultural desire.',
+          simpleSummaryHi:
+            'Karen Hollinger (1998) मुख्यधारा की लोकप्रिय lesbian-themed फिल्मों (जैसे *Desert Hearts*, *Lianna*, *Fried Green Tomatoes*) के जरिए Mulvey के सख्त male-gaze determinism को चुनौती देती हैं। वे Adrienne Rich के ’female/lesbian continuum’ का उपयोग करके दिखाती हैं कि स्त्रियों के बीच भावनात्मक, सामाजिक और erotic जुड़ाव का एक निरंतर विस्तार है, जिसके कारण लेस्बियन और हेटरोसेक्सुअल दोनों महिला दर्शक इन polysemic फिल्मों से स्त्री-केंद्रित आनंद पाती हैं। Radical queer आलोचक कहते हैं कि मुख्यधारा का सिनेमा तीखी लेस्बियन कामुकता को हल्की ’दोस्ती’ में दबाकर सुरक्षित (heterosexual containment) बना देता है; Hollinger *Fried Green Tomatoes* और *Desert Hearts* की तुलना करते हुए इस खतरे को मानती हैं, पर कहती हैं कि पूरे मुख्यधारा सिनेमा को नकार देना महिला दर्शकों की सक्रियता को अनदेखा करना होगा।',
         },
       ],
       technicalLexicon: [
@@ -574,6 +602,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A defiant, critical look directed back against power.',
           technicalMeaning:
             'A politicized mode of spectatorship forged out of historical prohibitions on Black looking, through which Black female spectators reject passive identification and interrogate racialized/patriarchal screen images.',
+          simpleMeaningHi:
+            'Oppositional Gaze (bell hooks 1992) अश्वेत लोगों को देखने से रोकने के हिंसक इतिहास से उपजी वह विद्रोही और आलोचनात्मक दृष्टि है जिससे अश्वेत महिला दर्शक निष्क्रिय पहचान को खारिज करके परदे की नस्लीय व पितृसत्तात्मक छवियों से सवाल करती हैं।',
           contrastTerm: 'Passive Scopophilic Identification',
           sourceAnchor: 'hooks (1992), Black Looks, pp. 115–131',
         },
@@ -583,6 +613,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Viewer who refuses to enter a film’s intended emotional illusion.',
           technicalMeaning:
             'Spectatorial stance of Black female viewers who consciously disrupt suspension of disbelief rather than identifying with demeaning caricatures or white female spectacle.',
+          simpleMeaningHi:
+            'Resisting Spectator वह अश्वेत महिला दर्शक है जो अपमानजनक व्यंग्यचित्रों या श्वेत स्त्री-प्रदर्शन से जुड़ने के बजाय जानबूझकर फिल्म के भावनात्मक भ्रम (suspension of disbelief) को तोड़ देती है — यह पूरी तरह डूबे हुए (sutured) दर्शक के उलट है।',
           contrastTerm: 'Sutured / Absorbed Spectator',
           sourceAnchor: 'hooks (1992), Black Looks, pp. 121–128',
         },
@@ -592,6 +624,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Unbroken spectrum linking diverse forms of woman-to-woman bonding.',
           technicalMeaning:
             'Theoretical framework spanning emotional intimacy, female friendship, and explicit lesbian eroticism, explaining shared female pleasure in popular lesbian-themed films.',
+          simpleMeaningHi:
+            'Female / Lesbian Continuum (Adrienne Rich / Hollinger 1998) स्त्रियों के बीच भावनात्मक निकटता, गहरी दोस्ती और स्पष्ट लेस्बियन प्रेम को जोड़ने वाला एक सतत विस्तार है, जो सख्त heterosexual/homosexual बाइनरी को तोड़कर महिला दर्शकों के साझा आनंद को समझाता है।',
           contrastTerm: 'Rigid Heterosexual / Homosexual Binary',
           sourceAnchor: 'Hollinger (1998), Cinema Journal, 37(2), 3–17',
         },
@@ -601,6 +635,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Taming subversive queer desire inside safe straight frameworks.',
           technicalMeaning:
             'Commercial Hollywood strategy of neutralizing radical lesbian politics via soft-focus romance, ambiguous “friendship” coding, or tragic/domesticated endings.',
+          simpleMeaningHi:
+            'Heterosexual Containment Hollywood की वह कमर्शियल रणनीति है जिसमें तीखी queer या लेस्बियन राजनीति को नरम रोमांस, अस्पष्ट ’सहेलीपन’ की कोडिंग या दुखद/घरेलू अंत के जरिए सुरक्षित हेटरोसेक्सुअल दायरे में कैद कर दिया जाता है।',
           contrastTerm: 'Polysemic Queer Affirmation',
           sourceAnchor: 'Hollinger (1998), Cinema Journal, 37(2), 3–17',
         },
@@ -730,6 +766,8 @@ const suite: CourseStudySuite = {
             'Cultural defenders (`Gokulsing & Dissanayake`) claim mythological motifs simply resonate with popular Indian moral traditions and occasionally elevate mothers into moral judges of corrupt men.',
           counterReply:
             'Chatterji replies that elevating women *solely* as self-effacing mothers or suffering wives still denies them independent personhood, proving mythic distortion binds even heroic maternal figures.',
+          simpleSummaryHi:
+            'Shoma A. Chatterji (1998) तर्क देती हैं कि मुख्यधारा का भारतीय सिनेमा Sītā, Sāvitrī, Lakṣmī और Durgā/Kālī जैसे हिंदू पौराणिक प्रतीकों को ज्यों का त्यों नहीं लेता, बल्कि उन्हें चुनकर तोड़-मरोड़ (distort) देता है। महाकाव्यों में मौजूद स्त्री के प्रश्न पूछने, साहस और तेज के प्रसंगों को काटकर केवल मूक पीड़ा और आज्ञाकारी pativratā छवि को पवित्र आदर्श बना दिया जाता है, जबकि स्वतंत्र या इच्छा रखने वाली स्त्रियों को अनैतिक vamp या विनाशकारी दिखाकर दंडित किया जाता है। सांस्कृतिक समर्थक (Gokulsing & Dissanayake) कह सकते हैं कि ये प्रतीक भारतीय नैतिक परंपरा से जुड़ते हैं और माँ के रूप में स्त्री को ऊँचा दर्जा देते हैं, पर Chatterji जवाब देती हैं कि स्त्री को सिर्फ आत्म-त्यागी माँ या पत्नी के रूप में पूजना भी उसकी स्वतंत्र व्यक्तिता (personhood) छीन लेता है।',
         },
         {
           id: 'u4_a2',
@@ -749,6 +787,8 @@ const suite: CourseStudySuite = {
             'Commercial filmmakers contend that featuring upper-caste stars as anti-caste crusaders is pragmatically necessary to attract mass mainstream audiences to Dalit themes.',
           counterReply:
             'Wankhede maintains that while mass outreach matters, centering the upper-caste hero’s moral awakening keeps the savarṇa gaze dominant and postpones genuine Dalit self-representation.',
+          simpleSummaryHi:
+            'Harish S. Wankhede (2023) दिखाते हैं कि मुख्यधारा का हिंदी सिनेमा ऊँची जाति (savarṇa) के उपनामों, रीति-रिवाजों और पारिवारिक संसार को ’सामान्य भारतीय’ पहचान के रूप में पेश करता है और जातिगत शोषण को मिटाकर केवल अमीर-गरीब वर्ग संघर्ष में बदल देता है। यहाँ तक कि अच्छे इरादे वाली ’reformist’ हिंदी फिल्मों में भी दलितों को मूक, लाचार पीड़ित दिखाया जाता है जिन्हें कोई नेक savarṇa नायक आकर बचाता है। कमर्शियल फिल्ममेकर कह सकते हैं कि बड़े दर्शकों तक पहुँचने के लिए savarṇa सितारों को नायक बनाना जरूरी है, लेकिन Wankhede जवाब देते हैं कि ऊँची जाति के नायक की नैतिक जागृति को केंद्र में रखने से savarṇa gaze ही हावी रहता है और असली Dalit political, romantic व बौद्धिक agency टलती जाती है।',
         },
       ],
       technicalLexicon: [
@@ -758,6 +798,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sacred epic archetype altered selectively for modern control.',
           technicalMeaning:
             'Hindi cinema’s selective reduction of complex Hindu mythic figures (`Sītā, Sāvitrī`) into rigid ideals of silent suffering and wifely subservience while erasing mythic female agency.',
+          simpleMeaningHi:
+            'Distorted Mythological Symbol (Shoma A. Chatterji 1998) का अर्थ है कि हिंदी सिनेमा Sītā और Sāvitrī जैसे जटिल पौराणिक पात्रों के साहस व प्रश्नों को काटकर उन्हें केवल मूक पीड़ा और पति-सेवा के कठोर आधुनिक आदर्श में बदल देता है।',
           contrastTerm: 'Autonomous Female Subjectivity',
           sourceAnchor: 'Chatterji (1998), Subject cinema, object woman, pp. 28–57',
         },
@@ -768,6 +810,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Woman bound by a sacred vow of total devotion to her husband.',
           technicalMeaning:
             'Moral code amplified by Bollywood melodrama demanding unconditional wifely loyalty, self-erasure, and patience—branding independent women as transgressors.',
+          simpleMeaningHi:
+            'Pativratā Ideal बॉलीवुड मेलोड्रामा द्वारा बढ़ाया गया वह नैतिक कोड है जो पत्नी से बिना शर्त भक्ति, आत्म-त्याग और सहनशीलता की मांग करता है, और किसी भी स्वतंत्र या आधुनिक स्त्री को ’transgressive vamp’ ठहरा देता है।',
           contrastTerm: 'Transgressive Vamp / Unruly Modern Woman',
           sourceAnchor: 'Chatterji (1998), Subject cinema, object woman, pp. 28–57',
         },
@@ -778,6 +822,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Upper-caste cultural standpoint treated as universal.',
           technicalMeaning:
             'Bollywood’s unspoken assumption that upper-caste surnames, rituals, and family anxieties represent “normal” India, rendering caste hegemony invisible while marginalizing Dalits.',
+          simpleMeaningHi:
+            'Savarṇa Normativity (Harish S. Wankhede 2023) बॉलीवुड की वह अनकही मान्यता है जिसमें ऊँची जाति के उपनाम, रीति-रिवाज और पारिवारिक चिंताएं ’सामान्य भारत’ मान ली जाती हैं, जिससे जातिगत वर्चस्व अदृश्य बना रहता है और दलित हाशिए पर रहते हैं।',
           contrastTerm: 'Dalit Political Agency',
           sourceAnchor: 'Wankhede (2023), The Routledge Companion to Caste and Cinema in India',
         },
@@ -787,6 +833,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Upper-caste rescue of a passive lower-caste victim.',
           technicalMeaning:
             'Narrative pattern in Hindi social dramas (`from classic reformist melodrama to modern liberal thrillers`) that grants moral agency to an upper-caste crusader while leaving Dalits voiceless.',
+          simpleMeaningHi:
+            'Savarṇa Savior / Reformist Paternalism हिंदी सामाजिक फिल्मों का वह ढांचा है जहाँ दलित पात्र को मूक पीड़ित रखा जाता है और सारी नैतिक व राजनीतिक सक्रियता किसी दयालु ऊँची जाति के नायक को दे दी जाती है — यह सच्ची Ambedkarite/anti-caste आत्म-अभिव्यक्ति के उलट है।',
           contrastTerm: 'Ambedkarite / Anti-Caste Self-Representation',
           sourceAnchor: 'Wankhede (2023), The Routledge Companion to Caste and Cinema in India',
         },
@@ -805,17 +853,26 @@ const suite: CourseStudySuite = {
         topic: 'Laura Mulvey (1975): Scopophilia & Narcissistic Identification',
         sourceAnchor: 'Mulvey (1975), “Visual pleasure and narrative cinema,” Screen, 16(3), 6–18',
         stem: 'In **Laura Mulvey’s (1975)** *“Visual pleasure and narrative cinema,”* which two primary psychoanalytic mechanisms generate visual pleasure in classical Hollywood cinema?',
+        stemHi: '**Laura Mulvey (1975)** के *’Visual pleasure and narrative cinema’* में कौन-सी दो मुख्य मनोविश्लेषणात्मक प्रक्रियाएं classical Hollywood cinema में दृश्य आनंद (visual pleasure) पैदा करती हैं?',
         options: [
           'Freudian **scopophilia** (taking another person as an erotic object of a controlling gaze) and **narcissistic identification** (rooted in Lacan’s Mirror Stage ego-ideal recognition with the male protagonist).',
           'Aristotelian **catharsis** (purging pity and fear) and Kantian **disinterested aesthetic judgment**.',
           'Barthesian **bourgeois realism** (transparent camera neutrality) and Proppian **anti-narrative montage**.',
           'Biological **retinal reflex** (optical perception) and Durkheimian **collective ritual effervescence**.',
         ],
+        optionsHi: [
+          'Freudian **scopophilia** (दूसरे व्यक्ति को नियंत्रित दृष्टि का erotic object बनाना) और **narcissistic identification** (Lacan के Mirror Stage के जरिए पुरुष नायक से ego-ideal पहचान जोड़ना)।',
+          'Aristotelian **catharsis** (करुणा और भय का रेचन) और Kantian **disinterested aesthetic judgment**।',
+          'Barthesian **bourgeois realism** (कैमरे की पारदर्शी तटस्थता) और Proppian **anti-narrative montage**।',
+          'जैविक **retinal reflex** (दृष्टि प्रतिक्रिया) और Durkheimian **collective ritual effervescence**।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Mulvey (1975) grounds classical visual pleasure in two Freudian-Lacanian drives: **scopophilia** (objectifying erotic pleasure in looking, heightened by the darkened theater) and **narcissistic identification** via Lacan’s **Mirror Stage** (`identifying with the powerful male screen ego ideal`).',
         teachingTakeaway:
           '**Mulvey’s Dual Engine (1975):** `Scopophilia` (`objectifying woman as spectacle`) + `Mirror-Stage Narcissism` (`identifying with active male hero`).',
+        explanationHi:
+          'सही उत्तर (A) है। Mulvey (1975) classical visual pleasure को दो Freudian-Lacanian इंजनों पर खड़ा करती हैं: scopophilia (स्त्री को दृश्य-वस्तु बनाकर देखना) और Lacan के Mirror Stage पर आधारित narcissistic identification (सक्रिय पुरुष नायक से खुद को जोड़ना)।',
         distractorAnalysis: {
           1: {
             trapName: 'Classical Aesthetics Import',
@@ -848,17 +905,26 @@ const suite: CourseStudySuite = {
         topic: 'Voyeurism vs. Fetishistic Scopophilia (Mulvey 1975)',
         sourceAnchor: 'Mulvey (1975), “Visual pleasure and narrative cinema,” Screen, 16(3), 13–16',
         stem: 'According to **Mulvey (1975)**, how do the male unconscious’s two defenses against **castration anxiety**—**voyeurism** (`e.g. Hitchcock`) and **fetishistic scopophilia** (`e.g. Josef von Sternberg`)—differ in their relationship to film narrative?',
+        stemHi: '**Mulvey (1975)** के अनुसार, **castration anxiety** के खिलाफ पुरुष अचेतन के दो बचाव — **voyeurism** (जैसे Hitchcock) और **fetishistic scopophilia** (जैसे Josef von Sternberg) — फिल्म की कहानी (narrative) के साथ अपने संबंध में कैसे अलग हैं?',
         options: [
           'Voyeurism completely halts plot progression in frozen close-ups, whereas fetishistic scopophilia drives detective suspense.',
           '**Voyeurism** links to sadism and linear **narrative** (`investigating, demystifying, and punishing or saving the guilty woman`), whereas **fetishistic scopophilia** disavows lack by turning the female body into a self-sufficient beauty icon that **freezes narrative flow**.',
           'Both defenses eliminate female characters completely from the visual frame.',
           'Voyeurism expresses female resistance to patriarchy, whereas fetishism expresses Black oppositional spectatorship.',
         ],
+        optionsHi: [
+          'Voyeurism जमे हुए close-ups में कहानी को पूरी तरह रोक देता है, जबकि fetishistic scopophilia जासूसी सस्पेंस को आगे बढ़ाता है।',
+          '**Voyeurism** sadism और सीधी **narrative** से जुड़ता है (दोषी स्त्री की जांच करना, रहस्य खोलना और सजा या उद्धार देना), जबकि **fetishistic scopophilia** कमी से इनकार करते हुए स्त्री के शरीर को आत्मनिर्भर सौंदर्य-मूर्ति बना देता है जो **narrative की गति को रोक (freeze) देती है**।',
+          'दोनों बचाव महिला पात्रों को दृश्य फ्रेम से पूरी तरह गायब कर देते हैं।',
+          'Voyeurism पितृसत्ता के खिलाफ स्त्री प्रतिरोध को दर्शाता है, जबकि fetishism अश्वेत oppositional spectatorship को दिखाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Mulvey (1975) distinguishes two structural escapes from castration threat: **voyeurism** demands a story (`guilt → investigation → punishment/salvation`, fitting Hitchcock’s thrillers), whereas **fetishistic scopophilia** builds up the physical beauty of the object (`e.g. Sternberg’s Marlene Dietrich`), flattening space and halting narrative time.',
         teachingTakeaway:
           '**Structural Contrast (`Mulvey 1975`):** `Voyeurism = Narrative / Guilt / Sadism`; `Fetishism = Spectacle / Disavowal / Halts Plot`.',
+        explanationHi:
+          'सही उत्तर (B) है। Mulvey का यह संरचनात्मक अंतर बहुत अहम है: voyeurism को कहानी चाहिए (जांच → अपराध → सजा/उद्धार, जैसे Hitchcock), जबकि fetishistic scopophilia सुंदरता को इतना बढ़ा देता है कि कहानी रुककर शुद्ध spectacle बन जाती है (जैसे Sternberg)।',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Formal Inversion',
@@ -891,17 +957,26 @@ const suite: CourseStudySuite = {
         topic: 'The Three Looks of Cinema & Illusionist Transparency',
         sourceAnchor: 'Mulvey (1975), Screen, 16(3), 17–18',
         stem: '**Assertion [A]:** Classical narrative cinema must conceal the look of the camera and the look of the audience beneath the characters’ looks at one another.\n**Reason [R]:** Exposing the camera’s presence and the spectator’s voyeuristic position would shatter the illusion of a hermetically sealed diegetic world and strip away unconscious visual pleasure.',
+        stemHi: '**Assertion [A]:** Classical narrative cinema को कैमरे की नजर और दर्शक की नजर को पात्रों की आपसी नजरों के नीचे छिपाना पड़ता है।\n**Reason [R]:** कैमरे की मौजूदगी और दर्शक की voyeuristic स्थिति उजागर होने से बंद काल्पनिक संसार (diegetic world) का भ्रम टूट जाएगा और अचेतन दृश्य आनंद खत्म हो जाएगा।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the exact correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का बिल्कुल सही कारण है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In the closing section of *“Visual pleasure and narrative cinema”* (`1975`), Mulvey identifies **three looks** (`camera, audience, characters`). Classical cinema subordinates the first two to the third specifically so illusionist voyeurism remains invisible—which is why Mulvey calls on radical cinema to free the camera’s look and the audience’s dialectical detachment.',
         teachingTakeaway:
           '**Three Looks Rule (`Mulvey 1975`):** Hiding `Camera Look` + `Audience Look` behind `Character Look` = illusionist voyeurism; breaking that concealment = feminist counter-practice.',
+        explanationHi:
+          'सही उत्तर (C) है। Mulvey (1975) तीन नजरों (camera, audience, characters) की बात करती हैं: classical cinema पहले दो को तीसरे के पीछे छिपाता है ताकि illusionist voyeurism बना रहे, और इसी छिपाव को तोड़ना नारीवादी counter-practice का लक्ष्य है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Disconnect Trap',
@@ -934,17 +1009,26 @@ const suite: CourseStudySuite = {
         topic: 'Laura Mulvey (1991): Afterthoughts & Duel in the Sun',
         sourceAnchor: 'Mulvey (1991), “Afterthoughts on ‘Visual Pleasure and Narrative Cinema,’” pp. 29–38',
         stem: 'Consider the following statements regarding **Laura Mulvey’s (1991)** *“Afterthoughts on ‘Visual Pleasure and Narrative Cinema’”*:\n**I.** Mulvey turns to Freud’s account of femininity—specifically the girl’s pre-Oedipal active “phallic phase”—to explain how a female spectator can identify with a male hero.\n**II.** Mulvey characterizes female spectatorship as “metaphorical transvestitism” or **trans-sex identification**, oscillating uneasily rather than resting stably.\n**III.** In King Vidor’s *Duel in the Sun*, Pearl Chavez’s division between Jesse (`civilized marriage/law`) and Lewt (`outlaw desire`) exemplifies the impossibility of harmonizing active female desire with patriarchal narrative closure.\n**IV.** Mulvey concludes in 1991 that King Vidor’s Western provides complete feminist liberation without psychic conflict.\n\nWhich of the above statements are **TRUE**?',
+        stemHi: '**Laura Mulvey (1991)** के *’Afterthoughts on Visual Pleasure and Narrative Cinema’* के बारे में इन कथनों पर विचार करें:\n**I.** Mulvey यह समझाने के लिए कि महिला दर्शक पुरुष नायक से कैसे जुड़ सकती है, Freud के स्त्रीत्व विवरण — खासकर लड़की के pre-Oedipal सक्रिय ’phallic phase’ — का सहारा लेती हैं।\n**II.** Mulvey महिला spectatorship को ’metaphorical transvestitism’ या **trans-sex identification** कहती हैं, जो स्थिर रहने के बजाय बेचैनी से झूलती (oscillate) रहती है।\n**III.** King Vidor की *Duel in the Sun* में Pearl Chavez का Jesse (सभ्य विवाह/कानून) और Lewt (विद्रोही इच्छा) के बीच बंटना दिखाता है कि सक्रिय स्त्री इच्छा और पितृसत्तात्मक अंत का मेल असंभव है।\n**IV.** Mulvey 1991 में निष्कर्ष निकालती हैं कि King Vidor का Western बिना किसी मानसिक संघर्ष के पूर्ण नारीवादी मुक्ति देता है।\nइनमें से कौन-से कथन **सच** हैं?',
         options: [
           'I and IV only',
           'II and IV only',
           'I, III, and IV only',
           'I, II, and III only',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल II और IV',
+          'केवल I, III, और IV',
+          'केवल I, II, और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I, II, and III** capture Mulvey’s 1991 argument verbatim: she links Freud’s active masculine phase to female **trans-sex identification** (`metaphorical transvestitism`) and analyzes Pearl Chavez’s tragic split between Jesse and Lewt in *Duel in the Sun*. Statement **IV** is false because Pearl dies in mutual violence, showing active female desire remains “restless” and unresolved inside classic narrative grammar.',
         teachingTakeaway:
           '**Mulvey (1991) Core:** `Phallic phase reactivation` → `restless trans-sex identification` → Pearl Chavez (`Jesse vs. Lewt`) proves tragic impossibility of female narrative synthesis.',
+        explanationHi:
+          'सही उत्तर (D) है। कथन I, II और III Mulvey (1991) के मुख्य तर्क को हूबहू बयान करते हैं। कथन IV गलत है क्योंकि Pearl Chavez का दुखद अंत दिखाता है कि पितृसत्तात्मक कहानी में सक्रिय स्त्री इच्छा का सामंजस्य संभव नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Optimistic Misreading',
@@ -977,17 +1061,26 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Mulvey’s Gendered Division of Looking & Castration Defense',
         sourceAnchor: 'Mulvey (1975), Screen, 16(3), 6–18; Mulvey (1991), pp. 29–38',
         stem: 'Let `M(x)` = `x occupies the active narrative-gaze position`; `F(x)` = `x occupies passive “to-be-looked-at-ness”`; `C(y)` = `female figure y evokes castration anxiety`; `V(y)` = `y is subjected to sadistic voyeuristic investigation`; `S(y)` = `y is transformed into a glittering fetish object`. Which symbolic schema faithfully captures **Mulvey’s (1975)** structural diagnosis of classical narrative cinema?',
+        stemHi: 'मान लें M(x) = ’x सक्रिय narrative-gaze स्थान पर है’; F(x) = ’x निष्क्रिय to-be-looked-at-ness में है’; C(y) = ’स्त्री पात्र y castration anxiety जगाती है’; V(y) = ’y पर sadistic voyeuristic जांच होती है’; S(y) = ’y चमकती fetish वस्तु बन जाती है’। कौन-सा प्रतीकात्मक रूप **Mulvey (1975)** के classical narrative cinema के विश्लेषण को सही पकड़ता है?',
         options: [
           '`∀x (M(x) → ¬F(x)) ∧ ∀y (C(y) → (V(y) ∨ S(y)))` — active gaze and passive spectacle are mutually polarized by gender coding, and any female figure evoking castration anxiety triggers either voyeuristic investigation or fetishistic disavowal.',
           '`∀x (F(x) ↔ M(x)) ∧ ∀y (C(y) → ¬(V(y) ∨ S(y)))` — active gaze equals passive display and castration anxiety eliminates both defenses.',
           '`∃y (C(y) ∧ ¬V(y) ∧ ¬S(y))` — classical cinema routinely leaves female castration anxiety unresolved without voyeurism or fetishism.',
           '`∀y (S(y) → V(y))` — fetishistic beauty always accelerates detective narrative suspense.',
         ],
+        optionsHi: [
+          '∀x (M(x) → ¬F(x)) ∧ ∀y (C(y) → (V(y) ∨ S(y))) — सक्रिय दृष्टि और निष्क्रिय प्रदर्शन लिंग के आधार पर बंटे हैं, और castration anxiety जगाने वाली हर स्त्री या तो voyeuristic जांच या fetishistic disavowal की शिकार होती है।',
+          '∀x (F(x) ↔ M(x)) ∧ ∀y (C(y) → ¬(V(y) ∨ S(y))) — सक्रिय दृष्टि निष्क्रिय प्रदर्शन के बराबर है और castration anxiety दोनों बचाव खत्म कर देती है।',
+          '∃y (C(y) ∧ ¬V(y) ∧ ¬S(y)) — classical cinema अक्सर बिना voyeurism या fetishism के ही स्त्री की castration anxiety अनसुलझी छोड़ देता है।',
+          '∀y (S(y) → V(y)) — fetishistic सुंदरता हमेशा जासूसी कहानी की गति बढ़ाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A cleanly formalizes two pillars of Mulvey (1975): *(1)* classical cinema’s split between active bearer of the look (`M`) and passive erotic display (`F`), and *(2)* the two male unconscious escape routes (`V` voyeurism or `S` fetishistic scopophilia) triggered by castration threat (`C`).',
         teachingTakeaway:
           '**Structural Schema (`Mulvey 1975`):** `Active/Passive Polarity` (`M → ¬F`) + `Castration Disjunction` (`C → (V ∨ S)`).',
+        explanationHi:
+          'सही उत्तर (A) है। यह फॉर्मूला Mulvey (1975) के दोनों स्तंभों को साफ दिखाता है: पहला, सक्रिय देखने वाले और निष्क्रिय प्रदर्शन का ध्रुवीकरण (M → ¬F), और दूसरा, castration threat के दो रास्ते — voyeurism या fetishism (C → (V ∨ S))।',
         distractorAnalysis: {
           1: {
             trapName: 'Biconditional Collapse',
@@ -1022,17 +1115,26 @@ const suite: CourseStudySuite = {
         topic: 'Claire Johnston (1973): Woman as Myth & Semiotic Critique',
         sourceAnchor: 'Claire Johnston (1973), “Women’s cinema as counter-cinema,” Notes on Women’s Cinema',
         stem: 'Why does **Claire Johnston (1973)** invoke **Roland Barthes’s** concept of **“myth”** in *“Women’s cinema as counter-cinema”*?',
+        stemHi: '**Claire Johnston (1973)** अपने लेख *’Women’s cinema as counter-cinema’* में **Roland Barthes** की **’myth’** अवधारणा का उपयोग क्यों करती हैं?',
         options: [
           'To praise classical Hollywood for accurately copying ancient Greek tragedies onto film.',
           'To argue that in patriarchal cinema “woman” is not a transparent reflection of real women, but an **ideological sign emptied of female reality** (`signifying “non-male”`) and filled with male fantasy.',
           'To prove that documentary filmmaking completely avoids ideological bias.',
           'To endorse Molly Haskell’s biological theory of maternal instinct.',
         ],
+        optionsHi: [
+          'प्राचीन ग्रीक त्रासदियों को हूबहू फिल्म पर उतारने के लिए classical Hollywood की प्रशंसा करने के लिए।',
+          'यह तर्क देने के लिए कि पितृसत्तात्मक सिनेमा में ’woman’ वास्तविक स्त्रियों का पारदर्शी प्रतिबिंब नहीं, बल्कि **स्त्री वास्तविकता से खाली किया गया एक ideological sign (’non-male’)** है जिसे पुरुष कल्पना से भर दिया जाता है।',
+          'यह साबित करने के लिए कि documentary filmmaking पूरी तरह ideological पक्षपात से मुक्त होती है।',
+          'मातृ-प्रवृत्ति के Molly Haskell के जैविक सिद्धांत का समर्थन करने के लिए।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Johnston adapts Barthes’s semiotic theory of **myth**: cinema is a signifying system, not a mirror. Within patriarchal cinema, the sign “woman” does not represent woman-as-herself; she represents “non-male” (`negative sign`) onto which male ideology projects myths.',
         teachingTakeaway:
           '**Johnston + Barthes (`1973`):** `Screen “Woman” = Ideological Myth / Empty Sign`, NOT a neutral reflection of real women.',
+        explanationHi:
+          'सही उत्तर (B) है। Johnston Barthes के semiotic myth का इस्तेमाल करके बताती हैं कि सिनेमा आईना नहीं बल्कि संकेतों की प्रणाली है, जहाँ पितृसत्ता ’woman’ को वास्तविक स्त्री के बजाय ’non-male’ (खाली मिथक) बना देती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Mythology Confusion',
@@ -1065,17 +1167,26 @@ const suite: CourseStudySuite = {
         topic: 'Claire Johnston (1973): Strategy of Counter-Cinema',
         sourceAnchor: 'Claire Johnston (1973), “Women’s cinema as counter-cinema,” Notes on Women’s Cinema',
         stem: 'Which aesthetic and political strategy does **Claire Johnston (1973)** advocate for **women’s counter-cinema**?',
+        stemHi: '**Claire Johnston (1973)** **women’s counter-cinema** के लिए कौन-सी कलात्मक और राजनीतिक रणनीति सुझाती हैं?',
         options: [
           'Abandoning all fictional storytelling and emotional pleasure in favor of pure handheld documentary realism.',
           'Banning female directors from working inside commercial studio genres.',
           'Working **within and against** dominant cinematic conventions (`e.g. Dorothy Arzner, Ida Lupino`)—uniting **entertainment with politics** and **fiction with critique** so patriarchal myths rupture from the inside.',
           'Replacing every female protagonist with an uncritical male buddy narrative.',
         ],
+        optionsHi: [
+          'सारी काल्पनिक कहानियों और भावनात्मक आनंद को छोड़कर शुद्ध handheld documentary realism अपनाना।',
+          'महिला निर्देशकों के कमर्शियल स्टूडियो genres में काम करने पर रोक लगाना।',
+          'प्रमुख सिनेमाई परंपराओं के **भीतर रहकर उनके खिलाफ** काम करना (जैसे Dorothy Arzner, Ida Lupino) — **मनोरंजन को राजनीति के साथ** और **fiction को critique के साथ** जोड़ना ताकि पितृसत्तात्मक मिथक अंदर से टूटें।',
+          'हर महिला नायिका को एक बिना आलोचना वाली male buddy कहानी से बदल देना।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Unlike advocates of austerity or naive documentary realism, **Johnston (1973)** insists that women’s cinema must NOT surrender pleasure and entertainment to patriarchy. Citing **Dorothy Arzner** and **Ida Lupino**, she calls for **counter-cinema** that subverts dominant genres and fiction from within.',
         teachingTakeaway:
           '**Johnston’s Blueprint (`1973`):** `Pleasure + Politics`; `Fiction + Critique`; subvert studio codes from within (`Arzner, Lupino`).',
+        explanationHi:
+          'सही उत्तर (C) है। Johnston (1973) नीरस austerity और naive documentary realism दोनों को ठुकराती हैं; Arzner और Lupino का उदाहरण देते हुए वे कहती हैं कि counter-cinema को pleasure और politics दोनों को साथ लेकर स्टूडियो कोड्स को भीतर से तोड़ना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Pro-Documentary Misreading',
@@ -1108,17 +1219,26 @@ const suite: CourseStudySuite = {
         topic: 'Molly Haskell (2016): The Ambivalence of “The Woman’s Film”',
         sourceAnchor: 'Molly Haskell (2016), From Reverence to Rape, pp. 153–188',
         stem: '**Assertion [A]:** According to Molly Haskell (2016), the 1930s–1940s Hollywood “woman’s film” cannot simply be dismissed as pure anti-feminist trash despite its conservative domestic plots.\n**Reason [R]:** Even while structuring plots around female sacrifice, affliction, choice, and competition, the woman’s film placed complex female stars at the emotional center of cinema and validated women’s inner dilemmas before the male-dominated backlash of the 1960s–1970s.',
+        stemHi: '**Assertion [A]:** Molly Haskell (2016) के अनुसार, 1930s–1940s की Hollywood ’woman’s film’ को उसके रूढ़िवादी घरेलू प्लॉट्स के बावजूद महज स्त्री-विरोधी कचरा कहकर खारिज नहीं किया जा सकता।\n**Reason [R]:** त्याग, पीड़ा, चयन और प्रतिस्पर्धा की कहानियों के भीतर भी woman’s film ने 1960s–1970s के पुरुष-प्रधान backlash से पहले जटिल महिला सितारों को सिनेमा के भावनात्मक केंद्र में रखा और महिलाओं की भीतरी उलझनों को महत्व दिया।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] is the exact correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का बिल्कुल सही कारण है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *From Reverence to Rape* (`2016, pp. 153–188`), **Haskell** captures the double edge of the **woman’s film**: its plots frequently enforced patriarchal sacrifice and affliction, yet great actresses (`Davis, Crawford, Stanwyck`) gave female subjectivity unmatched screen weight compared to post-1960s marginalization and sexual violence.',
         teachingTakeaway:
           '**Haskell’s Paradox (`pp. 153–188`):** Conservative domestic plots + Extraordinary female center stage > 1960s–70s erasure and violence.',
+        explanationHi:
+          'सही उत्तर (D) है। *From Reverence to Rape* (pp. 153–188) में Haskell woman’s film के दोहरे पहलू को दिखाती हैं: रूढ़िवादी कहानियों के बीच भी Davis, Crawford और Stanwyck जैसी अभिनेत्रियों ने महिलाओं को जो भावनात्मक केंद्रीयता दी, वह 1960s–70s के हाशिएकरण और हिंसा से कहीं बेहतर थी।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Separation Trap',
@@ -1151,17 +1271,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Claire Johnston (1973) and Molly Haskell (2016)',
         sourceAnchor: 'Johnston (1973); Haskell (2016), pp. 153–188',
         stem: 'Evaluate the following comparisons between **Claire Johnston (1973)** and **Molly Haskell (2016)**:\n**I.** Johnston employs structuralist semiotics (`Barthes`) to analyze “woman” as an ideological sign, whereas Haskell employs sociological and historical star criticism.\n**II.** Haskell identifies **sacrifice, affliction, choice, and competition** as recurring themes of the classic woman’s film.\n**III.** Johnston celebrates “cine-vérité” documentary realism as completely free of patriarchal ideology.\n**IV.** Both theorists recognize that mainstream Hollywood cinema operates within patriarchal limits rather than offering neutral transparency.\n\nWhich combination is **CORRECT**?',
+        stemHi: '**Claire Johnston (1973)** और **Molly Haskell (2016)** की इन तुलनाओं का मूल्यांकन करें:\n**I.** Johnston ’woman’ को एक ideological sign के रूप में समझने के लिए structuralist semiotics (Barthes) इस्तेमाल करती हैं, जबकि Haskell समाजशास्त्रीय और ऐतिहासिक star criticism का प्रयोग करती हैं।\n**II.** Haskell क्लासिक woman’s film के बार-बार आने वाले विषयों के रूप में **sacrifice, affliction, choice, और competition** की पहचान करती हैं।\n**III.** Johnston ’cine-vérité’ documentary realism की इस बात के लिए प्रशंसा करती हैं कि वह पितृसत्तात्मक विचारधारा से पूरी तरह मुक्त है।\n**IV.** दोनों विचारक मानती हैं कि मुख्यधारा का Hollywood सिनेमा तटस्थ पारदर्शिता के बजाय पितृसत्तात्मक सीमाओं के भीतर काम करता है।\nकौन-सा मेल **सही** है?',
         options: [
           'I, II, and IV only',
           'I and III only',
           'II and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II, और IV',
+          'केवल I और III',
+          'केवल II और III',
+          'I, II, III, और IV चारों',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I, II, and IV** accurately characterize Johnston and Haskell’s methodological differences and shared critique of patriarchal Hollywood. Statement **III** directly contradicts Johnston (1973), who attacks naive documentary realism for masking the constructedness of cinematic ideology.',
         teachingTakeaway:
           '**Unit 2 Method Split:** `Johnston = Semiotics + Anti-Realism + Counter-Cinema`; `Haskell = Historical/Sociological Star & Genre Analysis`.',
+        explanationHi:
+          'सही उत्तर (A) है। कथन I, II और IV Johnston और Haskell के पद्धतिगत फर्क और साझा आलोचना को सही दर्शाते हैं। कथन III बिल्कुल गलत है क्योंकि Johnston naive documentary realism पर तीखा हमला करती हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Realism Reversal Trap',
@@ -1194,17 +1323,26 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Johnston’s Rejection of the Realism–Entertainment Dilemma',
         sourceAnchor: 'Claire Johnston (1973), “Women’s cinema as counter-cinema”',
         stem: 'Let `D` = `naive documentary realism exposes ideology`; `E` = `women’s cinema engages narrative entertainment/pleasure`; `P` = `women’s cinema executes political critique`; `C` = `effective feminist counter-cinema`. Which logical formulation captures **Claire Johnston’s (1973)** exact position against both naive realists and joyless purists?',
+        stemHi: 'मान लें D = ’naive documentary realism विचारधारा को उजागर करता है’; E = ’महिला सिनेमा narrative मनोरंजन/आनंद से जुड़ता है’; P = ’महिला सिनेमा राजनीतिक आलोचना करता है’; C = ’प्रभावी नारीवादी counter-cinema’। कौन-सा तार्किक रूप naive realists और नीरस purists दोनों के खिलाफ **Claire Johnston (1973)** की सटीक स्थिति दिखाता है?',
         options: [
           '`D ∧ ¬E ∧ P → C` — naive documentary realism plus political austerity without pleasure yields counter-cinema.',
           '`¬D ∧ (E ∧ P) ↔ C` — naive realism fails to expose constructed ideology (`¬D`), and effective counter-cinema refuses the false binary by uniting entertainment (`E`) and political critique (`P`).',
           '`E → ¬P` — narrative entertainment logically makes political critique impossible.',
           '`D ↔ P` — transparent camera realism is identical to feminist political critique.',
         ],
+        optionsHi: [
+          'D ∧ ¬E ∧ P → C — naive documentary realism और बिना आनंद की राजनीतिक कठोरता counter-cinema बनाती है।',
+          '¬D ∧ (E ∧ P) ↔ C — naive realism निर्मित विचारधारा को उजागर करने में विफल है (¬D), और प्रभावी counter-cinema झूठे विकल्प को ठुकराकर मनोरंजन (E) और राजनीतिक आलोचना (P) को जोड़ता है।',
+          'E → ¬P — narrative मनोरंजन तार्किक रूप से राजनीतिक आलोचना को असंभव बना देता है।',
+          'D ↔ P — पारदर्शी कैमरा realism नारीवादी राजनीतिक आलोचना के बिल्कुल बराबर है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Johnston (1973) simultaneously proves two things: *(1)* naive documentary realism (`D`) fails because transparency masks bourgeois ideology (`¬D`), and *(2)* counter-cinema (`C`) must refuse the false dilemma `E → ¬P`, instead synthesizing entertainment (`E`) and politics (`P`).',
         teachingTakeaway:
           '**Johnston’s Anti-Binary Logic:** Reject `D` (`naive realism`) AND reject `E → ¬P` (`pleasure vs. politics split`) → `E ∧ P` = Counter-Cinema.',
+        explanationHi:
+          'सही उत्तर (B) है। Johnston (1973) दो बातें एक साथ साबित करती हैं: naive realism विचारधारा को छिपाता है (¬D), और counter-cinema को E → ¬P की झूठी दुविधा छोड़कर entertainment (E) और political critique (P) का मेल (E ∧ P) करना होगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Joyless Realism Fallacy',
@@ -1239,17 +1377,26 @@ const suite: CourseStudySuite = {
         topic: 'bell hooks (1992): Historical Roots & Meaning of the Oppositional Gaze',
         sourceAnchor: 'bell hooks (1992), “The oppositional gaze: Black female spectators,” Black Looks, pp. 115–131',
         stem: 'In **bell hooks’s (1992)** *“The oppositional gaze: Black female spectators,”* out of what historical struggle does the **oppositional gaze** emerge?',
+        stemHi: '**bell hooks (1992)** के *’The oppositional gaze: Black female spectators’* में **oppositional gaze** किस ऐतिहासिक संघर्ष से पैदा होता है?',
         options: [
           'Out of Freudian castration anxiety inside Viennese psychoanalytic clinics.',
           'Out of 1940s Hollywood studio rivalry between white female melodrama stars.',
           'Out of resistance to the **racialized prohibition on Black looking** under slavery and white supremacy—turning the act of looking into a defiant assertion of critical agency (`“Not only will I stare. I want my look to change reality”`).',
           'Out of pure geometric perspective rules in Renaissance painting.',
         ],
+        optionsHi: [
+          'वियना के मनोविश्लेषण क्लीनिकों में Freudian castration anxiety से।',
+          '1940 के दशक में श्वेत महिला melodrama सितारों के बीच Hollywood स्टूडियो प्रतिस्पर्धा से।',
+          'गुलामी और श्वेत वर्चस्व के तहत **अश्वेत लोगों के देखने पर लगी नस्लीय पाबंदी** के प्रतिरोध से — जिसने देखने के कार्य को आलोचनात्मक agency की विद्रोही घोषणा बना दिया (’Not only will I stare. I want my look to change reality’)।',
+          'पुनर्जागरण चित्रकला के शुद्ध ज्यामितीय परिप्रेक्ष्य नियमों से।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'bell hooks (1992, pp. 115–116) begins with historical testimony: under slavery and white domination, Black people—including children—were punished for looking directly at white authority. That violent suppression generated a politicized desire to look critically and rebelliously: the **oppositional gaze**.',
         teachingTakeaway:
           '**bell hooks (1992):** `Banned Black Look` → `Rebellious Oppositional Gaze` (`Foucault: power breeds site of resistance`).',
+        explanationHi:
+          'सही उत्तर (C) है। bell hooks (1992, pp. 115–116) ऐतिहासिक साक्ष्यों से बताती हैं कि श्वेत सत्ता की तरफ आंख उठाकर देखने की मनाही और सजा ने ही अश्वेत लोगों में एक विद्रोही, राजनीतिक oppositional gaze को जन्म दिया (Foucault के power-resistance सूत्र की तरह)।',
         distractorAnalysis: {
           0: {
             trapName: 'Unit 1 Psychoanalytic Swap',
@@ -1282,17 +1429,26 @@ const suite: CourseStudySuite = {
         topic: 'hooks (1992): Critique of White Feminist Theory & Independent Black Cinema',
         sourceAnchor: 'bell hooks (1992), Black Looks, pp. 115–131',
         stem: 'How does **bell hooks (1992)** evaluate mainstream white feminist film theory (`e.g. Laura Mulvey, Mary Ann Doane`) and Black female spectators’ response to Hollywood?',
+        stemHi: '**bell hooks (1992)** मुख्यधारा की श्वेत नारीवादी फिल्म थ्योरी (जैसे Laura Mulvey, Mary Ann Doane) और Hollywood के प्रति अश्वेत महिला दर्शकों की प्रतिक्रिया का मूल्यांकन कैसे करती हैं?',
         options: [
           'She argues Mulvey’s model seamlessly explains Black women’s effortless enjoyment of white glamorous heroines.',
           'She claims Black female spectators simply adopt white male identity without noticing racial exclusion.',
           'She concludes Black women should abandon cinema permanently because Black male directors automatically resolve sexism.',
           'She argues white feminist theory **universalized “woman” as white**, erasing race; consequently, Black female spectators often choose **critical non-identification (`refusing suspension of disbelief`)** and seek alternative subjectivity in **independent Black women’s cinema** (`e.g. Julie Dash`).',
         ],
+        optionsHi: [
+          'वे कहती हैं कि Mulvey का मॉडल अश्वेत महिलाओं द्वारा श्वेत ग्लैमरस नायिकाओं का सहज आनंद लेना बखूबी समझाता है।',
+          'वे दावा करती हैं कि अश्वेत महिला दर्शक नस्लीय बहिष्कार को देखे बिना सीधे श्वेत पुरुष पहचान अपना लेती हैं।',
+          'वे निष्कर्ष निकालती हैं कि अश्वेत महिलाओं को सिनेमा हमेशा के लिए छोड़ देना चाहिए क्योंकि अश्वेत पुरुष निर्देशक अपने आप लिंगभेद मिटा देते हैं।',
+          'वे तर्क देती हैं कि श्वेत नारीवादी सिद्धांत ने **’woman’ को श्वेत मानकर सार्वभौमिक बना दिया** और नस्ल को मिटा दिया; इसलिए अश्वेत महिला दर्शक अक्सर **आलोचनात्मक गैर-पहचान (suspension of disbelief से इनकार)** चुनती हैं और **स्वतंत्र Black women’s cinema** (जैसे Julie Dash) में वैकल्पिक subjectivity खोजती हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'hooks (1992, pp. 120–131) shows that psychoanalytic feminist film theory omitted race (`treating white women as “woman”`) and failed to see that identifying with Hollywood’s white beauty ideal or racist Black caricatures required Black women’s self-erasure—leading Black female spectators to adopt **critical non-identification** and champion Black women filmmakers like **Julie Dash**.',
         teachingTakeaway:
           '**hooks (1992):** Universal “woman” = white blind spot → Black women **withhold naive identification** + build independent Black women’s cinema.',
+        explanationHi:
+          'सही उत्तर (D) है। hooks (1992, pp. 120–131) उजागर करती हैं कि श्वेत नारीवादी थ्योरी ने नस्ल को अनदेखा किया, और Hollywood के श्वेत सौंदर्य आदर्शों व नस्लवादी छवियों के सामने अश्वेत महिलाएं सहज पहचान रोककर स्वतंत्र Black women’s filmmaking की ओर बढ़ती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'False Consensus',
@@ -1325,17 +1481,26 @@ const suite: CourseStudySuite = {
         topic: 'Karen Hollinger (1998): Mainstream Lesbian Films & Non-Essentialist Spectatorship',
         sourceAnchor: 'Karen Hollinger (1998), Cinema Journal, 37(2), 3–17',
         stem: '**Assertion [A]:** Karen Hollinger (1998) rejects rigid psychoanalytic determinism claiming mainstream cinema locks every viewer into a monolithic male gaze.\n**Reason [R]:** Popular lesbian-themed mainstream films (`e.g. Desert Hearts, Lianna, Fried Green Tomatoes`) demonstrate polysemic ambiguity, allowing both lesbian and heterosexual female viewers to find woman-centered pleasure across a shared **female continuum**.',
+        stemHi: '**Assertion [A]:** Karen Hollinger (1998) उस कठोर मनोविश्लेषणात्मक नियतिवाद को खारिज करती हैं जो दावा करता है कि मुख्यधारा का सिनेमा हर दर्शक को एक अखंड male gaze में कैद कर देता है।\n**Reason [R]:** मुख्यधारा की लोकप्रिय lesbian-themed फिल्में (जैसे *Desert Hearts*, *Lianna*, *Fried Green Tomatoes*) बहुअर्थी (polysemic) खुलापन दिखाती हैं, जिससे लेस्बियन और हेटरोसेक्सुअल दोनों महिला दर्शक एक साझा **female continuum** के जरिए स्त्री-केंद्रित आनंद पाती हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is the exact correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, और [R], [A] का बिल्कुल सही कारण है।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hollinger (1998) uses mainstream popular lesbian films precisely to refute screen-theory determinism: because mainstream texts are polysemic and draw on Adrienne Rich’s **female/lesbian continuum**, diverse female audiences engage actively rather than submitting mechanically to a single male-gaze slot.',
         teachingTakeaway:
           '**Hollinger (1998):** `Popular Lesbian Films` + `Female Continuum` → Refutes rigid **Mulveyan male-gaze determinism**.',
+        explanationHi:
+          'सही उत्तर (A) है। Hollinger (1998) मुख्यधारा की लोकप्रिय lesbian फिल्मों और Adrienne Rich के female continuum को इसी बात के प्रमाण के रूप में रखती हैं कि महिला दर्शकों का अनुभव सक्रिय और विविध है, न कि Mulveyan male gaze में यांत्रिक रूप से बंद।',
         distractorAnalysis: {
           1: {
             trapName: 'Causal Split Trap',
@@ -1368,17 +1533,26 @@ const suite: CourseStudySuite = {
         topic: 'Female Sexuality, Female Continuum & Containment Risks (Hollinger 1998)',
         sourceAnchor: 'Karen Hollinger (1998), Cinema Journal, 37(2), 3–17',
         stem: 'Analyze the following statements about **Karen Hollinger’s (1998)** treatment of **Female Sexuality and the Female Continuum**:\n**I.** Hollinger adapts **Adrienne Rich’s** concept of the “lesbian continuum” to map a spectrum of woman-identified bonding spanning female friendship and explicit lesbian desire.\n**II.** Hollinger warns that when mainstream cinema softens explicit lesbian sexuality into ambiguous “sisterly friendship” (`e.g. Fried Green Tomatoes`), it risks **heterosexual containment** and depoliticizing queer desire.\n**III.** Hollinger argues that because commercial containment exists, mainstream lesbian films contain zero liberating or pleasurable possibilities for female viewers.\n**IV.** Hollinger rejects essentialist audience models that tie viewing pleasure rigidly to a spectator’s fixed sexual label.\n\nWhich statements are **TRUE**?',
+        stemHi: '**Karen Hollinger (1998)** द्वारा **Female Sexuality और Female Continuum** के विश्लेषण के बारे में इन कथनों को जांचें:\n**I.** Hollinger महिला दोस्ती से लेकर स्पष्ट लेस्बियन इच्छा तक के स्त्री-केंद्रित जुड़ाव के स्पेक्ट्रम को दिखाने के लिए **Adrienne Rich** के ’lesbian continuum’ का उपयोग करती हैं।\n**II.** Hollinger चेतावनी देती हैं कि जब मुख्यधारा का सिनेमा स्पष्ट लेस्बियन कामुकता को अस्पष्ट ’बहन-जैसी दोस्ती’ (*Fried Green Tomatoes*) में नरम कर देता है, तो इसमें **heterosexual containment** और queer राजनीति के कमजोर पड़ने का खतरा रहता है।\n**III.** Hollinger तर्क देती हैं कि चूंकि commercial containment मौजूद है, इसलिए मुख्यधारा की lesbian फिल्मों में महिला दर्शकों के लिए कोई भी मुक्तिदायी या आनंददायक संभावना नहीं होती।\n**IV.** Hollinger ऐसे essentialist दर्शक मॉडलों को खारिज करती हैं जो देखने के आनंद को दर्शक के तयशुदा यौन लेबल से सख्ती से बांध देते हैं।\nकौन-से कथन **सच** हैं?',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II, और IV',
+          'केवल II और III',
+          'I, II, III, और IV चारों',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I, II, and IV** reflect Hollinger’s balanced thesis: she draws on Adrienne Rich’s continuum (`I`), warns of commercial **heterosexual containment** (`II`), and rejects rigid essentialist audience policing (`IV`). Statement **III** is false because Hollinger explicitly defends mainstream popular lesbian films as polysemic spaces of genuine female pleasure despite commercial compromise.',
         teachingTakeaway:
           '**Hollinger’s Balance (`1998`):** Affirm `Continuum` (`I, IV`) + Critique `Containment` (`II`) WITHOUT dismissing mainstream pleasure (`¬III`).',
+        explanationHi:
+          'सही उत्तर (B) है। कथन I, II और IV Hollinger के संतुलित दृष्टिकोण को सही दिखाते हैं — वे continuum और anti-essentialism का समर्थन करती हैं और containment की चेतावनी देती हैं। कथन III गलत है क्योंकि वे मुख्यधारा की फिल्मों की आनंददायक संभावनाओं को पूरी तरह खारिज नहीं करतीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Radical Dismissal Error',
@@ -1411,17 +1585,26 @@ const suite: CourseStudySuite = {
         topic: 'Intersectional Negation of Universal Feminist Spectatorship (hooks 1992)',
         sourceAnchor: 'hooks (1992), pp. 115–131; Mulvey (1975)',
         stem: 'Let `W(x)` = `x is a female spectator`; `Wh(x)` = `x is positioned as a white female ideal`; `I(x)` = `x experiences seamless identification with Hollywood female glamour`; `O(x)` = `x deploys a critical oppositional gaze`. Which formula captures **bell hooks’s (1992)** intersectional refutation of universalist feminist film theory?',
+        stemHi: 'मान लें W(x) = ’x एक महिला दर्शक है’; Wh(x) = ’x श्वेत स्त्री आदर्श के रूप में स्थित है’; I(x) = ’x Hollywood के स्त्री ग्लैमर के साथ सहज पहचान महसूस करती है’; O(x) = ’x आलोचनात्मक oppositional gaze का प्रयोग करती है’। कौन-सा फॉर्मूला सार्वभौमिक नारीवादी फिल्म थ्योरी के खिलाफ **bell hooks (1992)** के intersectional खंडन को पकड़ता है?',
         options: [
           '`∀x (W(x) → I(x))` — all women identify identically with classical Hollywood glamour.',
           '`∀x (W(x) → Wh(x))` — every female spectator occupies a white female social location.',
           '`∃x (W(x) ∧ ¬Wh(x) ∧ ¬I(x) ∧ O(x))` — there exist non-white female spectators who refuse seamless identification (`¬I`) and actively mobilize an oppositional gaze (`O`), disproving `∀x (W(x) → I(x))`.',
           '`∀x (O(x) → ¬W(x))` — adopting an oppositional gaze strips away female identity.',
         ],
+        optionsHi: [
+          '∀x (W(x) → I(x)) — सभी महिलाएं classical Hollywood ग्लैमर के साथ एक जैसी पहचान बनाती हैं।',
+          '∀x (W(x) → Wh(x)) — हर महिला दर्शक श्वेत स्त्री की सामाजिक स्थिति में होती है।',
+          '∃x (W(x) ∧ ¬Wh(x) ∧ ¬I(x) ∧ O(x)) — ऐसी गैर-श्वेत महिला दर्शक मौजूद हैं जो सहज पहचान से इनकार करती हैं (¬I) और सक्रिय रूप से oppositional gaze (O) अपनाती हैं, जिससे ∀x (W(x) → I(x)) गलत साबित होता है।',
+          '∀x (O(x) → ¬W(x)) — oppositional gaze अपनाने से स्त्री पहचान खत्म हो जाती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option C expresses the logical structure of intersectional critique: a single universal claim (`all women share the same white psychoanalytic relation to screen spectacle`) is falsified by an existential counter-instance—Black female spectators (`W ∧ ¬Wh`) who reject passive identification (`¬I`) through an active **oppositional gaze (`O`)**.',
         teachingTakeaway:
           '**Intersectional Counterexample (`hooks 1992`):** `∃x (W(x) ∧ ¬Wh(x) ∧ O(x))` refutes universalizing “woman” as white.',
+        explanationHi:
+          'सही उत्तर (C) है। Intersectional आलोचना का तार्किक रूप यही है: ’सभी महिलाएं एक ही श्वेत मनोविश्लेषणात्मक तरीके से जुड़ती हैं’ जैसे सार्वभौमिक दावे को एक अस्तित्वगत उदाहरण — अश्वेत महिला दर्शकों के ¬I और oppositional gaze (O) — से खारिज किया जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'False Universalization',
@@ -1456,17 +1639,26 @@ const suite: CourseStudySuite = {
         topic: 'Shoma A. Chatterji (1998): Subject Cinema, Object Woman',
         sourceAnchor: 'Shoma A. Chatterji (1998), “The distorted mythological symbol,” Subject cinema, object woman, pp. 28–57',
         stem: 'In **Shoma A. Chatterji’s (1998)** *“The distorted mythological symbol,”* what does it mean to say popular Indian cinema uses **“distorted mythological symbols”** (`such as Sītā and Sāvitrī`)?',
+        stemHi: '**Shoma A. Chatterji (1998)** के *’The distorted mythological symbol’* में यह कहने का क्या अर्थ है कि लोकप्रिय भारतीय सिनेमा **’distorted mythological symbols’** (जैसे Sītā और Sāvitrī) का उपयोग करता है?',
         options: [
           'Indian filmmakers never borrow names or motifs from Hindu epics.',
           'Cinema translates Sanskrit epics word-for-word without altering any female character’s rebellion.',
           'Mythological references prove Bollywood has already achieved total gender equality.',
           'Mainstream cinema selectively strips complex mythic women of their epic agency, anger, or questioning—reducing figures like **Sītā** and **Sāvitrī** into one-dimensional norms of silent **pativratā** suffering to naturalize modern patriarchy.',
         ],
+        optionsHi: [
+          'भारतीय फिल्मकार हिंदू महाकाव्यों से कभी कोई नाम या प्रतीक उधार नहीं लेते।',
+          'सिनेमा संस्कृत महाकाव्यों का शब्दशः अनुवाद करता है बिना किसी महिला पात्र के विद्रोह को बदले।',
+          'पौराणिक संदर्भ साबित करते हैं कि बॉलीवुड ने पहले ही पूर्ण लैंगिक समानता हासिल कर ली है।',
+          'मुख्यधारा का सिनेमा जटिल पौराणिक स्त्रियों के महाकाव्य वाले साहस, क्रोध या प्रश्नों को चुनकर काट देता है — **Sītā** और **Sāvitrī** जैसे पात्रों को आधुनिक पितृसत्ता को स्वाभाविक दिखाने के लिए मूक **pativratā** पीड़ा के इकहरे आदर्श में बदल देता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Chatterji (1998, pp. 28–57) argues that Bollywood does not merely repeat ancient myths neutrally; it **selectively distorts** archetypes like *Sītā* and *Sāvitrī*, erasing their moments of moral assertion while enshrining silent self-effacement and unconditional wifely obedience (`pativratā`) as timeless Indian womanhood.',
         teachingTakeaway:
           '**Chatterji (1998):** Bollywood **selectively *distorts* Sītā/Sāvitrī** to make patriarchal obedience look sacred and eternal.',
+        explanationHi:
+          'सही उत्तर (D) है। Chatterji (1998, pp. 28–57) स्पष्ट करती हैं कि बॉलीवुड प्राचीन मिथकों को तटस्थ रूप से नहीं दोहराता, बल्कि उन्हें चुनकर तोड़-मरोड़ (selectively distort) देता है ताकि पितृसत्तात्मक आज्ञाकारिता पवित्र और शाश्वत लगे।',
         distractorAnalysis: {
           0: {
             trapName: 'Factual Inversion',
@@ -1499,17 +1691,26 @@ const suite: CourseStudySuite = {
         topic: 'Harish S. Wankhede (2023): Savarṇa Normativity & Class-Over-Caste Erasure',
         sourceAnchor: 'Harish S. Wankhede (2023), “Dalit representation in Hindi cinema,” The Routledge Companion to Caste and Cinema in India',
         stem: 'According to **Harish S. Wankhede’s (2023)** analysis of **Dalit representation in Hindi cinema**, why is mainstream Bollywood’s claim to be “caste-blind” deceptive?',
+        stemHi: 'हिंदी सिनेमा में **दलित प्रतिनिधित्व** पर **Harish S. Wankhede (2023)** के विश्लेषण के अनुसार, मुख्यधारा के बॉलीवुड का खुद को ’caste-blind’ (जाति-मुक्त) कहने का दावा भ्रामक क्यों है?',
         options: [
           'Because Bollywood treats **upper-caste (`savarṇa`) surnames, rituals, and family life as the unmarked “universal” Indian norm** while translating caste oppression into mere **economic class (`rich vs. poor`)** and erasing autonomous Dalit subjectivity.',
           'Because every Bollywood blockbuster explicitly casts Dalit heroes as protagonists while banning upper-caste surnames.',
           'Because Hindi cinema films exclusively silent documentaries outside India.',
           'Because caste hierarchy ceased to exist in Mumbai after 1947.',
         ],
+        optionsHi: [
+          'क्योंकि बॉलीवुड **ऊँची जाति (savarṇa) के उपनामों, रीति-रिवाजों और पारिवारिक जीवन को अनचिह्नित ’सार्वभौमिक’ भारतीय आदर्श** मान लेता है, जबकि जातिगत उत्पीड़न को महज **आर्थिक वर्ग (अमीर बनाम गरीब)** में बदल देता है और स्वतंत्र दलित subjectivity को मिटा देता है।',
+          'क्योंकि हर बॉलीवुड ब्लॉकबस्टर स्पष्ट रूप से दलित नायकों को मुख्य भूमिका में रखती है और ऊँची जाति के उपनामों पर रोक लगाती है।',
+          'क्योंकि हिंदी सिनेमा केवल भारत के बाहर मूक वृत्तचित्र (silent documentaries) बनाता है।',
+          'क्योंकि 1947 के बाद मुंबई में जाति व्यवस्था पूरी तरह समाप्त हो गई।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Wankhede (2023) exposes **savarṇa hegemony** operating beneath “universal” Indian nationalism: upper-caste identities (`Sharma, Kapoor, Thakur`) appear natural and invisible as caste markers, while Dalit characters are pushed out of view or caste struggle gets collapsed into generic class poverty.',
         teachingTakeaway:
           '**Wankhede (2023):** “Caste-blind” Bollywood = **Savarṇa Normativity** + **Class-over-Caste Reduction** + **Dalit Erasure**.',
+        explanationHi:
+          'सही उत्तर (A) है। Wankhede (2023) दिखाते हैं कि ’caste-blind’ दिखने वाला बॉलीवुड असल में savarṇa normativity को सामान्य बना देता है और जाति के सवाल को वर्ग (class) के नीचे दबाकर दलितों की स्वतंत्र पहचान को अदृश्य कर देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Empirical Inversion',
@@ -1542,17 +1743,26 @@ const suite: CourseStudySuite = {
         topic: 'Paternalistic Reformism vs. Dalit Political Agency (Wankhede 2023)',
         sourceAnchor: 'Harish S. Wankhede (2023), The Routledge Companion to Caste and Cinema in India',
         stem: '**Assertion [A]:** Harish S. Wankhede (2023) argues that well-meaning upper-caste “reformist” Hindi films often fail to achieve authentic anti-caste representation.\n**Reason [R]:** By framing Dalits primarily as silent, helpless victims awaiting moral pity or rescue by a noble upper-caste (`savarṇa`) savior, such films keep the upper-caste gaze morally central and deny Dalits autonomous political agency.',
+        stemHi: '**Assertion [A]:** Harish S. Wankhede (2023) तर्क देते हैं कि अच्छे इरादे वाली ऊँची जाति की ’reformist’ हिंदी फिल्में भी अक्सर सच्चा anti-caste प्रतिनिधित्व देने में नाकाम रहती हैं।\n**Reason [R]:** दलितों को मुख्यतः मूक, असहाय पीड़ित दिखाकर जो किसी नेक ऊँची जाति (savarṇa) के उद्धारक की दया या बचाव का इंतजार करते हैं, ये फिल्में ऊँची जाति की नजर को नैतिक केंद्र में रखती हैं और दलितों से स्वतंत्र राजनीतिक agency छीन लेती हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the exact correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का बिल्कुल सही कारण है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'From early Gandhian social melodramas (`e.g. Achhut Kannya, Sujata`) to contemporary liberal thrillers featuring upper-caste crusaders, Wankhede (2023) critiques **savarṇa paternalism**: pitying passive Dalit suffering leaves upper-caste supremacy intact unless Dalits speak, love, and resist as political subjects.',
         teachingTakeaway:
           '**Wankhede (2023):** `Reformist Pity + Savarṇa Savior` ≠ **Dalit Political Agency**.',
+        explanationHi:
+          'सही उत्तर (B) है। *Achhut Kannya* और *Sujata* जैसी शुरुआती सुधारवादी फिल्मों से लेकर आधुनिक liberal thrillers तक, Wankhede (2023) savarṇa paternalism की आलोचना करते हैं क्योंकि दया और बचाव का ढांचा दलितों को सक्रिय राजनीतिक कर्ता नहीं बनने देता।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Disconnect',
@@ -1585,17 +1795,26 @@ const suite: CourseStudySuite = {
         topic: 'Gendered Mythology & Caste Hegemony in Bollywood (Chatterji & Wankhede)',
         sourceAnchor: 'Chatterji (1998), pp. 28–57; Wankhede (2023)',
         stem: 'Consider the following statements uniting **Unit 4 (Bollywood and Cinema)**:\n**I.** In **Chatterji (1998)**, Bollywood splits women along a patriarchal binary between the self-sacrificing *pativratā* wife/mother and the punished, transgressive “modern” vamp.\n**II.** In **Wankhede (2023)**, authentic anti-caste representation requires moving beyond silent victimhood toward Dalit interiority, dignity, and Ambedkarite political assertion.\n**III.** Both Chatterji and Wankhede argue that mainstream Hindi cinema is a completely neutral mirror unaffected by patriarchy or caste.\n**IV.** Connecting Unit 4 back to Units 1–3 reveals that both the **male gaze** (`Mulvey`) and the **savarṇa gaze** (`Wankhede`) treat dominant identity as unmarked while reducing marginalized groups to passive objects.\n\nWhich combination is **TRUE**?',
+        stemHi: '**Unit 4 (Bollywood and Cinema)** को जोड़ने वाले इन कथनों पर विचार करें:\n**I.** **Chatterji (1998)** में, बॉलीवुड महिलाओं को आत्म-त्यागी *pativratā* पत्नी/माँ और दंडित की जाने वाली ’आधुनिक’ vamp के पितृसत्तात्मक द्वंद्व में बांट देता है।\n**II.** **Wankhede (2023)** में, सच्चे anti-caste प्रतिनिधित्व के लिए मूक पीड़ित छवि से आगे बढ़कर दलित आंतरिकता, गरिमा और Ambedkarite राजनीतिक अभिव्यक्ति की जरूरत है।\n**III.** Chatterji और Wankhede दोनों तर्क देते हैं कि मुख्यधारा का हिंदी सिनेमा पितृसत्ता और जाति से पूरी तरह अप्रभावित एक तटस्थ आईना है।\n**IV.** Unit 4 को Units 1–3 से जोड़ने पर दिखता है कि **male gaze** (Mulvey) और **savarṇa gaze** (Wankhede) दोनों वर्चस्वशाली पहचान को सामान्य मान लेते हैं और हाशिए के समूहों को निष्क्रिय वस्तु बना देते हैं।\nकौन-सा मेल **सच** है?',
         options: [
           'I and III only',
           'II and III only',
           'I, II, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I, II, और IV',
+          'I, II, III, और IV चारों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **I, II, and IV** accurately capture Chatterji’s mythic binary, Wankhede’s call for Dalit political agency, and the structural parallel linking patriarchal and caste-based gazes across the syllabus. Statement **III** blatantly contradicts both authors.',
         teachingTakeaway:
           '**Unit 1–4 Synthesis:** `Male Gaze (Mulvey)` + `White Universal Gaze (hooks)` + `Distorted Myth (Chatterji)` + `Savarṇa Gaze (Wankhede)`.',
+        explanationHi:
+          'सही उत्तर (C) है। कथन I, II और IV Chatterji, Wankhede और पूरे पाठ्यक्रम की समान संरचना (male gaze, white universal gaze, distorted myth, savarṇa gaze) को सही जोड़ते हैं। कथन III दोनों लेखकों के मूल तर्क के ठीक उलट है।',
         distractorAnalysis: {
           0: {
             trapName: 'Neutral Mirror Error',
@@ -1628,17 +1847,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Logic of Intersectional Indian Cinema Critique (Units 1–4 Synthesis)',
         sourceAnchor: 'Chatterji (1998), pp. 28–57; Wankhede (2023); hooks (1992)',
         stem: 'Let `M(f)` = `film f centers a pativratā mythic distortion`; `S(f)` = `film f centers a savarṇa savior/norm`; `A(f)` = `film f grants autonomous subjectivity to both women and Dalits`; `R(f)` = `film f achieves emancipatory intersectional representation`. Which formal relation holds across **Chatterji (1998)**, **Wankhede (2023)**, and **hooks (1992)**?',
+        stemHi: 'मान लें M(f) = ’फिल्म f pativratā पौराणिक विकृति को केंद्र में रखती है’; S(f) = ’फिल्म f savarṇa savior/आदर्श को केंद्र में रखती है’; A(f) = ’फिल्म f महिलाओं और दलितों दोनों को स्वतंत्र subjectivity देती है’; R(f) = ’फिल्म f मुक्तिदायी intersectional प्रतिनिधित्व हासिल करती है’। **Chatterji (1998)**, **Wankhede (2023)**, और **hooks (1992)** के अनुसार कौन-सा औपचारिक संबंध सही है?',
         options: [
           '`∀f ((M(f) ∧ S(f)) → R(f))` — combining distorted wifely mythology with upper-caste paternalism guarantees emancipatory representation.',
           '`∀f (S(f) → A(f))` — centering an upper-caste savior automatically generates Dalit political agency.',
           '`∀f (M(f) ↔ A(f))` — mythic distortion is equivalent to female autonomy.',
           '`∀f (R(f) → (A(f) ∧ ¬M(f) ∧ ¬S(f)))` — genuinely emancipatory intersectional representation requires autonomous marginalized subjectivity (`A`) and the dismantling of both patriarchal mythic distortion (`¬M`) and upper-caste paternalism/normativity (`¬S`).',
         ],
+        optionsHi: [
+          '∀f ((M(f) ∧ S(f)) → R(f)) — विकृत पत्नी-मिथक और ऊँची जाति के पितृसत्तात्मक बचाव को मिलाना मुक्तिदायी प्रतिनिधित्व की गारंटी देता है।',
+          '∀f (S(f) → A(f)) — ऊँची जाति के उद्धारक को केंद्र में रखने से अपने आप दलित राजनीतिक agency पैदा हो जाती है।',
+          '∀f (M(f) ↔ A(f)) — पौराणिक विकृति स्त्री स्वायत्तता के बिल्कुल बराबर है।',
+          '∀f (R(f) → (A(f) ∧ ¬M(f) ∧ ¬S(f))) — सच्चे मुक्तिदायी intersectional प्रतिनिधित्व के लिए हाशिए की स्वतंत्र subjectivity (A) के साथ-साथ पितृसत्तात्मक पौराणिक विकृति (¬M) और ऊँची जाति के paternalism/normativity (¬S) दोनों को तोड़ना जरूरी है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D captures the necessity of **intersectional critique**: liberating cinema (`R`) cannot rest on partial reform that rescues one hierarchy while preserving another—it demands autonomous subjectivity (`A`) alongside breaking both distorted female myths (`¬M`, Chatterji) and savarṇa savior dominance (`¬S`, Wankhede).',
         teachingTakeaway:
           '**Intersectional Cinema Standard (`DSE 67`):** `Emancipatory Representation` requires dismantling **both** gendered mythic distortion (`Chatterji`) and caste paternalism (`Wankhede`).',
+        explanationHi:
+          'सही उत्तर (D) है। Intersectional सिनेमा मानक यही कहता है कि मुक्तिदायी प्रतिनिधित्व (R) किसी एक वर्चस्व को छोड़कर दूसरे को बचाए नहीं रख सकता — इसके लिए स्वतंत्र agency (A) के साथ gendered mythic distortion (¬M) और caste paternalism (¬S) दोनों का टूटना जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ideological Inversion',
@@ -1672,6 +1900,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Psychoanalytic Spectatorship & Female Identification',
         instruction: 'Match each Unit 1 concept or example cleanly with its precise theoretical function in Laura Mulvey (1975, 1991).',
+        instructionHi:
+          'Unit 1 की हर अवधारणा या उदाहरण को Laura Mulvey (1975, 1991) में उसकी सटीक सैद्धांतिक भूमिका से मिलाएं।',
         columnAHeader: 'Concept / Textual Anchor',
         columnBHeader: 'Mulveyan Theoretical Function',
         pairs: [
@@ -1680,30 +1910,40 @@ const suite: CourseStudySuite = {
             left: 'Scopophilia (Freud / Mulvey 1975)',
             right: 'Pleasure in looking that turns the screen female figure into a passive erotic object',
             rationale: 'Heightened by the darkened theater creating voyeuristic separation.',
+            rationaleHi:
+              'Scopophilia (Freud / Mulvey 1975) देखने का वह आनंद है जो अंधेरे थिएटर में परदे की स्त्री को निष्क्रिय erotic object बना देता है।',
           },
           {
             id: 'p2',
             left: 'Lacan’s Mirror Stage (Mulvey 1975)',
             right: 'Generates narcissistic ego-ideal identification with the active male protagonist',
             rationale: 'Anchors the spectator’s active mastery of three-dimensional narrative space.',
+            rationaleHi:
+              'Lacan’s Mirror Stage (Mulvey 1975) सक्रिय पुरुष नायक के साथ narcissistic ego-ideal identification पैदा करता है, जिससे दर्शक कहानी के स्थान पर नियंत्रण महसूस करता है।',
           },
           {
             id: 'p3',
             left: 'Sadistic Voyeurism (Hitchcock)',
             right: 'Handles castration threat via investigation, guilt-testing, and punishment inside narrative',
             rationale: 'Fits linear detective/thriller plotting rather than halting story time.',
+            rationaleHi:
+              'Sadistic Voyeurism (Hitchcock) कहानी के भीतर जांच, अपराध-परीक्षण और सजा/उद्धार के जरिए castration threat से निपटता है।',
           },
           {
             id: 'p4',
             left: 'Fetishistic Scopophilia (von Sternberg)',
             right: 'Disavows castration lack by overbuilding female beauty into an arresting visual icon',
             rationale: 'Freezes narrative momentum into pure timeless spectacle.',
+            rationaleHi:
+              'Fetishistic Scopophilia (von Sternberg) स्त्री की सुंदरता को आकर्षक दृश्य-मूर्ति में बढ़ाकर castration lack से इनकार करता है और कहानी की गति को थाम देता है।',
           },
           {
             id: 'p5',
             left: 'Pearl Chavez in Duel in the Sun (Mulvey 1991)',
             right: 'Embodies restless female trans-sex oscillation torn between Jesse (law) and Lewt (outlaw desire)',
             rationale: 'Demonstrates tragic instability of active female desire inside classic Hollywood closure.',
+            rationaleHi:
+              'Duel in the Sun की Pearl Chavez (Mulvey 1991) Jesse (कानून) और Lewt (विद्रोही इच्छा) के बीच बेचैन महिला trans-sex oscillation को दर्शाती है।',
           },
         ],
       },
@@ -1713,6 +1953,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Representation, Semiotics & Counter-Cinema',
         instruction: 'Match each Unit 2 concept or theme cleanly to Claire Johnston (1973) or Molly Haskell (2016).',
+        instructionHi:
+          'Unit 2 की हर अवधारणा या विषय को Claire Johnston (1973) या Molly Haskell (2016) की सही व्याख्या से मिलाएं।',
         columnAHeader: 'Concept / Critic',
         columnBHeader: 'Analytical Core',
         pairs: [
@@ -1721,30 +1963,40 @@ const suite: CourseStudySuite = {
             left: 'Woman as Myth (Barthes / Johnston 1973)',
             right: 'Patriarchal cinema empties female reality and constructs “woman” as a negative sign (“non-male”)',
             rationale: 'Explains why cinema is never a transparent mirror of actual women.',
+            rationaleHi:
+              'Woman as Myth (Barthes / Johnston 1973) दिखाता है कि पितृसत्तात्मक सिनेमा वास्तविक स्त्री को खाली करके ’woman’ को एक negative sign (’non-male’) बना देता है।',
           },
           {
             id: 'p2',
             left: 'Bourgeois Ideology of Realism (Johnston 1973)',
             right: 'Treats the camera as a neutral window, disguising constructed ideology as natural fact',
             rationale: 'Grounds Johnston’s warning against naive cinéma-vérité documentary faith.',
+            rationaleHi:
+              'Bourgeois Ideology of Realism (Johnston 1973) कैमरे को तटस्थ खिड़की मानने के भ्रम को उजागर करता है जो निर्मित विचारधारा को स्वाभाविक तथ्य बनाकर छिपाता है।',
           },
           {
             id: 'p3',
             left: 'Arzner & Lupino Counter-Cinema (Johnston 1973)',
             right: 'Subverts Hollywood studio genres from within by uniting pleasure, fiction, and internal rupture',
             rationale: 'Rejects splitting boring political critique from entertaining cinema.',
+            rationaleHi:
+              'Arzner & Lupino Counter-Cinema (Johnston 1973) आनंद, कहानी और भीतरी विघटन को जोड़कर Hollywood स्टूडियो genres को अंदर से तोड़ने का तरीका दिखाता है।',
           },
           {
             id: 'p4',
             left: 'Four Themes of the Woman’s Film (Haskell 2016)',
             right: 'Sacrifice, affliction, choice, and competition framing Golden Age female melodramas',
             rationale: 'Blends conservative endings with unforgettable star emotional centrality.',
+            rationaleHi:
+              'Four Themes of the Woman’s Film (Haskell 2016) त्याग, पीड़ा, चयन और प्रतिस्पर्धा हैं जो Golden Age महिला melodramas का ढांचा बनाते हैं।',
           },
           {
             id: 'p5',
             left: 'From Reverence to Rape (Haskell 2016)',
             right: 'Tracks Hollywood’s shift from idealized pedestal devotion to 1960s–70s erasure and sexual violence',
             rationale: 'Diagnoses patriarchal backlash against rising women’s liberation.',
+            rationaleHi:
+              'From Reverence to Rape (Haskell 2016) महिला मुक्ति के विरोध में Hollywood के आदर्श पूजन से 1960s–70s के हाशिएकरण और यौन हिंसा की ओर बदलाव को दर्ज करता है।',
           },
         ],
       },
@@ -1754,6 +2006,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Intersectional Gaze, Race & Female Continuum',
         instruction: 'Match each Unit 3 theorist or concept cleanly with its precise intervention.',
+        instructionHi:
+          'Unit 3 के हर विचारक या अवधारणा को उसके सटीक हस्तक्षेप से मिलाएं।',
         columnAHeader: 'Concept / Theorist',
         columnBHeader: 'Intersectional Intervention',
         pairs: [
@@ -1762,30 +2016,40 @@ const suite: CourseStudySuite = {
             left: 'Historical Prohibition on Black Looking (hooks 1992)',
             right: 'Slave/Jim Crow policing of the look forged Black rebellious looking as political resistance',
             rationale: 'Applies Foucault’s power-resistance dialectic directly to visual agency.',
+            rationaleHi:
+              'Historical Prohibition on Black Looking (hooks 1992) बताता है कि गुलामी और Jim Crow में देखने पर लगी पाबंदी ने अश्वेत विद्रोही दृष्टि को राजनीतिक प्रतिरोध बना दिया।',
           },
           {
             id: 'p2',
             left: 'Oppositional Gaze & Non-Identification (hooks 1992)',
             right: 'Black female spectators refuse suspension of disbelief when facing white ideals or racist caricatures',
             rationale: 'Exposes white universalization of “woman” inside Mulveyan film theory.',
+            rationaleHi:
+              'Oppositional Gaze & Non-Identification (hooks 1992) दिखाता है कि अश्वेत महिला दर्शक श्वेत आदर्शों और नस्लवादी छवियों के सामने suspension of disbelief से इनकार करती हैं।',
           },
           {
             id: 'p3',
             left: 'Julie Dash & Independent Black Cinema (hooks 1992)',
             right: 'Shifts Black women from critical spectators to authors centering non-objectified Black subjectivity',
             rationale: 'Contrasts with phallocentric limits even inside Black male cinema.',
+            rationaleHi:
+              'Julie Dash & Independent Black Cinema (hooks 1992) अश्वेत महिलाओं को आलोचनात्मक दर्शक से आगे बढ़ाकर गैर-वस्तुकृत Black subjectivity की रचनाकार बनाती हैं।',
           },
           {
             id: 'p4',
             left: 'Adrienne Rich’s Female Continuum (Hollinger 1998)',
             right: 'Explains shared pleasure across lesbian and straight female viewers via woman-identified bonding',
             rationale: 'Refutes rigid essentialist and male-gaze determinist viewing models.',
+            rationaleHi:
+              'Adrienne Rich’s Female Continuum (Hollinger 1998) स्त्री-केंद्रित जुड़ाव के जरिए लेस्बियन और हेटरोसेक्सुअल महिला दर्शकों के साझा आनंद को समझाता है।',
           },
           {
             id: 'p5',
             left: 'Heterosexual Containment (Hollinger 1998)',
             right: 'Commercial muting of explicit lesbian politics into safe “female friendship” ambiguity',
             rationale: 'Marks the ideological tension inside mainstream popular lesbian films.',
+            rationaleHi:
+              'Heterosexual Containment (Hollinger 1998) मुख्यधारा की फिल्मों में तीखी लेस्बियन राजनीति को सुरक्षित ’महिला दोस्ती’ की अस्पष्टता में दबाने की प्रवृत्ति को दिखाता है।',
           },
         ],
       },
@@ -1795,6 +2059,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Bollywood’s Gendered Myths & Caste Hegemony',
         instruction: 'Match each Unit 4 concept cleanly to Shoma A. Chatterji (1998) or Harish S. Wankhede (2023).',
+        instructionHi:
+          'Unit 4 की हर अवधारणा को Shoma A. Chatterji (1998) या Harish S. Wankhede (2023) की सही व्याख्या से मिलाएं।',
         columnAHeader: 'Bollywood Trope / Concept',
         columnBHeader: 'Critical Diagnosis',
         pairs: [
@@ -1803,30 +2069,40 @@ const suite: CourseStudySuite = {
             left: 'Subject Cinema, Object Woman (Chatterji 1998)',
             right: 'Indian commercial film treats cinema as active male subject while freezing woman as moral spectacle',
             rationale: 'Frames the overarching feminist thesis of Chatterji’s monograph.',
+            rationaleHi:
+              'Subject Cinema, Object Woman (Chatterji 1998) बताता है कि भारतीय कमर्शियल फिल्म सिनेमा को सक्रिय पुरुष कर्ता और स्त्री को नैतिक प्रदर्शन-वस्तु मानती है।',
           },
           {
             id: 'p2',
             left: 'Distorted Sītā / Sāvitrī Archetype (Chatterji 1998)',
             right: 'Selectively edits out epic female courage to turn pativratā suffering into timeless sacred duty',
             rationale: 'Naturalizes modern patriarchal obedience through mythic nostalgia.',
+            rationaleHi:
+              'Distorted Sītā / Sāvitrī Archetype (Chatterji 1998) महाकाव्यों के स्त्री साहस को काटकर pativratā पीड़ा को शाश्वत पवित्र कर्तव्य में बदल देता है।',
           },
           {
             id: 'p3',
             left: 'Savarṇa Normativity (Wankhede 2023)',
             right: 'Presents upper-caste surnames, rituals, and families as the invisible “universal” Indian norm',
             rationale: 'Exposes why “caste-blind” Bollywood actually protects caste privilege.',
+            rationaleHi:
+              'Savarṇa Normativity (Wankhede 2023) ऊँची जाति के उपनामों, रीति-रिवाजों और परिवारों को अदृश्य ’सार्वभौमिक’ भारतीय आदर्श बनाकर पेश करता है।',
           },
           {
             id: 'p4',
             left: 'Class-Over-Caste Reduction (Wankhede 2023)',
             right: 'Translates structural Brahminical hierarchy into generic rich-versus-poor economic conflict',
             rationale: 'Allows upper-caste heroes to fight oppression without naming caste injustice.',
+            rationaleHi:
+              'Class-Over-Caste Reduction (Wankhede 2023) संरचनात्मक ब्राह्मणवादी श्रेणीक्रम को सामान्य अमीर-बनाम-गरीब आर्थिक संघर्ष में बदलकर जाति का नाम छिपा देता है।',
           },
           {
             id: 'p5',
             left: 'Savarṇa Savior vs. Dalit Agency (Wankhede 2023)',
             right: 'Contrasts paternalistic sympathy for passive Dalit victims with assertive anti-caste subjectivity',
             rationale: 'Calls for Dalits as political and romantic subjects rather than objects of pity.',
+            rationaleHi:
+              'Savarṇa Savior vs. Dalit Agency (Wankhede 2023) मूक दलित पीड़ित के प्रति ऊँची जाति की दयालु सहानुभूति के मुकाबले सशक्त anti-caste subjectivity की मांग करता है।',
           },
         ],
       },
@@ -1841,6 +2117,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Laura Mulvey’s (1975)** distinction between **voyeurism** and **fetishistic scopophilia** as defenses against castration anxiety, and briefly note how her **1991** *Afterthoughts* addresses the **female spectator**.',
+        questionHi:
+          'Castration anxiety के खिलाफ बचाव के रूप में **Laura Mulvey (1975)** द्वारा किए गए **voyeurism** और **fetishistic scopophilia** के अंतर को समझाएं, और संक्षेप में बताएं कि उनके **1991** के *Afterthoughts* में **महिला दर्शक** के प्रश्न को कैसे संबोधित किया गया है।',
         keyTermsToInclude: [
           'Castration Anxiety',
           'Sadistic Voyeurism (Hitchcock / Narrative)',
@@ -1855,6 +2133,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Visual pleasure and narrative cinema”* (`1975, pp. 6–18`), **Laura Mulvey** argues that although women provide erotic visual pleasure, their anatomical difference unconsciously evokes **castration anxiety** in the male spectator. To escape this threat, classical cinema deploys two distinct mechanisms. First, **sadistic voyeurism** re-enacts trauma by investigating the woman’s mystery, proving her guilt, and either punishing or saving her—fitting linear **narrative** and detective suspense (`e.g. Alfred Hitchcock’s Vertigo and Rear Window`). Second, **fetishistic scopophilia** completely disavows lack by turning the female body itself into a glittering, self-sufficient beauty object (`e.g. Josef von Sternberg’s films with Marlene Dietrich`), flattening space and **arresting narrative flow**.\n\nIn *“Afterthoughts on ‘Visual Pleasure and Narrative Cinema’”* (`1991, pp. 29–38`), Mulvey asks how the **female spectator** participates in male-centered cinema. Drawing on Freud’s claim that girls pass through an active “masculine” phallic phase before passive socialization, Mulvey proposes **trans-sex identification** (`“metaphorical transvestitism”`): women temporarily inhabit the hero’s active gaze. Yet her analysis of Pearl Chavez in *Duel in the Sun* (`torn between civilized Jesse and outlaw Lewt`) shows this oscillation remains restless and tragic inside patriarchal narrative closure.',
+        simpleAnswerHi:
+          'Mulvey (1975, pp. 6–18) के अनुसार classical cinema में स्त्री erotic आनंद तो देती है, पर उसकी शारीरिक भिन्नता पुरुष अचेतन में **castration anxiety** भी जगाती है। इससे बचने के दो रास्ते हैं: पहला, **sadistic voyeurism** (जैसे Hitchcock की फिल्मों में), जो कहानी को आगे बढ़ाते हुए स्त्री की जांच करता है, उसका रहस्य खोलता है और उसे दंडित या उद्धारित करता है; दूसरा, **fetishistic scopophilia** (जैसे Josef von Sternberg की फिल्मों में), जो कमी से इनकार करते हुए स्त्री के शरीर को चमकती हुई सौंदर्य-मूर्ति में बदलकर कहानी की गति को थाम (freeze) देता है। अपने 1991 के *Afterthoughts* में Mulvey महिला दर्शक की पहेली को Freud के pre-Oedipal सक्रिय ’phallic phase’ से जोड़ती हैं — सक्रिय नायक से जुड़ने के लिए महिला दर्शक **trans-sex identification** (’metaphorical transvestitism’) अपनाती है और *Duel in the Sun* की Pearl Chavez की तरह स्त्री निष्क्रियता व पुरुष सक्रियता के बीच बेचैनी से झूलती रहती है।',
         examinerNote:
           'Award full marks for clearly separating narrative-driving **voyeurism** from plot-freezing **fetishism**, plus accurate mention of **trans-sex identification (`1991`)**.',
         sourceAnchor: 'Mulvey (1975), Screen, 16(3), 6–18; Mulvey (1991), pp. 29–38',
@@ -1867,6 +2147,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine **Laura Mulvey’s psychoanalytic theory of spectatorship** across her **1975** essay *“Visual pleasure and narrative cinema”* and her **1991** *“Afterthoughts”*, evaluating whether her model of the **male gaze** and **trans-sex identification** adequately accounts for non-masculine spectatorship.',
+        questionHi:
+          '**Laura Mulvey** के **1975** के लेख *’Visual pleasure and narrative cinema’* और **1991** के *’Afterthoughts’* के माध्यम से उनकी psychoanalytic spectatorship थ्योरी का आलोचनात्मक परीक्षण करें, और मूल्यांकन करें कि क्या उनका **male gaze** और **trans-sex identification** मॉडल गैर-मर्दाना spectatorship को ठीक से समझा पाता है।',
         keyTermsToInclude: [
           'Scopophilia & Lacan’s Mirror Stage',
           'To-Be-Looked-At-Ness & Three Looks of Cinema',
@@ -1883,6 +2165,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Psychoanalysis as Political Weapon:** Laura Mulvey’s *“Visual pleasure and narrative cinema”* (`1975, Screen, pp. 6–18`) revolutionized philosophy of film by treating Freudian and Lacanian psychoanalysis not as universal biological dogma, but as a diagnostic **“political weapon”** to decode how the unconscious of patriarchal society shapes Hollywood cinema. Together with her **1991** follow-up *“Afterthoughts on ‘Visual Pleasure and Narrative Cinema’”* (`pp. 29–38`), Mulvey establishes the foundational paradigm for Unit 1—while simultaneously triggering the semiotic, intersectional, and queer debates of Units 2–4.\n\n**2. The Architecture of the Male Gaze (Mulvey 1975):** Mulvey explains cinema’s hypnotic pull through **two psychic structures**. First, **scopophilia** (`Freud`) is the erotic pleasure of looking at another human being as a controlled object. Classical cinema maximizes scopophilia through architectural contrast: spectators sit invisibly in darkness before a luminous screen, indulging a voyeuristic illusion of unreturned mastery. Second, **narcissistic identification** draws on **Jacques Lacan’s Mirror Stage**: just as the infant misrecognizes (`méconnaissance`) a superior, coordinated ego ideal in the mirror, the spectator identifies with the active male protagonist who moves freely through three-dimensional space and drives the plot.\n\nCrucially, patriarchy splits these visual pleasures unevenly across gender: **active/male** becomes the bearer of the look and narrative motor, while **passive/female** is coded as **“to-be-looked-at-ness”**—an exhibitionist icon whose beauty momentarily freezes story momentum. Because the female figure simultaneously signifies anatomical lack and evokes **castration anxiety**, the male unconscious deploys two coping mechanisms: **sadistic voyeurism** (`demystifying, investigating, and punishing or saving the guilty woman within linear narrative, as in Hitchcock’s Vertigo and Rear Window`) and **fetishistic scopophilia** (`disavowing lack by overbuilding the female body into a glittering, self-sufficient fetish icon that halts plot flow, as in Josef von Sternberg’s films with Marlene Dietrich`). Finally, classical continuity editing hides two of cinema’s **three looks**—the camera’s look and the audience’s look—beneath the characters’ diegetic looks at one another. Breaking this patriarchal spell requires an **avant-garde cinema** that exposes the camera and liberates a detached, analytical gaze.\n\n**3. Afterthoughts and Female Spectatorship (Mulvey 1991):** Mulvey’s 1975 essay provoked an urgent question: if classical cinema aligns the active look with the male protagonist, **what happens to the female spectator**? In *Afterthoughts* (`1991, pp. 29–38`), Mulvey refuses either to deny female pleasure or to invent an effortless female utopia inside Hollywood. Instead, invoking Freud’s account of female development, she argues that women pass through an early active, “masculine” phallic phase prior to socially enforced passive femininity. Watching action-driven Westerns or melodramas reactivates that repressed active memory, enabling **trans-sex identification**—a **“metaphorical transvestitism”** in which the female spectator temporarily wears the male hero’s point of view.\n\nTo illustrate why this position remains unstable even when a woman takes center stage, Mulvey analyzes King Vidor’s *Duel in the Sun* (`1946`) alongside Vladimir Propp’s folk-tale morphology (`where heroic quests normally close in marriage`). Protagonist Pearl Chavez oscillates painfully between two incompatible masculinities: **Jesse**, representing civilized law, domesticity, and respectable marriage, and **Lewt**, representing untamed outlaw sexuality. Unable to synthesize active female desire with patriarchal order, Pearl dies in a mutual shootout—proving that female spectatorship under Hollywood grammar remains **“restless in its transvestite clothes.”**\n\n**4. Critical Objections & Intersectional Expansions:** Despite its immense analytical power, Mulvey’s framework faces four decisive philosophical challenges across the syllabus:\n- **First (`Aesthetics & Pleasure — Claire Johnston 1973`):** While Mulvey (1975) calls for destroying narrative visual pleasure, Johnston argues feminist counter-cinema cannot abandon entertainment and fantasy to patriarchy; directors like Dorothy Arzner and Ida Lupino prove dominant genres can be ruptured from *within*.\n- **Second (`Masquerade & Agency`):** Later feminist theorists (`e.g. Doane 1982`) question why female spectators must adopt masculine transvestitism rather than ironic **masquerade** or active female curiosity.\n- **Third (`Race & the Oppositional Gaze — bell hooks 1992`):** Most devastatingly, **bell hooks** demonstrates that Mulvey’s universal “woman” silently means **white woman**. Under racialized slavery and segregation, looking was policed as political rebellion; consequently, Black female spectators watching white Hollywood glamour or racist caricatures did not sink into passive identification or masculine transvestitism—they deployed a defiant **oppositional gaze** that refused suspension of disbelief altogether.\n- **Fourth (`Queer Desire & the Female Continuum — Karen Hollinger 1998`):** **Hollinger** critiques Mulvey for locking cinema into rigid psychoanalytic heterosexual binaries (`active = masculine, passive = feminine`). Examining popular lesbian-themed films through **Adrienne Rich’s female continuum**, Hollinger shows mainstream texts remain polysemic sites capable of fostering genuine woman-to-woman identification and erotic pleasure across both lesbian and heterosexual audiences.\n\n**5. Conclusion:** Laura Mulvey’s 1975 and 1991 essays remain indispensable because they uncovered how cinematic form—far deeper than surface plot stereotypes—inscribes patriarchal asymmetry into the mechanics of looking itself. Yet when read alongside Johnston’s counter-cinema, hooks’s oppositional gaze, and Hollinger’s female continuum, it becomes clear that **spectatorship is never fixed solely by the textual apparatus**: race, sexuality, historical agency, and local cultural myths continually contest who holds the power to look.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर को चार सधे हुए भागों में सजाएं। प्रस्तावना में बताएं कि Mulvey ने मनोविश्लेषण को जैविक नियम के बजाय पितृसत्तात्मक सिनेमा का विश्लेषण करने के लिए एक ’political weapon’ की तरह इस्तेमाल किया। पहले भाग में **Mulvey (1975)** के पूरे तंत्र को सटीक ढंग से समझाएं: Freudian scopophilia, Lacanian Mirror-Stage narcissistic identification, सक्रिय पुरुष बनाम निष्क्रिय ’to-be-looked-at-ness’, castration anxiety के दो रास्ते (voyeurism बनाम fetishistic scopophilia), और तीन नजरों (camera, audience, characters) का नियम। दूसरे भाग में **Mulvey (1991)** का विश्लेषण रखें — pre-Oedipal phallic phase, restless trans-sex identification (’metaphorical transvestitism’), और *Duel in the Sun* की Pearl Chavez का उदाहरण। तीसरे भाग में पाठ्यक्रम के अन्य विचारकों से इसकी सीमाओं की आलोचनात्मक जांच करें: Claire Johnston (भीतर से आनंद और राजनीति को जोड़ना), bell hooks (श्वेत सार्वभौमिकता का blind spot और अश्वेत oppositional gaze), तथा Karen Hollinger (सख्त male-gaze determinism के खिलाफ female continuum और polysemic lesbian cinema)। निष्कर्ष में बताएं कि apparatus आलोचना के रूप में Mulvey की ऐतिहासिक देन अमूल्य है, पर इसे intersectional और queer परिप्रेक्ष्यों से पूरा करना जरूरी है।',
         examinerNote:
           'Top-band 20-mark essays weave **both Mulvey texts (`1975` & `1991`)** together with exact mechanism precision (`scopophilia, mirror stage, voyeurism vs. fetishism, three looks, trans-sex identification, Duel in the Sun`) before staging rigorous **Johnston / hooks / Hollinger** critiques.',
         sourceAnchor: 'Mulvey (1975), pp. 6–18; Mulvey (1991), pp. 29–38',
@@ -1895,6 +2179,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does **Claire Johnston (1973)** criticize naive “documentary realism” in feminist filmmaking, and what does she propose instead under the notion of **counter-cinema**?',
+        questionHi:
+          '**Claire Johnston (1973)** नारीवादी फिल्म-निर्माण में naive ’documentary realism’ की आलोचना क्यों करती हैं, और इसके बदले वे **counter-cinema** की अवधारणा के तहत क्या प्रस्तावित करती हैं?',
         keyTermsToInclude: [
           'Barthes & “Woman” as Myth / Negative Sign',
           'Bourgeois Ideology of Realism',
@@ -1909,6 +2195,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Women’s cinema as counter-cinema”* (`1973`), **Claire Johnston** applies **Roland Barthes’s semiotics** to argue that cinema is an ideological signifying system rather than a neutral mirror. In patriarchal cinema, “woman” does not reflect real lived female experience; she functions as an empty **myth** or negative sign (`“non-male”`) onto which male fantasy is projected. For this reason, Johnston sharply rejects naive **“documentary realism”** (`cinéma-vérité`). Assuming a handheld camera simply captures “real women truthfully” reproduces the **bourgeois ideology of realism**, hiding the fact that all cinematic images are constructed signs and leaving dominant visual codes intact.\n\nInstead, Johnston advocates **women’s counter-cinema**: rather than retreating into joyless didacticism or abandoning mass audiences, feminist cinema must fuse **entertainment with politics** and **fiction with critique**. Citing studio directors **Dorothy Arzner** and **Ida Lupino**, she shows how working *within* and *against* Hollywood genres introduces internal ironies and ruptures that expose patriarchal myths from the inside while preserving narrative pleasure.',
+        simpleAnswerHi:
+          'Claire Johnston (1973) Roland Barthes के semiotics के आधार पर दिखाती हैं कि सिनेमा वास्तविकता का तटस्थ आईना नहीं बल्कि एक ideological संकेत-प्रणाली है, जहाँ पितृसत्ता ’woman’ को असली स्त्रियों के बजाय एक खाली **myth** या negative sign (’non-male’) बना देती है। इसलिए वे **naive documentary realism** (या cinéma-vérité) की कड़ी आलोचना करती हैं — यह मान लेना कि कैमरा वास्तविकता की पारदर्शी खिड़की है (’camera = window’), असल में बनी हुई bourgeois और पितृसत्तात्मक विचारधारा को ’स्वाभाविक सच’ बताकर छिपा लेता है। इसके बदले वे **counter-cinema** का प्रस्ताव रखती हैं: नारीवादी फिल्मों को नीरस प्रचार बनकर मनोरंजन नहीं छोड़ना चाहिए, बल्कि Dorothy Arzner और Ida Lupino की तरह **entertainment को politics के साथ** और **fiction को critique के साथ** जोड़कर मुख्यधारा के स्टूडियो genres के भीतर से ही पितृसत्तात्मक मिथकों को तोड़ना चाहिए।',
         examinerNote:
           'Ensure students highlight **anti-realism (`camera ≠ window`)** AND **pleasure + politics (`Arzner/Lupino`)**, avoiding the common mistake of equating counter-cinema with documentary realism.',
         sourceAnchor: 'Claire Johnston (1973), “Women’s cinema as counter-cinema,” Notes on Women’s Cinema',
@@ -1921,6 +2209,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Claire Johnston’s (1973)** semiotic theory of **counter-cinema** with **Molly Haskell’s (2016)** historical-critical evaluation of **“The Woman’s Film”** and the shift *“from reverence to rape.”*',
+        questionHi:
+          '**Claire Johnston (1973)** के **counter-cinema** के semiotic सिद्धांत की तुलना **Molly Haskell (2016)** द्वारा **’The Woman’s Film’** और *’from reverence to rape’* के बदलाव के ऐतिहासिक-आलोचनात्मक मूल्यांकन से करें।',
         keyTermsToInclude: [
           'Semiotic Myth vs. Sociological History',
           'Bourgeois Realism vs. Star Transcendence',
@@ -1936,6 +2226,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 2 stages a crucial philosophical debate over how feminist critics should read cinema’s representation of women: through **semiotic deconstruction (`Claire Johnston 1973`)** or **historical-sociological criticism (`Molly Haskell 2016`)**. Though both diagnose Hollywood as deeply patriarchal, they locate ideological power—and feminist resistance—in sharply different places.\n\nIn *“Women’s cinema as counter-cinema”* (`1973`), **Claire Johnston** rejects treating films as simple mirrors of social attitudes. Drawing on **Roland Barthes**, she argues that patriarchal cinema erases “woman as woman,” turning her into a blank **mythic sign** (`“non-male”`). Consequently, counting “positive” versus “negative” female roles—or filming unscripted documentaries under naive realism—misses how film language itself generates ideology. Johnston insists that feminist **counter-cinema** must work *within* and *against* commercial genres (`like Dorothy Arzner and Ida Lupino`), refusing the split between entertainment and politics so that fictional pleasure itself cracks patriarchal illusions from the inside.\n\nBy contrast, **Molly Haskell** in *From Reverence to Rape* (`2016, pp. 153–188`) focuses on historical content, cultural myths, and real audience resonance—especially in the 1930s–1940s **“woman’s film.”** Haskell recognizes the genre’s ideological conservatism: its narratives routinely revolve around **sacrifice, affliction, choice, and competition**, channeling female desire back toward domestic duty. Yet she refuses to dismiss these films wholesale. Compared to the post-1960s era—when Hollywood reacted to women’s liberation by sidelining women in male buddy films and escalating graphic sexualized violence (**from reverence to rape**)—Golden Age woman’s films at least placed articulate female stars (`Bette Davis, Joan Crawford, Barbara Stanwyck`) at cinema’s dramatic center, allowing performers to transcend narrow scripts and validate women’s emotional struggles.\n\n**Critical Synthesis:** Johnston rightly warns Haskell’s sociological approach against mistaking charismatic star performances for structural liberation if the underlying cinematic code remains patriarchal. Yet Haskell provides an indispensable historical corrective to pure semiotics: theoretical critique must never erase real historical differences across eras or dismiss the genuine solidarity female spectators found in classic stars before Hollywood’s violent backlash.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत Unit 2 के पद्धतिगत अंतर से करें: Claire Johnston (1973) फ्रेंच structuralist semiotics (Barthes) से फिल्मी रूप और संकेतों को डिकोड करती हैं, जबकि Molly Haskell (2016, pp. 153–188) अमेरिकी ऐतिहासिक-समाजशास्त्रीय star और genre आलोचना करती हैं। Johnston के हिस्से में ’woman as myth’ (’non-male’), पारदर्शी realism की अस्वीकृति, और Arzner/Lupino के जरिए भीतर से रूढ़ियों को तोड़ने वाले counter-cinema (’pleasure + politics’) को स्पष्ट करें। Haskell के हिस्से में 1930s–40s की क्लासिक **woman’s film** के चार मुख्य विषय (**sacrifice, affliction, choice, और competition**) बताएं — दिखाएं कि रूढ़िवादी अंत के बावजूद महिला सितारों की भावनात्मक केंद्रीयता 1960s–70s के male buddy backlash और यौन हिंसा (*’from reverence to rape’*) से कहीं अधिक समृद्ध थी। अंत में दोनों की तुलना करते हुए दिखाएं कि Johnston सिनेमाई रूप और विचारधारा की बारीक पकड़ देती हैं, जबकि Haskell असली महिला दर्शकों के ऐतिहासिक अनुभव और star charisma को सामने लाती हैं।',
         examinerNote:
           'Strong 10-mark essays contrast **method (`semiotic sign vs. historical/sociological reception`)**, cite Haskell’s **four themes (`pp. 153–188`)**, and evaluate both strengths cleanly.',
         sourceAnchor: 'Johnston (1973); Haskell (2016), From Reverence to Rape, pp. 153–188',
@@ -1948,6 +2240,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'What is **bell hooks’s (1992)** concept of the **oppositional gaze**, and how does it challenge **Laura Mulvey’s** psychoanalytic model of female spectatorship?',
+        questionHi:
+          '**bell hooks (1992)** की **oppositional gaze** अवधारणा क्या है, और यह **Laura Mulvey** के महिला spectatorship के मनोविश्लेषणात्मक मॉडल को कैसे चुनौती देती है?',
         keyTermsToInclude: [
           'Prohibition on Black Looking (Slavery / Jim Crow)',
           'Foucault: Power & Resistance',
@@ -1962,6 +2256,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The oppositional gaze: Black female spectators”* (`1992, pp. 115–131`), **bell hooks** defines the **oppositional gaze** as a rebellious, critical way of looking forged by Black people—and especially Black women—against white supremacist domination. Tracing its roots to slavery and segregation, where Black people were violently punished for looking at white authorities, hooks draws on **Foucault** to argue that domination turned the suppressed look into a site of political resistance: *“Not only will I stare. I want my look to change reality.”*\n\nThis historical insight directly challenges **Laura Mulvey’s** psychoanalytic film theory (`1975, 1991`). Mulvey universalized “woman” as **white woman**, assuming female spectators either submit passively to objectification or adopt masculine trans-sex identification. **hooks** demonstrates that Hollywood denied Black women even that glamorous mirror, offering mostly erasure or demeaning caricatures (`Mammy, Sapphire, Jezebel`). Rather than suspending disbelief, Black female spectators cultivated **critical non-identification**, interrogating white supremacist cinema—as well as Black male phallocentrism (`e.g. Spike Lee`)—while turning toward independent Black women’s films like **Julie Dash’s** *Daughters of the Dust* for authentic subjectivity.',
+        simpleAnswerHi:
+          'bell hooks (1992, pp. 115–131) **oppositional gaze** को एक विद्रोही और आलोचनात्मक दृष्टि के रूप में परिभाषित करती हैं जो गुलामी और नस्लीय भेदभाव के उस इतिहास से उपजी है जहाँ अश्वेत लोगों को श्वेत सत्ता की तरफ देखने पर हिंसक सजा मिलती थी — इसी पाबंदी ने देखने के कार्य को राजनीतिक प्रतिरोध बना दिया। यह अवधारणा Laura Mulvey की मनोविश्लेषणात्मक थ्योरी के बड़े **श्वेत blind spot** को उजागर करती है: Mulvey और Doane ने ’woman’ को अनजाने में सिर्फ श्वेत स्त्री मान लिया और इस नस्लीय यथार्थ को नजरअंदाज किया कि Hollywood अश्वेत महिलाओं को या तो मिटा देता है या अपमानजनक व्यंग्यचित्र बना देता है। इसलिए अश्वेत महिला दर्शक परदे से सहज पहचान बनाने (suspension of disbelief) से इनकार करती हैं, आलोचनात्मक गैर-पहचान अपनाती हैं, और Julie Dash जैसी स्वतंत्र Black women filmmakers के जरिए अपनी वास्तविक subjectivity रचती हैं।',
         examinerNote:
           'Must connect historical ban on looking → critical non-identification → specific critique of Mulvey’s unspoken whiteness.',
         sourceAnchor: 'bell hooks (1992), Black Looks: Race and Representation, pp. 115–131',
@@ -1974,6 +2270,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Karen Hollinger’s (1998)** intervention in *“Theorizing mainstream female spectatorship: The case of the popular lesbian film,”* focusing on how **Adrienne Rich’s “female continuum”** challenges rigid spectatorship binaries while risking **heterosexual containment**.',
+        questionHi:
+          '**Karen Hollinger (1998)** के लेख *’Theorizing mainstream female spectatorship: The case of the popular lesbian film’* का विश्लेषण करें, खासकर यह दिखाते हुए कि **Adrienne Rich का ’female continuum’** कठोर spectatorship बाइनरी को कैसे चुनौती देता है जबकि **heterosexual containment** का खतरा बना रहता है।',
         keyTermsToInclude: [
           'Mainstream Popular Lesbian Film',
           'Critique of Mulveyan Determinism & Essentialism',
@@ -1989,6 +2287,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Theorizing mainstream female spectatorship: The case of the popular lesbian film”* (`Cinema Journal`, 1998, 37(2), 3–17), **Karen Hollinger** resolves a deadlock in feminist and queer film theory. Early psychoanalytic apparatus theory (`Mulvey 1975`) claimed mainstream Hollywood mechanically forces all viewers into a heterosexual male-gaze position, whereas rigid identity-based approaches assumed only self-identified lesbians could connect meaningfully with lesbian narratives. Examining commercially successful **popular lesbian films** (`such as Personal Best, Lianna, Desert Hearts, and Fried Green Tomatoes`), Hollinger proves both models overly deterministic.\n\nCentral to Hollinger’s intervention is **Adrienne Rich’s** concept of the **“lesbian/female continuum”** (`Unit 3 Topic 2: Female Sexuality and Female Continuum`). Rather than splitting women into two hermetically sealed camps—purely straight versus purely lesbian—the continuum names an unbroken spectrum of **woman-identified experience**, encompassing fierce friendship, emotional mutual support, resistance to male control, and explicit erotic love. Because mainstream popular lesbian films tap into this continuum, they function as **polysemic texts**: heterosexual female spectators find deep resonance with woman-centered intimacy, while lesbian spectators gain rare mainstream affirmation of queer desire without needing to adopt a “transvestite” masculine gaze.\n\nCrucially, however, Hollinger does **not** offer a naive celebration of Hollywood. She carefully exposes the danger of **heterosexual containment**: commercial studios often soften radical queer politics by wrapping lesbian romance in nostalgic soft-focus (`Desert Hearts`) or muting explicit lesbian sexuality into ambiguous, non-threatening “sisterly affection” (`notably in the adaptation of Fried Green Tomatoes`). When explicit sexual specificity disappears behind cozy friendship, queer politics risks erasure. Yet Hollinger concludes that dismissing all mainstream works misses how popular cinema opens contested cultural space—making female spectatorship an active, plural negotiation rather than passive patriarchal submission.',
+        simpleAnswerHi:
+          'Karen Hollinger (1998, pp. 3–17) नारीवादी और queer फिल्म थ्योरी की दोहरी जड़ता तोड़ती हैं — एक तरफ Mulvey का शुरुआती apparatus determinism जो मानता था कि Hollywood सबको male gaze में बांध देता है, और दूसरी तरफ सख्त identity essentialism जो आनंद को तयशुदा यौन पहचान से जोड़ता है। Hollinger दिखाती हैं कि मुख्यधारा की लोकप्रिय lesbian-themed फिल्में **polysemic texts** की तरह काम करती हैं जो लेस्बियन और हेटरोसेक्सुअल दोनों महिला दर्शकों को छूती हैं। इसे समझाने के लिए वे **Adrienne Rich के ’female/lesbian continuum’** का सहारा लेती हैं, जो महिला दोस्ती, एकजुटता और स्पष्ट लेस्बियन प्रेम को एक सतत विस्तार में जोड़ता है। हालांकि, Hollinger इसके गंभीर तनाव को भी साफ रखती हैं: कमर्शियल सिनेमा अक्सर तीखी लेस्बियन इच्छा को सुरक्षित ’सहेलीपन’ में दबाकर **heterosexual containment** कर देता है (जैसा *Fried Green Tomatoes* और *Desert Hearts* की तुलना में दिखता है), फिर भी इन फिल्मों में सक्रिय स्त्री-केंद्रित आनंद की वास्तविक संभावनाएं बची रहती हैं।',
         examinerNote:
           'Reward balanced analysis uniting **anti-determinism**, **Rich’s female continuum**, and the **containment critique (`Fried Green Tomatoes` vs. `Desert Hearts`)**.',
         sourceAnchor: 'Karen Hollinger (1998), Cinema Journal, 37(2), 3–17',
@@ -2001,6 +2301,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Shoma A. Chatterji’s (1998)** thesis of **“The distorted mythological symbol”** in Indian cinema (`pp. 28–57`) with reference to **Sītā**, **Sāvitrī**, and the **pativratā** ideal.',
+        questionHi:
+          '**Sītā**, **Sāvitrī**, और **pativratā** आदर्श के संदर्भ में भारतीय सिनेमा में **Shoma A. Chatterji (1998)** के **’The distorted mythological symbol’** (pp. 28–57) सिद्धांत को स्पष्ट करें।',
         keyTermsToInclude: [
           'Subject Cinema, Object Woman',
           'Selective Distortion of Mythic Archetypes',
@@ -2015,6 +2317,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The distorted mythological symbol”* (`Subject cinema, object woman`, 1998, pp. 28–57), **Shoma A. Chatterji** argues that mainstream Indian cinema acts as a patriarchal **subject** reducing woman to an ideological **object** through the selective distortion of Hindu mythology. Rather than drawing faithfully on ancient epics—where mythic women often display intellectual rigor, moral dissent, or fierce agency (`e.g. Sāvitrī’s philosophical debate with Yama or Sītā’s final refusal to return to Ayodhyā`)—popular Hindi cinema **distorts** figures like **Sītā** and **Sāvitrī** into one-dimensional prescriptions of silent endurance, chastity, and unconditional wifely devotion (**pativratā**).\n\nThrough this mythic packaging, contemporary patriarchal oppression is disguised as timeless sacred *dharma*. Women who endure neglect or abuse quietly are glorified as pure *Lakṣmī/Sītā* ideals, whereas women asserting sexual desire, professional independence, or dissent are polarized as immoral *vamps* or destructive *Kālī* threats who must be tamed or punished—locking female spectatorship inside nostalgic moral policing.',
+        simpleAnswerHi:
+          'Shoma A. Chatterji (1998, pp. 28–57, *Subject cinema, object woman*) तर्क देती हैं कि मुख्यधारा का भारतीय सिनेमा एक सक्रिय पितृसत्तात्मक **subject** की तरह काम करता है जो हिंदू पौराणिक कथाओं के चुनिंदा तोड़-मरोड़ के जरिए स्त्री को एक नैतिक **object** बना देता है। यहाँ मुख्य बिंदु प्राचीन महाकाव्यों का ईमानदार संरक्षण नहीं, बल्कि **selective distortion** है: मूल महाकाव्यों में Sītā और Sāvitrī जैसे पात्रों में नैतिक प्रश्न पूछने, बौद्धिक दृढ़ता और साहस के कई क्षण हैं, लेकिन बॉलीवुड इन पहलुओं को काटकर उन्हें सिर्फ मूक पीड़ा, आत्म-विलोपन और आज्ञाकारी **pativratā** कर्तव्य के इकहरे सांचे में ढाल देता है। इससे परदे पर एक सख्त नैतिक द्वंद्व बनता है — सहनशील पत्नी/माँ को पवित्र भारतीय परंपरा बताया जाता है, जबकि स्वतंत्र या इच्छा रखने वाली आधुनिक स्त्री को अशुभ ’vamp’ ठहराकर दंडित या घरेलू बनाया जाता है।',
         examinerNote:
           'Check that students emphasize **selective *distortion*** (`not faithful preservation of epics`) and the **pativratā vs. vamp binary**.',
         sourceAnchor: 'Shoma A. Chatterji (1998), Subject cinema, object woman, pp. 28–57',
@@ -2027,6 +2331,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Evaluate how **Shoma A. Chatterji (1998)** and **Harish S. Wankhede (2023)** expose **patriarchy, mythic distortion, and caste hegemony** in Hindi cinema, showing how their analyses extend global theories of **gaze and intersectional spectatorship (`Units 1–3`)** to Bollywood.',
+        questionHi:
+          'मूल्यांकन करें कि **Shoma A. Chatterji (1998)** और **Harish S. Wankhede (2023)** हिंदी सिनेमा में **पितृसत्ता, पौराणिक विकृति और जातिगत वर्चस्व** को कैसे उजागर करते हैं, और दिखाएं कि उनके विश्लेषण **gaze और intersectional spectatorship (Units 1–3)** के वैश्विक सिद्धांतों को बॉलीवुड तक कैसे विस्तारित करते हैं।',
         keyTermsToInclude: [
           'Subject Cinema, Object Woman & Distorted Mythological Symbols (Chatterji)',
           'Pativratā Binary vs. Female Autonomy',
@@ -2043,6 +2349,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: De-Naturalizing Bollywood:** Popular Hindi cinema often presents itself as a timeless mirror of “Indian family values” and secular national unity. In Unit 4, **Shoma A. Chatterji (1998)** and **Harish S. Wankhede (2023)** dismantle this comforting illusion from two interlocking standpoints—feminist mythic critique and anti-caste political theory. Read alongside Units 1–3, their work proves that Bollywood’s visual and narrative grammar relies on the same power asymmetries of **gaze, mythic sign, and unmarked dominance** analyzed by Mulvey, Johnston, hooks, and Hollinger.\n\n**2. Shoma A. Chatterji (1998): Mythic Distortion and “Object Woman”:** In *“The distorted mythological symbol”* (`Subject cinema, object woman`, 1998, pp. 28–57), **Chatterji** captures cinema’s gendered hierarchy in her very title: Indian commercial film operates as an active patriarchal **subject**, reducing woman to a moral and erotic **object**. Crucially, Bollywood secures compliance not only through modern glamour, but by weaponizing sacred cultural memory. Filmmakers repeatedly invoke Hindu epic figures—above all **Sītā** and **Sāvitrī**—yet perform **selective distortion**. Rather than preserving the complex agency, moral questioning, or intellectual courage present in epic sources, Hindi melodrama flattens them into rigid norms of **pativratā**: unconditional wifely loyalty, silent endurance of injustice, and self-effacement.\n\nThis mythic distortion enforces a suffocating **binary**. The woman who sacrifices career, desire, and self-respect for husband and family is celebrated as an auspicious *Lakṣmī/Sītā* icon, whereas any woman asserting sexual autonomy, professional ambition, or defiance against patriarchal *saṃskāra* is stigmatized as a Westernized *vamp* or destructive *Kālī* force who must be reformed, humiliated, or killed off. By wrapping modern patriarchal control in sacred mythological nostalgia, Bollywood presents women’s subordination as eternal cultural duty rather than contested politics.\n\n**3. Harish S. Wankhede (2023): Savarṇa Normativity and Dalit Agency:** In *“Dalit representation in Hindi cinema”* (`The Routledge Companion to Caste and Cinema in India`, 2023), **Harish S. Wankhede** exposes an equally pervasive silence: **caste hegemony** operating behind Bollywood’s supposedly “caste-blind” secular facade. Mainstream Hindi cinema routinely installs **upper-caste (`savarṇa`) identity as the unmarked, universal standard** of Indian modernity, romance, and heroism—evidenced in proud *savarṇa* surnames, feudal rituals, and endogamous family dramas—while pushing Dalit lives off-screen or into nameless background labor. Even progressive mid-century filmmakers routinely collapsed structural caste oppression (`varṇa` stigma and untouchability) into mere **economic class conflict (`rich vs. poor`)**, letting upper-caste heroes champion justice without naming Brahminical hierarchy.\n\nWankhede traces a critical distinction when Hindi cinema *does* address caste explicitly. Classic reformist melodramas (`such as Achhut Kannya and Sujata`) as well as modern liberal social thrillers frequently trap Dalits inside **savarṇa paternalism**: Dalit characters appear as passive, weeping victims whose suffering arouses upper-caste sympathy, while moral agency belongs exclusively to a benevolent **savarṇa savior**. Authentic anti-caste representation—inspired by Ambedkarite politics and emerging Dalit-centric realist cinema—breaks both invisibility and pity, foregrounding **Dalit interiority, love, rage, and political self-representation**.\n\n**4. Theoretical Synthesis Across Units 1–4:** Bringing Chatterji and Wankhede into dialogue with Units 1–3 illuminates DSE 67’s complete philosophical arc:\n- **Chatterji ↔ Mulvey & Johnston:** Just as **Mulvey (1975)** shows classical Hollywood splits looking into active/male and passive/female *to-be-looked-at-ness*, and **Johnston (1973)** adapts Barthes to expose “woman” as an empty ideological **myth**, **Chatterji (1998)** demonstrates how Bollywood’s **distorted *Sītā/Sāvitrī* symbols** turn female characters into ideological signs of patriarchal *pativratā* duty.\n- **Wankhede ↔ bell hooks & Karen Hollinger:** Just as **bell hooks (1992)** exposes the unacknowledged **whiteness** inside white feminist film theory—showing how Black female spectators forge an **oppositional gaze** against racial erasure and caricature—**Wankhede (2023)** exposes the unacknowledged **savarṇa gaze** governing Hindi cinema, calling for an anti-caste Dalit gaze that refuses upper-caste paternalism. Meanwhile, **Hollinger’s (1998)** warning about **commercial containment** (`muting radical desire into safe mainstream formulas`) applies directly to Bollywood’s habit of packaging caste injustice inside comforting *savarṇa*-hero star vehicles.\n\n**5. Conclusion:** Taken together, **Chatterji (1998)** and **Wankhede (2023)** demonstrate that Indian cinema cannot be critiqued solely through imported Western gender binaries or naive praise of cultural tradition. Understanding spectatorship and representation in India demands an **intersectional philosophical lens** capable of interrogating how **patriarchal myth** and **caste normativity** jointly police who gets to see, speak, and count as a full human subject on screen.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर की शुरुआत बॉलीवुड के ’तटस्थ भारतीय पारिवारिक और धर्मनिरपेक्ष आईने’ होने के भ्रम को तोड़ने से करें। पहले हिस्से में **Shoma A. Chatterji (1998, pp. 28–57)** का विश्लेषण रखें — *’Subject cinema, object woman’*, Sītā/Sāvitrī जैसे प्रतीकों का चुनिंदा distortion, और pativratā पत्नी बनाम दंडित आधुनिक vamp का पितृसत्तात्मक द्वंद्व। दूसरे हिस्से में **Harish S. Wankhede (2023)** का anti-caste विश्लेषण विस्तार से लिखें — **savarṇa normativity** (ऊँची जाति के उपनामों व संस्कृति को अदृश्य ’सामान्य भारत’ मानना), जातिगत उत्पीड़न को अमीर-गरीब वर्ग संघर्ष में बदलना (class-over-caste reduction), और सुधारवादी फिल्मों में **savarṇa savior paternalism** के बजाय असली दलित राजनीतिक, बौद्धिक और रोमांटिक agency की मांग। तीसरे हिस्से में Units 1–4 को जोड़ें: Chatterji का distorted mythic symbol सीधे Claire Johnston के ’woman as myth’ से जुड़ता है, जबकि Wankhede का savarṇa gaze Laura Mulvey के male gaze और bell hooks की श्वेत सार्वभौमिकता की आलोचना का भारतीय जातिगत समानांतर है। निष्कर्ष में बताएं कि सच्चे intersectional फिल्म दर्शन के लिए लिंग, मिथक, नस्ल, कामुकता और जाति सबको एक साथ पढ़ना अनिवार्य है।',
         examinerNote:
           'Top-band 20-mark scripts accurately cite **Chatterji (1998, pp. 28–57)** and **Wankhede (2023)** (without inventing placeholder page numbers!), distinguish **reformist paternalism** from **Dalit agency**, and synthesize **Units 1–4** seamlessly.',
         sourceAnchor: 'Chatterji (1998), pp. 28–57; Wankhede (2023), The Routledge Companion to Caste and Cinema in India',

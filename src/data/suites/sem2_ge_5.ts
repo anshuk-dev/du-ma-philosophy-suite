@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             'Daoists (*Dao De Jing* Chs. 2–3, 37) object that codified rules of *ren* and *li* breed artificiality, status-anxiety, and hypocrisy compared to effortless *wu wei*.',
           counterReply:
             'Confucius anticipates formalism in *Analects* 3.12 and 12.1: *li* is valid only when animated by sincere personal presence and *shu*, functioning like musical grammar that liberates rather than enslaves humane expression.',
+          simpleSummaryHi:
+            'Confucius समझाते हैं कि **ren** (मानवता) सिर्फ मन की भावना नहीं है, बल्कि अपने स्वार्थ पर काबू पाकर **li** (संस्कार व मर्यादा) के जरिए ही निखरती है। पर कोरे दिखावे से **li** बेकार हो जाती है—उसमें सच्ची भीतरी उपस्थिति (*Analects* 3.12) और **shu** यानी सहानुभूति (’जो खुद को पसंद न हो, दूसरों के साथ मत करो’) जरूरी है। Daoists के बनावटीपन वाले objection पर Confucius कहते हैं कि *li* बिना ईमानदारी के खोखला है, पर सच्चे मन के साथ यह संगीत की तरह सद्भाव रचता है।',
         },
         {
           id: 'u1_arg2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'Zhu Xi’s followers object that collapsing knowing into acting leaves no room for error-correction, empirical investigation, or cases of moral weakness (*akrasia*) where one knows the good yet fails to do it.',
           counterReply:
             'Wang Yangming replies that apparent *akrasia* actually proves *incomplete* knowing—selfish desires (*renyu*) have clouded *liangzhi*—so investigating things (*gewu*) must mean immediately rectifying crooked intentions inside action itself.',
+          simpleSummaryHi:
+            'Wang Yangming कहते हैं कि सिद्धांत (**li**) बाहर की चीजों में नहीं बल्कि खुद हमारे मन में है (**xin ji li**)—जैसे सुंदर रंग देखते ही पसंद आ जाता है, वैसे ही असली नैतिक ज्ञान (**liangzhi**) और काम (**xing**) एक साथ होते हैं। कोई अगर कहे कि वह कर्तव्य जानता है पर वैसा करता नहीं, तो उसने असल में जाना ही नहीं। Zhu Xi के अनुयायियों के कमजोरी (*akrasia*) वाले objection पर Wang जवाब देते हैं कि स्वार्थी इच्छाओं ने मन के ज्ञान को ढक लिया है, इसलिए ज्ञान और आचरण का सुधार साथ ही होता है।',
         },
       ],
       technicalLexicon: [
@@ -214,6 +218,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Humaneness / Goodness; Ritual Propriety / Sacred Custom',
           technicalMeaning:
             'Twin axes of Confucian ethics in *Analects* 12.1 and 3.12: **ren** is supreme relational humaneness (Waley: “Goodness”), while **li** is the normative cultural-ritual choreography through which *ren* is cultivated and expressed sincerely.',
+          simpleMeaningHi:
+            '**Ren** कन्फ्यूशियस नीतिशास्त्र का सर्वोच्च गुण यानी मानवता या अच्छाई है, और **Li** वे संस्कार व मर्यादाएं हैं जिनके जरिए अहंकार छोड़कर *ren* को रोजमर्रा के जीवन में उतारा जाता है।',
           contrastTerm: 'Kezhi / empty formalism (li without ren)',
           sourceAnchor: 'Confucius & Waley (1938), Analects 3.12, 4.2, 12.1',
         },
@@ -224,6 +230,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Reciprocity / Putting oneself in the other’s place',
           technicalMeaning:
             'Formulated in *Analects* 15.24 as the lifelong maxim: *“Do not do to others what you would not wish done to yourself,”* serving as the empathetic operational rule of *ren*.',
+          simpleMeaningHi:
+            '**Shu** (*Analects* 15.24) कन्फ्यूशियस का आजीवन सहानुभूति नियम है: ’जो व्यवहार आप अपने लिए नहीं चाहते, वह दूसरों के साथ भी मत करो।’',
           contrastTerm: 'Self-centered imposition',
           sourceAnchor: 'Confucius & Waley (1938), Analects 15.24',
         },
@@ -234,6 +242,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-coercive action / Self-so (spontaneous naturalness)',
           technicalMeaning:
             '**Wu wei** (Chs. 2, 3, 37) denotes effortless, unforced efficacy aligned with cosmic rhythms; **ziran** (Chs. 25, 39) signifies the spontaneous, non-teleological self-ordering of the Dao and nature.',
+          simpleMeaningHi:
+            '**Wu Wei** का अर्थ बिना जोर-जबरदस्ती के प्रकृति की लय के साथ सहज काम करना है, और **Ziran** का अर्थ Dao या प्रकृति का अपने आप, सहज ढंग से चलना है।',
           contrastTerm: 'You wei (forced, ego-driven interference)',
           sourceAnchor: 'Laozi & Mitchell (2009), Dao De Jing Chs. 2, 3, 25, 37, 39',
         },
@@ -244,6 +254,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Principle & Vital Force / Unity of Knowledge and Action',
           technicalMeaning:
             '**Zhu Xi’s** metaphysical polarity (*li* = normative pattern; *qi* = dynamic psycho-physical matter) contrasted against **Wang Yangming’s** thesis that mind is principle (*xin ji li*) and genuine knowing entails immediate acting (*zhi xing he yi*).',
+          simpleMeaningHi:
+            '**Zhu Xi** **li** (नियम) और **qi** (ऊर्जा) को अलग करके बाहरी अध्ययन पर जोर देते हैं, जबकि **Wang Yangming** मानते हैं कि मन ही नियम है (**xin ji li**) और असली ज्ञान व काम एक हैं (**zhi xing he yi**)।',
           contrastTerm: 'Xian zhi hou xing (knowing first, acting later)',
           sourceAnchor: 'Wing-Tsit Chan (1963), pp. 588–616 & 659–677',
         },
@@ -381,6 +393,8 @@ const suite: CourseStudySuite = {
             'Rationalist philosophers and rival Buddhist scholastics object that abandoning conceptual discrimination risks irrationalism, subjective hallucination, or ethical quietism.',
           counterReply:
             'Suzuki (1996, pp. 97–110) replies that *satori* is *super-rational* rather than sub-rational: it carries self-validating clarity (*authoritativeness*) and returns the practitioner directly into compassionate, everyday responsiveness.',
+          simpleSummaryHi:
+            'D. T. Suzuki बताते हैं कि आम तार्किक बुद्धि हर चीज को subject और object में बांटती है, जिससे **satori** (गैर-द्वैत सीधा अनुभव) नहीं मिल सकता। इसलिए Zen में **kōan** (जैसे Zhaozhou का *Mu*) का इस्तेमाल होता है, जो तर्क को एक बंद गली में लाकर थका देता है ताकि सीधा **kenshō** या **satori** फूट पड़े। तर्कवादियों के अतार्किकता वाले objection पर Suzuki कहते हैं कि *satori* तर्क से नीचे नहीं बल्कि *super-rational* है, जो जीवन को स्पष्ट और सकारात्मक बनाता है।',
         },
         {
           id: 'u2_arg2',
@@ -400,6 +414,8 @@ const suite: CourseStudySuite = {
             'Neo-Kantian and analytic critics argue that a “place of absolute nothingness” beyond objectification cannot be coherently articulated without lapsing into self-contradiction.',
           counterReply:
             'Nishida embraces this formally via *self-identity of absolute contradictories*: philosophical reflection points toward *zettai mu* not as an empirical object to grasp, but as the enabling horizon of all knowing and action.',
+          simpleSummaryHi:
+            'Nishida Kitarō पश्चिमी substance-logic की आलोचना करते हैं क्योंकि वह ’मैं’ और ’दुनिया’ को अलग-अलग मानती है, जबकि **pure experience** इस बंटवारे से पहले की एकता है। हर सीमित वस्तु या चेतना को एक बड़ा आधार (**basho**) चाहिए, इसलिए सबसे बड़ा आधार न तो कोई वस्तु हो सकती है और न कोरा अभाव—वह है **basho of absolute nothingness (*zettai mu*)**। Neo-Kantian आलोचकों के भाषा-विरोध वाले objection पर Nishida इसे *विरोधाभासों की आत्म-पहचान* से समझाते हैं जो अनुभव की खुली जमीन दिखाता है।',
         },
       ],
       technicalLexicon: [
@@ -410,6 +426,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Public case/record; Sudden intuitive awakening',
           technicalMeaning:
             '**Kōan** (Suzuki pp. 85–95) is a paradoxical master–student encounter blocking dualistic calculation; **Satori** (pp. 97–110) is the transformative intuitive flash (*kenshō*) seeing directly into reality’s non-dual nature.',
+          simpleMeaningHi:
+            '**Kōan** वह पहेली जैसा संवाद है जो तार्किक दिमाग को रोक देता है, ताकि **Satori** यानी वास्तविकता के अद्वैत रूप की अचानक, सीधी समझ (*kenshō*) खुल सके।',
           contrastTerm: 'Fumbetsu (dualistic conceptual discrimination)',
           sourceAnchor: 'D. T. Suzuki (1996), pp. 85–110',
         },
@@ -420,6 +438,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Awe-inspiring sacred presence; Contextual harmony',
           technicalMeaning:
             'Analyzed by Kasulis (2017, pp. 25–45) as immanent, internally related sacred vitality within natural and ancestral phenomena, sustained through purity (*kiyome*) and relational equilibrium (*wa*).',
+          simpleMeaningHi:
+            'Shintō में **Kami** प्रकृति और पूर्वजों में बसी पवित्र, विस्मयकारी जीवन-शक्ति है, जिसे सफाई (**kiyome**) और आपसी तालमेल (**wa**) से बनाए रखा जाता है।',
           contrastTerm: 'Kegare (stagnant impurity / disharmony)',
           sourceAnchor: 'Thomas P. Kasulis (2017), pp. 25–45',
         },
@@ -430,6 +450,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Rectitude/Justice; Courage; Benevolence',
           technicalMeaning:
             'The foundational ethical triad in Nitobe (2005, pp. 17–40): **gi** provides unbending moral judgment; **yū** unites active daring with calm bearing; **jin** infuses martial power with compassionate mercy (*feeling of distress*).',
+          simpleMeaningHi:
+            'Nitobe की Bushidō तिकड़ी में **Gi** सही-गलत का पक्का न्याय है, **Yū** शांत और निडर साहस है, और **Jin** ताकत के साथ जुड़ी करुणा व दया है।',
           contrastTerm: 'Reckless bravado / ruthless cruelty',
           sourceAnchor: 'Nitobe Inazō (2005), pp. 17–40',
         },
@@ -440,6 +462,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Place / Topos; Absolute Nothingness',
           technicalMeaning:
             'Nishida’s predicate-centered logical space (**basho**) culminating in **zettai mu**, the unobjectifiable non-dual horizon transcending both substantial being and mere relative absence.',
+          simpleMeaningHi:
+            'Nishida के दर्शन में **Basho** अनुभव का वह बड़ा क्षेत्र या ’स्थान’ है जो हर चीज को समेटता है, और **Zettai Mu** (Absolute Nothingness) सबसे गहरा अद्वैत आधार है जो किसी वस्तु में सिमटता नहीं।',
           contrastTerm: 'Sōtai mu (relative nothingness) / substance dualism',
           sourceAnchor: 'Unit 2 Topic 4: Kyoto School',
         },
@@ -577,6 +601,8 @@ const suite: CourseStudySuite = {
             'Toegye’s disciples object that deriving the Four Beginnings from *gi* strips moral compassion of its absolute normative purity and risks conflating moral conscience with selfish passion.',
           counterReply:
             'Yulgok replies that *i* remains unchanged and supreme as the **standard of purity** riding *gi*—just as clear water still differs fundamentally from muddy water even though both flow via the same physical medium of water.',
+          simpleSummaryHi:
+            'Yi I (Yulgok) अपने पूर्वज Toegye के सिद्धांत की आलोचना करते हुए कहते हैं कि **i** (*li*, नियम) निराकार और गतिहीन है, जबकि केवल **gi** (*qi*, जीवन-ऊर्जा) में ही गति और सक्रियता है। इसलिए चाहे Mencius के Four Beginnings हों या Seven Emotions, हर भावना **gi** से ही निकलती है और **i** उस पर सवार होकर उसे सही दिशा देता है (**gi-bal i-seung**)। Toegye के शिष्यों के नैतिक शुद्धता वाले objection पर Yulgok जवाब देते हैं कि साफ पानी की तरह शुद्ध **gi** के जरिए **i** की पवित्रता पूरी तरह सुरक्षित रहती है।',
         },
         {
           id: 'u3_arg2',
@@ -596,6 +622,8 @@ const suite: CourseStudySuite = {
             'Hardline subitists argue that needing “gradual repair” after enlightenment proves the initial insight was merely superficial conceptual understanding, not final *satori/awakening*.',
           counterReply:
             'Jinul distinguishes *awakening of understanding-faith* (seeing one’s true nature authentically, ending blind wandering) from *complete eradication of habitual defilements* (ultimate *awakening of realization*), keeping ethics vital after insight.',
+          simpleSummaryHi:
+            'Jinul अचानक ज्ञान (**sudden awakening**) और धीरे-धीरे साधना (**gradual cultivation**) के बीच का झगड़ा **don-o jeomsu** से सुलझाते हैं। हर जीव में पहले से **One Mind (*Ilsim*)** या बुद्ध-स्वभाव मौजूद है जिसे एक पल में पहचाना जा सकता है, पर जन्मों की स्वार्थी आदतें (*seupgi*) ध्यान (**jeong**) और प्रज्ञा (**hye**) के लगातार अभ्यास से ही साफ होती हैं। कट्टर subitists के objection पर Jinul समझ-भरी पहली जागृति और आदतों के पूरे खात्मे में साफ फर्क करते हैं।',
         },
       ],
       technicalLexicon: [
@@ -606,6 +634,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Four Beginnings and Seven Emotions',
           technicalMeaning:
             'The central axis of 16th-century Korean philosophical debate (**Kim 2016, Ch. 5**) comparing Mencius’s four moral sprouts (compassion, shame, deference, discernment) with the seven ordinary feelings (joy, anger, sorrow, fear, love, hate, desire).',
+          simpleMeaningHi:
+            '**Sadan–Chiljeong** 16वीं सदी की प्रसिद्ध कोरियाई बहस है जो Mencius की चार नैतिक भावनाओं (Four Beginnings) और सात आम भावनाओं (Seven Emotions) के स्रोत पर केंद्रित थी।',
           contrastTerm: 'Unexamined moral-psychological monism',
           sourceAnchor: 'Youngmin Kim (2016), Ch. 5 (pp. 210–240)',
         },
@@ -616,6 +646,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Principle issues and vital force follows vs. Vital force issues and principle rides',
           technicalMeaning:
             '**Toegye (Yi Hwang)** affirms mutual issuance (*i-bal* for Four Beginnings, *gi-bal* for Seven Emotions); **Yulgok (Yi I)** insists only *gi* issues (*gi-bal i-seung iltoseol*) across both.',
+          simpleMeaningHi:
+            '**Toegye** मानते हैं कि *i* और *gi* दोनों भावनाएं निकालते हैं (**i-bal gi-su**), जबकि **Yulgok** कहते हैं कि सिर्फ *gi* ही सक्रिय होता है और *i* उस पर सवार रहता है (**gi-bal i-seung**)।',
           contrastTerm: 'Igi hobalseol (mutual issuance) vs. Iltoseol (single path)',
           sourceAnchor: 'Youngmin Kim (2016), pp. 210–240',
         },
@@ -626,6 +658,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sudden Awakening, Gradual Cultivation',
           technicalMeaning:
             'Jinul’s signature soteriological synthesis uniting immediate insight into one’s Buddha-nature with patient, post-awakening ethical and meditative purification (*jeonghye ssangsu*).',
+          simpleMeaningHi:
+            '**Don-o Jeomsu** Jinul का वह रास्ता है जिसमें पहले अपने बुद्ध-स्वभाव की अचानक पहचान होती है (sudden awakening), और फिर ध्यान व आचरण से धीरे-धीरे मन की सफाई (gradual cultivation) की जाती है।',
           contrastTerm: 'Don-o donsu (sudden awakening, sudden cultivation)',
           sourceAnchor: 'Don Baker (2008), Ch. 3 (pp. 65–80)',
         },
@@ -636,6 +670,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Harmonization of Disputes & One Mind',
           technicalMeaning:
             'Wonhyo’s ecumenical hermeneutic resolving apparent doctrinal contradictions among Buddhist schools by tracing conflicting claims back to the non-dual totality of **One Mind (*Ilsim*)**.',
+          simpleMeaningHi:
+            'Wonhyo के दर्शन में **Ilsim** (One Mind) सारा अद्वैत आधार है, और **Hwajaeng** अलग-अलग बौद्ध मतों के झगड़ों को उसी एक मन की रोशनी में सुलझाने की कला है।',
           contrastTerm: 'Sectarian dogmatism',
           sourceAnchor: 'Don Baker (2008), Ch. 3 (pp. 65–80)',
         },
@@ -773,6 +809,8 @@ const suite: CourseStudySuite = {
             'Liberal egalitarian critics object that equating moral agency with given social roles traps vulnerable members (e.g., women or subordinates) inside patriarchal or hierarchical expectations without an external standpoint for critique.',
           counterReply:
             'Ames replies that Confucian roles are dynamic and mutually reciprocal—*Analects* explicitly mandates principled remonstration (*jian*) and creative appropriateness (*yi*) to transform corrupt roles from within.',
+          simpleSummaryHi:
+            'Roger T. Ames का तर्क है कि इंसान समाज से पहले का कोई अकेला परमाणु नहीं है, बल्कि रिश्तों और भूमिकाओं से ही बनता है—जहां **ren** और **shu** परिवार के प्रति आदर (**xiaoti**) से पनपते हैं। इसलिए पश्चिमी liberalism या Aristotelian गुण-सिद्धांत से कन्फ्यूशियस को समझना गलत है; इसे **Confucian role ethics** कहना चाहिए। बराबरी और महिला-अधिकार वाले objection पर Ames जवाब देते हैं कि ये भूमिकाएं जड़ नहीं हैं—*Analects* गलत अधिकार के सामने विनम्र विरोध (**jian**) की इजाजत देता है।',
         },
         {
           id: 'u4_arg2',
@@ -792,6 +830,8 @@ const suite: CourseStudySuite = {
             'Comparative realists (e.g., Van Norden) object that Hall & Ames overdraw the East–West divide, ignoring universal rational arguments in Chinese texts and process/pragmatist traditions inside the West.',
           counterReply:
             'Hall & Ames acknowledge Western process allies (such as Whitehead and Dewey)—using precisely those bridges while keeping *aesthetic vs. logical order* as a vital diagnostic guard against uncritical Western projection.',
+          simpleSummaryHi:
+            'Hall & Ames बताते हैं कि पश्चिमी दर्शन **logical order** (बाहर के शाश्वत नियमों या Platonic Forms) पर चलता है, जबकि शास्त्रीय चीनी दर्शन **aesthetic order** यानी खास परिस्थितियों के आपसी तालमेल पर टिकता है। यहां जानने (**zhi**) का मतलब किसी बाहरी तस्वीर की नकल नहीं, बल्कि **xin** (वचन निभाने) के जरिए सद्भाव को साकार करना है। Van Norden जैसे तुलनात्मक आलोचकों पर वे कहते हैं कि वे Whitehead और Dewey जैसे पश्चिमी process विचारकों के साथ संवाद रखते हुए भी यह बुनियादी फर्क बचाए रखते हैं।',
         },
       ],
       technicalLexicon: [
@@ -802,6 +842,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Relational role-living rooted in family reverence',
           technicalMeaning:
             'Roger T. Ames’s (2011) characterization of Confucian ethics as constitutive **focus–field relationality** (*xiaoti* and *li*), contrasted against Western atomistic individualism and Aristotelian trait-virtue models.',
+          simpleMeaningHi:
+            'Roger Ames की **Role Ethics** इंसान को अकेला व्यक्ति नहीं बल्कि रिश्तों का केंद्र (**focus–field**) मानती है, जहां परिवार के प्रति आदर (*xiaoti*) और *li* से नैतिकता बढ़ती है।',
           contrastTerm: 'Atomistic liberal individualism / trait virtue ethics',
           sourceAnchor: 'Roger T. Ames (2011), Chs. 3–4 (pp. 85–160)',
         },
@@ -812,6 +854,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The Way / Way of the Arts (Embodied Training)',
           technicalMeaning:
             'Traditional Japanese arts (tea, calligraphy, martial arts, flower arrangement) understood by Carter (2008) as somatic spiritual practices uniting mind and body (*shin-jin ichinyo*) for well-being and ethical awareness.',
+          simpleMeaningHi:
+            '**Dō / Geidō** (जैसे चाय, कैलीग्राफी या मार्शल आर्ट) जापानी कलाएं हैं जिन्हें सिर्फ मनोरंजन नहीं बल्कि तन-मन को एक करने वाली आध्यात्मिक साधना (**shugyō**) माना जाता है।',
           contrastTerm: 'Art for ego-display or commercial amusement',
           sourceAnchor: 'Robert E. Carter (2008), Chs. 1 & 6',
         },
@@ -822,6 +866,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'No-mind / Mind without fixation',
           technicalMeaning:
             'Clear, unselfconscious, fluid responsiveness cultivated by mastering *kata* (forms) until anxious ego-deliberation drops away—central to Japanese arts and contemporary mindfulness analogies.',
+          simpleMeaningHi:
+            '**Mushin** (’no-mind’) मन की वह साफ, सहज और अहंकार-रहित अवस्था है जो कला के रूपों (*kata*) के गहरे अभ्यास के बाद आती है, जब घबराहट भरी सोच गायब हो जाती है।',
           contrastTerm: 'Ushin (calculating, self-conscious ego-mind)',
           sourceAnchor: 'Robert E. Carter (2008), Chs. 1 & 6',
         },
@@ -832,6 +878,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Art of contextualization / situational harmony',
           technicalMeaning:
             'Hall & Ames’s (1987) contrast term for classical Chinese correlative cosmology: harmony built from concrete unique particulars (*yi*, *li*) rather than transcendent universal laws (*logical order*).',
+          simpleMeaningHi:
+            '**Aesthetic Order** (*ars contextualis*) Hall & Ames का शब्द है, जो बताता है कि चीनी दर्शन बाहरी शाश्वत कानूनों के बजाय ठोस और अनूठी परिस्थितियों के आपसी तालमेल से व्यवस्था बनाता है।',
           contrastTerm: 'Logical/Rational transcendent order',
           sourceAnchor: 'Hall & Ames (1987), Chs. 5–8 (pp. 185–340)',
         },
@@ -850,17 +898,26 @@ const suite: CourseStudySuite = {
         topic: 'Confucian Ethics: Ren, Li, and Shu in The Analects (Waley 1938)',
         sourceAnchor: 'Confucius & Waley (1938), Analects 3.12, 12.1, 15.24',
         stem: 'In **The Analects** (trans. **Arthur Waley 1938**), how does Confucius define the relationship between **ren** (Goodness/humaneness), **li** (ritual propriety), and **shu** (reciprocity) across Book 12 Ch. 1, Book 3 Ch. 12, and Book 15 Ch. 24?',
+        stemHi: '**The Analects** (अनुवाद **Arthur Waley 1938**) में Confucius ने Book 12.1, 3.12 और 15.24 में **ren**, **li** और **shu** के बीच क्या रिश्ता बताया है?',
         options: [
           'Mastering oneself and returning to **li** constitutes **ren** (12.1), ritual must be animated by sincere inward presence (“as though present,” 3.12), and **shu** (“do not do to others what you would not wish done to yourself,” 15.24) guides conduct for a lifetime.',
           '**Li** is an arbitrary legal code imposed by coercion, whereas **ren** requires abandoning all ancestral rituals and social conventions.',
           '**Shu** commands maximizing personal wealth and sensory pleasure regardless of how one’s conduct affects family and community.',
           'Confucius insists in Book 3 Ch. 12 that ancestral spirits are strictly non-existent illusions and therefore rituals should be abolished.',
         ],
+        optionsHi: [
+          'खुद पर काबू पाकर **li** की ओर लौटना **ren** है (12.1), अनुष्ठान में सच्ची भीतरी उपस्थिति होनी चाहिए (’मानो वे मौजूद हों’, 3.12), और **shu** (’जो खुद को न भाए वह दूसरों से मत करो’, 15.24) जीवन भर का नियम है।',
+          '**Li** जबरदस्ती थोपा गया कानून है, जबकि **ren** सभी पारिवारिक और सामाजिक रीतियों को छोड़ने की मांग करता है।',
+          '**Shu** का अर्थ परिवार या समाज की परवाह किए बिना सिर्फ अपनी दौलत और सुख बढ़ाना है।',
+          'Confucius 3.12 में कहते हैं कि पूर्वज बिल्कुल झूठे भ्रम हैं इसलिए सारे संस्कार बंद कर देने चाहिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In **Waley (1938)**, *Analects* 12.1 links *ke ji fu li* (restraining oneself and returning to ritual) directly to **ren** (“Goodness”); 3.12 insists upon authentic presence (*“as though present”*) inside ritual; and 15.24 identifies **shu** (non-imposition/reciprocity) as the single lifelong rule of moral practice.',
         teachingTakeaway:
           '**Analects Core Triad (`Waley 1938`):** **12.1** (`self-mastery + li = ren`) + **3.12** (`sincere presence`) + **15.24** (`shu = reciprocity`).',
+        explanationHi:
+          'Waley के अनुवाद के अनुसार, 12.1 में आत्म-संयम और *li* से **ren** (Goodness) बनता है, 3.12 में *li* के लिए सच्ची भावना जरूरी है, और 15.24 में **shu** यानी पारस्परिक सहानुभूति को जीवन का आधार बताया गया है।',
         distractorAnalysis: {
           1: {
             trapName: 'Legalist–Daoist Conflation',
@@ -893,17 +950,26 @@ const suite: CourseStudySuite = {
         topic: 'Daoist Wu Wei & Ziran in the Dao De Jing (Mitchell 2009)',
         sourceAnchor: 'Laozi & Mitchell (2009), Dao De Jing Chs. 2, 3, 25, 37, 39',
         stem: 'Which interpretation accurately captures **wu wei** (Chs. 2, 3, 37) and **naturalism / ziran** (Chs. 25, 39) in the **Dao De Jing** (**Mitchell 2009**)?',
+        stemHi: '**Dao De Jing** (**Mitchell 2009**) में **wu wei** (Chs. 2, 3, 37) और **naturalism / ziran** (Chs. 25, 39) की सही व्याख्या कौन-सी है?',
         options: [
           '**Wu wei** commands complete physical immobility and social anarchy, while Ch. 25 teaches that the Dao obeys an external anthropomorphic Creator.',
           '**Wu wei** is non-coercive, unforced efficacy aligned with natural rhythms (“doing nothing, yet nothing is left undone,” Ch. 37), grounded in **ziran**—where Humanity follows Earth, Earth follows Heaven, Heaven follows Dao, and **Dao follows its own self-so naturalness** (Ch. 25).',
           'Ch. 3 urges rulers to multiply luxury prizes and competitive ranks so subjects constantly strive against one another.',
           'Ch. 39 asserts that heaven, earth, and rulers flourish only through rigid military domination and boastful excess.',
         ],
+        optionsHi: [
+          '**Wu wei** का मतलब बिल्कुल हाथ-पैर हिलाना बंद कर देना और अराजकता फैलाना है।',
+          '**Wu wei** प्रकृति की लय के साथ बिना जोर-जबरदस्ती के सहज काम करना है (’कुछ न करके भी सब कुछ हो जाता है’, Ch. 37), जो **ziran** पर टिकता है—जहां इंसान धरती का, धरती स्वर्ग का, स्वर्ग Dao का, और **Dao अपनी सहज प्रकृति (ziran)** का अनुसरण करता है (Ch. 25)।',
+          'Ch. 3 राजाओं को सलाह देता है कि वे बड़े इनाम और पद बांटकर लोगों में होड़ बढ़ाएं।',
+          'Ch. 39 कहता है कि धरती और राजा केवल फौजी ताकत और घमंड से ही फलते-फूलते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Across **Chs. 2, 3, and 37**, *wu wei* is effortless, ego-free alignment that avoids artificial competition and coercive over-control; **Ch. 25** establishes *Dao’s* self-regulating naturalism (*ziran*), and **Ch. 39** shows how **Oneness** sustains cosmic and political harmony without arrogance.',
         teachingTakeaway:
           '**Daoist Naturalism (`Chs. 25 & 37`):** *Wu wei* = effortless, frictionless efficacy; *Ziran* = Dao follows its own spontaneous nature, not an external ruler.',
+        explanationHi:
+          'Dao De Jing के अनुसार *wu wei* का मतलब आलस्य नहीं बल्कि बिना अहंकार और दबाव के सहज असरदार काम करना है। Ch. 25 में **ziran** दिखाता है कि Dao किसी बाहरी मालिक के बजाय अपने ही सहज स्वभाव से चलता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Quietistic Paralysis & Theistic Projection',
@@ -936,17 +1002,26 @@ const suite: CourseStudySuite = {
         topic: 'Wang Yangming vs. Zhu Xi on Knowing and Acting (Chan 1963)',
         sourceAnchor: 'Wing-Tsit Chan (1963), Zhu Xi (pp. 588–616) & Wang Yangming (pp. 659–677)',
         stem: '**Assertion [A]:** **Wang Yangming** rejects **Zhu Xi’s** method of *gewu* (investigating principles externally in things step by step before acting) and defends **zhi xing he yi** (unity of knowledge and action).\n**Reason [R]:** For Wang Yangming, because **mind itself is Principle (*xin ji li*)**, genuine moral knowing (**liangzhi**) already includes active volitional responsiveness—just as perceiving a foul odor and disliking it occur as one unified act.',
+        stemHi: '**Assertion [A]:** **Wang Yangming**, **Zhu Xi** के *gewu* (काम करने से पहले बाहरी चीजों में सिद्धांत खोजने) के तरीके को खारिज करते हैं और **zhi xing he yi** (ज्ञान और कर्म की एकता) का समर्थन करते हैं।\n**Reason [R]:** Wang Yangming के अनुसार चूंकि **मन ही सिद्धांत है (*xin ji li*)**, इसलिए सच्चे नैतिक ज्ञान (**liangzhi**) में पहले से ही करने की इच्छा शामिल होती है—जैसे बदबू सूंघते ही नापसंदगी अपने आप होती है।',
         options: [
           '[A] is true, but [R] is false because Wang Yangming denies that the mind possesses any innate moral capacity.',
           '[A] is false, because Wang Yangming insists principle (*li*) exists exclusively outside the mind inside bamboo groves.',
           'Both [A] and [R] are true, and [R] provides Wang Yangming’s exact philosophical justification for [A].',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] सही है, पर [R] गलत है क्योंकि Wang Yangming मन में किसी भी जन्मजात नैतिक क्षमता से इनकार करते हैं।',
+          '[A] गलत है, क्योंकि Wang Yangming मानते हैं कि सिद्धांत (*li*) केवल बांस के पेड़ों जैसी बाहरी चीजों में रहता है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का सटीक दार्शनिक कारण है।',
+          '[A] और [R] दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Chan (1963, pp. 659–677)**, **Wang Yangming** directly targets Zhu Xi’s mind–principle split: since **xin ji li** (mind is principle) and moral awareness is **liangzhi**, knowledge is the beginning of action and action is the completion of knowledge (*zhi xing he yi*).',
         teachingTakeaway:
           '**Wang Yangming’s Core Logic (`Chan pp. 659–677`):** *Xin ji li* (Mind = Principle) → *Liangzhi* (innate moral knowing) → *Zhi xing he yi* (knowing and acting are one).',
+        explanationHi:
+          'Wang Yangming (Chan 1963) सीधे Zhu Xi के मन और सिद्धांत के बंटवारे पर हमला करते हैं। जब **xin ji li** (मन ही सिद्धांत है) और **liangzhi** (भीतरी नैतिक बोध) सच हैं, तो जानना और करना एक ही अनुभव के दो पहलू हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Blank-Slate Empiricism Error',
@@ -979,17 +1054,26 @@ const suite: CourseStudySuite = {
         topic: 'Zhu Xi’s Metaphysics of Li and Qi (Chan 1963)',
         sourceAnchor: 'Wing-Tsit Chan (1963), Zhu Xi (pp. 588–616)',
         stem: 'Reconstruct **Zhu Xi’s** metaphysical relationship between **li** (Principle) and **qi** (vital force) in **Chan (1963, pp. 588–616)**:\nP1: Every concrete thing *x* requires both normative pattern (**li**) and dynamic psycho-physical stuff (**qi**).\nP2: Ontologically and logically, *li* is prior to *qi* (*“before things exist, their principle already is”*), yet empirically *li* and *qi* are never separated (*“there is no qi without li, and no li without qi”*).\nP3: *Li* is purely good, whereas *qi* varies in clarity and turbidity.\nWhich conclusion strictly follows in **Zhu Xi’s** moral psychology?',
+        stemHi: '**Zhu Xi** (**Chan 1963, pp. 588–616**) के दर्शन में **li** (Principle) और **qi** (vital force) के रिश्ते को देखें:\nP1: हर ठोस चीज के लिए *li* और *qi* दोनों जरूरी हैं।\nP2: तार्किक रूप से *li* पहले है, पर दुनिया में *li* और *qi* कभी अलग नहीं मिलते।\nP3: *Li* पूरी तरह शुद्ध और अच्छा है, जबकि *qi* साफ या मैला (turbid) हो सकता है।\nइससे **Zhu Xi** के नैतिक मनोविज्ञान में क्या निष्कर्ष निकलता है?',
         options: [
           'Human moral failure proves that *li* itself is corrupted and evil, requiring destruction of all physical *qi*.',
           '*Li* floats independently as a spatial substance apart from *qi* inside physical reality.',
           'Moral self-cultivation is unnecessary because *qi* is completely identical to pure *li* with zero variation.',
           'Moral imperfection stems from **turbid or unbalanced *qi* obscuring *li***, so **gewu** (investigating things) and reverence clarify *qi* to manifest the mind’s original *li*.',
         ],
+        optionsHi: [
+          'इंसान की नैतिक गलती साबित करती है कि *li* खुद गंदा और बुरा है।',
+          '*Li* दुनिया के अंदर *qi* से बिल्कुल अलग किसी खाली जगह में तैरता रहता है।',
+          'आत्म-सुधार की कोई जरूरत नहीं क्योंकि *qi* में कोई अंतर नहीं होता।',
+          'नैतिक कमजोरी **मैले या असंतुलित *qi* के कारण *li* के ढक जाने** से आती है, इसलिए **gewu** और ध्यान से *qi* को साफ करके मन का असली *li* चमकाया जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'From P1–P3, since *li* is purely good and inseparable from *qi* in concrete beings, moral flaw cannot come from *li*—it arises from turbid/imbalanced *qi* clouding *li* (like a muddy pearl in water), explaining why Zhu Xi prescribes disciplined study (*gewu*) and self-cultivation.',
         teachingTakeaway:
           '**Zhu Xi’s Theodicy of Moral Error (`Chan pp. 588–616`):** *Li* is logically prior & purely good; moral clouding stems from turbid *qi* needing clarification.',
+        explanationHi:
+          'चूंकि *li* हमेशा शुद्ध है और *qi* के बिना नहीं रहता, इसलिए बुराई *li* से नहीं बल्कि मैले और अस्थिर *qi* से आती है—जैसे गंदे पानी में मोती छिप जाए। इसीलिए Zhu Xi अभ्यास और जांच (*gewu*) पर जोर देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Radical Dualist Manichaeism',
@@ -1022,17 +1106,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 1 Synthesis: Analects, Dao De Jing & Neo-Confucianism',
         sourceAnchor: 'Waley (1938); Mitchell (2009); Chan (1963)',
         stem: 'Evaluate three interpretive statements on **Unit 1**:\n(I) In **Analects 4.2** (**Waley 1938**), Confucius states that one who lacks *ren* (Goodness) cannot long endure straitened poverty nor dwell stably in joy, whereas the humane person rests content in *ren*.\n(II) In **Dao De Jing Ch. 2** (**Mitchell 2009**), recognizing beauty as beauty simultaneously generates ugliness, showing why the sage teaches without words and acts via *wu wei* without claiming possession.\n(III) Both **Zhu Xi** and **Wang Yangming** reject the Mencian premise that human nature is fundamentally oriented toward goodness, siding instead with Legalist authoritarianism.\nWhich statements are accurate?',
+        stemHi: '**Unit 1** के इन तीन कथनों की जांच करें:\n(I) **Analects 4.2** (**Waley 1938**) में Confucius कहते हैं कि *ren* के बिना इंसान न गरीबी झेल सकता है और न लंबे समय तक खुशी में टिक सकता है।\n(II) **Dao De Jing Ch. 2** (**Mitchell 2009**) में सुंदरता को सुंदरता मानने से ही कुरूपता पैदा होती है, इसलिए ज्ञानी बिना शब्दों के सिखाता है।\n(III) **Zhu Xi** और **Wang Yangming** दोनों Mencius की ’इंसान स्वभाव से अच्छा है’ वाली बात को ठुकराकर Legalism का साथ देते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statement (I) accurately renders *Analects* 4.2 (**Waley 1938**), and (II) accurately captures *Dao De Jing* Ch. 2 (**Mitchell 2009**). Statement (III) is completely false: both **Zhu Xi** and **Wang Yangming** champion **Mencius’s** doctrine of inherent moral goodness (*xing ji li* / *xin ji li* and *liangzhi*).',
         teachingTakeaway:
           '**Neo-Confucian Continuity:** Despite clashing over *gewu* and *li–qi*, both Zhu Xi and Wang Yangming anchor ethics in Mencian innate goodness—never Legalism.',
+        explanationHi:
+          'कथन (I) और (II) दोनों मूल पाठों का सही सार हैं। कथन (III) बिल्कुल गलत है क्योंकि **Zhu Xi** और **Wang Yangming** दोनों ही **Mencius** के जन्मजात अच्छाई वाले सिद्धांत के कट्टर समर्थक थे।',
         distractorAnalysis: {
           1: {
             trapName: 'Legalist Misattribution',
@@ -1067,17 +1160,26 @@ const suite: CourseStudySuite = {
         topic: 'Shintō Kami & Harmony (Kasulis 2017)',
         sourceAnchor: 'Thomas P. Kasulis (2017), Engaging Japanese Philosophy, pp. 25–45',
         stem: 'According to **Thomas P. Kasulis (2017, pp. 25–45)**, what best distinguishes the Shintō concept of **kami** and **harmony** from classical Western transcendent theism?',
+        stemHi: '**Thomas P. Kasulis (2017, pp. 25–45)** के अनुसार Shintō की **kami** और **harmony** की समझ, पश्चिमी transcendent ईश्वरवाद से किस बात में सबसे ज्यादा अलग है?',
         options: [
           '**Kami** refers strictly to a single immaterial Creator existing outside space and time who commands obedience to written legal codes.',
           '**Kami** is an immanent, awe-inspiring sacred vitality embedded *within* nature, ancestors, and human experience (**internal/holographic relationality**), where moral life centers on purity (*kiyome*) and restoring contextual harmony (*wa*) over stagnation (*kegare*).',
           'Shintō defines *kami* as purely mechanical physical atoms devoid of spiritual resonance or aesthetic awe.',
           'Harmony in Shintō means permanent monastic withdrawal from mountains, rivers, shrines, and community festivals (*matsuri*).',
         ],
+        optionsHi: [
+          '**Kami** समय और स्थान से बाहर बैठा एक अकेला निराकार सृष्टिकर्ता है जो लिखित कानून देता है।',
+          '**Kami** प्रकृति, पूर्वजों और मानव अनुभव के *भीतर* बसी एक पवित्र जीवन-शक्ति है (**internal/holographic relationality**), जहां जीवन का लक्ष्य शुद्धता (*kiyome*) और आपसी सद्भाव (*wa*) बनाए रखना है।',
+          'Shintō में *kami* को सिर्फ बेजान भौतिक परमाणु माना जाता है।',
+          'Shintō में सद्भाव का मतलब पहाड़ों, नदियों और त्योहारों (*matsuri*) से हमेशा के लिए संन्यास लेना है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Kasulis (2017, pp. 25–45)** explains that Shintō treats *kami* as extraordinary, awe-evoking presence immanent inside the natural-human nexus (*kokoro* and world co-inhering holographically), aiming at bright purity and relational harmony rather than obeying an external Creator.',
         teachingTakeaway:
           '**Kasulis’s Key Insight (`pp. 25–45`):** *Kami* = immanent sacred awe + internal relationality; ethics = clearing *kegare* to restore **harmony**. ',
+        explanationHi:
+          'Kasulis (2017) समझाते हैं कि Shintō में *kami* दुनिया से बाहर कोई मालिक नहीं बल्कि प्रकृति और इंसान के गहरे रिश्ते में बसी पवित्रता है। वहां नैतिकता का काम गंदगी और ठहराव (*kegare*) हटाकर सद्भाव लौटाना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Abrahamic Projection Trap',
@@ -1110,17 +1212,26 @@ const suite: CourseStudySuite = {
         topic: 'Zen Kōans & Satori (D. T. Suzuki 1996)',
         sourceAnchor: 'D. T. Suzuki (1996), An Introduction to Zen Buddhism, pp. 85–110',
         stem: 'In **D. T. Suzuki’s *An Introduction to Zen Buddhism* (1996, pp. 85–110)**, why are **kōans** deployed in Zen training, and how does Suzuki characterize the resulting **satori**?',
+        stemHi: '**D. T. Suzuki (1996, pp. 85–110)** के अनुसार Zen अभ्यास में **kōans** का उपयोग क्यों होता है, और वे **satori** को कैसे समझाते हैं?',
         options: [
           'Kōans are logical syllogisms designed to train debating monks in Aristotelian deductive validity.',
           'Satori is a permanent trance state in which all sensory perception and ordinary daily activity cease forever.',
           'Kōans block habitual dualistic intellect by driving conceptual reasoning to an existential impasse, precipitating **satori**—an intuitive, self-validating awakening (*kenshō*) into reality’s non-dual nature that transforms ordinary everyday life.',
           'Suzuki treats kōans as superstitious magic spells guaranteeing rebirth in a distant paradise without inner insight.',
         ],
+        optionsHi: [
+          'Kōans अरस्तू के तर्कशास्त्र के नियम सिखाने वाली तार्किक पहेलियां हैं।',
+          'Satori एक ऐसी बेहोशी की समाधि है जिसमें सारी इंद्रियां और रोजमर्रा के काम हमेशा के लिए बंद हो जाते हैं।',
+          'Kōans तार्किक दिमाग को एक बंद गली में रोककर द्वैत सोच को तोड़ते हैं, जिससे **satori**—यानी वास्तविकता के अद्वैत रूप की सीधी अंतर्दृष्टि (*kenshō*)—जागती है जो रोजमर्रा के जीवन को नया कर देती है।',
+          'Suzuki kōans को बिना किसी समझ के स्वर्ग दिलाने वाला जादुई मंत्र मानते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Suzuki (1996, pp. 85–110)**, the *kōan* (“public case”) exhausts discursive conceptualizing so **satori**—marked by intuitive insight, authoritativeness, affirmation, and immediacy—breaks open and returns the awakened practitioner directly into everyday work.',
         teachingTakeaway:
           '**Suzuki (`pp. 85–110`):** *Kōan* = conceptual impasse shattering dualism; *Satori* = direct intuitive *kenshō* integrated into ordinary living.',
+        explanationHi:
+          'Suzuki (1996) के अनुसार *kōan* हमारी बंटवारे वाली सोच को थका देता है ताकि **satori** का सीधा और प्रामाणिक अनुभव खुल सके—और इसके बाद साधक भागने के बजाय साधारण जीवन में लौटकर काम करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Scholastic Rationalism Confusion',
@@ -1153,17 +1264,26 @@ const suite: CourseStudySuite = {
         topic: 'Bushidō Ethics: Rectitude, Courage & Benevolence (Nitobe 2005)',
         sourceAnchor: 'Nitobe Inazō (2005), Bushido: The Soul of Japan, pp. 17–40',
         stem: '**Assertion [A]:** In **Nitobe Inazō’s *Bushido: The Soul of Japan* (2005, pp. 17–40)**, physical fearlessness alone does not qualify as true samurai **Courage (*Yū*)**.\n**Reason [R]:** Nitobe subordinates **Courage** (the spirit of both daring and calm bearing) to **Rectitude/Justice (*Gi*)**—moral discernment of what is right—and tempers martial severity with **Benevolence (*Jin*)**, the compassionate “feeling of distress.”',
+        stemHi: '**Assertion [A]:** **Nitobe Inazō (2005, pp. 17–40)** के अनुसार सिर्फ शारीरिक निडरता को सच्चा समुराई **Courage (*Yū*)** नहीं कहा जा सकता।\n**Reason [R]:** Nitobe **Courage** को **Rectitude/Justice (*Gi*)**—सही-गलत की नैतिक समझ—के अधीन रखते हैं और युद्ध की कठोरता को **Benevolence (*Jin*)** यानी करुणा से नरम बनाते हैं।',
         options: [
           '[A] is false, because Bushidō praises reckless brawling and cruelty above justice or compassion.',
           '[A] is true, but [R] is false because Nitobe explicitly excludes *Benevolence (Jin)* as an effeminate weakness.',
           'Both [A] and [R] are false.',
           'Both [A] and [R] are true, and [R] accurately explains Nitobe’s ethical hierarchy in [A].',
         ],
+        optionsHi: [
+          '[A] गलत है, क्योंकि Bushidō न्याय और दया से ऊपर बिना सोचे-समझे झगड़ने की तारीफ करता है।',
+          '[A] सही है, पर [R] गलत है क्योंकि Nitobe *Benevolence (Jin)* को कमजोरी मानकर बाहर कर देते हैं।',
+          '[A] और [R] दोनों गलत हैं।',
+          '[A] और [R] दोनों सही हैं, और [R] [A] के नैतिक क्रम को बिल्कुल सही समझाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Across **pp. 17–40**, **Nitobe (2005)** defines **Rectitude (*Gi*, pp. 17–24)** as Bushidō’s foundational backbone, insists **Courage (*Yū*, pp. 25–32)** is genuine virtue only when aligned with righteousness (citing Confucius against reckless “dog’s death”), and crowns martial dignity with **Benevolence (*Jin*, pp. 33–40)**—*bushi no nasake* (“tenderness of a warrior”).',
         teachingTakeaway:
           '**Nitobe’s Triad (`pp. 17–40`):** **Gi** (Rectitude/spine) → directs **Yū** (Courage: daring + bearing) → softened by **Jin** (Benevolence/mercy).',
+        explanationHi:
+          'Nitobe (2005) **Gi** (Rectitude) को Bushidō की रीढ़ मानते हैं; इसके बिना सिर्फ निडरता (*Yū*) गुंडागर्दी बन जाती है। साथ ही **Jin** (करुणा) ताकतवर योद्धा में मानवीयता बनाए रखती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Barbaric Stereotype of Bushidō',
@@ -1196,17 +1316,26 @@ const suite: CourseStudySuite = {
         topic: 'Kyoto School: Nishida’s Logic of Basho & Zettai Mu',
         sourceAnchor: 'Unit 2 Topic 4: Kyoto School (Nishida Kitarō)',
         stem: 'Examine **Nishida Kitarō’s** Kyoto School argument for **absolute nothingness (*zettai mu*)**:\nP1: Every determinate object of thought (*being*) appears within an encompassing logical horizon (**basho**) that cannot itself be reduced to an object inside that horizon.\nP2: Dualistic consciousness (subject knowing object) constitutes a deeper *basho* than mere physical objects, yet remains caught in opposition between “I” and “not-I.”\nP3: Whatever unifies subject and object without collapsing into another determinate object cannot be substantial “being” or mere “relative absence.”\nWhich thesis follows rigorously?',
+        stemHi: '**Nishida Kitarō** के **absolute nothingness (*zettai mu*)** वाले तर्क को देखें:\nP1: हर सोची गई वस्तु किसी बड़े क्षितिज (**basho**) में दिखती है जो खुद वस्तु नहीं बन सकता।\nP2: द्वैत चेतना (’मैं’ और ’गैर-मैं’) भौतिक चीजों से गहरी है पर फिर भी टकराव में फंसी है।\nP3: जो कुछ subject और object को जोड़े, वह न तो कोई ठोस ’being’ हो सकता है और न कोरा अभाव।\nइससे क्या पक्का निष्कर्ष निकलता है?',
         options: [
           'The ultimate ground of experience must be the **basho of absolute nothingness (*zettai mu*)**—an unobjectifiable, self-emptying field enabling both being and non-being, subject and object, to co-arise in **pure experience**.',
           'Reality reduces purely to isolated Cartesian substances separated eternally from the physical world.',
           'Absolute nothingness (*zettai mu*) means complete cosmic annihilation in which no phenomena, action, or perception can ever appear.',
           'Aristotelian subject-predicate logic succeeds in exhaustively defining the knowing self as a passive material predicate.',
         ],
+        optionsHi: [
+          'अनुभव का अंतिम आधार **basho of absolute nothingness (*zettai mu*)** है—एक अन-वस्तुगत, खुला मैदान जिसमें **pure experience** के अंदर subject और object साथ उभरते हैं।',
+          'वास्तविकता सिर्फ भौतिक दुनिया से हमेशा के लिए कटे हुए अकेले Cartesian पदार्थों तक सिमटी है।',
+          'Absolute nothingness (*zettai mu*) का मतलब ब्रह्मांड का पूरा विनाश है जहां कुछ नहीं दिखता।',
+          'अरस्तू का तर्कशास्त्र जानने वाले ’मैं’ को पूरी तरह परिभाषित करने में सफल रहता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Nishida’s *logic of basho* moves from the *basho of being* → *basho of relative nothingness (consciousness)* → **basho of absolute nothingness (*zettai mu*)**. Because *zettai mu* cannot be objectified as an entity, it functions as the open clearing grounding **pure experience** and concrete historical action.',
         teachingTakeaway:
           '**Nishida’s Hierarchy:** Physical *being* → conscious *relative nothingness* → **Basho of Absolute Nothingness (*Zettai Mu*)**.',
+        explanationHi:
+          'Nishida की *logic of basho* तीन स्तरों से गुजरती है: भौतिक *being* → चेतना (*relative nothingness*) → **basho of absolute nothingness (*zettai mu*)**। चूंकि *zettai mu* को किसी चीज की तरह पकड़ा नहीं जा सकता, इसलिए वह हर अनुभव को जगह देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Cartesian Regression',
@@ -1239,17 +1368,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 2 Synthesis: Zen, Shintō, Bushidō & Kyoto School',
         sourceAnchor: 'Suzuki (1996); Kasulis (2017); Nitobe (2005); Kyoto School',
         stem: 'Consider three claims regarding **Unit 2 (Japanese Philosophy)**:\n(I) **D. T. Suzuki (1996, pp. 97–110)** characterizes *satori* as intuitive, authoritative, and affirmative, returning the Zen practitioner into ordinary concrete action rather than escapism.\n(II) **Thomas P. Kasulis (2017, pp. 40–45)** associates Shintō harmony with clearing away stagnation/pollution (*kegare*) to restore vibrant relational alignment among humans, community, and nature.\n(III) **Nitobe Inazō (2005, pp. 17–40)** teaches that **Rectitude (*Gi*)** is strictly inferior to cunning commercial expediency whenever honor conflicts with profit.\nWhich statements are accurate?',
+        stemHi: '**Unit 2 (Japanese Philosophy)** से जुड़े तीन कथनों को परखें:\n(I) **D. T. Suzuki (1996)** *satori* को सीधी, प्रामाणिक और जीवन को स्वीकार करने वाली जागृति बताते हैं।\n(II) **Thomas P. Kasulis (2017)** Shintō सद्भाव को गंदगी/ठहराव (*kegare*) साफ करके रिश्तों को फिर से जोड़ने से जोड़ते हैं।\n(III) **Nitobe Inazō (2005)** सिखाते हैं कि जब सम्मान और मुनाफे में टकराव हो, तो **Rectitude (*Gi*)** को छोड़कर चालाकी से मुनाफा चुनना चाहिए।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements (I) and (II) faithfully capture **Suzuki (1996)** on *satori* and **Kasulis (2017)** on Shintō harmony. Statement (III) is false: **Nitobe (2005, pp. 17–24)** elevates **Rectitude (*Gi*)** above opportunistic calculation or profit.',
         teachingTakeaway:
           '**Unit 2 Anchor:** *Satori* affirms everyday life (`Suzuki`); Shintō purity restores relational *wa* (`Kasulis`); *Gi* overrides selfish profit (`Nitobe`).',
+        explanationHi:
+          'कथन (I) और (II) Suzuki और Kasulis के विचारों को सही दिखाते हैं। कथन (III) गलत है क्योंकि Nitobe **Rectitude (*Gi*)** को किसी भी लालच या मुनाफे से बहुत ऊपर रखते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Selection',
@@ -1284,17 +1422,26 @@ const suite: CourseStudySuite = {
         topic: 'Korean Seon: Wonhyo & Jinul (Baker 2008)',
         sourceAnchor: 'Don Baker (2008), Korean Spirituality, Ch. 3 (pp. 65–80)',
         stem: 'As presented in **Don Baker’s *Korean Spirituality* (2008, Ch. 3, pp. 65–80)**, what are the signature philosophical contributions of **Wonhyo** and **Jinul** to Korean **Seon** Buddhism?',
+        stemHi: '**Don Baker की *Korean Spirituality* (2008, Ch. 3, pp. 65–80)** के अनुसार कोरियाई **Seon** बौद्ध धर्म में **Wonhyo** और **Jinul** के मुख्य योगदान क्या हैं?',
         options: [
           'Wonhyo demanded burning all Buddhist scriptures, while Jinul forbade meditation in favor of pure Confucian statecraft.',
           'Both Wonhyo and Jinul rejected Mahāyāna non-duality and taught that enlightenment belongs exclusively to kings.',
           '**Wonhyo** harmonized rival doctrinal schools under **One Mind (*Ilsim*)** and **hwajaeng**, while **Jinul** forged Korea’s **Seon** synthesis around **sudden awakening followed by gradual cultivation (*don-o jeomsu*)** and joint practice of meditation and wisdom.',
           'Jinul argued that once someone experiences sudden awakening, ethical discipline and meditation become completely useless.',
         ],
+        optionsHi: [
+          'Wonhyo ने सारे बौद्ध ग्रंथ जलाने को कहा, और Jinul ने ध्यान पर रोक लगाकर सिर्फ कन्फ्यूशियस राजनीति अपनाई।',
+          'दोनों ने महायान अद्वैत को ठुकराया और कहा कि ज्ञान सिर्फ राजाओं के लिए है।',
+          '**Wonhyo** ने **One Mind (*Ilsim*)** और **hwajaeng** से अलग-अलग मतों में तालमेल बिठाया, जबकि **Jinul** ने **sudden awakening + gradual cultivation (*don-o jeomsu*)** और ध्यान-प्रज्ञा के मेल से कोरियाई **Seon** को संवारा।',
+          'Jinul का तर्क था कि एक बार अचानक ज्ञान होने के बाद नैतिक नियम और ध्यान बिल्कुल बेकार हो जाते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Baker (2008, Ch. 3)** highlights Korea’s unifying *Tongbulgyo* ethos: **Wonhyo** dissolved sectarian clashes via *hwajaeng* rooted in *Ilsim* (One Mind), and **Jinul** resolved the *Seon–Gyo* rift via *don-o jeomsu* (sudden awakening + gradual cultivation) and *jeonghye ssangsu*.',
         teachingTakeaway:
           '**Korean Seon Pillars (`Baker 2008, Ch. 3`):** **Wonhyo** = *Ilsim + Hwajaeng*; **Jinul** = *Don-o Jeomsu* (sudden awakening, gradual cultivation).',
+        explanationHi:
+          'Don Baker (2008) कोरियाई बौद्ध धर्म की जोड़ने वाली भावना (*Tongbulgyo*) दिखाते हैं: Wonhyo ने *Ilsim* और *hwajaeng* से संप्रदायों के झगड़े सुलझाए, और Jinul ने *don-o jeomsu* से ध्यान व अध्ययन को एक किया।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Textual Caricature',
@@ -1327,17 +1474,26 @@ const suite: CourseStudySuite = {
         topic: 'The Four–Seven Debate: Yi Hwang (Toegye) vs. Yi I (Yulgok) (Kim 2016)',
         sourceAnchor: 'Youngmin Kim (2016), A History of Korean Philosophy, Ch. 5 (pp. 210–240)',
         stem: 'In the Joseon **Four–Seven Debate (*Sadan Chiljeong-non*)** analyzed by **Youngmin Kim (2016, Ch. 5, pp. 210–240)**, how does **Yi Hwang (Toegye)** differ from **Yi I (Yulgok)** regarding the issuance (*bal*) of the Mencian **Four Beginnings** and the **Seven Emotions**?',
+        stemHi: '**Youngmin Kim (2016, Ch. 5, pp. 210–240)** द्वारा बताई गई **Four–Seven Debate (*Sadan Chiljeong-non*)** में **Yi Hwang (Toegye)** और **Yi I (Yulgok)** भावनाओं के निकलने (*bal*) पर कैसे अलग हैं?',
         options: [
           'Toegye claims both the Four and Seven issue exclusively from *gi* alone without *i*, whereas Yulgok claims *i* issues both without *gi*.',
           'Both Toegye and Yulgok deny the existence of *i* (principle) and reduce ethics to Daoist *wu wei*.',
           'Yulgok restricts *gi* solely to evil desires and bans all Seven Emotions as sins.',
           '**Toegye** advocates mutual issuance (**i-bal gi-su** for the Four Beginnings; **gi-bal i-seung** for the Seven Emotions) to safeguard moral purity, whereas **Yulgok** argues **only *gi* can issue (*gi-bal i-seung*)** across both, making the Four Beginnings the pure, *i*-aligned portion of the Seven Emotions.',
         ],
+        optionsHi: [
+          'Toegye कहते हैं कि चारों और सातों भावनाएं सिर्फ *gi* से निकलती हैं, जबकि Yulgok कहते हैं कि सिर्फ *i* से निकलती हैं।',
+          'दोनों *i* (principle) को नहीं मानते और नीतिशास्त्र को Daoist *wu wei* में बदल देते हैं।',
+          'Yulgok *gi* को सिर्फ बुरी इच्छाओं तक सीमित रखते हैं और सातों भावनाओं को पाप मानते हैं।',
+          '**Toegye** आपसी उत्पत्ति (**i-bal gi-su** Four Beginnings के लिए और **gi-bal i-seung** Seven Emotions के लिए) मानते हैं, जबकि **Yulgok** कहते हैं कि **सिर्फ *gi* ही निकल सकता है (*gi-bal i-seung*)** और Four Beginnings सातों भावनाओं का ही शुद्ध हिस्सा हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Kim (2016, pp. 210–240)** details how **Toegye** defended *igi hobalseol* (dual/mutual issuance: *i* issues the Four Beginnings with *gi* following; *gi* issues the Seven Emotions with *i* riding) while **Yulgok** defended *gi-bal i-seung iltoseol* (since motionless *i* cannot act/issue, only *gi* issues while *i* serves as normative pattern for both).',
         teachingTakeaway:
           '**Four–Seven Exact Split (`Kim 2016`):** **Toegye** = *I-bal* (Four) & *Gi-bal* (Seven); **Yulgok** = *Gi-bal I-seung* ONLY across both.',
+        explanationHi:
+          'Kim (2016) के अनुसार Toegye नैतिक करुणा की पवित्रता बचाने के लिए दोनों तरह से उत्पत्ति (*igi hobalseol*) मानते हैं। इसके उलट Yulgok का कहना है कि केवल गतिशील *gi* ही भावना पैदा कर सकता है और *i* उस पर सवार होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Toegye–Yulgok Formula Flip',
@@ -1370,17 +1526,26 @@ const suite: CourseStudySuite = {
         topic: 'Yulgok’s Critique of Toegye’s I-bal Thesis (Kim 2016)',
         sourceAnchor: 'Youngmin Kim (2016), Ch. 5 (pp. 226–240)',
         stem: 'Reconstruct **Yi I’s (Yulgok)** logical objection against **Yi Hwang’s (Toegye)** claim that Principle (*i*) literally issues (*bal*) the Four Beginnings:\nP1: Principle (*i*) is non-physical, formless, and devoid of spatial motion or causal activity (*mu-wi*).\nP2: Psycho-physical vital force (*gi*) alone possesses dynamic motion and concrete activation (*yu-wi*).\nP3: Any emotional emergence (*bal*) in the human heart-mind is a real temporal event involving psychological movement.\nWhich conclusion follows strictly?',
+        stemHi: '**Yi Hwang (Toegye)** के खिलाफ **Yi I (Yulgok)** का यह तर्क देखें:\nP1: Principle (*i*) निराकार और गतिहीन (*mu-wi*) है।\nP2: केवल जीवन-ऊर्जा (*gi*) में ही गति और सक्रियता (*yu-wi*) है।\nP3: मन में किसी भावना का उभरना (*bal*) एक वास्तविक और गतिशील घटना है।\nइससे क्या तार्किक निष्कर्ष निकलता है?',
         options: [
           'Principle (*i*) cannot independently issue (*i-bal*) the Four Beginnings; every emotional emergence occurs through ***gi* issuing while *i* rides upon it (*gi-bal i-seung*)** as its normative standard.',
           'Therefore, *i* must possess physical mass and velocity greater than *gi*.',
           'Therefore, *gi* does not exist in human emotions and only abstract *i* moves the body.',
           'Therefore, the Mencian Four Beginnings are completely illusory mental errors.',
         ],
+        optionsHi: [
+          'Principle (*i*) खुद से Four Beginnings नहीं निकाल सकता (*i-bal*); हर भावना **gi के निकलने और उस पर i के सवार होने (*gi-bal i-seung*)** से ही होती है।',
+          'इसलिए *i* का भौतिक वजन और रफ्तार *gi* से ज्यादा होनी चाहिए।',
+          'इसलिए इंसान की भावनाओं में *gi* होता ही नहीं और सिर्फ *i* शरीर को चलाता है।',
+          'इसलिए Mencius के Four Beginnings पूरी तरह दिमागी भ्रम हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'From P1–P3, attributing causal issuance (*bal*) directly to motionless *i* commits an ontological category error. Hence **Yulgok (Kim 2016, pp. 226–240)** concludes that *gi* is the sole active mover (*gi-bal*) while *i* governs its normative direction (*i-seung*).',
         teachingTakeaway:
           '**Yulgok’s Master Premise (`Kim pp. 226–240`):** Motionless *i* (*mu-wi*) cannot move; dynamic *gi* (*yu-wi*) alone issues (*gi-bal i-seung*).',
+        explanationHi:
+          'जब *i* खुद गतिहीन है और *bal* एक गतिशील प्रक्रिया है, तो *i* को खुद भावना निकालने वाला मानना श्रेणी की गलती होगी। इसलिए Yulgok मानते हैं कि सक्रिय काम *gi* करता है और *i* उसका नैतिक मानदंड बनता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Physicalist Reification of I',
@@ -1413,17 +1578,26 @@ const suite: CourseStudySuite = {
         topic: 'Modern Korean Thought & Buddhist Reform (Park 2010; Baker 2008; Kim 2016)',
         sourceAnchor: 'Jin Y. Park (2010), Ch. 2 (pp. 45–60); Baker (2008), Ch. 6; Kim (2016), Ch. 7',
         stem: '**Assertion [A]:** Modern Korean Buddhist thinkers analyzed by **Jin Y. Park (2010, Ch. 2, pp. 45–60)** did not merely abandon traditional *Seon* when confronting colonial modernity and Western rationalism.\n**Reason [R]:** Rather, modernizers creatively reinterpreted core Mahāyāna and Korean *Seon* resources—such as non-duality, *bodhisattva* compassion, and *One Mind*—to critique monastic isolation and engage modern ethical, social, and egalitarian concerns.',
+        stemHi: '**Assertion [A]:** **Jin Y. Park (2010, Ch. 2)** द्वारा अध्ययन किए गए आधुनिक कोरियाई बौद्ध विचारकों ने औपनिवेशिक आधुनिकता के सामने अपने पारंपरिक *Seon* को पूरी तरह छोड़ा नहीं।\n**Reason [R]:** बल्कि उन्होंने महायान और *Seon* के अद्वैत, करुणा और *One Mind* जैसे विचारों को नया रूप देकर मठों के अलग-थलग रहने की आलोचना की और आधुनिक सामाजिक व समानता के मुद्दों से जोड़ा।',
         options: [
           '[A] is true, but [R] is false because modern Korean Buddhism banned all meditation and social engagement.',
           'Both [A] and [R] are true, and [R] correctly explains how Korean Buddhism negotiated modernity.',
           '[A] is false, because Korean thinkers uniformly rejected all Korean heritage in favor of strict Cartesian rationalism.',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] सही है, पर [R] गलत है क्योंकि आधुनिक कोरियाई बौद्ध धर्म ने ध्यान और समाज सेवा दोनों पर बैन लगा दिया।',
+          '[A] और [R] दोनों सही हैं, और [R] बताता है कि कोरियाई बौद्ध धर्म ने आधुनिकता का सामना कैसे किया।',
+          '[A] गलत है, क्योंकि कोरियाई विचारकों ने अपनी पूरी विरासत छोड़कर केवल Descartes को अपनाया।',
+          '[A] और [R] दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Park (2010, Ch. 2)**, reinforced by **Baker (2008, Ch. 6)** and **Kim (2016, Ch. 7)**, demonstrates that modern Korean thought forged endogenous reform—recasting *Seon* non-duality and traditional moral categories into socially engaged modern philosophy rather than either fossilized isolation or passive Western mimicry.',
         teachingTakeaway:
           '**Modern Korean Reform (`Park 2010, Ch. 2`):** Endogenous reconstruction—turning *Seon* and *One Mind* toward modern public ethics and social engagement.',
+        explanationHi:
+          'Park (2010), Baker (2008) और Kim (2016) दिखाते हैं कि आधुनिक कोरियाई विचारकों ने अपनी ही परंपरा से सुधार किया—उन्होंने *Seon* और *One Mind* को जन-कल्याण और आधुनिक नैतिकता से जोड़ा।',
         distractorAnalysis: {
           0: {
             trapName: 'Secularization Extremism Trap',
@@ -1456,17 +1630,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 3 Synthesis: Joseon Neo-Confucianism, Seon & Modernity',
         sourceAnchor: 'Kim (2016); Baker (2008); Park (2010)',
         stem: 'Consider three claims regarding **Unit 3 (Korean Philosophy)**:\n(I) **Yi Hwang (Toegye)** feared that attributing the Four Beginnings solely to *gi* would endanger the unconditional purity of Mencian moral conscience, motivating his mutual issuance (*igi hobalseol*) model.\n(II) **Jinul’s** *jeonghye ssangsu* unites meditative concentration (*samādhi*) and wisdom (*prajñā*) as inseparable complements within Korean *Seon*.\n(III) **Don Baker (2008, Ch. 6)** and **Youngmin Kim (2016, Ch. 7)** demonstrate that contemporary Korea possesses zero philosophical pluralism, remaining strictly mono-religious.\nWhich statements are accurate?',
+        stemHi: '**Unit 3 (Korean Philosophy)** के तीन कथनों पर विचार करें:\n(I) **Yi Hwang (Toegye)** को डर था कि Four Beginnings को सिर्फ *gi* से जोड़ने पर नैतिक विवेक की शुद्धता खतरे में पड़ जाएगी, इसलिए उन्होंने *igi hobalseol* दिया।\n(II) **Jinul** का *jeonghye ssangsu* ध्यान (*samādhi*) और प्रज्ञा (*prajñā*) को एक साथ जोड़ता है।\n(III) **Don Baker (2008, Ch. 6)** और **Youngmin Kim (2016, Ch. 7)** दिखाते हैं कि आधुनिक कोरिया में कोई दार्शनिक विविधता नहीं है और वहां सिर्फ एक ही धर्म चलता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements (I) and (II) accurately reflect **Kim (2016, Ch. 5)** and **Baker (2008, Ch. 3)**. Statement (III) is false: **Baker (2008, Ch. 6)** highlights modern Korea’s striking *religious and philosophical pluralism* across *Seon*, Confucianism, Shamanism, Christianity, and indigenous new religions.',
         teachingTakeaway:
           '**Unit 3 Recap:** Toegye guards moral purity (*i-bal*); Jinul unites meditation & wisdom (*jeonghye ssangsu*); modern Korea thrives on dynamic pluralism (`Baker Ch. 6`).',
+        explanationHi:
+          'कथन (I) और (II) Toegye और Jinul के सिद्धांतों को सही बताते हैं। कथन (III) गलत है क्योंकि Baker (Ch. 6) दिखाते हैं कि आधुनिक कोरिया में *Seon*, कन्फ्यूशियसवाद और नए विचारों की गहरी बहुलता मौजूद है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omission of Jinul',
@@ -1501,17 +1684,26 @@ const suite: CourseStudySuite = {
         topic: 'Confucian Role Ethics vs. Western Individualism (Ames 2011)',
         sourceAnchor: 'Roger T. Ames (2011), Confucian Role Ethics: A Vocabulary, Chs. 3–4 (pp. 85–160)',
         stem: 'In **Roger T. Ames’s *Confucian Role Ethics: A Vocabulary* (2011, Chs. 3–4, pp. 85–160)**, how does **Confucian role ethics** differ fundamentally from Western liberal individualism and standard Aristotelian virtue ethics?',
+        stemHi: '**Roger T. Ames (2011, Chs. 3–4, pp. 85–160)** के अनुसार **Confucian role ethics** पश्चिमी liberal individualism और आम Aristotelian गुण-नीतिशास्त्र से किस बुनियादी बात में अलग है?',
         options: [
           'It treats humans as isolated, pre-social autonomous rights-bearers who enter society solely through self-interested contracts.',
           'It defines moral goodness as possessing static, inner psychological character-traits owned independently of all social ties.',
           'It advocates abolishing all family bonds (*xiao*) and rituals (*li*) so individuals become detached impartial spectators.',
           'It conceives personhood as **irreducibly relational (*focus–field*)**, where becoming humane (**ren**) means cultivating family reverence (**xiao**) and ritual propriety (**li**) by living one’s lived familial and communal roles excellently.',
         ],
+        optionsHi: [
+          'यह इंसान को समाज से पहले का अकेला अधिकार-धारक मानती है जो सिर्फ फायदे के अनुबंध से समाज में आता है।',
+          'यह नैतिक अच्छाई को सामाजिक रिश्तों से कटे हुए मन के स्थिर गुणों के रूप में परिभाषित करती है।',
+          'यह सभी पारिवारिक बंधनों (*xiao*) और संस्कारों (*li*) को खत्म करने की वकालत करती है।',
+          'यह व्यक्तित्व को **पूरी तरह संबंधात्मक (*focus–field*)** मानती है, जहां परिवार के आदर (**xiao**) और **li** के जरिए अपनी भूमिकाएं निभाकर **ren** का विकास होता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Ames (2011, Chs. 3–4)** critiques both liberal atomism (pre-social individuals) and Aristotelian trait-virtue theory (individual substance-traits), grounding **Confucian role ethics** in **focus–field relationality**, where **xiao** and **li** constitute human flourishing.',
         teachingTakeaway:
           '**Ames’s Role Ethics (`2011, Chs. 3–4`):** Person = relational **focus–field** (not atomic individual or static substance); *xiao* + *li* grow *ren*.',
+        explanationHi:
+          'Ames (2011) पश्चिमी अकेले व्यक्तिवाद की जगह **focus–field relationality** रखते हैं, जहां इंसान अपने रिश्तों और भूमिकाओं को बेहतरीन ढंग से जीकर ही नैतिक बनता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Social-Contract Liberalism Projection',
@@ -1544,17 +1736,26 @@ const suite: CourseStudySuite = {
         topic: 'Japanese Arts, Self-Cultivation & Mindfulness (Carter 2008)',
         sourceAnchor: 'Robert E. Carter (2008), The Japanese Arts and Self-Cultivation, Chs. 1 & 6',
         stem: 'According to **Robert E. Carter’s *The Japanese Arts and Self-Cultivation* (2008, Ch. 1 pp. 1–20 & Ch. 6 pp. 105–120)**, what makes traditional Japanese arts (*dō*, such as tea ceremony, calligraphy, or martial arts) philosophically significant for contemporary **mindfulness and well-being**?',
+        stemHi: '**Robert E. Carter (2008, Chs. 1 & 6)** के अनुसार पारंपरिक जापानी कलाएं (*dō*, जैसे चाय समारोह, कैलीग्राफी या मार्शल आर्ट) आज के **mindfulness और well-being** के लिए क्यों महत्वपूर्ण हैं?',
         options: [
           'They operate as **embodied spiritual disciplines (*shugyō*)** uniting mind and body (*shin-jin ichinyo*) through disciplined forms (*kata*) toward **no-mind (*mushin*)**, transforming everyday life through reverence, calm presence, and ego-transcendence.',
           'They are purely commercial entertainment industries designed to maximize individual ego-fame and competitive stress.',
           'They separate rational mind completely from physical posture so practitioners ignore bodily breath and gesture.',
           'Carter argues traditional *dō* arts have zero relevance to modern mindfulness or psychological well-being.',
         ],
+        optionsHi: [
+          'वे **शारीरिक आध्यात्मिक साधना (*shugyō*)** की तरह काम करती हैं जो तय रूपों (*kata*) के जरिए तन-मन (*shin-jin ichinyo*) को जोड़कर **no-mind (*mushin*)** और शांत उपस्थिति लाती हैं।',
+          'वे केवल अहंकार और तनाव बढ़ाने वाले व्यावसायिक मनोरंजन उद्योग हैं।',
+          'वे तर्कशील मन को शरीर की मुद्रा और सांस से पूरी तरह अलग कर देती हैं।',
+          'Carter का तर्क है कि आधुनिक मानसिक शांति से *dō* कलाओं का कोई लेना-देना नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Carter (2008, Chs. 1 & 6)** interprets Japanese *geidō* (“Ways of the Arts”) as somatic **self-cultivation** healing Cartesian mind–body splits: practicing *kata* cultivates **mushin** (unblocked, ego-free mindful awareness), harmony, and holistic well-being.',
         teachingTakeaway:
           '**Carter (`2008, Chs. 1 & 6`):** *Dō* arts = embodied *shugyō* → *kata* dissolves anxious ego into **mushin** → holistic mindfulness.',
+        explanationHi:
+          'Carter (2008) दिखाते हैं कि जापानी *geidō* कलाएं मन और शरीर के बंटवारे को भरती हैं—बार-बार *kata* के अभ्यास से घबराहट भरा अहंकार पिघलता है और शांत **mushin** अवस्था आती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Ego-Display Aestheticism',
@@ -1587,17 +1788,26 @@ const suite: CourseStudySuite = {
         topic: 'Aesthetic vs. Logical Order in East–West Dialogue (Hall & Ames 1987)',
         sourceAnchor: 'David L. Hall & Roger T. Ames (1987), Thinking Through Confucius, Chs. 5–8',
         stem: '**Assertion [A]:** **David L. Hall and Roger T. Ames (1987, Chs. 5–8)** argue that reading Confucian concepts like *yi* (appropriateness) and *li* (ritual) as Kantian universal rules or Platonic Forms fundamentally distorts classical Chinese philosophy.\n**Reason [R]:** Whereas dominant Western metaphysics privileges **logical/rational order** grounded in transcendent universal principles standing outside particulars, classical Confucianism operates through **aesthetic order (*ars contextualis*)**—building concrete harmony out of unique, correlative particulars.',
+        stemHi: '**Assertion [A]:** **David L. Hall और Roger T. Ames (1987, Chs. 5–8)** कहते हैं कि कन्फ्यूशियस के *yi* और *li* को Kant के नियमों या Plato के Forms की तरह पढ़ना चीनी दर्शन को बिगाड़ देता है।\n**Reason [R]:** जहां पश्चिमी दर्शन चीजों से बाहर के **logical/rational order** को चुनता है, वहीं शास्त्रीय कन्फ्यूशियसवाद **aesthetic order (*ars contextualis*)** पर चलता है—जो अनूठी परिस्थितियों से ठोस सद्भाव बनाता है।',
         options: [
           '[A] is true, but [R] is false because Hall & Ames assert classical Chinese thought rests entirely on Platonic eternal Forms.',
           'Both [A] and [R] are true, and [R] supplies the exact comparative framework explaining [A].',
           '[A] is false, because Hall & Ames insist Confucius was essentially a systematic Kantian deontologist.',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] सही है, पर [R] गलत है क्योंकि Hall & Ames मानते हैं कि चीनी चिंतन Plato के शाश्वत Forms पर टिकता है।',
+          '[A] और [R] दोनों सही हैं, और [R] [A] को समझाने वाला सटीक तुलनात्मक ढांचा देता है।',
+          '[A] गलत है, क्योंकि Hall & Ames कन्फ्यूशियस को पक्का Kantian मानते हैं।',
+          '[A] और [R] दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Across **Chs. 5–8 (pp. 185–340)**, **Hall & Ames (1987)** deploy the **logical vs. aesthetic order** contrast to liberate Confucian terms (*yi, li, zhi, xin*) from transcendent substance metaphysics, showing Chinese thought prioritizes concrete correlative harmony (*ars contextualis*).',
         teachingTakeaway:
           '**Hall & Ames (`1987, Chs. 5–8`):** Western **logical/transcendent order** vs. Confucian **aesthetic/correlative order** (*ars contextualis*).',
+        explanationHi:
+          'Hall & Ames (1987) **logical vs. aesthetic order** के फर्क से दिखाते हैं कि चीनी चिंतन ऊपर से थोपे गए सार्वभौमिक कानूनों के बजाय जमीन पर जुड़े संदर्भ और तालमेल को प्राथमिकता देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Platonic Projection Flip',
@@ -1630,17 +1840,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 4 Synthesis: Role Ethics, Japanese Arts & Comparative Dialogue',
         sourceAnchor: 'Ames (2011); Carter (2008); Hall & Ames (1987)',
         stem: 'Assess three advanced claims in **Unit 4 (Comparative Themes and Applications)**:\n(I) In **Hall & Ames (1987, Chs. 5–8)**, Confucian **zhi** (knowing) is not passive mental mirroring of static external objects, but active **“realizing”**—making harmonious relations come true through **xin** (making good on one’s word).\n(II) In **Ames (2011, Chs. 3–4)**, **Confucian role ethics** permits principled remonstration (*jian*) and creative *yi* rather than mandating blind, uncritical obedience to abusive authority.\n(III) In **Carter (2008, Chs. 1 & 6)**, **mushin** (“no-mind”) means brain-dead unconsciousness in which an artist forgets all ethical awareness and formal discipline.\nWhich statements are accurate?',
+        stemHi: '**Unit 4** के इन तीन गहरे कथनों की जांच करें:\n(I) **Hall & Ames (1987)** में कन्फ्यूशियस का **zhi** (जानना) चीजों की कोरी नकल नहीं, बल्कि **xin** (वचन निभाने) के जरिए सद्भाव को ’साकार करना’ है।\n(II) **Ames (2011)** में **Confucian role ethics** गलत सत्ता के सामने विनम्र विरोध (**jian**) की इजाजत देती है, अंधी गुलामी की नहीं।\n(III) **Carter (2008)** में **mushin** (’no-mind’) का मतलब दिमाग सुन्न हो जाना है जिसमें कलाकार सारा अनुशासन भूल जाता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements (I) and (II) accurately represent **Hall & Ames (1987)** on *zhi/xin* and **Ames (2011)** on critical self-correction inside role ethics. Statement (III) is false: **Carter (2008)** defines **mushin** as lucid, ego-free attentive mastery born *from* disciplined *kata* and infused with ethical reverence.',
         teachingTakeaway:
           '**Unit 4 Precision:** *Zhi* = realizing harmony (`Hall & Ames`); *Role ethics* includes remonstration (`Ames`); *Mushin* = lucid mindful flow, never stupor (`Carter`).',
+        explanationHi:
+          'कथन (I) और (II) *zhi/xin* और भूमिकाओं में सुधार की गुंजाइश को सही दिखाते हैं। कथन (III) गलत है क्योंकि **mushin** कोई बेहोशी नहीं बल्कि अहंकार से मुक्त, बेहद सजग और प्रवाहमय ध्यान है।',
         distractorAnalysis: {
           0: {
             trapName: 'Overlooking Role Ethics Critical Agency',
@@ -1673,17 +1892,26 @@ const suite: CourseStudySuite = {
         topic: 'Grand East–West Comparative Synthesis Across All Three Traditions',
         sourceAnchor: 'Ames (2011); Carter (2008); Hall & Ames (1987); Kasulis (2017); Kim (2016)',
         stem: 'Consider the shared structural pattern across Chinese, Japanese, and Korean philosophies:\nP1: Confucian **role ethics** (**Ames 2011**) and **correlative aesthetic order** (**Hall & Ames 1987**) reject pre-social atomic substances in favor of relational fields.\nP2: Shintō **kami** (**Kasulis 2017**) and Japanese **geidō** (**Carter 2008**) reject mind–body dualism and external nature-domination in favor of internal relationality and somatic *shugyō*.\nP3: Korean **Wonhyo/Jinul** (**Baker 2008**) and **Toegye/Yulgok** (**Kim 2016**) ground ethics in cultivating mind–emotion unity rather than detached abstract formalism.\nWhich comparative thesis is most rigorously warranted by P1–P3?',
+        stemHi: 'चीनी, जापानी और कोरियाई दर्शनों के इस साझा पैटर्न को देखें:\nP1: कन्फ्यूशियस **role ethics** और **aesthetic order** अकेले परमाणु जैसे व्यक्ति को नकारकर रिश्तों को चुनते हैं।\nP2: Shintō **kami** और जापानी **geidō** तन-मन के बंटवारे को नकारकर भीतरी जुड़ाव और *shugyō* को अपनाते हैं।\nP3: कोरियाई **Wonhyo/Jinul** और **Toegye/Yulgok** कोरे अमूर्त नियमों के बजाय मन-भावना की एकता को संवारते हैं।\nइससे कौन-सा तुलनात्मक निष्कर्ष निकलता है?',
         options: [
           'East Asian philosophies are merely irrational mythologies incapable of philosophical argumentation.',
           'All three traditions independently demand abolishing human relationships, art, and civic rituals.',
           'Chinese, Japanese, and Korean philosophies are identical in every metaphysical detail with zero internal debates.',
           'Despite fierce internal debates (e.g., Zhu Xi vs. Wang Yangming, Toegye vs. Yulgok), East Asian philosophies converge on **non-dual, relational, and embodied models of self-cultivation**, challenging Western atomistic individualism and mind–body dualism.',
         ],
+        optionsHi: [
+          'पूर्वी एशियाई दर्शन केवल अतार्किक कहानियां हैं जिनमें कोई दार्शनिक तर्क नहीं है।',
+          'तीनों परंपराएं मानव संबंधों, कला और सामाजिक संस्कारों को खत्म करने की मांग करती हैं।',
+          'तीनों देशों के दर्शन हर बारीकी में बिल्कुल एक जैसे हैं और उनमें कभी कोई बहस नहीं हुई।',
+          'गहरी आंतरिक बहसों (जैसे Zhu Xi बनाम Wang Yangming, Toegye बनाम Yulgok) के बावजूद, पूर्वी एशियाई दर्शन **अद्वैत, संबंधात्मक और शरीर-मन से जुड़े आत्म-विकास** पर मिलते हैं, जो पश्चिमी व्यक्तिवाद और तन-मन के बंटवारे को चुनौती देते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'P1–P3 demonstrate unity-in-diversity across East Asia: while Chinese, Japanese, and Korean thinkers fiercely debated metaphysics (*li–qi*, *Four–Seven*, *don-o jeomsu*, *basho*), they broadly converge in grounding ethics and knowledge in **relational, embodied self-cultivation** rather than Cartesian dualism or liberal atomism.',
         teachingTakeaway:
           '**Course-Wide Synthesis (`GE 5`):** Internal rigor (*li–qi*, *Four–Seven*, *basho*) + shared relational, non-dual, embodied self-cultivation across China, Japan & Korea.',
+        explanationHi:
+          'P1–P3 पूर्वी एशिया की विविधता में एकता दिखाते हैं: इन परंपराओं में कड़े तार्किक मतभेद जरूर थे, पर सबने मिलकर नैतिकता और ज्ञान को रिश्तों, अभ्यास और तन-मन की एकता में जड़ा।',
         distractorAnalysis: {
           0: {
             trapName: 'Orientalist Exclusion Trap',
@@ -1717,6 +1945,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1 Match: Chinese Thinkers, Texts & Core Concepts',
         instruction: 'Match each Chinese philosophical concept or thinker with its precise textual thesis.',
+        instructionHi:
+          'प्रत्येक चीनी दार्शनिक अवधारणा या विचारक को उसके सटीक पाठ-आधारित सिद्धांत से मिलाएं।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Canonical Position & Textual Anchor',
         pairs: [
@@ -1725,30 +1955,40 @@ const suite: CourseStudySuite = {
             left: 'Confucius — Analects 12.1 & 15.24 (Waley 1938)',
             right: 'Self-mastery and returning to ritual (*li*) constitutes *ren* (Goodness), guided lifelong by *shu* (reciprocity).',
             rationale: 'Anchors Confucian ethics in the joint mastery of outward ritual form and empathetic inward consideration.',
+            rationaleHi:
+              'Confucius (*Analects* 12.1 व 15.24) कहते हैं कि आत्म-संयम और संस्कार (*li*) से ही *ren* बनता है, और *shu* जीवन भर की सहानुभूति का रास्ता है।',
           },
           {
             id: 'u1_m2',
             left: 'Analects 3.12 (Waley 1938)',
             right: 'Sacrifice to spirits “as though present”—insisting inward presence validates ritual over mechanical show.',
             rationale: 'Refutes claims that Confucianism is superficial etiquette by demanding heartfelt engagement.',
+            rationaleHi:
+              '*Analects* 3.12 में पूर्वजों को ’मानो वे मौजूद हों’ भाव से पूजने की बात है, जो दिखाती है कि संस्कार के लिए सच्ची भीतरी भावना जरूरी है।',
           },
           {
             id: 'u1_m3',
             left: 'Laozi — Dao De Jing Chs. 2, 3, 25, 37, 39 (Mitchell 2009)',
             right: '*Wu wei* (non-coercive efficacy) grounded in *ziran* (Dao following its own self-so nature) and *Oneness*.',
             rationale: 'Synthesizes the syllabus’s two Daoist clusters: effortless action (Chs. 2, 3, 37) and naturalism (Chs. 25, 39).',
+            rationaleHi:
+              'Laozi (*Dao De Jing*) में *wu wei* (बिना दबाव के सहज काम) की जड़ *ziran* (Dao की अपनी सहज प्रकृति) और Oneness में है।',
           },
           {
             id: 'u1_m4',
             left: 'Zhu Xi — Lixue (Chan 1963, pp. 588–616)',
             right: 'Logically prior *li* (Principle) + inseparable *qi* (vital force); step-by-step investigation of things (*gewu*).',
             rationale: 'Defines Song Neo-Confucian rationalism explaining moral error via turbid *qi* obscuring pure *li*.',
+            rationaleHi:
+              'Zhu Xi (*Lixue*) में तार्किक रूप से पहले आने वाला *li* और साथ रहने वाला *qi* है, जहां *gewu* यानी चीजों की जांच से मैले *qi* को साफ किया जाता है।',
           },
           {
             id: 'u1_m5',
             left: 'Wang Yangming — Xinxue (Chan 1963, pp. 659–677)',
             right: 'Mind is Principle (*xin ji li*), innate moral knowing (*liangzhi*), and unity of knowledge and action (*zhi xing he yi*).',
             rationale: 'Captures Ming Neo-Confucian critique of Zhu Xi’s externalized split between knowing and doing.',
+            rationaleHi:
+              'Wang Yangming (*Xinxue*) मानते हैं कि मन ही सिद्धांत है (*xin ji li*), जिससे जन्मजात ज्ञान (*liangzhi*) और कर्म की एकता (*zhi xing he yi*) निकलती है।',
           },
         ],
       },
@@ -1758,6 +1998,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2 Match: Japanese Philosophical Traditions & Core Terms',
         instruction: 'Match each Japanese philosophical concept or authority with its core doctrinal function.',
+        instructionHi:
+          'प्रत्येक जापानी दार्शनिक अवधारणा या विचारक को उसके मुख्य कार्य से मिलाएं।',
         columnAHeader: 'Japanese Concept / Author',
         columnBHeader: 'Philosophical Meaning & Source Anchor',
         pairs: [
@@ -1766,30 +2008,40 @@ const suite: CourseStudySuite = {
             left: 'Kōan & Satori (D. T. Suzuki 1996, pp. 85–110)',
             right: 'Paradoxical encounter exhausting dualistic intellect to spark direct intuitive *kenshō* awakening in daily life.',
             rationale: 'Pairs Suzuki’s two prescribed sections: *kōans* (pp. 85–95) as catalyst and *satori* (pp. 97–110) as breakthrough.',
+            rationaleHi:
+              'D. T. Suzuki बताते हैं कि *kōan* तार्किक दिमाग को रोककर रोजमर्रा के जीवन में सीधे *satori* (*kenshō*) की जागृति लाता है।',
           },
           {
             id: 'u2_m2',
             left: 'Kami & Harmony (Kasulis 2017, pp. 25–45)',
             right: 'Immanent, awe-evoking sacred vitality in holographic internal relation, restored via purity (*kiyome*) over *kegare*.',
             rationale: 'Distinguishes Shintō immanent relationality from Western transcendent creator-theism.',
+            rationaleHi:
+              'Kasulis के अनुसार Shintō का *kami* प्रकृति में बसी पवित्र शक्ति है जिसे *kiyome* (शुद्धता) से सद्भाव में रखा जाता है।',
           },
           {
             id: 'u2_m3',
             left: 'Gi — Rectitude/Justice (Nitobe 2005, pp. 17–24)',
             right: 'Unbending moral discernment (“to die when it is right to die”) serving as the backbone of Bushidō over profit.',
             rationale: 'First pillar of Nitobe’s prescribed triad governing courage and duty.',
+            rationaleHi:
+              'Nitobe के Bushidō में **Gi** (Rectitude/Justice) वह अडिग नैतिक रीढ़ है जो मुनाफे से ऊपर सही-गलत तय करती है।',
           },
           {
             id: 'u2_m4',
             left: 'Yū & Jin — Courage & Benevolence (Nitobe 2005, pp. 25–40)',
             right: 'Daring combined with tranquil bearing, tempered by the tender “feeling of distress” (*bushi no nasake*).',
             rationale: 'Prevents martial courage from degenerating into reckless violence or cruelty.',
+            rationaleHi:
+              'Nitobe की जोड़ी **Yū & Jin** निडर साहस और शांत धैर्य को कोमल करुणा (*bushi no nasake*) से संतुलित करती है।',
           },
           {
             id: 'u2_m5',
             left: 'Nishida Kitarō — Kyoto School',
             right: 'Pure experience (*junsui keiken*) and predicate-logic of *basho* grounded in absolute nothingness (*zettai mu*).',
             rationale: 'Synthesizes Zen non-duality with modern post-Kantian phenomenology.',
+            rationaleHi:
+              'Nishida Kitarō का Kyoto School *pure experience* और *basho* के तर्क को **absolute nothingness (*zettai mu*)** में टिकाता है।',
           },
         ],
       },
@@ -1799,6 +2051,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3 Match: Korean Thinkers, Debates & Texts',
         instruction: 'Match each Korean philosopher or debate with its exact thesis across *Seon*, Joseon Neo-Confucianism, and Modernity.',
+        instructionHi:
+          'प्रत्येक कोरियाई दार्शनिक या बहस को *Seon*, Joseon और आधुनिक काल के उसके सिद्धांत से मिलाएं।',
         columnAHeader: 'Korean Thinker / Doctrine',
         columnBHeader: 'Core Thesis & Textual Anchor',
         pairs: [
@@ -1807,30 +2061,40 @@ const suite: CourseStudySuite = {
             left: 'Wonhyo (Don Baker 2008, Ch. 3)',
             right: '*Ilsim* (One Mind) and *Hwajaeng* (harmonization of doctrinal disputes) grounding holistic Korean Buddhism.',
             rationale: 'Resolves sectarian splits between emptiness and consciousness-only schools.',
+            rationaleHi:
+              'Wonhyo ने *Ilsim* (One Mind) और *Hwajaeng* के जरिए अलग-अलग बौद्ध मतों के झगड़ों को मिलाकर समग्र कोरियाई बौद्ध धर्म रचा।',
           },
           {
             id: 'u3_m2',
             left: 'Jinul (Don Baker 2008, Ch. 3)',
             right: '*Don-o jeomsu* (sudden awakening followed by gradual cultivation) and *jeonghye ssangsu* (meditation + wisdom).',
             rationale: 'Integrates direct *Seon* insight with sustained ethical and mental discipline.',
+            rationaleHi:
+              'Jinul ने *Don-o jeomsu* (अचानक ज्ञान, धीरे अभ्यास) और *jeonghye ssangsu* (ध्यान+प्रज्ञा) को जोड़ा।',
           },
           {
             id: 'u3_m3',
             left: 'Yi Hwang / Toegye (Kim 2016, pp. 210–225)',
             right: 'Mutual issuance (*igi hobalseol*): Four Beginnings issue from *i* (*i-bal gi-su*), Seven Emotions issue from *gi* (*gi-bal i-seung*).',
             rationale: 'Safeguards the transcendent moral purity of Mencian conscience against turbid *gi*.',
+            rationaleHi:
+              'Yi Hwang (Toegye) ने नैतिक शुद्धता बचाने के लिए आपसी उत्पत्ति (*igi hobalseol*) दी: Four *i* से और Seven *gi* से।',
           },
           {
             id: 'u3_m4',
             left: 'Yi I / Yulgok (Kim 2016, pp. 226–240)',
             right: 'One-way issuance (*gi-bal i-seung iltoseol*): only *gi* can move/issue, with the Four as the *i*-aligned part of the Seven.',
             rationale: 'Avoids reifying motionless normative principle (*i*) into a physical mover.',
+            rationaleHi:
+              'Yi I (Yulgok) ने एक-तरफा उत्पत्ति (*gi-bal i-seung iltoseol*) दी: सिर्फ *gi* ही चलता है, *i* उस पर सवार रहता है।',
           },
           {
             id: 'u3_m5',
             left: 'Modern Korean Buddhist Reform (Park 2010, Ch. 2; Baker Ch. 6)',
             right: 'Reconstructing *Seon* non-duality and *One Mind* into socially engaged ethics amid colonial modernity and pluralism.',
             rationale: 'Shows active Korean philosophical innovation in the 19th–20th centuries.',
+            rationaleHi:
+              'आधुनिक कोरियाई बौद्ध सुधार (Park/Baker) ने *Seon* अद्वैत और *One Mind* को आधुनिक सामाजिक नैतिकता और बहुलता से जोड़ा।',
           },
         ],
       },
@@ -1840,6 +2104,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4 Match: Comparative Frameworks & Contemporary Applications',
         instruction: 'Match each comparative scholar or concept with its central argument in Unit 4.',
+        instructionHi:
+          'Unit 4 के प्रत्येक तुलनात्मक विद्वान या अवधारणा को उसके मुख्य तर्क से मिलाएं।',
         columnAHeader: 'Comparative Scholar / Category',
         columnBHeader: 'Philosophical Thesis',
         pairs: [
@@ -1848,30 +2114,40 @@ const suite: CourseStudySuite = {
             left: 'Roger T. Ames (2011, Chs. 3–4)',
             right: '**Confucian Role Ethics**: focus–field relational personhood rooted in *xiao* (family reverence) and *li* vs. liberal atomism.',
             rationale: 'Distinguishes Confucianism from both contractarian individualism and Aristotelian trait-virtue theory.',
+            rationaleHi:
+              'Roger T. Ames की **Confucian Role Ethics** अकेले व्यक्तिवाद के उलट *xiao* और *li* से जुड़े संबंधात्मक व्यक्तित्व (*focus–field*) पर टिकती है।',
           },
           {
             id: 'u4_m2',
             left: 'Robert E. Carter (2008, Chs. 1 & 6)',
             right: 'Japanese *dō* arts as embodied self-cultivation (*shugyō*) uniting mind–body toward *mushin* and mindful well-being.',
             rationale: 'Demonstrates how everyday aesthetic forms heal Cartesian alienation and stress.',
+            rationaleHi:
+              'Robert E. Carter जापानी *dō* कलाओं को तन-मन जोड़ने वाली *shugyō* साधना मानते हैं जो *mushin* और मानसिक शांति लाती है।',
           },
           {
             id: 'u4_m3',
             left: 'Hall & Ames (1987, Chs. 5–8) — Aesthetic Order',
             right: 'Concrete, correlative harmony (*ars contextualis*) built from unique particulars via *yi* without transcendent Forms.',
             rationale: 'Explains classical Chinese cosmology as immanent and contextual rather than blueprint-driven.',
+            rationaleHi:
+              'Hall & Ames का **Aesthetic Order** (*ars contextualis*) किसी बाहरी आदर्श के बिना ठोस परिस्थितियों से तालमेल बनाता है।',
           },
           {
             id: 'u4_m4',
             left: 'Hall & Ames (1987) — Logical/Rational Order',
             right: 'Western paradigm prioritizing universal, transcendent laws/essences independent of concrete particularity.',
             rationale: 'Serves as the diagnostic contrast preventing Western philosophical colonization of Confucian texts.',
+            rationaleHi:
+              'Hall & Ames का **Logical/Rational Order** वह पश्चिमी ढांचा है जो ठोस संदर्भों से ऊपर सार्वभौमिक कानूनों को रखता है।',
           },
           {
             id: 'u4_m5',
             left: 'Confucian Zhi & Xin (Hall & Ames 1987)',
             right: 'Knowing as performative “realizing” harmony and speech-act integrity (“making good on one’s word”).',
             rationale: 'Replaces representational spectator epistemology with active relational realization.',
+            rationaleHi:
+              'चीनी दर्शन में **Zhi & Xin** का मतलब बाहर से देखने के बजाय वचन निभाकर सद्भाव को सक्रिय रूप से साकार करना है।',
           },
         ],
       },
@@ -1887,6 +2163,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the interconnection between **ren** (Goodness/humaneness), **li** (ritual propriety), and **shu** (reciprocity) in **The Analects** (**Arthur Waley 1938**), citing the prescribed chapters.',
+        questionHi:
+          '**The Analects** (**Arthur Waley 1938**) में निर्धारित अध्यायों का हवाला देते हुए **ren** (Goodness/मानवता), **li** (संस्कार व मर्यादा) और **shu** (पारस्परिकता) के आपसी संबंध को समझाएं।',
         keyTermsToInclude: [
           'Ren (Waley: “Goodness”)',
           'Li (ritual propriety) & ke ji fu li (Analects 12.1)',
@@ -1901,6 +2179,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **The Analects** (trans. **Arthur Waley 1938**), Confucius constructs an integrated moral philosophy uniting outward cultural form with inward empathetic presence through **ren**, **li**, and **shu**.\n\nIn **Book 12, Ch. 1**, Confucius defines **ren** (“Goodness”) actively: *“To restrain oneself and return to ritual (**li**) is Goodness.”* Here **li** is not dead etiquette; it is the embodied discipline of eye, ear, speech, and gesture through which humane care becomes real—and Confucius stresses that *ren* originates in personal moral effort, not external compulsion. Yet outward ritual easily degenerates into empty performance unless anchored internally. Thus **Book 3, Ch. 12** insists one must sacrifice to spirits *“as though present,”* declaring that absentminded ritual is no sacrifice at all, while **Book 4, Ch. 2** notes that only one grounded in *ren* remains steady amid poverty and joy alike.\n\nFinally, **Book 15, Ch. 24** supplies the lifelong operational bridge—**shu** (reciprocity): *“Do not do to others what you would not wish done to yourself.”* Together, *li* shapes conduct, sincere presence animates *li*, and *shu* translates *ren* into compassionate social harmony.',
+        simpleAnswerHi:
+          'Confucius के नैतिक दर्शन की यह तिकड़ी बाहरी रूप और भीतरी भावना को जोड़ती है। **Book 12.1** में वे **ren** (Waley के अनुसार ’Goodness’) की परिभाषा देते हैं कि खुद पर काबू पाकर **li** (संस्कार) की ओर लौटना ही अच्छाई है। **Book 3.12** चेतावनी देता है कि कोरा दिखावा काफी नहीं—पूजा या संस्कार में ऐसी सच्ची भीतरी मौजूदगी होनी चाहिए ’मानो वे सामने हों’, और **4.2** दिखाता है कि *ren* के बिना इंसान सुख या दुख में टिक नहीं पाता। अंत में **Book 15.24** इसे समाज से जोड़ते हुए **shu** देता है: जो अपने लिए न चाहो, वह दूसरों से भी मत करो।',
         examinerNote:
           'Always cite the exact prescribed chapters (`3.12`, `4.2`, `12.1`, `15.24`) and use Waley’s rendering of *ren* as “Goodness” alongside humaneness.',
         sourceAnchor: 'Confucius & Waley (1938), Analects 3.12, 4.2, 12.1, 15.24',
@@ -1913,6 +2193,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Zhu Xi’s** metaphysics of **li–qi** and **gewu** (**Chan 1963, pp. 588–616**) with **Wang Yangming’s** philosophy of **xin ji li** and **zhi xing he yi** (**Chan 1963, pp. 659–677**).',
+        questionHi:
+          '**Zhu Xi** के **li–qi** और **gewu** दर्शन (**Chan 1963, pp. 588–616**) की तुलना **Wang Yangming** के **xin ji li** और **zhi xing he yi** (**Chan 1963, pp. 659–677**) से करें।',
         keyTermsToInclude: [
           'Zhu Xi (Lixue / School of Principle)',
           'Li (Principle) & Qi (Vital Force): logical priority vs. empirical inseparability',
@@ -1928,6 +2210,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Song–Ming Neo-Confucianism reached its systematic peak in the debate between **Zhu Xi** (*Lixue*, **Chan 1963, pp. 588–616**) and **Wang Yangming** (*Xinxue*, **Chan 1963, pp. 659–677**). Though both shared Mencius’s faith in human moral perfectibility, they clashed sharply over where **Principle (*li*)** resides and how moral knowledge translates into action.\n\n**1. Zhu Xi: *Li–Qi* Dualism & External *Gewu* (`pp. 588–616`):**\nFor Zhu Xi, every existing thing requires two co-present constituents: **li** (incorporeal, purely good rational/moral pattern, whose totality is *Taiji*, the Supreme Ultimate) and **qi** (vital psycho-physical force giving things concrete form and motion). Logically, *li* is prior; empirically, *li* and *qi* are inseparable—there is no *qi* without *li* and no *li* without *qi*. Moral imperfection arises not from *li*, but from turbid or unbalanced *qi* clouding *li*.\nConsequently, Zhu Xi interprets the *Great Learning*’s **gewu zhizhi** (“investigation of things to extend knowledge”) as patient, cumulative study of external things, historical classics, and moral affairs. By discerning the *li* in particular things step by step, the mind eventually experiences sudden holistic penetration (*guantong*), clarifying its obscured *qi*.\n\n**2. Wang Yangming: *Xin Ji Li* & *Zhi Xing He Yi* (`pp. 659–677`):**\nWang Yangming diagnosed a fatal flaw in Zhu Xi’s system: placing *li* outside the mind splits knowing from doing, encouraging scholars to hoard textual erudition while remaining morally paralyzed. Declaring **xin ji li** (“Mind is Principle”), Wang argues there are no ethical principles floating outside moral consciousness—filial piety resides in one’s own loving heart-mind, not in one’s parents as external objects.\nThis yields Wang’s signature doctrine, **zhi xing he yi** (**Unity of Knowledge and Action**): genuine knowledge (*liangzhi*, Mencian innate moral knowing) is inherently motivational. Just as seeing beauty and loving it happen simultaneously, claiming to “know” justice without acting justly is mere verbal hearsay. Accordingly, Wang redefines **gewu** not as analyzing external bamboo, but as immediately *rectifying crooked intentions* within action itself.\n\n**3. Critical Evaluation:**\nZhu Xi safeguards **objective discipline, empirical study, and guardrails against self-delusion**, though risking intellectualism. Wang Yangming restores **existential immediacy and integrity**, though inviting charges of subjectivist intuitionism—making their debate the enduring dialectic of Neo-Confucian ethics.',
+        simpleAnswerHi:
+          'दोनों Song–Ming विचारक Mencius की अच्छाई पर सहमत थे, पर **Principle (*li*)** की जगह और ज्ञान के तरीके पर अलग हो गए। **Zhu Xi** के अनुसार *li* (शुद्ध नियम) तार्किक रूप से पहले है पर दुनिया में हमेशा *qi* (ऊर्जा) के साथ जुड़ा रहता है; बुराई मैले *qi* से आती है, जिसे सुधारने के लिए चीजों की जांच (**gewu**) करके धीरे-धीरे *li* समझना होता है। इसके उलट **Wang Yangming** कहते हैं कि मन ही सिद्धांत है (**xin ji li**), इसलिए बाहर खोजने के बजाय अपने जन्मजात **liangzhi** को जगाना होगा—और चूंकि जानना व करना एक है (**zhi xing he yi**), इसलिए बिना आचरण का ज्ञान अधूरा है। तुलना में Zhu Xi व्यवस्थित अध्ययन देते हैं पर किताबी बनने का खतरा रहता है, जबकि Wang सीधा आचरण देते हैं पर आत्मनिरीक्षण में भटकने का जोखिम रहता है।',
         examinerNote:
           'Highlight that Zhu Xi does NOT separate *li* and *qi* spatially in existence (*logically prior, empirically inseparable*), and clearly contrast how both define **gewu** differently.',
         sourceAnchor: 'Wing-Tsit Chan (1963), pp. 588–616 & pp. 659–677',
@@ -1942,6 +2226,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Thomas P. Kasulis (2017, pp. 25–45)** explain the Shintō concepts of **kami** and **harmony**, and why does this differ from transcendent Western theism?',
+        questionHi:
+          '**Thomas P. Kasulis (2017, pp. 25–45)** Shintō की **kami** और **harmony** की अवधारणाओं को कैसे समझाते हैं, और यह पश्चिमी transcendent ईश्वरवाद से अलग क्यों है?',
         keyTermsToInclude: [
           'Immanent awe-inspiring vitality (kami)',
           'Internal / holographic relationality (kokoro & world)',
@@ -1956,6 +2242,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Engaging Japanese Philosophy (2017, pp. 25–45)**, **Thomas P. Kasulis** clarifies why translating Shintō **kami** as “God” or “gods” imports misleading Western baggage. Unlike classical Abrahamic theism—which posits a single, transcendent Creator standing outside nature issuing external moral commandments—Shintō encounters **kami** as **immanent, awe-evoking sacred vitality embedded within the world itself** (ancient trees, waterfalls, mountains, ancestors, and remarkable human experiences).\n\nPhilosophically, Kasulis anchors *kami* in **internal (holographic) relationality**: the human heart-mind (**kokoro**) and natural phenomena do not interact like separate external billiard balls; rather, reverence belongs simultaneously to the sacred waterfall and the responsive human observer. Consequently, Shintō’s ethical horizon centers on **harmony (*wa*, pp. 40–45)** rather than legalistic guilt. Moral or existential trouble is experienced as **kegare** (stagnation, withered vitality, or relational pollution), healed through ritual purification (*harai* / *misogi*) and communal festivals (*matsuri*) that restore bright purity (*kiyome*) and harmonious interdependence with nature.',
+        simpleAnswerHi:
+          'Kasulis बताते हैं कि **kami** को पश्चिमी ’God’ कहना गलतफहमी पैदा करता है। पश्चिमी ईश्वरवाद में ईश्वर दुनिया से बाहर एक सृष्टिकर्ता है जो ऊपर से नियम देता है, जबकि Shintō में **kami** पहाड़ों, नदियों, पूर्वजों और इंसान के भीतर बसी एक पवित्र, विस्मयकारी शक्ति है (**internal/holographic relationality**)। यहां मन (*kokoro*) और प्रकृति एक दूसरे से जुड़े हैं। इसलिए Shintō में **harmony** का मतलब नियमों की गुलामी नहीं, बल्कि सफाई और शुद्धिकरण (*kiyome / harai*) के जरिए गंदगी और ठहराव (*kegare*) को हटाकर रिश्तों में फिर से ताजगी लाना है।',
         examinerNote:
           'Be sure to use Kasulis’s exact contrast: **immanent internal/holographic relationality** vs. **transcendent external Creator** + **kiyome/kegare** harmony.',
         sourceAnchor: 'Thomas P. Kasulis (2017), pp. 25–45',
@@ -1968,6 +2256,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine the philosophical architecture of **Japanese Philosophy** across **Zen Buddhism** (**D. T. Suzuki 1996**), **Bushidō Ethics** (**Nitobe Inazō 2005**), and the **Kyoto School** (**Nishida Kitarō**), showing how non-dual consciousness shapes Japanese approaches to knowledge, action, and death.',
+        questionHi:
+          '**Zen Buddhism** (**D. T. Suzuki 1996**), **Bushidō Ethics** (**Nitobe Inazō 2005**) और **Kyoto School** (**Nishida Kitarō**) के जरिए **जापानी दर्शन** की संरचना परखें, और दिखाएं कि अद्वैत चेतना ज्ञान, कर्म और मृत्यु को कैसे आकार देती है।',
         keyTermsToInclude: [
           'Kōan (exhaustive impasse) & Satori / Kenshō (Suzuki 1996, pp. 85–110)',
           'Bushidō virtues: Gi (Rectitude), Yū (Courage: daring + bearing), Jin (Benevolence) (Nitobe 2005, pp. 17–40)',
@@ -1984,6 +2274,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Non-Dual Thread in Japanese Philosophy:** Across medieval Zen monasteries, samurai ethical manuals, and 20th-century university halls in Kyoto, Japanese philosophy repeatedly returns to one transformative question: *what happens to knowledge, ethical courage, and human dignity when the rigid wall between “isolated subject” and “external world” dissolves?* Examining **D. T. Suzuki (1996)**, **Nitobe Inazō (2005)**, and **Nishida Kitarō’s Kyoto School** reveals a powerful arc connecting contemplative breakthrough, moral steadiness, and post-Kantian metaphysics.\n\n**2. Zen Buddhism: *Kōans* and *Satori* (`D. T. Suzuki 1996, pp. 85–110`):**\nIn **An Introduction to Zen Buddhism**, **D. T. Suzuki** rejects treating Zen as speculative theology or passive relaxation. Ordinary discursive thought relies on dualistic opposites—subject vs. object, life vs. death, true vs. false—leaving the human mind alienated from living reality. To shatter this conceptual prison, Rinzai Zen deploys the **kōan** (pp. 85–95)—a “public case” such as Zhaozhou’s *Mu* or “the sound of one hand.” Far from a clever intellectual puzzle, the *kōan* refuses syllogistic resolution, driving the practitioner into intense existential doubt until dualistic ego-calculation collapses.\nOut of that collapse flashes **satori** (pp. 97–110), an intuitive seeing into one’s original nature (*kenshō*). Suzuki stresses that *satori* is *not* an escapist trance: marked by intuitive directness, authoritativeness, affirmation, and an impersonal clearing of ego-anxiety, *satori* restores the practitioner to ordinary daily work—chopping wood, drinking tea, and facing mortality without existential panic.\n\n**3. *Bushidō* Ethics: Rectitude, Courage, and Benevolence (`Nitobe Inazō 2005, pp. 17–40`):**\nThis Zen-cultivated poise directly nourished the samurai ethos articulated by **Nitobe Inazō (2005)** in **Bushido: The Soul of Japan**. Crucially, Nitobe rejects reducing samurai morality to blind violence, structuring his prescribed opening chapters around an explicit moral hierarchy:\n- **Rectitude or Justice (*Gi*, pp. 17–24):** The indispensable spine of Bushidō—unbending power to decide upon conduct according to moral reason without wavering (*“to die when it is right to die, to strike when it is right to strike”*), opposing opportunistic self-interest.\n- **Courage, Daring and Bearing (*Yū*, pp. 25–32):** Reckless bravado without justice earns contempt as a “dog’s death.” Genuine *yū* unites fearless **daring** with tranquil **bearing** (unshaken composure amid peril, fortified by Zen detachment from ego-clinging).\n- **Benevolence, the Feeling of Distress (*Jin*, pp. 33–40):** Drawing on Confucius and Mencius, *jin* softens justice with *bushi no nasake* (“tenderness of a warrior”), insisting the strongest must protect the weak and show mercy to the defeated.\n\n**4. The Kyoto School: Nishida Kitarō’s *Pure Experience*, *Basho*, and *Zettai Mu*:**\nWhat Suzuki expressed through Zen anecdotes, **Nishida Kitarō** (founder of the **Kyoto School**) translated into rigorous modern philosophy engaging Kant, Hegel, and William James. In *An Inquiry into the Good*, Nishida begins with **pure experience (*junsui keiken*)**—the immediate unified awareness prior to any reflective split into “I” (subject) and “thing” (object). Realizing that Western Aristotelian logic privileges a grammatical *subject*-substance that traps consciousness inside dualism, Nishida pioneered a predicate-oriented **logic of *basho* (place/topos)**.\nJust as physical beings occupy the *basho of being* and dualistic thought occupies the *basho of relative nothingness*, both rest inside the **basho of absolute nothingness (*zettai mu*)**. Far from nihilistic void, *zettai mu* echoes Zen *śūnyatā* and Shintō openness: it is the unobjectifiable self-emptying clearing where opposites (*self and other, life and death*) achieve dynamic unity (*self-identity of absolute contradictories*), enabling spontaneous, ethical *action-intuition* in history.\n\n**5. Critical Evaluation:**\nModern scholarship demands sober critique alongside admiration: critics fault **Suzuki** for over-isolating Zen *satori* from monastic ritual and institutional history, note that **Nitobe’s *Bushidō*** idealized samurai chivalry retroactively and was later co-opted by imperial militarism (when *gi* and *jin* were subordinated to blind state obedience), and scrutinize **Kyoto School** thinkers’ ambiguous wartime rhetoric. Yet read philosophically against those very distortions, **Gi, Jin, Satori, and Zettai Mu** form a coherent critique of egoistic atomism—showing how emptying anxious self-centeredness unlocks clearer perception, fearless moral steadiness, and compassionate engagement with finite life.',
+        simpleAnswerHi:
+          'इस बड़े उत्तर में जापानी दर्शन की अद्वैत धारा को तीन स्तंभों में पिरोएं: (1) **Zen (`Suzuki 1996, pp. 85–110`)**: कैसे *kōan* तार्किक द्वैत को तोड़कर **satori** (*kenshō*) लाता है, जो साधक को भागने के बजाय साधारण जीवन में लौटाता है। (2) **Bushidō (`Nitobe 2005, pp. 17–40`)**: योद्धा का आचरण **Gi** (सही-गलत का न्याय), **Yū** (शांत साहस) और **Jin** (करुणा) से चलता है, जहां मृत्यु का सामना भी गरिमा से होता है। (3) **Kyoto School (`Nishida Kitarō`)**: पश्चिमी subject–object बंटवारे से पहले का **pure experience** और उसका अंतिम आधार **basho of absolute nothingness (*zettai mu*)**। अंत में आलोचना भी जोड़ें—जैसे Suzuki पर Zen को ज्यादा रोमांटिक बनाने और Bushidō के ऐतिहासिक इस्तेमाल पर सवाल।',
         examinerNote:
           'Strong 20-mark essays integrate all three prescribed pillars (`Suzuki pp. 85–110`, `Nitobe pp. 17–40`, `Nishida’s pure experience / basho / zettai mu`) and include rigorous critical caveats.',
         sourceAnchor: 'D. T. Suzuki (1996, pp. 85–110); Nitobe Inazō (2005, pp. 17–40); Kyoto School (Nishida Kitarō)',
@@ -1998,6 +2290,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Wonhyo’s** doctrine of **One Mind / Hwajaeng** and **Jinul’s** synthesis of **Sudden Awakening and Gradual Cultivation (*don-o jeomsu*)** in Korean **Seon** Buddhism (**Don Baker 2008, Ch. 3, pp. 65–80**).',
+        questionHi:
+          '**Don Baker (2008, Ch. 3, pp. 65–80)** के अनुसार कोरियाई **Seon** बौद्ध धर्म में **Wonhyo** के **One Mind / Hwajaeng** और **Jinul** के **Sudden Awakening and Gradual Cultivation (*don-o jeomsu*)** का सार लिखें।',
         keyTermsToInclude: [
           'Tongbulgyo (holistic/interpenetrated Korean Buddhism)',
           'Wonhyo: Ilsim (One Mind) & Hwajaeng (harmonization of disputes)',
@@ -2011,6 +2305,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Korean Spirituality (2008, Ch. 3, pp. 65–80)**, **Don Baker** highlights how **Wonhyo** and **Jinul** gave Korean Buddhism its distinctively integrative, non-sectarian character (*Tongbulgyo*).\n\n**Wonhyo (7th c.)** confronted bitter scholastic clashes between *Madhyamaka* (emptiness) and *Yogācāra* (mind-only) traditions. Rather than declaring one sect absolute, Wonhyo introduced **hwajaeng** (“harmonization of disputes”) anchored in **One Mind (*Ilsim*)**: opposing doctrines merely articulate different facets of One Mind’s inseparable doors of True Suchness and conditioned arising, transforming sectarian rivalry into complementary insight.\n\n**Jinul (12th–13th c.)** later healed the rift between scripture-centered *Gyo* monks and meditation-centered **Seon** practitioners through **don-o jeomsu** (**sudden awakening, gradual cultivation**). While one can recognize one’s innate Buddha-nature in an immediate flash (*sudden awakening*), deeply ingrained karmic habits require sustained post-awakening discipline (*gradual cultivation*)—practiced through **jeonghye ssangsu**, the balanced cultivation of meditative stillness (*samādhi*) and analytical wisdom (*prajñā*).',
+        simpleAnswerHi:
+          'Don Baker दिखाते हैं कि Wonhyo और Jinul ने कोरियाई बौद्ध धर्म को आपसी झगड़ों से निकालकर एकजुट (*Tongbulgyo*) बनाया। 7वीं सदी के **Wonhyo** ने Madhyamaka और Yogācāra जैसे संप्रदायों के झगड़ों को **One Mind (*Ilsim*)** और **Hwajaeng** (विवादों के सामंजस्य) से सुलझाया कि हर मत एक ही अद्वैत सत्य का पहलू है। बाद में **Jinul** ने ध्यान (*Seon*) और शास्त्र (*Gyo*) की खाई को **don-o jeomsu** से पाटा: अपने बुद्ध-स्वभाव की पहचान अचानक होती है (sudden awakening), पर पुरानी आदतें ध्यान और प्रज्ञा के साथ अभ्यास (**jeonghye ssangsu**) से धीरे-धीरे साफ होती हैं।',
         examinerNote:
           'Ensure **Wonhyo (*Ilsim / Hwajaeng*)** and **Jinul (*Don-o Jeomsu / Jeonghye Ssangsu*)** are kept distinct yet shown as a continuous Korean syncretic arc.',
         sourceAnchor: 'Don Baker (2008), Korean Spirituality, Ch. 3 (pp. 65–80)',
@@ -2023,6 +2319,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Reconstruct the **Four–Seven Debate (*Sadan Chiljeong-non*)** between **Yi Hwang (Toegye)** and **Yi I (Yulgok)** on *i* (*li*) and *gi* (*qi*) as presented by **Youngmin Kim (2016, Ch. 5, pp. 210–240)**.',
+        questionHi:
+          '**Youngmin Kim (2016, Ch. 5, pp. 210–240)** के अनुसार **Yi Hwang (Toegye)** और **Yi I (Yulgok)** के बीच *i* (*li*) और *gi* (*qi*) पर हुई **Four–Seven Debate (*Sadan Chiljeong-non*)** को समझाएं।',
         keyTermsToInclude: [
           'Four Beginnings (Sadan: Mencius) vs. Seven Emotions (Chiljeong: Book of Rites)',
           'Yi Hwang (Toegye): Igi hobalseol (i-bal gi-su vs. gi-bal i-seung)',
@@ -2038,6 +2336,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'The 16th-century **Four–Seven Debate (*Sadan Chiljeong-non*)**, analyzed in **Youngmin Kim’s *A History of Korean Philosophy* (2016, Ch. 5, pp. 210–240)**, represents East Asia’s deepest philosophical inquiry into the metaphysical roots of moral emotion. Both **Yi Hwang (Toegye)** and **Yi I (Yulgok)** accepted Zhu Xi’s framework of **i** (*li*, normative Principle) and **gi** (*qi*, vital force), yet clashed over how Mencius’s purely good **Four Beginnings** (compassion, shame, deference, right/wrong) differ from the ordinary **Seven Emotions** (joy, anger, sorrow, fear, love, hate, desire).\n\n**1. Yi Hwang (Toegye, pp. 210–225) — Mutual Issuance (*Igi Hobalseol*):**\nToegye feared that if the Four Beginnings arose solely from turbulent *gi*, unconditional moral conscience would lose its transcendent authority over selfish impulse. Agreeing that *i* and *gi* always co-exist in concrete life, Toegye distinguished their *initiating source*: the **Four Beginnings issue from *i* while *gi* follows (*i-bal gi-su*)**, whereas the **Seven Emotions issue from *gi* while *i* rides upon it (*gi-bal i-seung*)**. Practically, this dual origin calls for rigorous inward reverence (*gyeong*) to prevent *gi* from eclipsing *i*.\n\n**2. Yi I (Yulgok, pp. 226–240) — Single-Way Issuance (*Gi-bal I-seung Iltoseol*):**\nYulgok exposed an ontological flaw in Toegye’s formula: because *i* is non-physical, formless normative pattern without spatial movement (*mu-wi*), *i* literally *cannot* initiate action or “issue” (*bal*). Only dynamic *gi* (*yu-wi*) actually moves and issues! Therefore, **only *gi-bal i-seung* exists** across *both* the Four Beginnings and the Seven Emotions. Rather than two separate origins, the Four Beginnings simply designate the **pure, unobstructed portion of the Seven Emotions** when *gi* flows in harmony with *i* (*gi* encompassing *i*).\n\n**3. Critical Assessment:**\nToegye prioritizes **moral purity and transcendent conscience**, risking a quasi-dualism between moral reason and ordinary feeling; Yulgok achieves **ontological rigor and psychological unity**, while insisting *i* remains the uncompromised normative standard guiding *gi*.',
+        simpleAnswerHi:
+          'यह 16वीं सदी की कोरियाई बहस इस सवाल पर थी कि नैतिक और साधारण भावनाएं कहां से निकलती हैं। **Yi Hwang (Toegye)** ने नैतिकता की शुद्धता बचाने के लिए **mutual issuance (*igi hobalseol*)** दिया: Mencius के Four Beginnings शुद्ध **i** से निकलते हैं और *gi* पीछे चलता है (**i-bal gi-su**), जबकि Seven Emotions **gi** से निकलती हैं और *i* सवार होता है (**gi-bal i-seung**)। इसके उलट **Yi I (Yulgok)** ने कहा कि गतिहीन *i* खुद कुछ पैदा नहीं कर सकता, इसलिए सभी भावनाएं केवल **gi** से निकलती हैं और *i* उस पर सवार रहता है (**gi-bal i-seung iltoseol**)—Four Beginnings सातों भावनाओं का ही शुद्ध हिस्सा हैं।',
         examinerNote:
           'Keep the exact Korean terms crisp: **Toegye = *i-bal gi-su* (Four) + *gi-bal i-seung* (Seven)** vs. **Yulgok = *gi-bal i-seung* only**.',
         sourceAnchor: 'Youngmin Kim (2016), Ch. 5: Yi Hwang (pp. 210–225) & Yi I (pp. 226–240)',
@@ -2052,6 +2352,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Robert E. Carter (2008, Ch. 1 pp. 1–20 & Ch. 6 pp. 105–120)** connect **Japanese arts (*dō*)** to **self-cultivation, mindfulness, and contemporary well-being**?',
+        questionHi:
+          '**Robert E. Carter (2008, Chs. 1 & 6)** **जापानी कलाओं (*dō*)** को **आत्म-विकास, mindfulness और आज के well-being** से कैसे जोड़ते हैं?',
         keyTermsToInclude: [
           'Geidō / Dō (The Way of the Arts)',
           'Shugyō (embodied spiritual cultivation)',
@@ -2066,6 +2368,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **The Japanese Arts and Self-Cultivation (2008, Ch. 1 pp. 1–20 & Ch. 6 pp. 105–120)**, **Robert E. Carter** reinterprets traditional Japanese arts—tea ceremony (*chadō*), martial arts (*budō*), calligraphy (*shodō*), and flower arrangement (*kadō*)—as embodied spiritual philosophies (**dō / “Ways”**) rather than leisure hobbies or ego-driven gallery art.\n\nDrawing on Zen and Japanese mind–body theory, Carter argues that authentic **self-cultivation (*shugyō*)** heals the Cartesian split between intellect and body (*shin-jin ichinyo*). Through patient repetition of disciplined forms (**kata**)—controlling breath, posture, and gesture—conscious ego-chatter subsides into **mushin** (“no-mind”), an alert, unblocked flow of presence.\n\nFor contemporary debates on **mindfulness and well-being (Ch. 6)**, Carter offers a vital corrective to shallow stress-management techniques: *dō* arts embed mindfulness directly into everyday physical action, cultivating humility, gratitude, harmony with tools and nature, and ethical attentiveness toward others.',
+        simpleAnswerHi:
+          'Carter पारंपरिक जापानी कलाओं—जैसे चाय समारोह (*chadō*), कैलीग्राफी (*shodō*) और मार्शल आर्ट (*budō*)—को कोरा शौक नहीं बल्कि **dō / geidō** यानी जीवन की आध्यात्मिक साधना (**shugyō**) मानते हैं। इनमें बार-बार तय मुद्राओं और रूपों (**kata**) का अभ्यास करने से तन और मन एक हो जाते हैं (*shin-jin ichinyo*)। धीरे-धीरे घबराहट और अहंकार की सोच शांत हो जाती है और कलाकार **mushin** (अहंकार-मुक्त स्पष्ट ध्यान) में आ जाता है—जो आज के तनाव भरे जीवन में सच्ची **mindfulness**, आदर और मानसिक शांति लाने का अचूक तरीका है।',
         examinerNote:
           'Connect **kata → mushin** and **mind–body oneness (*shugyō*)** directly to Carter’s critique of disembodied modern stress.',
         sourceAnchor: 'Robert E. Carter (2008), Ch. 1 (pp. 1–20) & Ch. 6 (pp. 105–120)',
@@ -2078,6 +2382,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **Roger T. Ames’s (2011)** defense of **Confucian Role Ethics** (Chs. 3–4) alongside **David L. Hall and Roger T. Ames’s (1987)** distinction between **Aesthetic Order** and **Logical Order** (Chs. 5–8), assessing how Asian philosophies challenge Western liberal individualism and transcendent metaphysics.',
+        questionHi:
+          '**Roger T. Ames (2011)** के **Confucian Role Ethics** (Chs. 3–4) और **Hall & Ames (1987)** के **Aesthetic Order vs. Logical Order** (Chs. 5–8) का मूल्यांकन करें, और बताएं कि एशियाई दर्शन पश्चिमी व्यक्तिवाद व तत्वमीमांसा को कैसे चुनौती देते हैं।',
         keyTermsToInclude: [
           'Confucian Role Ethics vs. liberal atomism & Aristotelian trait-virtue (Ames 2011)',
           'Focus–field relational personhood, Xiao (family reverence) & Li (ritual)',
@@ -2094,6 +2400,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Area Studies to East–West Philosophical Critique:** In Unit 4, comparative philosophy moves from merely cataloging Asian concepts to letting East Asian thought interrogate foundational Western assumptions. Together, **Roger T. Ames’s *Confucian Role Ethics* (2011, Chs. 3–4, pp. 85–160)** and **David L. Hall and Roger T. Ames’s *Thinking Through Confucius* (1987, Chs. 5–8, pp. 185–340)** mount a sustained challenge to two pillars of Western modernity: **atomistic liberal individualism** and **transcendent substance metaphysics**.\n\n**2. Confucian Role Ethics Against Individualism (`Ames 2011, Chs. 3–4`):**\nModern Western moral and political theory—across social-contract liberalism and Kantian autonomy—typically begins with a pre-social, discrete “individual” bearing abstract rights or rational agency who subsequently *enters* social ties. Even **Aristotelian virtue ethics**, Ames argues, treats virtues (*courage, justice*) as static inner character-traits possessed by an individual soul-substance.\n**Confucian role ethics** inverts this starting point entirely: we are **irreducibly relational persons**—each human being is a dynamic **focus** within a constitutive **field** of family, mentors, friends, and community (*focus–field*, mirrored in the graph **ren**: person + two). Moral growth begins not in isolated self-assertion, but in **xiaoti** (family reverence and fraternal deference), cultivated through **li** (ritualized social grammar) and **shu** (sympathetic reciprocity). Far from reducing politics to cold legal litigation, Confucian role ethics envisions society as an extended ethical community harmonized through shared ritual care and non-coercive moral authority.\n\n**3. Aesthetic Order vs. Logical Order (`Hall & Ames 1987, Chs. 5–8`):**\nWhy do Western commentators keep forcing Confucius into Kantian deontology or Platonic realism? In *Thinking Through Confucius* (Chs. 5–8), **Hall and Ames** trace this hermeneutic distortion to two contrasting paradigms of order:\n- **Logical / Rational Order** (dominant in classical Western metaphysics): models order on transcendent universal laws, Platonic Forms, or an external Creator *ex nihilo* standing outside concrete particulars, valuing uniformity and detached theoretical representation.\n- **Aesthetic Order (*Ars Contextualis*)** (characteristic of classical Chinese thought): models order on a living artwork or landscape, where meaning emerges immanently from the **unique, correlative interplay of concrete particulars** without any external transcendent blueprint.\n\nWithin this immanent aesthetic cosmology, core Confucian terms transform completely: **yi** is not blind obedience to universal rules, but creative *contextual appropriateness*; **zhi** (knowing) is not passive mental mirroring, but active *realizing*—bringing a harmonious situation into concrete being; and **xin** (trustworthiness) means *making good on one’s word* inside living relationships. Read alongside Unit 2’s **Shintō internal relationality** (**Kasulis 2017**), **Nishida’s *basho***, and **Carter’s (2008)** embodied **dō** arts, East Asia offers a coherent, relational alternative to Cartesian mind–body and self–world dualisms.\n\n**4. Critical Assessment & Objections:**\nRigorous East–West dialogue requires testing two serious objections against Hall and Ames:\n1. *The Liberal/Feminist Role-Entrapment Critique:* If persons are constituted wholly by lived roles, how can an oppressed daughter, wife, or citizen challenge patriarchal or authoritarian hierarchy? **Ames (2011)** replies that Confucian roles are **reciprocal and critically self-revising**: *The Analects* explicitly mandates principled **remonstration (*jian*)** when elders or rulers act unjustly, and **yi** demands creative re-imagining of ritual rather than blind submission.\n2. *The Comparative Essentialism Critique:* Sinologists such as Bryan Van Norden warn that sharply opposing “Western logical/transcendent” against “Chinese aesthetic/immanent” risks essentialist caricatures—overlooking both Western process/pragmatist thinkers (Dewey, Whitehead) and universalist strains in Neo-Confucianism (*Zhu Xi’s li*). Hall and Ames counter that these contrasts are **diagnostic heuristics**, not airtight walls—specifically designed to prevent Western categories from silently colonizing East Asian texts.\n\n**5. Conclusion:**\nEvaluated critically, **Ames (2011)** and **Hall & Ames (1987)** equip contemporary ethics and political thought with an indispensable mirror: demonstrating that genuine human dignity, moral responsibility, and well-being flourish not by severing relational ties into isolated individualism, but by cultivating empathetic, creative harmony across our shared roles.',
+        simpleAnswerHi:
+          'इस निबंध में दिखाएं कि कैसे तुलनात्मक दर्शन पश्चिमी मान्यताओं पर सवाल उठाता है: (1) **Ames (2011)** अकेले, समाज से कटे व्यक्ति की जगह **focus–field** संबंधों पर टिकी **Confucian role ethics** रखते हैं, जहां परिवार के आदर (*xiao*) और *li* से नैतिकता बनती है। (2) **Hall & Ames (1987)** पश्चिमी **logical order** (बाहरी शाश्वत नियमों) की तुलना चीनी **aesthetic order (*ars contextualis*)** से करते हैं, जहां अनूठे संदर्भों से सद्भाव बनता है और ज्ञान (*zhi*) का अर्थ *xin* से सद्भाव साकार करना है। (3) इसे Kasulis के Shintō जुड़ाव और Carter की तन-मन एकता से जोड़ें। (4) अंत में आलोचनात्मक संतुलन भी रखें—जैसे नारीवादी चिंताएं कि भूमिकाएं दमनकारी न बनें (जिस पर Ames *jian* यानी विनम्र विरोध का उत्तर देते हैं) और पूर्व-पश्चिम अंतर को जरूरत से ज्यादा बड़ा न बनाने की सावधानी।',
         examinerNote:
           'Top marks require weaving together **Ames (2011, Chs. 3–4)** on *role ethics / focus–field*, **Hall & Ames (1987, Chs. 5–8)** on *aesthetic vs. logical order / yi, zhi, xin*, and balanced **objections & replies**.',
         sourceAnchor: 'Roger T. Ames (2011, Chs. 3–4); Hall & Ames (1987, Chs. 5–8)',

@@ -251,6 +251,8 @@ const suite: CourseStudySuite = {
             'Meletus and Athenian critics object that persistent cross-examination without offering fixed doctrines undermines civic piety and leaves citizens in paralyzing doubt.',
           counterReply:
             'Socrates replies (`pp. 31, 35`) that exposing false pride is the highest civic service—awakening citizens like a gadfly so they care for virtue rather than unexamined wealth or power.',
+          simpleSummaryHi:
+            'Socrates का यह argument दिखाता है कि Delphic Oracle के कथन को जांचने के लिए जब उन्होंने politicians, poets और craftsmen से सवाल किए, तो पाया कि वे अपनी सीमित कला या प्रेरणा को ही सर्वोच्च ज्ञान समझ बैठते हैं। इसके उलट Socrates को कम से कम यह पता है कि उन्हें क्या नहीं पता — यही असली human wisdom है, और खुद की व दूसरों की जांच करते रहना (’unexamined life is not worth living’) एक नैतिक कर्तव्य है। जब Meletus और आलोचक कहते हैं कि बिना पक्का सिद्धांत दिए लगातार सवाल करना समाज को भ्रमित करता है, तो Socrates खुद को एक ’gadfly’ बताते हैं जो नागरिकों को झूठे घमंड से जगाकर virtue की ओर ले जाता है।',
         },
         {
           id: 'u1_arg2',
@@ -270,6 +272,8 @@ const suite: CourseStudySuite = {
             'Non-doctrinal interpreters object that Socrates does not hold a positive moral coherence assumption and that elenchus operates purely negatively to purge hubris.',
           counterReply:
             'Vlastos (`1991`) points out that in *Gorgias* and *Apology*, Socrates treats certain moral propositions (`e.g., doing wrong is worse than suffering it`) as decisively vindicated by repeated elenctic survival.',
+          simpleSummaryHi:
+            'Gregory Vlastos बताते हैं कि standard Socratic elenchus में सामने वाला एक नैतिक दावा `p` रखता है और ईमानदारी से दूसरी बातें `q` और `r` मानता है, जिनसे Socrates `q ∧ r ⊢ ¬p` निकाल देते हैं। लेकिन सिर्फ formal logic से यह साबित होता है कि `{p, q, r}` आपस में टकराते हैं (`⊢ ⊥`), यह नहीं कि `p` ही गलत है — `¬p` को पक्का साबित करने के लिए Socrates मानकर चलते हैं कि हर झूठे नैतिक विश्वास का टकराव इंसान के अंदर मौजूद सच्चे नैतिक विश्वासों से होता है। जब कुछ विद्वान कहते हैं कि elenchus सिर्फ नकारात्मक खंडन है, तो Vlastos *Gorgias* और *Apology* दिखाकर जवाब देते हैं कि Socrates कई ठोस नैतिक सत्यों को elenchus से प्रमाणित मानते हैं।',
         },
       ],
       technicalLexicon: [
@@ -280,6 +284,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cross-examination, scrutiny, refutation, or test',
           technicalMeaning:
             'Socratic method of testing an interlocutor’s moral thesis `p` by deriving its contradiction `¬p` from further premises `q, r` that the interlocutor sincerely accepts.',
+          simpleMeaningHi:
+            'Elenchus वह Socratic तरीका है जिसमें किसी के नैतिक दावे `p` को उन्हीं दूसरी बातों `q, r` से काटा जाता है जिन्हें वह खुद ईमानदारी से सच मानता है। यह Eristic से बिल्कुल अलग है, जहां सच खोजने के बजाय सिर्फ बहस जीतने की होड़ होती है।',
           contrastTerm: 'Eristic (verbal combat for victory regardless of truth)',
           sourceAnchor: 'Vlastos (1991), Socratic Studies, pp. 1–20; Plato, Apology',
         },
@@ -290,6 +296,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Being without a path or passage; perplexity',
           technicalMeaning:
             'Productive epistemic impasse induced by Socratic questioning when an interlocutor realizes their confident definitions contradict their own deeper beliefs.',
+          simpleMeaningHi:
+            'Aporia का मतलब है वह सकारात्मक बौद्धिक उलझन जब Socratic सवालों से व्यक्ति को एहसास होता है कि उसके पक्के माने हुए विचार खुद आपस में टकरा रहे हैं। यह Amathia (झूठे ज्ञान के घमंड में जीने वाली अज्ञानता) के ठीक उलट है।',
           contrastTerm: 'Amathia (culpable ignorance masquerading as wisdom)',
           sourceAnchor: 'Plato, Apology (pp. 21–22); Vlastos (1991)',
         },
@@ -300,6 +308,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Utterance or disputation concerning Brahman (the ultimate)',
           technicalMeaning:
             'Formal philosophical debate in Vedic and Upaniṣadic assemblies—exemplified by Gārgī’s probing interrogation of Yājñavalkya on the ultimate ground (*akṣara*) of cosmic order.',
+          simpleMeaningHi:
+            'Brahmodya वैदिक और उपनिषद सभाओं में परम सत्य (Brahman) पर होने वाला गंभीर दार्शनिक संवाद है, जैसे गार्गी द्वारा याज्ञवल्क्य से *akṣara* (अविनाशी आधार) पर तीखे सवाल पूछना। यह केवल बाल की खाल निकालने वाली Vitandā से अलग है।',
           contrastTerm: 'Katha / Vitandā (mere cavil without constructive ground)',
           sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 3.6 & 3.8 (Olivelle 1998)',
         },
@@ -310,6 +320,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dejection, sorrow, collapse of resolve',
           technicalMeaning:
             'Arjuna’s moral and existential paralysis in *Bhagavad Gītā* Ch. 1 (`Arjuna-viṣāda-yoga`), which dismantles unreflective warrior certainty and opens the space for philosophical inquiry with Kṛṣṇa.',
+          simpleMeaningHi:
+            'Viṣāda का अर्थ है गहरा नैतिक व अस्तित्वगत अवसाद, जैसा *Bhagavad Gītā* के पहले अध्याय में अर्जुन का संकल्प टूटने पर दिखता है। यही संकट बिना सोचे-समझे चलते आने वाले योद्धा-भाव को तोड़कर कृष्ण के साथ गहरे दार्शनिक संवाद और स्पष्ट विवेक (*niścaya*) का रास्ता खोलता है।',
           contrastTerm: 'Niścaya / Vyavasāyātmikā buddhi (resolute discriminating intellect)',
           sourceAnchor: 'Bhagavad Gītā Ch. 1–2 (Sargeant 1994)',
         },
@@ -568,6 +580,8 @@ const suite: CourseStudySuite = {
             'Pragmatists and bureaucratic theorists object that modern justice, medicine, and administration require impersonal `I–It` rules (`contracts, metrics, categories`) rather than spontaneous `I–Thou` presence.',
           counterReply:
             'Buber (`Ch. 8`) grants that `I–It` institutions are indispensable, yet insists that **structures without `I–Thou` inspiration ossify into dehumanizing alienation**; `Thou` humanizes `It` from within.',
+          simpleSummaryHi:
+            'Martin Buber का तर्क है कि कोई अकेला, अलग-थलग ’I’ नहीं होता — इंसान हमेशा दो रिश्तों में से एक में जीता है: `I–Thou` या `I–It`। `I–It` में हम चीजों और लोगों को नापते, वर्गीकृत और इस्तेमाल करते हैं, जबकि असली personhood और नैतिक अर्थ केवल सीधी, पारस्परिक `I–Thou` मुलाकात (*Begegnung*) में पैदा होता है, जिसे आधुनिक तकनीकी दौर में `I–It` दबाता जा रहा है। अगर pragmatists कहें कि कानून, दफ्तर और medicine बिना `I–It` नियमों के नहीं चल सकते, तो Buber मानते हैं कि `I–It` संस्थाएं जरूरी हैं, लेकिन अगर उनमें `I–Thou` की संवेदना न रहे तो वे अमानवीय मशीनें बन जाती हैं।',
         },
         {
           id: 'u2_arg2',
@@ -586,6 +600,8 @@ const suite: CourseStudySuite = {
             'Traditional ego-theorists contend that without one central executive “I,” moral responsibility and narrative continuity collapse into multiple-personality chaos.',
           counterReply:
             'Hermans (`2001`) clarifies that *I*-positions remain **mutually addressing and narratively interconnected**; coherence is an **achieved dialogical negotiation**, not a pre-given solitary substance.',
+          simpleSummaryHi:
+            'Hubert Hermans monological Cartesian self (दिमाग के अंदर एक अकेला, बंद ’I’) के खिलाफ तर्क देते हैं कि हमारे भीतर कई आवाजें और भूमिकाएं आपस में संवाद या टकराव करती रहती हैं (William James के multiple selves + Bakhtin की polyphony)। समाज के नियम और महत्वपूर्ण लोग भी हमारे भीतर *external I-positions* बनकर मौजूद रहते हैं, इसलिए self एक अकेले मालिक के बजाय कई स्वतंत्र *I*-positions का एक जीवंत समाज है। जब पारंपरिक मनोवैज्ञानिक कहते हैं कि एक केंद्रीय ’I’ के बिना नैतिक जिम्मेदारी और एकता टूट जाएगी, तो Hermans जवाब देते हैं कि ये *I*-positions आपस में संवाद और कहानी के जरिए जुड़े रहते हैं — एकता पहले से तय नहीं होती, बल्कि संवाद से बनती है।',
         },
       ],
       technicalLexicon: [
@@ -596,6 +612,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The relational word-pair addressing another as a unique presence',
           technicalMeaning:
             'Primary word of direct, unmediated, reciprocal encounter (*Begegnung*) in which neither party reduces the other to an object of use or classification.',
+          simpleMeaningHi:
+            'I–Thou Martin Buber का वह बुनियादी रिश्ता है जिसमें दो व्यक्ति बिना किसी स्वार्थ, लेबल या इस्तेमाल की भावना के पूरी उपस्थिति और बराबरी से मिलते हैं (*Begegnung*)। इसका ठीक उलट है वस्तुकरण वाला I–It रिश्ता।',
           contrastTerm: 'I–It (Ich–Es)',
           sourceAnchor: 'Buber (1970), I and Thou, Ch. 4 (pp. 45–53) & Ch. 8 (pp. 80–88)',
         },
@@ -606,6 +624,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The relational word-pair of subject-to-object experience and use',
           technicalMeaning:
             'Primary word of detached observation, spatial-temporal ordering, and instrumental utilization—necessary for science and survival, yet alienating when it suppresses *I–Thou*.',
+          simpleMeaningHi:
+            'I–It वह व्यावहारिक नजरिया है जिसमें हम दुनिया और लोगों को अलग खड़े होकर जांचते, नापते और अपने काम के लिए इस्तेमाल करते हैं। विज्ञान और रोजमर्रा के जीवन के लिए यह जरूरी है, लेकिन जब यह I–Thou को दबा देता है तो गहरा अलगाव (alienation) पैदा होता है।',
           contrastTerm: 'I–Thou (Ich–Du)',
           sourceAnchor: 'Buber (1970), I and Thou, Ch. 4 & Ch. 8',
         },
@@ -616,6 +636,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A distinct voiced standpoint occupied by the dynamic *I*',
           technicalMeaning:
             'One of multiple relatively autonomous internal (`I-as-student`) or external (`my mentor in me`) standpoints in an imaginal landscape capable of agreeing, contesting, or negotiating with other positions.',
+          simpleMeaningHi:
+            'I-Position Hubert Hermans की Dialogical Self Theory में हमारे भीतर मौजूद अलग-अलग स्वतंत्र भूमिकाएं या आवाजें हैं — जैसे अंदरूनी (’I-as-student’) या बाहरी (’मेरे भीतर मेरे गुरु की आवाज’)। यह एकल, बंद Cartesian Ego के बिल्कुल विपरीत है।',
           contrastTerm: 'Monological Cartesian Ego',
           sourceAnchor: 'Hermans (2001), Culture & Psychology, 7(3), 243–281',
         },
@@ -626,6 +648,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Many-voicedness',
           technicalMeaning:
             'Mikhail Bakhtin’s concept—exemplified in Dostoevsky and adapted by Hermans—of a text or psyche composed of independent, unmerged consciousnesses rather than subordinated to one authoritative narrator.',
+          simpleMeaningHi:
+            'Polyphony (बहु-स्वरता) Mikhail Bakhtin का विचार है (Dostoevsky के उपन्यासों से लिया गया और Hermans द्वारा अपनाया गया) कि किसी पाठ या मन में कई स्वतंत्र आवाजें एक साथ संवाद करती हैं, न कि किसी एक अकेली हावी आवाज (Monologism) के नीचे दब जाती हैं।',
           contrastTerm: 'Monologism (single authoritative ideological voice)',
           sourceAnchor: 'Bakhtin (1984), Problems of Dostoevsky’s Poetics; Hermans (2001)',
         },
@@ -752,6 +776,8 @@ const suite: CourseStudySuite = {
             'Realist and Foucauldian critics object that all historical speech is saturated by power hierarchies, rendering the ideal speech situation a Eurocentric illusion.',
           counterReply:
             'Habermas clarifies that the ideal speech situation is **not an empirical claim about existing politics**, but the **unavoidable normative yardstick** that any critique of ideological distortion implicitly relies upon.',
+          simpleSummaryHi:
+            'Jürgen Habermas सामाजिक व्यवहार को *strategic action* (अपना फायदा/सफलता निकालने की चालाकी) और *communicative action* (आपसी समझ और तीन validity claims — truth, rightness, sincerity — पर आधारित संवाद) में बांटते हैं। धोखा या propaganda भी तभी काम कर पाता है जब सुनने वाला सामने वाले को ईमानदार समझे, यानी strategic action खुद communicative action पर टिका होता है और हर असली बहस एक दबाव-मुक्त *ideal speech situation* की अपेक्षा रखती है। जब Foucauldian आलोचक कहते हैं कि हर असल बातचीत में power और असमानता भरी होती है, तो Habermas स्पष्ट करते हैं कि ideal speech situation आज के समाज का वर्णन नहीं बल्कि एक normative पैमाना है जिससे हम दबाए गए और विकृत संवाद को पहचानते हैं।',
         },
         {
           id: 'u3_arg2',
@@ -771,6 +797,8 @@ const suite: CourseStudySuite = {
             'Traditionalists argue that asymmetrical teacher expertise is necessary for transmitting cumulative scientific or philosophical knowledge to beginners.',
           counterReply:
             'Freire (`& Shor 1987`) distinguishes **competence from authoritarianism**: problem-posing teachers contribute rigorous knowledge as co-investigators rather than depositing unquestionable dogma.',
+          simpleSummaryHi:
+            'Paulo Freire के अनुसार ’banking education’ में शिक्षक को सब कुछ जानने वाला और छात्रों को खाली बर्तन मानकर उनमें स्थिर जानकारी भरी जाती है, जिससे उनकी सोचने की ताकत कुंद हो जाती है और वे अन्यायपूर्ण व्यवस्था के अनुकूल ढल जाते हैं। असली humanization के लिए *praxis* (आलोचनात्मक चिंतन *conscientização* + बदलाव लाने वाला काम) जरूरी है, जो सिर्फ बराबरी वाले problem-posing dialogue से आता है। जब परंपरावादी कहते हैं कि शुरुआत में छात्रों को ज्ञान देने के लिए शिक्षक की विशेषज्ञता जरूरी है, तो Freire (`& Shor 1987`) जवाब देते हैं कि योग्यता (competence) और तानाशाही (authoritarianism) अलग हैं — शिक्षक अपने ज्ञान के साथ सह-अन्वेषक बनकर सिखाता है।',
         },
       ],
       technicalLexicon: [
@@ -781,6 +809,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Action oriented toward mutual understanding (*Verständigung*)',
           technicalMeaning:
             'Social interaction in which participants coordinate plans consensually by raising and redeeming criticizable validity claims (`truth, rightness, sincerity`) rather than manipulating one another.',
+          simpleMeaningHi:
+            'Communicative Action Habermas की वह सामाजिक क्रिया है जिसका मकसद चालाकी या दबाव नहीं बल्कि truth, rightness और sincerity के तर्कों के जरिए आपसी समझ (*Verständigung*) बनाना है। यह स्वार्थ-आधारित Strategic/Instrumental Action के विपरीत है।',
           contrastTerm: 'Strategic / Instrumental Action',
           sourceAnchor: 'Habermas (1984), Theory of Communicative Action, Vol. 1, Ch. 2 (pp. 101–115)',
         },
@@ -791,6 +821,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Counterfactual discourse condition free from domination',
           technicalMeaning:
             'Pragmatic presupposition of genuine argumentation in which all participants possess symmetrical rights to question, assert, and express attitudes without coercion, so only the better argument prevails.',
+          simpleMeaningHi:
+            'Ideal Speech Situation एक काल्पनिक (counterfactual) मानक स्थिति है जहां हर व्यक्ति को बिना डर या दबाव के सवाल पूछने, तर्क रखने और असहमत होने का बराबर अधिकार हो, ताकि केवल बेहतर तर्क की जीत हो। इससे हम विकृत संवाद (Systematically Distorted Communication) को पहचानते हैं।',
           contrastTerm: 'Systematically Distorted Communication',
           sourceAnchor: 'Habermas (1984), Theory of Communicative Action, Vol. 1, Ch. 2',
         },
@@ -801,6 +833,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Depositing knowledge into passive student accounts',
           technicalMeaning:
             'Monological pedagogy afflicted by “narration sickness,” treating learners as empty containers to memorize static formulas and adapt passively to oppressive systems.',
+          simpleMeaningHi:
+            'Banking Education Paulo Freire का शब्द है उस एकतरफा पढ़ाई के लिए (’narration sickness’) जिसमें छात्रों को खाली बर्तन मानकर रटने लायक तथ्य भरे जाते हैं ताकि वे अन्याय को चुपचाप मान लें। इसका विकल्प है Problem-Posing Education।',
           contrastTerm: 'Problem-Posing Education',
           sourceAnchor: 'Freire (2000), Pedagogy of the Oppressed, Ch. 2 (pp. 72–91)',
         },
@@ -811,6 +845,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Development of critical consciousness',
           technicalMeaning:
             'Dialogical process by which oppressed learners perceive social, political, and economic contradictions and commit to transformative *praxis* (`reflection + action`) against dehumanization.',
+          simpleMeaningHi:
+            'Conscientization (*conscientização*) संवाद की वह प्रक्रिया है जिससे शोषित लोग समाज, राजनीति और अर्थव्यवस्था के अंतर्विरोधों को साफ देख पाते हैं और *praxis* (चिंतन + कर्म) के जरिए बदलाव की राह पर बढ़ते हैं। यह भाग्यवादी (Naive/Fatalistic) सोच के उलट है।',
           contrastTerm: 'Naive / Fatalistic Consciousness',
           sourceAnchor: 'Freire (2000), Pedagogy of the Oppressed, Ch. 2 (pp. 72–91)',
         },
@@ -828,17 +864,26 @@ const suite: CourseStudySuite = {
         topic: 'Delphic Oracle and Human Wisdom in Plato’s Apology',
         sourceAnchor: 'Plato (1997), Apology (Cooper & Hutchinson, pp. 21–22)',
         stem: 'When Socrates cross-examines politicians, poets, and craftsmen in Plato’s *Apology* (`pp. 21–22`) to test the Delphic Oracle’s pronouncement, what exact epistemic difference explains why he alone possesses “human wisdom”?',
+        stemHi: 'Plato की *Apology* (`pp. 21–22`) में जब Socrates Delphic Oracle की बात परखने के लिए politicians, poets और craftsmen से सवाल करते हैं, तो कौन-सा सटीक अंतर बताता है कि सिर्फ उन्हीं के पास “human wisdom” है?',
         options: [
           'Unlike those reputedly wise classes, Socrates neither knows nor imagines he knows what he does not know.',
           'Socrates secretly possesses divine expert knowledge of political statecraft acquired through Pythagorean initiation.',
           'Craftsmen lack genuine technical knowledge of their arts, whereas Socrates masters every practical craft.',
           'Poets deliberately deceive citizens through sophistic syllogisms rather than composing under inspiration.',
         ],
+        optionsHi: [
+          'उन कथित ज्ञानी वर्गों के उलट, Socrates जो नहीं जानते उसे जानने का झूठा भ्रम भी नहीं पालते।',
+          'Socrates के पास Pythagorean दीक्षा से मिला हुआ राजनीतिक राज्य-संचालन का गुप्त दिव्य ज्ञान है।',
+          'Craftsmen को अपने शिल्प का असली तकनीकी ज्ञान नहीं होता, जबकि Socrates हर व्यावहारिक कला में माहिर हैं।',
+          'Poets प्रेरणा से कविता लिखने के बजाय जानबूझकर sophistic syllogisms से नागरिकों को धोखा देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Plato’s *Apology* (`pp. 21–22`), Socrates concludes that politicians know nothing fine and good, poets compose by inspiration rather than understanding, and craftsmen falsely extrapolate narrow technical expertise (`which Socrates grants they genuinely possess`) to “the greatest matters.” Socrates’ superiority lies strictly in recognizing his own ignorance.',
         teachingTakeaway:
           'Socratic human wisdom (`ἀνθρωπίνη σοφία`) is self-knowledge of epistemic limits, not possession of rival expert dogma or dismissal of genuine craft skill.',
+        explanationHi:
+          '*Apology* (`pp. 21–22`) में Socrates पाते हैं कि politicians के पास असली ज्ञान नहीं है, poets समझ के बजाय प्रेरणा से लिखते हैं, और craftsmen अपनी सीमित कारीगरी को ही सब कुछ जानने का सबूत मान लेते हैं। Socrates की human wisdom (`ἀνθρωπίνη σοφία`) यही है कि वे अपनी अज्ञानता की सीमा को ईमानदारी से पहचानते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Dogmatic-Guru Projection',
@@ -865,17 +910,26 @@ const suite: CourseStudySuite = {
         topic: 'The “Say What You Believe” Rule in Vlastos (1991)',
         sourceAnchor: 'Gregory Vlastos (1991), Socratic Studies, pp. 1–20',
         stem: 'In Gregory Vlastos’s *Socratic Studies* (`pp. 1–20`), why does Socrates insist on the “say what you believe” rule during an *elenchus*?',
+        stemHi: 'Gregory Vlastos की *Socratic Studies* (`pp. 1–20`) के अनुसार, *elenchus* के दौरान Socrates “say what you believe” (वही कहो जो सच में मानते हो) के नियम पर इतना जोर क्यों देते हैं?',
         options: [
           'Because *elenchus* aims solely to entertain spectators by watching debaters defend arbitrary hypotheticals.',
           'Because *elenchus* tests the moral coherence of a person’s actual convictions and life rather than merely scoring points on unendorsed theses.',
           'Because Socrates refuses to examine any thesis unless all Athenian citizens vote on its truth beforehand.',
           'Because logical contradictions can only be formally derived when premises express true historical facts.',
         ],
+        optionsHi: [
+          'क्योंकि *elenchus* का मकसद सिर्फ दर्शकों का मनोरंजन करने के लिए मनगढ़ंत बातों पर बहस कराना है।',
+          'क्योंकि *elenchus* किसी व्यक्ति के असली नैतिक विश्वासों और जीवन की संगति (coherence) की जांच करता है, न कि सिर्फ बिना माने हुए दावों पर अंक बटोरता है।',
+          'क्योंकि Socrates किसी भी बात की जांच तब तक नहीं करते जब तक Athens के सभी नागरिक उस पर वोट न कर दें।',
+          'क्योंकि logical contradictions तभी निकाले जा सकते हैं जब premises सच्चे ऐतिहासिक तथ्य हों।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Vlastos (`1991, pp. 1–20`) stresses that the sincerity constraint (“say what you believe”) distinguishes Socratic *elenchus* from eristic debate: Socrates tests the interlocutor’s genuine moral commitments so that refutation transforms how the person lives.',
         teachingTakeaway:
           'Without the sincerity rule, *elenchus* degrades into eristic wordplay; with it, refutation becomes existential self-examination.',
+        explanationHi:
+          'Vlastos (`1991, pp. 1–20`) समझाते हैं कि ईमानदारी का नियम (’say what you believe’) ही Socratic *elenchus* को सिर्फ बहस जीतने वाली *eristic* से अलग करता है। जब व्यक्ति अपनी असली मान्यता रखता है, तभी उसका खंडन उसके जीवन और नैतिक समझ को बदल पाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Eristic-Reduction Trap',
@@ -902,17 +956,26 @@ const suite: CourseStudySuite = {
         topic: 'Formal Structure and Problem of the Socratic Elenchus',
         sourceAnchor: 'Gregory Vlastos (1991), Socratic Studies, pp. 1–20',
         stem: 'Suppose an interlocutor asserts `p`, sincerely endorses auxiliary premises `q` and `r`, and Socrates proves `q ∧ r ⊢ ¬p`. From pure deductive logic alone, what is strictly established?',
+        stemHi: 'मान लीजिए कोई वक्ता `p` का दावा करता है, ईमानदारी से `q` और `r` को भी मानता है, और Socrates साबित कर देते हैं कि `q ∧ r ⊢ ¬p`। शुद्ध deductive logic से ठीक-ठीक क्या साबित होता है?',
         options: [
           'Proposition `p` is conclusively proven false while `q` and `r` are conclusively proven true.',
           'Both `p` and `¬p` must be simultaneously true inside Socratic dialectic.',
           'The belief-set `{p, q, r}` is logically inconsistent (`⊢ ⊥`), though logic alone does not determine whether `p`, `q`, or `r` should be rejected.',
           'Auxiliary premises `q` and `r` must be abandoned automatically whenever `p` is intuitively appealing.',
         ],
+        optionsHi: [
+          'कथन `p` पक्के तौर पर झूठा साबित हो गया है, जबकि `q` और `r` पक्के तौर पर सच्चे साबित हो गए हैं।',
+          'Socratic संवाद के भीतर `p` और `¬p` दोनों एक साथ सच होने चाहिए।',
+          'विश्वासों का समूह `{p, q, r}` तार्किक रूप से असंगत (`⊢ ⊥`) है, लेकिन अकेला तर्क यह तय नहीं करता कि `p`, `q`, या `r` में से किसे छोड़ा जाए।',
+          'जब भी `p` सुनने में अच्छा लगे, तब `q` और `r` को अपने आप छोड़ देना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'As Vlastos (`1991`) emphasizes in formulating the “Problem of the Elenchus,” showing `q ∧ r ⊢ ¬p` establishes `{p, q, r} ⊢ ⊥` (mutual inconsistency). Logic by itself cannot select `p` as the culprit rather than `q` or `r` without an extra Socratic assumption.',
         teachingTakeaway:
           'Distinguishing `{p, q, r} ⊢ ⊥` (inconsistency) from `⊢ ¬p` (constructive proof) is the heart of Vlastos’s *Socratic Studies* (`pp. 1–20`).',
+        explanationHi:
+          'Vlastos (`1991`) के ’Problem of the Elenchus’ का केंद्र यही है: `q ∧ r ⊢ ¬p` दिखाने से केवल `{p, q, r} ⊢ ⊥` (आपसी असंगति) साबित होती है। अकेला formal logic यह नहीं बताता कि गलती `p` में है या `q`/`r` में — इसके लिए Socrates को एक अतिरिक्त दार्शनिक मान्यता का सहारा लेना पड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Asymmetric Proof Fallacy',
@@ -939,17 +1002,26 @@ const suite: CourseStudySuite = {
         topic: 'Yājñavalkya–Gārgī Brahmodya in Bṛhadāraṇyaka Upaniṣad',
         sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 3.6 & 3.8 (Olivelle 1998)',
         stem: '**Assertion [A]:** In *Bṛhadāraṇyaka Upaniṣad* (`3.6`), Yājñavalkya’s warning that Gārgī’s head will shatter if she questions too much ends her philosophical inquiry permanently.\n**Reason [R]:** Discursive regression asking “on what is X woven as warp and woof” reaches an epistemic boundary at the worlds of *Brahman*, beyond which ordinary causal interrogation cannot proceed endlessly.',
+        stemHi: '**कथन [A]:** *Bṛhadāraṇyaka Upaniṣad* (`3.6`) में याज्ञवल्क्य की यह चेतावनी कि ज्यादा सवाल पूछने पर गार्गी का सिर फट जाएगा, गार्गी की दार्शनिक जिज्ञासा को हमेशा के लिए बंद कर देती है।\n**कारण [R]:** ’यह किस पर ताने-बाने की तरह बुना है’ जैसा क्रमिक सवाल *Brahman* के लोकों पर एक ज्ञान-सीमा (epistemic boundary) तक पहुंच जाता है, जिसके आगे साधारण कारण-कार्य की पूछताछ अनंत तक नहीं चल सकती।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] is false because Gārgī does NOT permanently abandon inquiry in `3.6`: she returns in *Bṛhadāraṇyaka* `3.8` with two famous “arrow-questions” compelling Yājñavalkya to expound the Imperishable (*akṣara*). [R] is true: the warning marks the methodological limit of endless empirical-cosmological regression.',
         teachingTakeaway:
           'Gārgī’s return in `3.8` proves that Upaniṣadic *brahmodya* honors relentless dialectical rigor while distinguishing empirical regression from the unconditioned *akṣara*.',
+        explanationHi:
+          '[A] गलत है क्योंकि गार्गी `3.6` में रुकती नहीं हैं — वे *Bṛhadāraṇyaka* `3.8` में अपने प्रसिद्ध दो ’बाण-समान प्रश्नों’ के साथ लौटती हैं और याज्ञवल्क्य से अविनाशी *akṣara* की व्याख्या करवाती हैं। [R] सही है क्योंकि वह चेतावनी साधारण कारणात्मक श्रृंखला की सीमा दिखाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Truncated-Reading Trap',
@@ -976,17 +1048,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Questioning Methods: Plato, Bhagavad Gītā, and Upaniṣads',
         sourceAnchor: 'Unit 1 Exercises: Apology; Bhagavad Gītā Ch. 1–2; Bṛhadāraṇyaka Upaniṣad',
         stem: 'Consider the following statements comparing questioning methods across Unit 1 texts:\nI. In *Bhagavad Gītā* (`Ch. 1–2`), Arjuna’s questioning emerges from existential paralysis (*viṣāda*) and leads him to adopt the posture of a pupil (*śiṣya*) seeking moral clarity.\nII. Unlike Arjuna, Socratic interlocutors such as politicians and craftsmen in the *Apology* begin with unexamined confidence in their wisdom rather than acknowledged crisis.\nIII. Neither the *Bhagavad Gītā* nor the *Bṛhadāraṇyaka Upaniṣad* contains any critical cross-examination or challenge to the teacher’s assertions.\nWhich of the statements above are correct?',
+        stemHi: 'Unit 1 के ग्रंथों में सवाल पूछने के तरीकों की तुलना करने वाले इन कथनों पर विचार करें:\nI. *Bhagavad Gītā* (`Ch. 1–2`) में अर्जुन के सवाल अस्तित्वगत संकट (*viṣāda*) से पैदा होते हैं और वे नैतिक स्पष्टता के लिए शिष्य (*śiṣya*) का भाव अपनाते हैं।\nII. अर्जुन के उलट, *Apology* के politicians और craftsmen किसी संकट को मानने के बजाय अपने ज्ञान के अनजांचे आत्मविश्वास से शुरुआत करते हैं।\nIII. न तो *Bhagavad Gītā* और न ही *Bṛhadāraṇyaka Upaniṣad* में गुरु की बातों पर कोई आलोचनात्मक सवाल या चुनौती मिलती है।\nऊपर दिए गए कौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I and II accurately capture the contrast between Arjuna’s self-confessed perplexity (*viṣāda* → *śiṣya*, Ch. 1–2) and the confident certainty Socrates tests in the *Apology*. Statement III is false because both Arjuna (who questions apparent contradictions in later chapters) and Gārgī (who aggressively tests Yājñavalkya) actively challenge their interlocutors.',
         teachingTakeaway:
           'Indian classical dialogues are not passive catechisms: Arjuna’s crisis-driven inquiry and Gārgī’s sharp *brahmodya* deploy distinct but genuine modes of critical questioning.',
+        explanationHi:
+          'कथन I और II बिल्कुल सही हैं — अर्जुन खुद उलझन (*viṣāda*) मानकर शिष्य बनते हैं, जबकि Socrates के सामने लोग खुद को ज्ञानी मानकर आते हैं। कथन III गलत है क्योंकि अर्जुन और गार्गी दोनों ही तीखे और आलोचनात्मक सवाल पूछते हैं; भारतीय संवाद अंधा अनुकरण नहीं हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Orientalist Monologue Myth',
@@ -1013,17 +1094,26 @@ const suite: CourseStudySuite = {
         topic: 'Vlastos’s Solution to How Elenchus Establishes Positive Moral Truth',
         sourceAnchor: 'Gregory Vlastos (1991), Socratic Studies, pp. 1–20',
         stem: 'According to Gregory Vlastos (`1991`), how does Socrates justify treating *elenchus* not merely as a test of internal consistency, but as capable of proving moral falsehoods (`¬p`) positively?',
+        stemHi: 'Gregory Vlastos (`1991`) के अनुसार, Socrates *elenchus* को केवल आंतरिक संगति की जांच मानने के बजाय नैतिक असत्य (`¬p`) को सकारात्मक रूप से साबित करने वाला कैसे मानते हैं?',
         options: [
           'By appealing to an empirical census of Athenian elders whenever an impasse arises.',
           'By relying on the substantive assumption that anyone holding a false moral belief simultaneously holds true moral beliefs within their soul that entail its negation, whereas true moral beliefs resist elenctic refutation.',
           'By abandoning deductive inference entirely in favor of poetic intuition and divine madness.',
           'By stipulating that whichever speaker speaks last in a dialogue automatically holds objective truth.',
         ],
+        optionsHi: [
+          'हर उलझन आने पर Athens के बुजुर्गों की गिनती और बहुमत का सहारा लेकर।',
+          'इस ठोस मान्यता के आधार पर कि जो भी कोई झूठा नैतिक विश्वास रखता है, उसकी आत्मा में कुछ सच्चे नैतिक विश्वास भी होते हैं जो उस झूठ का खंडन करते हैं, जबकि सच्चे विश्वास कभी खंडित नहीं होते।',
+          'Deductive तर्क को पूरी तरह छोड़कर केवल काव्यात्मक प्रेरणा और दिव्य उन्माद का सहारा लेकर।',
+          'यह तय करके कि संवाद में जो सबसे अंत में बोलता है उसी के पास वस्तुनिष्ठ सत्य होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Vlastos (`1991`) identifies Socrates’ bold epistemological premise: false moral beliefs never stand alone coherently—they always clash with true beliefs embedded in every moral agent’s belief-set, whereas a wholly consistent moral set coincides with truth.',
         teachingTakeaway:
           'Socrates’ optimism about *elenchus* rests on a substantive coherence-with-embedded-truth thesis, not mere formal logic or social polling.',
+        explanationHi:
+          'Vlastos (`1991`) बताते हैं कि Socrates एक गहरी epistemological मान्यता पर चलते हैं: झूठा नैतिक विचार कभी पूरी तरह सुसंगत नहीं रह सकता, वह हर इंसान के भीतर मौजूद सच्चे नैतिक विश्वासों से जरूर टकराता है। यही विश्वास *elenchus* को सकारात्मक नैतिक खोज बनाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Appeal-to-Majority Confusion',
@@ -1050,17 +1140,26 @@ const suite: CourseStudySuite = {
         topic: 'The Unexamined Life and the Gadfly Metaphor',
         sourceAnchor: 'Plato (1997), Apology (Cooper & Hutchinson, pp. 31, 35)',
         stem: 'In Plato’s *Apology* (`pp. 31, 35`), why does Socrates refuse the option of keeping silent in exile after his conviction?',
+        stemHi: 'Plato की *Apology* (`pp. 31, 35`) में सजा सुनाए जाने के बाद Socrates देश छोड़कर चुपचाप जीने का विकल्प क्यों ठुकरा देते हैं?',
         options: [
           'Because Athenian law prohibits convicted philosophers from crossing city borders.',
           'Because he expects foreign monarchs to pay him high sophistic lecture fees.',
           'Because conversing daily about virtue and examining oneself and others is the greatest good, and the unexamined life is not worth living for a human being.',
           'Because his *daimonion* commands him to write systematic treatises in prison instead of speaking.',
         ],
+        optionsHi: [
+          'क्योंकि Athens का कानून दोषी दार्शनिकों को शहर की सीमा पार करने से रोकता है।',
+          'क्योंकि उन्हें विदेशी राजाओं से भारी sophistic व्याख्यान शुल्क मिलने की उम्मीद है।',
+          'क्योंकि रोज virtue पर संवाद करना और खुद व दूसरों की जांच करना ही सबसे बड़ा शुभ है, और बिना जांचा हुआ जीवन इंसान के जीने लायक नहीं है।',
+          'क्योंकि उनका *daimonion* उन्हें बोलने के बजाय जेल में व्यवस्थित ग्रंथ लिखने का आदेश देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'At `p. 35` (`38a`), Socrates explains that obedience to the god and human flourishing require daily philosophical examination of virtue; an unexamined life (`ἀνεξέταστος βίος`) strips human existence of its defining worth.',
         teachingTakeaway:
           'For Socrates, dialogue is not a disposable hobby—it is the ethical condition that makes human life worth living.',
+        explanationHi:
+          '`p. 35` (`38a`) पर Socrates साफ कहते हैं कि रोज सद्गुण (virtue) की चर्चा और आत्म-परीक्षण ही मनुष्य का सबसे बड़ा भला है; बिना जांचा जीवन (`ἀνεξέταστος βίος`) मानव जीवन का अर्थ ही छीन लेता है। Socrates के लिए संवाद कोई शौक नहीं, जीने की नैतिक शर्त है।',
         distractorAnalysis: {
           0: {
             trapName: 'Invented Legal-Prohibition Trap',
@@ -1087,17 +1186,26 @@ const suite: CourseStudySuite = {
         topic: 'Martin Buber’s I–Thou vs. I–It',
         sourceAnchor: 'Martin Buber (1970), I and Thou, Ch. 4 (pp. 45–53) & Ch. 8 (pp. 80–88)',
         stem: 'According to Martin Buber’s *I and Thou* (`1970, Ch. 4 & Ch. 8`), what fundamentally distinguishes the primary word `I–Thou` from `I–It`?',
+        stemHi: 'Martin Buber की *I and Thou* (`1970, Ch. 4 & Ch. 8`) के अनुसार, प्राथमिक शब्द `I–Thou` को `I–It` से बुनियादी तौर पर क्या अलग करता है?',
         options: [
           '`I–Thou` applies exclusively to religious prayer toward God, whereas `I–It` governs every human-to-human relationship.',
           '`I–Thou` requires abandoning all language and reason, whereas `I–It` enables rational ethical communication.',
           '`I–Thou` describes temporary romantic emotion, whereas `I–It` describes permanent marriage vows.',
           '`I–Thou` names a direct, mutual, unmediated relational presence in “the between,” whereas `I–It` orders objects through detached experience, classification, and instrumental use.',
         ],
+        optionsHi: [
+          '`I–Thou` केवल ईश्वर से प्रार्थना पर लागू होता है, जबकि `I–It` हर इंसान-से-इंसान के रिश्ते को चलाता है।',
+          '`I–Thou` में भाषा और तर्क सब छोड़ने पड़ते हैं, जबकि `I–It` तार्किक नैतिक संवाद संभव बनाता है।',
+          '`I–Thou` अस्थायी प्रेम भावना है, जबकि `I–It` स्थायी विवाह का वचन है।',
+          '`I–Thou` ’the between’ में सीधी, पारस्परिक और बिना पर्दे की उपस्थिति को बताता है, जबकि `I–It` चीजों को दूरी से अनुभव करने, वर्गीकृत करने और इस्तेमाल करने का तरीका है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Buber (`1970, Ch. 4 & Ch. 8`) defines `I–Thou` and `I–It` as two fundamental relational stances: `I–It` experiences, measures, and uses objects in causal space-time, while `I–Thou` enters immediate, reciprocal presence (*Begegnung*) across nature, human beings, and spiritual forms.',
         teachingTakeaway:
           'The `I–Thou` / `I–It` distinction tracks *how we relate* (`presence vs. objectification`), not *which category of entity* stands before us.',
+        explanationHi:
+          'Buber (`1970, Ch. 4 & 8`) के अनुसार `I–Thou` और `I–It` इस बात पर नहीं बंटे कि सामने कौन है, बल्कि इस बात पर बंटे हैं कि *हम रिश्ता कैसे बनाते हैं*। `I–It` वस्तुकरण और उपयोग का भाव है, जबकि `I–Thou` सीधी, पारस्परिक उपस्थिति (*Begegnung*) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Theological-Restriction Trap',
@@ -1124,17 +1232,26 @@ const suite: CourseStudySuite = {
         topic: 'Hermans’s Synthesis of William James and Mikhail Bakhtin',
         sourceAnchor: 'Hubert J. M. Hermans (2001), Culture & Psychology, 7(3), 243–281',
         stem: 'In formulating Dialogical Self Theory (`2001`), how does Hubert J. M. Hermans combine William James’s psychology of the self with Mikhail Bakhtin’s literary theory?',
+        stemHi: 'Dialogical Self Theory (`2001`) गढ़ते हुए Hubert J. M. Hermans ने William James के मनोविज्ञान और Mikhail Bakhtin के साहित्य सिद्धांत को कैसे जोड़ा है?',
         options: [
           'He decentralizes James’s unified `I` into multiple spatialized *I*-positions modeled on Bakhtin’s polyphonic characters that converse, negotiate, and contest one another.',
           'He rejects Bakhtin’s polyphony completely in order to defend James’s notion of a solitary, unchanging transcendental ego.',
           'He argues that James’s `Me` is purely biological while Bakhtin’s monologue proves inner speech is always silent.',
           'He reduces all cultural traditions to neural reflexes inside a closed Cartesian mind.',
         ],
+        optionsHi: [
+          'वे James के एकल `I` को विकेंद्रित करके Bakhtin के polyphonic पात्रों जैसे कई स्थानिक *I*-positions में बांट देते हैं, जो आपस में संवाद, बातचीत और विरोध करते हैं।',
+          'वे एक एकाकी और अपरिवर्तनीय transcendental ego को बचाने के लिए Bakhtin की polyphony को पूरी तरह खारिज कर देते हैं।',
+          'वे मानते हैं कि James का `Me` पूरी तरह जैविक है जबकि Bakhtin का monologue साबित करता है कि भीतरी भाषण हमेशा मौन होता है।',
+          'वे सभी सांस्कृतिक परंपराओं को एक बंद Cartesian मन के भीतर neural reflexes तक सीमित कर देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hermans (`2001`) preserves James’s dynamic `I`–`Me` distinction and multiple social selves while replacing James’s single overarching `I` with Bakhtin’s decentralized **polyphony** (`1984`): multiple autonomous *I*-positions occupying a spatialized landscape of mind.',
         teachingTakeaway:
           'Dialogical Self Theory = Jamesian self-continuity + Bakhtinian polyphonic decentralization.',
+        explanationHi:
+          'Hermans (`2001`) William James के `I`–`Me` और सामाजिक selves की निरंतरता को रखते हैं, लेकिन James के एक अकेले `I` की जगह Bakhtin की बहु-स्वरता (**polyphony**, `1984`) लाते हैं — यानी मन के भीतर कई *I*-positions का जीवंत संवाद।',
         distractorAnalysis: {
           1: {
             trapName: 'Cartesian-Inversion Error',
@@ -1161,17 +1278,26 @@ const suite: CourseStudySuite = {
         topic: 'Necessity and Danger of the I–It World in Buber',
         sourceAnchor: 'Martin Buber (1970), I and Thou, Ch. 4 & Ch. 8',
         stem: '**Assertion [A]:** For Martin Buber, human beings cannot survive without the `I–It` world, and `I–It` is not inherently evil in itself.\n**Reason [R]:** Every `I–Thou` encounter can remain permanently fixed in objective institutional structures without ever lapsing into `I–It`.',
+        stemHi: '**कथन [A]:** Martin Buber के अनुसार, मनुष्य `I–It` दुनिया के बिना जीवित नहीं रह सकता और `I–It` अपने आप में बुरा नहीं है।\n**कारण [R]:** हर `I–Thou` मुलाकात बिना कभी `I–It` में बदले स्थायी रूप से वस्तुनिष्ठ संस्थागत ढांचों में कैद रह सकती है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '[A] is true (`Ch. 4 & Ch. 8`): without `It`, human beings cannot orient themselves, build science, or sustain life; danger arises only when `It` monopolizes existence. [R] is false: Buber insists on the “exalted melancholy of our fate” that **every *Thou* inevitably becomes an *It*** once turned into fixed knowledge or institutional structure.',
         teachingTakeaway:
           'Buber’s dialectic requires accepting `It` as necessary while guarding against its totalitarian dominance over `Thou`.',
+        explanationHi:
+          '[A] बिल्कुल सही है (`Ch. 4 & 8`): `It` के बिना इंसान विज्ञान, व्यवस्था या जीवन नहीं चला सकता; खतरा तब होता है जब `It` ही सब कुछ बन जाए। [R] गलत है क्योंकि Buber इसे हमारे भाग्य की विडंबना (’exalted melancholy of our fate’) कहते हैं कि हर `Thou` बार-बार `It` में बदलता रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Permanence-Illusion Trap',
@@ -1198,17 +1324,26 @@ const suite: CourseStudySuite = {
         topic: 'Sulabhā–Janaka, Dostoevsky, and Gītā Counselling',
         sourceAnchor: 'Unit 2 Suggested Readings: Brockington (1998); Bakhtin (1984); Devarakonda (2025)',
         stem: 'Evaluate the following statements regarding Unit 2 literary and Indian dialogical applications:\nI. In the *Mahābhārata* (`Sulabhā–Janaka`), Sulabhā challenges King Janaka’s dismissal of her through caste and gender labels, articulating ethical norms of clear, non-objectifying speech.\nII. In Dostoevsky’s *Notes from Underground* (`Bakhtin 1984`), having a single first-person narrator guarantees that the text is purely monological with zero internal dialogicality.\nIII. Recent philosophical counselling scholarship (`Devarakonda 2025`) interprets the *Bhagavad Gītā* as a dialogical space addressing internal conflict and value clarification.\nWhich statements are accurate?',
+        stemHi: 'Unit 2 के साहित्यिक और भारतीय संवाद उदाहरणों से जुड़े इन कथनों का मूल्यांकन करें:\nI. *Mahābhārata* (`Sulabhā–Janaka`) में सुलभा जाति और लिंग के लेबल से राजा जनक द्वारा की गई अवहेलना को चुनौती देती हैं और स्पष्ट, गैर-वस्तुकरण वाले भाषण के नैतिक नियम बताती हैं।\nII. Dostoevsky के *Notes from Underground* (`Bakhtin 1984`) में एक ही first-person वक्ता होने से यह पक्का हो जाता है कि पाठ पूरी तरह monological है और उसमें कोई आंतरिक संवाद नहीं है।\nIII. हालिया philosophical counselling अध्ययन (`Devarakonda 2025`) *Bhagavad Gītā* को आंतरिक संघर्ष और मूल्य-स्पष्टता के एक संवाद स्थल के रूप में देखता है।\nकौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'I and III accurately reflect the syllabus sources (`Brockington 1998`; `Devarakonda 2025`). II is false: Bakhtin’s core insight in *Problems of Dostoevsky’s Poetics* (`1984`) is that the Underground Man’s single-speaker confession is saturated with **internal dialogicality**—constantly anticipating and sparring with an imagined listener’s rejoinder.',
         teachingTakeaway:
           'Monologue vs. dialogue is defined by openness or closure to the other’s independent voice, not by whether one or two speakers appear on stage.',
+        explanationHi:
+          'कथन I (`Brockington 1998`) और III (`Devarakonda 2025`) बिल्कुल सही हैं। कथन II गलत है क्योंकि Bakhtin (`1984`) की मुख्य खोज यही है कि Underground Man अकेले बोलते हुए भी लगातार किसी काल्पनिक श्रोता से झगड़ता है — यानी संवाद या एकालाप वक्ताओं की संख्या से नहीं, दूसरे की आवाज के प्रति खुलेपन से तय होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Speaker-Count Fallacy',
@@ -1235,17 +1370,26 @@ const suite: CourseStudySuite = {
         topic: 'External I-Positions and Power Asymmetry in Hermans (2001)',
         sourceAnchor: 'Hermans (2001), Culture & Psychology, 7(3), 243–281',
         stem: 'In Hubert Hermans’s Dialogical Self Theory (`2001`), what does the concept of an “external *I*-position” (`such as “my teacher in me” or “my community’s expectation”`) demonstrate about the relation between self and culture?',
+        stemHi: 'Hubert Hermans की Dialogical Self Theory (`2001`) में “external *I*-position” (जैसे “मेरे भीतर मेरे शिक्षक” या “मेरे समाज की उम्मीद”) की अवधारणा self और culture के रिश्ते के बारे में क्या बताती है?',
         options: [
           'That cultural influences remain strictly outside the psyche and only affect observable external behavior.',
           'That all internal positions are genetically inherited while external positions are temporary delusions.',
           'That power asymmetries exist only in political parliaments and never inside personal inner reflection.',
           'That social others and cultural traditions actively inhabit the self’s inner forum as voiced partners capable of dialogue, dominance, or negotiation.',
         ],
+        optionsHi: [
+          'कि सांस्कृतिक प्रभाव मन के बिल्कुल बाहर रहते हैं और सिर्फ बाहरी व्यवहार को प्रभावित करते हैं।',
+          'कि सभी internal positions जन्मजात होते हैं जबकि external positions अस्थायी भ्रम होते हैं।',
+          'कि सत्ता की असमानताएं सिर्फ राजनीतिक संसदों में होती हैं, निजी भीतरी चिंतन में कभी नहीं।',
+          'कि समाज के अन्य लोग और सांस्कृतिक परंपराएं हमारे भीतरी मंच में जीवंत आवाजों की तरह बसती हैं जो संवाद, प्रभुत्व या समझौता करती हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Hermans (`2001`) rejects the Cartesian split between an isolated “inside” self and an external “outside” society: significant others and cultural voices operate *inside* the extended dialogical self as **external *I*-positions** that can empower or dominate inner reflection.',
         teachingTakeaway:
           'In DST, “culture” is not a container around the self—it speaks through voiced *I*-positions within the self.',
+        explanationHi:
+          'Hermans (`2001`) इस Cartesian विभाजन को तोड़ते हैं कि self ’अंदर’ है और समाज ’बाहर’। उनके अनुसार महत्वपूर्ण लोग और संस्कृति हमारे extended dialogical self के भीतर **external *I*-positions** बनकर बोलते और संवाद करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Inside–Outside Dualism',
@@ -1272,17 +1416,26 @@ const suite: CourseStudySuite = {
         topic: 'Relational Constitution of the I in Buber’s Logic of Grundworte',
         sourceAnchor: 'Buber (1970), I and Thou, Ch. 4 (pp. 45–53)',
         stem: 'Which formal schema best captures Martin Buber’s thesis in *I and Thou* (`Ch. 4`) regarding the ontological priority of primary word-pairs (*Grundworte*) over an isolated ego?',
+        stemHi: 'कौन-सा formal schema *I and Thou* (`Ch. 4`) में Martin Buber के इस सिद्धांत को सबसे सही पकड़ता है कि अकेले अहं (isolated ego) के बजाय प्राथमिक शब्द-युग्म (*Grundworte*) बुनियादी हैं?',
         options: [
           '¬∃x (AutonomousI(x) ∧ IndependentOfRelation(x)) ∧ ∀x (PersonI(x) → (InRelation(x, I–Thou) ∨ InRelation(x, I–It)))',
           '∀x (AutonomousI(x) → IndependentOfRelation(x)) ∧ (I–Thou ↔ I–It)',
           '∃x (PureSubject(x) ∧ ¬RelatesToThou(x) ∧ ¬RelatesToIt(x))',
           '∀x (InRelation(x, I–It) → ¬HumanlyNecessary(x))',
         ],
+        optionsHi: [
+          '`¬∃x (AutonomousI(x) ∧ IndependentOfRelation(x)) ∧ ∀x (PersonI(x) → (InRelation(x, I–Thou) ∨ InRelation(x, I–It)))` — यानी रिश्ते से अलग कोई स्वतंत्र ’I’ नहीं है, और हर ’I’ या तो `I–Thou` या `I–It` में होता है।',
+          '`∀x (AutonomousI(x) → IndependentOfRelation(x)) ∧ (I–Thou ↔ I–It)` — यानी हर ’I’ रिश्ते से स्वतंत्र है और दोनों शब्द बराबर हैं।',
+          '`∃x (PureSubject(x) ∧ ¬RelatesToThou(x) ∧ ¬RelatesToIt(x))` — यानी एक शुद्ध कर्ता है जो न Thou से जुड़ता है न It से।',
+          '`∀x (InRelation(x, I–It) → ¬HumanlyNecessary(x))` — यानी `I–It` रिश्ता इंसान के लिए बिल्कुल जरूरी नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Formula A accurately formalizes Buber’s dual premise: there is no unconditioned isolated `I` apart from relation (`¬∃x`), and every `I` exists within one of the two primary words (`I–Thou ∨ I–It`), with the `I` differing qualitatively depending on which primary word it speaks.',
         teachingTakeaway:
           'Buber’s ontology is strictly relational: “I” is never a pre-relational substance that later chooses to add `Thou` or `It`.',
+        explanationHi:
+          'पहला सूत्र Buber की दोनों मुख्य बातों को सटीक दिखाता है: रिश्ते से पहले कोई अलग-थलग `I` नहीं होता (`¬∃x`), और हर `I` अनिवार्य रूप से `I–Thou` या `I–It` में से किसी एक प्राथमिक शब्द में ही अस्तित्व रखता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Substantialist-Equivalence Error',
@@ -1309,17 +1462,26 @@ const suite: CourseStudySuite = {
         topic: 'Social and Literary Dialogue in the Pāli Nikāyas',
         sourceAnchor: 'M. Nichols (2011), “Bowing to the Buddha”, in Dialogue and Difference, pp. 173–190',
         stem: 'In Unit 2’s suggested reading by M. Nichols (`2011`, *“Bowing to the Buddha”*), what is the philosophical significance of physical greeting and bowing motifs within the Pāli *Nikāyas*?',
+        stemHi: 'Unit 2 के पठन M. Nichols (`2011`, *“Bowing to the Buddha”*) में Pāli *Nikāyas* के भीतर अभिवादन और झुककर प्रणाम (bowing) करने के प्रसंगों का दार्शनिक महत्व क्या है?',
         options: [
           'They serve purely as meaningless scribal ornaments unrelated to philosophical argumentation.',
           'They link literary narrative framing with social-ethical positioning, showing how bodily posture negotiates status, openness, and receptivity to transformative dialogue.',
           'They prove that early Buddhist dialogues strictly banned non-monastic interlocutors from questioning the Buddha.',
           'They illustrate Habermas’s bureaucratic colonization of the monastic lifeworld.',
         ],
+        optionsHi: [
+          'वे सिर्फ अर्थहीन साहित्यिक सजावट हैं जिनका दार्शनिक तर्क से कोई संबंध नहीं है।',
+          'वे साहित्यिक कथा-ढांचे को सामाजिक-नैतिक स्थिति से जोड़ते हैं, यह दिखाते हुए कि शारीरिक मुद्रा कैसे हैसियत, खुलेपन और रूपांतरकारी संवाद की ग्रहणशीलता तय करती है।',
+          'वे साबित करते हैं कि प्रारंभिक बौद्ध संवादों में गृहस्थ लोगों को बुद्ध से सवाल पूछने की मनाही थी।',
+          'वे मठवासी lifeworld पर Habermas के नौकरशाही कब्जे का उदाहरण देते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Nichols (`2011, pp. 173–190`) demonstrates how literary cues of bowing and social greeting in the *Nikāyas* encode ethical and hierarchical negotiation—marking whether an interlocutor approaches through prideful `I–It` status defense or receptive openness to *dhamma* dialogue.',
         teachingTakeaway:
           'In classical South Asian dialogues, bodily and social framing (`how one approaches and greets`) shapes the possibility of ethical encounter.',
+        explanationHi:
+          'Nichols (`2011, pp. 173–190`) दिखाते हैं कि *Nikāyas* में अभिवादन और प्रणाम के दृश्य केवल शिष्टाचार नहीं हैं, बल्कि वे बताते हैं कि सामने वाला अहंकारी `I–It` हैसियत बचाकर आ रहा है या सच्चे नैतिक संवाद के लिए खुले मन से।',
         distractorAnalysis: {
           0: {
             trapName: 'Formalist-Dismissal Trap',
@@ -1346,17 +1508,26 @@ const suite: CourseStudySuite = {
         topic: 'Habermas’s Distinction Between Communicative and Strategic Action',
         sourceAnchor: 'Jürgen Habermas (1984), Theory of Communicative Action, Vol. 1, Ch. 2 (pp. 101–115)',
         stem: 'In *The Theory of Communicative Action* (`Vol. 1, Ch. 2`), what is the fundamental distinction between **communicative action** and **strategic action**?',
+        stemHi: '*The Theory of Communicative Action* (`Vol. 1, Ch. 2`) में **communicative action** और **strategic action** के बीच बुनियादी अंतर क्या है?',
         options: [
           'Communicative action takes place only in private diaries, whereas strategic action takes place in public speeches.',
           'Communicative action excludes all rational argumentation, whereas strategic action relies purely on deductive logic.',
           'Communicative action coordinates participants through uncoerced mutual understanding (*Verständigung*) based on redeemable reasons, whereas strategic action treats others as means or obstacles toward egocentric success.',
           'Communicative action aims at maximizing economic profit, whereas strategic action aims at aesthetic expression.',
         ],
+        optionsHi: [
+          'Communicative action केवल निजी डायरी में होता है, जबकि strategic action सार्वजनिक भाषणों में।',
+          'Communicative action में सभी तार्किक बहसें बाहर होती हैं, जबकि strategic action शुद्ध deductive logic पर चलता है।',
+          'Communicative action लोगों को जांचे जा सकने वाले तर्कों के आधार पर दबाव-मुक्त आपसी समझ (*Verständigung*) से जोड़ता है, जबकि strategic action दूसरों को अपनी स्वार्थी सफलता के साधन या बाधा की तरह देखता है।',
+          'Communicative action का लक्ष्य आर्थिक मुनाफा बढ़ाना है, जबकि strategic action का लक्ष्य कलात्मक अभिव्यक्ति है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Habermas (`1984, Vol. 1, Ch. 2, pp. 101–115`) differentiates action oriented toward **reaching understanding (`communicative`)**—where actors offer reasons open to yes/no critique—from action oriented toward **success (`teleological/strategic`)**, where actors calculate how to influence others causally via threats, incentives, or deception.',
         teachingTakeaway:
           'The core boundary is *orientation toward mutual understanding (`reasons`)* vs. *orientation toward egocentric success (`manipulation/control`)*.',
+        explanationHi:
+          'Habermas (`1984, Vol. 1, Ch. 2`) साफ रेखा खींचते हैं: **communicative action** का लक्ष्य तर्कों के जरिए आपसी समझ (*Verständigung*) बनाना है, जबकि **strategic action** दूसरों को प्रभावित या manipulate करके सिर्फ अपनी सफलता निकालना चाहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Private–Public Inversion',
@@ -1383,17 +1554,26 @@ const suite: CourseStudySuite = {
         topic: 'Freire’s Banking Concept vs. Problem-Posing Education',
         sourceAnchor: 'Paulo Freire (2000), Pedagogy of the Oppressed, Ch. 2 (pp. 72–91)',
         stem: 'In Chapter 2 of *Pedagogy of the Oppressed* (`pp. 72–91`), why does Paulo Freire argue that “banking” education serves oppressive social structures?',
+        stemHi: '*Pedagogy of the Oppressed* के अध्याय 2 (`pp. 72–91`) में Paulo Freire क्यों कहते हैं कि “banking” शिक्षा शोषणकारी सामाजिक व्यवस्था की सेवा करती है?',
         options: [
           'Because it encourages students to organize strikes and question historical narratives.',
           'Because it distributes financial loans to universities rather than primary schools.',
           'Because it eliminates all teachers from classrooms in favor of peer-only study groups.',
           'Because by treating students as passive receptacles of static, narrated deposits, it suppresses critical inquiry and trains them to adapt fatalistically to an unjust status quo.',
         ],
+        optionsHi: [
+          'क्योंकि यह छात्रों को हड़ताल करने और ऐतिहासिक कथाओं पर सवाल उठाने के लिए प्रेरित करती है।',
+          'क्योंकि यह प्राइमरी स्कूलों के बजाय विश्वविद्यालयों को वित्तीय कर्ज बांटती है।',
+          'क्योंकि यह कक्षाओं से सभी शिक्षकों को हटाकर केवल छात्रों के समूह बना देती है।',
+          'क्योंकि छात्रों को स्थिर जानकारी भरने वाले निष्क्रिय बर्तन की तरह देखने से यह आलोचनात्मक सोच को दबाती है और उन्हें अन्यायपूर्ण व्यवस्था के आगे भाग्यवादी बनकर झुकना सिखाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Freire (`2000, Ch. 2, pp. 72–91`) diagnoses banking education as afflicted by “narration sickness”: by separating knowing subjects (`teachers`) from passive objects (`students`), it deadens creative transformation and conditions the oppressed to adapt to domination rather than transform the world.',
         teachingTakeaway:
           'Banking pedagogy is politically conservative not merely because of *what* facts it teaches, but because its **monological form** destroys critical agency.',
+        explanationHi:
+          'Freire (`2000, Ch. 2`) banking शिक्षा को ’narration sickness’ कहते हैं। यह सिर्फ तथ्यों की वजह से नहीं, बल्कि अपने **एकतरफा (monological) रूप** के कारण खतरनाक है जो छात्रों की आलोचनात्मक चेतना और बदलाव की क्षमता खत्म कर देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Opposite-Effect Confusion',
@@ -1420,17 +1600,26 @@ const suite: CourseStudySuite = {
         topic: 'Habermas’s Three Validity Claims and Freirean Praxis',
         sourceAnchor: 'Habermas (1984), Vol. 1, Ch. 2; Freire (2000), Ch. 2',
         stem: 'Which logical formulation accurately captures **both** Habermas’s communicative validity conditions (`1984, Ch. 2`) and Freire’s definition of authentic *praxis* (`2000, Ch. 2`)?',
+        stemHi: 'कौन-सा तार्किक सूत्र Habermas की communicative validity शर्तों (`1984, Ch. 2`) और Freire के सच्चे *praxis* (`2000, Ch. 2`) **दोनों** को सटीक व्यक्त करता है?',
         options: [
           '(CommunicativeAct(u) → (ClaimsTruth(u) ∧ ClaimsRightness(u) ∧ ClaimsSincerity(u))) ∧ (AuthenticPraxis(a) ↔ (CriticalReflection(a) ∧ TransformativeAction(a)))',
           '(CommunicativeAct(u) → StrategicManipulation(u)) ∧ (AuthenticPraxis(a) ↔ Verbalism(a))',
           '(IdealSpeechSituation → CoercedConsensus) ∧ (BankingEducation → Conscientization)',
           '(AuthenticPraxis(a) → (Action(a) ∧ ¬Reflection(a))) ∧ (CommunicativeAct(u) → ¬Criticizable(u))',
         ],
+        optionsHi: [
+          '`(CommunicativeAct(u) → (ClaimsTruth(u) ∧ ClaimsRightness(u) ∧ ClaimsSincerity(u))) ∧ (AuthenticPraxis(a) ↔ (CriticalReflection(a) ∧ TransformativeAction(a)))` — यानी संवाद में तीन validity claims होते हैं और praxis में चिंतन व कर्म दोनों जुड़ते हैं।',
+          '`(CommunicativeAct(u) → StrategicManipulation(u)) ∧ (AuthenticPraxis(a) ↔ Verbalism(a))` — यानी संवाद चालाकी है और praxis सिर्फ कोरी बातें हैं।',
+          '`(IdealSpeechSituation → CoercedConsensus) ∧ (BankingEducation → Conscientization)` — यानी आदर्श संवाद दबाव से सहमति बनाता है और banking से चेतना आती है।',
+          '`(AuthenticPraxis(a) → (Action(a) ∧ ¬Reflection(a))) ∧ (CommunicativeAct(u) → ¬Criticizable(u))` — यानी praxis बिना चिंतन के कर्म है और संवाद की आलोचना नहीं हो सकती।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A cleanly unites Habermas’s three criticizable validity claims (`propositional truth, normative rightness, subjective sincerity`) with Freire’s definition of *praxis* as the inseparable unity of critical reflection and transformative action (`excluding mere verbalism or blind activism`).',
         teachingTakeaway:
           'In Unit 3, rationality (`redeemable validity claims`) and liberation (`reflection + action = praxis`) are mutually reinforcing conditions of non-coercive dialogue.',
+        explanationHi:
+          'पहला विकल्प Habermas के तीनों जांचे जा सकने वाले दावों (`truth, rightness, sincerity`) और Freire के *praxis* (`critical reflection + transformative action`) दोनों को एकदम सही जोड़ता है। Unit 3 में तर्कशीलता और मुक्ति एक-दूसरे को मजबूत करती हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Polar-Antonym Swap',
@@ -1457,17 +1646,26 @@ const suite: CourseStudySuite = {
         topic: 'The Counterfactual Status of Habermas’s Ideal Speech Situation',
         sourceAnchor: 'Habermas (1984), Theory of Communicative Action, Vol. 1, Ch. 2',
         stem: '**Assertion [A]:** Habermas’s *ideal speech situation* should not be dismissed merely because actual political parliaments and classrooms suffer from inequality and bias.\n**Reason [R]:** For Habermas, the ideal speech situation is not a naive empirical description of existing society, but a counterfactual pragmatic presupposition embedded in argumentation that enables us to diagnose distorted communication.',
+        stemHi: '**कथन [A]:** Habermas की *ideal speech situation* को सिर्फ इस आधार पर खारिज नहीं किया जाना चाहिए कि असली संसदों और कक्षाओं में असमानता व पक्षपात मौजूद हैं।\n**कारण [R]:** Habermas के लिए ideal speech situation मौजूदा समाज का कोई भोला-भाला वर्णन नहीं है, बल्कि तर्क-वितर्क में निहित एक counterfactual मानक अपेक्षा है जो हमें विकृत संवाद को पहचानने में मदद करती है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both [A] and [R] are true, and [R] directly explains [A]: precisely because the ideal speech situation is a **counterfactual normative presupposition** rather than an empirical report, real-world inequalities do not refute it—instead, it provides the critical standard by which those inequalities are exposed as communicative distortions.',
         teachingTakeaway:
           'Never confuse a **counterfactual critical norm** (`what genuine argumentation presupposes`) with a false empirical claim (`that real debates are already fair`).',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R], [A] की सीधी वजह है। चूंकि ideal speech situation एक **counterfactual critical norm** है, इसलिए असली दुनिया की असमानताएं इसे गलत साबित नहीं करतीं, बल्कि यही मानक उन असमानताओं की आलोचना करने का औजार देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory-Link Blindness',
@@ -1494,17 +1692,26 @@ const suite: CourseStudySuite = {
         topic: 'Distorted Dialogue and Anti-Oppressive Resistance in Indian Contexts',
         sourceAnchor: 'Unit 3 Suggested Readings: Ambedkar (2014); Mahasweta Devi (1990); Bama (2000); Udyoga Parva',
         stem: 'Consider the following analyses connecting Unit 3 resistance texts with Habermasian and Freirean frameworks:\nI. In *Annihilation of Caste* (`2014`), Ambedkar shows how graded caste exclusion destroys shared social endosmosis, structurally blocking the symmetrical community required for democratic dialogue.\nII. In Mahasweta Devi’s *Draupadi* (`1990`), Dopdi Mejhen’s refusal to be clothed and her defiant confrontation with Senanayak expose the violence masked by state strategic-bureaucratic rationality.\nIII. In *Udyoga Parva*, Draupadī endorses unquestioning silence toward royal injustice as the highest ideal of communicative action.\nWhich statements are correct?',
+        stemHi: 'Unit 3 के प्रतिरोध-पाठों को Habermas और Freire के ढांचे से जोड़ने वाले इन विश्लेषणों पर विचार करें:\nI. *Annihilation of Caste* (`2014`) में आंबेडकर दिखाते हैं कि श्रेणीबद्ध जातिगत बहिष्कार साझा सामाजिक संवाद (social endosmosis) को नष्ट कर देता है, जिससे लोकतांत्रिक संवाद के लिए जरूरी बराबरी वाला समुदाय बन ही नहीं पाता।\nII. महाश्वेता देवी की *Draupadi* (`1990`) में दोपदी मेझन का कपड़े पहनने से इनकार और सेनानायक से उसका निडर सामना राज्य की strategic-bureaucratic तर्कशीलता के पीछे छिपी हिंसा को बेनकाब करता है।\nIII. *Udyoga Parva* में द्रौपदी राजसी अन्याय के आगे बिना सवाल किए चुप रहने को communicative action का सर्वोच्च आदर्श मानती हैं।\nकौन-से कथन सही हैं?',
         options: [
           'I and III only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'I and II accurately capture Ambedkar’s critique of caste as anti-communicative segmentation (`2014`) and Dopdi Mejhen’s subaltern counter-speech (`Devi 1990`). Statement III is false: in *Udyoga Parva*, Draupadī forcefully counsels Yudhiṣṭhira against passive quietism, demanding moral and political accountability.',
         teachingTakeaway:
           'Across Ambedkar, Devi, and Draupadī in *Udyoga Parva*, resistance confronts the structural erasure of voice rather than submitting to sham peace.',
+        explanationHi:
+          'कथन I (आंबेडकर द्वारा जाति को संवाद-विरोधी विभाजन बताना) और कथन II (दोपदी मेझन का प्रतिरोधी स्वर) बिल्कुल सही हैं। कथन III गलत है क्योंकि *Udyoga Parva* में द्रौपदी चुप नहीं रहतीं, बल्कि अन्याय के सामने झूठी शांति का जोरदार विरोध करती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Quietist-Draupadī Inversion',
@@ -1531,17 +1738,26 @@ const suite: CourseStudySuite = {
         topic: 'Avoiding Verbalism and Authoritarianism in Freirean Dialogue',
         sourceAnchor: 'Paulo Freire (2000), Pedagogy of the Oppressed, Ch. 2; Freire & Shor (1987)',
         stem: 'Which nuance best shields Freire’s problem-posing dialogue (`Ch. 2, pp. 72–91`) from BOTH **empty verbalism** and **pedagogical laissez-faire**?',
+        stemHi: 'कौन-सी बारीकी Freire के problem-posing dialogue (`Ch. 2, pp. 72–91`) को **कोरे verbalism** और **लापरवाह pedagogical laissez-faire** दोनों से बचाती है?',
         options: [
           'Teachers must refuse to prepare course materials so that every classroom claim remains purely spontaneous opinion.',
           'Dialogue must permanently replace concrete social or political action so conflicts stay purely conversational.',
           'Educators should deposit anti-oppressive slogans into passive students using identical banking methods for noble ends.',
           'Educators unite disciplined intellectual authority (*without authoritarianism*) with dialogical co-investigation, keeping reflection tied inseparably to transformative *praxis*.',
         ],
+        optionsHi: [
+          'शिक्षकों को पाठ की कोई तैयारी नहीं करनी चाहिए ताकि कक्षा की हर बात पूरी तरह तात्कालिक राय बनी रहे।',
+          'संवाद को हमेशा के लिए ठोस सामाजिक-राजनीतिक कर्म की जगह ले लेनी चाहिए ताकि संघर्ष सिर्फ बातचीत तक रहें।',
+          'शिक्षकों को अच्छे उद्देश्य के लिए उसी banking तरीके से छात्रों के दिमाग में शोषण-विरोधी नारे भर देने चाहिए।',
+          'शिक्षक बिना तानाशाही किए अनुशासित बौद्धिक योग्यता (authority) को संवादपूर्ण सह-अन्वेषण से जोड़ते हैं और चिंतन को हमेशा बदलाव लाने वाले *praxis* से जोड़े रखते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Freire (`2000, Ch. 2`; `Freire & Shor 1987`) rejects three fatal errors alike: banking authoritarianism (`depositing even revolutionary slogans`), empty verbalism (`talk divorced from action`), and laissez-faire abdication (`abandoning rigorous knowledge`). Authentic dialogue requires **directiveness without domination** and **reflection wedded to *praxis***.',
         teachingTakeaway:
           'Freirean liberation never uses “banking” methods for progressive slogans, nor does it dissolve scholarly rigor into aimless chat.',
+        explanationHi:
+          'Freire (`2000, Ch. 2`; `Freire & Shor 1987`) तीन गलतियों से बचाते हैं: क्रांतिकारी नारों के लिए भी banking तरीका अपनाना, बिना कर्म की कोरी बातें (`verbalism`), और शिक्षक की तैयारी छोड़ देना (`laissez-faire`)। असली problem-posing शिक्षा में गंभीर बौद्धिक योग्यता और लोकतांत्रिक *praxis* साथ चलते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Laissez-Faire Facilitation Myth',
@@ -1570,6 +1786,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 1: Inquiry, Elenchus & Comparative Questioning',
         instruction:
           'Match each classical text, thinker, or term in Column A with its exact dialogical function in Column B.',
+        instructionHi:
+          'Column A के हर प्राचीन ग्रंथ, विचारक या शब्द को Column B के उसके सटीक संवाद-कार्य से मिलाइए।',
         columnAHeader: 'Thinker / Text / Term',
         columnBHeader: 'Methodological Role',
         pairs: [
@@ -1579,6 +1797,8 @@ const suite: CourseStudySuite = {
             right: 'Exposes false claims to wisdom among politicians, poets, and craftsmen',
             rationale:
               'Socrates (`pp. 21–22`) tests reputedly wise groups to discover that human wisdom lies in knowing one’s ignorance.',
+            rationaleHi:
+              'Plato की *Apology* में Delphic Oracle की जांच दिखाती है कि politicians, poets और craftsmen का ज्ञान-दावा अधूरा है और असली human wisdom अपनी अज्ञानता को जानना है।',
           },
           {
             id: 'm1_p2',
@@ -1586,6 +1806,8 @@ const suite: CourseStudySuite = {
             right: 'Formulates the “Problem of the Elenchus” and “say what you believe” rule',
             rationale:
               'Vlastos distinguishes formal inconsistency (`{p, q, r} ⊢ ⊥`) from constructive moral proof (`¬p`) and highlights sincerity.',
+            rationaleHi:
+              'Gregory Vlastos (`1991, pp. 1–20`) ’Problem of the Elenchus’ (`{p, q, r} ⊢ ⊥` बनाम `¬p`) और ईमानदारी के नियम (’say what you believe’) को स्पष्ट करते हैं।',
           },
           {
             id: 'm1_p3',
@@ -1593,6 +1815,8 @@ const suite: CourseStudySuite = {
             right: 'Productive epistemic perplexity stripping away arrogant certainty',
             rationale:
               'Unlike complacent ignorance (`amathia`), *aporia* clears space for genuine inquiry.',
+            rationaleHi:
+              'Aporia (`ἀπορία`) वह उपयोगी बौद्धिक उलझन है जो झूठे आत्मविश्वास को तोड़कर सच्ची खोज का रास्ता खोलती है।',
           },
           {
             id: 'm1_p4',
@@ -1600,6 +1824,8 @@ const suite: CourseStudySuite = {
             right: 'Arjuna’s moral crisis (*viṣāda*) initiating pupilage (*śiṣya*) and value clarification',
             rationale:
               'Contrasts crisis-initiated pedagogical dialogue with Socratic adversarial cross-examination.',
+            rationaleHi:
+              '*Bhagavad Gītā* (`Ch. 1–2`) में अर्जुन का नैतिक संकट (*viṣāda*) उन्हें शिष्य (*śiṣya*) बनाकर मूल्य-स्पष्टता के संवाद की ओर ले जाता है।',
           },
           {
             id: 'm1_p5',
@@ -1607,6 +1833,8 @@ const suite: CourseStudySuite = {
             right: 'Regressive *brahmodya* interrogation probing the Imperishable (*akṣara*)',
             rationale:
               'Gārgī presses Yājñavalkya across cosmic layers (`3.6, 3.8`) up to the unconditioned ground.',
+            rationaleHi:
+              '*Bṛhadāraṇyaka Upaniṣad* में याज्ञवल्क्य–गार्गी संवाद एक तीखा *brahmodya* है जो ब्रह्मांड के स्तरों से आगे बढ़कर अविनाशी *akṣara* तक पहुंचता है।',
           },
         ],
       },
@@ -1617,6 +1845,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 2: Ethical Encounter, Dialogical Self & Literary Polyphony',
         instruction:
           'Match each theorist or textual case in Column A with its defining dialogical concept in Column B.',
+        instructionHi:
+          'Column A के हर सिद्धांतकार या साहित्यिक प्रसंग को Column B की उसकी मुख्य संवाद अवधारणा से मिलाइए।',
         columnAHeader: 'Theorist / Textual Case',
         columnBHeader: 'Ethical or Psychological Concept',
         pairs: [
@@ -1626,6 +1856,8 @@ const suite: CourseStudySuite = {
             right: 'Direct, reciprocal presence (*Begegnung*) occurring in “the between”',
             rationale:
               'In *I and Thou* (`Ch. 4 & 8`), `I–Thou` transforms both self and other beyond instrumental categorization.',
+            rationaleHi:
+              'Martin Buber का `I–Thou` ’the between’ में होने वाली सीधी, पारस्परिक उपस्थिति (*Begegnung*) है जो दोनों को वस्तुकरण से ऊपर उठाती है।',
           },
           {
             id: 'm2_p2',
@@ -1633,6 +1865,8 @@ const suite: CourseStudySuite = {
             right: 'Experiencing, classifying, and instrumental use necessary for survival yet dangerous if hegemonic',
             rationale:
               'Human life requires `It` for science and tools, but modern alienation swells when `It` eclipses `Thou`.',
+            rationaleHi:
+              'Martin Buber का `I–It` जीवन और विज्ञान के लिए जरूरी व्यावहारिक उपयोग है, लेकिन जब यह सब पर हावी हो जाए तो अलगाव पैदा करता है।',
           },
           {
             id: 'm2_p3',
@@ -1640,6 +1874,8 @@ const suite: CourseStudySuite = {
             right: 'Dynamic society of internal and external *I*-positions across personal–cultural space',
             rationale:
               'Synthesizes William James’s `I/Me` with Bakhtinian polyphony to overcome the monological Cartesian ego.',
+            rationaleHi:
+              'Hubert Hermans (`2001`) William James और Bakhtin को जोड़कर self को internal व external *I*-positions का एक जीवंत समाज बताते हैं।',
           },
           {
             id: 'm2_p4',
@@ -1647,6 +1883,8 @@ const suite: CourseStudySuite = {
             right: 'Critique of caste/gender stereotyping via ethical criteria of valid speech',
             rationale:
               'Sulabhā exposes Janaka’s `I–It` objectification and demands equal intellectual encounter.',
+            rationaleHi:
+              '*Mahābhārata* का सुलभा–जनक संवाद जाति और लिंग की रूढ़ियों को तोड़ते हुए सार्थक, गैर-वस्तुकरण वाले भाषण के नैतिक नियम रखता है।',
           },
           {
             id: 'm2_p5',
@@ -1654,6 +1892,8 @@ const suite: CourseStudySuite = {
             right: 'Intensely internally dialogized confession anticipating an imagined other’s judgment',
             rationale:
               'Demonstrates why a single-narrator text can still be radically dialogical rather than monological.',
+            rationaleHi:
+              'Dostoevsky का *Notes from Underground* (`Bakhtin 1984`) दिखाता है कि एक अकेले वक्ता का कथन भी किसी काल्पनिक दूसरे के जवाब में गहराई से संवादपूर्ण हो सकता है।',
           },
         ],
       },
@@ -1664,6 +1904,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 3: Communicative Action, Liberation Pedagogy & Resistance',
         instruction:
           'Match each thinker or resistance text in Column A with its diagnostic or emancipatory contribution in Column B.',
+        instructionHi:
+          'Column A के हर विचारक या प्रतिरोध-पाठ को Column B के उसके आलोचनात्मक या मुक्तिदायी योगदान से मिलाइए।',
         columnAHeader: 'Thinker / Resistance Text',
         columnBHeader: 'Communicative / Liberating Insight',
         pairs: [
@@ -1673,6 +1915,8 @@ const suite: CourseStudySuite = {
             right: 'Communicative action oriented to mutual understanding via three validity claims',
             rationale:
               'Contrasts *Verständigung* (`truth, rightness, sincerity`) with strategic, success-maximizing manipulation.',
+            rationaleHi:
+              'Jürgen Habermas (`1984, Vol. 1, Ch. 2`) तीन validity claims (`truth, rightness, sincerity`) के जरिए आपसी समझ पर टिके communicative action को strategic चालाकी से अलग करते हैं।',
           },
           {
             id: 'm3_p2',
@@ -1680,6 +1924,8 @@ const suite: CourseStudySuite = {
             right: 'Counterfactual norm of coercion-free symmetry diagnosing distorted discourse',
             rationale:
               'Functions as a critical yardstick exposing where power blocks the unforced force of the better argument.',
+            rationaleHi:
+              'Ideal Speech Situation दबाव-मुक्त बराबरी का counterfactual मानक है जिसकी मदद से हम सत्ता द्वारा विकृत संवाद को पहचानते हैं।',
           },
           {
             id: 'm3_p3',
@@ -1687,6 +1933,8 @@ const suite: CourseStudySuite = {
             right: 'Problem-posing dialogue uniting reflection and action (*praxis*) against “narration sickness”',
             rationale:
               'Overcomes the banking teacher–student contradiction to foster critical *conscientização*.',
+            rationaleHi:
+              'Paulo Freire (`2000, Ch. 2`) ’narration sickness’ वाली banking पढ़ाई के खिलाफ चिंतन और कर्म (*praxis*) को जोड़ने वाला problem-posing dialogue देते हैं।',
           },
           {
             id: 'm3_p4',
@@ -1694,6 +1942,8 @@ const suite: CourseStudySuite = {
             right: 'Exposes caste as systemic blockage of associated life and democratic communication',
             rationale:
               'Demonstrates why graded hierarchy prevents the shared *Lifeworld* required for reciprocal reasoning.',
+            rationaleHi:
+              'B. R. Ambedkar (*Annihilation of Caste*) दिखाते हैं कि जाति व्यवस्था साझा सामाजिक जीवन और लोकतांत्रिक संवाद की बुनियाद को ही रोक देती है।',
           },
           {
             id: 'm3_p5',
@@ -1701,6 +1951,8 @@ const suite: CourseStudySuite = {
             right: 'Subaltern counter-speech and testimony shattering state and institutional monologue',
             rationale:
               'Illustrates how oppressed voices rupture false consensus and reclaim humanization through defiant witness.',
+            rationaleHi:
+              'महाश्वेता देवी (*Draupadi*) और बामा (*Karukku*) हाशिये के स्वर और गवाही के जरिए राज्य व संस्थाओं के एकतरफा एकालाप को तोड़ती हैं।',
           },
         ],
       },
@@ -1715,6 +1967,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Explain why Socrates in Plato’s *Apology* (`pp. 21–22, 31, 35`) describes himself as a “gadfly” to Athens and declares that “the unexamined life is not worth living.”',
+        questionHi:
+          'समझाइए कि Plato की *Apology* (`pp. 21–22, 31, 35`) में Socrates खुद को Athens का “gadfly” क्यों कहते हैं और यह घोषणा क्यों करते हैं कि “the unexamined life is not worth living”।',
         keyTermsToInclude: [
           'Delphic Oracle',
           'Human wisdom (ἀνθρωπίνη σοφία)',
@@ -1728,6 +1982,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Plato’s *Apology* (`pp. 21–22, 31, 35`), Socrates defends his practice of relentless public questioning not as subversive sophistry, but as an indispensable moral service to Athens. Prompted by the Delphic Oracle’s statement that no one is wiser than him, Socrates cross-examines politicians, poets, and craftsmen (`pp. 21–22`). Each fails in a distinct way: politicians lack rational grounding for their claims, poets compose through inspiration without understanding their own works, and craftsmen falsely extrapolate genuine technical skill into authority over “the greatest matters.” Socrates concludes that **human wisdom (`ἀνθρωπίνη σοφία`)** consists simply in refusing to pretend to know what one does not know.\n\nFrom this epistemic humility follows his ethical vocation. At `p. 31`, Socrates likens Athens to a large, noble, yet sluggish horse in need of a **gadfly** to sting it awake—urging citizens to examine their souls and prioritize virtue (`ἀρετή`) over wealth or reputation. Consequently, after conviction (`p. 35`), he refuses to purchase exile through silence: for a rational being, **the unexamined life (`ἀνεξέταστος βίος`) is not worth living**, because dialogical self-examination is what transforms mere biological survival into an ethically coherent human life.',
+        simpleAnswerHi:
+          'सीधे मुख्य बिंदु से शुरुआत करें: Socrates के लिए सवाल-जवाब (*elenchus*) कोई फालतू बहस नहीं, बल्कि Athens के प्रति उनका नैतिक और नागरिक कर्तव्य है। Delphic Oracle की जांच (`pp. 21–22`) में तीनों वर्गों का अलग-अलग फेल होना जरूर दिखाएं — politicians के पास असली ज्ञान नहीं है, poets समझ के बजाय प्रेरणा से रचते हैं, और craftsmen अपनी सीमित तकनीकी कला को ही सब कुछ जानने का भ्रम मान बैठते हैं, जबकि Socrates अपनी अज्ञानता जानते हैं। इसी वजह से वे खुद को Athens रूपी आलसी घोड़े को जगाने वाली ’gadfly’ (`p. 31`) कहते हैं और सजा के बाद भी चुप न रहकर बताते हैं (`p. 35`) कि रोज सद्गुण और आत्म-परीक्षण के बिना मानव जीवन जीने योग्य नहीं है।',
         examinerNote:
           'Reward answers that accurately distinguish why *each* of the three classes (`politicians, poets, craftsmen`) fails the Delphic test rather than treating them uniformly.',
         sourceAnchor: 'Plato (1997), Apology (Cooper & Hutchinson, pp. 21–22, 31, 35)',
@@ -1740,6 +1996,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'Reconstruct Gregory Vlastos’s analysis of the Socratic *elenchus* (`1991, pp. 1–20`), highlighting the “say what you believe” rule and the “Problem of the Elenchus.”',
+        questionHi:
+          'Gregory Vlastos के Socratic *elenchus* (`1991, pp. 1–20`) के विश्लेषण को प्रस्तुत कीजिए, जिसमें “say what you believe” नियम और “Problem of the Elenchus” को खास तौर पर उभारिए।',
         keyTermsToInclude: [
           'Standard elenchus',
           'Say what you believe rule',
@@ -1755,6 +2013,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Socratic Studies* (`1991, pp. 1–20`), Gregory Vlastos provides a rigorous analytical reconstruction of **Socratic *elenchus*** (`ἔλεγχος`), showing how cross-examination functions as both a logical test and a moral discipline.\n\n### 1. Structure of the Standard Elenchus\nVlastos breaks standard *elenchus* into four sequential steps: **(1)** the interlocutor asserts a substantive moral thesis `p` (e.g., an unexamined definition of courage or justice); **(2)** Socrates does not counter-lecture from external axioms, but elicits the interlocutor’s agreement to auxiliary premises `q` and `r`; **(3)** Socrates demonstrates—and secures the interlocutor’s concession—that `q` and `r` logically entail `¬p` (`q ∧ r ⊢ ¬p`); and **(4)** Socrates concludes that `p` has been refuted and `¬p` stands confirmed.\n\n### 2. The “Say What You Believe” Constraint\nCrucially, Vlastos highlights Socrates’ strict psychological rule: the interlocutor must **“say what you believe.”** Unlike **eristic** (`ἐριστική`), where debaters adopt arbitrary hypothetical premises simply to win an argument, *elenchus* demands existential sincerity. Because `p, q, r` belong to the speaker’s actual worldview, the contradiction exposes an incoherence inside the interlocutor’s own moral life—making refutation a transformative spur toward self-knowledge rather than a parlor trick.\n\n### 3. The “Problem of the Elenchus” and Vlastos’s Solution\nHere Vlastos identifies a sharp logical difficulty (`the Problem of the Elenchus`): strictly speaking, proving `q ∧ r ⊢ ¬p` alongside `p` establishes only that the **set `{p, q, r}` is inconsistent (`⊢ ⊥`)**. Pure deductive logic cannot reveal *which* member of the set is false—perhaps `p` is true and `q` or `r` should be abandoned! Yet in dialogues such as the *Gorgias* and *Apology*, Socrates treats elenctic survival as proving positive moral truths (`e.g., that doing injustice is worse than suffering it`).\n\nTo bridge this deductive gap, Vlastos argues that Socrates relies on a bold substantive assumption: **every human moral agent already holds true moral beliefs within their belief-system that conflict with any false moral thesis `p`, whereas a true moral thesis can withstand indefinite elenctic testing without generating contradiction**. Although critics debate whether Socrates holds this strong coherence assumption or remains purely fallibilist (`proving only provisional inconsistency`), Vlastos’s analysis remains the benchmark account of how Socratic dialogue marries logical rigor with ethical transformation.',
+        simpleAnswerHi:
+          'सबसे पहले Vlastos द्वारा बताए गए standard *elenchus* के चार चरण साफ लिखें: (1) वक्ता कोई नैतिक दावा `p` रखता है, (2) वह `q` और `r` को भी मानता है, (3) Socrates दिखाते हैं कि `q ∧ r ⊢ ¬p`, और (4) `p` खारिज माना जाता है। इसके बाद ’say what you believe’ नियम का महत्व समझाएं — यही ईमानदारी की शर्त *elenchus* को सिर्फ जीत-हार वाली *eristic* से अलग करके व्यक्ति के असली जीवन की परीक्षा बनाती है। फिर **Problem of the Elenchus** को सटीक तार्किक रूप में रखें: शुद्ध तर्क से सिर्फ `{p, q, r} ⊢ ⊥` (असंगति) साबित होती है, यह नहीं कि `p` ही गलत है। आखिर में Socrates की वह अतिरिक्त मान्यता बताएं (कि हर झूठा नैतिक विश्वास इंसान के भीतर मौजूद सच्चे नैतिक विश्वासों से टकराता है) और इस पर उठने वाली आपत्ति का संक्षिप्त मूल्यांकन करें।',
         examinerNote:
           'Award full credit for explicitly stating `{p, q, r} ⊢ ⊥` vs. `¬p` and clearly distinguishing *elenchus* from *eristic*.',
         sourceAnchor: 'Gregory Vlastos (1991), Socratic Studies, pp. 1–20',
@@ -1767,6 +2027,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Distinguish between Martin Buber’s primary words `I–Thou` and `I–It` (`I and Thou, Ch. 4 & Ch. 8`), and explain why `I–It` is both indispensable and dangerous.',
+        questionHi:
+          'Martin Buber के प्राथमिक शब्दों `I–Thou` और `I–It` (*I and Thou*, `Ch. 4 & Ch. 8`) के बीच अंतर स्पष्ट कीजिए, और बताइए कि `I–It` एक साथ अपरिहार्य (indispensable) और खतरनाक क्यों है।',
         keyTermsToInclude: [
           'Grundworte (Primary Words)',
           'Begegnung (Encounter / Presence)',
@@ -1780,6 +2042,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *I and Thou* (`1970, Ch. 4 [pp. 45–53] & Ch. 8 [pp. 80–88]`), Martin Buber rejects the premise of an isolated, self-contained ego. Human existence is spoken through two **primary word-pairs (`Grundworte`)**: **`I–Thou`** and **`I–It`**, and the “I” itself changes qualitatively depending on which word it speaks.\n\nIn **`I–It`**, the subject stands at a detached distance, experiencing, classifying, and using entities within causal space and past time—whether analyzing a tree’s timber value or reducing a fellow citizen to a bureaucratic number. In **`I–Thou`**, by contrast, one enters immediate, unmediated **encounter (`Begegnung`)** in **“the between” (`das Zwischen`)**, addressing the other in whole-hearted reciprocity rather than as an instrument or category.\n\nCrucially, Buber does **not** condemn `I–It` as inherently evil. Human beings cannot survive, build tools, or practice science without `It`-ordering, and every `Thou` inevitably lapses back into `It` when reflected upon (`Ch. 4`). The existential crisis diagnosed in `Ch. 8` arises only when **`I–It` expands into absolute dominance**, colonizing institutions and personal relationships until human beings forget how to encounter one another as `Thou`.',
+        simpleAnswerHi:
+          'शुरुआत Buber के मूल सिद्धांत से करें: कोई अकेला, रिश्ते से पहले का `I` नहीं होता; हम हमेशा या तो `I–Thou` बोलते हैं या `I–It`, और उसी से हमारा `I` बदलता है। फिर दोनों का अंतर स्पष्ट करें — `I–Thou` सीधी, पारस्परिक और संपूर्ण उपस्थिति (*Begegnung*) है, जबकि `I–It` दूरी से अनुभव करने, वर्गीकृत करने और उपयोग करने का नजरिया है। अंत में `I–It` की दोहरी भूमिका समझाएं: यह ’पाप’ या अपने आप में बुरा नहीं है क्योंकि इसके बिना विज्ञान, भाषा और जीवन-निर्वाह असंभव है; खतरा तब पैदा होता है जब आधुनिक दुनिया में `I–It` सब कुछ निगलकर इंसान के `I–Thou` बोलने की क्षमता ही खत्म कर दे।',
         examinerNote:
           'Guard against the common error of calling `I–It` “sinful” or reducing `I–Thou` to inner subjective feeling.',
         sourceAnchor: 'Martin Buber (1970), I and Thou, Ch. 4 & Ch. 8',
@@ -1792,6 +2056,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200 words',
         question:
           'Critically examine how Martin Buber’s ethics of encounter (`I and Thou`) and Hubert Hermans’s Dialogical Self Theory (`2001`) illuminate dialogue, monologue, and inner conflict in classical and literary texts such as *Mahābhārata* (`Sulabhā–Janaka`), Dostoevsky’s *Notes from Underground*, and the *Bhagavad Gītā*.',
+        questionHi:
+          'आलोचनात्मक परीक्षण कीजिए कि Martin Buber की ethics of encounter (*I and Thou*) और Hubert Hermans की Dialogical Self Theory (`2001`) *Mahābhārata* (`Sulabhā–Janaka`), Dostoevsky के *Notes from Underground*, और *Bhagavad Gītā* जैसे ग्रंथों में संवाद, एकालाप और आंतरिक संघर्ष को कैसे प्रकाशित करते हैं।',
         keyTermsToInclude: [
           'I–Thou vs. I–It',
           'Dialogical Self Theory',
@@ -1811,6 +2077,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### Introduction: From External Refutation to Ethical and Inner Dialogue\nWhile classical Socratic inquiry treats dialogue primarily as a method for testing propositional consistency, Unit 2 of *On Dialogue and its Application* shifts focus to **how dialogue constitutes moral personhood and inner consciousness**. Through **Martin Buber’s *I and Thou*** (`1970, Ch. 4 & Ch. 8`) and **Hubert J. M. Hermans’s *Dialogical Self Theory*** (`2001`), dialogue ceases to be a mere conversational technique and becomes the fundamental architecture of both **interpersonal ethics** and **intrapsychic reflection**. When applied to the *Mahābhārata* (`Sulabhā–Janaka`), Dostoevsky’s *Notes from Underground* (`via Bakhtin 1984`), and the *Bhagavad Gītā* (`Devarakonda 2025`), these two frameworks yield a sharp diagnostic criterion distinguishing **authentic polyphonic encounter** from **disguised monologue**.\n\n### 1. Martin Buber: Dialogue as Ethical Encounter (`I–Thou` vs. `I–It`)\nIn *I and Thou* (`Ch. 4, pp. 45–53; Ch. 8, pp. 80–88`), Martin Buber rejects the Cartesian myth of a solitary “I” existing prior to relation. Instead, the “I” comes into being only by speaking one of two primary word-pairs (`Grundworte`): **`I–It`** or **`I–Thou`**. In the `I–It` mode, a subject experiences, classifies, predicts, and uses objects situated within past time and causal space. Though `I–It` is indispensable for science, governance, and survival, it cannot grasp a person’s living uniqueness; it knows only categories (`caste, rank, gender, utility`).\n\nBy contrast, **`I–Thou`** names an immediate, mutual **encounter (`Begegnung`)** taking place in **“the between” (`das Zwischen`)**—an irreducible relational space belonging solely to neither speaker. Buber’s diagnostic in Chapter 8 warns that modern alienation arises when `I–It` expands beyond its legitimate instrumental sphere and reduces human beings into manipulable functions. True dialogue, therefore, requires **turning toward the other (`Umkehr`)** without reducing them to pre-assigned stereotypes.\n\n### 2. Hubert Hermans: The Polyphonic Dialogical Self\nWhereas Buber focuses primarily on the interpersonal *between*, psychologist **Hubert J. M. Hermans** (`2001, Culture & Psychology, 7(3), 243–281`) brings dialogue inside the structure of identity itself. Synthesizing **William James’s** distinction between the knowing `I` and known `Me` with **Mikhail Bakhtin’s** (`1984`) analysis of the **polyphonic novel** in Dostoevsky, Hermans replaces the centralized Cartesian commander with a **dynamic multiplicity of relatively autonomous *I*-positions** moving across an imaginal and cultural landscape.\n\nCrucially, Hermans dissolves the rigid boundary between “inner psyche” and “outer society.” The dialogical self contains both **internal positions** (`I-as-philosopher`, `I-as-child`, `I-as-doubter`) and **external positions** (`my teacher’s voice in me`, `my culture’s moral expectation`). Because these positions converse, agree, clash, or suppress one another, **power asymmetry and monologization** can occur *within* the mind just as visibly as in politics—whenever one dominant position silences rival standpoints.\n\n### 3. Application I: Sulabhā–Janaka (*Mahābhārata*) as Critique of `I–It` Monologism\nThe *Mahābhārata*’s **Sulabhā–Janaka** dialogue (`Brockington 1998`) offers a striking classical illustration of how two speakers exchanging words can still fail Buberian dialogue until objectification is confronted. King Janaka, proud of his reputation as an enlightened sovereign-renouncer, responds to the wandering female ascetic Sulabhā by categorizing her through fixed **`I–It` social coordinates**—questioning her caste, her gender, her ascetic stage of life, and her propriety in entering his royal hall. Even while speaking about detachment, Janaka addresses her as a suspect object within hierarchical classification.\n\nSulabhā dismantles Janaka’s monological posture by articulating rigorous **ethical conditions of speech**: genuine communication requires clarity, appropriateness, non-hostility, and recognizing that consciousness (`ātman`) cannot be reduced to bodily or gender markers. By refusing Janaka’s `I–It` framing, Sulabhā forces the king out of royal self-display into **accountable `I–Thou` reciprocity**—demonstrating that authentic dialogue is measured by whether one permits the other’s irreducible voice to unsettle one’s categories.\n\n### 4. Application II: Dostoevsky’s *Notes from Underground* & *Bhagavad Gītā* Counselling\nApplying Bakhtin (`1984`) and Hermans (`2001`) further refines the literary distinction between **monologue** and **dialogue**, proving that the number of physical speakers on a page is a misleading guide. Dostoevsky’s *Notes from Underground* features a solitary first-person narrator, yet Bakhtin shows it to be intensely **internally dialogized**: every bitter clause of the Underground Man anticipates, mocks, and defends itself against an imagined interlocutor’s sneer (`double-voiced discourse`). Through a Hermansian lens, the Underground Man exemplifies a **trapped, polarized dialogical self**—consumed by hostile external *I*-positions (`society’s judging gaze`) yet incapable of trusting real `I–Thou` encounter.\n\nConversely, *Bhagavad Gītā* Chapters 1–2 (`Devarakonda 2025`) dramatizes how warring *I*-positions—Arjuna-as-warrior, Arjuna-as-compassionate-kinsman, Arjuna-as-terrified-mortal—can move from paralyzing dissonance toward integration. Rather than obliterating Arjuna’s agency through coercive monologue, Kṛṣṇa provides a **dialogical philosophical counselling space** that clarifies Arjuna’s competing commitments (`svadharma`, non-attached action, existential perspective), enabling him to synthesize a coherent, responsible stance.\n\n### 5. Critical Evaluation and Synthesis\nA fair evaluation must note two potential limits. First, critics such as Emmanuel Levinas worry that Buber’s emphasis on `I–Thou` “reciprocity” may understate the asymmetric vulnerability of the marginalized other—a concern echoed in Unit 3 when structural power blocks equal encounter. Second, applying modern psychological vocabulary (`Hermans 2001`) to ancient Sanskrit epics risks anachronism if one mistakes heuristic models for historical claims about ancient authors’ intentions. Yet, kept disciplined, **Buber and Hermans form an essential dialectical pair**: Buber guards the **ethical sanctity of the interpersonal “between”** against `I–It` reduction, while Hermans maps the **inner polyphonic negotiation** by which human selves assimilate, resist, and transform cultural voices. Together, they establish that whether in an ancient royal court, a nineteenth-century confession, or a modern counselling room, **monologue occurs whenever one voice denies the other’s right to answer back—and authentic dialogue begins the moment that answer is genuinely heard.**',
+        simpleAnswerHi:
+          'प्रस्तावना में Unit 1 की तार्किक जांच से Unit 2 की नैतिक और भीतरी संवाद-समझ की ओर बदलाव रखें। पहले **Buber** (`1970, Ch. 4 & 8`) का `I–Thou` बनाम `I–It` सिद्धांत और फिर **Hermans** (`2001`) की Dialogical Self Theory (William James + Bakhtin की polyphony, internal और external *I*-positions) स्पष्ट करें। इसके बाद इन्हें पाठों पर लागू करें: *Sulabhā–Janaka* में सुलभा राजा जनक के जाति/लिंग वाले `I–It` वस्तुकरण को तोड़कर बराबरी वाले संवाद की मांग करती हैं; Dostoevsky के *Notes from Underground* में एक अकेला वक्ता होते हुए भी पाठ भीतर से बेहद dialogical है; और *Bhagavad Gītā* में अर्जुन का भीतरी संघर्ष अलग-अलग *I*-positions के संवाद से सुलझता है। निष्कर्ष में इस मुख्य बिंदु पर जोर दें कि monologue या dialogue वक्ताओं की गिनती से नहीं, बल्कि दूसरे की आवाज के प्रति खुलेपन से तय होता है।',
         examinerNote:
           'Top-band essays clearly articulate why speaker count (`1 speaker in Dostoevsky vs. 2 in Sulabhā–Janaka`) does NOT determine monologue vs. dialogue, and integrate both Buber and Hermans seamlessly across the prescribed texts.',
         sourceAnchor: 'Buber (1970), Ch. 4 & 8; Hermans (2001); Brockington (1998); Bakhtin (1984); Devarakonda (2025)',
@@ -1823,6 +2091,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Contrast Paulo Freire’s “banking” concept of education with “problem-posing” education (`Pedagogy of the Oppressed, Ch. 2, pp. 72–91`), explaining the role of *conscientização* and *praxis*.',
+        questionHi:
+          'Paulo Freire की “banking” शिक्षा और “problem-posing” शिक्षा (*Pedagogy of the Oppressed*, `Ch. 2, pp. 72–91`) की तुलना कीजिए, और *conscientização* तथा *praxis* की भूमिका समझाइए।',
         keyTermsToInclude: [
           'Banking education',
           'Narration sickness',
@@ -1837,6 +2107,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 2 of *Pedagogy of the Oppressed* (`2000, pp. 72–91`), Paulo Freire exposes the **“banking” concept of education** as an instrument of oppression afflicted by **“narration sickness.”** Under the banking model, a knowing teacher-subject deposits static, compartmentalized facts into passive, empty student-objects who memorize and repeat without grasping reality critically. By severing knowledge from lived struggle, banking pedagogy trains learners to adapt passively to an unjust world rather than change it.\n\nAgainst this monological domestication, Freire proposes **problem-posing education**, grounded in authentic dialogue. Problem-posing pedagogy resolves the vertical teacher–student contradiction so both participate as **teacher-student and students-teachers** jointly investigating a shared, transformable world. Through this critical dialogue emerges ***conscientização* (`conscientization`)**—the awakening of critical consciousness by which oppressed learners decode structural domination not as fixed fate, but as a historical problem open to intervention. This process culminates in liberating ***praxis***, the inseparable unity of critical reflection and transformative action, avoiding both empty **verbalism** (`actionless talk`) and blind **activism** (`unreflective force`).',
+        simpleAnswerHi:
+          'सबसे पहले **banking education** (`Freire 2000, Ch. 2`) को परिभाषित करें — यह ऊपर से नीचे चलने वाली एकतरफा ’narration sickness’ है जिसमें शिक्षक सब कुछ जानने वाला कर्ता और छात्र खाली बर्तन बन जाते हैं, जिससे वे अन्याय को चुपचाप सहना सीखते हैं। इसके विपरीत **problem-posing education** में शिक्षक और छात्र के बीच का ऊंच-नीच वाला विरोध खत्म होता है और वे मिलकर साझा वास्तविकता पर सवाल उठाते हैं। अंत में दोनों प्रमुख शब्दों को सटीक लिखें: **conscientização** का अर्थ है सामाजिक-आर्थिक असमानताओं की आलोचनात्मक चेतना जगना, और **praxis** का मतलब केवल ’practice’ नहीं बल्कि **आलोचनात्मक चिंतन + रूपांतरकारी कर्म (`reflection + action`)** का अटूट मेल है।',
         examinerNote:
           'Ensure *praxis* is explicitly defined as uniting reflection and action rather than merely “practice.”',
         sourceAnchor: 'Paulo Freire (2000), Pedagogy of the Oppressed, Ch. 2 (pp. 72–91)',
@@ -1849,6 +2121,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'Explain Jürgen Habermas’s concepts of **communicative action** and the **ideal speech situation** (`1984, Vol. 1, Ch. 2`), and examine how caste, gender, and state violence (`Ambedkar, Mahasweta Devi, Bama`) expose situations of distorted dialogue.',
+        questionHi:
+          'Jürgen Habermas की **communicative action** और **ideal speech situation** (`1984, Vol. 1, Ch. 2`) की अवधारणाओं को समझाइए, और जांचिए कि जाति, लिंग और राज्य हिंसा (`Ambedkar, Mahasweta Devi, Bama`) विकृत संवाद की स्थितियों को कैसे उजागर करती हैं।',
         keyTermsToInclude: [
           'Communicative vs. strategic action',
           'Validity claims (truth, rightness, sincerity)',
@@ -1865,6 +2139,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Habermas: Communicative Rationality and the Ideal Speech Situation\nIn *The Theory of Communicative Action, Vol. 1* (`1984, Ch. 2, pp. 101–115`), **Jürgen Habermas** distinguishes **strategic action**—where actors treat others instrumentally to secure egocentric success via coercion, incentives, or manipulation—from **communicative action**, where participants coordinate plans through **mutual understanding (`Verständigung`)**. Every communicative speech act implicitly raises three criticizable **validity claims**: propositional **truth** (`objective world`), normative **rightness** (`shared social norms`), and subjective **sincerity** (`speaker truthfulness`).\n\nWhen any claim is challenged, rational argumentation counterfactually presupposes an **ideal speech situation**: a discourse condition in which all affected persons enjoy equal opportunity to speak, question, and challenge norms free from external violence or internal ideological coercion, allowing only “the unforced force of the better argument” to prevail. Crucially, this is a **counterfactual normative yardstick**, not a claim that real debates are already free of domination.\n\n### 2. Structural Distortions in Indian Philosophical and Literary Resistance\nApplying Habermas alongside Unit 3’s resistance texts reveals precisely where communication is **systematically distorted**:\n- **Caste Apartheid (`Ambedkar 2014; Omvedt 1994`):** In *Annihilation of Caste*, B. R. Ambedkar demonstrates that graded caste hierarchy destroys social “endosmosis” and associated life. Because caste denies equal moral standing and public voice *a priori*, it structurally violates the symmetry required for an ideal speech situation.\n- **State Violence & Subaltern Rupture (`Mahasweta Devi 1990`):** In Devi’s *Draupadi*, Senanayak represents cold **strategic-bureaucratic rationality** (`hunting and torturing Dopdi Mejhen as a mere target`). When Dopdi refuses clothing after custodial violence and confronts Senanayak naked (`“Counter me?”`), her defiant bodily speech shatters the state’s monological control—exposing the brutality concealed beneath legalistic order.\n- **Testimonial Counter-Speech (`Bama 2000`):** In *Karukku*, Bama exposes caste discrimination within Church and educational institutions, turning marginalized Dalit women’s lived testimony into **Freirean conscientized resistance** where institutional authority previously enforced silence.\n\n### 3. Critical Synthesis\nSome critics warn that Habermasian “consensus” can be weaponized to silence marginalized speakers as “uncivil.” Yet read critically alongside Ambedkar, Devi, and Freire, the **ideal speech situation diagnoses *why* elite forums are illegitimate**, validating disruptive counter-speech as the necessary struggle to establish genuine humanization and equal voice.',
+        simpleAnswerHi:
+          'पहले हिस्से में **Habermas** (`1984, Vol. 1, Ch. 2`) का अंतर स्पष्ट करें: **strategic action** स्वार्थी सफलता और चालाकी पर चलता है, जबकि **communicative action** तीन जांचे जा सकने वाले validity claims (`truth, rightness, sincerity`) से आपसी समझ बनाता है। यह भी साफ करें कि **ideal speech situation** कोई मौजूदा हकीकत नहीं बल्कि एक counterfactual मानक है जहां सिर्फ बेहतर तर्क की ताकत चले। दूसरे हिस्से में ठोस भारतीय पाठों से दिखाएं कि असली दुनिया में यह संवाद कैसे बाधित होता है: आंबेडकर (*Annihilation of Caste*) दिखाते हैं कि जाति साझा सामाजिक जीवन तोड़ती है, महाश्वेता देवी (*Draupadi*) राज्य की नौकरशाही हिंसा उजागर करती हैं, और बामा (*Karukku*) संस्थागत भेदभाव के खिलाफ गवाही देती हैं। निष्कर्ष में बताएं कि जब व्यवस्था ही आवाज दबा दे, तो प्रतिरोधी स्वर संवाद तोड़ते नहीं बल्कि सच्चे संवाद की मांग करते हैं।',
         examinerNote:
           'Reward precise integration of Habermas’s 3 validity claims with concrete textual analysis from Ambedkar, Devi, and Bama.',
         sourceAnchor: 'Habermas (1984), Vol. 1, Ch. 2; Ambedkar (2014); Mahasweta Devi (1990); Bama (2000)',

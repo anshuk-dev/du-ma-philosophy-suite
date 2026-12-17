@@ -180,6 +180,8 @@ const suite: CourseStudySuite = {
             'Duhem–Quine Holism & Probabilistic Laws (Godfrey-Smith 2016): Observations never confront an isolated hypothesis—they test a whole web of auxiliary assumptions and instruments, so a negative result never tells us deductively *which* premise is false. Moreover, statistical hypotheses (`e.g., “70% of radium atoms decay within X years”`) are logically compatible with any finite sample.',
           counterReply:
             'Popper shifts from *naive* to **methodological falsificationism**: scientists treat background knowledge as provisionally unproblematic and forbid *ad hoc* auxiliary rescues that fail to generate new testable predictions. Yet Godfrey-Smith (2016) concludes that rejecting *all* inductive support leaves Popper unable to explain why we rationally rely on well-corroborated theories for bridges, medicine, and future predictions.',
+          simpleSummaryHi:
+            'Popper का तर्क कहता है कि वैज्ञानिक नियम universal form ∀x(Fx → Gx) में होते हैं, जिन्हें कितने भी सकारात्मक उदाहरणों से verify नहीं किया जा सकता, लेकिन एक ही counter-instance (Fa ∧ ¬Ga) उन्हें modus tollens से deductively झूठा साबित (falsify) कर सकता है। इसलिए science की पहचान falsifiability है, और वैज्ञानिक प्रगति bold conjectures व severe refutation tests से होती है। Godfrey-Smith (2016) Duhem–Quine holism का objection उठाते हैं कि टेस्ट में अकेली hypothesis नहीं बल्कि auxiliary assumptions का पूरा पैकेज परखा जाता है; Popper methodological falsificationism अपनाकर जवाब देते हैं कि वैज्ञानिक पृष्ठभूमि को अस्थायी रूप से स्थिर मानकर ad hoc बचाव पर रोक लगाते हैं।',
         },
         {
           id: 'u1_a2',
@@ -198,6 +200,8 @@ const suite: CourseStudySuite = {
             'Irrationalism & Relativism Charge: If paradigms determine both what counts as a puzzle and what counts as a valid observation (`theory-ladenness`), then normal science looks closed-minded and revolutionary paradigm shifts look like non-rational religious conversions.',
           counterReply:
             'Alexander Bird (2004) shows that Kuhn’s appeal to **shared epistemic values** (accuracy, consistency, breadth of scope, simplicity, fruitfulness) plus concrete cognitive learning via **exemplars** preserves rational constraint across paradigms—even though those values guide judgment rather than acting as a mechanical decision algorithm.',
+          simpleSummaryHi:
+            'Kuhn इतिहास से दिखाते हैं कि हर बड़ा scientific paradigm शुरुआत से ही कई mismatches (anomalies) झेलता है; अगर वैज्ञानिक naive falsificationism मानकर पहली ही गड़बड़ पर paradigm छोड़ दें, तो कोई सिद्धांत कभी गहराई तक विकसित नहीं हो पाएगा। इसलिए normal science के दौरान paradigm के प्रति निष्ठा और focused puzzle-solving ही असली बड़ी खामियाँ पकड़ने की शर्त है, और paradigm सिर्फ गहरे crisis में बदलता है। Theory-ladenness से irrationalism या relativism के आरोप पर Alexander Bird (2004) दिखाते हैं कि Kuhn के shared epistemic values (accuracy, consistency, scope, simplicity, fruitfulness) तर्कसंगत तुलना को बनाए रखते हैं।',
         },
       ],
       technicalLexicon: [
@@ -207,6 +211,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Capability of being shown false by a possible observation',
           technicalMeaning:
             'A statement or theory is scientific iff it logically rules out at least one class of observable basic statements (`potential falsifiers`), exposing itself to refutation by *modus tollens*.',
+          simpleMeaningHi:
+            'Falsifiability (Demarcation Criterion) वह कसौटी है जिसके अनुसार कोई सिद्धांत तभी वैज्ञानिक माना जाएगा जब वह कम से कम ऐसे observable हालात बताए जो सच होने पर उसे modus tollens से गलत साबित कर दें (verifiability या inductivism से अलग)।',
           contrastTerm: 'Verifiability / Inductivism (Logical Positivism)',
           sourceAnchor: 'Godfrey-Smith (2016), pp. 104–124',
         },
@@ -216,6 +222,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Strengthening or backing up through trial',
           technicalMeaning:
             'A strictly non-inductive, backward-looking report measuring the severity and number of sincere falsification tests a theory has survived so far—without implying higher probability of future truth.',
+          simpleMeaningHi:
+            'Corroboration किसी सिद्धांत के अतीत का एक non-inductive रिपोर्ट कार्ड है जो बताता है कि उसने कितने कड़े falsification tests झेले हैं—यह भविष्य में उसके सच होने की probability या inductive confirmation नहीं बढ़ाता।',
           contrastTerm: 'Confirmation / Degree of Probability',
           sourceAnchor: 'Godfrey-Smith (2016), pp. 104–124',
         },
@@ -225,6 +233,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'From Greek paradeigma — pattern, model, or example',
           technicalMeaning:
             'Dual structure governing normal science: *(1) Disciplinary Matrix* (laws, models, shared values) and *(2) Exemplars* (canonical concrete problem-solutions training perception and puzzle-solving).',
+          simpleMeaningHi:
+            'Paradigm (Exemplar & Disciplinary Matrix) Kuhn की वह दोहरी संरचना है जो normal science को चलाती है: इसमें नियम-मूल्यों का Disciplinary Matrix और वे ठोस Exemplars (नमूना हल) शामिल हैं जो वैज्ञानिकों की नजर और puzzle-solving की आदत गढ़ते हैं।',
           contrastTerm: 'Axiomatic Theory / Research Programme',
           sourceAnchor: 'Bird (2004), pp. 61–74; Kuhn (1962)',
         },
@@ -234,6 +244,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Lacking a common standard of measurement',
           technicalMeaning:
             'The impossibility of translating or adjudicating rival paradigms through a fully neutral, shared observational language and fixed algorithmic rules, spanning semantic, perceptual, and methodological shifts.',
+          simpleMeaningHi:
+            'Incommensurability का मतलब है कि दो विरोधी paradigms की तुलना किसी पूरी तरह neutral observational भाषा या पक्के algorithmic पैमाने से नहीं हो सकती, क्योंकि उनके अर्थ, देखने के तरीके और मानदंड बदल जाते हैं।',
           contrastTerm: 'Cumulative Reduction / Theory-Neutral Observation',
           sourceAnchor: 'Bird (2004), pp. 61–74; Kuhn (1962)',
         },
@@ -388,6 +400,8 @@ const suite: CourseStudySuite = {
             'Pragmatic Defense (van Fraassen 1977 / Hempel): Perhaps *causal* asymmetry is merely contextual—in an engineered sundial built *specifically to cast a 10m shadow*, the desired shadow *explains* why the architect cut the pole to height h!',
           counterReply:
             'Even in the sundial case, the explanation runs *causally* via the architect’s *intentions and construction action* producing height `h`, NOT via the physical shadow backwards causing the pole! Thus causal/interventionist directionality (`Reutlinger 2017`) remains indispensable.',
+          simpleSummaryHi:
+            'Hempel का D-N model मानता है कि true universal law और initial conditions से किसी घटना का valid deduction ही explanation है। लेकिन दो मशहूर counterexamples इसे तोड़ देते हैं: पहला asymmetry (धूप और परछाई की लंबाई से खंभे की ऊँचाई deduct तो हो जाती है, पर परछाई ऊँचाई को explain नहीं करती) और दूसरा irrelevance (John के birth control pills लेने से उसका गर्भवती न होना deduct हो जाता है, पर गोलियाँ असल वजह नहीं हैं)। Sundial जैसे pragmatic बचाव (van Fraassen) के जवाब में भी ऊँचाई की असली वजह परछाई नहीं बल्कि निर्माता का इरादा और निर्माण-कार्य ही होता है—यानी explanation के लिए causal या counterfactual dependence जरूरी है।',
         },
         {
           id: 'u2_a2',
@@ -407,6 +421,8 @@ const suite: CourseStudySuite = {
             'Component-Force Realism: Newton’s and Coulomb’s laws do *not* claim to state total resultant motion; they state true *component* forces that always act universally and sum by vector addition (`F_net = Σ F_i`).',
           counterReply:
             'Cartwright argues that invisible “component forces” existing separately inside a single resultant acceleration are no longer Humean/Hempelian observable regularities—defending them requires treating *causal capacities* or *abstract models* as primary, still fatal to D-N’s regularity-law ontology.',
+          simpleSummaryHi:
+            'Nancy Cartwright की facticity dilemma कहती है कि D-N model को ऐसे laws चाहिए जो सच (literally true) भी हों और बड़े पैमाने पर explain भी करें, पर विज्ञान में ये दोनों गुण एक साथ नहीं मिलते। Phenomenological laws प्रयोग के असली आँकड़ों के बारे में सच होते हैं, पर बहुत सीमित जगह तक काम करते हैं; जबकि fundamental theoretical laws (जैसे Newton या Coulomb का नियम) बड़े क्षेत्र को जोड़ते हैं लेकिन केवल ceteris paribus (’जब कोई और ताकत दखल न दे’) की आदर्श शर्त पर, इसलिए असली जटिल दुनिया में वे literally false हो जाते हैं। Component-force realism के objection पर Cartwright कहती हैं कि अदृश्य component forces मान लेना Hempel और Hume के सीधा-सादा empirical law वाले ढाँचे से बाहर निकल जाना है।',
         },
       ],
       technicalLexicon: [
@@ -416,6 +432,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'That which explains (`explanans`) and that which is explained (`explanandum`)',
           technicalMeaning:
             'In D-N explanation, the *explanans* (true universal laws + antecedent conditions) deductively entails the *explanandum* sentence describing the phenomenon to be explained.',
+          simpleMeaningHi:
+            'Explanans & Explanandum D-N model के दो हिस्से हैं: explanans में सच्चे universal laws और शुरुआती हालात (antecedent conditions) होते हैं, जिनसे explanandum (वह घटना जिसे समझाना है) deductively निकलता है।',
           contrastTerm: 'Inductive–Statistical (I-S) Explanation',
           sourceAnchor: 'Hempel (1998), pp. 337–346',
         },
@@ -425,6 +443,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'One-way explanatory direction & non-contributing premises',
           technicalMeaning:
             'Twin defects of the D-N model: lawful deductions run symmetrically (`height ↔ shadow`) whereas explanation runs asymmetrically (`cause → effect`), and valid deductions can hide causally idle predicates (`hexed salt`).',
+          simpleMeaningHi:
+            'Explanatory Asymmetry & Irrelevance Hempel के D-N model की दो बड़ी खामियाँ हैं: deduction दोनों तरफ चल सकता है (ऊँचाई ↔ परछाई) पर explanation सिर्फ एक तरफ (cause → effect), और valid deduction में बेकार कारण (जैसे पुरुष का birth control pill लेना) भी घुस सकते हैं।',
           contrastTerm: 'Explanation–Prediction Symmetry Thesis',
           sourceAnchor: 'Salmon, “Scientific Explanation,” pp. 7–41',
         },
@@ -434,6 +454,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Physical mark-carrying trajectory vs. structural/mathematical dependence',
           technicalMeaning:
             'Salmon defines real causal processes by capacity to transmit marks/conserved quantities; Reutlinger (2017) adds non-causal explanations (`topological/equilibrium`) unified under counterfactual dependence.',
+          simpleMeaningHi:
+            'Causal Process (Mark Transmission) & Non-Causal Explanation में Salmon असली causal process की पहचान mark या conserved quantity आगे ले जाने की क्षमता से करते हैं (चलती परछाई जैसे pseudo-process से अलग), जबकि Reutlinger (2017) counterfactual dependence से mathematical/topological non-causal explanations को भी जोड़ते हैं।',
           contrastTerm: 'Pseudo-Process (e.g., Moving Shadow)',
           sourceAnchor: 'Salmon, pp. 7–41; Reutlinger (2017)',
         },
@@ -443,6 +465,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Appearance-level empirical rules vs. deep theoretical “other things equal” laws',
           technicalMeaning:
             'Phenomenological laws track real messy experimental curves truthfully but lack scope; fundamental laws unify widely yet hold only *ceteris paribus* in idealized isolation.',
+          simpleMeaningHi:
+            'Phenomenological vs. Fundamental Laws Cartwright का फर्क है: phenomenological laws असली जटिल प्रयोगों को सचमुच पकड़ते हैं पर सीमित होते हैं, जबकि fundamental laws बड़ा दायरा जोड़ते हैं लेकिन केवल आदर्श ceteris paribus हालत में।',
           contrastTerm: 'Universal True Covering Law (Hempel)',
           sourceAnchor: 'Cartwright (1980), pp. 159–163',
         },
@@ -574,6 +598,8 @@ const suite: CourseStudySuite = {
             'Mill–Ramsey–Lewis Best-System Humeanism: Laws are not *every* true ∀x(Fx → Gx), only those universal axioms appearing in the deductive system that best balances simplicity and strength—which preserves extensional Humean ontology without mysterious universals.',
           counterReply:
             'Dretske (1977) insists that tying lawhood to “what fits humanly simple deductive systems” makes objective nature dependent on systematizers’ tastes, and still leaves unexplained *why* an `F` *must* be `G` (`supporting counterfactuals and explaining individual instances`).',
+          simpleSummaryHi:
+            'Fred Dretske regularity theory (कि law सिर्फ ∀x(Fx → Gx) है) को extensionality के फर्क से काटते हैं: अगर F और H एक ही वस्तुओं के सेट को चुनते हैं (∀x(Fx ↔ Hx)), तो extensional logic में ∀x(Fx → Gx) से ∀x(Hx → Gx) हमेशा सच निकलेगा। लेकिन असली laws referentially opaque (intensional) होते हैं—co-extensive predicate बदलने से एक सच्चा law महज संयोग (accidental) बन सकता है—इसलिए laws वस्तुओं के बजाय universal properties के बीच का रिश्ता (F-ness → G-ness) हैं। Mill–Ramsey–Lewis के Best-System Humeanism पर Dretske जवाब देते हैं कि प्रकृति के objective नियमों को इंसानी सरलता या सिस्टम बनाने के स्वाद पर नहीं छोड़ा जा सकता।',
         },
         {
           id: 'u3_a2',
@@ -592,6 +618,8 @@ const suite: CourseStudySuite = {
             'Finks/Antidotes & Contingency of Physics: Masks and antidotes show a dispositional property P can receive stimulus S without manifesting M (`breaking strict entailment`), and physical laws like the inverse-square exponent intuitively seem metaphysically contingent.',
           counterReply:
             'Bird (2005) restricts basic dispositional essences to fundamental micro-level properties (or formulates *ceteris paribus* manifestation conditions) and applies Kripkean *a posteriori* necessity to dismiss apparent contingency as mere epistemic conceivability of distinct counterfeit properties.',
+          simpleSummaryHi:
+            'Alexander Bird दिखाते हैं कि Dretske और Armstrong के categoricalist model में N(F, G) का रिश्ता निष्क्रिय (inert) गुणों के बीच contingent होता है, जिससे यह रहस्य बना रहता है कि N(F, G) से जमीन पर ∀x(Fx → Gx) कैसे लागू होता है (Inference Problem)। Bird के dispositional essentialism में मूल प्राकृतिक गुण खुद सक्रिय potencies हैं जिनकी पहचान ही उनके stimulus-manifestation स्वभाव से बनती है, इसलिए □(Px ∧ Sx → Mx) सीधे modal elimination से हर संभावित दुनिया में universal law पैदा करता है। Finks और antidotes के objection पर Bird मूल micro-level properties (या ceteris paribus शर्तों) तक इस essence को सीमित रखकर जवाब देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -601,6 +629,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Coincidental universal pattern vs. law-governed necessity',
           technicalMeaning:
             'Both share the surface form `∀x(Fx → Gx)` (`gold spheres vs. uranium-235 spheres`), yet only nomic generalizations support counterfactuals, confirm inductively, explain instances, and resist co-extensive substitution.',
+          simpleMeaningHi:
+            'Accidental vs. Nomic Generalization का फर्क बताता है कि ’सभी सोने के गोले’ और ’सभी uranium-235 के गोले’ दोनों ∀x(Fx → Gx) जैसे दिखते हैं, पर सिर्फ nomic laws ही counterfactuals, induction, explanation और opacity को संभालते हैं।',
           contrastTerm: 'Naive Humean Regularity',
           sourceAnchor: 'Dretske (1977), pp. 248–268',
         },
@@ -610,6 +640,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sensitivity to property identity rather than mere object sets',
           technicalMeaning:
             'Law-contexts block free substitution of co-extensive predicates (`∀x(Fx ↔ Hx)`), proving laws relate *universals* (`F-ness → G-ness`) rather than object classes.',
+          simpleMeaningHi:
+            'Intensionality / Extensional Opacity of Laws का मतलब है कि law के वाक्यों में एक ही वस्तु-समूह वाले दूसरे predicate (∀x(Fx ↔ Hx)) को बदल देने से सच वाक्य गलत हो सकता है—जिससे साबित होता है कि laws वस्तुओं के नहीं बल्कि universals (F-ness → G-ness) के रिश्ते हैं।',
           contrastTerm: 'Extensional Transparency',
           sourceAnchor: 'Dretske (1977), pp. 248–268',
         },
@@ -619,6 +651,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Inert “whatness” vs. essentially active causal power',
           technicalMeaning:
             'Categoricalists treat fundamental properties as causally passive quiddities externally bound by contingent laws; Bird’s dispositionalism treats them as essentially active potencies whose causal roles fix laws.',
+          simpleMeaningHi:
+            'Categoricalism (Quiddity) vs. Dispositional Essentialism (Potency) दो विरोधी विचार हैं: categoricalists गुणों को निष्क्रिय मानकर बाहर से contingent law N(F, G) लगाते हैं, जबकि Bird के dispositionalism में गुण खुद सक्रिय potencies हैं जिनसे laws अपने आप तय होते हैं।',
           contrastTerm: 'Contingent Nomic Necessitation N(F, G)',
           sourceAnchor: 'Bird (2005), pp. 353–370',
         },
@@ -628,6 +662,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Difficulty defining `N` and deriving `∀x(Fx → Gx)` from `N(F, G)`',
           technicalMeaning:
             'Van Fraassen’s twin objections to Dretske/Armstrong: *what* is the contingent relation `N` (Identification), and *why* must `N(F, G)` logically force particulars to obey `∀x(Fx → Gx)` (Inference)?',
+          simpleMeaningHi:
+            'Inference & Identification Problems van Fraassen की दो तीखी आपत्तियाँ हैं: Dretske/Armstrong का contingent रिश्ता N आखिर है क्या (Identification), और वह अमूर्त रिश्ता N(F, G) जमीन की वस्तुओं पर ∀x(Fx → Gx) को logically कैसे लागू करता है (Inference)?',
           contrastTerm: 'Dispositional Necessity Derivation',
           sourceAnchor: 'Bird (2005), pp. 353–370',
         },
@@ -770,6 +806,8 @@ const suite: CourseStudySuite = {
             'Musgrave (2012) & Boyd (1983): Darwinian selection explains a *population-level* fact (`why our shelf contains only successful theories`), NOT the *individual* fact (`why THIS specific theory T keeps predicting novel observable events accurately tomorrow`).',
           counterReply:
             'Van Fraassen replies that asking “why does `T` get observables right?” insists on an inflationary metaphysical demand (*the assumption that every observable regularity must have a hidden unobservable cause*). Empiricists recognize that explanation stops at empirical adequacy without endorsing speculative metaphysics.',
+          simpleSummaryHi:
+            'Realists के No-Miracles Argument (कि सिद्धांत लगभग सच न हों तो उनकी लगातार सटीक भविष्यवाणियाँ चमत्कार होंगी) का जवाब Bas van Fraassen Darwinian selection की मिसाल से देते हैं। जैसे जीव अपने माहौल के अनुकूल इसलिए दिखते हैं क्योंकि कमजोर जीव खत्म हो जाते हैं, वैसे ही आज हमारे पास सफल वैज्ञानिक सिद्धांत इसलिए बचे हैं क्योंकि गलत भविष्यवाणी करने वाले सिद्धांत टेस्ट में फेल होकर बाहर फेंक दिए जाते हैं—इसके लिए unobservable entities को सच मानना जरूरी नहीं। Musgrave (2012) और Boyd (1983) टोकते हैं कि यह सिर्फ समूह (population) की बात बताता है, किसी एक सिद्धांत T की कामयाबी की वजह नहीं; van Fraassen जवाब देते हैं कि हर observable सफलता के पीछे कोई छुपी हुई वास्तविकता माँगना एक बेवजह की metaphysical जिद है।',
         },
         {
           id: 'u4_a2',
@@ -788,6 +826,8 @@ const suite: CourseStudySuite = {
             'Structural Realism (`Worrall 1982`) & Anti-Surrealism (`Park 2020`): What did Fresnel and Carnot preserve if not genuine *mathematical structure* reflecting reality? And isn’t denying real unobservables akin to “surrealism” (`accepting phenomena act *as if* atoms existed while denying atoms`)?',
           counterReply:
             'Stanford & Wray maintain that shared equations across bounded regimes still underdetermine radically different future ontologies (`unconceived alternatives`), and withholding belief in unobservables is disciplined epistemic modesty—not claiming *as-if* miracles—since empirical success tracks domain-restricted adequacy rather than final truth.',
+          simpleSummaryHi:
+            'P. Kyle Stanford (2000) और K. Brad Wray (2013) मिलकर realist के No-Miracles Argument और selective realism दोनों पर वार करते हैं। Stanford दिखाते हैं कि कोई गलत सिद्धांत भी सटीक भविष्यवाणियाँ दे सकता है अगर tested दायरों में उसके नतीजे असली सिद्धांत के साथ predictively similar हों, भले ही उसके unobservable posits गलत हों; वहीं Wray (2013) इतिहास से साबित करते हैं कि caloric, phlogiston और ether जैसे खारिज सिद्धांतों ने भी अपने गलत posits के दम पर genuine novel predictions दी थीं। Structural Realism (Worrall 1982) और Park (2020) के बचाव पर वे जवाब देते हैं कि समान गणितीय समीकरण भी भविष्य की अनदेखी (unconceived) ontologies को पूरी तरह तय नहीं करते।',
         },
       ],
       technicalLexicon: [
@@ -797,6 +837,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Accepting a theory strictly as true about observable phenomena',
           technicalMeaning:
             'The thesis that science aims at **empirical adequacy** (`truth regarding what is observable by unaided human senses`), treating theoretical assertions literally while remaining agnostic about unobservables.',
+          simpleMeaningHi:
+            'Constructive Empiricism & Empirical Adequacy van Fraassen का मत है कि विज्ञान का मकसद सिर्फ empirical adequacy (बिना मशीन की आँखों से दिखने वाली दुनिया के बारे में सच) है; यह unobservable बातों को literal मानता है पर उनके सच होने पर agnostic रहता है।',
           contrastTerm: 'Scientific Realism / Logical Positivism',
           sourceAnchor: 'van Fraassen (1998), pp. 1064–1087',
         },
@@ -806,6 +848,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Realism as the only non-miraculous explanation of scientific success',
           technicalMeaning:
             'An abductive argument claiming that unless successful mature theories are approximately true (and their theoretical terms refer), their sustained predictive accuracy would be an unbelievable cosmic miracle.',
+          simpleMeaningHi:
+            'No-Miracles Argument (NMA) & IBE वह abductive तर्क है कि अगर हमारे सफल वैज्ञानिक सिद्धांत लगभग सच न हों और उनके शब्द असली चीजों को न चुनें, तो उनकी लगातार सटीक भविष्यवाणियाँ एक असंभव चमत्कार होंगी।',
           contrastTerm: 'Darwinian Selection / Predictive Similarity',
           sourceAnchor: 'van Fraassen (1998); Stanford (2000); Musgrave (2012)',
         },
@@ -815,6 +859,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Overlap of empirical predictions without shared ontology',
           technicalMeaning:
             'The property whereby a false theory matches the observable predictions of the true theory across tested domains, enabling antirealists to explain individual theory success without truth.',
+          simpleMeaningHi:
+            'Predictive Similarity Stanford (2000) का विचार है कि एक गलत सिद्धांत भी अपने जाँचे गए दायरे में असली सिद्धांत जैसे observable नतीजे दे सकता है, जिससे antirealists बिना truth माने भी किसी एक सिद्धांत की सफलता समझा लेते हैं।',
           contrastTerm: 'Approximate Truth',
           sourceAnchor: 'Stanford (2000), pp. 266–284',
         },
@@ -824,6 +870,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Past theory falsity projecting future revision vs. preserving working/structural parts',
           technicalMeaning:
             'PMI infers current theories’ likely falsity from past successful failures (`caloric, ether`); selective/structural realists try saving only working posits or mathematical structures, which Wray (2013) audits via historical novel predictions.',
+          simpleMeaningHi:
+            'Pessimistic Meta-Induction (PMI) & Selective/Structural Realism की बहस में PMI पुराने सफल-पर-गलत सिद्धांतों (caloric, ether) के आधार पर आज के सिद्धांतों के गलत होने का अनुमान लगाता है, जबकि selective/structural realists केवल काम करने वाले हिस्सों या गणितीय structure को बचाने की कोशिश करते हैं।',
           contrastTerm: 'Wholesale Naive Realism',
           sourceAnchor: 'Wray (2013), pp. 1719–1729; Worrall (1982)',
         },
@@ -844,17 +892,26 @@ const suite: CourseStudySuite = {
         topic: 'Popper’s Falsificationism & Corroboration',
         sourceAnchor: 'Godfrey-Smith (2016), pp. 104–124',
         stem: 'According to Karl Popper (as discussed by Peter Godfrey-Smith, 2016), what does it mean when a bold scientific theory survives repeated, severe attempts at experimental refutation?',
+        stemHi: 'Karl Popper के अनुसार (जैसा Peter Godfrey-Smith, 2016 में चर्चा करते हैं), जब कोई bold scientific theory बार-बार होने वाले कड़े प्रयोगात्मक खंडन (refutation) के प्रयासों में टिक जाती है, तो इसका क्या मतलब होता है?',
         options: [
           'The theory has achieved a higher degree of corroboration, though it gains no inductive probability of being true in the future.',
           'The theory is inductively verified and therefore possesses higher Bayesian probability of truth.',
           'The theory is permanently immunized against future revision as a settled normal-science dogma.',
           'The theory converts from a conjectural universal generalization into a logically necessary truth.',
         ],
+        optionsHi: [
+          'सिद्धांत ने corroboration की ऊँची डिग्री हासिल कर ली है, हालांकि इससे भविष्य में उसके सच होने की कोई inductive probability नहीं बढ़ती।',
+          'सिद्धांत inductively verify हो गया है और इसलिए उसकी सच होने की Bayesian probability बढ़ जाती है।',
+          'सिद्धांत एक तयशुदा normal-science dogma के रूप में भविष्य के हर बदलाव से हमेशा के लिए सुरक्षित हो जाता है।',
+          'सिद्धांत एक conjectural universal generalization से बदलकर logically necessary truth बन जाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Popper insists that **corroboration** is strictly a backward-looking record of surviving severe tests, conferring zero inductive probability (`anti-inductivism`), whereas theories always remain fallible conjectures.',
         teachingTakeaway:
           'Never conflate Popperian **corroboration** (historical test-survival report) with **inductive confirmation / higher probability**.',
+        explanationHi:
+          'Popper जोर देते हैं कि corroboration केवल अतीत की एक रिपोर्ट है कि सिद्धांत ने कड़े टेस्ट झेले हैं; इसमें anti-inductivism के कारण भविष्य के सच होने की जरा भी inductive probability नहीं जुड़ती। सभी वैज्ञानिक सिद्धांत हमेशा fallible conjectures ही रहते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Inductivist Confusion Trap',
@@ -881,17 +938,26 @@ const suite: CourseStudySuite = {
         topic: 'Godfrey-Smith’s Critique of Popper',
         sourceAnchor: 'Godfrey-Smith (2016), “Popper’s philosophy of science: Looking ahead,” pp. 104–124',
         stem: 'In Peter Godfrey-Smith’s (2016) assessment of Popper’s philosophy of science, which critical tension exposes the limits of Popper’s purely non-inductive methodology?',
+        stemHi: 'Popper के philosophy of science पर Peter Godfrey-Smith (2016) के आकलन में कौन-सा महत्वपूर्ण तनाव Popper की पूरी तरह non-inductive methodology की सीमाएँ उजागर करता है?',
         options: [
           'Popper relied too heavily on Kuhnian exemplars when explaining how scientists choose instruments.',
           'Duhem–Quine holism shows tests hit theory-plus-auxiliary bundles, and denying induction leaves Popper unable to justify relying on corroborated theories for practical action.',
           'Popper claimed probabilistic hypotheses in quantum physics are more easily falsified than deterministic laws.',
           'Popper endorsed logical positivism’s verification principle for basic observation statements.',
         ],
+        optionsHi: [
+          'Popper ने उपकरण चुनने के वैज्ञानिक तरीके को समझाने में Kuhnian exemplars पर बहुत ज्यादा भरोसा किया।',
+          'Duhem–Quine holism दिखाता है कि टेस्ट सिद्धांत और auxiliary assumptions के पूरे बंडल पर लगते हैं, और induction को नकारने से Popper व्यावहारिक काम में corroborated सिद्धांतों पर भरोसा करना सही नहीं ठहरा पाते।',
+          'Popper ने दावा किया कि quantum physics की probabilistic hypotheses deterministic laws की तुलना में ज्यादा आसानी से falsify हो जाती हैं।',
+          'Popper ने basic observation statements के लिए logical positivism के verification principle का समर्थन किया।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Godfrey-Smith (2016) underscores two classic difficulties for Popper: **(1) Duhem–Quine holism** prevents isolated falsification of a single claim, and **(2) total anti-inductivism** cannot explain why it is rational to trust well-corroborated science for future engineering or prediction.',
         teachingTakeaway:
           'Godfrey-Smith admires Popper’s fallibilism and risky-test ethos while diagnosing his **holism vulnerability** and **pragmatic induction gap**.',
+        explanationHi:
+          'Godfrey-Smith (2016) Popper की दो बड़ी अड़चनें पकड़ते हैं: पहला, Duhem–Quine holism अकेले दावे के सीधे falsification को रोकता है; दूसरा, पूरी तरह anti-inductivism अपनाने के बाद यह समझाना मुश्किल हो जाता है कि पुल बनाने या दवा लेने में हम corroborated सिद्धांत पर ही क्यों भरोसा करें।',
         distractorAnalysis: {
           0: {
             trapName: 'Thinker-Swap Trap',
@@ -918,17 +984,26 @@ const suite: CourseStudySuite = {
         topic: 'Kuhn’s Normal Science & Anomalies',
         sourceAnchor: 'Bird (2004), pp. 61–74; Kuhn (1962)',
         stem: 'Consider the following Assertion [A] and Reason [R] regarding Thomas Kuhn’s model of science:\n\n**[A]:** During periods of normal science, scientists do not treat every mismatch between theoretical prediction and observation as a refutation of the reigning paradigm.\n**[R]:** According to Kuhn and Alexander Bird (2004), paradigms lack any shared standards of empirical accuracy until after a scientific revolution occurs.',
+        stemHi: 'Thomas Kuhn के विज्ञान मॉडल के बारे में निम्नलिखित Assertion [A] और Reason [R] पर विचार करें:\n[A]: Normal science के दौर में वैज्ञानिक सिद्धांत की भविष्यवाणी और अवलोकन के हर mismatch को मौजूदा paradigm का खंडन (refutation) नहीं मानते।\n[R]: Kuhn और Alexander Bird (2004) के अनुसार, किसी वैज्ञानिक क्रांति से पहले paradigms में empirical accuracy के कोई साझा मानदंड (standards) होते ही नहीं हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**[A] is true**: normal science treats mismatches as puzzles testing the scientist’s skill (or auxiliary error), not paradigm falsifications. **[R] is false**: far from lacking accuracy standards, normal science operates with *strict* shared standards of precision and puzzle-solving within the disciplinary matrix (`Bird 2004`).',
         teachingTakeaway:
           'Normal science resists falsification precisely *because* practitioners hold high confidence in a shared disciplinary matrix—NOT because standards are absent!',
+        explanationHi:
+          '[A] सही है क्योंकि normal science में mismatches को paradigm की हार नहीं बल्कि वैज्ञानिक के कौशल की पहेली (puzzle) या auxiliary गलती माना जाता है। लेकिन [R] गलत है क्योंकि normal science में accuracy के कड़े साझा मानदंड मौजूद रहते हैं—बल्कि उन्हीं पर गहरे भरोसे की वजह से paradigm तुरंत नहीं छोड़ा जाता।',
         distractorAnalysis: {
           0: {
             trapName: 'Relativist Caricature Acceptance',
@@ -955,17 +1030,26 @@ const suite: CourseStudySuite = {
         topic: 'Bird (2004) on Kuhn, Exemplars & Incommensurability',
         sourceAnchor: 'Bird (2004), “Kuhn and philosophy of science in the twentieth century,” pp. 61–74',
         stem: 'Evaluate the following statements in light of Alexander Bird’s (2004) analysis of Thomas Kuhn:\n\n**I.** Kuhn’s deepest notion of “paradigm” is the *exemplar*—concrete problem-solutions that train scientists’ pattern recognition and perception.\n**II.** Kuhnian incommensurability entails that rival paradigms cannot be rationally compared at all because scientists share zero epistemic values.\n**III.** Kuhn reconfigures scientific progress as an evolutionary growth in puzzle-solving capacity rather than convergence toward one fixed metaphysical truth.\n\nWhich of the above statements are correct?',
+        stemHi: 'Thomas Kuhn पर Alexander Bird (2004) के विश्लेषण की रोशनी में इन कथनों का मूल्यांकन करें:\nI. Kuhn का “paradigm” का सबसे गहरा अर्थ exemplar है—वे ठोस problem-solutions जो वैज्ञानिकों की pattern recognition और नजर को प्रशिक्षित करते हैं।\nII. Kuhnian incommensurability का मतलब है कि विरोधी paradigms की आपस में कोई तर्कसंगत तुलना हो ही नहीं सकती क्योंकि वैज्ञानिकों में कोई साझा epistemic values नहीं होते।\nIII. Kuhn वैज्ञानिक प्रगति को एक स्थिर metaphysical truth की ओर बढ़ने के बजाय puzzle-solving क्षमता के evolutionary विकास के रूप में देखते हैं।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I only',
           'I and III only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I',
+          'केवल I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**I is true** (`Bird 2004 stresses Kuhn’s cognitive exemplar insight`), and **III is true** (`Kuhn’s Darwinian analogy: progress *from*, not teleological convergence *toward*`). **II is false**: Kuhn explicitly appeals to shared epistemic values (`accuracy, consistency, scope, simplicity, fruitfulness`), so incommensurability means *no neutral algorithmic translation*, NOT zero rational comparability.',
         teachingTakeaway:
           'Separate **no neutral common measure (`incommensurability`)** from the extreme myth of **total incomparability**.',
+        explanationHi:
+          'कथन I सही है (Bird 2004 exemplars को Kuhn की सबसे गहरी cognitive देन बताते हैं) और III भी सही है (Kuhn की Darwinian तुलना: प्रगति ’किसी लक्ष्य की ओर’ नहीं बल्कि ’पीछे से आगे’ बढ़ने की है)। कथन II गलत है क्योंकि Kuhn accuracy, simplicity आदि साझा epistemic values के जरिए तर्कसंगत तुलना को मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Extreme Relativism Trap',
@@ -992,17 +1076,26 @@ const suite: CourseStudySuite = {
         topic: 'Logical Asymmetry & Holism in Falsification',
         sourceAnchor: 'Godfrey-Smith (2016), pp. 104–124',
         stem: 'In formal logical terms, Popper’s basic asymmetry rests on the contrast between `∀x(Fx → Gx)` and `∃x(Fx ∧ ¬Gx)`. When Duhem–Quine holism is introduced (`where a testable prediction P depends on hypothesis H together with auxiliary assumptions A₁ ∧ A₂`), what does a failed observation `¬P` deductively entail?',
+        stemHi: 'औपचारिक तर्क में Popper की बुनियादी asymmetry ∀x(Fx → Gx) और ∃x(Fx ∧ ¬Gx) के अंतर पर टिकी है। जब Duhem–Quine holism जुड़ता है (जहाँ testable prediction P, hypothesis H और auxiliary assumptions A₁ ∧ A₂ पर निर्भर है), तो असफल अवलोकन ¬P से deductively क्या निकलता है?',
         options: [
           '¬(H ∧ A₁ ∧ A₂), which is equivalent to ¬H ∨ ¬A₁ ∨ ¬A₂—leaving logic unable to pinpoint H alone as false.',
           '¬H unconditionally via pure modus tollens, provided A₁ and A₂ were corroborated earlier.',
           '¬H ∧ ¬A₁ ∧ ¬A₂, forcing scientists to discard both the core theory and all instruments simultaneously.',
           '∀x(Hx → ¬Px) by universal generalization from the single falsifying experiment.',
         ],
+        optionsHi: [
+          '¬(H ∧ A₁ ∧ A₂), जो ¬H ∨ ¬A₁ ∨ ¬A₂ के बराबर है—इसलिए तर्क अकेले H को गलत नहीं ठहरा सकता।',
+          'अगर A₁ और A₂ पहले corroborated थे, तो शुद्ध modus tollens से बिना शर्त ¬H निकलता है।',
+          '¬H ∧ ¬A₁ ∧ ¬A₂, जिससे वैज्ञानिकों को मुख्य सिद्धांत और सभी उपकरण एक साथ फेंकने पड़ते हैं।',
+          'अकेले falsifying प्रयोग से universal generalization द्वारा ∀x(Hx → ¬Px) निकलता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'From `(H ∧ A₁ ∧ A₂) → P` and `¬P`, *modus tollens* yields `¬(H ∧ A₁ ∧ A₂)`, which by De Morgan’s Law equals `¬H ∨ ¬A₁ ∨ ¬A₂`. Logic shows at least one conjunct failed, without specifying whether `H` or an auxiliary `Aᵢ` is to blame!',
         teachingTakeaway:
           'De Morgan’s Law applied to *modus tollens* (`¬(H ∧ A) ≡ ¬H ∨ ¬A`) is the exact formal engine of **Duhem–Quine holism**.',
+        explanationHi:
+          '(H ∧ A₁ ∧ A₂) → P और ¬P से modus tollens द्वारा ¬(H ∧ A₁ ∧ A₂) निकलता है, जो De Morgan’s Law से ¬H ∨ ¬A₁ ∨ ¬A₂ बनता है। इसका सीधा मतलब है कि कम से कम एक हिस्सा गलत है, पर सिर्फ तर्क से यह तय नहीं होता कि गलती H में है या किसी auxiliary Aᵢ में।',
         distractorAnalysis: {
           1: {
             trapName: 'Naive Isolation Fallacy',
@@ -1033,17 +1126,26 @@ const suite: CourseStudySuite = {
         topic: 'Hempel’s Deductive–Nomological (D-N) Schema',
         sourceAnchor: 'Hempel (1998), pp. 337–346',
         stem: 'In Carl Hempel’s (1998) Deductive–Nomological (`D-N`) model, if `L₁…Lᵣ` represent general laws, `C₁…Cₖ` represent particular antecedent conditions, and `E` describes the phenomenon to be explained, which condition is **violated** if `E` is validly deduced solely from true initial conditions `C₁ ∧ C₂` with `L₁` attached redundantly (`having no deductive role in deriving E`)?',
+        stemHi: 'Carl Hempel (1998) के Deductive–Nomological (D-N) model में, यदि L₁…Lᵣ सामान्य नियम हैं, C₁…Cₖ शुरुआती हालात हैं, और E समझाए जाने वाली घटना है, तो कौन-सी शर्त टूटती है जब E केवल सच्चे initial conditions C₁ ∧ C₂ से ही validly deduct हो जाए और L₁ बस फालतू में जुड़ा हो (E निकालने में उसकी कोई भूमिका न हो)?',
         options: [
           'The requirement of empirical testability of the explanandum.',
           'The requirement that at least one universal law must be essentially used in the derivation.',
           'The requirement of Inductive–Statistical (I-S) high probability.',
           'The requirement that the explanandum precedes the explanans chronologically.',
         ],
+        optionsHi: [
+          'Explanandum की empirical testability की शर्त।',
+          'यह शर्त कि derivation में कम से कम एक universal law का अनिवार्य (essential) उपयोग होना चाहिए।',
+          'Inductive–Statistical (I-S) में high probability की शर्त।',
+          'यह शर्त कि समय के क्रम में explanandum को explanans से पहले आना चाहिए।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Hempel (1998) specifies that the *explanans* must contain at least one universal law **essentially** required for deriving `E`—meaning the deduction of `E` would fail to remain valid if that law were deleted!',
         teachingTakeaway:
           'Hempel’s D-N model blocks trivial law-padding via the **essential-law condition** (`cannot derive E from C₁…Cₖ alone`).',
+        explanationHi:
+          'Hempel (1998) साफ शर्त रखते हैं कि explanans में कम से कम एक universal law ऐसा होना चाहिए जिसका E को deduct करने में अनिवार्य (essential) योगदान हो—यानी उस नियम को हटा देने पर deduction टूट जाए। यही शर्त बेकार law-padding को रोकती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Misplaced Testability Focus',
@@ -1070,17 +1172,26 @@ const suite: CourseStudySuite = {
         topic: 'Salmon’s Critique of D-N & Causal-Mechanical Model',
         sourceAnchor: 'Salmon, “Scientific Explanation,” pp. 7–41',
         stem: 'Why do Wesley Salmon’s famous counterexamples—such as explaining John’s non-pregnancy by his taking birth control pills, or deducing a flagpole’s height from the length of its shadow—refute Hempel’s D-N model?',
+        stemHi: 'Wesley Salmon के मशहूर counterexamples—जैसे John के birth control pills लेने से उसका गर्भवती न होना समझाना, या परछाई की लंबाई से खंभे (flagpole) की ऊँचाई निकालना—Hempel के D-N model को क्यों खारिज करते हैं?',
         options: [
           'They prove that universal physical laws like light propagation are logically inconsistent.',
           'They show that Hempel’s D-N arguments fail deductive validity.',
           'They satisfy every logical and truth condition of the D-N model while failing to identify genuine causal relevance and explanatory asymmetry.',
           'They prove that only deterministic laws, never statistical laws, can explain empirical events.',
         ],
+        optionsHi: [
+          'वे साबित करते हैं कि प्रकाश के चलने जैसे universal physical laws आपस में असंगत (inconsistent) हैं।',
+          'वे दिखाते हैं कि Hempel के D-N arguments में deductive validity नहीं होती।',
+          'वे D-N model की हर तार्किक और सच्चाई की शर्त पूरी करते हैं, फिर भी असली causal relevance और explanatory asymmetry पकड़ने में नाकाम रहते हैं।',
+          'वे साबित करते हैं कि केवल deterministic laws ही, न कि statistical laws, empirical घटनाओं को समझा सकते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both counterexamples are **deductively valid** and use **true laws + true initial conditions**, proving Hempel’s D-N conditions are **insufficient** for explanation because deduction misses **explanatory relevance** (`birth-control pills on a biological male`) and **causal asymmetry** (`pole → shadow, not shadow → pole`).',
         teachingTakeaway:
           'Salmon’s counterexamples attack D-N’s **sufficiency**: satisfying all D-N rules does not guarantee an actual explanation.',
+        explanationHi:
+          'ये दोनों counterexamples deductively valid हैं और सच्चे नियमों व हालात का इस्तेमाल करते हैं, फिर भी वे असली explanation नहीं देते। इससे साबित होता है कि Hempel की D-N शर्तें पर्याप्त (sufficient) नहीं हैं क्योंकि deduction न तो कारण की दिशा (asymmetry) पकड़ता है और न ही causal relevance।',
         distractorAnalysis: {
           0: {
             trapName: 'Truth-Value Overreach',
@@ -1107,17 +1218,26 @@ const suite: CourseStudySuite = {
         topic: 'Reutlinger (2017) on Explanation Beyond Causation',
         sourceAnchor: 'Reutlinger, A. (2017), “Explanation beyond causation?” Philosophy Compass 12(2)',
         stem: 'In Alexander Reutlinger’s (2017) survey *“Explanation beyond causation?”*, how does he account for seemingly **non-causal explanations** in science (such as Euler’s graph-theoretic explanation of why no walk crosses all seven bridges of Königsberg exactly once)?',
+        stemHi: 'Alexander Reutlinger (2017) अपने सर्वे “Explanation beyond causation?” में विज्ञान में दिखने वाले non-causal explanations (जैसे Königsberg के सात पुलों को एक बार में पार न कर पाने का Euler का graph-theoretic explanation) को कैसे समझाते हैं?',
         options: [
           'He dismisses them as mere mathematical proofs that cannot count as genuine scientific explanations.',
           'He reduces them to Wesley Salmon’s conserved-quantity physical mark transmissions.',
           'He returns to Hempel’s D-N covering-law model as the only framework broad enough for mathematics.',
           'He argues a counterfactual theory of explanation (`CTE`), generalizing interventionist dependence, can unify both causal and non-causal explanations.',
         ],
+        optionsHi: [
+          'वे इन्हें महज गणितीय सबूत कहकर खारिज करते हैं जो असली scientific explanations नहीं हो सकते।',
+          'वे इन्हें Wesley Salmon के conserved-quantity physical mark transmissions में बदल देते हैं।',
+          'वे Hempel के D-N covering-law model पर लौट जाते हैं क्योंकि वही गणित के लिए काफी बड़ा ढाँचा है।',
+          'वे तर्क देते हैं कि एक counterfactual theory of explanation (CTE), जो interventionist dependence को आगे बढ़ाती है, causal और non-causal दोनों explanations को एक सूत्र में जोड़ सकती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Reutlinger (2017) accepts **genuine non-causal explanations** (`mathematical/topological, equilibrium, symmetry`) and proposes a **monistic Counterfactual Theory of Explanation (`CTE`)** showing that even non-causal constraints answer *what-if-things-had-been-different* counterfactual questions!',
         teachingTakeaway:
           'Reutlinger (2017) extends **counterfactual dependence** beyond physical interventions to encompass **non-causal structural explanations**.',
+        explanationHi:
+          'Reutlinger (2017) गणितीय, topological और equilibrium जैसे असली non-causal explanations को स्वीकार करते हैं और उन्हें एक monistic Counterfactual Theory of Explanation (CTE) के नीचे लाते हैं, जहाँ ’अगर संरचना अलग होती तो क्या होता’ (what-if-things-had-been-different) वाला सवाल दोनों को जोड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Chauvinism Trap',
@@ -1144,17 +1264,26 @@ const suite: CourseStudySuite = {
         topic: 'Cartwright (1980) “The Truth Can’t Explain Much”',
         sourceAnchor: 'Cartwright, N. (1980), APQ 17, pp. 159–163',
         stem: 'Evaluate the following Assertion [A] and Reason [R] based on Nancy Cartwright’s (1980) *“The Truth Can’t Explain Much”*:\n\n**[A]:** Fundamental explanatory laws of physics (such as Newton’s law of universal gravitation) are literally false as universal descriptions of how real bodies actually move.\n**[R]:** Real bodies are almost always acted upon by multiple overlapping causes simultaneously, so fundamental laws describe only isolated *ceteris paribus* tendencies rather than actual resultant behaviors.',
+        stemHi: 'Nancy Cartwright (1980) के “The Truth Can’t Explain Much” के आधार पर Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A]: भौतिकी के fundamental explanatory laws (जैसे Newton का universal gravitation का नियम) असली पिंडों की वास्तविक गति के universal वर्णन के तौर पर literally false हैं।\n[R]: असली पिंडों पर लगभग हमेशा एक साथ कई कारण काम करते हैं, इसलिए fundamental laws वास्तविक परिणामी गति के बजाय केवल अलग-थलग ceteris paribus प्रवृत्तियाँ बताते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both **[A]** and **[R]** state Cartwright’s (1980) central thesis accurately, and **[R] explains [A]**: because actual bodies rarely experience one isolated force alone, a fundamental law expressing single-force behavior states literally what bodies *do not* actually do, gaining wide explanatory unification at the cost of literal descriptive truth.',
         teachingTakeaway:
           'Cartwright’s **facticity vs. explanatory power** trade-off directly attacks Hempel’s requirement that explanatory covering laws be strictly true.',
+        explanationHi:
+          '[A] और [R] दोनों Cartwright (1980) के मुख्य तर्क को सटीक रखते हैं और [R] सीधे [A] की वजह बताता है। चूँकि असली दुनिया में शायद ही कभी कोई एक अकेला बल काम करता है, इसलिए एक-बल वाले fundamental laws को literal universal सच मानने पर वे गलत ठहरते हैं—जो सीधे Hempel की सच्चे covering law वाली शर्त पर प्रहार है।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnect Trap',
@@ -1181,17 +1310,26 @@ const suite: CourseStudySuite = {
         topic: 'Salmon’s Marks, Absences & Cartwright’s Phenomenological Laws',
         sourceAnchor: 'Salmon, pp. 7–41; Reutlinger (2017); Cartwright (1980)',
         stem: 'Consider the following advanced claims across Unit 2:\n\n**I.** In Wesley Salmon’s Causal-Mechanical (`C-M`) model, a moving shadow cast across a wall counts as a genuine causal process because it travels continuously through spacetime.\n**II.** According to Reutlinger (2017), one major objection to Salmon’s C-M model is its difficulty accounting for explanations invoking *omissions or absences* (`e.g., a plant dying from lack of water`).\n**III.** According to Cartwright (1980), *phenomenological laws* possess greater factual accuracy in concrete experimental contexts than fundamental laws, even though they lack broad explanatory unification.\n\nWhich of the above statements are correct?',
+        stemHi: 'Unit 2 से जुड़े इन उन्नत कथनों पर विचार करें:\nI. Wesley Salmon के Causal-Mechanical (C-M) model में, दीवार पर चलती परछाई एक असली causal process है क्योंकि वह spacetime में लगातार आगे बढ़ती है।\nII. Reutlinger (2017) के अनुसार, Salmon के C-M model के खिलाफ एक बड़ी आपत्ति यह है कि वह omissions या absences (जैसे पानी न मिलने से पौधे का सूखना) वाले explanations को ठीक से नहीं समझा पाता।\nIII. Cartwright (1980) के अनुसार, ठोस प्रयोगात्मक हालात में phenomenological laws की factual accuracy fundamental laws से अधिक होती है, भले ही उनमें बड़ा explanatory unification न हो।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**I is false**: a moving shadow is Salmon’s classic **pseudo-process** because it cannot transmit a *mark* (`or conserved physical quantity`) across spacetime! **II is true**: absences transmit no conserved physical energy/momentum, creating a major problem for Salmon’s C-M model (`Reutlinger 2017`). **III is true**: Cartwright (1980) contrasts truthful local *phenomenological laws* with false unifying *fundamental laws*.',
         teachingTakeaway:
           'Salmon’s **mark-transmission criterion** specifically *excludes* moving shadows/spotlights (`pseudo-processes`) from genuine causal processes.',
+        explanationHi:
+          'कथन I गलत है क्योंकि दीवार पर चलती परछाई Salmon का सबसे मशहूर pseudo-process है—यह spacetime में कोई mark या conserved physical quantity आगे नहीं ले जा सकती। कथन II और III बिल्कुल सही हैं (absences कोई ऊर्जा नहीं भेजते, और Cartwright के अनुसार phenomenological laws ज्यादा सटीक पर कम व्यापक होते हैं)।',
         distractorAnalysis: {
           0: {
             trapName: 'Pseudo-Process Reversal',
@@ -1222,17 +1360,26 @@ const suite: CourseStudySuite = {
         topic: 'Accidental vs. Nomic Generalizations (Dretske 1977)',
         sourceAnchor: 'Dretske, F. I. (1977), “Laws of nature,” pp. 248–268',
         stem: 'Why does Fred Dretske (1977) compare “All solid gold spheres have a diameter less than one mile” with “All solid uranium-235 spheres have a diameter less than one mile”?',
+        stemHi: 'Fred Dretske (1977) “सभी ठोस सोने के गोले एक मील से कम व्यास के हैं” की तुलना “सभी ठोस uranium-235 के गोले एक मील से कम व्यास के हैं” से क्यों करते हैं?',
         options: [
           'To prove that neither statement can be scientifically confirmed by empirical observation.',
           'To demonstrate that universal laws apply only to radioactive isotopes and never to stable metals.',
           'To show that two true universal generalizations can share identical surface form `∀x(Fx → Gx)` while one is merely accidental and the other is a genuine law of nature.',
           'To defend Hume’s claim that lawhood reduces strictly to constant conjunction across space and time.',
         ],
+        optionsHi: [
+          'यह साबित करने के लिए कि इनमें से किसी भी कथन की पुष्टि empirical observation से नहीं हो सकती।',
+          'यह दिखाने के लिए कि universal laws केवल radioactive isotopes पर लागू होते हैं, स्थिर धातुओं पर कभी नहीं।',
+          'यह दिखाने के लिए कि दो सच्चे universal generalizations का बाहरी रूप एक जैसा ∀x(Fx → Gx) हो सकता है, जबकि एक महज संयोग (accidental) है और दूसरा असली law of nature है।',
+          'Hume के इस दावे का बचाव करने के लिए कि lawhood केवल समय और स्थान में लगातार साथ घटने (constant conjunction) तक सीमित है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Even if both generalizations are factually true across cosmic history, only the uranium-235 generalization reflects physical necessity (**nomic**), supporting counterfactuals and explanations—whereas the gold sphere limit is a cosmic **accident**, refuting naive regularity accounts (`∀x(Fx → Gx)`).',
         teachingTakeaway:
           'Gold vs. Uranium-235 spheres (`Reichenbach/Dretske`) is the classic intuition pump separating **accidental** from **nomic** universal truths.',
+        explanationHi:
+          'भले ही पूरे ब्रह्मांड में दोनों वाक्य सच हों, फिर भी सोने के गोले का छोटा होना एक ब्रह्मांडीय संयोग (accidental) है, जबकि uranium-235 का critical mass से बड़ा न हो पाना एक भौतिक नियम (nomic) है जो counterfactuals और explanation को सहारा देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skeptical Overreach',
@@ -1259,17 +1406,26 @@ const suite: CourseStudySuite = {
         topic: 'Extensional Opacity vs. Universal Generalization (Dretske 1977)',
         sourceAnchor: 'Dretske (1977), “Laws of nature,” pp. 248–268',
         stem: 'Suppose predicates `F` and `H` happen contingently to pick out the exact same set of actual objects (`∀x(Fx ↔ Hx)`). If “It is a law that `F`s are `G`” is true while “It is a law that `H`s are `G`” is false, what does this formal failure of extensional substitution prove according to Dretske (1977)?',
+        stemHi: 'मान लीजिए predicates F और H संयोग से बिल्कुल एक ही वास्तविक वस्तुओं के समूह को चुनते हैं (∀x(Fx ↔ Hx))। यदि “यह एक नियम है कि F, G हैं” सच है जबकि “यह एक नियम है कि H, G हैं” झूठ है, तो Dretske (1977) के अनुसार extensional substitution की यह विफलता क्या साबित करती है?',
         options: [
           'That universal laws must be logically necessary truths in first-order predicate logic.',
           'That no law of nature can ever entail a true universal generalization `∀x(Fx → Gx)`.',
           'That laws of nature are subjective linguistic conventions relative to whichever predicate scientists prefer.',
           'That laws of nature are intensional/non-extensional relations among universal properties (`F-ness → G-ness`), not reducible to extensional generalizations `∀x(Fx → Gx)`.',
         ],
+        optionsHi: [
+          'कि universal laws को first-order predicate logic में logically necessary truths होना चाहिए।',
+          'कि कोई भी law of nature कभी एक सच्चे universal generalization ∀x(Fx → Gx) को entail नहीं कर सकता।',
+          'कि laws of nature वैज्ञानिकों की पसंद के हिसाब से बदलते रहने वाले subjective linguistic conventions हैं।',
+          'कि laws of nature universal properties के बीच intensional/non-extensional रिश्ते (F-ness → G-ness) हैं, जिन्हें extensional generalizations ∀x(Fx → Gx) में नहीं समेटा जा सकता।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Because `∀x(Fx → Gx)` together with `∀x(Fx ↔ Hx)` *validly entails* `∀x(Hx → Gx)` in extensional logic, yet lawhood fails substitution of co-extensive predicates, laws cannot be `∀x(Fx → Gx)`; they must relate **distinct universal properties** (`F-ness → G-ness` rather than `H-ness → G-ness`).',
         teachingTakeaway:
           'Extensional opacity (`failure of salva veritate substitution for co-extensive predicates`) is Dretske’s sharpest logical weapon against `∀x(Fx → Gx)` regularity accounts.',
+        explanationHi:
+          'Extensional logic में ∀x(Fx → Gx) और ∀x(Fx ↔ Hx) से ∀x(Hx → Gx) हर हाल में निकलता है, लेकिन law-contexts में co-extensive predicate बदलने से सच्चाई नहीं बचती। यही extensional opacity Dretske के लिए साबित करती है कि laws वस्तुओं के नहीं बल्कि universal properties के बीच के रिश्ते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Logical Necessity Slide',
@@ -1296,17 +1452,26 @@ const suite: CourseStudySuite = {
         topic: 'Bird’s (2005) Dispositionalist Conception vs. Armstrong/Dretske',
         sourceAnchor: 'Bird, A. (2005), “The dispositionalist conception of laws,” Foundations of Science 10(4), pp. 353–370',
         stem: 'How does Alexander Bird’s (2005) dispositionalist conception of laws fundamentally differ from the Dretske (1977) / Armstrong (1983) universals account?',
+        stemHi: 'Laws के बारे में Alexander Bird (2005) का dispositionalist विचार Dretske (1977) / Armstrong (1983) के universals account से बुनियादी रूप से कैसे अलग है?',
         options: [
           'For Bird, properties are essentially active potencies (`not inert categorical quiddities`), so laws flow metaphysically necessarily from property essences without needing an external contingent relation `N(F, G)`.',
           'For Bird, laws of nature are mere Humean summaries of cosmic patterns with no modal force whatsoever.',
           'For Bird, Dretske’s `N(F, G)` relation is metaphysically necessary while dispositional properties are purely contingent.',
           'For Bird, laws exist independently of all properties in a Platonic realm and coerce passive matter from outside.',
         ],
+        optionsHi: [
+          'Bird के अनुसार properties मूल रूप से सक्रिय potencies हैं (निष्क्रिय categorical quiddities नहीं), इसलिए laws बिना किसी बाहरी contingent रिश्ते N(F, G) के property essences से metaphysically necessarily निकलते हैं।',
+          'Bird के अनुसार laws of nature केवल ब्रह्मांडीय पैटर्न के Humean सारांश हैं जिनमें कोई modal ताकत नहीं होती।',
+          'Bird के अनुसार Dretske का N(F, G) रिश्ता metaphysically necessary है जबकि dispositional properties पूरी तरह contingent हैं।',
+          'Bird के अनुसार laws सभी properties से स्वतंत्र एक Platonic लोक में रहते हैं और बाहर से निष्क्रिय पदार्थ को मजबूर करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bird (2005) replaces categorical universals + contingent external `N(F, G)` (`Dretske/Armstrong`) with **essentially dispositional properties (potencies)** whose stimulus-manifestation profiles directly generate **metaphysically necessary** laws—dissolving van Fraassen’s Inference Problem.',
         teachingTakeaway:
           'Dretske/Armstrong = **Categorical Properties + Contingent `N(F, G)`**; Bird = **Dispositional Potencies → Metaphysically Necessary Laws**.',
+        explanationHi:
+          'Dretske और Armstrong निष्क्रिय categorical properties को बाहर के contingent रिश्ते N(F, G) से जोड़ते हैं। Bird (2005) इसकी जगह सक्रिय dispositional potencies रखते हैं, जिनकी आंतरिक प्रकृति से ही metaphysically necessary laws सीधे निकलते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Humean Confusion Trap',
@@ -1333,17 +1498,26 @@ const suite: CourseStudySuite = {
         topic: 'Inference & Identification Problems Against Universals',
         sourceAnchor: 'Bird (2005), pp. 353–370; Armstrong (1983)',
         stem: 'Consider Assertion [A] and Reason [R] regarding the debate between categoricalist universals (`Dretske/Armstrong`) and dispositionalism (`Bird 2005`):\n\n**[A]:** Van Fraassen’s “Inference Problem” poses a severe challenge for Dretske and Armstrong’s account of laws as contingent relations `N(F, G)` between universals.\n**[R]:** Because categorical universals `F` and `G` have no essential causal link to particular instances, it remains unexplained why an abstract higher-order relation `N(F, G)` logically entails the first-order pattern `∀x(Fx → Gx)`.',
+        stemHi: 'Categoricalist universals (Dretske/Armstrong) बनाम dispositionalism (Bird 2005) की बहस पर Assertion [A] और Reason [R] देखें:\n[A]: Van Fraassen की “Inference Problem” Dretske और Armstrong के इस विचार के सामने गंभीर चुनौती खड़ी करती है कि laws universals के बीच contingent रिश्ते N(F, G) हैं।\n[R]: चूँकि categorical universals F और G का विशेष घटनाओं से कोई अनिवार्य causal जुड़ाव नहीं होता, इसलिए यह अनसुलझा रह जाता है कि एक अमूर्त higher-order रिश्ता N(F, G) जमीन के first-order पैटर्न ∀x(Fx → Gx) को logically कैसे entail करता है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** is the exact explanation of **[A]**: because categorical universals (`Dretske/Armstrong`) possess no intrinsic causal connection to instances, `N(F, G)` looks like external glue lacking deductive power to force `∀x(Fx → Gx)` (`van Fraassen’s Inference Problem`)—motivating Bird’s (2005) dispositionalist shift building `(S → M)` into property `P`’s essence!',
         teachingTakeaway:
           'Bird (2005) leverages van Fraassen’s **Inference Problem** (`why does N(F,G) entail ∀x(Fx → Gx)?`) as the decisive motive to abandon categorical `N(F,G)` for dispositional potencies.',
+        explanationHi:
+          'दोनों कथन सही हैं और [R] सटीक बताता है कि van Fraassen की Inference Problem क्या है। Bird (2005) इसी लॉजिकल गैप (कि contingent N(F, G) से ∀x(Fx → Gx) क्यों निकले?) को आधार बनाकर categoricalism छोड़ते हैं और dispositional potencies अपनाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory-Link Disconnect',
@@ -1370,17 +1544,26 @@ const suite: CourseStudySuite = {
         topic: 'Objections to Bird’s Dispositionalism (Finks, Antidotes & Modality)',
         sourceAnchor: 'Bird (2005), “The dispositionalist conception of laws,” pp. 353–370',
         stem: 'Assess the following statements regarding Alexander Bird’s (2005) dispositionalist account of laws:\n\n**I.** “Finks” and “antidotes” challenge the simple conditional analysis (`Px ∧ Sx → Mx`) because external interference can prevent a disposition from manifesting even when its stimulus occurs.\n**II.** Bird’s dispositionalism implies that fundamental physical laws hold with *metaphysical necessity* across all possible worlds where those fundamental properties exist.\n**III.** Bird concedes that whenever we can *imagine* Coulomb’s constant having a different value, we prove Coulomb’s law is metaphysically contingent.\n\nWhich of the above statements are correct?',
+        stemHi: 'Alexander Bird (2005) के laws के dispositionalist विचार के बारे में इन कथनों का मूल्यांकन करें:\nI. “Finks” और “antidotes” सरल conditional विश्लेषण (Px ∧ Sx → Mx) को चुनौती देते हैं क्योंकि बाहरी दखल stimulus मिलने पर भी disposition को प्रकट होने से रोक सकता है।\nII. Bird के dispositionalism का निष्कर्ष है कि fundamental physical laws उन सभी संभावित दुनियाओं में metaphysical necessity के साथ लागू होते हैं जहाँ वे मूल गुण मौजूद हैं।\nIII. Bird मान लेते हैं कि जब भी हम Coulomb’s constant के किसी अलग मान की कल्पना कर सकते हैं, तो साबित हो जाता है कि Coulomb का नियम metaphysically contingent है।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           'I only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**I is true** (`finks/antidotes—like Martin’s electro-fink or poison antidotes—block naive conditional entailment, prompting Bird’s fundamental-level / ceteris-paribus refinement`). **II is true** (`laws flow from property essences, hence hold with metaphysical necessity`). **III is false**: following Kripke, Bird argues conceiving a different constant confuses *epistemic* imaginability (`imagining a different “schm-charge”`) with *metaphysical* contingency!',
         teachingTakeaway:
           'Conceivability ≠ Metaphysical Possibility: Bird (2005) deploys **Kripkean *a posteriori* necessity** to defend necessary laws against Humean imagination arguments.',
+        explanationHi:
+          'कथन I और II सही हैं: finks/antidotes सरल conditional को चुनौती देते हैं और Bird के अनुसार मूल laws property essences से निकलने के कारण metaphysically necessary होते हैं। कथन III गलत है क्योंकि Bird Kripkean a posteriori necessity का सहारा लेकर कहते हैं कि किसी चीज़ की कल्पना कर लेना (conceivability) उसकी metaphysical possibility साबित नहीं करता।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recognition',
@@ -1411,17 +1594,26 @@ const suite: CourseStudySuite = {
         topic: 'Constructive Empiricism & Observability (van Fraassen 1998)',
         sourceAnchor: 'van Fraassen (1998), pp. 1064–1087',
         stem: 'In Bas van Fraassen’s (1998) **Constructive Empiricism**, what distinguishes his position from 20th-century Logical Positivism regarding unobservable theoretical entities like electrons?',
+        stemHi: 'Bas van Fraassen (1998) के Constructive Empiricism में electrons जैसी unobservable theoretical entities के बारे में उनका नजरिया 20वीं सदी के Logical Positivism से कैसे अलग है?',
         options: [
           'Constructive empiricism treats statements about electrons as meaningless shorthand codes for meter readings.',
           'Constructive empiricism relies strictly on Inference to the Best Explanation (`IBE`) to prove electrons exist.',
           'Constructive empiricism classifies anything detected by a high-powered laboratory microscope as “observable.”',
           'Constructive empiricism construes statements about unobservables literally (`capable of being true or false`), yet holds that accepting a theory requires believing only its empirical adequacy (`truth about unaided observables`).',
         ],
+        optionsHi: [
+          'Constructive empiricism electrons के बारे में वाक्यों को meter readings के लिए अर्थहीन shorthand codes मानता है।',
+          'Constructive empiricism electrons का वजूद साबित करने के लिए सख्ती से Inference to the Best Explanation (IBE) पर निर्भर करता है।',
+          'Constructive empiricism उच्च-शक्ति वाले प्रयोगशाला microscope से दिखने वाली किसी भी चीज़ को “observable” मानता है।',
+          'Constructive empiricism unobservables के बारे में बयानों को literal (सच या झूठ हो सकने वाले) मानता है, पर कहता है कि किसी सिद्धांत को स्वीकार करने के लिए केवल उसकी empirical adequacy (बिना मशीन की इंद्रियों से दिखने वाले तथ्यों की सच्चाई) पर विश्वास काफी है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Van Fraassen explicitly endorses **literal semantics** (`unobservable talk is fully meaningful, not positivist shorthand!`), while drawing an **epistemic line** at **unaided human observation**: science aims at empirical adequacy, remaining agnostic rather than believing unobservable claims.',
         teachingTakeaway:
           'Constructive Empiricism = **Literal Semantics** + **Epistemic Agnosticism about Unobservables** (`observable = unaided human senses`).',
+        explanationHi:
+          'Positivists के उलट van Fraassen literal semantics मानते हैं—यानी electrons की बातें पूरी तरह अर्थपूर्ण हैं, कोई shorthand नहीं। फर्क epistemic है: वे बिना सहायता के मानवीय इंद्रियों (unaided human senses) से दिखने वाली दुनिया तक विश्वास सीमित रखते हैं और unobservables पर agnostic रहते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Logical Positivist Confusion',
@@ -1448,17 +1640,26 @@ const suite: CourseStudySuite = {
         topic: 'Van Fraassen’s Darwinian Reply to No-Miracles',
         sourceAnchor: 'van Fraassen (1998), pp. 1064–1087',
         stem: 'How does Bas van Fraassen (1998) answer the scientific realist’s **No-Miracles Argument (`NMA`)**—the claim that only approximate truth explains why current scientific theories succeed so consistently?',
+        stemHi: 'Bas van Fraassen (1998) scientific realist के No-Miracles Argument (NMA)—कि केवल approximate truth ही बता सकता है कि मौजूदा वैज्ञानिक सिद्धांत इतनी लगातार सफलता क्यों पाते हैं—का जवाब कैसे देते हैं?',
         options: [
           'By comparing science to Darwinian natural selection: unsuccessful theories are ruthlessly eliminated in empirical testing, so surviving theories are successful simply by selection without needing to be true about unobservables.',
           'By arguing that successful theories are literally false even about observable phenomena.',
           'By proving mathematically that two incompatible theories can never make identical predictions.',
           'By conceding IBE works for unobservable fields, though never for subatomic particles.',
         ],
+        optionsHi: [
+          'विज्ञान की तुलना Darwinian natural selection से करके: असफल सिद्धांत empirical testing में बेरहमी से बाहर हो जाते हैं, इसलिए बचे हुए सिद्धांत unobservables के बारे में सच हुए बिना केवल selection की वजह से सफल होते हैं।',
+          'यह तर्क देकर कि सफल सिद्धांत observable घटनाओं के बारे में भी literally false होते हैं।',
+          'गणितीय रूप से यह साबित करके कि दो असंगत सिद्धांत कभी एक जैसी भविष्यवाणियाँ नहीं कर सकते।',
+          'यह मानकर कि IBE unobservable fields के लिए काम करता है, पर subatomic particles के लिए कभी नहीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Van Fraassen’s **Darwinian analogy** dissolves the alleged “miracle”: just as mice successfully evade cats because clumsy mice are eaten, current theories succeed empirically because inadequate rivals were eliminated—needing no hidden unobservable truth!',
         teachingTakeaway:
           'Van Fraassen’s **selection-effect reply** explains why surviving theories succeed without invoking realism (`though Musgrave 2012 objects it still leaves individual theory T unexplained`).',
+        explanationHi:
+          'Van Fraassen की Darwinian मिसाल ’चमत्कार’ का भ्रम खत्म करती है: जैसे चूहे बिल्ली से इसलिए बच पाते हैं क्योंकि सुस्त चूहे खा लिए जाते हैं, वैसे ही सफल सिद्धांत इसलिए बचे हैं क्योंकि नाकाम सिद्धांत बाहर हो चुके हैं। (बाद में Musgrave 2012 इस पर टोकते हैं कि इससे किसी एक खास सिद्धांत T की सफलता नहीं समझ आती।)',
         distractorAnalysis: {
           1: {
             trapName: 'Radical Skepticism Misread',
@@ -1485,17 +1686,26 @@ const suite: CourseStudySuite = {
         topic: 'Stanford’s (2000) Predictive Similarity Explanation',
         sourceAnchor: 'Stanford, P. K. (2000), “An antirealist explanation of the success of science,” Philosophy of Science 67(2)',
         stem: 'Consider Assertion [A] and Reason [R] based on P. Kyle Stanford (2000):\n\n**[A]:** P. Kyle Stanford (2000) breaks the realist monopoly behind the No-Miracles Argument by explaining an *individual* false theory’s empirical success without relying solely on van Fraassen’s population-level Darwinian selection.\n**[R]:** According to Stanford, a false theory achieves dramatic predictive success whenever its observable consequences across tested domains are *predictively similar* to those of the true theory, even while positing radically false unobservable entities.',
+        stemHi: 'P. Kyle Stanford (2000) के आधार पर Assertion [A] और Reason [R] पर विचार करें:\n[A]: P. Kyle Stanford (2000) केवल van Fraassen के population-level Darwinian selection पर निर्भर हुए बिना किसी एक व्यक्तिगत (individual) गलत सिद्धांत की empirical सफलता समझाकर No-Miracles Argument पर realist का एकाधिकार तोड़ते हैं।\n[R]: Stanford के अनुसार, कोई गलत सिद्धांत तब शानदार predictive सफलता पाता है जब tested दायरों में उसके observable परिणाम असली सिद्धांत के साथ predictively similar हों, भले ही वह बिल्कुल गलत unobservable entities मानता हो।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R] [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R] [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** directly explains **[A]**: whereas van Fraassen’s Darwinian reply explained only why *surviving theories* succeed as a group, Stanford (2000) explains why *individual false theories* (`like caloric or Newtonian mechanics`) succeed—via **predictive similarity** to `T*` on observable outputs without ontological truth.',
         teachingTakeaway:
           'Stanford (2000) upgrades antirealism from van Fraassen’s **selection effect** to a **positive explanation of individual theory success (`predictive similarity`)**.',
+        explanationHi:
+          'दोनों कथन सही हैं और [R] सीधे [A] का कारण देता है। जहाँ van Fraassen का Darwinian जवाब सिर्फ यह बताता था कि हमारे शेल्फ पर सफल सिद्धांत क्यों बचे हैं, वहीं Stanford (2000) predictive similarity के जरिए किसी एक खास गलत सिद्धांत की सटीक भविष्यवाणी को भी बिना truth के समझा देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Argument-Link Oversight',
@@ -1522,17 +1732,26 @@ const suite: CourseStudySuite = {
         topic: 'Wray (2013) on Success, Novel Predictions & Selective Realism',
         sourceAnchor: 'Wray, K. B. (2013), “Success and truth in the realism/anti-realism debate,” Synthese 190(9)',
         stem: 'Evaluate the following claims regarding K. Brad Wray’s (2013) *“Success and truth in the realism/anti-realism debate”*:\n\n**I.** Realists frequently retreat from wholesale realism to *selective realism* (`claiming only the working posits generating novel predictions are true`) to escape the Pessimistic Meta-Induction (`PMI`).\n**II.** Wray (2013) argues that even genuine *novel predictions* in science history were sometimes generated by theoretical posits now known to be non-referring (`e.g., caloric assumptions in Carnot’s work`).\n**III.** Wray (2013) concludes that once we isolate novel predictions, predictive success becomes an infallible guarantee of literal truth.\n\nWhich of the above statements are correct?',
+        stemHi: 'K. Brad Wray (2013) के “Success and truth in the realism/anti-realism debate” के बारे में इन दावों का मूल्यांकन करें:\nI. Realists अक्सर Pessimistic Meta-Induction (PMI) से बचने के लिए wholesale realism से हटकर selective realism (कि केवल novel predictions देने वाले working posits ही सच हैं) पर आ जाते हैं।\nII. Wray (2013) तर्क देते हैं कि विज्ञान के इतिहास में genuine novel predictions भी कई बार ऐसे theoretical posits से निकलीं जो आज non-referring साबित हो चुके हैं (जैसे Carnot के काम में caloric मान्यताएँ)।\nIII. Wray (2013) निष्कर्ष निकालते हैं कि एक बार हम novel predictions को अलग कर लें, तो predictive success literal truth की अचूक गारंटी बन जाती है।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           'I only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**I is true** (`selective / structural realism emerged specifically as a response to PMI`). **II is true** (`Wray 2013 documents how non-referring posits drove novel predictions, challenging selective realism’s retrospective hindsight`). **III is false**: Wray concludes the opposite—predictive and explanatory success reflect *sufficient accuracy/adequacy for practical tasks*, NOT guaranteed truth of unobservables.',
         teachingTakeaway:
           'Wray (2013) targets realism’s strongest fallback—**novel predictive success + selective realism**—showing non-referring posits still drove novel successes.',
+        explanationHi:
+          'कथन I और II सही हैं: selective realism PMI से बचने की रणनीति है, और Wray (2013) इतिहास से दिखाते हैं कि caloric जैसे गैर-मौजूद posits के सहारे भी novel predictions निकली थीं। कथन III गलत है क्योंकि Wray का पूरा तर्क यही है कि novel सफलता भी literal truth की गारंटी नहीं देती।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Historical Audit',
@@ -1559,17 +1778,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Structural Realism, Surrealism & Antirealism',
         sourceAnchor: 'Wray (2013); Worrall (1982); Park (2020); Musgrave (2012)',
         stem: 'Which pairing accurately matches a prominent move in the wider realism/antirealism debate (spanning Unit 4’s Essential and Suggested Readings) with its defining philosophical claim?',
+        stemHi: 'Unit 4 की बड़ी realism/antirealism बहस (Essential और Suggested Readings सहित) में कौन-सी जोड़ी किसी प्रमुख दार्शनिक कदम को उसके सटीक दावे से मिलाती है?',
         options: [
           'John Worrall (1982) — *Structural Realism*: past revolutions discard mathematical equations while preserving unobservable substance natures like the luminiferous ether.',
           'Alan Musgrave (2012) — *Constructive Empiricism*: IBE is completely invalid even in everyday reasoning about observable objects.',
           'Seungbae Park (2020) — *Anti-Realist Defense*: surrealism successfully refutes scientific realism by proving theoretical entities are mere illusions.',
           'Wray (2013) vs. Worrall (1982) — While Worrall salvages mathematical structure across theory change (`e.g., Fresnel to Maxwell`), Wray argues historical success indicates only domain-adequate accuracy rather than guaranteed truth about reality.',
         ],
+        optionsHi: [
+          'John Worrall (1982) — Structural Realism: पुरानी क्रांतियाँ गणितीय समीकरणों को फेंक देती हैं जबकि luminiferous ether जैसे unobservable पदार्थों के स्वभाव को बचाए रखती हैं।',
+          'Alan Musgrave (2012) — Constructive Empiricism: IBE दिखने वाली आम चीजों के बारे में रोजमर्रा के तर्क में भी पूरी तरह अमान्य है।',
+          'Seungbae Park (2020) — Anti-Realist Defense: surrealism यह साबित करके scientific realism को खारिज करता है कि theoretical entities सिर्फ भ्रम हैं।',
+          'Wray (2013) बनाम Worrall (1982) — जहाँ Worrall सिद्धांत बदलने पर भी गणितीय structure (जैसे Fresnel से Maxwell) को बचाते हैं, वहीं Wray तर्क देते हैं कि ऐतिहासिक सफलता वास्तविकता की पक्की सच्चाई के बजाय केवल domain-adequate accuracy दिखाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**D is exact**: Worrall (1982) launched **Epistemic Structural Realism** (`Fresnel’s wave equations survive inside Maxwell’s electromagnetism even though elastic-solid ether vanished`), whereas Wray (2013) contends that historical success tracks pragmatic/empirical accuracy rather than warranting realist truth-claims.',
         teachingTakeaway:
           'Master the Unit 4 map: **van Fraassen** (`empirical adequacy`), **Stanford** (`predictive similarity`), **Worrall** (`structural realism`), **Wray** (`success ≠ truth`), **Musgrave/Boyd/Park** (`NMA & anti-surrealism defenses`).',
+        explanationHi:
+          'विकल्प D सटीक है: Worrall (1982) ने Epistemic Structural Realism के जरिए दिखाया कि ether खत्म होने पर भी Fresnel के समीकरण Maxwell में बच गए, जबकि Wray (2013) कहते हैं कि यह ऐतिहासिक सफलता सत्य की गारंटी नहीं बल्कि सीमित दायरे की कामचलाऊ सटीकता (adequacy) भर है। बाकी तीनों विकल्प जानबूझकर उलटे लिखे गए हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Structural Realism Inversion',
@@ -1600,6 +1828,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Method, Demarcation & Paradigm Dynamics',
         instruction: 'Match each thinker or concept in Column A with its precise philosophical characterization in Column B.',
+        instructionHi:
+          'Column A के हर विचारक या सिद्धांत को Column B के उसके सटीक दार्शनिक विवरण से मिलाएँ।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Core Thesis / Mechanism',
         pairs: [
@@ -1608,24 +1838,32 @@ const suite: CourseStudySuite = {
             left: 'Karl Popper — Corroboration',
             right: 'Backward-looking survival report after severe falsification tests (`non-inductive`)',
             rationale: 'Godfrey-Smith (2016) stresses that Popperian corroboration assigns zero inductive probability of future truth.',
+            rationaleHi:
+              'Popper के लिए Corroboration कड़े falsification tests में टिकने का पिछला रिकॉर्ड है; Godfrey-Smith (2016) जोर देते हैं कि इसमें कोई inductive probability नहीं जुड़ती।',
           },
           {
             id: 'u1_p2',
             left: 'Duhem–Quine Holism (`Godfrey-Smith 2016`)',
             right: 'Experiments test theory-plus-auxiliary bundles, blocking isolated refutation',
             rationale: 'By De Morgan’s Law, `¬(H ∧ A)` only tells us at least one premise failed, never guaranteeing `H` itself is false.',
+            rationaleHi:
+              'Duhem–Quine Holism (Godfrey-Smith 2016) दिखाता है कि प्रयोग हमेशा theory + auxiliaries के पूरे समूह को परखते हैं, इसलिए De Morgan’s Law से अकेला H झूठा साबित नहीं होता।',
           },
           {
             id: 'u1_p3',
             left: 'Thomas Kuhn — Exemplar (`Bird 2004`)',
             right: 'Concrete canonical problem-solutions training scientific perception and puzzle-solving',
             rationale: 'Bird (2004) highlights exemplars as Kuhn’s most original cognitive insight inside normal science.',
+            rationaleHi:
+              'Kuhn का Exemplar (Bird 2004) उन ठोस नमूना problem-solutions को कहते हैं जो normal science में वैज्ञानिक की नजर और कौशल गढ़ते हैं।',
           },
           {
             id: 'u1_p4',
             left: 'Kuhnian Incommensurability',
             right: 'Absence of a neutral common measure across rival paradigms (`semantic, perceptual, methodological`)',
             rationale: 'Means no algorithmic translation, yet permits rational comparison via shared epistemic values.',
+            rationaleHi:
+              'Kuhnian Incommensurability का मतलब विरोधी paradigms के बीच किसी neutral पैमाने का न होना है, हालांकि साझा epistemic values से तर्कसंगत तुलना संभव रहती है।',
           },
         ],
       },
@@ -1635,6 +1873,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Models & Critiques of Scientific Explanation',
         instruction: 'Match each theorist or objection in Column A with its signature thesis in Column B.',
+        instructionHi:
+          'Column A के हर सिद्धांतकार या objection को Column B के उसके मुख्य सिद्धांत से मिलाएँ।',
         columnAHeader: 'Theorist / Concept',
         columnBHeader: 'Explanatory Thesis / Diagnostic Role',
         pairs: [
@@ -1643,30 +1883,40 @@ const suite: CourseStudySuite = {
             left: 'Carl G. Hempel (1998) — D-N Model',
             right: 'Explanation as deductive subsumption under essential true universal laws + conditions',
             rationale: 'Requires deductive validity, essential law, empirical content, and literal truth of the explanans.',
+            rationaleHi:
+              'Carl G. Hempel (1998) का D-N Model explanation को सच्चे और अनिवार्य universal laws + initial conditions के तहत deductive subsumption मानता है।',
           },
           {
             id: 'u2_p2',
             left: 'Flagpole Shadow & Birth-Control Male (`Salmon`)',
             right: 'Counterexamples proving D-N sufficiency fails on asymmetry and causal irrelevance',
             rationale: 'Valid deductions from true laws fail to explain when causal direction or relevance is absent.',
+            rationaleHi:
+              'Flagpole shadow और birth-control लेने वाले पुरुष के उदाहरण (Salmon) दिखाते हैं कि D-N की सारी शर्तें पूरी होने पर भी asymmetry और causal irrelevance के कारण वह explanation नहीं बनता।',
           },
           {
             id: 'u2_p3',
             left: 'Wesley Salmon — Causal-Mechanical (`C-M`) Model',
             right: 'Causal processes transmitting marks/conserved quantities (`distinct from pseudo-processes`)',
             rationale: 'Separates real physical mark-carriers from moving shadows or spotlights.',
+            rationaleHi:
+              'Wesley Salmon का Causal-Mechanical (C-M) Model असली causal processes को mark या conserved quantity आगे ले जाने की ताकत से चलती परछाई (pseudo-process) से अलग करता है।',
           },
           {
             id: 'u2_p4',
             left: 'Alexander Reutlinger (2017) — Counterfactual Theory',
             right: 'Unifies causal interventionism and non-causal mathematical explanations (`e.g., Königsberg bridges`)',
             rationale: 'Extends *what-if-things-had-been-different* dependence beyond strictly physical mark-transfer.',
+            rationaleHi:
+              'Alexander Reutlinger (2017) की Counterfactual Theory causal interventionism और Königsberg bridges जैसे non-causal गणितीय explanations दोनों को एक ढाँचे में जोड़ती है।',
           },
           {
             id: 'u2_p5',
             left: 'Nancy Cartwright (1980) — Fundamental Laws',
             right: 'Possess wide explanatory power precisely because they are literally false (`ceteris paribus`)',
             rationale: 'Contrasts truthful narrow *phenomenological laws* with idealizing *fundamental laws*.',
+            rationaleHi:
+              'Nancy Cartwright (1980) दिखाती हैं कि fundamental laws में बड़ी explanatory ताकत इसलिए होती है क्योंकि वे ceteris paribus आदर्श पर टिके होने से literally false होते हैं।',
           },
         ],
       },
@@ -1676,6 +1926,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Metaphysics of Laws of Nature',
         instruction: 'Match each metaphysical position or puzzle in Column A with its defining feature in Column B.',
+        instructionHi:
+          'Column A की हर metaphysical स्थिति या पहेली को Column B के उसके मूल लक्षण से मिलाएँ।',
         columnAHeader: 'Position / Problem',
         columnBHeader: 'Metaphysical Claim',
         pairs: [
@@ -1684,24 +1936,32 @@ const suite: CourseStudySuite = {
             left: 'Humean Regularity Account',
             right: 'Reduces laws to extensional universal patterns `∀x(Fx → Gx)` (`or Best-System axioms`)',
             rationale: 'Treats laws as summaries of the mosaic rather than governing modal relations.',
+            rationaleHi:
+              'Humean Regularity Account प्राकृतिक नियमों को बाहरी शासन करने वाली ताकत नहीं, बल्कि extensional universal patterns ∀x(Fx → Gx) या Best-System axioms का सारांश मानता है।',
           },
           {
             id: 'u3_p2',
             left: 'Fred I. Dretske (1977) — Universals View',
             right: 'Laws are contingent singular relations between universal properties (`F-ness → G-ness`)',
             rationale: 'Explains opacity, counterfactuals, and confirmation where `∀x(Fx → Gx)` fails.',
+            rationaleHi:
+              'Fred I. Dretske (1977) laws को universal properties के बीच contingent singular relations (F-ness → G-ness) मानते हैं, जिससे opacity और counterfactuals समझ आते हैं।',
           },
           {
             id: 'u3_p3',
             left: 'Bas van Fraassen — Inference Problem',
             right: 'Challenges Dretske/Armstrong to explain why abstract `N(F, G)` entails `∀x(Fx → Gx)`',
             rationale: 'Exposes the logical gap between contingent second-order `N` and earthly regularities.',
+            rationaleHi:
+              'Bas van Fraassen की Inference Problem Dretske/Armstrong से पूछती है कि अमूर्त और contingent रिश्ता N(F, G) जमीन पर ∀x(Fx → Gx) को कैसे बाध्य करता है।',
           },
           {
             id: 'u3_p4',
             left: 'Alexander Bird (2005) — Dispositional Essentialism',
             right: 'Laws supervene with metaphysical necessity on essentially active potencies (`S → M`)',
             rationale: 'Eliminates external `N(F, G)` glue and rejects categorical quidditism.',
+            rationaleHi:
+              'Alexander Bird (2005) का Dispositional Essentialism मानता है कि laws सक्रिय potencies (S → M) से metaphysically necessarily निकलते हैं, जिससे बाहरी N(F, G) की जरूरत खत्म होती है।',
           },
         ],
       },
@@ -1711,6 +1971,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Contemporary Scientific Realism & Antirealism',
         instruction: 'Match each philosopher or argument in Column A with its core claim in Column B.',
+        instructionHi:
+          'Column A के हर दार्शनिक या तर्क को Column B के उसके मुख्य दावे से मिलाएँ।',
         columnAHeader: 'Philosopher / Argument',
         columnBHeader: 'Position in the Realism Debate',
         pairs: [
@@ -1719,30 +1981,40 @@ const suite: CourseStudySuite = {
             left: 'Bas van Fraassen (1998) — Constructive Empiricism',
             right: 'Science aims at empirical adequacy (`unaided observables`); stay agnostic on unobservables',
             rationale: 'Pairs literal semantics with Darwinian selection against the No-Miracles Argument.',
+            rationaleHi:
+              'Bas van Fraassen (1998) का Constructive Empiricism विज्ञान का लक्ष्य empirical adequacy (unaided observables) मानता है और unobservables पर agnostic रहते हुए Darwinian selection का सहारा लेता है।',
           },
           {
             id: 'u4_p2',
             left: 'Boyd (1983) / Musgrave (2012) — No-Miracles (`NMA`)',
             right: 'Only approximate truth (`via IBE`) non-miraculously explains science’s predictive success',
             rationale: 'Critiques van Fraassen’s Darwinian reply for failing to explain *individual* theory success.',
+            rationaleHi:
+              'Boyd (1983) और Musgrave (2012) का No-Miracles Argument (NMA) कहता है कि केवल approximate truth (IBE के जरिए) ही किसी एक सिद्धांत की लगातार सफलता को बिना चमत्कार समझा सकता है।',
           },
           {
             id: 'u4_p3',
             left: 'P. Kyle Stanford (2000) — Predictive Similarity',
             right: 'False theories succeed whenever their observable outputs mirror the true theory’s domain predictions',
             rationale: 'Gives antirealists an individual-level explanation of success without unobservable truth.',
+            rationaleHi:
+              'P. Kyle Stanford (2000) की Predictive Similarity बताती है कि गलत सिद्धांत भी तब सफल होते हैं जब tested दायरों में उनके observable नतीजे असली सिद्धांत से मेल खाएँ।',
           },
           {
             id: 'u4_p4',
             left: 'K. Brad Wray (2013) — Critique of Selective Realism',
             right: 'Historical novel predictions relied on non-referring posits; success tracks adequacy, not truth',
             rationale: 'Targets selective realists’ retrospective hindsight split of working vs. idle posits.',
+            rationaleHi:
+              'K. Brad Wray (2013) selective realism की आलोचना करते हैं कि इतिहास में non-referring posits ने भी novel predictions दीं, इसलिए सफलता truth नहीं बल्कि adequacy दर्शाती है।',
           },
           {
             id: 'u4_p5',
             left: 'John Worrall (1982) — Structural Realism',
             right: 'Mathematical structure (`e.g., Fresnel’s equations`) survives revolutions even when entities vanish',
             rationale: 'Middle path preserving structural continuity without full entity realism.',
+            rationaleHi:
+              'John Worrall (1982) का Structural Realism बीच का रास्ता लेता है कि entities बदलने पर भी गणितीय structure (जैसे Fresnel के समीकरण) क्रांतियों के पार बचा रहता है।',
           },
         ],
       },
@@ -1760,6 +2032,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Karl Popper’s **demarcation criterion** and **corroboration**, and briefly note two challenges raised in **Peter Godfrey-Smith’s (2016)** assessment of Popper’s legacy.',
+        questionHi:
+          'Karl Popper के demarcation criterion और corroboration को समझाएँ, और Peter Godfrey-Smith (2016) के आकलन में Popper के सामने उठाई गई दो चुनौतियों का संक्षिप्त उल्लेख करें।',
         keyTermsToInclude: [
           'Falsifiability & Deductive Asymmetry (Modus Tollens)',
           'Corroboration ≠ Inductive Confirmation',
@@ -1773,6 +2047,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Karl Popper solves Hume’s problem of induction and the demarcation problem (`science vs. pseudoscience`) through **logical asymmetry**. No finite stack of positive observations can verify `∀x(Fx → Gx)`, yet a single accepted counter-instance `Fa ∧ ¬Ga` deductively refutes it via *modus tollens*. A theory is scientific only if it generates risky **potential falsifiers**. Theories surviving severe tests gain **corroboration**—strictly a backward-looking historical record of test endurance, conferring zero inductive probability (`unlike Bayesian confirmation`).\n\nIn *“Popper’s philosophy of science: Looking ahead”* (`2016, pp. 104–124`), **Peter Godfrey-Smith** honors Popper’s fallibilist ethos while identifying major structural vulnerabilities. First, **Duhem–Quine holism** shows that experiments test bundles of core theory plus auxiliary assumptions (`instruments, boundary conditions`), so negative data never pinpoint the core hypothesis alone—allowing *ad hoc* rescues that Popper’s anti-dogmatic rules struggle to police cleanly. Second, **probabilistic laws** cannot be strictly falsified by finite samples, and Popper’s total rejection of induction leaves him unable to explain why engineers and doctors rationally trust well-corroborated theories as reliable guides to the future.',
+        simpleAnswerHi:
+          'Popper Hume की induction समस्या और science बनाम pseudoscience की सीमा (demarcation) को logical asymmetry से हल करते हैं: कितने भी उदाहरण ∀x(Fx → Gx) को verify नहीं कर सकते, लेकिन एक ही counter-instance (Fa ∧ ¬Ga) उसे modus tollens से falsify कर सकता है। इसलिए वही सिद्धांत वैज्ञानिक है जो जोखिम भरी potential falsifiers रखे। कड़े टेस्ट झेल लेने पर सिद्धांत verify नहीं बल्कि corroborated होता है—यानी अतीत में टिकने का non-inductive रिकॉर्ड, जिससे भविष्य में सच होने की probability नहीं बढ़ती। Examiner खास देखेगा कि आप Godfrey-Smith (2016) की दोनों आलोचनाएँ साफ लिखें: (1) Duhem–Quine holism के कारण अकेला दावा नहीं बल्कि auxiliary assumptions का पूरा बंडल टेस्ट होता है, और (2) induction को पूरी तरह नकारने से Popper यह नहीं समझा पाते कि व्यावहारिक जीवन में हम corroborated सिद्धांत पर ही क्यों भरोसा करें।',
         examinerNote:
           'Award full marks for explicitly keeping **corroboration** non-inductive and citing both **holism** and **practical/probabilistic reliance** from Godfrey-Smith (2016).',
         sourceAnchor: 'Godfrey-Smith, P. (2016), “Popper’s philosophy of science: Looking ahead,” pp. 104–124',
@@ -1785,6 +2061,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Contrast **Popper’s falsificationist image of permanent revolution** with **Thomas Kuhn’s account of normal science and scientific revolutions**, drawing on **Alexander Bird (2004)** to evaluate whether Kuhnian incommensurability entails irrationalism.',
+        questionHi:
+          'Popper की लगातार क्रांति (permanent revolution) वाली falsificationist छवि की तुलना Thomas Kuhn के normal science और scientific revolutions के मॉडल से करें, और Alexander Bird (2004) की मदद से जाँचें कि क्या Kuhnian incommensurability से irrationalism पैदा होता है।',
         keyTermsToInclude: [
           'Disciplinary Matrix & Exemplars (Bird 2004)',
           'Normal Science as Puzzle-Solving vs. Popperian Refutation',
@@ -1800,6 +2078,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'The clash between Karl Popper and Thomas Kuhn defines twentieth-century philosophy of science. For Popper (`Godfrey-Smith 2016`), science demands **permanent critical revolution**: scientists propose high-risk conjectures and discard them once decisive refutations strike. For Kuhn (`1962`), as analyzed in **Alexander Bird’s (2004)** *“Kuhn and philosophy of science in the twentieth century”* (`pp. 61–74`), mature science instead spends most of its history inside **normal science**—disciplined **puzzle-solving** anchored by an authoritative **paradigm**.\n\n**1. Paradigms, Exemplars & Productive Commitment:** Bird (2004) clarifies that a Kuhnian paradigm encompasses both a **disciplinary matrix** (`shared laws, metaphysical models, values`) and **exemplars**—concrete textbook and laboratory problem-solutions that train scientists’ perceptual pattern-recognition. Crucially, normal scientists do *not* treat every mismatch between theory and data as a falsification of the paradigm; they treat it as a challenge to their own analytical skill (`blame apparatus or approximations first`). Far from anti-scientific laziness, Kuhn shows this dogmatic patience is **epistemically indispensable**: only decades of high-precision normal science uncover the stubborn, irreducible **anomalies** (`like Mercury’s perihelion`) that eventually provoke **crisis** and **scientific revolution**.\n\n**2. Incommensurability & Reconfigured Progress:** When a crisis resolves through a revolutionary paradigm shift (`e.g., phlogiston to oxygen; Newton to Einstein`), rival frameworks exhibit **incommensurability** across three dimensions: *(a)* **methodological** disagreements over admissible problems and explanation standards, *(b)* **perceptual** shifts (`theory-ladenness of observation`), and *(c)* **semantic** shifts in foundational terms like *mass* or *element*. Consequently, Kuhn rejects cumulative linear convergence toward one absolute metaphysical Truth, reconfiguring progress in Darwinian terms: evolutionary growth in **puzzle-solving specialization** (*progress from*, not *toward*).\n\n**3. Rationality Beyond Algorithms (`Bird 2004`):** Critics like Imre Lakatos charged that if paradigms lack a neutral common language, revolutions collapse into “mob psychology.” Bird (2004) demonstrates why this is a caricature. **Incommensurability means the absence of a mechanical neutral translation algorithm, NOT total incomparability.** Scientists across rival paradigms share concrete empirical problems and five enduring **epistemic values** (`accuracy, internal/external consistency, breadth of scope, simplicity, and fruitfulness`). While different scientists weigh simplicity against scope differently during a crisis, paradigm choice remains rationally constrained—explaining how Kuhn’s historicism paradoxically paved the way for naturalized cognitive philosophy of science rather than radical relativism.',
+        simpleAnswerHi:
+          'Popper विज्ञान को bold conjectures और तुरंत refutation की लगातार क्रांति के रूप में देखते हैं, जबकि Kuhn इतिहास से दिखाते हैं कि विज्ञान ज्यादातर समय एक स्थिर paradigm के भीतर normal science (puzzle-solving) करता है और केवल गहरे crisis में क्रांति होती है। Alexander Bird (2004) के आधार पर Kuhn के paradigm के दोनों अर्थ समझाएँ—disciplinary matrix और सबसे खास cognitive exemplars—और दिखाएँ कि हर anomaly पर paradigm न छोड़ना अंधभक्ति नहीं बल्कि गहरी खामियाँ खोजने के लिए instrumentally rational है। क्रांतियों के समय अर्थ, अवलोकन (theory-ladenness) और मानदंड बदलने से incommensurability आती है, पर इसका मतलब ’तुलना असंभव’ (incomparability) या Lakatos वाला ’mob psychology’ नहीं है। Bird के हवाले से निष्कर्ष दें कि accuracy, consistency, scope, simplicity और fruitfulness जैसे साझा epistemic values के कारण paradigm चुनाव पूरी तरह तर्कसंगत और विवेकपूर्ण बना रहता है।',
         examinerNote:
           'Strong answers avoid caricaturing Kuhn as a relativist: emphasize **exemplars (`Bird 2004`)**, why normal-science commitment is **instrumentally rational**, and **epistemic values** preserving comparative rationality.',
         sourceAnchor: 'Bird, A. (2004), pp. 61–74; Godfrey-Smith, P. (2016), pp. 104–124',
@@ -1812,6 +2092,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'State the four adequacy conditions of **Carl Hempel’s (1998) Deductive–Nomological (`D-N`) model** and show how **Wesley Salmon’s** asymmetry and irrelevance counterexamples undermine it.',
+        questionHi:
+          'Carl Hempel (1998) के Deductive–Nomological (D-N) model की चार adequacy conditions बताएँ और दिखाएँ कि Wesley Salmon के asymmetry और irrelevance counterexamples इसे कैसे कमजोर करते हैं।',
         keyTermsToInclude: [
           'Explanans (Universal Laws + Initial Conditions) ⊢ Explanandum',
           'Four Adequacy Rules (Validity, Essential Law, Empirical Content, Truth)',
@@ -1825,6 +2107,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The deductive–nomological model of scientific explanation”* (`1998, pp. 337–346`), **Carl Hempel** analyzes explanation as a sound deductive argument (`Explanans ⊢ Explanandum`) satisfying four adequacy conditions: **(1)** the *explanandum* `E` follows deductively from the *explanans*; **(2)** the *explanans* contains at least one **universal law** *essentially* needed for the derivation; **(3)** the *explanans* has **empirical content**; and **(4)** every sentence in the *explanans* is **true**. On this view, explanation and prediction share identical logical symmetry.\n\n**Wesley Salmon** (*“Scientific Explanation,” pp. 7–41*) demolishes the sufficiency of Hempel’s D-N conditions through two decisive counterexample families:\n1. **Explanatory Asymmetry:** Given solar elevation and optical laws of rectilinear propagation, a flagpole’s height deductively yields its shadow’s length—and *equally* the shadow’s length deductively yields the flagpole’s height! Both pass all four D-N rules, yet only the pole explains the shadow, breaking Hempel’s symmetry thesis.\n2. **Explanatory Irrelevance:** From the true universal law “No biological male taking birth-control pills becomes pregnant” and “John is male and took pills,” John’s non-pregnancy follows with 100% D-N validity—yet the pills are causally irrelevant! Genuine explanation requires tracking **causal/mechanistic relevance**, not mere deductive subsumption.',
+        simpleAnswerHi:
+          'Hempel (1998) के D-N model (L₁…Lᵣ, C₁…Cₖ ⊢ E) में किसी अच्छे explanation की चार शर्तें हैं: (1) explanandum E, explanans से deductively निकले, (2) explanans में कम से कम एक universal law का अनिवार्य (essential) उपयोग हो, (3) explanans में empirical content हो, और (4) explanans के वाक्य वास्तव में सच हों। Wesley Salmon दो मशहूर उदाहरणों से दिखाते हैं कि ये चारों शर्तें पर्याप्त (sufficient) नहीं हैं। पहला, asymmetry: प्रकाश के नियम और परछाई से खंभे की ऊँचाई deduct तो हो जाती है, पर परछाई ऊँचाई को explain नहीं करती (ऊँचाई परछाई को करती है)। दूसरा, irrelevance: ’birth control pills लेने वाला पुरुष गर्भवती नहीं होता’ नियम और John के गोली लेने से उसका गर्भवती न होना validly deduct होता है, पर गोली का इससे कोई causal रिश्ता नहीं है।',
         examinerNote:
           'Ensure all **four** Hempelian conditions are listed accurately and both **asymmetry** and **irrelevance** are explicitly linked to **insufficiency** of D-N.',
         sourceAnchor: 'Hempel, C. G. (1998), pp. 337–346; Salmon, W., pp. 7–41',
@@ -1837,6 +2121,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the trajectory of **scientific explanation** across Unit 2—from **Hempel’s (1998) D-N covering-law model** through **Salmon’s causal-mechanical critique**, **Reutlinger’s (2017) survey of causal and non-causal explanations**, to **Nancy Cartwright’s (1980) thesis that “The truth can’t explain much.”** Can any unified theory survive Cartwright’s critique?',
+        questionHi:
+          'Unit 2 में scientific explanation की पूरी यात्रा का आलोचनात्मक मूल्यांकन करें—Hempel (1998) के D-N covering-law model से Salmon की causal-mechanical आलोचना, Reutlinger (2017) के causal व non-causal explanations के सर्वे, और Nancy Cartwright (1980) के “The truth can’t explain much” तक। क्या कोई unified theory Cartwright की आलोचना से बच सकती है?',
         keyTermsToInclude: [
           'D-N & I-S Covering-Law Models (Symmetry & High Probability)',
           'Asymmetry, Irrelevance & Paresis Counterexamples (Salmon)',
@@ -1854,6 +2140,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Rise and Crisis of Law-Based Explanation:** Unit 2 of DSE 61 charts one of philosophy of science’s richest transformations: the collapse of **Carl Hempel’s Deductive–Nomological (`D-N`) covering-law ideal** under the dual pressures of **causal directionality (`Salmon, Reutlinger`)** and **idealized scientific modeling (`Cartwright`)**. Rather than a single linear replacement, the debate reveals that explanatory success requires distinguishing bare logical deduction from physical causation, structural-mathematical dependence, and idealized causal capacities.\n\n**2. Hempel’s Covering-Law Model (1998) and Salmon’s Demolition:** Hempel (`1998, pp. 337–346`) sought an objective, non-psychological logic of science: explaining event `E` means deducing `E` from true antecedent conditions `C₁…Cₖ` plus at least one *essentially used* universal law `L₁…Lᵣ` (`D-N`), or conferring high inductive probability under statistical laws (`Inductive–Statistical, I-S`). Crucially, D-N entailed **explanation–prediction symmetry** and demanded strict **factual truth** in the *explanans*.\n\n**Wesley Salmon** (*“Scientific Explanation,” pp. 7–41*) dismantled both D-N and I-S across three fronts:\n- *Asymmetry:* Deductive subsumption runs symmetrically (`flagpole height ↔ shadow length` via light laws), whereas explanation runs strictly asymmetrically (`pole → shadow`).\n- *Irrelevance:* Deductively valid arguments (`male taking birth-control pills → non-pregnancy`; `hexed salt dissolving in water`) pass all D-N checks with causally idle premises.\n- *Low-Probability Explanations (`I-S` failure):* Untreated syphilis causes paresis in only ~25% of cases; we genuinely *explain* paresis by prior syphilis despite its low statistical probability (`refuting Hempel’s high-probability rule`).\n\nMoving beyond pure Statistical Relevance (`S-R`), Salmon developed the **Causal-Mechanical (`C-M`) model**: explaining an event means locating it within physical **causal processes** (`continuous trajectories capable of transmitting marks or conserved quantities like momentum`) and **causal interactions**, cleanly disqualifying **pseudo-processes** like moving shadows.\n\n**3. Reutlinger (2017): Causal Interventionism & Explanation Beyond Causation:** While Salmon’s C-M model restored physical asymmetry, **Alexander Reutlinger (`2017`)** exposes its limits: C-M struggles with **absences/omissions** (`“The plant died because nobody watered it”` transmits zero conserved physical energy!) and macro-level special sciences. Contemporary **interventionist theories (`Woodward`)** repair this by defining causal explanation via ideal interventions (`changing flagpole height alters shadow length, not vice versa`).\n\nYet Reutlinger’s decisive contribution asks whether *every* explanation is causal. Genuine scientific cases—such as **Euler’s graph-theoretic proof** explaining why no path crosses Königsberg’s seven bridges once (`due to odd-degree vertex topology, regardless of stone forces`), **Hardy–Weinberg equilibrium**, or **renormalization-group proofs**—explain *non-causally* via mathematical or structural necessity. Rather than retreating to Hempel or splitting explanation hopelessly, Reutlinger defends a **monistic Counterfactual Theory of Explanation (`CTE`)**: *both* causal and non-causal explanations work by showing how the *explanandum* counterfactually depends on initial/structural conditions (`answering what-if-things-had-been-different questions`).\n\n**4. Cartwright’s Deeper Assault (`1980`): “The Truth Can’t Explain Much”:** Even if Salmon and Reutlinger fix Hempel’s asymmetry trap, **Nancy Cartwright (`1980, pp. 159–163`)** strikes at the very heart of law-based explanation—Hempel’s **truth condition**. Cartwright reveals an inverse trade-off between **descriptive truth** and **explanatory power**:\n- **Phenomenological laws** (`messy, local empirical generalizations`) accurately describe real laboratory behavior yet explain very little across domains.\n- **Fundamental theoretical laws** (`Newton’s gravitation, Coulomb’s law`) possess sweeping explanatory power *precisely because they are literally false*! Because real physical bodies virtually always experience overlapping causes (`gravity + air drag + electromagnetic fields`), Newton’s isolated `F = Gm₁m₂/r²` describes what happens only *ceteris paribus* in an uninstantiated vacuum.\n\nWhen realists object that component force laws stay true under **vector addition (`F_net = F_g + F_e`)**, Cartwright replies sharply: invisible separate component forces aren’t Humean observable regularities at all—either vector decomposition is a mathematical tool or it presupposes **real causal capacities** (`powers tending to act even when masked`), still destroying the covering-law view of laws as literally true universal regularities.\n\n**5. Verdict:** No unreconstructed Hempelian model survives Unit 2. Yet Reutlinger’s **counterfactual framework (`CTE`)** and Cartwright’s **causal capacities** actually harmonize remarkably well: fundamental equations do not state literally true *universal event regularities* (`Hempel’s fatal premise`), they encode **isolated causal capacities and structural counterfactual dependencies** (`Cartwright + Reutlinger`) that combine inside concrete models to generate asymmetric physical (`Salmon`) and structural explanations.',
+        simpleAnswerHi:
+          'इस 20-mark जवाब में Unit 2 की चारों अनिवार्य readings को एक तार्किक विकास-क्रम में जोड़ें। शुरुआत Hempel (1998) के D-N (चार शर्तें) और I-S model से करें, फिर दिखाएँ कि कैसे Salmon के asymmetry/irrelevance उदाहरणों ने इसे तोड़ा और mark-transmission वाले Causal-Mechanical (C-M) model की राह खोली। इसके बाद Reutlinger (2017) को लाएँ: वे C-M model की सीमाएँ (जैसे omissions/absences) और Königsberg bridges जैसे गणितीय non-causal explanations दिखाते हैं, और सबको counterfactual dependence (CTE) के एक छत के नीचे जोड़ते हैं। फिर Nancy Cartwright (1980) का गहरा वार रखें: phenomenological laws सच होते हैं पर कम समझाते हैं, जबकि fundamental laws बड़ा क्षेत्र समझाते हैं पर ceteris paribus आदर्श के कारण literally false होते हैं। अंत में संतुलित निष्कर्ष दें कि literal true covering laws वाला Hempel का सपना तो टूट गया, पर Reutlinger की counterfactual dependence और Cartwright की capacities/models को मिलाकर एक समझदार ढाँचा बचाया जा सकता है।',
         examinerNote:
           '20-mark excellence requires integrating **all four Essential Readings** seamlessly (`Hempel 1998`, `Salmon`, `Reutlinger 2017`, `Cartwright 1980`) and explicitly resolving whether Cartwright’s critique destroys *all* unified theories or specifically *covering-law regularity* theories.',
         sourceAnchor: 'Full Unit 2 Synthesis: Hempel (1998), Salmon, Reutlinger (2017), Cartwright (1980)',
@@ -1866,6 +2154,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Fred I. Dretske (1977)** distinguish a **law of nature** from a mere **universal regularity** `∀x(Fx → Gx)` using **opacity (`intensionality`)**, **counterfactuals**, and **confirmation**?',
+        questionHi:
+          'Fred I. Dretske (1977) opacity (intensionality), counterfactuals और confirmation का उपयोग करके किसी law of nature को साधारण universal regularity ∀x(Fx → Gx) से कैसे अलग करते हैं?',
         keyTermsToInclude: [
           'Accidental vs. Nomic (Gold vs. Uranium Spheres)',
           'Referential Opacity / Predicate Substitution Failure',
@@ -1879,6 +2169,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Laws of nature”* (`1977, pp. 248–268`), **Fred I. Dretske** refutes the Humean regularity thesis that laws are simply true universal generalizations `∀x(Fx → Gx)`. Both “All solid gold spheres are under a mile wide” and “All solid uranium-235 spheres are under a mile wide” may be universally true, yet only the uranium claim is a genuine law.\n\nDretske isolates three decisive marks proving laws cannot equal `∀x(Fx → Gx)`:\n1. **Counterfactuals:** Laws sustain counterfactuals (“If this copper wire were heated, it would expand”), whereas accidental patterns (“All coins in my pocket are silver”) fail (“If this penny were in my pocket, it would be silver”).\n2. **Confirmation & Projection:** Observing positive instances (`Fa ∧ Ga`) confirms a nomic hypothesis and licenses projecting `G` onto unobserved `F`s, whereas finding five silver coins in a pocket gives zero inductive grounds for the sixth.\n3. **Extensional Opacity (`Intensionality`):** In extensional logic, replacing `F` with a co-extensive predicate `H` (`∀x(Fx ↔ Hx)`) always preserves the truth of `∀x(Fx → Gx)`. Yet replacing `F` with `H` inside a *law* statement can turn a true law into an accidental falsehood!\n\nDretske concludes that laws operate one ontological level higher: not `∀x(Fx → Gx)` over particulars, but a singular nomic relation directly connecting **universal properties (`F-ness → G-ness`)**.',
+        simpleAnswerHi:
+          'Dretske (1977) Humean regularity विचार (कि law बस ∀x(Fx → Gx) है) को सोने बनाम uranium-235 के एक मील वाले गोले के उदाहरण से चुनौती देते हैं—दोनों सच हो सकते हैं, पर सिर्फ uranium वाला कथन असली law है। वे ∀x(Fx → Gx) की तीन निर्णायक कमजोरियाँ दिखाते हैं: (1) असली laws counterfactuals (’अगर यह टुकड़ा uranium होता तो...’) को सहारा देते हैं जबकि संयोग नहीं, (2) law के मामले में कुछ उदाहरण बाकी उदाहरणों की पुष्टि (confirmation) करते हैं, और (3) सबसे तीखा तर्क है extensional opacity—∀x(Fx → Gx) में co-extensive predicate बदलने से सच नहीं बदलता, पर law के वाक्य में बदल सकता है। इसलिए Dretske निष्कर्ष निकालते हैं कि laws वस्तुओं के बजाय universal properties के बीच का एक singular रिश्ता (F-ness → G-ness) हैं।',
         examinerNote:
           'Make sure **extensional opacity (`predicate substitution`)** is clearly contrasted with the extensionality of `∀x(Fx → Gx)`.',
         sourceAnchor: 'Dretske, F. I. (1977), “Laws of nature,” Philosophy of Science 44(2), pp. 248–268',
@@ -1891,6 +2183,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Dretske’s (1977) universals account** of laws with **Alexander Bird’s (2005) dispositionalist conception**, showing how Bird claims to solve **van Fraassen’s Inference Problem** and how Bird responds to **finks/antidotes** and **contingency** objections.',
+        questionHi:
+          'Laws पर Dretske (1977) के universals account की तुलना Alexander Bird (2005) के dispositionalist विचार से करें, और दिखाएँ कि Bird van Fraassen की Inference Problem को कैसे सुलझाने का दावा करते हैं तथा finks/antidotes और contingency आपत्तियों का क्या जवाब देते हैं।',
         keyTermsToInclude: [
           'Categoricalism (Quiddities) & Contingent N(F, G)',
           'Van Fraassen’s Inference & Identification Problems',
@@ -1905,6 +2199,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both Fred Dretske (`1977`) and Alexander Bird (`2005`) reject Humean regularity accounts, yet they divide sharply over the metaphysical ground of natural laws. Under **Dretske (1977)**—parallel to David Armstrong (`1983`)—properties (`F-ness, G-ness`) are **categorical quiddities** lacking intrinsic causal powers; a law is an external, **contingent** second-order relation (`F-ness → G-ness` or `N(F, G)`) binding them together. Consequently, Dretske and Armstrong face **Bas van Fraassen’s twin challenges**: the *Identification Problem* (`what is this mysterious relation N?`) and the **Inference Problem** (`by what logical necessity does an abstract relation N(F, G) between universals force particular objects to obey ∀x(Fx → Gx)?`).\n\nIn *“The dispositionalist conception of laws”* (`2005, pp. 353–370`), **Alexander Bird** dissolves both problems by inverting property ontology. Rejecting categoricalism, Bird defends **Dispositional Essentialism**: fundamental natural properties (`charge, mass, spin`) are essentially **potencies** whose very identity consists in a modal stimulus–manifestation profile (`□(Px ∧ Sx → Mx)`). Laws of nature are no longer external decrees glued onto passive qualities; **laws supervene upon and flow necessarily from property essences**.\n\n**1. Solving the Inference Problem:** Because negative charge *just is* the power to repel like charges under appropriate electromagnetic conditions, once an object instantiates `P` and stimulus `S` occurs, manifestation `M` follows straight from modal logic and property identity (`□φ ⊢ φ`), yielding `∀x((Px ∧ Sx) → Mx)` with zero need for an extra `N(F, G)` link.\n\n**2. Bird’s Replies to Key Objections:**\n- *Finks and Antidotes:* Critics note that external interferers (`poison antidotes or electro-finks`) can stop a disposition from manifesting even when stimulated, breaking `□(Px ∧ Sx → Mx)`. Bird replies that finks/antidotes operate primarily at complex macro-levels; at the **fundamental physical level** (`or formulated ceteris paribus absent interferers`), potencies express direct essential laws.\n- *Apparent Contingency of Laws:* Critics object that we can conceive worlds where inverse-square gravitation fails. Following Kripke’s *a posteriori* necessity (`water = H₂O`), Bird argues we merely *epistemically* imagine a counterfeit `schm-mass` obeying a different equation—any world containing *genuine* mass or charge **metaphysically must** obey our fundamental laws.',
+        simpleAnswerHi:
+          'Dretske (1977) और Armstrong (1983) के अनुसार प्राकृतिक गुण निष्क्रिय categorical quiddities हैं और law उनके बीच बाहर से जुड़ा एक contingent रिश्ता N(F, G) है। यहाँ van Fraassen की Inference और Identification Problems फँसती हैं: यह रिश्ता N क्या है और वह जमीन पर ∀x(Fx → Gx) को logically कैसे लागू करता है? Alexander Bird (2005) इस बाहरी गोंद (N) को हटाकर मूल गुणों को ही सक्रिय dispositional potencies मानते हैं: गुण P की पहचान ही stimulus S पर manifestation M देना है, इसलिए □(Px ∧ Sx → Mx) सीधे बिना किसी गैप के ∀x((Px ∧ Sx) → Mx) पैदा करता है और laws metaphysically necessary बन जाते हैं। अंत में Bird के दोनों बचाव लिखें: finks और antidotes के लिए वे इसे मूल micro-properties (या ceteris paribus शर्तों) तक सीमित करते हैं, और contingency की आपत्ति (’हम अलग नियम सोच सकते हैं’) को Kripke की a posteriori necessity से काटते हैं कि कल्पना करना metaphysical possibility नहीं है।',
         examinerNote:
           'Highlight the pivotal modal divide: **Dretske/Armstrong = Contingent `N(F, G)`** vs. **Bird = Metaphysically Necessary Dispositional Laws**.',
         sourceAnchor: 'Bird, A. (2005), pp. 353–370; Dretske, F. I. (1977), pp. 248–268; Armstrong (1983)',
@@ -1917,6 +2213,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Bas van Fraassen’s (1998) Constructive Empiricism** from both **Scientific Realism** and **Logical Positivism**, clarifying the role of **empirical adequacy** and **unaided observability**.',
+        questionHi:
+          'Bas van Fraassen (1998) के Constructive Empiricism को Scientific Realism और Logical Positivism दोनों से अलग करके समझाएँ, और empirical adequacy तथा unaided observability की भूमिका स्पष्ट करें।',
         keyTermsToInclude: [
           'Literal Truth vs. Empirical Adequacy',
           'Literal Semantics (Contra Positivism)',
@@ -1930,6 +2228,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Arguments concerning scientific realism”* (`1998, pp. 1064–1087`), **Bas van Fraassen** defines **Scientific Realism** as claiming that science aims to give a *literally true* story of what the world is like, and accepting a theory involves **believing it is true** (`including its unobservable posits like quarks`). **Constructive Empiricism** replaces literal truth with **empirical adequacy**: science aims to give theories that are empirically adequate (`true regarding all observable things and events`), and accepting a theory involves believing *only* that it is empirically adequate while committing pragmatically to its conceptual research program.\n\nCrucially, van Fraassen separates Constructive Empiricism sharply from **Logical Positivism**. Positivists split *observational* from *theoretical vocabulary* and denied literal meaning to unobservable assertions. Van Fraassen grants that *all* language is theory-laden and construes statements about electrons **literally** (`they are genuinely true or false`). His distinction is **epistemic/ontological**, based on **unaided human observation**: an entity is observable iff a human being could perceive it with unaided senses under suitable circumstances (`so astronauts viewing Jupiter’s moons count, whereas cloud-chamber tracks do not`). Hence Constructive Empiricism is **epistemically agnostic**, not semantically reductionist.',
+        simpleAnswerHi:
+          'Bas van Fraassen (1998) के अनुसार Scientific Realism मानता है कि विज्ञान का लक्ष्य unobservables सहित दुनिया की literally true तस्वीर देना है और सिद्धांत स्वीकारने का मतलब उसे सच मानना है। Constructive Empiricism इसकी जगह विज्ञान का लक्ष्य केवल empirical adequacy (दिखने वाली घटनाओं के बारे में सच) मानता है और unobservables के वजूद पर agnostic रहता है। दूसरी तरफ, यह Logical Positivism से भी अलग है क्योंकि van Fraassen literal semantics को मानते हैं—यानी quarks या electrons के बारे में बयान कोई बेमतलब shorthand नहीं बल्कि पूरी तरह सच-या-झूठ हो सकने वाले अर्थपूर्ण वाक्य हैं। यहाँ observability की सीमा हमारी unaided human senses (बिना मशीन की आँखों/इंद्रियों से देख पाने की क्षमता, जैसे बृहस्पति के चाँद अगर हम वहाँ जाएँ) से तय होती है।',
         examinerNote:
           'Ensure crystal separation of **literal semantics** (`shared with realists, contra positivists`) from **epistemic agnosticism** (`belief restricted to empirical adequacy`).',
         sourceAnchor: 'van Fraassen, B. (1998), “Arguments concerning scientific realism,” pp. 1064–1087',
@@ -1942,6 +2242,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically assess the contemporary **Scientific Realism vs. Antirealism** debate across **van Fraassen (1998)**, **P. Kyle Stanford (2000)**, and **K. Brad Wray (2013)**—evaluating whether the **No-Miracles Argument (`NMA`)** and **Selective / Structural Realism** (`Musgrave, Worrall`) successfully link explanatory and predictive success to **truth**.',
+        questionHi:
+          'van Fraassen (1998), P. Kyle Stanford (2000), और K. Brad Wray (2013) के जरिए समकालीन Scientific Realism बनाम Antirealism की बहस का आलोचनात्मक आकलन करें—और जाँचें कि क्या No-Miracles Argument (NMA) और Selective / Structural Realism (Musgrave, Worrall) predictive सफलता को सच (truth) से जोड़ने में कामयाब होते हैं।',
         keyTermsToInclude: [
           'No-Miracles Argument (NMA) & IBE (Boyd, Musgrave)',
           'Constructive Empiricism & Darwinian Selection Reply (van Fraassen 1998)',
@@ -1958,6 +2260,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Does Scientific Success Prove Truth?** At the heart of contemporary philosophy of science stands a deceptively simple question: given the breathtaking accuracy of modern physics, chemistry, and medicine, must our best scientific theories be **approximately true** even about invisible entities (`Scientific Realism`), or merely **empirically adequate** (`Antirealism`)? Unit 4 of DSE 61 stages this confrontation through **Bas van Fraassen (`1998`)**, **P. Kyle Stanford (`2000`)**, and **K. Brad Wray (`2013`)**.\n\n**2. The No-Miracles Argument (`NMA`) & Van Fraassen’s Darwinian Reply (`1998`):** Realists (`Putnam, Boyd 1983, Musgrave 2012`) champion the **No-Miracles Argument (`NMA`)**: deploying **Inference to the Best Explanation (`IBE`)**, realists argue that if mature theories did not refer approximately truthfully to electrons, fields, and DNA, their sustained predictive triumphs would constitute an inexplicable cosmic miracle.\n\n**Bas van Fraassen (`1998, pp. 1064–1087`)** rejects IBE as an unwarranted metaphysical leap beyond **unaided observation**. Under **Constructive Empiricism**, science aims strictly at **empirical adequacy** (`truth about observables`), while remaining agnostic about unobservables (`despite reading theoretical sentences literally`). To neutralize NMA, van Fraassen proposes a **Darwinian selection analogy**: scientific theories inhabit a fierce competitive arena where empirically failing hypotheses are ruthlessly discarded. Just as mice survive cats without grasping metaphysics, surviving theories are successful simply because unsuccessful ones perished!\n\nYet realists like **Alan Musgrave (`2012`)** spot a sharp limitation: Darwinian selection explains a *group-level* statistical fact (`why our textbooks hold successful theories`), **not** the *individual* puzzle (`why THIS particular theory T keeps making accurate novel predictions tomorrow`)!\n\n**3. Stanford’s Antirealist Breakthrough (`2000`): Predictive Similarity:** **P. Kyle Stanford (`2000, pp. 266–284`)** repairs exactly this vulnerability in antirealism. A realist claims *only* approximate truth explains an individual theory `T`’s success. Stanford counters with **Predictive Similarity**: a false theory `T` achieves impressive predictive and experimental success whenever `T`’s observable implications match those of the true theory `T*` across tested domains—even when `T` and `T*` possess completely incompatible unobservable ontologies (`Ptolemaic epicycles vs. Keplerian ellipses; caloric fluid vs. kinetic heat; Newtonian force vs. curved spacetime`). Because history empirically confirms that non-referring theories matched successor predictions within bounded regimes—and because scientists repeatedly overlook radically distinct **unconceived alternatives**—predictive similarity offers a concrete, non-miraculous explanation of individual theory success without truth.\n\n**4. Wray’s Audit (`2013`): Novel Predictions, Structural & Selective Realism:** Realists (`Psillos, Kitcher`) retreat to **Selective Realism (`divide-et-impera`)**, conceding that *total* theories often failed (**Pessimistic Meta-Induction, `PMI`**) while insisting that at least the **essential working posits** driving **novel predictions** must be true. Meanwhile, **John Worrall (`1982`)** pioneers **Structural Realism**: what survives revolutions (`e.g., Fresnel’s optics into Maxwell’s electromagnetism`) is **mathematical structure**, not entity nature (`ether`).\n\nIn *“Success and truth in the realism/anti-realism debate”* (`2013, pp. 1719–1729`), **K. Brad Wray** subjects these realist rescues to historical scrutiny. First, Wray demonstrates that even realism’s gold standard—**genuine novel predictions**—was repeatedly generated by posits now discarded as non-referring (`e.g., Sadi Carnot’s foundational thermodynamics deriving directly from false caloric conservation`). Second, Wray exposes a **retrospective hindsight trap**: selective realists decide which parts of yesterday’s theory were “genuinely working” *only after* today’s physics tells them which terms survived—begging the question against future revolutions! Even **Seungbae Park’s (`2020`)** critique charging antirealism with “surrealism” (`acting *as if* unobservables existed while denying belief`) fails to defeat **epistemic modesty**, since antirealists treat empirical success as a pragmatic marker of **domain adequacy**, not as an *as-if* miracle.\n\n**5. Conclusion:** Across Unit 4, the naive No-Miracles inference from general success to literal unobservable truth collapses under van Fraassen’s agnosticism, Stanford’s predictive similarity, and Wray’s historical audit of novel predictions. While **Worrall’s Structural Realism** remains the strongest surviving realist contender—capturing genuine mathematical continuity across revolutions—Stanford and Wray establish that **explanatory and predictive success reliably warrant only empirical accuracy within tested regimes**, keeping full ontological truth an open philosophical frontier rather than an automatic deduction.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध में बहस की हर अगली कड़ी (dialectical escalation) को साफ क्रम से जोड़ें। पहले Scientific Realism का No-Miracles Argument (IBE के जरिए कि बिना approximate truth के सफलता चमत्कार होगी) और van Fraassen (1998) का Constructive Empiricism व Darwinian selection वाला जवाब रखें। फिर Musgrave (2012) की आलोचना दिखाएँ कि Darwinian selection केवल बचे हुए समूह की बात करता है, किसी एक सिद्धांत की कामयाबी की नहीं—और यही गैप P. Kyle Stanford (2000) predictive similarity के विचार से भरते हैं कि गलत सिद्धांत भी tested दायरे में असली जैसे नतीजे दे सकते हैं। इसके बाद PMI के दबाव में realists के बचाव (Worrall 1982 का Structural Realism और selective realism) लाएँ, और K. Brad Wray (2013) की ऐतिहासिक जाँच दिखाएँ कि caloric जैसे गैर-मौजूद posits ने भी novel predictions दी थीं। निष्कर्ष में संतुलित फैसला दें कि wholesale realism तो कमजोर पड़ गया है, जबकि Structural Realism और antirealist empirical adequacy के बीच असली मुकाबला अब भी जिंदा है।',
         examinerNote:
           '20-mark distinction requires tracking the **dialectical escalation**: NMA → van Fraassen (`group selection`) → Musgrave’s gap → Stanford (`individual predictive similarity`) → Selective/Structural Realism → Wray (`novel-prediction counterexamples & hindsight trap`).',
         sourceAnchor: 'Full Unit 4 Synthesis: van Fraassen (1998), Stanford (2000), Wray (2013), Worrall (1982), Musgrave (2012), Park (2020)',

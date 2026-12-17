@@ -173,6 +173,8 @@ const suite: CourseStudySuite = {
             'A humanist critic objects that even if humans *use* language and tools, rational intentionality remains a uniquely human internal spark that directs those tools rather than being constituted by them.',
           counterReply:
             'Wolfe (`drawing on Derrida and Luhmann`) replies that intentionality itself only becomes intelligible within iterable, public sign-systems and evolutionary neural architectures that operate beneath conscious mastery; the “spark” is an emergent effect of the prosthesis, not its sovereign origin.',
+          simpleSummaryHi:
+            'Cary Wolfe का तर्क है कि पारंपरिक humanism इंसान को एक स्वतंत्र, आत्मनिर्भर जीव मानता है जो जानवरों और बाहरी औज़ारों से बिल्कुल अलग है। लेकिन असल में इंसानी सोच, भाषा और आत्म-चेतना शुरुआत से ही जैविक शरीर और गैर-मानवीय तकनीकी सहारों (prostheses) पर टिकी है, इसलिए ऐसा स्वतंत्र मानव-विषय कभी था ही नहीं—इंसान हमेशा से ही ’posthuman’ रहा है। अगर कोई humanist कहे कि भाषा या औज़ार इस्तेमाल करने के पीछे फिर भी इंसान की अपनी अंदरूनी तर्कबुद्धि (intentionality) होती है, तो Wolfe (Derrida और Luhmann के सहारे) जवाब देते हैं कि intentionality खुद भी सार्वजनिक भाषा-तंत्र और जैविक विकास के बिना बन ही नहीं सकती।',
         },
         {
           id: 'u1_a2',
@@ -191,6 +193,8 @@ const suite: CourseStudySuite = {
             'Futurists argue that exponential breakthroughs in AI and genetic engineering represent a genuinely unprecedented ontological rupture, making literary-philosophical deconstruction of past humanism irrelevant.',
           counterReply:
             'Herbrechter responds that technological speed does not erase philosophical assumptions: precisely when AI and biotech alter bodies and cognition fastest, unexamined humanist biases (ableism, Cartesian dualism, market-driven enhancement) dictate who gets enhanced and who is deemed disposable.',
+          simpleSummaryHi:
+            'Herbrechter दिखाते हैं कि कई techno-utopian या डरावनी भविष्यवाणियाँ दावा करती हैं कि इंसान जल्द ही खत्म होकर एक बिल्कुल नया ’posthuman’ बन जाएगा। लेकिन ऐसे किसी अचानक ऐतिहासिक टूटन का दावा खुद इस पुराने humanist भ्रम पर टिका है कि तकनीक से पहले कोई एक स्थिर, शुद्ध ’Man’ था—और शरीर की सीमाओं को जीतने का सपना भी पुराने Enlightenment वर्चस्व को ही दोहराता है। जब futurists कहते हैं कि AI और genetics वाकई अभूतपूर्व बदलाव ला रहे हैं, तो Herbrechter जवाब देते हैं कि तकनीक की रफ़्तार दार्शनिक पूर्वाग्रहों को नहीं मिटाती—बल्कि ऐसे तेज़ बदलाव के समय ही ’इंसान’ की धारणा का गंभीर deconstruction सबसे ज़्यादा ज़रूरी होता है।',
         },
       ],
       technicalLexicon: [
@@ -200,6 +204,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Critical reflection coming “after” or “beyond” humanism (`distinct from “the posthuman” as a future bio-technological figure`).',
           technicalMeaning:
             'A philosophical and interdisciplinary paradigm (`Herbrechter 2013; Wolfe 2010`) that interrogates anthropocentrism, species hierarchy, and the autonomous subject without necessarily predicting the biological extinction of Homo sapiens.',
+          simpleMeaningHi:
+            'Posthumanism वह आलोचनात्मक दार्शनिक धारा है (`Herbrechter 2013; Wolfe 2010`) जो मानव-केंद्रित सोच (anthropocentrism), प्रजातियों की ऊँच-नीच और स्वतंत्र मानव-विषय की जाँच करती है। यह भविष्य के किसी sci-fi जैव-तकनीकी जीव (’the posthuman’) या Transhumanism से अलग है।',
           contrastTerm: 'Transhumanism / Speculative Posthuman',
           sourceAnchor: 'Herbrechter (2013), pp. 5–37; Wolfe (2010), pp. 235–241',
         },
@@ -209,6 +215,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'From Greek *anthrōpos* (“human being”) + *kentron* (“center”): human-centeredness.',
           technicalMeaning:
             'The ontological and ethical assumption that human beings constitute the central measure, sole intrinsic value-bearers, and sovereign masters of reality, legitimizing the instrumentalization of animals, ecosystems, and matter.',
+          simpleMeaningHi:
+            'Anthropocentrism का मतलब है इंसान को पूरी दुनिया का केंद्र, एकमात्र मूल्यवान प्राणी और मालिक मानना—जिसके नाम पर जानवरों, प्रकृति और पारिस्थितिकी का मनमाना इस्तेमाल जायज़ ठहराया जाता है। इसका उलट Post-Anthropocentrism या Zoe-Egalitarianism है।',
           contrastTerm: 'Post-Anthropocentrism / Zoe-Egalitarianism',
           sourceAnchor: 'Wolfe (2010), pp. 235–241; Herbrechter (2013), pp. 5–37',
         },
@@ -218,6 +226,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Theoretical opposition to humanist centering of the conscious subject.',
           technicalMeaning:
             'Mid-to-late 20th-century critique (`Foucault, Althusser, Derrida`) showing “Man” to be a historically contingent construct of language, ideology, and power; a key precursor to critical posthumanism, though often remaining focused on human discourse rather than nonhuman matter or biology.',
+          simpleMeaningHi:
+            '20वीं सदी का Anti-Humanism (`Foucault, Althusser, Derrida`) दिखाता है कि ’Man’ कोई शाश्वत सच नहीं बल्कि भाषा, विचारधारा और सत्ता से बना ऐतिहासिक निर्माण है। यह critical posthumanism की अहम नींव है, हालाँकि यह ज़्यादातर भाषा और मानवीय संस्कृति के दायरे तक सिमटा रहा।',
           contrastTerm: 'Enlightenment Humanism',
           sourceAnchor: 'Herbrechter (2013), pp. 5–37',
         },
@@ -227,6 +237,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'From Greek *prosthesis* (“addition, attachment”).',
           technicalMeaning:
             'The thesis that tools, language, and technical media are not secondary add-ons attached to an already complete natural body, but **originary supplements** that co-constitute human cognition and agency from the outset (`the body as “original prosthesis”`).',
+          simpleMeaningHi:
+            'Prostheticity (Constitutive Technics) यह विचार है कि औज़ार, भाषा और तकनीकी माध्यम किसी पहले से पूरे मानव शरीर पर बाहर से जोड़ी गई चीज़ें नहीं हैं, बल्कि वे शुरुआत से ही इंसानी सोच और अस्तित्व को गढ़ने वाले मूल सहारे हैं।',
           contrastTerm: 'Instrumental Dualism (`pure interior mind + external tool`)',
           sourceAnchor: 'Wolfe (2010), pp. 235–241; Hayles (2000), pp. 1–24',
         },
@@ -352,6 +364,8 @@ const suite: CourseStudySuite = {
             'Substrate-independence advocates argue that just as a mathematical equation means the same whether written in chalk or rendered in pixels, functional neural relations could run identically in silicon.',
           counterReply:
             'Hayles replies that human experience is not a formal calculus floating free of physics: sensorimotor rhythms, hormonal states, vulnerability, and spatial orientation are constitutive of *how* meaning arises, not passive hardware peripherals.',
+          simpleSummaryHi:
+            'N. Katherine Hayles का तर्क है कि mind-uploading (दिमाग को कंप्यूटर में डालने) के cybernetic सपने यह मान लेते हैं कि इंसानी चेतना सिर्फ एक सूचना-पैटर्न (informational pattern) है जिसे शरीर से अलग किया जा सकता है। असल में हमारी समझ, भावनाएँ और याददाश्त मांस, नसों और दुनिया के साथ शरीर के जुड़ाव से बनती हैं—इसलिए सूचना को शरीर से अलग मानना पुराने Cartesian mind–body dualism और liberal humanist वर्चस्व को ही ज़िंदा करना है। जब substrate-independence के समर्थक कहते हैं कि गणित का समीकरण चॉक पर लिखें या स्क्रीन पर, मतलब वही रहता है, तो Hayles जवाब देती हैं कि इंसानी अनुभव कोई सूखा गणित नहीं बल्कि हार्मोन, इंद्रियों और शारीरिक संवेदनशीलता से बना होता है।',
         },
         {
           id: 'u2_a2',
@@ -370,6 +384,8 @@ const suite: CourseStudySuite = {
             'Critics argue that discarding shared “human” or “female” essence undermines universal moral solidarity and leaves marginalized groups without a stable political subject.',
           counterReply:
             'Haraway responds that unity built on policing “natural essence” always creates internal hierarchies and scapegoats; **coalitional affinity** (`shared opposition to domination across difference`) generates more resilient, inclusive solidarity than enforced homogeneity.',
+          simpleSummaryHi:
+            'Donna Haraway दिखाती हैं कि 20वीं सदी के technoscience ने पश्चिमी दर्शन की तीन बड़ी दीवारें—human/animal, organism/machine और physical/non-physical—गिरा दी हैं। ऐसे ’informatics of domination’ के दौर में ’प्राकृतिक शुद्धता’ या ’अछूते स्त्रीत्व’ (organic wholeness) पर टिकी राजनीति काम नहीं कर सकती; इसलिए हमें अपनी मिली-जुली, तकनीकी रूप से जुड़ी स्थिति को अपनाकर cyborg और रणनीतिक एकजुटता (affinity politics) का रास्ता चुनना चाहिए। जब आलोचक कहते हैं कि साझा मानवीय या स्त्री-सार छोड़ने से एकजुटता कमज़ोर पड़ेगी, तो Haraway जवाब देती हैं कि ’शुद्ध पहचान’ की पहरेदारी हमेशा अंदरूनी ऊँच-नीच पैदा करती है, जबकि साझा संघर्ष से बनी coalitional affinity सबको जोड़ती है।',
         },
       ],
       technicalLexicon: [
@@ -379,6 +395,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Blend of **cyb**ernetic and **org**anism.',
           technicalMeaning:
             'A hybrid coupling of machine and organism—simultaneously material reality and political fiction—that subverts binary hierarchies (`nature/culture, human/animal, male/female`) and grounds coalitional affinity politics.',
+          simpleMeaningHi:
+            'Cyborg (Cybernetic Organism) मशीन और जीव का वह मिला-जुला रूप है—जो असली हकीकत भी है और राजनीतिक रूपक भी—जो प्रकृति/संस्कृति, इंसान/जानवर और पुरुष/स्त्री जैसी कठोर दीवारों को तोड़कर affinity की राजनीति का आधार बनता है।',
           contrastTerm: 'Organic Goddess / Pure Natural Subject',
           sourceAnchor: 'Haraway (2013), pp. 103–118',
         },
@@ -388,6 +406,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Treating meaning or mind as separable from bodily physicality.',
           technicalMeaning:
             'The conceptual hierarchy in first- and third-wave cybernetics whereby **informational pattern** is privileged over **material instantiation**, enabling transhumanist illusions of uploading consciousness into pure code.',
+          simpleMeaningHi:
+            'Disembodiment cybernetics की वह सोच है जो सूचना के पैटर्न (informational pattern) को उसके भौतिक शरीर (material instantiation) से ऊपर और अलग मानती है—इसी से दिमाग को कंप्यूटर में upload करने का भ्रम पैदा होता है। Hayles इसके खिलाफ Embodied Virtuality रखती हैं।',
           contrastTerm: 'Embodied Virtuality / Distributed Cognition',
           sourceAnchor: 'Hayles (2000), pp. 1–24, 283–293',
         },
@@ -397,6 +417,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Power exercised through networks of information, code, and systems management.',
           technicalMeaning:
             'Haraway’s term for the transition from older hierarchical “white capitalist patriarchy” (`based on organic family, representation, and industrial labor`) to decentralized, coded, globalized bio-informational control (`simulation, networks, optimization, stress management`).',
+          simpleMeaningHi:
+            'Informatics of Domination, Donna Haraway का वह शब्द है जो पुराने पारंपरिक ’white capitalist patriarchy’ से हटकर नए विकेंद्रीकृत, कोड-आधारित, वैश्विक सूचना और जैव-तकनीकी नियंत्रण के जाल को बताता है।',
           contrastTerm: 'Scary New Networks vs. Old Hierarchical Patriarchy',
           sourceAnchor: 'Haraway (2013), pp. 103–118',
         },
@@ -406,6 +428,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The autonomous individual owning itself and its capacities.',
           technicalMeaning:
             'A historically specific model of personhood (`traced by Hayles via C. B. Macpherson’s “possessive individualism”`) claiming an autonomous will free from social, ecological, and technological dependence—which cybernetics both undermines and paradoxically tries to preserve via disembodied mastery.',
+          simpleMeaningHi:
+            'Liberal Humanist Subject (`Macpherson की possessive individualism` के आधार पर Hayles द्वारा विश्लेषित) वह आत्मनिर्भर व्यक्ति है जो खुद को अपने शरीर और क्षमताओं का अकेला मालिक मानता है और सामाजिक-तकनीकी निर्भरता से इनकार करता है।',
           contrastTerm: 'Embodied Posthuman Subject',
           sourceAnchor: 'Hayles (2000), pp. 1–24',
         },
@@ -531,6 +555,8 @@ const suite: CourseStudySuite = {
             'Bioconservatives invoke the Precautionary Principle, warning that tampering with human nature risks catastrophic unintended ecological or social harm and erodes human dignity.',
           counterReply:
             'More responds that inaction carries massive, guaranteed costs—millions dying of aging and disease while precaution blocks cures—and that “human nature” has always been dynamic rather than sacredly fixed.',
+          simpleSummaryHi:
+            'Max More का तर्क है कि Enlightenment humanism का लक्ष्य हमेशा विज्ञान और तर्क के ज़रिए मानवीय दुख घटाना और आत्म-विकास बढ़ाना रहा है। आज का मानव शरीर बुढ़ापे, बीमारी और अनचाही मृत्यु जैसी बेवजह सीमाएँ थोपता है, इसलिए Proactionary Principle और Morphological Freedom के तहत लोगों को सुरक्षित नई तकनीकों से खुद को बेहतर बनाने (enhancement) का नैतिक हक है। जब bioconservatives, Precautionary Principle का हवाला देकर कहते हैं कि ’मानव प्रकृति’ से छेड़छाड़ खतरनाक है, तो More जवाब देते हैं कि कुछ न करने की कीमत भी बहुत भारी है—लाखों लोग बुढ़ापे और बीमारी से मरते रहते हैं—और ’मानव प्रकृति’ कभी स्थिर नहीं रही।',
         },
         {
           id: 'u3_a2',
@@ -549,6 +575,8 @@ const suite: CourseStudySuite = {
             'Transhumanists object that transitioning into a posthuman species with radically expanded capacities represents a far deeper break with humanity than anything literary deconstruction can produce.',
           counterReply:
             'Herbrechter replies that changing bodily hardware while preserving an unexamined humanist ideology of control and hierarchy merely projects the old metaphysics of “Man” onto a shinier, more unequal future.',
+          simpleSummaryHi:
+            'Herbrechter का तर्क है कि असली posthumanism का मतलब मानव श्रेष्ठता (exceptionalism), शरीर से कटी तर्कबुद्धि और प्रकृति पर कब्ज़े की पुरानी humanist सोच पर सवाल उठाना है। इसके उलट transhumanism उसी मालिकनुमा तार्किक अहं को बचाए रखता है और बस जैविक hardware को upgrade करके मृत्यु व प्रकृति को जीतना चाहता है—इसलिए यह critical posthumanism नहीं बल्कि ’hyper-humanism’ या ’ultra-humanism’ है। जब transhumanists कहते हैं कि शरीर और दिमाग को पूरी तरह बदलना किसी दार्शनिक पाठ से कहीं बड़ा बदलाव है, तो Herbrechter जवाब देते हैं कि बिना पुराने वर्चस्ववादी विचार को बदले सिर्फ hardware upgrade करना पुरानी प्रभुत्व की सोच को ही भविष्य में ले जाना है।',
         },
       ],
       technicalLexicon: [
@@ -558,6 +586,8 @@ const suite: CourseStudySuite = {
           literalMeaning: '“Transitional human” (`bridging current Homo sapiens toward posthuman capacities`).',
           technicalMeaning:
             'A philosophy of life and cultural movement advocating the ethical use of science and technology (biotech, AI, nanotech, neuro-enhancement) to overcome aging, cognitive limits, and involuntary biological constraints in continuity with Enlightenment humanism.',
+          simpleMeaningHi:
+            'Transhumanism (`H+`) वह जीवन-दर्शन और आंदोलन है जो बुढ़ापे, दिमागी सीमाओं और अनचाही जैविक कमज़ोरियों को दूर करने के लिए विज्ञान और तकनीक (biotech, AI, nanotech) के नैतिक इस्तेमाल का समर्थन करता है। यह Bioconservatism और Critical Posthumanism दोनों से अलग है।',
           contrastTerm: 'Bioconservatism / Critical Posthumanism',
           sourceAnchor: 'More (2013), pp. 3–17',
         },
@@ -567,6 +597,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-reflexive philosophical critique beyond humanism.',
           technicalMeaning:
             'An interdisciplinary methodology that deconstructs human exceptionalism, anthropocentrism, and techno-capitalist hyper-humanism (`transhumanism`), tracing how human and nonhuman boundaries are co-produced politically and materially.',
+          simpleMeaningHi:
+            'Critical Posthumanism वह आत्म-आलोचनात्मक तरीका है जो मानव श्रेष्ठता, anthropocentrism और techno-capitalist hyper-humanism (transhumanism) की परतें खोलता है और देखता है कि इंसान व गैर-इंसान की सीमाएँ राजनीतिक रूप से कैसे बनाई जाती हैं।',
           contrastTerm: 'Popular / Techno-Utopian Posthumanism',
           sourceAnchor: 'Herbrechter (2013), pp. 1–30',
         },
@@ -576,6 +608,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'From Greek *morphē* (“form, shape”): liberty over one’s bodily form.',
           technicalMeaning:
             'The core transhumanist right of individuals to modify, augment, or preserve their own biological or technological embodiment voluntarily—without state prohibition or coerced enhancement.',
+          simpleMeaningHi:
+            'Morphological Freedom, Max More का दिया वह बुनियादी transhumanist अधिकार है जिसके तहत हर व्यक्ति बिना सरकारी रोक या ज़बरदस्ती के, अपनी मर्ज़ी से तकनीक द्वारा अपने शरीर या दिमाग को बदलने या वैसा ही रखने के लिए आज़ाद है।',
           contrastTerm: 'Biological Essentialism / Coercive Eugenics',
           sourceAnchor: 'More (2013), pp. 3–17',
         },
@@ -585,6 +619,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Proactive, evidence-balanced orientation toward technological innovation.',
           technicalMeaning:
             'Max More’s decision framework proposing that freedom to innovate and the **opportunity costs of inaction** (`continuing death, disease, stagnation`) must be weighed symmetrically alongside potential technological risks, rather than halting development automatically under a one-sided Precautionary Principle.',
+          simpleMeaningHi:
+            'Proactionary Principle, Max More का वह निर्णय-सिद्धांत है जो कहता है कि नई तकनीक के संभावित खतरों के साथ-साथ कुछ न करने की भारी कीमत (लगातार मौतें, बीमारियाँ और ठहराव) को भी बराबर तौलना चाहिए। यह एकतरफा Precautionary Principle का विकल्प है।',
           contrastTerm: 'Precautionary Principle',
           sourceAnchor: 'More (2013), pp. 3–17',
         },
@@ -721,6 +757,8 @@ const suite: CourseStudySuite = {
             'Classical realists argue that quantum indeterminacy applies only at microscopic subatomic scales and cannot overthrow macroscopic common-sense objects like tables or human agents.',
           counterReply:
             'Barad counters that macroscopic apparatuses, bodies, and ecosystems are composed of and continuous with quantum-material reality; moreover, social and scientific practices routinely draw contingent boundaries (“cuts”) that reshape what materially comes to matter.',
+          simpleSummaryHi:
+            'Karen Barad (Niels Bohr के क्वांटम भौतिकी-दर्शन के आधार पर) कहती हैं कि पुरानी Newtonian सोच मानती थी कि अलग-अलग चीज़ें आपस में मिलने से पहले से ही पक्के गुणों के साथ मौजूद होती हैं। लेकिन क्वांटम प्रयोग दिखाते हैं कि किसी चीज़ के गुण (जैसे स्थिति या गति) मापने के औज़ार (apparatus) और घटना (phenomenon) के भीतर एक ’agential cut’ के ज़रिए ही उभरते हैं—यानी intra-action बुनियादी है और जानना, होना व नैतिक ज़िम्मेदारी (ethico-onto-epistem-ology) एक-दूसरे से अलग नहीं हैं। अगर classical realists कहें कि यह सिर्फ सूक्ष्म कणों पर लागू होता है, तो Barad जवाब देती हैं कि बड़े औज़ार, शरीर और पारिस्थितिकी भी उसी क्वांटम-भौतिक दुनिया का हिस्सा हैं।',
         },
         {
           id: 'u4_a2',
@@ -739,6 +777,8 @@ const suite: CourseStudySuite = {
             'Critics argue that extending “agency” to power lines and microbes dilutes the concept of intentional moral agency needed to hold corporations or politicians legally accountable.',
           counterReply:
             'Bennett responds that distributing causal agency across assemblages does not flatten ethical responsibility; rather, tracing the full network prevents simplistic scapegoating while obligating human institutions to design safer, more ecologically attentive infrastructures.',
+          simpleSummaryHi:
+            'Jane Bennett 2003 के उत्तर अमेरिकी power blackout जैसे बड़े हादसों से दिखाती हैं कि घटनाएँ सिर्फ किसी एक इंसान के इरादे से नहीं, बल्कि बिजली, पुराने तारों, पेड़ों, बाज़ार के नियमों और ऑपरेटरों के मिले-जुले समूह (assemblage) से घटती हैं। पदार्थ को बेजान (inert) मानना और सिर्फ इंसान को कर्ता (agent) समझना राजनीतिक दर्शन को असली भौतिक ताकतों के प्रति अंधा बना देता है, इसलिए हमें ’thing-power’ और distributive agency को पहचानना होगा। जब आलोचक कहते हैं कि तारों या रोगाणुओं को agency देने से कॉर्पोरेट या राजनीतिक ज़िम्मेदारी धुँधली हो जाएगी, तो Bennett जवाब देती हैं कि पूरे नेटवर्क को समझने से ज़िम्मेदारी मिटती नहीं बल्कि और सटीक व पारदर्शी बनती है।',
         },
       ],
       technicalLexicon: [
@@ -748,6 +788,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Action occurring *within* relational entanglement rather than *between* pre-separated atoms.',
           technicalMeaning:
             'Barad’s core neologism signifying the mutual constitution of entangled agencies; unlike *interaction* (which assumes pre-existing independent entities), *intra-action* holds that distinct relata emerge only *inside* phenomena.',
+          simpleMeaningHi:
+            'Karen Barad का Intra-Action साधारण interaction से अलग है: interaction मानता है कि पहले से अलग-थलग चीज़ें बाद में मिलती हैं, जबकि intra-action कहता है कि चीज़ें और उनकी पहचानें आपसी संबंध (phenomena) के भीतर से ही साथ मिलकर पैदा होती हैं।',
           contrastTerm: 'Cartesian Interaction / Substance Atomism',
           sourceAnchor: 'Barad (2007), pp. 3–38, 71–96',
         },
@@ -757,6 +799,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Boundary-making enacted inside material phenomena, fusing ethics, being, and knowing.',
           technicalMeaning:
             'A local material-discursive boundary enacted by an apparatus that temporarily separates “subject” from “object” within a phenomenon; because cuts have real worldly consequences, epistemology, ontology, and ethics are inseparable.',
+          simpleMeaningHi:
+            'Agential Cut वह स्थानीय सीमा है जिसे कोई भौतिक-भाषाई औज़ार (apparatus) किसी घटना के भीतर खींचकर अस्थायी रूप से ’subject’ और ’object’ अलग करता है; चूँकि इन सीमाओं का दुनिया पर असली असर पड़ता है, इसलिए नैतिकता, सत्ता और ज्ञान (Ethico-Onto-Epistem-Ology) अलग नहीं हो सकते।',
           contrastTerm: 'Pre-Given Cartesian Subject/Object Split',
           sourceAnchor: 'Barad (2007), pp. 71–96',
         },
@@ -766,6 +810,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Vibrant efficacy of things (`thing-power`) operating inside heterogeneous confederations (`assemblages`).',
           technicalMeaning:
             'Nonhuman entities (`actants`) possess an intrinsic capacity to produce effects, alter trajectories, and form emergent **assemblages** (`such as electrical grids`) whose agency is distributed across human and material members rather than monopolized by a sovereign subject.',
+          simpleMeaningHi:
+            'Jane Bennett के अनुसार Thing-Power गैर-मानवीय चीज़ों (actants) की वह जीवंत ताकत है जिससे वे घटनाओं की दिशा बदल सकती हैं, और Assemblage इंसान व पदार्थों का वह मिला-जुला नेटवर्क (जैसे बिजली ग्रिड) है जहाँ agency सबमें बँटी होती है।',
           contrastTerm: 'Inert Matter / Sovereign Human Will',
           sourceAnchor: 'Bennett (2010), pp. 20–38',
         },
@@ -775,6 +821,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'From Greek *zōē* (“vital, non-restricted life”) vs. *bios* (“bounded discursive/political human life”).',
           technicalMeaning:
             'Braidotti elevates *zoe*—the generative, nonhuman and human vital continuum—above anthropocentric *bios*, anchoring **zoe-centered egalitarianism** and an embodied, relational, **nomadic** posthuman subjectivity beyond Vitruvian Man.',
+          simpleMeaningHi:
+            'Rosi Braidotti साधारण राजनीतिक मानवीय जीवन (bios) से ऊपर साझा जीवंत ऊर्जा (zoe—जो इंसान और गैर-इंसान सबको जोड़ती है) को रखती हैं, जिससे zoe-centered egalitarianism और गतिशील, रिश्तेदार nomadic subjectivity की नींव पड़ती है।',
           contrastTerm: 'Vitruvian Man / Anthropocentric Bios',
           sourceAnchor: 'Braidotti (2016), pp. 13–32',
         },
@@ -794,17 +842,26 @@ const suite: CourseStudySuite = {
         topic: 'Overview of Posthumanism (Herbrechter 2013)',
         sourceAnchor: 'Stefan Herbrechter (2013), pp. 5–37',
         stem: 'According to **Stefan Herbrechter (2013)**, how does **critical posthumanism** fundamentally differ from naive futurist talk about “the posthuman”?',
+        stemHi: '**Stefan Herbrechter (2013)** के अनुसार **critical posthumanism** भविष्य के “the posthuman” से जुड़ी सीधी-सादी futurist बातों से बुनियादी तौर पर कैसे अलग है?',
         options: [
           'Critical posthumanism deconstructs how “the human” has historically been defined against nonhuman others rather than merely predicting a sci-fi replacement of Homo sapiens.',
           'Critical posthumanism advocates accelerating genetic and cybernetic enhancement so humans can leave biological bodies behind.',
           'Critical posthumanism defends Enlightenment rationalism against all forms of technological mediation.',
           'Critical posthumanism declares the total irrelevance of history, literature, and philosophy in favor of pure robotics.',
         ],
+        optionsHi: [
+          'Critical posthumanism सिर्फ Homo sapiens की जगह लेने वाले किसी sci-fi जीव की भविष्यवाणी करने के बजाय इस बात का deconstruction करता है कि ’इंसान’ को ऐतिहासिक रूप से गैर-मानवीय दूसरों के खिलाफ कैसे परिभाषित किया गया है।',
+          'Critical posthumanism जेनेटिक और साइबरनेटिक बदलावों को तेज़ करने की वकालत करता है ताकि इंसान जैविक शरीर छोड़ सकें।',
+          'Critical posthumanism हर तरह के तकनीकी जुड़ाव के खिलाफ Enlightenment rationalism का बचाव करता है।',
+          'Critical posthumanism शुद्ध रोबोटिक्स के लिए इतिहास, साहित्य और दर्शन को पूरी तरह बेकार घोषित कर देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Herbrechter (`2013, pp. 5–37`) distinguishes **“the posthuman”** (a speculative bio-technological figure) from **posthumanism** as a critical discourse that interrogates and works through humanism’s exclusions and anthropocentrism.',
         teachingTakeaway:
           'Posthumanism is a critical philosophical *working-through* of humanism, not a sci-fi prophecy of human extinction.',
+        explanationHi:
+          'Herbrechter (2013) भविष्य के किसी जैव-तकनीकी जीव (’the posthuman’) और दार्शनिक धारा (’critical posthumanism’) में साफ फर्क करते हैं। Critical posthumanism कोई sci-fi भविष्यवाणी नहीं, बल्कि humanism के बहिष्कारों और anthropocentrism की गहराई से जाँच (’working-through’) है।',
         distractorAnalysis: {
           1: {
             trapName: 'Transhumanist Conflation',
@@ -831,17 +888,26 @@ const suite: CourseStudySuite = {
         topic: 'Wolfe’s Definition of Posthumanism',
         sourceAnchor: 'Cary Wolfe (2010), What is Posthumanism?, pp. 235–241',
         stem: 'In **Cary Wolfe’s (2010)** *What is Posthumanism?*, why does Wolfe claim that posthumanism comes **“before and after humanism”**?',
+        stemHi: '**Cary Wolfe (2010)** की *What is Posthumanism?* में Wolfe यह दावा क्यों करते हैं कि posthumanism **“humanism से पहले और बाद दोनों” (“before and after humanism”)** आता है?',
         options: [
           'Because ancient mythological monsters preceded civilization and cyborgs will follow it.',
           'Because human beings were always already co-constituted by nonhuman animality and technical prostheses (“before”), while today’s critical theory forces us beyond anthropocentric frameworks (“after”).',
           'Because posthumanism first appeared in pre-Socratic philosophy before disappearing during the Renaissance and returning in 1990.',
           'Because Wolfe believes biological evolution must be halted before artificial general intelligence arrives.',
         ],
+        optionsHi: [
+          'क्योंकि सभ्यता से पहले प्राचीन पौराणिक राक्षस थे और इसके बाद cyborg आएँगे।',
+          'क्योंकि इंसान शुरुआत से ही गैर-मानवीय पशुता और तकनीकी सहारों (prostheses) से मिलकर बना है (“before”), जबकि आज का आलोचनात्मक सिद्धांत हमें anthropocentric ढाँचों के पार ले जाता है (“after”)।',
+          'क्योंकि posthumanism पहले प्री-सोक्रेटिक दर्शन में आया, पुनर्जागरण में गायब हुआ और 1990 में फिर लौटा।',
+          'क्योंकि Wolfe मानते हैं कि AGI आने से पहले जैविक विकास को रोक देना चाहिए।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Wolfe (`2010, pp. 235–241`) argues that posthumanism comes **before** humanism via our foundational evolutionary animality and prosthetic dependence on language/tools, and **after** humanism as the historical dismantling of anthropocentric mastery.',
         teachingTakeaway:
           'Memorize Wolfe’s signature formula: posthumanism is **before and after** humanism—never “anti-human” and never mere bodily transcendence.',
+        explanationHi:
+          'Wolfe का यह प्रसिद्ध सूत्र हमेशा याद रखें: ’before’ का मतलब है कि इंसान कभी शुद्ध अकेला नहीं था—हमारा जैविक विकास और भाषा-औज़ार शुरू से हमारे भीतर रहे हैं; और ’after’ का मतलब है कि आज के सिद्धांत anthropocentrism और पुराने humanism के बाद एक नया नज़रिया गढ़ रहे हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Pop-Mythology Trap',
@@ -868,17 +934,26 @@ const suite: CourseStudySuite = {
         topic: 'Anti-Humanism vs. Critical Posthumanism',
         sourceAnchor: 'Herbrechter (2013), pp. 5–37; Wolfe (2010), pp. 235–241',
         stem: '**Assertion [A]:** According to Herbrechter (2013) and Wolfe (2010), 20th-century French anti-humanism (`Foucault, Althusser`) paved the way for posthumanism, yet critical posthumanism goes significantly further.\n**Reason [R]:** While anti-humanism focused largely on decentering the human subject within language, ideology, and human culture, critical posthumanism also confronts nonhuman animality, materiality, and techno-scientific mediation.',
+        stemHi: '**Assertion [A]:** Herbrechter (2013) और Wolfe (2010) के अनुसार 20वीं सदी के फ्रांसीसी anti-humanism (`Foucault, Althusser`) ने posthumanism का रास्ता खोला, लेकिन critical posthumanism उससे काफी आगे जाता है।\n**Reason [R]:** जहाँ anti-humanism मुख्य रूप से भाषा, विचारधारा और मानवीय संस्कृति के भीतर मानव-विषय को केंद्र से हटाने पर टिका रहा, वहीं critical posthumanism गैर-मानवीय पशुता, भौतिकता (materiality) और तकनीकी-वैज्ञानिक जुड़ाव का भी सामना करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both claims are true and directly linked (`Herbrechter 2013, pp. 5–37`): poststructuralist anti-humanism dismantled “Man” primarily inside human discourse/culture, whereas posthumanism extends that decentering across biological animality, planetary ecology, and digital/biotechnical prostheses.',
         teachingTakeaway:
           'Anti-humanism decentered Man inside *text and power*; critical posthumanism opens out toward *animals, technics, and vibrant matter*.',
+        explanationHi:
+          'दोनों कथन सच हैं और सीधा जुड़े हैं: poststructuralist anti-humanism ने ’Man’ को पाठ, भाषा और सत्ता के भीतर तोड़ा, जबकि critical posthumanism इस आलोचना को आगे बढ़ाकर जानवरों, तकनीक और जीवंत पदार्थ (materiality) तक ले जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Disconnect Error',
@@ -905,17 +980,26 @@ const suite: CourseStudySuite = {
         topic: 'Debates in Posthumanism: Wolfe’s Theoretical Matrix',
         sourceAnchor: 'Wolfe (2010), pp. 235–241; Herbrechter (2013), pp. 5–37',
         stem: 'Consider the following statements regarding **Unit 1 debates in Posthumanism**:\nI. One can analyze cyborgs, AI, or animal cognition while still relying on **humanist** conceptual frameworks (`e.g., mind–body dualism or species hierarchy`).\nII. Cary Wolfe rejects **all** Enlightenment ideals (`such as justice and critical inquiry`) as irredeemably toxic.\nIII. Critical posthumanism insists that tools and language function as **originary prostheses** rather than purely external add-ons to a self-sufficient human interior.\nWhich of the above statements are **correct**?',
+        stemHi: '**Posthumanism में Unit 1 की बहस** से जुड़े इन कथनों पर विचार करें:\nI. कोई व्यक्ति cyborg, AI या पशु-संज्ञान का अध्ययन करते हुए भी **humanist** वैचारिक ढाँचे (`जैसे mind–body dualism या प्रजातीय ऊँच-नीच`) पर टिका रह सकता है।\nII. Cary Wolfe न्याय और आलोचनात्मक जांच जैसे **सभी** Enlightenment आदर्शों को पूरी तरह जहरीला मानकर खारिज कर देते हैं।\nIII. Critical posthumanism मानता है कि औज़ार और भाषा किसी आत्मनिर्भर इंसान पर बाहर से जुड़ी चीज़ नहीं बल्कि **originary prostheses** हैं।\nइनमें से कौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I, II, and III',
           'I and III only',
         ],
+        optionsHi: [
+          'सिर्फ I और II',
+          'सिर्फ II और III',
+          'I, II, और III तीनों',
+          'सिर्फ I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I** and **III** capture Wolfe’s (`2010`) exact framework (`distinguishing subject matter from theoretical framework, and stressing constitutive prostheticity`). Statement **II** is false: Wolfe explicitly cautions against rejecting Enlightenment ethics wholesale (`distinguishing posthumanism from knee-jerk anti-humanism`).',
         teachingTakeaway:
           'Studying “posthuman” topics (`AI, cyborgs`) with dualist premises still produces **humanism**; genuine posthumanism transforms the *analytical framework* itself.',
+        explanationHi:
+          'कथन I (Wolfe का विषय बनाम सैद्धांतिक ढाँचे का फर्क) और कथन III (constitutive prostheticity) बिल्कुल सही हैं। कथन II गलत है क्योंकि Wolfe न्याय या आलोचनात्मक विवेक जैसे अच्छे Enlightenment आदर्शों को आँख मूँदकर खारिज करने के खिलाफ चेतावनी देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Enlightenment Caricature',
@@ -942,17 +1026,26 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Wolfe’s Prosthetic Critique vs. Humanist Autonomy',
         sourceAnchor: 'Wolfe (2010), pp. 235–241',
         stem: 'Let `A(x)` = “`x` is an autonomous, self-grounded subject,” `P(x)` = “`x` constitutively depends on external nonhuman prostheses (`language, technics, biological animality`),” and `H` = “Classical Humanist Sovereignty.” Which formalization accurately represents **Cary Wolfe’s (2010)** refutation of `H`?',
+        stemHi: 'मान लें `A(x)` = “`x` एक स्वतंत्र, आत्मनिर्भर विषय है,” `P(x)` = “`x` बाहरी गैर-मानवीय सहारों (`भाषा, तकनीक, जैविक पशुता`) पर बुनियादी रूप से निर्भर है,” और `H` = “Classical Humanist Sovereignty”। कौन-सा सूत्र **Cary Wolfe (2010)** द्वारा `H` के खंडन को सटीक दिखाता है?',
         options: [
           '`(H → ∀x(Human(x) → (A(x) ∧ ¬P(x)))) ∧ ∀x(Human(x) → P(x)) ⊢ ¬H`',
           '`(H → ∃x(Human(x) ∧ P(x))) ∧ ∀x(Human(x) → ¬P(x)) ⊢ H`',
           '`∀x(Human(x) → A(x)) ↔ ∀x(Human(x) → P(x))`',
           '`(P(x) → ¬Human(x)) ∧ H ⊢ ∀x¬P(x)`',
         ],
+        optionsHi: [
+          '`(H → ∀x(Human(x) → (A(x) ∧ ¬P(x)))) ∧ ∀x(Human(x) → P(x)) ⊢ ¬H` (यानी हर इंसान prosthetic रूप से निर्भर है, इसलिए Modus Tollens से स्वतंत्र humanism `H` ढह जाता है)',
+          '`(H → ∃x(Human(x) ∧ P(x))) ∧ ∀x(Human(x) → ¬P(x)) ⊢ H` (यानी prosthetic निर्भरता न होने से `H` साबित होता है)',
+          '`∀x(Human(x) → A(x)) ↔ ∀x(Human(x) → P(x))` (यानी स्वतंत्रता और बाहरी निर्भरता बिल्कुल एक ही बात हैं)',
+          '`(P(x) → ¬Human(x)) ∧ H ⊢ ∀x¬P(x)` (यानी निर्भरता होने का मतलब इंसान न होना है)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A formalizes Wolfe’s exact Modus Tollens structure: classical humanist sovereignty (`H`) requires humans to be autonomous and free of constitutive prosthetic dependence (`A(x) ∧ ¬P(x)`), yet all humans are constitutively prosthetic (`P(x)`), entailing `¬H`.',
         teachingTakeaway:
           'Because `A(x) ∧ ¬P(x)` fails universally once constitutive prostheticity `P(x)` is established, sovereign humanism collapses by Modus Tollens.',
+        explanationHi:
+          'पहला विकल्प Wolfe के सटीक Modus Tollens तर्क को दिखाता है: पारंपरिक humanist संप्रभुता (`H`) मानती है कि इंसान स्वतंत्र है और बाहरी सहारों पर बुनियादी रूप से निर्भर नहीं (`A(x) ∧ ¬P(x)`)। लेकिन चूँकि हर इंसान prosthetic रूप से निर्भर है (`P(x)`), इसलिए `¬H` सिद्ध होता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Premise Trap',
@@ -983,17 +1076,26 @@ const suite: CourseStudySuite = {
         topic: 'Information & Embodiment (Hayles 2000)',
         sourceAnchor: 'N. Katherine Hayles (2000), pp. 1–24, 283–293',
         stem: 'In *How We Became Posthuman* (**2000**), what is **N. Katherine Hayles’s** central philosophical objection to the cybernetic dream of uploading human consciousness into a computer?',
+        stemHi: '*How We Became Posthuman* (**2000**) में मानव चेतना को कंप्यूटर में upload करने के cybernetic सपने पर **N. Katherine Hayles** की मुख्य दार्शनिक आपत्ति क्या है?',
         options: [
           'Computers lack sufficient memory capacity to store 21st-century human memories.',
           'Treating mind as disembodied informational pattern separable from material flesh resurrects Cartesian dualism and the liberal humanist illusion of mastery.',
           'Cybernetic feedback loops exist only in mechanical thermostats and never inside biological organisms.',
           'She rejects all machine-human collaboration and advocates returning to pre-industrial agrarian life.',
         ],
+        optionsHi: [
+          'कंप्यूटरों के पास 21वीं सदी की मानवीय यादों को रखने के लिए पर्याप्त मेमोरी नहीं होती।',
+          'मन को भौतिक शरीर से अलग एक निराकार सूचना-पैटर्न मानना Cartesian dualism और वर्चस्व वाले liberal humanist भ्रम को ही फिर से ज़िंदा करता है।',
+          'Cybernetic feedback loops सिर्फ मशीनी थर्मोस्टेट में होते हैं, जैविक जीवों के भीतर कभी नहीं।',
+          'वे हर तरह के मशीन-मानव सहयोग को खारिज करती हैं और औद्योगिक युग से पहले के कृषि जीवन में लौटने को कहती हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Hayles (`2000, pp. 1–24, 283–293`) critiques how cybernetics severed **information** from **material instantiation**, arguing that mind-uploading fantasies repeat Cartesian dualism and the liberal humanist dream of escaping finite embodiment.',
         teachingTakeaway:
           'Hayles opposes **disembodiment**, not **posthumanism**: she champions *embodied* human–machine partnership.',
+        explanationHi:
+          'Hayles दिखाती हैं कि cybernetics ने सूचना (information) को उसके भौतिक शरीर (materiality) से काट दिया। दिमाग को कंप्यूटर में upload करने का सपना दिखने में भले ही भविष्य का लगे, पर असल में वह शरीर से भागने वाले पुराने Cartesian dualism और liberal humanism को ही दोहराता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mere Engineering Limitation Trap',
@@ -1020,17 +1122,26 @@ const suite: CourseStudySuite = {
         topic: 'Haraway’s Cyborg Manifesto & Three Boundary Breakdowns',
         sourceAnchor: 'Donna Haraway (2013), pp. 103–118',
         stem: 'In **Donna Haraway’s (2013)** *A Cyborg Manifesto*, which three crucial boundary breakdowns make the **cyborg** an unavoidable ontological and political figure in the late twentieth century?',
+        stemHi: '**Donna Haraway (2013)** के *A Cyborg Manifesto* में किन तीन बड़ी सीमाओं का टूटना **cyborg** को बीसवीं सदी के अंत की एक अनिवार्य हकीकत और राजनीतिक रूपक बनाता है?',
         options: [
           'East vs. West; Sacred vs. Profane; State vs. Civil Society',
           'Mind vs. Brain; Syntax vs. Semantics; Theory vs. Praxis',
           'Human vs. Animal; Organism vs. Machine; Physical vs. Non-Physical',
           'Capital vs. Labor; Rural vs. Urban; Print vs. Orality',
         ],
+        optionsHi: [
+          'पूर्व बनाम पश्चिम; पवित्र बनाम अपवित्र; राज्य बनाम नागरिक समाज',
+          'मन बनाम मस्तिष्क; वाक्यविन्यास बनाम अर्थ; सिद्धांत बनाम व्यवहार',
+          'इंसान बनाम जानवर (Human vs. Animal); जीव बनाम मशीन (Organism vs. Machine); और भौतिक बनाम अभौतिक (Physical vs. Non-Physical)',
+          'पूंजी बनाम श्रम; ग्रामीण बनाम शहरी; मुद्रण बनाम मौखिकता',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Haraway (`2013, pp. 103–118`) explicitly identifies **three crucial boundary breakdowns**: (1) between **human and animal**, (2) between **animal-human (organism) and machine**, and (3) between **the physical and the non-physical** (`microelectronics/signals`).',
         teachingTakeaway:
           'Haraway’s triad: `Human/Animal` + `Organism/Machine` + `Physical/Non-physical` = **Cyborg Ontology**.',
+        explanationHi:
+          'Haraway ने साफ-साफ तीन सीमाओं के टूटने की बात की है: (1) इंसान और जानवर के बीच, (2) जीव (organism) और मशीन के बीच, तथा (3) भौतिक और अभौतिक (microelectronics, अदृश्य संकेत) के बीच। यही तीनों मिलकर cyborg ontology रचते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Geopolitical/Sociological Substitution',
@@ -1057,17 +1168,26 @@ const suite: CourseStudySuite = {
         topic: 'Haraway’s Political Myth: Cyborg Affinity vs. Essentialist Identity',
         sourceAnchor: 'Donna Haraway (2013), pp. 103–118',
         stem: '**Assertion [A]:** Donna Haraway concludes *A Cyborg Manifesto* with the declaration, “I would rather be a cyborg than a goddess.”\n**Reason [R]:** Appeals to an innocent, pre-technological “goddess” or pure natural womanhood rely on exclusionary essentialism, whereas the cyborg grounds feminist and socialist politics in partial, situated coalitions of **affinity**.',
+        stemHi: '**Assertion [A]:** Donna Haraway अपने *A Cyborg Manifesto* का अंत इस घोषणा से करती हैं—“मैं देवी बनने के बजाय cyborg बनना पसंद करूँगी” (“I would rather be a cyborg than a goddess”)।\n**Reason [R]:** किसी निर्दोष, तकनीक-पूर्व “देवी” या शुद्ध प्राकृतिक स्त्रीत्व की दुहाई बहिष्कारी सारवाद (essentialism) पर टिकी होती है, जबकि cyborg नारीवादी व समाजवादी राजनीति को आंशिक, संदर्भगत और **affinity** (रणनीतिक एकजुटता) वाले गठबंधनों पर खड़ा करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Haraway’s famous closing line (`2013, pp. 103–118`) rejects ecofeminist or romantic nostalgia for an untouched organic essence (“goddess”), choosing instead the **cyborg’s impure hybridity and affinity politics** inside the informatics of domination.',
         teachingTakeaway:
           'Haraway trades **natural purity (`identity`)** for **impure hybrid solidarity (`affinity`)**.',
+        explanationHi:
+          'Haraway की यह मशहूर अंतिम पंक्ति किसी काल्पनिक ’प्राकृतिक शुद्धता’ (goddess) की ओर लौटने के मोह को खारिज करती है। वे इसके बजाय cyborg की मिली-जुली हकीकत और साझा संघर्ष वाली affinity politics को चुनती हैं, इसलिए [R], [A] की सटीक व्याख्या है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Explanatory Link Trap',
@@ -1094,17 +1214,26 @@ const suite: CourseStudySuite = {
         topic: 'Hayles’s Four Features of the Posthuman & Liberal Humanism',
         sourceAnchor: 'N. Katherine Hayles (2000), pp. 1–24, 283–293',
         stem: 'According to **N. Katherine Hayles (2000, pp. 1–24)**, which of the following belong to the cybernetic construction of “the posthuman”?\nI. Privileging **informational pattern** over **material instantiation**.\nII. Treating **consciousness** as the seat of human identity rather than an evolutionary epiphenomenon.\nIII. Viewing the **body as the original prosthesis** we all learn to manipulate.\nIV. Configuring human being so it can be **seamlessly articulated with intelligent machines**.\nSelect the **correct** combination:',
+        stemHi: '**N. Katherine Hayles (2000, pp. 1–24)** के अनुसार इनमें से कौन-सी बातें “the posthuman” के cybernetic निर्माण में शामिल हैं?\nI. **भौतिक आधार (material instantiation)** के ऊपर **सूचना पैटर्न (informational pattern)** को वरीयता देना।\nII. **चेतना (consciousness)** को विकास का महज़ उप-उत्पाद (epiphenomenon) मानने के बजाय मानव पहचान का मुख्य केंद्र मानना।\nIII. **शरीर को मूल कृत्रिम अंग (original prosthesis)** मानना जिसे हम चलाना सीखते हैं।\nIV. इंसान को इस तरह ढालना कि वह **बुद्धिमान मशीनों के साथ सहजता से जुड़ सके**।\nसही मेल चुनें:',
         options: [
           'I, III, and IV only',
           'I, II, and III only',
           'II, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'सिर्फ I, III, और IV',
+          'सिर्फ I, II, और III',
+          'सिर्फ II, III, और IV',
+          'I, II, III, और IV चारों',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hayles (`2000, pp. 2–3` within `pp. 1–24`) defines the posthuman through **I** (pattern over instantiation), **III** (body as original prosthesis), **IV** (seamless articulation with intelligent machines), and the *opposite* of II: she notes the posthuman treats **consciousness as an epiphenomenon** (“minor sideshow”), NOT as the supreme seat of identity!',
         teachingTakeaway:
           'Remember all **four pillars of Hayles’s posthuman**: pattern > matter; consciousness = **epiphenomenon**; body = original prosthesis; seamless articulation with machines.',
+        explanationHi:
+          'Hayles ने cybernetic posthuman के चार स्तंभ बताए हैं: सूचना पैटर्न > भौतिक शरीर (I), शरीर = मूल prosthesis (III), मशीनों से सहज जुड़ाव (IV), और चौथा—कथन II का ठीक उलट! यानी cybernetic posthuman चेतना को पहचान का मुख्य केंद्र नहीं बल्कि एक epiphenomenon (कमतर उप-उत्पाद) मानता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Consciousness-Centered Humanist Flip',
@@ -1131,17 +1260,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Liberal Humanism, Disembodied Cybernetics, and Embodied Posthumanism',
         sourceAnchor: 'Hayles (2000), pp. 1–24, 283–293; Haraway (2013), pp. 103–118',
         stem: 'Let `L` = Liberal Humanist Sovereignty (`autonomous self-owning mind`), `D` = Disembodied Informationalism (`Mind = Substrate-Free Pattern`), and `E` = Embodied Distributed Posthumanism (`Cognition ↔ Materiality ∧ Technics`). Which structural relation captures **Hayles’s (2000)** diagnosis?',
+        stemHi: 'मान लें `L` = Liberal Humanist Sovereignty (`स्वतंत्र आत्म-स्वामी मन`), `D` = Disembodied Informationalism (`मन = शरीर-मुक्त पैटर्न`), और `E` = Embodied Distributed Posthumanism (`संज्ञान ↔ भौतिकता ∧ तकनीक`)। कौन-सा ढाँचागत संबंध **Hayles (2000)** के विश्लेषण को सही दिखाता है?',
         options: [
           '`D ↔ E` and `¬(D → L)`',
           '`(D → ¬E) ∧ (D preserves L’s sovereign dualism) ∧ (E ↔ ¬L ∧ ¬D)`',
           '`(L ↔ E) ∧ ¬D`',
           '`(E → D) ∧ (L ↔ ¬E)`',
         ],
+        optionsHi: [
+          '`D ↔ E` और `¬(D → L)` (यानी शरीर-मुक्त सूचनावाद और शरीर-युक्त posthumanism एक ही चीज़ हैं)',
+          '`(D → ¬E) ∧ (D, L के संप्रभु द्वैतवाद को बचाए रखता है) ∧ (E ↔ ¬L ∧ ¬D)` (यानी `D` शरीर-युक्त सोच के उलट है और पुराने उदारवाद `L` को ज़िंदा रखता है)',
+          '`(L ↔ E) ∧ ¬D` (यानी उदारवादी संप्रभुता और शरीर-युक्त posthumanism एक समान हैं)',
+          '`(E → D) ∧ (L ↔ ¬E)` (यानी शरीर-युक्त posthumanism अपने आप शरीर-मुक्त सूचनावाद बन जाता है)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Hayles (`2000, pp. 1–24, 283–293`) demonstrates that disembodied informationalism (`D`) opposes embodied cognition (`¬E`) while covertly preserving the liberal humanist fantasy (`L`) of sovereign mastery over inert flesh; genuine **embodied posthumanism (`E`)** rejects both `L` and `D`.',
         teachingTakeaway:
           '**Paradox of Hayles (2000):** Disembodied cyber-transhumanism (`D`) looks futuristic yet preserves old liberal-humanist dualism (`L`).',
+        explanationHi:
+          'Hayles का सबसे गहरा विरोधाभास यही है: शरीर से कटा हुआ cybernetic सूचनावाद (`D`) न केवल शरीर-युक्त संज्ञान (`¬E`) का विरोधी है, बल्कि चुपके से पुराने liberal humanist द्वैतवाद (`L`) को ही ज़िंदा रखता है। सच्चा शरीर-युक्त posthumanism (`E`) दोनों (`¬L ∧ ¬D`) को खारिज करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disembodied/Embodied Merger Trap',
@@ -1172,17 +1310,26 @@ const suite: CourseStudySuite = {
         topic: 'Philosophy of Transhumanism & Morphological Freedom (More 2013)',
         sourceAnchor: 'Max More (2013), The Philosophy of Transhumanism, pp. 3–17',
         stem: 'In **Max More’s (2013)** *“The Philosophy of Transhumanism”*, what does the principle of **Morphological Freedom** assert?',
+        stemHi: '**Max More (2013)** के लेख *“The Philosophy of Transhumanism”* में **Morphological Freedom** का सिद्धांत क्या कहता है?',
         options: [
           'The state must genetically mandate universal cognitive upgrades for every citizen.',
           'Human beings should abandon linguistic grammar and communicate solely via neural implants.',
           'Individuals possess the fundamental right to modify, enhance, or maintain their own physical and cognitive form voluntarily using technology.',
           'Biological species boundaries are morally sacred and must never be crossed.',
         ],
+        optionsHi: [
+          'राज्य को कानून बनाकर हर नागरिक के लिए दिमागी upgrade अनिवार्य कर देना चाहिए।',
+          'इंसानों को भाषा का व्याकरण छोड़कर सिर्फ neural implants से बात करनी चाहिए।',
+          'हर व्यक्ति को तकनीक का उपयोग करके अपनी मर्ज़ी से अपने शारीरिक और मानसिक रूप को बदलने, बढ़ाने या वैसा ही बनाए रखने का बुनियादी अधिकार है।',
+          'जैविक प्रजातियों की सीमाएँ नैतिक रूप से पवित्र हैं और उन्हें कभी पार नहीं किया जाना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'More (`2013, pp. 3–17`) defines **morphological freedom** as the individual liberty to alter or preserve one’s own body and mind through biotechnology, cybernetics, or neuro-enhancement, explicitly opposing both state prohibition and coercive eugenics.',
         teachingTakeaway:
           'Morphological freedom = **voluntary autonomy over one’s bodily/cognitive form** (`anti-coercive, pro-enhancement`).',
+        explanationHi:
+          'Max More के अनुसार Morphological Freedom व्यक्ति की स्वैच्छिक आज़ादी है कि वह biotechnology या cybernetics से अपने शरीर व दिमाग को सुधारे या न सुधारे—यह सरकारी प्रतिबंध और ज़बरदस्ती थोपे जाने वाले eugenics दोनों के खिलाफ है।',
         distractorAnalysis: {
           0: {
             trapName: 'Authoritarian Eugenics Confusion',
@@ -1209,17 +1356,26 @@ const suite: CourseStudySuite = {
         topic: 'Crisis of Humanism & Critical Posthumanism (Herbrechter 2013)',
         sourceAnchor: 'Stefan Herbrechter (2013), "Towards a Critical Posthumanism", pp. 1–30',
         stem: 'In *“Towards a Critical Posthumanism”* (**2013, pp. 1–30**), how does **Stefan Herbrechter** characterize **transhumanism** in relation to the **crisis of humanism**?',
+        stemHi: '*“Towards a Critical Posthumanism”* (**2013, pp. 1–30**) में **Stefan Herbrechter**, **crisis of humanism** के संदर्भ में **transhumanism** को किस रूप में देखते हैं?',
         options: [
           'As the sole coherent solution to climate change and species extinction.',
           'As a faithful continuation of Derridean deconstruction and animal ethics.',
           'As an anti-scientific movement seeking to return humanity to medieval theology.',
           'As a form of “hyper-humanism” or “ultra-humanism” that intensifies Enlightenment ambitions of technological mastery while leaving anthropocentrism unchallenged.',
         ],
+        optionsHi: [
+          'जलवायु परिवर्तन और प्रजातियों के विलुप्त होने के एकमात्र सही समाधान के रूप में।',
+          'Derrida के deconstruction और पशु-नैतिकता की एक सच्ची अगली कड़ी के रूप में।',
+          'एक विज्ञान-विरोधी आंदोलन के रूप में जो इंसान को मध्ययुगीन धर्मशास्त्र में लौटाना चाहता है।',
+          '“hyper-humanism” या “ultra-humanism” के रूप में जो तकनीकी वर्चस्व के Enlightenment सपनों को और तेज़ करता है जबकि anthropocentrism पर कोई सवाल नहीं उठाता।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Herbrechter (`2013, pp. 1–30`) diagnoses **transhumanism** not as a break from humanism, but as **hyper-humanism**—extending Enlightenment mastery over mortality and nature while dodging critical interrogation of anthropocentrism and biopolitics.',
         teachingTakeaway:
           'Herbrechter’s sharp verdict: **Transhumanism (`More`) = Hyper-Humanism**, not Critical Posthumanism.',
+        explanationHi:
+          'Herbrechter का साफ फैसला है कि transhumanism पुराने humanism से कोई अलगाव नहीं है, बल्कि उसका और भी अतिवादी रूप (’hyper-humanism’) है—जो मृत्यु और प्रकृति पर कब्ज़ा करने की पुरानी चाह को बढ़ाता है और मानव-केंद्रित सोच को अनछुआ छोड़ देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Techno-Optimist Endorsement Trap',
@@ -1246,17 +1402,26 @@ const suite: CourseStudySuite = {
         topic: 'Proactionary Principle vs. Precautionary Principle (More 2013)',
         sourceAnchor: 'Max More (2013), pp. 3–17',
         stem: '**Assertion [A]:** Max More replaces the strict **Precautionary Principle** with the **Proactionary Principle** in transhumanist philosophy.\n**Reason [R]:** A one-sided Precautionary Principle ignores the massive ethical and human costs of *inaction* (`such as continuing death, disease, and biological suffering`) when assessing emerging technologies.',
+        stemHi: '**Assertion [A]:** Max More transhumanist दर्शन में सख्त **Precautionary Principle** की जगह **Proactionary Principle** को रखते हैं।\n**Reason [R]:** एकतरफा Precautionary Principle नई तकनीकों का मूल्यांकन करते समय *कुछ न करने (inaction)* की भारी मानवीय व नैतिक कीमत (`जैसे लगातार मौतें, बीमारियाँ और जैविक पीड़ा`) को अनदेखा कर देता है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'More (`2013, pp. 3–17`) develops the **Proactionary Principle** explicitly to counter asymmetric precaution: policy and ethics must weigh potential risks of technological intervention **symmetrically** against the guaranteed opportunity costs of delaying cures and enhancements.',
         teachingTakeaway:
           '**Proactionary Principle (`More 2013`)** = symmetric risk assessment counting **opportunity costs of inaction** alongside innovation hazards.',
+        explanationHi:
+          'Max More ने Proactionary Principle इसलिए बनाया क्योंकि सिर्फ संभावित खतरों से डरकर तकनीक रोक देने से वे पक्के नुकसान (बीमारी, बुढ़ापा, मृत्यु) जारी रहते हैं जिन्हें तकनीक रोक सकती थी। इसलिए नवाचार के खतरे और निष्क्रियता की कीमत दोनों को बराबर तौलना चाहिए—इस तरह [R], [A] को पूरी तरह स्पष्ट करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Explanatory Severance Trap',
@@ -1283,17 +1448,26 @@ const suite: CourseStudySuite = {
         topic: 'More’s Transhumanism as Eupraxophy & Enlightenment Continuity',
         sourceAnchor: 'Max More (2013), pp. 3–17; Stefan Herbrechter (2013), pp. 1–30',
         stem: 'Evaluate the following statements about **Unit 3 (`Herbrechter 2013` and `More 2013`)**:\nI. Max More describes transhumanism as a **eupraxophy** (`a non-religious, science-based life philosophy`) continuing Enlightenment humanism.\nII. Both More and Herbrechter agree that conquering biological aging and death should be the **highest priority** of contemporary philosophy.\nIII. For Herbrechter, the **crisis of humanism** stems from interwoven ecological, technological, postcolonial, and philosophical pressures.\nWhich statements are **accurate**?',
+        stemHi: '**Unit 3 (`Herbrechter 2013` और `More 2013`)** से जुड़े इन कथनों को परखें:\nI. Max More, transhumanism को एक **eupraxophy** (`Enlightenment humanism को आगे बढ़ाने वाला एक गैर-धार्मिक, विज्ञान-आधारित जीवन-दर्शन`) बताते हैं।\nII. More और Herbrechter दोनों इस बात पर सहमत हैं कि जैविक बुढ़ापे और मृत्यु पर विजय पाना आज के दर्शन की **सबसे बड़ी प्राथमिकता** होनी चाहिए।\nIII. Herbrechter के अनुसार **crisis of humanism** आपस में जुड़े पारिस्थितिक, तकनीकी, उत्तर-औपनिवेशिक (postcolonial) और दार्शनिक दबावों से पैदा हुआ है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'I and III only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I और II',
+          'सिर्फ I और III',
+          'सिर्फ II और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** (`More 2013, pp. 3–17` borrowing Paul Kurtz’s “eupraxophy”) and **III** (`Herbrechter 2013, pp. 1–30`) are accurate. Statement **II** is false: Herbrechter critically interrogates transhumanism’s obsession with conquering mortality as a symptom of hyper-humanist anxiety over finitude.',
         teachingTakeaway:
           '**More** embraces Enlightenment *eupraxophy* to conquer aging; **Herbrechter** treats finitude and planetary vulnerability as ethically constitutive.',
+        explanationHi:
+          'कथन I (More का Paul Kurtz से लिया गया ’eupraxophy’) और कथन III (Herbrechter का crisis of humanism) बिल्कुल सही हैं। कथन II गलत है क्योंकि Herbrechter बुढ़ापे और मृत्यु को जीतने की transhumanist सनक की आलोचना करते हैं और हमारी सीमितता व धरती के प्रति संवेदनशीलता को नैतिक रूप से महत्वपूर्ण मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'False Consensus Trap',
@@ -1320,17 +1494,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Contrast: Transhumanism vs. Critical Posthumanism',
         sourceAnchor: 'More (2013), pp. 3–17; Herbrechter (2013), pp. 1–30',
         stem: 'Let `E` = Enlightenment Humanist Rationalism & Autonomy, `T` = Technological Radicalization of Capacities (`NBIC`), and `C` = Critique of Anthropocentrism & Species Hierarchy. Which formal schema best differentiates **More’s Transhumanism (`TH`)** from **Herbrechter’s Critical Posthumanism (`CP`)**?',
+        stemHi: 'मान लें `E` = Enlightenment Humanist Rationalism व Autonomy, `T` = क्षमताओं का तकनीकी विस्तार (`NBIC`), और `C` = Anthropocentrism व प्रजातीय ऊँच-नीच की आलोचना। कौन-सा सूत्र **More के Transhumanism (`TH`)** और **Herbrechter के Critical Posthumanism (`CP`)** के फर्क को सबसे सही दिखाता है?',
         options: [
           '`TH ⊢ (¬E ∧ C)` whereas `CP ⊢ (E ∧ ¬C)`',
           '`TH ⊢ (¬T ∧ ¬E)` whereas `CP ⊢ (T ∧ E)`',
           '`TH ⊢ (E ∧ T ∧ ¬C)` whereas `CP ⊢ (¬E_sovereignty ∧ C)`',
           '`TH ↔ CP` because both entail `T`',
         ],
+        optionsHi: [
+          '`TH ⊢ (¬E ∧ C)` जबकि `CP ⊢ (E ∧ ¬C)` (यानी Transhumanism मानव-केंद्रितता की आलोचना करता है और Critical Posthumanism नहीं)',
+          '`TH ⊢ (¬T ∧ ¬E)` जबकि `CP ⊢ (T ∧ E)` (यानी Transhumanism तकनीक और Enlightenment दोनों के खिलाफ है)',
+          '`TH ⊢ (E ∧ T ∧ ¬C)` जबकि `CP ⊢ (¬E_sovereignty ∧ C)` (यानी `TH` में Enlightenment + तकनीक है पर anthropocentrism की आलोचना नहीं, जबकि `CP` संप्रभु humanism तोड़कर `C` करता है)',
+          '`TH ↔ CP` क्योंकि दोनों में तकनीक `T` शामिल है',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option C captures the exact structural divergence: **Transhumanism (`TH`)** combines Enlightenment rationalist continuity (`E`) with technological enhancement (`T`) while leaving anthropocentric critique (`C`) aside (`¬C` / hyper-humanism); **Critical Posthumanism (`CP`)** dismantles sovereign humanist assumptions (`¬E_sovereignty`) and centers post-anthropocentric critique (`C`).',
         teachingTakeaway:
           'Think of **TH** as `E + T` (`upgrading Man`) and **CP** as `Deconstruct(E) + C` (`decentering Man`).',
+        explanationHi:
+          'तीसरा विकल्प एकदम सटीक है: Transhumanism (`TH`) में Enlightenment का विस्तार (`E`) और तकनीकी उन्नयन (`T`) तो है पर मानव-केंद्रितता की आलोचना नहीं (`¬C`), जबकि Critical Posthumanism (`CP`) पुरानी संप्रभु मानव-केंद्रित सोच को तोड़कर (`¬E_sovereignty`) anthropocentrism की आलोचना (`C`) करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Polarity Swap Trap',
@@ -1361,17 +1544,26 @@ const suite: CourseStudySuite = {
         topic: 'Barad’s Agential Realism: Intra-Action vs. Interaction',
         sourceAnchor: 'Karen Barad (2007), Meeting the Universe Halfway, pp. 3–38, 71–96',
         stem: 'In **Karen Barad’s (2007)** *Meeting the Universe Halfway*, what distinguishes **intra-action** from ordinary **interaction**?',
+        stemHi: '**Karen Barad (2007)** की *Meeting the Universe Halfway* में **intra-action** और साधारण **interaction** के बीच क्या फर्क है?',
         options: [
           'Intra-action occurs strictly inside human consciousness, whereas interaction occurs between physical objects.',
           'Intra-action refers to chemical reactions inside living cells, whereas interaction refers to social dialogue.',
           'Intra-action is a synonym for linguistic social constructivism.',
           'Interaction presupposes independent pre-existing entities that later meet, whereas intra-action holds that distinct entities (relata) emerge only within and through relational phenomena.',
         ],
+        optionsHi: [
+          'Intra-action सिर्फ मानव चेतना के भीतर होता है, जबकि interaction भौतिक वस्तुओं के बीच होता है।',
+          'Intra-action जीवित कोशिकाओं के रासायनिक मेल को कहते हैं, जबकि interaction सामाजिक बातचीत को।',
+          'Intra-action भाषाई सामाजिक निर्माणवाद (linguistic social constructivism) का ही दूसरा नाम है।',
+          'Interaction मानता है कि पहले से स्वतंत्र मौजूद चीज़ें बाद में मिलती हैं, जबकि intra-action कहता है कि अलग-अलग चीज़ें (relata) खुद संबंधात्मक घटनाओं के भीतर और उनके ज़रिए ही उभरती हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Barad (`2007, pp. 3–38, 71–96`) coins **intra-action** to overturn Newtonian/Cartesian atomism: relata do **not** precede their relations; bounded subjects and objects co-emerge locally inside **phenomena** via an **agential cut**.',
         teachingTakeaway:
           '**Interaction** = pre-existing billiard balls colliding; **Intra-action** = entities co-emerging *through* the relation itself.',
+        explanationHi:
+          'Barad का अंतर बड़ा साफ है: interaction ऐसे है जैसे पहले से बनी दो बिलियर्ड गेंदें आकर टकराएँ; जबकि intra-action दिखाता है कि संबंध से पहले कोई अलग-अलग तय चीज़ें नहीं होतीं, बल्कि वे आपसी घटना (phenomenon) और agential cut के भीतर साथ-साथ उभरती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Subjective Idealist Trap',
@@ -1398,17 +1590,26 @@ const suite: CourseStudySuite = {
         topic: 'Jane Bennett’s Vibrant Matter & 2003 Blackout Assemblage',
         sourceAnchor: 'Jane Bennett (2010), "The Agency of Assemblages", pp. 20–38',
         stem: 'In *“The Agency of Assemblages”* (**2010, pp. 20–38**), why does **Jane Bennett** analyze the **2003 North American electrical power grid blackout**?',
+        stemHi: '*“The Agency of Assemblages”* (**2010, pp. 20–38**) में **Jane Bennett**, **2003 के उत्तर अमेरिकी बिजली ग्रिड ब्लैकआउट** का विश्लेषण क्यों करती हैं?',
         options: [
           'To demonstrate how agency is distributed across a heterogeneous confederation of human operators, reactive power, aging wires, market rules, and tree branches rather than belonging solely to a sovereign human will.',
           'To prove that electricity possesses conscious human-like beliefs and desires.',
           'To argue that deregulation laws had zero causal impact on technological infrastructure.',
           'To defend classical Cartesian dualism between inert physical wires and active corporate executives.',
         ],
+        optionsHi: [
+          'यह दिखाने के लिए कि agency सिर्फ किसी अकेले इंसान की इच्छा में नहीं होती, बल्कि मानव ऑपरेटरों, बिजली के प्रवाह, पुराने तारों, बाज़ार के नियमों और पेड़ों की डालियों के मिले-जुले समूह (assemblage) में बँटी होती है।',
+          'यह साबित करने के लिए कि बिजली के पास इंसानों जैसे सचेत विचार और इच्छाएँ होती हैं।',
+          'यह तर्क देने के लिए कि निजीकरण व विनियमन कानूनों का तकनीकी ढाँचे पर कोई असर नहीं पड़ा।',
+          'बेजान भौतिक तारों और सक्रिय कॉर्पोरेट अधिकारियों के बीच पारंपरिक Cartesian द्वैतवाद का बचाव करने के लिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bennett (`2010, pp. 20–38`) uses the **2003 blackout** as her flagship example of **distributive agency inside an assemblage**, showing how an ad hoc grouping of human and nonhuman actants (`electrons, reactive power, sagging lines, trees, corporate policies`) jointly produced a macro-political event.',
         teachingTakeaway:
           '**2003 Power Grid (`Bennett 2010`)** = textbook proof of **distributive assemblage agency** (`thing-power + human institutions`).',
+        explanationHi:
+          'Bennett 2003 के ब्लैकआउट को distributive agency (बँटी हुई कर्ता-शक्ति) के सबसे बड़े उदाहरण के रूप में रखती हैं: इसमें इलेक्ट्रॉन, झूलते तार, पेड़, कंपनी के नियम और इंसान सबने मिलकर घटना को जन्म दिया—किसी एक अकेले इंसान का पूरा नियंत्रण नहीं था।',
         distractorAnalysis: {
           1: {
             trapName: 'Naive Panpsychism / Animism Caricature',
@@ -1435,17 +1636,26 @@ const suite: CourseStudySuite = {
         topic: 'Barad’s Ethico-Onto-Epistem-Ology & Diffractive Methodology',
         sourceAnchor: 'Karen Barad (2007), pp. 3–38, 71–96',
         stem: '**Assertion [A]:** Karen Barad replaces the traditional separation of metaphysics, theory of knowledge, and ethics with **ethico-onto-epistem-ology**.\n**Reason [R]:** Because **agential cuts** enacted by material-discursive apparatuses actively constitute what comes to exist and matter in the world, knowing is never a detached mirror-reflection (`reflexivity`) but a worldly intervention carrying ethical accountability.',
+        stemHi: '**Assertion [A]:** Karen Barad तत्वमीमांसा (ontology), ज्ञानमीमांसा (epistemology) और नीतिशास्त्र (ethics) के पारंपरिक अलगाव की जगह **ethico-onto-epistem-ology** रखती हैं।\n**Reason [R]:** चूँकि भौतिक-भाषाई औज़ारों (apparatuses) द्वारा खींचे गए **agential cuts** सक्रिय रूप से तय करते हैं कि दुनिया में क्या अस्तित्व में आएगा और क्या मायने रखेगा, इसलिए जानना कोई दूर से आईना दिखाने वाली क्रिया (`reflexivity`) नहीं बल्कि नैतिक ज़िम्मेदारी से भरा भौतिक हस्तक्षेप है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Barad (`2007, pp. 3–38, 71–96`) fuses ethics, ontology, and epistemology precisely because knowledge practices (`apparatuses, agential cuts, diffractive readings`) are **intra-active material engagements** that reconfigure boundaries in the world rather than passively mirroring pre-existing facts.',
         teachingTakeaway:
           '**Diffraction > Reflection:** Knowing makes real **cuts** inside the world, fusing **being, knowing, and ethical responsibility**.',
+        explanationHi:
+          'Barad ज्ञान, अस्तित्व और नैतिकता को एक ही शब्द (`ethico-onto-epistem-ology`) में इसलिए जोड़ती हैं क्योंकि जानने के हमारे प्रयोग और औज़ार दुनिया में असली सीमाएँ (agential cuts) बनाते हैं—यानी जानना खुद दुनिया को गढ़ना है और उसकी नैतिक जवाबदेही बनती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Artificial Decoupling Trap',
@@ -1472,17 +1682,26 @@ const suite: CourseStudySuite = {
         topic: 'Rosi Braidotti’s Posthuman Critical Theory (2016)',
         sourceAnchor: 'Rosi Braidotti (2016), Posthuman Critical Theory, pp. 13–32',
         stem: 'Which of the following accurately express **Rosi Braidotti’s (2016)** *“Posthuman Critical Theory”*?\nI. It combines a **post-humanist critique of Vitruvian Man** (`Eurocentric, masculinist universalism`) with a **post-anthropocentric critique of species hierarchy**.\nII. It elevates ***zoe***—generative, dynamic life shared across human and nonhuman worlds—into **zoe-centered egalitarianism**.\nIII. It treats **cognitive capitalism** as benign because market commodification of DNA and data automatically produces planetary justice.\nIV. It affirms **nomadic, relational subjectivity** summarized by: *“We are in this together, but we are not one and the same.”*\nSelect the **correct** option:',
+        stemHi: 'इनमें से कौन-से कथन **Rosi Braidotti (2016)** के *“Posthuman Critical Theory”* को सटीक व्यक्त करते हैं?\nI. यह **Vitruvian Man** (`यूरोकेंद्रित, पुरुषवादी सार्वभौमिकता`) की post-humanist आलोचना और प्रजातीय ऊँच-नीच की post-anthropocentric आलोचना को जोड़ती है।\nII. यह ***zoe***—इंसान और गैर-इंसान दुनिया में साझा जीवंत ऊर्जा—को **zoe-centered egalitarianism** के स्तर पर ऊँचा उठाती है।\nIII. यह **cognitive capitalism** को लाभकारी मानती है क्योंकि DNA और डेटा का बाज़ारीकरण अपने आप धरती पर न्याय ले आता है।\nIV. यह **nomadic, संबंधात्मक subjectivity** का समर्थन करती है जिसका सार है: *“हम इसमें एक साथ हैं, लेकिन हम सब एक जैसे नहीं हैं”* (“We are in this together, but we are not one and the same”)।\nसही विकल्प चुनें:',
         options: [
           'I and II only',
           'I, III, and IV only',
           'I, II, and IV only',
           'II, III, and IV only',
         ],
+        optionsHi: [
+          'सिर्फ I और II',
+          'सिर्फ I, III, और IV',
+          'सिर्फ I, II, और IV',
+          'सिर्फ II, III, और IV',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **I, II, and IV** are core pillars of Braidotti (`2016, pp. 13–32`). Statement **III** is flatly false: Braidotti fiercely critiques **advanced/cognitive capitalism** for opportunistically extracting profit from *zoe*, biogenetics, and algorithmic data while deepening inequality and ecological devastation.',
         teachingTakeaway:
           '**Braidotti (2016):** Critique **Vitruvian Man + Cognitive Capitalism** → cultivate **zoe-centered egalitarianism & situated nomadic alliances**.',
+        explanationHi:
+          'कथन I, II और IV Braidotti (2016) के मुख्य स्तंभ हैं। कथन III बिल्कुल गलत है क्योंकि Braidotti आधुनिक cognitive capitalism की कड़ी आलोचना करती हैं कि वह जीवन (zoe), DNA और डेटा से मुनाफ़ा निचोड़कर गैर-बराबरी बढ़ाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection Trap',
@@ -1509,17 +1728,26 @@ const suite: CourseStudySuite = {
         topic: 'Ontological & Ethical Structure of New Materialism (`Barad, Bennett, Braidotti`)',
         sourceAnchor: 'Barad (2007), pp. 3–38, 71–96; Bennett (2010), pp. 20–38; Braidotti (2016), pp. 13–32',
         stem: 'Let `S` = Substance Atomism (`relata precede relations`), `M_inert` = Inert Matter Dualism (`only humans possess agency`), `I` = Intra-action (`relata emerge within phenomena`), `A_dist` = Distributive Assemblage Agency, and `Z` = Zoe-Centered Egalitarianism (`nonhuman vitality matters ethically`). Which logical synthesis holds across **Unit 4’s New Materialism**?',
+        stemHi: 'मान लें `S` = Substance Atomism (`चीज़ें संबंधों से पहले मौजूद हैं`), `M_inert` = बेजान पदार्थ द्वैतवाद (`सिर्फ इंसान के पास agency है`), `I` = Intra-action (`चीज़ें घटनाओं के भीतर उभरती हैं`), `A_dist` = Distributive Assemblage Agency, और `Z` = Zoe-Centered Egalitarianism (`गैर-मानवीय जीवन नैतिक रूप से मायने रखता है`)। **Unit 4 के New Materialism** में कौन-सा तार्किक समन्वय सही बैठता है?',
         options: [
           '`(I → S) ∧ (A_dist → M_inert)`',
           '`(S ∧ M_inert) ⊢ Z`',
           '`(Z → ¬A_dist) ∧ (I ↔ S)`',
           '`(I → ¬S) ∧ (A_dist → ¬M_inert) ∧ ((I ∧ A_dist) ⊨ Z_compatibility)`',
         ],
+        optionsHi: [
+          '`(I → S) ∧ (A_dist → M_inert)` (यानी intra-action पुराने परमाणुवाद को और assemblage बेजान पदार्थवाद को मानता है)',
+          '`(S ∧ M_inert) ⊢ Z` (यानी पुराने परमाणुवाद और बेजान पदार्थवाद से zoe-समानता निकलती है)',
+          '`(Z → ¬A_dist) ∧ (I ↔ S)` (यानी zoe-समानता बँटी हुई agency के खिलाफ है)',
+          '`(I → ¬S) ∧ (A_dist → ¬M_inert) ∧ ((I ∧ A_dist) ⊨ Z_compatibility)` (यानी Barad का `I` पुराने `S` को काटता है, Bennett की `A_dist` बेजान पदार्थ `M_inert` को काटती है, और दोनों मिलकर Braidotti के `Z` के अनुकूल बैठते हैं)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D accurately formalizes Unit 4’s convergence: Barad’s **intra-action (`I`)** negates pre-existing substance atomism (`¬S`); Bennett’s **distributive assemblage agency (`A_dist`)** negates inert-matter human exceptionalism (`¬M_inert`); and together `I ∧ A_dist` support Braidotti’s post-anthropocentric **zoe-centered ethics (`Z`)**.',
         teachingTakeaway:
           'Unit 4 forms one coherent ontological arc: **Barad (`¬S`) + Bennett (`¬M_inert`) + Braidotti (`Zoe-egalitarianism`)**.',
+        explanationHi:
+          'चौथा विकल्प Unit 4 की पूरी एकता को सटीक दिखाता है: Barad का intra-action (`I`) पहले से अलग चीज़ों की सोच (`¬S`) को खारिज करता है, Bennett की distributive agency (`A_dist`) बेजान पदार्थ की सोच (`¬M_inert`) को तोड़ती है, और ये दोनों Braidotti के zoe-centered egalitarianism (`Z`) के साथ गहरा मेल खाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Ontological Contradiction Trap',
@@ -1550,6 +1778,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Core Concepts, Thinkers & Debates in Posthumanism',
         instruction: 'Match each **Unit 1 Concept / Position** in Column A with its precise **Philosophical Characterization** in Column B.',
+        instructionHi:
+          'Column A की हर **Unit 1 अवधारणा या विचार** को Column B में उसके सटीक **दार्शनिक अर्थ** से मिलाएँ।',
         columnAHeader: 'Concept / Position',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1558,30 +1788,40 @@ const suite: CourseStudySuite = {
             left: 'Cary Wolfe’s Posthumanism (`2010`)',
             right: 'Comes “before and after humanism”—our prosthetic/animal co-constitution plus post-anthropocentric systems & deconstructive theory',
             rationale: 'Wolfe (`pp. 235–241`) rejects both biological transcendence and knee-jerk anti-humanism, focusing on prostheticity and nonhuman alterity.',
+            rationaleHi:
+              'Cary Wolfe (2010) का Posthumanism ’humanism से पहले और बाद’ दोनों आता है—यह हमारी जैविक-तकनीकी निर्भरता और post-anthropocentric सिद्धांत को जोड़ता है।',
           },
           {
             id: 'u1_p2',
             left: 'Stefan Herbrechter’s Critical Posthumanism (`2013`)',
             right: 'An ongoing deconstructive “working-through” of how “the human” has been constructed against nonhuman others',
             rationale: 'Herbrechter (`pp. 5–37`) separates critical posthumanism from speculative futurism about “the posthuman.”',
+            rationaleHi:
+              'Stefan Herbrechter (2013) का Critical Posthumanism इस बात की लगातार deconstructive जाँच है कि ’इंसान’ की पहचान गैर-मानवीय दूसरों के विरोध में कैसे बनाई गई।',
           },
           {
             id: 'u1_p3',
             left: '20th-Century Anti-Humanism (`Foucault / Althusser`)',
             right: 'Exposes “Man” as a historical construct of discourse, ideology, and power, yet stays largely within human culture/textuality',
             rationale: 'Anti-humanism is a crucial precursor to posthumanism (`Herbrechter 2013`), though posthumanism adds techno-science and nonhuman materiality.',
+            rationaleHi:
+              '20वीं सदी का Anti-Humanism (`Foucault/Althusser`) ’Man’ को भाषा और सत्ता का निर्माण तो दिखाता है, लेकिन ज़्यादातर मानवीय संस्कृति और पाठ के दायरे तक सीमित रहता है।',
           },
           {
             id: 'u1_p4',
             left: 'Classical Enlightenment Humanism',
             right: 'Centers an autonomous, self-transparent rational subject (`“Man”`) positioned above animals and inert nature',
             rationale: 'Provides the foundational anthropocentric baseline critiqued throughout DSE 55.',
+            rationaleHi:
+              'Classical Enlightenment Humanism एक स्वतंत्र, सर्वज्ञ तार्किक ’Man’ को केंद्र में रखकर उसे जानवरों और बेजान प्रकृति के ऊपर बैठाता है—इसी की आलोचना पूरे DSE 55 में होती है।',
           },
           {
             id: 'u1_p5',
             left: 'Constitutive Prostheticity',
             right: 'Thesis that tools, language, and technical media co-constitute human interiority from the outset rather than acting as external add-ons',
             rationale: 'Drawn from Derrida and Wolfe (`2010`) and echoed in Hayles (`2000`, “the body as original prosthesis”).',
+            rationaleHi:
+              'Constitutive Prostheticity (`Wolfe, Derrida, Hayles`) मानती है कि औज़ार और भाषा बाहर से जुड़े add-on नहीं, बल्कि शुरुआत से ही मानवीय चेतना को गढ़ने वाले मूल सहारे हैं।',
           },
         ],
       },
@@ -1591,6 +1831,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Cybernetics, Cyborg Ontology & Digital Subjectivity',
         instruction: 'Match each **Unit 2 Concept / Thinker** in Column A with its exact **Theoretical Anchor** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 2 विचारक या शब्द** को Column B में उसके सटीक **सैद्धांतिक आधार** से मिलाएँ।',
         columnAHeader: 'Term / Thinker',
         columnBHeader: 'Theoretical Anchor',
         pairs: [
@@ -1599,30 +1841,40 @@ const suite: CourseStudySuite = {
             left: 'N. Katherine Hayles (`2000`)',
             right: 'Critiques how cybernetics severed “information” from “materiality,” advocating an embodied posthumanism',
             rationale: 'In *How We Became Posthuman* (`pp. 1–24, 283–293`), Hayles rejects Moravecian disembodiment while welcoming distributed human–machine cognition.',
+            rationaleHi:
+              'N. Katherine Hayles (2000) आलोचना करती हैं कि cybernetics ने सूचना को भौतिक शरीर से काट दिया, और इसके खिलाफ वे शरीर-युक्त (embodied) posthumanism का समर्थन करती हैं।',
           },
           {
             id: 'u2_p2',
             left: 'Donna Haraway’s Cyborg (`2013`)',
             right: 'Hybrid of machine and organism—ironic political myth dismantling human/animal, organism/machine, and physical/non-physical boundaries',
             rationale: 'Haraway (`pp. 103–118`) positions the cyborg as a non-essentialist figure of feminist and socialist affinity.',
+            rationaleHi:
+              'Donna Haraway (2013) का Cyborg मशीन और जीव का वह संकर रूप है जो इंसान/जानवर, जीव/मशीन और भौतिक/अभौतिक की सीमाएँ तोड़कर गैर-सारवादी एकजुटता देता है।',
           },
           {
             id: 'u2_p3',
             left: 'Informatics of Domination',
             right: 'Shift from hierarchical industrial patriarchy to decentralized, coded bio-informational networks of global control',
             rationale: 'Haraway’s (`2013`) structural diagnosis of late-20th-century technoscientific power (`distinct from older organic family/representation`).',
+            rationaleHi:
+              'Informatics of Domination पुराने पारंपरिक पितृसत्तात्मक ढाँचे से नए विकेंद्रीकृत, कोड-आधारित वैश्विक सूचना व जैव-तकनीकी नियंत्रण की ओर बदलाव को बताता है।',
           },
           {
             id: 'u2_p4',
             left: 'Liberal Humanist Subject (`Macpherson / Hayles`)',
             right: 'Possessive individualist self claiming autonomous ownership over itself free from material or technological dependence',
             rationale: 'Hayles (`2000`) argues that disembodied mind-uploading secretly seeks to extend this liberal humanist ego infinitely.',
+            rationaleHi:
+              'Liberal Humanist Subject (`Macpherson/Hayles`) खुद का अकेला मालिक होने का दावा करने वाला व्यक्ति है, जिसे शरीर-मुक्त mind-uploading चुपके से अमर बनाना चाहता है।',
           },
           {
             id: 'u2_p5',
             left: 'Affinity Politics (`vs. Goddess Identity`)',
             right: 'Coalitional solidarity forged across impure difference rather than nostalgic appeals to natural, organic purity',
             rationale: 'Captures Haraway’s closing dictum: “I would rather be a cyborg than a goddess.”',
+            rationaleHi:
+              'Affinity Politics (’goddess’ वाली प्राकृतिक शुद्धता के बजाय) अलग-अलग और मिली-जुली पहचानों के बीच साझा राजनीतिक संघर्ष से बनी एकजुटता को दिखाती है।',
           },
         ],
       },
@@ -1632,6 +1884,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Transhumanism vs. Critical Posthumanism',
         instruction: 'Match each **Unit 3 Principle / Critique** in Column A with its exact **Philosophical Meaning** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 3 सिद्धांत या आलोचना** को Column B में उसके सटीक **दार्शनिक अर्थ** से मिलाएँ।',
         columnAHeader: 'Principle / Critique',
         columnBHeader: 'Philosophical Meaning',
         pairs: [
@@ -1640,30 +1894,40 @@ const suite: CourseStudySuite = {
             left: 'Morphological Freedom (`More 2013`)',
             right: 'Individual right to alter or preserve one’s own body and mind voluntarily through technology without state coercion',
             rationale: 'Core ethical liberty of Max More’s transhumanism (`pp. 3–17`), explicitly distinguishing it from state eugenics.',
+            rationaleHi:
+              'Max More (2013) की Morphological Freedom हर व्यक्ति को सरकारी रोक या ज़बरदस्ती के बिना तकनीक से अपने शरीर और दिमाग को बदलने या बचाने की आज़ादी देती है।',
           },
           {
             id: 'u3_p2',
             left: 'Proactionary Principle (`More 2013`)',
             right: 'Risk-balancing rule weighing technological hazards symmetrically against the guaranteed human costs of inaction',
             rationale: 'More proposes this alternative to one-sided applications of the Precautionary Principle.',
+            rationaleHi:
+              'Proactionary Principle तकनीक के संभावित खतरों के साथ-साथ कुछ न करने की पक्की मानवीय कीमत (बीमारी, बुढ़ापा, मृत्यु) को बराबर तौलने का नियम है।',
           },
           {
             id: 'u3_p3',
             left: 'Transhumanism as Eupraxophy (`More 2013`)',
             right: 'A secular, science-friendly life philosophy grounded in Enlightenment reason, perpetual progress, and self-transformation',
             rationale: 'Borrowed by More from Paul Kurtz to stress transhumanism’s non-dogmatic ethical worldview.',
+            rationaleHi:
+              'Transhumanism as Eupraxophy (Paul Kurtz से लिया शब्द) दिखाता है कि More इसे Enlightenment तर्क और निरंतर आत्म-सुधार पर टिका एक धर्मनिरपेक्ष, विज्ञान-समर्थक जीवन-दर्शन मानते हैं।',
           },
           {
             id: 'u3_p4',
             left: 'Transhumanism as “Hyper-Humanism” (`Herbrechter 2013`)',
             right: 'Diagnosis that enhancement philosophies intensify Cartesian mastery and anthropocentrism instead of questioning “the human”',
             rationale: 'Herbrechter’s (`pp. 1–30`) decisive critique separating critical posthumanism from transhumanism.',
+            rationaleHi:
+              'Herbrechter (2013) transhumanism को ’Hyper-Humanism’ कहते हैं क्योंकि यह मानव-केंद्रितता पर सवाल उठाने के बजाय प्रकृति पर कब्ज़े और Cartesian वर्चस्व को और तेज़ करता है।',
           },
           {
             id: 'u3_p5',
             left: 'Crisis of Humanism (`Herbrechter 2013`)',
             right: 'Collapse of classical Man’s universal authority under ecological, technological, postcolonial, and deconstructive pressures',
             rationale: 'Establishes why critical posthumanism emerges as an urgent philosophical reckoning rather than a passing fad.',
+            rationaleHi:
+              'Crisis of Humanism पारिस्थितिक संकट, तकनीकी बदलाव, उत्तर-औपनिवेशिक आलोचना और deconstruction के दबाव में पारंपरिक ’Man’ की सार्वभौमिक सत्ता के टूटने को दर्शाता है।',
           },
         ],
       },
@@ -1673,6 +1937,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: New Materialism & Posthuman Critical Theory',
         instruction: 'Match each **Unit 4 Theoretical Innovation** in Column A with its **Author & Core Definition** in Column B.',
+        instructionHi:
+          'Column A के हर **Unit 4 सैद्धांतिक नवाचार** को Column B में उसके **लेखक और मुख्य परिभाषा** से मिलाएँ।',
         columnAHeader: 'Theoretical Innovation',
         columnBHeader: 'Author & Core Definition',
         pairs: [
@@ -1681,30 +1947,40 @@ const suite: CourseStudySuite = {
             left: 'Intra-Action & Agential Cut (`Barad 2007`)',
             right: 'Ontological primacy of relational phenomena within which bounded entities and knowing/being co-emerge locally',
             rationale: 'Karen Barad (`pp. 3–38, 71–96`) draws on Niels Bohr’s quantum physics to replace substance atomism and representationalism.',
+            rationaleHi:
+              'Karen Barad (2007) के Intra-Action और Agential Cut (Niels Bohr के आधार पर) दिखाते हैं कि चीज़ें और ज्ञान अलग-अलग नहीं बल्कि संबंधात्मक घटनाओं के भीतर साथ उभरते हैं।',
           },
           {
             id: 'u4_p2',
             left: 'Diffractive Methodology (`Barad 2007`)',
             right: 'Reading disciplinary insights through one another to map material patterns of difference rather than mirroring sameness',
             rationale: 'Contrasts directly with passive Cartesian “reflection” or social-constructivist reflexivity.',
+            rationaleHi:
+              'Barad की Diffractive Methodology निष्क्रिय आईने जैसे ’reflection’ के बजाय अलग-अलग विषयों के विचारों को एक-दूसरे के पार से पढ़कर फर्क के भौतिक पैटर्न उजागर करती है।',
           },
           {
             id: 'u4_p3',
             left: 'Thing-Power & Assemblages (`Bennett 2010`)',
             right: 'Vibrant efficacy of nonhuman materials acting inside heterogeneous confederations (`e.g., 2003 electrical grid`)',
             rationale: 'Jane Bennett (`pp. 20–38`) counters the binary of active human mind vs. inert dead matter.',
+            rationaleHi:
+              'Jane Bennett (2010) के Thing-Power और Assemblages (जैसे 2003 का बिजली ग्रिड) दिखाते हैं कि गैर-मानवीय पदार्थ भी सक्रिय रूप से घटनाओं की दिशा बदलते हैं।',
           },
           {
             id: 'u4_p4',
             left: 'Zoe-Centered Egalitarianism (`Braidotti 2016`)',
             right: 'Vitalist monism elevating shared human–nonhuman generative life (`zoe`) above Vitruvian Man’s exclusionary *bios*',
             rationale: 'Rosi Braidotti (`pp. 13–32`) anchors post-anthropocentric planetary ethics in affirmative vitalism.',
+            rationaleHi:
+              'Rosi Braidotti (2016) का Zoe-Centered Egalitarianism यूरोकेंद्रित Vitruvian Man के bios से ऊपर इंसान और गैर-इंसान की साझा जीवंत ऊर्जा (zoe) को रखता है।',
           },
           {
             id: 'u4_p5',
             left: 'Nomadic Posthuman Subjectivity (`Braidotti 2016`)',
             right: 'Embodied, embedded, transversal accountability: “We are in this together, but we are not one and the same”',
             rationale: 'Unites ecological interdependence with situated political differentiation against cognitive capitalism.',
+            rationaleHi:
+              'Nomadic Posthuman Subjectivity साझा पारिस्थितिक जुड़ाव और संदर्भगत राजनीतिक फर्क को जोड़ती है—’हम इसमें एक साथ हैं, लेकिन हम एक जैसे नहीं हैं’।',
           },
         ],
       },
@@ -1722,6 +1998,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Cary Wolfe’s (2010)** claim that **posthumanism** comes **“before and after humanism,”** and distinguish it from **transhumanism** and **anti-humanism**.',
+        questionHi:
+          '**Cary Wolfe (2010)** के इस दावे को समझाएँ कि **posthumanism**, **“humanism से पहले और बाद दोनों” (“before and after humanism”)** आता है, और इसे **transhumanism** व **anti-humanism** से अलग करके दिखाएँ।',
         keyTermsToInclude: [
           'Before and after humanism',
           'Originary prostheticity (language, technics, animality)',
@@ -1736,6 +2014,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *What is Posthumanism?* (`2010, pp. 235–241`), **Cary Wolfe** corrects the widespread confusion equating posthumanism with sci-fi dreams of transcending the human body. Wolfe insists that **posthumanism comes both “before and after” humanism**. It comes **before** humanism because what we call “the human” was never a self-sufficient, disembodied island: from the outset, human cognition and interiority are co-constituted by evolutionary biological animality and external technical **prostheses** such as language, writing, tools, and social systems (`drawing on Derrida and Luhmann`). It comes **after** humanism in marking the historical moment when anthropocentric exceptionalism—treating “Man” as the sovereign measure of all value—collapses scientifically, ecologically, and philosophically.\n\nCrucially, Wolfe separates posthumanism from two neighboring terms. Unlike **transhumanism** (`often an intensification of humanism using technology to escape mortality and flesh`), Wolfe’s posthumanism embraces embodied vulnerability and nonhuman animal alterity. Unlike simplistic **anti-humanism**, Wolfe does not reject Enlightenment justice or critical inquiry wholesale; rather, he insists that even when studying “human” culture or rights, we must abandon **humanist** dualist assumptions and adopt genuinely post-anthropocentric theoretical frameworks.',
+        simpleAnswerHi:
+          '*What is Posthumanism?* (2010) में **Cary Wolfe** इस आम भ्रम को दूर करते हैं कि posthumanism शरीर को छोड़कर मशीन बन जाने का कोई sci-fi सपना है। वे कहते हैं कि posthumanism **humanism से पहले (“before”)** इसलिए आता है क्योंकि इंसान कभी आत्मनिर्भर या शुद्ध अकेला नहीं था—हम शुरुआत से ही अपने जैविक पशु-इतिहास और भाषा व औज़ार जैसे बाहरी सहारों (**constitutive prostheticity**) पर निर्भर रहे हैं। और यह **humanism के बाद (“after”)** इसलिए आता है क्योंकि आज का आलोचनात्मक सिद्धांत हमें मानव-केंद्रितता (**anthropocentrism**) से बाहर निकालता है। Examiner के लिए दो फर्क ज़रूर साफ लिखें: (1) **Transhumanism** पुराने humanist वर्चस्व और शरीर से भागने के सपने को और बढ़ाता है, जबकि Wolfe शरीर और निर्भरता को स्वीकार करते हैं; (2) **Anti-humanism** ज़्यादातर भाषा और मानवीय संस्कृति तक सीमित रहा, जबकि posthumanism जानवरों और तकनीक को जोड़ता है—और ध्यान रहे, सिर्फ AI या जानवरों पर लिखना (subject matter) काफी नहीं, बल्कि सोचने का ढाँचा (theoretical framework) भी गैर-मानवकेंद्रित होना चाहिए।',
         examinerNote:
           'Award full marks when the student clearly distinguishes **subject matter** from **theoretical framework** and avoids conflating Wolfe with transhumanism.',
         sourceAnchor: 'Cary Wolfe (2010), What is Posthumanism?, pp. 235–241',
@@ -1748,6 +2028,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically examine the major **debates in posthumanism** as mapped by **Stefan Herbrechter (2013)** and **Cary Wolfe (2010)**, paying special attention to the relation between **humanism, anti-humanism, and techno-scientific change**.',
+        questionHi:
+          '**Stefan Herbrechter (2013)** और **Cary Wolfe (2010)** द्वारा रेखांकित **posthumanism की प्रमुख बहसों** की आलोचनात्मक जाँच करें, और **humanism, anti-humanism तथा तकनीकी-वैज्ञानिक बदलाव** के रिश्ते पर विशेष ध्यान दें।',
         keyTermsToInclude: [
           'Posthuman vs. Posthumanism (Herbrechter 2013)',
           'Enlightenment Humanism (sovereign rational Man)',
@@ -1763,6 +2045,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1 of DSE 55 introduces posthumanism not as a monolithic doctrine, but as a contested philosophical terrain mapped by **Stefan Herbrechter (2013, pp. 5–37)** and **Cary Wolfe (2010, pp. 235–241)**.\n\n**1. From Humanism to Anti-Humanism:** Classical and Enlightenment humanism rested on the figure of a universal, autonomous rational subject standing ontologically above nonhuman animals, tools, and inert nature. During the twentieth century, French **anti-humanism** (`Foucault, Althusser, Derrida`) exposed “Man” as a historically contingent effect of discourse, ideology, and power. Yet as Herbrechter emphasizes, anti-humanism largely remained confined to human language, textuality, and cultural institutions. **Posthumanism** emerges when this philosophical decentering collides with two external shocks: rapid **techno-science** (`cybernetics, AI, biotechnology, digital media`) and **ecological/animal alterity**.\n\n**2. Three Competing Camps in Contemporary Debates:** Herbrechter sharply separates **“the posthuman”** (a speculative bio-technological figure) from **posthumanism** (a critical discourse interrogating humanity’s boundaries). Within these debates, three rival stances clash:\n- **Bioconservative Humanism** fears technological modification erodes an inviolable human essence and moral dignity.\n- **Popular / Techno-Utopian Posthumanism (Transhumanism)** celebrates escaping bodily limits through genetic, neural, and computational enhancement.\n- **Critical Posthumanism (`Herbrechter, Wolfe`)** rejects *both* biological nostalgia and uncritical techno-triumphalism. As Wolfe’s (`2010`) matrix demonstrates, writing enthusiastically about cyborgs or AI using Cartesian mind–body assumptions remains deeply **humanist**, whereas posthumanism transforms the *analytical framework* itself—acknowledging that human thought is always already constituted by nonhuman **prostheses** (`language, technics`) and embedded in evolutionary animality.\n\n**3. Performative Tension & Critical Value:** Critics ask whether “posthumanism” contradicts itself by speaking in human concepts and texts. Herbrechter answers that critical posthumanism never claims an impossible leap outside human language; rather, it practices relentless **deconstructive vigilance**—exposing how every definition of “the human” relies on excluding racialized, gendered, disabled, or nonhuman others.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत **humanism के टूटने** से करें—कैसे 20वीं और 21वीं सदी में सार्वभौमिक, स्वतंत्र तार्किक ’Man’ की छवि पारिस्थितिक, तकनीकी और दार्शनिक दबावों से बिखर गई। पहले भाग में **Herbrechter (2013)** की वंशावली दिखाएँ: कैसे Foucault, Althusser और Derrida के **anti-humanism** ने भाषा और सत्ता के भीतर ’Man’ को तोड़ा, और कैसे **critical posthumanism** उससे आगे बढ़कर पशुता, materiality और techno-science को शामिल करता है। दूसरे भाग में Unit 1 की केंद्रीय बहस रखें—**Critical Posthumanism** बनाम **Techno-Utopian / Popular Posthumanism** (जो transhumanism की तरह तकनीकी अमरता का जश्न मनाता है) और **Bioconservatism** (जो पुरानी ’मानव प्रकृति’ बचाना चाहता है)। तीसरे भाग में **Wolfe (2010)** का ’topic बनाम framework’ का फर्क जोड़ें कि cybernetics या जानवरों पर भी अगर Cartesian द्वैतवाद से सोचा जाए तो वह humanism ही रहता है। अंत में इस आपत्ति का जवाब दें कि क्या हम इंसानी भाषा में posthumanism सोच सकते हैं—यह खुद को बाहर निकालने की नहीं, बल्कि अपने ही ढाँचे की लगातार आलोचनात्मक जाँच (critical reflexivity) की प्रक्रिया है।',
         examinerNote:
           'Strong answers balance **Herbrechter’s genealogy (`pp. 5–37`)** with **Wolfe’s topic-vs.-framework distinction (`pp. 235–241`)**.',
         sourceAnchor: 'Stefan Herbrechter (2013), pp. 5–37; Cary Wolfe (2010), pp. 235–241',
@@ -1775,6 +2059,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **N. Katherine Hayles (2000)** explain “how information lost its body,” and why does she reject **disembodied** versions of the posthuman?',
+        questionHi:
+          '**N. Katherine Hayles (2000)** कैसे समझाती हैं कि “सूचना ने अपना शरीर कैसे खो दिया” (“how information lost its body”), और वे posthuman के **शरीर-मुक्त (disembodied)** रूपों को क्यों खारिज करती हैं?',
         keyTermsToInclude: [
           'Information vs. Material instantiation',
           'Four features of the cybernetic posthuman',
@@ -1789,6 +2075,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *How We Became Posthuman* (`2000, pp. 1–24, 283–293`), **N. Katherine Hayles** traces how postwar cybernetics (`from Shannon’s information theory to Hans Moravec’s mind-uploading scenarios`) transformed “information” into a bodiless essence independent of its physical carrier. Under this regime, the **posthuman** is defined by four features: *(1)* privileging **informational pattern** over **material instantiation**; *(2)* demoting **consciousness** from sovereign ruler to an evolutionary **epiphenomenon**; *(3)* viewing the **body as the original prosthesis** we learn to manipulate; and *(4)* configuring human agency to articulate seamlessly with intelligent machines.\n\nCrucially, Hayles welcomes the end of the **liberal humanist subject** (`C. B. Macpherson’s “possessive individualism,”` which imagined an autonomous ego owning itself apart from ecology and tools), yet **fiercely rejects disembodied posthumanism**. Treating a human mind as downloadable software secretly resurrects **Cartesian mind–body dualism** and the humanist fantasy of escaping mortality and vulnerability. Human meaning and perception emerge through embodied, sensorimotor materiality (`pp. 283–293`); therefore, Hayles advocates an **embodied posthumanism** grounded in distributed, flesh-and-machine partnership.',
+        simpleAnswerHi:
+          '*How We Became Posthuman* (2000) में **N. Katherine Hayles** बताती हैं कि दूसरे विश्वयुद्ध के बाद Shannon के information theory से लेकर Hans Moravec के mind-uploading तक cybernetics ने धीरे-धीरे **सूचना के पैटर्न (informational pattern)** को उसके **भौतिक शरीर (material instantiation)** से अलग मान लिया। Examiner के लिए Hayles के बताए cybernetic posthuman के **चारों लक्षण** साफ लिखें: (1) भौतिक आधार पर सूचना पैटर्न को वरीयता, (2) **चेतना को पहचान का मुख्य केंद्र नहीं बल्कि एक epiphenomenon** (गौण उप-उत्पाद) मानना, (3) शरीर को पहला कृत्रिम अंग (**original prosthesis**) मानना, और (4) इंसान को बुद्धिमान मशीनों के साथ सहजता से जोड़ने लायक मानना। इसके बाद Hayles की मुख्य आलोचना रखें: शरीर से कटकर दिमाग upload करने का सपना दिखने में नया है, लेकिन असल में यह पुराने **Cartesian dualism** और आत्मनिर्भर **liberal humanist subject** के वर्चस्व को ही अमर बनाता है—इसलिए वे शरीर-युक्त (**embodied**) मानव-मशीन साझेदारी की वकालत करती हैं।',
         examinerNote:
           'Verify accurate statement of all **4 posthuman features** (especially consciousness as *epiphenomenon*, NOT sovereign seat!).',
         sourceAnchor: 'N. Katherine Hayles (2000), pp. 1–24, 283–293',
@@ -1801,6 +2089,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Compare **N. Katherine Hayles’s (2000)** account of **digital subjectivity and embodied cybernetics** with **Donna Haraway’s (2013)** **cyborg ontology**, evaluating how both thinkers challenge both **classical humanism** and **disembodied transhumanism**.',
+        questionHi:
+          '**N. Katherine Hayles (2000)** के **डिजिटल subjectivity व embodied cybernetics** के विचार और **Donna Haraway (2013)** की **cyborg ontology** की तुलना करें, और मूल्यांकन करें कि दोनों विचारक **पारंपरिक humanism** और **शरीर-मुक्त transhumanism** दोनों को कैसे चुनौती देते हैं।',
         keyTermsToInclude: [
           'Hayles’s Pattern vs. Materiality & Liberal Humanist Subject',
           'Embodied Posthumanism vs. Moravecian Disembodiment',
@@ -1818,6 +2108,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Rewriting Subjectivity in the Age of Informatics**\nUnit 2 of DSE 55 confronts a profound ontological shift: once human cognition and politics are entangled with cybernetic feedback loops, microelectronics, and networked information, the classical Enlightenment portrait of an isolated, self-transparent “Man” breaks down. Yet what replaces it? Through **N. Katherine Hayles (2000, pp. 1–24, 283–293)** and **Donna Haraway (2013, pp. 103–118)**, we discover two deeply complementary frameworks that **dismantle liberal humanism without surrendering to disembodied transhumanist illusions**.\n\n**2. Hayles (2000): How Information Lost Its Body—and How to Reclaim Embodiment**\nIn *How We Became Posthuman*, **Hayles** reconstructs how cybernetics separated **informational pattern** from **material instantiation**. Her famous four-point profile of the cybernetic posthuman—pattern privileged over materiality, consciousness reduced to an evolutionary epiphenomenon, the body recast as the “original prosthesis,” and humans seamlessly articulated with intelligent machines—initially promised to shatter **C. B. Macpherson’s “possessive individualism”** (the liberal humanist subject who owns himself autonomously).\n\nHowever, Hayles exposes a sharp philosophical irony: when cyber-futurists like Hans Moravec imagine scanning neural patterns into computers to achieve digital immortality, they **do not transcend liberal humanism—they smuggle its worst fantasy back in!** Disembodied mind-uploading treats flesh as a disposable vessel, repeating **Cartesian mind–body dualism** and the humanist dream of unlimited control over nature. Hayles (`pp. 283–293`) counters that cognition is irreducibly **embodied and distributed**: human affect, perception, and meaning depend on biological vulnerability and concrete material substrates (`a point later echoed ecologically in Kate Crawford’s 2021 Atlas of AI, which tracks the planetary mineral, water, and labor costs hidden behind “immaterial” cloud computing`). Hayles’s **embodied posthumanism** welcomes human–machine partnership precisely while honoring finite materiality.\n\n**3. Haraway (2013): Cyborg Ontology, Boundary Breakdowns, and Affinity**\nWhere Hayles dismantles the fantasy of *pure bodiless information*, **Donna Haraway’s** *A Cyborg Manifesto* (`2013, pp. 103–118`) dismantles the mirror-opposite fantasy of *pure untouched nature*. Defining the **cyborg** as both a material hybrid of machine and organism and an ironic political fiction, Haraway identifies **three decisive boundary breakdowns**: *(a)* **Human vs. Animal** (`eroded by evolutionary biology and ethology`), *(b)* **Organism vs. Machine** (`cybernetic systems now appear lively while humans appear systemic`), and *(c)* **Physical vs. Non-Physical** (`microelectronics and coded signals dissolving solid borders`).\n\nCrucially, Haraway situates the cyborg inside the **“informatics of domination”**—the historical shift from rigid industrial patriarchy to decentralized, globalized bio-informational control (`biotech, automated labor, simulation`). Refusing both technocratic submission and nostalgic ecofeminist retreats into pure motherhood (“goddess”), Haraway embraces our status as **“illegitimate offspring”** unfaithful to our militaristic-capitalist origins. Rather than policing essentialist identity categories (“pure woman,” “natural human”), cyborg ontology builds **affinity politics**: partial, situated, coalitional solidarity across difference.\n\n**4. Comparative Synthesis Against Humanism and Transhumanism**\nPlaced side by side, **Hayles** and **Haraway** guard against two opposite philosophical traps:\n- Against **Classical Humanism & Organic Essentialism**, both show that human beings are never pure, self-authored essences; we are prosthetically, animalistically, and technologically entangled (`anticipating Wolfe and Barad`).\n- Against **Disembodied Transhumanism**, both refuse to treat technology as an escape hatch from material embodiment or political accountability. Haraway’s cyborg is emphatically earthly, hybrid, and political—never a silicon immortal escaping the planet—while Hayles proves that erasing materiality only perpetuates liberal-humanist hubris.\n\n**5. Conclusion**\nTogether, Hayles and Haraway forge a rigorous **embodied cyborg subjectivity**: neither nostalgic for a lost Eden of natural purity nor seduced by the transhumanist myth of bodiless code, digital subjectivity becomes an ethically accountable, situated negotiation across flesh, machines, and shared planetary vulnerability.',
+        simpleAnswerHi:
+          'यह 20 अंकों का मुख्य तुलनात्मक निबंध है। शुरुआत में बताएँ कि सूचना-युग और cybernetics ने अलग-थलग तार्किक ’Man’ की पुरानी तस्वीर को तोड़ दिया, लेकिन इसके बाद सवाल उठा कि नई subjectivity कैसी होगी। पहले भाग में **Hayles (2000)** को विस्तार से रखें: सूचना का शरीर से अलग होना, cybernetic posthuman के चारों स्तंभ, और उनका गहरा विरोधाभास कि **शरीर-मुक्त cybernetics असल में पुराने liberal humanism और Cartesian dualism का ही नया रूप है**, जिसके खिलाफ वे embodied, distributed cognition रखती हैं। दूसरे भाग में **Haraway (2013)** को समझाएँ: **cyborg** (मशीन और जीव का संकर—हकीकत भी और राजनीतिक रूपक भी), तीन बड़ी सीमाओं का टूटना (`human/animal`, `organism/machine`, `physical/non-physical`), **informatics of domination**, और ’goddess’ जैसी शुद्ध पहचान के बजाय **affinity politics** (“I would rather be a cyborg than a goddess”)। तीसरे भाग में दोनों की तुलना करें—Hayles मीडिया-इतिहास और शरीर-युक्त संज्ञान से disembodiment तोड़ती हैं, जबकि Haraway नारीवादी-समाजवादी राजनीति के ज़रिए प्राकृतिक शुद्धता और तकनीकी वर्चस्व दोनों को चुनौती देती हैं। निष्कर्ष में दोनों को मिलाकर एक शरीर-युक्त, संदर्भगत और साझा गठबंधन वाली डिजिटल subjectivity पेश करें।',
         examinerNote:
           'Exceptional 20-mark essays weave **Hayles’s paradox (`disembodied cybernetics = liberal humanism reborn`)** seamlessly with **Haraway’s 3 boundary breakdowns & affinity vs. goddess dichotomy**, explicitly contrasting both against **disembodied transhumanism**.',
         sourceAnchor: 'N. Katherine Hayles (2000), pp. 1–24, 283–293; Donna Haraway (2013), pp. 103–118',
@@ -1830,6 +2122,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline **Max More’s (2013)** core principles of **Transhumanism** (`Eupraxophy, Morphological Freedom, Proactionary Principle`) and explain why **Stefan Herbrechter (2013)** labels this framework **“hyper-humanism.”**',
+        questionHi:
+          '**Max More (2013)** के **Transhumanism** के मुख्य सिद्धांतों (`Eupraxophy, Morphological Freedom, Proactionary Principle`) की रूपरेखा दें और समझाएँ कि **Stefan Herbrechter (2013)** इस ढाँचे को **“hyper-humanism”** क्यों कहते हैं।',
         keyTermsToInclude: [
           'Eupraxophy & Enlightenment continuity',
           'Morphological Freedom',
@@ -1843,6 +2137,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Philosophy of Transhumanism”* (`2013, pp. 3–17`), **Max More** defines transhumanism as a secular **eupraxophy**—a science-grounded life philosophy continuing Enlightenment humanism’s commitment to reason, perpetual progress, and self-transformation. Rejecting biological fatalism, More champions **morphological freedom** (`every individual’s voluntary right to modify or enhance their own body and cognition without state coercion`) and replaces one-sided risk aversion with the **Proactionary Principle**, which weighs technological hazards symmetrically against the guaranteed suffering and death caused by inaction.\n\nIn *“Towards a Critical Posthumanism”* (`2013, pp. 1–30`), **Stefan Herbrechter** delivers a sharp philosophical counter-diagnosis: far from breaking with humanism during its contemporary crisis, transhumanism operates as **“hyper-humanism” (`or ultra-humanism`)**. By treating human mortality and embodiment as mere technical flaws to conquer through autonomous reason, transhumanism intensifies Enlightenment mastery and anthropocentrism while failing to interrogate **who gets enhanced, how enhancement deepens biopolitical inequality, and how nonhuman life is excluded**.',
+        simpleAnswerHi:
+          'पहले भाग में **Max More (2013)** के तीन मुख्य स्तंभ साफ समझाएँ: (1) **Eupraxophy** (Paul Kurtz से लिया शब्द)—transhumanism कोई धर्म नहीं बल्कि Enlightenment तर्क, विज्ञान और निरंतर आत्म-सुधार पर टिका एक धर्मनिरपेक्ष जीवन-दर्शन है; (2) **Morphological Freedom**—हर व्यक्ति का स्वैच्छिक अधिकार कि वह बिना सरकारी रोक या ज़बरदस्ती के तकनीक द्वारा अपने शरीर और दिमाग को बढ़ाए या वैसा ही रखे; और (3) **Proactionary Principle**—एकतरफा सावधानी (Precautionary Principle) के बजाय नवाचार के खतरों के साथ-साथ कुछ न करने की कीमत (बीमारी, बुढ़ापा, मृत्यु) को बराबर तौलना। दूसरे भाग में **Stefan Herbrechter (2013)** की पैनी आलोचना रखें: वे transhumanism को **hyper-humanism** या **ultra-humanism** कहते हैं क्योंकि यह पुराने मानव-केंद्रित वर्चस्व (anthropocentrism), शरीर की सीमाओं से भागने की चाह और Cartesian नियंत्रण को छोड़ने के बजाय सिर्फ जैविक hardware upgrade करके उन्हें और तेज़ कर देता है।',
         examinerNote:
           'Ensure crisp definitions of **morphological freedom** and **Proactionary Principle** alongside Herbrechter’s exact **hyper-humanism** charge.',
         sourceAnchor: 'Max More (2013), pp. 3–17; Stefan Herbrechter (2013), pp. 1–30',
@@ -1855,6 +2151,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Stefan Herbrechter’s (2013)** diagnosis of the **Crisis of Humanism** and evaluate whether **Max More’s (2013)** enhancement philosophy resolves that crisis or deepens it.',
+        questionHi:
+          '**Stefan Herbrechter (2013)** द्वारा किए गए **Crisis of Humanism** के विश्लेषण की जाँच करें और मूल्यांकन करें कि क्या **Max More (2013)** का enhancement दर्शन इस संकट को हल करता है या और गहरा कर देता है।',
         keyTermsToInclude: [
           'Crisis of Humanism (4 pressures)',
           'Critical Posthumanism (deconstructive working-through)',
@@ -1869,6 +2167,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Towards a Critical Posthumanism”* (`2013, pp. 1–30`), **Stefan Herbrechter** argues that Western humanism no longer faces a minor academic dispute, but a structural **crisis of legitimacy** driven by four converging forces: *(1)* **ecological breakdown**, shattering the myth of sovereign human mastery over an inert Earth; *(2)* **techno-scientific blurring** of biological, cognitive, and machine boundaries; *(3)* **postcolonial and feminist reckonings** exposing how “universal humanity” historically normalized white, male, European privilege; and *(4)* **philosophical deconstruction** dismantling the self-transparent subject. For Herbrechter, **critical posthumanism** responds by reflexively “working through” humanism’s exclusions.\n\n**Max More (2013, pp. 3–17)** offers a starkly different response in *“The Philosophy of Transhumanism.”* Rather than mourning humanism’s crisis, More treats *Homo sapiens* as a transitional work-in-progress (`Extropianism`) ready to accelerate Enlightenment ideals via NBIC technologies (`nanotech, biotech, info-tech, cognitive science`). Armed with **morphological freedom** and the **Proactionary Principle**, More convincingly rebuts **bioconservatives** (`who sanctify disease and 80-year mortality as untouchable “human dignity”`), arguing that voluntary enhancement fulfills humanism’s highest compassion.\n\n**Critical Evaluation:** Does More’s transhumanism resolve the crisis Herbrechter diagnoses? Only on the narrow axis of *anti-fatalist medical progress*. On deeper philosophical and political axes, Herbrechter’s charge of **hyper-humanism** hits squarely: More leaves Enlightenment **autonomous individualism** unexamined, says little about privatized market access (`where enhancement risks turning class inequality into biological caste`), and measures value through rational human-style intelligence rather than planetary **multispecies entanglement**. Thus, while More rescues enhancement from bioconservative dogma, only **critical posthumanism** confronts the deeper anthropocentric crisis of our era.',
+        simpleAnswerHi:
+          'पहले भाग में **Herbrechter (2013)** के बताए **Crisis of Humanism** के चार बड़े कारण समझाएँ: (1) पारिस्थितिक संकट (जो प्रकृति पर इंसान के मालिकाना हक का भ्रम तोड़ता है), (2) तकनीकी-वैज्ञानिक बदलाव (जो इंसान और मशीन की सीमा धुँधली करते हैं), (3) उत्तर-औपनिवेशिक व नारीवादी आलोचना (जो दिखाती है कि ’सार्वभौमिक Man’ असल में सीमित यूरोकेंद्रित आदर्श था), और (4) दार्शनिक deconstruction। दूसरे भाग में **Max More (2013)** का जवाब रखें: वे Homo sapiens को विकास का एक शुरुआती पड़ाव मानकर science, eupraxophy, morphological freedom और Proactionary Principle के ज़रिए बुढ़ापे व कमज़ोरियों को दूर करने का प्रस्ताव देते हैं। तीसरे भाग में संतुलित मूल्यांकन करें—एक तरफ More की ताकत यह है कि वे अंधे bioconservative भाग्यवादिता और अनावश्यक दुख का डटकर विरोध करते हैं; लेकिन दूसरी तरफ Herbrechter सही पकड़ते हैं कि असमानता, पारिस्थितिक विनाश और anthropocentrism पर सवाल उठाए बिना सिर्फ तकनीकी बढ़ोतरी की दौड़ humanism के संकट को हल नहीं करती बल्कि उसे hyper-humanism के रूप में और गहरा कर देती है।',
         examinerNote:
           'Reward balanced philosophical evaluation: give More credit against **bioconservative fatalism** while validating Herbrechter’s critique of **hyper-humanist anthropocentrism**.',
         sourceAnchor: 'Stefan Herbrechter (2013), pp. 1–30; Max More (2013), pp. 3–17',
@@ -1881,6 +2181,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Karen Barad’s (2007)** concepts of **intra-action** and the **agential cut**, showing how **Agential Realism** moves beyond both naive realism and linguistic constructivism.',
+        questionHi:
+          '**Karen Barad (2007)** की **intra-action** और **agential cut** की अवधारणाओं को समझाएँ, और दिखाएँ कि **Agential Realism** किस तरह साधारण यथार्थवाद (naive realism) और भाषाई निर्माणवाद (linguistic constructivism) दोनों से आगे जाता है।',
         keyTermsToInclude: [
           'Intra-action vs. Interaction',
           'Phenomena & Bohr’s quantum physics',
@@ -1895,6 +2197,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Meeting the Universe Halfway* (`2007, pp. 3–38, 71–96`), **Karen Barad** criticizes both classical **representationalism** (`naive realism assuming pre-packaged objects mirrored by words`) and extreme **social constructivism** (`“Language has been granted too much power,”` treating matter as a passive blank slate). Drawing on Niels Bohr’s quantum physics-philosophy, Barad proposes **Agential Realism**, anchored in **intra-action**: whereas ordinary *interaction* assumes separate entities existing independently prior to meeting, **intra-action** holds that distinct entities (`relata`) emerge *only within and through* dynamic, material-discursive **phenomena**.\n\nWithin any phenomenon, a measuring **apparatus** (`itself a real material configuration, not merely a human thought`) enacts a contingent **agential cut**, locally separating “observing subject” from “observed object.” Consequently, knowing is never detached reflection from outside the world; it is an intra-active intervention that alters what comes to matter (`diffractive methodology`). Barad therefore coins **ethico-onto-epistem-ology**: ontology, epistemology, and ethics are inseparable because every material-discursive cut entails direct accountability.',
+        simpleAnswerHi:
+          '*Meeting the Universe Halfway* (2007) में **Karen Barad** दो अतिवादी रास्तों को खारिज करती हैं—पहला, साधारण यथार्थवाद (**representationalism / naive realism**), जो मानता है कि पहले से पक्की चीज़ें बाहर रखी हैं और शब्द बस उनका आईना हैं; और दूसरा, अतिवादी **social/linguistic constructivism**, जो भाषा को ज़रूरत से ज़्यादा ताकत देकर पदार्थ (matter) को कोरा बेजान मान लेता है। Niels Bohr के क्वांटम भौतिकी-दर्शन के सहारे Barad **intra-action** लाती हैं: साधारण *interaction* में पहले से अलग चीज़ें बाद में मिलती हैं, जबकि *intra-action* कहता है कि अलग-अलग चीज़ें (relata) संबंधात्मक घटना (**phenomenon**) के भीतर से ही साथ पैदा होती हैं। कोई भी भौतिक-भाषाई औज़ार (**apparatus**) एक स्थानीय सीमा—**agential cut**—खींचकर अस्थायी रूप से ’subject’ और ’object’ को अलग करता है। इस तरह **Agential Realism** दिखाता है कि पदार्थ सक्रिय है और जानना-होना-नैतिकता (**ethico-onto-epistem-ology**) एक-दूसरे से जुड़े हैं।',
         examinerNote:
           'Look for explicit contrast between **pre-existing relata (`interaction`)** and **co-emergent relata (`intra-action`)** plus the realism of material **apparatuses**.',
         sourceAnchor: 'Karen Barad (2007), pp. 3–38, 71–96',
@@ -1907,6 +2211,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine the **New Materialist and Critical Posthumanist turn** in **Unit 4** through **Karen Barad (2007)**, **Jane Bennett (2010)**, and **Rosi Braidotti (2016)**—evaluating how **intra-action**, **distributive assemblage agency**, and **zoe-centered egalitarianism** reconfigure **ontology, ethics, and planetary politics** across the entire DSE 55 arc.',
+        questionHi:
+          '**Karen Barad (2007)**, **Jane Bennett (2010)** और **Rosi Braidotti (2016)** के ज़रिए **Unit 4** के **New Materialist और Critical Posthumanist मोड़** की आलोचनात्मक जाँच करें—और मूल्यांकन करें कि **intra-action**, **distributive assemblage agency** तथा **zoe-centered egalitarianism** पूरे DSE 55 के सफर में **सत्तामीमांसा (ontology), नीतिशास्त्र और वैश्विक राजनीति** को कैसे नया रूप देते हैं।',
         keyTermsToInclude: [
           'Agential Realism, Intra-Action, Agential Cut, Ethico-onto-epistem-ology (Barad 2007)',
           'Thing-Power & Distributive Agency of Assemblages / 2003 Blackout (Bennett 2010)',
@@ -1923,6 +2229,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Decentering the Subject to Reclaiming Active Matter**\nAcross DSE 55, Units 1–3 systematically dismantle the sovereign humanist “Man”: **Wolfe (2010)** and **Herbrechter (2013)** uncover our prosthetic and animal entanglement; **Hayles (2000)** and **Haraway (2013)** reject both disembodied cyber-code and essentialist purity; and **Unit 3** exposes **More’s (2013)** transhumanism as hyper-humanism. **Unit 4** provides the positive ontological, ethical, and political reconstruction: **New Materialism** and **Posthuman Critical Theory** via **Karen Barad (2007)**, **Jane Bennett (2010)**, and **Rosi Braidotti (2016)**.\n\n**2. Karen Barad (2007): Intra-Action and Ethico-Onto-Epistem-Ology**\nOpening *Meeting the Universe Halfway* (`pp. 3–38, 71–96`) by protesting that *“language has been granted too much power,”* **Barad** refuses both representational realism and linguistic constructivism. Drawing on Niels Bohr’s quantum physics, Barad posits **intra-action**: unlike *interaction* (`pre-formed entities colliding`), distinct entities (`relata`) emerge *within* material-discursive **phenomena**. Measuring apparatuses enact local **agential cuts** dividing subject from object, fusing being, knowing, and ethical responsibility into **ethico-onto-epistem-ology**. Through **diffractive methodology** (`reading sciences and humanities through one another rather than mirroring`), Barad restores real causal agency to matter without reverting to Cartesian atomism.\n\n**3. Jane Bennett (2010): Vibrant Matter and the Agency of Assemblages**\nWhere Barad reworks quantum ontology, **Jane Bennett** (`Vibrant Matter, pp. 20–38`) transforms political ecology. Drawing on Spinoza’s *conatus*, Deleuze and Guattari’s **assemblages**, and Bruno Latour’s **actants**, Bennett overturns the modernist divide between active human minds and inert “dead” things. Her analysis of the **2003 North American blackout** proves that major public catastrophes emerge from **distributive agency** across heterogeneous confederations—reactive power flows, sagging transmission wires, brush fires, market deregulation, and human operators. Recognizing **thing-power** cures anthropocentric arrogance without collapsing legal accountability: humans remain uniquely positioned to anticipate and redesign infrastructural assemblages.\n\n**4. Rosi Braidotti (2016): Posthuman Critical Theory and Zoe-Egalitarianism**\nIn *“Posthuman Critical Theory”* (`pp. 13–32`), **Rosi Braidotti** weaves continental poststructuralism and ecological urgency into a planetary ethics. Joining a **post-humanist critique of Vitruvian Man** (`Eurocentric, masculinist universalism`) with **post-anthropocentrism**, Braidotti elevates ***zoe***—generative life shared across human and nonhuman beings—above privileged human political *bios*. Crucially, she diagnoses **cognitive capitalism** as an opportunistic, exploitative “posthumanism” that commodifies DNA, algorithms, and ecosystems alike. Against nihilism, Braidotti champions **nomadic, affirmative ethics**: *“We are in this together, but we are not one and the same.”*\n\n**5. Critical Objections & Capstone Synthesis**\nMarxist and postcolonial theorists (`cf. Newman 2022; Baxi 2020 in Suggested Readings`) press two serious challenges against New Materialism: first, whether granting agency to grids or electrons blurs corporate culpability; second, whether celebrating *zoe* overlooks humans still denied basic political *bios* and rights. Yet Bennett’s explicit rejection of moral flattening and Braidotti’s *“not one and the same”* situational cartography address both worries directly: **distributive materiality and situated justice reinforce each other**. Synthesizing the entire course, DSE 55 moves from **deconstructing sovereign “Man” (`Unit 1`)**, through **embodied cyborg networks (`Unit 2`)** and **critiquing hyper-humanist enhancement (`Unit 3`)**, to an **intra-active, vital, ecologically accountable posthumanism (`Unit 4`)** fit for a shared planetary future.',
+        simpleAnswerHi:
+          'यह पूरे **DSE 55** का 20 अंकों का समापन निबंध है। शुरुआत में Units 1–3 का सिलसिला जोड़ें: Wolfe/Herbrechter ने मानव-केंद्रितता तोड़ी, Hayles/Haraway ने शरीर-युक्त और cyborg राजनीति दी, और Unit 3 ने transhumanist hyper-humanism को बेनकाब किया—अब Unit 4 सक्रिय पदार्थ (active matter) और धरती की साझा राजनीति की नई नींव रखता है। पहले भाग में **Karen Barad (2007)** के **intra-action**, **agential cut**, **diffractive methodology** और **ethico-onto-epistem-ology** को समझाएँ। दूसरे भाग में **Jane Bennett (2010)** के **vital materialism**, **thing-power** और 2003 के बिजली ग्रिड ब्लैकआउट से साबित **distributive assemblage agency** को रखें। तीसरे भाग में **Rosi Braidotti (2016)** को जोड़ें—कैसे वे **Vitruvian Man** और **cognitive capitalism** की आलोचना करते हुए **zoe-centered egalitarianism** और **nomadic subjectivity** (“हम इसमें एक साथ हैं, लेकिन हम एक जैसे नहीं हैं”) गढ़ती हैं। आखिर में मार्क्सवादी व उत्तर-औपनिवेशिक आपत्तियों (जैसे गैर-मानवीय agency से कॉर्पोरेट जवाबदेही या इंसानी असमानता धुँधली होने का खतरा) की संतुलित परीक्षा करते हुए पूरे DSE 55 का निष्कर्ष दें।',
         examinerNote:
           'Distinction-level 20-mark essays integrate **all three Unit 4 thinkers (`Barad, Bennett, Braidotti`)** precisely, tackle the **accountability/inequality objection**, and tie Units 1–4 into one unified arc.',
         sourceAnchor: 'Karen Barad (2007), pp. 3–38, 71–96; Jane Bennett (2010), pp. 20–38; Rosi Braidotti (2016), pp. 13–32',

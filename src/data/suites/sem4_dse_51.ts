@@ -184,6 +184,8 @@ const suite: CourseStudySuite = {
             'Saussurean/Barthesian semiology drops the real referent (`Object`) altogether, treating the sign as a purely internal dyad (`Signifier / Signified`) stabilized by linguistic system differences.',
           counterReply:
             'Peirce responds that without **Indexical** anchorage to real objects (`“this,” physical reaction`) and **Iconic** display of relations, a purely internal dyadic code can never explain how empirical science tests hypotheses or refers to actual experience.',
+          simpleSummaryHi:
+            'Peirce का बुनियादी तर्क है कि कोई भी साधारण दो-तरफा रिश्ता (जैसे A ने B को धक्का दिया, या शब्द W चीज़ O के पास पड़ा है) अपने आप में sign नहीं बन सकता क्योंकि उसमें “प्रतिनिधित्व करने” का नियम नहीं होता। किसी Sign (`S`) को किसी Object (`O`) का प्रतीक बनने के लिए एक तीसरे जोड़ने वाले तत्व—**Interpretant (`I`)**—की ज़रूरत होती है, और इस तीन-तरफा रिश्ते (`Thirdness`) को छोटे-छोटे दो-तरफा जोड़ों में तोड़ा नहीं जा सकता। Saussure और Barthes बाहरी Object को छोड़कर केवल Signifier/Signified के दो-तरफा ढाँचे पर चलते हैं, पर Peirce का जवाब है कि बिना **Index** के असली दुनिया से जुड़ाव और बिना **Icon** के संबंध दिखाए भाषा खुद में बंद होकर तर्क और जाँच का आधार खो देगी।',
         },
         {
           id: 'u1_a2',
@@ -202,6 +204,8 @@ const suite: CourseStudySuite = {
             'If signs only acquire value negatively by differing from every other sign in an open system, how can finite speakers ever stabilize a definite meaning when communicating?',
           counterReply:
             'Barthes draws on Saussure’s **synchrony** and **sign-function** conventions (`plus Eco’s shared codes`): within a given historical community (`langue` or fashion/food code), finite oppositions (`mutton` vs. `sheep`, `formal` vs. `casual`) temporarily arrest infinite sliding into usable distinctions.',
+          simpleSummaryHi:
+            'Roland Barthes दिखाते हैं कि Signification (एक ही sign के भीतर Signifier और मानसिक अवधारणा Signified का जुड़ना) अर्थ बनाने के लिए ज़रूरी तो है, लेकिन अपने आप में काफी नहीं। ध्वनि और विचारों के धुंधले प्रवाह में किसी भी sign की अपनी कोई पहले से बनी पहचान नहीं होती—उसकी सीमा तभी कटती है जब वह उसी व्यवस्था के पड़ोसी signs से टकराकर अलग दिखे, जिसे **Value (`valeur`)** कहते हैं। कोई पूछ सकता है कि अगर हर sign का अर्थ सिर्फ दूसरों से अलग होने में है तो इंसान निश्चित अर्थ कैसे समझ पाता है—Barthes (Saussure की synchrony और Eco के साझा codes के सहारे) जवाब देते हैं कि किसी खास दौर की भाषा-व्यवस्था (`langue`) में ये अंतर स्थिर सामाजिक नियम बन जाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -212,6 +216,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'That which stands to someone for something else',
           technicalMeaning:
             'The first correlate in Peirce’s irreducible triad (`Sign – Object – Interpretant`), functioning via Icon (Likeness), Index (Indication), or Symbol (Habit/Rule).',
+          simpleMeaningHi:
+            'Peirce की तीन-तरफा semiosis (`Sign – Object – Interpretant`) का पहला तत्व जो किसी के लिए किसी चीज़ के बदले खड़ा होता है—चाहे Icon (समानता), Index (सीधा जुड़ाव) या Symbol (नियम) के रूप में।',
           contrastTerm: 'Signifier (Saussure/Barthes dyadic expressor)',
           sourceAnchor: 'Peirce (1998), pp. 4–10',
         },
@@ -222,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The signifying plane / The signified concept',
           technicalMeaning:
             'The two inseparable faces of the sign: the material/expressive relatum (`signifiant`) and the mental concept—not physical referent—meant by the user (`signifié`).',
+          simpleMeaningHi:
+            'Barthes और Saussure में sign के दो आपस में जुड़े चेहरे: बाहरी अभिव्यक्ति (`signifiant`) और मन में बनने वाली अवधारणा (`signifié`)—ध्यान रहे, signified कोई बाहरी भौतिक चीज़ (`referent`) नहीं है।',
           contrastTerm: 'Physical Referent (Chose / Object)',
           sourceAnchor: 'Barthes (1964), Part II, Chs. 1–3',
         },
@@ -232,6 +240,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Systemic worth or exchangeability',
           technicalMeaning:
             'Meaning derived laterally and negatively from a sign’s opposition to all surrounding signs in a code, distinct from vertical internal signification.',
+          simpleMeaningHi:
+            'एक ही व्यवस्था के पड़ोसी signs से अंतर और तुलना करके मिलने वाला अर्थ (आड़ा/horizontal संबंध), जो sign के भीतर के Signification (खड़े/vertical संबंध) से अलग है।',
           contrastTerm: 'Signification (internal signifier–signified link)',
           sourceAnchor: 'Barthes (1964), Part II, Ch. 4',
         },
@@ -242,6 +252,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Established code-matching vs. content-governed form',
           technicalMeaning:
             'Eco’s distinction between producing sign-tokens from pre-existing expression types (`ratio facilis`) vs. molding material form directly after content structure where no prior type exists (`ratio difficilis`).',
+          simpleMeaningHi:
+            'Umberto Eco का अंतर: पहले से बने नियम-कोड से sign बनाना (`ratio facilis`) बनाम बिना पुराने नियम के सीधे सामग्री की बनावट से रूप गढ़ना (`ratio difficilis`), जो “प्राकृतिक बनाम मनमाना” के सरल बंटवारे को तोड़ता है।',
           contrastTerm: 'Naive “Natural vs. Conventional” dichotomy',
           sourceAnchor: 'Eco (1985), pp. 176–183',
         },
@@ -378,6 +390,8 @@ const suite: CourseStudySuite = {
             'Idealists (`Berkeley/Husserl`) maintain that objects of consciousness are constituted *within* intentional synthesis, making any extra-mental `en-soi` superfluous or unknowable.',
           counterReply:
             'Sartre replies that “constituting” a tree out of mental impressions explains *nothing*—impression-matter would itself lack transcendence unless consciousness genuinely encounters a solid, inexhaustible **In-itself** it did not create.',
+          simpleSummaryHi:
+            'Jean-Paul Sartre Husserl की intentionality से ही बाहरी अस्तित्व का Ontological Proof निकालते हैं: हर चेतना हमेशा किसी न किसी चीज़ की चेतना (`consciousness of something`) होती है—उसके भीतर अपना कोई ठोस सामान नहीं होता। चूँकि कोई भी कोरी छवि या आभास अपने दम पर हवा में नहीं टिक सकता, इसलिए चेतना जिस चीज़ को प्रकट करती है उसके पीछे एक गैर-चेतन, खुद में टिका हुआ अस्तित्व (`transphenomenal Being-in-itself / en-soi`) ज़रूर होना चाहिए। जब Berkeley या Husserl जैसे आदर्शवादी कहते हैं कि चीज़ें चेतना के भीतर ही बनती हैं, तो Sartre जवाब देते हैं कि मानसिक छापों से पेड़ बनाने का दावा कुछ नहीं समझाता—चेतना की खुद की प्रकृति ही ऐसी है कि वह खुद से बाहर किसी गैर-चेतन सत्ता की ओर खुलती है।',
         },
         {
           id: 'u2_a2',
@@ -396,6 +410,8 @@ const suite: CourseStudySuite = {
             'If I perceive the Other’s anger directly in their face, don’t I abolish the privacy of consciousness—making deception or misunderstanding impossible?',
           counterReply:
             'Merleau-Ponty distinguishes **direct expressive visibility** from **total transparency**: I directly see sadness *as* embodied comportment, yet *living* that sadness from the inside belongs exclusively to the other—allowing opacity, reserve, and tragic misreading.',
+          simpleSummaryHi:
+            'Maurice Merleau-Ponty दूसरों के मन को जानने के शास्त्रीय **Argument from Analogy** को जड़ से काटते हैं: यह पुराना तर्क कहता था कि मैं अपने शरीर की हरकतों और दूसरे के शरीर की हरकतों में समानता देखकर अंदाज़ा लगाता हूँ कि उसके भीतर भी मन है। लेकिन असल में मैं अपने शरीर को बाहर से आँखों से नहीं बल्कि भीतर से महसूस करके जीता हूँ, और छोटे बच्चे भी तर्क सीखने से बहुत पहले बड़ों की मुस्कान या गुस्से को सीधे समझकर प्रतिक्रिया देते हैं—साथ ही औज़ार, सड़कें और भाषा जैसे सांस्कृतिक पदार्थ हमें पहले से ही साझा मानव संसार में रखते हैं। कोई पूछ सकता है कि क्या दूसरे के चेहरे पर सीधे दुख दिखने का मतलब उसके मन की निजता खत्म होना है—Merleau-Ponty साफ करते हैं कि दुख को बाहर से सीधे देखना और उसे पहले व्यक्ति की तरह भीतर से जीना दो अलग बातें हैं, इसलिए अंतर बना रहता है।',
         },
       ],
       technicalLexicon: [
@@ -406,6 +422,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Being that exists purely in itself',
           technicalMeaning:
             'Non-conscious, opaque, dense, self-identical reality that simply *is what it is*, lacking internal negativity, temporality, or project.',
+          simpleMeaningHi:
+            'Sartre में गैर-चेतन, ठोस, अपारदर्शी और खुद में पूरी तरह बंद सत्ता जो बस “वही है जो वह है”, जिसमें न कोई कमी है, न समय का फैलाव और न ही कोई योजना।',
           contrastTerm: 'Être-pour-soi (Being-for-itself)',
           sourceAnchor: 'Sartre (1962), Ch. 1',
         },
@@ -416,6 +434,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Being that exists for itself (consciousness)',
           technicalMeaning:
             'Consciousness defined by intentionality and negation (`néant`), perpetually projecting beyond itself—*being what it is not, and not being what it is*.',
+          simpleMeaningHi:
+            'Sartre में चेतना की सत्ता जो intentionality और निषेध (`néant`) से बनी है—यह हमेशा खुद से आगे की ओर खुलती है और “वह है जो वह नहीं है, और वह नहीं है जो वह है”।',
           contrastTerm: 'Être-en-soi (Being-in-itself)',
           sourceAnchor: 'Sartre (1962), Ch. 1',
         },
@@ -426,6 +446,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Suspension / bracketing of judgment',
           technicalMeaning:
             'Methodological suspension of unexamined “natural attitude” assumptions; for Merleau-Ponty, its **incompleteness** reveals our unbreakable bond to the world.',
+          simpleMeaningHi:
+            'बिना जाँची “स्वाभाविक मान्यताओं” को कुछ देर के लिए रोककर देखना; Merleau-Ponty के अनुसार इस रोक का कभी पूरा न हो पाना ही साबित करता है कि हम दुनिया से कभी पूरी तरह कट नहीं सकते।',
           contrastTerm: 'Natural Attitude / Objective Science',
           sourceAnchor: 'Merleau-Ponty (2007), pp. 55–68',
         },
@@ -436,6 +458,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The pre-scientific world of lived experience',
           technicalMeaning:
             'The primary perceptual and intersubjective horizon (`shared natural and cultural milieu`) upon which all abstract scientific models secretly depend.',
+          simpleMeaningHi:
+            'विज्ञान से पहले का हमारा रोज़मर्रा का जिया हुआ प्रत्यक्ष और साझा संसार, जिस पर सारे अमूर्त वैज्ञानिक मॉडल चुपचाप टिके रहते हैं।',
           contrastTerm: 'Second-order Objective/Scientific Universe',
           sourceAnchor: 'Merleau-Ponty (2004, 2007)',
         },
@@ -561,6 +585,8 @@ const suite: CourseStudySuite = {
             'If human interests constitute scientific objects, aren’t scientific truths reduced to mere Darwinian survival tools (`relativism`)?',
           counterReply:
             'Habermas maintains that cognitive interests determine the *categorical horizon* (`what counts as a valid answer`) without dictating *which* empirical claim turns out true—while in the **emancipatory interest**, reason and interest converge (`self-reflection frees truth from ideological distortion`).',
+          simpleSummaryHi:
+            'Jürgen Habermas positivism के “objectivist illusion” (कि विज्ञान बिना किसी मानवीय उद्देश्य के शुद्ध सच को आईने की तरह देखता है) को खारिज करते हैं। असल बात यह है कि हर ज्ञान-क्षेत्र तभी सार्थक तथ्य पकड़ पाता है जब वह पहले से एक बुनियादी मानवीय ढाँचे के भीतर काम करे—प्रकृति पर नियंत्रण के लिए **Technical**, आपसी समझ के लिए **Practical**, और बंधन तोड़ने के लिए **Emancipatory** interest। आलोचक पूछते हैं कि अगर मानवीय हित विज्ञान को आकार देते हैं तो क्या सच सिर्फ मनमाना सापेक्षवाद (`relativism`) नहीं बन जाएगा? Habermas जवाब देते हैं कि ये हित यह तय करते हैं कि किस तरह के सवाल मायने रखते हैं, न कि किसी प्रयोग का खास नतीजा सच होगा या झूठ।',
         },
         {
           id: 'u3_a2',
@@ -579,6 +605,8 @@ const suite: CourseStudySuite = {
             'Without liberal tolerance protecting minority customs and speech, pluralistic societies collapse into majoritarian violence.',
           counterReply:
             'Žižek affirms basic civil protections against persecution, yet shows that elevating “tolerance” into the *supreme political ideal* substitutes condescending coexistence (`enjoying a sanitized Other from afar`) for genuine equality and political struggle.',
+          simpleSummaryHi:
+            'Slavoj Žižek का तीखा तर्क है कि उदारवादी बहुसंस्कृतिवाद की **tolerance** (सहिष्णुता) कोई निष्पक्ष नैतिक गुण नहीं, बल्कि राजनीति को कुंद करने वाली विचारधारा है। असमानता, शोषण और साम्राज्यवाद जैसे बड़े राजनीतिक-आर्थिक संघर्षों को यह “सांस्कृतिक या धार्मिक मतभेद” (`culturalization of politics`) का लेबल चिपकाकर निजी पसंद बना देता है, जिससे व्यवस्थागत अन्याय स्थायी संस्कृति लगने लगता है और वैश्विक पूँजीवाद सवालों से बच निकलता है। जब कोई कहता है कि बिना tolerance के अल्पसंख्यकों पर बहुसंख्यक हिंसा बढ़ेगी, तो Žižek जवाब देते हैं कि वे बुनियादी कानूनी सुरक्षा के खिलाफ नहीं हैं—उनका विरोध “tolerance” को सबसे बड़ा राजनीतिक आदर्श बनाकर असली मुक्ति की लड़ाई को ढँक देने से है।',
         },
       ],
       technicalLexicon: [
@@ -589,6 +617,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Interests guiding human cognition',
           technicalMeaning:
             'The three foundational human orientations (**Technical, Practical, Emancipatory**) that frame empirical-analytic, historical-hermeneutic, and critical sciences.',
+          simpleMeaningHi:
+            'Habermas के तीन बुनियादी मानवीय ज्ञान-हित—Technical, Practical और Emancipatory—जो अलग-अलग विज्ञानों को दिशा देते हैं और “शुद्ध निष्पक्ष सिद्धांत” के भ्रम को तोड़ते हैं।',
           contrastTerm: 'Objectivist Illusion / Pure Theōria',
           sourceAnchor: 'Habermas (pp. 255–267)',
         },
@@ -599,6 +629,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cognitive drive toward liberation',
           technicalMeaning:
             'The human interest in **self-reflection**, dissolving ideological *pseudo-nature* and systematically distorted communication (`exemplified by critique & psychoanalysis`).',
+          simpleMeaningHi:
+            'आत्म-चिंतन (`self-reflection`) की वह मानवीय प्रेरणा जो विचारधारा से बने नकली “प्राकृतिक नियमों” (`pseudo-nature`) और विकृत संवाद को तोड़कर आज़ादी दिलाती है।',
           contrastTerm: 'Technical Interest (instrumental control)',
           sourceAnchor: 'Habermas (pp. 255–267)',
         },
@@ -609,6 +641,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Treating political conflict as cultural taste',
           technicalMeaning:
             'The ideological mechanism whereby socioeconomic exploitation and systemic antagonism are neutralized into permanent “cultural differences” requiring mere **tolerance**.',
+          simpleMeaningHi:
+            'Žižek के अनुसार वह वैचारिक चाल जिसमें आर्थिक शोषण और राजनीतिक संघर्ष को स्थायी “सांस्कृतिक मतभेद” बताकर केवल विनम्र सहिष्णुता (`tolerance`) के भरोसे छोड़ दिया जाता है।',
           contrastTerm: 'Universal Political Antagonism / Emancipation',
           sourceAnchor: 'Žižek (2008), pp. 660–682',
         },
@@ -619,6 +653,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Painful-pleasurable excess beyond moderation',
           technicalMeaning:
             'The unsettling, unassimilable core of enjoyment in the Other (`the Neighbor`) that liberal multiculturalism keeps safely out of sight while praising an “aseptic” cultural guest.',
+          simpleMeaningHi:
+            'पड़ोसी (`the Neighbor`) के भीतर का वह असहज, अनियंत्रित आनंद-पीड़ा का अतिरेक जिससे उदारवादी बहुसंस्कृतिवाद दूरी बनाए रखता है और केवल सजे-सँवरे “aseptic Other” को पसंद करता है।',
           contrastTerm: 'Sanitized / Folkloric “Aseptic Other”',
           sourceAnchor: 'Žižek (2008), pp. 660–682',
         },
@@ -755,6 +791,8 @@ const suite: CourseStudySuite = {
             'Autonomous ego psychology (`and Cartesian phenomenology`) objects that unified self-consciousness is an essential, reality-testing achievement rather than an illusion.',
           counterReply:
             'Lacan counters that conflating the defensive Imaginary **ego (`moi`)** with the speaking **subject (`je`)** of the unconscious locks therapy into reinforcing neurotic rigidity instead of analyzing desire and Symbolic castration.',
+          simpleSummaryHi:
+            'Jacques Lacan के Mirror Stage का तर्क है कि इंसान का बच्चा जन्म के समय शारीरिक रूप से अधूरा और असंतुलित होता है, इसलिए वह खुद को टुकड़ों में बंटे शरीर (`corps morcelé`) की तरह अनुभव करता है। 6 से 18 महीने के बीच जब वह आईने में अपनी पूरी, सजी-सँवरी छवि (`Gestalt / Ideal-I`) देखकर खुश होता है और उसी से खुद को जोड़ लेता है, तो उसकी पहचान अंदर से नहीं बल्कि बाहर की एक जमी हुई तस्वीर से उधार ली जाती है—यानी अहंकार (`moi`) एक आज़ाद कार्तेसियन तत्व नहीं बल्कि अलगाव और गलत पहचान (`méconnaissance`) का कवच है। Ego psychology के समर्थक कहते हैं कि मजबूत अहंकार ही यथार्थ से तालमेल बिठाता है, पर Lacan जवाब देते हैं कि इस काल्पनिक कवच (`moi`) को मजबूत करने से रोगी के भ्रम और पक्के होते हैं, जबकि इलाज का काम अचेतन के बोलने वाले विषय (`je`) को मुक्त करना है।',
         },
         {
           id: 'u4_a2',
@@ -773,6 +811,8 @@ const suite: CourseStudySuite = {
             'Surely Velázquez paints *himself* inside *Las Meninas*, proving the artist/subject is visibly represented right there on the canvas!',
           counterReply:
             'Foucault anticipates this exact point: Velázquez appears only *stepped back from his hidden canvas*; **his active painting gaze and the sovereign model he paints remain elided** at the invisible threshold *in front of* the painting.',
+          simpleSummaryHi:
+            'Michel Foucault The Order of Things में Velázquez की पेंटिंग *Las Meninas* के ज़रिए दिखाते हैं कि 17वीं–18वीं सदी के Classical `episteme` में “Man” (मनुष्य) ज्ञान का विषय था ही नहीं। उस दौर में ज्ञान एक साफ नक्शे की तरह चीज़ों की समानता और अंतर दिखाता था, लेकिन *Las Meninas* में चित्र बनाने की असली क्रिया—चित्रकार का छिपा कैनवास, बाहर देखती नज़र और पीछे के आईने में झलकते राजा-रानी—सब फ्रेम के बाहर एक खाली जगह पर जा मिलते हैं, जहाँ देखने और रचने वाला खुद नक्शे में नहीं आ सकता। जब कोई कहता है कि Velázquez ने खुद को पेंटिंग में बनाया तो है, तो Foucault ठीक यही दिखाते हैं कि वह कैनवास से पीछे हटकर खड़ा है—सक्रिय रूप से चित्र बनाने वाला विषय और सम्राट दोनों मुख्य फ्रेम से गायब हैं।',
         },
       ],
       technicalLexicon: [
@@ -783,6 +823,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Failure to recognize accurately / mis-knowing',
           technicalMeaning:
             'The structural self-deception whereby the premature infant constructs its unified **ego (`moi`)** by identifying with an external, static mirror image (`Ideal-I`).',
+          simpleMeaningHi:
+            'Lacan की वह बुनियादी गलत पहचान जिसमें अधूरा बच्चा बाहर के आईने की जमी हुई पूरी छवि (`Ideal-I`) को खुद समझकर अपना काल्पनिक अहंकार (`moi`) गढ़ता है।',
           contrastTerm: 'Cartesian Self-Transparent Cogito',
           sourceAnchor: 'Lacan (2002), Écrits',
         },
@@ -793,6 +835,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Deep unconscious rules organizing knowledge',
           technicalMeaning:
             'The underlying historical configuration (`Renaissance, Classical, Modern`) governing what objects, signs, and representations count as intelligible in a given epoch.',
+          simpleMeaningHi:
+            'Foucault के अनुसार किसी ऐतिहासिक युग (Renaissance, Classical, Modern) के गहरे अनजाने नियम जो तय करते हैं कि उस दौर में क्या चीज़ ज्ञान या सच मानी जाएगी।',
           contrastTerm: 'Timeless Transcendental Consciousness',
           sourceAnchor: 'Foucault (1966), pp. 3–42',
         },
@@ -803,6 +847,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Attentiveness, cultivation, and care for oneself',
           technicalMeaning:
             'The ancient Greco-Roman framework of practical exercises (`askēsis`) transforming the subject’s mode of being as a prerequisite for accessing truth.',
+          simpleMeaningHi:
+            'प्राचीन ग्रीक-रोमन परंपरा की “स्वयं की देखभाल”, जिसमें सच तक पहुँचने के लिए इंसान को अभ्यास (`askēsis`) से अपने जीने के ढंग को बदलना पड़ता था—यह आधुनिक कार्तेसियन तरीके से अलग था।',
           contrastTerm: 'Cartesian Methodic Epistemology (truth without conversion)',
           sourceAnchor: 'Foucault (2000), Vol. 1',
         },
@@ -813,6 +859,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Delphic precept: know yourself',
           technicalMeaning:
             'Originally nested as a subordinate tool *within* `epimeleia heautou`, later elevated by the “Cartesian moment” into purely cognitive self-knowledge detached from spiritual transformation.',
+          simpleMeaningHi:
+            'डेल्फी का प्रसिद्ध सूत्र “खुद को जानो”, जो प्राचीन काल में `epimeleia heautou` के भीतर एक छोटा हिस्सा था, पर “Cartesian moment” के बाद बिना आत्म-रूपांतरण के केवल बौद्धिक ज्ञान बन गया।',
           contrastTerm: 'Epimeleia Heautou (transformative care)',
           sourceAnchor: 'Foucault (2000), Vol. 1',
         },
@@ -830,17 +878,26 @@ const suite: CourseStudySuite = {
         topic: 'Peirce (1998): Triadic Semiosis & the Interpretant',
         sourceAnchor: 'C. S. Peirce (1998), “What is a sign?”, Vol. 2, pp. 4–10',
         stem: 'In **C. S. Peirce’s (1998)** triadic theory of semiosis (`Sign – Object – Interpretant`), what precisely is the **Interpretant**?',
+        stemHi: 'C. S. Peirce (1998) के तीन-तरफा sign सिद्धांत (`Sign – Object – Interpretant`) में **Interpretant** असल में क्या है?',
         options: [
           'The mental or behavioral **sign-effect / rule of translation** generated inside an interpreting mind that mediates how the Sign stands for its Object—itself capable of becoming a new sign.',
           'The biological human person (`speaker or listener`) who physically reads or utters a sentence.',
           'The hidden physical essence inside a material thing that causes acoustic vibrations.',
           'An unmediated two-term link sticking an arbitrary sound directly onto an external object.',
         ],
+        optionsHi: [
+          'समझने वाले मन में पैदा होने वाला मानसिक या व्यावहारिक **sign-effect / अनुवाद का नियम** जो जोड़ता है कि Sign अपने Object के लिए कैसे खड़ा है—और जो खुद नया sign बन सकता है।',
+          'वह जीवित इंसान (वक्ता या श्रोता) जो शारीरिक रूप से वाक्य पढ़ता या बोलता है।',
+          'किसी भौतिक चीज़ के अंदर छिपा हुआ सार जो ध्वनि की तरंगें पैदा करता है।',
+          'एक सीधा दो-तरफा रिश्ता जो किसी मनमानी आवाज़ को सीधे बाहरी चीज़ पर चिपका देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *“What is a sign?”* (`1998, Vol. 2, pp. 4–10`), **Peirce** defines the **Interpretant** not as the human interpreter, but as the **equivalent or more developed sign-effect** created in the mind of somebody that connects the Sign (`representamen`) to its Object in some respect—launching continuous *semiosis*.',
         teachingTakeaway:
           '**Peirce’s Triad:** `Interpretant ≠ Human Person`! It is the **mediating sign-effect / translation rule** linking Sign to Object.',
+        explanationHi:
+          'Peirce (“What is a sign?”, 1998) में **Interpretant** कोई जीता-जागता इंसान (`interpreter`) नहीं है, बल्कि मन में पैदा होने वाला वह अगला अर्थ-प्रभाव या नियम है जो Sign को Object से जोड़ता है। यही लगातार चलने वाली semiosis की जान है।',
         distractorAnalysis: {
           1: {
             trapName: 'Personification Trap',
@@ -873,17 +930,26 @@ const suite: CourseStudySuite = {
         topic: 'Barthes (1964): Signification vs. Value & the Signified',
         sourceAnchor: 'Roland Barthes (1964), Elements of Semiology, Part II, Chs. 1–4',
         stem: 'In **Roland Barthes’s (1964)** *Elements of Semiology* (`Part II, Chs. 1–4`), how do **Signification** and **Value (`valeur`)** jointly constitute linguistic and cultural meaning?',
+        stemHi: 'Roland Barthes (1964) के *Elements of Semiology* (Part II, Chs. 1–4) में **Signification** और **Value (`valeur`)** मिलकर भाषायी और सांस्कृतिक अर्थ कैसे बनाते हैं?',
         options: [
           'Signification connects a word to an independent physical object (`referent`), whereas Value measures the monetary cost of printing signs.',
           '**Signification** is the internal vertical act binding a material *signifier* to a mental concept *signified* (never a physical thing), whereas **Value (`valeur`)** arises horizontally and negatively from each sign’s mutual delimitation against neighboring signs in the system.',
           'Signification belongs exclusively to spoken phonemes, while Value applies only to uncoded natural symptoms like smoke.',
           'Barthes collapses Signification and Value into one identical concept, rejecting Saussure’s chess analogy.',
         ],
+        optionsHi: [
+          'Signification शब्द को बाहरी भौतिक चीज़ (`referent`) से जोड़ता है, जबकि Value signs छापने की आर्थिक कीमत मापती है।',
+          '**Signification** एक sign के भीतर भौतिक signifier को मानसिक अवधारणा signified से जोड़ने की खड़ी (vertical) क्रिया है, जबकि **Value (`valeur`)** व्यवस्था के पड़ोसी signs से अंतर के ज़रिए आड़े (horizontal) रूप से बनती है।',
+          'Signification केवल बोले गए अक्षरों तक सीमित है, जबकि Value सिर्फ धुएँ जैसे प्राकृतिक संकेतों पर लागू होती है।',
+          'Barthes Signification और Value को एक ही मानकर Saussure की शतरंज वाली मिसाल को खारिज करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Across **Part II, Chapters 1–4**, **Barthes (1964)** insists the *signifié* is a **mental representation (`not a physical thing`)** bound to the *signifiant* by **signification** (`cutting front and back of one sheet of paper`), yet meaning remains incomplete without **value (`valeur`)**—the lateral differential contrast positioning each sign against other signs in the system.',
         teachingTakeaway:
           '**Barthes (1964):** `Signification` = vertical internal bond (`signifiant / signifié`) · `Value` = horizontal differential contrast across the system.',
+        explanationHi:
+          'Barthes (1964) साफ कहते हैं कि signified कोई भौतिक चीज़ नहीं बल्कि मानसिक विचार है जो Signification से signifier से जुड़ता है (जैसे कागज़ के दोनों पहलू), लेकिन उसका पक्का अर्थ तभी बनता है जब Value उसे भाषा के बाकी signs के मुकाबले उसकी जगह तय करे।',
         distractorAnalysis: {
           0: {
             trapName: 'Referent & Economic Literalism',
@@ -916,17 +982,26 @@ const suite: CourseStudySuite = {
         topic: 'Eco (1985): Labor of Sign Production & Coding',
         sourceAnchor: 'Umberto Eco (1985), “Producing signs”, pp. 176–183',
         stem: '**Assertion (A):** In *“Producing signs”* (`1985`), Umberto Eco dismantles the naive binary splitting all signs into “natural/iconic” versus “arbitrary/conventional.”\n**Reason (R):** Through modes of labor (`recognition, ostension, replica, invention`) and the axis of *ratio facilis* versus *ratio difficilis*, Eco shows that even physically motivated or realistic signs depend on **social labor and interpretive coding** rather than passive mirroring.',
+        stemHi: '**Assertion (A):** “Producing signs” (1985) में Umberto Eco सभी signs को “प्राकृतिक/iconic” बनाम “मनमाने/conventional” के सरल दो खानों में बाँटने को तोड़ देते हैं।\n**Reason (R):** श्रम के तरीकों (`recognition, ostension, replica, invention`) और *ratio facilis* बनाम *ratio difficilis* के ज़रिए Eco दिखाते हैं कि दिखने में प्राकृतिक या यथार्थवादी signs भी निष्क्रिय नकल नहीं बल्कि **सामाजिक श्रम और सांस्कृतिक कोडिंग** पर टिके होते हैं।',
         options: [
           'Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).',
           '(A) is true, but (R) is false.',
           'Both (A) and (R) are true, and (R) IS the correct explanation of (A).',
           '(A) is false, but (R) is true.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।',
+          '(A) सही है, लेकिन (R) गलत है।',
+          '(A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है।',
+          '(A) गलत है, लेकिन (R) सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Eco (1985, pp. 176–183)**: instead of sorting signs into static boxes (“natural vs. arbitrary”), Eco classifies **how signs are physically and culturally produced**. Even *recognition* of natural symptoms or *ratio difficilis* (where content-structure directly shapes a new expression) operates through **learned coding and semiotic labor**.',
         teachingTakeaway:
           '**Eco (1985):** `Modes of Sign-Production` + `Ratio Facilis / Difficilis` replace the simplistic “Iconic vs. Arbitrary” binary.',
+        explanationHi:
+          'दोनों (A) और (R) बिल्कुल सही हैं और (R) Eco (1985) के मुख्य कदम को समझाता है। Eco signs को जमे हुए डिब्बों में रखने के बजाय उनके उत्पादन के श्रम को देखते हैं—जहाँ `ratio difficilis` और लक्षण पहचानने (`recognition`) में भी सांस्कृतिक कोड और मेहनत काम करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missing Explanatory Bridge',
@@ -959,17 +1034,26 @@ const suite: CourseStudySuite = {
         topic: 'Peirce (1998): Likeness (Icon), Indication (Index), Symbol',
         sourceAnchor: 'C. S. Peirce (1998), “What is a sign?”, Vol. 2, pp. 4–10',
         stem: 'Consider the following statements regarding **Peirce’s (1998)** three sign-types:\n**(i)** A *Likeness (`Icon`)* signifies through shared quality or resemblance and can signify even if its object does not actually exist.\n**(ii)** An *Indication (`Index`)* signifies through a real physical or causal connection forcing attention onto its object (e.g., smoke, weathervane, “this”).\n**(iii)** A *Symbol* signifies purely by conventional rule, law, or habit, representing a general kind rather than a solitary brute thing.\n**(iv)** Mature scientific reasoning relies exclusively on pure Symbols while eliminating Icons and Indices.\n\nWhich of the above statements are **correct**?',
+        stemHi: 'Peirce (1998) के तीन प्रकार के signs के बारे में इन कथनों को जांचें:\n**(i)** Likeness (`Icon`) साझा गुण या समानता से अर्थ देता है और तब भी काम कर सकता है जब उसका object असल में मौजूद न हो।\n**(ii)** Indication (`Index`) वास्तविक भौतिक या कारण-संबंध से ध्यान सीधे अपने object पर खींचता है (जैसे धुआँ, weathervane, “यह”)।\n**(iii)** Symbol पूरी तरह सामाजिक नियम, कानून या आदत से अर्थ देता है और किसी एक चीज़ के बजाय सामान्य श्रेणी को दिखाता है।\n**(iv)** परिपक्व वैज्ञानिक तर्क Icons और Indices को छोड़कर केवल शुद्ध Symbols पर चलता है।\nकौन-से कथन सही हैं?',
         options: [
           '(i) and (iv) only',
           '(ii) and (iv) only',
           '(i), (ii), (iii), and (iv)',
           '(i), (ii), and (iii) only',
         ],
+        optionsHi: [
+          'केवल (i) और (iv)',
+          'केवल (ii) और (iv)',
+          '(i), (ii), (iii) और (iv) सभी',
+          'केवल (i), (ii) और (iii)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **(i)**, **(ii)**, and **(iii)** capture **Peirce’s (`1998, pp. 4–10`)** exact definitions of Likeness, Indication, and Symbol. Statement **(iv)** is **false**: Peirce emphasizes that all effective reasoning blends **all three**—**Symbols** supply general concepts, **Indices** anchor assertions to real space-time experience, and **Icons** (`diagrams`) display logical relations visually.',
         teachingTakeaway:
           '**Peirce’s Synthesis:** Reasoning needs **Symbols** (rules) + **Indices** (real-world anchorage) + **Icons** (diagrammatic display).',
+        explanationHi:
+          'कथन (i), (ii) और (iii) Peirce (1998) की सटीक परिभाषाएँ हैं। कथन (iv) गलत है क्योंकि Peirce ज़ोर देते हैं कि किसी भी असली तर्क और विज्ञान में तीनों का मेल ज़रूरी है—नियम के लिए Symbols, हकीकत से जोड़ने के लिए Indices, और नक्शे/संबंध दिखाने के लिए Icons।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Indexical Scientism',
@@ -1002,17 +1086,26 @@ const suite: CourseStudySuite = {
         topic: 'Formal Structure of Triadic Irreducibility (Peirce 1998)',
         sourceAnchor: 'C. S. Peirce (1998), “What is a sign?”, Vol. 2, pp. 4–10',
         stem: 'Which formal expression accurately captures **Peirce’s** thesis of the **irreducibility of triadic semiosis** (`u1_a1`) against dyadic reduction (`S = Sign, O = Object, I = Interpretant`)?',
+        stemHi: 'कौन-सा औपचारिक सूत्र दो-तरफा कटौती के खिलाफ **Peirce के तीन-तरफा semiosis की अखंडता** (`S = Sign, O = Object, I = Interpretant`) को सही दिखाता है?',
         options: [
           '`∃S,O,I [Semiosis(S, O, I) ∧ ¬∃P,Q (Semiosis(S, O, I) ↔ (P(S, O) ∧ Q(O, I)))]` — meaning triadic mediation (`Thirdness`) cannot be decomposed into combinations of brute dyadic pairs without losing the law of “standing-for.”',
           '`∀S,O [Semiosis(S, O) ↔ CausalContact(S, O)]` — meaning every sign reduces completely to physical cause-and-effect.',
           '`∀S,I [Semiosis(S, I) ∧ ¬∃O RefersTo(S, O)]` — meaning signs never refer to objects outside linguistic difference.',
           '`∀S,O,I [Semiosis(S, O, I) → (S = O ∧ O = I)]` — meaning sign, object, and interpretant collapse into strict identity.',
         ],
+        optionsHi: [
+          '`∃S,O,I [Semiosis(S, O, I) ∧ ¬∃P,Q (Semiosis(S, O, I) ↔ (P(S, O) ∧ Q(O, I)))]` — यानी तीन-तरफा मध्यस्थता (`Thirdness`) को दो-तरफा जोड़ों में तोड़ा नहीं जा सकता बिना “प्रतिनिधित्व” का नियम खोए।',
+          '`∀S,O [Semiosis(S, O) ↔ CausalContact(S, O)]` — यानी हर sign पूरी तरह भौतिक कारण-कार्य में सिमट जाता है।',
+          '`∀S,I [Semiosis(S, I) ∧ ¬∃O RefersTo(S, O)]` — यानी signs कभी भाषायी अंतर के बाहर किसी object की ओर इशारा नहीं करते।',
+          '`∀S,O,I [Semiosis(S, O, I) → (S = O ∧ O = I)]` — यानी sign, object और interpretant एक ही चीज़ बन जाते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Peirce’s core logical claim is that **Thirdness (`triadic mediation`)** is formally irreducible to **dyadic relations (`Secondness`)**: simply stacking pairs `(S, O)` and `(O, I)` omits the governing relational rule by which `S` stands for `O` *to* `I`.',
         teachingTakeaway:
           '**Logical Core of Peirce:** `Triadic Semiosis ≠ Conjunction of Dyads` (`Thirdness` is primitive and irreducible).',
+        explanationHi:
+          'Peirce की मुख्य तार्किक बात यही है कि **Thirdness** (तीन-तरफा रिश्ता) को दो-तरफा रिश्तों (`Secondness`) के जोड़ से नहीं बनाया जा सकता। सिर्फ `(S, O)` और `(O, I)` को साथ रख देने से वह नियम गायब हो जाता है जिसके तहत S, I के लिए O का प्रतिनिधित्व करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Dyadic Reductionism',
@@ -1047,17 +1140,26 @@ const suite: CourseStudySuite = {
         topic: 'Sartre (1962): Être-en-soi vs. Être-pour-soi',
         sourceAnchor: 'J.-P. Sartre (1962), Being and Nothingness, Ch. 1: “The pursuit of being”',
         stem: 'In **Jean-Paul Sartre’s (1962)** *“The pursuit of being”*, how does **Being-in-itself (`être-en-soi`)** differ fundamentally from **Being-for-itself (`être-pour-soi`)**?',
+        stemHi: 'Jean-Paul Sartre (1962) के “The pursuit of being” में **Being-in-itself (`être-en-soi`)** मूल रूप से **Being-for-itself (`être-pour-soi`)** से कैसे अलग है?',
         options: [
           '`Être-en-soi` is free human consciousness creating values, while `être-pour-soi` is inert geological matter.',
           '`Être-en-soi` is uncreated, opaque, dense, and strictly self-identical (**is what it is**), whereas `être-pour-soi` is intentional consciousness defined by negation and temporal self-distance (**being what it is not, and not being what it is**).',
           'Both `en-soi` and `pour-soi` are equally illusory appearances hiding a Kantian unknowable thing-in-itself.',
           '`Être-pour-soi` exists purely as a physical brain state caused deterministically by `être-en-soi`.',
         ],
+        optionsHi: [
+          '`Être-en-soi` मूल्य रचने वाली आज़ाद मानव चेतना है, जबकि `être-pour-soi` जड़ चट्टानी पदार्थ है।',
+          '`Être-en-soi` बिना रचा हुआ, अपारदर्शी, ठोस और खुद के बराबर (**वही है जो वह है**) है, जबकि `être-pour-soi` निषेध और समय की दूरी से बनी चेतना (**वह है जो वह नहीं है, और वह नहीं है जो वह है**) है।',
+          '`En-soi` और `pour-soi` दोनों ही कांट की अज्ञात चीज़ को छिपाने वाले बराबर भ्रम हैं।',
+          '`Être-pour-soi` केवल दिमाग की एक भौतिक अवस्था है जो पूरी तरह `être-en-soi` से तय होती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In Chapter 1 of *Being and Nothingness* (`1962`), **Sartre** replaces appearance/essence dualisms with two irreducible ontological regions: **Being-in-itself (`en-soi`)**, which is solid, non-relational, and completely coincides with itself (`is what it is`), and **Being-for-itself (`pour-soi`)**, which exists through intentionality and nothingness (`néant`), perpetually projecting beyond any fixed essence.',
         teachingTakeaway:
           '**Sartre’s Split:** `En-soi` (solid, full, `is what it is`) vs. `Pour-soi` (conscious, lacking, `is what it is not`).',
+        explanationHi:
+          'Being and Nothingness के पहले अध्याय में Sartre अस्तित्व के दो साफ क्षेत्र बाँटते हैं: ठोस, भरी-पूरी और अपने आप में बंद वस्तुओं की सत्ता (`en-soi` = वही है जो है) बनाम खुलने वाली, अभाव और संभावनाओं से जीने वाली चेतना (`pour-soi` = जो अभी है उससे आगे निकलती रहती है)।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Terminology',
@@ -1090,17 +1192,26 @@ const suite: CourseStudySuite = {
         topic: 'Merleau-Ponty (2007): The Incomplete Phenomenological Reduction',
         sourceAnchor: 'M. Merleau-Ponty (2007), “What is phenomenology?”, pp. 55–68',
         stem: 'Why does **Maurice Merleau-Ponty (2007)** state in *“What is phenomenology?”* that **“the most important lesson which the reduction [`epochē`] teaches us is the impossibility of a complete reduction”**?',
+        stemHi: 'Maurice Merleau-Ponty (2007) “What is phenomenology?” में ऐसा क्यों कहते हैं कि **“reduction (`epochē`) का सबसे बड़ा सबक यही है कि पूर्ण reduction असंभव है”**?',
         options: [
           'Because Husserl’s method contains elementary logical errors forcing phenomenology back into laboratory physics.',
           'Because human beings lack language and therefore cannot bracket any presuppositions whatsoever.',
           'Because attempting to bracket our natural assumptions proves consciousness is **not** a detached, worldless “transcendental spectator,” but an embodied relationship **already interwoven with the lived world (`Lebenswelt`)**.',
           'Because the phenomenological reduction succeeds totally only for pure mathematical Platonists.',
         ],
+        optionsHi: [
+          'क्योंकि Husserl के तरीके में बुनियादी तार्किक गलतियाँ हैं जो दर्शन को प्रयोगशाला भौतिकी में धकेल देती हैं।',
+          'क्योंकि मनुष्यों के पास भाषा नहीं है इसलिए वे किसी भी मान्यता को रोक नहीं सकते।',
+          'क्योंकि अपनी स्वाभाविक मान्यताओं को अलग करके देखने की कोशिश ही साबित कर देती है कि चेतना कोई दुनिया से कटी “अमूर्त दर्शक” नहीं, बल्कि पहले से ही जिए हुए संसार (`Lebenswelt`) में गुथी हुई सशरीर भागीदारी है।',
+          'क्योंकि phenomenological reduction केवल शुद्ध गणितीय प्लेटोवादियों के लिए ही पूरी तरह सफल होता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *“What is phenomenology?”* (`2007, pp. 55–68`), **Merleau-Ponty** turns Husserl’s *epochē* into an existential revelation: when we try to suspend every worldly tie, we discover that **we are through-and-through relationships to the world** (`operative intentionality` inside the *Lebenswelt*), proving a detached, presuppositionless ego is impossible.',
         teachingTakeaway:
           '**Merleau-Ponty’s Inversion:** The *epochē* succeeds **by failing to complete itself**—exposing our unbreakable **being-in-the-world**.',
+        explanationHi:
+          'Merleau-Ponty (2007) Husserl के `epochē` को उलटकर एक गहरा अस्तित्वगत सच निकालते हैं: जब हम दुनिया से अपने तार पूरी तरह काटकर देखना चाहते हैं, तभी वे धागे खिंचकर साफ दिखने लगते हैं—यानी `epochē` पूरा न हो पाने से ही हमारा दुनिया में गुथा होना (`being-in-the-world`) साबित होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Scientistic Dismissal',
@@ -1133,17 +1244,26 @@ const suite: CourseStudySuite = {
         topic: 'Sartre (1962): Phenomenon of Being vs. Being of the Phenomenon',
         sourceAnchor: 'J.-P. Sartre (1962), Being and Nothingness, Ch. 1: “The pursuit of being”',
         stem: '**Assertion (A):** In *“The pursuit of being”* (`1962`), Sartre equates the **being of the phenomenon** entirely with the fleeting **phenomenon of being** experienced in subjective moods like boredom or nausea.\n**Reason (R):** Because every appearance requires a transphenomenal ground and consciousness is defined as positional consciousness *of* what it is not, the *being* of the phenomenon cannot be reduced to a mere subjective appearance.',
+        stemHi: '**Assertion (A):** “The pursuit of being” (1962) में Sartre **being of the phenomenon** को पूरी तरह ऊब या उबकाई जैसे निजी मूड में दिखने वाले **phenomenon of being** के बराबर मान लेते हैं।\n**Reason (R):** चूँकि हर आभास को एक आभास-पार आधार (`transphenomenal ground`) चाहिए और चेतना हमेशा उस चीज़ की चेतना है जो वह खुद नहीं है, इसलिए phenomenon के *being* को महज़ एक निजी आभास तक घटाया नहीं जा सकता।',
         options: [
           'Both (A) and (R) are true, and (R) is the correct explanation of (A).',
           'Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).',
           '(A) is true, but (R) is false.',
           '(A) is false, but (R) is true.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है।',
+          '(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।',
+          '(A) सही है, लेकिन (R) गलत है।',
+          '(A) गलत है, लेकिन (R) सही है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Sartre explicitly warns **against** collapsing the **being of the phenomenon** (`its transphenomenal ontological condition`) into the **phenomenon of being** (`a specific disclosed appearance like nausea/boredom`)! Thus **(A) is false**, whereas **(R) is true**: intentionality proves consciousness always encounters a transphenomenal *Being-in-itself* exceeding any isolated appearance.',
         teachingTakeaway:
           '**Sartre’s Subtle Distinction:** `Phenomenon of being` (disclosed mood/appearance) ≠ `Being of the phenomenon` (**transphenomenal** ontological ground).',
+        explanationHi:
+          'Sartre साफ चेतावनी देते हैं कि किसी खास मूड में दिखने वाले **phenomenon of being** और हर चीज़ के **being of the phenomenon** (जो आभास के पार उसका ठोस आधार है) को एक नहीं समझना चाहिए। इसलिए (A) गलत है, जबकि (R) Sartre के असली तर्क को बिल्कुल सही रखता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Phenomenal Collapse Trap',
@@ -1176,17 +1296,26 @@ const suite: CourseStudySuite = {
         topic: 'Merleau-Ponty (2004): Other Selves, Analogy, & Embodied Intersubjectivity',
         sourceAnchor: 'M. Merleau-Ponty (2004), “Other selves and the human world”, pp. 154–165',
         stem: 'Examine the following claims from **Merleau-Ponty’s (2004)** *“Other selves and the human world”*:\n**(i)** The classical **Argument from Analogy** is circular because I live my own body kinesthetically from within rather than observing it visually from outside like another’s body.\n**(ii)** Pre-reflective infants respond meaningfully to an adult’s expressive gestures long before mastering analogical inference.\n**(iii)** Cultural objects (`roads, books, utensils`) silently carry an anonymous intersubjective presence (`the “one”`) prior to solitary reflection.\n**(iv)** Direct perception of another’s grief in their face gives me identical first-person lived access to their pain, erasing all asymmetry between self and other.\n\nWhich statements are **accurate**?',
+        stemHi: 'Merleau-Ponty (2004) के “Other selves and the human world” से जुड़े इन दावों को जांचें:\n**(i)** शास्त्रीय **Argument from Analogy** गोल-गोल घूमता है क्योंकि मैं अपने शरीर को भीतर से महसूस करके जीता हूँ, बाहर से दूसरे के शरीर की तरह देखकर नहीं।\n**(ii)** छोटे बच्चे समानता का तर्क सीखने से बहुत पहले बड़ों के भावों और इशारों पर सार्थक प्रतिक्रिया देते हैं।\n**(iii)** सांस्कृतिक वस्तुएँ (सड़कें, किताबें, बर्तन) अकेले चिंतन से पहले ही दूसरों की अनजानी साझा मौजूदगी (`the “one”`) दिखाती हैं।\n**(iv)** दूसरे के चेहरे पर सीधे दुख देखने से मुझे ठीक उसी के पहले-व्यक्ति जैसा अंदरूनी दर्द महसूस हो जाता है, जिससे अपने और दूसरे का सारा अंतर मिट जाता है।\nकौन-से कथन सही हैं?',
         options: [
           '(i), (ii), and (iii) only',
           '(i), (ii), and (iv) only',
           '(ii) and (iv) only',
           '(i), (ii), (iii), and (iv)',
         ],
+        optionsHi: [
+          'केवल (i), (ii) और (iii)',
+          'केवल (i), (ii) और (iv)',
+          'केवल (ii) और (iv)',
+          '(i), (ii), (iii) और (iv) सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **(i)**, **(ii)**, and **(iii)** faithfully summarize **Merleau-Ponty’s (`2004, pp. 154–165`)** dismantling of Cartesian solipsism via embodied comportment and the cultural world. Statement **(iv)** is **false**: Merleau-Ponty insists that although I witness your grief directly in your expression, **I live *my* grief from within (`first-personally`) whereas I perceive *yours* through your expression**, preserving genuine **asymmetry and otherness**.',
         teachingTakeaway:
           '**Merleau-Ponty (2004):** Direct expressive visibility **refutes Analogy**, yet **preserves Self/Other asymmetry** (`no telepathic fusion`).',
+        explanationHi:
+          'कथन (i), (ii) और (iii) Merleau-Ponty (2004) द्वारा कार्तेसियन अकेलेपन (`solipsism`) के खंडन को सही दिखाते हैं। कथन (iv) गलत है क्योंकि Merleau-Ponty साफ कहते हैं कि दूसरे के चेहरे पर दुख सीधे दिखने के बाद भी उसे देखने और उसे भीतर से जीने का अंतर (`asymmetry`) बना रहता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Telepathic Fusion Trap',
@@ -1219,17 +1348,26 @@ const suite: CourseStudySuite = {
         topic: 'Sartre’s Ontological Proof of Being-in-Itself (1962)',
         sourceAnchor: 'J.-P. Sartre (1962), Being and Nothingness, Ch. 1: “The pursuit of being”',
         stem: 'Which logical schema validly reconstructs **Sartre’s (`1962`) Ontological Proof** moving from Husserlian intentionality to **transphenomenal Being-in-itself (`en-soi`)** (`u2_a1`)?',
+        stemHi: 'कौन-सा तार्किक ढाँचा Husserl की intentionality से आभास-पार **Being-in-itself (`en-soi`)** तक जाने वाले **Sartre (1962) के Ontological Proof** को सही दिखाता है?',
         options: [
           '`[∀c (Consciousness(c) → SelfEnclosed(c))] ⊢ Solipsism` — consciousness contains only private ideas, so external being cannot be proved.',
           '`[∀c (Consciousness(c) → ∃o (Intends(c, o) ∧ ¬Identical(c, o)))] ∧ [¬SelfSufficient(Appearance) → Transphenomenal(Being(o))] ⊢ Transphenomenal(En-soi)` — positional consciousness exists strictly by revealing a non-conscious being it did not create.',
           '`[Positional(c) ↔ Reflective(c)] ⊢ InfiniteRegress(c)` — every conscious act requires an infinite chain of higher-order reflections.',
           '`[Essence(o) → Existence(God)] ⊢ Created(En-soi)` — Descartes’s divine perfection guarantees material existence.',
         ],
+        optionsHi: [
+          '`[∀c (Consciousness(c) → SelfEnclosed(c))] ⊢ Solipsism` — चेतना में सिर्फ निजी विचार होते हैं, इसलिए बाहरी अस्तित्व साबित नहीं हो सकता।',
+          '`[∀c (Consciousness(c) → ∃o (Intends(c, o) ∧ ¬Identical(c, o)))] ∧ [¬SelfSufficient(Appearance) → Transphenomenal(Being(o))] ⊢ Transphenomenal(En-soi)` — चेतना का अस्तित्व ही किसी ऐसी गैर-चेतन सत्ता को प्रकट करने में है जिसे उसने नहीं बनाया।',
+          '`[Positional(c) ↔ Reflective(c)] ⊢ InfiniteRegress(c)` — हर चेतन क्रिया के लिए ऊँचे चिंतन की अनंत कड़ी ज़रूरी है।',
+          '`[Essence(o) → Existence(God)] ⊢ Created(En-soi)` — देकार्त के ईश्वर की पूर्णता भौतिक जगत की गारंटी देती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Sartre’s **Ontological Proof** pivots on **intentionality**: because consciousness has zero inner content and exists purely as a *revealing intuition of something it is not*, and because an appearance cannot sustain itself without a transphenomenal ground, consciousness necessarily entails a non-relative, non-conscious **Being-in-itself (`en-soi`)**.',
         teachingTakeaway:
           '**Sartre’s Ontological Proof:** `Intentionality (consciousness of non-consciousness)` + `Transphenomenality` `⊢` `En-soi` exists independently!',
+        explanationHi:
+          'Sartre का Ontological Proof ठीक इसी दो-कदम के तर्क पर चलता है: चेतना हमेशा उससे अलग किसी चीज़ की चेतना होती है (`intentionality`), और कोई भी आभास बिना ठोस आभास-पार आधार के नहीं टिक सकता—इसलिए गैर-चेतन `en-soi` का स्वतंत्र अस्तित्व पक्का साबित होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cartesian Enclosure',
@@ -1264,17 +1402,26 @@ const suite: CourseStudySuite = {
         topic: 'Habermas: Three Knowledge-Constitutive Interests',
         sourceAnchor: 'Jürgen Habermas (n.d.), “Knowledge and human interests”, pp. 255–267',
         stem: 'Which mapping accurately pairs **Habermas’s** three **knowledge-constitutive interests (`Erkenntnisinteressen`)**, their **social media**, and their **corresponding sciences**?',
+        stemHi: 'कौन-सा मिलान **Habermas** के तीनों **knowledge-constitutive interests (`Erkenntnisinteressen`)**, उनके सामाजिक माध्यमों और उनसे जुड़े विज्ञानों को सही जोड़ता है?',
         options: [
           'Work → Practical interest (empirical physics); Language → Emancipatory interest (linguistics); Power → Technical interest (hermeneutics).',
           'Pure Contemplation → Objectivist interest (positivism); Aesthetics → Biological interest (zoology); Myth → Speculative interest (metaphysics).',
           '**Work** → **Technical interest** (`empirical-analytic sciences`: prediction/control); **Language/Interaction** → **Practical interest** (`historical-hermeneutic sciences`: mutual understanding); **Power** → **Emancipatory interest** (`critical sciences / psychoanalysis`: self-reflection).',
           'Work → Emancipatory interest (engineering); Language → Technical interest (grammar); Power → Practical interest (diplomacy).',
         ],
+        optionsHi: [
+          'Work → Practical interest (भौतिकी); Language → Emancipatory interest (भाषाविज्ञान); Power → Technical interest (व्याख्याशास्त्र)।',
+          'Pure Contemplation → Objectivist interest (प्रत्यक्षवाद); Aesthetics → Biological interest (जंतुविज्ञान); Myth → Speculative interest (तत्वमीमांसा)।',
+          '**Work** → **Technical interest** (अनुभवजन्य-विश्लेषणात्मक विज्ञान: भविष्यवाणी व नियंत्रण); **Language/Interaction** → **Practical interest** (ऐतिहासिक-व्याख्यात्मक विज्ञान: आपसी समझ); **Power** → **Emancipatory interest** (आलोचनात्मक विज्ञान / मनोविश्लेषण: आत्म-चिंतन)।',
+          'Work → Emancipatory interest (इंजीनियरिंग); Language → Technical interest (व्याकरण); Power → Practical interest (कूटनीति)।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *“Knowledge and human interests: A general perspective”* (`pp. 255–267`), **Habermas** systematically links **Work** (`instrumental action`) to the **Technical** interest (`empirical-analytic sciences`), **Language** (`communicative interaction`) to the **Practical** interest (`historical-hermeneutic sciences`), and **Power** (`ideology/domination`) to the **Emancipatory** interest (`critique & psychoanalysis`).',
         teachingTakeaway:
           '**Habermas’s Matrix:** `Work = Technical/Control` · `Language = Practical/Hermeneutic` · `Power = Emancipatory/Self-Reflection`.',
+        explanationHi:
+          'Habermas (“Knowledge and human interests”, pp. 255–267) का सीधा मैट्रिक्स याद रखें: **Work** से Technical interest (नियंत्रण/भौतिक विज्ञान), **Language/Interaction** से Practical interest (आपसी समझ/हर्मेन्यूटिक्स), और **Power** से Emancipatory interest (आत्म-चिंतन/आलोचनात्मक सिद्धांत) जुड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Scrambled Triad',
@@ -1307,17 +1454,26 @@ const suite: CourseStudySuite = {
         topic: 'Žižek (2008): Tolerance & the Culturalization of Politics',
         sourceAnchor: 'Slavoj Žižek (2008), “Tolerance as an ideological category”, pp. 660–682',
         stem: 'In **Slavoj Žižek’s (2008)** *“Tolerance as an ideological category”*, what ideological operation does the **“culturalization of politics”** perform?',
+        stemHi: 'Slavoj Žižek (2008) के लेख “Tolerance as an ideological category” में **“culturalization of politics”** कौन-सा वैचारिक काम करती है?',
         options: [
           'It transforms aesthetic art museums into militant sites of proletarian revolution.',
           'It replaces capitalist markets entirely with indigenous gift economies.',
           'It proves that economic exploitation has zero relation to ethnic or religious identity.',
           'It **repackages concrete political and socioeconomic antagonisms (`inequality, exploitation, imperial violence`) as permanent “cultural differences”** to be politely tolerated rather than structurally transformed.',
         ],
+        optionsHi: [
+          'यह कला संग्रहालयों को मज़दूर क्रांति के उग्र केंद्रों में बदल देती है।',
+          'यह पूँजीवादी बाज़ारों को पूरी तरह पारंपरिक उपहार-अर्थव्यवस्था से बदल देती है।',
+          'यह साबित करती है कि आर्थिक शोषण का जातीय या धार्मिक पहचान से कोई संबंध नहीं है।',
+          'यह **ठोस राजनीतिक और सामाजिक-आर्थिक टकरावों (असमानता, शोषण, साम्राज्यवादी हिंसा) को स्थायी “सांस्कृतिक मतभेद” के रूप में पेश करती है** ताकि ढाँचा बदलने के बजाय बस विनम्रता से सहन किया जाए।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Verbatim **Žižek (`2008, pp. 660–682`)**: liberal multiculturalism depoliticizes conflict through the **culturalization of politics**—translating universal political demands for equality and economic justice into private “lifestyles” or “heritages” that require sensitivity workshops and **tolerance** while shielding capitalism from critique.',
         teachingTakeaway:
           '**Žižek (2008):** `Political/Economic Antagonism` → disguised as → `Naturalized Cultural Difference` (`Tolerance replaces Emancipation`).',
+        explanationHi:
+          'Žižek (2008) दिखाते हैं कि उदारवादी बहुसंस्कृतिवाद न्याय और बराबरी की राजनीतिक माँगों को निजी “संस्कृति” या “जीवनशैली” के फर्क में बदल देता है। इससे असली राजनीतिक लड़ाई को खत्म करके सहिष्णुता (`tolerance`) से काम चला लिया जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Cultural Politics',
@@ -1350,17 +1506,26 @@ const suite: CourseStudySuite = {
         topic: 'Habermas: Transcendental Status of Interests vs. Relativism',
         sourceAnchor: 'Jürgen Habermas (n.d.), “Knowledge and human interests”, pp. 255–267',
         stem: '**Assertion (A):** Habermas’s claim that scientific knowledge is structured by fundamental human interests does **not** collapse truth into arbitrary personal bias or relativism.\n**Reason (R):** Cognitive interests (`Erkenntnisinteressen`) function as species-wide **transcendental-anthropological conditions of inquiry** determining what counts as a meaningful domain of questions, without dictating which specific empirical claims turn out true.',
+        stemHi: '**Assertion (A):** Habermas का यह दावा कि वैज्ञानिक ज्ञान बुनियादी मानवीय हितों से बनता है, सत्य को मनमाने निजी पक्षपात या सापेक्षवाद (`relativism`) में नहीं गिराता।\n**Reason (R):** ज्ञान-हित (`Erkenntnisinteressen`) पूरी मानव जाति की **transcendental-anthropological शर्तों** की तरह काम करते हैं जो सार्थक सवालों का दायरा तय करते हैं, न कि यह कि कौन-सा खास प्रयोग सच निकलेगा।',
         options: [
           'Both (A) and (R) are true, and (R) IS the correct explanation of (A).',
           'Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).',
           '(A) is true, but (R) is false.',
           '(A) is false, but (R) is true.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है।',
+          '(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।',
+          '(A) सही है, लेकिन (R) गलत है।',
+          '(A) गलत है, लेकिन (R) सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Habermas (`pp. 255–267`) defends himself against positivist charges of “psychologism/relativism” precisely via **(R)**: technical, practical, and emancipatory interests are deep **transcendental-anthropological structures** (`work, interaction, emancipation`) establishing the categorical frame of objectivity, *not* subjective preferences skewing experimental data.',
         teachingTakeaway:
           '**Habermas’s Defense:** `Cognitive Interests = Transcendental Horizons of Inquiry` ≠ `Arbitrary Subjective Bias`.',
+        explanationHi:
+          'दोनों (A) और (R) एकदम सही हैं। Habermas खुद को सापेक्षवाद के आरोप से ठीक इसी तरह बचाते हैं: ये हित किसी व्यक्ति की मनमर्ज़ी नहीं बल्कि मानव जीवन के गहरे ढाँचे (काम, भाषा, सत्ता) हैं जो खोज की दिशा बनाते हैं, जबकि तथ्यों की सच्चाई प्रमाणों से ही परखी जाती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Severed Justification',
@@ -1393,17 +1558,26 @@ const suite: CourseStudySuite = {
         topic: 'Žižek (2008): Jouissance, the Neighbor, and Multiculturalism',
         sourceAnchor: 'Slavoj Žižek (2008), “Tolerance as an ideological category”, pp. 660–682',
         stem: 'Evaluate the following statements about **Slavoj Žižek’s (2008)** critique of liberal multicultural tolerance:\n**(i)** Liberal multiculturalism enjoys an “aseptic Other” (`exotic cuisine, music, polite customs`) only while keeping the Neighbor’s raw, traumatic **jouissance** safely at bay.\n**(ii)** When confronted directly with the Neighbor’s unassimilable excess, polite liberal tolerance rapidly flips into fear or defensive exclusion.\n**(iii)** Žižek advocates abolishing legal protections against religious and ethnic persecution in favor of overt chauvinistic intolerance.\n**(iv)** Multiculturalism’s claim to stand at a neutral “universal” distance above all particular cultures secretly privileges **global capitalism’s** own vantage point.\n\nWhich statements are **correct**?',
+        stemHi: 'Slavoj Žižek (2008) की उदारवादी बहुसंस्कृतिवादी सहिष्णुता की आलोचना के बारे में इन कथनों को जांचें:\n**(i)** उदारवादी बहुसंस्कृतिवाद एक सजे-सँवरे “aseptic Other” (विदेशी भोजन, संगीत, मीठी परंपराएँ) का आनंद तभी तक लेता है जब तक पड़ोसी की असहज, तीव्र **jouissance** सुरक्षित दूरी पर रहे।\n**(ii)** जैसे ही पड़ोसी के उस अनियंत्रित अतिरेक से सीधा सामना होता है, विनम्र उदारवादी सहिष्णुता तेज़ी से डर या बहिष्कार में बदल जाती है।\n**(iii)** Žižek धार्मिक और जातीय उत्पीड़न के खिलाफ कानूनी सुरक्षा खत्म करके खुले भेदभाव का समर्थन करते हैं।\n**(iv)** सभी खास संस्कृतियों के ऊपर खुद को तटस्थ “सार्वभौमिक” दूरी पर बताने वाला बहुसंस्कृतिवाद चुपचाप **वैश्विक पूँजीवाद** के नज़रिए को विशेषाधिकार देता है।\nकौन-से कथन सही हैं?',
         options: [
           '(i) and (iii) only',
           '(i), (ii), and (iv) only',
           '(ii) and (iii) only',
           '(i), (ii), (iii), and (iv)',
         ],
+        optionsHi: [
+          'केवल (i) और (iii)',
+          'केवल (i), (ii) और (iv)',
+          'केवल (ii) और (iii)',
+          '(i), (ii), (iii) और (iv) सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **(i)**, **(ii)**, and **(iv)** capture **Žižek’s (`2008, pp. 660–682`)** Lacanian-Marxist critique of tolerance cleanly. Statement **(iii)** is **false**: Žižek never endorses bigotry or persecution; he affirms basic civic protections while attacking ideological “tolerance-talk” that replaces **political emancipation** with patronizing cultural management.',
         teachingTakeaway:
           '**Žižek’s Distinction:** Critique of **Ideological Tolerance-Talk** ≠ Praise for **Bigotry/Persecution**!',
+        explanationHi:
+          'कथन (i), (ii) और (iv) Žižek (2008) की लाकानियन-मार्क्सवादी आलोचना को बिल्कुल सही पकड़ते हैं। कथन (iii) गलत है क्योंकि Žižek कभी कट्टरता या उत्पीड़न का समर्थन नहीं करते—वे केवल विचारधारात्मक “सहिष्णुता-वाद” की पोल खोलते हैं जो असली राजनीतिक मुक्ति की जगह ले लेता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Liberal Caricature',
@@ -1436,17 +1610,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 3 Synthesis: Habermas vs. Žižek on Pseudo-Nature & Cure',
         sourceAnchor: 'Habermas (pp. 255–267) & Žižek (2008), pp. 660–682',
         stem: 'Both **Habermas** and **Žižek (2008)** expose how political and social antagonisms get **naturalized** into unchangeable facts. Where do they **sharply diverge** regarding psychoanalysis and the remedy for ideology?',
+        stemHi: 'Habermas और Žižek (2008) दोनों दिखाते हैं कि कैसे राजनीतिक और सामाजिक टकरावों को न बदलने वाले “प्राकृतिक सच” जैसा बना दिया जाता है। मनोविश्लेषण (psychoanalysis) और विचारधारा के इलाज के मामले में वे कहाँ **तीखे रूप से अलग** हो जाते हैं?',
         options: [
           'Habermas rejects psychoanalysis completely as bourgeois myth, while Žižek treats psychoanalysis as an empirical-analytic laboratory science.',
           'Both thinkers agree that polite multicultural dialogue inside liberal institutions automatically eliminates class antagonism.',
           '**Habermas** treats psychoanalysis as the paradigm of **emancipatory self-reflection** dissolving *pseudo-nature* toward rational communicative consensus, whereas **Žižek** uses Lacanian psychoanalysis to reveal a constitutive **antagonism (`jouissance`)** that harmonious consensus-dialogue disguises rather than cures.',
           'Habermas proposes armed rupture against rational speech, while Žižek defends positivism’s objectivist illusion.',
         ],
+        optionsHi: [
+          'Habermas मनोविश्लेषण को बुर्जुआ मिथक मानकर खारिज करते हैं, जबकि Žižek उसे प्रयोगशाला का भौतिक विज्ञान मानते हैं।',
+          'दोनों विचारक मानते हैं कि उदारवादी संस्थाओं में विनम्र बहुसांस्कृतिक बातचीत अपने आप वर्ग-संघर्ष मिटा देती है।',
+          '**Habermas** मनोविश्लेषण को **emancipatory self-reflection** के आदर्श की तरह देखते हैं जो नकली प्राकृतिकता (`pseudo-nature`) को तोड़कर तार्किक सहमति तक ले जाता है, जबकि **Žižek** लाकानियन मनोविश्लेषण से एक गहरे मूल टकराव (`jouissance`) को दिखाते हैं जिसे मीठी सहमति की बातचीत सुलझाने के बजाय छिपाती है।',
+          'Habermas तार्किक वाणी के खिलाफ सशस्त्र विद्रोह सुझाते हैं, जबकि Žižek positivism के वस्तुनिष्ठ भ्रम का बचाव करते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'This captures the exact **Unit 3 dialectical tension (`u3_c3`)**: for **Habermas (`pp. 255–267`)**, psychoanalysis models **self-reflection (`Selbstreflexion`)** healing distorted communication toward rational autonomy; for **Žižek (`2008`)**, no polite consensus can erase fundamental **structural antagonism**, and seeking post-political harmony only masks class/political struggle.',
         teachingTakeaway:
           '**Unit 3 Axis:** Both fight **Naturalized Antagonism** (`Pseudo-Nature` vs. `Culturalized Politics`), but split on **Rational Consensus (Habermas)** vs. **Politicized Rupture (Žižek)**.',
+        explanationHi:
+          'यही Unit 3 की मुख्य बहस है: दोनों नकली प्राकृतिकता (`pseudo-nature` बनाम `culturalization of politics`) के खिलाफ लड़ते हैं, लेकिन Habermas मनोविश्लेषण से **तार्किक संवाद और सहमति** की उम्मीद रखते हैं, जबकि Žižek के अनुसार एक बुनियादी राजनीतिक टकराव रहता है जिसे केवल सहमति से नहीं बल्कि राजनीतिक हस्तक्षेप से संबोधित करना होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Psychoanalytic Roles',
@@ -1481,17 +1664,26 @@ const suite: CourseStudySuite = {
         topic: 'Lacan (2002): Mirror Stage, Ideal-I & Méconnaissance',
         sourceAnchor: 'Jacques Lacan (2002), “The mirror stage”, in Écrits',
         stem: 'In **Jacques Lacan’s (2002)** *“The mirror stage”*, why is the infant’s jubilant identification with its mirror reflection fundamentally an act of **méconnaissance** (misrecognition)?',
+        stemHi: 'Jacques Lacan (2002) के “The mirror stage” में बच्चे का आईने में अपनी छवि से खुश होकर जुड़ जाना बुनियादी तौर पर **méconnaissance** (गलत पहचान) क्यों है?',
         options: [
           'Because mirrors physically distort light waves, making infants appear taller than adults.',
           'Because infants under two years old possess zero visual capacity and confuse mirrors with caregivers.',
           'Because the mirror reveals an already-complete, autonomous Cartesian soul residing inside the brain.',
           'Because the neurologically premature infant (`experiencing a fragmented body, corps morcelé`) locates its unified mastery **outside itself** in a static external image (`Ideal-I`), forging an **alienating Imaginary armor (`moi`)** rather than self-transparent autonomy.',
         ],
+        optionsHi: [
+          'क्योंकि आईने प्रकाश की किरणों को मोड़कर बच्चों को बड़ों से ज़्यादा लंबा दिखाते हैं।',
+          'क्योंकि दो साल से छोटे बच्चों में देखने की क्षमता नहीं होती और वे आईने को माता-पिता समझ बैठते हैं।',
+          'क्योंकि आईना दिमाग के भीतर पहले से मौजूद पूरी, आज़ाद कार्तेसियन आत्मा को दिखा देता है।',
+          'क्योंकि शारीरिक रूप से अधूरा बच्चा (जो खुद को टुकड़ों में बंटे शरीर `corps morcelé` जैसा जीता है) अपनी संपूर्ण एकता को **खुद से बाहर** एक जमी हुई छवि (`Ideal-I`) में खोजता है, जिससे आज़ाद आत्म-ज्ञान के बजाय एक **अलगाव भरा काल्पनिक कवच (`moi`)** बनता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *“The mirror stage”* (`2002, Écrits`), **Lacan** shows that between 6 and 18 months the uncoordinated infant anticipates bodily unity by latching onto a coherent external **Gestalt** (`Ideal-I`). Because the ego (`moi`) says “I am *that* complete image over there,” self-recognition is structurally **alienation and misrecognition (`méconnaissance`)**.',
         teachingTakeaway:
           '**Lacan (2002):** `Corps morcelé` → `Jubilant Mirror Gestalt (Ideal-I)` → **`Méconnaissance` (Alienating Ego Armor)**.',
+        explanationHi:
+          'Lacan (2002) दिखाते हैं कि 6 से 18 महीने का असंतुलित बच्चा आईने में अपनी एकजुट तस्वीर (`Gestalt / Ideal-I`) देखकर “मैं वही हूँ” मान लेता है। चूँकि यह एकता भीतर से नहीं बल्कि बाहर की स्थिर छवि से आती है, इसलिए ego (`moi`) शुरू से ही अलगाव और गलत पहचान (`méconnaissance`) पर टिका होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Optical Literalism',
@@ -1524,17 +1716,26 @@ const suite: CourseStudySuite = {
         topic: 'Foucault (1966): Las Meninas & Classical Representation',
         sourceAnchor: 'Michel Foucault (1966), “Las Meninas” [PDF: “Las minas”], pp. 3–42',
         stem: 'What central archaeological thesis does **Michel Foucault (1966)** draw from Velázquez’s ***Las Meninas*** (printed *“Las minas”* in the syllabus) in *The Order of Things* (`pp. 3–42`)?',
+        stemHi: 'Michel Foucault (1966) *The Order of Things* (pp. 3–42) में Velázquez की पेंटिंग ***Las Meninas*** (सिलेबस में “Las minas” छपा है) से कौन-सा केंद्रीय पुरातात्विक (archaeological) निष्कर्ष निकालते हैं?',
         options: [
           '*Las Meninas* stages **“representation undertaking to represent itself”**: because the painter’s outward gaze, the unseen canvas, the spectator, and the royal models in the background mirror converge on an **empty void outside the frame**, the Classical *episteme* **excludes “Man”** as an object of knowledge.',
           '*Las Meninas* proves that 17th-century Spain invented modern empirical psychology and sociology.',
           'Velázquez painted his own face inside the scene solely to assert autonomous Cartesian individualism.',
           'Classical representation relies on cosmic resemblances (`signatures and sympathies`) indistinguishable from Renaissance alchemy.',
         ],
+        optionsHi: [
+          '*Las Meninas* **“प्रतिनिधित्व द्वारा खुद अपना प्रतिनिधित्व करने की कोशिश”** दिखाती है: क्योंकि चित्रकार की बाहर देखती नज़र, छिपा कैनवास, दर्शक और पीछे के आईने में दिखते राजा-रानी सब फ्रेम के बाहर एक **खाली बिंदु** पर मिलते हैं, इसलिए Classical `episteme` में **“Man”** ज्ञान के विषय के रूप में गायब रहता है।',
+          '*Las Meninas* साबित करती है कि 17वीं सदी के स्पेन ने आधुनिक अनुभवजन्य मनोविज्ञान और समाजशास्त्र का आविष्कार किया।',
+          'Velázquez ने केवल आज़ाद कार्तेसियन व्यक्तिवाद जताने के लिए दृश्य के भीतर अपना चेहरा बनाया।',
+          'Classical प्रतिनिधित्व पूरी तरह पुनर्जागरण की कीमियागिरी जैसी ब्रह्मांडीय समानताओं पर टिका है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Across *The Order of Things* (`1966, pp. 3–42`), **Foucault** uses *Las Meninas* to expose the paradox of the **Classical `episteme` (`17th–18th c.`)**: representation arranges visible things into transparent tables of identity and difference, yet **cannot represent the very representing subject** (`elided sovereign/artist/spectator nexus`), explaining why modern “Man” did not yet exist as a human-science object.',
         teachingTakeaway:
           '**Foucault (1966):** *Las Meninas* = **Self-Referential Representation** → **Absent Subject** → **No “Man” in Classical `Episteme`**.',
+        explanationHi:
+          'Foucault (1966) दिखाते हैं कि Classical `episteme` (17वीं–18वीं सदी) में प्रतिनिधित्व सारी चीज़ों को तो नक्शे में सजा देता है, लेकिन खुद देखने और रचने वाला विषय (चित्रकार, दर्शक, सम्राट) फ्रेम के बाहर खाली जगह में अटका रह जाता है—इसलिए उस युग में आधुनिक अर्थ में “Man” पैदा ही नहीं हुआ था।',
         distractorAnalysis: {
           1: {
             trapName: 'Anachronistic Birth of Man',
@@ -1567,17 +1768,26 @@ const suite: CourseStudySuite = {
         topic: 'Foucault (2000): Epimeleia Heautou, Gnōthi Seauton & Cartesian Moment',
         sourceAnchor: 'Michel Foucault (2000), “The hermeneutic of the subject”, Vol. 1',
         stem: 'Consider the following statements regarding **Michel Foucault’s (2000)** *“The hermeneutic of the subject”*:\n**(i)** Across Greek, Hellenistic, and Roman antiquity, *gnōthi seauton* (“know thyself”) was nested *within* the wider ethical framework of *epimeleia heautou* (“care of the self”).\n**(ii)** Foucault defines ancient “spirituality” as the principle that truth requires the subject to **transform its own mode of being** through disciplined exercises (`askēsis`).\n**(iii)** René Descartes invented the Delphic maxim “know thyself” in the 17th century.\n**(iv)** The **“Cartesian moment”** severed truth from spiritual self-transformation, declaring correct **cognitive method** alone sufficient for accessing truth.\n\nWhich statements are **accurate**?',
+        stemHi: 'Michel Foucault (2000) के “The hermeneutic of the subject” के बारे में इन कथनों को जांचें:\n**(i)** प्राचीन ग्रीक, हेलेनिस्टिक और रोमन काल में *gnōthi seauton* (“खुद को जानो”) बड़े नैतिक ढाँचे *epimeleia heautou* (“स्वयं की देखभाल”) के भीतर जुड़ा हुआ था।\n**(ii)** Foucault प्राचीन “spirituality” को इस सिद्धांत के रूप में परिभाषित करते हैं कि सच तक पहुँचने के लिए व्यक्ति को अनुशासित अभ्यासों (`askēsis`) से **अपने होने के ढंग को बदलना** पड़ता है।\n**(iii)** René Descartes ने 17वीं सदी में डेल्फी के सूत्र “खुद को जानो” का आविष्कार किया।\n**(iv)** **“Cartesian moment”** ने सत्य को आध्यात्मिक आत्म-रूपांतरण से अलग कर दिया और मान लिया कि केवल सही **बौद्धिक विधि (method)** ही सच पाने के लिए काफी है।\nकौन-से कथन सही हैं?',
         options: [
           '(i), (ii), and (iii) only',
           '(i), (ii), and (iv) only',
           '(iii) and (iv) only',
           '(i), (ii), (iii), and (iv)',
         ],
+        optionsHi: [
+          'केवल (i), (ii) और (iii)',
+          'केवल (i), (ii) और (iv)',
+          'केवल (iii) और (iv)',
+          '(i), (ii), (iii) और (iv) सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **(i)**, **(ii)**, and **(iv)** summarize **Foucault’s (`2000`)** genealogical reversal cleanly. Statement **(iii)** is **false**: *gnōthi seauton* is an ancient Delphic precept explored across Plato and the Stoics; Descartes did not invent it—rather, the **“Cartesian moment”** elevated cognitive self-knowledge while disqualifying *epimeleia heautou*.',
         teachingTakeaway:
           '**Foucault (2000):** Antiquity = `Gnōthi Seauton` inside `Epimeleia Heautou` · **Cartesian Moment** = `Method` without `Transformation of Being`.',
+        explanationHi:
+          'कथन (i), (ii) और (iv) Foucault (2000) के ऐतिहासिक बदलाव को एकदम सही दिखाते हैं। कथन (iii) गलत है क्योंकि *gnōthi seauton* प्राचीन डेल्फी का सूत्र था (प्लेटो और स्टोइक्स में प्रसिद्ध); देकार्त ने इसका आविष्कार नहीं किया बल्कि इसे `epimeleia heautou` से अलग करके केवल बौद्धिक बना दिया।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Chronology Blunder',
@@ -1610,17 +1820,26 @@ const suite: CourseStudySuite = {
         topic: 'Lacan (2002): Critique of Adaptive Ego Psychology',
         sourceAnchor: 'Jacques Lacan (2002), “The mirror stage”, in Écrits',
         stem: '**Assertion (A):** Lacan fiercely opposes clinical ego psychology’s goal of strengthening the patient’s conscious ego (`moi`) as an autonomous, reality-adapting center.\n**Reason (R):** Because the Imaginary ego (`moi`) is an alienating orthopedic armor forged through specular *méconnaissance* and narcissistic rivalry, fortifying it reinforces defensive illusion rather than liberating the speaking subject (`je`) of the unconscious in the Symbolic order.',
+        stemHi: '**Assertion (A):** Lacan क्लिनिकल ego psychology के इस लक्ष्य का कड़ा विरोध करते हैं कि रोगी के सचेत अहंकार (`moi`) को एक आज़ाद, यथार्थ से तालमेल बिठाने वाले केंद्र के रूप में मजबूत किया जाए।\n**Reason (R):** क्योंकि काल्पनिक अहंकार (`moi`) आईने की गलत पहचान (`méconnaissance`) और आत्ममुग्ध होड़ से बना एक अलगाव भरा रक्षात्मक कवच है, इसलिए उसे और मजबूत करने से भ्रम बढ़ता है, न कि प्रतीकात्मक व्यवस्था (`Symbolic order`) में अचेतन का बोलने वाला विषय (`je`) आज़ाद होता है।',
         options: [
           'Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).',
           '(A) is true, but (R) is false.',
           'Both (A) and (R) are true, and (R) IS the correct explanation of (A).',
           '(A) is false, but (R) is true.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं है।',
+          '(A) सही है, लेकिन (R) गलत है।',
+          '(A) और (R) दोनों सही हैं, और (R), (A) की सही व्याख्या है।',
+          '(A) गलत है, लेकिन (R) सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Lacan (`2002`)**: unlike ego psychologists who treat the ego as a conflict-free adaptive organ, Lacan exposes the **`moi` (`Imaginary ego`)** as a rigid defensive fortress bred by specular alienation and paranoiac aggressivity. Strengthening that mask only deepens neurotic resistance against the **Symbolic unconscious (`je`)**.',
         teachingTakeaway:
           '**Lacan’s Clinical Wedge:** `Imaginary Ego (moi) = Defensive Armor` ≠ `Speaking Subject of the Unconscious (je)`.',
+        explanationHi:
+          'दोनों (A) और (R) पूरी तरह सही हैं। Lacan के अनुसार `moi` (काल्पनिक ego) कोई शांत, समझदार केंद्र नहीं बल्कि रक्षात्मक किला है—उसे और मोटा करने के बजाय मनोविश्लेषण को अचेतन के असली बोलने वाले विषय (`je`) की आवाज़ खोलनी चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Disjointed Reading',
@@ -1653,17 +1872,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 4 Synthesis: Subject-Elision (1966) vs. Subjectivation (2000)',
         sourceAnchor: 'Lacan (2002); Foucault (1966, 2000)',
         stem: 'Tracing Unit 4 from **Lacan (2002)** and **early Foucault (1966)** to **late Foucault (2000)**, which trajectory accurately captures the evolving Continental debate on **representation and self-identity**?',
+        stemHi: 'Lacan (2002) और शुरुआती Foucault (1966) से लेकर बाद के Foucault (2000) तक Unit 4 का सफर देखते हुए कौन-सा रास्ता **प्रतिनिधित्व और आत्म-पहचान** पर बदलती Continental बहस को सही दिखाता है?',
         options: [
           'Lacan defends Cartesian self-transparency, while Foucault moves from celebrating sovereign human agency in 1966 to denying all self-constitution in 2000.',
           'All three texts agree that human self-identity is a timeless biological substance unaffected by mirrors, epistemes, or historical practices.',
           'Foucault (2000) abandons philosophy to endorse Habermas’s ideal speech situation and Peirce’s triadic Icons.',
           'While **Lacan (2002)** exposes the autonomous ego as Imaginary alienation and **early Foucault (1966)** archaeologically shows “Man” was absent from Classical representation (`*Las Meninas*`), **late Foucault (2000)** shifts toward genealogical **subjectivation**, recovering ancient `epimeleia heautou` as active ethical self-transformation prior to the Cartesian split.',
         ],
+        optionsHi: [
+          'Lacan कार्तेसियन आत्म-पारदर्शिता का बचाव करते हैं, जबकि Foucault 1966 में संप्रभु मानव कर्तृत्व का जश्न मनाने से 2000 में आत्म-निर्माण को नकारने पर आ जाते हैं।',
+          'तीनों ग्रंथ मानते हैं कि मानव पहचान एक शाश्वत जैविक पदार्थ है जिस पर आईनों, epistemes या ऐतिहासिक अभ्यासों का कोई असर नहीं होता।',
+          'Foucault (2000) दर्शन छोड़कर Habermas की ideal speech situation और Peirce के triadic Icons को अपना लेते हैं।',
+          'जहाँ **Lacan (2002)** आज़ाद अहंकार को काल्पनिक अलगाव दिखाते हैं और **शुरुआती Foucault (1966)** दिखाते हैं कि Classical प्रतिनिधित्व (*Las Meninas*) में “Man” गायब था, वहीं **बाद के Foucault (2000)** नैतिक आत्म-निर्माण (`subjectivation`) की ओर मुड़ते हैं और कार्तेसियन विभाजन से पहले की प्राचीन `epimeleia heautou` को फिर से सामने लाते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Synthesizing Unit 4 (`u4_c1–u4_c3`): **Lacan** and **archaeological Foucault (`1966`)** dismantle the illusion of an eternal, self-founding Cartesian subject via external **mirrors** and historical **epistemes**; **late Foucault (`2000`)** then avoids fatalistic determinism by investigating how subjects historically constitute *themselves* through concrete ethical practices (`epimeleia heautou`, `askēsis`).',
         teachingTakeaway:
           '**Unit 4 Arc:** `Alienated Mirror Ego (Lacan)` + `Absent Classical Subject (Foucault 1966)` → `Ethical Self-Constitution / Epimeleia Heautou (Foucault 2000)`.',
+        explanationHi:
+          'Option D Unit 4 के पूरे विकास को साफ जोड़ता है: पहले Lacan (आईने का अलगाव) और 1966 के Foucault (Classical episteme में “Man” की गैर-मौजूदगी) शाश्वत कार्तेसियन “मैं” का भ्रम तोड़ते हैं, और फिर 2000 के Foucault दिखाते हैं कि प्राचीन `epimeleia heautou` में व्यक्ति खुद पर नैतिक काम करके अपना स्वरूप गढ़ता था।',
         distractorAnalysis: {
           0: {
             trapName: 'Double Chronological Inversion',
@@ -1697,6 +1925,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Peirce, Barthes & Eco on Signification',
         instruction: 'Match each Unit 1 semiotic concept or theorist with its exact analytical characterization.',
+        instructionHi:
+          'Unit 1 के हर semiotic सिद्धांत या विचारक को उसके सटीक विश्लेषणात्मक अर्थ से मिलाइए।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Semiotic Characterization',
         pairs: [
@@ -1705,30 +1935,40 @@ const suite: CourseStudySuite = {
             left: 'Peirce’s Interpretant',
             right: 'Mediating mental or behavioral sign-effect linking Representamen to Object in ongoing semiosis',
             rationale: 'Distinguishes irreducibly triadic mediation (`Thirdness`) from brute dyadic reactions or human persons.',
+            rationaleHi:
+              'Peirce का Interpretant कोई इंसान नहीं, बल्कि वह मध्यस्थ मानसिक या व्यावहारिक प्रभाव है जो लगातार चलती semiosis में Sign को Object से जोड़ता है।',
           },
           {
             id: 'p2',
             left: 'Indication / Index (Peirce 1998)',
             right: 'Sign signifying via real physical or causal connection, forcing attention onto its object (e.g., smoke, “this”)',
             rationale: 'Anchors symbolic reasoning in actual spatio-temporal experience alongside Icons and Symbols.',
+            rationaleHi:
+              'Indication / Index (Peirce 1998) वास्तविक भौतिक या कारण-संबंध से ध्यान सीधे अपनी चीज़ की ओर खींचता है (जैसे धुआँ या “यह”)।',
           },
           {
             id: 'p3',
             left: 'Signified / Signifié (Barthes 1964)',
             right: 'Mental concept or “something meant” united to a signifier—explicitly NOT a physical external thing',
             rationale: 'Prevents collapsing Barthes’s structuralist semiology back into naive referential nomenclaturism.',
+            rationaleHi:
+              'Signified / Signifié (Barthes 1964) signifier से जुड़ी मानसिक अवधारणा है—यह साफ तौर पर कोई बाहरी भौतिक चीज़ नहीं है।',
           },
           {
             id: 'p4',
             left: 'Signification vs. Value (Barthes 1964)',
             right: 'Vertical internal bond within one sign contrasted with horizontal negative delimitation across neighboring signs',
             rationale: 'Meaning requires both slicing the paper (`signification`) and positioning each piece in the system (`valeur`).',
+            rationaleHi:
+              'Signification बनाम Value (Barthes 1964) एक sign के भीतर के खड़े रिश्ते को पड़ोसी signs के साथ आड़े अंतर से अलग करके दिखाते हैं।',
           },
           {
             id: 'p5',
             left: 'Ratio Facilis vs. Ratio Difficilis (Eco 1985)',
             right: 'Expression following an established type-code versus expression directly sculpted by content without a prior rule',
             rationale: 'Replaces the simplistic “natural/iconic vs. arbitrary” binary with modes of sign-production and labor.',
+            rationaleHi:
+              'Ratio Facilis बनाम Ratio Difficilis (Eco 1985) पहले से बने कोड से sign बनाने और सीधे सामग्री की बनावट से रूप गढ़ने का फर्क दिखाते हैं।',
           },
         ],
       },
@@ -1738,6 +1978,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Sartre & Merleau-Ponty on Being and Otherness',
         instruction: 'Match each ontological or phenomenological concept with its accurate philosophical definition.',
+        instructionHi:
+          'Unit 2 के हर अस्तित्वगत या phenomenological सिद्धांत को उसकी सही दार्शनिक परिभाषा से मिलाइए।',
         columnAHeader: 'Concept / Principle',
         columnBHeader: 'Phenomenological Characterization',
         pairs: [
@@ -1746,30 +1988,40 @@ const suite: CourseStudySuite = {
             left: 'Être-en-soi (Sartre 1962)',
             right: 'Uncreated, opaque, self-identical reality beyond activity and passivity that simply is what it is',
             rationale: 'Forms the non-conscious, transphenomenal pole revealed by intentional consciousness.',
+            rationaleHi:
+              'Être-en-soi (Sartre 1962) वह बिना रची, ठोस और अपारदर्शी गैर-चेतन सत्ता है जो बस वही है जो वह है।',
           },
           {
             id: 'p2',
             left: 'Pre-Reflective Cogito (Sartre 1962)',
             right: 'Non-thetic self-awareness accompanying every positional consciousness of an object without reflective regress',
             rationale: 'Avoids infinite regress of higher-order reflections while grounding `être-pour-soi`.',
+            rationaleHi:
+              'Pre-Reflective Cogito (Sartre 1962) हर चेतन अनुभव के साथ चलने वाला अनकहा स्व-बोध है जो अनंत चिंतन-कड़ी से बचाता है।',
           },
           {
             id: 'p3',
             left: 'Incomplete Epochē (Merleau-Ponty 2007)',
             right: 'Methodological suspension revealing that consciousness cannot detach into a worldless ego from the Lebenswelt',
             rationale: 'Turns Husserl’s reduction into proof of our embodied being-in-the-world (`être-au-monde`).',
+            rationaleHi:
+              'Incomplete Epochē (Merleau-Ponty 2007) दिखाता है कि मान्यताओं को रोकने की कोशिश कभी पूरी नहीं होती क्योंकि हम Lebenswelt से अलग नहीं हो सकते।',
           },
           {
             id: 'p4',
             left: 'Operative Intentionality (Merleau-Ponty 2007)',
             right: 'Pre-thematic bodily bond anchoring perception inside a lived world prior to explicit rational judgment',
             rationale: 'Substantiates phenomenology as descriptive return to lived experience over empiricism or intellectualism.',
+            rationaleHi:
+              'Operative Intentionality (Merleau-Ponty 2007) वह तार्किक फैसले से पहले का शारीरिक जुड़ाव है जो हमारे प्रत्यक्ष को जिए हुए संसार में टिकाता है।',
           },
           {
             id: 'p5',
             left: 'Embodied Intersubjectivity (Merleau-Ponty 2004)',
             right: 'Direct encounter with other selves in expressive gesture and cultural objects, preserving self/other asymmetry',
             rationale: 'Refutes Cartesian Arguments from Analogy without erasing the first-person difference of lived grief.',
+            rationaleHi:
+              'Embodied Intersubjectivity (Merleau-Ponty 2004) इशारों और सांस्कृतिक चीज़ों में दूसरों से सीधा सामना दिखाती है, बिना अपने और दूसरे का फर्क मिटाए।',
           },
         ],
       },
@@ -1779,6 +2031,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Habermas & Žižek on Interests, Ideology, and Antagonism',
         instruction: 'Match each critical-theory concept with its exact theoretical mechanism.',
+        instructionHi:
+          'Unit 3 के हर critical-theory सिद्धांत को उसके काम करने के सही तरीके से मिलाइए।',
         columnAHeader: 'Category / Mechanism',
         columnBHeader: 'Critical Mechanism',
         pairs: [
@@ -1787,30 +2041,40 @@ const suite: CourseStudySuite = {
             left: 'Objectivist Illusion (Habermas)',
             right: 'Positivist myth that empirical science mirrors an untouched universe free of species-reproducing interests',
             rationale: 'Conceals how technical prediction frameworks and social power shape what counts as “neutral” fact.',
+            rationaleHi:
+              'Objectivist Illusion (Habermas) वह प्रत्यक्षवादी भ्रम है कि विज्ञान मानवीय हितों से अलग होकर शुद्ध ब्रह्मांड का सीधा दर्पण है।',
           },
           {
             id: 'p2',
             left: 'Practical Cognitive Interest (Habermas)',
             right: 'Orientation rooted in language and interaction guiding historical-hermeneutic sciences toward mutual understanding',
             rationale: 'Contrasts sharply with technical instrumental control over objectified nature (`work`).',
+            rationaleHi:
+              'Practical Cognitive Interest (Habermas) भाषा और संवाद से जुड़ा वह हित है जो ऐतिहासिक-व्याख्यात्मक विज्ञानों को आपसी समझ की ओर ले जाता है।',
           },
           {
             id: 'p3',
             left: 'Emancipatory Interest (Habermas)',
             right: 'Drive toward critical self-reflection dissolving ideological pseudo-nature and distorted communication',
             rationale: 'Unites reason and interest directly, modeled on ideology critique and psychoanalysis.',
+            rationaleHi:
+              'Emancipatory Interest (Habermas) आलोचनात्मक आत्म-चिंतन की वह प्रेरणा है जो नकली प्राकृतिकता (`pseudo-nature`) और विकृत संवाद को तोड़ती है।',
           },
           {
             id: 'p4',
             left: 'Culturalization of Politics (Žižek 2008)',
             right: 'Reframing structural economic and political conflicts into permanent “cultural differences” requiring polite tolerance',
             rationale: 'Naturalizes systemic exploitation while leaving global capitalism’s privileged frame untouched.',
+            rationaleHi:
+              'Culturalization of Politics (Žižek 2008) आर्थिक-राजनीतिक शोषण को स्थायी “सांस्कृतिक मतभेद” बताकर केवल सहिष्णुता के भरोसे छोड़ने की चाल है।',
           },
           {
             id: 'p5',
             left: 'Aseptic Other vs. Neighbor’s Jouissance (Žižek 2008)',
             right: 'Celebration of sanitized folkloric difference while keeping traumatic, unassimilable enjoyment at sterile distance',
             rationale: 'Explains why liberal multicultural tolerance flips into fear whenever the Other confronts us directly.',
+            rationaleHi:
+              'Aseptic Other बनाम पड़ोसी की Jouissance (Žižek 2008) दिखाते हैं कि उदारवाद सजे-सँवरे विदेशीपन को तो पसंद करता है पर असहज अतिरेक से दूर भागता है।',
           },
         ],
       },
@@ -1820,6 +2084,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Lacan & Foucault on Representation and the Subject',
         instruction: 'Match each psychoanalytic or Foucauldian concept with its exact structural role.',
+        instructionHi:
+          'Unit 4 के हर मनोविश्लेषणात्मक या Foucauldian सिद्धांत को उसकी सटीक संरचनात्मक भूमिका से मिलाइए।',
         columnAHeader: 'Concept / Textual Anchor',
         columnBHeader: 'Analytical Role',
         pairs: [
@@ -1828,30 +2094,40 @@ const suite: CourseStudySuite = {
             left: 'Corps Morcelé & Ideal-I (Lacan 2002)',
             right: 'Premature infant’s motor fragmentation contrasted with the unified external mirror Gestalt promising future mastery',
             rationale: 'Establishes the Imaginary split between inner helplessness and externalized specular armor.',
+            rationaleHi:
+              'Corps Morcelé और Ideal-I (Lacan 2002) अधूरे बच्चे के बिखरे शरीर के अनुभव और आईने की एकजुट छवि के बीच की दरार दिखाते हैं।',
           },
           {
             id: 'p2',
             left: 'Méconnaissance (Lacan 2002)',
             right: 'Structural misrecognition whereby the ego (`moi`) identifies with an external visual image outside itself',
             rationale: 'Overturns Cartesian self-transparency and anchors Lacan’s critique of adaptive ego psychology.',
+            rationaleHi:
+              'Méconnaissance (Lacan 2002) वह संरचनात्मक गलत पहचान है जिसमें ego (`moi`) बाहर की दृश्य छवि को खुद मान लेता है।',
           },
           {
             id: 'p3',
             left: 'Las Meninas / “Las minas” (Foucault 1966)',
             right: 'Self-referential painting converging painter’s gaze, unseen canvas, mirror, and viewer on an absent sovereign subject',
             rationale: 'Demonstrates archaeologically why Classical representation cannot represent the representing “Man.”',
+            rationaleHi:
+              'Las Meninas / “Las minas” (Foucault 1966) वह आत्म-संदर्भित पेंटिंग है जो दिखाती है कि Classical प्रतिनिधित्व में रचने वाला “Man” गायब रहता है।',
           },
           {
             id: 'p4',
             left: 'Epimeleia Heautou (Foucault 2000)',
             right: 'Ancient ethos of “care of the self” demanding ascetic conversion (`askēsis`) as the price of accessing truth',
             rationale: 'Frames `gnōthi seauton` across Plato and Stoicism prior to modern epistemological detachment.',
+            rationaleHi:
+              'Epimeleia Heautou (Foucault 2000) “स्वयं की देखभाल” की प्राचीन नीति है जिसमें सच पाने के लिए अभ्यास (`askēsis`) से खुद को बदलना पड़ता था।',
           },
           {
             id: 'p5',
             left: 'The Cartesian Moment (Foucault 2000)',
             right: 'Historical break severing truth from spiritual self-transformation so methodical cognition alone suffices for knowledge',
             rationale: 'Explains how modern philosophy elevated cognitive self-knowledge while eclipsing care of the self.',
+            rationaleHi:
+              'The Cartesian Moment (Foucault 2000) वह ऐतिहासिक मोड़ है जिसने सत्य को आत्म-रूपांतरण से काटकर सिर्फ बौद्धिक विधि पर टिका दिया।',
           },
         ],
       },
@@ -1866,6 +2142,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare **C. S. Peirce’s (1998)** triadic model of the sign (`Likeness, Indication, Symbol`) with **Roland Barthes’s (1964)** dyadic structuralist account of **Signifier, Signified, Signification, and Value**.',
+        questionHi:
+          'C. S. Peirce (1998) के तीन-तरफा sign मॉडल (`Likeness, Indication, Symbol`) की तुलना Roland Barthes (1964) के दो-तरफा संरचनावादी सिद्धांत (`Signifier, Signified, Signification, Value`) से कीजिए।',
         keyTermsToInclude: [
           'Triadic Semiosis (Representamen–Object–Interpretant)',
           'Likeness (Icon), Indication (Index), Symbol',
@@ -1879,6 +2157,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“What is a sign?”* (`1998, Vol. 2, pp. 4–10`), **C. S. Peirce** defines meaning through an irreducible **triadic relation** linking a **Sign (`representamen`)**, its **Object**, and its **Interpretant**—the mediating mental or behavioral sign-effect generated in an interpreter’s mind. Depending on how signs connect to objects, Peirce distinguishes **Likenesses (`Icons`: resemblance)**, **Indications (`Indices`: physical/causal connection forcing attention, such as smoke or “this”)**, and **Symbols (`conventional law or habit`)**, insisting scientific reasoning requires all three.\n\nBy contrast, **Roland Barthes** in *Elements of Semiology* (`1964, Part II, Chs. 1–4`) adapts Saussure’s **dyadic** model to cultural sign-systems (`garments, food, media`). A sign binds an expressive **Signifier (`signifiant`)** to a **Signified (`signifié`)**—explicitly defined as a **mental representation (`concept`), never a physical thing (`referent`)**—like two sides of one sheet of paper. Crucially, Barthes separates **Signification** (`the internal vertical act uniting signifier and signified`) from **Value (`valeur`)** (`lateral, negative delimitation against neighboring signs in the system`). Thus, while Peirce grounds signs in real-world indexical contact and ongoing inquiry, Barthes explains cultural meaning through internal differential systems and utilitarian **sign-functions**.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत **Peirce (1998)** की अखंड तिकड़ी से करें: Sign (`representamen`), Object और मध्यस्थ **Interpretant** (जो इंसान नहीं बल्कि मन में बनने वाला अर्थ-प्रभाव है), और इसके तीन प्रकार बताएँ—**Likeness/Icon** (समानता), **Indication/Index** (वास्तविक कारण-जुड़ाव जैसे धुआँ या “यह”), और **Symbol** (सामाजिक नियम)। इसके सामने **Barthes (1964, Part II, Chs. 1–4)** का Saussurean दो-तरफा ढाँचा रखें: भौतिक **Signifier** और मानसिक अवधारणा **Signified** (ध्यान दें, यह बाहरी भौतिक चीज़ नहीं है), जो अंदरूनी **Signification** से जुड़ते हैं और पड़ोसी signs से अंतर के ज़रिए **Value (`valeur`)** पाते हैं। अंत में मुख्य फर्क समेटें: Peirce अर्थ को वास्तविक कारण-संबंधों (`Indices`) और जीवंत जाँच में टिकाते हैं, जबकि Barthes अर्थ को पूरी तरह सांस्कृतिक और भाषायी व्यवस्था के भीतर के अंतर से समझाते हैं।',
         examinerNote:
           'Reward sharp precision on **Interpretant ≠ human person** (`Peirce`) and **Signified ≠ physical object + Signification ≠ Value** (`Barthes`).',
         sourceAnchor: 'C. S. Peirce (1998), pp. 4–10; Roland Barthes (1964), Part II, Chs. 1–4',
@@ -1891,6 +2171,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically examine **Umberto Eco’s (1985)** theory of sign production (*“Producing signs”*, pp. 176–183). How do his typology of physical labor and the distinction between **ratio facilis** and **ratio difficilis** dismantle the naive dichotomy between “natural/iconic” and “arbitrary/conventional” signs?',
+        questionHi:
+          'Umberto Eco (1985) के sign-उत्पादन के सिद्धांत (“Producing signs”, pp. 176–183) का आलोचनात्मक परीक्षण कीजिए। श्रम के उनके प्रकार और **ratio facilis** बनाम **ratio difficilis** का अंतर “प्राकृतिक/iconic” और “मनमाने/conventional” के सरल बंटवारे को कैसे तोड़ते हैं?',
         keyTermsToInclude: [
           'Typology of Sign-Production (Labor)',
           'Recognition, Ostension, Replica, Invention',
@@ -1905,6 +2187,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Producing signs”* (`1985, pp. 176–183`), **Umberto Eco** redirects semiotics away from treating signs as ready-made objects to investigating **the physical and cultural labor required to produce an expression and correlate it with content**. Classical semiotics often sorted signs into a rigid binary: either **“natural/iconic”** (`supposedly mirroring things effortlessly by causal imprint or resemblance, like smoke or paintings`) or **“arbitrary/conventional”** (`like spoken words`). Eco systematically dismantles this dichotomy by mapping sign-production across four parameters: physical labor, **ratio facilis vs. ratio difficilis**, type/token articulation, and coding.\n\nFirst, Eco classifies **four core types of physical labor** involved in generating expressive tokens: **(1) Recognition**, where an observer elevates an already existing physical event (`a footprint, medical symptom, or cloud`) into an expression correlated with a cause; **(2) Ostension**, where an actual object or sample (`holding up a cigarette pack or fabric swatch`) is detached from ordinary use to stand for its whole class; **(3) Replica**, where a producer combinatorially instantiates repeatable, discrete units governed by a prior system (`typing letters or musical notes`); and **(4) Invention**, where no pre-existing expression-type exists, forcing the producer to sculpt a raw material continuum (`an avant-garde painting or fresh visual metaphor`) to establish a brand-new code.\n\nSecond, Eco replaces the “natural vs. arbitrary” split with the dynamic distinction between **ratio facilis** and **ratio difficilis**. Under *ratio facilis*, the physical form of the token is already dictated by an established type-code (`the relation between word-shape and meaning is pre-coded, requiring low representational invention`). Under *ratio difficilis*, by contrast, **no pre-existing expression-type dictates the sign’s shape**; instead, the expression’s physical organization is directly motivated and structured by the spatial or conceptual architecture of the content itself (`such as a geometric projection, road-curve diagram, or newly invented artistic image`).\n\nCritically, Eco avoids falling into naive iconophobia (`claiming images are totally arbitrary like words`) *and* naive naturalism (`claiming icons/indices signify without culture`). Even when a symptom arises causally in nature, **a physical event functions as a *sign* only once a community’s interpretive labor (`recognition`) correlates that symptom-type with a diagnostic content-type**; likewise, *ratio difficilis* still relies on conventionalized projection rules (`undercoding` shifting into `code-making`). Against pure Peirceian naturalists who fear Eco swallows brute causality inside social convention, Eco maintains a crisp ontological boundary: smoke rises physically regardless of human observers, yet **semiosis begins only where interpretive labor maps expression onto content**. Eco thus bridges Peirce’s material pragmatism and Barthes’s cultural semiology into a unified theory of productive practice.',
+        simpleAnswerHi:
+          'परिचय में बताएँ कि Eco (1985) signs को बनी-बनाई चीज़ों की तरह वर्गीकृत करने के बजाय यह पूछते हैं कि किसी sign को बनाने और अर्थ से जोड़ने में **कैसी भौतिक और सांस्कृतिक मेहनत (labor)** लगती है। फिर श्रम के चारों तरीके क्रम से समझाएँ: **recognition** (लक्षण/सुराग पहचानना), **ostension** (किसी नमूने की ओर इशारा करना), **replica** (पहले से तय इकाई दोहराना), और **invention** (नया संबंध गढ़ना)। इसके बाद **ratio facilis** (जहाँ पहले से तय कोड के हिसाब से sign बनता है, जैसे शब्द या ट्रैफिक सिग्नल) और **ratio difficilis** (जहाँ कोई पुराना टाइप नहीं होता और सामग्री की बनावट सीधे रूप तय करती है) का फर्क साफ करें। निष्कर्ष में दिखाएँ कि “प्राकृतिक” दिखने वाले signs में भी सांस्कृतिक कोडिंग और श्रम लगता है—इस तरह Eco भौतिक हकीकत और सांस्कृतिक नियमों के बीच एक समझदार पुल बनाते हैं।',
         examinerNote:
           'Strong 10-mark essays accurately define all four modes of labor (`recognition, ostension, replica, invention`) and explain why **ratio difficilis** combines motivation with cultural coding.',
         sourceAnchor: 'Umberto Eco (1985), “Producing signs”, in M. Blonsky (Ed.), On Signs, pp. 176–183',
@@ -1917,6 +2201,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Jean-Paul Sartre’s (1962)** distinction between **Being-in-itself (`être-en-soi`)** and **Being-for-itself (`être-pour-soi`)** in *“The pursuit of being”*, clarifying the roles of **intentionality** and the **pre-reflective cogito**.',
+        questionHi:
+          'Jean-Paul Sartre (1962) के “The pursuit of being” में **Being-in-itself (`être-en-soi`)** और **Being-for-itself (`être-pour-soi`)** का अंतर समझाइए, और इसमें **intentionality** तथा **pre-reflective cogito** की भूमिका स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Monism of the Phenomenon & Transphenomenality',
           'Pre-Reflective (Non-Thetic) Cogito',
@@ -1930,6 +2216,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 1 (*“The pursuit of being”*) of *Being and Nothingness* (`1962`), **Jean-Paul Sartre** clears away classical dualisms—such as hidden essence versus surface appearance—by adopting phenomenology’s **monism of the phenomenon**: appearances genuinely disclose what exists. Yet Sartre rejects Berkeleyan subjectivism (`esse est percipi`) by proving two **transphenomenal** foundations of being.\n\nFirst, because every positional consciousness is always **consciousness *of* an object (`intentionality`)**, consciousness cannot be reduced to a mere reflected object without triggering an infinite regress of reflections; thus Sartre grounds consciousness in a **pre-reflective (`non-thetic`) `cogito`**—an immediate, non-objectifying awareness of being aware. Second, via his **Ontological Proof**, since consciousness exists purely as a revealing intuition of what it is *not*, it presupposes a non-conscious, self-sufficient **Being-in-itself (`être-en-soi`)**.\n\nThis splits reality into two irreducible modes: **`être-en-soi`** is uncreated, opaque, dense, beyond activity or passivity, and completely self-identical (`it simply is what it is`, like a stone); **`être-pour-soi`** (human consciousness) introduces **nothingness (`néant`)**, distance, and temporal projection, defined paradoxically as **being what it is not, and not being what it is**—the ontological root of human freedom.',
+        simpleAnswerHi:
+          'शुरुआत Sartre (1962, Ch. 1) के पहले कदम से करें: वे छिपे सार और ऊपरी आभास के पुराने द्वैत को हटाकर **monism of the phenomenon** अपनाते हैं (जो दिखता है वही असली खुलासा है), पर साथ ही Berkeley के विषयवाद को खारिज करते हैं। फिर दो अहम औज़ार समझाएँ: **pre-reflective cogito** (हर अनुभव के साथ चलने वाला अनकहा स्व-बोध जो अनंत चिंतन-कड़ी रोकता है) और intentionality से निकलने वाला **Ontological Proof** (चेतना हमेशा खुद से बाहर किसी गैर-चेतन सत्ता को दिखाती है)। अब दोनों क्षेत्रों का सीधा अंतर रखें: **être-en-soi** ठोस, बिना रची, अपारदर्शी और खुद के बराबर सत्ता है (“वही है जो वह है”), जबकि **être-pour-soi** निषेध और भविष्य की योजना से बनी चेतना है (“वह है जो वह नहीं है, और वह नहीं है जो वह है”)।',
         examinerNote:
           'Credit clear linkage between **Intentionality**, **Pre-reflective Cogito**, **Ontological Proof**, and the **En-soi / Pour-soi** contrast.',
         sourceAnchor: 'J.-P. Sartre (1962), Being and Nothingness, Ch. 1: “The pursuit of being”',
@@ -1942,6 +2230,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **Maurice Merleau-Ponty’s** existential phenomenology across *“What is phenomenology?”* (`2007`) and *“Other selves and the human world”* (`2004`). Assess how his doctrine of the **incomplete reduction (`epochē`)** anchors consciousness in the **Lebenswelt**, and how **embodied intersubjectivity** challenges both the Cartesian **Argument from Analogy** and **Sartre’s (`1962`)** ontological dualism.',
+        questionHi:
+          '“What is phenomenology?” (2007) और “Other selves and the human world” (2004) के आधार पर **Maurice Merleau-Ponty** की अस्तित्वगत phenomenology का आलोचनात्मक मूल्यांकन कीजिए। उनका **incomplete reduction (`epochē`)** चेतना को **Lebenswelt** में कैसे टिकाता है, और **embodied intersubjectivity** कार्तेसियन **Argument from Analogy** तथा **Sartre (1962)** के द्वैत को कैसे चुनौती देती है?',
         keyTermsToInclude: [
           'Description vs. Empiricism & Intellectualism',
           'Impossibility of a Complete Reduction (Epochē)',
@@ -1959,6 +2249,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Reclaiming Being as Embodied Worldliness:** Unit 2 confronts a foundational crisis in Continental philosophy: once Cartesian mind–matter dualism collapses, how should philosophy characterize **being** and **our access to other selves**? While **Jean-Paul Sartre (`1962`)** responds with a dramatic ontological division between opaque *Being-in-itself (`être-en-soi`)* and negating consciousness (*Being-for-itself / `être-pour-soi`*), **Maurice Merleau-Ponty**—across *“What is phenomenology?”* (`2007, pp. 55–68`) and *“Other selves and the human world”* (`2004, pp. 154–165`)—counters that Sartre’s razor-sharp split secretly preserves a disembodied Cartesianism. By rethinking phenomenological method and intersubjectivity around the **lived body**, Merleau-Ponty redefines consciousness not as pure nothingness hovering over matter, but as **incarnate being-in-the-world (`être-au-monde`)**.\n\n**2. “What Is Phenomenology?” (`2007`): Description, Incomplete Epochē, and the Lebenswelt:** In the celebrated Preface to *Phenomenology of Perception* (`2007, pp. 55–68`), Merleau-Ponty addresses why phenomenology appears riddled with internal tensions (`seeking invariant essences yet returning to concrete existence; aiming at scientific rigor yet rooted in lived history`). He begins by distinguishing phenomenology’s **descriptive** mandate from two rival distortions: **(a) empiricism/objective science**, which reduces lived perception to causal physical stimuli and treats consciousness as a byproduct of nature, and **(b) intellectualism/neo-Kantianism**, which reconstructs the world as the product of a detached, synthesizing rational judgment. Both mistakes forget that **scientific geometry and physics are second-order abstractions built upon a primary, pre-reflective lived world (`Lebenswelt`)**.\n\nCrucially, Merleau-Ponty reinterprets Husserl’s two core reductions. First, the **eidetic reduction** (`seeking essences`) is no return to bloodless Platonism; essences are conceptual instruments designed to bring our concrete factical existence into sharper focus. Second, and most famously, Merleau-Ponty transforms Husserl’s **transcendental reduction (`epochē`)**. Far from purifying an isolated, worldless “transcendental ego” standing outside history, **“the most important lesson which the reduction teaches us is the impossibility of a complete reduction.”** Why? Because the moment we slacken our habitual assumptions (`the “natural attitude”`) in wonder, we discover that **we are through-and-through relationships to the world**. Beneath explicit cognitive acts (`act intentionality`), a deeper pre-thematic bodily bond—**operative intentionality**—already binds us to the *Lebenswelt* as beings “condemned to meaning.”\n\n**3. “Other Selves and the Human World” (`2004`): Refuting the Argument from Analogy:** Having anchored consciousness inside a shared perceptual world, Merleau-Ponty turns in *“Other selves and the human world”* (`2004, pp. 154–165`) to the traditional “Problem of Other Minds.” Classical philosophy assumes I only ever experience my own private inner feelings and external mechanical bodies, forcing me to infer another’s mind via a fragile **Argument from Analogy**: *“When I feel angry, my face scowls; I see that body scowling; therefore an invisible angry mind probably hides inside it.”*\n\nMerleau-Ponty demolishes this inferential picture on three decisive grounds:\n- **Kinesthetic vs. Visual Asymmetry:** The analogy begs the question! I do **not** experience my own body from outside like an anatomical statue; I inhabit my body *from within* (`kinesthetically and intentionally`). Matching “my inner feeling + my outer facial geometry” with “another’s outer geometry” presupposes I already know how bodies express subjectivity!\n- **Pre-Reflective Infant Comportment:** A baby opens its mouth sympathetically when an adult playfully pretends to bite its fingers, reacting meaningfully to expressive intention long before possessing any abstract theory of mind or analogical reasoning. **Meaning—anger, joy, hesitation—lives directly *in* bodily gesture itself**, rather than hiding behind a skull.\n- **The Cultural Interworld & Shared Dialogue:** Beyond brute physical nature, human beings dwell amidst **cultural objects** (`streets, teacups, books, musical instruments`) stamped by an anonymous intersubjective *“one”* (`everyone/anyone`). In **speech and dialogue**, two body-subjects co-inhabit a single shared tissue of thought, reciprocating perspectives without reducing either speaker to a mute physical mechanism.\n\n**4. Critical Dialectics: Merleau-Ponty vs. Sartre (`1962`) and Post-Structuralist Critics:** This embodied intersubjectivity yields a powerful critique of **Sartre (`1962`)**. For Sartre, the sharp gulf between `en-soi` (inert object) and `pour-soi` (pure negating freedom) locks self and Other into antagonistic oscillation: under the Other’s **Look (`le regard`)**, my free subjectivity freezes into an object-for-another, turning intersubjectivity into mutual objectification. Merleau-Ponty (`2004`) objects incisively that **even Sartrean conflict presupposes a deeper primordial coexistence**: I could never feel humiliated, judged, or objectified by your gaze unless your body-subject and mine already shared a common communicative world rather than alternating between pure master and pure stone!\n\nAt the same time, two important philosophical challenges test Merleau-Ponty’s framework. First, **orthodox Husserlians** worry that declaring the *epochē* “incomplete” compromises philosophy’s transcendental foundation, risking a slide back into descriptive psychology; Merleau-Ponty replies that phenomenology’s **unfinishedness is its highest rigor**, demanding endless self-critique across art, history, and science. Second, **post-structuralists (`Foucault` and semiologists in Units 1 & 4)** suspect that appealing to a pre-reflective “lived world” underestimates how **signifying systems (`Barthes/Eco`)** and **historical epistemes (`Foucault 1966`)** already script what feels “immediate.” Yet Merleau-Ponty’s nuanced conclusion in *“Other selves”* resists naive immediacy: rejecting solipsism does **not** collapse self and other into telepathic identity. While I perceive your sorrow directly in your weeping posture, **I live *my* sorrow from within whereas I witness *yours* through expression**—preserving genuine **otherness and asymmetry** inside shared worldhood.\n\n**5. Conclusion:** Across `2004` and `2007`, Merleau-Ponty overcomes both classical dualism and Sartrean alienation by locating **being** neither in pure inert matter (`en-soi`) nor in detached negating consciousness (`pour-soi`), but in the ambiguous, expressive **chiasm of body, world, and other selves**.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध को तीन मजबूत हिस्सों में लिखें। पहले हिस्से (“What is phenomenology?”, 2007) में दिखाएँ कि phenomenology अनुभववाद और बौद्धिकवाद दोनों से हटकर जिए हुए अनुभव (`Lebenswelt`) का वर्णन करती है, और **incomplete epochē** का सबसे बड़ा सबक यह है कि हम दुनिया से अपने धागे पूरी तरह काट नहीं सकते—यही हमारा सशरीर दुनिया में होना (`being-in-the-world` और `operative intentionality`) साबित करता है। दूसरे हिस्से (“Other selves and the human world”, 2004) में कार्तेसियन **Argument from Analogy** की गोलाकार गलती (हम अपने शरीर को भीतर से जीते हैं, बाहर से नहीं), शिशुओं की सीधी प्रतिक्रिया, और सांस्कृतिक चीज़ों में दूसरों की मौजूदगी दिखाकर साफ करें कि हम दूसरों को सीधे भावों में अनुभव करते हैं, फिर भी अपने और दूसरे का अंतर (`asymmetry`) बना रहता है। तीसरे हिस्से में **Sartre (1962)** के सख्त `en-soi / pour-soi` द्वैत के सामने Merleau-Ponty के मध्य मार्ग का मूल्यांकन करें कि शरीर इन दोनों के बीच का जीवंत पुल है।',
         examinerNote:
           'Top-band 20-mark essays integrate **all three Unit 2 readings** cleanly: Merleau-Ponty (`2007`) on **incomplete `epochē` / `Lebenswelt`**, Merleau-Ponty (`2004`) on **refuting Analogy + preserving asymmetry**, and the critical confrontation with **Sartre (`1962`)**.',
         sourceAnchor: 'M. Merleau-Ponty (2004), pp. 154–165; (2007), pp. 55–68; J.-P. Sartre (1962), Ch. 1',
@@ -1971,6 +2263,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Outline **Jürgen Habermas’s** critique of the **“objectivist illusion”** (*“Knowledge and human interests: A general perspective”*, pp. 255–267) and differentiate his **three knowledge-constitutive interests**. ',
+        questionHi:
+          '“Knowledge and human interests: A general perspective” (pp. 255–267) में **Jürgen Habermas** की **“objectivist illusion”** की आलोचना को संक्षेप में रखिए और उनके **तीनों knowledge-constitutive interests** का अंतर बताइए।',
         keyTermsToInclude: [
           'Objectivist Illusion / Positivism',
           'Erkenntnisinteressen (Transcendental-Anthropological)',
@@ -1985,6 +2279,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Knowledge and human interests: A general perspective”* (`pp. 255–267`), **Jürgen Habermas** dismantles positivism’s **“objectivist illusion”**—the belief that scientific theory captures a pure, value-free universe through disinterested contemplation (`theōria`). By hiding the practical origins of scientific frameworks, positivism disguises humanly produced rules as unchangeable natural laws.\n\nHabermas argues instead that all human knowledge is structured by three **knowledge-constitutive cognitive interests (`Erkenntnisinteressen`)** anchored in species reproduction:\n1. **Technical Interest (`Work / Instrumental Action`):** Governs the **empirical-analytic sciences**, isolating causal regularities to enable prediction and feedback-controlled manipulation of nature.\n2. **Practical Interest (`Language / Symbolic Interaction`):** Governs the **historical-hermeneutic sciences**, aiming not at laboratory control (`avoiding confusion with engineering!`) but at intersubjective **mutual understanding (`Verständigung`)** across cultural traditions and texts.\n3. **Emancipatory Interest (`Power / Domination`):** Governs **critically oriented sciences** (`ideology critique, psychoanalysis`), deploying **self-reflection (`Selbstreflexion`)** to dissolve frozen social compulsions (*pseudo-nature*) into conscious autonomy.\n\nFar from collapsing truth into arbitrary subjective bias, these interests operate as **transcendental-anthropological horizons** defining *what counts as a valid question*, while truth claims remain answerable to rational argumentation.',
+        simpleAnswerHi:
+          'शुरुआत **“objectivist illusion”** की परिभाषा से करें: positivism का यह भ्रम कि वैज्ञानिक सिद्धांत बिना किसी मानवीय उद्देश्य के शुद्ध तथ्यों को आईने की तरह देखता है—जिससे समाज के बनाए नियम न बदलने वाली प्रकृति जैसे लगने लगते हैं। फिर Habermas के तीनों हितों का साफ नक्शा दें: (1) **Technical interest** (Work → अनुभवजन्य-विश्लेषणात्मक विज्ञान → भविष्यवाणी और नियंत्रण); (2) **Practical interest** (Language/Interaction → ऐतिहासिक-व्याख्यात्मक विज्ञान → आपसी समझ—ध्यान रहे, यह तकनीकी उपयोगिता नहीं है); और (3) **Emancipatory interest** (Power → आलोचनात्मक विज्ञान व मनोविश्लेषण → आत्म-चिंतन से वैचारिक बंधन तोड़ना)। अंत में ज़रूर जोड़ें कि चूँकि ये मानव जाति की बुनियादी transcendental शर्तें हैं, इसलिए इनसे सत्य मनमाना सापेक्षवाद (`relativism`) नहीं बनता।',
         examinerNote:
           'Ensure **Practical Interest** is defined as **hermeneutic mutual understanding (`language`)** rather than pragmatic technical utility.',
         sourceAnchor: 'Jürgen Habermas (n.d.), “Knowledge and human interests: A general perspective”, pp. 255–267',
@@ -1997,6 +2293,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Slavoj Žižek’s (2008)** argument in *“Tolerance as an ideological category”* (`pp. 660–682`) that liberal multiculturalism produces a **“culturalization of politics,”** and evaluate how **Žižek** and **Habermas** offer rival cures for the **naturalization of political antagonisms**.',
+        questionHi:
+          '“Tolerance as an ideological category” (2008, pp. 660–682) में **Slavoj Žižek** के इस तर्क का विश्लेषण कीजिए कि उदारवादी बहुसंस्कृतिवाद **“culturalization of politics”** पैदा करता है, और मूल्यांकन कीजिए कि राजनीतिक टकरावों के प्राकृतिकरण के लिए **Žižek** और **Habermas** कौन-से अलग इलाज सुझाते हैं।',
         keyTermsToInclude: [
           'Culturalization of Politics',
           'Depoliticization & Post-Political Tolerance',
@@ -2011,6 +2309,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Tolerance as an ideological category”* (`Critical Inquiry`, `2008, pp. 660–682`), **Slavoj Žižek** challenges one of contemporary liberalism’s highest moral virtues: **multicultural tolerance**. Rather than representing an impartial victory over prejudice, Žižek argues that elevating “tolerance” into politics’ supreme vocabulary operates as a **post-political ideology** that systematically **naturalizes political and economic antagonisms**.\n\nThe core mechanism is what Žižek terms the **culturalization of politics**. Concrete structural conflicts—economic exploitation, class inequality, imperial domination, or contested public power—are silently **translated into static “cultural,” “ethnic,” or “religious differences.”** Once injustice is reclassified as an ancient difference in customs (`“their lifestyle vs. ours”`), radical political demands for equality and systemic transformation vanish, replaced by private moral **tolerance**: we are asked simply to respect or politely endure cultural differences without questioning the global capitalist framework producing inequality. Crucially, drawing on Freud and Lacan, Žižek shows that liberal multiculturalism loves an **“aseptic Other”** (`celebrating exotic cuisine, music, and heritage`) only so long as the Other stays at a safe, sterilized distance. The moment we encounter the **Neighbor’s** raw, unassimilable **jouissance** (`excessive enjoyment or unsettling difference`), polite tolerance swiftly flips into panic, walls, or exclusion—exposing multiculturalism’s “neutral universal perch” as the privileged viewpoint of **global capitalism** treating non-Western traditions like museum exhibits.\n\nCritics object that attacking tolerance risks legitimizing sectarian violence or authoritarian censorship. Žižek responds carefully: he supports basic legal protections against persecution, yet distinguishes **civic non-persecution** from **ideological tolerance-talk** that patronizingly depoliticizes struggle. Connecting this to **Jürgen Habermas (`pp. 255–267`)** illuminates the deepest philosophical divide of Unit 3. **Both thinkers expose the naturalization of human-made power**: Habermas tracks how positivist scientism freezes social domination into **“pseudo-nature”** (`mechanical laws beyond critique`), while Žižek tracks how liberal multiculturalism freezes class and political conflict into **“cultural nature.”**\n\nYet their remedies diverge sharply. **Habermas** models **emancipatory critique** on psychoanalysis as a healing **self-reflection (`Selbstreflexion`)** that dissolves distorted communication into **rational consensus**. For **Žižek**, however, chasing harmonious consensus *is* part of the post-political trap: Lacanian psychoanalysis reveals an irreducible **constitutive antagonism** that polite dialogue merely masks. While a Habermasian rightly warns that Žižek offers scant institutional criteria distinguishing emancipatory rupture from authoritarian chaos, Žižek powerfully exposes how “neutral dialogue” often presupposes the very socioeconomic order it refuses to politicize.',
+        simpleAnswerHi:
+          'परिचय में Žižek (2008) का तीखा दावा रखें कि आधुनिक बहुसंस्कृतिवादी “tolerance” पूर्वाग्रह पर जीत नहीं, बल्कि राजनीति को सुला देने वाली एक post-political विचारधारा है। फिर उनकी मुख्य चालें समझाएँ: (a) **culturalization of politics**—वर्ग, असमानता और शोषण के राजनीतिक संघर्षों को स्थायी “सांस्कृतिक मतभेद” बता देना; (b) **aseptic Other बनाम पड़ोसी की jouissance**—सजे-सँवरे विदेशीपन को पसंद करना पर असहज अतिरेक से डरकर पीछे हटना; और (c) वैश्विक पूँजीवाद की चुपचाप मिली हुई “तटस्थ” सर्वोच्च जगह। इसके बाद **Habermas बनाम Žižek** की सीधी तुलना करें: Habermas `pseudo-nature` को आलोचनात्मक आत्म-चिंतन, मनोविश्लेषण और तार्किक संवाद-सहमति से ठीक करना चाहते हैं, जबकि Žižek लाकानियन मनोविश्लेषण से दिखाते हैं कि टकराव सहमति से नहीं मिटता बल्कि खुले राजनीतिक बदलाव की माँग करता है। अंत में दोनों के गुण-दोष का संतुलित मूल्यांकन लिखें।',
         examinerNote:
           'Full marks require accurate explanation of **culturalization of politics**, **aseptic Other vs. `jouissance`**, and the sharp contrast with **Habermas on psychoanalysis & consensus**.',
         sourceAnchor: 'Slavoj Žižek (2008), pp. 660–682; Jürgen Habermas (n.d.), pp. 255–267',
@@ -2023,6 +2323,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Jacques Lacan’s (2002)** account of the **Mirror Stage** (*Écrits*), explaining how the **fragmented body (`corps morcelé`)**, the **Ideal-I**, and **méconnaissance** overturn the Cartesian autonomous subject.',
+        questionHi:
+          '**Jacques Lacan (2002)** के **Mirror Stage** (*Écrits*) का पुनर्निर्माण कीजिए और समझाइए कि **fragmented body (`corps morcelé`)**, **Ideal-I**, और **méconnaissance** कैसे आज़ाद कार्तेसियन विषय को उलट देते हैं।',
         keyTermsToInclude: [
           'Premature Birth & Corps Morcelé',
           'Jubilant Identification with Specular Gestalt',
@@ -2036,6 +2338,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The mirror stage as formative of the I function as revealed in psychoanalytic experience”* (`2002, Écrits`), **Jacques Lacan** launches a direct assault on **any philosophy issuing from the Cartesian `Cogito`**—the belief that the conscious “I” is self-made, unified, and transparent to itself. Observing human infants between 6 and 18 months, Lacan highlights a decisive paradox: born neurologically premature and lacking motor coordination, the infant experiences its own body internally as sensory chaos—a **fragmented body (`corps morcelé`)**.\n\nYet upon encountering its reflection in a mirror (`or mirrored by a caregiver`), the infant greets the crisp, unified visual **Gestalt** with sudden **jubilation**, triumphantly anticipating future bodily mastery. By identifying with that external image—which Lacan terms the **Ideal-I (`je-idéal`)**—the infant constructs its **ego (`moi`)** from the *outside in*. Because the ego literally asserts *“I am that static whole image over there,”* self-recognition is structurally **misrecognition (`méconnaissance`)**: a rigid, orthopedic **“armor of an alienating identity”** masking inner helplessness. Far from an autonomous master, the **Imaginary ego (`moi`)** breeds narcissistic rivalry and aggressivity, distinct from the speaking **subject (`je`)** of the Symbolic unconscious.',
+        simpleAnswerHi:
+          'शुरुआत इस विकासात्मक तथ्य (6–18 महीने) से करें कि इंसान का बच्चा जन्म से ही शारीरिक रूप से अधूरा और असंतुलित होता है, इसलिए भीतर से वह खुद को बिखरे टुकड़ों के शरीर (`corps morcelé`) जैसा अनुभव करता है। फिर आईने के निर्णायक क्षण को समझाएँ: बच्चा आईने में अपनी एकजुट, साफ तस्वीर (`Gestalt / Ideal-I`) देखकर झूम उठता है और अपनी भावी एकता को खुद से बाहर इस तस्वीर में ढूँढ़ लेता है। इसके बाद **méconnaissance** (गलत पहचान) को केंद्र में रखें—चूँकि अहंकार (`moi`) बाहर की एक जमी हुई छवि से उधार लेकर बना है, इसलिए यह आज़ाद और खुद को साफ जानने वाला कार्तेसियन `Cogito` नहीं, बल्कि एक अलगाव भरा काल्पनिक कवच है। अंत में जोड़ें कि इसी वजह से Lacan ego psychology (जो `moi` को और मजबूत करना चाहती है) का विरोध करके अचेतन के बोलने वाले विषय (`je`) पर ज़ोर देते हैं।',
         examinerNote:
           'Credit explicit link between **prematurity (`corps morcelé`)**, **external Gestalt (`Ideal-I`)**, **méconnaissance**, and the **anti-Cartesian / anti-ego-psychology** conclusion.',
         sourceAnchor: 'Jacques Lacan (2002), “The mirror stage”, in Écrits',
@@ -2048,6 +2352,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Trace **Michel Foucault’s** evolving interrogation of **representation and self-identity** from his archaeological reading of ***Las Meninas*** (`1966`, *The Order of Things*, pp. 3–42) to his late genealogy in *“The hermeneutic of the subject”* (`2000`, *Essential Works*, Vol. 1). Assess how Classical representation’s **absence of “Man”** contrasts with ancient **`epimeleia heautou`** and the **“Cartesian moment.”**',
+        questionHi:
+          '*Las Meninas* (1966, *The Order of Things*, pp. 3–42) के पुरातात्विक अध्ययन से लेकर “The hermeneutic of the subject” (2000, *Essential Works*, Vol. 1) की बाद की वंशावली तक **प्रतिनिधित्व और आत्म-पहचान** पर **Michel Foucault** की बदलती जाँच का सफर दिखाइए। Classical प्रतिनिधित्व में **“Man” की गैर-मौजूदगी** की तुलना प्राचीन **`epimeleia heautou`** और **“Cartesian moment”** से कीजिए।',
         keyTermsToInclude: [
           'Las Meninas [Syllabus: “Las minas”] & Representation Representing Itself',
           'Classical Episteme vs. Renaissance Similitude',
@@ -2065,6 +2371,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From the Absence of Man to the Care of the Self:** Unit 4 explores a decisive philosophical paradox: how does human **self-identity** relate to external **representation**? While **Jacques Lacan (`2002`)** exposes the conscious ego (`moi`) as an alienating mirror-image, **Michel Foucault** approaches the subject across two distinct methodological eras prescribed in this unit: first, his 1966 **archaeology** of knowledge in *The Order of Things* (`pp. 3–42`, opening with Velázquez’s *Las Meninas*—printed with the clerical typo *“Las minas”* in the DU syllabus), and second, his late 2000 **genealogy of ethics** in *“The hermeneutic of the subject”* (`Essential Works, Vol. 1`). Read together, these works demonstrate that the modern knowing “Subject” is neither a timeless biological constant nor a self-sufficient Cartesian foundation, but an **historically contingent effect** of representational grids (`epistemes`) and ethical self-practices (`subjectivation`).\n\n**2. Foucault (`1966`): *Las Meninas* and the Void of Classical Representation:** In Chapter 1 of *The Order of Things* (`1966, pp. 3–16`, expanded through Ch. 2 *“The Prose of the World”*, `pp. 17–42`), Foucault conducts a virtuoso reading of Diego Velázquez’s 1656 court painting ***Las Meninas*** as the visual emblem of the **Classical `episteme` (`17th–18th centuries`)**. Unlike the **Renaissance `episteme`** (`pp. 17–42`), which wove words and things together through cosmic **resemblance (`similitude` and signatures)**, Classical knowledge organized reality into **transparent representational tables** (`classifying signs by identity and difference`).\n\nYet *Las Meninas* reveals the structural blind spot inside Classical representation—staging **“representation undertaking to represent itself”** in all its elements, only to expose an irreducible absence at its core:\n- **The Concealed Canvas & Reciprocal Gaze:** Velázquez paints himself standing back from a towering canvas whose painted surface is completely **turned away from us**, while his eyes stare directly outward at the empty space in front of the picture—locking **painter, unseen model, and spectator** into one shifting triad.\n- **The Background Mirror (`Inversion of Visibility`):** While mirrors normally reflect objects standing inside the room, Velázquez’s tiny background mirror ignores the courtiers and dimly reflects **King Philip IV and Queen Mariana**—the sovereign models standing *exactly where we, the spectators, stand* outside the canvas!\n- **The Absent Pivot (`Elision of “Man”`):** Because the invisible origin of representation (`the painter’s active stroke`), its invisible object (`the royal models`), and its invisible witness (`the spectator`) all converge on a **void outside the frame**, the Classical table can display everything *except the very subject who represents*. Far from inventing modern subjectivity, *Las Meninas* proves **“Man” did not yet exist as an object of the human sciences**: the representing sovereign remained elided outside the grid of representation until the 19th-century Modern *episteme* turned finite Man into an “empirico-transcendental doublet.”\n\n**3. Foucault (`2000`): *Epimeleia Heautou*, *Gnōthi Seauton*, and the “Cartesian Moment”:** Sixteen years later, in *“The hermeneutic of the subject”* (`2000, summarizing his 1981–82 lectures`), Foucault shifts focus from anonymous representational rules that *exclude* the subject to **positive historical practices by which subjects constitute themselves**. Here, he overturns the standard Western textbook story that places the Delphic maxim **“Know thyself” (`gnōthi seauton`)** at the solitary root of philosophy.\n\nTracing Greek, Hellenistic, and Roman antiquity (`Plato’s Alcibiades, Seneca, Epictetus, Marcus Aurelius`), Foucault demonstrates that for nearly a millennium, **`gnōthi seauton` was strictly subordinate to `epimeleia heautou` (“care of the self”)**. In antiquity, “philosophy” (`asking what enables access to truth`) remained inseparable from what Foucault calls **“spirituality”**: the conviction that **truth is never given to the subject purely by cognitive right**. To become worthy of truth, the subject must **transform, purify, and convert its own mode of being** through concrete exercises (**`askēsis`**—meditation, silence, self-examination, memorizing true maxims/`paraskeuē`, and fearless speech/`parrhesia`). In turn, accessing truth illuminates and fulfills the subject’s being.\n\nWhat shattered this ancient unity? Foucault identifies the **“Cartesian moment”** (`17th century`, foreshadowed by scholastic theology) as the decisive rupture: modern epistemology **disqualified `epimeleia heautou`**, elevating purely cognitive self-knowledge (`methodic doubt, evidentiary clarity`) in its place. Henceforth, an **untransformed or morally reckless individual can still possess scientific truth** purely by obeying correct cognitive **method**—severing knowledge from ethical self-transformation (`askēsis`) and paving the way for modern objectified “human sciences” (`matching Habermas’s critique in Unit 3`).\n\n**4. Critical Synthesis and Dialectical Objections:** Reading `1966` alongside `2000` resolves an apparent contradiction in Foucault’s oeuvre. Critics sometimes ask how the same thinker who declared the imminent erasure of “Man” in *The Order of Things* (`echoing Lacan’s anti-Cartesianism`) later championed ancient **self-care**. Yet Foucault (`2000`) does **not** resurrect a timeless, pre-historical Cartesian ego! Instead, he moves from studying how individuals are **objectified within discursive epistemes (`1966`)** to analyzing how subjects actively craft themselves inside historical **techniques of the self (`subjectivation`)**.\n\nOf course, rigorous objections remain on both fronts. Art historians (**Leo Steinberg, Joel Snyder**) dispute Foucault’s geometric reading of *Las Meninas*, noting that perspective lines center near the background doorway rather than purely in the viewer’s shoes—to which Foucault’s archaeology replies that it maps structural *conditions of visibility*, not literal optical surveying. Meanwhile, **Pierre Hadot** objects that late Foucault aestheticizes Stoic *care of the self* while downplaying cosmic universal **Reason (`Logos`)**, and **Jürgen Habermas** worries an “aesthetics of existence” lacks universal normative criteria. Defenders answer that Foucault’s `epimeleia heautou` (`2000`) is explicitly **political and relational**: caring for oneself equips a citizen to govern others justly rather than indulging private narcissism.\n\n**5. Conclusion:** Across `1966` and `2000`, Foucault fundamentally reorients Continental debates on representation and self-identity: **the self is neither an eternal sovereign spectator (`absent even in Las Meninas`) nor a disembodied Cartesian knower, but an ongoing historical task forged across representational limits and ethical practices of truth.**',
+        simpleAnswerHi:
+          'इस 20-mark निबंध की शुरुआत Foucault के दो दौरों के विरोधाभास से करें (और ध्यान दें कि सिलेबस में *Las Meninas* को “Las minas” छापा गया है)। पहले हिस्से (**1966, Las Meninas और Classical Episteme**) में पेंटिंग की बनावट समझाएँ: चित्रकार की बाहर देखती नज़र, छिपा हुआ कैनवास, दर्शक और पीछे के आईने में दिखते राजा-रानी सब फ्रेम के बाहर एक खाली जगह पर जा मिलते हैं—इससे साबित होता है कि Classical प्रतिनिधित्व खुद प्रतिनिधित्व करने वाले “Man” को अपने नक्शे में शामिल नहीं कर सकता था। दूसरे हिस्से (**2000, Hermeneutic of the Subject**) में प्राचीन काल का ढाँचा रखें जहाँ *gnōthi seauton* (“खुद को जानो”) बड़े अभ्यास **`epimeleia heautou`** (“स्वयं की देखभाल” और `askēsis` से आत्म-रूपांतरण) के भीतर था, और दिखाएँ कि कैसे **“Cartesian moment”** ने सत्य को आत्म-बदलाव से काटकर सिर्फ बौद्धिक विधि बना दिया। तीसरे हिस्से में दोनों दौरों को जोड़ें: शुरुआती Foucault (Lacan की तरह) शाश्वत कार्तेसियन “मैं” को तोड़ते हैं, जबकि बाद के Foucault दिखाते हैं कि पहचान कोई जड़ वस्तु नहीं बल्कि ऐतिहासिक और नैतिक अभ्यासों से खुद को गढ़ने (`subjectivation`) की जीवंत प्रक्रिया है।',
         examinerNote:
           'Top-band 20-mark essays address the syllabus typo (`“Las minas”` → *Las Meninas*), carefully explain **why “Man” is absent in 1966**, reconstruct **`epimeleia heautou` vs. `gnōthi seauton` + Cartesian moment (`2000`)**, and bridge Foucault’s archaeological and ethical phases.',
         sourceAnchor: 'Michel Foucault (1966), pp. 3–42; Michel Foucault (2000), Vol. 1; Jacques Lacan (2002)',

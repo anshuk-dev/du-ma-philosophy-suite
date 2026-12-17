@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             '**Philosophical Zombie / Epiphenomenalist Objection (`Chalmers`):** Selection only sees *behavioral output*; an unconscious computational interface could perform identical multi-objective weighting without any subjective glow.',
           counterReply:
             '**Klein & Barron (2025)** and **Fitch et al. (2025)** reply that in real biological evolution, the integrative medium *constituting* the shared value-space **just is** the phenomenal interface—separating computational function from biological implementation begs the question (`developed further in Block 2025`).',
+          simpleSummaryHi:
+            'Fitch, Allen & Roskies (`2025`) और Klein & Barron (`2025`) कहते हैं कि चेतना से जुड़े दिमाग के हिस्से बहुत ज्यादा ऊर्जा (`metabolic cost`) खर्च करते हैं, और चलते-फिरते जानवरों को एक साथ कई खतरों व जरूरतों के बीच तुरंत फैसला लेना होता है। इसके लिए दिमाग सभी संकेतों को एक साझा **Phenomenal Interface** में बदलता है। अगर कोई कहे कि व्यवहार तो बिना चेतना के ’zombie’ की तरह भी हो सकता था, तो जवाब यह है कि असल जैविक विकास में वह एकीकृत माध्यम ही व्यवहार को संभव बनाता है—इसलिए **epiphenomenalism** गलत है।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             '**Subject-Combination Objection (`Chalmers 2016`; `Mendelovici 2019`):** Synchronizing two metronomes or neural frequencies explains *functional coordination*, NOT why two distinct tiny conscious subjects magically fuse into one larger conscious subject.',
           counterReply:
             '**Hunt & Schooler (2019)** explicitly acknowledge addressing *the easy part of the hard problem* (`identifying the physical correlate/driver of combination`) while treating macro-subject fusion as a primitive natural feature of **shared resonance states** (`paired with EM topology in Unit 4`).',
+          simpleSummaryHi:
+            'Hunt & Schooler (`2019`) की **Resonance Theory** मानती है कि भौतिक स्तर पर बुनियादी संवेदनशीलता पहले से मौजूद है, और जब छोटे घटक (`neurons, oscillations`) **shared resonance (`phase-locking`)** से तालमेल बिठाते हैं, तो वे एक बड़े एकीकृत चेतन स्तर में जुड़ जाते हैं। यह ’hard problem’ के कार्यात्मक हिस्से (’easy part of the hard problem’) को सुलझाता है। जब Chalmers (`2016`) पूछते हैं कि दो तालमेल बिठाने वाले घटकों से एक नया अनुभवकर्ता (subject) कैसे बनता है, तो Hunt & Schooler मानते हैं कि वे अभी संयोजन के भौतिक चालक को समझा रहे हैं, न कि पूरी तरह hard problem को खत्म करने का दावा कर रहे हैं।',
         },
       ],
       technicalLexicon: [
@@ -191,6 +195,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Felt experiential quality vs. informational availability',
           technicalMeaning:
             '**Phenomenal (`P-`) consciousness** is *what it is like* subjectively to undergo an experience; **Access (`A-`) consciousness** is a state’s availability for rational inference, behavioral control, and verbal report (`core split separating IIT/Humphrey from GNWT`).',
+          simpleMeaningHi:
+            '**Phenomenal (`P-`) consciousness** का मतलब किसी अनुभव का अंदरूनी अहसास (*what it is like*) है, जबकि **Access (`A-`) consciousness** उस जानकारी की तर्क, व्यवहार और बोलने के लिए उपलब्धता है—ये दोनों अचेतन प्रोसेसिंग से अलग हैं।',
           contrastTerm: 'Unconscious / Subliminal Processing',
           sourceAnchor: 'Seth & Bayne (2022), Nature Reviews Neuroscience 23(7)',
         },
@@ -200,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Global workspace broadcast vs. integrated causal structure',
           technicalMeaning:
             '**GNWT** identifies consciousness with non-linear fronto-parietal *ignition* broadcasting information globally; **IIT** identifies consciousness with a system’s **maximally irreducible cause–effect structure (`Φ`)**, favoring posterior sensory hot-zones.',
+          simpleMeaningHi:
+            '**GNWT** चेतना को फ्रंटो-पैरिएटल ग्लोबल ब्रॉडकास्ट (*ignition*) से जोड़ता है, जबकि **IIT** इसे सिस्टम की अधिकतम अपरिवर्तनीय कारण-प्रभाव संरचना (**Φ**) और पिछले संवेदी हिस्सों से जोड़ता है।',
           contrastTerm: 'Higher-Order Thought (HOT)',
           sourceAnchor: 'Seth & Bayne (2022), Nature Reviews Neuroscience 23(7)',
         },
@@ -209,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Common experiential dashboard for action selection',
           technicalMeaning:
             'A model of **basal consciousness** proposing that mobile brains convert disparate sensory, homeostatic, and value signals into one unified egocentric interface (`generating self/non-self perspective`) to arbitrate competing actions.',
+          simpleMeaningHi:
+            '**Phenomenal Interface Theory** के अनुसार चलते-फिरते जीवों का दिमाग अलग-अलग इंद्रिय और मूल्य संकेतों को एक साझा आत्मकेंद्रित डैशबोर्ड में बदलता है ताकि सही एक्शन चुना जा सके—यह *Epiphenomenalism* के उलट है।',
           contrastTerm: 'Epiphenomenalism',
           sourceAnchor: 'Klein & Barron (2025), Phil. Trans. R. Soc. B 380',
         },
@@ -218,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Phase-locked synchronization across coupled oscillators',
           technicalMeaning:
             'A physical mechanism whereby oscillating biological elements achieve **frequency/phase alignment**, maximizing information exchange and driving macro-level experiential combination across nested scales.',
+          simpleMeaningHi:
+            '**Shared Resonance** वह भौतिक प्रक्रिया है जिसमें दोलन करने वाले जैविक हिस्से एक ही आवृत्ति/फेज में तालमेल बिठाकर बड़े स्तर पर अनुभव को जोड़ते हैं।',
           contrastTerm: 'Brute Strong Emergence',
           sourceAnchor: 'Hunt & Schooler (2019), Frontiers in Human Neuroscience 13: 378',
         },
@@ -334,6 +346,8 @@ const suite: CourseStudySuite = {
             '**Thermal Noise & Weak-Field Critique:** Endogenous cortical EM fields are orders of magnitude weaker than transmembrane synaptic potentials (`and far weaker than external MRI magnets that fail to abolish consciousness`), casting doubt on CEMI’s causal sufficiency.',
           counterReply:
             '**McFadden (2023)** replies that **neurons poised right near firing threshold** act as non-linear amplifiers highly sensitive to micro-volt endogenous rhythmic EM gradients matching cortical resonance, unlike static MRI fields.',
+          simpleSummaryHi:
+            'Johnjoe McFadden (`2023`) का **CEMI** सिद्धांत कहता है कि अलग-अलग न्यूरॉन्स में बंटी विद्युत तरंगें अपने आप में तुरंत एकीकृत चेतना नहीं दे सकतीं; बल्कि दिमाग का **EM field** इन सभी संकेतों को लगातार स्पेस में जोड़ता है और **ephaptic coupling** के जरिए न्यूरॉन्स की फायरिंग पर वापस असर डालता है। चूंकि डिजिटल कंप्यूटरों में EM क्रॉस-टॉक को जानबूझकर रोका जाता है, इसलिए वे चेतन नहीं हो सकते। कमजोर EM फील्ड की आलोचना पर McFadden कहते हैं कि फायरिंग की कगार पर खड़े न्यूरॉन्स बेहद संवेदनशील होते हैं और हल्के EM बदलाव से भी प्रभावित हो जाते हैं।',
         },
         {
           id: 'u2_a2',
@@ -353,6 +367,8 @@ const suite: CourseStudySuite = {
             '**Neural Replacement / Fading Qualia (`Chalmers`):** Replacing biological neurons gradually with silicon chips matching input–output spiking rules could not drain consciousness invisibly while leaving verbal reports of qualia untouched.',
           counterReply:
             '**Block (2025)** and **Seth (2025)** note that matching macroscopic input–output behavior in silicon while altering **subcomputational physical realizers** begs the question—either exact realizer replacement requires preserving analog biology, or digital substitutes create a behavioral zombie.',
+          simpleSummaryHi:
+            'Ned Block (`2025`) **computational functionalism** को चुनौती देते हुए कहते हैं कि दिमाग में चेतना सिर्फ किसी एल्गोरिदम (`GNWT` या `predictive processing`) से नहीं, बल्कि खास **subcomputational biological** (जीवित जैव-रासायनिक) प्रक्रियाओं से जुड़ी है। जैसे पाचन का डिजिटल सिमुलेशन असली पाचन नहीं होता, वैसे ही सिलिकॉन पर दिमाग का सॉफ्टवेयर चलाना चेतना की गारंटी नहीं है। Chalmers के ’fading qualia’ वाले तर्क पर Block और Seth (`2025`) कहते हैं कि बाहर का इनपुट-आउटपुट एक जैसा रखकर भी जैविक माध्यम बदलने से अंदर का अनुभव गायब हो सकता है।',
         },
       ],
       technicalLexicon: [
@@ -362,6 +378,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conscious Electromagnetic Information field',
           technicalMeaning:
             'The thesis that consciousness is the brain’s endogenous **electromagnetic field** pooling distributed neuronal spikes into unified information and feeding back causally onto firing via **ephaptic coupling**.',
+          simpleMeaningHi:
+            '**CEMI Field Theory** मानती है कि चेतना दिमाग का अपना **electromagnetic field** है जो बिखरे हुए न्यूरॉन संकेतों को एक साथ पिरोता है और *ephaptic coupling* के जरिए वापस फायरिंग को प्रभावित करता है।',
           contrastTerm: 'Discrete Neuronal Computation',
           sourceAnchor: 'McFadden (2023), Frontiers in Human Neuroscience 16: 1024934',
         },
@@ -371,6 +389,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sentience grounded in living cellular biology',
           technicalMeaning:
             'The framework claiming **basal sentience** emerged alongside the earliest prokaryotic cells (`excitable membranes + cytoskeletons`), making every living cell minimally sentient (`biopsychism`).',
+          simpleMeaningHi:
+            '**Cellular Basis of Consciousness (CBC)** यानी *biopsychism* का दावा है कि बुनियादी संवेदनशीलता सबसे पहले जीवित एककोशिकीय जीवों की झिल्ली और साइटोस्केलेटन के साथ ही शुरू हो गई थी।',
           contrastTerm: 'Neuro-centric / Silicon Computationalism',
           sourceAnchor: 'Reber & Baluška (2021), BBRC 564: 150–157',
         },
@@ -380,6 +400,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Mind as substrate-neutral software computation',
           technicalMeaning:
             'The view that performing the appropriate abstract computational algorithm (`independent of carbon meat vs. silicon chips`) is **necessary and sufficient** for consciousness.',
+          simpleMeaningHi:
+            '**Computational Functionalism** मानता है कि सही सॉफ्टवेयर एल्गोरिदम चलाना—चाहे वह कार्बन दिमाग में हो या सिलिकॉन चिप में—चेतना के लिए पर्याप्त है।',
           contrastTerm: 'Biological Naturalism / Meat Realism',
           sourceAnchor: 'Ned Block (2025), Trends in Cognitive Sciences',
         },
@@ -389,6 +411,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Consciousness tied to living physical/electrochemical biology',
           technicalMeaning:
             'The thesis that subjective phenomenal experience depends essentially on **biological, electrochemical, or autopoietic living mechanisms** beneath the level of abstract digital computation.',
+          simpleMeaningHi:
+            '**Biological Naturalism** कहता है कि वास्तविक अनुभव के लिए अमूर्त डिजिटल गणना काफी नहीं, बल्कि जीवित जैविक और इलेक्ट्रोकेमिकल प्रक्रियाएं जरूरी हैं।',
           contrastTerm: 'Multiple Realizability (Pure Software)',
           sourceAnchor: 'Block (2025), TiCS; Seth (2025), BBS',
         },
@@ -504,6 +528,8 @@ const suite: CourseStudySuite = {
             '**Explanatory Gap / Computational Zombie Critique:** Even a closed recurrent feedback circuit (`ipsundrum`) remains an objective physical loop—why shouldn’t a silicon loop oscillate identically without subjective glow?',
           counterReply:
             '**Humphrey (2025)** argues the *ipsundrum* evolved specifically out of **bodily hedonic sensation** (`biological valence/affect`), and its peculiar **self-referential temporal dynamics** create from the inside what appears mathematically as a feedback loop from the outside.',
+          simpleSummaryHi:
+            'Nicholas Humphrey (`2025`) **clinical blindsight** का उदाहरण देते हैं, जहां मरीज बिना कुछ ’महसूस’ किए सही दिशा में इशारा कर सकते हैं—यानी जानकारी की सीधी प्रोसेसिंग से **phenomenal glow** नहीं आता। उनके अनुसार स्तनधारियों में एक अंदरूनी **sensory-evaluative feedback loop (`ipsundrum`)** विकसित हुआ, जो उत्तेजना को एक जीवंत और व्यक्तिगत अनुभव बनाता है। यह पूछे जाने पर कि एक फिजिकल फीडबैक लूप से ’फील’ कैसे आता है, Humphrey कहते हैं कि *ipsundrum* शारीरिक सुख-दुख (*biological valence*) से विकसित हुआ है और इसका बार-बार गूंजना इसे ’thick time’ का रूप देता है।',
         },
         {
           id: 'u3_a2',
@@ -523,6 +549,8 @@ const suite: CourseStudySuite = {
             '**Global Broadcast Reply (`GNWT / Tye 2021`):** Cortical microstimulation only triggers conscious qualia *when* electric currents propagate onward to ignite global fronto-parietal workspace broadcast—not locally in V1/V4 alone!',
           counterReply:
             '**Jones (2019)** points to posterior sensory hot-zone evidence (`consistent with IIT/Seth & Bayne 2022`) showing subjective qualitative differences track **local neuroelectrical geometry** even when frontal executive circuits stay quiet.',
+          simpleSummaryHi:
+            'Mostyn Jones (`2019`) दिखाते हैं कि सेरिबेलम और blindsight में भारी-भरकम जटिल गणना (computation) होती है पर कोई qualia नहीं होता, जबकि संवेदी कॉर्टेक्स में हल्का विद्युत करंट देने से सीधे vivid qualia बदलते या पैदा होते हैं। इस दोहरे अलगाव से वे निष्कर्ष निकालते हैं कि **qualia** सॉफ्टवेयर गणनाएं नहीं बल्कि स्थानीय **neuroelectrical** घटनाएं हैं। *GNWT* के इस जवाब पर कि करंट का असर तभी होता है जब वह आगे प्रीफ्रंटल कॉर्टेक्स तक फैले, Jones पीछे के संवेदी ’hot-zone’ के सबूत दिखाते हैं जहां गुण सीधे स्थानीय फील्ड से जुड़े दिखते हैं।',
         },
       ],
       technicalLexicon: [
@@ -532,6 +560,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'What sort / qualitative character of experience',
           technicalMeaning:
             'The **introspectively accessible, qualitative, felt features of conscious experience** (`the redness of red, sharpness of pain`), fiercely debated between externalist representationalists (**Tye 2021**) and intrinsic neuroelectrical realists (**Jones 2019**).',
+          simpleMeaningHi:
+            '**Qualia** अनुभव के वे महसूस किए जाने वाले गुण हैं (`जैसे लाल रंग का लालपन या दर्द की चुभन`), जिन्हें **Tye (`2021`)** बाहरी गुण मानते हैं और **Jones (`2019`)** भीतरी कॉर्टिकल गुण।',
           contrastTerm: 'Unconscious Functional Computation',
           sourceAnchor: 'Tye (2021), SEP "Qualia"; Jones (2019), JCS 26',
         },
@@ -541,6 +571,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Self-looping internalized sensory feedback',
           technicalMeaning:
             'Humphrey’s term for an evolved **internalized sensory-motor evaluative feedback loop** that converts transient physical stimulation into sustained, vivid **phenomenal sensation** (`creating “thick time” and personal mattering`).',
+          simpleMeaningHi:
+            '**Ipsundrum** Humphrey का शब्द है उस अंदरूनी संवेदी-मूल्यांकन फीडबैक लूप के लिए, जो सामान्य सूचना को एक जीवंत और व्यक्तिगत **phenomenal sensation** में बदल देता है।',
           contrastTerm: 'Blindsight / Straight-Through Perception',
           sourceAnchor: 'Humphrey (2025), Phil. Trans. R. Soc. B 380: 20240306',
         },
@@ -550,6 +582,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Qualia identical to cortical electric/EM states',
           technicalMeaning:
             'The anti-functionalist thesis that conscious sensory qualities are **intrinsic localized neuroelectrical / ion-current field phenomena** inside sensory cortex rather than substrate-neutral computations.',
+          simpleMeaningHi:
+            '**Neuroelectrical Qualia Identity** का सिद्धांत मानता है कि संवेदी गुण किसी सॉफ्टवेयर गणना के बजाय संवेदी कॉर्टेक्स की स्थानीय विद्युत/EM अवस्थाएं ही हैं।',
           contrastTerm: 'Computational Functionalism',
           sourceAnchor: 'Jones (2019), JCS 26: 89–116',
         },
@@ -559,6 +593,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Nested causal peaks inside a unified spatiotemporal field',
           technicalMeaning:
             'A model identifying consciousness with a **unified overarching neural System (`background`) containing localized nested Subsystems (`salient contents`)** characterized by elevated causal integration across **time**.',
+          simpleMeaningHi:
+            '**TICL** एक ऐसा मॉडल है जिसमें एक बड़ा एकीकृत न्यूरल **System** (पृष्ठभूमि) अपने भीतर छोटे और ज्यादा सक्रिय **Subsystems** (मुख्य विषय) को समय के साथ पिरोए रखता है।',
           contrastTerm: 'Single-Core IIT Exclusion',
           sourceAnchor: 'Winters (2021), Frontiers in Human Neuroscience 15: 768459',
         },
@@ -674,6 +710,8 @@ const suite: CourseStudySuite = {
             '**Reductionist Workspace Reply:** Once neural binding tags features cleanly AND broadcasts them globally into prefrontal executive circuits (`GNWT`), there is *no extra “phenomenal movie screen”* left over to explain!',
           counterReply:
             '**Revonsuo (1999)** responds that identifying global functional broadcast still leaves out the **phenomenal ontology of the unified sensory field itself** (`vivid even in paralyzed REM dreaming when executive report shuts down`).',
+          simpleSummaryHi:
+            'Antti Revonsuo (`1999`) चेतावनी देते हैं कि रंग, गति और आवाज को अलग-अलग हिस्सों में जोड़ने वाली **neural binding (`जैसे 40 Hz gamma synchrony`)** को **phenomenal unity** नहीं समझ लेना चाहिए। फीचर बाइंडिंग बिना चेतना के भी हो सकती है, जबकि हमारी चेतना—जैसा REM सपनों में साफ दिखता है—एक पूरा **world-simulation** रचती है। अगर कोई कहे कि *GNWT* का ग्लोबल ब्रॉडकास्ट काफी है, तो Revonsuo जवाब देते हैं कि ब्रॉडकास्ट सिर्फ कार्यात्मक पहुंच बताता है, न कि उस एकीकृत संवेदी दुनिया की बनावट को।',
         },
         {
           id: 'u4_a2',
@@ -693,6 +731,8 @@ const suite: CourseStudySuite = {
             '**IIT Exclusion Defense (`Barbosa et al. 2020`):** Integrated Information Theory already draws strict boundaries mathematically via **maximization of intrinsic `Φ`**—excluding both subsets and supersets without invoking EM topology.',
           counterReply:
             '**Gómez-Emilsson & Percy (2023)** (and **Fekete et al. 2016**) counter that discrete `Φ` boundaries remain fragile under minor causal perturbations and computationally ungrounded in continuous physics compared to real **EM field topology**.',
+          simpleSummaryHi:
+            'Gómez-Emilsson & Percy (`2023`) और Fekete et al. (`2016`) **The Boundary Problem** उठाते हैं: आखिर चेतना एक दिमाग के भीतर ही बंद क्यों रहती है, वह छोटे उप-समूहों में क्यों नहीं टूटती या कई दिमागों के ’hive’ में क्यों नहीं मिल जाती? अमूर्त नेटवर्क ग्राफ इसे नहीं रोक पाते, जबकि लगातार **EM fields** प्राकृतिक रूप से बंद टोपोलॉजिकल सीमाएं बनाते हैं। *IIT* के *Exclusion Axiom* के बचाव पर वे कहते हैं कि असतत `Φ` सीमाएं छोटे बदलावों में अस्थिर हो जाती हैं, जबकि EM फील्ड की सीमाएं भौतिक रूप से स्थिर रहती हैं।',
         },
       ],
       technicalLexicon: [
@@ -702,6 +742,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Experiential wholeness vs. cortical signal tagging',
           technicalMeaning:
             '**Neural binding** is the physical coordination (`e.g. temporal synchrony`) linking distributed cortical features; **phenomenal unity** is the subjective coherence of **experiencing one integrated world-scene simultaneously**.',
+          simpleMeaningHi:
+            '**Neural binding** दिमाग के अलग-अलग हिस्सों के संकेतों का भौतिक तालमेल है, जबकि **phenomenal unity** हमारे द्वारा एक पूरी एकीकृत दुनिया को एक साथ महसूस करने का अनुभव है।',
           contrastTerm: 'Illusory Conjunctions / Disunified Fragments',
           sourceAnchor: 'Revonsuo (1999), Consciousness and Cognition 8(2): 173–185',
         },
@@ -711,6 +753,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Consciousness as an evolved biological virtual reality',
           technicalMeaning:
             'Revonsuo’s model viewing phenomenal consciousness (`most vividly revealed in REM dreaming`) as a **real-time, egocentrically centered biological world-simulation** rather than passive input copying.',
+          simpleMeaningHi:
+            '**World-Simulation Metaphor** (Revonsuo) चेतना को—जो REM सपनों में सबसे साफ दिखती है—दिमाग द्वारा रची गई एक वास्तविक समय की जैविक वर्चुअल रियलिटी मानता है।',
           contrastTerm: 'Naive Photorealistic Transparency',
           sourceAnchor: 'Revonsuo (1999), Consciousness and Cognition 8(2)',
         },
@@ -720,6 +764,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'What closes a unified mind off from subsystems and neighbors',
           technicalMeaning:
             'The puzzle of explaining why **phenomenal binding forms discrete, bounded conscious subjects** (`stopping cleanly at a single brain rather than collapsing into sub-minds or multi-brain hives`).',
+          simpleMeaningHi:
+            '**The Boundary Problem** यह पहेली है कि आखिर एकीकृत चेतना एक ही व्यक्ति के दिमाग की सीमा पर साफ-साफ बंद क्यों हो जाती है, और न उप-मन बनाती है न कई लोगों का समूह-मन।',
           contrastTerm: 'Internal Feature Binding Only',
           sourceAnchor: 'Gómez-Emilsson & Percy (2023), Frontiers in Human Neuroscience 17: 1233119',
         },
@@ -729,6 +775,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fusing micro-experiences into one macro-subject',
           technicalMeaning:
             'The challenge facing compositional theories (`especially panpsychism, and arguably all neural-composition models`) to explain how **micro-subjects, micro-qualities, or micro-structures combine into one unified macro-consciousness**.',
+          simpleMeaningHi:
+            '**The Combination Problem** मुख्य रूप से *panpsychism* के सामने आने वाली यह चुनौती है कि छोटे-छोटे सूक्ष्म अनुभव या विषय मिलकर एक बड़ा एकीकृत अनुभवकर्ता कैसे बनाते हैं।',
           contrastTerm: 'Brute Holism / Illusionism',
           sourceAnchor: 'Chalmers (2016), in Panpsychism: Contemporary Perspectives, OUP',
         },
@@ -749,17 +797,26 @@ const suite: CourseStudySuite = {
         topic: 'Seth & Bayne (2022): Phenomenal vs. Access Consciousness & Major Theories',
         sourceAnchor: 'Seth & Bayne (2022), Nature Reviews Neuroscience 23(7): 439–452',
         stem: 'According to **Anil K. Seth & Tim Bayne (2022)**, which critical contrast separates **Global Neuronal Workspace Theory (`GNWT`)** from **Integrated Information Theory (`IIT`)** in contemporary empirical debates?',
+        stemHi: '**Anil K. Seth & Tim Bayne (`2022`)** के अनुसार **Global Neuronal Workspace Theory (`GNWT`)** और **Integrated Information Theory (`IIT`)** के बीच कौन-सा मुख्य अंतर है?',
         options: [
           'GNWT ties consciousness to fronto-parietal global broadcast and cognitive reportability (`Access`), whereas IIT identifies consciousness with maximally irreducible intrinsic cause–effect structure (`Φ`), predicting posterior sensory hot-zones.',
           'GNWT treats consciousness as a single-cell prokaryotic property, whereas IIT restricts consciousness exclusively to human linguistic inner speech.',
           'GNWT denies any physical brain involvement via Cartesian dualism, whereas IIT reduces consciousness to extracellular skull impedance.',
           'GNWT measures consciousness via phase-locked acoustic resonance alone, whereas IIT locates it solely inside cerebellar Purkinje motors.',
         ],
+        optionsHi: [
+          'GNWT चेतना को फ्रंटो-पैरिएटल ग्लोबल ब्रॉडकास्ट और रिपोर्ट करने की क्षमता (`Access`) से जोड़ता है, जबकि IIT इसे अधिकतम कारण-प्रभाव संरचना (`Φ`) और पिछले संवेदी हिस्सों से जोड़ता है।',
+          'GNWT चेतना को एककोशिकीय बैक्टीरिया का गुण मानता है, जबकि IIT इसे केवल मानव भाषा तक सीमित रखता है।',
+          'GNWT कार्टेशियन द्वैतवाद के जरिए दिमाग की भूमिका नकारता है, जबकि IIT इसे खोपड़ी के बाहर मानता है।',
+          'GNWT चेतना को केवल ध्वनि तरंगों से मापता है, जबकि IIT इसे केवल सेरिबेलम में रखता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Option A** captures **Seth & Bayne’s (2022)** flagship diagnostic distinction: **GNWT** emphasizes **Access (`A-`) consciousness** via fronto-parietal *global ignition*, whereas **IIT** identifies phenomenal consciousness with **maximally irreducible intrinsic causal structure (`Φ`)** centered in posterior cortical hot-zones.',
         teachingTakeaway:
           '**GNWT = Fronto-parietal global broadcast (`Access`); IIT = Intrinsic `Φ` cause–effect structure (`Posterior hot-zone`).**',
+        explanationHi:
+          'सही जवाब (A) है। **Seth & Bayne (`2022`)** साफ करते हैं कि **GNWT** फ्रंटल *global ignition* और `Access` पर ध्यान देता है, जबकि **IIT** पीछे के संवेदी कॉर्टेक्स में मौजूद आंतरिक `Φ` संरचना को चेतना मानता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Unit Cross-Theory Confusion',
@@ -786,17 +843,26 @@ const suite: CourseStudySuite = {
         topic: 'Klein & Barron (2025): Phenomenal Interface Theory',
         sourceAnchor: 'Klein & Barron (2025), Phil. Trans. R. Soc. B 380: 20240301',
         stem: 'In **Colin Klein & Andrew B. Barron (2025)**, *“Phenomenal Interface Theory: A Model for Basal Consciousness”*, what primary evolutionary problem does **basal phenomenal consciousness** solve?',
+        stemHi: '**Colin Klein & Andrew B. Barron (`2025`)** के *’Phenomenal Interface Theory’* में **basal phenomenal consciousness** किस मुख्य विकासवादी समस्या को हल करती है?',
         options: [
           'Synthesizing symbolic grammatical syntax exclusively for human social storytelling and episodic time travel.',
           'Converting heterogeneous sensory, bodily, and motivational inputs into one unified egocentric action-selection currency for mobile organisms.',
           'Eliminating metabolic ATP consumption in single-celled bacteria by shutting down membrane ion channels.',
           'Suppressing electromagnetic interference between neighboring silicon logic gates inside early vertebrate ganglia.',
         ],
+        optionsHi: [
+          'केवल मनुष्यों के लिए व्याकरणिक भाषा और कहानी कहने की क्षमता बनाना।',
+          'चलने-फिरने वाले जीवों के लिए अलग-अलग इंद्रिय, शारीरिक और प्रेरणात्मक संकेतों को एक साझा आत्मकेंद्रित एक्शन-सेलेक्शन मुद्रा में बदलना।',
+          'बैक्टीरिया के आयन चैनल बंद करके ATP ऊर्जा खर्च को शून्य करना।',
+          'शुरुआती कशेरुकी जीवों में सिलिकॉन लॉजिक गेट्स के बीच EM बाधा को रोकना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Option B** states **Klein & Barron’s (2025)** core thesis: mobile animals with spatial senses face conflicting action demands and solve **multi-objective action selection** by building a unified **Phenomenal Interface** (`common currency + self/non-self perspective`).',
         teachingTakeaway:
           '**Phenomenal Interface Theory (`Klein & Barron 2025`)** grounds **basal consciousness** in **mobile multi-objective action selection**, not human language.',
+        explanationHi:
+          'सही जवाब (B) है। **Klein & Barron (`2025`)** दिखाते हैं कि चलते-फिरते जानवरों को एक साथ कई लक्ष्यों में से चुनना होता है, जिसके लिए दिमाग एक साझा **Phenomenal Interface** बनाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anthropocentric Over-Intellectualization',
@@ -823,17 +889,26 @@ const suite: CourseStudySuite = {
         topic: 'Fitch, Allen & Roskies (2025): Evolutionary Functions Against Epiphenomenalism',
         sourceAnchor: 'Fitch, Allen & Roskies (2025), Phil. Trans. R. Soc. B 380: 20240299',
         stem: 'Evaluate the following **Assertion `[A]`** and **Reason `[R]`** regarding **Fitch, Allen & Roskies (2025)**:\n\n**[A]** Contemporary evolutionary neuroscience (`Fitch, Allen & Roskies 2025`) treats **epiphenomenalism**—the view that consciousness exerts zero causal effect on behavior—as biologically implausible.\n**[R]** Maintaining neural architectures for unified conscious experience incurs heavy metabolic costs while solving adaptive bottlenecks such as serial broadcast and credit assignment across learning.',
+        stemHi: '**Fitch, Allen & Roskies (`2025`)** के बारे में Assertion `[A]` और Reason `[R]` का मूल्यांकन करें:\n**[A]** समकालीन विकासवादी तंत्रिका विज्ञान **epiphenomenalism** (कि चेतना का व्यवहार पर कोई असर नहीं होता) को जैविक रूप से अविश्वसनीय मानता है।\n**[R]** एकीकृत चेतन अनुभव के लिए न्यूरल ढांचे को बनाए रखना भारी ऊर्जा खर्च करता है और क्रमिक ब्रॉडकास्ट तथा सीखने में क्रेडिट असाइनमेंट जैसी चुनौतियों को हल करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false because unconscious reflexes cost strictly more ATP than cortical consciousness.',
           'Both [A] and [R] are true, and [R] IS the correct evolutionary explanation of [A].',
           '[A] is false, because Fitch, Allen & Roskies (2025) defend classical epiphenomenalism as evolutionarily optimal.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि अचेतन रिफ्लेक्स कॉर्टिकल चेतना से ज्यादा ATP खर्च करते हैं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सटीक विकासवादी व्याख्या है।',
+          '[A] गलत है, क्योंकि Fitch, Allen & Roskies (2025) क्लासिकल epiphenomenalism का बचाव करते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Option C** is exact: **Fitch, Allen & Roskies (2025)** argue that conserved, metabolically expensive traits (`[R]`) do not persist across evolution unless they deliver genuine causal-adaptive payoffs (`seriality, credit assignment, action coordination`), directly refuting **epiphenomenalism (`[A]`)**.',
         teachingTakeaway:
           '**High metabolic cost + conserved adaptive utility (`serial broadcast / credit assignment`) ⇒ Anti-epiphenomenalism (`Fitch et al. 2025`).**',
+        explanationHi:
+          'सही जवाब (C) है। विकास के नियमों के तहत इतनी महंगी और सुरक्षित रखी गई व्यवस्था बेकार का बायप्रोडक्ट नहीं हो सकती; इसका व्यवहार पर असली कारण-प्रभाव होना जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Broken Causal Link',
@@ -860,17 +935,26 @@ const suite: CourseStudySuite = {
         topic: 'Resonance Theory (`Hunt & Schooler 2019`) vs. Orthodox Computational Theories',
         sourceAnchor: 'Hunt & Schooler (2019), Frontiers in Human Neuroscience 13: 378',
         stem: 'Consider the following statements about **Tam Hunt & Jonathan Schooler’s (2019) Resonance Theory of Consciousness**:\n\nI. It proposes that **shared resonance** (`phase synchronization across coupled physical oscillators`) drives macro-scale combination of simpler experiential elements.\nII. It restricts consciousness exclusively to adult human prefrontal networks capable of propositional syntax.\nIII. It focuses primarily on **“the easy part of the hard problem”** (`identifying the physical/functional mechanism of hierarchical combination`) rather than pretending to dissolve the hard problem completely.\n\nWhich statements are **TRUE**?',
+        stemHi: '**Tam Hunt & Jonathan Schooler (`2019`) की Resonance Theory of Consciousness** के बारे में इन कथनों पर विचार करें:\nI. यह मानती है कि **shared resonance** (`आपस में जुड़े दोलकों का फेज-तालमेल`) छोटे अनुभवों को बड़े स्तर पर जोड़ने का काम करता है।\nII. यह चेतना को केवल वयस्क मनुष्यों के प्रीफ्रंटल भाषा नेटवर्क तक सीमित रखती है।\nIII. यह मुख्य रूप से **’the easy part of the hard problem’** पर ध्यान देती है, न कि hard problem को पूरी तरह खत्म करने का दिखावा करती है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I, II, and III',
           'I and III only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+          'केवल I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Option D (`I and III only`)** is accurate: **Hunt & Schooler (2019)** treat **shared resonance** as the physical synchronization mechanism scaling micro-oscillators up (`I`) while modestly targeting **“the easy part of the hard problem”** (`III`), and explicitly extend basal resonance far beyond human prefrontal syntax (`falsifying II`).',
         teachingTakeaway:
           '**Hunt & Schooler (2019):** **Shared resonance (`phase coupling`)** handles scale-up combination across nature—explicitly addressing **the easy part of the hard problem**.',
+        explanationHi:
+          'सही जवाब (D) है। Hunt & Schooler (`2019`) सभी स्तरों पर *shared resonance* के जरिए संयोजन को समझाते हैं (I सही, II गलत) और खुद मानते हैं कि यह *the easy part of the hard problem* को संबोधित करता है (III सही)।',
         distractorAnalysis: {
           0: {
             trapName: 'Prefrontal Over-Restriction',
@@ -897,17 +981,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Methodological Architecture: Hard Problem vs. Real Problem & Functionalism',
         sourceAnchor: 'Seth & Bayne (2022); Fitch, Allen & Roskies (2025)',
         stem: 'Let `F(x)` mean *“system `x` executes a unified multi-objective action-selection algorithm”* and `P(x)` mean *“system `x` has phenomenal consciousness”*. Which formal inference cleanly captures the **Anti-Zombie Functionalist** stance (`challenged by Hard-Problem skeptics in Unit 1 & Block 2025`)?',
+        stemHi: 'मान लें `F(x)` = ’सिस्टम `x` एकीकृत एक्शन-सेलेक्शन एल्गोरिदम चलाता है’ और `P(x)` = ’सिस्टम `x` में phenomenal consciousness है’। **Anti-Zombie Functionalist** पक्ष को कौन-सा तार्किक कथन सबसे साफ दिखाता है?',
         options: [
           '`∀x (F(x) → P(x))` — executing the specified functional role suffices metaphysically for phenomenal consciousness regardless of biological substrate.',
           '`∀x (P(x) → ¬F(x))` — having phenomenal consciousness entails complete causal epiphenomenalism.',
           '`∃x (P(x) ∧ ¬∃y (y = x))` — phenomenal consciousness exists without physical or functional instantiation.',
           '`∀x (F(x) ↔ ¬P(x))` — unified action selection and phenomenal consciousness are logically incompatible.',
         ],
+        optionsHi: [
+          '`∀x (F(x) → P(x))` — निर्धारित कार्यात्मक भूमिका को पूरा करना जैविक माध्यम की परवाह किए बिना phenomenal consciousness के लिए पर्याप्त है।',
+          '`∀x (P(x) → ¬F(x))` — चेतना होने का मतलब पूरी तरह कारणहीन (epiphenomenal) होना है।',
+          '`∃x (P(x) ∧ ¬∃y (y = x))` — चेतना बिना किसी भौतिक या कार्यात्मक आधार के रहती है।',
+          '`∀x (F(x) ↔ ¬P(x))` — एकीकृत एक्शन-सेलेक्शन और चेतना तार्किक रूप से असंभव हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Option A (`∀x (F(x) → P(x))`)** expresses the sufficiency claim of **functionalism** (`implementing the functional architecture guarantees P-consciousness`), which **Hard-Problem zombie arguments** deny (`◇∃x (F(x) ∧ ¬P(x))`) and **Biological Naturalists (`Unit 2`)** challenge unless subcomputational biological realizers hold.',
         teachingTakeaway:
           '**Functional Sufficiency = `∀x (F(x) → P(x))`**, whereas **Hard-Problem / Biological Naturalism** allows `∃x (F(x) ∧ ¬P(x))` (`functional zombies`).',
+        explanationHi:
+          'सही जवाब (A) है। Functionalism की यही मुख्य शर्त है कि सही कार्य (`F(x)`) करने वाला कोई भी सिस्टम (`∀x`) पक्के तौर पर चेतन (`P(x)`) होगा, जिसे zombie तर्क चुनौती देते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Epiphenomenalist Inversion',
@@ -938,17 +1031,26 @@ const suite: CourseStudySuite = {
         topic: 'McFadden (2023): CEMI Field Theory & Ephaptic Coupling',
         sourceAnchor: 'McFadden (2023), Frontiers in Human Neuroscience 16: 1024934',
         stem: 'In **Johnjoe McFadden’s (2023)** *“Consciousness: Matter or EMF?”*, how does the brain’s **CEMI field** avoid collapsing into passive **epiphenomenalism**?',
+        stemHi: '**Johnjoe McFadden (`2023`)** के *’Consciousness: Matter or EMF?’* में दिमाग का **CEMI field** निष्क्रिय **epiphenomenalism** में गिरने से कैसे बचता है?',
         options: [
           'By replacing neuronal synapses entirely with quantum microtubule collapse inside non-biological blood plasma.',
           'By feeding back onto neurons poised near firing threshold via **ephaptic coupling**, biasing action-potential firing and deliberate behavior.',
           'By transmitting wireless radio telemetry between prefrontal cortex and external silicon cloud servers.',
           'By proving that individual discrete copper-like axons transmit consciousness without generating any electromagnetic fields.',
         ],
+        optionsHi: [
+          'न्यूरॉन्स के सिनेप्स को पूरी तरह रक्त प्लाज्मा में क्वांटम माइक्रोट्यूब्यूल से बदलकर।',
+          'फायरिंग की कगार पर खड़े न्यूरॉन्स पर **ephaptic coupling** के जरिए वापस असर डालकर और जानबूझकर किए जाने वाले व्यवहार को प्रभावित करके।',
+          'प्रीफ्रंटल कॉर्टेक्स और बाहरी सिलिकॉन क्लाउड सर्वर के बीच वायरलेस रेडियो सिग्नल भेजकर।',
+          'यह साबित करके कि अलग-अलग तांबे जैसे एक्सॉन बिना कोई EM फील्ड बनाए चेतना भेजते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Option B** hits **McFadden’s (2023)** decisive anti-epiphenomenalist mechanism: cortical spikes pool into a unified **EM field**, which **feeds back causally onto near-threshold neurons via ephaptic coupling**—allowing conscious field computations to steer motor actions.',
         teachingTakeaway:
           '**McFadden (2023) CEMI:** **Spikes → Unified EM Field → Ephaptic causal feedback** onto threshold neurons (`no epiphenomenalism!`).',
+        explanationHi:
+          'सही जवाब (B) है। McFadden (`2023`) में न्यूरॉन संकेतों से बना एकीकृत EM फील्ड **ephaptic coupling** द्वारा वापस न्यूरॉन्स की फायरिंग को बदलता है, जिससे चेतना का असली कारण-प्रभाव बना रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Penrose–Hameroff Orch-OR Swap',
@@ -975,17 +1077,26 @@ const suite: CourseStudySuite = {
         topic: 'Reber & Baluška (2021): Cellular Basis of Consciousness (CBC)',
         sourceAnchor: 'Reber & Baluška (2021), BBRC 564: 150–157',
         stem: 'What central boundary do **Arthur S. Reber & František Baluška (2021)** establish in *“Cognition in Some Surprising Places”* under the **Cellular Basis of Consciousness (`CBC`)** model?',
+        stemHi: '**Arthur S. Reber & František Baluška (`2021`)** अपने **Cellular Basis of Consciousness (`CBC`)** मॉडल में कौन-सी मुख्य सीमा तय करते हैं?',
         options: [
           'Basal sentience is co-extensive with **living cellular life**—originating in single prokaryotic cells via excitable membranes and cytoskeletons rather than starting only with vertebrate brains.',
           'All physical matter—including quartz rocks, thermostats, and digital microprocessors—possesses equal intrinsic sentience (`strong panpsychism`).',
           'Single-celled organisms are purely mechanical clockwork zombies incapable of flexible valuation until multicellular neocortex evolves.',
           'Consciousness emerges strictly after terrestrial organisms acquire symbolic grammar and syntactic self-reference.',
         ],
+        optionsHi: [
+          'बुनियादी संवेदनशीलता **जीवित कोशिकीय जीवन** के साथ ही शुरू होती है—जो केवल कशेरुकी दिमाग से नहीं बल्कि एकल प्रोकैरियोटिक कोशिकाओं में उत्तेजनशील झिल्लियों और साइटोस्केलेटन से शुरू होती है।',
+          'पत्थर, थर्मोस्टेट और डिजिटल माइक्रोप्रोसेसर सहित हर भौतिक पदार्थ में बराबर चेतना होती है (`strong panpsychism`)।',
+          'एककोशिकीय जीव पूरी तरह यांत्रिक ज़ॉम्बी हैं जब तक उनमें बहुकोशिकीय नियोकोर्टेक्स विकसित न हो जाए।',
+          'चेतना तभी उभरती है जब जीव प्रतीकात्मक व्याकरण और आत्म-संदर्भ सीख लेते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Option A** accurately defines **Reber & Baluška’s (2021) CBC**: **biopsychism** (`sentience = living cellular organization`), locating basal felt awareness inside single cells (`excitable lipid membranes + cytoskeletal dynamics`) while **denying** consciousness to rocks or silicon machines.',
         teachingTakeaway:
           '**CBC (`Reber & Baluška 2021`) = Biopsychism (`sentience starts at first living cells`)**, sharply distinct from **Panpsychism** and **Neuro-chauvinism**.',
+        explanationHi:
+          'सही जवाब (A) है। **CBC** **biopsychism** का बचाव करता है: संवेदनशीलता जीवन की पहली कोशिका से शुरू होती है, पर यह बेजान पत्थरों या सिलिकॉन चिप्स में नहीं होती।',
         distractorAnalysis: {
           1: {
             trapName: 'CBC–Panpsychism Conflation',
@@ -1012,17 +1123,26 @@ const suite: CourseStudySuite = {
         topic: 'Ned Block (2025) & Anil Seth (2025): Meat Machines vs. Silicon AI',
         sourceAnchor: 'Ned Block (2025), Trends in Cognitive Sciences; Anil K. Seth (2025), BBS',
         stem: 'Evaluate the following **Assertion `[A]`** and **Reason `[R]`** in light of **Ned Block (2025)** and **Anil K. Seth (2025)**:\n\n**[A]** Both **Ned Block (2025)** and **Anil Seth (2025)** challenge the claim that implementing Global Workspace or predictive algorithms on standard digital silicon hardware suffices for genuine phenomenal consciousness.\n**[R]** They argue that phenomenal consciousness may depend essentially on **subcomputational biological, electrochemical, and living autopoietic properties** omitted by abstract digital computation.',
+        stemHi: '**Ned Block (`2025`)** और **Anil K. Seth (`2025`)** के संदर्भ में Assertion `[A]` और Reason `[R]` का मूल्यांकन करें:\n**[A]** Ned Block और Anil Seth दोनों इस दावे को चुनौती देते हैं कि मानक डिजिटल सिलिकॉन हार्डवेयर पर Global Workspace या predictive एल्गोरिदम चलाना असली phenomenal consciousness के लिए काफी है।\n**[R]** उनका तर्क है कि चेतना उन **subcomputational biological, electrochemical और जीवित autopoietic गुणों** पर निर्भर हो सकती है जिन्हें अमूर्त डिजिटल गणना छोड़ देती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the direct philosophical-biological ground for [A].',
           '[A] is true, but [R] is false because Block (2025) proves pure software execution automatically generates biological metabolism.',
           '[A] is false, because Ned Block (2025) endorses unrestricted substrate-independent computational functionalism.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का सीधा दार्शनिक-जैविक आधार है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Block (2025) साबित करते हैं कि शुद्ध सॉफ्टवेयर अपने आप जैविक चयापचय पैदा करता है।',
+          '[A] गलत है, क्योंकि Ned Block (2025) माध्यम-निरपेक्ष computational functionalism का समर्थन करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Option B** accurately pairs **Block (2025)** (`subcomputational biological realism / “meat realism”`) and **Seth (2025)** (`autopoietic biological naturalism`): because abstract digital software omits living biological/electrochemical realizers (`[R]`), silicon execution cannot be assumed sufficient for consciousness (`[A]`).',
         teachingTakeaway:
           '**Block (2025) & Seth (2025):** **Simulation ≠ Biological Instantiation** when subcomputational wet-biology matters.',
+        explanationHi:
+          'सही जवाब (B) है। Block (`2025`) और Seth (`2025`) दोनों मानते हैं कि सिर्फ सॉफ्टवेयर की नकल (simulation) जीवित जैव-रासायनिक प्रक्रियाओं (instantiation) की जगह नहीं ले सकती।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Reason Trap',
@@ -1049,17 +1169,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Biological Naturalism (`Block/Seth`), CEMI (`McFadden`), and CBC (`Reber & Baluška`)',
         sourceAnchor: 'McFadden (2023); Reber & Baluška (2021); Block (2025)',
         stem: 'Compare the three **Unit 2** biologically informed theories (`McFadden 2023`, `Reber & Baluška 2021`, `Block 2025`):\n\nI. **All three** reject the view that standard discrete-gate digital silicon AI executing abstract code is automatically guaranteed to be conscious.\nII. **Reber & Baluška (2021)** extend basal sentience down to **single prokaryotic cells**, whereas **McFadden (2023)** grounds human conscious unity in **endogenous brain EM fields**.\nIII. **Ned Block (2025)** agrees with **McFadden (2023)** that consciousness exists inside **isolated vacuum radio waves** wholly independent of living organisms.\n\nWhich statements are **TRUE**?',
+        stemHi: 'Unit 2 के तीन जैविक रूप से जुड़े सिद्धांतों (`McFadden 2023`, `Reber & Baluška 2021`, `Block 2025`) की तुलना करें:\nI. **तीनों** इस विचार को खारिज करते हैं कि अमूर्त कोड चलाने वाला मानक डिजिटल सिलिकॉन AI अपने आप चेतन होगा।\nII. **Reber & Baluška (`2021`)** बुनियादी संवेदनशीलता को **एकल प्रोकैरियोटिक कोशिकाओं** तक ले जाते हैं, जबकि **McFadden (`2023`)** मानव चेतन एकता को **दिमाग के EM fields** में रखते हैं।\nIII. **Ned Block (`2025`)** McFadden से सहमत हैं कि चेतना जीवित जीवों से पूरी तरह स्वतंत्र **निर्वात रेडियो तरंगों** में रहती है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Option C (`I and II only`)** captures the exact convergence and divergence across Unit 2: all three resist pure digital-software functionalism (`I`), CBC targets unicellular life while CEMI targets brain EM fields (`II`), whereas **Block (2025)** emphasizes biological *“meat”* tissue—not vacuum radio waves (`falsifying III`).',
         teachingTakeaway:
           '**Unit 2 Convergence:** **CEMI, CBC, & Biological Naturalism** all reject **substrate-free software AI consciousness**, while differing on *which* physical/biological substrate (`EM field`, `single cell`, `meat electrochemistry`) is decisive.',
+        explanationHi:
+          'सही जवाब (C) है। कथन I और II बिल्कुल सही हैं, जबकि III गलत है क्योंकि Block (`2025`) जैविक ’meat realism’ की वकालत करते हैं, न कि जीवों से स्वतंत्र रेडियो तरंगों की।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recognition',
@@ -1086,17 +1215,26 @@ const suite: CourseStudySuite = {
         topic: 'Computational Functionalism vs. Subcomputational Biological Realism',
         sourceAnchor: 'Ned Block (2025), Trends in Cognitive Sciences; Seth (2025), BBS',
         stem: 'Let `C(x)` mean *“system `x` implements global computational profile `G`”*, `B(x)` mean *“system `x` instantiates subcomputational living biological physics”*, and `Q(x)` mean *“system `x` has phenomenal consciousness”*. Which modal claim expresses **Biological Naturalism’s core rejection of Computational Functionalism (`Block 2025`)**?',
+        stemHi: 'मान लें `C(x)` = ’सिस्टम `x` ग्लोबल कम्प्यूटेशनल प्रोफाइल `G` चलाता है’, `B(x)` = ’सिस्टम `x` में subcomputational जीवित जैविक भौतिकी है’, और `Q(x)` = ’सिस्टम `x` में phenomenal consciousness है’। **Biological Naturalism (`Block 2025`)** द्वारा **Computational Functionalism** के विरोध को कौन-सा मॉडल कथन दिखाता है?',
         options: [
           '`□∀x (C(x) → Q(x))` — implementing computational profile `G` necessarily guarantees phenomenal consciousness.',
           '`∀x (¬C(x) → Q(x))` — lacking computation guarantees phenomenal consciousness.',
           '`□∀x (Q(x) → ¬B(x))` — phenomenal consciousness logically excludes biological physics.',
           '`◇∃x (C(x) ∧ ¬B(x) ∧ ¬Q(x))` — a silicon system can implement computation `G` without biological physics `B` and thereby lack phenomenal consciousness `Q`.',
         ],
+        optionsHi: [
+          '`□∀x (C(x) → Q(x))` — प्रोफाइल `G` चलाने से अनिवार्य रूप से चेतना आ जाती है।',
+          '`∀x (¬C(x) → Q(x))` — गणना की कमी से चेतना पैदा होती है।',
+          '`□∀x (Q(x) → ¬B(x))` — चेतना तार्किक रूप से जैविक भौतिकी को बाहर रखती है।',
+          '`◇∃x (C(x) ∧ ¬B(x) ∧ ¬Q(x))` — एक सिलिकॉन सिस्टम बिना जैविक भौतिकी `B` के गणना `G` चला सकता है और फिर भी उसमें चेतना `Q` नहीं होगी।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Option D (`◇∃x (C(x) ∧ ¬B(x) ∧ ¬Q(x))`)** directly formalizes why **Biological Naturalism (`Block 2025`; `Seth 2025`)** rejects **computational sufficiency**: an AI system could match abstract computational architecture `G` (`C(x)`) without living biological realizers (`¬B(x)`) and remain non-conscious (`¬Q(x)`).',
         teachingTakeaway:
           '**Biological Naturalism:** `◇∃x (C(x) ∧ ¬B(x) ∧ ¬Q(x))` refutes **Computational Functionalism** (`□∀x (C(x) → Q(x))`).',
+        explanationHi:
+          'सही जवाब (D) है। Biological Naturalism यही कहता है कि जैविक आधार (`B`) के बिना सिर्फ गणना (`C`) होने पर भी चेतना का न होना (`¬Q`) संभव (`◇∃x`) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rival Thesis Trap',
@@ -1127,17 +1265,26 @@ const suite: CourseStudySuite = {
         topic: 'Nicholas Humphrey (2025): Blindsight vs. Ipsundrum',
         sourceAnchor: 'Humphrey (2025), Phil. Trans. R. Soc. B 380: 20240306',
         stem: 'Why does **Nicholas Humphrey (2025)** emphasize **clinical blindsight** in *“Phenomenal Consciousness: Its Scope and Limits”*?',
+        stemHi: '**Nicholas Humphrey (`2025`)** *’Phenomenal Consciousness: Its Scope and Limits’* में **clinical blindsight** पर इतना जोर क्यों देते हैं?',
         options: [
           'Because blindsight proves that conscious phenomenal glow occurs solely inside isolated retinal rods without cortical processing.',
           'Because blindsight demonstrates that all spatial vision is an illusion fabricated by inner verbal speech.',
           'Because blindsight proves human visual qualia are strictly identical to digital silicon software routines.',
           'Because blindsight cleanly dissociates objective information-routing (`perception`) from felt qualitative experience (`sensation / ipsundrum`), showing computational access alone lacks phenomenality.',
         ],
+        optionsHi: [
+          'क्योंकि blindsight साबित करता है कि चेतन चमक केवल कॉर्टिकल प्रोसेसिंग के बिना रेटिना में होती है।',
+          'क्योंकि blindsight दिखाता है कि सारी दृश्य दृष्टि भीतरी मौखिक भाषण द्वारा गढ़ा गया भ्रम है।',
+          'क्योंकि blindsight साबित करता है कि मानव दृश्य qualia डिजिटल सिलिकॉन सॉफ्टवेयर के समान हैं।',
+          'क्योंकि blindsight बिना किसी महसूस किए गए अनुभव (`sensation / ipsundrum`) के सटीक सूचना-प्रवाह (`perception`) को अलग करके दिखाता है कि अकेली कम्प्यूटेशनल पहुंच में phenomenality नहीं होती।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Option D** captures **Humphrey’s (2025)** pivotal distinction: blindsight patients track targets accurately without feeling *anything* (`perception without sensation`), revealing that **phenomenal consciousness** requires an evolved **internalized sensory-evaluative loop (`ipsundrum`)**.',
         teachingTakeaway:
           '**Humphrey (2025):** **Blindsight = Perception without Phenomenal Sensation** ⇒ phenomenality requires an **ipsundrum feedback loop** creating existential mattering.',
+        explanationHi:
+          'सही जवाब (D) है। Blindsight में मरीज बिना कुछ देखे या महसूस किए सही अंदाज़ा लगा लेते हैं—जो साबित करता है कि सूचना प्रोसेसिंग और *ipsundrum* से पैदा होने वाला अहसास दो अलग चीजें हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Retinal Localization Error',
@@ -1164,17 +1311,26 @@ const suite: CourseStudySuite = {
         topic: 'Mostyn Jones (2019): Neuroelectrical vs. Computational Qualia',
         sourceAnchor: 'Mostyn Jones (2019), Journal of Consciousness Studies 26: 89–116',
         stem: 'Which body of evidence does **Mostyn Jones (2019)** cite to argue that **perceptual qualia are neuroelectrical rather than computational**?',
+        stemHi: '**Mostyn Jones (`2019`)** यह साबित करने के लिए कौन-सा सबूत देते हैं कि **perceptual qualia कम्प्यूटेशनल नहीं बल्कि neuroelectrical** हैं?',
         options: [
           'Philosophical zombies prove electromagnetic brain fields are logically impossible in every conceivable universe.',
           'Prokaryotic bacteria display richer syntactic grammar than primate visual cortex.',
           'Direct electrical stimulation of sensory cortex alters or evokes vivid qualia independently of abstract software roles, while massive unconscious computation (`e.g. cerebellum / blindsight`) produces zero qualia.',
           'Language comprehension resides exclusively inside a single non-electrical Broca module.',
         ],
+        optionsHi: [
+          'दार्शनिक ज़ॉम्बी साबित करते हैं कि हर ब्रह्मांड में विद्युतचुंबकीय क्षेत्र असंभव हैं।',
+          'प्रोकैरियोटिक बैक्टीरिया प्राइमेट विजुअल कॉर्टेक्स से ज्यादा समृद्ध व्याकरण दिखाते हैं।',
+          'संवेदी कॉर्टेक्स की सीधी विद्युत उत्तेजना अमूर्त सॉफ्टवेयर भूमिकाओं से स्वतंत्र रूप से vivid qualia पैदा करती या बदलती है, जबकि भारी अचेतन गणना (`जैसे सेरिबेलम / blindsight`) शून्य qualia देती है।',
+          'भाषा की समझ केवल एक गैर-विद्युत Broca मॉड्यूल के अंदर रहती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Option C** states **Mostyn Jones’s (2019)** double-dissociation case: intricate unconscious neural computation (`69B-neuron cerebellum, blindsight`) yields zero qualia, whereas direct **neuroelectrical/EM manipulation** in sensory cortex directly induces or modulates qualitative experience.',
         teachingTakeaway:
           '**Mostyn Jones (2019):** **Double dissociation (`unconscious computation vs. direct cortical electrical stimulation`)** anchors qualia in **neuroelectrical physics**.',
+        explanationHi:
+          'सही जवाब (C) है। Jones (`2019`) इस दोहरे अलगाव से दिखाते हैं कि जहां 69 अरब न्यूरॉन्स वाले सेरिबेलम की भारी गणना भी qualia नहीं देती, वहीं कॉर्टेक्स के विद्युत क्षेत्र में बदलाव सीधे qualia बदल देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Chalmers Zombie Misapplication',
@@ -1201,17 +1357,26 @@ const suite: CourseStudySuite = {
         topic: 'Jonathan J. Winters (2021): Temporally-Integrated Causality Landscape (TICL)',
         sourceAnchor: 'Winters (2021), Frontiers in Human Neuroscience 15: 768459',
         stem: 'How does **Jonathan J. Winters’s (2021) Temporally-Integrated Causality Landscape (`TICL`)** differ crucially from **Tononi’s Integrated Information Theory (`IIT`)** on the structure of conscious content?',
+        stemHi: '**Jonathan J. Winters (`2021`)** का **Temporally-Integrated Causality Landscape (`TICL`)** चेतन विषयवस्तु की संरचना पर **Tononi के IIT** से कैसे अलग है?',
         options: [
           'TICL posits a large unifying **System** (`providing the unified background frame`) containing nested high-causality **Subsystems** (`providing salient conscious contents`), avoiding IIT’s Exclusion Postulate that discards nested subsets.',
           'TICL reduces all consciousness exclusively to single-cell prokaryotic lipid membranes with zero cortical involvement.',
           'TICL rejects temporal integration completely, arguing conscious states are timeless frozen logic snapshots.',
           'TICL equates phenomenal consciousness with verbal sentences broadcast solely by Broca’s area.',
         ],
+        optionsHi: [
+          'TICL एक बड़े एकीकृत **System** (`जो पृष्ठभूमि देता है`) के भीतर उच्च-कारणता वाले नेस्टेड **Subsystems** (`जो मुख्य अनुभव देते हैं`) को मानता है, और IIT के Exclusion Postulate से बचता है।',
+          'TICL सारी चेतना को बिना किसी कॉर्टिकल भागीदारी के एककोशिकीय लिपिड झिल्लियों तक सीमित कर देता है।',
+          'TICL समय के एकीकरण को पूरी तरह नकारता है और चेतना को समयहीन स्थिर स्नैपशॉट मानता है।',
+          'TICL phenomenal consciousness को केवल Broca क्षेत्र द्वारा बोले गए वाक्यों के बराबर मानता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Option A** nails **Winters’s (2021)** innovation: unlike IIT’s rigid Exclusion Axiom (`which allows only one winning maximal Φ complex`), **TICL** models **one overarching unified System** (`background field`) housing **nested Subsystems** (`whose Temporally-Integrated Causality spikes above the System baseline as salient contents`).',
         teachingTakeaway:
           '**TICL (`Winters 2021`) = Unified System (`background`) + Elevated Nested Subsystems (`salient objects`) across time.**',
+        explanationHi:
+          'सही जवाब (A) है। IIT का Exclusion Axiom एक समय में केवल एक ही अधिकतम `Φ` कॉम्प्लेक्स को चेतन मानता है, जबकि TICL एक बड़े पृष्ठभूमि System के अंदर कई नेस्टेड Subsystems को जगह देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'CBC Theory Swap',
@@ -1238,17 +1403,26 @@ const suite: CourseStudySuite = {
         topic: 'Jones (2019) vs. Tye (2021): Intrinsic Neuroelectrical Qualia vs. Transparent Externalism',
         sourceAnchor: 'Mostyn Jones (2019), JCS 26; Michael Tye (2021), SEP "Qualia"',
         stem: 'Evaluate the following **Assertion `[A]`** and **Reason `[R]`** comparing **Mostyn Jones (2019)** and **Michael Tye (2021)**:\n\n**[A]** **Mostyn Jones (2019)** and **Michael Tye (2021)** agree on how to locate perceptual qualia inside physical reality.\n**[R]** **Jones (2019)** identifies perceptual qualia with **intrinsic localized neuroelectrical states inside cortex**, whereas **Tye’s (2021)** transparent representationalism typically identifies sensory qualities with **represented external worldly properties**.',
+        stemHi: '**Mostyn Jones (`2019`)** और **Michael Tye (`2021`)** की तुलना करने वाले Assertion `[A]` और Reason `[R]` का मूल्यांकन करें:\n**[A]** Mostyn Jones और Michael Tye इस बात पर सहमत हैं कि भौतिक वास्तविकता में perceptual qualia कहां स्थित हैं।\n**[R]** Jones (`2019`) qualia को **कॉर्टेक्स के भीतर आंतरिक स्थानीय neuroelectrical अवस्थाओं** से जोड़ते हैं, जबकि Tye (`2021`) का पारदर्शी representationalism संवेदी गुणों को **बाहरी दुनिया के दर्शाए गए गुणों** से जोड़ता है।',
         options: [
           'Both [A] and [R] are true, and [R] explains [A].',
           '[A] is false, because [R] states a fundamental opposition between intrinsic neuroelectrical identity (`Jones`) and transparent externalist representationalism (`Tye`).',
           '[A] is true, and [R] is false because Michael Tye (2021) rejects all forms of representationalism.',
           'Both [A] and [R] are false because neither author discusses perceptual qualia.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की व्याख्या करता है।',
+          '[A] गलत है, क्योंकि [R] आंतरिक neuroelectrical पहचान (`Jones`) और बाहरी representationalism (`Tye`) के बीच सीधा विरोध बताता है।',
+          '[A] सही है और [R] गलत है क्योंकि Michael Tye हर तरह के representationalism को नकारते हैं।',
+          '[A] और [R] दोनों गलत हैं क्योंकि दोनों में से कोई भी qualia पर चर्चा नहीं करता।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Option B** accurately flags the contradiction: `[A]` is **false** precisely because **Jones (2019)** locates qualia inside **intrinsic neuroelectrical cortical physics**, directly opposing **Tye’s (2021)** externalist representationalist account of transparent worldly properties (`[R]`).',
         teachingTakeaway:
           '**Jones (2019) = Intrinsic cortical neuroelectrical qualia (`anti-computational`); Tye (2021) = Transparent representational properties.**',
+        explanationHi:
+          'सही जवाब (B) है। Jones और Tye बिल्कुल विपरीत ध्रुवों पर हैं: Jones qualia को कॉर्टेक्स के भीतर स्थानीय विद्युत अवस्था मानते हैं, जबकि Tye उन्हें बाहरी वस्तुओं के गुण मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'False Agreement Assumption',
@@ -1275,17 +1449,26 @@ const suite: CourseStudySuite = {
         topic: 'Physical & Geometric Constraints on Phenomenality (`Pang et al. 2023`; `Prentner 2019`; `Winters 2021`)',
         sourceAnchor: 'Winters (2021); Pang et al. (2023), Nature; Prentner (2019), Consciousness & Cognition',
         stem: 'Consider how **Unit 3 (`Topic 3: Phenomenality and constraints of physicality`)** integrates **Winters (2021)** with Suggested Readings **Pang et al. (2023)** and **Prentner (2019)**:\n\nI. **Pang et al. (2023)** demonstrate that **physical cortical geometry** constrains large-scale brain wave dynamics more powerfully than purely abstract long-range connectome wiring.\nII. **Prentner (2019)** argues that conscious experience exhibits **topologically structured phenomenal spaces** constraining how physical states map to qualia.\nIII. **Winters’s (2021) TICL** connects spatiotemporal causal geometry inside physical brain regions directly to the foreground/background structure of phenomenal consciousness.\n\nWhich statements are **TRUE**?',
+        stemHi: 'विचार करें कि Unit 3 में **Winters (`2021`)** को **Pang et al. (`2023`)** और **Prentner (`2019`)** के साथ कैसे जोड़ा गया है:\nI. **Pang et al. (`2023`)** दिखाते हैं कि **भौतिक कॉर्टिकल ज्यामिति** केवल अमूर्त कनेक्टोम वायरिंग से ज्यादा शक्तिशाली ढंग से दिमाग की तरंगों को नियंत्रित करती है।\nII. **Prentner (`2019`)** का तर्क है कि चेतन अनुभव में **topologically structured phenomenal spaces** होते हैं जो भौतिक अवस्थाओं से qualia के जुड़ाव को सीमित करते हैं।\nIII. **Winters (`2021`) का TICL** दिमाग के भौतिक क्षेत्रों की स्थान-काल कारण ज्यामिति को सीधे चेतना की पृष्ठभूमि/अग्रभूमि संरचना से जोड़ता है।\nकौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'II and III only',
           'I, II, and III',
           'I only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III',
+          'केवल I',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Option C (`I, II, and III`)** synthesizes Unit 3’s physicality constraints seamlessly: **Pang et al. (2023)** reveal geometric wave constraints on brain function (`I`), **Prentner (2019)** formalizes topologically structured phenomenal spaces (`II`), and **Winters (2021)** grounds foreground/background phenomenology in spatiotemporal causal geometry (`III`).',
         teachingTakeaway:
           '**Unit 3 Physical Constraints:** **Cortical geometry (`Pang et al. 2023`) + Phenomenal topology (`Prentner 2019`) + TICL causal geometry (`Winters 2021`)** refute unconstrained substrate-blind functionalism.',
+        explanationHi:
+          'सही जवाब (C) है। ये तीनों मिलकर दिखाते हैं कि चेतना अमूर्त सॉफ्टवेयर नहीं है, बल्कि दिमाग की भौतिक ज्यामिति (`Pang`), अनुभव की टोपोलॉजी (`Prentner`) और स्थान-काल कारणता (`TICL`) से बंधी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omission of Winters (2021)',
@@ -1316,17 +1499,26 @@ const suite: CourseStudySuite = {
         topic: 'Antti Revonsuo (1999): Binding vs. Phenomenal Unity & World-Simulation',
         sourceAnchor: 'Revonsuo (1999), Consciousness and Cognition 8(2): 173–185',
         stem: 'In **Antti Revonsuo’s (1999)** *“Binding and the Phenomenal Unity of Consciousness”*, why does solving **40 Hz neural synchronization (`neural binding`)** fail by itself to explain **phenomenal unity**?',
+        stemHi: '**Antti Revonsuo (`1999`)** के *’Binding and the Phenomenal Unity of Consciousness’* में केवल **40 Hz न्यूरल सिंक्रोनाइजेशन (`neural binding`)** को हल कर लेना **phenomenal unity** को समझाने में क्यों असफल रहता है?',
         options: [
           'Because 40 Hz oscillations occur exclusively in dead inorganic silicon microprocessors.',
           'Because phenomenal unity happens only when a human subject speaks grammatically aloud.',
           'Because **neural binding** explains computational feature-tagging (`even unconsciously`), whereas **phenomenal unity** requires explaining how an integrated, egocentric **world-simulation** (`vividly seen in dreaming`) arises experientially.',
           'Because color, motion, and auditory features are already processed inside one tiny single neuron without distributed cortical areas.',
         ],
+        optionsHi: [
+          'क्योंकि 40 Hz दोलन केवल बेजान सिलिकॉन माइक्रोप्रोसेसरों में होते हैं।',
+          'क्योंकि phenomenal unity तभी होती है जब इंसान जोर से व्याकरणिक भाषा बोलता है।',
+          'क्योंकि **neural binding** केवल कार्यात्मक फीचर-टैगिंग समझाती है (`जो अचेतन भी हो सकती है`), जबकि **phenomenal unity** को यह समझाना होगा कि एक एकीकृत, आत्मकेंद्रित **world-simulation** (`जो सपनों में साफ दिखता है`) अनुभव के रूप में कैसे बनता है।',
+          'क्योंकि रंग, गति और ध्वनि पहले से ही एक छोटे से न्यूरॉन के अंदर प्रोसेस होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Option C** states **Revonsuo’s (1999)** central warning: **neural/functional binding** (`synchronizing distributed features computationally`) is neither identical with nor sufficient for **phenomenal unity**—consciousness operates as an evolved **biological world-simulation** whose experiential unity requires its own explanation.',
         teachingTakeaway:
           '**Revonsuo (1999):** **Neural binding (`synchrony`) ≠ Phenomenal unity (`integrated biological world-simulation`).**',
+        explanationHi:
+          'सही जवाब (C) है। Revonsuo (`1999`) साफ करते हैं कि न्यूरल सिंक्रोनाइजेशन तो बिना चेतना के भी हो सकता है; असली पहेली यह है कि दिमाग एक पूरा एकीकृत **world-simulation** कैसे रचता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Biological Fact Inversion',
@@ -1353,17 +1545,26 @@ const suite: CourseStudySuite = {
         topic: 'The Boundary Problem (`Gómez-Emilsson & Percy 2023`; `Fekete et al. 2016`)',
         sourceAnchor: 'Gómez-Emilsson & Percy (2023), Frontiers in Human Neuroscience 17: 1233119',
         stem: 'What is **“The Boundary Problem”** identified by **Gómez-Emilsson & Percy (2023)** (and **Fekete, Van Leeuwen & Edelman 2016**) as the overlooked cousin of the Binding Problem?',
+        stemHi: '**Gómez-Emilsson & Percy (`2023`)** (और **Fekete, Van Leeuwen & Edelman 2016**) द्वारा पहचानी गई **’The Boundary Problem’** क्या है?',
         options: [
           'The inability of retinal rods to distinguish bright blue from dark green under low moonlight.',
           'The grammatical puzzle of deciding where English words end inside unspaced continuous speech.',
           'The economic cost of building physical laboratory shields against cosmic background radiation.',
           'The puzzle of explaining why phenomenal unity closes off cleanly at **one whole organism’s brain** rather than fracturing into conscious sub-modules (`subsystems`) or fusing across interacting individuals (`hives`).',
         ],
+        optionsHi: [
+          'कम चांदनी में रेटिना की छड़ों द्वारा चमकीले नीले और गहरे हरे रंग में अंतर न कर पाना।',
+          'बिना स्पेस वाले लगातार भाषण में यह तय करने की व्याकरणिक पहेली कि अंग्रेजी शब्द कहां खत्म होते हैं।',
+          'कॉस्मिक बैकग्राउंड रेडिएशन के खिलाफ प्रयोगशाला शील्ड बनाने की आर्थिक लागत।',
+          'यह समझाने की पहेली कि phenomenal unity **एक पूरे जीव के दिमाग** पर साफ-साफ बंद क्यों हो जाती है, न कि चेतन उप-मॉड्यूलों में टूटती है और न ही कई व्यक्तियों के बीच मिल जाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Option D** precisely defines **The Boundary Problem**: binding theories explain how features stick together *inside* a mind, yet struggle without principled **topological boundaries** (`like closed EM field contours`) to explain why consciousness neither splinters into isolated sub-networks nor merges into social hives (`System, Subsystem, Hive`).',
         teachingTakeaway:
           '**Binding = Why parts unite; Boundary = Why unified experience stops cleanly at one mind’s borders (`neither sub-minds nor hives`)!**',
+        explanationHi:
+          'सही जवाब (D) है। Binding यह बताती है कि हिस्से अंदर कैसे जुड़ते हैं, लेकिन Boundary Problem यह पूछता है कि जुड़ाव की सीमा ठीक एक व्यक्ति के दिमाग पर आकर क्यों रुकती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Color-Vision Reduction',
@@ -1390,17 +1591,26 @@ const suite: CourseStudySuite = {
         topic: 'Jeremy I. Skipper (2022): Distributed Neurobiology of Language and Consciousness',
         sourceAnchor: 'Skipper (2022), Neuroscience & Biobehavioral Reviews 140: 104772',
         stem: 'In **Jeremy I. Skipper’s (2022)** *“A Voice Without a Mouth No More: The Neurobiology of Language and Consciousness”*, what classical model does he dismantle, and what replaces it?',
+        stemHi: '**Jeremy I. Skipper (`2022`)** के *’A Voice Without a Mouth No More’* में वे किस क्लासिकल मॉडल को तोड़ते हैं और उसकी जगह क्या रखते हैं?',
         options: [
           'He dismantles whole-brain predictive processing and argues consciousness resides inside a lone non-biological larynx chip.',
           'He dismantles phenomenal consciousness completely, proving human beings are purely unconscious linguistic behaviorists.',
           'He dismantles cellular biology (`CBC`) and proves language consists exclusively of 40 Hz visual gamma spikes in V1.',
           'He dismantles isolated **Broca/Wernicke modular “voice without a mouth” models**, showing language and conscious awareness interface through **distributed, predictive whole-brain sensorimotor networks**.',
         ],
+        optionsHi: [
+          'वे पूरे दिमाग की predictive processing को तोड़ते हैं और चेतना को एक अकेले गैर-जैविक कंठ चिप के अंदर रखते हैं।',
+          'वे phenomenal consciousness को पूरी तरह खत्म कर देते हैं और साबित करते हैं कि मनुष्य शुद्ध अचेतन व्यवहारवादी हैं।',
+          'वे कोशिकीय जीवविज्ञान (`CBC`) को तोड़ते हैं और साबित करते हैं कि भाषा में केवल V1 के 40 Hz गामा स्पाइक्स होते हैं।',
+          'वे अलग-थलग **Broca/Wernicke मॉड्यूलर ’voice without a mouth’ मॉडल** को तोड़ते हैं और दिखाते हैं कि भाषा और चेतना **पूरे दिमाग में फैले predictive sensorimotor नेटवर्क** से जुड़ते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Option D** captures **Skipper’s (2022)** core thesis: classical textbook isolation (`“voice without a mouth”` trapped inside left peri-Sylvian modules) fails empirically; instead, **predictive sensorimotor language loops span the whole brain**, dynamically organizing conscious experience without reducing non-verbal sentience to grammar.',
         teachingTakeaway:
           '**Skipper (2022):** **No isolated Broca narrator (`“voice without a mouth”`)**—language–consciousness coupling operates via **distributed predictive sensorimotor networks**.',
+        explanationHi:
+          'सही जवाब (D) है। Skipper (`2022`) दिखाते हैं कि भाषा दिमाग के किसी एक छोटे से बंद डिब्बे में नहीं रहती, बल्कि पूरे दिमाग के गतिशील संवेदी-मोटर नेटवर्क के जरिए चेतना से जुड़ी होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Thesis',
@@ -1427,17 +1637,26 @@ const suite: CourseStudySuite = {
         topic: 'Chalmers (2016) & Mendelovici (2019): Combination Problem Across Traditions',
         sourceAnchor: 'Chalmers (2016), OUP; Mendelovici (2019), Routledge Handbook of Panpsychism',
         stem: 'Evaluate the following **Assertion `[A]`** and **Reason `[R]`** regarding **Chalmers (2016)** and **Mendelovici (2019)**:\n\n**[A]** **The Combination Problem** (`how micro-elements fuse into one unified macro-consciousness`) poses a structural challenge not merely for panpsychism, but for physicalist and neuro-computational binding theories as well.\n**[R]** Just as panpsychism struggles to explain **subject-summing** (`how micro-subjects compose one macro-subject`), physicalist theories must explain **how discrete neurons or functional modules combine to yield a single bounded, smooth phenomenal whole (`Grain / Structure Combination`)**.',
+        stemHi: '**Chalmers (`2016`)** और **Mendelovici (`2019`)** के बारे में Assertion `[A]` और Reason `[R]` का मूल्यांकन करें:\n**[A]** **The Combination Problem** (`सूक्ष्म तत्व मिलकर एक एकीकृत बड़ी चेतना कैसे बनाते हैं`) न केवल panpsychism के लिए, बल्कि भौतिकवादी और न्यूरल-कम्प्यूटेशनल बाइंडिंग सिद्धांतों के लिए भी एक संरचनात्मक चुनौती है।\n**[R]** जैसे panpsychism को **subject-summing** समझाने में दिक्कत होती है, वैसे ही भौतिकवादी सिद्धांतों को भी यह समझाना होगा कि **अलग-अलग न्यूरॉन या मॉड्यूल मिलकर एक सहज, एकीकृत और सीमित अनुभवात्मक संपूर्ण (`Grain / Structure Combination`) कैसे बनाते हैं**।',
         options: [
           'Both [A] and [R] are true, and [R] IS the exact explanatory ground for [A].',
           'Both [A] and [R] are true, and [R] is NOT the explanation of [A].',
           '[A] is true, but [R] is false because physicalist neurons have zero grain or structural mismatch with smooth visual space.',
           '[A] is false, because Chalmers (2016) proved panpsychism alone faces combination puzzles while standard physicalism solved binding completely.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] का बिल्कुल सटीक आधार है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि भौतिकवादी न्यूरॉन्स का सहज दृश्य स्थान के साथ कोई grain mismatch नहीं होता।',
+          '[A] गलत है, क्योंकि Chalmers (2016) ने साबित किया कि केवल panpsychism में ही संयोजन की समस्या है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Option A** directly captures **Chalmers (2016)** and **Angela Mendelovici (2019, *“Panpsychism’s combination problem is a problem for everyone”*)**: **subject, quality, and grain/structural combination (`[R]`)** confront *any* compositional theory trying to build unified macro-phenomenology out of micro-constituents (`[A]`).',
         teachingTakeaway:
           '**Mendelovici (2019) & Chalmers (2016):** **Combination (`Subject + Quality + Grain`) is “a problem for everyone”**, unifying Unit 4’s binding & boundary debates.',
+        explanationHi:
+          'सही जवाब (A) है। Mendelovici (`2019`) इसे ’a problem for everyone’ कहती हैं क्योंकि अलग-अलग भौतिक टुकड़ों से एक सहज एकीकृत अनुभव बनने की पहेली दोनों तरफ बराबर खड़ी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Broken Bridge Fallacy',
@@ -1464,17 +1683,26 @@ const suite: CourseStudySuite = {
         topic: 'Neural Binding vs. Phenomenal Unity & Boundary Individuation',
         sourceAnchor: 'Revonsuo (1999); Gómez-Emilsson & Percy (2023); Skipper (2022)',
         stem: 'Let `NB(x)` mean *“system `x` executes temporal neural feature-binding (`e.g. 40 Hz synchrony`)”*, `PU(x)` mean *“system `x` realizes bounded phenomenal unity (`world-simulation`)”*, and `L(x)` mean *“system `x` possesses human natural-language grammar”*. Which conjunction best reflects the **Unit 4 consensus (`Revonsuo 1999; Skipper 2022; Gómez-Emilsson & Percy 2023`)**?',
+        stemHi: 'मान लें `NB(x)` = ’सिस्टम `x` अस्थायी न्यूरल फीचर-बाइंडिंग (`जैसे 40 Hz synchrony`) करता है’, `PU(x)` = ’सिस्टम `x` में सीमित phenomenal unity (`world-simulation`) है’, और `L(x)` = ’सिस्टम `x` के पास मानव भाषा का व्याकरण है’। **Unit 4 की सहमति (`Revonsuo 1999; Skipper 2022; Gómez-Emilsson & Percy 2023`)** को कौन-सा संयुग्मन सबसे सही दिखाता है?',
         options: [
           '`∀x (NB(x) ↔ PU(x)) ∧ ∀x (PU(x) → L(x))` — neural binding is identical to phenomenal unity, and all phenomenal unity requires human language.',
           '`¬∀x (NB(x) → PU(x)) ∧ ∃x (PU(x) ∧ ¬L(x))` — neural binding alone does not suffice for phenomenal unity (`Revonsuo`), and bounded phenomenal unity can exist without natural-language grammar (`Skipper / Klein & Barron`).',
           '`∀x (PU(x) → ¬NB(x)) ∧ ∀x (L(x) ↔ NB(x))` — phenomenal unity forbids neural binding, and language is identical to 40 Hz synchrony.',
           '`□∀x (L(x) → ¬PU(x))` — possessing distributed language networks destroys all conscious unity.',
         ],
+        optionsHi: [
+          '`∀x (NB(x) ↔ PU(x)) ∧ ∀x (PU(x) → L(x))` — न्यूरल बाइंडिंग ही phenomenal unity है, और इसके लिए मानव भाषा जरूरी है।',
+          '`¬∀x (NB(x) → PU(x)) ∧ ∃x (PU(x) ∧ ¬L(x))` — अकेली न्यूरल बाइंडिंग phenomenal unity के लिए काफी नहीं है (`Revonsuo`), और बिना भाषा के भी सीमित phenomenal unity हो सकती है (`Skipper / Klein & Barron`)।',
+          '`∀x (PU(x) → ¬NB(x)) ∧ ∀x (L(x) ↔ NB(x))` — phenomenal unity न्यूरल बाइंडिंग को रोकती है, और भाषा 40 Hz सिंक्रोनी है।',
+          '`□∀x (L(x) → ¬PU(x))` — वितरित भाषा नेटवर्क होने से सारी चेतन एकता नष्ट हो जाती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Option B** accurately encodes both core **Unit 4** theorems: *(1)* `¬∀x (NB(x) → PU(x))` captures **Revonsuo (1999)** (`neural binding can occur unconsciously and fails to explain phenomenal world-simulation unity`); *(2)* `∃x (PU(x) ∧ ¬L(x))` captures **Skipper (2022)** (`and Unit 1’s Klein & Barron 2025`): non-verbal animals/infants enjoy unified consciousness even while human language deeply restructures it.',
         teachingTakeaway:
           '**Unit 4 Formal Core:** **Neural Binding ≠ Sufficient for Phenomenal Unity (`Revonsuo`)**, and **Phenomenal Unity does NOT require Natural Language (`Skipper / Basal Consciousness`)**.',
+        explanationHi:
+          'सही जवाब (B) है। Unit 4 के दोनों मुख्य निष्कर्ष यही हैं: न्यूरल बाइंडिंग से अपने आप phenomenal unity साबित नहीं होती (`¬∀x(NB→PU)`), और बिना मानव भाषा वाले जीवों में भी चेतन एकता हो सकती है (`∃x(PU∧¬L)`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Double Reduction Trap',
@@ -1502,6 +1730,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Contemporary Theories & Evolutionary Roles',
         instruction: 'Match each **Unit 1 theorist or framework** (`Column A`) to its **core explanatory signature** (`Column B`).',
+        instructionHi:
+          'Column A के प्रत्येक Unit 1 सिद्धांतकार या ढांचे को Column B में उसकी मुख्य व्याख्यात्मक पहचान से मिलाएं।',
         columnAHeader: 'Theorist / Framework',
         columnBHeader: 'Explanatory Signature',
         pairs: [
@@ -1510,30 +1740,40 @@ const suite: CourseStudySuite = {
             left: 'Seth & Bayne (2022) — GNWT vs. IIT',
             right: 'Contrasts fronto-parietal global broadcast (`Access`) against maximally irreducible intrinsic cause–effect structure (`Φ`, posterior hot-zones)',
             rationale: 'Anchors **Seth & Bayne’s (2022)** taxonomy across the leading neuroscientific frameworks.',
+            rationaleHi:
+              '**Seth & Bayne (`2022`) — GNWT बनाम IIT** फ्रंटो-पैरिएटल ग्लोबल ब्रॉडकास्ट (`Access`) की तुलना आंतरिक कारण-प्रभाव संरचना (`Φ`, पिछले हिस्से) से करते हैं।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Fitch, Allen & Roskies (2025)',
             right: 'Rejects epiphenomenalism by tracking conserved metabolic costs to serial broadcast, credit assignment, and adaptive learning',
             rationale: 'Frames the **evolutionary functions** of consciousness in *Phil. Trans. R. Soc. B* (`2025`).',
+            rationaleHi:
+              '**Fitch, Allen & Roskies (`2025`)** उच्च ऊर्जा खर्च और क्रमिक ब्रॉडकास्ट व क्रेडिट असाइनमेंट के जरिए *epiphenomenalism* को खारिज करते हैं।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Klein & Barron (2025) — Phenomenal Interface',
             right: 'Models basal consciousness in mobile animals as a shared value currency generating an egocentric action-selection perspective',
             rationale: 'Explains why spatial, goal-directed organisms (`even insects`) need a unified **Phenomenal Interface**.',
+            rationaleHi:
+              '**Klein & Barron (`2025`)** चलते-फिरते जानवरों में बुनियादी चेतना को एक्शन-सेलेक्शन के लिए एक साझा मूल्य-मुद्रा वाले *Phenomenal Interface* के रूप में देखते हैं।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Hunt & Schooler (2019) — Resonance Theory',
             right: 'Uses phase-locked shared resonance across coupled oscillators to tackle “the easy part of the hard problem”',
             rationale: 'Identifies **oscillatory synchronization** as the physical bridge driving hierarchical combination.',
+            rationaleHi:
+              '**Hunt & Schooler (`2019`)** दोलकों के बीच फेज-लॉक *shared resonance* के जरिए ’the easy part of the hard problem’ को हल करते हैं।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Block’s P- vs. A-Consciousness Split',
             right: 'Separates felt subjective “what-it-is-likeness” (`Phenomenal`) from availability for reasoning and verbal report (`Access`)',
             rationale: 'Essential distinction previewed in **Course Objective 1** and **Seth & Bayne (2022)**.',
+            rationaleHi:
+              '**Block का P- बनाम A-Consciousness भेद** महसूस किए जाने वाले अनुभव (`Phenomenal`) को तर्क व बोलने की उपलब्धता (`Access`) से अलग करता है।',
           },
         ],
       },
@@ -1543,6 +1783,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Biologically Informed Substrates & AI Debate',
         instruction: 'Match each **Unit 2 concept or thinker** (`Column A`) to its **biological thesis** (`Column B`).',
+        instructionHi:
+          'Column A की प्रत्येक Unit 2 अवधारणा या विचारक को Column B में उसके जैविक सिद्धांत से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Biological / Philosophical Thesis',
         pairs: [
@@ -1551,30 +1793,40 @@ const suite: CourseStudySuite = {
             left: 'Johnjoe McFadden (2023) — CEMI',
             right: 'Consciousness is the brain’s endogenous EM field integrating distributed spikes and feeding back via ephaptic coupling',
             rationale: 'Explains **unity** and **why EM-shielded digital computers lack conscious integration**.',
+            rationaleHi:
+              '**Johnjoe McFadden (`2023`) — CEMI** कहता है कि चेतना दिमाग का EM फील्ड है जो संकेतों को जोड़कर *ephaptic coupling* से वापस असर डालता है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Reber & Baluška (2021) — CBC',
             right: 'Basal sentience co-evolved with living prokaryotic cells via excitable lipid membranes and cytoskeletal networks',
             rationale: 'Establishes **biopsychism** (`sentience = cellular life`, opposing both panpsychism and neuro-chauvinism).',
+            rationaleHi:
+              '**Reber & Baluška (`2021`) — CBC** दिखाते हैं कि बुनियादी संवेदनशीलता जीवित प्रोकैरियोटिक कोशिकाओं की झिल्ली और साइटोस्केलेटन के साथ ही शुरू हुई।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Ned Block (2025) — “Meat Realism”',
             right: 'Subcomputational biological/electrochemical properties—not abstract algorithmic roles alone—may be necessary for phenomenal consciousness',
             rationale: 'Challenges **Computational Functionalism** in *“Can only meat machines be conscious?”* (`2025`).',
+            rationaleHi:
+              '**Ned Block (`2025`) — ’Meat Realism’** मानता है कि अमूर्त एल्गोरिदम नहीं बल्कि subcomputational जैविक/इलेक्ट्रोकेमिकल गुण चेतना के लिए जरूरी हो सकते हैं।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Anil K. Seth (2025) — Biological Naturalism',
             right: 'Grounds consciousness in living autopoietic self-maintenance and interoceptive active inference rather than silicon mimicry',
             rationale: 'Reinforces **Block (2025)** from *BBS* (`Suggested Reading 11`), warning against anthropomorphizing LLMs.',
+            rationaleHi:
+              '**Anil K. Seth (`2025`) — Biological Naturalism** चेतना को सिलिकॉन नकल के बजाय जीवित *autopoietic* आत्म-रक्षा और *interoceptive active inference* में रखता है।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Computational Functionalism',
             right: 'Substrate-neutral thesis that implementing the right software architecture guarantees consciousness regardless of silicon vs. carbon',
             rationale: 'The primary target critiqued across **McFadden (2023)**, **Block (2025)**, and **Seth (2025)**.',
+            rationaleHi:
+              '**Computational Functionalism** वह माध्यम-निरपेक्ष सिद्धांत है कि सही सॉफ्टवेयर चलाने से सिलिकॉन या कार्बन की परवाह किए बिना चेतना आ जाती है।',
           },
         ],
       },
@@ -1584,6 +1836,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Phenomenality, Qualia & Physical Geometry',
         instruction: 'Match each **Unit 3 construct** (`Column A`) to its **phenomenological or neurophysical role** (`Column B`).',
+        instructionHi:
+          'Column A की प्रत्येक Unit 3 अवधारणा को Column B में उसकी अनुभवजन्य या न्यूरल भूमिका से मिलाएं।',
         columnAHeader: 'Unit 3 Construct',
         columnBHeader: 'Explanatory Role',
         pairs: [
@@ -1592,30 +1846,40 @@ const suite: CourseStudySuite = {
             left: 'Humphrey (2025) — Ipsundrum',
             right: 'Evolved internalized sensory-evaluative feedback loop creating qualitative glow, “thick time”, and personal mattering',
             rationale: 'Separates felt **phenomenal sensation** from blind information-routing seen in **blindsight**.',
+            rationaleHi:
+              '**Humphrey (`2025`) — Ipsundrum** एक विकसित संवेदी-मूल्यांकन फीडबैक लूप है जो अनुभव को चमक, ’thick time’ और व्यक्तिगत महत्व देता है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Mostyn Jones (2019) — Neuroelectrical Identity',
             right: 'Cortical microstimulation and unconscious cerebellar complexity show qualia track localized neuroelectrical fields, not computation',
             rationale: 'Mounts an empirical double-dissociation argument against **computational qualia**. ',
+            rationaleHi:
+              '**Mostyn Jones (`2019`)** कॉर्टिकल माइक्रोस्टिम्यूलेशन और अचेतन सेरिबेलम के जरिए दिखाते हैं कि qualia गणना नहीं बल्कि स्थानीय neuroelectrical फील्ड हैं।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Winters (2021) — TICL System/Subsystems',
             right: 'Unified overarching neural System (`background`) housing nested high-causality Subsystems (`salient contents`) integrated over time',
             rationale: 'Reconciles **IIT** and **GNWT** with lived foreground–background phenomenology.',
+            rationaleHi:
+              '**Winters (`2021`) — TICL** एक बड़े एकीकृत न्यूरल System (पृष्ठभूमि) के भीतर समय के साथ जुड़े नेस्टेड Subsystems (मुख्य अनुभव) को रखता है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Michael Tye (2021) — Transparent Qualia',
             right: 'Representationalist externalism identifying sensory qualities with represented surface properties rather than inner cortical glow',
             rationale: 'Provides the sharp foil contrasting **Jones’s (2019)** intrinsic neuroelectrical realism.',
+            rationaleHi:
+              '**Michael Tye (`2021`) — Transparent Qualia** संवेदी गुणों को भीतरी कॉर्टिकल चमक के बजाय बाहरी दर्शाए गए सतही गुणों से जोड़ते हैं।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Pang et al. (2023) & Prentner (2019)',
             right: 'Physical cortical wave geometry and topological space constraints governing brain dynamics and phenomenal manifolds',
             rationale: 'Anchors **Unit 3 Topic 3** (*Phenomenality and constraints of physicality*).',
+            rationaleHi:
+              '**Pang et al. (`2023`) & Prentner (`2019`)** दिखाते हैं कि कॉर्टिकल तरंग ज्यामिति और टोपोलॉजिकल स्पेस दिमाग की गतिशीलता और अनुभव को सीमित करते हैं।',
           },
         ],
       },
@@ -1625,6 +1889,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Binding, Boundaries & Language–Consciousness Interface',
         instruction: 'Match each **Unit 4 problem or theorist** (`Column A`) to its **diagnostic claim** (`Column B`).',
+        instructionHi:
+          'Column A की प्रत्येक Unit 4 समस्या या सिद्धांतकार को Column B में उसके मुख्य निष्कर्ष से मिलाएं।',
         columnAHeader: 'Unit 4 Problem / Theorist',
         columnBHeader: 'Diagnostic Claim',
         pairs: [
@@ -1633,30 +1899,40 @@ const suite: CourseStudySuite = {
             left: 'Antti Revonsuo (1999) — World-Simulation',
             right: 'Consciousness is a biological virtual-reality simulation whose phenomenal unity is not explained merely by 40 Hz neural binding',
             rationale: 'Separates **computational/neural binding** from **phenomenal unity** (`using REM dreaming as clear evidence`).',
+            rationaleHi:
+              '**Antti Revonsuo (`1999`)** चेतना को एक जैविक *world-simulation* मानते हैं जिसकी अनुभवात्मक एकता केवल 40 Hz न्यूरल बाइंडिंग से नहीं समझाई जा सकती।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Gómez-Emilsson & Percy (2023) — Boundary Problem',
             right: 'Closed EM field topology explains why unified experience ends cleanly at one skull without fragmenting or merging into hives',
             rationale: 'Applies **Maxwell field boundaries** to answer **Fekete et al.’s (2016)** *System, Subsystem, Hive* challenge.',
+            rationaleHi:
+              '**Gómez-Emilsson & Percy (`2023`)** बंद EM फील्ड टोपोलॉजी से समझाते हैं कि एकीकृत अनुभव एक ही खोपड़ी के भीतर बंद क्यों रहता है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Chalmers (2016) & Mendelovici (2019)',
             right: 'Subject-summing, quality-palette, and grain combination problems confront compositional theories across panpsychism and physicalism',
             rationale: 'Links panpsychism’s classic puzzle to general **structural combination** difficulties.',
+            rationaleHi:
+              '**Chalmers (`2016`) & Mendelovici (`2019`)** दिखाते हैं कि *subject, quality* और *grain combination* की समस्याएं panpsychism और भौतिकवाद दोनों के सामने हैं।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Jeremy I. Skipper (2022)',
             right: 'Rejects isolated Broca/Wernicke boxes; distributed predictive sensorimotor language networks sculpt unified human consciousness',
             rationale: 'Answers **“Does consciousness have a language?”** without reducing non-verbal sentience to syntax.',
+            rationaleHi:
+              '**Jeremy I. Skipper (`2022`)** अलग-थलग Broca/Wernicke बक्सों को नकारते हैं और पूरे दिमाग के predictive sensorimotor भाषा नेटवर्क को चेतना से जोड़ते हैं।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Mason (2021) — Expected Float Entropy',
             right: 'Formalizes model unity by minimizing discrepancy between internal relational parameters and sensory world structure',
             rationale: 'Connects **computational model unity** (`Suggested Reading 6`) to Revonsuo’s unified world-model.',
+            rationaleHi:
+              '**Mason (`2021`) — Expected Float Entropy** भीतरी संबंधपरक मापदंडों और बाहरी संवेदी ढांचे के बीच के अंतर को कम करके मॉडल एकता को समझाता है।',
           },
         ],
       },
@@ -1671,6 +1947,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Phenomenal Interface Theory (`Klein & Barron 2025`)** and show how it complements **Fitch, Allen & Roskies (2025)** in refuting **epiphenomenalism**.',
+        questionHi:
+          '**Phenomenal Interface Theory (`Klein & Barron 2025`)** को समझाएं और दिखाएं कि यह **epiphenomenalism** को खारिज करने में **Fitch, Allen & Roskies (`2025`)** की बात को कैसे पूरा करती है।',
         keyTermsToInclude: [
           'Epiphenomenalism vs. Evolutionary Function',
           'Multi-Objective Action Selection',
@@ -1685,6 +1963,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Phil. Trans. R. Soc. B* (`2025`), **W. T. Fitch, Colin Allen & Adina L. Roskies** challenge **epiphenomenalism**—the view that subjective consciousness is a causally inert byproduct—on rigorous evolutionary grounds: neural architectures supporting consciousness consume heavy metabolic energy and persist across diverse mobile lineages, implying they solve genuine adaptive problems such as **serial broadcasting** and **credit assignment** during learning.\n\n**Colin Klein & Andrew B. Barron (2025)** supply a concrete neurocomputational model of this evolutionary function in *“Phenomenal Interface Theory: A Model for Basal Consciousness.”* Free-moving animals equipped with spatial exteroception constantly face competing real-time imperatives (`avoid predator, seek nutrients, preserve homeostasis`). To arbitrate incompatible drives swiftly, the brain transforms diverse sensory, interoceptive, and stored value signals into **one unified common currency—a *Phenomenal Interface***. Crucially, structuring all incoming affordances around a single mobile agent’s action repertoire **intrinsically generates a first-person egocentric perspective and self/non-self boundary** (`predicting basal sentience even in compact insect connectomes`, cf. **Winding et al. 2023**). Together, both 2025 studies prove consciousness is an **active biological steering medium**, not an evolutionary ornament.',
+        simpleAnswerHi:
+          'सबसे पहले **Fitch, Allen & Roskies (`2025`)** का आधार रखें: चेतना से जुड़े दिमाग के हिस्से भारी ऊर्जा खर्च करते हैं और विकास में सुरक्षित रहे हैं, जिसका मतलब है कि वे कोई बेकार उपोत्पाद (epiphenomenon) नहीं बल्कि क्रमिक ब्रॉडकास्ट और सीखने में असली काम करते हैं। फिर **Klein & Barron (`2025`)** का **Phenomenal Interface** समझाएं: चलते-फिरते जीवों को एक साथ कई लक्ष्यों में से चुनने के लिए अलग-अलग इंद्रिय व आंतरिक संकेतों को एक साझा आत्मकेंद्रित मूल्य-मुद्रा में बदलना पड़ता है। इस तरह दोनों 2025 के पेपर मिलकर साबित करते हैं कि बुनियादी चेतना का सीधा कारण-प्रभाव और विकासवादी उपयोग है।',
         examinerNote:
           'Reward precise integration of **both** 2025 papers: metabolic/serial-broadcast rationale (`Fitch et al.`) + common-currency action-selection interface (`Klein & Barron`).',
         sourceAnchor: 'Fitch, Allen & Roskies (2025); Klein & Barron (2025), Phil. Trans. R. Soc. B 380',
@@ -1697,6 +1977,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Map the contemporary landscape of **Theories of Consciousness (`Seth & Bayne 2022`)**—comparing **GNWT, IIT, HOT, and Predictive Processing**—and explain why **Electromagnetic, Resonance (`Hunt & Schooler 2019`), and Cellular Basis** hypotheses expand Unit 1’s functional inquiry.',
+        questionHi:
+          '**Theories of Consciousness (`Seth & Bayne 2022`)** का मानचित्र खींचें—**GNWT, IIT, HOT, और Predictive Processing** की तुलना करते हुए—और बताएं कि **Electromagnetic, Resonance (`Hunt & Schooler 2019`), और Cellular Basis** परिकल्पनाएं Unit 1 की जांच को कैसे आगे बढ़ाती हैं।',
         keyTermsToInclude: [
           'Phenomenal (P-) vs. Access (A-) Consciousness',
           'GNWT (Global Ignition) vs. IIT (Intrinsic Φ)',
@@ -1711,6 +1993,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Theories of Consciousness”* (`Nature Reviews Neuroscience 2022`), **Anil K. Seth & Tim Bayne** clarify why contemporary consciousness science contains conflicting models: theorists target different explanatory dimensions—specifically **Phenomenal (`P-`) consciousness** (`felt qualitative character`), **Access (`A-`) consciousness** (`reportability and executive control`), and **Seth’s “Real Problem”** (`mapping neural structures onto experiential structures`).\n\n**1. The Four Mainstream Families (`Seth & Bayne 2022`):**\n- **Global Neuronal Workspace Theory (`GNWT`):** Identifies consciousness with non-linear fronto-parietal *ignition* broadcasting selected representations to cognitive consumers (`strong on A-consciousness`, challenged by phenomenal overflow).\n- **Integrated Information Theory (`IIT`):** Identifies consciousness directly with **maximally irreducible intrinsic cause–effect structure (`Φ`)**, favoring **posterior sensory hot-zones** (`strong on phenomenal unity`, challenged by computational intractability and high-`Φ` inert grids).\n- **Higher-Order Theories (`HOT`):** Hold that a first-order perception becomes conscious only when targeted by a meta-representation (`struggling with pre-linguistic infants and animals`).\n- **Re-entry & Predictive Processing (`RPT/PP`):** Link perceptual presence to recurrent cortical loops and precision-weighted active inference.\n\n**2. Why Unit 1 Expands to EM, Resonance, and Cellular Basis:**\nOrthodox **GNWT** and **HOT** remain largely **substrate-neutral computational frameworks**, leaving unresolved *how* physically distributed matter achieves instantaneous unity or why biological feeling began at all. Unit 1’s three topic headings point toward physicalized alternatives: **(a) Electromagnetic Theory** (`spatial field pooling across cortex`); **(b) Resonance Theory (`Hunt & Schooler 2019`)**, proposing **shared oscillatory phase-resonance** as the physical engine scaling micro-elements into macro-consciousness (*“the easy part of the hard problem”*); and **(c) Cellular Basis (`CBC`)**, rooting basal sentience inside living cellular membranes—setting up Unit 2’s biological reckoning.',
+        simpleAnswerHi:
+          '**Seth & Bayne (`2022`)** के मुख्य अक्षों (`P- बनाम A-consciousness`, `Hard बनाम Real Problem`) से शुरुआत करें और चारों प्रमुख सिद्धांतों (**GNWT, IIT, HOT, Predictive Processing**) का सार लिखें। खास तौर पर **GNWT** (`फ्रंटो-पैरिएटल ग्लोबल ब्रॉडकास्ट`) और **IIT** (`पिछला संवेदी कॉर्टेक्स व Φ`) के सीधे टकराव को स्पष्ट करें। इसके बाद Unit 1 के तीन वैकल्पिक भौतिक स्तंभ जोड़ें: **McFadden** का EM एकीकरण, **Hunt & Schooler (`2019`)** का फेज-लॉक *Shared Resonance* (`easy part of the hard problem`), और **Reber & Baluška** का कोशिकीय आधार (`CBC`), जो चर्चा को केवल कॉर्टिकल गणना से आगे जैविक और भौतिक स्तरों तक फैलाते हैं।',
         examinerNote:
           'Check accurate contrast of **GNWT (`frontal ignition`) vs. IIT (`posterior Φ`)**, plus clear linkage to **Hunt & Schooler (2019)** and **EM/CBC**.',
         sourceAnchor: 'Seth & Bayne (2022), Nature Reviews Neuroscience 23(7); Hunt & Schooler (2019)',
@@ -1723,6 +2007,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare **Reber & Baluška’s (2021) Cellular Basis of Consciousness (`CBC`)** with **Johnjoe McFadden’s (2023) CEMI Field Theory** on the question of *where biological consciousness begins and resides*.',
+        questionHi:
+          'इस सवाल पर **Reber & Baluška (`2021`) के Cellular Basis of Consciousness (`CBC`)** और **Johnjoe McFadden (`2023`) की CEMI Field Theory** की तुलना करें कि *जैविक चेतना कहां शुरू होती है और कहां रहती है*।',
         keyTermsToInclude: [
           'Cellular Basis of Consciousness (CBC) / Biopsychism',
           'Prokaryotic Excitable Membranes & Cytoskeleton',
@@ -1737,6 +2023,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **Arthur S. Reber & František Baluška (2021)** and **Johnjoe McFadden (2023)** argue that consciousness cannot be understood as disembodied digital software, yet they locate its biological anchor at distinct physical scales.\n\nUnder the **Cellular Basis of Consciousness (`CBC`)** (*“Cognition in Some Surprising Places”*, 2021), **Reber & Baluška** defend **biopsychism**: **basal sentience** (`primitive hedonic sensitivity to good and harmful environments`) co-evolved with the earliest **single prokaryotic cells**. Relying on **excitable lipid membranes**, ion gradients, and dynamic **cytoskeletal networks**, bacteria and unicellular eukaryotes display flexible learning and valuation—making multicellular animal brains evolved federations of already-sentient cells, while excluding abiotic rocks and silicon chips.\n\nBy contrast, **Johnjoe McFadden (2023)** (*“Consciousness: Matter or EMF?”*) targets **macroscopic conscious unity and rational agency**: discrete neuronal matter (`spikes traveling along insulated wires`) remains spatially fragmented; hence consciousness **is** the brain’s continuous **endogenous electromagnetic (`CEMI`) field**, which pools spike data at lightspeed and feeds back causally onto near-threshold neurons via **ephaptic coupling**. Thus, **CBC** roots **sentience** in living cellular boundaries, whereas **CEMI** explains **unified cortical cognition** via continuous EM fields.',
+        simpleAnswerHi:
+          'दोनों ही विचारक डिजिटल सॉफ्टवेयर के रूप में चेतना को नकारते हैं, पर इसके जैविक ठिकाने के पैमाने पर अलग हैं। **Reber & Baluška (`2021`)** **biopsychism** का बचाव करते हुए दिखाते हैं कि बुनियादी संवेदनशीलता पहली जीवित प्रोकैरियोटिक कोशिकाओं में उत्तेजनशील झिल्लियों और साइटोस्केलेटन से ही शुरू हो जाती है—हालांकि यह बेजान पत्थरों में नहीं होती। इसके उलट **McFadden (`2023`)** मानव एकीकृत चेतना को अलग-अलग न्यूरॉन्स में नहीं बल्कि दिमाग के समग्र **EM field** में रखते हैं, जो *ephaptic coupling* से व्यवहार को प्रभावित करता है।',
         examinerNote:
           'Ensure students distinguish **CBC’s biopsychism (`cells only, not rocks`)** cleanly from **McFadden’s physicalist EM field (`not dualism`)**.',
         sourceAnchor: 'Reber & Baluška (2021), BBRC 564; McFadden (2023), Frontiers in Human Neuroscience 16',
@@ -1749,6 +2037,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **“Can Machines Be Treated as Conscious?”** by synthesizing **Ned Block (2025)**, **Anil K. Seth (2025)**, **Johnjoe McFadden (2023)**, and **Reber & Baluška (2021)** against **Computational Functionalism**.',
+        questionHi:
+          '**Computational Functionalism** के खिलाफ **Ned Block (`2025`)**, **Anil K. Seth (`2025`)**, **Johnjoe McFadden (`2023`)**, और **Reber & Baluška (`2021`)** को जोड़ते हुए **’Can Machines Be Treated as Conscious?’** का आलोचनात्मक मूल्यांकन करें।',
         keyTermsToInclude: [
           'Computational Functionalism vs. Substrate Independence',
           'Subcomputational Biological Realism (“Meat Realism”, Block 2025)',
@@ -1766,6 +2056,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Defining Question of Contemporary Mind Science:** As large artificial neural networks increasingly mimic human conversation and **Global Workspace (`GNWT`)** routing, Unit 2 of **DSE 32** confronts a stark dilemma: **Can machines—specifically digital silicon AI—be genuinely conscious, or is consciousness rooted irreducibly in biological “meat”?** Synthesizing **Ned Block (2025)**, **Anil K. Seth (2025)**, **Johnjoe McFadden (2023)**, and **Reber & Baluška (2021)** mounts a formidable multi-layered challenge against naive **Computational Functionalism**.\n\n**2. Computational Functionalism and Its Intuition Pump:** **Computational Functionalism** asserts **substrate independence**: phenomenal consciousness depends purely on executing the right abstract informational transitions (`global broadcast, predictive error minimization, higher-order monitoring`), regardless of whether those transitions run on carbon neurons or silicon transistors. Its classic weapon—the **Fading/Dancing Qualia argument**—asks: if you replace each biological neuron one by one with a silicon circuit matching its input–output firing behavior, how could phenomenal glow drain away invisibly without altering speech or behavior?\n\n**3. Ned Block (2025) & Anil Seth (2025): Subcomputational Biological Realism:** In *“Can Only Meat Machines Be Conscious?”* (`Trends in Cognitive Sciences 2025`), **Ned Block** exposes why the functionalist inference moves far too fast. Functionalism assumes mental states sit cleanly at the abstract **computational level**—yet biological consciousness may depend essentially on **subcomputational biological realizers** (`continuous graded electrochemical potentials, diffuse neuromodulators, metabolic energy dynamics`) omitted in discrete software abstractions. Block stresses a sharp methodological tension: trusting abstract functional equivalence risks falsely attributing suffering to silicon chatbots (**false positives**), while trusting biological homology rightly prioritizes living animals.\n\n**Anil K. Seth (2025)** (*Behavioral and Brain Sciences*, *Suggested Reading*) reinforces Block through **Biological Naturalism**: drawing on **autopoiesis** (`living self-maintenance`) and **interoceptive active inference**, Seth insists consciousness evolved inside vulnerable, self-producing organisms striving to stay alive far from thermodynamic equilibrium. Just as simulating a thunderstorm digitally never wets the server rack, **simulating cognition in silicon does not instantiate living sentience**—warnings against cognitive anthropomorphism apply with full force to fluent LLMs.\n\n**4. Complementary Barriers from CEMI (`McFadden 2023`) and CBC (`Reber & Baluška 2021`):** Two further Unit 2 frameworks deepen this anti-silicon verdict:\n- **McFadden’s CEMI Objection (`2023`):** Digital silicon CPUs are **engineered precisely to shield wires against electromagnetic cross-talk**, keeping information fragmented in discrete gates. By contrast, cortical neurons splash into **one continuous endogenous EM field** (`which feeds back ephaptically onto firing`). Without field-level spatial unity, conventional digital AI lacks the physical integrator of consciousness.\n- **Reber & Baluška’s CBC Objection (`2021`):** If **basal sentience** co-evolved with living **prokaryotic excitable membranes and cytoskeletons** (`biopsychism`), then consciousness belongs strictly to **cellular life**—rendering abiotic silicon circuits fundamentally non-sentient.\n\n**5. Critical Evaluation & Nuanced Verdict:** Does **Biological Naturalism** collapse into dogmatic “carbon chauvinism”? Careful reading of **Block (2025)**, **Seth (2025)**, and **McFadden (2023)** shows otherwise. None claims magic resides inside carbon atoms *per se*; rather, they prove **standard discrete-gate digital computation (`software functionalism`) omits physical properties (`subcomputational electrochemistry, autopoietic metabolism, continuous EM topology`) that likely realize consciousness in biology**. Even if future **analog neuromorphic or EM-coupled hardware** could narrow that gap (`as McFadden and Seth cautiously entertain`), **current digital AI cannot responsibly be treated as phenomenally conscious**—making biological naturalism our sharpest safeguard against mistaking linguistic mimicry for subjective mind.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर की शुरुआत इस समकालीन दुविधा से करें कि क्या *GNWT* या *LLMs* जैसे दिखने वाले सिलिकॉन AI सचमुच चेतन हो सकते हैं। पहले भाग में **Computational Functionalism** (`सही सॉफ्टवेयर = चेतना`) का पक्ष रखें। दूसरे भाग में **Block (`2025`)** के *subcomputational biological realism* (’meat realism’) और **Seth (`2025`)** के जीवित *autopoietic* प्रकृतिवाद से दिखाएं कि सिमुलेशन असली जैविक अहसास नहीं है। तीसरे भाग में **McFadden (`2023`)** की EM-शील्डिंग सीमा और **Reber & Baluška (`2021`)** की कोशिकीय शर्त जोड़ें। अंत में *Fading Qualia* जैसी आपत्तियों और *neuromorphic* चिप्स की संभावना पर विचार करते हुए एक संतुलित निष्कर्ष दें।',
         examinerNote:
           'Top 20-mark essays integrate **all four thinkers (`Block 2025, Seth 2025, McFadden 2023, Reber & Baluška 2021`)**, address the **Fading Qualia counter-argument**, and distinguish **anti-software realism** from dogmatic carbon chauvinism.',
         sourceAnchor: 'Block (2025), TiCS; Seth (2025), BBS; McFadden (2023); Reber & Baluška (2021)',
@@ -1778,6 +2070,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Nicholas Humphrey’s (2025) *ipsundrum*** and **Mostyn Jones’s (2019) neuroelectrical qualia theory** as competing answers to *what makes experience phenomenally felt*.',
+        questionHi:
+          'इस सवाल के दो प्रतिस्पर्धी जवाबों के रूप में **Nicholas Humphrey (`2025`) के *ipsundrum*** और **Mostyn Jones (`2019`) के neuroelectrical qualia सिद्धांत** की तुलना करें कि *अनुभव को महसूस होने वाला (phenomenally felt) क्या बनाता है*।',
         keyTermsToInclude: [
           'Blindsight vs. Phenomenal Sensation',
           'Ipsundrum (Internalized Evaluative Loop)',
@@ -1792,6 +2086,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **Nicholas Humphrey (2025)** and **Mostyn Jones (2019)** reject equating phenomenal qualia with blind information-processing, yet locate phenomenality differently.\n\nIn *“Phenomenal Consciousness: Its Scope and Limits”* (`2025`), **Humphrey** highlights **blindsight** (`patients guiding behavior accurately without visual sensation`) to prove objective perception alone lacks subjective feel. Phenomenality emerges only when evolution folds bodily hedonic reactions inward into a self-sustaining **internal sensory-evaluative feedback loop—the *ipsundrum***—generating the sustained **“thick time”** of lived sensation and making survival **matter** personally to the organism.\n\nBy contrast, **Mostyn Jones (2019)** (*JCS 26*) argues through empirical neurophysiology (`direct cortical electrical microstimulation eliciting qualia vs. massive unconscious computation in cerebellum and blindsight`) that **perceptual qualia are strictly identical with localized neuroelectrical / EM states** inside sensory cortex. Where **Humphrey** explains phenomenality via **evolved self-affecting loop dynamics**, **Jones** grounds qualia directly in **intrinsic neuroelectrical physics**—both converging against pure digital computationalism.',
+        simpleAnswerHi:
+          'दोनों विचारक मानते हैं कि केवल सूचना प्रोसेसिंग से qualia नहीं बनते, लेकिन उनके कारण अलग बताते हैं। **Humphrey (`2025`)** **blindsight** के जरिए दिखाते हैं कि बिना अहसास के भी सूचना प्रोसेस हो सकती है, और वास्तविक संवेदना के लिए एक विकसित आंतरिक मूल्यांकन लूप (**ipsundrum**) जरूरी है जो ’thick time’ और व्यक्तिगत महत्व पैदा करता है। इसके मुकाबले **Jones (`2019`)** अचेतन सेरिबेलम गणना बनाम कॉर्टिकल विद्युत उत्तेजना के दोहरे अलगाव से दिखाते हैं कि qualia कोई फीडबैक फंक्शन नहीं बल्कि स्थानीय **neuroelectrical** भौतिक अवस्थाएं हैं।',
         examinerNote:
           'Look for accurate use of **ipsundrum / blindsight (`Humphrey`)** paired cleanly against **neuroelectrical identity / cerebellar dissociation (`Jones`)**.',
         sourceAnchor: 'Nicholas Humphrey (2025), Phil. Trans. R. Soc. B 380; Mostyn Jones (2019), JCS 26',
@@ -1804,6 +2100,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain how **Jonathan J. Winters’s (2021) Temporally-Integrated Causality Landscape (`TICL`)** reconciles **IIT and GNWT** with **phenomenal experience**, and link it to **physical geometric constraints (`Pang et al. 2023`; `Prentner 2019`)**.',
+        questionHi:
+          'समझाएं कि **Jonathan J. Winters (`2021`) का Temporally-Integrated Causality Landscape (`TICL`)** **IIT और GNWT** का **phenomenal experience** के साथ तालमेल कैसे बिठाता है, और इसे **भौतिक ज्यामितीय सीमाओं (`Pang et al. 2023`; `Prentner 2019`)** से जोड़ें।',
         keyTermsToInclude: [
           'TICL: System (Background) vs. Nested Subsystems (Contents)',
           'Temporally-Integrated Causality',
@@ -1818,6 +2116,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Temporally-Integrated Causality Landscape (`TICL`): Reconciling Neuroscientific Theories with the Phenomenology of Consciousness”* (`2021`), **Jonathan J. Winters** diagnoses a striking gap in mainstream neurophilosophy: **GNWT** explains large-scale reportability yet leaves qualitative texture vague, while **IIT**’s **Exclusion Postulate** restricts consciousness solely to a single highest-`Φ` core—struggling to capture how lived experience simultaneously presents **one unified panoramic background AND multiple distinct foreground objects**.\n\n**1. Core Mechanics of TICL (`Winters 2021`):**\nWinters replaces IIT’s single winning island with a **nested causal topography**:\n- **The System (`Unified Background`):** A large thalamocortical network whose internal causal integration across time (**Temporally-Integrated Causality [TIC]**) exceeds ambient baseline, establishing the continuous, bounded **conscious field** (`incorporating GNWT’s large-scale reach`).\n- **Nested Subsystems (`Salient Phenomenal Contents`):** Localized neural assemblies embedded *inside* the System whose internal TIC density rises sharply above the System’s mean—appearing experientially as **vivid foreground objects, sounds, and thoughts** (`capturing IIT’s intrinsic causal density without deleting nested subsets`).\n- **Temporal Integration:** Evaluating causal influence across **extended temporal windows** (`rather than timeless state-slices`) directly models the **flow and specious present** of lived phenomenology.\n\n**2. Physical & Geometric Constraints (`Unit 3 Topic 3`):**\n**TICL** aligns tightly with Suggested Readings on physical constraints: **Pang et al. (2023, *Nature*)** demonstrate empirically that the **physical spatial geometry of cortical folding** shapes whole-brain eigenmode wave activity more tightly than discrete long-range wiring graphs alone; similarly, **Robert Prentner (2019)** formalizes consciousness as **topologically structured phenomenal spaces**. Together, **Winters (2021)**, **Pang et al. (2023)**, and **Prentner (2019)** prove phenomenal structure is deeply constrained by **continuous spatiotemporal geometry inside physical brains**, challenging substrate-blind computational abstractions.',
+        simpleAnswerHi:
+          'पहले बताएं कि **GNWT** (सिर्फ पहुंच) और **IIT** (जिसका Exclusion Postulate नेस्टेड अनुभवों को बाहर कर देता है) के बीच का गतिरोध क्या है। फिर **Winters (`2021`)** का **TICL** समझाएं: इसमें एक बड़ा एकीकृत **System** शांत पृष्ठभूमि देता है, जिसके अंदर उच्च-कारणता वाले नेस्टेड **Subsystems** समय के साथ जुड़े मुख्य अनुभव बनाते हैं। अंत में इसे Unit 3 Topic 3 की भौतिक सीमाओं से जोड़ें—**Pang et al. (`2023`)** दिखाते हैं कि भौतिक कॉर्टिकल ज्यामिति दिमाग की तरंगों को तय करती है, और **Prentner (`2019`)** अनुभव के टोपोलॉजिकल ढांचे को स्पष्ट करते हैं।',
         examinerNote:
           'Reward sharp distinction between **IIT’s Exclusion Axiom** and **TICL’s System + Nested Subsystems** plus accurate integration of **Pang et al. (2023)** and **Prentner (2019)**.',
         sourceAnchor: 'Winters (2021), Frontiers in Human Neuroscience 15; Pang et al. (2023); Prentner (2019)',
@@ -1830,6 +2130,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does **Antti Revonsuo (1999)** argue that **solving neural binding (`e.g. gamma synchrony`) does not explain phenomenal unity**, and how does his **world-simulation metaphor** reframe the problem?',
+        questionHi:
+          '**Antti Revonsuo (`1999`)** यह क्यों कहते हैं कि **neural binding (`जैसे gamma synchrony`) को हल कर लेना phenomenal unity को नहीं समझाता**, और उनका **world-simulation रूपक** इस समस्या को कैसे नया रूप देता है?',
         keyTermsToInclude: [
           'Distributed Cortical Processing',
           'Neural / Functional Binding (40 Hz Synchrony)',
@@ -1844,6 +2146,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Binding and the Phenomenal Unity of Consciousness”* (`Consciousness and Cognition 1999`), **Antti Revonsuo** warns neuroscientists against conflating two fundamentally different problems triggered by **distributed cortical processing**.\n\nBecause visual color (`V4`), motion (`MT`), shape, and auditory traits are computed across anatomically distant cortical regions, **neural binding** asks how the brain tags which signals belong to the same object (`often modeled via ~40 Hz gamma-band phase synchrony`). Yet **Revonsuo** demonstrates that **neural binding ≠ phenomenal unity**: temporal synchronization merely coordinates *functional computation*—and feature binding can occur **unconsciously**—without explaining *why* those tagged features are experienced together inside **one unified subjective perspective**.\n\nTo capture **phenomenal unity**, Revonsuo advances the **World-Simulation Metaphor**: consciousness is an evolved **real-time biological virtual-reality simulation**, vividly exposed during **REM dreaming** when external sensory input stops yet the brain still generates a coherent spatial world centered around a virtual self. Explaining phenomenal unity therefore requires uncovering how neural mechanisms construct this unified **experiential canvas**, not merely timing neural spikes.',
+        simpleAnswerHi:
+          'पहले **Binding Problem** बताएं कि अलग-अलग कॉर्टिकल क्षेत्रों (`V4` रंग, `MT` गति आदि) के संकेतों को जोड़ने की जरूरत क्यों पड़ती है। फिर **Revonsuo (`1999`)** का मुख्य अंतर स्पष्ट करें: **neural binding** केवल समय के साथ संकेतों की कार्यात्मक टैगिंग है जो अचेतन भी हो सकती है, जबकि **phenomenal unity** एक जीवंत, आत्मकेंद्रित अनुभव है। इसे समझाने के लिए उनका **World-Simulation Metaphor** रखें—जैसा REM सपनों में साफ दिखता है, चेतना दिमाग द्वारा रची गई एक एकीकृत जैविक वर्चुअल रियलिटी है।',
         examinerNote:
           'Verify explicit separation of **neural/functional binding** from **phenomenal unity** and accurate deployment of **REM dreaming / world-simulation**.',
         sourceAnchor: 'Antti Revonsuo (1999), Consciousness and Cognition 8(2): 173–185',
@@ -1856,6 +2160,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Unit 4 (*The Unity of Consciousness and the Binding Problem*)**: evaluate how **Revonsuo (1999)**, **Chalmers (2016)**, **Gómez-Emilsson & Percy (2023)**, and **Jeremy I. Skipper (2022)** address distributed processing, **Binding vs. Boundary**, and *“Does consciousness have a language?”*',
+        questionHi:
+          '**Unit 4 (*The Unity of Consciousness and the Binding Problem*)** का आलोचनात्मक संश्लेषण करें: मूल्यांकन करें कि **Revonsuo (`1999`)**, **Chalmers (`2016`)**, **Gómez-Emilsson & Percy (`2023`)**, और **Jeremy I. Skipper (`2022`)** वितरित प्रोसेसिंग, **Binding बनाम Boundary**, और *’क्या चेतना की कोई भाषा है?’* को कैसे हल करते हैं।',
         keyTermsToInclude: [
           'Neural Binding vs. Phenomenal Unity (Revonsuo 1999)',
           'Combination Problem: Subject, Quality & Grain (Chalmers 2016; Mendelovici 2019)',
@@ -1872,6 +2178,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Unity Paradox in Distributed Neuroscience (`Unit 4`):** Modern neuroanatomy establishes that no single Cartesian control room processes reality in one place: color, motion, sound, bodily interoception, and semantic meaning reside across widely separated cortical territories. Yet lived experience presents **one seamless, bounded conscious world**—often accompanied in humans by an **inner linguistic stream**. Synthesizing **Antti Revonsuo (1999)**, **Chalmers (2016)**, **Gómez-Emilsson & Percy (2023)**, and **Jeremy I. Skipper (2022)** reveals that solving **conscious unity** demands answering three distinct questions: *Phenomenal Binding, Boundary Individuation, and Linguistic Structuring*.\n\n**2. Revonsuo (1999): Neural Binding Does Not Equal Phenomenal Unity:** In *“Binding and the Phenomenal Unity of Consciousness”*, **Revonsuo** dismantles the tempting neuro-reductionist shortcut claiming that **40 Hz gamma synchronization** (`neural binding`) solves conscious unity. Synchrony tags which scattered features belong computationally to the same external stimulus—yet binding can proceed **unconsciously** and explains only functional coordination, never why tagged data appear as a lived **egocentric spatial scene**. Through his **World-Simulation Metaphor** (`vividly verified by REM dreaming`), Revonsuo argues neuroscience must explain the ontology of **the unified virtual-reality container itself**, not merely temporal spike alignment.\n\n**3. From Binding to Combination (`Chalmers 2016`) and Boundaries (`Gómez-Emilsson & Percy 2023`):** Once we ask *how* discrete physical parts compose Revonsuo’s unified simulation, Unit 4’s Suggested Readings expose two deep metaphysical twins:\n- **The Combination Problem (`Chalmers 2016`; `Mendelovici 2019`):** Even if micro-elements bear proto-experience (`panpsychism`) or local neural activity (`physicalism`), how do billions of discrete sparks fuse into **one macro-subject (`Subject-Summing`)** exhibiting **smooth continuous spatial geometry (`Grain Problem`)**? As **Mendelovici (2019)** stresses, combination is *“a problem for everyone”*—not panpsychists alone.\n- **The Boundary Problem (`Gómez-Emilsson & Percy 2023`; `Fekete, Van Leeuwen & Edelman 2016`):** Equally overlooked is **individuation from above and below**. Abstract computational graphs (`Fekete et al.’s “System, Subsystem, Hive”`) struggle to justify non-arbitrarily why unified consciousness stops right at *your* brain instead of fragmenting into tiny cortical sub-minds or merging across social communication into a multi-brain hive! Linking directly back to **McFadden’s (2023) CEMI field** (`Unit 2`), **Gómez-Emilsson & Percy (2023)** propose **electromagnetic field topology**: closed continuous **EM boundary contours** (`governed by Maxwellian field geometry and tissue impedance`) naturally enclose unified holistic fields inside sharp physical borders—offering a principled topological alternative to fragile graph-theoretic `Φ`-maximization (`Barbosa et al. 2020`).\n\n**4. Does Consciousness Have a Language? (`Skipper 2022`):** Finally, **Jeremy I. Skipper (2022)** (*“A Voice Without a Mouth No More”*) addresses **Unit 4 Topic 3** by demolishing classical neurolinguistics’ **Broca/Wernicke isolationism**. Traditional box-and-arrow diagrams imagined a disembodied inner narrator (`“a voice without a mouth”`) divorced from sensory-motor reality—leading philosophers either to ignore language or over-intellectualize all consciousness as inner English. Skipper proves language operates through **distributed, predictive sensorimotor networks spanning nearly the entire brain** (`synchronizing motor articulators, auditory prediction, vision, and world-knowledge`), using efference-copy loops reminiscent of **Humphrey’s (2025)** internalized dynamics.\n\nCritically, **Skipper’s distributed model supports a balanced answer** to *“Does consciousness have a language?”*: **(a) No, for basal sentience**—pre-linguistic infants, severe global aphasics, and mobile animals (`Klein & Barron 2025`; `Reber & Baluška 2021`) possess genuine phenomenal unity without natural grammar (`Block’s P-consciousness without linguistic report`); **(b) Yes, as a transformative human interface**—predictive distributed language networks powerfully bind temporal thought, sharpen **Access consciousness**, and sculpt human **world-simulation** unity across time.\n\n**5. Unified Verdict across DSE 32:** Taken together, **DSE 32** moves cleanly from **evolutionary function (`Unit 1`)** through **biological and electromagnetic substrates (`Unit 2`)** and **intrinsic qualitative loops/geometries (`Unit 3`)** to **Unit 4’s** mature synthesis: unified consciousness is a **topologically bounded biological world-simulation** (`Revonsuo; Gómez-Emilsson & Percy`) built upon physical-biological dynamics (`McFadden; Winters`) and dynamically sculpted in humans by **distributed predictive language networks (`Skipper`)**.',
+        simpleAnswerHi:
+          'इस 20 अंकों के निबंध की शुरुआत इस विरोधाभास से करें कि दिमाग के अलग-अलग हिस्सों में बंटी प्रोसेसिंग के बावजूद हमें एक सहज और सीमित दुनिया क्यों दिखती है। पहले भाग में **Revonsuo (`1999`)** के जरिए *neural binding* को *phenomenal world-simulation* से अलग करें। दूसरे भाग में **Chalmers (`2016`) / Mendelovici (`2019`)** की *Combination Problem* और **Fekete et al. / Gómez-Emilsson & Percy (`2023`)** की *Boundary Problem* (बंद EM फील्ड टोपोलॉजी) को जोड़ें। तीसरे भाग में **Skipper (`2022`)** की मदद से अलग-थलग *Broca/Wernicke* मॉडल को खारिज करके पूरे दिमाग के *predictive sensorimotor* भाषा नेटवर्क को रखें, और अंत में इन सभी को जोड़ते हुए एक समग्र निष्कर्ष दें।',
         examinerNote:
           'Distinction-level 20-mark essays weave **Revonsuo (1999)**, **Chalmers (2016) / Mendelovici (2019)**, **Gómez-Emilsson & Percy (2023) / Fekete et al. (2016)**, and **Skipper (2022)** into one coherent argument bridging back to **Units 1–3** (`Klein & Barron`, `McFadden`, `Winters`).',
         sourceAnchor: 'Revonsuo (1999); Skipper (2022); Chalmers (2016); Gómez-Emilsson & Percy (2023); Fekete et al. (2016)',

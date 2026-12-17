@@ -170,6 +170,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Every conscious *Ātman* possesses a distinct, unconscious, eternal, **atomic *manas*** capable of hyper-rapid serial switching (*lotus-petal needle analogy*).',
           classicObjection: 'Vedāntins and Mīmāṃsakas object that tasting and seeing warm mango occur genuinely *simultaneously* (*non-serial*), and an atomic zero-point lacks extension to grasp complex wholes.',
           counterReply: 'Nyāya explains apparent simultaneity via ultra-fast cyclic transit (`whirling firebrand / piercing 100 lotus petals`), preserving sharp structural priority across serial attention.',
+          simpleSummaryHi:
+            'Nyāya तर्क देता है कि आँख, कान, त्वचा आदि कई sense organs को एक साथ बाहरी संवेदनाएँ मिलने के बावजूद हम एक पल में केवल एक ही बात स्पष्ट जान पाते हैं (**non-simultaneity of cognitions / yugapaj-jñānānutpatti**)। अगर **manas** सर्वव्यापी (*vibhu*) होता तो सभी इंद्रियाँ एक साथ ज्ञान दे देतीं, और अगर मध्यम आकार का होता तो टूट सकता था—इसलिए एक अनंत, जड़ और **atomic (*aṇu*) manas** मानना ज़रूरी है। Vedāntins और Mīmāṃsakas कहते हैं कि गरम आम खाते समय स्वाद और रूप एक साथ दिखते हैं, पर Nyāya इसे 100 कमल की पंखुड़ियों में सुई चुभोने (*śatapatra-vedha*) और घूमते हुए अंगारे (*alātacakra*) जैसी बेहद तेज़ क्रमिक गति बताता है।',
         },
         {
           id: 'u1_a2',
@@ -185,6 +187,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Pure Consciousness (*Cit / Ātman*) transcends dynamic psychological processes (*manas*), providing the unchanging anchor of self-awareness.',
           classicObjection: 'Buddhist Anātmavāda (*Jinpa/Vasubandhu*) insists `"I slept well"` is simply a retrospective inference (`not continuous witnessing during dreamless sleep!`), requiring no unchanging soul.',
           counterReply: 'Vedānta replies memory cannot infer what was never directly experienced (*non-experiencing stone leaves no "I rested deeply" recollection*), anchoring positive continuity in Witness Consciousness (`Saṃvit`).',
+          simpleSummaryHi:
+            'Upaniṣads बताते हैं कि सारे विचार, भावनाएँ और शारीरिक संवेदनाएँ (*annamaya* से *vijñānamaya kośa* तक) लगातार बदलते हुए देखे जाने वाले objects की तरह हैं, और जो खुद बदलता है वह इन बदलावों को एक साथ देखने वाला स्थायी साक्षी नहीं हो सकता। इसलिए *Kaṭha* रथ में **manas** लगाम है जिसे बुद्धि (*charioteer*) थामती है, और रथ का मालिक अपरिवर्तनीय **Ātman / Cit** है। Buddhist *Anātmavāda* कहता है कि गहरी नींद के बाद ’मैं अच्छा सोया’ बस बाद का अनुमान है; Vedānta जवाब देता है कि बिना प्रत्यक्ष अनुभव के कोई पत्थर यह याद नहीं कर सकता कि ’मैं गहरी शांति में सोया था’।',
         },
       ],
       technicalLexicon: [
@@ -193,6 +197,8 @@ const suite: CourseStudySuite = {
           tradition: 'Sāṃkhya–Vedānta / Kuppuswami (1990)',
           literalMeaning: 'The internal psychological instrument',
           technicalMeaning: 'Subtle insentient (`jaḍa`) cognitive apparatus functionally divided into **Manas** (*hesitation/synthesis*), **Buddhi** (*ascertainment*), **Ahaṅkāra** (*I-making*), and **Citta** (*memory-retention*)—rejected as distinct substances by Nyāya!',
+          simpleMeaningHi:
+            '**Antaḥkaraṇa** (Sāṃkhya–Vedānta में) एक सूक्ष्म जड़ मानसिक यंत्र है जिसके चार काम हैं—**Manas**, **Buddhi**, **Ahaṅkāra**, और **Citta**; जबकि **Nyāya** चार भाग न मानकर सिर्फ एक atomic **Manas** मानता है और *buddhi* को क्षणिक ज्ञान (*jñāna*) कहता है।',
           contrastTerm: 'Nyāya Singular Atomic *Manas* (`buddhi = transient cognition`)',
           sourceAnchor: 'B. Kuppuswami, Elements of Ancient Indian Psychology (1990)',
         },
@@ -201,6 +207,8 @@ const suite: CourseStudySuite = {
           tradition: 'Nyāya Dualism (NS 1.1.16; Chakrabarti 2001 Ch. 5)',
           literalMeaning: 'Absence of simultaneous multiple cognitions',
           technicalMeaning: 'Crucial attentional bottleneck proving the existence and **atomic (`aṇu`) size** of *manas* as the serial connector bridging all-pervasive *Ātman* to five simultaneous senses.',
+          simpleMeaningHi:
+            '**Yugapaj-jñānānutpatti** यानी एक ही पल में पाँचों इंद्रियों का ज्ञान साथ न हो पाना यह साबित करता है कि **manas** मौजूद है और उसका आकार **atomic (*aṇu*)** है, सर्वव्यापी (*vibhu*) नहीं।',
           contrastTerm: 'All-Pervading (`Vibhu`) Substance (*Ātman, Ākāśa*)',
           sourceAnchor: 'Chakrabarti, Classical Indian Philosophy of Mind (2001), Ch. 5',
         },
@@ -209,6 +217,8 @@ const suite: CourseStudySuite = {
           tradition: 'Upaniṣadic Consciousness Theory',
           literalMeaning: 'Four quarters: Waking, Dream, Deep Sleep, & The Fourth',
           technicalMeaning: 'Integrates outer **Jāgarita** (*Vaiśvānara*), inner dream **Svapna** (*Taijasa*), peaceful **Suṣupti** (*Prājña*), and **Turīya**—not a fourth experience *after* sleep, but non-dual awareness grounding all three.',
+          simpleMeaningHi:
+            '*Māṇḍūkya Upaniṣad* चेतना के चार पहलू बताता है—जाग्रत (*Jāgarita*), स्वप्न (*Svapna*), सुषुप्ति (*Suṣupti*), और **Turīya**, जो चौथी अलग अवस्था नहीं बल्कि तीनों को संभालने वाला शुद्ध अद्वैत साक्षी है।',
           contrastTerm: 'Ephemeral Waking-Only Reductionism',
           sourceAnchor: 'Kuppuswami (1990); Māṇḍūkya Upaniṣad',
         },
@@ -217,6 +227,8 @@ const suite: CourseStudySuite = {
           tradition: 'Classical Indian Action Theory (Nyāya / Kuppuswami)',
           literalMeaning: 'Cognition → Desire/Aversion → Conative Effort',
           technicalMeaning: 'Causal chain demonstrating how cognitive evaluation (`knowing good/bad`), emotion/desire, and bodily motor action form one integrated motivational trajectory inside self.',
+          simpleMeaningHi:
+            '**Jñāna → Icchā → Prayatna Loop** दिखाता है कि सही-गलत का ज्ञान, इच्छा/द्वेष, और शारीरिक प्रयास आपस में जुड़े हुए एक ही मानसिक चक्र के हिस्से हैं।',
           contrastTerm: 'Humean Inert-Reason / Isolated Passion Split',
           sourceAnchor: 'Kuppuswami (1990); Chakrabarti (2001)',
         },
@@ -350,6 +362,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Perception achieves non-dual immediacy via **outgoing *vṛttis*** for outer objects, while **Manas is strictly NOT an *indriya***—overturning Nyāya’s `NS 1.1.4/16` defense.',
           classicObjection: 'Nyāya objects that without admitting *manas* as an *indriya*, Gautama’s general definition of perception (*indriyārtha-sannikarṣa*) splits arbitrarily into two unrelated definitions (`one for outer pots, one for inner pains`), and denies instantaneous physical streaming to distant stars.',
           counterReply: 'Dharmarāja rejoins that defining perception universally as **direct unity of Pramāṇa- and Viṣaya-Caitanya** (*capable even under immediate Śabda: `"You are the Tenth"`!*) proves vastly more unified than Nyāya’s sense–contact formula!',
+          simpleSummaryHi:
+            'Dharmarāja (*Vedāntaparibhāṣā* Ch. I) कहते हैं कि बाहरी घड़े आदि के प्रत्यक्ष में सूक्ष्म **antaḥkaraṇa** आँख के रास्ते बाहर निकलकर घड़े का आकार ले लेता है (**vṛtti**) और **Pramāṇa-caitanya** को **Viṣaya-caitanya** से जोड़ देता है। लेकिन अंदरूनी सुख (*sukha*) और दुख (*duḥkha*) पर किसी अज्ञान का पर्दा नहीं होता, वे सीधे साक्षी (**Sākṣin**) द्वारा जाने जाते हैं—इसलिए **Manas कोई indriya नहीं है** (जो Nyāya के *NS 1.1.4/16* का खंडन है)। Nyāya आपत्ति करता है कि इससे इंद्रिय-सन्निकर्ष वाली परिभाषा टूटती है, पर Dharmarāja कहते हैं कि प्रत्यक्ष का असली नियम *Caitanya* का एक होना है, जिससे ’त्वमेव दशमः’ जैसे तुरंत **Śabda** से भी प्रत्यक्ष होता है।',
         },
         {
           id: 'u2_a2',
@@ -365,6 +379,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Mind is **neither physical brain chemistry** (*materialism*) **nor a static eternal Soul** (*Ātmavāda*), but a beginningless, selfless causal continuum of luminous knowing moments paired with dynamic mental factors (*caittas*).',
           classicObjection: 'Cārvāka materialists argue fermentation proves intoxicating properties (*new emergent power!*) spawn fresh from non-intoxicating barley and yeast—so consciousness too can emerge strictly from combined bodily elements without preceding mind-moments!',
           counterReply: 'Dharmakīrti replies that intoxication in alcohol remains strictly *physical chemical interaction* observable externally—unlike non-spatial luminous reflexivity (`svasaṃvedana`), which never emerges from spatial geometric re-arrangements alone.',
+          simpleSummaryHi:
+            'बौद्ध परंपरा (*Jinpa 2020*) के अनुसार हर क्षणिक घटना के लिए एक समान स्वभाव वाला **substantial cause (*upādāna-kāraṇa*)** और सहायक कारण (*sahakāri-pratyaya*) चाहिए। मन (**citta**) का स्वभाव स्पष्ट और जानने वाला (*gsal zhing rig pa*) है जिसमें कोई जड़ भौतिक भार नहीं होता, इसलिए दिमाग़ के भौतिक तत्व सिर्फ सहायक हो सकते हैं पर वे मन का मूल कारण नहीं बन सकते—मन का मूल कारण पिछला मन का ही क्षण है। Cārvāka कहते हैं कि जौ और खमीर से नशा पैदा होता है वैसे ही शरीर से चेतना बनती है, पर Dharmakīrti जवाब देते हैं कि नशा तो बाहर दिखने वाला रासायनिक बदलाव है, जबकि मन का बिना जगह घेरे जानना उससे बिल्कुल अलग है।',
         },
       ],
       technicalLexicon: [
@@ -373,6 +389,8 @@ const suite: CourseStudySuite = {
           tradition: 'Non-Dual Idealism (Yoga-Vāsiṣṭha)',
           literalMeaning: 'Universe composed solely of conceptualizing mind-imagination',
           technicalMeaning: 'Teaching (*"manomātram idaṃ jagat"*) that empirical space, body, and world-suffering arise from repetitive **vāsanās** and **saṅkalpa** (`conceptual construction`) inside Pure *Cit*, overcome via *Pauruṣa* and *Amanastā*.',
+          simpleMeaningHi:
+            '*Yoga-Vāsiṣṭha* की शिक्षा **Mano-Mātra** (’यह जगत मन की ही रचना है’) बताती है कि संसार और दुख बार-बार की **vāsanās** और **saṅkalpa** से बनते हैं, जिन्हें अंधे भाग्य (*Daiva*) के बजाय **Pauruṣa** (सजग प्रयास) से जीता जाता है।',
           contrastTerm: 'Nyāya External Physical Pluralism',
           sourceAnchor: 'Yoga-Vāsiṣṭha-Mahārāmāyaṇa; Atreya (1936)',
         },
@@ -381,6 +399,8 @@ const suite: CourseStudySuite = {
           tradition: 'Advaita Epistemology (Vedāntaparibhāṣā Ch. I)',
           literalMeaning: 'Outgoing mental modification aligning consciousness',
           technicalMeaning: 'Like tank water assuming a field’s shape, *antaḥkaraṇa* streams outward through sense organs to match the object’s form, fusing **Pramāṇa-caitanya** with **Viṣaya-caitanya** (*and rejecting Manas as an Indriya!*).',
+          simpleMeaningHi:
+            '**Antaḥkaraṇa-Vṛtti** का मतलब है कि जैसे तालाब का पानी नाली से खेत में जाकर उसका आकार लेता है, वैसे ही *antaḥkaraṇa* इंद्रिय से बाहर जाकर वस्तु का रूप लेता है और **Pramāṇa** व **Viṣaya-caitanya** को एक कर देता है।',
           contrastTerm: 'Nyāya Sense-Ray (`Prāpyakāritva` without outgoing `Vṛtti`)',
           sourceAnchor: 'Dharmarāja Adhvarin, Vedāntaparibhāṣā, Ch. I',
         },
@@ -389,6 +409,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Buddhist Mind Science (Jinpa 2020, Ch. 1)',
           literalMeaning: 'Luminous non-obstructive awareness of objects',
           technicalMeaning: 'Standard Buddhist definition of primary mind (*citta/vijñāna*) across **six sensory/mental channels**—neither physical matter nor eternal *Ātman*, strictly intentional and momentary.',
+          simpleMeaningHi:
+            'बौद्ध दर्शन में **Citta** को **clarity और knowing (*gsal zhing rig pa*)** कहा जाता है—यह न तो भौतिक दिमाग़ का मांस है और न ही कोई शाश्वत *Ātman*, बल्कि क्षणिक जागरूक धारा है।',
           contrastTerm: 'Nyāya Eternal *Ātman* / Cārvāka Element-Emergence',
           sourceAnchor: 'Thupten Jinpa, Science and Philosophy in the Indian Buddhist Classics (2020), Ch. 1',
         },
@@ -397,6 +419,8 @@ const suite: CourseStudySuite = {
           tradition: 'Abhidharma & Yogācāra Taxonomy (Jinpa 2020)',
           literalMeaning: 'Primary awareness vs. accompanying mental attitudes',
           technicalMeaning: '**Citta** grasps the bare overall object (`blue cup`), while **caittas** (including 5 omnipresent factors: *feeling, discrimination, intention, contact, attention*) specify affective, ethical, and attentional stances.',
+          simpleMeaningHi:
+            'बौद्ध मनोविज्ञान में **Citta** (primary mind) किसी वस्तु की मोटी पहचान पकड़ता है, जबकि **51 Caittas** (mental factors) उसमें जुड़े सुख-दुख, ध्यान, करुणा या क्रोध जैसे गुणों को जोड़ते हैं।',
           contrastTerm: 'Monolithic Undivided Soul-Action',
           sourceAnchor: 'Jinpa (2020), Vol. II, Ch. 1',
         },
@@ -530,6 +554,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Buddhist momentariness and selfless stream-theory collapse; mind requires a persistent, non-momentary **Self (*Ātman*)** distinct from momentary cognitions.',
           classicObjection: 'Vasubandhu and Nāgasena (*Abhidharmakośa* & *Milindapañha*) maintain **causal series (*santāna*)** propagate imprinted dispositions (`vāsanā` like flame-to-flame or seed-to-fruit) explaining memory and karma cleanly without an unchanging eternal block (*Ātman*).',
           counterReply: 'Udayana retorts that causal *influence* (`teacher handing notes to pupil`) still accounts only for *similar external knowledge*, never irreducible **first-person identity (`"I myself lived yesterday"`)**!',
+          simpleSummaryHi:
+            'Udayana (*Ātmatattvaviveka*) तर्क देते हैं कि हमें ’मैंने कल जिसे देखा था आज भी वही देख रहा हूँ’ जैसी स्मृति (*smṛti*) और पहचान (**pratyabhijñā**) होती है। अगर बौद्ध **Momentariness (*Kṣaṇikavāda*)** मानें तो कल का ज्ञान तुरंत नष्ट हो गया और आज का ज्ञान बिल्कुल नई चीज़ है—तब एक क्षण दूसरे का अनुभव वैसे ही याद नहीं कर सकता जैसे Devadatta को Yajñadatta की बात याद नहीं रहती। Vasubandhu और Nāgasena **santāna** (एक ही मोमबत्ती की लौ या *vāsanā* श्रृंखला) से जवाब देते हैं, पर Udayana कहते हैं कि नोट्स देने वाले गुरु से शिष्य को जानकारी तो मिल सकती है, पर ’मैंने ही देखा था’ वाला एक **Ātman** का मालिकपन नहीं आ सकता।',
         },
         {
           id: 'u3_a2',
@@ -545,6 +571,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Nyāya rescues objective realism cleanly via sequential **anuvyavasāya**, whereas Buddhism and Advaita anchor direct subjective self-manifestation via intrinsic **svaprakāśa / svasaṃvedana**.',
           classicObjection: 'Nyāya asks Dignāga: if *one single momentary cognition* splits into *"object-grasping aspect + self-grasping aspect + validator"*, doesn’t that destroy non-composite simplicity inside a single cognitive flash?!',
           counterReply: 'Dharmakīrti replies reflexivity isn’t a violent knife cutting itself—like light shining smoothly on a table **while simultaneously standing visibly illuminated itself**, self-luminosity requires zero self-bifurcation!',
+          simpleSummaryHi:
+            'बौद्ध और Advaita कहते हैं कि अगर पहले ज्ञान (`C₁: ’यह नीला है’`) को जानने के लिए एक दूसरा ज्ञान (`C₂`) ज़रूरी हो, तो `C₂` को जानने के लिए `C₃` चाहिए होगा और **infinite regress (*anavasthā*)** आ जाएगा। Nyāya जवाब देता है कि जैसे चाकू दूसरों को काटता है खुद को नहीं, वैसे `C₁` बिना खुद को जाने बाहर की चीज़ दिखा देता है, और **anuvyavasāya (`C₂`)** केवल कभी-कभी इच्छा होने पर *manas* से होता है। Nyāya पूछता है कि क्या एक ही क्षणिक ज्ञान में दो हिस्से होने से एकता नहीं टूटती; Dharmakīrti कहते हैं कि यह चाकू की तरह खुद को काटना नहीं बल्कि दीपक की रोशनी की तरह एक साथ मेज़ को भी दिखाना और खुद भी चमकना (**svaprakāśa**) है।',
         },
       ],
       technicalLexicon: [
@@ -553,6 +581,8 @@ const suite: CourseStudySuite = {
           tradition: 'Buddhism vs. Udayana’s Ātmatattvaviveka',
           literalMeaning: 'Instantaneous perishability vs. continuous causal stream',
           technicalMeaning: 'Buddhist doctrine denying unchanging permanence (`anything real perishes instantaneously`), attacked by **Udayana** over memory/recognition (**pratyabhijñā**) and karmic justice (**kṛta-nāśa / akṛtābhyāgama**).',
+          simpleMeaningHi:
+            '**Kṣaṇikavāda** हर चीज़ को पल भर में नष्ट होने वाला मानता है जिसे लगातार चलने वाली **santāna** धारा जोड़ती है; **Udayana** इस पर पहचान (**pratyabhijñā**) और कर्मफल के न्याय को लेकर हमला करते हैं।',
           contrastTerm: 'Nyāya Eternal *Ātman* Supporting Momentary *Guṇas*',
           sourceAnchor: 'Udayana, Ātmatattvaviveka (1989); Chakrabarti Appendix',
         },
@@ -561,6 +591,8 @@ const suite: CourseStudySuite = {
           tradition: 'Nyāya Epistemology of Mind (Chakrabarti 2001)',
           literalMeaning: 'Subsequent internal cognition of a prior cognition',
           technicalMeaning: 'Second-order mental perception (`"I know that I know this pot"`) mediated by atomic **manas**, proving first-order *vyavasāya* is **not** intrinsically self-luminous (`parataḥ-prakāśa`).',
+          simpleMeaningHi:
+            '**Anuvyavasāya** Nyāya का दूसरा ज्ञान (’मैं जानता हूँ कि मैं घड़ा देख रहा हूँ’) है जो *manas* से कभी-कभी होता है; यह मानता है कि पहला ज्ञान अपने आप को खुद नहीं जानता (*parataḥ-prakāśa*)।',
           contrastTerm: 'Svaprakāśa / Svasaṃvedana (Buddhist & Advaita Reflexivity)',
           sourceAnchor: 'Chakrabarti (2001), Appendix pp. 219–276',
         },
@@ -569,6 +601,8 @@ const suite: CourseStudySuite = {
           tradition: 'Abhidharma Buddhism (Suggested Reading #8)',
           literalMeaning: 'Refutation of an inexpressible "Person" entity',
           technicalMeaning: 'Vasubandhu’s demolition of Buddhist *Pudgalavādins* (*who posited a Person neither same nor distinct from 5 aggregates*): proving *"Person"* is strictly a pragmatic **nominal designation (*prajñapti-sat*)**, never substantial reality.',
+          simpleMeaningHi:
+            'Vasubandhu (*Kośa IX*) ने **Pudgalavāda** के उस ’Person’ का खंडन किया जो न पाँच स्कंधों से एक है न अलग—उसे असल सत्ता (*dravya-sat*) के बजाय बस एक बोलचाल का नाम (**prajñapti-sat**) साबित किया।',
           contrastTerm: 'Substantial Reality (*Dravya-sat*) / Parfit’s Reductionism',
           sourceAnchor: 'Vasubandhu, Abhidharmakośa Ch. IX; Chakrabarti Appendix',
         },
@@ -577,6 +611,8 @@ const suite: CourseStudySuite = {
           tradition: 'Yoga-Vāsiṣṭha Method (Atreya 1936)',
           literalMeaning: 'Clearing-nut precipitating mud and vanishing itself',
           technicalMeaning: 'Illustrates how self-inquiry (**vicāra**) dissolves illusory ego-concepts (*manas*) without leaving dogmatic mind-artifacts behind, transforming active sages into serene **Jīvanmuktas**.',
+          simpleMeaningHi:
+            '**Kaṭaka-Nut (निर्मली बीज)** का उदाहरण बताता है कि जैसे वह बीज पानी की गंदगी नीचे बैठाकर खुद भी मिट जाता है, वैसे ही **vicāra** झूठे अहंकार को मिटाकर शांत हो जाता है और साधक **Jīvanmukta** बनता है।',
           contrastTerm: 'Passive Post-Mortem Nihilism',
           sourceAnchor: 'B. L. Atreya, The Philosophy of the Yoga-Vasishtha (1936)',
         },
@@ -743,6 +779,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Realizing freedom requires rising past external ritual outcomes (*parīkṣya lokān*) through **Ātmavidyā** inquiry under a realized teacher to recognize invariable **Saṃvit**.',
           classicObjection: 'Nyāya and Abhidharma protest that during deep sleep (*suṣupti*) zero awareness occurs at all—we only infer *"I slept peacefully"* upon waking by inspecting refreshed limbs (`physical relaxation`).',
           counterReply: 'Vidyāraṇya counters you cannot remember non-experience from physical tension alone: direct recollection *"I knew nothing effortlessly"* proves peaceful witnessing awareness shone cleanly even over the blank absence of thoughts!',
+          simpleSummaryHi:
+            'Vidyāraṇya (*Pañcadaśī* Ch. 1) दिखाते हैं कि जागना, सपना और गहरी नींद—ये तीनों अवस्थाएँ और उनके विषय बदलते रहते हैं, पर उन्हें जानने वाली **Saṃvit** (चेतना) कभी न टूटती है, न उगती है और न डूबती है। *Muṇḍakopaniṣad* (`I.2.12`) भी बताता है कि सीमित कर्म (*karma*) से केवल नाशवान फल मिलते हैं, अनंत सत्य नहीं। Nyāya और Abhidharma कहते हैं कि गहरी नींद (*suṣupti*) में कोई चेतना नहीं होती, बस जागकर अनुमान लगाया जाता है; Vidyāraṇya जवाब देते हैं कि अगर कोई अनुभव न हुआ होता तो ’मैं बड़े आराम से कुछ न जानकर सोया’ इसकी सीधी याद नहीं आ सकती थी।',
         },
         {
           id: 'u4_a2',
@@ -758,6 +796,8 @@ const suite: CourseStudySuite = {
           conclusion: 'C: Indian methods of mind heal suffering holistically by unifying **medical humoral/mental hygiene (*Ayurveda*)**, **musical harmonization (*Saṅgīta*)**, and **direct embodied contemplation (*Vijñāna Bhairava*)**.',
           classicObjection: 'Dry rationalists ask how subjective musical bliss or breathing gaps can yield objective intersubjective knowledge rather than temporary emotional soothing.',
           counterReply: 'Indian contemplative masters answer both experimentally and phenomenologically: the criterion isn’t dogmatic fantasy, but **empirical elimination of reactive suffering (*kleśas*), restored clarity (*Dhī–Dhṛti–Smṛti*), and repeatable inner stillness**!',
+          simpleSummaryHi:
+            'Ayurveda मानता है कि शरीर के दोष (`Vāta, Pitta, Kapha`) और मन के दोष (`Rajas, Tamas`) एक-दूसरे को लगातार प्रभावित करते हैं, इसलिए इलाज के लिए **Sattvāvajaya** और जीवनशैली दोनों ज़रूरी हैं। दूसरी ओर *Vijñāna Bhairava Tantra* और *Saṅgīta Ratnākara* बताते हैं कि सूखे किताबी तर्क या शरीर को सताने से अहंकार नहीं मिटता, बल्कि साँस के ठहराव, संगीत के **Nāda** और सीधी अनुभूति की **112 dhāraṇās** से मन सहज ही शांत होता है। तर्कवादियों के यह पूछने पर कि संगीत या साँस से पक्का ज्ञान कैसे मिलेगा, भारतीय परंपरा कहती है कि इसकी कसौटी अंधविश्वास नहीं बल्कि दुख, भ्रम और चंचलता का प्रत्यक्ष मिटना है।',
         },
       ],
       technicalLexicon: [
@@ -766,6 +806,8 @@ const suite: CourseStudySuite = {
           tradition: 'Upaniṣadic Brahman-Vidyā',
           literalMeaning: 'Higher non-dual wisdom vs. lower ritual/textual lore',
           technicalMeaning: 'Notice `I.2.12` criticizes finite *karma* worlds (*cannot win uncreated *Akṣara* → seek realized Guru*), while `II.1.1–4` shows **Prāṇa, Manas, and Senses** radiating like sparks from **Akṣara Puruṣa**.',
+          simpleMeaningHi:
+            '*Muṇḍakopaniṣad* (`I.2.12`) में **Aparā Vidyā** (सीमित फल देने वाले कर्मकांड) से ऊपर **Parā Vidyā** (सद्गुरु से अद्वैत सत्य का ज्ञान) को रखा गया है, और `II.1.1–4` में *Prāṇa* व *Manas* को अग्नि की चिंगारियों की तरह **Akṣara Puruṣa** से निकला बताया गया है।',
           contrastTerm: 'Purely Ritualistic Karma-Mīmāṃsā',
           sourceAnchor: 'Muṇḍakopaniṣad (Krishnananda 2008: I.2.12, II.1.1–4)',
         },
@@ -774,6 +816,8 @@ const suite: CourseStudySuite = {
           tradition: 'Advaita Ātmavidyā (Vidyāraṇya)',
           literalMeaning: 'Invariable self-luminous Witness Consciousness',
           technicalMeaning: 'Demonstrates in Ch. 1 (*Tattvaviveka*) that **pure awareness (*Saṃvit*)** neither breaks nor varies across waking, dream, and deep sleep—grounding eternal self-identity.',
+          simpleMeaningHi:
+            '*Pañcadaśī* Ch. 1 में **Saṃvit** वह अविनाशी और खुद से चमकने वाली चेतना है जो जागने, सपने और गहरी नींद के सारे बदलते दृश्यों के पीछे एक जैसी बनी रहती है।',
           contrastTerm: 'Transient Object-Forms (`Vyabhicāri`)',
           sourceAnchor: 'Vidyāraṇya, Pañcadaśī (Ch. 1, pp. 1–8)',
         },
@@ -782,6 +826,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ayurvedic Psychology (Caraka / Suśruta)',
           literalMeaning: 'Mental impurities & Mind-Conquest psychotherapy',
           technicalMeaning: 'Diagnoses **Rajas** (`agitation/craving`) and **Tamas** (`inertia/delusion`) as the two mental *doṣas* clouding healthy **Sattva**, healed alongside *Prajñāparādha* correction via **Sattvāvajaya** (*withdrawal from harmful stimuli*).',
+          simpleMeaningHi:
+            'Ayurveda में शरीर के तीन दोषों से अलग मन के सिर्फ दो दोष (**Mānasa Doṣas**) हैं—**Rajas** (चंचलता) और **Tamas** (जड़ता/मोह)—जिन्हें **Sattvāvajaya** (बुद्धि, धैर्य व ध्यान के अभ्यास) से ठीक किया जाता है।',
           contrastTerm: 'Bodily *Tridoṣa* (`Vāta, Pitta, Kapha`)',
           sourceAnchor: 'Ayurveda Encyclopedia (Ch. 10 & 13)',
         },
@@ -790,6 +836,8 @@ const suite: CourseStudySuite = {
           tradition: 'Saṅgīta Ratnākara & Kaśmīra Śaiva Tantra',
           literalMeaning: 'Acoustic vibration-Absolute & embodied awareness techniques',
           technicalMeaning: '*Saṅgīta Ratnākara* Ch. 6 traces subtle cosmic **Nāda** uniting sound and mind; **Vijñāna Bhairava** Ch. 1–3 teaches **112 direct techniques** (`breath pauses, sound, emotion`) dissolving ego-contraction into **Bhairava**. ',
+          simpleMeaningHi:
+            '*Saṅgīta Ratnākara* संगीत के **Nāda-Brahman** से मन को एकाग्र करता है, और *Vijñāna Bhairava Tantra* साँस, ध्वनि और भावनाओं के ज़रिए अहंकार गलाने की **112 Dhāraṇās** देता है।',
           contrastTerm: 'Repressive Bodily Asceticism',
           sourceAnchor: 'Shringey (1999, Ch. 6); Jaideva Singh (1979, Ch. 1–3)',
         },
@@ -811,17 +859,26 @@ const suite: CourseStudySuite = {
         topic: 'Manas vs. Cit / Ātman in Indian Philosophy',
         sourceAnchor: 'Kuppuswami (1990); Chakrabarti (2001, Ch. 5)',
         stem: 'What **fundamental conceptual contrast** separates orthodox Indian philosophy of mind (`Nyāya, Sāṃkhya, Advaita`) from post-Cartesian Western mind–body dualism regarding **Manas (Mind)**?',
+        stemHi: '**Manas (Mind)** के बारे में पारंपरिक भारतीय दर्शन (`Nyāya, Sāṃkhya, Advaita`) और Descartes के बाद के पश्चिमी mind–body dualism के बीच कौन-सा **बुनियादी फर्क** है?',
         options: [
           'Unlike Western models that equate "mind" directly with conscious self-awareness, orthodox Indian systems treat **Manas as a subtle, unconscious/insentient (*jaḍa* / *acetana*) instrument** (`reins` in the *Kaṭha* chariot), strictly distinct from pure **Conscious Witness (*Ātman / Cit / Puruṣa*)**.',
           'Indian systems equate *manas* exclusively with immortal divine Brahman devoid of sensory activity.',
           'Indian traditions deny human beings possess any internal psychological faculties whatsoever.',
           'Indian thought identifies *manas* purely with skeletal bone structure inside the skull.',
         ],
+        optionsHi: [
+          'पश्चिमी मॉडलों में ’mind’ को ही सीधे चेतन आत्मा मान लिया जाता है, जबकि भारतीय दर्शन **Manas को एक सूक्ष्म, जड़/अचेतन (*jaḍa / acetana*) यंत्र** (*Kaṭha* रथ की लगाम) मानता है जो शुद्ध **Conscious Witness (*Ātman / Cit / Puruṣa*)** से बिल्कुल अलग है।',
+          'भारतीय दर्शन *manas* को केवल बिना किसी इंद्रिय गतिविधि वाला अमर ईश्वर (*Brahman*) मानता है।',
+          'भारतीय परंपराएँ इस बात से इनकार करती हैं कि इंसानों के अंदर कोई मानसिक क्षमता होती है।',
+          'भारतीय विचार *manas* को केवल खोपड़ी के अंदर की हड्डियों के ढाँचे से जोड़कर देखता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'This foundational Unit 1 insight solves huge Western–Indian confusion cleanly: Descartes lumped rational thinking, sensory awareness, and consciousness inside one soul (`res cogitans`). Indian schools (`Sāṃkhya, Advaita, Nyāya`) carefully treat **Manas** as a **subtle material/mechanical psychological instrument (*jaḍa*)**, keeping **Consciousness (*Cit / Ātman*)** distinct!',
         teachingTakeaway:
           '**Manas ≠ Pure Consciousness (*Ātman/Cit*)**: in Nyāya, Sāṃkhya, and Vedānta alike, *manas* is an **unconscious instrument (*jaḍa*)**!',
+        explanationHi:
+          'Descartes ने सोचने, महसूस करने और शुद्ध चेतना—सबको एक ही `res cogitans` में मिला दिया। इसके उलट Sāṃkhya, Advaita और Nyāya तीनों स्पष्ट करते हैं कि **Manas** खुद जड़ (*jaḍa*) यंत्र है, जबकि असली चेतना शुद्ध साक्षी **Ātman / Cit / Puruṣa** है।',
         distractorAnalysis: {
           1: {
             trapName: 'Consciousness/Instrument Confusion',
@@ -854,17 +911,26 @@ const suite: CourseStudySuite = {
         topic: 'Chakrabarti (2001, Ch. 5): Proof of Atomic Manas',
         sourceAnchor: 'K. K. Chakrabarti (2001), Ch. 5; Nyāyasūtra 1.1.16',
         stem: 'How does Nyāya (*Nyāyasūtra* 1.1.16, analyzed by **Kisor Kumar Chakrabarti Ch. 5**) prove **both** that *manas* exists as a distinct organ **AND** that its size must be strictly **infinitesimally atomic (*aṇu*)**?',
+        stemHi: 'Nyāya (*Nyāyasūtra* 1.1.16, **Kisor Kumar Chakrabarti Ch. 5**) **दोनों** बातें कैसे साबित करता है—कि *manas* एक अलग अंग है **और** उसका आकार बिल्कुल **सूक्ष्म परमाणु (*aṇu*)** जैसा होना चाहिए?',
         options: [
           'Because dissection surgeons weighed *manas* at exactly one microgram inside brains.',
           'From **the non-simultaneity of cognitions (*yugapaj-jñānānutpatti*)**: even when five sense organs meet objects simultaneously, we apprehend only one focus cleanly per instant—requiring a finite connector (*not* all-pervading *vibhu*) without separable perishable parts (*not* medium-sized!).',
           'Because *manas* must be infinitely vast (`vibhu`) like space (*ākāśa*) in order to perceive five senses concurrently.',
           'Because Nyāya denies all external physical sense organs exist.',
         ],
+        optionsHi: [
+          'क्योंकि शल्य-चिकित्सकों ने दिमाग़ के अंदर *manas* का वज़न ठीक एक माइक्रोग्राम तौला था।',
+          '**ज्ञान के एक साथ न होने (*yugapaj-jñānānutpatti*)** से: पाँचों इंद्रियों का विषयों से एक साथ संपर्क होने पर भी हमें एक पल में एक ही स्पष्ट ज्ञान होता है—इसके लिए एक सीमित जोड़ने वाला तत्व चाहिए जो *vibhu* (सर्वव्यापी) न हो और न ही टूटने वाले हिस्से रखता हो (*इसलिए aṇu*)।',
+          'क्योंकि पाँचों इंद्रियों को एक साथ जानने के लिए *manas* को आकाश (*ākāśa*) जितना अनंत (*vibhu*) होना ज़रूरी है।',
+          'क्योंकि Nyāya इस बात से इनकार करता है कि शरीर में कोई बाहरी इंद्रियाँ होती हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Chakrabarti Ch. 5 reconstructs *NS* 1.1.16 cleanly: **if *manas* were all-pervading (*vibhu*)**, five simultaneous sense inputs would always flood consciousness at once (`eliminating attention bottleneck`); **if medium-sized**, it would be made of divisible parts and perish at death. Hence **atomic (*aṇu*) eternal *manas*** racing rapidly like a spun firebrand (*alātacakra*) or piercing 100 lotus petals (*śatapatra-vedha*)!',
         teachingTakeaway:
           '**Non-simultaneity (`attention limit`)** → Not *vibhu*; **Immortality/simplicity** → Not medium-sized → **Atomic (`aṇu`) Manas**!',
+        explanationHi:
+          'Chakrabarti Ch. 5 दिखाते हैं कि अगर *manas* आकाश जैसा सर्वव्यापी (*vibhu*) होता तो पाँचों इंद्रियों के संकेत एक साथ मन में आ जाते, और मध्यम आकार का होने पर वह हिस्सों से बना होकर नाशवान होता। इसलिए वह अमर और **aṇu** (अणु आकार का) सिद्ध होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Physicalist Myth',
@@ -897,17 +963,26 @@ const suite: CourseStudySuite = {
         topic: 'Kuppuswami (1990): Sāṃkhya–Vedānta Antaḥkaraṇa vs. Nyāya',
         sourceAnchor: 'B. Kuppuswami, Elements of Ancient Indian Psychology (1990)',
         stem: 'Which **precise structural disagreement** divides **Sāṃkhya–Vedānta** from **Nyāya–Vaiśeṣika** regarding the internal psychological faculties (*Kuppuswami 1990*)?',
+        stemHi: 'अंदरूनी मानसिक अंगों को लेकर **Sāṃkhya–Vedānta** और **Nyāya–Vaiśeṣika** के बीच कौन-सा **सटीक ढाँचागत मतभेद** है (*Kuppuswami 1990*)?',
         options: [
           'Sāṃkhya–Vedānta insists *manas* is completely eternal atomic matter incapable of any emotional transformation.',
           'Nyāya divides the inner organ into four separate evolutes of primeval *Prakṛti*: *Manas, Buddhi, Ahaṅkāra*, and *Citta*.',
           '**Sāṃkhya–Vedānta** differentiates the inner organ (**antaḥkaraṇa**) into four functional aspects (`Manas, Buddhi, Ahaṅkāra, Citta`), whereas **Nyāya–Vaiśeṣika** rejects separate *buddhi/ahaṅkāra* substances—equating **`buddhi = transient cognition (jñāna)`** inside *Ātman* alongside **one single atomic *manas***!',
           'Both schools reject all external sense organs (*jñānendriyas*) completely.',
         ],
+        optionsHi: [
+          'Sāṃkhya–Vedānta ज़ोर देता है कि *manas* एक शाश्वत परमाणु है जिसमें कोई भावनात्मक बदलाव नहीं हो सकता।',
+          'Nyāya अंदरूनी अंग को *Prakṛti* से निकले चार अलग हिस्सों—*Manas, Buddhi, Ahaṅkāra*, और *Citta*—में बाँटता है।',
+          '**Sāṃkhya–Vedānta** अंदरूनी यंत्र (**antaḥkaraṇa**) को चार कार्यात्मक हिस्सों (`Manas, Buddhi, Ahaṅkāra, Citta`) में बाँटता है, जबकि **Nyāya–Vaiśeṣika** अलग *buddhi/ahaṅkāra* अंगों को नहीं मानता—वह **`buddhi = क्षणिक ज्ञान (jñāna)`** को *Ātman* का गुण और **सिर्फ एक atomic *manas*** मानता है!',
+          'दोनों दर्शन सभी बाहरी ज्ञानेंद्रियों (*jñānendriyas*) को पूरी तरह नकारते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Kuppuswami (1990) flags this exact **inter-school boundary** essential for M.A. exams: in **Sāṃkhya–Vedānta**, `Buddhi` (*mahat*), `Ahaṅkāra`, and `Manas` are evolving internal *Prakṛti* organs (`antaḥkaraṇa`); in **Nyāya**, `buddhi` is NOT a distinct faculty/organ at all—*NS 1.1.15* explicitly equates `buddhi = upalabdhi = jñāna` (`fleeting attribute of Ātman`), leaving strictly **one atomic inner organ (`manas`)**!',
         teachingTakeaway:
           '**Sāṃkhya/Vedānta**: 4-fold *Antaḥkaraṇa* (`Manas ≠ Buddhi`). **Nyāya**: 1 atomic *Manas* (`Buddhi = Jñāna quality`, NOT an organ)!',
+        explanationHi:
+          'Kuppuswami (1990) इस बड़े अंतर पर ध्यान दिलाते हैं: Sāṃkhya–Vedānta में *Buddhi* और *Ahaṅkāra* जड़ *Prakṛti* के अंग हैं, जबकि Nyāya में **Buddhi** कोई अलग अंग नहीं बल्कि आत्मा में पैदा होने वाला अस्थायी ज्ञान (*jñāna*) है, और अंदरूनी यंत्र सिर्फ एक **atomic *manas*** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Total School Swap',
@@ -940,17 +1015,26 @@ const suite: CourseStudySuite = {
         topic: 'Upaniṣadic Consciousness: Kaṭha, Taittirīya & Māṇḍūkya',
         sourceAnchor: 'Kuppuswami (1990); Kaṭha & Māṇḍūkya Upaniṣads',
         stem: 'Assess these statements regarding **Vedic and Upaniṣadic philosophy of mind**:\n(I) In the **Kaṭha Upaniṣad** chariot allegory, *Ātman* sits as the silent Chariot-Owner (*rathī*), **Buddhi** acts as Charioteer, **Manas** acts as the Reins, and sense organs (*Indriyas*) are the restless Horses.\n(II) The **Māṇḍūkya Upaniṣad** analyzes consciousness across **four dimensions**: waking (*Jāgarita*), dream (*Svapna*), dreamless sleep (*Suṣupti*), and **Turīya** (pure non-dual witness permeating all three).\n(III) In the **Taittirīya Upaniṣad’s** five sheaths (*Pañcakośa*), the *Manomaya-kośa* (*mental sheath*) is crowned as the supreme unchanging ultimate Brahman.\nWhich statements are accurate?',
+        stemHi: '**वैदिक और उपनिषद** दर्शन से जुड़े इन कथनों को परखिए:\n(I) **Kaṭha Upaniṣad** के रथ रूपक में *Ātman* शांत रथ-स्वामी (*rathī*) है, **Buddhi** सारथी है, **Manas** लगाम है, और इंद्रियाँ (*Indriyas*) चंचल घोड़े हैं।\n(II) **Māṇḍūkya Upaniṣad** चेतना को **चार आयामों** में समझता है: जाग्रत (*Jāgarita*), स्वप्न (*Svapna*), सुषुप्ति (*Suṣupti*), और **Turīya** (तीनों में व्याप्त शुद्ध अद्वैत साक्षी)।\n(III) **Taittirīya Upaniṣad** के पाँच कोशों (*Pañcakośa*) में *Manomaya-kośa* को ही सर्वोच्च अपरिवर्तनीय Brahman बताया गया है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) faithfully match *Kaṭha 1.3.3–4* and *Māṇḍūkya*. (III) is **false**: *Taittirīya* places *Manomaya* firmly **below** *Vijñānamaya* and *Ānandamaya* as a **sheath (*kośa*) concealing Ātman**, never identifying *manas* with unchanging ultimate *Brahman*!',
         teachingTakeaway:
           'Upaniṣads consistently subordinate *Manomaya-kośa* (`fluctuating thoughts`) below deep bliss and non-dual **Brahman/Ātman**!',
+        explanationHi:
+          '(I) और (II) *Kaṭha* और *Māṇḍūkya* उपनिषद की बातें बिल्कुल सही रखते हैं। (III) गलत है क्योंकि *Taittirīya Upaniṣad* में *Manomaya-kośa* सिर्फ एक मध्य स्तर का आवरण है, जिसके ऊपर *Vijñānamaya* और *Ānandamaya* तथा उनके भी पार **Brahman/Ātman** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omission of Māṇḍūkya',
@@ -983,17 +1067,26 @@ const suite: CourseStudySuite = {
         topic: 'Nyāya Lotus-Petal Analogy (*Śatapatra-vedha*)',
         sourceAnchor: 'Chakrabarti (2001), Ch. 5',
         stem: '**Assertion (A):** Critics attack Nyāya’s atomic *manas* by pointing out that eating a warm sweet cake seems to deliver taste, smell, sight, and sound **simultaneously**.\n**Reason (R):** Nyāya answers via the **piercing of a hundred lotus petals (*śatapatra-vedha*)** and **whirling firebrand (*alātacakra*)** analogies: atomic *manas* shifts among sensory organs at imperceptible microsecond speeds, creating the *phenomenological illusion* of simultaneity across genuinely sequential steps.',
+        stemHi: '**Assertion (A):** आलोचक Nyāya के atomic *manas* पर हमला करते हैं कि गरम मीठा केक खाते समय स्वाद, गंध, रूप और आवाज़ सब **एक साथ** महसूस होते दिखते हैं।\n**Reason (R):** Nyāya **सौ कमल की पंखुड़ियों में सुई चुभोने (*śatapatra-vedha*)** और **घूमती हुई लुआठी (*alātacakra*)** के उदाहरण से जवाब देता है कि atomic *manas* पलक झपकते ही इतनी तेज़ी से इंद्रियों के बीच घूमता है कि क्रमिक प्रक्रिया भी हमें एक साथ होने का भ्रम देती है।',
         options: [
           '(A) is false, because Nyāya concedes atomic *manas* perceives all five senses in exact simultaneity.',
           'Both (A) and (R) are true, and (R) accurately explains Nyāya’s counter-reply.',
           '(A) is true, but (R) is false because Nyāya argues the mind has five distinct sub-atoms splitting concurrently.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि Nyāya मानता है कि atomic *manas* पाँचों इंद्रियों को बिल्कुल एक ही पल में जानता है।',
+          '(A) और (R) दोनों सही हैं, और (R) Nyāya के जवाब को ठीक से समझाता है।',
+          '(A) सही है, पर (R) गलत है क्योंकि Nyāya कहता है कि मन पाँच अलग उप-परमाणुओं में बँट जाता है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Chakrabarti (Ch. 5) presents this exact dialectic: just as piercing 100 stacked lotus petals with one needle or spinning one blazing torch fast (`alātacakra`) mimics one solid ring or instant puncture despite strictly **serial micro-events**, hyper-fast atomic *manas* defends `yugapaj-jñānānutpatti` effortlessly!',
         teachingTakeaway:
           '**100 Lotus Petals** (`śatapatra-vedha`) + **Whirling Firebrand** (`alātacakra`) = Nyāya’s classic defense of serial attention!',
+        explanationHi:
+          'Chakrabarti (Ch. 5) यह सुंदर न्यायिक तर्क देते हैं: जैसे घूमती हुई जलती लकड़ी एक पूरा गोला दिखती है या सौ पंखुड़ियों में सुई एक साथ चुभती लगती है पर असल में वह एक के बाद एक होती है, वैसे ही *manas* अति-तीव्र गति से एक-एक इंद्रिय पर जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Concession Error',
@@ -1028,17 +1121,26 @@ const suite: CourseStudySuite = {
         topic: 'Yoga-Vāsiṣṭha: Manomātra & Pauruṣa vs. Daiva',
         sourceAnchor: 'The Yoga-Vāsiṣṭha-Mahārāmāyaṇa; B. L. Atreya (1936)',
         stem: 'In the **Yoga-Vāsiṣṭha-Mahārāmāyaṇa**, what does Vasiṣṭha teach Prince Rāma regarding the relationship between **world-creation (`manomātram idaṃ jagat`)**, **fatalism (`Daiva`)**, and **free human effort (`Pauruṣa`)**?',
+        stemHi: '**Yoga-Vāsiṣṭha-Mahārāmāyaṇa** में ऋषि Vasiṣṭha राजकुमार Rāma को **संसार-रचना (`manomātram idaṃ jagat`)**, **भाग्य (`Daiva`)**, और **स्वतंत्र पुरुषार्थ (`Pauruṣa`)** के रिश्ते पर क्या उपदेश देते हैं?',
         options: [
           'Because the world is sheer mental appearance (*mano-mātra*), all human action is futile and seekers should wait passively for fate (*Daiva*).',
           'Because physical mountains exist independently as eternal dead atoms, human thoughts can never alter mental distress.',
           'The world’s suffering arises from **mind’s habitual *saṅkalpa* and *vāsanās*** inside Pure Consciousness—and **vigorous present free effort (*Pauruṣa*) conquers blind fatalism (*Daiva*)**, purifying mind into fearless **Jīvanmukti** (*active living liberation*).',
           'Rāma must abandon his royal duties completely and spend his life blaming previous lives’ destiny.',
         ],
+        optionsHi: [
+          'चूँकि संसार केवल मानसिक आभास (*mano-mātra*) है, इसलिए हर मानवीय प्रयास व्यर्थ है और साधक को चुपचाप भाग्य (*Daiva*) का इंतज़ार करना चाहिए।',
+          'चूँकि पहाड़ शाश्वत जड़ परमाणुओं से स्वतंत्र रूप से बने हैं, इसलिए इंसानी विचार कभी मानसिक दुख नहीं बदल सकते।',
+          'संसार का दुख शुद्ध चेतना में मन की **saṅkalpa और vāsanās** की आदतों से बनता है—और **वर्तमान का सजग पुरुषार्थ (*Pauruṣa*) अंधे भाग्य (*Daiva*) को जीतकर** मन को शुद्ध और सक्रिय **Jīvanmukti** में बदल देता है।',
+          'Rāma को अपने राजकाज छोड़कर पूरी ज़िंदगी पिछले जन्म के भाग्य को कोसना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Never confuse *Yoga-Vāsiṣṭha’s* non-dual idealism with gloomy fatalism! **Prakaraṇa II** fiercely elevates **Pauruṣa** (`self-effort reshaping mind`) over cowardly appeals to **Daiva** (*"only fools worship blind fate as destiny!"*)—showing because *manas* forged our mental shackles through *vāsanās*, awakened effort frees us right inside active life (**Jīvanmukti**)!',
         teachingTakeaway:
           '*Yoga-Vāsiṣṭha*: **Mind makes bondage (`saṅkalpa`), so *Pauruṣa* (present free effort) triumphs over *Daiva* (fate) → active *Jīvanmukti*!**',
+        explanationHi:
+          '*Yoga-Vāsiṣṭha* को कभी निराशावादी भाग्यवाद नहीं समझना चाहिए। Vasiṣṭha साफ कहते हैं कि ’मन ही संसार बनाता है’, इसलिए कायरों की तरह **Daiva** (भाग्य) को रोने के बजाय वर्तमान के प्रयास (**Pauruṣa**) से मन को बदलना ही **Jīvanmukti** का रास्ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Quietist Fatalism Caricature',
@@ -1071,17 +1173,26 @@ const suite: CourseStudySuite = {
         topic: 'Dharmarāja (Vedāntaparibhāṣā Ch. I): Vṛtti & Why Manas ≠ Indriya',
         sourceAnchor: 'Dharmarāja Adhvarin, Vedāntaparibhāṣā, Ch. I',
         stem: 'In Chapter I of **Vedāntaparibhāṣā**, **how** does an external pot get perceived according to **Dharmarāja Adhvarin**, and **why** does he reject Nyāya’s doctrine that **Manas is an *indriya* (sense organ)**?',
+        stemHi: '**Vedāntaparibhāṣā** के पहले अध्याय में **Dharmarāja Adhvarin** के अनुसार बाहरी घड़े का प्रत्यक्ष **कैसे** होता है, और वे Nyāya के इस मत को **क्यों** खारिज करते हैं कि **Manas एक *indriya* (इंद्रिय) है**?',
         options: [
           'The subtle **antaḥkaraṇa streams outward** through the eye like irrigation water filling a square bed (**vṛtti**) to unify **Pramāṇa- and Viṣaya-Caitanya**; **Manas is NOT an *indriya*** because inner states like pleasure (*sukha*) are **immediately known by the *Sākṣin* (Witness)** without sense mediation (supported by *Gītā*/*Upaniṣad* text).',
           'Dharmarāja holds physical eyes create tiny brain photographs while *manas* operates strictly as Nyāya’s sixth atomic organ.',
           'Dharmarāja agrees external objects never exist and denies *antaḥkaraṇa* undergoes any structural modification.',
           'Because *antaḥkaraṇa* stays strictly motionless inside the heart and never contacts distant pots.',
         ],
+        optionsHi: [
+          'सूक्ष्म **antaḥkaraṇa** आँख से सिंचाई के पानी की तरह बाहर बहकर घड़े का आकार (**vṛtti**) लेता है जिससे **Pramāṇa- और Viṣaya-Caitanya** एक हो जाते हैं; **Manas *indriya* नहीं है** क्योंकि सुख (*sukha*) आदि अंदरूनी भाव बिना किसी इंद्रिय के सीधे **Sākṣin (साक्षी)** द्वारा जाने जाते हैं (*Gītā/Upaniṣad* के प्रमाण से)।',
+          'Dharmarāja मानते हैं कि आँखें दिमाग़ में छोटी तस्वीरें बनाती हैं और *manas* पूरी तरह Nyāya के छठे atomic अंग की तरह काम करता है।',
+          'Dharmarāja सहमत हैं कि बाहरी वस्तुएँ होती ही नहीं और *antaḥkaraṇa* में कोई बदलाव नहीं होता।',
+          'क्योंकि *antaḥkaraṇa* हमेशा हृदय के भीतर बिना हिले स्थिर रहता है और कभी दूर के घड़ों तक नहीं जाता।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'This dual mechanism defines *Vedāntaparibhāṣā* Ch. I: **(1) *Taṭāka-kulyā* (Tank-Trench Analogy)** shows *antaḥkaraṇa* flowing out to take pot-shape (`vṛtti`), merging `Pramāṇa-` & `Viṣaya-caitanya`; **(2)** **Manas ≠ *Indriya*** refutes Nyāya cleanly—since pleasure/pain sit un-veiled before the **Sākṣin**, inserting an inner sense-organ creates useless machinery and violates *Gītā 15.7* (*"manaḥ-ṣaṣṭhānīndriyāṇi"* properly explained)!',
         teachingTakeaway:
           '**Vṛtti = outgoing mind-channel (`tank water`) uniting consciousness**; **Manas ≠ *Indriya*** (`inner *sukha* is *sākṣi-pratyakṣa*`!).',
+        explanationHi:
+          '*Vedāntaparibhāṣā* Ch. I के दो मुख्य बिंदु हैं: (1) **Taṭāka-kulyā (तालाब-नाली)** के उदाहरण से *antaḥkaraṇa* का बाहर जाकर घड़े के आकार में ढलना (**vṛtti**), और (2) अंदर के सुख-दुख का सीधा **Sākṣi-pratyakṣa** होना, जो साबित करता है कि **Manas कोई indriya नहीं** है।',
         distractorAnalysis: {
           1: {
             trapName: 'Representationist + Nyāya Hybrid',
@@ -1114,17 +1225,26 @@ const suite: CourseStudySuite = {
         topic: 'Thupten Jinpa (2020, Ch. 1): Buddhist Definition of Citta vs. Caittas',
         sourceAnchor: 'Thupten Jinpa (Ed.), Science and Philosophy in the Indian Buddhist Classics (2020), Ch. 1',
         stem: 'How does classical Indian Buddhism—as systematized in **Thupten Jinpa (2020, Vol. II, Ch. 1)**—define **mind (*citta / vijñāna*)**, and how do **primary minds** differ from **mental factors (*caittas*)**?',
+        stemHi: 'शास्त्रीय भारतीय बौद्ध दर्शन (**Thupten Jinpa 2020, Vol. II, Ch. 1**) **मन (*citta / vijñāna*)** को कैसे परिभाषित करता है, और **primary minds** तथा **mental factors (*caittas*)** में क्या फर्क है?',
         options: [
           'Mind is an unchanging eternal atomic pearl (`Ātman`) completely detached from sensory channels.',
           'Mind is strictly physical gray neural tissue lacking non-physical luminosity.',
           'Mind is purely unthinking subconscious instinct devoid of intentionality (*knowing*).',
           'Mind is defined as **mere clarity (*luminosity, non-obstructiveness*) and knowing (*cognizing*)** (*neither dead physical matter nor eternal Soul*); **Primary mind (*citta*)** apprehends the **bare entity** of an object, whereas **51 Mental Factors (*caittas*)** apprehend **distinctive affective/qualitative features** (*feeling, attention, intention, compassion, anger*).',
         ],
+        optionsHi: [
+          'मन एक अपरिवर्तनीय शाश्वत परमाणु मोती (*Ātman*) है जो इंद्रियों से पूरी तरह कटा रहता है।',
+          'मन केवल दिमाग़ का भूरा भौतिक मांस है जिसमें कोई गैर-भौतिक चमक नहीं होती।',
+          'मन केवल बिना किसी जानने (*knowing*) की क्षमता वाली अवचेतन आदत है।',
+          'मन को **केवल स्पष्टता (*luminosity/गैर-भौतिक खुलापन*) और जानने (*cognizing*)** के रूप में परिभाषित किया गया है (*न जड़ पदार्थ, न शाश्वत आत्मा*); **Primary mind (*citta*)** वस्तु के **मूल रूप** को पकड़ता है, जबकि **51 Mental Factors (*caittas*)** उसके **भावनात्मक/गुणात्मक पहलुओं** (*वेदना, ध्यान, करुणा, क्रोध*) को पकड़ते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Jinpa’s Ch. 1 highlights Buddhism’s crisp middle path: defining *citta* via **clarity (`gsal ba`: non-physical luminous openness)** + **knowing (`rig pa`: intentional cognition)** avoids *both* Cārvāka dead-matter physicalism AND eternalist *Ātmavāda*—while separating **Primary awareness (*citta*)** (`bare thing`) cleanly from **51 *Caittas*** (`affective & ethical qualifiers`)!',
         teachingTakeaway:
           '**Mind = Clarity + Knowing** (`not matter, not eternal Ātman`); **Citta** grasps *bare object*, **Caittas** grasp *attitudes & details*!',
+        explanationHi:
+          'Jinpa Ch. 1 बौद्ध दर्शन के मध्यम मार्ग को दिखाते हैं: मन की परिभाषा **clarity (`gsal ba`) + knowing (`rig pa`)** है, जो Cārvāka भौतिकवाद और शाश्वत *Ātman* दोनों से बचती है। **Citta** पूरे विषय को पकड़ता है और **51 Caittas** उसमें जुड़े रवैयों को आकार देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Ātmavāda Contradiction',
@@ -1157,17 +1277,26 @@ const suite: CourseStudySuite = {
         topic: 'Dharmarāja on Immediate Śabda Perception ("You Are the Tenth!")',
         sourceAnchor: 'Dharmarāja Adhvarin, Vedāntaparibhāṣā, Ch. I',
         stem: '**Assertion (A):** In Chapter I of *Vedāntaparibhāṣā*, Dharmarāja argues that perceptual immediacy (*pratyakṣatva*) does *not* strictly require physical sense–object contact (`against Gautama’s NS 1.1.4`).\n**Reason (R):** Because the true essence of **pratyakṣa** is simply the **unification of Pramāṇa-caitanya and Viṣaya-caitanya** (`absence of difference between knowing consciousness and object consciousness`), even verbal testimony (**Śabda**) like *"You are the Tenth Man!"* (`Daśamas tvam asi` / *"Tat Tvam Asi"*) yields genuine **immediate perceptual knowledge** when the object is already immediately present!',
+        stemHi: '**Assertion (A):** *Vedāntaparibhāṣā* के पहले अध्याय में Dharmarāja तर्क देते हैं कि ज्ञान की प्रत्यक्षता (*pratyakṣatva*) के लिए हमेशा इंद्रिय–वस्तु संपर्क ज़रूरी नहीं है (`Gautama के NS 1.1.4 के विरुद्ध`)।\n**Reason (R):** क्योंकि **pratyakṣa** का असली सार सिर्फ **Pramāṇa-caitanya और Viṣaya-caitanya का एक होना (*abheda*)** है, इसलिए **Śabda** (शब्द) जैसे *’तुम ही दसवें हो!’* (`Daśamas tvam asi` / *’Tat Tvam Asi’*) से भी तुरंत **अपरिमित प्रत्यक्ष ज्ञान** हो सकता है जब विषय पहले से सामने मौजूद हो!',
         options: [
           '(A) is false, because Dharmarāja wholly adopts Gautama’s sense-contact rule *indriyārtha-sannikarṣa*.',
           '(A) is true, but (R) is false because Dharmarāja excludes *Śabda* from ever revealing immediate reality.',
           'Both (A) and (R) are true, and (R) accurately explains (A).',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि Dharmarāja Gautama के *indriyārtha-sannikarṣa* नियम को पूरी तरह स्वीकार करते हैं।',
+          '(A) सही है, पर (R) गलत है क्योंकि Dharmarāja *Śabda* से कभी भी सीधा सत्य दिखने से मना करते हैं।',
+          '(A) और (R) दोनों सही हैं, और (R) बिल्कुल ठीक से (A) को समझाता है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'This celebrated Advaita doctrine from *Vedāntaparibhāṣā* Ch. I rescues *Śabda*-born liberating realization (*Tat Tvam Asi*): freeing *pratyakṣa* from sensory-organ tyranny (**defining immediacy via *abheda* uniting `Pramāṇa` and `Viṣaya-caitanya`**!) explains *both* direct Witnessing of *sukha* (without *indriya*!) *and* immediate self-recognition upon hearing *"You are the Tenth!"*',
         teachingTakeaway:
           '**Advaita *Pratyakṣa* = Unification of *Pramāṇa* & *Viṣaya-Caitanya***—not blind mechanical sense-bumping! Hence *"You are the Tenth"* is *immediate*!',
+        explanationHi:
+          'Advaita के लिए यह बहुत ज़रूरी है कि उपनिषद के *’Tat Tvam Asi’* जैसे वाक्यों (**Śabda**) से भी परोक्ष नहीं बल्कि सीधा प्रत्यक्ष बोध हो सके। इसलिए Dharmarāja प्रत्यक्ष की परिभाषा इंद्रिय-संपर्क से हटाकर **Pramāṇa- और Viṣaya-caitanya की एकता** पर टिकाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Nyāya-Sūtra Assimilation',
@@ -1200,17 +1329,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 2: Yoga-Vāsiṣṭha, Advaita & Buddhism',
         sourceAnchor: 'Yoga-Vāsiṣṭha; Vedāntaparibhāṣā Ch. I; Jinpa (2020)',
         stem: 'Inspect these three comparisons across **Unit 2**:\n(I) Both **Advaita Vedānta** (*Vedāntaparibhāṣā*) and **Yoga-Vāsiṣṭha** ground experience ultimately in **non-dual Pure Consciousness (*Cit / Brahman*)**, while differing in pedagogical framing (systematic empirical realism of *vyāvahārika* vs. poetic *dṛṣṭi-sṛṣṭi* dream analogy).\n(II) Both **Abhidharma Buddhism (*Jinpa 2020*)** and **Advaita Vedānta** reject reducing consciousness merely to physical earth/water/air matter.\n(III) Indian Buddhism (*Jinpa Ch. 1*) agrees with *Yoga-Vāsiṣṭha* and Advaita that an eternal, unchanging **Ātman–Brahman** permanently abides behind all experiences.\nWhich statements are accurate?',
+        stemHi: '**Unit 2** से जुड़ी इन तीन तुलनाओं को जाँचिए:\n(I) **Advaita Vedānta** (*Vedāntaparibhāṣā*) और **Yoga-Vāsiṣṭha** दोनों अनुभव का अंतिम आधार **अद्वैत शुद्ध चेतना (*Cit / Brahman*)** को मानते हैं, बस सिखाने का तरीका अलग है (*vyāvahārika* यथार्थवाद बनाम *dṛṣṭi-sṛṣṭi* स्वप्न उदाहरण)।\n(II) **Abhidharma Buddhism (*Jinpa 2020*)** और **Advaita Vedānta** दोनों चेतना को पृथ्वी-जल-वायु जैसे भौतिक पदार्थ में घटाने से इनकार करते हैं।\n(III) भारतीय बौद्ध दर्शन (*Jinpa Ch. 1*) *Yoga-Vāsiṣṭha* और Advaita से सहमत है कि सभी अनुभवों के पीछे एक शाश्वत, अपरिवर्तनीय **Ātman–Brahman** स्थायी रूप से टिकता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (II) nail subtle agreements and methodological contrasts cleanly. (III) is **totally false**: Indian Abhidharma/Madhyamaka/Pramāṇa traditions (**Jinpa Ch. 1**) vigorously reject **Ātman / eternal unchanging Soul**, treating mind strictly as a **momentary, selfless causal continuum**!',
         teachingTakeaway:
           '**Buddhism + Advaita** both reject **Dead-Matter Physicalism**; yet split violently over **Selfless Stream (*Anātman*)** vs. **Eternal Witness (*Ātman*)**!',
+        explanationHi:
+          '(I) और (II) Advaita, Yoga-Vāsiṣṭha और बौद्ध दर्शन के असली संबंध को सही पकड़ते हैं। (III) पूरी तरह गलत है क्योंकि बौद्ध परंपरा (**Jinpa Ch. 1**) किसी भी शाश्वत और अपरिवर्तनीय **Ātman** का सख्त विरोध करती है और मन को क्षणिक धारा (*anātman*) मानती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Selection',
@@ -1245,17 +1383,26 @@ const suite: CourseStudySuite = {
         topic: 'Udayana (Ātmatattvaviveka): Refuting Momentariness via Memory & Karma',
         sourceAnchor: 'Udayana, Ātmatattvaviveka (1989); Chakrabarti (2001) Appendix',
         stem: 'In **Ātmatattvaviveka**, why does **Udayana** argue that Buddhist **universal momentariness (*Kṣaṇikavāda*)** destroys memory, recognition (**pratyabhijñā**), and moral **karma**?',
+        stemHi: '**Ātmatattvaviveka** में **Udayana** क्यों तर्क देते हैं कि बौद्ध **सर्व-क्षणिकतावाद (*Kṣaṇikavāda*)** स्मृति, पहचान (**pratyabhijñā**), और नैतिक **karma** को नष्ट कर देता है?',
         options: [
           'Because Buddhism rejects causality completely in empirical nature.',
           'Because Udayana asserts *manas* itself is the supreme immortal Consciousness rather than an instrument.',
           'Because Buddhism accepts *Ātman* explicitly inside every Abhidharma textbook.',
           'Because if yesterday’s experiencer perished instantaneously and today’s awareness is a wholly different momentary flash, nobody could recognize ***"The very thing I saw yesterday, I touch today"***—and moral action would fall into **losing earned merit (*kṛta-nāśa*)** and **punishing an innocent successor (*akṛtābhyāgama*)**!',
         ],
+        optionsHi: [
+          'क्योंकि बौद्ध दर्शन प्रकृति में कार्य-कारण के नियम को पूरी तरह नकारता है।',
+          'क्योंकि Udayana *manas* को ही एक यंत्र के बजाय सर्वोच्च अमर चेतना मानते हैं।',
+          'क्योंकि बौद्ध दर्शन अपनी हर Abhidharma किताब में *Ātman* को साफ तौर पर मानता है।',
+          'क्योंकि अगर कल अनुभव करने वाला क्षण तुरंत नष्ट हो गया और आज का ज्ञान कोई बिल्कुल नई चीज़ है, तो कोई यह नहीं पहचान पाएगा कि ***’जिसे मैंने कल देखा था, आज उसी को छू रहा हूँ’***—और कर्म में **किए हुए फल के नष्ट होने (*kṛta-nāśa*)** तथा **बिना किए कर्म का फल भोगने (*akṛtābhyāgama*)** का दोष आ जाएगा!',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Udayana wields **three interlocked arguments** from *Ātmatattvaviveka*: **(1) Recognition (*pratyabhijñā*)**, **(2) Cross-sensory integration**, and **(3) Moral karmic coherence (`kṛta-hāna / akṛtābhyāgama`)**—proving fleeting cognitive qualities (`guṇas`) demand one persisting **dravya substratum (`Ātman`)**!',
         teachingTakeaway:
           'Udayana’s Formula: Without enduring **Ātman**, *"I saw then what I touch now"* breaks, and **one moment commits karma while another unrelated moment suffers it (`akṛtābhyāgama`)**!',
+        explanationHi:
+          'Udayana के तीन जुड़े हुए प्रहार हैं: पहचान (**pratyabhijñā**), अलग-अलग इंद्रियों के अनुभव को एक ’मैं’ में जोड़ना, और **kṛta-nāśa / akṛtābhyāgama** (एक क्षण कर्म करे और दूसरा नया क्षण फल भोगे)। इसलिए वे एक स्थायी **Ātman** को ज़रूरी बताते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Causality Misattribution',
@@ -1288,17 +1435,26 @@ const suite: CourseStudySuite = {
         topic: 'Chakrabarti Appendix: Anuvyavasāya vs. Svaprakāśa',
         sourceAnchor: 'Chakrabarti (2001), Appendix pp. 219–276',
         stem: 'How does **Nyāya** (**Chakrabarti 2001 Appendix**) defend its theory of **Anuvyavasāya** (*second-order introspection*) against the **Buddhist / Advaita** charge of infinite regress (**anavasthā**)?',
+        stemHi: '**Nyāya** (**Chakrabarti 2001 Appendix**) अपने **Anuvyavasāya** (*दूसरे क्रम के आत्म-निरीक्षण*) के सिद्धांत को **बौद्ध / Advaita** के अनवस्था (**anavasthā / infinite regress**) के आरोप से कैसे बचाता है?',
         options: [
           'Nyāya concedes infinite regress and accepts *svaprakāśa* (*self-luminosity*) unconditionally.',
           'Nyāya proves first-order cognitions vanish completely without ever lighting up outer objects.',
           'Nyāya argues **first-order cognition (`vyavasāya`: `"Pot!"`) completes its illuminating job without needing to know *itself***; **second-order `anuvyavasāya` (`"I know I see a pot"`) arises ONLY *optionally* when prompted by reflective interest**—halting regress cleanly!',
           'Nyāya declares every cognition has three simultaneous self-reflexive mirrors built inside.',
         ],
+        optionsHi: [
+          'Nyāya अनवस्था दोष मानकर बिना शर्त *svaprakāśa* (*स्व-प्रकाशता*) को स्वीकार कर लेता है।',
+          'Nyāya साबित करता है कि पहले स्तर का ज्ञान बिना बाहरी वस्तुओं को दिखाए ही पूरी तरह नष्ट हो जाता है।',
+          'Nyāya कहता है कि **पहला ज्ञान (`vyavasāya`: `’घड़ा!’`) खुद को जाने बिना ही बाहर की चीज़ को दिखाने का काम पूरा कर देता है**; **दूसरा ज्ञान `anuvyavasāya` (`’मैं जानता हूँ कि मैं घड़ा देख रहा हूँ’`) सिर्फ *कभी-कभी* (optionally) इच्छा होने पर उठता है**—जिससे infinite regress वहीं रुक जाता है!',
+          'Nyāya घोषणा करता है कि हर ज्ञान के अंदर एक साथ तीन स्व-प्रतिबिंबित शीशे लगे होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Just as a **knife cuts bread without needing to slice its own steel blade**, Cognition-1 reveals the pot cleanly on its own (**parataḥ-prakāśa**). Only *when* introspection turns inward via *manas* does **anuvyavasāya (`Cognition-2`)** occur—requiring no obligatory Cognition-3 unless chosen—neatly breaking **anavasthā**!',
         teachingTakeaway:
           '**Knife cuts other things without cutting itself** → `Anuvyavasāya` is **optional** (`stops infinite regress cleanly`), whereas Buddhists reply with *un-introspected memory*!',
+        explanationHi:
+          'Nyāya के अनुसार जैसे **चाकू बाकी सब्जियाँ काटता है पर खुद को नहीं काटता**, वैसे ही पहला ज्ञान घड़े को दिखा देता है (*parataḥ-prakāśa*)। `Anuvyavasāya` हर बार होना ज़रूरी नहीं है, वह सिर्फ तब होता है जब *manas* अंदर मुड़कर देखता है—इसलिए अनंत श्रृंखला नहीं बनती।',
         distractorAnalysis: {
           0: {
             trapName: 'School Surrender Myth',
@@ -1331,17 +1487,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddhist Replies: Flame/Curd Analogies & Vasubandhu on Pudgala',
         sourceAnchor: 'Chakrabarti Appendix; Suggested Readings #8 Vasubandhu, #13 Milindapañha',
         stem: 'How do **Indian Buddhists** (*Nāgasena in Milindapañha*, **Vasubandhu in *Abhidharmakośa Ch. IX***) counter Udayana’s moral/memory critique and refute **Pudgalavāda**’s compromise *"Person"*?',
+        stemHi: '**भारतीय बौद्ध विचारक** (*Milindapañha में Nāgasena*, *Abhidharmakośa Ch. IX में Vasubandhu*) Udayana की नैतिक/स्मृति वाली आलोचना का जवाब कैसे देते हैं और **Pudgalavāda** के समझौतावादी *’Person’* का खंडन कैसे करते हैं?',
         options: [
           'They compare karmic/memory continuity to a **single candle-flame (`neither identical nor wholly unrelated`)** or milk-to-curd transformation transferring causal imprints (**vāsanā / santāna**) cleanly without eternal substances; against **Pudgalavāda**, **Vasubandhu** proves an *"inexpressible Person neither same nor distinct from aggregates"* collapses into **mere nominal label (*prajñapti-sat*)**.',
           'They argue eternal unchanged *Ātman* explains learning and spiritual growth effortlessly without change.',
           'They embrace *Pudgala* enthusiastically as an eternal indivisible crystal soul inside the brain.',
           'They reject causal laws altogether in favor of random spontaneous miracles.',
         ],
+        optionsHi: [
+          'वे स्मृति और कर्म की निरंतरता की तुलना **मोमबत्ती की लौ (*न बिल्कुल वही, न बिल्कुल अलग*)** या दूध से दही बनने से करते हैं जो बिना किसी शाश्वत आत्मा के संस्कार (**vāsanā / santāna**) आगे बढ़ाती है; और **Pudgalavāda** के खिलाफ **Vasubandhu** साबित करते हैं कि स्कंधों से ’न एक, न अलग’ कोई अनिर्वचनीय Person बस **बोलचाल का नाम (*prajñapti-sat*)** है।',
+          'वे तर्क देते हैं कि एक अपरिवर्तनीय शाश्वत *Ātman* बिना किसी बदलाव के ही सीखने और आध्यात्मिक विकास को समझा देता है।',
+          'वे *Pudgala* को दिमाग़ के अंदर मौजूद एक शाश्वत अविभाज्य स्फटिक आत्मा के रूप में खुशी-खुशी मान लेते हैं।',
+          'वे अचानक होने वाले चमत्कारों के पक्ष में कार्य-कारण के सभी नियमों को ही खारिज कर देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'This unit-3 dialectic unites Suggested Readings cleanly with Udayana: **flame/curd causality (*santāna*)** answers *"Who reaps karma?"* (`"Not the exact same substance, yet not a stranger outside this causal chain!"`), while Vasubandhu exposes *Pudgalavāda’s* half-hearted *"inexpressible Person"* as logically impossible—leaving **Person (`pudgala`)** purely a useful conventional name (**prajñapti-sat**)!',
         teachingTakeaway:
           '**Candle-Flame / Curd Chain (`santāna`)** = responsibility without static Soul; **Pudgala** = conventional name (`prajñapti-sat`), never **dravya-sat**!',
+        explanationHi:
+          'लौ और दूध-दही के उदाहरण से **santāna** दिखाता है कि बिना किसी ठोस स्थायी आत्मा के भी कर्मफल और याद की ज़िम्मेदारी आगे चलती है। वहीं Vasubandhu *Kośa IX* में साफ करते हैं कि ’व्यक्ति’ असली तत्व (*dravya-sat*) नहीं बल्कि सिर्फ नाम (**prajñapti-sat**) है।',
         distractorAnalysis: {
           1: {
             trapName: 'Immunization Inversion',
@@ -1374,17 +1539,26 @@ const suite: CourseStudySuite = {
         topic: 'Atreya (1936): Mahā Rāmāyaṇa Critique of Mind & Kataka-Nut Analogy',
         sourceAnchor: 'B. L. Atreya, The Philosophy of the Yoga-Vasishtha (1936)',
         stem: 'How does the **Yoga-Vāsiṣṭha (*Mahā Rāmāyaṇa*)**, analyzed by **B. L. Atreya (1936)**, critique *both* Nyāya and Buddhist debates over mind (`manas`), and what does the **clearing-nut (*kaṭaka-nut*)** analogy resolve?',
+        stemHi: '**B. L. Atreya (1936)** के विश्लेषण के अनुसार **Yoga-Vāsiṣṭha (*Mahā Rāmāyaṇa*)** मन (`manas`) को लेकर Nyāya और बौद्ध दोनों बहसों की आलोचना कैसे करता है, और **निर्मली बीज (*kaṭaka-nut*)** का उदाहरण क्या सुलझाता है?',
         options: [
           'It validates Nyāya’s eternal atomic *manas* unconditionally as ultimate reality.',
           'It argues **`manas` and `ego` exist purely as empty illusions (*saṅkalpa*) like "a forest apart from trees"**—and rational inquiry (**vicāra**) acts like **clearing-nut (*kaṭaka*) powder**, precipitating illusory mental mud and vanishing peacefully alongside it into active serene **Jīvanmukti**!',
           'It insists rational inquiry strengthens ego-ambition infinitely until the individual becomes an isolated atomic deity.',
           'It argues *manas* can only be escaped via permanent physical bodily suicide.',
         ],
+        optionsHi: [
+          'यह Nyāya के शाश्वत atomic *manas* को बिना शर्त परम सत्य के रूप में सही ठहराता है।',
+          'यह कहता है कि **`manas` और `अहंकार` ’पेड़ों से अलग जंगल’ की तरह कोरे भ्रम (*saṅkalpa*) हैं**—और विवेकपूर्ण विचार (**vicāra**) **निर्मली बीज (*kaṭaka*)** के चूर्ण की तरह काम करता है, जो झूठे मानसिक कीचड़ को नीचे बैठाकर खुद भी शांत हो जाता है और सक्रिय **Jīvanmukti** देता है!',
+          'यह ज़ोर देता है कि विचार-विमर्श अहंकार को अनंत तक बढ़ाता है जब तक व्यक्ति एक अलग परमाणु देवता न बन जाए।',
+          'यह तर्क देता है कि *manas* से केवल शरीर को स्थायी रूप से समाप्त करके ही बचा जा सकता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Atreya (1936) illuminates *Yoga-Vāsiṣṭha’s* radical critique of *manas*: arguing whether an illusory dream-snake is *"eternally real"* (`Nyāya`) or *"sequentially momentary"* (`Buddhism`) forgets to shine light on the bare **rope (*Pure Cit*)**! Self-inquiry (`vicāra`) dissolves ego-confusion like **kaṭaka-nut** clearing muddy water (`leaving zero new dogmatic burden behind`)!',
         teachingTakeaway:
           '**Vasiṣṭha vs. Both Schools**: *Manas* = false snake on Pure *Cit*; **Vicāra (`clearing-nut`)** removes mud AND settles silently away!',
+        explanationHi:
+          'Atreya (1936) दिखाते हैं कि *Yoga-Vāsiṣṭha* के हिसाब से भ्रम के साँप को ’शाश्वत’ (Nyāya) या ’क्षणिक’ (बौद्ध) साबित करने से बेहतर है कि रस्सी (**Pure Cit**) को पहचाना जाए। **Kaṭaka-nut** की तरह **vicāra** मन के मैल को हटाकर खुद भी चुप हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Realist Absorption Error',
@@ -1417,17 +1591,26 @@ const suite: CourseStudySuite = {
         topic: 'Vasubandhu vs. Nyāya on Unchanging Soul & Liberation',
         sourceAnchor: 'Chakrabarti Appendix; Suggested Readings #12, #15',
         stem: '**Assertion (A):** In the classical Indian debate over Mind and Self, **Buddhists** argue an immutable eternal *Ātman* cannot plausibly explain psychological suffering, learning, or spiritual progress.\n**Reason (R):** Because a literally unchanging (`nitya`) entity cannot acquire fresh memories, shift from delusion to enlightenment, or gain new causal traits (`since changing qualities break immutability, whereas untouched detachment renders *Ātman* irrelevantly idle!`).',
+        stemHi: '**Assertion (A):** मन और आत्मन् पर शास्त्रीय भारतीय बहस में **बौद्ध** तर्क देते हैं कि एक अपरिवर्तनीय शाश्वत *Ātman* दुख, सीखने या आध्यात्मिक प्रगति को ठीक से नहीं समझा सकता।\n**Reason (R):** क्योंकि एक सचमुच अपरिवर्तनीय (`nitya`) सत्ता में न तो नई यादें जुड़ सकती हैं, न वह अज्ञान से ज्ञान की ओर बदल सकती है, और न ही नए गुण ग्रहण कर सकती है (`बदलाव मानने पर नित्यता टूटती है, और अछूता मानने पर Ātman बेकार/निष्क्रिय हो जाता है!`)।',
         options: [
           'Both (A) and (R) are true, and (R) provides the exact Buddhist critique.',
           '(A) is false, because Buddhists affirm eternal unchanging *Ātman* across all Abhidharma texts.',
           '(A) is true, but (R) is false because Nyāya agrees *Ātman* has zero variable qualities (*nirguṇa*).',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R) सटीक बौद्ध आलोचना को बताता है।',
+          '(A) गलत है, क्योंकि बौद्ध दर्शन अपने सभी Abhidharma ग्रंथों में शाश्वत अपरिवर्तनीय *Ātman* को मानता है।',
+          '(A) सही है, पर (R) गलत है क्योंकि Nyāya मानता है कि *Ātman* में कोई बदलने वाले गुण नहीं होते (*nirguṇa*)।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'This captures one side of India’s greatest metaphysical impasse (**Unit 3**): Buddhists press *why an immutable entity would ever get modified by ignorance/wisdom*, whereas Nyāya defends its middle-ground (**substance *Ātman* stays persistent while *adventitious qualities (`guṇas`: cognition, pleasure, effort)* rise and pass on it!**—in contrast with Vedānta’s strictly attribute-free *nirguṇa Brahman*!).',
         teachingTakeaway:
           '**Buddhist Dilemmas vs. Nyāya**: Static eternal Soul can’t change/learn! **Nyāya reply**: Substance persists while *guṇas* (`thoughts`) change!',
+        explanationHi:
+          'बौद्ध दार्शनिक पूछते हैं कि जो चीज़ कभी बदलती ही नहीं, वह कभी दुखी कैसे होगी और अभ्यास से मुक्त कैसे होगी? इसके जवाब में Nyāya कहता है कि *Ātman* (substance) स्थायी रहता है, पर उसके गुण (*guṇas*, जैसे सुख, दुख, ज्ञान) बदलते रहते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anātman Reversal',
@@ -1462,17 +1645,26 @@ const suite: CourseStudySuite = {
         topic: 'Muṇḍakopaniṣad (I.2.12 & II.1.1–4) & Yajña-Vidyā Transition',
         sourceAnchor: 'Muṇḍakopaniṣad (Krishnananda 2008: I.2.12, II.1.1–4)',
         stem: 'What crucial methodological shift does **Muṇḍakopaniṣad `I.2.12` (*"Parīkṣya lokān karma-citān..."*)** enact regarding Vedic ritual works (*aparā-vidyā*) vs. liberating **Brahman-Vidyā (*parā-vidyā*)**?',
+        stemHi: '**Muṇḍakopaniṣad `I.2.12` (*’Parīkṣya lokān karma-citān...’*)** वैदिक कर्मकांड (*aparā-vidyā*) बनाम मुक्तिदायी **Brahman-Vidyā (*parā-vidyā*)** के बारे में कौन-सा महत्वपूर्ण तरीकागत बदलाव दिखाता है?',
         options: [
           'It argues mechanical Vedic sacrifices alone automatically grant uncreated eternal immortality without self-knowledge.',
           'It teaches that by examining the perishable results of finite ritual actions (`karma`), a wise seeker realizes **"the uncreated cannot be won by created works"** (*nāsty akṛtaḥ kṛtena*) and approaches a **learned, Brahman-rooted Guru** (*śrotriya brahmaniṣṭha*) fuel-in-hand (`samit-pāṇiḥ`).',
           'It instructs seekers to reject all teachers completely and focus solely on anatomical brain dissection.',
           'It claims *Prāṇa* and *Manas* are accidental illusions never emanating from Imperishable *Puruṣa* (*II.1.3*).',
         ],
+        optionsHi: [
+          'यह तर्क देता है कि यांत्रिक वैदिक यज्ञ अकेले बिना आत्म-ज्ञान के ही अपने-आप अमरता दे देते हैं।',
+          'यह सिखाता है कि कर्मों (`karma`) से बने नश्वर लोकों को परखकर एक बुद्धिमान साधक समझता है कि **’किए हुए कर्म से अकृत (अनंत) सत्य नहीं मिल सकता’** (*nāsty akṛtaḥ kṛtena*) और हाथ में समिधा लिए (`samit-pāṇiḥ`) **शास्त्रज्ञ व ब्रह्मनिष्ठ गुरु** के पास जाता है।',
+          'यह साधकों को सभी गुरुओं को छोड़कर केवल दिमाग़ की चीर-फाड़ पर ध्यान लगाने का निर्देश देता है।',
+          'यह दावा करता है कि *Prāṇa* और *Manas* महज़ आकस्मिक भ्रम हैं जो कभी अविनाशी *Puruṣa* से नहीं निकले (*II.1.3*)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Prescribed mantra **I.2.12** marks the Upaniṣads’ classic critique of ritualism: *karma* produces only limited transient worlds (*kṛta*), incapable of achieving the uncreated Infinite (*akṛta*), necessitating transformative **parā-vidyā** transmission under a *śrotriya brahmaniṣṭha* mentor; **II.1.1–4** then hymns *Prāṇa, Manas*, and senses springing like sparks from blazing **Akṣara Puruṣa**!',
         teachingTakeaway:
           '**Muṇḍaka I.2.12**: Created ritual (`karma`) cannot win uncreated **Brahman** → Guru-guided **Parā-Vidyā** (`fuel in hand`).',
+        explanationHi:
+          '*Muṇḍaka I.2.12* बताता है कि सीमित कर्मों से सीमित और नाशवान दुनिया ही मिल सकती है, अनंत **Akṣara Brahman** नहीं। इसलिए साधक को अहंकार छोड़कर एक अनुभवी गुरु से **Parā-Vidyā** की दीक्षा लेनी चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Karma-Mīmāṃsā Inversion',
@@ -1505,17 +1697,26 @@ const suite: CourseStudySuite = {
         topic: 'Pañcadaśī Ch. 1 (Vidyāraṇya): Unbroken Saṃvit Proof',
         sourceAnchor: 'Vidyāraṇya, Pañcadaśī (Rau & Aiyar 1912, Ch. 1, pp. 1–8)',
         stem: 'How does **Vidyāraṇya’s *Pañcadaśī*** (Chapter 1, pp. 1–8) prove the unchanging reality of **Self-Consciousness (*Saṃvit*)** from ordinary everyday states (*waking, dream, deep sleep*)?',
+        stemHi: '**Vidyāraṇya की *Pañcadaśī*** (अध्याय 1, पृ. 1–8) रोज़मर्रा की अवस्थाओं (*जागना, सपना, गहरी नींद*) के आधार पर **स्व-चेतना (*Saṃvit*)** की अपरिवर्तनीय सच्चाई कैसे साबित करती है?',
         options: [
           'By asserting human consciousness shuts down completely every night during deep sleep like a dead battery.',
           'By identifying *Saṃvit* directly with external acoustic sound frequencies (*śabda*) inside air.',
           'By relying solely on Nyāya’s second-order *anuvyavasāya* without touching sleep.',
           'By showing that while waking sounds, dream imagery, and deep-sleep blankness constantly **vary and vanish**, the **Knowing Consciousness (*Saṃvit*)** witnessing them **never rises, sets, or alters across days, months, or cosmic ages**—proving itself self-luminous (*svayam-jyoti*).',
         ],
+        optionsHi: [
+          'यह मानकर कि हर रात गहरी नींद में इंसान की चेतना किसी खराब बैटरी की तरह पूरी तरह बंद हो जाती है।',
+          '*Saṃvit* को सीधे हवा में चलने वाली बाहरी ध्वनि तरंगों (*śabda*) के बराबर बताकर।',
+          'गहरी नींद को छुए बिना केवल Nyāya के दूसरे क्रम के *anuvyavasāya* पर निर्भर रहकर।',
+          'यह दिखाकर कि जागने की आवाज़ें, सपने के दृश्य, और गहरी नींद का खालीपन लगातार **बदलते और गायब होते हैं**, लेकिन उन्हें **जानने वाली चेतना (*Saṃvit*)** दिनों, महीनों या युगों में **कभी न उगती है, न डूबती है, और न बदलती है**—जिससे वह खुद से प्रकाशित (*svayam-jyoti*) सिद्ध होती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Pages 1–8 of *Pañcadaśī* (`Tattvaviveka`) apply razor-sharp phenomenology (*anvaya-vyatireka*): external pots vary across waking; inner fantasies vary across dreams; yet **"knowing" (`Saṃvit`) stays identically self-luminous** across all waking hours, dreams, and even witnessing dreamless blankness (`"I slept blissfully knowing nothing"`), never flickering out!',
         teachingTakeaway:
           '*Pañcadaśī* Ch. 1: **Objects vary; *Saṃvit* (Witness Consciousness) neither rises nor sets across waking, dream, or deep sleep**!',
+        explanationHi:
+          '*Pañcadaśī* Ch. 1 (`Tattvaviveka`) में **anvaya-vyatireka** विधि लगाई गई है: बाहर के विषय और सपने बदलते रहते हैं, पर ’जानना’ (**Saṃvit**) हर समय एक जैसा बना रहता है—यही खुद से चमकता हुआ साक्षी **Ātman** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sleep-Blackout Error',
@@ -1548,17 +1749,26 @@ const suite: CourseStudySuite = {
         topic: 'Ayurveda (Caraka / Suśruta): Mānasa Doṣas & Sattvāvajaya',
         sourceAnchor: 'Ayurveda Encyclopedia (1998, Ch. 10 & 13)',
         stem: 'Within the Ayurvedic philosophy of mind (**Caraka, Suśruta & Atreya**, Ch. 10 & 13), which **two qualities** are classified strictly as **mental pathogens (*Mānasa Doṣas*)**, and what therapy targets them directly at the cognitive–emotional level?',
+        stemHi: 'आयुर्वेद के मन-दर्शन (**Caraka, Suśruta & Atreya**, Ch. 10 & 13) में कौन-से **दो गुण** खास तौर पर **मानसिक दोष (*Mānasa Doṣas*)** माने गए हैं, और भावनात्मक-बौद्धिक स्तर पर किस चिकित्सा से इनका इलाज होता है?',
         options: [
           'Bodily *Vāta* and *Kapha* exclusively; treated strictly with surgical bloodletting without psychological discipline.',
           '**Sattva** and **Prāṇa**; cured by completely suppressing all sensory inputs permanently.',
           '**Rajas** (*turbulent passion/craving*) and **Tamas** (*delusion/inertia*)—contrasted against healthy clarity (**Sattva**)—corrected cognitively alongside physical remedies through **Sattvāvajaya** (*disciplining `manas` away from harmful impulses via knowledge, patience, memory, and meditation*) after breakdowns of *Dhī–Dhṛti–Smṛti* (**Prajñāparādha**).',
           'Cartesian immaterial *res cogitans* and *epiphenomena*; treated purely by abstract analytic logic.',
         ],
+        optionsHi: [
+          'केवल शारीरिक *Vāta* और *Kapha*; जिनका इलाज बिना किसी मानसिक अनुशासन के सिर्फ खून निकालने से होता है।',
+          '**Sattva** और **Prāṇa**; जिनका इलाज सभी इंद्रियों को हमेशा के लिए बंद कर देने से होता है।',
+          '**Rajas** (*चंचलता/तृष्णा*) और **Tamas** (*मोह/जड़ता*)—जो स्वस्थ **Sattva** के विपरीत हैं—इन्हें *Dhī–Dhṛti–Smṛti* के बिगड़ने (**Prajñāparādha**) के बाद ज्ञान, धैर्य, स्मृति और ध्यान से मन को साधने वाली **Sattvāvajaya** चिकित्सा से ठीक किया जाता है।',
+          'Descartes के immaterial *res cogitans* और *epiphenomena*; जिनका इलाज केवल कोरे तर्कशास्त्र से होता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Never mistake **Sattva** for a *doṣa*! In *Caraka Saṃhitā* and Ch. 10 & 13, bodily humors are 3 (`Vāta, Pitta, Kapha`), while **mental pathogens (*Mānasa Doṣas*) are strictly 2: *Rajas* and *Tamas***! Mental disorder (`Prajñāparādha`) connects body (`yukti-vyapāśraya`) with cognitive-emotional self-conquest (**Sattvāvajaya**) seamlessly!',
         teachingTakeaway:
           '**2 Mānasa Doṣas = *Rajas + Tamas*** (**Sattva** = healthy goal!); cured psychosomatically via **Sattvāvajaya + Yukti**.',
+        explanationHi:
+          'ध्यान रहे कि **Sattva** कोई दोष नहीं बल्कि मन की स्वस्थ और शुद्ध अवस्था है! शरीर के तीन दोषों (`Vāta, Pitta, Kapha`) से अलग मन के सिर्फ दो दोष (**Mānasa Doṣas**) हैं—**Rajas** और **Tamas**—जिनका इलाज **Sattvāvajaya** मनोचिकित्सा से होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dualistic Surgery Only',
@@ -1591,17 +1801,26 @@ const suite: CourseStudySuite = {
         topic: 'Saṅgīta Ratnākara, Yoga-Vāsiṣṭha Ch. V & Vijñāna Bhairava Tantra',
         sourceAnchor: 'Shringey (1999, Ch. 6); Atreya (1936, Ch. V); Jaideva Singh (1979, Ch. 1–3)',
         stem: 'Check these three methodological practices prescribed in Unit 4:\n(I) **Atreya (1936, Ch. V)** summarizes *Yoga-Vāsiṣṭha*’s threefold practical method binding **mind (*manas*), latent cravings (*vāsanā*), and vital breath (*prāṇa*)**: pacifying one stabilizes the other two.\n(II) **Śārṅgadeva’s *Saṅgīta Ratnākara* (Ch. 6)** develops musical sound (**Nāda**) arising from breath and inner fire (`āhata → anāhata`) as an acoustic path harmonizing restless *manas* into meditative stillness.\n(III) **Vijñāna Bhairava Tantra (Ch. 1–3)** forbids utilizing breath gaps, music, or intense emotions—insisting enlightenment requires painful physical self-starvation and dry scholastic syllogisms.\nWhich statements are accurate?',
+        stemHi: 'Unit 4 में बताए गए इन तीन अभ्यास तरीकों को परखिए:\n(I) **Atreya (1936, Ch. V)** *Yoga-Vāsiṣṭha* की तीन-तरफ़ा विधि बताते हैं जो **मन (*manas*), वासना (*vāsanā*), और प्राण (*prāṇa*)** को जोड़ती है: किसी एक को शांत करने पर बाकी दो भी स्थिर होते हैं।\n(II) **Śārṅgadeva का *Saṅgīta Ratnākara* (Ch. 6)** साँस और अंदरूनी अग्नि से उठने वाले संगीत के नाद (**Nāda**, `āhata → anāhata`) को चंचल *manas* को ध्यान में लीन करने का मार्ग बताता है।\n(III) **Vijñāna Bhairava Tantra (Ch. 1–3)** साँस के ठहराव, संगीत या गहरी भावनाओं के इस्तेमाल से मना करता है और ज़ोर देता है कि मुक्ति के लिए दर्दनाक उपवास और सूखे किताबी तर्क ही काफी हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '(I) and (II) match Atreya Ch. V and *Saṅgīta Ratnākara* Ch. 6 accurately. (III) is **completely inverted**: *Vijñāna Bhairava Tantra* expressly **rejects** barren scholasticism and self-mortification—offering **112 concrete experiential *dhāraṇās*** using **breath-pauses, musical *Vīṇā* delight, space, and vivid emotions** as direct gateways to Bhairava-Consciousness!',
         teachingTakeaway:
           '**Vijñāna Bhairava Tantra** celebrates **embodied doorways** (`breath pauses, musical absorption, emotional intensity`) over dry bookish asceticism!',
+        explanationHi:
+          '(I) और (II) Atreya और *Saṅgīta Ratnākara* की विधियों को बिल्कुल सही बताते हैं। (III) बिल्कुल उल्टा है क्योंकि *Vijñāna Bhairava Tantra* सूखे किताबी विवाद और शरीर को सताने को नकारकर साँस, ध्वनि और सीधे अनुभव की **112 व्यावहारिक *dhāraṇās*** सिखाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Partial Omission',
@@ -1634,17 +1853,26 @@ const suite: CourseStudySuite = {
         topic: 'Holistic Integration Across Six Darśanas, Ayurveda & Tantra',
         sourceAnchor: 'Unit 4: Ṣaḍ Darśana, Ayurveda & Tantra',
         stem: '**Assertion (A):** Unlike Western analytic philosophy of mind, which separates epistemological description from clinical mental wellness and meditation, classical Indian methods treat **knowledge (*tattvajñāna / parā-vidyā*), ethical health (*sattva*), and contemplative skill** as indivisible dimensions of mind-study.\n**Reason (R):** Because suffering (*duḥkha / unmāda / saṃsāra*) springs simultaneously from cognitive distortion (**avidyā / prajñāparādha**), turbulent *vāsanā/rajas* emotion, and disordered *prāṇa*, genuine *Ātmavidyā*, Ayurveda (*Sattvāvajaya*), and Tantra (*Vijñāna Bhairava*) each target lived psychosomatic transformation rather than bare conceptual classification.',
+        stemHi: '**Assertion (A):** पश्चिमी analytic philosophy of mind से अलग, जो ज्ञान की व्याख्या को मानसिक स्वास्थ्य और ध्यान से अलग रखती है, शास्त्रीय भारतीय विधियाँ **ज्ञान (*tattvajñāna / parā-vidyā*), मानसिक स्वास्थ्य (*sattva*), और ध्यान-अभ्यास** को मन के अध्ययन के अविभाज्य हिस्से मानती हैं।\n**Reason (R):** क्योंकि दुख (*duḥkha / unmāda / saṃsāra*) एक साथ बौद्धिक भ्रम (**avidyā / prajñāparādha**), चंचल *vāsanā/rajas* भावनाओं, और बिगड़े हुए *prāṇa* से उठता है, इसलिए सच्चा *Ātmavidyā*, Ayurveda (*Sattvāvajaya*), और Tantra (*Vijñāna Bhairava*) सिर्फ नाम गिनने के बजाय पूरे मनो-शारीरिक रूपांतरण पर काम करते हैं।',
         options: [
           '(A) is false, because Indian traditions forbid connecting philosophy of mind with suffering or therapy.',
           '(A) is true, but (R) is false because *Caraka’s Ayurveda* prohibits all cognitive or ethical therapies completely.',
           'Both (A) and (R) are false.',
           'Both (A) and (R) are true, and (R) provides the exact rationale of (A).',
         ],
+        optionsHi: [
+          '(A) गलत है, क्योंकि भारतीय परंपराएँ मन के दर्शन को दुख या चिकित्सा से जोड़ने से मना करती हैं।',
+          '(A) सही है, पर (R) गलत है क्योंकि *Caraka का Ayurveda* किसी भी तरह की मानसिक या नैतिक चिकित्सा को पूरी तरह रोकता है।',
+          '(A) और (R) दोनों गलत हैं।',
+          '(A) और (R) दोनों सही हैं, और (R) बिल्कुल ठीक से (A) का कारण बताता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Synthesizing Unit 4 (`Vedic Yajña, Muṇḍaka, Pañcadaśī, Ayurveda, Saṅgīta, Vijñāna Bhairava`), every prescribed system links epistemic clarity with **pragmatic emancipation and mental wholeness**—whether releasing existential ignorance (`Parā-vidyā`), healing mental pathogens (`Sattvāvajaya`), or turning breath and sound into awakened *Cit*!',
         teachingTakeaway:
           'Indian Philosophy of Mind = **Theory + Therapy + Liberation**: `Avidyā/Prajñāparādha` cured across **Ātmavidyā, Ayurveda, Music & Tantra**!',
+        explanationHi:
+          'Unit 4 के सभी ग्रंथ—*Muṇḍaka*, *Pañcadaśī*, *Ayurveda*, *Saṅgīta*, और *Vijñāna Bhairava*—इस बात पर एकमत हैं कि मन को समझना केवल कोरी थ्योरी नहीं है, बल्कि भ्रम मिटाकर जीवन को स्वस्थ और मुक्त बनाने की एक समग्र साधना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Therapeutic Blindness',
@@ -1682,6 +1910,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 1 Match: Foundations of Indian Mind (Upaniṣads, Kuppuswami & Nyāya)',
         instruction:
           'Match each concept from Unit 1 (*Upaniṣads, Kuppuswami 1990, Chakrabarti 2001 Ch. 5*) in List I with its exact characterization in List II.',
+        instructionHi:
+          'List I में दिए गए Unit 1 (*Upaniṣads, Kuppuswami 1990, Chakrabarti 2001 Ch. 5*) के सिद्धांतों को List II में उनके सटीक विवरण से मिलाइए।',
         columnAHeader: 'Classical Concept',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1691,6 +1921,8 @@ const suite: CourseStudySuite = {
             right: 'Atman as passive rider, Buddhi as charioteer, Manas as reins, Indriyas as horses',
             rationale:
               'Establishes hierarchy between unconscious mental steering tools and pure witnessing Consciousness.',
+            rationaleHi:
+              'Kaṭha रथ रूपक में Ātman शांत स्वामी है, Buddhi सारथी, Manas लगाम और Indriyas घोड़े—जो मन को चेतन साक्षी से नीचे एक यंत्र दिखाता है।',
           },
           {
             id: 'u1_m1_p2',
@@ -1698,6 +1930,8 @@ const suite: CourseStudySuite = {
             right: 'Four-part prakṛtic inner organ contrasted with single atomic eternal substance',
             rationale:
               'Nyāya collapses Sāṃkhya *Buddhi* directly into transient *jñāna* attributes of *Ātman*.',
+            rationaleHi:
+              'Sāṃkhya में Prakṛti से बना चार भागों वाला Antaḥkaraṇa है, जबकि Nyāya में सिर्फ एक atomic Manas है और Buddhi क्षणिक ज्ञान (*jñāna*) है।',
           },
           {
             id: 'u1_m1_p3',
@@ -1705,6 +1939,8 @@ const suite: CourseStudySuite = {
             right: 'Attentional non-simultaneity proving existence and atomic size of manas',
             rationale:
               'Blocks all-pervasive *vibhu* size (`avoiding 5 concurrent floods`) and perishable spatial parts.',
+            rationaleHi:
+              'Yugapaj-jñānānutpatti बताती है कि पाँच इंद्रियाँ होने पर भी ज्ञान एक-एक करके आता है, जो *manas* के अस्तित्व और *aṇu* आकार को सिद्ध करता है।',
           },
           {
             id: 'u1_m1_p4',
@@ -1712,6 +1948,8 @@ const suite: CourseStudySuite = {
             right: 'Lotus-petal needle and firebrand analogies explaining fast serial attention illusion',
             rationale:
               'Demonstrates why eating cake *feels* multi-sensory simultaneously while occurring serially.',
+            rationaleHi:
+              'कमल की 100 पंखुड़ियों और घूमते अंगारे के उदाहरण समझाते हैं कि बेहद तेज़ क्रमिक ध्यान हमें एक साथ होने का भ्रम कैसे देता है।',
           },
           {
             id: 'u1_m1_p5',
@@ -1719,6 +1957,8 @@ const suite: CourseStudySuite = {
             right: 'Unchanging non-dual awareness permeating waking, dream, and deep dreamless sleep',
             rationale:
               'Grounds Upaniṣadic model distinguishing changing thoughts from Witness Consciousness.',
+            rationaleHi:
+              'Māṇḍūkya के Catuṣpāda में Turīya जाग्रत, स्वप्न और सुषुप्ति—तीनों बदलती अवस्थाओं के पीछे मौजूद शुद्ध अद्वैत साक्षी है।',
           },
         ],
       },
@@ -1729,6 +1969,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 2 Match: Yoga-Vāsiṣṭha, Vedāntaparibhāṣā & Buddhism',
         instruction:
           'Match each concept from *Yoga-Vāsiṣṭha*, *Vedāntaparibhāṣā Ch. I*, and *Jinpa Ch. 1* in List I with its precise thesis in List II.',
+        instructionHi:
+          'List I में दिए गए *Yoga-Vāsiṣṭha*, *Vedāntaparibhāṣā Ch. I*, और *Jinpa Ch. 1* के सिद्धांतों को List II में उनके सटीक अर्थ से मिलाइए।',
         columnAHeader: 'School Concept',
         columnBHeader: 'Philosophical Mechanism',
         pairs: [
@@ -1738,6 +1980,8 @@ const suite: CourseStudySuite = {
             right: 'World and bondage shaped via saṅkalpa habit-projections inside Pure Cit',
             rationale:
               'Demands active **Pauruṣa** (`self-effort`) conquering **Daiva** fatalism toward active *Jīvanmukti*.',
+            rationaleHi:
+              'Yoga-Vāsiṣṭha मानता है कि जगत मन के संकल्प से बनता है, जिसे अंधे भाग्य (*Daiva*) के बजाय सजग प्रयास (*Pauruṣa*) से जीतकर Jīvanmukti मिलती है।',
           },
           {
             id: 'u2_m1_p2',
@@ -1745,6 +1989,8 @@ const suite: CourseStudySuite = {
             right: 'Antaḥkaraṇa streaming outward via eye to merge Pramāṇa and Viṣaya Consciousness',
             rationale:
               'Removes ignorance veiling empirical pots, achieving direct immediate perceptual union.',
+            rationaleHi:
+              'Dharmarāja की सिंचाई नाली वाली vṛtti दिखाती है कि antaḥkaraṇa आँख से बाहर जाकर Pramāṇa और Viṣaya-caitanya को जोड़ देता है।',
           },
           {
             id: 'u2_m1_p3',
@@ -1752,6 +1998,8 @@ const suite: CourseStudySuite = {
             right: 'Internal pleasure and pain grasped directly by Sākṣin without sense organs',
             rationale:
               'Rejects Nyāya’s sixth-organ thesis cleanly while grounding *Śabda* perceptual immediacy.',
+            rationaleHi:
+              'Vedāntaparibhāṣā कहती है कि सुख-दुख सीधे Sākṣin द्वारा जाने जाते हैं, इसलिए Manas कोई indriya नहीं है।',
           },
           {
             id: 'u2_m1_p4',
@@ -1759,6 +2007,8 @@ const suite: CourseStudySuite = {
             right: 'Non-physical luminous cognizance devoid of eternal Ātman substance',
             rationale:
               'Avoids both materialist brain-reduction and unchanging substance-dualism cleanly.',
+            rationaleHi:
+              'Jinpa 2020 के अनुसार बौद्ध दर्शन में Citta का अर्थ प्रकाश और जानना है, जो भौतिकवाद और शाश्वत Ātman दोनों से दूर रहता है।',
           },
           {
             id: 'u2_m1_p5',
@@ -1766,6 +2016,8 @@ const suite: CourseStudySuite = {
             right: 'Apprehending bare object versus qualitative feelings, attention, and ethics',
             rationale:
               'Explains how afflictive *kleśas* and virtuous attitudes co-arise in momentary awareness.',
+            rationaleHi:
+              'Primary Citta वस्तु का मोटा रूप पकड़ता है जबकि 51 Caittas उसके साथ भावना, ध्यान और नैतिक गुण जोड़ते हैं।',
           },
         ],
       },
@@ -1776,6 +2028,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 3 Match: Udayana vs. Buddhism & Yoga-Vāsiṣṭha Critique',
         instruction:
           'Match each dialectical argument from *Ātmatattvaviveka*, Chakrabarti Appendix, and *Atreya* in List I with its exact target or role in List II.',
+        instructionHi:
+          'List I में दिए गए *Ātmatattvaviveka*, Chakrabarti Appendix, और *Atreya* के तर्कों को List II में उनकी सटीक भूमिका से मिलाइए।',
         columnAHeader: 'Argument / Technical Term',
         columnBHeader: 'Dialectical Role',
         pairs: [
@@ -1785,6 +2039,8 @@ const suite: CourseStudySuite = {
             right: 'Udayana’s proof that recognizing objects across time requires persistent Ātman',
             rationale:
               'Challenges Buddhist momentariness over how later flashes own yesterday’s experiences.',
+            rationaleHi:
+              'Udayana दिखाते हैं कि ’मैंने कल जो देखा आज वही छू रहा हूँ’ जैसी पहचान (*pratyabhijñā*) के लिए एक स्थायी Ātman ज़रूरी है।',
           },
           {
             id: 'u3_m1_p2',
@@ -1792,6 +2048,8 @@ const suite: CourseStudySuite = {
             right: 'Moral dilemma charging momentariness with unearned reward and lost karmic merit',
             rationale:
               'Countered by Buddhists via continuous causal **santāna** (`flame / milk-to-curd`) imprints.',
+            rationaleHi:
+              'Kṛta-nāśa और Akṛtābhyāgama बौद्ध क्षणिकता पर नैतिक संकट खड़ा करते हैं, जिसका जवाब बौद्ध मोमबत्ती की लौ वाली *santāna* धारा से देते हैं।',
           },
           {
             id: 'u3_m1_p3',
@@ -1799,6 +2057,8 @@ const suite: CourseStudySuite = {
             right: 'Optional second-order introspection contrasted against self-luminous cognition',
             rationale:
               'Nyāya uses *knife/eye* analogies (`parataḥ-prakāśa`) to halt infinite regress without *svaprakāśa*.',
+            rationaleHi:
+              'Nyāya चाकू के उदाहरण से optional Anuvyavasāya मानकर बिना Svaprakāśa के ही infinite regress रोक देता है।',
           },
           {
             id: 'u3_m1_p4',
@@ -1806,6 +2066,8 @@ const suite: CourseStudySuite = {
             right: 'Reduces inexpressible Person to conventional nominal label rather than substance',
             rationale:
               'Antedates Derek Parfit’s psychological reductionism (`prajñapti-sat vs. dravya-sat`).',
+            rationaleHi:
+              'Vasubandhu Pudgalavāda के ’Person’ को असली द्रव्य मानने से इनकार करके उसे सिर्फ एक व्यावहारिक नाम (*prajñapti-sat*) बताते हैं।',
           },
           {
             id: 'u3_m1_p5',
@@ -1813,6 +2075,8 @@ const suite: CourseStudySuite = {
             right: 'Demonstrates vicāra dissolves illusory ego-mind and falls peacefully quiet',
             rationale:
               'Transcends both Nyāya eternal-atom realism and Buddhist aggregate disputes.',
+            rationaleHi:
+              'Atreya के अनुसार निर्मली बीज (*kaṭaka-nut*) की तरह *vicāra* झूठे अहंकार-मन को साफ करके खुद भी शांत हो जाता है।',
           },
         ],
       },
@@ -1823,6 +2087,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 4 Match: Methods of Indian Mind Transformation',
         instruction:
           'Match each prescribed classical method or text from Unit 4 in List I with its specific doctrine in List II.',
+        instructionHi:
+          'List I में दिए गए Unit 4 के ग्रंथों और विधियों को List II में उनके सटीक सिद्धांत से मिलाइए।',
         columnAHeader: 'Text / Method',
         columnBHeader: 'Contemplative or Medical Practice',
         pairs: [
@@ -1832,6 +2098,8 @@ const suite: CourseStudySuite = {
             right: 'Surpassing finite karma via realized Guru and tracing manas to Akṣara Puruṣa',
             rationale:
               'Unites critical renunciation of ritual rewards (`aparā`) with cosmic fire–sparks unity.',
+            rationaleHi:
+              'Muṇḍaka I.2.12 सीमित कर्मकांड छोड़कर गुरु से Parā-Vidyā सीखने को कहता है और II.1.1–4 *manas* को Akṣara Puruṣa से जोड़ता है।',
           },
           {
             id: 'u4_m1_p2',
@@ -1839,6 +2107,8 @@ const suite: CourseStudySuite = {
             right: 'Distinguishing unbroken witnessing Saṃvit from changing waking and dream objects',
             rationale:
               'Establishes immediate self-luminous continuity even across peaceful dreamless sleep.',
+            rationaleHi:
+              'Pañcadaśī Ch. 1 जागने, सपने और गहरी नींद के बदलते अनुभवों के बीच अपरिवर्तनीय स्व-प्रकाशित Saṃvit को दिखाती है।',
           },
           {
             id: 'u4_m1_p3',
@@ -1846,6 +2116,8 @@ const suite: CourseStudySuite = {
             right: 'Healing mental pathogens and Prajñāparādha alongside bodily humors via self-mastery',
             rationale:
               'Anchors Ayurveda’s holistic psychosomatic framework while reserving **Sattva** as health.',
+            rationaleHi:
+              'Caraka शारीरिक त्रिदोष के साथ Rajas और Tamas मानसिक दोषों व Prajñāparādha को Sattvāvajaya से ठीक करने का मार्ग देते हैं।',
           },
           {
             id: 'u4_m1_p4',
@@ -1853,6 +2125,8 @@ const suite: CourseStudySuite = {
             right: 'Focusing prāṇic acoustic Nāda vibrations into unstruck anāhata mental absorption',
             rationale:
               'Turns musical resonance directly into disciplined yoga of attention (`Nāda-brahman`).',
+            rationaleHi:
+              'Saṅgīta Ratnākara Ch. 6 संगीत के ध्वनि-स्पंदन (*Nāda*) को *anāhata* ध्यान में लीन होने का योग बनाता है।',
           },
           {
             id: 'u4_m1_p5',
@@ -1860,6 +2134,8 @@ const suite: CourseStudySuite = {
             right: 'Using 112 somatic dhāraṇās like breath pauses and emotion to dissolve ego',
             rationale:
               'Converts immediate lived sensation into Kaśmīra Śaiva non-dual **Bhairava** clarity.',
+            rationaleHi:
+              'Vijñāna Bhairava Tantra साँस के विराम और भावनाओं जैसी 112 *dhāraṇās* से रोज़मर्रा के अनुभव में ही अहंकार को गला देता है।',
           },
         ],
       },
@@ -1878,6 +2154,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Nyāya’s** inferential proof for the existence and **atomic size (*aṇutva*)** of **manas** under *Nyāyasūtra* 1.1.16 (*Chakrabarti 2001, Ch. 5*), and respond to the objection from seemingly simultaneous multi-sensory experiences.',
+        questionHi:
+          '*Nyāyasūtra* 1.1.16 (*Chakrabarti 2001, Ch. 5*) के अंतर्गत **manas** के अस्तित्व और उसके **अणु आकार (*aṇutva*)** के लिए **Nyāya** के आनुमानिक प्रमाण को समझाइए, तथा एक साथ होने वाले बहु-इंद्रिय अनुभवों की आपत्ति का उत्तर दीजिए।',
         keyTermsToInclude: [
           'Yugapaj-jñānānutpatti',
           'Attention bottleneck',
@@ -1892,6 +2170,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 5 of *Classical Indian Philosophy of Mind*, **Kisor Kumar Chakrabarti** reconstructs Gautama’s classical proof for an internal substance-organ (**manas**, *Nyāyasūtra* 1.1.16) from a single empirical puzzle: **the non-simultaneity of cognitions (*yugapaj-jñānānutpatti*)**. When five healthy external sense organs contact sights, sounds, fragrances, flavors, and touch concurrently—connecting to an all-pervading conscious **Ātman**—why don’t we apprehend all five modalities clearly in one flash? Because an intervening finite selector (**manas**) can connect *Ātman* to **only one sense-channel per micro-instant**!\n\nWhy must *manas* be **infinitesimally atomic (*aṇu*)**? Were *manas* all-pervading (*vibhu*), it would contact all five senses simultaneously, recreating the very flood it prevents; were it medium-sized, it would possess physical parts and disintegrate (*losing transtemporal rebirth continuity*). Only an uncompounded, **unconscious (*acetana*) atomic instrument** preserves unified attentional focus.\n\nWhen critics object that tasting, smelling, and seeing a warm mango cake occur *simultaneously*, Nyāya answers via **piercing a hundred lotus petals (*śatapatra-vedha*)** and the **whirling firebrand (*alātacakra*)**: *manas* hops across channels at microsecond speeds too rapid for gross awareness to split—producing a vivid illusion of simultaneity over genuinely serial steps.',
+        simpleAnswerHi:
+          'Nyāya *manas* के होने का सबूत **ज्ञान के एक साथ न होने (*yugapaj-jñānānutpatti*)** से देता है: भले ही पाँचों इंद्रियाँ एक साथ बाहरी विषयों से जुड़ी हों, फिर भी हमें एक पल में सिर्फ एक ही स्पष्ट ज्ञान होता है—जो दिखाता है कि सर्वव्यापी *Ātman* और इंद्रियों के बीच कोई जुड़ने वाला अंदरूनी यंत्र है। आकार की बात करें तो अगर *manas* सर्वव्यापी (*vibhu*) होता तो पाँचों ज्ञान एक साथ हो जाते, और अगर मध्यम आकार का होता तो हिस्सों से बना होकर नाशवान होता—इसलिए *manas* अनंत और **अणु (*aṇu*)** आकार का है। जब आलोचक कहते हैं कि केक खाते समय स्वाद, गंध और रूप एक साथ लगते हैं, तो Nyāya **सौ कमल की पंखुड़ियों में सुई चुभोने (*śatapatra-vedha*)** और **घूमती हुई जलती लकड़ी (*alātacakra*)** के उदाहरण से समझाता है कि *manas* इतनी तेज़ी से क्रमिक गति करता है कि हमें सब एक साथ होने का भ्रम होता है।',
         examinerNote:
           'Keep *Vibhu* (`Ātman`) cleanly distinct from *Aṇu* (`Manas`), and explicitly include the **lotus-petal / whirling firebrand** response.',
         sourceAnchor: 'K. K. Chakrabarti, Classical Indian Philosophy of Mind (2001), Ch. 5',
@@ -1904,6 +2184,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace how Indian philosophy of mind distinguishes **Pure Consciousness (*Cit / Ātman*)** from **psychological *Manas*** across the **Upaniṣads** (*Kaṭha, Māṇḍūkya, Taittirīya*) and **B. Kuppuswami (1990)**, highlighting how Indian psychology integrates **cognition, emotion, and action**.',
+        questionHi:
+          '**उपनिषदों** (*Kaṭha, Māṇḍūkya, Taittirīya*) और **B. Kuppuswami (1990)** के आधार पर समझाइए कि भारतीय मन-दर्शन **शुद्ध चेतना (*Cit / Ātman*)** को **मानसिक *Manas*** से कैसे अलग करता है, और **ज्ञान, भावना व कर्म** को कैसे जोड़ता है।',
         keyTermsToInclude: [
           'Jaḍa vs. Cit',
           'Kaṭha chariot allegory',
@@ -1920,6 +2202,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Whereas modern post-Cartesian Western thought repeatedly conflated active cognitive thoughts with pure subjective consciousness, **Indian philosophy of mind** (*Kuppuswami 1990*) draws an incisive vertical division between **Manas (the subtle, restless, material/insentient mental instrument)** and **Cit / Ātman (the unstained Witnessing Awareness)**.\n\n**1. From Vedas to Principal Upaniṣads:** Early Vedic hymns (`Yajurveda 34` *Śivasankalpa*) celebrate *manas* as swift internal steering resolve, while the Principal Upaniṣads formalize this hierarchy systematically:\n- **Kaṭha Upaniṣad (`1.3.3–4`):** Separates the silent Chariot-Owner (**Ātman**), discriminative Intellect-Driver (**Buddhi**), Reins (**Manas**), and Sense-Horses (**Indriyas**)—showing *manas* serves solely as a bridge mediating wild sensory impulses under intelligent guidance.\n- **Taittirīya Upaniṣad (`Pañcakośa`):** Places **Manomaya-kośa** (`mental-emotional sheath`) above physical food (*Annamaya*) and breath (*Prāṇamaya*), yet strictly below *Vijñānamaya* and deep *Ānandamaya*.\n- **Māṇḍūkya Upaniṣad (`Catuṣpāda`):** Tracks awareness seamlessly across external **waking (`Jāgarita`)**, projected **dreaming (`Svapna`)**, and peaceful objectless **deep sleep (`Suṣupti`)**, anchoring them all in **Turīya**—unchanging non-dual awareness.\n\n**2. Unified Cognitive–Emotional–Conative Architecture (`Kuppuswami 1990`):** Rejecting cold Western splits separating pure reason from "blind passions," Indian schools integrate **knowing, feeling, and acting** along one seamless causal thread: cognitive appraisal (**jñāna**) awakens affective desire/aversion (**icchā / dveṣa**, *bhāvas*), sparking internal volition (**prayatna**), driving speech and hands (**karmendriyas**). Applied disciplines diagnose unchecked **kleśas** (*egoic delusion, craving, hostility*) as root emotional disturbances cured through disciplined **viveka** and mental steadiness.\n\n**3. Intra-Indian School Nuance:** Importantly, Kuppuswami stresses that while **Sāṃkhya–Vedānta** partitions the subtle *Prakṛtic* inner organ (**Antaḥkaraṇa**) functionally into **Manas** (*oscillation*), **Buddhi** (*judgment*), **Ahaṅkāra** (*ego*), and **Citta** (*retention*), **Nyāya–Vaiśeṣika** rejects distinct *Prakṛti* organs—collapsing *buddhi* into transient attributes of *Ātman* (`jñāna`) coordinated by **one eternal atomic *manas*** (*NS* 1.1.16).',
+        simpleAnswerHi:
+          'पश्चिमी दर्शन में अक्सर सोचने की क्रिया और शुद्ध चेतना को एक ही ’mind’ में मिला दिया गया, पर भारतीय परंपरा **Manas** (एक सूक्ष्म, अचेतन/जड़ यंत्र) और **Cit / Ātman** (शुद्ध साक्षी चेतना) में साफ लकीर खींचती है। *Kaṭha Upaniṣad* के रथ में *Ātman* रथ का स्वामी है, *Buddhi* सारथी और *Manas* लगाम; *Taittirīya* में *Manomaya-kośa* सिर्फ एक परत है जिसके पार आनंद और ब्रह्म हैं; और *Māṇḍūkya* तीनों बदलती अवस्थाओं के पीछे अद्वैत **Turīya** को दिखाता है। **Kuppuswami (1990)** बताते हैं कि भारतीय मनोविज्ञान में ज्ञान (*jñāna*), इच्छा/भावना (*icchā*), और प्रयास/कर्म (*prayatna*) एक ही चक्र के अंग हैं—साथ ही **Sāṃkhya** के चार भागों वाले *Antaḥkaraṇa* और **Nyāya** के अकेले atomic *Manas* के फर्क को भी याद रखना ज़रूरी है।',
         examinerNote:
           'Ensure students nail the *Kaṭha* chariot roles accurately (`Buddhi = charioteer`, `Manas = reins`) and explicitly mark the **Sāṃkhya 4-fold *Antaḥkaraṇa* vs. Nyāya single *Manas*** boundary.',
         sourceAnchor: 'B. Kuppuswami (1990); Principal Upaniṣads (Kaṭha, Māṇḍūkya, Taittirīya)',
@@ -1934,6 +2218,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Dharmarāja Adhvarin’s** theory of perceptual cognition (**antaḥkaraṇa-vṛtti**) in Chapter I of *Vedāntaparibhāṣā*, and state why Advaita denies **Manas is an *indriya*** (*opposing Nyāya*).',
+        questionHi:
+          '*Vedāntaparibhāṣā* के पहले अध्याय में **Dharmarāja Adhvarin** के **antaḥkaraṇa-vṛtti** सिद्धांत को समझाइए, और बताइए कि Nyāya के विरुद्ध Advaita **Manas को indriya** मानने से इनकार क्यों करता है।',
         keyTermsToInclude: [
           'Antaḥkaraṇa-vṛtti',
           'Tank–irrigation trench analogy',
@@ -1948,6 +2234,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter I (*Pratyakṣa*) of *Vedāntaparibhāṣā*, **Dharmarāja Adhvarin** explains empirical perception inside non-dual Advaita through **antaḥkaraṇa-vṛtti** using his famous **Tank-and-Trench Analogy**: just as clear reservoir water flows down a narrow channel into a square paddy bed and instantly assumes the bed’s exact square geometry, translucent **antaḥkaraṇa** streams out through the open eye onto an external pot and assumes the pot’s exact shape (**vṛtti**). By overlapping the object spatially, *vṛtti* removes ignorance (`āvaraṇa-bhaṅga`), unifying **Pramāṇa-Caitanya** (`mode-delimited Consciousness`) cleanly with **Viṣaya-Caitanya** (`object-delimited Consciousness`).\n\nCrucially, Dharmarāja breaks sharply with **Nyāya realism** by denying **Manas is an *indriya* (sense organ)**: sense organs exist strictly to carry mind outward toward veiled physical pots! Internal states like pleasure (**sukha**), pain (**duḥkha**), and desire sit wholly un-veiled inside **immediate Witness awareness (*kevala-sākṣi-pratyakṣa*)**, needing zero sixth sense organ (*preserving scriptural priority separating manas above indriyas* and avoiding regress).',
+        simpleAnswerHi:
+          '**Dharmarāja** *Vedāntaparibhāṣā* Ch. I में प्रत्यक्ष ज्ञान को **तालाब और नाली (*taṭāka-kulyā*)** के उदाहरण से समझाते हैं: जैसे तालाब का पानी नाली से बहकर चौकोर खेत में जाता है और उसी का आकार ले लेता है, वैसे ही पारदर्शी **antaḥkaraṇa** आँख के रास्ते बाहर निकलकर घड़े का आकार (**vṛtti**) लेता है। इससे वस्तु पर पड़ा अज्ञान का पर्दा हटता है और **Pramāṇa-caitanya** व **Viṣaya-caitanya** एक हो जाते हैं। लेकिन सुख और दुख जैसे अंदरूनी अनुभवों पर कोई पर्दा नहीं होता—उन्हें **Sākṣin** सीधे देखता है, इसलिए **Manas कोई indriya नहीं है** और *Śabda* (’तुम ही दसवें हो’) से भी तुरंत प्रत्यक्ष ज्ञान संभव है।',
         examinerNote:
           'Must accurately pair the **Tank/Irrigation analogy (`outer pots`)** with **Sākṣi-immediacy (`inner *sukha*, making *Manas ≠ Indriya*`)**.',
         sourceAnchor: 'Dharmarāja Adhvarin, Vedāntaparibhāṣā (ed. Suryanarayana Sastri, Ch. I)',
@@ -1960,6 +2248,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare the conception of mind in the **Yoga-Vāsiṣṭha-Mahārāmāyaṇa** (*mano-mātra* idealism) with the classical **Indian Buddhist framework** presented in **Thupten Jinpa (2020, Vol. II, Ch. 1)** (*citta* and *caittas*), evaluating points of convergence and metaphysical divergence.',
+        questionHi:
+          '**Yoga-Vāsiṣṭha-Mahārāmāyaṇa** (*mano-mātra* आदर्शवाद) और **Thupten Jinpa (2020, Vol. II, Ch. 1)** में वर्णित शास्त्रीय **भारतीय बौद्ध ढाँचे** (*citta* और *caittas*) की मन-धारणा की तुलना कीजिए, और दोनों की समानता व तात्विक मतभेद बताइए।',
         keyTermsToInclude: [
           'Manomātram idaṃ jagat',
           'Saṅkalpa & Vāsanā',
@@ -1976,6 +2266,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Reading the **Yoga-Vāsiṣṭha-Mahārāmāyaṇa** alongside **Thupten Jinpa’s (2020, Ch. 1)** synthesis of Indian Buddhist mind-science reveals one of philosophy’s subtlest dialogues—showing extraordinary phenomenological kinship paired with razor-sharp ontological opposition.\n\n**1. Yoga-Vāsiṣṭha (*Mano-Mātra* & *Pauruṣa*):** Sage Vasiṣṭha awakens Prince Rāma by exposing external space, wealth, and mortality as stabilized dream-projections (**manomātram idaṃ jagat**): when undivided **Pure Consciousness (*Cit*)** vibrates into conceptualizing desire (**saṅkalpa**), repetitive **vāsanās** solidify illusory `"I"` (`ego`) against an apparently heavy outer world. Yet unlike bleak fatalism, Vasiṣṭha exalts **free present effort (*Pauruṣa*)** over passive destiny (*Daiva*): dissolving clinging knots extinguishes illusion (**amanastā**), freeing sages into joyful world-engagement (**Jīvanmukti**).\n\n**2. Indian Buddhism (*Jinpa 2020, Vol. II, Ch. 1*):** Abhidharma and Epistemological Buddhists (*Vasubandhu, Dharmakīrti*) avoid *both* Cartesian/Nyāya Soul-dualism AND Cārvāka physicalism by defining mind strictly via **clarity (*gsal ba* — non-obstructive non-physical luminosity)** and **knowing (*rig pa* — cognitive engagement)**. Experience parses cleanly across **six sensory/mental awarenesses** paired with **51 Mental Factors (*caittas*)** (including 5 omnipresent factors—feeling, discrimination, intention, contact, attention—plus virtues and afflictive *kleśas*). Unlike brain tissue (`merely a cooperative physical condition`), mind’s *substantial cause* is strictly its immediately preceding moment of clarity.\n\n**3. Convergence vs. Ultimate Divergence:** Both traditions brilliantly diagnose how obsessive conceptual grasping (`saṅkalpa / kleśas`) manufactures *saṃsāric* suffering, agreeing consciousness **cannot emerge bottom-up from dead external atoms**. Yet their metaphysical horizons split completely: *Yoga-Vāsiṣṭha* traces flickering mind back into **eternal, changeless, non-dual *Pure Cit / Ātman*** (`never born, never dying`), whereas **Buddhism (`Anātman`)** refuses every permanent Witness-Ground—maintaining liberation occurs cleanly inside a purified, enlightened, yet strictly **momentary and selfless continuum (*santāna*)**!',
+        simpleAnswerHi:
+          '**Yoga-Vāsiṣṭha** सिखाता है कि पूरा संसार शुद्ध चेतना के भीतर **saṅkalpa** और **vāsanā** की आदतों से रचा हुआ (*mano-mātra*) है, जिसे कायर भाग्य (*Daiva*) छोड़कर सजग पुरुषार्थ (**Pauruṣa**) से जीतकर सक्रिय **Jīvanmukti** पाई जाती है। दूसरी तरफ, **Jinpa (2020, Ch. 1)** के अनुसार बौद्ध दर्शन मन (**citta**) को केवल स्पष्टता (*clarity*) और जानने (*knowing*) की क्षणिक धारा मानता है, जिसमें **51 caittas** (वेदना, ध्यान, क्लेश आदि) जुड़े रहते हैं। दोनों इस बात पर एकमत हैं कि मन भौतिक शरीर या Cārvāka जड़ तत्वों में नहीं घटता और ध्यान से मन को बदला जा सकता है—पर सबसे बड़ा मतभेद यह है कि *Yoga-Vāsiṣṭha* सब कुछ एक शाश्वत अद्वैत **Cit / Ātman** में समेटता है, जबकि बौद्ध दर्शन किसी भी स्थायी आत्मा (**Anātman**) को सिरे से नकारता है।',
         examinerNote:
           'Reward sharp precision separating *both* traditions cleanly from Cārvāka physicalism while nailing the **Eternal Non-Dual Witness (`Vasiṣṭha`) vs. Selfless Impermanent Stream (`Jinpa Ch. 1`)** crux.',
         sourceAnchor: 'The Yoga-Vāsiṣṭha; Thupten Jinpa (Ed.), The Mind, Vol. II (2020), Ch. 1',
@@ -1990,6 +2282,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Udayana’s** key arguments against the **Buddhist No-Self (*Anātmavāda*) / Momentariness (*Kṣaṇikavāda*)** doctrine in *Ātmatattvaviveka*, and note Buddhism’s classic reply (*Milindapañha / Abhidharmakośa*).',
+        questionHi:
+          '*Ātmatattvaviveka* में बौद्ध **अनात्मवाद (*Anātmavāda*) / क्षणिकवाद (*Kṣaṇikavāda*)** के खिलाफ **Udayana** के मुख्य तर्क संक्षेप में लिखिए, और बौद्ध दर्शन का शास्त्रीय जवाब (*Milindapañha / Abhidharmakośa*) बताइए।',
         keyTermsToInclude: [
           'Pratyabhijñā (Recognition)',
           'Ekāśrayatva (Same locus)',
@@ -2003,6 +2297,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Ātmatattvaviveka* (*Chakrabarti 2001 Appendix*), Nyāya master **Udayana** mounts a decisive assault on Buddhist **universal momentariness (*Kṣaṇikavāda*)** and **selflessness (*Anātmavāda*)** using three linked arguments:\n1. **Memory & Recognition (*Smṛti / Pratyabhijñā*):** Recalling *"This very Devadatta I see today is he whom **I** saw yesterday"* requires **one shared enduring subject (`ekāśrayatva`)** spanning both moments (`unlike Stranger B merely reading Stranger A’s diary`).\n2. **Cross-Sensory Synthesis:** Uniting visual shape and tactile warmth (*"What I see, I touch"*) requires an enduring perceiver distinct from perishable sense organs and momentary flashes.\n3. **Moral Accountability (`Kṛta-nāśa` & `Akṛtābhyāgama`):** If the doer perished instantly at `t₁`, virtuous deeds earn zero merit for the doer (`lost action`), while an unrelated successor cognition `t₂` unjustly suffers punishment (`unearned consequence`).\n\nBuddhists (*Nāgasena, Vasubandhu*) answer via **causal continuity (*santāna*)**: like a **single candle-flame** (`each moment burning fresh wax cleanly yet preserving one unbroken causal chain`) or **milk becoming curds**, dispositional imprints (*vāsanās*) transmit memory and karmic justice seamlessly without invoking an unchanging *Ātman* (*asking how an immutable Soul could ever change from ignorance to wisdom!*).',
+        simpleAnswerHi:
+          'Udayana *Ātmatattvaviveka* में तीन जुड़े हुए तर्कों से बौद्ध **Kṣaṇikavāda** पर हमला करते हैं: (1) **Smṛti और Pratyabhijñā**—’जिसे मैंने कल देखा आज उसी को देख रहा हूँ’, इसके लिए दोनों समय एक ही जानने वाला **Ātman** चाहिए; (2) अलग-अलग इंद्रियों के अनुभवों को एक साथ जोड़ना; और (3) नैतिक नियम—अगर हर क्षण खत्म हो जाता है तो कर्म करने वाला नष्ट हो जाएगा (**kṛta-nāśa**) और किसी और नए क्षण को उसका फल भुगतना पड़ेगा (**akṛtābhyāgama**)। इसके जवाब में बौद्ध *Milindapañha* और *Abhidharmakośa* **santāna** (एक ही मोमबत्ती की लौ या दूध से दही बनने वाली कारण-श्रृंखला) से समझाते हैं कि बिना किसी ठोस स्थायी आत्मा के भी पुराने संस्कार (*vāsanā*) और नैतिक ज़िम्मेदारी आगे चलती रहती है।',
         examinerNote:
           'Include the exact Sanskrit pair **`kṛta-nāśa / akṛtābhyāgama`** alongside **recognition (`pratyabhijñā`)** and the **candle-flame causal reply**.',
         sourceAnchor: 'Udayana, Ātmatattvaviveka (1989); Chakrabarti (2001) Appendix pp. 219–276',
@@ -2015,6 +2311,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically reconstruct the classical **Indian debates over Self, Consciousness, and Reflexivity** across **Unit 3**: **Udayana’s *Ātmatattvaviveka***, **Chakrabarti’s Appendix (`Anuvyavasāya vs. Svaprakāśa`)**, **Vasubandhu’s critique of *Pudgalavāda***, and **Yoga-Vāsiṣṭha’s dissolution of *Manas* (*Atreya 1936*)**.',
+        questionHi:
+          '**Unit 3** में आत्मन्, चेतना और स्व-प्रकाशता (**Reflexivity**) पर शास्त्रीय भारतीय बहसों—**Udayana का *Ātmatattvaviveka***, **Chakrabarti का Appendix (`Anuvyavasāya vs. Svaprakāśa`)**, **Vasubandhu की *Pudgalavāda* आलोचना**, और **Yoga-Vāsiṣṭha में *Manas* का विलय (*Atreya 1936*)**—का आलोचनात्मक पुनर्निर्माण कीजिए।',
         keyTermsToInclude: [
           'Pratyabhijñā & Kṛta-nāśa',
           'Anuvyavasāya vs. Svaprakāśa',
@@ -2032,6 +2330,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Three Rival Metaphysics of Mind & Selfhood:** Unit 3 captures India’s deepest philosophical triangle—pitting **Nyāya’s Realist Dualism (`Udayana / Chakrabarti`)**, **Buddhist Process Phenomenology (`Abhidharma / Yogācāra / Vasubandhu`)**, and **Yoga-Vāsiṣṭha Non-Dual Idealism (`Atreya`)** against one another over two core questions: *Does experience belong to a durable Self (`Ātman`)? And how does consciousness know itself?*\n\n**2. Udayana’s *Ātmatattvaviveka* vs. Buddhist Momentariness (`Kṣaṇikavāda`) & Pudgalavāda:** Facing Buddhist claims that reality consists solely of fleeting momentary flashes (`citta-santāna`), **Udayana** mounts a classic tripartite defense of enduring **Ātman** (`Chakrabarti Appendix, pp. 219–276`):\n- **(a) Memory & Recognition (*Smṛti / Pratyabhijñā*):** Recognizing *"That very gold ring I saw yesterday is what I grip today"* requires **one common substratum (*ekāśrayatva*)** experiencing *both* `t₁` and `t₂`—distinct from transient cognitive qualities (*guṇas*).\n- **(b) Cross-Sensory Integration:** Co-attributing sight and cool touch simultaneously cannot rest inside divided eye or skin organs.\n- **(c) Moral Accountability (`Kṛta-nāśa / Akṛtābhyāgama`):** Momentariness threatens dissolving karmic justice into one fleeting entity sowing action and an utterly distinct successor reaping punishment!\n\nIndian Buddhists (**Nāgasena, Vasubandhu**) fire back deftly. First, **Vasubandhu (*Abhidharmakośa* IX)** prevents compromise by crushing even fellow Buddhist **Pudgalavādins** (*who posited a mysterious Person neither identical with nor distinct from five aggregates*): any `"Person"` failing causal identity/difference analysis is strictly a **conventional nominal construct (`prajñapti-sat`)**—prefiguring **Derek Parfit’s** contemporary psychological continuity (`Relation R`)! Second, comparing causal transmission to a **single candle-flame burning fresh wax each millisecond** (`without eternal core`) preserves memory (`vāsanā`) and moral karma cleanly while challenging Nyāya: *how could an immutable eternal Ātman ever learn, suffer, or convert from bondage to liberation?!* Nyāya resolves this subtly by making **Ātman enduring substance (`dravya`)** bearing **impermanent mutable qualities (`guṇas`: cognition, desire, effort)**—unlike Advaita’s attributeless *Brahman*!\n\n**3. How Consciousness Knows Itself: Nyāya *Anuvyavasāya* vs. *Svaprakāśa*:** Turning inward (`Chakrabarti Appendix`), Nyāya insists first-order perception (**vyavasāya**: *"This is blue"*) illuminates *only* its outer object—never *itself*! To become aware *"I know this blue pot,"* atomic *manas* must trigger a **second-order apperception (*anuvyavasāya*)**. Dignāga and Advaitins immediately throw the **infinite regress sword (*anavasthā*)**: *"If Cognition-1 stays blind without Cognition-2, doesn’t Cognition-2 stay dark without Cognition-3 forever?!"* Nyāya parries with precision: **Cognition-1 illuminates pots completely *without* self-awareness (`like a knife slicing fruit without slicing its own steel`!); `anuvyavasāya` (`Cognition-2`) occurs *strictly optionally* when curiosity motivates reflection!** Yet Dignāga counters powerfully from memory: we effortlessly recall *"I **saw** a speeding carriage"* even when wholly un-reflective at the time—supporting intrinsic **self-luminosity (*svasaṃvedana / svaprakāśa*)** (*like a lamp illuminating both desk and itself concurrently!*).\n\n**4. The Radical Step Back: *Mahā Rāmāyaṇa / Yoga-Vāsiṣṭha* (`Atreya 1936`):** Stepping completely outside Nyāya vs. Abhidharma, **Vasiṣṭha** treats the quarrel between *"permanent atomic manas/soul"* and *"momentary thought-bundles"* like doctors disputing the weight of a **mirage-oasis**! **Manas** and **Ahaṅkāra (Ego)** possess **zero independent existence (`like a forest apart from discrete trees` or a *gandharva-nagara* cloud-castle)**—they exist solely as conceptual habits (*saṅkalpa*) clouding limitless **Pure Cit**. Using **vicāra (persistent rational inquiry)** acts like **clearing-nut (*kaṭaka*) powder**: removing illusory muddy confusion while falling serenely silent itself into active **Jīvanmukti**.\n\n**5. Comparative Appraisal:** Modern analytic philosophy of mind (`Parfit, Strawson, Ganeri`) keeps returning precisely to Udayana and Vasubandhu’s exact fault-line: **Buddhist process-streams** solve substance-paradoxes cleanly yet struggle to capture unified **first-person "mineness" (*ekāśrayatva*)** across perception and moral culpability, whereas **Nyāya + Vasiṣṭha** protect lived subjectivity—one realistically (`Ātman + atomic Manas`), the other non-dually (`Witness Cit dissolving egoic Manas`).',
+        simpleAnswerHi:
+          'Unit 3 मन और आत्मन् के तीन बड़े भारतीय दृष्टिकोणों को आमने-सामने रखता है। पहली बहस **आत्मन् के अस्तित्व** पर है: **Udayana** पहचान (*pratyabhijñā*) और कर्म-न्याय (`kṛta-nāśa / akṛtābhyāgama`) से स्थायी *Ātman* सिद्ध करते हैं, जबकि **Vasubandhu** *santāna* धारा से इसका उत्तर देते हैं और *Pudgalavāda* के अनिर्वचनीय ’Person’ को महज़ एक बोलचाल का नाम (**prajñapti-sat**) साबित करते हैं। दूसरी बहस **ज्ञान की स्व-प्रकाशता** पर है: **Nyāya** *anuvyavasāya* (वैकल्पिक दूसरा ज्ञान) और चाकू के उदाहरण से अनवस्था रोकता है, जबकि बौद्ध व Advaita **svaprakāśa / svasaṃvedana** को बिना आत्म-निरीक्षण वाली स्मृति के आधार पर ज़्यादा स्वाभाविक मानते हैं। तीसरी ओर, **Atreya (1936)** *Yoga-Vāsiṣṭha* से दिखाते हैं कि शाश्वत या क्षणिक *manas* पर लड़ने से बेहतर है **निर्मली बीज (*kaṭaka-nut*)** की तरह **vicāra** से मन-अहंकार के भ्रम को ही गलाकर शांत हो जाना।',
         examinerNote:
           'First-class comprehensive essays balance *every* prescribed voice cleanly (**Udayana’s 3 proofs, Vasubandhu’s `Prajñapti-sat` & flame reply, Chakrabarti’s `Anuvyavasāya vs. Svaprakāśa` optional-halt debate, and Atreya’s `Kaṭaka-nut` dissolution**).',
         sourceAnchor: 'Udayana (1989); K. K. Chakrabarti (2001 Appendix); Atreya (1936); Vasubandhu',
@@ -2046,6 +2346,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Ayurveda’s** theory of mind (**Caraka, Suśruta & Atreya**, Ch. 10 & 13), clearly distinguishing bodily *tridoṣa*, the **two *mānasa-doṣas***, **Prajñāparādha**, and **Sattvāvajaya** psychotherapy.',
+        questionHi:
+          '**आयुर्वेद** के मन-दर्शन (**Caraka, Suśruta & Atreya**, Ch. 10 & 13) को समझाइए—शारीरिक *tridoṣa*, **दो *mānasa-doṣas***, **Prajñāparādha**, और **Sattvāvajaya** मनोचिकित्सा में साफ फर्क कीजिए।',
         keyTermsToInclude: [
           'Śarīra–Indriya–Sattva–Ātman',
           'Tridoṣa (Vāta, Pitta, Kapha)',
@@ -2060,6 +2362,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In classical **Ayurveda** (*Caraka, Suśruta, Atreya*; *Ayurveda Encyclopedia* Ch. 10 & 13), human life is an indivisible **psychosomatic continuum** uniting **Śarīra (Body), Indriya (Senses), Sattva (Mind / *Manas*), and Ātman**. Rather than splitting medical neurology from psychology, mental imbalances perturb bodily chemistry via **Manovaha-srotas**, just as bodily toxins distort mental calm.\n\nCritically, Ayurveda assigns **three bodily humors (*Śārīra Doṣas*: Vāta, Pitta, Kapha)** and strictly **TWO mental pathogens (*Mānasa Doṣas*: *Rajas* [`agitation, anger, obsession`] and *Tamas* [`inertia, delusion, despair`])**—keeping **Sattva** (`luminosity, balance, equanimity`) cleanly as the healthy essence of mind, *never* a disease-humor!\n\nA primary root of both mental (*Unmāda*) and physical illness is **Prajñāparādha** ("offense against wisdom"): the breakdown of **Dhī** (`discrimination`), **Dhṛti** (`restraint`), and **Smṛti** (`clear memory`). Accordingly, Caraka prescribes **three healing arms** combining rational herbs/diet (*Yukti-vyapāśraya*), spiritual comfort (*Daiva*), and **Sattvāvajaya** ("conquest of mind": systematically withdrawing attention from harmful sensory/emotional triggers via **knowledge, patience, steadiness, and contemplation**).',
+        simpleAnswerHi:
+          'आयुर्वेद में मनुष्य शरीर (*Śarīra*), इंद्रिय, मन (*Sattva*), और आत्मन् का एक जुड़ा हुआ मनो-शारीरिक तंत्र है। यहाँ शरीर के **तीन दोष** (`Vāta, Pitta, Kapha`) हैं, जबकि **मानसिक दोष (*Mānasa Doṣas*) केवल दो हैं—Rajas और Tamas**; स्वस्थ मन का नाम **Sattva** है (जिसे कभी दोष नहीं समझना चाहिए)। जब बुद्धि (*Dhī*), धैर्य (*Dhṛti*), और स्मृति (*Smṛti*) में गड़बड़ी होती है तो व्यक्ति **Prajñāparādha** (बुद्धि का अपराध/गलत निर्णय) करता है, जिससे मानसिक और शारीरिक रोग जन्म लेते हैं। इसके इलाज में दवाइयों (*yukti*) के साथ **Sattvāvajaya** चिकित्सा दी जाती है, जिसमें ज्ञान, धैर्य, स्मृति और ध्यान के ज़रिए मन को नुकसानदायक इच्छाओं से मोड़ा जाता है।',
         examinerNote:
           'Crucial check: **Mānasa Doṣas = 2 (`Rajas` & `Tamas` ONLY)**; **Sattva** = healthy essence/ideal!',
         sourceAnchor: 'Ayurveda Encyclopedia (Sadashiva Tirtha & Uniyal 1998, Ch. 10 & 13)',
@@ -2072,6 +2376,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine the plural **Methods of Indian Philosophy of Mind** across **Unit 4**: **Vedic *Yajña-Vidyā* & *Muṇḍakopaniṣad* (`I.2.12`, `II.1.1–4`)**, **Vidyāraṇya’s *Pañcadaśī* (`Ch. 1`)**, **Atreya (`Ch. V`)**, **Saṅgīta Ratnākara (`Ch. 6`)**, and **Vijñāna Bhairava Tantra (`Ch. 1–3`)**, showing how Indian philosophy bridges conceptual analysis with lived contemplation.',
+        questionHi:
+          '**Unit 4** में भारतीय मन-दर्शन की बहुल **विधियों**—**वैदिक *Yajña-Vidyā* व *Muṇḍakopaniṣad* (`I.2.12`, `II.1.1–4`)**, **Vidyāraṇya की *Pañcadaśī* (`Ch. 1`)**, **Atreya (`Ch. V`)**, **Saṅgīta Ratnākara (`Ch. 6`)**, और **Vijñāna Bhairava Tantra (`Ch. 1–3`)**—का परीक्षण कीजिए कि भारतीय दर्शन तर्क और जीवंत ध्यान-अभ्यास को कैसे जोड़ता है।',
         keyTermsToInclude: [
           'Parā vs. Aparā Vidyā (Muṇḍaka I.2.12)',
           'Fire–sparks analogy (Muṇḍaka II.1.1–4)',
@@ -2089,6 +2395,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Theory in Service of Inner Transformation:** Across Unit 4, the DU M.A. syllabus reveals a defining hallmark of Indian Philosophy of Mind: **understanding consciousness (*manas / cit*) is never merely a theoretical taxonomy; every epistemic diagnosis culminates in a practical *method (vidyā / sādhanā)* for freeing attention from existential confusion**. Spanning **Vedic liturgy, Upaniṣadic wisdom, *Ṣaḍ-darśana* metaphysics, Ayurveda, classical musicology, and Kaśmīra Śaiva Tantra**, Unit 4 demonstrates **five complementary Indian methods of transforming the mind**.\n\n**2. Vedic *Yajña-Vidyā* to *Muṇḍakopaniṣad* *Brahman-Vidyā*:** In early **Atharvavedic *Yajña-vidyā***, inner resolve (*saṅkalpa*), vital breaths (*prāṇa*), and outer sacrificial rhythms align the human microcosm with cosmic *Ṛta*. Yet the Upaniṣads soon expose the structural ceiling of ritual works (*aparā-vidyā*). In prescribed **Muṇḍakopaniṣad `I.2.12`** (*"Parīkṣya lokān karma-citān..."*), the seeker rigorously audits all fruits won by ritual acts (`karma-worlds`) and reaches a razor-sharp philosophical verdict: **what is created by finite acts (*kṛta*) must perish; the uncreated Imperishable (*akṛta*) cannot be manufactured by works!** Humility replaces ritual pride—approaching a realized, scripturally rooted Guru (*śrotriya brahmaniṣṭha*, fuel-sticks in hand) for liberating **Parā-Vidyā**. Turning then to cosmic psychology in **`II.1.1–4`**, the Upaniṣad unveils how *"like myriad sparks leaping from blazing fire,"* **Prāṇa, Manas, and all sense-organs emanate seamlessly from the One Imperishable Puruṣa**—grounding individual mind in universal consciousness.\n\n**3. *Ṣaḍ-Darśana Ātmavidyā*: *Pañcadaśī* (`Ch. 1`) & *Yoga-Vāsiṣṭha* (`Atreya Ch. V`):** Moving into systematic *Ṣaḍ-darśana* contemplation (contrasting Pūrva Mīmāṃsā’s ritual duty-discipline and Sāṃkhya’s dualist *viveka-khyāti* separating *Puruṣa* from *Prakṛti*), **Vidyāraṇya’s *Pañcadaśī* (Ch. 1, pp. 1–8)** presents an extraordinarily accessible analytical meditation (**Tattvaviveka**). Examining daily waking experience, dream imagery, and deep dreamless sleep side by side, Vidyāraṇya proves that **while all objects (`vyabhicāri`) continuously arise and vanish, pure Witnessing Awareness (*Saṃvit*) neither breaks nor rises nor sets across days, months, or cosmic cycles**—even witnessing sleep’s blankness! Complementing this stillness practically, **B. L. Atreya (`1936, Ch. V`)** distills *Yoga-Vāsiṣṭha’s* **triple interdependent tripod**: **Manas (thought), Vāsanā (subconscious habit-craving), and Prāṇa-spanda (breath movement)**. Just as stopping one spoke halts a spinning wheel, harmonizing rational **Jñāna (`vicāra`)**, **Vāsanākṣaya** (`non-reactive detachment`), and **Prāṇa-nirodha** dissolves mental turmoil organically.\n\n**4. Aesthetic & Embodied Methods: *Saṅgīta* (`Ch. 6`) & *Vijñāna Bhairava Tantra* (`Ch. 1–3`):** Perhaps the boldest corrective against joyless stereotypes of Indian philosophy arrives via Unit 4’s acoustic and tantric classics (joining **Ayurvedic *Sattvāvajaya*** balancing *Rajas/Tamas* with dietary *yukti*):\n- **Method of *Saṅgīta* (*Śārṅgadeva’s Saṅgīta Ratnākara Ch. 6*, Shringey 1999):** Treating cosmic music (**Nāda-Brahman**) as vital breath meeting internal fire (`nā` = prāṇa + `da` = agni), classical musicology channels restless *manas* effortlessly through **āhata** (struck audible harmonies) toward **anāhata** (unstruck silent absorption)—harnessing human aesthetic bliss directly for contemplative concentration!\n- **Method of Tantra (*Vijñāna Bhairava Ch. 1–3*, Jaideva Singh 1979):** Rejecting *both* empty scholastic debates (`"dry vikalpa cannot touch Bhairava"`) and oppressive physical mortification, Bhairava reveals **112 non-dual *dhāraṇās*** rooted inside ordinary embodied reality: focusing purely on **the silent luminous pause (`madhya`) between inhalation and exhalation**, gazing seamlessly into cloudless sky, diving wholly into **Vīṇā music or deep joy**, or freezing conceptual labeling during shock and desire! Rather than fleeing sensations, Tantra reveals **every breath and feeling as shimmering *Śakti*** once ego-contraction snaps!\n\n**5. Philosophical Evaluation (`Renunciation vs. Integration`):** Comparing **Muṇḍaka/Pañcadaśī** against **Saṅgīta/Ayurveda/Vijñāna Bhairava** brings out Indian philosophy’s richest methodological tension: should a seeker first **renounce** sensory attachment via analytical *neti neti* (`Māṇḍūkya / Muṇḍaka I.2.12`) before resting peacefully, OR can **vitalized embodiment (`Ayurveda, Nāda, Tantric Dhāraṇās`)** transform sensory experience *directly* into realization? Far from colliding, mature Indian traditions map these as **calibrated pedagogical rungs**: Ayurveda stabilizes *Sattva* and health; *Saṅgīta* and breath-pauses focus scattered attention; *Pañcadaśī* and *Muṇḍaka* clarify the unchanging Witness; and *Vijñāna Bhairava* reunites liberated awareness joyously with the living world.',
+        simpleAnswerHi:
+          'Unit 4 दिखाता है कि भारतीय दर्शन में मन का अध्ययन केवल कोरा वर्गीकरण नहीं बल्कि दुख से मुक्ति की जीवंत विधि (**vidyā / sādhanā**) है। पहले हिस्से में वैदिक संकल्प-प्राण की एकता से आगे बढ़ते हुए **Muṇḍaka `I.2.12`** सीमित कर्मकांड की सीमा दिखाकर गुरु से **Parā-Vidyā** सीखने को कहता है, और `II.1.1–4` *Prāṇa* व *Manas* को अग्नि की चिंगारियों की तरह *Akṣara Puruṣa* से जोड़ता है। दूसरे हिस्से में **Pañcadaśī Ch. 1** जागने, सपने और गहरी नींद में अपरिवर्तनीय **Saṃvit** को दिखाती है, और **Atreya Ch. V** *manas–vāsanā–prāṇa* के आपसी जुड़ाव के साथ **Ayurveda** के *Sattvāvajaya* का उपयोग करता है। तीसरे हिस्से में **Saṅgīta Ratnākara Ch. 6** संगीत के **Nāda-Brahman** से और **Vijñāna Bhairava Tantra** साँस व भावनाओं की **112 dhāraṇās** से रोज़ के अनुभव में ही अहंकार विसर्जित करने का समग्र मार्ग दिखाते हैं।',
         examinerNote:
           'Top marks come from covering **every single Unit 4 pillar** explicitly with crisp textual citations (`Muṇḍaka I.2.12 & II.1.1–4`, `Pañcadaśī Ch. 1 pp. 1–8`, `Atreya Ch. V`, `Ayurveda Ch. 10/13`, `Saṅgīta Ch. 6`, `Vijñāna Bhairava Ch. 1–3`) rather than leaving out music or Ayurveda!',
         sourceAnchor: 'Unit 4: Muṇḍaka, Pañcadaśī Ch. 1, Atreya Ch. V, Ayurveda Ch. 10/13, Saṅgīta Ch. 6, Vijñāna Bhairava Ch. 1–3',

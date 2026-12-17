@@ -283,6 +283,8 @@ const suite: CourseStudySuite = {
             'Can an Aristotelian virtuous hero remain *eudaimōn* under extreme misfortune (like King Priam), or does Aristotle tie happiness too tightly to external luck?',
           counterReply:
             'Aristotle concedes extreme tragedy mars *makariotēs* (blessedness), yet maintains a virtuous agent never becomes wretched (*athlios*)—while **Annas (1993)** notes Epicurus shields the sage even under torture through joyful memory and friendship.',
+          simpleSummaryHi:
+            'Aristotle अपने *ergon* (कार्य) तर्क से कहते हैं कि इंसान की सर्वोच्च भलाई (**eudaimonia**) किसी निष्क्रिय एहसास या सोते हुए गुण में नहीं, बल्कि पूरे जीवन में तर्क और सद्गुण के सक्रिय अभ्यास (**energeia**) में है। इसके उलट Epicurus कहते हैं कि हर चुनाव का असली मकसद शारीरिक दर्द से मुक्ति (**aponia**) और मानसिक शांति (**ataraxia**) पाना है—जिसे वे *katastematic* (स्थिर) सुख कहते हैं। हालांकि दोनों फूहड़ भोग-विलास को नकारते हैं, पर Aristotle के सामने यह सवाल आता है कि क्या King Priam जैसी भारी विपत्ति में भी सद्गुणी इंसान खुश रह सकता है; Aristotle मानते हैं कि भारी त्रासदी *blessedness* को कम करती है, फिर भी सद्गुणी इंसान कभी पूरी तरह नीच या दयनीय (*athlios*) नहीं बनता।',
         },
         {
           id: 'u1_a2',
@@ -302,6 +304,8 @@ const suite: CourseStudySuite = {
             'Mill’s utilitarian or *MN* 59’s interlocutor objects that neutral equanimity (*adukkham-asukha*) or non-sensory cessation lacks felt pleasantness, making it odd to call it “happiness.”',
           counterReply:
             'Both traditions distinguish **agitated excitement** from **unobstructed serenity**: *MN* 59 explicitly counts the fourth *jhāna*’s equanimity and total cessation as subtler, finer *sukha* because freedom from conditioning is deeper peace than sensory stimulation.',
+          simpleSummaryHi:
+            '*Bhagavad Gītā* (`5.22, 18.37–39`) और बौद्ध *Bahuvedanīya Sutta* (`MN 59`) दोनों दिखाते हैं कि इंद्रियों के संपर्क से मिलने वाले सुख (*saṃsparśajā bhogāḥ* / *kāmasukha*) अस्थायी हैं और खत्म होते ही नई तृष्णा व दुख पैदा करते हैं—*rājasika* सुख शुरू में अमृत और अंत में विष जैसा होता है। सच्चा और अटल सुख बाहरी उत्तेजना रुकने पर भी बना रहता है, चाहे वह गीता का *sāttvika sukha* / *brahma-saṃsparśa* हो या बौद्ध ध्यान की समता और *saññāvedayitanirodha*। जब उपयोगितावादी या *MN 59* का प्रतिपक्षी पूछता है कि बिना मीठे एहसास के शांत समता को सुख कैसे मानें, तो दोनों परंपराएं बेचैन उत्तेजना और बाधा-रहित गहरी शांति में फर्क करके जवाब देती हैं।',
         },
       ],
       technicalLexicon: [
@@ -312,6 +316,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Having a good guardian spirit; living well / human flourishing',
           technicalMeaning:
             'Not a transient mood, but the soul’s active, rational exercise (*energeia*) in accordance with complete moral and intellectual virtue (*aretē, phronēsis, theōria*) over a complete life.',
+          simpleMeaningHi:
+            '**Eudaimonia (`εὐδαιμονία`)** कोई पल भर का मूड नहीं, बल्कि पूरे जीवन में नैतिक और बौद्धिक सद्गुण (*aretē, phronēsis, theōria*) के अनुसार आत्मा की सक्रिय और विवेकपूर्ण गतिविधि (**energeia**) है। यह निष्क्रिय भावना (*pathos*) के उलट है।',
           contrastTerm: 'Pathos / Hedonē (passive feeling or momentary pleasure)',
           sourceAnchor: 'Lobel (2017), Ch. 1; Annas (1993), The Morality of Happiness',
         },
@@ -322,6 +328,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Untroubledness of soul and absence of bodily pain',
           technicalMeaning:
             'The highest *katastematic* (stable) pleasure constituting Epicurean happiness—attained by limiting desires to natural/necessary needs, overcoming fear of gods and death (*Tetrapharmakos*), and cultivating *philia*.',
+          simpleMeaningHi:
+            '**Ataraxia** (मन की पूरी शांत अवस्था) और **Aponia** (शारीरिक दर्द का न होना) Epicurus के अनुसार सर्वोच्च स्थिर (*katastematic*) सुख हैं, जो प्राकृतिक-ज़रूरी इच्छाओं तक सीमित रहकर, डर त्यागकर और मित्रता (*philia*) से मिलते हैं।',
           contrastTerm: 'Kinetic Pleasure / Kenodoxia (restless craving-satisfaction & empty ambition)',
           sourceAnchor: 'Lobel (2017), Ch. 2',
         },
@@ -332,6 +340,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Three guṇa-modes of pleasure & contact with Brahman',
           technicalMeaning:
             'Threefold *guṇa* classification (`BG 18.37–39`): *Sāttvika* (austere at first, nectar at last), *Rājasika* (sense-nectar at first, poison at last), *Tāmasika* (delusion throughout); transcended in *brahma-saṃsparśa* (`5.21, 6.21–23`), inexhaustible inner *ānanda*.',
+          simpleMeaningHi:
+            '*Bhagavad Gītā* (`18.37–39`) के तीन सुख: **Sāttvika** (शुरू में कठिन, अंत में अमृत), **Rājasika** (शुरू में मीठा, अंत में विष), और **Tāmasika** (शुरू से अंत तक भ्रम व आलस्य)—जिनसे ऊपर आंतरिक **Brahma-saṃsparśa** का अक्षय आनंद है।',
           contrastTerm: 'Saṃsparśajā bhogāḥ (fragile sense-contact enjoyments, BG 5.22)',
           sourceAnchor: 'Raṅganāthānanda (2001), Bhagavad Gītā 5.21–24, 6.21–23, 18.26–40',
         },
@@ -342,6 +352,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cessation of perception and feeling / non-contrived action',
           technicalMeaning:
             'In *MN* 59, the apex of the *sukha* hierarchy beyond *kāmasukha*, four *jhānas*, and four formless realms; in Daoism (**Lobel Ch. 4**), *wu wei* is attentive, effortless responsiveness aligned with *Dao*, like yielding water.',
+          simpleMeaningHi:
+            '*MN 59* में **Saññāvedayitanirodha** (संज्ञा और वेदना का निरोध) सभी इंद्रिय व ध्यान-सुखों के ऊपर सर्वोच्च शांति है; वहीं Daoism (**Lobel Ch. 4**) का **Wu Wei (`無為`)** पानी की तरह बिना अहंकारी ज़ोर-ज़बरदस्ती के सहज और सचेत कर्म है।',
           contrastTerm: 'Kāmasukha (sensual pleasure) / You Wei (forced ego-striving)',
           sourceAnchor: 'Bhikkhu Sujato, MN 59; Lobel (2017), Ch. 4',
         },
@@ -566,6 +578,8 @@ const suite: CourseStudySuite = {
             'Happiness economists argue that strong cross-sectional correlations (e.g., unemployment lowers SWB; close relationships raise SWB) show self-reports track real welfare closely enough for policy.',
           counterReply:
             'Angner and Haybron agree coarse group correlations capture major shocks, yet insist **systemic adaptation and background malaise remain invisible** to raw averages—making uncritical SWB maximization dangerous when oppressed or stressed populations normalize low baselines.',
+          simpleSummaryHi:
+            'Haybron (`2007`) दिखाते हैं कि हमें अपनी ही अंदरूनी भावनात्मक हालत का अचूक ज्ञान नहीं होता—छुपे हुए background moods और तनाव की आदत के कारण लोग दुखी होते हुए भी खुद को खुश बता देते हैं (**affective ignorance**)। वहीं Angner (`2013`) कहते हैं कि `1–10` के ordinal self-reports को वैज्ञानिक माप नहीं माना जा सकता, और Kahneman (`1999`) जोड़ते हैं कि हमारी याददाश्त (*remembering self*) peak–end bias के कारण असली अनुभव को तोड़-मरोड़ देती है। अर्थशास्त्रियों की इस दलील पर कि बड़े सर्वे में बेरोज़गारी या रिश्तों के साफ असर दिखते हैं, Angner और Haybron जवाब देते हैं कि मोटे झटके तो दिख जाते हैं, पर गहरी अनुकूलता (adaptation) और धीमी उदासी सिंगल-नंबर सर्वे में छुपी रह जाती है।',
         },
         {
           id: 'u2_a2',
@@ -585,6 +599,8 @@ const suite: CourseStudySuite = {
             'Strict skeptics ask whether brief mindfulness techniques (*Ten Breaths*) risk commodifying deep Buddhist/Zen traditions into quick stress-relief tools devoid of ethical transformation.',
           counterReply:
             'When paired explicitly with **Sevā** (selfless service) and *Nāṭyaśāstra*’s ethical discrimination between compassionate mirth (*smita*) and cruel ridicule (*upahasita*), breath-anchoring serves as an accessible neural doorway into sustained relational compassion rather than egoistic escape.',
+          simpleSummaryHi:
+            'Seligman (`2018`) साफ करते हैं कि मानवीय फलना-फूलना सिर्फ एक अच्छी भावना नहीं, बल्कि **PERMA** के पांच स्तंभों से बनता है। दूसरी तरफ हमारा दिमाग विकासवादी खतरे की आदत से तनाव में रहता है, जिसे **Glen Schneider (`2009`)** की 10 सचेत सांसों (~30 सेकंड) से नई neural आदतों की ओर मोड़ा जा सकता है, भरत के *Nāṭyaśāstra* का परिष्कृत **Hāsya** संतुलित आनंद देता है, और **Sevā** अकेलेपन की महामारी को तोड़ती है। जब आलोचक पूछते हैं कि क्या *Ten Breaths* जैसी छोटी तकनीक गहरे बौद्ध/ज़ेन अभ्यास को सस्ता स्ट्रेस-बस्टर बना देती है, तो जवाब यह है कि जब इसे निस्वार्थ *Sevā* और करुणामय हास्य (*smita*) की नैतिकता के साथ जोड़ा जाए, तो यह उपभोग नहीं बल्कि सच्चा जीवन-अभ्यास बनती है।',
         },
       ],
       technicalLexicon: [
@@ -595,6 +611,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Acronym for the five pillars of flourishing',
           technicalMeaning:
             'Clarified by **Seligman (2018)** against Goodman et al. (2017) not as a separate “kind” of well-being disconnected from Subjective Well-Being (SWB), but as the five constitutive/causal building blocks that compose human flourishing.',
+          simpleMeaningHi:
+            '**PERMA Building Blocks** (Positive Emotion, Engagement, Relationships, Meaning, Accomplishment) को **Seligman (2018)** ने साफ किया कि ये Subjective Well-Being (SWB) के विरोधी कोई अलग “किस्म” नहीं, बल्कि मानवीय समृद्धि के पांच मूल स्तंभ हैं।',
           contrastTerm: 'Unidimensional Hedonic Mood / Global Life-Satisfaction Only',
           sourceAnchor: 'Seligman (2018), Journal of Positive Psychology 13(4): 333–335',
         },
@@ -605,6 +623,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Whether a metric genuinely measures the theoretical attribute intended',
           technicalMeaning:
             '**Angner (2013)** diagnoses ordinal-scale misuse, interpersonal incomparability, and framing effects in SWB surveys; **Kahneman (1999)** contrasts distorted retrospective evaluation with real-time integrated *experienced utility*.',
+          simpleMeaningHi:
+            '**Construct Validity** पर **Angner (2013)** दिखाते हैं कि `1–10` के सर्वे में मापन और तुलना की सीमाएं हैं, जबकि **Kahneman (1999)** का **Objective Happiness** याददाश्त के पक्षपात के बजाय पल-पल के असली अनुभव को जोड़ता है।',
           contrastTerm: 'Naive Cardinal Self-Report Realism',
           sourceAnchor: 'Angner (2013), EJPS 3(2): 221–240; Kahneman (1999)',
         },
@@ -615,6 +635,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Systematic error or lack of awareness regarding one’s own emotional state',
           technicalMeaning:
             '**Haybron’s (2007)** thesis refuting Cartesian affective infallibility: unnoticed background moods, adaptation to chronic stress, and cognitive heuristics cause agents to sincerely misreport how happy they actually are.',
+          simpleMeaningHi:
+            '**Affective Ignorance** **Haybron (2007)** का सिद्धांत है जो Cartesian आत्म-अचूकता को काटता है: छुपे हुए background moods और पुराने तनाव के आदी हो जाने के कारण लोग अपनी असली खुशी का गलत अंदाज़ा लगा बैठते हैं।',
           contrastTerm: 'Cartesian Affective Transparency / First-Person Infallibility',
           sourceAnchor: 'Haybron (2007), Noûs 41(3): 394–428',
         },
@@ -625,6 +647,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sixfold comic mirth and breath-anchored presence',
           technicalMeaning:
             '**Bharata’s *Nāṭyaśāstra* Ch. 6** sorts 6 *Hāsya* types across *Uttama* (*smita, hasita*), *Madhya* (*vihasita, upahasita*), and *Adhama* (*apahasita, atihasita*) characters; **Schneider (2009)** pairs ~30s (10 conscious breaths) of appreciative stillness with neural rewiring and community *sevā*.',
+          simpleMeaningHi:
+            'भरत के *Nāṭyaśāstra* (अध्याय 6) का **Ṣaḍvidha-Hāsya** *Uttama, Madhya, Adhama* पात्रों में छह प्रकार की हंसी बांटता है; और **Schneider (2009)** के ~30 सेकंड की **10 सचेत सांसें** तथा **Sevā** तनाव व अकेलेपन को तोड़ते हैं।',
           contrastTerm: 'Chronic Stress-Reactivity & Social Loneliness',
           sourceAnchor: 'Ghosh (2016), Nāṭyaśāstram Ch. 6: 142–163; Schneider (2009)',
         },
@@ -643,17 +667,26 @@ const suite: CourseStudySuite = {
         topic: 'Aristotle: The Life of Engaged Activity',
         sourceAnchor: 'Diana Lobel (2017), Ch. 1; Aristotle, Nicomachean Ethics; Annas (1993)',
         stem: 'According to **Aristotle’s** account of *eudaimonia* (as presented in **Diana Lobel 2017, Ch. 1**), why can a virtuous person who remains completely asleep for an entire lifetime *not* be called truly happy?',
+        stemHi: '**Aristotle** के *eudaimonia* के सिद्धांत (**Diana Lobel 2017, Ch. 1**) के अनुसार, एक सद्गुणी व्यक्ति जो पूरी ज़िंदगी सोता रहे, उसे सचमुच सुखी क्यों *नहीं* कहा जा सकता?',
         options: [
           'Because *eudaimonia* is *energeia*—the active exercise of the soul’s rational capacities in accordance with virtue, not a dormant possession (*hexis*) or passive feeling.',
           'Because sleeping prevents the person from accumulating sufficient political honours and external wealth.',
           'Because Aristotle defines happiness strictly as kinetic bodily pleasure experienced during waking sensory stimulation.',
           'Because sleep violates Epicurus’s *Tetrapharmakos* rule against bodily inertia.',
         ],
+        optionsHi: [
+          'क्योंकि *eudaimonia* एक सक्रिय गतिविधि (*energeia*) है—सद्गुण के अनुसार आत्मा की विवेकपूर्ण क्षमता का इस्तेमाल, न कि कोई सोई हुई अवस्था (*hexis*) या निष्क्रिय भावना।',
+          'क्योंकि सोने से वह व्यक्ति पर्याप्त राजनीतिक सम्मान और बाहरी दौलत जमा नहीं कर पाता।',
+          'क्योंकि Aristotle खुशी को केवल जागते समय मिलने वाले शारीरिक इंद्रिय-सुख के रूप में परिभाषित करते हैं।',
+          'क्योंकि सोना Epicurus के *Tetrapharmakos* नियम का उल्लंघन करता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *Nicomachean Ethics* (examined in **Lobel 2017 Ch. 1**), Aristotle distinguishes a dormant state/disposition (*hexis*) from **activity (*energeia*)**. Just as Olympic crowns go to those who actively compete rather than the strongest person sitting on the sidelines, *eudaimonia* requires actively exercising moral and intellectual virtues across a complete life.',
         teachingTakeaway:
           '**Aristotelian flourishing is a verb, not a static state:** virtue must be *enacted* in engaged life (*energeia*), never merely possessed passively.',
+        explanationHi:
+          'सही विकल्प (A) है। Aristotle सोई हुई क्षमता (*hexis*) और सक्रिय कर्म (*energeia*) में साफ फर्क करते हैं। जैसे ओलंपिक का ताज सिर्फ सबसे ताकतवर दिखने वाले को नहीं बल्कि मैदान में दौड़ने वाले को मिलता है, वैसे ही *eudaimonia* सद्गुण को जीने में है।',
         distractorAnalysis: {
           1: {
             trapName: 'Honour–Wealth Reduction Trap',
@@ -680,17 +713,26 @@ const suite: CourseStudySuite = {
         topic: 'Epicurus: Happiness Is Pleasure',
         sourceAnchor: 'Diana Lobel (2017), Ch. 2; Epicurus, Letter to Menoeceus',
         stem: 'In **Epicurus’s** philosophy of happiness (**Lobel 2017, Ch. 2**), what constitutes the summit of *katastematic* (stable) pleasure?',
+        stemHi: '**Epicurus** के सुख-दर्शन (**Lobel 2017, Ch. 2**) में *katastematic* (स्थिर) सुख का शिखर क्या है?',
         options: [
           'Continuous pursuit of rare luxury foods and civic fame to maximize kinetic excitement.',
           '**Aponia** (absence of bodily pain) and **ataraxia** (tranquil untroubledness of soul), secured by satisfying natural/necessary desires and cultivating *philia*.',
           'Complete suppression of all physical sensations through extreme ascetic starvation.',
           'Maximization of infinite wealth so that every future desire can be instantly purchased.',
         ],
+        optionsHi: [
+          'लगातार उत्तेजना बढ़ाने के लिए दुर्लभ महंगे भोजन और सार्वजनिक शोहरत के पीछे भागना।',
+          '**Aponia** (शारीरिक दर्द का न होना) और **ataraxia** (मन की शांत निर्विकारता), जो प्राकृतिक व ज़रूरी इच्छाएं पूरी करके और मित्रता (*philia*) से मिलती है।',
+          'कठोर उपवास और यातना से सभी शारीरिक संवेदनाओं को पूरी तरह कुचल देना।',
+          'अनंत संपत्ति जमा करना ताकि भविष्य की हर इच्छा तुरंत खरीदी जा सके।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Contrary to popular caricature, Epicurus defines the highest pleasure (*hēdonē*) negatively and stably as **aponia** (freedom from bodily pain) plus **ataraxia** (freedom from mental fear and turmoil). Satisfying **natural and necessary desires** (bread, water, shelter, friendship, philosophy) while dropping empty desires (*kenodoxia*) yields serene sufficiency.',
         teachingTakeaway:
           '**Epicurean hedonism = minimalist tranquility:** freedom from pain and anxiety (*aponia + ataraxia*), not restless indulgence.',
+        explanationHi:
+          'सही विकल्प (B) है। आम गलतफहमी के उलट Epicurus विलासी भोग के समर्थक नहीं थे; उनका सर्वोच्च सुख **aponia + ataraxia** की सादगी भरी स्थिर शांति है, जो प्राकृतिक व ज़रूरी इच्छाओं और सच्ची मित्रता से मिलती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Vulgar Hedonism Caricature',
@@ -717,17 +759,26 @@ const suite: CourseStudySuite = {
         topic: 'Mill: Grades of Pleasure (Schmidt-Petri 2003)',
         sourceAnchor: 'C. Schmidt-Petri (2003), “Mill on Quality and Quantity,” Philosophical Quarterly 53(210): 102–104',
         stem: 'Consider the following **Assertion [A]** and **Reason [R]** regarding **Christoph Schmidt-Petri’s (2003)** interpretation of J. S. Mill:\n**[A]:** Schmidt-Petri argues that Mill does *not* hold an absolute lexical-dominance rule in which any tiny amount of a higher pleasure always outweighs any enormous quantity of a lower pleasure.\n**[R]:** According to Schmidt-Petri, Mill’s “competent judges” test uses a preference for a smaller quantity of one pleasure over a larger quantity of another as *evidential justification* that the two pleasures differ in quality.',
+        stemHi: 'J. S. Mill पर **Christoph Schmidt-Petri (2003)** की व्याख्या के इस **Assertion [A]** और **Reason [R]** पर विचार करें:\n**[A]:** Schmidt-Petri का तर्क है कि Mill कोई ऐसा अटल lexical-dominance नियम नहीं मानते जिसमें ऊंचे सुख की ज़रा-सी मात्रा हमेशा निचले सुख की किसी भी विशाल मात्रा से भारी पड़े।\n**[R]:** Schmidt-Petri के अनुसार, Mill का “competent judges” परीक्षण एक सुख की कम मात्रा को दूसरे की ज़्यादा मात्रा पर तरजीह देने को सिर्फ इस बात के *प्रमाण (evidential justification)* के तौर पर इस्तेमाल करता है कि दोनों सुखों की गुणवत्ता (quality) अलग है।',
         options: [
           'Both [A] and [R] are true, and [R] contradicts [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the exact explanation of [A].',
           '[A] is false, because Mill explicitly asserts infinite lexical superiority of quality over quantity.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का खंडन करता है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सही व्याख्या है।',
+          '[A] गलत है, क्योंकि Mill साफ तौर पर गुणवत्ता की मात्रा पर अनंत lexical श्रेष्ठता घोषित करते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *“Mill on Quality and Quantity”* (*Philosophical Quarterly* 2003, pp. 102–104), **Schmidt-Petri** overturns the textbook “lexical superiority” reading. Mill does not prescribe that quality infinitely overrides quantity in every trade-off; rather, when competent judges prefer *X* despite *Y* being available in larger quantity, that preference **justifies concluding that *X* has higher quality**. Thus [R] directly explains [A].',
         teachingTakeaway:
           '**Schmidt-Petri’s key nuance:** Mill’s comparative preference test is an *epistemic indicator of qualitative difference*, not a rigid infinite multiplier.',
+        explanationHi:
+          'सही विकल्प (C) है। Schmidt-Petri (2003) पुरानी पाठ्यपुस्तक वाली “lexical superiority” की समझ को सुधारते हैं: Mill के लिए अनुभवी निर्णायकों की पसंद यह साबित करने का सबूत है कि सुखों में *गुणवत्ता का फर्क* होता है, न कि कोई अनंत गणितीय नियम।',
         distractorAnalysis: {
           0: {
             trapName: 'Logical Compatibility Misread',
@@ -754,17 +805,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhagavad Gītā: 3 Modes of Pleasure',
         sourceAnchor: 'Swāmī Raṅganāthānanda (2001), Bhagavad Gītā 18.26–40',
         stem: 'Evaluate the following statements about the three *guṇa*-modes of happiness in **Bhagavad Gītā `18.36–39`** (**Swāmī Raṅganāthānanda 2001**):\n**I.** **Sāttvika sukha** arises from inner clarity (*ātma-buddhi-prasāda*), initially feels like poison (*viṣamiva*), and matures into nectar (*amṛtopamam*).\n**II.** **Rājasika sukha** arises from sense-object contact, initially tastes like nectar, and ends as poison.\n**III.** **Tāmasika sukha** deludes the self both at the beginning and in its consequence through sleep, indolence, and heedlessness (*pramāda*).',
+        stemHi: '**Bhagavad Gītā `18.36–39`** (**Swāmī Raṅganāthānanda 2001**) में बताए गए सुख के तीन गुणों के इन कथनों को जांचें:\n**I.** **Sāttvika sukha** आत्म-बुद्धि की स्वच्छता (*ātma-buddhi-prasāda*) से आता है, शुरू में विष जैसा (*viṣamiva*) लगता है और परिणाम में अमृत (*amṛtopamam*) बनता है।\n**II.** **Rājasika sukha** इंद्रिय और विषय के संयोग से आता है, शुरू में अमृत जैसा लगता है और अंत में विष बन जाता है।\n**III.** **Tāmasika sukha** नींद, आलस्य और प्रमाद (*pramāda*) के ज़रिए शुरू से अंत तक आत्मा को भ्रमित रखता है।',
         options: [
           'Only I and II are correct.',
           'Only II and III are correct.',
           'Only I and III are correct.',
           'All three statements (I, II, and III) are correct.',
         ],
+        optionsHi: [
+          'सिर्फ I और II सही हैं।',
+          'सिर्फ II और III सही हैं।',
+          'सिर्फ I और III सही हैं।',
+          'तीनों कथन (I, II और III) सही हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three statements match `BG 18.37–39` verbatim (**Raṅganāthānanda 2001**): *Sāttvika* (`18.37`) demands initial disciplined effort (*agre viṣamiva*) yielding enduring serenity (*pariṇāme amṛtopamam*); *Rājasika* (`18.38`) delivers immediate sensory thrill (*agre amṛtopamam*) followed by exhaustion (*pariṇāme viṣamiva*); *Tāmasika* (`18.39`) clouds awareness from start to finish via *nidrā, ālasya*, and *pramāda*.',
         teachingTakeaway:
           '**Temporal arc of the 3 Guṇas (`18.37–39`):** *Sāttvika* = hard→nectar; *Rājasika* = sweet→poison; *Tāmasika* = delusion→delusion.',
+        explanationHi:
+          'सही विकल्प (D) है। तीनों कथन *Bhagavad Gītā* `18.37–39` के ठीक अनुरूप हैं: *Sāttvika* = कठिन शुरुआत से अमृत, *Rājasika* = मीठी शुरुआत से विष, और *Tāmasika* = शुरू से अंत तक मोह और आलस्य।',
         distractorAnalysis: {
           0: {
             trapName: 'Tāmasika Omission Trap',
@@ -791,17 +851,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhagavad Gītā: Brahma-Saṃsparśa & Inner Ānanda',
         sourceAnchor: 'Swāmī Raṅganāthānanda (2001), Bhagavad Gītā 5.21–24 & 6.21–23',
         stem: 'In **Swāmī Raṅganāthānanda’s (2001)** commentary on **Bhagavad Gītā `5.21–24` and `6.21–23`**, why are *saṃsparśajā bhogāḥ* (pleasures born of external sense-contact) diagnosed as *duḥkha-yonayaḥ* (“wombs of sorrow”)?',
+        stemHi: '**Swāmī Raṅganāthānanda (2001)** की **Bhagavad Gītā `5.21–24` और `6.21–23`** की व्याख्या में, बाहरी इंद्रिय-संपर्क से जन्मे सुखों (*saṃsparśajā bhogāḥ*) को *duḥkha-yonayaḥ* (“दुख के गर्भ”) क्यों कहा गया है?',
         options: [
           'Because sense-contact pleasures have a beginning and an end (*ādyantavantaḥ*), whereas **brahma-saṃsparśa** yields *akṣayam sukham* (inexhaustible inner bliss) and **yoga** is *duḥkha-saṃyoga-viyoga* (disconnection from union with suffering).',
           'Because the *Gītā* teaches that physical senses are unreal illusions invented by *Tāmasika* gods.',
           'Because *akṣayam sukham* can only be experienced after abandoning all ethical action in a forest cave.',
           'Because external objects emit physical toxins that destroy *ātma-buddhi-prasāda* instantaneously.',
         ],
+        optionsHi: [
+          'क्योंकि इंद्रिय-सुखों का आदि और अंत होता है (*ādyantavantaḥ*), जबकि **brahma-saṃsparśa** से *akṣayam sukham* (न घटने वाला भीतरी आनंद) मिलता है और **yoga** दुख के संयोग से वियोग (*duḥkha-saṃyoga-viyoga*) है।',
+          'क्योंकि गीता सिखाती है कि भौतिक इंद्रियां *Tāmasika* देवताओं द्वारा रचा गया असत्य भ्रम हैं।',
+          'क्योंकि *akṣayam sukham* केवल जंगल की गुफा में सारे नैतिक कर्म त्यागने के बाद ही मिल सकता है।',
+          'क्योंकि बाहरी वस्तुएं ऐसे भौतिक विष छोड़ती हैं जो तुरंत *ātma-buddhi-prasāda* को नष्ट कर देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In `BG 5.22`, Kṛṣṇa states: *ye hi saṃsparśajā bhogā duḥkha-yonaya eva te / ādyantavantaḥ*—sense-born delights are finite, fluctuating, and breed grief when they end. By contrast, `5.21` and `5.24` locate *akṣayam sukham* within (*antaḥ-sukho ’ntarārāmaḥ*) via *brahma-saṃsparśa*, and `6.21–23` define *yoga* as *duḥkha-saṃyoga-viyoga*—an unshakable bliss beyond sensory dependency.',
         teachingTakeaway:
           '**Transcending fragility:** The *Gītā*’s critique is structural—*ādyantavantaḥ* (beginning-and-ending dependence) guarantees vulnerability, whereas *brahma-saṃsparśa* is self-luminous and stable.',
+        explanationHi:
+          'सही विकल्प (A) है। गीता `5.22` की आलोचना संरचनात्मक है: जो सुख बाहर की चीज़ों के संयोग पर टिका है उसका शुरू और अंत तय है (*ādyantavantaḥ*), इसलिए वह खत्म होने पर दुख लाता है—जबकि भीतरी *brahma-saṃsparśa* अटल और अक्षय है।',
         distractorAnalysis: {
           1: {
             trapName: 'World-Denying Illusion Trap',
@@ -828,17 +897,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddhist Bahuvedanīya Sutta (MN 59)',
         sourceAnchor: 'Bhikkhu Sujato (trans.), Bahuvedanīyasutta (Majjhima Nikāya 59)',
         stem: 'Which of the following accurately reflect the **Bahuvedanīya Sutta (*MN* 59, trans. Bhikkhu Sujato)**?\n**I.** The Buddha resolves the dispute between Pañcakaṅga (two feelings) and Udāyī (three feelings) by explaining that he teaches 2, 3, 5, 6, 18, 36, or 108 feelings depending on analytical context.\n**II.** The Buddha affirms that even the **neutral equanimity (*adukkham-asukha*) of the fourth *jhāna*** is reckoned as a finer, subtler kind of *sukha* than lower *jhānic* raptures.\n**III.** The **cessation of perception and feeling (*saññāvedayitanirodha*)** is excluded from the scale of *sukha* because no pleasant sensation exists inside cessation.',
+        stemHi: '**Bahuvedanīya Sutta (*MN* 59, अनु. Bhikkhu Sujato)** के बारे में इनमें से कौन-से कथन सही हैं?\n**I.** बुद्ध Pañcakaṅga (दो वेदनाएं) और Udāyī (तीन वेदनाएं) के विवाद को यह समझाकर सुलझाते हैं कि वे संदर्भ के हिसाब से 2, 3, 5, 6, 18, 36 या 108 वेदनाएं सिखाते हैं।\n**II.** बुद्ध पुष्टि करते हैं कि **चौथे *jhāna* की तटस्थ समता (*adukkham-asukha*)** को भी निचले ध्यानों के रोमांच से अधिक सूक्ष्म और ऊंचा *sukha* गिना जाता है।\n**III.** **संज्ञा और वेदना का निरोध (*saññāvedayitanirodha*)** *sukha* की श्रेणी से बाहर रखा गया है क्योंकि निरोध के भीतर कोई मीठी संवेदना नहीं होती।',
         options: [
           'Only I is correct.',
           'Only I and II are correct.',
           'Only II and III are correct.',
           'I, II, and III are all correct.',
         ],
+        optionsHi: [
+          'सिर्फ I सही है।',
+          'सिर्फ I और II सही हैं।',
+          'सिर्फ II और III सही हैं।',
+          'I, II और III तीनों सही हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I and II are core teachings of *MN* 59: the Buddha validates multiple enumerations of *vedanā* (`2–108`) and explicitly declares fourth-*jhāna* equanimity (*adukkham-asukha*) a sublime *sukha*. Statement III is **false**: in *MN* 59, the Buddha explicitly refutes wanderers who claim cessation cannot be called pleasure—declaring **saññāvedayitanirodha** the *highest, supreme* kind of *sukha* because *sukha* is not confined to conditioned pleasant feeling (*sukha-vedanā*).',
         teachingTakeaway:
           '**MN 59’s radical inversion:** Buddhist *sukha* culminates in **saññāvedayitanirodha** precisely because *conditioned* feelings are impermanent and stressful.',
+        explanationHi:
+          'सही विकल्प (B) है। कथन I और II *MN 59* के मूल सिद्धांत हैं। कथन III गलत है क्योंकि बुद्ध साफ घोषणा करते हैं कि **saññāvedayitanirodha** ही *sukha* की सबसे ऊंची चोटी है—क्योंकि हर संवेदित अनुभव अनित्य और अस्थिर होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Sutta Recall Trap',
@@ -865,17 +943,26 @@ const suite: CourseStudySuite = {
         topic: 'Daoism: Attentive Awareness & Wu Wei',
         sourceAnchor: 'Diana Lobel (2017), Philosophies of Happiness, Ch. 4',
         stem: 'Examine **Assertion [A]** and **Reason [R]** on **Daoist happiness** in **Diana Lobel (2017, Ch. 4)**:\n**[A]:** Daoist **wu wei** should not be translated as “lazy inaction” or fatalistic withdrawal from life.\n**[R]:** Rather, *wu wei* signifies **effortless ease of action** grounded in quiet, attentive awareness of the *Dao*’s natural rhythms—exemplified by **water**, which yields softly without ego-striving yet nourishes and overcomes rigidity.',
+        stemHi: '**Diana Lobel (2017, Ch. 4)** में **Daoist खुशी** पर इस **Assertion [A]** और **Reason [R]** की जांच करें:\n**[A]:** Daoist **wu wei** का अनुवाद “आलसी निष्क्रियता” या जीवन से भागने के रूप में नहीं करना चाहिए।\n**[R]:** बल्कि, *wu wei* का अर्थ है *Dao* की प्राकृतिक लय की शांत व सचेत समझ से पैदा होने वाला **सहज कर्म (effortless ease of action)**—जिसकी मिसाल **पानी** है, जो बिना अहंकारी ज़ोर-ज़बरदस्ती के बहते हुए पोषण देता है और कठोरता को हरा देता है।',
         options: [
           'Both [A] and [R] are true, but [R] refers exclusively to Confucian ritual (*li*).',
           '[A] is false, because *wu wei* literally commands complete physical immobility.',
           'Both [A] and [R] are true, and [R] accurately explains [A].',
           '[A] is true, but [R] is false because Daoism rejects the metaphor of water.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R] केवल Confucian रीति-रिवाज (*li*) की बात करता है।',
+          '[A] गलत है, क्योंकि *wu wei* का शाब्दिक आदेश पूरी तरह शारीरिक रूप से स्थिर बैठना है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की बिल्कुल सटीक व्याख्या करता है।',
+          '[A] सच है, लेकिन [R] गलत है क्योंकि Daoism पानी के रूपक को खारिज करता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Lobel (2017, Ch. 4)**, *wu wei* means uncontrived, spontaneous responsiveness free of anxious ego-forcing (*you wei*). Far from inertia, the Daoist sage moves with **attentive awareness** like flowing **water**, achieving mastery without destructive tension. Hence both [A] and [R] are true, and [R] directly substantiates [A].',
         teachingTakeaway:
           '**Wu Wei = Zero Ego-Friction, Not Zero Action:** attentive alignment with natural patterns replaces strained control.',
+        explanationHi:
+          'सही विकल्प (C) है। Lobel (2017, Ch. 4) दिखाती हैं कि *wu wei* कर्म का न होना नहीं, बल्कि अहंकारी खिंचाव (*you wei*) का न होना है—जैसे पानी बिना तनाव के बहकर भी चट्टान काट देता है। इसलिए [R] सीधे [A] को समझाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Confucian–Daoist Boundary Blur',
@@ -902,17 +989,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparative Formalization: Aristotle vs. Epicurus vs. Gītā',
         sourceAnchor: 'Lobel (2017), Chs. 1–2; Raṅganāthānanda (2001), BG 5.22 & 6.23',
         stem: 'Let `E(x)` = “*x* achieves enduring flourishing,” `A(x)` = “*x* exercises virtuous rational activity (*energeia*),” `T(x)` = “*x* attains *aponia + ataraxia*,” and `S(x)` = “*x* depends exclusively on finite sense-contact pleasures (*saṃsparśajā bhogāḥ*).” Which formal pair accurately represents **Aristotle’s necessity thesis** alongside **the Bhagavad Gītā’s (`5.22`) exclusion thesis**?',
+        stemHi: 'मान लीजिए `E(x)` = “*x* स्थायी फलना-फूलना पाता है,” `A(x)` = “*x* सद्गुणी विवेकपूर्ण कर्म (*energeia*) करता है,” `T(x)` = “*x*, *aponia + ataraxia* पाता है,” और `S(x)` = “*x* पूरी तरह सीमित इंद्रिय-सुखों (*saṃsparśajā bhogāḥ*) पर निर्भर है।” कौन-सा औपचारिक जोड़ा **Aristotle की आवश्यकता वाली शर्त** और **Bhagavad Gītā (`5.22`) की बहिष्करण शर्त** को सही दिखाता है?',
         options: [
           '`∀x (S(x) → E(x))` and `∀x (E(x) ↔ ¬A(x))`',
           '`∀x (T(x) → A(x))` and `∃x (S(x) ∧ ¬Ānanda(x))` only as contingent accident',
           '`∀x (A(x) ↔ S(x))` and `∀x (E(x) → S(x))`',
           '`∀x (E(x) → A(x))` and `∀x (S(x) → ¬E(x))`',
         ],
+        optionsHi: [
+          '`∀x (S(x) → E(x))` और `∀x (E(x) ↔ ¬A(x))` (इंद्रिय-सुख से स्थायी खुशी और कर्म के बिना समृद्धि)',
+          '`∀x (T(x) → A(x))` और केवल संयोग से `∃x (S(x) ∧ ¬Ānanda(x))`',
+          '`∀x (A(x) ↔ S(x))` और `∀x (E(x) → S(x))` (सद्गुणी कर्म और इंद्रिय-सुख को बराबर मानना)',
+          '`∀x (E(x) → A(x))` (स्थायी समृद्धि के लिए सद्गुणी कर्म ज़रूरी है) और `∀x (S(x) → ¬E(x))` (केवल इंद्रिय-सुख पर निर्भरता स्थायी समृद्धि को रोकती है)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Aristotle holds that genuine flourishing *requires* active virtuous rational exercise (`∀x (E(x) → A(x))`—one cannot flourish passively without *aretē* in action). Meanwhile, *Bhagavad Gītā* `5.22` teaches that dependence on finite sense-contact pleasures (*saṃsparśajā bhogāḥ*) is invariably a womb of sorrow (*duḥkha-yoni*), incompatible with enduring *akṣayam sukham* (`∀x (S(x) → ¬E(x))`).',
         teachingTakeaway:
           '**Logical structure of normative happiness:** Aristotle makes active virtue **necessary** (`E → A`), while the *Gītā* makes exclusive sense-dependency **sufficient to undermine enduring joy** (`S → ¬E`).',
+        explanationHi:
+          'सही विकल्प (D) है। Aristotle के लिए सक्रिय सद्गुण *eudaimonia* की अनिवार्य शर्त है (`E(x) → A(x)`), जबकि गीता `5.22` के अनुसार केवल नश्वर इंद्रिय-सुखों पर टिके रहना स्थायी आनंद को असंभव बना देता है (`S(x) → ¬E(x)`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Hedonic Inversion Error',
@@ -941,17 +1037,26 @@ const suite: CourseStudySuite = {
         topic: 'Martin Seligman’s PERMA Model',
         sourceAnchor: 'Martin Seligman (2018), “PERMA and the Building Blocks of Well-Being,” Journal of Positive Psychology',
         stem: 'In **Martin Seligman’s (2018)** response to psychometric critiques (such as Goodman et al. 2017), how does he clarify the relationship between **PERMA** and **Subjective Well-Being (SWB)**?',
+        stemHi: 'Goodman et al. (2017) जैसी psychometric आलोचनाओं के जवाब में **Martin Seligman (2018)** **PERMA** और **Subjective Well-Being (SWB)** के रिश्ते को कैसे साफ करते हैं?',
         options: [
           'PERMA specifies the **five pluralistic building blocks** (Positive Emotion, Engagement, Relationships, Meaning, Accomplishment) that compose flourishing—not a separate “type” of well-being opposed to SWB.',
           'PERMA proves that Positive Emotion and Relationships are statistically irrelevant once Accomplishment is measured.',
           'Seligman concedes that PERMA should be collapsed back into a single 1–10 life-satisfaction question.',
           'PERMA defines well-being purely through physiological cortisol levels without any psychological components.',
         ],
+        optionsHi: [
+          'PERMA उन **पांच बहुलतावादी स्तंभों** (Positive Emotion, Engagement, Relationships, Meaning, Accomplishment) को बताता है जिनसे well-being बनती है—यह SWB के विरोधी कोई अलग “किस्म” नहीं है।',
+          'PERMA साबित करता है कि Accomplishment माप लेने के बाद Positive Emotion और Relationships बेकार हो जाते हैं।',
+          'Seligman मान लेते हैं कि PERMA को वापस एक ही 1–10 जीवन-संतुष्टि सवाल में समेट देना चाहिए।',
+          'PERMA well-being को बिना किसी मनोवैज्ञानिक हिस्से के सिर्फ शारीरिक कोर्टिसोल स्तर से मापता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In his 2018 *Journal of Positive Psychology* note, **Seligman** clarifies that critics misread him as inventing an anti-SWB “different kind” of well-being. Instead, **Positive Emotion, Engagement, Relationships, Meaning, and Accomplishment** are the five **building blocks (constituents)** of flourishing—so finding that SWB acts as a common statistical pathway aligns seamlessly with PERMA.',
         teachingTakeaway:
           '**Seligman (2018) in one line:** PERMA names the *five constitutive pillars* of well-being, not an enemy of subjective well-being.',
+        explanationHi:
+          'सही विकल्प (A) है। Seligman (2018) साफ करते हैं कि आलोचकों ने PERMA को SWB के खिलाफ कोई अलग प्रकार समझकर गलती की; असल में ये पांचों वे बुनियादी निर्माण-खंड (building blocks) हैं जो मिलकर well-being को खड़ा करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Reductionist Elimination Trap',
@@ -978,17 +1083,26 @@ const suite: CourseStudySuite = {
         topic: 'Six Types of Hāsya in Nāṭyaśāstra Ch. 6',
         sourceAnchor: 'Manmohan Ghosh (2016), Nāṭyaśāstram, Ch. 6: 142–163',
         stem: 'In **Bharata’s *Nāṭyaśāstra* Chapter 6** (**Ghosh 2016**, pp. 142–163), how are the **six types of *Hāsya*** (comic laughter) paired accurately with **superior (*uttama*), middling (*madhya*), and inferior (*adhama*)** characters?',
+        stemHi: '**भरत के *Nāṭyaśāstra* अध्याय 6** (**Ghosh 2016**, pp. 142–163) में **छह प्रकार के *Hāsya*** (हास्य) को **उत्तम (*uttama*), मध्यम (*madhya*), और अधम (*adhama*)** पात्रों के साथ कैसे सही जोड़ा गया है?',
         options: [
           '*Uttama*: *Vihasita, Upahasita*; *Madhya*: *Smita, Hasita*; *Adhama*: *Apahasita, Atihasita*.',
           '*Uttama*: **Smita** (gentle smile, teeth unshown) & **Hasita** (smile, teeth slightly visible); *Madhya*: **Vihasita** & **Upahasita**; *Adhama*: **Apahasita** & **Atihasita**.',
           '*Uttama*: **Smita** & **Atihasita**; *Madhya*: **Hasita** & **Vihasita**; *Adhama*: **Upahasita** & **Apahasita**.',
           'All six types belong indiscriminately to *Vīra* heroes, while *Uttama* sages never smile.',
         ],
+        optionsHi: [
+          '*Uttama*: *Vihasita, Upahasita*; *Madhya*: *Smita, Hasita*; *Adhama*: *Apahasita, Atihasita*।',
+          '*Uttama*: **Smita** (हल्की मुस्कान, दांत न दिखें) और **Hasita** (मुस्कान, दांत हल्के दिखें); *Madhya*: **Vihasita** और **Upahasita**; *Adhama*: **Apahasita** और **Atihasita**।',
+          '*Uttama*: **Smita** और **Atihasita**; *Madhya*: **Hasita** और **Vihasita**; *Adhama*: **Upahasita** और **Apahasita**।',
+          'छहों प्रकार बिना किसी भेद के *Vīra* नायकों के हैं, जबकि *Uttama* ऋषि कभी मुस्कुराते ही नहीं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Bharata (*Nāṭyaśāstra* Ch. 6, **Ghosh 2016**) maps 6 varieties of *Hāsya* (rooted in *sthāyibhāva Hāsa*, arising from *Śṛṅgāra*) symmetrically in pairs: **Uttama** (*Smita* without showing teeth; *Hasita* slightly showing teeth), **Madhya** (*Vihasita* soft melodious laugh; *Upahasita* mocking/satirical laugh), and **Adhama** (*Apahasita* untimely/silly laugh; *Atihasita* uproarious convulsive laugh clutching sides).',
         teachingTakeaway:
           '**Bharata’s graded aesthetics of mirth:** Refinement decreases and bodily loss of composure increases down the ladder from *Smita* → *Atihasita*.',
+        explanationHi:
+          'सही विकल्प (B) है। भरत छह हास्य रूपों को तीन वर्गों में दो-दो के जोड़े में बांटते हैं: **Uttama** (*Smita, Hasita*), **Madhya** (*Vihasita, Upahasita*), और **Adhama** (*Apahasita, Atihasita*)—जहां *Smita* से *Atihasita* तक संयम घटता और शारीरिक उछल-कूद बढ़ती जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Uttama–Madhya Swap Trap',
@@ -1015,17 +1129,26 @@ const suite: CourseStudySuite = {
         topic: 'Is Happiness Measurable? (Erik Angner 2013)',
         sourceAnchor: 'Erik Angner (2013), “Is It Possible to Measure Happiness?,” EJPS 3(2): 221–240',
         stem: 'Consider **Assertion [A]** and **Reason [R]** based on **Erik Angner (2013)**:\n**[A]:** Angner challenges the claim that standard self-reported Subjective Well-Being (SWB) scores (`1–7` or `1–10`) constitute rigorous scientific measurements.\n**[R]:** Treating ordinal self-ratings as cardinal scales overlooks interpersonal incomparability, scale-norming, framing effects, and unresolved construct validity.',
+        stemHi: '**Erik Angner (2013)** के आधार पर इस **Assertion [A]** और **Reason [R]** पर विचार करें:\n**[A]:** Angner इस दावे को चुनौती देते हैं कि सामान्य self-reported Subjective Well-Being (SWB) स्कोर (`1–7` या `1–10`) कठोर वैज्ञानिक मापन हैं।\n**[R]:** Ordinal आत्म-रेटिंग को cardinal पैमाना मान लेने से व्यक्तियों के बीच तुलना की कठिनाई, scale-norming, framing effects, और अनसुलझी construct validity अनदेखी रह जाती हैं।',
         options: [
           'Both [A] and [R] are false, because Angner endorses `1–10` life-satisfaction scores as exact physical units.',
           '[A] is true, but [R] is false because ordinal numbers always guarantee interpersonal comparability.',
           'Both [A] and [R] are true, and [R] correctly provides the philosophy-of-science grounds for [A].',
           '[A] is false, because Angner holds that happiness is completely non-existent.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों गलत हैं, क्योंकि Angner `1–10` स्कोर को बिल्कुल सटीक भौतिक इकाई मानते हैं।',
+          '[A] सच है, लेकिन [R] गलत है क्योंकि ordinal संख्याएं हमेशा आपसी तुलना की गारंटी देती हैं।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] के लिए philosophy-of-science के सही आधार देता है।',
+          '[A] गलत है, क्योंकि Angner मानते हैं कि खुशी जैसी कोई चीज़ होती ही नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *“Is It Possible to Measure Happiness?: The Argument from Measurability”* (*EJPS* 2013), **Angner** tests SWB metrics against formal measurement criteria: assigning numbers to ordinal self-reports does not automatically yield cardinal interval validity or interpersonal comparability, especially under shifting standards and framing. Thus [R] directly grounds [A].',
         teachingTakeaway:
           '**Angner’s Measurement Principle:** Numerical assignment (`1–10`) ≠ genuine quantitative measurement without validated construct mapping.',
+        explanationHi:
+          'सही विकल्प (C) है। Angner (2013) मापन के सिद्धांत (representational measurement theory) से दिखाते हैं कि सिर्फ `1–10` तक नंबर दे देना असली वैज्ञानिक माप नहीं बन जाता—इसलिए [R] सीधे [A] को सिद्ध करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Positivist Reversal Trap',
@@ -1052,17 +1175,26 @@ const suite: CourseStudySuite = {
         topic: 'Knowledge of Happiness (Daniel Haybron 2007)',
         sourceAnchor: 'Daniel M. Haybron (2007), “Do We Know How Happy We Are?,” Noûs 41(3): 394–428',
         stem: 'Which of the following are genuine pillars of **Daniel M. Haybron’s (2007)** thesis on **affective ignorance** (*Noûs* 41(3): 394–428)?\n**I.** Humans lack infallible Cartesian access to their own emotional well-being and can be seriously mistaken even about their *present* happiness.\n**II.** Elusive **background moods** and **adaptation/normalization** to chronic stress cause people to misreport themselves as happy despite pervasive phenomenal malaise.\n**III.** Invoking **Ned Block’s** distinction between *phenomenal* and *access* consciousness helps explain how affective states can be lived phenomenally without being accurately accessible to verbal report.',
+        stemHi: '**Daniel M. Haybron (2007)** के **affective ignorance** सिद्धांत (*Noûs* 41(3): 394–428) के असली स्तंभ कौन-से हैं?\n**I.** इंसानों को अपनी भावनात्मक भलाई का कोई अचूक Cartesian ज्ञान नहीं होता और वे अपनी *वर्तमान* खुशी के बारे में भी गंभीर गलती कर सकते हैं।\n**II.** बारीक **background moods** और पुराने तनाव के साथ **adaptation/normalization** के कारण लोग गहरी भीतरी उदासी के बावजूद खुद को खुश बता देते हैं।\n**III.** **Ned Block** के *phenomenal* और *access* consciousness के फर्क से यह समझने में मदद मिलती है कि कोई भावनात्मक अवस्था भीतर महसूस तो हो रही हो पर सही शब्दों में रिपोर्ट न हो पाए।',
         options: [
           'Only I is correct.',
           'Only I and II are correct.',
           'Only II and III are correct.',
           'I, II, and III are all correct.',
         ],
+        optionsHi: [
+          'सिर्फ I सही है।',
+          'सिर्फ I और II सही हैं।',
+          'सिर्फ II और III सही हैं।',
+          'I, II और III तीनों सही हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three statements faithfully capture **Haybron (2007)**: he attacks the transparency/infallibility dogma (**I**), diagnoses elusive background moods, normalization, and flawed heuristics (**II**), and explicitly bridges philosophy of mind via **Ned Block’s** *phenomenal vs. access consciousness* distinction (**III**) to explain why someone’s lived phenomenal mood may escape cognitive introspective access.',
         teachingTakeaway:
           '**Haybron (2007) = Epistemic Humility:** First-person authority fails over background mood-propensities (*phenomenal ≠ access*).',
+        explanationHi:
+          'सही विकल्प (D) है। तीनों कथन Haybron (2007) के मूल स्तंभ हैं: वे आत्म-अचूकता के दावे को तोड़ते हैं, background moods और अनुकूलन को उजागर करते हैं, और Ned Block के phenomenal बनाम access consciousness के फर्क का इस्तेमाल करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanism Omission Trap',
@@ -1089,17 +1221,26 @@ const suite: CourseStudySuite = {
         topic: 'Kahneman (1999) Objective Happiness vs. Retrospective Self-Report',
         sourceAnchor: 'Daniel Kahneman (1999), “Objective Happiness,” in Well-Being: The Foundations of Hedonic Psychology',
         stem: 'What problem does **Daniel Kahneman’s (1999)** construct of **“Objective Happiness”** seek to overcome in empirical well-being research?',
+        stemHi: 'अनुभवात्मक well-being शोध में **Daniel Kahneman (1999)** की **“Objective Happiness”** अवधारणा किस समस्या को दूर करने की कोशिश करती है?',
         options: [
           'Global retrospective evaluations reflect the biased **“remembering self”** (e.g., *peak–end rule* and *duration neglect*), whereas Objective Happiness integrates moment-by-moment **experienced utility** over time.',
           'It replaces all subjective feelings with Aristotle’s list of civic virtues so psychological data become unnecessary.',
           'It proves that people’s memory of an entire vacation accurately averages every minute equally.',
           'It demonstrates that *Bhagavad Gītā* `18.37` *sāttvika sukha* can be measured solely by bank-account growth.',
         ],
+        optionsHi: [
+          'पिछले अनुभवों का समग्र मूल्यांकन पक्षपाती **“remembering self”** (जैसे *peak–end rule* और *duration neglect*) दिखाता है, जबकि Objective Happiness समय के साथ पल-पल की **experienced utility** को जोड़ती है।',
+          'यह सभी व्यक्तिगत भावनाओं को हटाकर Aristotle के नागरिक सद्गुणों की सूची रख देती है ताकि मनोवैज्ञानिक डेटा की ज़रूरत ही न रहे।',
+          'यह साबित करती है कि छुट्टियों की याददाश्त हर एक मिनट का बिल्कुल बराबर औसत निकालती है।',
+          'यह दिखाती है कि *Bhagavad Gītā* `18.37` का *sāttvika sukha* केवल बैंक बैलेंस की बढ़त से मापा जा सकता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *“Objective Happiness”* (1999, Suggested Reading), **Kahneman** distinguishes the **experiencing self** (living moment-to-moment hedonic tone) from the **remembering self** (which evaluates retrospectively using salient peaks and endings while neglecting duration). Objective Happiness integrates real-time momentary assessments (*experienced utility*) rather than relying on distorted global life-recall.',
         teachingTakeaway:
           '**Kahneman (1999):** “Objective” here means *moment-by-moment temporally integrated hedonic utility*, countering memory bias—not non-hedonic virtue ethics.',
+        explanationHi:
+          'सही विकल्प (A) है। Kahneman (1999) **experiencing self** (जो हर पल जीता है) और **remembering self** (जो सिर्फ चोटी और अंत के पल याद रखता है) में फर्क करते हैं—और Objective Happiness के ज़रिए पल-पल के असली सुख को जोड़ने पर ज़ोर देते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Aristotelian Equivocation on “Objective”',
@@ -1126,17 +1267,26 @@ const suite: CourseStudySuite = {
         topic: 'Meditative Happiness (Glen Schneider 2009) & Sevā',
         sourceAnchor: 'Glen Schneider (2009), Ten Breaths to Happiness; SBC 9 Tutorials (Sevā & Loneliness)',
         stem: 'According to **Glen Schneider’s (2009)** *Ten Breaths to Happiness* (paired with SBC 9’s tutorials on **Sevā** and loneliness), how does taking **ten conscious slow breaths** (~30 seconds) upon encountering beauty or goodness cultivate lasting happiness?',
+        stemHi: '**Glen Schneider (2009)** की *Ten Breaths to Happiness* (और SBC 9 के **Sevā** व अकेलेपन वाले ट्यूटोरियल्स) के अनुसार, किसी सुंदर या अच्छी चीज़ को देखकर **दस सचेत धीमी सांसें** (~30 सेकंड) लेना स्थायी खुशी कैसे बढ़ाता है?',
         options: [
           'It suppresses all cortical blood flow permanently so the practitioner enters *saññāvedayitanirodha* within half a minute.',
           'Sustaining appreciative attention for roughly **30 seconds** interrupts evolutionary stress-vigilance and helps **build and anchor new neural pathways** for joy and presence—reinforced socially by **Sevā** against loneliness.',
           'It functions solely as a respiratory workout for theatrical *vācika* voice projection in *Nāṭyaśāstra*.',
           'It proves Seligman’s **Engagement** and **Relationships** pillars are unnecessary for neuroplasticity.',
         ],
+        optionsHi: [
+          'यह मस्तिष्क के रक्त प्रवाह को हमेशा के लिए रोक देता है जिससे साधक आधे मिनट में *saññāvedayitanirodha* में पहुंच जाता है।',
+          'लगभग **30 सेकंड** तक प्रशंसात्मक ध्यान टिकाए रखने से विकासवादी तनाव-सतर्कता टूटती है और आनंद व उपस्थिति के लिए **नए neural pathways बनाने व मज़बूत करने** में मदद मिलती है—जिसे अकेलेपन के खिलाफ सामाजिक स्तर पर **Sevā** और पक्का करती है।',
+          'यह केवल *Nāṭyaśāstra* में मंच पर *vācika* आवाज़ फेंकने का सांस-व्यायाम है।',
+          'यह साबित करता है कि neuroplasticity के लिए Seligman के **Engagement** और **Relationships** स्तंभ बेकार हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Schneider (2009)** bridges Zen mindfulness (Thich Nhat Hanh lineage) with neuroscience: because the brain defaults to evolutionary stress-protection, pausing for **ten slow breaths (~30 seconds)** of full presence when noticing something wholesome builds and stabilizes new positive **neural pathways**. Within **SBC 9’s practical tutorials**, this inward neuro-mindfulness pairs naturally with **Sevā** (community service) to heal isolation and loneliness.',
         teachingTakeaway:
           '**30-second neural anchor + social Sevā:** Brief, consistent appreciative breathing rewires stress bias, while *sevā* turns inner calm into relational flourishing.',
+        explanationHi:
+          'सही विकल्प (B) है। Schneider (2009) ज़ेन mindfulness और neuroscience को जोड़ते हैं: दिमाग की पुरानी तनाव-आदत बदलने के लिए लगभग 30 सेकंड (10 शांत सांसें) अच्छे अनुभव में ठहरना नए neural pathways बनाता है, और **Sevā** इसे अकेलेपन से लड़ने वाले सामाजिक जुड़ाव में बदलती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cessation Exaggeration Trap',
@@ -1163,17 +1313,26 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Haybron’s Refutation of Affective Transparency',
         sourceAnchor: 'Daniel M. Haybron (2007), Noûs 41(3): 394–428',
         stem: 'Let `P(x)` = “*x*’s phenomenal background mood is chronically anxious/depressed,” `A(x)` = “*x* has cognitive access to `P(x)` for accurate verbal report,” and `R(x)` = “*x* sincerely self-reports high happiness (`8/10`).” Which formal statement captures **Cartesian Affective Infallibility** (`CAI`) versus **Haybron’s (2007) Counterexample (`HC`)**?',
+        stemHi: 'मान लीजिए `P(x)` = “*x* का phenomenal background mood लंबे समय से चिंतित/उदास है,” `A(x)` = “*x* को सही रिपोर्ट करने के लिए `P(x)` की cognitive access है,” और `R(x)` = “*x* ईमानदारी से खुद को बहुत खुश (`8/10`) बताता है।” कौन-सा औपचारिक कथन **Cartesian Affective Infallibility (`CAI`)** बनाम **Haybron के (2007) Counterexample (`HC`)** को सही दिखाता है?',
         options: [
           '`CAI: ∀x (R(x) → P(x))` and `HC: ∀x (A(x) → P(x))`',
           '`CAI: ∀x (R(x) ↔ A(x))` and `HC: ¬∃x P(x)`',
           '`CAI: ∀x (P(x) → (A(x) ∧ ¬R(x)))` and `HC: ∃x (P(x) ∧ ¬A(x) ∧ R(x))`',
           '`CAI: ∃x (P(x) ∧ R(x))` and `HC: ∀x (R(x) → ¬P(x))`',
         ],
+        optionsHi: [
+          '`CAI: ∀x (R(x) → P(x))` और `HC: ∀x (A(x) → P(x))` (हर खुश रिपोर्ट करने वाले को उदास बताना)',
+          '`CAI: ∀x (R(x) ↔ A(x))` और `HC: ¬∃x P(x)` (कोई उदास होता ही नहीं)',
+          '`CAI: ∀x (P(x) → (A(x) ∧ ¬R(x)))` (अगर भीतरी उदासी है तो उसका पूरा ज्ञान होगा और वह झूठी खुशी रिपोर्ट नहीं करेगा) और `HC: ∃x (P(x) ∧ ¬A(x) ∧ R(x))` (भीतरी उदासी है, पर उसका स्पष्ट ज्ञान नहीं और वह ईमानदारी से खुद को खुश बताता है)',
+          '`CAI: ∃x (P(x) ∧ R(x))` और `HC: ∀x (R(x) → ¬P(x))` (दोनों को उल्टा कर देना)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Under **Cartesian Affective Infallibility (`CAI`)**, any chronic phenomenal malaise must be cognitively accessible and prevent sincere positive self-reports: `∀x (P(x) → (A(x) ∧ ¬R(x)))`. **Haybron’s (2007) counterexample (`HC`)** via background moods and Block’s *phenomenal ≠ access* distinction is precisely the existential witness `∃x (P(x) ∧ ¬A(x) ∧ R(x))`: a person experiences chronic phenomenal malaise (`P`) yet lacks introspective access (`¬A`) and sincerely reports high happiness (`R`)!',
         teachingTakeaway:
           '**Logical refutation of transparency:** A single coherent case `P(x) ∧ ¬A(x) ∧ R(x)` falsifies universal first-person affective infallibility.',
+        explanationHi:
+          'सही विकल्प (C) है। Cartesian अचूकता (`CAI`) का दावा है कि भीतरी उदासी `P(x)` होने पर व्यक्ति उसे ज़रूर जानेगा `A(x)` और खुश नहीं बताएगा `¬R(x)`। Haybron एक ऐसे व्यक्ति (`∃x`) का उदाहरण देते हैं जो भीतर से उदास है (`P(x)`), उसे इसका स्पष्ट भान नहीं (`¬A(x)`), और वह ईमानदारी से खुद को खुश बताता है (`R(x)`)—जो `CAI` को सीधे गलत साबित करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Implication Reversal Error',
@@ -1200,17 +1359,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Course Synthesis: Annas, Haybron, Angner & Bharata',
         sourceAnchor: 'Annas (1993); Haybron (2007); Angner (2013); Ghosh (2016) Nāṭyaśāstra Ch. 6',
         stem: 'Consider the following **expert cross-course claims** connecting Unit 1 and Unit 2:\n**I.** **Julia Annas (1993)** shows that ancient Greek eudaimonism treats happiness as a lifelong rational reflection on one’s whole life (*the morality of happiness*), resisting reduction to momentary mood snapshots.\n**II.** In **Bharata’s *Nāṭyaśāstra* Ch. 6**, **Hāsya** (mirth) arises causally from **Śṛṅgāra** (love/beauty), proving classical Indian aesthetics embeds laughter inside relational aesthetic harmony rather than mere aggressive mockery.\n**III.** Taken together, **Angner (2013)** and **Haybron (2007)** entail that positive psychology interventions (like **PERMA** or **Ten Breaths**) are scientifically impossible and ethically worthless.',
+        stemHi: 'Unit 1 और Unit 2 को जोड़ने वाले इन **उच्च-स्तरीय दावों** को जांचें:\n**I.** **Julia Annas (1993)** दिखाती हैं कि प्राचीन यूनानी eudaimonism खुशी को पल भर के मूड के बजाय पूरे जीवन पर एक विवेकपूर्ण चिंतन (*the morality of happiness*) के रूप में देखता है।\n**II.** **भरत के *Nāṭyaśāstra* अध्याय 6** में **Hāsya** (हास्य) की उत्पत्ति **Śṛṅgāra** (प्रेम/सौंदर्य) से मानी गई है, जो दिखाता है कि भारतीय सौंदर्यशास्त्र हंसी को सिर्फ आक्रामक मज़ाक के बजाय सुंदर रिश्तों के सौहार्द में रखता है।\n**III.** **Angner (2013)** और **Haybron (2007)** दोनों को मिलाने से यह साबित होता है कि **PERMA** या **Ten Breaths** जैसे positive psychology अभ्यास वैज्ञानिक रूप से असंभव और नैतिक रूप से बेकार हैं।',
         options: [
           'Only I is correct.',
           'Only II and III are correct.',
           'Only III is correct.',
           'Only I and II are correct.',
         ],
+        optionsHi: [
+          'सिर्फ I सही है।',
+          'सिर्फ II और III सही हैं।',
+          'सिर्फ III सही है।',
+          'सिर्फ I और II सही हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Claims **I** (**Annas 1993** on ancient whole-life eudaimonism) and **II** (**Nāṭyaśāstra** Ch. 6 deriving *Hāsya* from *Śṛṅgāra*, while confining mocking *Upahasita* to middling character flaws) are both textually exact. Claim **III** is false: neither Angner nor Haybron rejects practical flourishing, mindfulness, or pluralistic well-being—they merely urge **epistemic modesty and methodological rigor** against treating naive `1–10` self-reports as infallible!',
         teachingTakeaway:
           '**Critical ≠ Cynical:** Exposing psychometric and introspective limits sharpens ethical flourishing rather than abolishing it.',
+        explanationHi:
+          'सही विकल्प (D) है। कथन I (Annas 1993) और कथन II (*Nāṭyaśāstra* में *Śṛṅgāra* से *Hāsya* की उत्पत्ति) दोनों सटीक हैं। कथन III गलत है क्योंकि मापन और आत्म-निरीक्षण की सीमाएं दिखाने का मतलब यह नहीं कि अभ्यास बेकार हैं—बल्कि इससे हमारी समझ और बेहतर होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Nāṭyaśāstra Causal-Pair Oversight',
@@ -1238,6 +1406,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Classical Western & Eastern Conceptions of Happiness',
         instruction: 'Match each Unit 1 thinker, text, or concept precisely to its core philosophical formulation.',
+        instructionHi:
+          'Unit 1 के हर विचारक, ग्रंथ या अवधारणा को उसके सही दार्शनिक सूत्र से मिलाएं।',
         columnAHeader: 'Thinker / Text / Term',
         columnBHeader: 'Canonical Formulation',
         pairs: [
@@ -1246,30 +1416,40 @@ const suite: CourseStudySuite = {
             left: 'Aristotle (Lobel 2017, Ch. 1)',
             right: 'Eudaimonia as rational soul-activity (energeia) in accordance with virtue across a complete life',
             rationale: 'Distinguishes active flourishing from passive mood, honour, or unexercised disposition (hexis).',
+            rationaleHi:
+              '**Aristotle (Lobel 2017, Ch. 1)** *eudaimonia* को पूरे जीवन में सद्गुण के अनुसार आत्मा की सक्रिय विवेकपूर्ण गतिविधि (*energeia*) मानते हैं।',
           },
           {
             id: 'p2',
             left: 'Epicurus (Lobel 2017, Ch. 2)',
             right: 'Katastematic pleasure: aponia (no bodily pain) + ataraxia (unperturbed soul) via minimal desires',
             rationale: 'Rejects empty ambition (kenodoxia) in favor of friendship (philia) and the Tetrapharmakos.',
+            rationaleHi:
+              '**Epicurus (Lobel 2017, Ch. 2)** न्यूनतम इच्छाओं, *philia* और *Tetrapharmakos* के ज़रिए *aponia* और *ataraxia* के स्थिर सुख की बात करते हैं।',
           },
           {
             id: 'p3',
             left: 'C. Schmidt-Petri (2003) on Mill',
             right: 'Preference despite smaller quantity evidences qualitative difference—without an absolute lexical override',
             rationale: 'Refutes the standard reading that Mill assigns infinite superiority to higher pleasures over any quantity of lower ones.',
+            rationaleHi:
+              '**C. Schmidt-Petri (2003)** Mill को सुधारते हुए दिखाते हैं कि कम मात्रा पर तरजीह गुणवत्ता के फर्क का प्रमाण है, न कि कोई अटल lexical नियम।',
           },
           {
             id: 'p4',
             left: 'Bhagavad Gītā 18.37–39 (Raṅganāthānanda 2001)',
             right: 'Sāttvika (poison→nectar), Rājasika (nectar→poison), and Tāmasika (delusion throughout) sukha',
             rationale: 'Culminates beyond guṇas in inner brahma-saṃsparśa and duḥkha-saṃyoga-viyoga (5.21–24, 6.21–23).',
+            rationaleHi:
+              '**Bhagavad Gītā 18.37–39 (Raṅganāthānanda 2001)** *Sāttvika, Rājasika,* और *Tāmasika* सुखों का फर्क बताकर गुणों से परे *brahma-saṃsparśa* तक ले जाती है।',
           },
           {
             id: 'p5',
             left: 'Bahuvedanīya Sutta (MN 59) & Daoism (Lobel Ch. 4)',
             right: 'Meditative sukha ascending through 4th-jhāna equanimity to cessation; water-like wu wei ease',
             rationale: 'Shows supreme Eastern peace transcends restless stimulation through quieting craving and ego-forcing.',
+            rationaleHi:
+              '**Bahuvedanīya Sutta (MN 59) और Daoism (Lobel Ch. 4)** चौथे *jhāna* की समता व निरोध तथा पानी जैसे सहज *wu wei* के ज़रिए उत्तेजना से ऊपर की शांति दिखाते हैं।',
           },
         ],
       },
@@ -1279,6 +1459,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 2: Positive Psychology, Measurement Epistemology & Practical Dimensions',
         instruction: 'Match each Unit 2 scholar or classical category to their exact thesis or taxonomy.',
+        instructionHi:
+          'Unit 2 के हर विद्वान या शास्त्रीय वर्ग को उसके सटीक सिद्धांत या वर्गीकरण से मिलाएं।',
         columnAHeader: 'Author / Category',
         columnBHeader: 'Exact Thesis / Taxonomy',
         pairs: [
@@ -1287,30 +1469,40 @@ const suite: CourseStudySuite = {
             left: 'Martin Seligman (2018)',
             right: 'PERMA pillars function as the five pluralistic building blocks of well-being alongside SWB',
             rationale: 'Clarifies against Goodman et al. (2017) that PERMA is constitutive rather than an anti-SWB kind.',
+            rationaleHi:
+              '**Martin Seligman (2018)** स्पष्ट करते हैं कि PERMA के पांच स्तंभ SWB के साथ मिलकर मानवीय समृद्धि के निर्माण-खंड (building blocks) हैं।',
           },
           {
             id: 'p2',
             left: 'Erik Angner (2013)',
             right: 'Argument from measurability: ordinal 1–10 self-reports face construct-validity and comparability limits',
             rationale: 'Applies representational measurement theory to caution against naive policy use of mean SWB scores.',
+            rationaleHi:
+              '**Erik Angner (2013)** मापन के तर्क (argument from measurability) से दिखाते हैं कि `1–10` की आत्म-रिपोर्ट में construct validity और तुलना की सीमाएं हैं।',
           },
           {
             id: 'p3',
             left: 'Daniel M. Haybron (2007)',
             right: 'Affective ignorance: background moods and normalization refute Cartesian emotional infallibility',
             rationale: 'Uses Ned Block’s phenomenal vs. access consciousness to explain why people misjudge their happiness.',
+            rationaleHi:
+              '**Daniel M. Haybron (2007)** का **affective ignorance** background moods और Ned Block के phenomenal/access फर्क से Cartesian अचूकता को खारिज करता है।',
           },
           {
             id: 'p4',
             left: 'Daniel Kahneman (1999)',
             right: 'Objective happiness: integrating real-time experiencing-self utility against remembering-self bias',
             rationale: 'Counters peak–end and duration-neglect distortions in global retrospective ratings.',
+            rationaleHi:
+              '**Daniel Kahneman (1999)** का **Objective Happiness** याददाश्त के *peak–end* पक्षपात के खिलाफ पल-पल के असली अनुभव को जोड़ता है।',
           },
           {
             id: 'p5',
             left: 'Bharata (Ghosh 2016, Ch. 6) & Schneider (2009)',
             right: 'Sixfold Hāsya (Smita to Atihasita) across character tiers; 10 conscious breaths (~30s) + Sevā',
             rationale: 'Grounds practical happiness in refined aesthetic mirth, neural habit rewiring, and anti-loneliness service.',
+            rationaleHi:
+              '**भरत (Ghosh 2016, Ch. 6) और Schneider (2009)** छह प्रकार के *Hāsya* (*Smita* से *Atihasita*), 10 सचेत सांसों (~30 सेकंड) और *Sevā* के ज़रिए खुशी को रोज़ के अभ्यास में उतारते हैं।',
           },
         ],
       },
@@ -1325,6 +1517,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast the **Bhagavad Gītā’s** three *guṇa*-modes of pleasure and *brahma-saṃsparśa* (`5.21–24, 6.21–23, 18.36–40`, **Raṅganāthānanda 2001**) with the ascending hierarchy of *sukha* in the Buddhist **Bahuvedanīya Sutta (*MN* 59, Bhikkhu Sujato)**.',
+        questionHi:
+          '**Bhagavad Gītā** के सुख के तीन गुणों और *brahma-saṃsparśa* (`5.21–24, 6.21–23, 18.36–40`, **Raṅganāthānanda 2001**) की तुलना बौद्ध **Bahuvedanīya Sutta (*MN* 59, Bhikkhu Sujato)** में बताए गए *sukha* के आरोही क्रम से करें।',
         keyTermsToInclude: [
           'Saṃsparśajā bhogāḥ (BG 5.22)',
           'Brahma-saṃsparśa & Duḥkha-saṃyoga-viyoga (BG 6.23)',
@@ -1339,6 +1533,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both the **Bhagavad Gītā** (**Swāmī Raṅganāthānanda 2001**) and the Buddhist **Bahuvedanīya Sutta (*MN* 59, trans. Bhikkhu Sujato)** rank ordinary sensory enjoyment at the bottom of human happiness. In `BG 5.22`, sense-contact pleasures (*saṃsparśajā bhogāḥ*) are called *duḥkha-yonayaḥ* (wombs of sorrow) because they begin and end. In `18.37–39`, the *Gītā* distinguishes **Tāmasika** pleasure (delusion from start to finish), **Rājasika** (nectar at first, poison in outcome), and **Sāttvika** (bitter initial discipline ripening into nectar via *ātma-buddhi-prasāda*), ultimately pointing beyond *guṇas* to **brahma-saṃsparśa**—inexhaustible inner bliss and *yoga* defined as *duḥkha-saṃyoga-viyoga* (`5.21–24, 6.21–23`).\n\nSimilarly, **MN 59** ascends beyond sensory **kāmasukha** through four *jhānas* and four formless attainments, boldly declaring the fourth *jhāna*’s neutral equanimity (*adukkham-asukha*) a subtler *sukha* than active rapture, and placing **saññāvedayitanirodha** (cessation of perception and feeling) at the summit. Where the two diverge metaphysically is exact: the *Gītā* affirms eternal positive fullness in *Brahman*, whereas *MN* 59 locates supreme Nibbānic peace in total cessation of conditioned *vedanā*.',
+        simpleAnswerHi:
+          '*Bhagavad Gītā* (Raṅganāthānanda 2001) और *Bahuvedanīya Sutta* (*MN* 59, Bhikkhu Sujato) दोनों साधारण इंद्रिय-सुखों को खुशी के सबसे निचले पायदान पर रखते हैं। गीता `5.22` में इंद्रिय-संपर्क के सुखों (*saṃsparśajā bhogāḥ*) को *duḥkha-yonayaḥ* (दुख का कारण) कहती है क्योंकि उनका आदि और अंत है; `18.37–39` में यह **Tāmasika** (भ्रम व आलस्य), **Rājasika** (शुरू में अमृत, अंत में विष) और **Sāttvika** (शुरू में कठिन, अंत में अमृत) सुखों में फर्क करके अंततः `5.21–24` व `6.21–23` में *brahma-saṃsparśa* के अक्षय आनंद और *duḥkha-saṃyoga-viyoga* तक पहुंचती है। दूसरी तरफ *MN* 59 में बुद्ध इंद्रिय-सुख (*kāmasukha*) से ऊपर उठते हुए चार *jhānas* (जहां चौथे *jhāna* की तटस्थ समता *adukkham-asukha* को भी ऊंचा सुख माना जाता है), चार अरूप लोकों और अंत में **saññāvedayitanirodha** (संज्ञा व वेदना के निरोध) को सर्वोच्च *sukha* बताते हैं। दोनों परंपराएं इंद्रिय-तृष्णा की आलोचना में एकमत हैं, पर तत्वमीमांसा में अलग हैं—गीता *Ātman–Brahman* के अक्षय *Ānanda* की बात करती है, जबकि बौद्ध धर्म *anattā* के तहत संवेदनाओं के पूर्ण शांत होने (*Nirodha*) को परम शांति मानता है।',
         examinerNote:
           'Reward precise verse references (`5.22, 6.23, 18.37–39`), exact *MN* 59 stages, and clear comparison of *Ānanda* vs. *Nirodha*.',
         sourceAnchor: 'Raṅganāthānanda (2001), BG 5.21–24, 6.21–23, 18.26–40; Bhikkhu Sujato, MN 59',
@@ -1351,6 +1547,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Aristotle’s** life of engaged virtuous activity, **Epicurus’s** pleasure-as-tranquility, and **J. S. Mill’s** grades of pleasure—incorporating **Diana Lobel (2017, Chs. 1–2)** and **Christoph Schmidt-Petri’s (2003)** reassessment of Mill on quality and quantity.',
+        questionHi:
+          '**Aristotle** के सक्रिय सद्गुणी जीवन, **Epicurus** के शांति-रूप सुख, और **J. S. Mill** के सुख के स्तरों की तुलना करें—**Diana Lobel (2017, Chs. 1–2)** और गुणवत्ता व मात्रा पर **Christoph Schmidt-Petri (2003)** के पुनर्मूल्यांकन को शामिल करते हुए।',
         keyTermsToInclude: [
           'Eudaimonia, Energeia, Ergon & Aretē',
           'Aponia, Ataraxia & Katastematic Pleasure',
@@ -1366,6 +1564,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1A of *On Happiness* traces a three-cornered Western debate over whether flourishing consists in **active virtue**, **unperturbed tranquility**, or **graded pleasure** (**Lobel 2017, Chs. 1–2; Schmidt-Petri 2003**).\n\n**1. Aristotle — Engaged Virtuous Activity (`Lobel Ch. 1; Annas 1993`):** Grounded in his *ergon* (function) argument, Aristotle defines **eudaimonia** not as a transient feeling (*pathos*) or unexercised disposition (*hexis*), but as **energeia**—active rational engagement of the soul in accordance with complete virtue (*aretē*), practical wisdom (*phronēsis*), civic friendship, and contemplation (*theōria*) across a complete life. A virtuous person sleeping perpetually or deprived of all agency cannot flourish, because human excellence must be *enacted*.\n\n**2. Epicurus — Tranquil Hedonism (`Lobel Ch. 2`):** Epicurus agrees that *eudaimonia* is the goal, yet identifies it with **hēdonē**—radically redefined against Cyrenaic excess. Rejecting restless **kinetic** thrills, Epicurus locates supreme **katastematic** pleasure in **aponia** (absence of bodily pain) and **ataraxia** (untroubled soul). By restricting desires to **natural and necessary** needs, discarding empty ambition (**kenodoxia**), applying the **Tetrapharmakos** against fear of gods and death, and cultivating **philia** (friendship), the Epicurean sage attains self-sufficient peace inside the Garden—challenging Aristotle’s dependence on public action and external fortune.\n\n**3. Mill & Schmidt-Petri (2003) — Reassessing Quality vs. Quantity:** To defend utilitarian hedonism from “swine-morality” objections, **J. S. Mill** (*Utilitarianism* Ch. 2) divides pleasures into **higher** (intellectual/moral) and **lower** (bodily), appealing to **competent judges** who have experienced both. While textbooks conventionally read Mill as asserting an absolute **lexical dominance rule** (that any tiny fraction of higher pleasure outweighs infinite lower pleasure), **Christoph Schmidt-Petri (2003, pp. 102–104)** shows this misreads Mill. Mill does *not* mandate ignoring quantities in all comparisons; rather, preferring a smaller quantity of pleasure *X* over a larger quantity of *Y* serves as **evidential justification** that *X* and *Y* differ in *quality*. Together, Aristotle, Epicurus, and Mill agree that vulgar sensory indulgence destroys well-being, even while debating whether excellence requires heroic engagement or tranquil refinement.',
+        simpleAnswerHi:
+          'Unit 1A पश्चिमी दर्शन की तीन प्रमुख सुख-धाराओं की तुलना करता है। पहला, **Aristotle (`Lobel Ch. 1; Annas 1993`)** अपने *ergon* तर्क से **eudaimonia** को निष्क्रिय एहसास नहीं, बल्कि पूरे जीवन में सद्गुण के अनुसार आत्मा की सक्रिय और विवेकपूर्ण गतिविधि (**energeia**) मानते हैं—इसलिए सोता हुआ इंसान कभी सुखी नहीं हो सकता। दूसरा, **Epicurus (`Lobel Ch. 2`)** आम गलतफहमी के उलट विलासिता नहीं बल्कि स्थिर (*katastematic*) सुख—यानी शारीरिक दर्द से मुक्ति (**aponia**) और मानसिक शांति (**ataraxia**)—को सर्वोच्च मानते हैं, जो प्राकृतिक-ज़रूरी इच्छाओं, *Tetrapharmakos* और मित्रता (*philia*) से मिलता है। तीसरा, **J. S. Mill** सुखों में ऊंचे और निचले स्तर का फर्क करते हैं, लेकिन **Schmidt-Petri (`2003`)** एक अहम सुधार करते हैं: Mill कोई ऐसा कठोर lexical नियम नहीं देते कि ऊंचे सुख की ज़रा-सी मात्रा हमेशा निचले सुख की किसी भी मात्रा से बड़ी हो—बल्कि “competent judges” की पसंद सिर्फ यह *प्रमाण* है कि दोनों सुखों की गुणवत्ता अलग है। संक्षेप में, तीनों फूहड़ इंद्रिय-भोग को नकारते हैं, पर Aristotle सक्रिय सद्गुण, Epicurus शांत निर्विकारता और Mill गुणवत्तापूर्ण अनुभव पर ज़ोर देते हैं।',
         examinerNote:
           'Strong answers distinguish Epicurus sharply from sensual hedonism and articulate Schmidt-Petri’s (2003) exact distinction between *evidential indicator of quality* and *lexical override*.',
         sourceAnchor: 'Lobel (2017), Chs. 1–2; Schmidt-Petri (2003), PQ 53(210): 102–104; Annas (1993)',
@@ -1378,6 +1578,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Bharata’s classification of the **six types of *Hāsya* (laughter)** in *Nāṭyaśāstra* Chapter 6 (**Ghosh 2016**, pp. 142–163) and show how **Glen Schneider’s (2009)** *Ten Breaths* practice and **Sevā** translate happiness into daily embodied praxis.',
+        questionHi:
+          '*Nāṭyaśāstra* अध्याय 6 (**Ghosh 2016**, pp. 142–163) में भरत द्वारा बताए गए **छह प्रकार के *Hāsya* (हास्य)** की व्याख्या करें, और दिखाएं कि **Glen Schneider (2009)** का *Ten Breaths* अभ्यास और **Sevā** खुशी को रोज़ के जीवन-अभ्यास में कैसे उतारते हैं।',
         keyTermsToInclude: [
           'Hāsa (Sthāyibhāva) & Śṛṅgāra origin',
           'Uttama (Smita, Hasita)',
@@ -1392,6 +1594,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Nāṭyaśāstra Chapter 6** (**Manmohan Ghosh 2016**, pp. 142–163), **Hāsya** (the comic sentiment, arising from *Śṛṅgāra* and grounded in the *sthāyibhāva* **Hāsa**) is systematized into **six varieties** paired across three character grades (*prakṛtis*). **Superior (*Uttama*)** characters express restrained mirth: **Smita** (gentle smile with slightly blown cheeks and *teeth unrevealed*) and **Hasita** (cheerful smile with *teeth slightly visible*). **Middling (*Madhya*)** characters display **Vihasita** (soft, melodious laughter) and **Upahasita** (satirical/ridiculing laughter with widened eyes and tilted head). **Inferior (*Adhama*)** characters exhibit **Apahasita** (improper, untimely laughter with shaking shoulders) and **Atihasita** (convulsive, roaring laughter clutching one’s sides).\n\nJust as Bharata distinguishes composed, relational joy from unrestrained or cruel laughter, **Glen Schneider (2009)** (*Ten Breaths to Happiness*) links mindfulness to neuroscience: pausing for **ten slow conscious breaths (~30 seconds)** upon noticing beauty or kindness shifts the brain out of evolutionary stress-reactivity and anchors calm **neural pathways**. Paired with **Sevā** (community service, SBC 9 Tutorials), breath-anchored presence heals modern loneliness through embodied compassion.',
+        simpleAnswerHi:
+          '**Nāṭyaśāstra अध्याय 6** (**Ghosh 2016**) में **Hāsya** (जिसका स्थायीभाव *Hāsa* है और जो *Śṛṅgāra* से उत्पन्न होता है) को पात्रों के तीन स्तरों (*prakṛtis*) के अनुसार छह रूपों में बांटा गया है। **उत्तम (*Uttama*)** पात्रों में संयमित हास्य होता है: **Smita** (हल्की मुस्कान जिसमें दांत न दिखें और गाल थोड़ा खिलें) और **Hasita** (जिसमें दांत हल्के से दिखें); **मध्यम (*Madhya*)** पात्रों में **Vihasita** (मधुर आवाज़ के साथ हंसी) और **Upahasita** (कंधे-सिर हिलाकर उपहास भरी हंसी); तथा **अधम (*Adhama*)** पात्रों में **Apahasita** (बेवक्त आंखों में आंसू लाने वाली हंसी) और **Atihasita** (ज़ोर से अनियंत्रित ठहाका)। यह सौंदर्य-संयम दिखाता है कि परिष्कृत खुशी में संतुलन और गरिमा होती है। इसी व्यावहारिक दिशा में **Glen Schneider (`2009`)** का **Ten Breaths** अभ्यास (~30 सेकंड तक किसी अच्छी चीज़ पर शांत ध्यान टिकाना) दिमाग की तनाव-आदत तोड़कर आनंद के नए neural pathways बनाता है, और **Sevā** (निस्वार्थ समाज-सेवा) इस भीतरी शांति को दूसरों से जोड़कर आधुनिक अकेलेपन को दूर करती है।',
         examinerNote:
           'Verify accurate tooth/posture markers for *Smita* vs. *Hasita* and explicit inclusion of *Ten Breaths* (~30s) + *Sevā*.',
         sourceAnchor: 'Ghosh (2016), Nāṭyaśāstram Ch. 6: 142–163; Schneider (2009), Ten Breaths to Happiness',
@@ -1404,6 +1608,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate whether modern Positive Psychology and Subjective Well-Being (SWB) science (**Seligman 2018**, **Angner 2013**, **Haybron 2007**, **Kahneman 1999**) succeed in measuring and cultivating happiness—bringing them into rigorous dialogue with classical Western and Eastern traditions (**Aristotle/Annas 1993**, **Bhagavad Gītā**, **MN 59**, **Daoism**) and **SBC 9’s practical dimensions** (*Nāṭyaśāstra* Ch. 6, *Ten Breaths*, and *Sevā*).',
+        questionHi:
+          'आलोचनात्मक मूल्यांकन करें कि क्या आधुनिक Positive Psychology और Subjective Well-Being (SWB) विज्ञान (**Seligman 2018**, **Angner 2013**, **Haybron 2007**, **Kahneman 1999**) खुशी को मापने और बढ़ाने में सफल हैं—उन्हें प्राचीन पश्चिमी व पूर्वी परंपराओं (**Aristotle/Annas 1993**, **Bhagavad Gītā**, **MN 59**, **Daoism**) और **SBC 9 के व्यावहारिक आयामों** (*Nāṭyaśāstra* Ch. 6, *Ten Breaths*, *Sevā*) के साथ संवाद में रखते हुए।',
         keyTermsToInclude: [
           'Seligman (2018) PERMA Building Blocks vs. Goodman et al.',
           'Angner (2013) Construct Validity & Ordinal Incomparability',
@@ -1421,6 +1627,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Science–Wisdom Gap in Happiness Studies:** **SBC 9 (*On Happiness*)** confronts a paradox at the heart of modern life: never before have societies produced so many empirical “happiness indices,” positive-psychology apps, and GDP-alternative metrics—yet loneliness, burnout, and chronic stress remain epidemic. Resolving this paradox requires placing contemporary empirical well-being science (**Seligman 2018; Angner 2013; Haybron 2007; Kahneman 1999**) in direct critical dialogue with classical Western and Eastern philosophies (**Lobel 2017; Annas 1993; Raṅganāthānanda 2001; Sujato *MN* 59**) and embodied cultural practices (**Ghosh 2016; Schneider 2009**).\n\n**2. Positive Psychology’s Pluralistic Advance & Hedonic Calibration (`Seligman 2018; Kahneman 1999`):** Early hedonic psychology equated happiness narrowly with global life-satisfaction scores (`1–10`) or high positive affect (**Myers & Diener 1995**). **Martin Seligman (2018)** breaks decisively out of unidimensional moodism through **PERMA**—**Positive Emotion, Engagement, Relationships, Meaning, and Accomplishment**. Answering psychometricians (Goodman et al. 2017) who argued PERMA collapses statistically into Subjective Well-Being (SWB), Seligman clarifies that PERMA was never proposed as a separate, non-subjective *kind* of well-being; rather, its five pillars are the **constitutive and causal building blocks** of human flourishing. Simultaneously, **Daniel Kahneman (1999)** exposes the fragility of retrospective global surveys: our **“remembering self”** distorts the past via *peak–end* salience and *duration neglect*. His construct of **Objective Happiness** attempts to capture the real-time **“experiencing self”** by integrating moment-by-moment experienced utility.\n\n**3. Two Philosophical Strikes Against Naive Measurement (`Angner 2013; Haybron 2007`):** Even with PERMA and real-time sampling, two foundational critiques in Unit 2A prevent complacency:\n- **Erik Angner’s (2013) Argument from Measurability:** Applying philosophy-of-science standards, Angner warns that assigning numbers (`1–7` or `1–10`) to survey responses does not automatically satisfy representational measurement criteria. Researchers routinely apply cardinal statistics to merely ordinal rankings, ignore **interpersonal incomparability** (Person A’s “7” vs. Person B’s “7”), overlook framing/scale-norming bias, and lack unified **construct validity**.\n- **Daniel Haybron’s (2007) Epistemic Challenge — *Affective Ignorance*:** Even before numbers enter the picture, **Haybron** refutes Cartesian emotional infallibility (*“if I think I am happy, I am”*). Because subtle **background moods** lack vivid contrast and people **normalize chronic stress baselines**, agents routinely live inside phenomenal anxiety or depression while sincerely self-reporting high happiness. Invoking **Ned Block’s** distinction between *phenomenal consciousness* and *access consciousness*, Haybron proves that an affective condition can be phenomenally real yet cognitively inaccessible to self-report.\n\n**4. Classical Corrections from West and East (`Unit 1`):** Classical philosophy explains *why* both `1–10` ratings and moment-by-moment hedonic integrals miss the deepest strata of flourishing:\n- **Aristotle & Julia Annas (1993):** Eudaimonism evaluates a *whole life* of rational **virtuous activity (*energeia*)** and moral character (*aretē*), not isolated sensory moments.\n- **Epicurus & Mill (`Schmidt-Petri 2003`):** Even within hedonism, Epicurus shifts the target from restless *kinetic* thrills to stable **aponia and ataraxia**, while Mill’s qualitative distinction—interpreted via **Schmidt-Petri (2003)** as an evidential diagnostic of quality—shows pleasure is not a flat homogeneous currency.\n- **Eastern Contemplative Depth:** The **Bhagavad Gītā (`5.21–24, 6.21–23, 18.37–39`)** diagnoses ordinary sensory pleasure (*saṃsparśajā bhogāḥ / rājasika sukha*) as an unstable “womb of sorrow” (*duḥkha-yoni*) that turns from nectar to poison, contrasting it with *sāttvika* clarity and transcendent *brahma-saṃsparśa*. Likewise, the **Bahuvedanīya Sutta (*MN* 59)** places fourth-*jhāna* neutral equanimity (*adukkham-asukha*) and **saññāvedayitanirodha** above sensory *kāmasukha*, while Daoist **wu wei** (**Lobel 2017 Ch. 4**) replaces anxious hyper-control with water-like attentive ease. Crucially, none of these deeper states registers reliably on naive hedonic scales!\n\n**5. Practical Synthesis — Aesthetics, Breath & Sevā (`Unit 2B` & Conclusion):** How, then, should an informed ethics and science of happiness proceed? Rather than abandoning empirical psychology, **Angner** and **Haybron** point toward **epistemically humble, practice-centered flourishing**. **Bharata’s *Nāṭyaśāstra* Ch. 6** (**Ghosh 2016**) models emotional refinement directly in embodied life: discriminating composed mirth (**Smita, Hasita**) from cruel mockery (**Upahasita**) or chaotic excess (**Atihasita**) trains affective self-awareness (*āṅgika/sāttvika* mastery). **Glen Schneider (2009)** complements this with **Ten Breaths to Happiness**—30 seconds of attentive breathing that literally builds calm **neural pathways** out of stress habituation—while **Sevā** (community service, SBC 9 Tutorials) confronts loneliness as a public health crisis by uniting **Relationships**, **Meaning**, and *sāttvika* self-transcendence. Thus, true happiness emerges neither as an unexamined survey number nor as passive indulgence, but as **cultivated clarity, relational service, and uncontrived presence**.',
+        simpleAnswerHi:
+          'आधुनिक दुनिया में “happiness indices” और वेल-बीइंग ऐप्स की बाढ़ है, फिर भी तनाव और अकेलापन लगातार बढ़ रहा है—यही SBC 9 का मुख्य विरोधाभास है। आधुनिक विज्ञान की तरफ **Seligman (`2018`)** साफ करते हैं कि **PERMA** के पांच स्तंभ SWB के विरोधी नहीं बल्कि उसके निर्माण-खंड हैं, और **Kahneman (`1999`)** याददाश्त के *peak–end* पक्षपात को सुधारने के लिए पल-पल के अनुभव पर आधारित **Objective Happiness** सुझाते हैं। लेकिन दार्शनिक जांच इनकी गहरी सीमाएं खोलती है: **Angner (`2013`)** दिखाते हैं कि `1–10` के ordinal सर्वे में construct validity और आपसी तुलना की भारी खामियां हैं, जबकि **Haybron (`2007`)** **affective ignorance** और Ned Block के phenomenal/access फर्क से साबित करते हैं कि तनाव के आदी लोग अपनी ही खुशी का गलत अंदाज़ा लगा बैठते हैं। यहीं शास्त्रीय परंपराएं ज़रूरी सुधार करती हैं: **Aristotle और Annas (`1993`)** खुशी को पल भर के मूड के बजाय पूरे जीवन के सद्गुणी कर्म (*energeia*) से जोड़ते हैं, **Bhagavad Gītā** क्षणभंगुर इंद्रिय-सुखों के पार *sāttvika* संयम व *brahma-saṃsparśa* रखती है, **MN 59** ध्यान-समता व निरोध तक ले जाता है, और **Daoism** सहज *wu wei* सिखाता है। आखिर में, इन्हें जीवन में उतारने के लिए भरत का परिष्कृत **Hāsya** (अध्याय 6), **Schneider (`2009`)** के 30 सेकंड के **Ten Breaths** (neural rewiring), और अकेलेपन के खिलाफ **Sevā** मिलकर एक संतुलित मॉडल देते हैं—जहां वैज्ञानिक आंकड़े दार्शनिक विवेक और रोज़ के करुणामय अभ्यास के अधीन काम करते हैं।',
         examinerNote:
           'Top-band essays must synthesize all major authors across both units (*Seligman, Angner, Haybron, Kahneman; Aristotle/Annas, Epicurus, Mill/Schmidt-Petri, Gītā, MN 59, Daoism; Bharata Ch. 6, Schneider, Sevā*) into one cohesive philosophical argument.',
         sourceAnchor: 'Full SBC 9 Synthesis: Lobel (2017), Schmidt-Petri (2003), Raṅganāthānanda (2001), Sujato (MN 59), Seligman (2018), Angner (2013), Haybron (2007), Kahneman (1999), Annas (1993), Ghosh (2016), Schneider (2009)',

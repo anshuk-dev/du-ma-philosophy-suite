@@ -103,7 +103,7 @@ function parseInline(input: string, keyPrefix = 'rt'): ReactNode[] {
       }
     }
 
-    if (ch === '*' && input[i + 1] === '*' && input[i + 2] && !/[\s*]/.test(input[i + 2])) {
+    if (ch === '*' && input[i + 1] === '*' && input[i + 2] && !/\s/.test(input[i + 2])) {
       const end = findMatchingDoubleStar(input, i + 2);
       if (end > i + 2 && !/\s/.test(input[end - 1])) {
         flush();

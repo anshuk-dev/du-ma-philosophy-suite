@@ -207,6 +207,8 @@ const suite: CourseStudySuite = {
             'Later hyper-renunciatory ascetic traditions argue any engagement with *kāma* compromises *tapas* and binds the seeker to *saṃsāra*.',
           counterReply:
             'The closing verses of *RV* 1.179 explicitly affirm that integrating disciplined union with sacrificial vigilance preserves *tapas* undiminished while sustaining *ṛta* across generations.',
+          simpleSummaryHi:
+            'Ṛgveda 1.179 में Lopamudrā का तर्क है कि सालों की एकतरफा कठोर तपस्या (tapas) शरीर की शक्ति को सुखा देती है और प्राचीन ऋषियों (pūrve ṛtāsāpaḥ) की उस परंपरा को अनदेखा करती है जिन्होंने संतान और सांसारिक रिश्तों के साथ ṛta का पालन किया। सच्ची वैदिक आध्यात्मिकता tapas और मर्यादित इच्छा (kāma) को एक साथ जोड़ती है, न कि जीवन से भागती है। बाद की संन्यासी परंपराओं के इस एतराज पर कि kāma से tapas टूटता है, सूक्त के अंतिम श्लोक साफ कहते हैं कि संयमित मिलन और यज्ञ-निष्ठा से दोनों (ubhau varṇau) सुरक्षित रहते हैं।',
         },
         {
           id: 'u1_arg2',
@@ -226,6 +228,8 @@ const suite: CourseStudySuite = {
             'Later Dharmaśāstra apologists claim these figures were exceptional *mahāyoginīs* of an expired golden age (*kalivarjya*) rather than normative models for subsequent women.',
           counterReply:
             'The *Āśvalāyana Gṛhya Sūtra* belongs to the normative domestic law corpus practiced continuously across households—meaning the remembrance of female *ācāryas* was built directly into ordinary Vedic education.',
+          simpleSummaryHi:
+            'Āśvalāyana Gṛhya Sūtra III.4.4 रोज के तरपण (ṛṣi-tarpaṇa) में पुरुष ऋषियों के साथ तीन महिला दार्शनिकों—Gārgī Vācaknavī, Vaḍavā Prātītheyī और Sulabhā Maitreyī—को भी जल देने का आदेश देता है, और Bṛhadāraṇyaka Upaniṣad 4.5.1 Maitreyī को सीधे brahmavādinī कहता है। जब रोजमर्रा के गृहस्थ नियम इन्हें प्रामाणिक गुरु मानते हैं, तो यह दावा झूठा साबित होता है कि वेद और दर्शन महिलाओं के लिए बंद थे। कुछ टीकाकारों द्वारा इन्हें kalivarjya या अपवाद बताने पर उत्तर यही है कि Gṛhya Sūtra हर घर में चलने वाला सामान्य नियम था, न कि कोई बीता हुआ अपवाद।',
         },
       ],
       technicalLexicon: [
@@ -236,6 +240,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Female seer of sacred hymns/truths',
           technicalMeaning:
             'A woman recognized in the Vedic canon as directly intuiting (*draṣṭrī*) rather than fabricating *śruti* mantras—such as Romaśā (*RV* 1.126), Lopamudrā (*RV* 1.179), Viśvavārā Ātreyī (*RV* 5.28), and Vāk Āmbhṛṇī (*RV* 10.125).',
+          simpleMeaningHi:
+            'Ṛṣikā (Mantra-draṣṭrī) वे वैदिक महिलाएं हैं जिन्होंने अपने मन से कविता गढ़ने के बजाय सीधे śruti मंत्रों का साक्षात्कार किया—जैसे Romaśā (RV 1.126), Lopamudrā (RV 1.179), Viśvavārā Ātreyī (RV 5.28) और Vāk Āmbhṛṇī।',
           contrastTerm: 'Kavi-kalpita (merely poetic human composition)',
           sourceAnchor: 'Ṛgveda 1.126, 1.179 (Tulsiram 2013); RV 5.28 (Satavalekar 1985)',
         },
@@ -246,6 +252,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Female speaker/inquirer on Brahman (the Ultimate)',
           technicalMeaning:
             'Used explicitly in *Bṛhadāraṇyaka Upaniṣad* 4.5.1 to describe Maitreyī’s orientation toward *brahmavidyā* and immortality, and in *Hārīta*/*Mookerji* for women undergoing *upanayana* for lifelong sacred learning.',
+          simpleMeaningHi:
+            'Brahmavādinī का अर्थ है ब्रह्मविद्या और अमरता की खोज करने वाली महिला दार्शनिक। Bṛhadāraṇyaka Upaniṣad 4.5.1 में Maitreyī को यही उपाधि दी गई है (संसारिक strīprajñā Kātyāyanī के विपरीत), और Hārīta में यह आजीवन वेद पढ़ने वाली छात्रा के लिए आता है।',
           contrastTerm: 'Strīprajñā (*Bṛh. Up.* 4.5.1) / Sadyovadhū (*Hārīta*)',
           sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 4.5.1 (Gambhīrānanda 1937); Mookerji (1947, p. 51)',
         },
@@ -256,6 +264,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Ascetic spiritual heat/austerity versus ordered desire/vital longing',
           technicalMeaning:
             'The central polarity negotiated in *Ṛgveda* 1.179 between Agastya and Lopamudrā, resolving not in the annihilation of embodied longing but in its ethical integration with spiritual discipline under *ṛta*.',
+          simpleMeaningHi:
+            'Tapas vs. Kāma का तनाव Ṛgveda 1.179 में Agastya और Lopamudrā के बीच दिखता है, जिसका समाधान जीवन-विरोधी सूखे वैराग्य में नहीं बल्कि ṛta के भीतर तप और मर्यादित प्रेम के संतुलन में होता है।',
           contrastTerm: 'Śuṣka-vairāgya (barren, life-negating asceticism)',
           sourceAnchor: 'Ṛgveda 1.179 (Tulsiram 2013)',
         },
@@ -266,6 +276,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Water-libation satiating the lineage of seers and teachers',
           technicalMeaning:
             'Daily liturgical remembrance of Vedic authorities prescribed in *ĀGS* III.4.4, uniquely preserving the names of three female teachers—Gārgī Vācaknavī, Vaḍavā Prātītheyī, and Sulabhā Maitreyī—within orthodox pedagogy.',
+          simpleMeaningHi:
+            'Ṛṣi-Tarpaṇa रोजाना वैदिक ऋषियों और गुरुओं को जल अर्पित करने की विधि है। Āśvalāyana Gṛhya Sūtra III.4.4 में इसमें तीन महिला आचार्यों—Gārgī Vācaknavī, Vaḍavā Prātītheyī और Sulabhā Maitreyī—का नाम अनिवार्य रूप से शामिल है।',
           contrastTerm: 'Exclusion from Veda-paramparā',
           sourceAnchor: 'Āśvalāyana Gṛhya Sūtra III.4.4',
         },
@@ -436,6 +448,8 @@ const suite: CourseStudySuite = {
             'Orthodox Smṛti commentators argue the *kalivarjya* rule or *Manu*’s equation of marriage with *upanayana* reveals the eternal inner meaning (*tātparya*) of Vedic law, rendering prior female *upanayana* obsolete.',
           counterReply:
             'Even equating *vivāha* with *upanayana* concedes that women *require* an initiation equivalent to *saṃskāra*; moreover, *Jaimini’s Mīmāṃsā-sūtra* VI.1 affirms spiritual equality of *adhikāra* in principle despite later social restrictions.',
+          simpleSummaryHi:
+            'Altekar और Mookerji साबित करते हैं कि प्रारंभिक वैदिक यज्ञों में पत्नी (patnī/sahadharmiṇī) के बिना गृहस्थ ayajñiya यानी यज्ञ के अयोग्य माना जाता था, और Atharvaveda 11.5.18 व Hārīta के अनुसार लड़कियों का भी upanayana और brahmacarya होता था। बाद में महिलाओं का वैदिक अध्ययन कम होना किसी शाश्वत नियम से नहीं, बल्कि विवाह की उम्र घटकर यौवन से पहले हो जाने और यज्ञों के जटिल होने से हुआ। मनुस्मृति द्वारा विवाह को ही upanayana मानने के बचाव पर कहा जाता है कि यह खुद मानता है कि महिलाओं को संस्कार की जरूरत थी, और Jaimini के PMS VI.1.8 भी दंपति के समान अधिकार की पुष्टि करते हैं।',
         },
         {
           id: 'u2_arg2',
@@ -455,6 +469,8 @@ const suite: CourseStudySuite = {
             'Rival jurists (e.g., *Dāyabhāga* and conservative commentators) argue *ādi* covers only analogous gift-occasions (*pāribhāṣika* technical sense), fearing expansive *strīdhana* would fragment patriarchal joint-family estates.',
           counterReply:
             'Vijñāneśvara maintains that restricting *strīdhana* arbitrarily strips women of genuine ownership (*svatva*) even over estates inherited explicitly under Yājñavalkya’s succession hierarchy.',
+          simpleSummaryHi:
+            'Vijñāneśvara अपनी Mitākṣarā टीका में Yājñavalkya Smṛti के strīdhana वाले श्लोक के अंत में आए शब्द ’ādi’ (’इत्यादि’) का शाब्दिक (yaugika) अर्थ लेकर विवाह के उपहारों के साथ-साथ विरासत, बंटवारे और खरीद से मिली हर संपत्ति को महिला की अपनी संपत्ति (svatva) मान लेते हैं। साथ ही Yājñavalkya बेटे न होने पर पत्नी (patnī) और बेटी (duhitṛ) को उत्तराधिकार में आगे रखते हैं। Dāyabhāga जैसे संकीर्ण मतों के विरोध पर Vijñāneśvara जोर देते हैं कि ’ādi’ को सीमित करने से महिलाओं का अपना कानूनी मालिकाना हक छिन जाता है।',
         },
       ],
       technicalLexicon: [
@@ -465,6 +481,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Female co-owner of the sacrifice / co-practitioner of Dharma',
           technicalMeaning:
             'Designates the wife’s indispensable sacrificial status in *śrauta* and *gṛhya* rites (*Altekar 1938; Chaudhari 1945*), without whom the householder is *ayajñiya* (disqualified from solemn rites).',
+          simpleMeaningHi:
+            'Patnī / Sahadharmiṇī का मतलब है यज्ञ में पति के बराबर की साझेदार। प्रारंभिक वैदिक धर्म में पत्नी के बिना पुरुष ayajñiya (यज्ञ के अयोग्य) माना जाता था और पूरे solemn यज्ञ नहीं कर सकता था।',
           contrastTerm: 'Ayajñiya (wifeless ritual incompleteness)',
           sourceAnchor: 'Altekar (1938, pp. 238–250); Chaudhari (1945)',
         },
@@ -475,6 +493,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'A woman entering marriage promptly after brief initiation',
           technicalMeaning:
             'Paired against lifelong *Brahmavādinīs* in *Hārīta* and **Radha Kumud Mookerji (1947, p. 51)**: women who underwent an abbreviated *upanayana* immediately preceding marriage so they could legally execute *gṛhya* duties.',
+          simpleMeaningHi:
+            'Sadyovadhū वे महिलाएं थीं जिनका विवाह से ठीक पहले संक्षिप्त रूप से upanayana संस्कार कराया जाता था ताकि वे गृहस्थ यज्ञ कर सकें। Mookerji (1947) इन्हें आजीवन वेद पढ़ने वाली Brahmavādinī के साथ रखते हैं।',
           contrastTerm: 'Brahmavādinī (lifelong seeker of sacred knowledge)',
           sourceAnchor: 'Radha Kumud Mookerji (1947, p. 51)',
         },
@@ -485,6 +505,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Woman’s exclusive wealth/property',
           technicalMeaning:
             'Property over which a woman exercises independent proprietary ownership (*svatva*), anchored in wedding gifts (*adhyagni, adhyāvāhanika, prītidatta*) and radically expanded via *ādi* in **Vijñāneśvara’s *Mitākṣarā*** to include inherited and partitioned wealth.',
+          simpleMeaningHi:
+            'Strīdhana वह संपत्ति है जिस पर महिला का स्वतंत्र मालिकाना हक (svatva) होता है। Vijñāneśvara की Mitākṣarā ने ’ādi’ शब्द का व्यापक अर्थ लेकर इसमें शादी के तोहफों के साथ विरासत और बंटवारे की संपत्ति भी जोड़ दी।',
           contrastTerm: 'Pāribhāṣika (narrow technical restriction in Dāyabhāga)',
           sourceAnchor: 'Yājñavalkya Smṛti / Mitākṣarā (Jha 2002; Dinkar 1854); Kane Vol. I Pt. 1',
         },
@@ -495,6 +517,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Measured in syllables (concise commentary)',
           technicalMeaning:
             'Authoritative late-11th/early-12th-century commentary on **Yājñavalkya Smṛti** (*Jha 2002*), foundational across most of India for its expansive *strīdhana* definition, birthright coparcenary doctrine, and defense of the widow’s (*patnī*) inheritance rank.',
+          simpleMeaningHi:
+            'Mitākṣarā 11वीं–12वीं सदी में Vijñāneśvara द्वारा Yājñavalkya Smṛti पर लिखी गई प्रसिद्ध टीका है। यह Dāyabhāga (बंगाल मत) से अलग, पूरे भारत में महिलाओं के व्यापक strīdhana और उत्तराधिकार अधिकारों के लिए जानी जाती है।',
           contrastTerm: 'Dāyabhāga (Jīmūtavāhana’s Bengal school)',
           sourceAnchor: 'Mitākṣarā (ed. Shashinath Jha 2002); Kane (pp. 501–520)',
         },
@@ -654,6 +678,8 @@ const suite: CourseStudySuite = {
             'An empiricist or naturalist objects that an entity lacking magnitude, color, taste, breath, and spatial location is indistinguishable from pure nothingness (*śūnya/asat*).',
           counterReply:
             'Yājñavalkya’s 3.8.9 *praśāsana* clause refutes nihilism: far from being empty void, **Akṣara** is the supreme ordering principle (*“by the command of this Imperishable, Gārgī, heaven and earth stand fixed”*) whose reality exceeds sensory objectification precisely because it grounds all sensing.',
+          simpleSummaryHi:
+            'Bṛhadāraṇyaka Upaniṣad (3.6.1 और 3.8.3–9) में Gārgī पूछती हैं कि सारा जगत किसमें ताने-बाने (otaṃ ca protaṃ ca) की तरह बुना है, और अंत में वे भूत, भविष्य, वर्तमान से लेकर आकाश (ākāśa) तक को पार कर जाती हैं। तार्किक नियम से इस श्रृंखला को रोकने के लिए एक ऐसा अंतिम आधार चाहिए जो खुद किसी और पर निर्भर न हो, और इसलिए वह न स्थूल है न सूक्ष्म (asthūlam anaṇu)—यही अपरिवर्तनशील Akṣara है। इसे शून्य (nothingness) मानने के विरोध में Yājñavalkya 3.8.9 में praśāsana (सूर्य, चंद्रमा और समय का अनुशासन) दिखाकर साबित करते हैं कि Akṣara ही सबका सर्वोच्च नियामक है।',
         },
         {
           id: 'u3_arg2',
@@ -673,6 +699,8 @@ const suite: CourseStudySuite = {
             'Hyper-ascetics object that invoking *kāma-śāstra* drags transcendental Advaita down into worldly sensuality unworthy of a *saṃnyāsin*.',
           counterReply:
             'Śaṅkara’s own acceptance of Bhāratī’s terms—acquiring direct understanding via *parakāya-praveśa* rather than dismissing her challenge as invalid—proves Indian *śāstrārtha* honors Bhāratī’s demand for comprehensive knowledge across every *puruṣārtha*.',
+          simpleSummaryHi:
+            'Maitreyī धन (vitta) को अमरता (amṛtatva) देने में असमर्थ बताकर Ātman के ज्ञान को चुनती हैं, जबकि Śaṅkaradigvijaya में Ubhaya Bhāratī मंडन मिश्र के हारने के बाद उनकी अर्धांगिनी के रूप में Śaṅkara को kāma-śāstra पर चुनौती देती हैं। उनका तर्क है कि केवल संन्यासी बौद्धिकता से पूर्णता (sarvajñatva) नहीं मानी जा सकती जब तक जीवन के अनुभव और मानवीय संबंधों को भी न समझा जाए। संन्यासियों के इस एतराज पर कि यह संसारिकता में खींचना है, खुद Śaṅkara का Bhāratī की शर्त मानकर parakāya-praveśa से ज्ञान लेना उनकी चुनौती की वैधता को साबित करता है।',
         },
       ],
       technicalLexicon: [
@@ -683,6 +711,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'For the sake/love of the Self / Not this, not this',
           technicalMeaning:
             'The twin pillars of Yājñavalkya’s instruction to Maitreyī (*2.4.5; 4.5.6 & 4.5.15*): all empirical things hold derivative value grounded in the universal **Ātman**, which transcends objectifying predicates (*neti neti*).',
+          simpleMeaningHi:
+            'Ātmanaḥ Kāmāya / Neti Neti Bṛhadāraṇyaka में Yājñavalkya की Maitreyī को दी गई शिक्षा के दो स्तंभ हैं: हर चीज अपने संकीर्ण अहंकार के लिए नहीं बल्कि सर्वव्यापी Ātman के लिए प्रिय होती है, जिसे किसी बाहरी गुण में न बांधकर ’नेति नेति’ कहा गया है।',
           contrastTerm: 'Ahaṅkāra-kāma (narrow psychological egoism)',
           sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 2.4 & 4.5 (Devalkar & Deussen 1980)',
         },
@@ -693,6 +723,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Woven across as warp and woof / The Imperishable',
           technicalMeaning:
             'Gārgī’s structural weaving metaphor probing ontological dependency across cosmic layers (*3.6.1; 3.8.3*), terminating in the unconditioned, non-empirical **Akṣara** (*3.8.8–9*) governing cosmic order (*praśāsana*).',
+          simpleMeaningHi:
+            'Otaṃ ca Protaṃ ca (ताने-बाने की तरह बुना होना) Gārgī का वह सवाल है जिससे वे पूरे जगत की परतों को पार करती हुई अंत में अविनाशी Akṣara (3.8.8–9) पर पहुंचती हैं, जिसके शासन (praśāsana) से सब कुछ चलता है।',
           contrastTerm: 'Kṣara (perishable, finite dependent elements)',
           sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 3.6.1, 3.8.3, 3.8.8 (Devalkar & Deussen 1980)',
         },
@@ -703,6 +735,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Wondrous enigmatic apparition / Umā, radiant daughter of Himavat',
           technicalMeaning:
             'When Brahman appears as an enigmatic **Yakṣa** humbling Agni and Vāyu and vanishes before Indra, **Umā Haimavatī** manifests as luminous Wisdom revealing that Brahman alone won the gods’ victory.',
+          simpleMeaningHi:
+            'Kena Upaniṣad में जब Brahman एक रहस्यमय Yakṣa बनकर Agni और Vāyu का घमंड तोड़ता है और Indra के सामने गायब हो जाता है, तब ज्ञान की देवी Umā Haimavatī प्रकट होकर बताती हैं कि देवताओं की जीत असल में Brahman की शक्ति से हुई थी।',
           contrastTerm: 'Devābhimāna (egoistic divine pride of Agni, Vāyu, Indra)',
           sourceAnchor: 'Kena Upaniṣad Chs. 3–4 (Charles Johnston 1920/2014)',
         },
@@ -713,6 +747,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Impartial arbiter / Treatise on erotic love and relationality',
           technicalMeaning:
             'Ubhaya Bhāratī’s dual role in the Māhiṣmatī debate (**Bhattacharya 1982, p. 115**): first serving as trusted **madhyastha** between Maṇḍana Miśra and Śaṅkara, then testing Śaṅkara’s *sarvajñatva* on *kāma-śāstra* via *ardhāṅginī* unity.',
+          simpleMeaningHi:
+            'Madhyastha & Kāma-śāstra Test Ubhaya Bhāratī की दोहरी भूमिका दिखाता है: पहले उन्होंने मंडन मिश्र और Śaṅkara के शास्त्रार्थ में निष्पक्ष निर्णायक (madhyastha) की भूमिका निभाई, और फिर Śaṅkara की सर्वज्ञता परखने के लिए कामशास्त्र पर सवाल किए।',
           contrastTerm: 'One-sided dry ascetic dialectics',
           sourceAnchor: 'Mādhava, Śaṅkaradigvijaya (1865); V. R. Bhattacharya (1982, p. 115)',
         },
@@ -872,6 +908,8 @@ const suite: CourseStudySuite = {
             'Orthodox elders (e.g., Allama Prabhu’s initial test in *Śūnya Sampādane* and society’s mockery of Lal Ded) charge that public defiance violates ethical decorum (*śīla*) or invites sensuality.',
           counterReply:
             'Akka Mahādevī replies that her covering hair protects the *fragile gaze of ordinary mortals* while her own mind rests beyond duality in *bayalu*, and Lal Ded answers that outward garment-pride belongs only to unawakened dualism.',
+          simpleSummaryHi:
+            'Akka Mahādevī (कन्नड़ वचन) और Lal Ded (कश्मीरी वाख) दोनों मानती हैं कि परमात्मा (Cennamallikārjuna / Śiva) भीतर और बाहर हर जगह व्याप्त है, इसलिए मंदिरों, पत्थरों, जाति और कपड़ों-पर्दे के पितृसत्तात्मक नियमों में सच को बांधना बेकार है। सच्ची मुक्ति (bayalu / आंतरिक शिव-बोध) भीतर की योग-भक्ति से आती है, इसलिए सामाजिक रूढ़ियों और कपड़ों को त्यागना पागलपन नहीं बल्कि अद्वैत बोध की तार्किक संगति है। समाज और संतों के सवाल पर Akka कहती हैं कि उनके लंबे बाल केवल देखने वालों की कमजोर नजर से बचाने के लिए हैं, जबकि उनका मन तो द्वैत से पार है।',
         },
         {
           id: 'u4_arg2',
@@ -891,6 +929,8 @@ const suite: CourseStudySuite = {
             'Critics object that Janābāī and Kānhopātrā remain within *dāsī* and *patita* labels instead of explicitly authoring systematic political manifestos.',
           counterReply:
             'Sellergren (1996) demonstrates that appropriating stigmatized labels inside *public devotional abhaṅgas* subverts Brahmanical authority from within—making low-caste female labor and resistance canonical scripture.',
+          simpleSummaryHi:
+            'ब्राह्मणवादी शुद्धता ने शूद्र सेविका (dāsī) और गणिका (patita) को संस्कृत शास्त्रों और मंदिरों से दूर रखा, लेकिन Janābāī के मराठी अभंगों में खुद Viṭṭhala चक्की पीसने और झाड़ू लगाने में हाथ बंटाते हैं और Kānhopātrā Viṭṭhala को ’Patitapāvana’ के अपने वचन की याद दिलाती हैं। जब भगवान खुद एक dāsī के काम में उतर आएं, तो पुजारियों की मध्यस्थता अपने आप बेमानी हो जाती है। यह कहने पर कि उन्होंने कोई अलग राजनीतिक घोषणापत्र नहीं लिखा, Sellergren (1996) दिखाती हैं कि सार्वजनिक अभंगों में इन्हीं कलंकित शब्दों को अपनाकर उन्होंने भीतर से ब्राह्मणवादी सत्ता को पलट दिया।',
         },
       ],
       technicalLexicon: [
@@ -901,6 +941,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The Sacred Pāvai Poem / Maiden Vow of Dawn Bathing',
           technicalMeaning:
             'Āṇḍāḷ’s 30-verse classic (*V. Rajagopalan*) transforming a Tamil *Mārkaḻi* rain/marriage vow into a collective philosophical awakening expressing eternal soul-belonging (*śeṣatva*) to Nārāyaṇa.',
+          simpleMeaningHi:
+            'Tiruppāvai Āṇḍāḷ की 30 पदों की प्रसिद्ध तमिल रचना है, जिसमें वे मकर मास के सुबह के स्नान-व्रत (pāvai nonbu) को निजी वर मांगने से बदलकर पूरे समुदाय के भगवान नārāyaṇa के प्रति समर्पण (śeṣatva) में बदल देती हैं।',
           contrastTerm: 'Kāmya-vrata (purely egoistic boon-seeking rite)',
           sourceAnchor: 'Āṇḍāḷ, Tiruppāvai (V. Rajagopalan; P. S. Sundaram)',
         },
@@ -911,6 +953,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Spoken utterance / Luminous Openness or Void',
           technicalMeaning:
             'Free-verse philosophical prose-poems (*vacanas*) sung by Akka Mahādevī (**Vinaya Chaitanya 2017**) to *Cennamallikārjuna*, culminating in non-dual union (*bayalu* / *śūnya*) beyond caste and gender.',
+          simpleMeaningHi:
+            'Vacana Akka Mahādevī के कन्नड़ गद्य-काव्य हैं जिनमें वे अपने आराध्य Cennamallikārjuna को संबोधित करती हैं, और जाति व पितृसत्ता से पार जाकर खुले शून्य (Bayalu) में अद्वैत मिलन को दर्शाती हैं।',
           contrastTerm: 'Āgama-bound Sanskrit ritual hierarchy',
           sourceAnchor: 'Vinaya Chaitanya (2017), Songs for Siva: Vacanas of Akka Mahadevi',
         },
@@ -921,6 +965,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sacred speech-verse / Recognition of true Self as Śiva',
           technicalMeaning:
             'Four-line Kashmiri mystical aphorisms (*vākhs*, **Ranjit Hoskote 2013**) teaching inward *prāṇa*-yogic self-recognition of non-dual Śiva consciousness over external temple idols and sectarian division.',
+          simpleMeaningHi:
+            'Vākh कश्मीर की संत Lal Ded के चार पंक्तियों वाले रहस्यवादी पद हैं। इनमें वे त्रिक शैव दर्शन (Pratyabhijñā) के तहत बाहरी पत्थर पूजा और संप्रदायवाद छोड़कर भीतर प्राण-योग से शिव को पहचानने की बात कहती हैं।',
           contrastTerm: 'Bāhya-kriyākāṇḍa (hollow external ritualism)',
           sourceAnchor: 'Ranjit Hoskote (2013), I, Lalla: The Poems of Lal Ded',
         },
@@ -931,6 +977,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Unbroken meter-poem / Purifier of the Fallen',
           technicalMeaning:
             'Marathi devotional verses (**Sarah Sellergren 1996**) through which *dāsī* Janābāī sacralizes domestic toil with Viṭṭhala and courtesan’s daughter Kānhopātrā invokes Viṭṭhala’s vow as *Patitapāvana* against coercion.',
+          simpleMeaningHi:
+            'Abhaṅga मराठी वारकरी संतों के छंद हैं। इनमें दासी Janābāī घरेलू मेहनत में Viṭṭhala को साथ लाती हैं, और Kānhopātrā सामाजिक बहिष्कार के खिलाफ भगवान को Patitapāvana (पतितों के रक्षक) के रूप में पुकारती हैं।',
           contrastTerm: 'Varṇāśrama-exclusive gatekeeping',
           sourceAnchor: 'Sarah Sellergren (1996, pp. 213–238)',
         },
@@ -949,17 +997,26 @@ const suite: CourseStudySuite = {
         topic: 'Lopamudrā & Agastya Dialogue (Ṛgveda 1.179)',
         sourceAnchor: 'Ṛgveda 1.179 (Acharya Tulsiram 2013)',
         stem: 'What philosophical position does **Lopamudrā** advance in her dialogue with **Agastya** (*Ṛgveda* 1.179, Book 1)?',
+        stemHi: '*Ṛgveda* 1.179 (प्रथम मंडल) में **Agastya** के साथ अपने संवाद में **Lopamudrā** कौन सा दार्शनिक पक्ष रखती हैं?',
         options: [
           'She challenges one-sided, life-negating austerity (*tapas*), arguing that ordered desire (*kāma*), mutual relationality, and generational continuity harmonize with cosmic order (*ṛta*).',
           'She rejects all Vedic rituals and advises Agastya to abandon household life permanently in silence.',
           'She argues that women are naturally incapable of understanding *tapas* and must strictly obey priestly intermediaries.',
           'She equates liberation exclusively with the accumulation of royal cattle and gold without spiritual discipline.',
         ],
+        optionsHi: [
+          'वे एकतरफा, जीवन-विरोधी तपस्या (tapas) को चुनौती देती हैं और तर्क देती हैं कि मर्यादित इच्छा (kāma), आपसी संबंध और पीढ़ी की निरंतरता ब्रह्मांडीय व्यवस्था (ṛta) के साथ तालमेल में हैं',
+          'वे सभी वैदिक यज्ञों को खारिज करती हैं और Agastya को हमेशा के लिए मौन होकर गृहस्थ जीवन छोड़ने की सलाह देती हैं',
+          'वे मानती हैं कि महिलाएं स्वाभाविक रूप से tapas समझने में असमर्थ हैं और उन्हें पूरी तरह पुरोहितों का पालन करना चाहिए',
+          'वे मुक्ति को बिना किसी आध्यात्मिक अनुशासन के केवल शाही मवेशी और सोना जमा करने से जोड़ती हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *Ṛgveda* 1.179 (*Tulsiram 2013*), **Lopamudrā** points out that prolonged unilateral austerity wears down embodied youth and ignores the precedent of ancient truth-speaking sages (*pūrve ṛtāsāpaḥ*) who integrated relational union with *tapas*. The hymn concludes by harmonizing both spiritual discipline and embodied vitality (*ubhau varṇau*).',
         teachingTakeaway:
           '**RV 1.179 (`Lopamudrā–Agastya`):** Vedic philosophy integrates **tapas** and **kāma** within *ṛta*, rejecting sterile body–spirit dualism.',
+        explanationHi:
+          '*Ṛgveda* 1.179 (*Tulsiram 2013*) में **Lopamudrā** याद दिलाती हैं कि लगातार एकतरफा तपस्या शरीर को थका देती है, जबकि प्राचीन सत्यवादी ऋषियों (*pūrve ṛtāsāpaḥ*) ने भी आपसी संबंध और *tapas* को *ṛta* के भीतर एक साथ साधा था।',
         distractorAnalysis: {
           1: {
             trapName: 'Hyper-Ascetic Inversion',
@@ -992,17 +1049,26 @@ const suite: CourseStudySuite = {
         topic: 'Viśvavārā Ātreyī & Romaśā in the Ṛgveda',
         sourceAnchor: 'Ṛgveda 1.126 (Tulsiram 2013); RV 5.28 (Satavalekar 1985, Vol. 2)',
         stem: 'Which pairing accurately matches the prescribed **Ṛgvedic ṛṣikās** (**Viśvavārā Ātreyī** and **Romaśā**) with their respective hymns and philosophical roles?',
+        stemHi: 'कौन सा जोड़ा निर्धारित **ऋग्वैदिक ṛṣikās** (**Viśvavārā Ātreyī** और **Romaśā**) को उनके सही सूक्तों और दार्शनिक भूमिकाओं से मिलाता है?',
         options: [
           'Viśvavārā reveals *Ṛgveda* 1.179 on royal wealth, while Romaśā composes *Ṛgveda* 10.125 (*Devī Sūkta*) on cosmic speech.',
           '**Romaśā** appears in *Maṇḍala* 1 (**RV 1.126**) asserting mature embodied dignity, while **Viśvavārā Ātreyī** in *Maṇḍala* 5 (**RV 5.28**) acts as *hotṛ* offering to Agni at dawn for cosmic illumination and marital concord.',
           'Romaśā debates Śaṅkarācārya in Māhiṣmatī, while Viśvavārā authors the *Āśvalāyana Gṛhya Sūtra*.',
           'Both Romaśā and Viśvavārā appear solely as silent listeners in the *Kena Upaniṣad* without any Ṛgvedic mantras.',
         ],
+        optionsHi: [
+          'Viśvavārā शाही धन पर Ṛgveda 1.179 प्रकट करती हैं, जबकि Romaśā ब्रह्मांडीय वाणी पर Ṛgveda 10.125 (Devī Sūkta) रचती हैं',
+          'Romaśā प्रथम मंडल (RV 1.126) में परिपक्व शारीरिक गरिमा के साथ दिखती हैं, जबकि Viśvavārā Ātreyī पंचम मंडल (RV 5.28) में भोर के समय ज्ञान और दांपत्य सामंजस्य के लिए अग्नि को आहुति देने वाली hotṛ के रूप में कार्य करती हैं',
+          'Romaśā माहिष्मती में Śaṅkarācārya से शास्त्रार्थ करती हैं, जबकि Viśvavārā Āśvalāyana Gṛhya Sūtra की रचना करती हैं',
+          'Romaśā और Viśvavārā दोनों बिना किसी ऋग्वैदिक मंत्र के केवल Kena Upaniṣad में मूक श्रोता के रूप में आती हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Prescribed across **Tulsiram (2013)** and **Sātavalekar (1985, Vol. 2)**, *Ṛgveda* Book 1 Hymn 126 preserves **Romaśā** (1.126.7), demonstrating female *mantra-draṣṭṛtva* in the opening *maṇḍala*, while **Viśvavārā Ātreyī** (*RV* 5.28) officiates at the morning sacrifice to Agni, uniting cosmic order (*ṛta*) and household harmony (*jāyā–pati*).',
         teachingTakeaway:
           '**RV Mapping:** `Romaśā = RV 1.126`; `Lopamudrā = RV 1.179`; `Viśvavārā Ātreyī = RV 5.28`; `Vāk Āmbhṛṇī = RV 10.125`.',
+        explanationHi:
+          '**Tulsiram (2013)** और **Sātavalekar (1985, Vol. 2)** के अनुसार *RV* 1.126 में **Romaśā** का मंत्र है, और *RV* 5.28 में **Viśvavārā Ātreyī** खुद *hotṛ* बनकर अग्नि को आहुति देती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Hymn Attribution Swap',
@@ -1035,17 +1101,26 @@ const suite: CourseStudySuite = {
         topic: 'Āśvalāyana Gṛhya Sūtra III.4.4 & Bṛhadāraṇyaka 4.5.1',
         sourceAnchor: 'Āśvalāyana Gṛhya Sūtra III.4.4; Bṛhadāraṇyaka Upaniṣad 4.5.1 (Gambhīrānanda 1937)',
         stem: 'Which exact trio of revered female philosophers is explicitly honored alongside male *ṛṣis* in the daily *tarpaṇa* liturgy prescribed by **Āśvalāyana Gṛhya Sūtra III.4.4**?',
+        stemHi: '**Āśvalāyana Gṛhya Sūtra III.4.4** द्वारा निर्धारित दैनिक *tarpaṇa* विधि में पुरुष *ṛṣis* के साथ ठीक किन तीन पूजनीय महिला दार्शनिकों का नाम सम्मान से लिया जाता है?',
         options: [
           'Mīrābāī, Āṇḍāḷ, and Akka Mahādevī',
           'Romaśā, Lopamudrā, and Umā Haimavatī',
           '**Gārgī Vācaknavī**, **Vaḍavā Prātītheyī**, and **Sulabhā Maitreyī**',
           'Kātyāyanī, Janābāī, and Kānhopātrā',
         ],
+        optionsHi: [
+          'Mīrābāī, Āṇḍāḷ और Akka Mahādevī',
+          'Romaśā, Lopamudrā और Umā Haimavatī',
+          'Gārgī Vācaknavī, Vaḍavā Prātītheyī और Sulabhā Maitreyī',
+          'Kātyāyanī, Janābāī और Kānhopātrā',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Āśvalāyana Gṛhya Sūtra III.4.4** specifically enumerates **Gārgī Vācaknavī**, **Vaḍavā Prātītheyī**, and **Sulabhā Maitreyī** among the canonical teachers receiving water-libations (*ṛṣi-tarpaṇa*), providing institutional liturgical proof of women’s standing inside Vedic *guru-paramparā*.',
         teachingTakeaway:
           '**ĀGS III.4.4 Liturgical Trio:** `Gārgī Vācaknavī + Vaḍavā Prātītheyī + Sulabhā Maitreyī` = canonized daily *tarpaṇa* authorities.',
+        explanationHi:
+          '**ĀGS III.4.4** में रोजाना *ṛṣi-tarpaṇa* पाने वाले प्रामाणिक आचार्यों में **Gārgī Vācaknavī**, **Vaḍavā Prātītheyī** और **Sulabhā Maitreyī** का नाम साफ तौर पर दर्ज है।',
         distractorAnalysis: {
           0: {
             trapName: 'Medieval Era Intrusion',
@@ -1078,17 +1153,26 @@ const suite: CourseStudySuite = {
         topic: 'Yajurveda 5.17 & 3.44–45 in Acharya Tulsiram’s Interpretation',
         sourceAnchor: 'Śukla Yajurveda 5.17 & 3.44–45 (Acharya Tulsiram 2013)',
         stem: '**Assertion [A]:** Prescribed *Śukla Yajurveda* mantras **5.17** and **3.44–45** refute the view that Vedic liturgy confined women to passive ignorance.\n**Reason [R]:** *Yajurveda* 5.17 urges man and woman to converse harmoniously on the basis of acquired knowledge, while *Yajurveda* 3.44–45 integrate Marut invocations and collective *prāyaścitta* offerings covering faults in village, forest, and assembly (*sabhā*).',
+        stemHi: '**Assertion [A]:** *Śukla Yajurveda* के मंत्र **5.17** और **3.44–45** इस विचार का खंडन करते हैं कि वैदिक परंपरा ने महिलाओं को निष्क्रिय अज्ञानता में बंद रखा था।\n**Reason [R]:** *Yajurveda* 5.17 स्त्री और पुरुष को अर्जित ज्ञान के आधार पर मधुर संवाद करने को कहता है, जबकि *Yajurveda* 3.44–45 में मरुत आहुतियां और गांव, जंगल व सभा (*sabhā*) के दोषों के लिए सामूहिक *prāyaścitta* शामिल है।',
         options: [
           'Both [A] and [R] are true, and [R] directly contradicts [A].',
           '[A] is false, because *Yajurveda* contains no mantras concerning marriage or household life.',
           '[A] is true, but [R] is false because *prāyaścitta* in 3.45 applies strictly to forest hermits alone.',
           'Both [A] and [R] are true, and [R] is the exact textual explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] सीधे [A] का खंडन करता है',
+          '[A] गलत है, क्योंकि Yajurveda में विवाह या गृहस्थ जीवन से जुड़ा कोई मंत्र नहीं है',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि 3.45 का prāyaścitta केवल वनवासी तपस्वियों पर लागू होता है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक ग्रंथ-आधारित व्याख्या है',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In **Acharya Tulsiram’s (2013)** exposition, **YV 5.17** presupposes reciprocal wisdom and speech between partners (*vidyā*-grounded dialogue), and **YV 3.44–45** formulate shared Marut oblations and universal expiation across village (*grāma*), forest (*araṇya*), and public assembly (*sabhā*)—establishing shared moral and ritual competence.',
         teachingTakeaway:
           '**Yajurveda Synergy:** **5.17** (enlightened domestic dialogue) + **3.44–45** (civic/ecological *prāyaścitta*) = shared moral-ritual agency.',
+        explanationHi:
+          'आचार्य **Tulsiram (2013)** के अनुसार **YV 5.17** पति-पत्नी के बीच *vidyā*-आधारित संवाद को दिखाता है, और **YV 3.44–45** गांव, जंगल व सभा में साझा नैतिक जिम्मेदारी व *prāyaścitta* की पुष्टि करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Contradiction Trap',
@@ -1121,17 +1205,26 @@ const suite: CourseStudySuite = {
         topic: 'Bṛhadāraṇyaka 4.5.1 & Unit 1 Hermeneutics',
         sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 4.5.1 (Gambhīrānanda 1937); ĀGS III.4.4; RV 1.126, 1.179, 5.28',
         stem: 'Evaluate the following three statements regarding **Unit 1**:\n(I) In *Bṛhadāraṇyaka Upaniṣad* 4.5.1 (**Gambhīrānanda 1937**), Yājñavalkya’s two wives exemplify a structural contrast between **Maitreyī as *brahmavādinī*** (devoted to inquiry into Brahman and immortality) and **Kātyāyanī as *strīprajñā*** (concerned with household worldly management).\n(II) *Bṛhadāraṇyaka* 4.5.1 proves *śruti* forbade Maitreyī from inquiring into *brahmavidyā* because she was a householder’s wife.\n(III) Both **Book 1** (*Romaśā* 1.126, *Lopamudrā* 1.179) and **Book 5** (*Viśvavārā Ātreyī* 5.28) of the *Ṛgveda* record authoritative female seer voices prior to the classical Upaniṣads.\nWhich statements are correct?',
+        stemHi: '**Unit 1** से जुड़े इन तीन कथनों का मूल्यांकन करें:\n(I) *Bṛhadāraṇyaka Upaniṣad* 4.5.1 (**Gambhīrānanda 1937**) में Yājñavalkya की दोनों पत्नियां एक स्पष्ट अंतर दिखाती हैं: **Maitreyī *brahmavādinī*** (ब्रह्म और अमरता की जिज्ञासु) के रूप में और **Kātyāyanī *strīprajñā*** (सांसारिक गृहस्थी की समझ रखने वाली) के रूप में।\n(II) *Bṛhadāraṇyaka* 4.5.1 साबित करता है कि *śruti* ने Maitreyī को गृहस्थ पत्नी होने के कारण *brahmavidyā* पूछने से मना कर दिया था।\n(III) *Ṛgveda* के **प्रथम मंडल** (*Romaśā* 1.126, *Lopamudrā* 1.179) और **पंचम मंडल** (*Viśvavārā Ātreyī* 5.28) दोनों में शास्त्रीय उपनिषदों से पहले के प्रामाणिक महिला ऋषि स्वर दर्ज हैं।\nकौन से कथन सही हैं?',
         options: [
           '(I) and (III) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (III)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements (I) and (III) reflect exact primary-text evidence from *Bṛhadāraṇyaka* 4.5.1 and *Ṛgveda* 1.126, 1.179, and 5.28. Statement (II) inverts 4.5 completely: Yājñavalkya praises Maitreyī’s discernment (*“dear as you already are, you have spoken dear words!”*) and imparts the highest non-dual instruction directly to her.',
         teachingTakeaway:
           '**Bṛh. Up. 4.5.1:** *Brahmavādinī* marks **Maitreyī’s recognized spiritual qualification (*adhikāra*)**—the exact opposite of exclusion!',
+        explanationHi:
+          'कथन (I) और (III) बिल्कुल सही हैं। कथन (II) उल्टा है क्योंकि Yājñavalkya ने Maitreyī को मना नहीं किया बल्कि उनकी बुद्धि की प्रशंसा करते हुए उन्हें *brahmavidyā* का पूरा उपदेश दिया।',
         distractorAnalysis: {
           1: {
             trapName: 'Adhikāra Inversion',
@@ -1166,17 +1259,26 @@ const suite: CourseStudySuite = {
         topic: 'Patnī / Sahadharmiṇī in Vedic Ritual (Altekar; Chaudhari)',
         sourceAnchor: 'A. S. Altekar (1938, pp. 238–250); J. B. Chaudhari (1945)',
         stem: 'According to **A. S. Altekar (1938)** and **J. B. Chaudhari (1945)**, what did the term **patnī** (contrasted with *ayajñiya* status) signify in early Vedic sacrificial practice?',
+        stemHi: '**A. S. Altekar (1938)** और **J. B. Chaudhari (1945)** के अनुसार, प्रारंभिक वैदिक यज्ञ परंपरा में **patnī** शब्द (*ayajñiya* स्थिति के विपरीत) क्या दर्शाता था?',
         options: [
           'A strictly silent spectator prohibited from touching sacrificial utensils or uttering *mantras*.',
           'The wife’s indispensable status as **ritual co-owner (*sahadharmiṇī*)**, without whose co-consecration (*yoktra*), *ājyāvekṣaṇa*, and participation a householder was disqualified (*ayajñiya*) from full *śrauta* rites.',
           'A specialized caste of temple courtesans excluded from domestic *gṛhya* rites.',
           'An unmarried ascetic who renounced household life prior to *upanayana*.',
         ],
+        optionsHi: [
+          'एक मूक दर्शक जिसे यज्ञ के बर्तन छूने या मंत्र बोलने की मनाही थी',
+          'पत्नी की अनिवार्य स्थिति—यज्ञ की सह-स्वामिनी (sahadharmiṇī) के रूप में, जिसके सह-अभिषेक (yoktra), घी देखने (ājyāvekṣaṇa) और भागीदारी के बिना गृहस्थ पूर्ण śrauta यज्ञों के लिए अयोग्य (ayajñiya) हो जाता था',
+          'घरेलू gṛhya अनुष्ठानों से बाहर रखी गई मंदिर नर्तकियों की एक विशेष जाति',
+          'एक अविवाहित संन्यासिनी जिसने upanayana से पहले गृहस्थ जीवन त्याग दिया हो',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **Altekar (1938, pp. 238–250)** and **Chaudhari (1945)** highlight Pāṇini’s grammatical derivation linking **patnī** directly to sacrificial partnership (*yajña-saṃyoge*): a widower or wifeless householder became *ayajñiya* (incapable of full solemn sacrifices), requiring the wife’s active co-agency.',
         teachingTakeaway:
           '**Vedic Patnī Principle:** Sacrifice requires the joint **dampatī** unit; without a *patnī*, the *yajamāna* is ritually *ayajñiya*.',
+        explanationHi:
+          '**Altekar (1938)** और **Chaudhari (1945)** दोनों पाणिनि के नियम (*yajña-saṃyoge*) से दिखाते हैं कि पत्नी यज्ञ की अनिवार्य साझेदार थी, और पत्नी के बिना यजमान को *ayajñiya* माना जाता था।',
         distractorAnalysis: {
           0: {
             trapName: 'Later Decline Projection',
@@ -1209,17 +1311,26 @@ const suite: CourseStudySuite = {
         topic: 'Educational Typology: Brahmavādinīs vs. Sadyovadhūs (Mookerji 1947)',
         sourceAnchor: 'Radha Kumud Mookerji (1947, p. 51); Atharvaveda 11.5.18',
         stem: 'Consider the classical **Dharmasūtra** rule summarized by **Radha Kumud Mookerji (1947, p. 51)**:\nP1: ∀x [EarlyVedicGirl(x) ∧ Eligible(x) → (Brahmavādinī(x) ∨ Sadyovadhū(x))]\nP2: ∀x [Brahmavādinī(x) → (Upanayana(x) ∧ AgniIndhana(x) ∧ LifelongVedaStudy(x))]\nP3: ∀x [Sadyovadhū(x) → PreMaritalUpanayana(x)]\nWhich valid deductive consequence follows from P1–P3 regarding ancient Indian female education?',
+        stemHi: '**Radha Kumud Mookerji (1947, p. 51)** द्वारा संक्षेपित इस शास्त्रीय **Dharmasūtra** नियम पर विचार करें:\nP1: ∀x [EarlyVedicGirl(x) ∧ Eligible(x) → (Brahmavādinī(x) ∨ Sadyovadhū(x))]\nP2: ∀x [Brahmavādinī(x) → (Upanayana(x) ∧ AgniIndhana(x) ∧ LifelongVedaStudy(x))]\nP3: ∀x [Sadyovadhū(x) → PreMaritalUpanayana(x)]\nप्राचीन भारतीय स्त्री शिक्षा के बारे में P1–P3 से कौन सा वैध तार्किक निष्कर्ष निकलता है?',
         options: [
           '∀x [Sadyovadhū(x) → LifelongVedaStudy(x) ∧ ¬Marriage(x)]',
           '∃x [EarlyVedicGirl(x) ∧ Eligible(x) ∧ ¬Upanayana(x) ∧ ¬PreMaritalUpanayana(x)]',
           '**∀x [(EarlyVedicGirl(x) ∧ Eligible(x)) → (Upanayana(x) ∨ PreMaritalUpanayana(x))]** — both streams presupposed sacred initiation (*upanayana*), differing in lifelong scholarly commitment vs. pre-marital brevity.',
           '∀x [Brahmavādinī(x) ↔ Sadyovadhū(x)]',
         ],
+        optionsHi: [
+          '∀x [Sadyovadhū(x) → LifelongVedaStudy(x) ∧ ¬Marriage(x)] (अर्थात Sadyovadhū बिना विवाह के आजीवन वेद पढ़ती थीं)',
+          '∃x [EarlyVedicGirl(x) ∧ Eligible(x) ∧ ¬Upanayana(x) ∧ ¬PreMaritalUpanayana(x)] (अर्थात कुछ योग्य लड़कियों का कोई संस्कार नहीं होता था)',
+          '∀x [(EarlyVedicGirl(x) ∧ Eligible(x)) → (Upanayana(x) ∨ PreMaritalUpanayana(x))] — दोनों धाराओं में किसी न किसी रूप में पवित्र संस्कार (upanayana) होता था, फर्क आजीवन अध्ययन बनाम विवाह-पूर्व संक्षिप्त संस्कार का था',
+          '∀x [Brahmavādinī(x) ↔ Sadyovadhū(x)] (अर्थात Brahmavādinī और Sadyovadhū दोनों बिल्कुल एक ही हैं)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'By constructive dilemma over the disjunction `(Brahmavādinī(x) ∨ Sadyovadhū(x))` in P1 paired with P2 and P3, every eligible girl underwent some form of *upanayana*—either lifelong studentship (*Brahmavādinī*) or formal pre-marital initiation (*Sadyovadhū*)—before later Smṛtis abolished female *upanayana* altogether.',
         teachingTakeaway:
           '**Constructive Dilemma (`Mookerji 1947`):** Whether *Brahmavādinī* or *Sadyovadhū*, *upanayana* once belonged to **both** classical paths.',
+        explanationHi:
+          'P1 के दोनों विकल्पों (*Brahmavādinī* और *Sadyovadhū*) को P2 व P3 से जोड़ने पर (*Constructive Dilemma*) यही निकलता है कि हर योग्य वैदिक लड़की का किसी न किसी रूप में *upanayana* होता था।',
         distractorAnalysis: {
           0: {
             trapName: 'Disjunct Swapping',
@@ -1252,17 +1363,26 @@ const suite: CourseStudySuite = {
         topic: 'Vijñāneśvara’s Mitākṣarā & Strīdhana (Yājñavalkya Smṛti Chs. 3 & 6)',
         sourceAnchor: 'Mitākṣarā on Yājñavalkya Smṛti Chs. 3 & 6 (Shashinath Jha 2002; Dinkar 1854; Kane Vol. I Pt. 1)',
         stem: 'How does **Vijñāneśvara’s *Mitākṣarā*** commentary on **Yājñavalkya Smṛti** (highlighted alongside **P. V. Kane** and **Shashinath Jha 2002**) radically expand the legal scope of **strīdhana** compared to narrow technical schools?',
+        stemHi: '**Yājñavalkya Smṛti** पर **Vijñāneśvara की *Mitākṣarā*** टीका (**P. V. Kane** और **Shashinath Jha 2002** के साथ) संकीर्ण मतों की तुलना में **strīdhana** के कानूनी दायरे को व्यापक रूप से कैसे बढ़ाती है?',
         options: [
           'It abolishes *strīdhana* completely, transferring all bridal ornaments permanently to the husband’s eldest brother.',
           'It restricts *strīdhana* exclusively to *śulka* (bride-price) paid prior to wedding ceremonies.',
           'It denies daughters and widows any rank in inheritance even when a husband dies sonless and separated.',
           'By construing Yājñavalkya’s concluding word **ādi** (“and the like”) etymologically (*yaugika*), it defines **strīdhana** broadly to include **all property lawfully acquired by a woman**, including wealth gained via inheritance, partition, purchase, or gift.',
         ],
+        optionsHi: [
+          'यह strīdhana को पूरी तरह समाप्त कर सभी दुल्हन के गहने पति के बड़े भाई को सौंप देती है',
+          'यह strīdhana को केवल विवाह से पहले दिए गए वधू-मूल्य (śulka) तक सीमित रखती है',
+          'यह पुत्रहीन और अलग हुए पति की मृत्यु पर भी बेटियों और विधवाओं को उत्तराधिकार से बाहर रखती है',
+          'Yājñavalkya के अंतिम शब्द ’ādi’ (’इत्यादि’) का व्युत्पत्तिपरक (yaugika) अर्थ लेकर यह strīdhana को व्यापक रूप से परिभाषित करती है—जिसमें विरासत, बंटवारे, खरीद या उपहार से महिला द्वारा कानूनी रूप से प्राप्त हर संपत्ति शामिल होती है',
+        ],
         correctIndex: 3,
         correctExplanation:
           'After listing *adhyagni, adhyāvāhanika, prītidatta*, etc., *Yājñavalkya Smṛti* adds **ādi** (“etc.”). **Vijñāneśvara’s *Mitākṣarā*** interprets **ādi** and *strīdhana* etymologically (*“any wealth belonging to a woman”*)—expanding female property protection to inheritance and partition shares, alongside placing the widow (*patnī*) first in inheriting a sonless separated estate.',
         teachingTakeaway:
           '**Mitākṣarā Innovation:** Etymological reading of **ādi** turns *strīdhana* from narrow bridal gifts into comprehensive woman-owned property (*svatva*).',
+        explanationHi:
+          '*Yājñavalkya Smṛti* में उपहारों के बाद **ādi** शब्द आता है, जिसे **Mitākṣarā** संकीर्ण न मानकर व्युत्पत्ति (*yaugika*) के आधार पर ’महिला की हर वैध संपत्ति’ के रूप में खोल देती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Confiscation Myth',
@@ -1295,17 +1415,26 @@ const suite: CourseStudySuite = {
         topic: 'Decline of Female Upanayana & Substitution by Vivāha (Altekar; Kane)',
         sourceAnchor: 'A. S. Altekar (1938, pp. 238–250); P. V. Kane Vol. I Pt. 1 (pp. 501–520); Mookerji (1947)',
         stem: '**Assertion [A]:** Historians like **A. S. Altekar (1938)** trace a progressive post-Vedic contraction in women’s active ritual participation and Vedic study.\n**Reason [R]:** Lowering the marriageable age of girls before puberty eliminated the years needed for *upanayana* and Sanskrit mastery, prompting later *Smṛti* jurists to equate marriage (*vivāha*) with *upanayana* and household service with Vedic studentship.',
+        stemHi: '**Assertion [A]:** **A. S. Altekar (1938)** जैसे इतिहासकार उत्तर-वैदिक काल में महिलाओं की सक्रिय यज्ञ भागीदारी और वेद अध्ययन में क्रमिक गिरावट को दर्शाते हैं।\n**Reason [R]:** यौवन से पहले लड़कियों के विवाह की उम्र कम होने से *upanayana* और संस्कृत दक्षता के लिए जरूरी साल खत्म हो गए, जिससे बाद के *Smṛti* न्यायशास्त्रियों ने विवाह (*vivāha*) को ही *upanayana* और घर की सेवा को वेदाध्ययन के बराबर मान लिया।',
         options: [
           'Both [A] and [R] are true, and [R] correctly identifies the primary socio-historical cause behind [A].',
           '[A] is true, but [R] is false because girls’ marriage age rose steadily to thirty years in the Smṛti era.',
           '[A] is false, because women gained exclusive monopoly over all *Soma* sacrifices after 500 CE.',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] के पीछे के मुख्य सामाजिक-ऐतिहासिक कारण को सही पहचानता है',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Smṛti युग में लड़कियों के विवाह की उम्र लगातार बढ़कर तीस वर्ष हो गई थी',
+          '[A] गलत है, क्योंकि 500 ईस्वी के बाद सभी सोम यज्ञों पर महिलाओं का पूर्ण एकाधिकार हो गया था',
+          '[A] और [R] दोनों गलत हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Altekar (1938)** and **Mookerji (1947)** identify early/pre-puberty marriage alongside increasing *śrauta* priestly complexity as decisive drivers that extinguished female *brahmacarya*, producing the classic *Smṛti* compromise equating *vivāha* with *upanayana*.',
         teachingTakeaway:
           '**Historical Mechanism (`Altekar`):** Pre-puberty marriage → loss of Vedic schooling → *vivāha* declared substitute *upanayana* → contraction of *patnī* liturgical agency.',
+        explanationHi:
+          '**Altekar (1938)** और **Mookerji (1947)** बताते हैं कि कम उम्र में विवाह होने से लड़कियों के *brahmacarya* के वर्ष छिन गए, और इसी वजह से बाद की स्मृतियों ने विवाह को ही *upanayana* का विकल्प घोषित कर दिया।',
         distractorAnalysis: {
           1: {
             trapName: 'Demographic Inversion',
@@ -1338,17 +1467,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 2 Synthesis: Ritual, Education & Dharmaśāstra',
         sourceAnchor: 'Altekar (1938); Chaudhari (1945); Mookerji (1947); Kane; Mitākṣarā (Jha 2002; Dinkar 1854)',
         stem: 'Consider three claims regarding **Unit 2**:\n(I) Even when later *Smṛtis* restricted female Vedic recitation, the deep ritual memory of the *patnī*’s structural indispensability survived symbolically (e.g., substituting an image when a sacrificer lacked a living wife).\n(II) **P. V. Kane’s *History of Dharmaśāstra*** (**Vol. I Pt. 1, pp. 501–520**) and **G. B. Dinkar’s (1854) *Saṃkṣipta Yājñavalkya Smṛti*** examine how Dharmaśāstra texts evolved dynamically through commentarial interpretation rather than remaining frozen.\n(III) Under *Mitākṣarā* law, a husband enjoys unconditional liberty to seize and spend his wife’s *saudāyika strīdhana* for any trivial personal pleasure without restriction.\nWhich statements are accurate?',
+        stemHi: '**Unit 2** से जुड़े इन तीन दावों पर विचार करें:\n(I) जब बाद की *Smṛtis* ने महिलाओं के वैदिक मंत्रोच्चार को सीमित कर दिया, तब भी *patnī* की संरचनात्मक अनिवार्यता की गहरी स्मृति प्रतीकात्मक रूप से बची रही (जैसे जीवित पत्नी न होने पर उसकी प्रतिमा रखकर यज्ञ करना)।\n(II) **P. V. Kane की *History of Dharmaśāstra*** (**Vol. I Pt. 1, pp. 501–520**) और **G. B. Dinkar (1854)** जांचते हैं कि कैसे धर्मशास्त्र ग्रंथ स्थिर रहने के बजाय टीकाओं के माध्यम से गतिशील रूप से विकसित हुए।\n(III) *Mitākṣarā* कानून के तहत, पति को बिना किसी रोक-टोक के अपनी किसी भी तुच्छ व्यक्तिगत खुशी के लिए पत्नी का *saudāyika strīdhana* छीनने और खर्च करने की पूरी आजादी होती है।\nकौन से कथन सटीक हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) accurately captures **Altekar/Chaudhari** on the enduring symbolic *patnī* requirement, and (II) reflects **Kane’s** and **Dinkar/Jha’s** presentation of dynamic *Smṛti* commentarial evolution. (III) is false: *Yājñavalkya* and *Mitākṣarā* permit a husband to touch *strīdhana* **only during acute distress** (famine, captivity, disease, essential religious duty), obliging repayment if taken casually!',
         teachingTakeaway:
           '**Strīdhana Shield (`Yājñavalkya / Mitākṣarā`):** A husband has **no arbitrary right** over *saudāyika strīdhana*; exceptions apply strictly to extreme calamity.',
+        explanationHi:
+          'कथन (I) और (II) बिल्कुल सही हैं। कथन (III) गलत है क्योंकि *Yājñavalkya* और *Mitākṣarā* में पति को पत्नी के *saudāyika strīdhana* पर मनमाना हक नहीं है—वह केवल भीषण आपदा या अकाल में ही उसका उपयोग कर सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Recognition',
@@ -1383,17 +1521,26 @@ const suite: CourseStudySuite = {
         topic: 'Maitreyī–Yājñavalkya Dialogue (Bṛhadāraṇyaka 2.4 & 4.5)',
         sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 2.4 & 4.5 (Devalkar & Deussen 1980)',
         stem: 'When **Yājñavalkya** teaches **Maitreyī** *“ātmanaḥ tu kāmāya sarvaṃ priyaṃ bhavati”* (“Not for the sake of the husband/wife/wealth is anything dear, but for the sake of the Self”), what philosophical principle is he establishing?',
+        stemHi: 'जब **Yājñavalkya** **Maitreyī** को उपदेश देते हैं *“ātmanaḥ tu kāmāya sarvaṃ priyaṃ bhavati”* (’पति/पत्नी/धन के लिए कुछ भी प्रिय नहीं होता, बल्कि आत्मन् के लिए सब प्रिय होता है’), तो वे कौन सा दार्शनिक सिद्धांत स्थापित कर रहे हैं?',
         options: [
           'Cynical psychological egoism recommending that individuals exploit family members for selfish bodily comfort.',
           'Strict dualistic pluralism holding that wealth, gods, and human souls are eternally independent substances.',
           'An **axiological and non-dual grounding thesis**: finite objects and relationships hold value solely as reflections of the universal inner **Ātman**, which must be seen, heard, reflected upon, and contemplated for immortality (*amṛtatva*).',
           'A purely linguistic rule proving words have no capacity to motivate moral conduct.',
         ],
+        optionsHi: [
+          'निंदनीय मनोवैज्ञानिक स्वार्थवाद जो स्वार्थी शारीरिक सुख के लिए परिवार के सदस्यों का शोषण करने की सलाह देता है',
+          'कठोर द्वैतवादी बहुलतावाद जो मानता है कि धन, देवता और मानव आत्माएं हमेशा के लिए स्वतंत्र द्रव्य हैं',
+          'एक मूल्यमीमांसीय और अद्वैत आधार-सिद्धांत: सीमित वस्तुएं और रिश्ते केवल सर्वव्यापी आंतरिक Ātman के प्रतिबिंब के रूप में मूल्य रखते हैं, जिसे अमरता (amṛtatva) के लिए देखना, सुनना, मनन और निदिध्यासन करना चाहिए',
+          'एक विशुद्ध भाषाई नियम जो साबित करता है कि शब्दों में नैतिक आचरण को प्रेरित करने की कोई क्षमता नहीं है',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Bṛhadāraṇyaka* 2.4.5 and 4.5.6 (**Devalkar & Deussen 1980**), **Ātman** is not the narrow selfish ego (*ahaṅkāra*)—rather, as the salt (*saindhavaghana*) and drum/lute analogies prove, **Ātman** is the universal non-dual reality underlying lover, beloved, gods, and worlds alike.',
         teachingTakeaway:
           '**Ātmanaḥ Kāmāya:** Universal **Ātman** (NOT narrow ego) is the root of all value (*priya*) and the sole key to *amṛtatva*.',
+        explanationHi:
+          '*Bṛhadāraṇyaka* 2.4.5 और 4.5.6 में **Ātman** का मतलब संकीर्ण स्वार्थी अहंकार नहीं, बल्कि नमक (*saindhavaghana*) की तरह सब में व्याप्त अद्वैत सत्य है जो हर रिश्ते को मूल्य देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Psychological Egoism Misreading',
@@ -1426,17 +1573,26 @@ const suite: CourseStudySuite = {
         topic: 'Umā Haimavatī & Indra (Kena Upaniṣad Chs. 3–4)',
         sourceAnchor: 'Kena Upaniṣad Chs. 3–4 (Charles Johnston 1920/2014)',
         stem: 'In **Kena Upaniṣad Chapters 3–4** (**Charles Johnston 1920/2014**), what happens sequentially when the proud gods investigate the mysterious **Yakṣa**, and what crucial philosophical role does **Umā Haimavatī** play?',
+        stemHi: '**Kena Upaniṣad के अध्याय 3–4** (**Charles Johnston 1920/2014**) में, जब घमंडी देवता रहस्यमय **Yakṣa** की जांच करने जाते हैं तो क्रमशः क्या होता है, और **Umā Haimavatī** कौन सी महत्वपूर्ण दार्शनिक भूमिका निभाती हैं?',
         options: [
           'Agni burns the grass instantly, Vāyu carries the Yakṣa away, and Umā awards Agni supreme sovereignty over Brahman.',
           'Indra defeats the Yakṣa in battle using his thunderbolt, forcing Umā to acknowledge that divine sensory powers create Brahman.',
           'Umā refuses to speak to Indra because *brahmavidyā* cannot be conveyed to male deities.',
           'Both **Agni** and **Vāyu** fail even to burn or move a single blade of grass before the **Yakṣa**; when **Indra** approaches, the Yakṣa vanishes and **Umā Haimavatī** appears in the sky to reveal that **it was Brahman**, whose power alone enabled the gods’ victory.',
         ],
+        optionsHi: [
+          'Agni तुरंत घास को जला देता है, Vāyu Yakṣa को उड़ा ले जाता है, और Umā Agni को Brahman पर सर्वोच्च सत्ता सौंप देती हैं',
+          'Indra अपने वज्र से युद्ध में Yakṣa को हरा देते हैं, जिससे Umā यह मानने को मजबूर हो जाती हैं कि दैवीय इंद्रियां ही Brahman की रचना करती हैं',
+          'Umā Indra से बात करने से इनकार कर देती हैं क्योंकि brahmavidyā पुरुष देवताओं को नहीं बताई जा सकती',
+          'Agni और Vāyu दोनों Yakṣa के सामने एक तिनका भी जलाने या हिलाने में विफल रहते हैं; जब Indra पास जाते हैं तो Yakṣa गायब हो जाता है और आकाश में Umā Haimavatī प्रकट होकर बताती हैं कि वह Brahman था, जिसकी शक्ति से ही देवताओं की जीत हुई',
+        ],
         correctIndex: 3,
         correctExplanation:
           '*Kena Upaniṣad* Chs. 3–4 (**Johnston 1920/2014**) dramatizes the dismantling of divine egoism (*devābhimāna*): fire cannot burn without Brahman, wind cannot blow without Brahman, and only through **Umā Haimavatī** (radiant Wisdom) does **Indra** learn that every cosmic victory belongs exclusively to **Brahman** (*tad brahma*).',
         teachingTakeaway:
           '**Kena 3–4 Sequence:** Yakṣa humbles Agni & Vāyu → vanishes before Indra → **Umā Haimavatī** unveils **Brahman** as the hidden source of all divine powers.',
+        explanationHi:
+          '*Kena Upaniṣad* Chs. 3–4 में पहले Agni और Vāyu का घमंड टूटता है, फिर Indra के सामने Yakṣa अंतर्ध्यान हो जाता है, और ज्ञान-रूपा **Umā Haimavatī** बताती हैं कि देवताओं की जीत का असली स्रोत **Brahman** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Success Inversion',
@@ -1469,17 +1625,26 @@ const suite: CourseStudySuite = {
         topic: 'Gārgī Vācaknavī’s Cosmic Regress & Akṣara (Bṛhadāraṇyaka 3.6.1, 3.8.3, 3.8.8)',
         sourceAnchor: 'Bṛhadāraṇyaka Upaniṣad 3.6.1, 3.8.3, 3.8.8 (Devalkar & Deussen 1980)',
         stem: 'Reconstruct the logical progression between **Gārgī’s** two rounds of questioning in *Bṛhadāraṇyaka Upaniṣad* **3.6.1** and **3.8.3–3.8.8**:\nP1: Every dependent cosmic sphere x requires an ontological warp-and-woof substrate *W(x, y)* (“x is woven upon y”).\nP2: All things above heaven, below earth, and across past, present, and future are woven upon **ākāśa** (*Bṛh. Up.* 3.8.3–4).\nP3: Infinite regress of empirical substrates fails to explain cosmic order (*praśāsana*), and **ākāśa** itself is woven upon **Akṣara** (*Bṛh. Up.* 3.8.8).\nWhich conclusion follows strictly about **Akṣara**?',
+        stemHi: '*Bṛhadāraṇyaka Upaniṣad* **3.6.1** और **3.8.3–3.8.8** में **Gārgī** के प्रश्नों के दो दौरों के बीच के तार्किक क्रम का पुनर्निर्माण करें:\nP1: हर निर्भर ब्रह्मांडीय क्षेत्र `x` को एक ताने-बाने वाले आधार *W(x, y)* (’x, y पर बुना है’) की जरूरत होती है।\nP2: स्वर्ग के ऊपर, पृथ्वी के नीचे और भूत, भविष्य, वर्तमान में सब कुछ **ākāśa** पर बुना है (*Bṛh. Up.* 3.8.3–4)।\nP3: अनुभवजन्य आधारों की अनंत श्रृंखला ब्रह्मांडीय व्यवस्था (*praśāsana*) को नहीं समझा पाती, और **ākāśa** खुद **Akṣara** पर बुना है (*Bṛh. Up.* 3.8.8)।\n**Akṣara** के बारे में ठीक कौन सा निष्कर्ष निकलता है?',
         options: [
           '**Akṣara** cannot possess empirical predicates of gross/subtle magnitude, color, spatial interiority, or sensory organs (*asthūlam anaṇu...*), yet serves as the unconditioned ordering command (**praśāsana**) halting ontological regress.',
           '**Akṣara** must itself be woven upon a deeper physical element such as water (*āpaḥ*) or wind (*vāyu*).',
           '**Akṣara** is identical to *Brahmaloka* as an ordinary spatial world located south of the sun.',
           'The regress proves **ākāśa** is completely illusory and non-existent while *Brahmaloka* sits below earth.',
         ],
+        optionsHi: [
+          'Akṣara में स्थूल/सूक्ष्म आकार, रंग, स्थानिक भीतर या इंद्रियों जैसे अनुभवजन्य गुण (asthūlam anaṇu...) नहीं हो सकते, फिर भी वह तात्विक अनवस्था को रोकने वाला अनियंत्रित नियामक आदेश (praśāsana) है',
+          'Akṣara खुद जल (āpaḥ) या वायु (vāyu) जैसे किसी गहरे भौतिक तत्व पर बुना होना चाहिए',
+          'Akṣara सूर्य के दक्षिण में स्थित एक साधारण स्थानिक लोक के रूप में Brahmaloka के समान है',
+          'अनवस्था साबित करती है कि ākāśa पूरी तरह भ्रम और अस्तित्वहीन है जबकि Brahmaloka पृथ्वी के नीचे स्थित है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In **Bṛh. Up. 3.8.8–9** (**Devalkar & Deussen 1980**), once **Gārgī** pushes past empirical *ākāśa* (*3.8.3*), Yājñavalkya halts the regress cleanly at the **Imperishable (Akṣara)**—negating every spatial, sensory, and measurable predicate while grounding cosmic law (*praśāsana*) in it. Gārgī then certifies Yājñavalkya undefeated (*3.8.12*).',
         teachingTakeaway:
           '**Gārgī’s Two Arrows (`3.8`):** `Past/Present/Future → Ākāśa (3.8.3–4)` → `Ākāśa → Akṣara (3.8.8)` = unconditioned apophatic Absolute.',
+        explanationHi:
+          '*Bṛh. Up.* `3.8.8–9` में जब Gārgī *ākāśa* से भी आगे पूछती हैं, तो Yājñavalkya *Akṣara* पर श्रृंखला रोकते हैं—जो न स्थूल है न सूक्ष्म, यानी हर इंद्रिय-गुण से परे होते हुए भी पूरे जगत का *praśāsana* करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Circular Regress Error',
@@ -1512,17 +1677,26 @@ const suite: CourseStudySuite = {
         topic: 'Ubhaya Bhāratī’s Debate with Ādi Śaṅkarācārya (Śaṅkaradigvijaya; Bhattacharya 1982)',
         sourceAnchor: 'Mādhava, Śaṅkaradigvijaya (1865); V. R. Bhattacharya (1982, p. 115)',
         stem: '**Assertion [A]:** In **Mādhava’s *Śaṅkaradigvijaya*** (**Bhattacharya 1982, p. 115**), **Ubhaya Bhāratī** refuses to concede defeat merely because her husband Maṇḍana Miśra lost his debate with Ādi Śaṅkarācārya.\n**Reason [R]:** As Maṇḍana’s equal scholarly half (*ardhāṅginī*), Bhāratī enters debate independently and challenges Śaṅkara on **Kāma-śāstra**, exposing the gap between purely celibate *śāstric* intellect and comprehensive experiential wisdom—compelling Śaṅkara to seek lived knowledge via *parakāya-praveśa*.',
+        stemHi: '**Assertion [A]:** **Mādhava के *Śaṅkaradigvijaya*** (**Bhattacharya 1982, p. 115**) में, **Ubhaya Bhāratī** केवल इसलिए हार मानने से इनकार कर देती हैं क्योंकि उनके पति मंडन मिश्र Ādi Śaṅkarācārya से शास्त्रार्थ हार गए थे।\n**Reason [R]:** मंडन की समान विद्वान अर्धांगिनी (*ardhāṅginī*) के रूप में, Bhāratī स्वतंत्र रूप से शास्त्रार्थ में उतरती हैं और Śaṅkara को **Kāma-śāstra** पर चुनौती देती हैं—जिससे केवल ब्रह्मचारी शास्त्रीय बुद्धि और समग्र अनुभवात्मक ज्ञान के बीच की खाई उजागर होती है, और Śaṅkara को *parakāya-praveśa* के जरिए प्रत्यक्ष ज्ञान लेने को मजबूर होना पड़ता है।',
         options: [
           '[A] is true, but [R] is false because Bhāratī was strictly forbidden from serving as *madhyastha* or debater.',
           'Both [A] and [R] are true, and [R] accurately accounts for the philosophical force of [A].',
           '[A] is false, because Bhāratī immediately accepted Śaṅkara’s victory without posing a single question.',
           'Both [A] and [R] are false, as the debate took place between Gārgī and Maṇḍana Miśra.',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Bhāratī को madhyastha या वाद-विवादी बनने की सख्त मनाही थी',
+          '[A] और [R] दोनों सही हैं, और [R], [A] के दार्शनिक बल को सटीक समझाता है',
+          '[A] गलत है, क्योंकि Bhāratī ने बिना एक भी सवाल पूछे तुरंत Śaṅkara की जीत स्वीकार कर ली थी',
+          '[A] और [R] दोनों गलत हैं, क्योंकि यह शास्त्रार्थ Gārgī और मंडन मिश्र के बीच हुआ था',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Highlighted in both **Mādhava’s *Śaṅkaradigvijaya*** and **V. R. Bhattacharya (1982, p. 115)**, **Ubhaya Bhāratī** serves first as the trusted **arbiter (*madhyastha*)** chosen by both titans, then asserts *ardhāṅginī* co-agency to challenge Śaṅkara on *kāma-śāstra*—testing whether disembodied monastic dialectics possesses full mastery over human existence.',
         teachingTakeaway:
           '**Ubhaya Bhāratī’s Double Sovereignty:** Unquestioned judicial **arbiter (*madhyastha*)** + fearless **philosophical disputant** validating *kāma* alongside *mokṣa*.',
+        explanationHi:
+          '**Ubhaya Bhāratī** पहले दोनों विद्वानों द्वारा चुनी गई निष्पक्ष *madhyastha* बनती हैं, और फिर *ardhāṅginī* के अधिकार से *Kāma-śāstra* पर सवाल पूछकर साबित करती हैं कि पूर्ण ज्ञान में जीवन के अनुभव की उपेक्षा नहीं की जा सकती।',
         distractorAnalysis: {
           0: {
             trapName: 'Arbitration Denial',
@@ -1555,17 +1729,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 3 Synthesis: Maitreyī, Gārgī, Umā & Bhāratī',
         sourceAnchor: 'Bṛh. Up. 2.4, 3.6, 3.8, 4.5 (Devalkar & Deussen 1980); Kena 3–4 (Johnston); Śaṅkaradigvijaya',
         stem: 'Analyze three subtle interpretive claims across **Unit 3**:\n(I) In *Bṛhadāraṇyaka* 2.4 and 4.5, **Maitreyī** actively interrupts Yājñavalkya when his statement *“after death there is no separate consciousness”* (*na pretya saṃjñāsti*) sounds nihilistic, prompting his decisive clarification of **non-dual subject–object transcendence** (*vijñātāram are kena vijānīyāt*).\n(II) Yājñavalkya’s warning *mātiprākṣīḥ* in **3.6.1** permanently silences **Gārgī**, forbidding her from ever asking about the ground of *ākāśa*.\n(III) Across **Unit 3**, female figures exercise **four distinct philosophical roles**: seeker-interlocutor (**Maitreyī**), cross-examiner and assembly judge (**Gārgī**), divine preceptor of Brahman (**Umā Haimavatī**), and debate *madhyastha*-challenger (**Ubhaya Bhāratī**).\nWhich statements are valid?',
+        stemHi: '**Unit 3** से जुड़े तीन सूक्ष्म व्याख्यात्मक दावों का विश्लेषण करें:\n(I) *Bṛhadāraṇyaka* 2.4 और 4.5 में **Maitreyī** सक्रिय रूप से Yājñavalkya को तब टोकती हैं जब उनका कथन *“मृत्यु के बाद अलग चेतना नहीं रहती”* (*na pretya saṃjñāsti*) शून्यवादी लगता है, जिससे वे **अद्वैत विषय–वस्तु अतिक्रमण** (*vijñātāram are kena vijānīyāt*) को स्पष्ट करते हैं।\n(II) **3.6.1** में Yājñavalkya की चेतावनी *mātiprākṣīḥ* **Gārgī** को हमेशा के लिए चुप करा देती है, और उन्हें *ākāśa* के आधार के बारे में पूछने से रोक देती है।\n(III) पूरे **Unit 3** में, महिला दार्शनिक **चार अलग भूमिकाएं** निभाती हैं: जिज्ञासु-संवाददाता (**Maitreyī**), जिरह करने वाली व सभा-निर्णायक (**Gārgī**), ब्रह्म की दिव्य गुरु (**Umā Haimavatī**), और शास्त्रार्थ की *madhyastha*-चुनौतीकर्ता (**Ubhaya Bhāratī**)।\nकौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements (I) and (III) capture Unit 3’s precise textual complexity: Maitreyī’s critical interruption (*atra mā bhagavān amūmuhat*) forces Yājñavalkya’s famous clarification, and all four women model distinct philosophical authority. Statement (II) fails because Gārgī returns boldly in **3.8** to ask directly about the ground of *ākāśa*, eliciting **Akṣara**!',
         teachingTakeaway:
           '**Unit 3 Architecture:** Four active female paradigms—**Critical Interlocutor (Maitreyī)**, **Cross-Examiner/Judge (Gārgī)**, **Guru of Devas (Umā)**, **Arbiter-Disputant (Bhāratī)**.',
+        explanationHi:
+          'कथन (I) और (III) बिल्कुल सटीक हैं। कथन (II) गलत है क्योंकि `3.6.1` में रुकने के बाद भी **Gārgī** `3.8` में दोबारा उठकर दो अचूक तीरों की तरह सवाल पूछती हैं और *Akṣara* तक पहुंचती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Synthesis',
@@ -1600,17 +1783,26 @@ const suite: CourseStudySuite = {
         topic: 'Āṇḍāḷ’s Tiruppāvai & Mīrābāī’s Premabhakti',
         sourceAnchor: 'Āṇḍāḷ, Tiruppāvai (V. Rajagopalan); Usha Nilsson (1997), Mira Bai, pp. 1–15',
         stem: 'How do **Āṇḍāḷ** (*Tiruppāvai*, **V. Rajagopalan**) and **Mīrābāī** (**Usha Nilsson 1997, pp. 1–15**) transform classical *brahmavādinī* spiritual autonomy within medieval *bhakti*?',
+        stemHi: '**Āṇḍāḷ** (*Tiruppāvai*, **V. Rajagopalan**) और **Mīrābāī** (**Usha Nilsson 1997, pp. 1–15**) मध्ययुगीन *bhakti* के भीतर शास्त्रीय *brahmavādinī* आध्यात्मिक स्वायत्तता को कैसे रूपांतरित करती हैं?',
         options: [
           'Both endorse strict feudal *purdah* and forbid women from singing in public temple gatherings.',
           'Both reject any emotional or relational longing toward the Divine in favor of dry Sanskrit logic.',
           'Both abandon Kṛṣṇa/Viṣṇu devotion completely to compose Kashmiri *vākhs* about Śiva.',
           'Both assert sovereign spiritual agency by claiming the **Supreme Divine (Nārāyaṇa / Giridhar Gopāla)** as sole spiritual spouse—turning bridal devotion (**pāvai nonbu / premabhakti**) into fierce defiance of mortal patriarchal possession and social convention.',
         ],
+        optionsHi: [
+          'दोनों सख्त सामंती पर्दे (purdah) का समर्थन करती हैं और महिलाओं को सार्वजनिक मंदिर सभाओं में गाने से रोकती हैं',
+          'दोनों रूखे संस्कृत तर्क के पक्ष में भगवान के प्रति किसी भी भावनात्मक या संबंधपरक लगाव को नकारती हैं',
+          'दोनों Kṛṣṇa/Viṣṇu भक्ति को पूरी तरह छोड़कर Śiva के बारे में कश्मीरी vākhs रचती हैं',
+          'दोनों परम दिव्य (Nārāyaṇa / Giridhar Gopāla) को अपना एकमात्र आध्यात्मिक पति मानकर संप्रभु आध्यात्मिक एजेंसी का दावा करती हैं—और दांपत्य भक्ति (pāvai nonbu / premabhakti) को नश्वर पितृसत्तात्मक अधिकार और सामाजिक रूढ़ियों के उग्र विरोध में बदल देती हैं',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In Tamil Śrīvaiṣṇavism (**Āṇḍāḷ**, *Tiruppāvai*) and Rajasthani *premabhakti* (**Mīrābāī**, **Nilsson 1997**), pledging exclusive ontological belonging to the Divine (*śeṣatva* in *Tiruppāvai* 29; *Mīrā ke prabhu Giridhar Nāgar*) liberates women from mortal patriarchal claims and caste-enforced silence.',
         teachingTakeaway:
           '**Bridal Mysticism as Liberation:** Declaring only the Infinite Divine as spouse shatters mortal patriarchal and caste boundaries.',
+        explanationHi:
+          'Āṇḍāḷ (*Tiruppāvai*) और Mīrābāī दोनों ने भगवान को ही अपना एकमात्र स्वामी मानकर सांसारिक पितृसत्ता, कुल-मर्यादा और जातिगत बंधनों को चुनौती दी और *brahmavādinī* स्वतंत्रता को जन-भाषा की भक्ति में ढाला।',
         distractorAnalysis: {
           0: {
             trapName: 'Patriarchal Domestication Trap',
@@ -1643,17 +1835,26 @@ const suite: CourseStudySuite = {
         topic: 'Akka Mahādevī’s Vacanas & Lal Ded’s Vākhs',
         sourceAnchor: 'Vinaya Chaitanya (2017), Songs for Siva; Ranjit Hoskote (2013), I, Lalla',
         stem: 'Which pairing accurately identifies the language, philosophical school, and central teaching of **Akka Mahādevī** (**Vinaya Chaitanya 2017**) and **Lal Ded** (**Ranjit Hoskote 2013**)?',
+        stemHi: 'कौन सा जोड़ा **Akka Mahādevī** (**Vinaya Chaitanya 2017**) और **Lal Ded** (**Ranjit Hoskote 2013**) की भाषा, दार्शनिक परंपरा और मुख्य शिक्षा को सटीक पहचानता है?',
         options: [
           '**Akka Mahādevī** composes **Kannada *vacanas*** in **Vīraśaiva (*Liṅgāyata*)** devotion to *Cennamallikārjuna* culminating in *bayalu* beyond social garments/patriarchy; **Lal Ded** utters **Kashmiri *vākhs*** rooted in **Trika / Kashmir Śaivism** teaching inward yogic recognition of Śiva over hollow temple ritualism.',
           'Akka Mahādevī composes Marathi *abhaṅgas* as a servant in Nāmdev’s house, while Lal Ded sings Tamil *Tiruppāvai* hymns.',
           'Both Akka Mahādevī and Lal Ded defend animal sacrifice, caste hierarchy, and temple stone-worship in Sanskrit prose.',
           'Lal Ded teaches dualistic Vaiṣṇavism in Rajasthan, while Akka Mahādevī instructs Indra in the *Kena Upaniṣad*.',
         ],
+        optionsHi: [
+          'Akka Mahādevī Vīraśaiva (Liṅgāyata) भक्ति में Cennamallikārjuna के लिए कन्नड़ vacanas रचती हैं जो वस्त्रों/पितृसत्ता से परे bayalu तक जाते हैं; Lal Ded Trika / Kashmir Śaivism में निहित कश्मीरी vākhs गाती हैं जो खोखले मंदिर कर्मकांड के ऊपर भीतर योग द्वारा Śiva की पहचान सिखाते हैं',
+          'Akka Mahādevī नामदेव के घर में सेविका के रूप में मराठी abhaṅgas रचती हैं, जबकि Lal Ded तमिल Tiruppāvai गीत गाती हैं',
+          'Akka Mahādevī और Lal Ded दोनों संस्कृत गद्य में पशु-बलि, जाति क्रम और मंदिर पत्थर-पूजा का बचाव करती हैं',
+          'Lal Ded राजस्थान में द्वैतवादी वैष्णव धर्म सिखाती हैं, जबकि Akka Mahādevī Kena Upaniṣad में Indra को उपदेश देती हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Vinaya Chaitanya (2017)** presents **Akka Mahādevī’s** Kannada *vacanas* addressed to *Cennamallikārjuna* inside 12th-century Vīraśaivism, while **Ranjit Hoskote (2013)** translates **Lal Ded’s** 14th-century Kashmiri *vākhs* articulating Trika Śaiva non-dualism (*Pratyabhijñā*) and inner *prāṇa*-yoga.',
         teachingTakeaway:
           '**Unit 4 Śaiva Twin Axes:** `Akka Mahādevī = Kannada Vacanas / Vīraśaiva / Cennamallikārjuna`; `Lal Ded = Kashmiri Vākhs / Trika Śaiva / Inner Śiva`.',
+        explanationHi:
+          '**Akka Mahādevī** 12वीं सदी की कन्नड़ *Vīraśaiva* संत हैं जिनके *vacanas* *Cennamallikārjuna* को समर्पित हैं, जबकि **Lal Ded** 14वीं सदी की कश्मीरी *Trika Śaiva* संत हैं जिनके *vākhs* *Pratyabhijñā* सिखाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Regional Sant Scramble',
@@ -1686,17 +1887,26 @@ const suite: CourseStudySuite = {
         topic: 'Janābāī & Kānhopātrā in Sarah Sellergren (1996)',
         sourceAnchor: 'Sarah Sellergren (1996), "Janabai and Kanhopatra: A Study of Two Women Sants," pp. 213–238',
         stem: 'In **Sarah Sellergren’s (1996)** comparative study of Marathi Vārkarī Sants **Janābāī** and **Kānhopātrā**, how do their devotional voices differ despite shared marginality?',
+        stemHi: 'मराठी वारकरी संतों **Janābāī** और **Kānhopātrā** के **Sarah Sellergren (1996)** के तुलनात्मक अध्ययन में, साझा हाशिये की स्थिति के बावजूद उनकी भक्ति के स्वर कैसे अलग हैं?',
         options: [
           'Janābāī rejects all household work as impure, while Kānhopātrā composes royal courtly epics celebrating Bidar’s ruler.',
           '**Janābāī** (*dāsī* in Nāmdev’s household) turns daily domestic toil (*grinding grain, sweeping*) into playful, bold companionship where Viṭṭhala works beside her, whereas **Kānhopātrā** (daughter of a courtesan fleeing royal coercion) voices intense outcaste vulnerability while compelling Viṭṭhala to honor His title **Patitapāvana** (“Savior of the Fallen”).',
           'Janābāī wrote solely in Sanskrit for Brahmin pandits, while Kānhopātrā belonged to Kashmir’s *vākh* lineage.',
           'Both refused to enter Paṇḍharpur or address Viṭṭhala in Marathi *abhaṅgas*.',
         ],
+        optionsHi: [
+          'Janābāī सभी घरेलू कामों को अशुद्ध मानकर नकार देती हैं, जबकि Kānhopātrā बीदर के शासक की प्रशंसा में दरबारी महाकाव्य रचती हैं',
+          'Janābāī (नामदेव के घर में dāsī) रोजमर्रा के घरेलू श्रम (चक्की पीसना, झाड़ू लगाना) को एक निडर, आत्मीय साथ में बदल देती हैं जहां Viṭṭhala उनके साथ काम करते हैं, जबकि Kānhopātrā (शाही दबाव से भागती एक गणिका की बेटी) तीव्र बहिष्कृत असुरक्षा को स्वर देते हुए Viṭṭhala को अपनी उपाधि Patitapāvana (’पतितों के रक्षक’) निभाने को विवश करती हैं',
+          'Janābāī ने केवल ब्राह्मण पंडितों के लिए संस्कृत में लिखा, जबकि Kānhopātrā कश्मीर की vākh परंपरा से थीं',
+          'दोनों ने पंढरपुर में प्रवेश करने या मराठी abhaṅgas में Viṭṭhala को संबोधित करने से इनकार कर दिया',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Sarah Sellergren (1996, pp. 213–238)** draws a nuanced contrast inside Marathi Vārkarī *bhakti*: **Janābāī** boldly brings Viṭṭhala directly into servant labor at the *jāte* (grindstone) with assertive intimacy, while **Kānhopātrā** confronts double stigma (caste and courtesan birth) with desperate yet morally defiant appeals to Viṭṭhala as **Patitapāvana**.',
         teachingTakeaway:
           '**Sellergren’s Distinction:** `Janābāī` = *dāsī* sacralizing daily labor with Viṭṭhala; `Kānhopātrā` = *patitapāvana* sanctuary against sexual/social coercion.',
+        explanationHi:
+          '**Sarah Sellergren (1996)** दिखाती हैं कि **Janābāī** *jāte* (चक्की) पर Viṭṭhala को अपना साथी बनाती हैं, जबकि **Kānhopātrā** सामाजिक व शाही उत्पीड़न से बचकर पंढरपुर में *Patitapāvana* की शरण मांगती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Work–Escape Fallacy',
@@ -1729,17 +1939,26 @@ const suite: CourseStudySuite = {
         topic: 'Akka Mahādevī’s Digambara Philosophy & Anubhava Maṇṭapa',
         sourceAnchor: 'Vinaya Chaitanya (2017); Śūnya Sampādane Part 4 (Suggested Reading)',
         stem: '**Assertion [A]:** When interrogated in the *Anubhava Maṇṭapa* for discarding conventional garments (*digambara*), **Akka Mahādevī** does not retreat in shame; she defends her state on strictly non-dual ontological grounds.\n**Reason [R]:** She argues that since **Cennamallikārjuna** pervades all inside and outside, covering the body cannot conceal anything from God—and that her long tresses shield *observers’* worldly lust rather than hiding guilt inside herself.',
+        stemHi: '**Assertion [A]:** जब *Anubhava Maṇṭapa* में पारंपरिक वस्त्र त्यागने (*digambara*) पर सवाल उठाया जाता है, तो **Akka Mahādevī** शर्म से पीछे नहीं हटतीं; वे विशुद्ध अद्वैत तात्विक आधार पर अपनी स्थिति का बचाव करती हैं।\n**Reason [R]:** वे तर्क देती हैं कि चूंकि **Cennamallikārjuna** भीतर और बाहर हर जगह व्याप्त हैं, इसलिए शरीर ढकने से भगवान से कुछ छिप नहीं सकता—और उनके लंबे बाल खुद के भीतर कोई अपराध छिपाने के बजाय *देखने वालों की* सांसारिक वासना से रक्षा करते हैं।',
         options: [
           '[A] is false, because Allama Prabhu expelled Akka Mahādevī permanently from the *Anubhava Maṇṭapa*.',
           '[A] is true, but [R] is false because Akka Mahādevī taught that women’s bodies are intrinsically sinful.',
           'Both [A] and [R] are true, and [R] captures the exact dialectical core of [A].',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] गलत है, क्योंकि Allama Prabhu ने Akka Mahādevī को Anubhava Maṇṭapa से हमेशा के लिए निकाल दिया था',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Akka Mahādevī ने सिखाया कि महिलाओं का शरीर स्वाभाविक रूप से पापी है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] के सटीक द्वंद्वात्मक सार को पकड़ता है',
+          '[A] और [R] दोनों गलत हैं',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both in her *vacanas* (**Chaitanya 2017**) and in the *Śūnya Sampādane* dialogue with Allama Prabhu, **Akka Mahādevī** turns patriarchal body-policing back onto its critics: shame belongs to dualistic lust in the onlooker’s mind, whereas one merged in **Cennamallikārjuna** transcends artificial concealment.',
         teachingTakeaway:
           '**Akka’s Non-Dual Defense:** When **Cennamallikārjuna** fills inside and outside, false modesty exposes the **viewer’s** duality, not the *śaraṇe*’s!',
+        explanationHi:
+          '**Akka Mahādevī** की यह प्रसिद्ध दलील शर्म के पूरे तर्क को पलट देती है: जब सब कुछ *Cennamallikārjuna* से भरा है, तो द्वैत और शर्म देखने वाले के मन में है, न कि मुक्त संत में।',
         distractorAnalysis: {
           0: {
             trapName: 'Expulsion Myth',
@@ -1772,17 +1991,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit 4 Synthesis: Bhakti, Śaiva Non-Dualism & Continuity with Vedic Brahmavādinīs',
         sourceAnchor: 'Rajagopalan; Chaitanya (2017); Hoskote (2013); Nilsson (1997); Sellergren (1996)',
         stem: 'Consider three interpretive claims linking **Unit 4** to the overarching arc of **GE 3**:\n(I) **Usha Nilsson (1997, pp. 1–15)** notes that **Mīrābāī’s** *bhajans* weave **saguṇa** Kṛṣṇa imagery together with **nirguṇa** Sant currents (*sādhu-saṅga*, inner devotion, rejection of ritual pride), resisting rigid sectarian compartmentalization.\n(II) **Lal Ded’s *vākhs*** (**Hoskote 2013**) and **Āṇḍāḷ’s *Tiruppāvai*** (**Rajagopalan**) share an anti-metaphysical stance that rejects any concept of *mokṣa* or cosmic union.\n(III) Across Units 1–4, medieval women mystics (**Āṇḍāḷ, Akka Mahādevī, Lal Ded, Mīrābāī, Janābāī, Kānhopātrā**) democratize the Vedic *brahmavādinī* ideal—shifting spiritual and philosophical authority from elite Sanskrit assemblies into regional vernaculars accessible across caste and labor.\nWhich statements are valid?',
+        stemHi: '**Unit 4** को **GE 3 के व्यापक सफर** से जोड़ने वाले इन तीन व्याख्यात्मक दावों पर विचार करें:\n(I) **Usha Nilsson (1997, pp. 1–15)** बताती हैं कि **Mīrābāī** के भजन **saguṇa** कृष्ण छवि को **nirguṇa** संत धाराओं (*sādhu-saṅga*, आंतरिक भक्ति, कर्मकांड के घमंड का विरोध) के साथ बुनते हैं, जो संकीर्ण संप्रदायवाद का विरोध करते हैं।\n(II) **Lal Ded के *vākhs*** (**Hoskote 2013**) और **Āṇḍāḷ के *Tiruppāvai*** (**Rajagopalan**) में एक तत्वमीमांसा-विरोधी रुख साझा है जो *mokṣa* या ब्रह्मांडीय मिलन की किसी भी अवधारणा को नकारता है।\n(III) Units 1–4 के दौरान, मध्ययुगीन महिला रहस्यवादी (**Āṇḍāḷ, Akka Mahādevī, Lal Ded, Mīrābāī, Janābāī, Kānhopātrā**) वैदिक *brahmavādinī* आदर्श का लोकतंत्रीकरण करती हैं—आध्यात्मिक व दार्शनिक अधिकार को अभिजात संस्कृत सभाओं से निकालकर जाति और श्रम से परे क्षेत्रीय जन-भाषाओं में ले आती हैं।\nकौन से कथन वैध हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) accurately summarizes **Nilsson (1997)** on Mīrābāī’s *saguṇa–nirguṇa* synthesis, and (III) captures the central philosophical arc connecting Units 1–3 (*Sanskrit śruti/Upaniṣad brahmavādinīs*) to Unit 4 (*vernacular mystic-philosophers*). Statement (II) is false: both *Tiruppāvai* (*parai* / eternal *śeṣatva* union) and Lal Ded’s *vākhs* (non-dual Śiva-recognition) center profoundly on liberation and ultimate metaphysics!',
         teachingTakeaway:
           '**GE 3 Capstone Arc:** Sanskrit *ṛṣikās/brahmavādinīs* (Units 1–3) → Vernacular *bhakti/Śaiva* Sants democratizing metaphysical liberation (Unit 4).',
+        explanationHi:
+          'कथन (I) और (III) बिल्कुल सही हैं। कथन (II) गलत है क्योंकि **Lal Ded** और **Āṇḍāḷ** दोनों का पूरा काव्य आध्यात्मिक मिलन और *mokṣa* पर ही केंद्रित है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Synthesis',
@@ -1816,6 +2044,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Vedic Ṛṣikās, Texts & Liturgical Concepts',
         instruction: 'Match each Unit 1 thinker or text to its exact philosophical/liturgical contribution.',
+        instructionHi:
+          'Unit 1 के प्रत्येक चिंतक या ग्रंथ को उसके सटीक दार्शनिक/यज्ञीय योगदान से मिलाएं।',
         columnAHeader: 'Vedic Seer / Text',
         columnBHeader: 'Philosophical / Liturgical Significance',
         pairs: [
@@ -1824,30 +2054,40 @@ const suite: CourseStudySuite = {
             left: 'Romaśā (Ṛgveda 1.126)',
             right: 'Early Maṇḍala 1 female seer asserting mature embodied dignity inside Vedic praise',
             rationale: 'Refutes claims that Book 1 of the Ṛgveda contains no female seer voices (Tulsiram 2013).',
+            rationaleHi:
+              'Romaśā (RV 1.126) प्रथम मंडल की महिला ऋषि हैं जो वैदिक स्तुति में परिपक्व शारीरिक गरिमा रखती हैं।',
           },
           {
             id: 'p2',
             left: 'Lopamudrā (Ṛgveda 1.179)',
             right: 'Dialogues with Agastya to harmonize *tapas* austerity with ordered *kāma* and *ṛta*',
             rationale: 'Establishes non-dual integration of spiritual discipline and embodied relationality.',
+            rationaleHi:
+              'Lopamudrā (RV 1.179) Agastya के साथ संवाद कर tapas को मर्यादित kāma और ṛta के साथ जोड़ती हैं।',
           },
           {
             id: 'p3',
             left: 'Viśvavārā Ātreyī (Ṛgveda 5.28)',
             right: 'Officiates as dawn *hotṛ* invoking Agni for illumination and marital concord',
             rationale: 'Prescribed via Sātavalekar Vol. 2 showing direct female sacrificial priesthood.',
+            rationaleHi:
+              'Viśvavārā Ātreyī (RV 5.28) भोर में hotṛ बनकर ज्ञान और दांपत्य सामंजस्य के लिए अग्नि की स्तुति करती हैं।',
           },
           {
             id: 'p4',
             left: 'Yajurveda 5.17 & 3.44–45',
             right: 'Mantras urging knowledge-based harmony (*5.17*) and shared village/*sabhā* *prāyaścitta* (*3.44–45*)',
             rationale: 'Demonstrates active ethical and vocal liturgical partnership (Tulsiram 2013).',
+            rationaleHi:
+              'Yajurveda 5.17 ज्ञान-आधारित संवाद और 3.44–45 गांव व सभा के साझा prāyaścitta को दिखाते हैं।',
           },
           {
             id: 'p5',
             left: 'Āśvalāyana Gṛhya Sūtra III.4.4',
             right: 'Commands daily *tarpaṇa* honoring Gārgī Vācaknavī, Vaḍavā Prātītheyī, and Sulabhā Maitreyī',
             rationale: 'Provides institutional liturgical proof of women in Vedic teacher-lineages.',
+            rationaleHi:
+              'ĀGS III.4.4 दैनिक tarpaṇa में Gārgī Vācaknavī, Vaḍavā Prātītheyī और Sulabhā Maitreyī को सम्मान देता है।',
           },
         ],
       },
@@ -1857,6 +2097,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Ritual Co-Agency, Education & Dharmaśāstra Law',
         instruction: 'Match each Unit 2 concept or scholar to its exact doctrinal or historical claim.',
+        instructionHi:
+          'Unit 2 की प्रत्येक अवधारणा या विद्वान को उसके सटीक सैद्धांतिक या ऐतिहासिक दावे से मिलाएं।',
         columnAHeader: 'Concept / Authority',
         columnBHeader: 'Doctrinal / Historical Role',
         pairs: [
@@ -1865,30 +2107,40 @@ const suite: CourseStudySuite = {
             left: 'Patnī / Sahadharmiṇī (Altekar; Chaudhari)',
             right: 'Indispensable sacrificial co-agent without whom a householder becomes *ayajñiya*',
             rationale: 'Requires joint *dīkṣā*, *ājyāvekṣaṇa*, and *patnī-saṃyāja* participation.',
+            rationaleHi:
+              'Altekar और Chaudhari दिखाते हैं कि patnī के बिना यजमान यज्ञ में ayajñiya माना जाता था।',
           },
           {
             id: 'p2',
             left: 'Brahmavādinī (Mookerji 1947, p. 51)',
             right: 'Initiated lifelong student and teacher of *brahmavidyā* wearing *yajñopavīta*',
             rationale: 'Contrasted with *Sadyovadhūs*, who received abbreviated pre-marital initiation.',
+            rationaleHi:
+              'Mookerji (1947) Brahmavādinī को आजीवन वेद-छात्रा बताते हैं, जबकि Sadyovadhū विवाह से पहले संक्षिप्त संस्कार पाती थीं।',
           },
           {
             id: 'p3',
             left: 'Atharvaveda 11.5.18',
             right: 'Attests *brahmacarya* (Vedic studentship) for maidens (*kanyā*) prior to marriage',
             rationale: 'Suggested-reading scriptural proof confirming early female Vedic education.',
+            rationaleHi:
+              'Atharvaveda 11.5.18 विवाह से पहले कन्याओं के brahmacarya और वेदाध्ययन का प्रमाण देता है।',
           },
           {
             id: 'p4',
             left: 'Vijñāneśvara’s Mitākṣarā on Yājñavalkya Smṛti',
             right: 'Reads *ādi* etymologically to expand *strīdhana* to inherited and partitioned property',
             rationale: 'Key jurisprudential advance in Jha (2002), Dinkar (1854), and Kane.',
+            rationaleHi:
+              'Vijñāneśvara की Mitākṣarā ’ādi’ का व्यापक अर्थ लेकर विरासत और बंटवारे की संपत्ति को strīdhana में जोड़ती है।',
           },
           {
             id: 'p5',
             left: 'P. V. Kane (History of Dharmaśāstra Vol. I Pt. 1)',
             right: 'Maps the chronological evolution and hermeneutics of Smṛti texts and commentaries',
             rationale: 'Anchors how *Yājñavalkya* and *Mitākṣarā* stand within Dharmaśāstra history.',
+            rationaleHi:
+              'P. V. Kane अपनी History of Dharmaśāstra में Smṛti ग्रंथों और टीकाओं के ऐतिहासिक विकास को स्पष्ट करते हैं।',
           },
         ],
       },
@@ -1898,6 +2150,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Upaniṣadic & Advaitic Philosophical Debates',
         instruction: 'Match each Unit 3 philosopher or term to its exact dialectical function.',
+        instructionHi:
+          'Unit 3 के प्रत्येक दार्शनिक या शब्द को उसके सटीक द्वंद्वात्मक कार्य से मिलाएं।',
         columnAHeader: 'Thinker / Key Formula',
         columnBHeader: 'Dialectical Function & Source',
         pairs: [
@@ -1906,30 +2160,40 @@ const suite: CourseStudySuite = {
             left: 'Maitreyī (Bṛh. Up. 2.4 & 4.5)',
             right: 'Rejects wealth (*vitta*) as incapable of *amṛtatva*; elicits *ātmanaḥ kāmāya* & *neti neti*',
             rationale: 'Also actively challenges Yājñavalkya’s *na pretya saṃjñāsti* before clarification.',
+            rationaleHi:
+              'Maitreyī धन से अमरता मिलने से इनकार कर ātmanaḥ kāmāya और neti neti का उपदेश प्राप्त करती हैं।',
           },
           {
             id: 'p2',
             left: 'Gārgī Vācaknavī (Bṛh. Up. 3.6.1)',
             right: 'Presses ascending *otaṃ ca protaṃ ca* regress from water to *Brahmaloka* (*mātiprākṣīḥ*)',
             rationale: 'Round 1 establishes finite limits of empirical deity-world regress.',
+            rationaleHi:
+              'Gārgī (Bṛh. Up. 3.6.1) जल से लेकर Brahmaloka तक otaṃ ca protaṃ ca के प्रश्न पूछती हैं।',
           },
           {
             id: 'p3',
             left: 'Akṣara (Bṛh. Up. 3.8.8–9)',
             right: 'Apophatic Imperishable grounding *ākāśa* and cosmic *praśāsana* in Gārgī’s Round 2',
             rationale: 'Neither gross nor subtle, ending Gārgī’s regress before her public verdict.',
+            rationaleHi:
+              'Akṣara (Bṛh. Up. 3.8.8–9) Gārgī के दूसरे दौर में ākāśa का भी आधार और पूरे जगत का नियामक सिद्ध होता है।',
           },
           {
             id: 'p4',
             left: 'Umā Haimavatī (Kena Up. 3–4)',
             right: 'Appears after the Yakṣa vanishes to teach Indra that Brahman alone won divine victory',
             rationale: 'Demonstrates all elemental powers (*Agni, Vāyu*) depend on non-objectified Brahman.',
+            rationaleHi:
+              'Umā Haimavatī Yakṣa के गायब होने पर Indra को सिखाती हैं कि देवताओं की जीत Brahman से ही हुई थी।',
           },
           {
             id: 'p5',
             left: 'Ubhaya Bhāratī (Śaṅkaradigvijaya)',
             right: 'Serves as *madhyastha* arbiter, then tests Śaṅkara on *kāma-śāstra* via *ardhāṅginī* unity',
             rationale: 'Asserts experiential completeness across all *puruṣārthas* (Bhattacharya 1982).',
+            rationaleHi:
+              'Ubhaya Bhāratī पहले madhyastha बनती हैं और फिर ardhāṅginī के रूप में Śaṅkara की kāma-śāstra पर परीक्षा लेती हैं।',
           },
         ],
       },
@@ -1939,6 +2203,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Medieval Mystic-Philosophers Across Traditions',
         instruction: 'Match each medieval female mystic-philosopher to her exact literary genre, tradition, and core insight.',
+        instructionHi:
+          'प्रत्येक मध्ययुगीन महिला रहस्यवादी-दार्शनिक को उनकी सही साहित्यिक शैली, परंपरा और मुख्य विचार से मिलाएं।',
         columnAHeader: 'Mystic-Philosopher',
         columnBHeader: 'Genre, Tradition & Philosophical Insight',
         pairs: [
@@ -1947,30 +2213,40 @@ const suite: CourseStudySuite = {
             left: 'Āṇḍāḷ (V. Rajagopalan)',
             right: 'Tamil Śrīvaiṣṇava *Tiruppāvai*; transforms *pāvai nonbu* into collective *śeṣatva* union',
             rationale: 'Claims Nārāyaṇa as sole eternal spouse across 30 dawn verses.',
+            rationaleHi:
+              'Āṇḍāḷ तमिल Śrīvaiṣṇava Tiruppāvai में pāvai nonbu को नārāyaṇa के प्रति सामूहिक समर्पण (śeṣatva) में बदलती हैं।',
           },
           {
             id: 'p2',
             left: 'Akka Mahādevī (Vinaya Chaitanya 2017)',
             right: 'Kannada Vīraśaiva *Vacanas*; *digambara* freedom for *Cennamallikārjuna* and *bayalu*',
             rationale: 'Defends non-dual transcendence of bodily shame in the *Anubhava Maṇṭapa*.',
+            rationaleHi:
+              'Akka Mahādevī कन्नड़ Vīraśaiva vacanas में Cennamallikārjuna के लिए वस्त्रों से परे bayalu का बचाव करती हैं।',
           },
           {
             id: 'p3',
             left: 'Lal Ded / Lallā (Ranjit Hoskote 2013)',
             right: 'Kashmiri Trika Śaiva *Vākhs*; inward *prāṇa* yoga and Śiva-recognition over stone idols',
             rationale: 'Dissolves sectarian and ritual divisions inside non-dual awareness.',
+            rationaleHi:
+              'Lal Ded कश्मीरी Trika Śaiva vākhs में पत्थर की मूर्तियों के ऊपर आंतरिक प्राण-योग और शिव-बोध सिखाती हैं।',
           },
           {
             id: 'p4',
             left: 'Mīrābāī (Usha Nilsson 1997)',
             right: 'Rajasthani *Premabhakti*; defies royal *kul-marjādā* weaving *saguṇa* love with Sant equality',
             rationale: 'Public devotion to *Giridhar Gopāla* breaks feudal patriarchal confinement.',
+            rationaleHi:
+              'Mīrābāī राजस्थानी प्रेमभक्ति में शाही कुल-मर्यादा तोड़कर saguṇa प्रेम को संत समता से जोड़ती हैं।',
           },
           {
             id: 'p5',
             left: 'Janābāī & Kānhopātrā (Sarah Sellergren 1996)',
             right: 'Marathi Vārkarī *Abhaṅgas*; sacralizes *dāsī* labor (*Janābāī*) & *Patitapāvana* appeal (*Kānhopātrā*)',
             rationale: 'Articulates subaltern spiritual authority against caste and courtesan stigma.',
+            rationaleHi:
+              'Janābāī मराठी अभंगों में दासी श्रम को पावन करती हैं और Kānhopātrā Patitapāvana की शरण मांगती हैं।',
           },
         ],
       },
@@ -1986,6 +2262,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Examine how **Lopamudrā** (*Ṛgveda* 1.179) and **Viśvavārā Ātreyī** (*Ṛgveda* 5.28) articulate an integrated philosophy of **tapas**, **kāma**, and cosmic **ṛta**.',
+        questionHi:
+          'परीक्षण करें कि कैसे **Lopamudrā** (*Ṛgveda* 1.179) और **Viśvavārā Ātreyī** (*Ṛgveda* 5.28) **tapas**, **kāma** और ब्रह्मांडीय **ṛta** का एक एकीकृत दर्शन प्रस्तुत करती हैं।',
         keyTermsToInclude: [
           'Ṛṣikā / Mantra-draṣṭrī',
           'Lopamudrā–Agastya saṃvāda (RV 1.179)',
@@ -2000,6 +2278,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Far from relegating women to passive listeners, the earliest *maṇḍalas* of the *Ṛgveda* preserve **ṛṣikās** (*mantra-draṣṭṛs*) whose hymns articulate a holistic, world-affirming philosophy of **ṛta** (cosmic-moral order). Alongside **Romaśā** (*Ṛgveda* 1.126), **Lopamudrā** (*RV* 1.179, **Acharya Tulsiram 2013**) and **Viśvavārā Ātreyī** (*RV* 5.28, **Sātavalekar 1985, Vol. 2**) reject false dichotomies between ascetic spirit and embodied life.\n\nIn the dramatic *saṃvāda* of **Ṛgveda 1.179**, **Lopamudrā** critiques her husband Agastya’s years of unilateral sexual and ascetic withdrawal. Observing that prolonged one-sided austerity drains embodied vitality, she invokes ancient truth-speaking sages (*pūrve ṛtāsāpaḥ*) who united spiritual realization with ordered relationality (*kāma*) and generational continuity. Agastya concedes, culminating in a synthesis uniting *soma*/penance with vital vigor (*ubhau varṇau*).\n\n**Viśvavārā Ātreyī** (*RV* 5.28) extends this integration directly into ritual leadership: standing before the dawn fire as sacrificial *hotṛ* with the ghee-ladle (*ghṛtācī*), she invokes Agni for cosmic illumination and enduring marital accord (*jāyā–pati* harmony). Together, both *ṛṣikās* prove early Vedic philosophy anchored spiritual discipline directly inside embodied *ṛta*.',
+        simpleAnswerHi:
+          '*Ṛgveda* के शुरुआती मंडल महिलाओं को मूक दर्शक नहीं बल्कि *ṛṣikās* (*mantra-draṣṭṛs*) के रूप में दिखाते हैं, जिनमें **Romaśā** (`RV` 1.126) के साथ **Lopamudrā** (`RV` 1.179, **Tulsiram 2013**) और **Viśvavārā Ātreyī** (`RV` 5.28, **Sātavalekar 1985, Vol. 2**) प्रमुख हैं। `RV` 1.179 में Lopamudrā Agastya की एकतरफा तपस्या को चुनौती देकर बताती हैं कि सच्चा वैदिक धर्म शरीर को सुखाने के बजाय *ṛta* के भीतर *tapas* और मर्यादित *kāma* के संतुलन में है। इसी कड़ी को आगे बढ़ाते हुए `RV` 5.28 में Viśvavārā खुद भोर के समय *hotṛ* पुरोहित बनकर अग्नि को आहुति देती हैं और आध्यात्मिक प्रकाश के साथ दांपत्य सामंजस्य (*jāyā–pati*) की प्रार्थना करती हैं।',
         examinerNote:
           'Include exact hymn numbers (**1.179**, **5.28**) and credit **Tulsiram (2013)** / **Sātavalekar (1985)** alongside **tapas–kāma–ṛta** integration.',
         sourceAnchor: 'Ṛgveda 1.179 (Tulsiram 2013); RV 5.28 (Sātavalekar 1985, Vol. 2)',
@@ -2012,6 +2292,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Evaluate the textual and liturgical evidence across **Yajurveda (5.17; 3.44–45)**, **Bṛhadāraṇyaka Upaniṣad (4.5.1)**, and **Āśvalāyana Gṛhya Sūtra (III.4.4)** establishing women as canonical **brahmavādinīs** and transmitters of Vedic philosophy.',
+        questionHi:
+          '**Yajurveda (5.17; 3.44–45)**, **Bṛhadāraṇyaka Upaniṣad (4.5.1)** और **Āśvalāyana Gṛhya Sūtra (III.4.4)** से मिले ग्रंथीय और याज्ञिक प्रमाणों का मूल्यांकन करें जो महिलाओं को प्रामाणिक **brahmavādinīs** और वैदिक दर्शन की संवाहक सिद्ध करते हैं।',
         keyTermsToInclude: [
           'Yajurveda 5.17 (knowledge-based dialogue)',
           'Yajurveda 3.44–45 (Maruts & sabhā prāyaścitta)',
@@ -2027,6 +2309,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'A central objective of **GE 3** is assessing how classical Vedic sources themselves document women’s philosophical legitimacy against later restrictive traditions. Three complementary pillars in **Unit 1**—liturgical *Yajurveda* mantras, Upaniṣadic nomenclature, and *Gṛhya Sūtra* canonization—establish women’s recognized *adhikāra* (qualification) in Vedic wisdom.\n\n**1. Shared Moral and Epistemic Agency in the *Yajurveda* (`Tulsiram 2013`):** Far from enforcing female silence, **Śukla Yajurveda 5.17** addresses partners together, urging that after acquiring knowledge they converse harmoniously and sustain a peaceful household—an injunction logically presupposing women’s access to *vidyā*. Similarly, **Yajurveda 3.44–45** weaves **Marut** seasonal invocations with comprehensive *prāyaścitta* (expiatory oblations) for errors committed *“in the village, in the forest, in the assembly (*sabhā*), and in our faculties.”* Women’s active vocal participation in these mantras places them inside civic and moral accountability alongside men.\n\n**2. *Brahmavādinī* Identity in *Bṛhadāraṇyaka Upaniṣad 4.5.1* (`Gambhīrānanda 1937`):** At the threshold of Upaniṣadic metaphysics, **4.5.1** explicitly contrasts Yājñavalkya’s two wives: Kātyāyanī is characterized by *strīprajñā* (worldly household practical sense), whereas **Maitreyī** is formally titled **brahmavādinī**—an active discourser on Brahman. Far from dismissing her curiosity, Yājñavalkya celebrates Maitreyī’s rejection of finite property in favor of immortality (*amṛtatva*), imparting the highest non-dual instruction directly to her.\n\n**3. Institutional Proof in *Āśvalāyana Gṛhya Sūtra III.4.4*:** While apologists sometimes minimize individual Upaniṣadic heroines as rare exceptions, **Āśvalāyana Gṛhya Sūtra III.4.4** provides irreversible liturgical proof inside domestic orthopraxy. Prescribing daily *ṛṣi-tarpaṇa* (water libations satiating revered teachers of the Veda), it expressly names three women philosophers alongside male sages: **Gārgī Vācaknavī**, **Vaḍavā Prātītheyī**, and **Sulabhā Maitreyī**. Because orthodox householders daily bowed to these three women as lineage preceptors, Vedic pedagogy unmistakably enshrined female thinkers as normative pillars of *brahmavidyā*.',
+        simpleAnswerHi:
+          'बाद की प्रतिबंधात्मक परंपराओं के विपरीत, प्राचीन वैदिक और सूत्र ग्रंथों के तीन स्तंभ महिलाओं के दार्शनिक *adhikāra* को पक्का करते हैं। पहला, **Yajurveda 5.17** (**Tulsiram 2013**) स्त्री-पुरुष के बीच *vidyā*-आधारित संवाद को दिखाता है और **3.44–45** गांव, जंगल व *sabhā* में साझा नैतिक जिम्मेदारी व *prāyaścitta* तय करता है। दूसरा, **Bṛhadāraṇyaka Upaniṣad 4.5.1** (**Gambhīrānanda 1937**) में Maitreyī को स्पष्ट रूप से *brahmavādinī* कहा गया है जो धन को नकारकर ब्रह्मविद्या और अमरता पूछती हैं। तीसरा और सबसे बड़ा संस्थागत प्रमाण **Āśvalāyana Gṛhya Sūtra III.4.4** है, जो हर गृहस्थ के लिए रोज *tarpaṇa* में **Gārgī Vācaknavī**, **Vaḍavā Prātītheyī** और **Sulabhā Maitreyī** को प्रामाणिक गुरु के रूप में पूजना अनिवार्य करता है।',
         examinerNote:
           'Ensure all three prescribed Unit 1 anchors (**YV 5.17/3.44–45**, **Bṛh. Up. 4.5.1**, and the exact **ĀGS III.4.4 trio**) appear clearly.',
         sourceAnchor: 'Yajurveda 5.17, 3.44–45 (Tulsiram 2013); Bṛh. Up. 4.5.1 (Gambhīrānanda 1937); ĀGS III.4.4',
@@ -2041,6 +2325,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Brahmavādinīs** from **Sadyovadhūs** in ancient Indian education (**R. K. Mookerji 1947, p. 51**), explaining the historical factors that later curtailed female **upanayana** (**A. S. Altekar 1938**).',
+        questionHi:
+          'प्राचीन भारतीय शिक्षा में **Brahmavādinīs** को **Sadyovadhūs** से अलग करें (**R. K. Mookerji 1947, p. 51**), और उन ऐतिहासिक कारणों को समझाएं जिन्होंने बाद में महिलाओं के **upanayana** को सीमित कर दिया (**A. S. Altekar 1938**)।',
         keyTermsToInclude: [
           'Upanayana / Yajñopavīta',
           'Brahmavādinī (lifelong brahmavidyā)',
@@ -2055,6 +2341,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Drawing on classical *Dharmasūtra* authorities (*Hārīta* and *Yama*), **Radha Kumud Mookerji (1947, p. 51)** demonstrates that ancient India recognized formal Vedic initiation (**upanayana**) for women, bifurcating educated women into two distinct streams:\n\n1. **Brahmavādinīs:** Lifelong seekers of sacred wisdom (*brahmavidyā*) who underwent full *upanayana*, tended the sacred fire (*agnīndhana*), mastered Vedic recitation and philosophy, and sometimes remained unmarried teachers (*ācāryās*, attested by Pāṇini’s distinction between *ācāryā* and *ācāryānī*).\n2. **Sadyovadhūs:** Women oriented toward household life who received formal *upanayana* immediately prior to their wedding so they could lawfully participate in marriage and *gṛhya* mantras.\n\n**Atharvaveda 11.5.18** (*brahmacaryeṇa kanyā yuvānaṃ vindate patim*) confirms pre-marital *brahmacarya* for maidens inside *śruti* itself. However, as **A. S. Altekar (1938, pp. 238–250)** traces, the post-Vedic lowering of marriage age before puberty and growing complexity of Vedic ritual extinguished the educational window required for Sanskrit mastery—leading later *Smṛtis* to abolish active female *upanayana* by declaring marriage (*vivāha*) itself the woman’s *upanayana* and domestic service her *gurukula*.',
+        simpleAnswerHi:
+          '*Hārīta* और *Yama* के आधार पर **R. K. Mookerji (1947, p. 51)** दिखाते हैं कि प्राचीन भारत में लड़कियों का औपचारिक *upanayana* होता था और शिक्षित महिलाएं दो धाराओं में बंटती थीं: **Brahmavādinīs** आजीवन वेदाध्ययन, अग्निहोत्र और दार्शनिक बहस करती थीं, जबकि **Sadyovadhūs** विवाह से ठीक पहले संक्षिप्त *upanayana* पाकर गृहस्थ धर्म में प्रवेश करती थीं (यानी दोनों ही धाराओं में संस्कार होता था)। बाद में इसके पतन के कारण बताते हुए **A. S. Altekar (1938)** स्पष्ट करते हैं कि लड़कियों के विवाह की उम्र घटकर यौवन से पहले हो जाने से लंबे *brahmacarya* का समय खत्म हो गया और यज्ञ जटिल होते गए, जिसके परिणामस्वरूप स्मृतियों ने विवाह (*vivāha*) को ही *upanayana* का विकल्प मान लिया।',
         examinerNote:
           'Make sure **Sadyovadhū** is defined accurately as receiving *abbreviated pre-marital upanayana*—not zero initiation!',
         sourceAnchor: 'Radha Kumud Mookerji (1947, p. 51); A. S. Altekar (1938, pp. 238–250); Atharvaveda 11.5.18',
@@ -2067,6 +2355,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace the interplay between women’s ritual co-agency (**patnī / sahadharmiṇī**, **Altekar; Chaudhari**) and their proprietary/succession rights under **Yājñavalkya Smṛti** and **Vijñāneśvara’s *Mitākṣarā*** (**Kane; Jha 2002; Dinkar 1854**).',
+        questionHi:
+          'महिलाओं की याज्ञिक सह-भागीदारी (**patnī / sahadharmiṇī**, **Altekar; Chaudhari**) और **Yājñavalkya Smṛti** व **Vijñāneśvara की *Mitākṣarā*** (**Kane; Jha 2002; Dinkar 1854**) के तहत उनके संपत्ति व उत्तराधिकार अधिकारों के आपसी संबंध को समझाएं।',
         keyTermsToInclude: [
           'Patnī vs. Ayajñiya (Chaudhari 1945; Altekar 1938)',
           'Darśapūrṇamāsa / Ājyāvekṣaṇa / Yoktra',
@@ -2082,6 +2372,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 2 illuminates a striking historical divergence: while women’s *liturgical* voice in solemn Vedic sacrifices contracted over centuries, classical Dharmaśāstra jurisprudence—most powerfully in **Yājñavalkya Smṛti** and **Vijñāneśvara’s *Mitākṣarā***—consolidated vital *proprietary* and *succession* safeguards.\n\n**1. From Liturgical Partnership to Symbolic Survival (`Altekar 1938; Chaudhari 1945`):** In early Vedic *śrauta* rites, the wife was **patnī** and **sahadharmiṇī**—co-owner of the sacrifice. A wifeless man remained **ayajñiya** (ritually disqualified). **J. B. Chaudhari (1945)** documents the *patnī* wearing the *yoktra* girdle, gazing upon sacrificial butter (*ājyāvekṣaṇa*), reciting mantras, and offering *patnī-saṃyājas* in *Darśapūrṇamāsa* and *Soma* rites. Though priestly specialization and child marriage gradually eroded living co-officiation (**Altekar 1938, pp. 238–250**), the structural rule forbidding wifeless sacrifice endured symbolically (even via golden effigies).\n\n**2. Proprietary Autonomy in *Yājñavalkya Smṛti* & *Mitākṣarā* (`Kane; Jha 2002; Dinkar 1854`):** Within the evolving Dharmaśāstra tradition mapped by **P. V. Kane (Vol. I Pt. 1, pp. 501–520)**, the prescribed sections (Chapters 3 & 6) of **Yājñavalkya Smṛti**—edited by **G. B. Dinkar (1854)** and **Shashinath Jha (2002)** with **Vijñāneśvara’s *Mitākṣarā***—mark a decisive legal advance:\n- **Expansive Strīdhana:** After listing nuptial gifts (*adhyagni, adhyāvāhanika, prītidatta*, etc.), *Yājñavalkya* adds **ādi** (“and the like”). Rejecting narrow technical definitions, **Vijñāneśvara** interprets *strīdhana* etymologically (*“property belonging to a woman”*) so that **ādi** covers wealth acquired by inheritance, partition, purchase, or gift—affirming genuine female *svatva* (ownership) and barring a husband from touching *saudāyika* wealth except during extreme calamity.\n- **Widow’s Succession Priority:** *Yājñavalkya* places the chaste **patnī (widow)** and daughters (*duhitaraḥ*) immediately before distant male agnates when a separated husband dies sonless. Thus, even as ritual access shrank, *Mitākṣarā* jurisprudence fortified women’s economic personhood.',
+        simpleAnswerHi:
+          'Unit 2 एक रोचक ऐतिहासिक मोड़ दिखाता है: जैसे-जैसे यज्ञों में महिलाओं की प्रत्यक्ष भूमिका कम हुई, वैसे-वैसे *Dharmaśāstra* ने उनकी संपत्ति की सुरक्षा मजबूत की। **Altekar (1938)** और **Chaudhari (1945)** दिखाते हैं कि वैदिक यज्ञ में पत्नी (*patnī/sahadharmiṇī*) अनिवार्य थी और उसके बिना यजमान *ayajñiya* हो जाता था—जिसकी याद बाद में पत्नी की प्रतिमा रखकर पूरी की जाती थी। इसी बीच, **P. V. Kane** के अनुसार स्मृति परंपरा टीकाओं के जरिए आगे बढ़ी, और **Yājñavalkya Smṛti** पर **Vijñāneśvara की *Mitākṣarā*** (**Jha 2002; Dinkar 1854**) ने श्लोक के अंत में आए *’ādi’* शब्द का व्यापक व्युत्पत्तिपरक अर्थ लेकर *strīdhana* में विरासत व बंटवारे की हर वैध संपत्ति जोड़ दी, तथा पुत्रहीन व्यक्ति की संपत्ति में *patnī* और *duhitṛ* को उत्तराधिकारी ठहराया।',
         examinerNote:
           'Balance **ritual history (`Altekar/Chaudhari`)** cleanly with **juridical hermeneutics (`Kane`, `Mitākṣarā`’s *ādi* expansion, `Jha 2002`, `Dinkar 1854`)**.',
         sourceAnchor: 'Altekar (1938, pp. 238–250); Chaudhari (1945); Kane (pp. 501–520); Mitākṣarā on Yājñavalkya (Jha 2002; Dinkar 1854)',
@@ -2096,6 +2388,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the philosophical significance of **Umā Haimavatī’s** appearance to **Indra** in **Kena Upaniṣad Chapters 3–4** (**Charles Johnston 1920/2014**).',
+        questionHi:
+          '**Kena Upaniṣad के अध्याय 3–4** (**Charles Johnston 1920/2014**) में **Indra** के सामने **Umā Haimavatī** के प्रकट होने का दार्शनिक महत्व समझाएं।',
         keyTermsToInclude: [
           'Devābhimāna (pride of the gods)',
           'Yakṣa apparition',
@@ -2110,6 +2404,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Kena Upaniṣad Chapters 3–4** (**Charles Johnston 1920/2014**), **Umā Haimavatī** delivers the climactic philosophical lesson resolving the Upaniṣad’s opening mystery: *who impels mind, breath, speech, eye, and ear?*\n\nAfter Brahman secures victory for the *devas* over the *asuras*, the gods indulge in egoistic pride (*“Ours is this victory!”*). To shatter this illusion, Brahman manifests as a wondrous **Yakṣa**. Sent to investigate, **Agni** boasts he can burn anything—yet fails to scorch one blade of grass; **Vāyu** boasts he can sweep everything away—yet fails to move that straw. When **Indra** (sovereign intellect) advances, the Yakṣa disappears—proving Brahman can never be captured as an external object.\n\nIn that radiant sky-space appears **Umā Haimavatī** (personified *Brahmavidyā*), who reveals to Indra: ***“It was Brahman; in Brahman’s victory alone did you attain greatness.”*** By placing a female luminous teacher at the summit above fire, wind, and the king of gods, *Kena* 3–4 proves divine faculties operate solely as borrowed manifestations of non-objectifiable **Brahman**.',
+        simpleAnswerHi:
+          '**Kena Upaniṣad** के अध्याय 3–4 (**Johnston 1920/2014**) में **Umā Haimavatī** उपनिषद के मुख्य प्रश्न—मन, प्राण और इंद्रियों को कौन चलाता है—का अंतिम उत्तर देती हैं। असुरों पर जीत के बाद देवताओं को अपनी शक्ति का घमंड हो जाता है, जिसे तोड़ने के लिए *Brahman* एक *Yakṣa* के रूप में आता है। **Agni** और **Vāyu** एक तिनका भी नहीं जला या हिला पाते, और **Indra** के पास आने पर *Yakṣa* गायब हो जाता है; तब सुनहरी ज्ञान-शक्ति **Umā Haimavatī** प्रकट होकर Indra को समझाती हैं कि *’यह Brahman था’*—यानी प्रकृति की हर शक्ति और देवताओं की बुद्धि खुद अनंत *Brahman* पर निर्भर है।',
         examinerNote:
           'Keep the exact *Kena* narrative tight: **Agni & Vāyu fail → Yakṣa vanishes before Indra → Umā Haimavatī instructs Indra**.',
         sourceAnchor: 'Kena Upaniṣad Chs. 3–4 (Charles Johnston 1920/2014)',
@@ -2122,6 +2418,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically reconstruct and compare the philosophical dialectics of **Maitreyī**, **Gārgī Vācaknavī** (*Bṛhadāraṇyaka Upaniṣad* 2.4, 3.6, 3.8, 4.5, **Devalkar & Deussen 1980**), and **Ubhaya Bhāratī** (**Mādhavīya Śaṅkaradigvijaya**; **V. R. Bhattacharya 1982**), showing how each challenges different forms of philosophical blindness.',
+        questionHi:
+          '**Maitreyī**, **Gārgī Vācaknavī** (*Bṛhadāraṇyaka Upaniṣad* 2.4, 3.6, 3.8, 4.5, **Devalkar & Deussen 1980**) और **Ubhaya Bhāratī** (**Mādhavīya Śaṅkaradigvijaya**; **V. R. Bhattacharya 1982**) के दार्शनिक द्वंद्व का आलोचनात्मक पुनर्निर्माण व तुलना करें, और दिखाएं कि प्रत्येक कैसे अलग-अलग तरह के दार्शनिक अंधेपन को चुनौती देती हैं।',
         keyTermsToInclude: [
           'Amṛtatva vs. Vitta & Ātmanaḥ Kāmāya (Maitreyī)',
           'Saindhavaghana & Vijñātāram kena vijānīyāt / Neti Neti',
@@ -2139,6 +2437,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Women as Architects of Indian Dialectics (*Brahmodya* & *Śāstrārtha*):** Across the *Bṛhadāraṇyaka Upaniṣad* (**Devalkar & Deussen 1980**) and classical Advaitic history (**Mādhava’s *Śaṅkaradigvijaya***; **V. R. Bhattacharya 1982, p. 115**), **Maitreyī**, **Gārgī Vācaknavī**, and **Ubhaya Bhāratī** stand at the pinnacle of Indian philosophical disputation. Rather than speaking as peripheral figures, each confronts a supreme male sage—Yājñavalkya or Ādi Śaṅkarācārya—to dismantle a distinct philosophical blind spot.\n\n**2. Maitreyī’s Existential & Axiological Critique (*Bṛhadāraṇyaka* 2.4 & 4.5):**\nWhen Yājñavalkya prepares to renounce household life and settle his estate, **Maitreyī** (*brahmavādinī* in 4.5.1) refuses material wealth with a razor-sharp philosophical question: *“If this whole earth filled with wealth were mine, would I become immortal (*amṛtā*) by it?”* Once Yājñavalkya denies that wealth can yield immortality, he unfolds the axiological axis of Vedānta: ***ātmanaḥ tu kāmāya sarvaṃ priyaṃ bhavati***—husband, wife, sons, wealth, gods, and worlds are dear not in isolated separation, but for the sake of the infinite **Ātman** shining through them.\nCritics who mistake this for narrow egoism ignore Yājñavalkya’s subsequent analogies: just as isolated sounds of a drum (*dundubhi*), conch (*śaṅkha*), or lute (*vīṇā*) cannot be seized independently of the whole instrument, finite beings are grounded in **Ātman**. Even more decisively, when Yājñavalkya states *“after death there is no separate empirical consciousness (*na pretya saṃjñāsti*),”* **Maitreyī actively interrupts him** (*“Here you have bewildered me!”*), preventing nihilistic misinterpretation and eliciting the classic non-dual epistemological paradox: when all has become the Self, *“by what means can one know the Knower (*vijñātāram are kena vijānīyāt*)?”*—culminating in apophatic ***neti neti*** (4.5.15).\n\n**3. Gārgī Vācaknavī’s Ontological Regress & the Apophatic *Akṣara* (*Bṛhadāraṇyaka* 3.6.1, 3.8.3, 3.8.8):**\nWhile Maitreyī explores inward axiology, **Gārgī Vācaknavī** conducts public cosmological cross-examination in King Janaka’s court using the structural metaphor **otaṃ ca protaṃ ca** (“woven like warp and woof”). In **Round 1 (3.6.1)**, she tracks ten ascending substrates from water through air, sky, sun, moon, stars, gods, Indra, and Prajāpati to *Brahmaloka*. When she presses beyond *Brahmaloka*, Yājñavalkya checks her (*mātiprākṣīḥ*—“do not question beyond the limit, lest your head shatter!”), marking the boundary where empirical spatial regress cannot interrogate *śruti*-mediated deity spheres.\nFar from retreating defeated—as superficial readers sometimes suppose—**Gārgī returns in 3.8** armed with “two unfailing arrows.” Asking first what supports everything above heaven, below earth, and across past, present, and future (**3.8.3**), she elicits **ākāśa** (space/ether). She then fires her decisive second arrow (**3.8.8**): *“Upon what is **ākāśa** itself woven?”* Now Yājñavalkya delivers one of Upaniṣadic philosophy’s supreme definitions—**Akṣara** (the Imperishable), neither gross nor subtle, short nor long, without shadow, taste, eyes, ears, speech, mind, or measure, yet sustaining cosmic order (*praśāsana* of sun, moon, rivers, and seasons, **3.8.9**). In **3.8.12**, Gārgī sits as assembly judge, certifying Yājñavalkya’s undefeated supremacy.\n\n**4. Ubhaya Bhāratī’s Critique of Disembodied Scholasticism (*Śaṅkaradigvijaya*; Bhattacharya 1982, p. 115):**\nCenturies later in Māhiṣmatī, when Advaitin **Ādi Śaṅkara** debates ritualist **Maṇḍana Miśra**, both philosophers choose Maṇḍana’s scholar-wife **Ubhaya Bhāratī** as impartial **madhyastha** (arbiter). Once Maṇḍana’s garland fades in defeat, Bhāratī blocks Śaṅkara’s victory with a brilliant juridical-philosophical argument: because husband and wife form one scholarly union (*ardhāṅginī*), Śaṅkara has refuted only half! Debating Śaṅkara directly across *śruti*, she targets the exact blind spot of lifelong monasticism by questioning him on **Kāma-śāstra**—the philosophy and experiential reality of erotic relationality.\nUnable to answer firsthand as a *bālasaṃnyāsin*, Śaṅkara requests an adjournment and enters King Amaruka’s body via yogic *parakāya-praveśa* to acquire experiential comprehension before returning. Philosophically, Bhāratī refuses to let transcendental *advaita* declare total omniscience (*sarvajñatva*) while bypassing an entire *puruṣārtha* (*kāma*) through mere abstinence.\n\n**5. Comparative Synthesis:** Read together across **Unit 3**, Maitreyī guards non-dualism against **materialism and nihilism**, Gārgī drives cosmological inquiry past finite elements to the **apophatic Akṣara**, and Ubhaya Bhāratī checks ascetic rationalism with **holistic experiential completeness**—proving women thinkers shaped both the foundations and self-critical rigor of Indian metaphysics.',
+        simpleAnswerHi:
+          '*Bṛhadāraṇyaka Upaniṣad* और *Śaṅkaradigvijaya* में ये तीन महिलाएं भारतीय दर्शन के शिखर पर खड़ी होकर अलग-अलग अज्ञान को तोड़ती हैं। **Maitreyī** (`2.4, 4.5`) धन (*vitta*) की सीमा दिखाकर *ātmanaḥ kāmāya* का उपदेश पाती हैं और *’na pretya saṃjñāsti’* पर Yājñavalkya को टोककर अद्वैत *Ātman* का स्पष्टीकरण निकलवाती हैं। **Gārgī Vācaknavī** पहले दौर (`3.6.1`, *Brahmaloka / mātiprākṣīḥ*) से आगे बढ़कर दूसरे दौर (`3.8.3, 3.8.8`) में *ākāśa* का भी आधार पूछती हैं और अपरिवर्तनशील *Akṣara* को सिद्ध करवाती हैं। वहीं **Ubhaya Bhāratī** (**Bhattacharya 1982, p. 115**) पहले मंडन मिश्र और Śaṅkara के बीच निष्पक्ष *madhyastha* बनती हैं और फिर *ardhāṅginī* के रूप में *Kāma-śāstra* पर प्रश्न पूछकर साबित करती हैं कि अनुभवात्मक पूर्णता के बिना केवल शुष्क संन्यासी तर्क अधूरा है।',
         examinerNote:
           'High-scoring answers explicitly distinguish **Bṛh. Up. 3.6.1** (*Brahmaloka / mātiprākṣīḥ*) from **3.8.3** (*ākāśa*) and **3.8.8** (*Akṣara*), note Maitreyī’s active interruption in **2.4/4.5**, and explain **Bhāratī’s dual role** as *madhyastha* + *kāma-śāstra* challenger.',
         sourceAnchor: 'Bṛh. Up. 2.4, 3.6, 3.8, 4.5 (Devalkar & Deussen 1980); Mādhavīya Śaṅkaradigvijaya; V. R. Bhattacharya (1982, p. 115)',
@@ -2153,6 +2453,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare the devotional agency and social critique of **Janābāī** and **Kānhopātrā** in the Marathi **Vārkarī** tradition as analyzed by **Sarah Sellergren (1996)**.',
+        questionHi:
+          '**Sarah Sellergren (1996)** द्वारा विश्लेषित मराठी **Vārkarī** परंपरा में **Janābāī** और **Kānhopātrā** की भक्ति-एजेंसी और सामाजिक आलोचना की तुलना करें।',
         keyTermsToInclude: [
           'Marathi Vārkarī tradition & Viṭṭhala (Paṇḍharpur)',
           'Abhaṅgas as vernacular scripture',
@@ -2167,6 +2469,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Janabai and Kanhopatra: A Study of Two Women Sants”* (**Sarah Sellergren 1996, pp. 213–238** [misprinted `213–138` in the syllabus PDF]), two marginalized Marathi **Vārkarī** women convert caste and gender oppression into fearless **abhaṅgas** addressed to **Viṭṭhala** of Paṇḍharpur.\n\n**Janābāī** (*13th–14th c.*), a low-caste orphaned servant (*dāsī*) in Sant Nāmdev’s household, does not escape domestic work to find God; instead, her *abhaṅgas* sacralize daily drudgery by portraying **Viṭṭhala** Himself descending to grind grain on her hand-mill (*jāte*), sweep the courtyard, and share her burdens. Casting aside the false veil (*padar*) of patriarchal shame, Janābāī asserts bold, joyful companionship with the Divine.\n\n**Kānhopātrā** (*15th c.*), born to a courtesan (*Śāmā*) and hunted by the Bidar ruler’s coercive summons, occupies an even harsher social margin. Seeking sanctuary at Paṇḍharpur, her *abhaṅgas* express acute existential vulnerability—calling herself *patita* (socially fallen) while placing God’s own moral integrity on trial: if Viṭṭhala fails to protect an outcaste woman fleeing sexual exploitation, His cherished name **Patitapāvana** (“Purifier of the Fallen”) collapses. Together, Sellergren shows how both subaltern Sants dismantle Brahmanical gatekeeping from below.',
+        simpleAnswerHi:
+          '**Sarah Sellergren (1996, pp. 213–238)** दिखाती हैं कि कैसे दो हाशिये की मराठी वारकरी महिलाओं ने पंढरपुर के **Viṭṭhala** के प्रति अपने *abhaṅgas* में जाति और लिंग के उत्पीड़न को आध्यात्मिक अधिकार में बदल दिया। संत नामदेव के घर में अनाथ शूद्र *dāsī* **Janābāī** चक्की (*jāte*) पीसने और झाड़ू लगाने जैसे रोज के कठिन काम में खुद Viṭṭhala को अपना साथी बनाती हैं, जिससे पुजारियों की मध्यस्थता टूट जाती है। इसके उलट, एक गणिका की बेटी **Kānhopātrā** शाही दबाव से बचकर पंढरपुर पहुंचती हैं और अपनी *patita* पहचान को ढाल बनाकर Viṭṭhala को उनके *Patitapāvana* (’पतितों के रक्षक’) होने के वचन को निभाने की चुनौती देती हैं।',
         examinerNote:
           'Highlight **Sellergren’s contrast**: **Janābāī’s** bold domestic companionship at the *jāte* vs. **Kānhopātrā’s** urgent **Patitapāvana** sanctuary.',
         sourceAnchor: 'Sarah Sellergren (1996), in Anne Feldhaus (ed.), pp. 213–238',
@@ -2179,6 +2483,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine how medieval women mystic-philosophers—**Āṇḍāḷ**, **Akka Mahādevī**, **Lal Ded**, and **Mīrābāī**—reconfigure the classical Vedic **brahmavādinī** tradition into vernacular philosophies of non-dualism, bridal mysticism, and social dissent.',
+        questionHi:
+          'परीक्षण करें कि कैसे मध्ययुगीन महिला रहस्यवादी-दार्शनिक—**Āṇḍāḷ**, **Akka Mahādevī**, **Lal Ded** और **Mīrābāī**—शास्त्रीय वैदिक **brahmavādinī** परंपरा को अद्वैतवाद, दांपत्य रहस्यवाद और सामाजिक असहमति के जन-भाषाई दर्शन में नया रूप देती हैं।',
         keyTermsToInclude: [
           'Āṇḍāḷ (Tiruppāvai, pāvai nonbu & Śrīvaiṣṇava śeṣatva)',
           'Akka Mahādevī (Kannada Vacanas, Cennamallikārjuna, digambara & bayalu)',
@@ -2196,6 +2502,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Sanskrit Sabhās to Vernacular Spiritual Sovereignty:** If Units 1–3 show women as Vedic *ṛṣikās* and Upaniṣadic *brahmavādinīs* inside Sanskritic assemblies, **Unit 4** charts a transformative philosophical democratization. Between the 8th and 16th centuries, **Āṇḍāḷ** (Tamil Nadu), **Akka Mahādevī** (Karnataka), **Lal Ded** (Kashmir), and **Mīrābāī** (Rajasthan)—alongside Marathi Vārkarīs **Janābāī and Kānhopātrā**—claimed direct metaphysical and poetic authority in spoken mother tongues, rejecting patriarchal marriage bondage, caste hierarchy, and hollow priestcraft.\n\n**2. Āṇḍāḷ: Collective Bridal Mysticism & *Śeṣatva* (*Tiruppāvai*, Rajagopalan):**\nWriting in classical Tamil as the sole female Āḻvār, **Āṇḍāḷ** transforms the traditional maiden rain-and-marriage vow (*pāvai nonbu*) of *Mārkaḻi* into a profound Śrīvaiṣṇava philosophical liturgy across the 30 *pāśurams* of **Tiruppāvai** (expanded further in *Nācciyār Tirumoḻi*). Assuming the communal voice of awakening companions, Āṇḍāḷ articulates core **Viśiṣṭādvaita** ontology long before Rāmānuja’s systematic Sanskrit treatises: the soul (*jīva*) is eternally **śeṣa** belonging to the Lord (**śeṣin**), culminating in v. 29’s plea that every selfish impulse be transformed into eternal union (*“for seven times seven births we belong solely to You”*). Refusing mortal marriage and claiming Viṣṇu as sole spouse (*Śūḍik-koḍutta Nācciyār*), Āṇḍāḷ turns female desire into valid spiritual cognition.\n\n**3. Akka Mahādevī: Vīraśaiva Dissent & *Bayalu* (*Vacanas*, Chaitanya 2017):**\nIn 12th-century Karnataka’s anti-caste **Vīraśaiva (*Liṅgāyata*)** revolution, **Akka Mahādevī** renounced King Kauśika’s patriarchal claim, dedicating her Kannada **vacanas** exclusively to **Cennamallikārjuna** (“Lord White as Jasmine”). Walking sky-clad (*digambara*, veiled solely by her hair), Akka silenced orthodox interrogation inside the *Anubhava Maṇṭapa* (*Śūnya Sampādane*) with uncompromising non-dual logic: when the all-pervasive Lord fills every inside and outside, cloth hides nothing from God—her hair exists solely to shield *onlookers* still trapped in bodily lust. Her philosophical ascent culminates in **bayalu** (luminous Void-Union), erasing gender and caste illusions alike.\n\n**4. Lal Ded (Lallā): Kashmiri Trika Śaivism & Yogic *Vākhs* (*I, Lalla*, Hoskote 2013):**\nEmerging from 14th-century Kashmir after enduring domestic misery, **Lal Ded** utters four-line Kashmiri **vākhs** steeped in **Trika / Kashmir Śaivism** (*Pratyabhijñā*). Rejecting external idols (*“an idol is stone, a temple is stone”*), animal sacrifices, and clerical arrogance, Lallā guides consciousness inward through breath-restraint (*prāṇa-apāna* union in *suṣumnā*) toward the direct recognition that **Śiva and Śakti dwell inseparably inside one’s own luminous awareness**. Like Akka, Lallā discarded social garments once inner illumination dissolved fear of public scorn—preaching universal human unity across Hindu and Muslim labels alike.\n\n**5. Mīrābāī: *Premabhakti* Against Feudal *Kul-Marjādā* (*Nilsson 1997, pp. 1–15*):**\nIn 16th-century Mewar, **Mīrābāī** shattered Rajput clan honor (*kul-marjādā*) by refusing royal domestic seclusion and *satī*, singing and dancing publicly for **Giridhar Gopāla** among low-caste *sants*. **Usha Nilsson (1997)** shows Mīrā’s philosophical depth lies in weaving **saguṇa** devotional intimacy and *viraha* (longing) seamlessly with **nirguṇa** Sant ideals—revering inner Guru lineage (linked with Raidās), mocking hollow ascetic posturing, and proving spiritual autonomy survives poison cups and royal exile.\n\n**6. Critical Evaluation & Continuity with Subaltern Vārkarīs:**\nWhile **Āṇḍāḷ** and **Mīrābāī** preserve **relational/bridal intimacy** (*saguṇa* love against cold abstraction), **Akka Mahādevī** and **Lal Ded** press **radical Śaiva non-dualism** to strip away garments, idols, and gender labels altogether. Paired with **Janābāī’s** sacramental servant labor and **Kānhopātrā’s** *Patitapāvana* defiance (**Sellergren 1996**), Unit 4 proves the medieval *bhakti* and Śaiva women mystics did not abandon the Vedic **brahmavādinī** legacy—they liberated *brahmavidyā* into every kitchen, courtyard, and vernacular tongue.',
+        simpleAnswerHi:
+          'Units 1–3 की संस्कृत *brahmavādinī* परंपरा को Unit 4 की ये चारों संत जन-भाषाओं में उतारकर आध्यात्मिक संप्रभुता का लोकतंत्रीकरण करती हैं। **Āṇḍāḷ** अपने तमिल *Tiruppāvai* (**Rajagopalan**) में *pāvai nonbu* व्रत को बदलकर नārāyaṇa को एकमात्र स्वामी मानती हैं और पूरे समुदाय के *śeṣatva* का संदेश देती हैं। **Akka Mahādevī** कन्नड़ *Vīraśaiva vacanas* (**Chaitanya 2017**) में राजा कौशिक और वस्त्रों को त्यागकर *Cennamallikārjuna* के साथ *bayalu* की अद्वैत स्वतंत्रता रचती हैं, जबकि **Lal Ded** कश्मीरी *Trika Śaiva vākhs* (**Hoskote 2013**) में मंदिर कर्मकांड को नकारकर भीतर *prāṇa*-योग से शिव को पहचानती हैं। अंततः **Mīrābāī** (**Nilsson 1997**) राजपूत *kul-marjādā* तोड़कर *saguṇa* कृष्ण प्रेम और *nirguṇa* संत समता को एक साथ गूंथती हैं—और सभी मिलकर भक्ति को सामाजिक मुक्ति की आवाज बनाती हैं।',
         examinerNote:
           'Keep regional traditions, languages, and primary texts sharply distinct: **Āṇḍāḷ** (*Tamil Śrīvaiṣṇava Tiruppāvai*), **Akka** (*Kannada Vīraśaiva Vacanas*), **Lal Ded** (*Kashmiri Trika Vākhs*), **Mīrābāī** (*Rajasthani/Braj Premabhakti*), plus **Janābāī/Kānhopātrā** (*Marathi Vārkarī*).',
         sourceAnchor: 'Rajagopalan; Chaitanya (2017); Hoskote (2013); Usha Nilsson (1997, pp. 1–15); Sellergren (1996)',

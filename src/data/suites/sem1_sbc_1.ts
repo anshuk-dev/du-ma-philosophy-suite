@@ -184,6 +184,8 @@ const suite: CourseStudySuite = {
             'Pessimistic skeptics point to persistent clinical overconfidence and scientific replication failures as proof bias runs permanently deeper than education.',
           counterReply:
             'Pinker answers that noticing replication crises *through statistical audits* proves epistemic self-correction actively outperforms unchecked gut intuition over time.',
+          simpleSummaryHi:
+            'Steven Pinker का कहना है कि इंसान जन्म से बेवकूफ नहीं है, बल्कि abstract probability वाले सवालों (`Linda Conjunction Fallacy`, `base-rate medical screening`) में और राजनीतिक `MySide bias` या `Prisoner’s Dilemma` में फँसने की वजह से अजीब लगता है। असल बात यह है कि इंसान खुद logic, Bayes’s theorem, randomized control groups और peer replication जैसे तरीके बनाता और लागू करता है—यही साबित करता है कि हमारी rationality सुधारने लायक है। कुछ skeptics कहते हैं कि clinical overconfidence और replication failures बताते हैं कि bias बहुत गहरा है, लेकिन Pinker जवाब देते हैं कि statistical audits से इन गड़बड़ियों को पकड़ लेना ही दिखाता है कि self-correction काम करता है।',
         },
         {
           id: 'u1_a2',
@@ -203,6 +205,8 @@ const suite: CourseStudySuite = {
             'Case-study practitioners argue rare unique historical or clinical crises cannot practically assemble identical randomized double-blind control groups.',
           counterReply:
             'Where randomized controlled trials prove impossible (`astrophysics, macro-history`), rigorous natural experiments and pre-registered longitudinal controls approximate counterfactual baselines cleanly without relying on unverified anecdotes.',
+          simpleSummaryHi:
+            'यह argument बताता है कि सिर्फ किसी pill, policy या teaching के बाद सुधार दिख जाना (`Post Hoc`) यह साबित नहीं करता कि उसी चीज़ ने असर डाला। सही causal claim के लिए matched `Control Groups` (खासकर double-blinded) ज़रूरी हैं ताकि background confounders और natural recovery अलग हो सकें, और `replication` ज़रूरी है ताकि छोटे sample के accidental `false-positive flukes` छँट सकें। जो लोग कहते हैं कि astrophysics या macro-history जैसे rare cases में RCT मुमकिन नहीं, उन्हें जवाब मिलता है कि वहाँ rigorous natural experiments और pre-registered longitudinal controls इस्तेमाल किए जाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -211,6 +215,8 @@ const suite: CourseStudySuite = {
           tradition: 'Bayesian Reasoning & Cognitive Science (Pinker 2021, Ch. 4)',
           literalMeaning: 'Ignoring underlying background prevalence when judging diagnostic clues.',
           technicalMeaning: 'Focusing strictly on sensitivity (`P(Positive | Disease)`) while overlooking rare background prevalence (`P(Disease)`), causing massive false inflation in medical, legal, and AI classifications.',
+          simpleMeaningHi:
+            'जब हम किसी टेस्ट की sensitivity (`P(Positive | Disease)`) पर तो पूरा ध्यान देते हैं लेकिन बीमारी के असली background rate (`P(Disease)`) को नज़रअंदाज़ कर देते हैं, तो इसे `Base-Rate Neglect` कहते हैं—जबकि सही तरीका `Full Bayesian Posterior Updating` है।',
           contrastTerm: 'Full Bayesian Posterior Updating',
           sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 4',
         },
@@ -219,6 +225,8 @@ const suite: CourseStudySuite = {
           tradition: 'Formal Probability & Heuristics (Pinker Ch. 2)',
           literalMeaning: 'Judging two co-occurring events more probable than one alone.',
           technicalMeaning: 'Rating P(A ∧ B) > P(A) (`e.g. Linda = feminist bank teller > bank teller`) because narrative representativeness hijacks subset probability bounds.',
+          simpleMeaningHi:
+            'कहानी के stereotype से प्रभावित होकर दो घटनाओं के साथ होने (`P(A ∧ B)`) को अकेली घटना (`P(A)`) से ज़्यादा मुमकिन मान लेना `Conjunction Fallacy` है, जो सीधे-सीधे `Subset Rule` (`P(A ∧ B) ≤ P(A)`) को तोड़ता है।',
           contrastTerm: 'Monotonicity / Subset Rule P(A ∧ B) ≤ P(A)',
           sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 2',
         },
@@ -227,6 +235,8 @@ const suite: CourseStudySuite = {
           tradition: 'Experimental Design & Statistics (SBC 1)',
           literalMeaning: 'Extreme random measurements naturally drifting back toward average later.',
           technicalMeaning: 'Statistical artifact fooling observers into crediting interventions administered at peak symptoms/crisis when subsequent drops occur purely from random statistical normalization.',
+          simpleMeaningHi:
+            'जब बहुत ऊँची या बहुत कम random measurement अगली बार खुद-ब-खुद औसत के करीब लौट आती है, तो उसे `Regression Toward the Mean` कहते हैं—इसे असली `Controlled Causal Treatment Effect` समझ लेने की गलती अक्सर होती है।',
           contrastTerm: 'True Controlled Causal Treatment Effect',
           sourceAnchor: 'Pinker (2021); Navarro (2015)',
         },
@@ -235,6 +245,8 @@ const suite: CourseStudySuite = {
           tradition: 'Social Psychology & Rationality Studies (Pinker Ch. 10)',
           literalMeaning: 'Holding claims primarily to broadcast tribal identity allegiance.',
           technicalMeaning: 'When truth-accuracy holds minimal personal utility compared to group belonging, agents rationally adopt partisan falsehoods (`identity badges`) even against contrary evidence.',
+          simpleMeaningHi:
+            'जब सच जानने से ज़्यादा ज़रूरी अपने group या राजनीति की पहचान दिखाना (`tribal identity badge`) हो जाता है और लोग सबूत के खिलाफ भी गलत बातें मानते हैं, तो यह `Expressive Rationality` (`MySide Bias`) कहलाती है—जो `Epistemic Truth-Tracking Rationality` से अलग है।',
           contrastTerm: 'Epistemic Truth-Tracking Rationality',
           sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 10',
         },
@@ -371,6 +383,8 @@ const suite: CourseStudySuite = {
             'Pragmatic Bayesians (`Pettigrew`) contend agents can evaluate **higher-order life-project preferences** cleanly using **Hierarchical Bayesian group estimates** without needing full qualitative taste previews.',
           counterReply:
             'Paul agrees **re-framing value as desire for authentic experiential discovery (`"what kind of person do I want to explore becoming?"`)** aligns cleanly, yet maintains blind reliance on crowd stats alienates individual autonomy.',
+          simpleSummaryHi:
+            'L. A. Paul कहती हैं कि standard `expected-utility` decision theory मानती है कि आप पहले से किसी नतीजे को महसूस करके उसकी value आँक सकते हैं, लेकिन पहला बच्चा होना, रोशनी वापस पाना या `vampire` बनने जैसी `Transformative Choices` के सामने यह तरीका टूट जाता है। असल में आप अनुभव से पहले जान ही नहीं सकते कि वह कैसा लगेगा (`Epistemically Transformative`), और वह अनुभव आपकी पसंद-नापसंद ही बदल देता है (`Personally Transformative`), इसलिए `Hierarchical Bayesian Models` (`HBM`) के population stats भी काम नहीं आते। `Pettigrew` जैसे Bayesians कहते हैं कि higher-order life preferences से तुलना हो सकती है, जिस पर Paul कहती हैं कि तब निर्णय का आधार outcome-simulation नहीं बल्कि `authentic experiential discovery` की चाह होनी चाहिए।',
         },
         {
           id: 'u2_a2',
@@ -390,6 +404,8 @@ const suite: CourseStudySuite = {
             'Pure Bayesians argue NHST p-values answer the backward question `P(Data | H₀)` rather than what scientists actually seek (`P(H₁ | Data)`).',
           counterReply:
             'Modern statistical pedagogy (`Navarro 2015 Ch. 17; Pinker Ch. 4`) treats **NHST error bounds + Effect Sizes + Bayesian prior updates** as mutually reinforcing checks!',
+          simpleSummaryHi:
+            'Frequentist `NHST` argument बताता है कि छोटे या noisy samples में बिना किसी असली असर के भी अजीब streaks दिख जाते हैं, इसलिए हमें pre-registered `H₀ vs. H₁` tests की ज़रूरत होती है। इसमें `Type I` (`α`) false positives रोकने की सख्ती बढ़ाने पर `Type II` (`β`) false negatives का खतरा बढ़ता है, और `HARKing` या `p-hacking` करने से p-value की गारंटी पूरी तरह बेकार हो जाती है। कुछ Bayesians कहते हैं कि p-value (`P(Data | H₀)`) उल्टा सवाल पूछता है, लेकिन आधुनिक सांख्यिकी (`Navarro`, `Pinker`) `NHST error bounds`, `Effect Size` और `Bayesian prior updates` को एक-दूसरे का पूरक मानती है।',
         },
       ],
       technicalLexicon: [
@@ -398,6 +414,8 @@ const suite: CourseStudySuite = {
           tradition: 'Decision Theory & Epistemology (L. A. Paul 2014)',
           literalMeaning: 'Choices changing both what you know phenomenally and who you become.',
           technicalMeaning: 'Events you cannot accurately know *what it feels like* before undergoing (**Epistemic**) AND which fundamentally restructure your future values/self (**Personal**, pp. 159–193), complicating standard utility math.',
+          simpleMeaningHi:
+            'ऐसा बड़ा अनुभव जो न सिर्फ आपको यह पहली बार महसूस कराए कि वह अंदर से कैसा लगता है (`Epistemic`), बल्कि आपकी भविष्य की पसंद और व्यक्तित्व को भी बदल दे (`Personal`), उसे `Transformative Experience` कहते हैं—यह आम `Expected-Utility Choice` से बिल्कुल अलग है।',
           contrastTerm: 'Ordinary Incremental Expected-Utility Choice',
           sourceAnchor: 'L. A. Paul (2014), Transformative Experience, pp. 159–193',
         },
@@ -406,6 +424,8 @@ const suite: CourseStudySuite = {
           tradition: 'Inferential Statistics (Navarro 2015, Ch. 11; Field 2012)',
           literalMeaning: 'False positive rejection vs. false negative miss.',
           technicalMeaning: 'Type I rejects a **true Null Hypothesis (H₀)** (`false alarm / convicting innocent`); Type II fails to reject a **false H₀** (`missing genuine disease/effect`). Power = 1 - β.',
+          simpleMeaningHi:
+            'सही `Null Hypothesis (H₀)` को गलती से reject कर देना (`false alarm`) `Type I Error (α)` है, और गलत `H₀` को reject न कर पाना (`असली बीमारी या असर चूक जाना`) `Type II Error (β)` है; ध्यान रहे `Power = 1 - β` होता है।',
           contrastTerm: 'Sampling Selection Bias',
           sourceAnchor: 'Danielle Navarro (2015), Learning Statistics with R, Ch. 11',
         },
@@ -414,6 +434,8 @@ const suite: CourseStudySuite = {
           tradition: 'Statistical Inference (Navarro 2015, Ch. 11)',
           literalMeaning: 'Likelihood of extreme sample data assuming Null H₀ holds.',
           technicalMeaning: 'p = P(extreme data | H₀), **NOT** the probability that H₀ is true (`P(H₀ | data)` requires Bayesian Prior Odds!). Rejecting via small p also demands checking practical **Effect Size**.',
+          simpleMeaningHi:
+            '`p-Value` का मतलब सिर्फ यह है कि अगर `H₀` सच हो तो इतना extreme data मिलने की संभावना क्या है (`P(extreme data | H₀)`), न कि `H₀` के सच होने की संभावना (`Inverse Probability Fallacy`); इसके साथ `Effect Size` भी देखना ज़रूरी है।',
           contrastTerm: 'Bayesian Posterior Probability P(H | E)',
           sourceAnchor: 'Navarro (2015), Ch. 11; Pinker (2021), Ch. 4',
         },
@@ -422,6 +444,8 @@ const suite: CourseStudySuite = {
           tradition: 'AI & Philosophy of Language (Lydia Page 2024)',
           literalMeaning: 'Machine token prediction missing interactive human common ground.',
           technicalMeaning: 'Explains why LLMs fluent at probabilistic prose still hallucinate or miss implied speaker intent (`lacking genuine truth-tracking and calibrated conversational uncertainty compared to human thinkers in Bloom Ch. 8`).',
+          simpleMeaningHi:
+            'LLMs (`ChatGPT`) अगले शब्द की probability से बढ़िया भाषा तो लिख लेते हैं, लेकिन उनके पास इंसान जैसी `Gricean conversational common ground` और ईमानदार uncertainty calibration नहीं होती—इसे ही `Gricean Pragmatic Grounding Gap` कहते हैं।',
           contrastTerm: 'Human Cooperative Epistemic Calibration',
           sourceAnchor: 'Lydia Page (2024); Paul Bloom (2023), Ch. 8',
         },
@@ -440,17 +464,26 @@ const suite: CourseStudySuite = {
         topic: 'Pinker (2021): Conjunction Fallacy (`Linda the Bank Teller`)',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 2',
         stem: 'Why does ranking `"Linda is a feminist bank teller"` as **more probable** than `"Linda is a bank teller"` commit the **Conjunction Fallacy** (`Pinker Ch. 2`)?',
+        stemHi: '`Linda is a feminist bank teller` को `Linda is a bank teller` से ज़्यादा संभावित मान लेना **Conjunction Fallacy** (`Pinker Ch. 2`) क्यों कहलाता है?',
         options: [
           'Because mathematically the conjunction of two conditions (A ∧ B) can NEVER exceed the probability of either condition standing alone (P(A ∧ B) ≤ P(A))—since every feminist bank teller is already included inside the broader set of all bank tellers.',
           'Because bank tellers mathematically cannot participate in feminist civic advocacy.',
           'Because Steven Pinker rejects formal probability axioms in everyday reasoning.',
           'Because Bayesian priors must always equal exactly 50% regardless of data.',
         ],
+        optionsHi: [
+          'क्योंकि गणित के हिसाब से दो शर्तों के एक साथ सच होने की संभावना `P(A ∧ B)` कभी भी अकेली शर्त `P(A)` से ज़्यादा नहीं हो सकती—हर feminist bank teller पहले से ही bank tellers के बड़े समूह के अंदर आती है।',
+          'क्योंकि गणित के अनुसार कोई भी bank teller कभी feminist आंदोलन में हिस्सा नहीं ले सकती।',
+          'क्योंकि Steven Pinker रोज़मर्रा की सोच में probability के किसी भी नियम को नहीं मानते।',
+          'क्योंकि चाहे कोई भी data हो, Bayesian prior हमेशा ठीक 50% ही रहना चाहिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Even if Linda’s vivid college activist story triggers **representativeness heuristics** matching `"feminist"`, elementary probability set containment enforces **P(A ∧ B) ≤ P(A) unconditionally**! Every feminist bank teller *is* a bank teller (`strict subset`), so ranking the narrow subset higher violates deductive probability.',
         teachingTakeaway:
           '**Conjunction Rule:** `Subset (A & B)` can **NEVER** outrank `Superset (A)` (`P(A ∧ B) ≤ P(A)`), regardless of vivid story stereotypes!',
+        explanationHi:
+          'कहानी सुनकर दिमाग `representativeness heuristic` में फँस जाता है, लेकिन असल बात यह है कि set के नियम से `P(A ∧ B) ≤ P(A)` हमेशा लागू रहता है। हर `feminist bank teller` पहले से `bank teller` है, इसलिए `subset` कभी `superset` से बड़ा नहीं हो सकता।',
         distractorAnalysis: {
           1: {
             trapName: 'Empirical Stereotype Mistake',
@@ -483,17 +516,26 @@ const suite: CourseStudySuite = {
         topic: 'Pinker (2021, Ch. 3): Wason Selection Card Task (`If p then q`)',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 3',
         stem: 'Four cards display **`E`**, **`K`**, **`4`**, and **`7`** on their visible faces (`each card has one letter on one side and one number on the other`). Which **exact two cards** must you turn over to test the conditional rule: *"If a card shows a vowel (`p`) on one side, it MUST show an even number (`q`) on the other side"*?',
+        stemHi: 'चार कार्ड्स के दिखने वाले चेहरों पर **`E`**, **`K`**, **`4`**, और **`7`** लिखा है (हर कार्ड के एक तरफ अक्षर और दूसरी तरफ नंबर है)। नियम जांचने के लिए—*’अगर किसी कार्ड पर एक तरफ vowel (`p`) है, तो दूसरी तरफ even number (`q`) होना ही चाहिए’*—आपको कौन से **ठीक दो कार्ड** पलटने होंगे?',
         options: [
           'Turn `E` and `4` (`confirming every even match`).',
           'Turn **`E` (p) and `7` (¬ q)**—because only an **odd number** behind `E` OR a **vowel** behind `7` can falsify *"If p then q"* (`Modus Tollens`).',
           'Turn `K` and `4` (`to check consonants carefully`).',
           'Turn `K` and `7` exclusively.',
         ],
+        optionsHi: [
+          '`E` और `4` पलटें (ताकि हर even match की पुष्टि हो जाए)।',
+          '**`E` (`p`) और `7` (`¬ q`)** पलटें—क्योंकि सिर्फ `E` के पीछे odd number या `7` के पीछे vowel मिलना ही *’If p then q’* नियम को गलत साबित (`Modus Tollens`) कर सकता है।',
+          '`K` और `4` पलटें (ताकि consonants ध्यान से चेक हो सकें)।',
+          'सिर्फ `K` और `7` को पलटकर देखें।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Classic **Wason Selection Task (`Pinker Ch. 3`)**! A conditional **`p → q`** turns FALSE *exclusively* when **`p` is true AND `q` is false**! Flipping `4` (`q`) tests nothing (`having consonant K behind 4 breaks nothing, since the rule doesn’t promise "only vowels have evens" — Affirming the Consequent fallacy!`). Flipping **`E` (p)** checks for sneaky odds, and flipping **`7` (¬ q)** checks for hidden vowels!',
         teachingTakeaway:
           '**Wason Golden Rule:** For **`p → q`**, ALWAYS flip **p (`E`)** and **¬ q (`7`)**—NEVER touch `q` (`4`) or `¬ p` (`K`)!',
+        explanationHi:
+          'यह मशहूर **Wason Selection Task** (`Pinker Ch. 3`) है, जहाँ नियम `p → q` तभी झूठा साबित होता है जब `p` सच हो और `q` झूठा। इसलिए हमेशा **`p` (`E`)** और **`¬ q` (`7`)** पलटें—`4` (`q`) के पीछे `K` होने से नियम नहीं टूटता, इसलिए उसे पलटने का कोई फायदा नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Confirmation Bias (`Affirming the Consequent`)',
@@ -526,17 +568,26 @@ const suite: CourseStudySuite = {
         topic: 'Pinker (2021, Ch. 4): Base-Rate Neglect & Medical Screening',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 4',
         stem: 'Suppose **1% (`10 out of 1,000`)** of patients have Disease X. A diagnostic test correctly detects **90% of sick patients** (`9 out of 10`), yet wrongly triggers **5% false alarms among healthy people (`~50 out of 990`)**. If a random patient tests positive, approximately what is their true Bayesian probability of having Disease X?',
+        stemHi: 'मान लें **1% (`1,000 में से 10`)** मरीज़ों को Disease X है। एक टेस्ट बीमार लोगों में से **90% (`10 में से 9`)** को सही पकड़ता है, लेकिन स्वस्थ लोगों में भी **5% (`990 में से लगभग 50`)** को गलती से positive दिखा देता है। अगर एक random मरीज़ का टेस्ट positive आए, तो उसे सच में Disease X होने की लगभग कितनी Bayesian संभावना है?',
         options: [
           'Exactly 90% (`equal to the test’s sensitivity`).',
           'Exactly 95% (`100% minus the 5% false-positive rate`).',
           'Roughly **15% (`9 true positives / [9 + 50] total positives ≈ 9/59`)**—illustrating why ignoring low **base rates (`1%`)** wildly inflates false panic!',
           'Strictly 0% (`since healthy false alarms always outnumber true positives`).',
         ],
+        optionsHi: [
+          'ठीक 90% (टेस्ट की sensitivity के बराबर)।',
+          'ठीक 95% (100% में से 5% false-positive घटाकर)।',
+          'लगभग **15% (`9 true positives / [9 + 50] कुल positives ≈ 9/59`)**—जो दिखाता है कि कम **base rate (`1%`)** को नज़रअंदाज़ करने से कितना गलत डर फैलता है!',
+          'बिल्कुल 0% (क्योंकि स्वस्थ लोगों के false alarms हमेशा true positives से ज़्यादा होते हैं)।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Converting abstract percentages straight into **natural frequencies (`Pinker Ch. 2/4`)** solves Bayes effortlessly: out of 1,000 tested people, 10 have Disease X (9 test positive); 990 are healthy (0.05 × 990 ≈ 50 test false-positive!). Out of 9 + 50 = 59 positive test alerts, **only 9/59 ≈ 15.3\% actually have the disease!** Ignoring that 1\% Base Rate (`10 vs. 990`) triggers catastrophic Base-Rate Neglect!',
         teachingTakeaway:
           '**Bayesian Frequency Cure:** Count **True Positives ÷ (`True Positives + False Positives`)** (`9 / [9+50] ≈ 15%`), never stop at test sensitivity `90%`!',
+        explanationHi:
+          'प्रतिशत को सीधे **natural frequencies** में बदलने पर हिसाब एकदम साफ हो जाता है: 1,000 लोगों में कुल 59 लोग positive आए (`9` असली बीमार + `50` झूठे अलार्म)। इसलिए सही संभावना `9 / 59` यानी करीब `15%` है—अकेली `90%` sensitivity देखकर धोखा नहीं खाना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Base-Rate Neglect (`Inverse Error`)',
@@ -569,17 +620,26 @@ const suite: CourseStudySuite = {
         topic: 'Experimental Control Groups & Regression Toward the Mean',
         sourceAnchor: 'Pinker (2021, Ch. 11); SBC 1 Syllabus',
         stem: 'Why must medical and social-science experiments employ a **Randomized Control Group** rather than simply measuring patients before and after taking a new pill?',
+        stemHi: 'किसी नई दवा का असर जांचने के लिए सिर्फ दवा से पहले और बाद की हालत देखने के बजाय **Randomized Control Group** रखना क्यों ज़रूरी है?',
         options: [
           'Because computers refuse storing datasets containing only one column.',
           'Because doctors enjoy withholding medicine arbitrarily from half of patients.',
           'Because placebo drugs cost ten times more than real herbal formulas.',
           'Because without a randomized **Control Group**, apparent recovery cannot be separated from **placebo expectations, natural spontaneous healing, hidden confounders, and Regression Toward the Mean** (`extreme peaks drifting back to baseline automatically`).',
         ],
+        optionsHi: [
+          'क्योंकि कंप्यूटर एक ही कॉलम वाले डेटा को सेव नहीं कर पाते।',
+          'क्योंकि डॉक्टर मज़े के लिए आधे मरीज़ों को जानबूझकर दवा से वंचित रखना पसंद करते हैं।',
+          'क्योंकि placebo दवाएँ असली जड़ी-बूटियों से दस गुना ज़्यादा महँगी होती हैं।',
+          'क्योंकि randomized **Control Group** के बिना असली सुधार को **placebo असर, शरीर की कुदरती रिकवरी, छिपे हुए confounders और Regression Toward the Mean** (`चोट/दर्द के चरम से अपने-आप सामान्य पर लौटना`) से अलग नहीं किया जा सकता।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Single-group "before-vs.-after" claims fail causal scrutiny miserably: patients tend to buy remedies **when pain peaks (`Regression to the Mean`)** and feel comforted taking pills (**Placebo effect**). Comparing matched **Randomized Controls** isolates genuine **Treatment Effect** cleanly!',
         teachingTakeaway:
           '**Control Group Mandate:** `Treatment Gain − Control Change` filters out **Placebo + Natural Recovery + Regression to Mean**!',
+        explanationHi:
+          'लोग अक्सर तब दवा लेते हैं जब दर्द चरम पर होता है, जिसके बाद वह कुदरती रूप से या `Regression Toward the Mean` और `Placebo` से थोड़ा कम होता ही है। **Treatment Gain − Control Change** निकालने से ही असली causal असर बाकी शोर से अलग होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Software Nonsense',
@@ -612,17 +672,26 @@ const suite: CourseStudySuite = {
         topic: 'Nigel Warburton (2000): Fallacies & Principle of Charity',
         sourceAnchor: 'Nigel Warburton (2000), Thinking from A to Z',
         stem: 'Which fallacy occurs in **Nigel Warburton’s (2000)** sense when a speaker **distorts an opponent’s serious argument into a laughable extreme caricature** in order to knock it down effortlessly?',
+        stemHi: '**Nigel Warburton (2000)** के मुताबिक, जब कोई वक्ता अपने विरोधी के गंभीर तर्क को तोड़-मरोड़कर उसका एक **हास्यास्पद कमजोर रूप** बना देता है ताकि उसे आसानी से हराया जा सके, तो यह कौन सा fallacy है?',
         options: [
           '**Straw Man Fallacy** (`violating the Principle of Charity`)',
           'Valid Deductive *Modus Ponens*',
           'Randomized Bayesian Replication',
           'Pure Empirical Inductive Observation',
         ],
+        optionsHi: [
+          '**Straw Man Fallacy** (`Principle of Charity` का उल्लंघन करना)',
+          'सही निगमन तर्क (Valid Deductive *Modus Ponens*)',
+          'रैंडम Bayesian दोहराव (Randomized Bayesian Replication)',
+          'शुद्ध अनुभवजन्य अवलोकन (Pure Empirical Inductive Observation)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *Thinking from A to Z* (`2000`), Warburton pairs the **Straw Man Fallacy** directly with the **Principle of Charity**: real critical thinking engages the *strongest* fair formulation of a rival position rather than inventing weak imaginary puppets (`like claiming Guha hates elephants!`).',
         teachingTakeaway:
           '**Straw Man vs. Charity:** Knocking down an imaginary clown version proves nothing (`reconstruct their strongest premise first!`).',
+        explanationHi:
+          'Warburton (`Thinking from A to Z`) **Straw Man Fallacy** को सीधे **Principle of Charity** के उलट रखते हैं। सही critical thinking विरोधी के तर्क के सबसे मजबूत रूप से बहस करना सिखाती है, न कि उसका नकली पुतला बनाकर हराने को।',
         distractorAnalysis: {
           1: {
             trapName: 'Valid Form Distractor',
@@ -655,17 +724,26 @@ const suite: CourseStudySuite = {
         topic: 'Pinker (2021, Ch. 10): Prisoner’s Dilemma & Tragedy of Rational Self-Interest',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 10',
         stem: 'What paradox does **Steven Pinker (Ch. 10, "Whence Irrationality?")** expose using the **Prisoner’s Dilemma** and **Tragedy of the Commons**?',
+        stemHi: '**Steven Pinker (`Ch. 10, "Whence Irrationality?"`)** **Prisoner’s Dilemma** और **Tragedy of the Commons** के ज़रिए कौन सा विरोधाभास समझाते हैं?',
         options: [
           'That nobody ever cares about gaining personal benefits or avoiding prison sentences.',
           'That **each individual acting rationally by dominant self-interest (`defecting / polluting / racing`) produces an outcome strictly WORSE for *everyone*** than cooperative mutual restraint—proving collective institutions and trust are needed.',
           'That individual logic math stops functioning inside prison cells.',
           'That cooperative treaties never alter strategic game payoffs.',
         ],
+        optionsHi: [
+          'कि कोई भी इंसान कभी अपने निजी फायदे या जेल से बचने की परवाह नहीं करता।',
+          'कि जब **हर व्यक्ति अपने निजी फायदे के हिसाब से (`defecting / polluting`) बिल्कुल rational चलता है, तब भी सबको मिलकर एक बदतर नतीजा भुगतना पड़ता है**—जिससे साबित होता है कि सामूहिक नियम और भरोसा ज़रूरी हैं।',
+          'कि जेल की कोठरी के अंदर गणित और तर्क के नियम काम करना बंद कर देते हैं।',
+          'कि आपसी समझौते और संधियाँ कभी भी खेल के नतीजों (`payoffs`) को बदल नहीं सकतीं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Pinker (`Ch. 10`) clears away naive accusations of pure human stupidity: inside **Prisoner’s Dilemmas** or **open-access commons**, **even hyper-rational calculators** land trapped in mutual ruin (`arms races, polluted rivers, overfished oceans`) unless trustworthy **enforceable rules & reciprocal norms** restructure collective incentives!',
         teachingTakeaway:
           '**Ch. 10 Insight:** **Individual Rationality ⇏ Collective Optimum!** Game traps demand institutional cooperation.',
+        explanationHi:
+          'Pinker (`Ch. 10`) बताते हैं कि आम तबाही के पीछे हमेशा बेवकूफी नहीं होती, बल्कि **Prisoner’s Dilemma** जैसे हालात में बेहद चालाक और rational लोग भी आपसी होड़ (`arms race`, `pollution`) में फँस जाते हैं। इसलिए **Individual Rationality ≠ Collective Optimum**, और यहाँ मजबूत संस्थाएँ ज़रूरी होती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Motivation Denial',
@@ -698,17 +776,26 @@ const suite: CourseStudySuite = {
         topic: 'Pinker (2021, Ch. 10): Expressive Rationality ("Beliefs as Tribal Badges")',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 10',
         stem: 'According to **Steven Pinker (Ch. 10)**, why do otherwise smart engineers, doctors, and lawyers passionately defend blatantly false partisan or conspiracy narratives in public politics?',
+        stemHi: '**Steven Pinker (Ch. 10)** के मुताबिक, बाकी मामलों में समझदार दिखने वाले इंजीनियर, डॉक्टर और वकील भी राजनीति में साफ-साफ झूठी conspiracy theories का जोरदार समर्थन क्यों करते हैं?',
         options: [
           'Because statistical literacy completely vanishes the exact instant anyone discusses elections.',
           'Because humans possess zero logical skill when managing household money or traffic.',
           'Because when one lone citizen’s belief has virtually zero real power to flip a national policy (`low practical accuracy cost`), adopting bizarre claims acts **rationally as a *social tribal badge*** signaling fierce loyalty to one’s political in-group (**Expressive Rationality**).',
           'Because conspiracy theories always hold higher Bayesian posterior odds than tested science.',
         ],
+        optionsHi: [
+          'क्योंकि चुनाव की बात आते ही उनकी सांख्यिकी की सारी समझ अचानक गायब हो जाती है।',
+          'क्योंकि घर का बजट या ट्रैफिक संभालते वक्त भी इंसानों में कोई तर्क शक्ति नहीं होती।',
+          'क्योंकि जब किसी एक व्यक्ति के वोट या राय से राष्ट्रीय नीति बदलने की संभावना लगभग शून्य हो (`low accuracy cost`), तो ऐसी बातें अपनाना अपने राजनीतिक समूह के प्रति वफादारी दिखाने का एक rational **social tribal badge (`Expressive Rationality`)** बन जाता है।',
+          'क्योंकि conspiracy theories के पास हमेशा विज्ञान से ज़्यादा मजबूत Bayesian सबूत होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'What a striking Ch. 10 synthesis (`citing Dan Kahan`)! Notice these identical citizens calibrate probabilities sharply when buying a car or treating patients (`where bad beliefs lose real money/lives!`). When beliefs turn symbolic with zero individual policy consequence, **social acceptance inside one’s tribe outweighs truth-seeking (`Expressive Rationality / MySide Bias`)**—cured only by **depolarizing norms & epistemic accountability**!',
         teachingTakeaway:
           '**Why Smart People Say Dumb Things (`Pinker Ch. 10`):** Inside low-leverage partisan arenas, falsehoods pay huge **social-coalition dividends (`Expressive Rationality`)**.',
+        explanationHi:
+          'यही लोग कार खरीदते या मरीज़ का इलाज करते वक्त पूरा दिमाग लगाते हैं क्योंकि वहाँ गलत होने की निजी कीमत चुकानी पड़ती है। लेकिन राजनीति में जहाँ एक वोट का असर न के बराबर होता है, वहाँ झूठ भी **Expressive Rationality** के तहत गहरे सामाजिक जुड़ाव का फायदा देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cognitive Amnesia Myth',
@@ -741,17 +828,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Nuances: Warburton (2000) & Pinker (2021)',
         sourceAnchor: 'Warburton (2000); Pinker (2021, Chs. 1–4, 10–11)',
         stem: 'Evaluate three subtle statements from **Unit 1 (*Reasons and Rationality*)**:\n(I) According to **Warburton (2000)**, questioning an expert witness’s integrity by documenting a secret $5 million corporate bribe directly compromises bias credibility—and does **NOT** automatically constitute a fallacious personal *Ad Hominem* abuse.\n(II) Observing `B` consistently following `A` (`"Rooster crowed → Sun rose"`) proves `A` causes `B` (*valid causal inference, never Post Hoc fallacy*).\n(III) Independent **Replication** helps weed out random lucky statistical accidents and confirmation noise across laboratories (`Pinker Ch. 11`).\nWhich claims hold accurately?',
+        stemHi: '**Unit 1 (*Reasons and Rationality*)** के इन तीन सूक्ष्म कथनों की जांच करें:\n(I) **Warburton (2000)** के अनुसार, किसी expert गवाह को मिली 5 million dollars की गुप्त कॉर्पोरेट रिश्वत को उजागर करके उसकी निष्पक्षता पर सवाल उठाना उसकी विश्वसनीयता की सही जांच है—यह अपने-आप गलत *Ad Hominem* गाली नहीं है।\n(II) अगर `A` के बाद लगातार `B` दिखे (`"मुर्गा बोला → सूरज उगा"`), तो इससे साबित होता है कि `A` ही `B` का कारण है (यह सही causal inference है, *Post Hoc* fallacy नहीं)।\n(III) अलग-अलग प्रयोगशालाओं में स्वतंत्र **Replication** करने से संयोग से मिले तुक्कों और confirmation noise को छांटने में मदद मिलती है (`Pinker Ch. 11`)।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(III) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) reflect exact analytical nuance in **Warburton (2000)** (`relevant conflict-of-interest testimony check ≠ empty personal insult!`) and **Pinker (Ch. 11)** (`institutional replication filtering random noise`). Statement (II) literally defines the classic **Post Hoc Ergo Propter Hoc (`False Cause`) fallacy**!',
         teachingTakeaway:
           '**Warburton Guard:** Valid **bias check on expert authority** ≠ fallacious *Ad Hominem* abuse; **Sequence (A before B)** alone ≠ **Causation** (*Post Hoc*!).',
+        explanationHi:
+          'कथन (I) और (III) बिल्कुल सही हैं: गवाह के असली conflict of interest पर सवाल उठाना *Ad Hominem* fallacy नहीं होता (`Warburton 2000`), और **Replication** संयोग के शोर को हटाता है (`Pinker Ch. 11`)। कथन (II) गलत है क्योंकि समय के क्रम (`A` के बाद `B`) को ही कारण मान लेना मशहूर *Post Hoc* fallacy है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Replication Pillar',
@@ -786,17 +882,26 @@ const suite: CourseStudySuite = {
         topic: 'Danielle Navarro (2015, Ch. 11): True Meaning of the p-Value',
         sourceAnchor: 'Danielle Navarro (2015), Learning Statistics with R, Ch. 11',
         stem: 'When a statistical hypothesis test reports **p = 0.03** (with significance threshold α = 0.05), what does **p = 0.03** accurately signify?',
+        stemHi: 'जब कोई statistical hypothesis test (जहाँ threshold α = 0.05 है) **p = 0.03** बताता है, तो इसका सही मतलब क्या है?',
         options: [
           'There is a 97% mathematical probability that the scientist’s Alternative Hypothesis (H₁) is true.',
           'Assuming the **Null Hypothesis (H₀) were actually true**, there would be only a **3% chance of observing sample results this extreme or more extreme purely by random chance**—giving statistical grounds to reject H₀ relative to α = 0.05.',
           'There is strictly a 3% chance that the Null Hypothesis (H₀) is true in the real universe.',
           'The scientific discovery guarantees giant practical real-world importance (`large effect size`) automatically.',
         ],
+        optionsHi: [
+          'वैज्ञानिक के Alternative Hypothesis (`H₁`) के सच होने की गणितीय संभावना 97% है।',
+          'अगर **Null Hypothesis (`H₀`) सच में सही मान ली जाए**, तो सिर्फ संयोग से इतना या इससे ज़्यादा extreme data मिलने की संभावना मात्र **3%** है—जो α = 0.05 के मुकाबले `H₀` को reject करने का आधार देता है।',
+          'असली दुनिया में `Null Hypothesis (H₀)` के सच होने की संभावना ठीक 3% है।',
+          'इससे यह पक्का हो जाता है कि खोज का वास्तविक दुनिया में असर (`large effect size`) बहुत बड़ा है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Never slip on this textbook cornerstone (`Navarro Ch. 11`)! **p = P(data this extreme or worse | H₀ is true)**! Options (0) and (2) commit the **Inverse Conditional Probability Fallacy** (`treating P(D| H₀) identically as P(H₀| D)` without Bayesian priors!), while Option (3) confuses **statistical p** with **practical Effect Size**!',
         teachingTakeaway:
           '**p-Value Accuracy:** `p = P(Data | H₀)`, **NEVER** `P(H₀ | Data)` and **NEVER** guarantees practical magnitude (`Effect Size`)!',
+        explanationHi:
+          '`Navarro Ch. 11` का यह सबसे ज़रूरी नियम है कि **`p = P(Data | H₀)`** होता है। पहले और तीसरे विकल्प `Inverse Conditional Probability Fallacy` कर रहे हैं (`P(D | H₀)` को `P(H₀ | D)` समझ लेना), और `p-value` कभी `Effect Size` के बड़े होने की गारंटी नहीं देता।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverse Probability (`P(H₁|D)`) Fallacy',
@@ -829,17 +934,26 @@ const suite: CourseStudySuite = {
         topic: 'Type I (α) vs. Type II (β) Statistical Errors (`Navarro 2015 / Field 2012`)',
         sourceAnchor: 'Danielle Navarro (2015), Ch. 11; Andy Field et al. (2012), Ch. 2',
         stem: 'In hypothesis testing, if a regulatory lab wrongly **fails to detect** a genuinely lethal industrial carcinogen (`concluding falsely that factory waste has zero toxic effect when it actually causes cancer!`), which exact error occurred?',
+        stemHi: 'hypothesis testing में अगर कोई सरकारी लैब एक सच में जानलेवा इंडस्ट्रियल केमिकल को **पकड़ने में नाकाम रहती है** (और गलत नतीजा निकालती है कि फैक्ट्री के कचरे से कैंसर नहीं होता), तो यह ठीक कौन सी गलती है?',
         options: [
           'Type I Error (`False Positive`, rejecting a true H₀).',
           'Exact 100% Bayesian Posterior Validation.',
           '**Type II Error (`False Negative` — probability β)**, wrongly retaining a **FALSE Null Hypothesis (H₀)**.',
           'Perfect 100% Statistical Power.',
         ],
+        optionsHi: [
+          'Type I Error (`False Positive`, यानी सही `H₀` को reject कर देना)।',
+          'Exact 100% Bayesian Posterior Validation।',
+          '**Type II Error (`False Negative` — संभावना β)**, यानी एक **झूठे Null Hypothesis (`H₀`)** को गलती से स्वीकार किए रहना।',
+          'Perfect 100% Statistical Power।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Check the 2 × 2 courtroom analogy (`Navarro Ch. 11`): **H₀ = "No Effect / Safe Chemical."** Wrongly declaring an unsafe poison harmless (`failing to reject false H₀`) commits a **Type II Error (`False Negative`, probability β)**! (`Conversely, banning a genuinely harmless vitamin by mistake commits Type I α false positive`).',
         teachingTakeaway:
           '**Error Table:** **Type I (α)** = *False Alarm* (reject true H₀); **Type II (β)** = *Missed Danger* (fail to reject false H₀).',
+        explanationHi:
+          'यहाँ `H₀` का मतलब है ’कोई खतरा/असर नहीं’। जब सच में खतरनाक ज़हर को लैब बेअसर मान ले (गलत `H₀` को reject न कर पाए), तो वह **Type II Error (`False Negative`, `β`)** है—यानी असली खतरे को चूक जाना (`missed danger`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Type I / Type II Reversal',
@@ -872,17 +986,26 @@ const suite: CourseStudySuite = {
         topic: 'L. A. Paul (2014, pp. 159–193): Transformative Experience & HBM Limits',
         sourceAnchor: 'L. A. Paul (2014), Transformative Experience, pp. 159–193',
         stem: 'According to **L. A. Paul (2014, pp. 159–193)**, why do choices like **having one’s first child** or **becoming a vampire** disrupt orthodox **Expected Subjective Utility maximization**, even when **Hierarchical Bayesian Models (`HBM`)** supply empirical population data?',
+        stemHi: '**L. A. Paul (`2014, pp. 159–193`)** के अनुसार, **पहला बच्चा पैदा करने** या **vampire बनने** जैसे फैसले आम **Expected Subjective Utility maximization** को क्यों तोड़ देते हैं, भले ही **Hierarchical Bayesian Models (`HBM`)** लोगों का डेटा दे दें?',
         options: [
           'Because L. A. Paul denies parents ever feel joyful or anxious after childbirth.',
           'Because expected utility arithmetic bans using multiplication on fractions.',
           'Because **Hierarchical Bayesian Models (`HBM`)** predict every single person’s future subjective feelings with 100% precision.',
           'Because these choices are **Epistemically Transformative** (`impossible to preview qualitatively before experiencing`) AND **Personally Transformative** (`re-wiring core personal preferences`); trading inward simulation purely for cold third-person population averages risks alienating authentic agency.',
         ],
+        optionsHi: [
+          'क्योंकि L. A. Paul का मानना है कि माता-पिता को बच्चे के बाद कभी खुशी या चिंता महसूस ही नहीं होती।',
+          'क्योंकि expected utility के गणित में भिन्न संख्याओं (`fractions`) को गुणा करने की मनाही है।',
+          'क्योंकि `Hierarchical Bayesian Models (HBM)` हर व्यक्ति की भविष्य की भावनाओं का 100% सटीक अनुमान लगा लेते हैं।',
+          'क्योंकि ये चुनाव **Epistemically Transformative** (`अनुभव से पहले पता ही नहीं होता अंदर से कैसा लगेगा`) और **Personally Transformative** (`आपकी मूल पसंद बदल जाती है`) होते हैं; सिर्फ बाहरी औसत पर भरोसा करना आपकी authentic agency से दूर ले जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Verbatim mastery of **L. A. Paul (`pp. 159–193`)**! Standard utility math needs you to rate V(Outcome) *before* choosing—impossible when qualitative phenomenology lies behind an **epistemic wall** and your **values shift mid-choice**! Consulting third-person **Hierarchical Bayesian Models (`"most people report 75% satisfaction"`)** delivers macro-evidence *yet creates alienating detachment* unless integrated into **valuing experiential revelation itself (`"do I choose new personal discovery?"`)**!',
         teachingTakeaway:
           '**L. A. Paul (`pp. 159–193`):** `Epistemic Wall + Shifting Values` ⇒ **Third-person HBM stats ≠ first-person qualitative knowledge**; choose via **revelatory discovery**!',
+        explanationHi:
+          'L. A. Paul (`pp. 159–193`) बताती हैं कि आम utility math में आपको पहले से नतीजे की कीमत (`V(Outcome)`) पता होनी चाहिए, लेकिन यहाँ बीच में एक **epistemic wall** है और आपके खुद के मूल्य भी बदल जाते हैं। इसलिए तीसरे पक्ष के `HBM` आंकड़ों के बजाय ऐसे फैसले `authentic experiential discovery` के आधार पर लेने चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Emotion Denial',
@@ -915,17 +1038,26 @@ const suite: CourseStudySuite = {
         topic: 'Lydia Page (2024): Why ChatGPT Fails Human Interaction',
         sourceAnchor: 'Lydia Page (2024), "Why ChatGPT fails to interact like a human"',
         stem: 'What central cognitive–pragmatic limitation does **Lydia Page (2024)** pinpoint explaining why **ChatGPT fails to converse like a genuinely rational human partner** (`contrasting Bloom Ch. 8`)?',
+        stemHi: '**Lydia Page (2024)** के मुताबिक वह कौन सी मुख्य कमी है जिसकी वजह से **ChatGPT** एक सच में **rational इंसान** (`Bloom Ch. 8`) की तरह बातचीत नहीं कर पाता?',
         options: [
           'Next-token probability models generate fluent text without **shared Gricean conversational common ground, genuine speaker goals, or honest calibrated uncertainty** (`frequently bluffing fluently instead of asking clarifying questions or tracking real truth-stakes`).',
           'ChatGPT can only type binary ones and zeroes without ever outputting English nouns.',
           'ChatGPT possesses human emotional trauma interfering with math calculation.',
           'Humans never update beliefs based on conversational misunderstandings.',
         ],
+        optionsHi: [
+          'Next-token probability models धाराप्रवाह शब्द तो जोड़ देते हैं, लेकिन उनमें **साझा Gricean conversational common ground, वक्ता के असली इरादे, या ईमानदार calibrated uncertainty** नहीं होती (वे अक्सर साफ सवाल पूछने या सच की जांच करने के बजाय आत्मविश्वास से bluff कर देते हैं)।',
+          'ChatGPT केवल 0 और 1 ही टाइप कर सकता है और कभी अंग्रेज़ी के शब्द नहीं लिख सकता।',
+          'ChatGPT के पास इंसानी भावनात्मक सदमे होते हैं जो उसके गणित में बाधा डालते हैं।',
+          'इंसान कभी भी बातचीत की गलतफहमियों के आधार पर अपनी राय नहीं बदलते।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Page (`2024`) pairs directly with **Bloom’s (2023)** *"rational animal"* and **Searle (`GE 1`)**: human dialogue isn’t blind next-word autocomplete! Rational humans monitor **what the listener intends, when ambiguous premises need clarification, and what they don’t know (`epistemic humility`)**—whereas statistical next-token completion prioritizes fluent plausibility over grounded common-sense dialogue!',
         teachingTakeaway:
           '**Page (2024):** Smooth **next-word probability ≠ Gricean Cooperative Dialogue** (`lacks common-ground truth-calibration and honest "I don’t know"`).',
+        explanationHi:
+          'Page (`2024`) **Bloom (`2023`)** के *rational animal* से तुलना करके दिखाती हैं कि इंसानी संवाद सिर्फ अगले शब्द का अंदाज़ा (`autocomplete`) नहीं है। एक तर्कशील इंसान सामने वाले के इरादे, संदेह और सच्चाई के दांव को समझता है और ज़रूरत पड़ने पर ’मुझे नहीं पता’ कहने का साहस रखता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Outdated Tech Claim',
@@ -958,17 +1090,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul Bloom (2023, Ch. 8): Defending "The Rational Animal"',
         sourceAnchor: 'Paul Bloom (2023), Psych Ch. 8 ("The rational animal")',
         stem: 'How does **Paul Bloom’s (2023, Ch. 8)** portrait of *"the rational animal"* balance classic cognitive bias studies against sweeping irrationalist pessimism?',
+        stemHi: '**Paul Bloom (`2023, Ch. 8`)** की *"the rational animal"* वाली तस्वीर, cognitive bias के प्रयोगों और इंसानी बेवकूफी वाली निराशाजनक बातों के बीच कैसे संतुलन बनाती है?',
         options: [
           'Bloom proves psychological laboratory experiments never documented a single framing or availability bias.',
           'Bloom concludes humans act solely through rigid deductive formal logic inside every snap shopping decision.',
           'While acknowledging bounded heuristics (`framing, availability`) and tribal bias, Bloom argues human minds deploy **smart adaptive heuristics and reflective deliberation** that operate remarkably well across real-world uncertainty rather than acting helplessly delusional.',
           'Bloom calls eliminating deliberate statistical science entirely in favor of emotional impulses.',
         ],
+        optionsHi: [
+          'Bloom साबित करते हैं कि मनोविज्ञान के प्रयोगों में कभी कोई framing या availability bias मिला ही नहीं।',
+          'Bloom का निष्कर्ष है कि इंसान हर छोटी खरीदारी के फैसले में भी सख्त formal deductive logic लगाता है।',
+          'सीमित heuristics (`framing`, `availability`) और tribal bias को स्वीकार करते हुए भी, Bloom तर्क देते हैं कि इंसानी दिमाग में **स्मार्ट adaptive heuristics और सोचा-समझा चिंतन** है जो असहाय होने के बजाय अनिश्चित दुनिया में बहुत बढ़िया काम करता है।',
+          'Bloom कहते हैं कि सांख्यिकी विज्ञान को हटाकर पूरी तरह भावनात्मक आवेगों से फैसले लेने चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Bloom (`Ch. 8`, harmonizing cleanly with **Pinker Ch. 2/11**) refuses sensational pop-psych claims declaring `"Humans are 100% helplessly broken zombies"`! Fast intuitive heuristics conserve cognitive energy smartly in stable environments while conscious **System 2 reflection** plus statistics allow error repair.',
         teachingTakeaway:
           '**Bloom (2023 Ch. 8):** Bounded human heuristics aren’t sheer stupidity—they work adaptively alongside **reflective rational correction**!',
+        explanationHi:
+          'Bloom (`Ch. 8`) और **Pinker** दोनों इस सस्ती राय को खारिज करते हैं कि इंसान पूरी तरह बेवकूफ और टूटे हुए हैं। हमारी तेज़ intuitive आदतें रोज़मर्रा के कामों में ऊर्जा बचाती हैं, और जब ज़रूरत होती है तो हम **reflective rational correction** से खुद को सुधार भी लेते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Bias-Denial Flip',
@@ -1001,17 +1142,26 @@ const suite: CourseStudySuite = {
         topic: 'Descriptive Statistics: Mean vs. Median on Skewed Distributions (`Navarro Ch. 5`)',
         sourceAnchor: 'Danielle Navarro (2015), Learning Statistics with R, Ch. 5',
         stem: 'Suppose 9 philosophy graduates earn **₹6 lakh/year** and 1 celebrity billionaire alumnus joins earning **₹1,000 crore/year**. Why do statisticians (`Navarro Ch. 5`) warn against using the **Arithmetic Mean** alone to report `"typical graduate salary"` here?',
+        stemHi: 'मान लें 9 philosophy graduates की सालाना कमाई **₹6 lakh** है और उनके साथ 1 अरबपति पूर्व छात्र जुड़ जाता है जिसकी कमाई **₹1,000 crore/year** है। यहाँ ’औसत सैलरी’ बताने के लिए अकेले **Arithmetic Mean** का इस्तेमाल करने से statisticians (`Navarro Ch. 5`) क्यों मना करते हैं?',
         options: [
           'Because the Arithmetic Mean cannot mathematically add crores and lakhs.',
           'Because the Median always shoots sky-high whenever one extreme billionaire outlier enters.',
           'Because extreme positive **skewness** turns all negative values into zeros.',
           'Because the **Mean** gets dragged drastically upward toward outliers (`making "average" exceed ₹100 crore while the **Median** stays robustly anchored at ₹6 lakh representing typical earners!`).',
         ],
+        optionsHi: [
+          'क्योंकि Arithmetic Mean गणित में करोड़ों और लाखों को एक साथ जोड़ ही नहीं सकता।',
+          'क्योंकि एक भी अरबपति outlier आने पर Median हमेशा आसमान छूने लगता है।',
+          'क्योंकि बहुत ज़्यादा positive **skewness** सभी negative संख्याओं को शून्य बना देती है।',
+          'क्योंकि **Mean** को ऐसे outliers बहुत ऊपर खींच ले जाते हैं (जिससे ’औसत’ ₹100 crore से पार दिखने लगता है, जबकि **Median** ₹6 lakh पर टिककर आम graduates की असली तस्वीर दिखाता है)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Text-book statistical literacy (`Navarro Ch. 5`): **Mean (`+ Spread SD`)** belongs cleanly on *symmetric bell-shaped distributions*, whereas heavily **skewed distributions with extreme outliers** (`income, hospital stay lengths, viral shares`) demand **Median (`+ Interquartile Range IQR`)** so one outlier cannot distort the entire typical story!',
         teachingTakeaway:
           '**Skew Rule (`Navarro Ch. 5`):** Outliers pull **Mean/SD** dramatically; use **Median/IQR** on skewed wealth or viral distributions!',
+        explanationHi:
+          'यह `Navarro Ch. 5` का बुनियादी सबक है: `Mean` और `SD` सममित (`symmetric`) आंकड़ों पर ठीक चलते हैं, लेकिन जहाँ आय या संपत्ति जैसे आंकड़ों में भारी **skewness** और बड़े outliers हों, वहाँ **Median** (`और IQR`) ही सही प्रतिनिधि होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Math Invention',
@@ -1044,17 +1194,26 @@ const suite: CourseStudySuite = {
         topic: 'Sampling Bias vs. Sample Size (`Survivorship & Selection Bias`, Navarro Ch. 7–10)',
         sourceAnchor: 'Navarro (2015), Chs. 7 & 10; Field et al. (2012)',
         stem: 'If an online opinion poll gathers **2,000,000 replies** solely from unpaid angry visitors clicking a partisan cable news banner (`non-random self-selection`), why does having **2 million replies** (`huge N`) STILL fail to warrant generalizing claims onto the entire national population?',
+        stemHi: 'अगर कोई ऑनलाइन पोल एक पक्षपाती टीवी न्यूज़ बैनर पर क्लिक करने वाले गुस्साए लोगों से **20 लाख (`2,000,000`) जवाब** इकट्ठा कर ले (`non-random self-selection`), तो इतना बड़ा **N** होने के बावजूद यह पूरे देश की राय क्यों नहीं बता सकता?',
         options: [
           'Because scaling up a **biased non-random sampling frame** simply shrinks random jitter around a **systematically wrong biased target** (`recall the famous 1936 Literary Digest disaster!`)—more data never fixes selection bias.',
           'Because probability distributions break cleanly above N = 100,000 entries.',
           'Because non-random sampling always yields infinite Type II errors automatically.',
           'Because large sample sizes shrink the true population parameter physically.',
         ],
+        optionsHi: [
+          'क्योंकि **biased non-random sample** का आकार बढ़ाने से सिर्फ गलत निशाने के आसपास random भटकाव (`SE`) कम होता है (**1936 का Literary Digest** हादसा याद करें!)—ज़्यादा डेटा कभी selection bias को ठीक नहीं कर सकता।',
+          'क्योंकि `N = 100,000` से ऊपर जाते ही probability के सारे नियम टूट जाते हैं।',
+          'क्योंकि non-random sampling से हमेशा अपने-आप अनंत Type II errors बन जाते हैं।',
+          'क्योंकि बड़ा sample size असली जनसंख्या के सच को शारीरिक रूप से छोटा कर देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Never fall for the `"Big Data N=2 Million = Zero Bias"` illusion (`Navarro Chs. 7 & 10; Xiao-Li Meng’s Law of Large Populations`)! Giant non-random samples collapse **Standard Error (`creating razor-thin illusionary confidence intervals!`)**, centering falsely right onto **biased partisan respondents**—exactly how *Literary Digest’s* massive 1936 phone/car poll failed historically!',
         teachingTakeaway:
           '**Big Biased N Trap:** Large sample size fixes *random noise (`SE`)*, **NEVER *Selection / Survivorship Bias*** (`precision around the wrong spot`!).',
+        explanationHi:
+          'सिर्फ `N` बड़ा होने का मतलब यह नहीं कि bias खत्म हो गया (`Navarro Chs. 7 & 10`)। बड़ा non-random sample बस गलत जगह पर बहुत सटीक निशाना (`Standard Error` छोटा) दिखाता है, लेकिन **Selection या Survivorship Bias** को जरा भी कम नहीं करता।',
         distractorAnalysis: {
           1: {
             trapName: 'Software Cap Myth',
@@ -1087,17 +1246,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 2 Complete Integration: Stats Ethics, HBM & Sampling',
         sourceAnchor: 'Navarro (2015); Field et al. (2012); L. A. Paul (2014)',
         stem: 'Inspect three technical principles from **Unit 2 (*Statistical Thinking and Biases*)**:\n(I) **HARKing** (*Hypothesizing After Results are Known* — inspecting random correlations first and pretending you predicted them beforehand) invalidates nominal Type I α = 0.05 error safeguards (`Field/Navarro`).\n(II) Raising sample size **N** (while keeping sampling genuinely random and unbiased) **increases Statistical Power (1 - β)** and shrinks **Standard Error (`SE`)**.\n(III) Abraham Wald’s World War II aircraft armor recommendation (`putting armor where *returning* planes showed ZERO bullet holes!`) illustrates ignoring **Survivorship Bias** is the right statistical strategy.\nWhich statements are valid?',
+        stemHi: '**Unit 2 (*Statistical Thinking and Biases*)** के इन तीन तकनीकी सिद्धांतों को जांचें:\n(I) **HARKing** (*Hypothesizing After Results are Known* — पहले डेटा में संयोग से जुड़े पैटर्न देख लेना और फिर कहना कि हमने पहले ही यही सोचा था) `Type I α = 0.05` के सुरक्षा कवच को बेकार कर देता है (`Field/Navarro`)।\n(II) अगर sampling सच में random और निष्पक्ष रहे, तो sample size **N** बढ़ाने से **Statistical Power (`1 - β`)** बढ़ती है और **Standard Error (`SE`)** घटता है।\n(III) दूसरे विश्व युद्ध में Abraham Wald की यह सलाह (कि लड़ाकू विमानों पर कवच वहाँ लगाया जाए जहाँ *वापस लौटे* विमानों में एक भी गोली का निशान न हो!) दिखाती है कि **Survivorship Bias** को नज़रअंदाज़ करना सही रणनीति है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (II) state gold-standard empirical methodology (`blocking HARKing protects Type I rigor; larger unbiased N boosts Power 1-β and shrinks SE`). Notice Statement (III)’s clever trap: Wald **explicitly CORRECTED for Survivorship Bias** (*recognizing planes hit in engines/cockpit never returned at all!*)—calling his brilliance `"ignoring survivorship bias"` reverses it 180 degrees!',
         teachingTakeaway:
           '**Stats Guard:** Never **HARK**; boost unbiased N for **Power (1-β)**; Wald’s WWII armor triumph literally **cured Survivorship Bias**!',
+        explanationHi:
+          'कथन (I) और (II) पक्के नियम हैं कि **HARKing** से बचना चाहिए और निष्पक्ष बड़ा `N` हमेशा `Power` बढ़ाता व `SE` घटाता है। कथन (III) में चाल यह है कि Wald ने **Survivorship Bias** को नज़रअंदाज़ नहीं किया, बल्कि उसे *सुधारा* था—क्योंकि जिन हिस्सों में गोली लगी थी वे विमान तो कभी वापस लौटे ही नहीं थे!',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Power Law',
@@ -1131,6 +1299,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Rationality, Logic & Experimental Controls (Pinker / Warburton)',
         instruction: 'Match each Unit 1 rational principle or trap precisely with its explanation.',
+        instructionHi:
+          'Unit 1 के हर तर्क नियम या गलती को उसकी सही व्याख्या से मिलाएं।',
         columnAHeader: 'Principle / Concept',
         columnBHeader: 'Analytical Characterization',
         pairs: [
@@ -1139,30 +1309,40 @@ const suite: CourseStudySuite = {
             left: 'Base-Rate Neglect (Pinker Ch. 4)',
             right: 'Overlooking low background prevalence when interpreting positive diagnostic screen probabilities',
             rationale: 'Solved by translating percentages into natural counts per 1,000 cases.',
+            rationaleHi:
+              'जब कम पाए जाने वाले background rate को भूलकर सिर्फ पॉजिटिव टेस्ट पर भरोसा किया जाए, तो `Base-Rate Neglect` होता है—जिसे प्रति 1,000 लोगों की natural counts गिनकर ठीक किया जाता है।',
           },
           {
             id: 'p2',
             left: 'Conjunction Fallacy (Linda Task)',
             right: 'Assigning higher probability to joint intersection A and B than superset A alone due to story stereotypes',
             rationale: 'Violates elementary probability containment P(A and B) <= P(A).',
+            rationaleHi:
+              'Linda वाली कहानी की तरह जब किसी joint event (`A ∧ B`) को अकेले superset (`A`) से ज़्यादा मान लिया जाए, तो वह `Conjunction Fallacy` है जो `P(A ∧ B) ≤ P(A)` तोड़ती है।',
           },
           {
             id: 'p3',
             left: 'Wason Card Falsification (p -> q)',
             right: 'Requires flipping p and not-q rather than chasing confirming instances of q',
             rationale: 'Applies deductive Modus Tollens rather than confirmation bias.',
+            rationaleHi:
+              '`p → q` नियम की परीक्षा लेने के लिए `q` के उदाहरण ढूंढने के बजाय हमेशा `p` और `¬q` पलटना होता है, क्योंकि यही `Modus Tollens` से नियम को गलत साबित कर सकता है।',
           },
           {
             id: 'p4',
             left: 'Expressive Rationality (Pinker Ch. 10)',
             right: 'Holding dramatic partisan falsehoods as low-cost tribal badges when individual votes lack causal stakes',
             rationale: 'Explains why numerically skilled people still polarize socially over politics.',
+            rationaleHi:
+              'जब एक वोट का नतीजे पर कोई खास असर न हो, तब लोग समाज में अपनी पहचान दिखाने के लिए नाटकीय राजनीतिक झूठ भी पकड़ लेते हैं—इसे ही `Expressive Rationality` कहते हैं।',
           },
           {
             id: 'p5',
             left: 'Control Group + Regression to Mean',
             right: 'Prevents miscrediting fake pills when severe symptoms naturally subside back toward average',
             rationale: 'Separates true treatment efficacy from baseline variation and placebo.',
+            rationaleHi:
+              '`Control Group` रखने से यह साफ हो जाता है कि सुधार दवा से हुआ या सिर्फ `Regression to the Mean` और `placebo` से।',
           },
         ],
       },
@@ -1172,6 +1352,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Statistics, Biases, AI Pragmatics & Transformative Choice',
         instruction: 'Match each Unit 2 concept or statistical criterion accurately to its definition.',
+        instructionHi:
+          'Unit 2 की हर सांख्यिकीय अवधारणा या कसौटी को उसकी सटीक परिभाषा से जोड़ें।',
         columnAHeader: 'Statistical / Epistemic Term',
         columnBHeader: 'Exact Definition & Role',
         pairs: [
@@ -1180,30 +1362,40 @@ const suite: CourseStudySuite = {
             left: 'Type II Error (Beta False Negative)',
             right: 'Failing to reject a genuinely false Null Hypothesis H0 such as missing a real carcinogen',
             rationale: 'Reduced systematically by raising unbiased sample size and statistical Power (1 - Beta).',
+            rationaleHi:
+              'असली खतरे (जैसे कैंसरकारी रसायन) वाले गलत `H₀` को reject न कर पाना `Type II Error (β)` है, जिसे निष्पक्ष बड़ा sample और `Power (1 - β)` बढ़ाकर घटाया जाता है।',
           },
           {
             id: 'p2',
             left: 'p-Value Interpretation Trap',
             right: 'Gives probability of extreme data assuming H0 is true, never probability that H0 itself is true',
             rationale: 'Guards against committing the Inverse Conditional Fallacy without Bayesian priors.',
+            rationaleHi:
+              '`p-Value` सिर्फ `H₀` के सच होने पर extreme data आने की संभावना बताता है, खुद `H₀` के सच होने की संभावना नहीं—इसे न समझना `Inverse Conditional Fallacy` है।',
           },
           {
             id: 'p3',
             left: 'Transformative Experience (L. A. Paul)',
             right: 'Breaks standard expected utility via unknown first-person phenomenology and shifting core preferences',
             rationale: 'Shows third-person Hierarchical Bayesian population averages cannot remove qualitative walls.',
+            rationaleHi:
+              'L. A. Paul का `Transformative Experience` दिखाता है कि अनुभव से पहले के `epistemic wall` और बदलते मूल्यों के कारण बाहरी `Hierarchical Bayesian` औसत काम नहीं आते।',
           },
           {
             id: 'p4',
             left: 'ChatGPT Pragmatic Gap (Lydia Page 2024)',
             right: 'Fluent next-token prediction lacking Gricean common ground and calibrated epistemic humility',
             rationale: 'Contrasts probabilistic text autocomplete against human cooperative reason (Bloom Ch. 8).',
+            rationaleHi:
+              'Lydia Page (`2024`) बताती हैं कि `ChatGPT` के पास `next-token prediction` तो है, पर इंसानों जैसी `Gricean common ground` और सच की ईमानदार समझ (`Bloom Ch. 8`) की कमी है।',
           },
           {
             id: 'p5',
             left: 'HARKing vs. Pre-Registered Power',
             right: 'Fabricating hypotheses after inspecting data noise ruins false-positive guarantees regardless of big N',
             rationale: 'Central safeguard of research ethics in Navarro (2015) and Field et al. (2012).',
+            rationaleHi:
+              'डेटा देखने के बाद अपनी सुविधा से परिकल्पना गढ़ना (`HARKing`) बड़े `N` के बावजूद false-positive की गारंटी खत्म कर देता है, इसलिए `pre-registered` जांच ज़रूरी है (`Navarro`, `Field et al.`)।',
           },
         ],
       },
@@ -1218,6 +1410,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Steven Pinker’s (2021, Ch. 4)** diagnosis of **Base-Rate Neglect** and demonstrate how **natural frequency framing** resolves a classic medical test puzzle.',
+        questionHi:
+          '**Steven Pinker (`2021, Ch. 4`)** द्वारा बताए गए **Base-Rate Neglect** को समझाएं और दिखाएं कि **natural frequency framing** कैसे एक क्लासिक मेडिकल टेस्ट की पहेली को सुलझाती है।',
         keyTermsToInclude: [
           'Bayesian Prior Odds (Base Rate)',
           'Diagnostic Likelihood / False-Positive Rate',
@@ -1232,6 +1426,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 4 of *Rationality* (2021), **Steven Pinker** traces one of humanity’s deadliest everyday statistical blunders to **Base-Rate Neglect**: ignoring the underlying baseline prevalence (**Prior**) of an event while fixating solely on diagnostic accuracy.\n\nConsider screening **1,000 random patients** for a condition affecting **1%** (`base rate`). Suppose a lab test carries **90% sensitivity** (`detecting 9 of the 10 genuinely sick patients`) and a **5% false-positive rate** (`flagging healthy individuals mistakenly`). When an asymptomatic person receives a shocking **Positive** result, naive intuition leaps to `"90% or 95% chance of sickness!"`—confusing **P(Positive | Sick)** with **P(Sick | Positive)**.\n\nTranslating percentages into **natural frequencies** instantly cures that cognitive illusion: among **990 healthy individuals**, a 5% false-alarm rate flags roughly **50 healthy people**, versus only **9 true positives** from the 10 sick patients! Out of **59 total positive flags (`9 + 50`)**, barely **9/59 ≈ 15.3\% actually have the disease!** Thus Bayesian updating balances diagnostic likelihood against prior rarity cleanly.',
+        simpleAnswerHi:
+          'सीधे शब्दों में, **Base-Rate Neglect** वह गलती है जहाँ लोग किसी टेस्ट की accuracy (`P(Pos | Disease)`) तो देखते हैं, लेकिन बीमारी की आम मौजूदगी (`Base Rate` या `Prior`) को भूल जाते हैं। इसका सबसे आसान इलाज **natural frequency framing** है: मान लें `1,000` लोगों में `1%` (`10` लोग) बीमार हैं और `990` स्वस्थ हैं; `90%` sensitivity से `9` बीमार और `5%` false-positive से `~50` स्वस्थ लोग positive आएंगे। अब कुल `59` positive लोगों में से सच में बीमार केवल `9/59 ≈ 15%` हैं, न कि `90%`! परीक्षा में `1,000 → sick/healthy → TP/FP → TP/(TP+FP)` वाला साफ गणित दिखाने पर पूरे नंबर मिलते हैं।',
         examinerNote:
           'Step cleanly through `1,000 → sick/healthy → TP/FP → fraction TP/(TP+FP)`—explicit arithmetic earns instant full marks.',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Chs. 2 & 4',
@@ -1244,6 +1440,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Integrate **Pinker (2021, Chs. 1, 3, 10–11)** and **Nigel Warburton (2000)** to explain why individual critical-thinking tools (`logic, fallacy checks`) must be paired with **experimental controls (`Control Groups, Replication`)** and **institutional game awareness**.',
+        questionHi:
+          '**Pinker (`2021, Chs. 1, 3, 10–11`)** और **Nigel Warburton (`2000`)** को जोड़कर समझाएं कि क्यों व्यक्तिगत critical thinking के औज़ारों (`logic`, `fallacy checks`) के साथ **experimental controls (`Control Groups`, `Replication`)** और **institutional game awareness** भी ज़रूरी हैं।',
         keyTermsToInclude: [
           'Epistemic vs. Instrumental Rationality',
           'Wason Falsification (p & not-q)',
@@ -1258,6 +1456,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1 of SBC 1 demonstrates why sharpening private logical acumen (**Warburton 2000; Pinker Ch. 3**) is essential—yet *insufficient*—without empirical controls and social–institutional safeguards (**Pinker Chs. 10–11**).\n\n**1. Individual Logical Hygiene (`Warburton` & `Pinker Ch. 3`):** Critical analysis begins with clear epistemic hygiene (`calibrating beliefs to truth`): reconstructing rivals charitably rather than attacking **Straw Men (`Warburton 2000`)**, avoiding lazy personal insults while still inspecting real conflicts of interest, separating sequential correlation from causation (**Post Hoc**), and practicing deductive falsification (**flipping p and ¬ q in the Wason Task** rather than chasing easy confirming instances).\n\n**2. Empirical Traps Beating Pure Intuition (`Controls & Replication`):** Even conscientious thinkers get fooled cleanly by unaided perception! Because illnesses fluctuate cyclically (**Regression Toward the Mean**) and human hope alters pain (**Placebo**), inferring efficacy from uncontrolled anecdotes collapses completely without **Randomized Control Groups** subtracting baseline recovery (`Treatment − Control`). Equally, single lucky small-sample flukes (`Ch. 11`) demand **Independent Replication** before claiming causal reality.\n\n**3. Collective Game & Identity Traps (`Pinker Ch. 10`):** Most surprisingly, **Prisoner’s Dilemmas** prove hyper-rational private agents still crash together into degraded commons or arms races unless treaties restructure incentives; while **Expressive Rationality (`MySide Bias`)** turns false political slogans into lucrative social loyalty badges. Consequently, enduring human rationality flourishes not inside isolated geniuses, but inside **open institutions combining critical debate, randomized controls, replication, and norms rewarding truth over tribal posturing**.',
+        simpleAnswerHi:
+          'अकेले कमरे में बैठकर `Warburton` के fallacies और `Wason` logic को सीख लेना ज़रूरी तो है (`Epistemic` और `Instrumental Rationality`), लेकिन काफ़ी नहीं है। ऐसा दो वजहों से होता है: पहली, इंसान को `Post Hoc` और `Regression Toward the Mean` जैसे भ्रमों से बचने के लिए **Randomized Control Groups** और **Replication** (`Pinker Ch. 11`) की ज़रूरत होती है। दूसरी, समाज में `Prisoner’s Dilemma` और `Expressive Rationality` (`Pinker Ch. 10`) जैसे सामूहिक जाल होते हैं, जहाँ समझदार लोग भी समूह की पहचान के लिए झूठ का साथ देते हैं। इसलिए अच्छी जांच में व्यक्तिगत तार्किक सफाई, वैज्ञानिक कंट्रोल और पारदर्शी संस्थागत नियम—तीनों का मेल ज़रूरी है।',
         examinerNote:
           'Unite **Warburton’s fallacy hygiene**, **Control/Replication methodology**, AND **Ch. 10 Expressive/Prisoner’s Dilemma rationality** cohesively.',
         sourceAnchor: 'Steven Pinker (2021), Chs. 1, 3, 10–11; Nigel Warburton (2000)',
@@ -1270,6 +1470,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Clarify the exact relationship uniting **Null (H₀) vs. Alternative (H₁) Hypotheses**, **p-values**, **Effect Size**, and **Type I (α) vs. Type II (β) errors** (`Navarro 2015`; `Field et al. 2012`).',
+        questionHi:
+          '**Null (`H₀`) बनाम Alternative (`H₁`) Hypotheses**, **p-values**, **Effect Size**, और **Type I (`α`) बनाम Type II (`β`) errors** (`Navarro 2015`; `Field et al. 2012`) के आपसी संबंध को साफ करें।',
         keyTermsToInclude: [
           'Null Hypothesis (H0) vs. Alternative (H1)',
           'Exact meaning of p = P(Data | H0)',
@@ -1284,6 +1486,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Danielle Navarro (2015, Chs. 9–11)** and **Field et al. (2012, Chs. 1–2)**, **Null Hypothesis Significance Testing (`NHST`)** disciplines empirical decision-making under uncertainty. Researchers contrast the conservative baseline **Null Hypothesis (H₀: zero true effect)** against an experimental **Alternative Hypothesis (H₁)**.\n\n**1. What p Means (`and Doesn’t Mean`):** The **p-value** computes P(Observing sample results this extreme or worse | H₀ is actually true). Whenever p < α (`conventionally 0.05`), evidence looks sufficiently unlikely under pure coincidence to reject H₀. Crucially, **p = 0.03 NEVER means "H₀ has only a 3% chance of being true!"** (`which commits the Inverse Conditional Fallacy requiring Bayesian Priors`).\n\n**2. Balancing Errors & Practical Magnitude:** Every decision risks **Type I Error (α)** (`False Positive: rejecting true H₀, like shouting a useless tea works`) or **Type II Error (β)** (`False Negative: failing to reject false H₀, like missing a lethal toxin`). Increasing unbiased sample size N sharpens **Statistical Power (1 - β)**—yet because huge samples render even microscopic useless differences statistically significant (p < 0.001), responsible inference always reports substantive **Effect Size** alongside p-values.',
+        simpleAnswerHi:
+          '`NHST` में शोधकर्ता एक शुरुआती तटस्थ स्थिति **Null Hypothesis (`H₀`: कोई असर नहीं)** की तुलना **Alternative Hypothesis (`H₁`: असली असर है)** से करते हैं। यहाँ **`p-value`** का सटीक मतलब `P(extreme data | H₀)` होता है, यानी अगर `H₀` सच हो तो इतना अजीब डेटा मिलने का कितना मौका है—ध्यान रहे इसे कभी `P(H₀ | Data)` या बड़े `Effect Size` की गारंटी नहीं मानना चाहिए। अगर हम सच `H₀` को गलती से खारिज कर दें तो **Type I Error (`α`)** होता है, और झूठे `H₀` को न पकड़ पाएं तो **Type II Error (`β`)** होता है; निष्पक्ष रूप से sample `N` बढ़ाने से `Power (1 - β)` बढ़ती है। परीक्षक साफ देखते हैं कि आपने `p` बनाम `Effect Size` और `P(H₀ | Data)` वाले भ्रम को ठीक से पकड़ा है या नहीं।',
         examinerNote:
           'Verify strict avoidance of the P(H₀ | Data) myth and clear distinction between **p** and **Effect Size**.',
         sourceAnchor: 'Danielle Navarro (2015), Chs. 9–11; Field et al. (2012), Chs. 1–2',
@@ -1296,6 +1500,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Construct an overarching synthesis of **SBC 1 (*Rationality and Statistical Understanding*)** uniting **Unit 1 (`Pinker, Warburton, Control/Replication`)** with **Unit 2 (`Paul Bloom 2023`, `Lydia Page 2024` on ChatGPT, `L. A. Paul 2014` on Transformative Experience & HBM, `Navarro/Field` Statistical Inference)**—probing both the **power and inherent limits** of Bayesian and frequentist statistical models in human life and AI.',
+        questionHi:
+          '**SBC 1 (*Rationality and Statistical Understanding*)** का एक पूरा निबंध तैयार करें जो **Unit 1 (`Pinker`, `Warburton`, `Control/Replication`)** को **Unit 2 (`Paul Bloom 2023`, `Lydia Page 2024` ChatGPT पर, `L. A. Paul 2014` Transformative Experience & HBM पर, `Navarro/Field` Statistical Inference)** से जोड़ते हुए इंसान और AI में statistical models की **ताकत और सीमाओं** की पड़ताल करे।',
         keyTermsToInclude: [
           'Normative Rationality (Bayes + Logic + Control/Replication)',
           'Type I/II Errors, Sampling Bias & HARKing (Navarro/Field)',
@@ -1313,6 +1519,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Bridging Philosophy, Psychology & Statistical Literacy:** Everyday decisions—from evaluating vaccine studies or AI outputs to navigating life-changing commitments—crash whenever abstract philosophy ignores statistics OR whenever blind number-crunching ignores human epistemology. **DU SBC 1** unites **normative reasoning (`Steven Pinker 2021`, `Nigel Warburton 2000`)**, **cognitive psychology & AI boundaries (`Paul Bloom 2023`, `Lydia Page 2024`)**, **formal statistical inference (`Navarro 2015`, `Field et al. 2012`)**, and **decision-theoretic frontiers (`L. A. Paul 2014`)** into one coherent toolkit.\n\n**2. Upgrading Bounded Intuitions Without Cynicism (`Pinker`, `Bloom`, `Warburton`):** Both **Steven Pinker (2021)** and **Paul Bloom (2023, Ch. 8)** rescue humanity from caricatures portraying minds as broken superstition-machines. Untrained minds do stumble across **Base-Rate Neglect (`Ch. 4`)**, **Linda’s Conjunction Fallacy**, and **Wason confirmation errors (`Ch. 3`)**—yet express impressive ecological accuracy the instant abstract percentages become concrete **natural frequencies (`"9 out of 59 positives"`)**. Pairing **Warburton’s** rhetorical clarity (`Charity, guarding against Straw Men and Post Hoc mistakes`) with **Randomized Control Groups** (`eliminating Placebo & Regression Toward the Mean`) and **Replication (`Ch. 11`)** transforms individual heuristics into resilient cumulative knowledge.\n\n**3. Statistical Discipline & Bias Prevention (`Navarro 2015`, `Field 2012`):** Inside empirical investigation, **Navarro** and **Field** prevent four recurring statistical illusions: *(a)* preferring **Median/IQR** over **Mean** on billionaire-skewed curves (`Ch. 5`); *(b)* guarding **probability sampling** against **Survivorship Bias (`Wald’s WWII aircraft`)** and the `"giant biased N"` hubris (`1936 Literary Digest poll`); *(c)* policing exact **p = P(Extreme Data | H₀)** definitions against the **Inverse Probability Fallacy**; and *(d)* pre-registering hypotheses to block **HARKing** while balancing **Type I (α false alarms)**, **Type II (β missed dangers)**, **Statistical Power (1-β)**, and practical **Effect Size**.\n\n**4. Two Fundamental Limits of Pure Statistical Intelligence (`Page 2024` & `L. A. Paul 2014`):** Crucially, **Unit 2** closes by checking statistical triumphalism against *two opposite limits*:\n- **Why Statistical Prediction Alone Isn’t Rational Agency (`Lydia Page 2024`):** Modern Large Language Models like **ChatGPT** ingest astronomical textual distributions—yet **fail human pragmatic rationality** (`Bloom Ch. 8`)! Lacking embodied shared **Gricean common ground**, communicative stakes, and calibrated epistemic humility (`"I don’t know"`), LLMs fabricate fluent statistically plausible nonsense whenever real truth diverges from pattern-matching!\n- **Why Population Priors Don’t Solve Transformative Choice (`L. A. Paul 2014, pp. 159–193`):** Even with rich empirical **Hierarchical Bayesian Models (`HBM`)** pooling population averages (`e.g., "78% of first-time parents feel deeply fulfilled"`), **epistemically and personally transformative choices** (`having a child, choosing a major, "becoming a vampire"`) block pre-choice imaginative simulation (`what it feels like inside`) and rewire the very preferences judging success afterwards! Trying to surrender authentic choice purely onto actuarial population spreadsheets produces rational alienation—requiring courageous **revelatory curiosity (`valuing experiential discovery itself`)**.\n\n**5. Final Verdict:** Mastering SBC 1 forms a uniquely grounded thinker: **statistically fearless against noise, base-rate illusions, and HARKing (`Pinker/Navarro/Field`)**, **rhetorically charitable (`Warburton`)**, **immune to AI autocomplete flattery (`Page`)**, and **humble enough (`Bloom/L. A. Paul`) to recognize where mathematical probabilities guide—yet never replace—conscious, value-aware human life**.',
+        simpleAnswerHi:
+          'यह `20-mark` का बड़ा उत्तर दर्शन, मनोविज्ञान और सांख्यिकी को एक सूत्र में पिरोता है: पहले दिखाएं कि `Pinker`, `Warburton` और `Bloom` (`2023 Ch. 8`) कैसे मानते हैं कि इंसान के `heuristics` सुधर सकते हैं—जैसे `natural frequencies` से `Base-Rate Neglect` और `Control/Replication` से `Post Hoc` भ्रम दूर होते हैं। फिर **Navarro (`2015`)** और **Field (`2012`)** के नियमों से समझाएं कि skewed डेटा पर `Median/IQR` क्यों बेहतर है, बड़ा `N` `Selection/Survivorship Bias` (`Wald`) क्यों नहीं मिटाता, और `HARKing`, `p = P(D|H₀)` व `Type I/II` में क्या सावधानी बरतनी है। आखिर में दो बड़ी सीमाएं उभारें: **Lydia Page (`2024`)** दिखाती हैं कि `ChatGPT` जैसे statistical AI में `Gricean` साझा समझ नहीं होती, और **L. A. Paul (`2014`)** बताती हैं कि `Transformative Experiences` में बाहरी `HBM` आंकड़े भी पहले-हाथ के अनुभव और बदलते मूल्यों की जगह नहीं ले सकते—इसलिए समझदार तर्क के लिए आंकड़ों की सटीकता के साथ दार्शनिक विनम्रता भी ज़रूरी है।',
         examinerNote:
           'Top-tier answers integrate **both quantitative exactness (`p = P(D|H0)`, Type I/II, natural frequencies, Median/IQR, Selection/Survivorship Bias)** AND **philosophical limits (`Page 2024` AI pragmatics + `L. A. Paul pp. 159–193` HBM/Transformative choice)** seamlessly.',
         sourceAnchor: 'Full SBC 1 Synthesis: Pinker (2021), Warburton (2000), Bloom (2023), Page (2024), Paul (2014), Navarro (2015), Field et al. (2012)',

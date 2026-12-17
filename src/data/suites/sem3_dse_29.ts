@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Arya Samajists and Gandhi argued that varṇa signifies ancestral calling or guṇa-karma (quality and action) without implying hierarchy of superiority and inferiority.',
           counterReply:
             'Ambedkar responds that historically and psychologically, four stratified varṇas inevitably cultivate graded pride and contempt, suppress individual agency, and structurally reproduce the caste system.',
+          simpleSummaryHi:
+            'Ambedkar इस बचाव को तोड़ते हैं कि जाति एक आर्थिक ’division of labor’ है: असली division of labor काम को इंसान की काबिलियत और पसंद के हिसाब से बाँटता है, जबकि जाति और सुधारित *chāturvarṇya* भी काम करने वालों का ऊँच-नीच वाला बंटवारा (**division of laborers**) करते हैं। जन्म या नौकरशाही से तय किया गया दर्जा व्यक्ति की क्षमता को कुचलता है, शारीरिक श्रम के प्रति घृणा पैदा करता है, और किसी भी *chāturvarṇya* में यह तय करने का कोई तरीका नहीं है कि महिला का वर्ण उसके पति के हिसाब से होगा या खुद के गुण से, और न ही अयोग्य सवर्ण को नीचे उतारने की कोई सजा है। जब आर्य समाज और गांधी इसे *guṇa-karma* से जोड़ते हैं, तो Ambedkar जवाब देते हैं कि चार श्रेणियाँ हमेशा अहंकार और तिरस्कार ही पैदा करेंगी।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Orthodox Socialists argue that once private property and class exploitation are abolished, caste ideology will automatically wither away as mere superstructure.',
           counterReply:
             'Ambedkar argues in AoC that no socialist revolution in India can even occur without first uniting workers divided by graded caste contempt—and if it somehow succeeded without social reform, caste power would reassert itself inside the new socialist state.',
+          simpleSummaryHi:
+            'Ambedkar और Rodrigues दिखाते हैं कि जाति की जड़ दो जगह है: सामाजिक ढाँचे में **endogamy** और **graded inequality**, और दिमाग में यह धार्मिक विश्वास कि **Śāstras** ही जाति को पवित्र कर्तव्य बताते हैं। सिर्फ साथ खाना खाने (*inter-dining*) से न *endogamy* टूटती है और न ही लोग धर्मग्रंथों की आज्ञा मानना छोड़ते हैं; इसलिए जाति मिटाने के लिए अंतर-जातीय विवाह (*inter-marriage*) को बढ़ावा देने के साथ-साथ *śāstras* की दैवीय अचूकता को तोड़कर *Liberty, Equality, Fraternity* वाला धर्म लाना होगा। जब रूढ़िवादी समाजवादी कहते हैं कि पूंजीवाद खत्म होते ही जाति अपने आप मिट जाएगी, तो Ambedkar *AoC* में जवाब देते हैं कि जब तक मजदूर जातिगत तिरस्कार में बंटे हैं, तब तक भारत में कोई समाजवादी क्रांति हो ही नहीं सकती।',
         },
       ],
       technicalLexicon: [
@@ -191,6 +195,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Critique of Caste (`Annihilation of Caste`)',
           literalMeaning: 'Partitioning of *persons/workers* rather than *tasks*.',
           technicalMeaning: 'Ambedkar’s diagnostic formula exposing caste not as benign economic specialization, but as **hereditary, involuntary, hierarchically graded enclosure of human beings** decoupled from natural aptitude.',
+          simpleMeaningHi:
+            '**Division of Laborers**: Ambedkar का वह तीखा सूत्र जो दिखाता है कि जाति काम का नहीं बल्कि **इंसानों का** जन्म-आधारित, मजबूरी भरा और ऊँच-नीच वाला बंटवारा है, जिसका उनकी काबिलियत से कोई लेना-देना नहीं।',
           contrastTerm: 'Division of Labor (Functional Specialization)',
           sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1, pp. 50–80',
         },
@@ -200,6 +206,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Social Theory (`BAWS` / Rodrigues 2024)',
           literalMeaning: 'Multi-tiered inequality with no uniform bottom class.',
           technicalMeaning: 'An **ascending scale of reverence and descending scale of contempt** across castes, making every intermediate caste simultaneously oppressed from above and dominant over someone below—preventing unified anti-caste solidarity.',
+          simpleMeaningHi:
+            '**Graded Inequality**: सम्मान के चढ़ते और तिरस्कार के उतरते क्रम वाली वह बहु-स्तरीय असमानता जिसमें हर बीच की जाति किसी के नीचे और किसी के ऊपर होती है, जिससे जाति-विरोधी एकजुटता नहीं बन पाती।',
           contrastTerm: 'Binary Class Inequality (Two-Pole Stratification)',
           sourceAnchor: 'Valerian Rodrigues (2024), “Caste and Untouchability,” pp. 67–105',
         },
@@ -208,6 +216,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkar–Dewey Democratic Philosophy (`AoC`)',
           literalMeaning: 'Mutual permeation and fluid exchange across social membranes.',
           technicalMeaning: 'Ambedkar’s criterion of an open, ideal society (**Fraternity / Democracy**), characterized by free, varied, and unblocked communication of ideas, experiences, and kinship (`inter-marriage`) across all groups.',
+          simpleMeaningHi:
+            '**Social Endosmosis**: एक खुले, आदर्श लोकतांत्रिक समाज (**Fraternity**) की पहचान—जहाँ बिना किसी जातिगत दीवार के विचारों, अनुभवों और शादी-ब्याह (*inter-marriage*) का मुक्त आदान-प्रदान हो।',
           contrastTerm: 'Anti-Social Spirit / Watertight Castes',
           sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1, pp. 50–80',
         },
@@ -217,6 +227,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Political Philosophy (Rodrigues 2024)',
           literalMeaning: 'Ritual untouchability / forbidden physical and civic contact.',
           technicalMeaning: 'Not a personal prejudice or simple poverty, but a **systemic, spatialized, and religiously sanctioned regime** of segregated habitation, purity–pollution stigma, denial of public commons, and vulnerability to collective boycott.',
+          simpleMeaningHi:
+            '**Untouchability as Structural Subjection**: यह सिर्फ किसी व्यक्ति की निजी सोच या गरीबी नहीं, बल्कि अलग बस्ती, शुद्धता-अशुद्धता, सार्वजनिक संसाधनों से रोक और हिंसा पर टिका एक धार्मिक-सामाजिक ढाँचा है।',
           contrastTerm: 'Individual Attitudinal Bias',
           sourceAnchor: 'Valerian Rodrigues (2024), Ambedkar’s Political Philosophy, pp. 67–105',
         },
@@ -332,6 +344,8 @@ const suite: CourseStudySuite = {
             'Neo-Vedāntic apologists claim Hinduism’s highest philosophy teaches spiritual oneness (Advaita) of all souls, making caste merely an external historical distortion.',
           counterReply:
             'Ambedkar replies that abstract metaphysical unity has never governed Hindu social law; actual lived relations remain dictated by graded inequality unless smṛti authority is explicitly repudiated.',
+          simpleSummaryHi:
+            'एक **Free Social Order** के दो नियम हैं: हर व्यक्ति को अपने आप में एक लक्ष्य (*end*) मानना, और समाज को *Liberty, Equality, और Fraternity* पर चलाना। इसके उलट **Hindu Social Order** असमानता को ही अपना मुख्य कानून मानता है (जिससे *Equality* खत्म होती है), पुश्तैनी काम थोपकर *Liberty* छीनता है, और जातिगत अलगाव से *Fraternity* को रोकता है—और फिर इसे पिछले जन्म के *karma* और *smṛti* से जायज़ ठहराता है। इसलिए मामूली सुधारों से यह लोकतंत्र नहीं बन सकता। जब नव्य-वेदांती *Advaita* की आध्यात्मिक एकता की बात करते हैं, तो Ambedkar जवाब देते हैं कि इस अमूर्त दर्शन ने कभी असली हिंदू सामाजिक कानून को नहीं बदला; ज़मीन पर हमेशा *graded inequality* ही चलती रही।',
         },
         {
           id: 'u2_a2',
@@ -351,6 +365,8 @@ const suite: CourseStudySuite = {
             'Orthodox Buddhist traditionalists object that stripping away literal rebirth (saṃsāra) and otherworldly nirvāṇa reduces Buddhism to modern secular humanism.',
           counterReply:
             'Ambedkar argues that the Buddha’s own emphasis on empirical suffering (dukkha), causal responsibility, and anti-caste compassion validates reconstructing Dhamma around this-worldly emancipation rather than metaphysical dogma.',
+          simpleSummaryHi:
+            'Ambedkar दिखाते हैं कि ईश्वर-केंद्रित पारंपरिक धर्म मोक्ष, कर्मकांड और पिछले जन्म के *karma* की बात करके दुनिया की जातिगत हिंसा को अनदेखा कर देते हैं। लेकिन समाज को पुलिस के कानून से भी गहरी एक अंदरूनी नैतिक चेतना (**Dhamma**) चाहिए, जो तर्क (**prajñā**) के साथ चले और अंधविश्वास से मुक्त हो। **Saddhamma** नैतिकता को ही सामाजिक न्याय बनाता है—*prajñā* को सक्रिय करुणा (**karuṇā**) और विश्व-बंधुत्व (**maitrī**) से जोड़कर जाति और लिंग के भेद मिटाता है। जब पारंपरिक बौद्ध पुनर्जन्म और पारलौकिक निर्वाण हटाने पर एतराज करते हैं, तो Ambedkar कहते हैं कि बुद्ध का असली ध्यान इसी दुनिया के दुख (*dukkha*) और करुणा पर था, जो इस पुनर्निर्माण को पूरी तरह सही ठहराता है।',
         },
       ],
       technicalLexicon: [
@@ -360,6 +376,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Philosophy of Religion (`BAWS Vol. 3`)',
           literalMeaning: 'The normative institutional architecture of orthodox Brahmanical society.',
           technicalMeaning: 'A religious-social order grounded in **inequality as a foundational rule**, characterized by graded *varṇa-jāti* hierarchy, hereditary fixity of occupation, and absence of Liberty, Equality, and Fraternity.',
+          simpleMeaningHi:
+            '**Hindu Social Order**: रूढ़िवादी समाज का वह ढाँचा जो **असमानता** को ही अपना बुनियादी नियम मानता है और जिसमें *varṇa-jāti* की जड़ता के कारण *Liberty, Equality, और Fraternity* के लिए कोई जगह नहीं है।',
           contrastTerm: 'Free Social Order (`Individual as End + Associated Equality`)',
           sourceAnchor: 'B. R. Ambedkar, “Hindu Social Order: Its Essential Principles,” BAWS Vol. 3, pp. 94–115',
         },
@@ -369,6 +387,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkar’s *Navayāna* Buddhism (`BAWS Vol. 11`)',
           literalMeaning: '“That which upholds” (*righteous moral order*) vs. sectarian creed.',
           technicalMeaning: 'Ambedkar opposes **Religion** (`personal, supernatural, God/soul/mokṣa-focused`) to **Dhamma** (`inherently social, rational, non-theistic morality governing human relations and ending earthly dukkha`).',
+          simpleMeaningHi:
+            '**Dhamma vs. Religion**: Ambedkar के अनुसार **Religion** निजी, पारलौकिक और ईश्वर/आत्मा/मोक्ष पर टिका होता है, जबकि **Dhamma** पूरी तरह सामाजिक, तार्किक और गैर-ईश्वरवादी नैतिकता है जो इस दुनिया के दुख मिटाती है।',
           contrastTerm: 'Theistic / Dogmatic Religion',
           sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11, pp. 281–309',
         },
@@ -378,6 +398,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkar’s *Navayāna* Buddhism (`BAWS Vol. 11`)',
           literalMeaning: '“The Good / True Dhamma” or Righteousness.',
           technicalMeaning: 'The transformative core of Buddhism fulfilling two goals: *(1)* **cleansing the mind** via *prajñā* and *śīla*, and *(2)* **making the world a kingdom of righteousness** by breaking caste, class, and gender barriers.',
+          simpleMeaningHi:
+            '**Saddhamma**: सच्चे बौद्ध *Dhamma* का वह रूप जो दो काम करता है—पहला, *prajñā* और *śīla* से मन को साफ करना; दूसरा, जाति, वर्ग और लिंग की दीवारें तोड़कर धरती पर न्याय का राज्य बनाना।',
           contrastTerm: 'Blind Ritualism & Fatalistic Karma',
           sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11, pp. 281–309',
         },
@@ -387,6 +409,8 @@ const suite: CourseStudySuite = {
           tradition: 'Buddhist Ethics & Ambedkarite Social Reconstruction',
           literalMeaning: '“Rational wisdom/understanding,” “compassion,” and “universal friendliness/fellowship.”',
           technicalMeaning: 'Ambedkar’s triad for *Saddhamma*: **prajñā** cures superstition; **karuṇā** motivates loving concern for suffering humans; **maitrī** extends active goodwill universally (`grounding constitutional Fraternity`).',
+          simpleMeaningHi:
+            '**Prajñā, Karuṇā & Maitrī**: *Saddhamma* के तीन स्तंभ—**prajñā** अंधविश्वास मिटाती है, **karuṇā** दुखी लोगों के प्रति करुणा जगाती है, और **maitrī** सबके प्रति सक्रिय बंधुत्व (*Fraternity*) फैलाती है।',
           contrastTerm: 'Avidyā (Ignorance/Superstition) & Graded Contempt',
           sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11, pp. 281–309',
         },
@@ -502,6 +526,8 @@ const suite: CourseStudySuite = {
             'Classical liberals object that constitutionalizing State Socialism curtails democratic legislative flexibility and infringes private property rights.',
           counterReply:
             'Ambedkar responds in States and Minorities that protecting the fundamental liberty and livelihood of the propertyless majority from private tyranny takes moral precedence over safeguarding landlord monopoly.',
+          simpleSummaryHi:
+            'राजनीतिक लोकतंत्र (’एक व्यक्ति, एक वोट’) तभी टिक सकता है जब समाज में बराबरी और भाईचारा (*associated living*) हो। लेकिन भारत में जातिगत बहिष्कार, छुआछूत और ज़मींदार-पूंजीपतियों का एकाधिकार दबे हुए वर्गों की रोज़ी-रोटी को नियंत्रित करता है—और जाति-विभाजित समाज में साधारण संसदीय बहुमत भी स्थायी सांप्रदायिक बहुमत बनकर भूमि-सुधार नहीं होने देगा। इसलिए संसदीय लोकतंत्र को **Constitutional State Socialism** (सामूहिक खेती और राष्ट्रीयकृत उद्योग सीधे संविधान में लिखना) और बहिष्कार-रोधी कानूनों से जोड़ना ज़रूरी है। उदारवादियों के निजी संपत्ति वाले विरोध पर Ambedkar कहते हैं कि बेरोज़गार और भूमिहीन बहुमत को निजी तानाशाही से बचाने के लिए यह बेहद ज़रूरी है।',
         },
         {
           id: 'u3_a2',
@@ -521,6 +547,8 @@ const suite: CourseStudySuite = {
             'Traditional Marxists argue that prioritizing autonomous caste mobilization splits working-class unity and weakens anti-capitalist revolution.',
           counterReply:
             'Omvedt and Ambedkar reply that working-class unity is already broken by upper-caste workers’ refusal to share dignity with Dalits; confronting caste directly is the prerequisite for real class solidarity.',
+          simpleSummaryHi:
+            'Gail Omvedt साबित करती हैं कि उदारवाद ने औपचारिक कानूनी बराबरी के नाम पर जाति को ’निजी सांस्कृतिक मामला’ मानकर छोड़ दिया, जबकि रूढ़िवादी मार्क्सवाद ने जाति को सिर्फ आर्थिक ढाँचे का ऊपरी हिस्सा (*superstructure*) मानकर यह गलत उम्मीद लगाई कि फैक्टरियों से जाति मिट जाएगी। इसके उलट **Ambedkarism** जाति और वर्ग दोनों को एक साथ मुख्य संरचना मानता है—जिसमें वैचारिक-सांस्कृतिक विद्रोह (*AoC / Buddhism*), समाजवादी आर्थिक बदलाव और स्वतंत्र दलित-बहुजन राजनीतिक एजेंसी शामिल हैं। मजदूर एकता टूटने के पारंपरिक मार्क्सवादी डर पर Omvedt और Ambedkar कहते हैं कि सवर्ण मजदूरों के जातिगत भेदभाव ने एकता पहले से ही तोड़ रखी है; जाति से लड़े बिना असली वर्ग-एकता बन ही नहीं सकती।',
         },
       ],
       technicalLexicon: [
@@ -530,6 +558,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkar–Dewey Democratic Theory (`Rodrigues 2024`)',
           literalMeaning: 'Democracy as a way of shared social life preceding political institutions.',
           technicalMeaning: 'A mode of **associated living** grounded in **Liberty, Equality, and Fraternity**, without which formal political democracy (`parliaments and ballots`) decays into majoritarian or oligarchic tyranny.',
+          simpleMeaningHi:
+            '**Social Democracy**: केवल वोट डालने या संसद चलाने से पहले का वह साझा सामाजिक जीवन (*associated living*) जो *Liberty, Equality, और Fraternity* पर टिका हो, वरना राजनीतिक लोकतंत्र टिक नहीं पाता।',
           contrastTerm: 'Merely Procedural / Electoral Democracy',
           sourceAnchor: 'Valerian Rodrigues (2024), “The Idea of Democracy,” pp. 67–105',
         },
@@ -539,6 +569,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Constitutionalism (`via George Grote` / Rodrigues 2024)',
           literalMeaning: 'Paramount ethical commitment to constitutional norms and procedures.',
           technicalMeaning: 'Civic self-restraint, peaceful coordination across deep disagreement, respect for minority rights, and institutional fidelity—vital in a caste-divided society lacking natural democratic habits.',
+          simpleMeaningHi:
+            '**Constitutional Morality**: संवैधानिक नियमों के प्रति गहरा सम्मान, आत्म-संयम, अल्पसंख्यकों के अधिकारों की रक्षा और शांतिपूर्ण तरीके से काम करना—जो जाति-बंटे समाज में बेहद ज़रूरी है।',
           contrastTerm: 'Majoritarian Populism / Arbitrary Mob Rule',
           sourceAnchor: 'Valerian Rodrigues (2024), “The Idea of Democracy,” pp. 67–105',
         },
@@ -548,6 +580,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Political Economy (`States and Minorities` 1947)',
           literalMeaning: 'State-owned key industries and collective farming entrenched in constitutional law.',
           technicalMeaning: 'Ambedkar’s Article II blueprint combining **parliamentary democracy** with state ownership of basic industry/insurance and **collective state agriculture** (`eliminating landlordism`), protected from ordinary legislative repeal.',
+          simpleMeaningHi:
+            '**Constitutional State Socialism**: Ambedkar की वह योजना जिसमें संसदीय लोकतंत्र के साथ-साथ मुख्य उद्योग, बीमा और सामूहिक खेती राज्य के पास हों और यह सीधे संविधान में दर्ज हो।',
           contrastTerm: 'Laissez-Faire Capitalism & One-Party Dictatorship',
           sourceAnchor: 'B. R. Ambedkar, “States and Minorities,” BAWS Vol. 1, pp. 392–428',
         },
@@ -557,6 +591,8 @@ const suite: CourseStudySuite = {
           tradition: 'Dalit Liberation Theory (`Gail Omvedt 1994`)',
           literalMeaning: 'Ambedkar’s systematic philosophy of Dalit-democratic emancipation.',
           technicalMeaning: 'An autonomous emancipatory framework integrating **anti-caste ideological critique, socialist economic reconstruction, Buddhist ethical humanism, and independent Dalit-Bahujan political agency**.',
+          simpleMeaningHi:
+            '**Ambedkarism**: दलित-लोकतांत्रिक मुक्ति का वह स्वतंत्र दर्शन जो जाति-विरोधी वैचारिक विद्रोह, समाजवादी अर्थव्यवस्था, बौद्ध मानववाद और स्वतंत्र दलित-बहुजन राजनीति को एक साथ जोड़ता है।',
           contrastTerm: 'Caste-Blind Marxism & Paternalistic Reformism',
           sourceAnchor: 'Gail Omvedt, “Ambedkarism: The Theory of Dalit Liberation,” Sage (1994)',
         },
@@ -672,6 +708,8 @@ const suite: CourseStudySuite = {
             'Materialist critics contend that moral idealism neglects hard economic structures and places excessive faith in normative ideals.',
           counterReply:
             'Guru responds that Ambedkar’s moral idealism is forged precisely out of embodied social suffering and directly animates his material-constitutional demands (such as State Socialism), refusing both cynical realpolitik and passive welfare paternalism.',
+          simpleSummaryHi:
+            'Gopal Guru दिखाते हैं कि क्लासिकल ब्राह्मणवादी तत्वमीमांसा ने *karma* और *guṇa* जैसी ब्रह्मांडीय श्रेणियों से सामाजिक ऊँच-नीच को स्वाभाविक बना दिया था। अगर दलित मुक्ति को सिर्फ सरकारी रियायतों या आर्थिक मदद तक सीमित रखा जाए, तो अपमान (*humiliation*) की वह बुनियादी संरचना बनी रहती है। इसलिए Ambedkar अपनी पूरी परियोजना—*Annihilation of Caste*, संवैधानिक बराबरी और *Navayāna Buddhism*—को सार्वभौमिक मानवीय गरिमा के एक उच्च नैतिक आदर्श (**Modern Moral Idealism**) पर खड़ा करते हैं। जब भौतिकवादी आलोचक इसे सिर्फ आदर्शवाद कहते हैं, तो Guru जवाब देते हैं कि यह आदर्शवाद खुद शरीर और समाज पर सहे गए अपमान से निकला है और सीधे संवैधानिक व आर्थिक माँगों को दिशा देता है।',
         },
         {
           id: 'u4_a2',
@@ -691,6 +729,8 @@ const suite: CourseStudySuite = {
             'Gandhian defenders argue that without inner moral conversion of the majority, legal rights alone trigger social backlash and fail to heal cultural alienation.',
           counterReply:
             'Nagaraj acknowledges the cultural-spiritual question—which is precisely why Ambedkar sought moral transformation through Navayāna Buddhism—while maintaining that rights and political autonomy can never be subordinated to upper-caste penance.',
+          simpleSummaryHi:
+            'D. R. Nagaraj दोनों विचारकों के बीच के बुनियादी फर्क को सामने रखते हैं: गांधी का **Self-Purification** मॉडल छुआछूत को सवर्ण हिंदुओं का आध्यात्मिक पाप मानकर उनके प्रायश्चित और सेवा पर टिकता है, जिससे दलित ’हरिजन’ बनकर सिर्फ सवर्णों की दया पर निर्भर दिखते हैं। इसके उलट Ambedkar का **Self-Respect** मॉडल इसे अधिकारों और गरिमा की संरचनात्मक लूट मानकर स्वतंत्र दलित राजनीतिक शक्ति, कानूनी अधिकार और हिंदू धर्म से बाहर निकलने (*Navayāna*) की माँग करता है। फिर भी Nagaraj यह अनोखी बात जोड़ते हैं कि इस तीखे टकराव ने दोनों को बदला—गांधी बाद में *endogamy* के खिलाफ कड़े हुए और Ambedkar ने भी *Navayāna* के ज़रिए एक नैतिक-आध्यात्मिक घर तलाशा।',
         },
       ],
       technicalLexicon: [
@@ -700,6 +740,8 @@ const suite: CourseStudySuite = {
           tradition: 'Comparative Political Theory (`Aishwary Kumar 2020`)',
           literalMeaning: 'Both “immobile stillness/standing” and “internal civil strife/faction.”',
           technicalMeaning: 'Kumar’s dual concept diagnosing caste as an unending **concealed civil war** frozen under illusory civilizational continuity—broken only by Ambedkar’s **ruptural historical time** and constitutional-ethical insurgency.',
+          simpleMeaningHi:
+            '**Stasis & Historical Rupture**: Aishwary Kumar की दोहरी अवधारणा जो जातिगत ’शांति’ को एक रुके हुए अंदरूनी गृहयुद्ध (**stasis**) के रूप में उजागर करती है, जिसे सिर्फ Ambedkar का **ruptural historical time** तोड़ता है।',
           contrastTerm: 'Cyclical Sanātana Continuity',
           sourceAnchor: 'Aishwary Kumar, “War without End, or, Ambedkar, Time and Stasis,” OUP (2020)',
         },
@@ -708,6 +750,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Dalit Political Philosophy (`Gopal Guru 2015`)',
           literalMeaning: 'Normative philosophical commitment to universal dignity and emancipation.',
           technicalMeaning: 'Gopal Guru’s characterization of Ambedkar’s **metaphysics of emancipation**: rejecting cosmic birth-determinism in favor of **normative equality, self-respect, and overcoming structural humiliation**.',
+          simpleMeaningHi:
+            '**Modern Moral Idealism**: Gopal Guru द्वारा दिया गया नाम—जहाँ Ambedkar जन्म के कर्म-निर्धारण को ठुकराकर सार्वभौमिक मानवीय गरिमा, आत्म-सम्मान और अपमान के अंत को अपना नैतिक आधार बनाते हैं।',
           contrastTerm: 'Karmic Determinism & Purely Instrumental Pragmatism',
           sourceAnchor: 'Gopal Guru (2015), Oxford Handbook of Indian Philosophy, pp. 737–749',
         },
@@ -717,6 +761,8 @@ const suite: CourseStudySuite = {
           tradition: 'Gandhian Anti-Untouchability Paradigm (`via D. R. Nagaraj 2014`)',
           literalMeaning: 'Moral cleansing and penance of the upper-caste self.',
           technicalMeaning: 'Gandhi’s framing of untouchability as a **moral sin of caste Hindus** requiring voluntary repentance and internal reform within Hinduism—critiqued by Ambedkar and Nagaraj for sidelining Dalit political agency.',
+          simpleMeaningHi:
+            '**Self-Purification**: गांधी का वह नज़रिया जो छुआछूत को सवर्ण हिंदुओं का नैतिक पाप मानकर हिंदू धर्म के अंदर प्रायश्चित और सुधार पर ज़ोर देता है—जिससे दलित राजनीतिक एजेंसी पीछे छूट जाती है।',
           contrastTerm: 'Self-Respect (`Svābhimāna`)',
           sourceAnchor: 'D. R. Nagaraj, “Self-Purification vs. Self-Respect,” The Flaming Feet (2014), pp. 21–60',
         },
@@ -726,6 +772,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Emancipatory Philosophy (`via D. R. Nagaraj 2014`)',
           literalMeaning: 'Autonomous moral dignity and refusal of degrading benevolence.',
           technicalMeaning: 'Ambedkar’s core emancipatory principle demanding **autonomous political representation, constitutional rights, and spiritual-cultural exit (`Navayāna`)** rather than upper-caste paternalism.',
+          simpleMeaningHi:
+            '**Self-Respect**: Ambedkar का वह मुक्ति सिद्धांत जो सवर्णों की दया के बजाय स्वतंत्र राजनीतिक प्रतिनिधित्व, संवैधानिक अधिकारों और सांस्कृतिक बहिर्गमन (*Navayāna*) की माँग करता है।',
           contrastTerm: 'Self-Purification (`Ātmaśuddhi` / Paternalistic Reform)',
           sourceAnchor: 'D. R. Nagaraj, “Self-Purification vs. Self-Respect,” The Flaming Feet (2014), pp. 21–60',
         },
@@ -744,17 +792,26 @@ const suite: CourseStudySuite = {
         topic: 'Division of Labor vs. Division of Laborers',
         sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1 (2020), pp. 50–80',
         stem: 'In *Annihilation of Caste* (`BAWS Vol. 1, pp. 50–80`), what is **Ambedkar’s** decisive philosophical objection to defending the caste system as an economic “division of labor”?',
+        stemHi: '*Annihilation of Caste* (`BAWS Vol. 1`) में **Ambedkar** जाति व्यवस्था को आर्थिक ’division of labor’ कहकर किए जाने वाले बचाव को किस मुख्य तर्क से खारिज करते हैं?',
         options: [
           'Caste is **not** a division of labor; it is an **unnatural “division of laborers”** into watertight, graded hereditary compartments fixed by parentage rather than natural aptitude or voluntary choice.',
           'Division of labor itself is inherently evil in every modern economy and should be replaced by universal manual subsistence.',
           'Caste successfully maximizes industrial efficiency, though it slightly reduces religious ritual purity.',
           'Caste operates purely as an ancient Vedic census classification with no influence on modern labor or occupation.',
         ],
+        optionsHi: [
+          'जाति कोई *division of labor* नहीं है; यह जन्म के आधार पर काम करने वालों को बिना उनकी काबिलियत या पसंद के ऊँच-नीच के बंद खानों में बाँटने वाला **“division of laborers”** है।',
+          'हर आधुनिक अर्थव्यवस्था में *division of labor* अपने आप में बुरा है और इसकी जगह सबको एक जैसा हाथ का काम करना चाहिए।',
+          'जाति औद्योगिक कुशलता को अधिकतम करती है, भले ही इससे धार्मिक शुद्धता थोड़ी कम होती हो।',
+          'जाति केवल एक पुरानी वैदिक जनगणना थी जिसका आधुनिक काम या पेशे से कोई संबंध नहीं है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Annihilation of Caste (`pp. 50–80`)**: Ambedkar acknowledges that civilized society needs a functional *division of labor*, but proves caste is a coercive **division of laborers**—stratified, hereditary, disconnected from individual aptitude (*natural choice*), and degrading to both worker and work.',
         teachingTakeaway:
           '**AoC Formula:** Caste ≠ Division of Labor; it is **Division of Laborers** (`hereditary + graded + involuntary`).',
+        explanationHi:
+          '*Annihilation of Caste* में Ambedkar मानते हैं कि सभ्य समाज को *division of labor* चाहिए, लेकिन जाति एक ज़बरदस्ती का **division of laborers** है जो इंसान की प्राकृतिक क्षमता और बदलाव की आज़ादी को खत्म कर देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Industrial Pastoralism Confusion',
@@ -787,17 +844,26 @@ const suite: CourseStudySuite = {
         topic: 'Valerian Rodrigues (2024): Graded Inequality & Structural Subjection',
         sourceAnchor: 'Valerian Rodrigues (2024), “Caste and Untouchability,” Ambedkar’s Political Philosophy, pp. 67–105',
         stem: 'According to **Valerian Rodrigues’s (2024)** reading of Ambedkar in *“Caste and Untouchability”*, why does **graded inequality** make the caste system uniquely resistant to unified revolt compared to binary class domination?',
+        stemHi: '**Valerian Rodrigues (2024)** के अनुसार **graded inequality** जाति व्यवस्था को दो वर्गों वाले शोषण के मुकाबले एकजुट विद्रोह से क्यों बचाए रखती है?',
         options: [
           'Because graded inequality distributes wealth equally across all castes except landlords.',
           'Because it establishes an **ascending scale of reverence and descending scale of contempt**, leaving intermediate castes unwilling to unite with Untouchables lest they lose relative superiority over rungs below them.',
           'Because graded inequality exists only in monastic literature and never shapes village spatial organization.',
           'Because every lower caste voluntarily accepts untouchability out of deep theological devotion to Advaita Vedānta.',
         ],
+        optionsHi: [
+          'क्योंकि *graded inequality* ज़मींदारों को छोड़कर बाकी सभी जातियों में संपत्ति बराबर बाँट देती है।',
+          'क्योंकि यह **सम्मान के चढ़ते और तिरस्कार के उतरते क्रम** को बनाती है, जिससे बीच की जातियाँ अपने से नीचे वाले वर्गों पर अपनी श्रेष्ठता खोने के डर से अछूतों के साथ एकजुट नहीं होतीं।',
+          'क्योंकि *graded inequality* केवल मठों के साहित्य में है और गांव के नक्शे को कभी प्रभावित नहीं करती।',
+          'क्योंकि हर निचली जाति Advaita Vedānta के प्रति गहरी भक्ति के कारण छुआछूत को खुद स्वीकार करती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Rodrigues (`2024, pp. 67–105`)**: Under **graded inequality**, almost every subordinate caste looks up with envy at superior castes while looking down with contempt on castes beneath it—preventing horizontal solidarity against the top and isolating Untouchables.',
         teachingTakeaway:
           '**Graded Inequality:** **Ascending reverence + descending contempt** divides the oppressed and stabilizes hierarchy from within.',
+        explanationHi:
+          '**Rodrigues (2024)** साफ समझाते हैं कि **graded inequality** में लगभग हर दबा हुआ समूह खुद से ऊपर वाले से ईर्ष्या करता है और नीचे वाले से घृणा—यही अंदरूनी विभाजन एकजुट क्रांति को रोकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Economic Egalitarian Distortion',
@@ -830,17 +896,26 @@ const suite: CourseStudySuite = {
         topic: 'Endogamy, Inter-Dining & Authority of the Śāstras',
         sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1 (2020), pp. 50–80',
         stem: '**Assertion (A):** In *Annihilation of Caste*, **Ambedkar** insists that promoting inter-caste dining alone will fail to annihilate caste, whereas promoting **inter-caste marriage** and **destroying the sacred authority of the Śāstras** strikes at its root.\n**Reason (R):** Caste is sustained structurally by **endogamy** and motivationally by religious piety—people observe caste not out of innate cruelty, but because the *Śāstras* teach them caste is a sacred religious duty.',
+        stemHi: '**Assertion (A):** *Annihilation of Caste* में **Ambedkar** ज़ोर देते हैं कि सिर्फ साथ खाना खाने (*inter-dining*) से जाति नहीं मिटेगी, बल्कि **inter-caste marriage** और **Śāstras की पवित्र सत्ता को खत्म करना** ही इसकी जड़ पर वार करता है।\n**Reason (R):** जाति ढाँचागत रूप से **endogamy** से और मानसिक रूप से धार्मिक श्रद्धा से टिकी है—लोग जन्मजात क्रूरता से नहीं बल्कि इसलिए जाति मानते हैं क्योंकि *Śāstras* इसे पवित्र कर्तव्य बताते हैं।',
         options: [
           '(A) is true, while (R) is false because Ambedkar blames caste solely on British colonial censuses.',
           '(A) is false because Ambedkar treated inter-caste dining as fully sufficient to abolish caste.',
           'Both (A) and (R) are true, and (R) provides Ambedkar’s exact causal explanation for (A).',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) सही है, जबकि (R) गलत है क्योंकि Ambedkar जाति के लिए सिर्फ ब्रिटिश जनगणना को दोषी मानते हैं।',
+          '(A) गलत है क्योंकि Ambedkar *inter-dining* को जाति मिटाने के लिए पूरी तरह काफी मानते थे।',
+          '(A) और (R) दोनों सही हैं, और (R), (A) का बिल्कुल सही कारण बताता है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Annihilation of Caste (`pp. 50–80`)**: Ambedkar notes inter-dining has failed to dissolve caste because **blood-fusion through inter-marriage** breaks endogamy, and more deeply, *“the enemy is not the people who observe caste, but the Śāstras which teach them this religion of caste.”* Hence **(R)** directly grounds **(A)**.',
         teachingTakeaway:
           '**AoC Root Remedy:** **Inter-marriage** breaks **endogamy**; **repudiating *śāstric* infallibility** breaks religious legitimacy.',
+        explanationHi:
+          '*AoC* में Ambedkar का प्रसिद्ध वाक्य है कि दुश्मन वे लोग नहीं हैं जो जाति मानते हैं, बल्कि वे *Śāstras* हैं जो उन्हें यह सिखाते हैं। इसलिए *endogamy* को तोड़ने के लिए अंतर-जातीय विवाह और धार्मिक वैधता तोड़ने के लिए *śāstric* सत्ता का अंत ज़रूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Colonial-Invention Reduction',
@@ -873,17 +948,26 @@ const suite: CourseStudySuite = {
         topic: 'Chāturvarṇya, Ideal Society & Deweyan Social Endosmosis',
         sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1 (2020), pp. 50–80',
         stem: 'Consider three propositions from *Annihilation of Caste* (`BAWS Vol. 1, pp. 50–80`):\n(I) **Ambedkar** endorses reforming 4,000 *jātis* back into the pristine Vedic **Chāturvarṇya** (`four varṇas based on worth rather than birth`) as a practical solution.\n(II) **Ambedkar** defines an **Ideal Society** as one that is mobile and full of channels for **“social endosmosis”**—which is **Fraternity**, another name for **Democracy**.\n(III) **Ambedkar** argues that **Chāturvarṇya** collapses on the **“Woman Question”** (`whether a woman’s varṇa follows her husband’s or her own merit`) and lacks penal sanction to demote high-born incompetents.\nWhich propositions are accurate?',
+        stemHi: '*Annihilation of Caste* से जुड़े इन तीन कथनों को जाँचिए:\n(I) **Ambedkar** एक व्यावहारिक समाधान के रूप में 4,000 *jātis* को सुधारकर वापस वैदिक **Chāturvarṇya** (जन्म के बजाय गुण पर आधारित चार वर्ण) बनाने का समर्थन करते हैं।\n(II) **Ambedkar** एक **आदर्श समाज** को ऐसा मानते हैं जो गतिशील हो और **“social endosmosis”**—यानी **Fraternity / Democracy**—से भरा हो।\n(III) **Ambedkar** तर्क देते हैं कि **Chāturvarṇya** ’महिला के दर्जे’ (*Woman Question*) पर फेल हो जाता है और इसमें अयोग्य उच्च-वर्ण वाले को नीचे उतारने की कोई सजा नहीं है।\n\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
           '(II) and (III) only',
         ],
+        optionsHi: [
+          'सिर्फ (I) और (II)',
+          'सिर्फ (I) और (III)',
+          '(I), (II), और (III)',
+          'सिर्फ (II) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**(II)** accurately states Ambedkar’s **Deweyan** ideal of **social endosmosis / Fraternity**, and **(III)** accurately states two of his sharpest refutations of **Chāturvarṇya** (`including the status of women and lack of penal demotion`). **(I)** is **false**: Ambedkar mounts a sustained critique *against* Arya Samajist *Chāturvarṇya*, calling it impracticable, vicious, and the ideological parent of *jāti*.',
         teachingTakeaway:
           '**AoC Critical Shield:** Ambedkar **rejects *Chāturvarṇya*** (`¬I`) on grounds of grading impossibility, lack of penal sanction, and the **Woman Question** (`III`), advocating **social endosmosis / Fraternity** (`II`).',
+        explanationHi:
+          '**(II)** और **(III)** बिल्कुल सही हैं। कथन **(I)** गलत है क्योंकि Ambedkar *Chāturvarṇya* को भी व्यावहारिक रूप से असंभव, तार्किक रूप से टूटा हुआ और महिलाओं के मामले में विफल मानकर पूरी तरह खारिज करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Arya Samaj / Gandhian Conflation',
@@ -916,17 +1000,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Logic of Anti-Social Spirit & Civic Failure',
         sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1 (2020), pp. 50–80; Rodrigues (2024)',
         stem: 'Reconstruct **Ambedkar’s** structural argument in *Annihilation of Caste* (`pp. 50–80`): Let `S` = “genuine social endosmosis & shared moral fellowship,” `P` = “capacity for common public spirit and civic charity,” and `C` = “caste as hereditary, endogamous graded inequality.” Which formal schema best captures Ambedkar’s thesis?',
+        stemHi: '*Annihilation of Caste* में **Ambedkar** के तर्क को औपचारिक रूप दें: मान लीजिए `S` = ’सच्चा *social endosmosis* और साझा नैतिक भाईचारा’, `P` = ’साझा सार्वजनिक भावना और नागरिक परोपकार की क्षमता’, और `C` = ’वंशानुगत *graded inequality* वाली जाति’। कौन-सा सूत्र Ambedkar के सिद्धांत को सही दिखाता है?',
         options: [
           '`(C → ¬S) ∧ (¬S → ¬P) ⊢ (C → ¬P)` — Caste structurally blocks social endosmosis, and without endosmosis, common public spirit/charity becomes impossible.',
           '`(C → S) ∧ (S → P) ⊢ (C → P)` — Caste fosters social endosmosis and strengthens national public spirit.',
           '`(¬C → ¬P)` — Only by preserving caste boundaries can public charity survive.',
           '`(C ↔ P)` — Caste consciousness and civic public spirit are logically equivalent.',
         ],
+        optionsHi: [
+          '`(C → ¬S) ∧ (¬S → ¬P) ⊢ (C → ¬P)` — जाति *social endosmosis* को रोकती है, और इसके बिना साझा सार्वजनिक भावना असंभव हो जाती है।',
+          '`(C → S) ∧ (S → P) ⊢ (C → P)` — जाति *social endosmosis* को बढ़ाती है और राष्ट्रीय भावना को मज़बूत करती है।',
+          '`(¬C → ¬P)` — केवल जातिगत सीमाओं को बचाकर ही सार्वजनिक परोपकार बच सकता है।',
+          '`(C ↔ P)` — जाति चेतना और नागरिक सार्वजनिक भावना तार्किक रूप से एक ही हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Hypothetical syllogism faithfully capturing **AoC (`pp. 50–80`)**: Caste (`C`) encloses each *jāti* in an **anti-social spirit**, blocking **social endosmosis** (`¬S`); without shared communication and fellowship (`¬S`), **public spirit, public charity, and public opinion** (`¬P`) collapse—yielding `C → ¬P`.',
         teachingTakeaway:
           '**Logical Structure (`AoC`):** `Caste (C) → ¬Endosmosis (¬S) → ¬Public Spirit (¬P)`.',
+        explanationHi:
+          'Ambedkar का तर्क साफ है: जाति (`C`) हर *jāti* को स्वार्थी और समाज-विरोधी बनाती है (`¬S`), और बिना साझा मेलजोल (`¬S`) के नागरिक समाज में कोई सार्वजनिक भावना (`¬P`) पैदा नहीं हो सकती।',
         distractorAnalysis: {
           1: {
             trapName: 'Apologetic Inversion',
@@ -961,17 +1054,26 @@ const suite: CourseStudySuite = {
         topic: 'Essential Principles of the Hindu Social Order',
         sourceAnchor: 'B. R. Ambedkar, “Hindu Social Order: Its Essential Principles,” BAWS Vol. 3 (2020), pp. 94–115',
         stem: 'In *“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3, pp. 94–115`), **Ambedkar** argues that the **Hindu Social Order** stands diametrically opposed to a **Free Social Order** because its foundational law institutionalizes:',
+        stemHi: '*“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3`) में **Ambedkar** कहते हैं कि **Hindu Social Order** एक **Free Social Order** के बिल्कुल उलट है क्योंकि इसका बुनियादी कानून किसे संस्थागत बनाता है?',
         options: [
           'Radical egalitarianism paired with excessive economic individualism.',
           '**Inequality as its core principle**—systematically negating **Equality** (`graded hierarchy`), **Liberty** (`fixity of occupation and status`), and **Fraternity** (`caste isolation`).',
           'Purely voluntary occupational guilds free from scriptural or birth restrictions.',
           'Universal monastic renunciation requiring every householder to abandon property.',
         ],
+        optionsHi: [
+          'अत्यधिक आर्थिक व्यक्तिवाद के साथ कट्टर समतावाद को।',
+          '**असमानता को अपने मुख्य सिद्धांत के रूप में**—जो व्यवस्थित ढंग से **Equality** (श्रेणीबद्ध ऊँच-नीच), **Liberty** (पेशे और दर्जे की जड़ता), और **Fraternity** (जातिगत अलगाव) को नकारता है।',
+          'शास्त्रों या जन्म की पाबंदी से आज़ाद पूरी तरह स्वैच्छिक पेशेवर संघों को।',
+          'हर गृहस्थ से संपत्ति छीनने वाले सार्वभौमिक संन्यास को।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Text-faithful **BAWS Vol. 3 (`pp. 94–115`)**: Ambedkar contrasts a **Free Social Order** (`individual as an end + associated equality`) with the **Hindu Social Order**, proving the latter omits **Equality** (`graded inequality`), **Liberty** (`hereditary fixity`), and **Fraternity** (`walls of endogamy and pollution`).',
         teachingTakeaway:
           '**Hindu Social Order (`BAWS 3`):** Negates **Equality, Liberty, and Fraternity** by enshrining **graded inequality** as cosmic law.',
+        explanationHi:
+          '**BAWS Vol. 3** में Ambedkar दिखाते हैं कि जहाँ एक *Free Social Order* व्यक्ति को लक्ष्य मानकर स्वतंत्रता, समानता और बंधुत्व देता है, वहीं *Hindu Social Order* असमानता को ही अपना मुख्य नियम बनाकर इन तीनों को खत्म कर देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Western Individualism Attribution',
@@ -1004,17 +1106,26 @@ const suite: CourseStudySuite = {
         topic: 'Dhamma vs. Religion in The Buddha and His Dhamma',
         sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11 (2020), pp. 281–309',
         stem: 'How does **Ambedkar** distinguish **Dhamma** from traditional **Religion** in *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`)?',
+        stemHi: '*The Buddha and His Dhamma* (`BAWS Vol. 11`) में **Ambedkar** **Dhamma** को पारंपरिक **Religion** से कैसे अलग करते हैं?',
         options: [
           'Religion governs public politics, whereas Dhamma is strictly private worship of a personal Creator God.',
           'Dhamma and Religion are identical terms denoting belief in an eternal soul (*ātman*) and post-mortem heaven.',
           'Traditional **Religion** is personal, supernatural, and God/salvation-centered, whereas **Dhamma is social and moral**—*“morality is Dhamma and Dhamma is morality”*—governing human relations without Creator God or soul.',
           'Dhamma rejects all moral rules in favor of amoral mystical detachment from social suffering.',
         ],
+        optionsHi: [
+          'Religion सार्वजनिक राजनीति चलाता है, जबकि Dhamma केवल एक निजी ईश्वर की पूजा है।',
+          'Dhamma और Religion एक ही हैं और दोनों अमर आत्मा (*ātman*) व स्वर्ग में विश्वास करते हैं।',
+          'पारंपरिक **Religion** निजी, पारलौकिक और ईश्वर/मोक्ष-केंद्रित है, जबकि **Dhamma सामाजिक और नैतिक है**—*’नैतिकता ही Dhamma है और Dhamma ही नैतिकता है’*—जो बिना ईश्वर या आत्मा के मानवीय रिश्तों को संवारता है।',
+          'Dhamma सामाजिक दुख से अनैतिक और रहस्यमय अलगाव के लिए सभी नैतिक नियमों को छोड़ देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **BAWS Vol. 11 (`pp. 281–309`)**: Ambedkar declares **Religion is personal (`man-to-God, ritual, mokṣa`), whereas Dhamma is social (`man-to-man`)**. Morality is not merely *part* of Dhamma; *“morality is Dhamma and Dhamma is morality,”* requiring neither God (`īśvara`), eternal *ātman*, nor ritual priesthood.',
         teachingTakeaway:
           '**Dhamma (`BAWS 11`):** **Social, non-theistic morality** (`man-to-man`), distinct from **personal supernatural Religion** (`man-to-God`).',
+        explanationHi:
+          '**BAWS Vol. 11** में Ambedkar साफ फर्क करते हैं कि *Religion* इंसान और ईश्वर के बीच का निजी मामला है, जबकि *Dhamma* इंसान और इंसान के बीच का सामाजिक व नैतिक रिश्ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Term Reversal',
@@ -1047,17 +1158,26 @@ const suite: CourseStudySuite = {
         topic: 'Saddhamma, Prajñā, Karuṇā & Social Reconstruction',
         sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11 (2020), pp. 281–309',
         stem: '**Assertion (A):** In *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`), **Ambedkar** defines **Saddhamma** not merely as individual mental calm, but as making the world a **“Kingdom of Righteousness”** by breaking down barriers between human beings.\n**Reason (R):** For Ambedkar, **Saddhamma** unites **prajñā** (*rational understanding freeing the mind from superstition*) with **karuṇā** (*compassion*) and **maitrī** (*universal fellowship*), turning *Dhamma* into an engine for abolishing caste, class, and gender oppression.',
+        stemHi: '**Assertion (A):** *The Buddha and His Dhamma* (`BAWS Vol. 11`) में **Ambedkar** **Saddhamma** को सिर्फ मन की शांति नहीं बल्कि इंसानों के बीच की दीवारें तोड़कर दुनिया को **“Kingdom of Righteousness”** बनाना मानते हैं।\n**Reason (R):** Ambedkar के लिए **Saddhamma** **prajñā** (अंधविश्वास से आज़ाद तार्किक समझ) को **karuṇā** (करुणा) और **maitrī** (विश्व-बंधुत्व) से जोड़कर *Dhamma* को जाति, वर्ग और लिंग के शोषण को मिटाने का औज़ार बनाता है।',
         options: [
           '(A) is false because Ambedkar restricted Saddhamma exclusively to silent forest meditation.',
           '(A) is true, while (R) is false because Ambedkar separated prajñā from karuṇā and rejected rational inquiry.',
           'Both (A) and (R) are false.',
           'Both (A) and (R) are true, and (R) accurately explains the ethical-philosophical mechanism behind (A).',
         ],
+        optionsHi: [
+          '(A) गलत है क्योंकि Ambedkar ने Saddhamma को केवल जंगल के मौन ध्यान तक सीमित रखा।',
+          '(A) सही है, जबकि (R) गलत है क्योंकि Ambedkar ने prajñā को karuṇā से अलग किया और तर्क को नकारा।',
+          '(A) और (R) दोनों गलत हैं।',
+          '(A) और (R) दोनों सही हैं, और (R), (A) के पीछे के नैतिक-दार्शनिक तंत्र को सही समझाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **BAWS Vol. 11 (`pp. 281–309`)**: Ambedkar specifies two criteria of **Saddhamma**—*(1)* cleansing the mind (`prajñā + śīla`) and *(2)* making the world a kingdom of righteousness by **breaking down social barriers** (`karuṇā + maitrī`). Thus **(R)** directly explains **(A)**.',
         teachingTakeaway:
           '**Saddhamma (`BAWS 11`):** **Inward mind-cleansing (`prajñā`) + Outward barrier-breaking (`karuṇā + maitrī`)** = Kingdom of Righteousness.',
+        explanationHi:
+          '**BAWS Vol. 11** में *Saddhamma* के दो लक्ष्य हैं: अंदर से मन को साफ करना (*prajñā + śīla*) और बाहर से सामाजिक दीवारें तोड़कर न्याय का राज्य बनाना (*karuṇā + maitrī*)।',
         distractorAnalysis: {
           0: {
             trapName: 'Monastic Escapism Error',
@@ -1090,17 +1210,26 @@ const suite: CourseStudySuite = {
         topic: 'Ambedkar’s Reinterpretation of Karma, Rebirth & Law vs. Dhamma',
         sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11 (2020), pp. 281–309',
         stem: 'Evaluate three propositions concerning Ambedkar’s reconstruction in *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`):\n(I) **Ambedkar** preserves the Brahmanical doctrine that present untouchability is deserved punishment for past-life **karma**, urging patience across future **rebirths**.\n(II) **Ambedkar** argues that **Dhamma** is superior to external state **Law** alone as a social bond because state law applies only to the minority who violate it, whereas **Dhamma** governs daily moral conscience from within.\n(III) **Ambedkar** replaces fatalistic past-life *karma* with **this-worldly moral causation**, holding that actions shape human character and social consequences in the present world.\nWhich propositions hold accurately?',
+        stemHi: '*The Buddha and His Dhamma* (`BAWS Vol. 11`) में Ambedkar के पुनर्निर्माण से जुड़े तीन कथनों को जाँचिए:\n(I) **Ambedkar** इस ब्राह्मणवादी सिद्धांत को बचाए रखते हैं कि आज की छुआछूत पिछले जन्म के **karma** की सज़ा है और भविष्य के **पुनर्जन्मों** का इंतज़ार करना चाहिए।\n(II) **Ambedkar** तर्क देते हैं कि एक सामाजिक बंधन के रूप में **Dhamma** बाहरी राज्य के **Law** से बेहतर है, क्योंकि कानून केवल नियम तोड़ने वाले कुछ लोगों पर चलता है जबकि **Dhamma** रोज़मर्रा की अंदरूनी अंतरात्मा को चलाता है।\n(III) **Ambedkar** भाग्यवादी पूर्वजन्म *karma* की जगह **इसी दुनिया के नैतिक कार्य-कारण** को रखते हैं, कि कर्म इसी जीवन में चरित्र और समाज को आकार देते हैं।\n\nकौन-से कथन सही हैं?',
         options: [
           '(II) and (III) only',
           '(I) and (II) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'सिर्फ (II) और (III)',
+          'सिर्फ (I) और (II)',
+          'सिर्फ (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**(II)** captures Ambedkar’s vital argument for why society still needs **Dhamma** alongside modern law (`law constrains only occasional offenders; Dhamma sustains everyday moral order`), and **(III)** captures his *Navayāna* demystification of *kamma* as this-worldly moral responsibility. **(I)** is completely false: Ambedkar fiercely condemns past-life *karma* fatalism as an ideological weapon used to justify caste misery.',
         teachingTakeaway:
           '**Navayāna Nuance (`BAWS 11`):** Rejects **past-life *karma* fatalism** (`¬I`), affirms **this-worldly moral causation** (`III`), and explains why **Dhamma excels external law** (`II`).',
+        explanationHi:
+          '**(II)** और **(III)** Ambedkar के *Navayāna* दर्शन को बिल्कुल सही दिखाते हैं। कथन **(I)** गलत है क्योंकि Ambedkar ने पूर्वजन्म के *karma* वाले भाग्यवादी सिद्धांत को शोषण का औज़ार मानकर पूरी तरह खारिज किया था।',
         distractorAnalysis: {
           1: {
             trapName: 'Brahmanical Karma Assimilation',
@@ -1133,17 +1262,26 @@ const suite: CourseStudySuite = {
         topic: 'Necessary Conditions of Saddhamma: Prajñā + Karuṇā',
         sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11 (2020), pp. 281–309',
         stem: 'Formalize **Ambedkar’s** normative criterion in *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`): Let `R` = “genuine *Saddhamma* (righteous social reconstruction),” `P` = “*prajñā* (rational freedom from superstition),” and `K` = “*karuṇā* & *maitrī* (active compassion and universal fellowship breaking caste barriers).” Which logical relation reflects Ambedkar’s synthesis?',
+        stemHi: '*The Buddha and His Dhamma* (`BAWS Vol. 11`) में **Ambedkar** के मानक सिद्धांत को सूत्र में रखें: मान लीजिए `R` = ’सच्चा *Saddhamma*’, `P` = ’*prajñā* (अंधविश्वास से मुक्त विवेक)’, और `K` = ’*karuṇā* व *maitrī* (दीवारें तोड़ने वाली करुणा और बंधुत्व)’। कौन-सा संबंध Ambedkar के मेल को सही दिखाता है?',
         options: [
           '`R ↔ (P ∨ K)` — Either superstition-free reason alone without compassion, or blind pity without reason, suffices for *Saddhamma*.',
           '`R → (P ∧ K)` — Genuine *Saddhamma* requires **both** rational clarity (*prajñā*) and boundary-breaking compassion/fellowship (*karuṇā* & *maitrī*).',
           '`R → (¬P ∧ K)` — *Saddhamma* requires abandoning critical reason (*¬P*) to preserve dogmatic faith.',
           '`P → ¬K` — Rational wisdom necessarily undermines universal compassion.',
         ],
+        optionsHi: [
+          '`R ↔ (P ∨ K)` — बिना करुणा के सिर्फ तर्क, या बिना तर्क के सिर्फ अंधी दया *Saddhamma* के लिए काफी है।',
+          '`R → (P ∧ K)` — सच्चे *Saddhamma* के लिए तार्किक स्पष्टता (*prajñā*) और दीवारें तोड़ने वाली करुणा/बंधुत्व (*karuṇā* & *maitrī*) **दोनों** ज़रूरी हैं।',
+          '`R → (¬P ∧ K)` — *Saddhamma* के लिए कट्टर आस्था बचाने हेतु तर्क को छोड़ना ज़रूरी है।',
+          '`P → ¬K` — तार्किक ज्ञान ज़रूरी तौर पर विश्व-करुणा को खत्म कर देता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact conjunctive requirement (`P ∧ K`) in **BAWS Vol. 11**: Ambedkar insists **prajñā** without **karuṇā** degenerates into cold intellectual pride (`like caste-defending sophistry`), while **karuṇā** without **prajñā** falls prey to superstition and ineffective charity. Both together anchor *Saddhamma*.',
         teachingTakeaway:
           '**Saddhamma Synthesis:** `Saddhamma (R) → (Prajñā ∧ Karuṇā/Maitrī)` — reason and compassion are jointly indispensable.',
+        explanationHi:
+          '**BAWS Vol. 11** में Ambedkar साफ कहते हैं कि *karuṇā* के बिना *prajñā* ठंडा अहंकार बन जाती है, और *prajñā* के बिना *karuṇā* अंधविश्वास में फँस जाती है—इसलिए दोनों (`P ∧ K`) एक साथ ज़रूरी हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disjunctive Reduction',
@@ -1178,17 +1316,26 @@ const suite: CourseStudySuite = {
         topic: 'Valerian Rodrigues (2024): Idea of Democracy & Associated Living',
         sourceAnchor: 'Valerian Rodrigues (2024), “The Idea of Democracy,” Ambedkar’s Political Philosophy, pp. 67–105',
         stem: 'In **Valerian Rodrigues’s (2024)** *“The Idea of Democracy”* (`pp. 67–105`), how does **Ambedkar** define democracy beyond mere electoral or parliamentary mechanics?',
+        stemHi: '**Valerian Rodrigues (2024)** के *“The Idea of Democracy”* में **Ambedkar** चुनाव और संसदीय प्रक्रिया से आगे बढ़कर लोकतंत्र को कैसे परिभाषित करते हैं?',
         options: [
           'As periodic plebiscitary rule where a simple numerical majority may override minority rights indefinitely.',
           'As a purely technical judiciary-run administration replacing civic political participation.',
           'As a **non-violent method of revolutionary social-economic change** grounded in **“a mode of associated living, of conjoint communicated experience”** (**social democracy**) and **constitutional morality**.',
           'As rule by hereditary moral elders preserving village caste customs.',
         ],
+        optionsHi: [
+          'एक ऐसे जनमत-आधारित शासन के रूप में जहाँ साधारण बहुमत अल्पसंख्यकों के अधिकारों को अनिश्चित काल तक कुचल सके।',
+          'नागरिक भागीदारी की जगह केवल न्यायपालिका द्वारा चलाए जाने वाले तकनीकी प्रशासन के रूप में।',
+          '**“साझे जीवन और आपसी संवाद वाले अनुभव के तरीके”** (**social democracy**) तथा **constitutional morality** पर टिके **सामाजिक-आर्थिक बदलाव के अहिंसक तरीके** के रूप में।',
+          'गांव के जातिगत रिवाजों को बचाने वाले वंशानुगत बुज़ुर्गों के शासन के रूप में।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Rodrigues (`2024, pp. 67–105`)**: Synthesizing Ambedkar’s famous speeches and **John Dewey’s** pragmatist formulation (`cf. Scott Stroud 2023`), democracy is *first* a **social ethos of associated living (`Fraternity`)** and a **bloodless revolutionary method**, guarded by **constitutional morality** and minority protections.',
         teachingTakeaway:
           '**Ambedkar’s Democracy (`Rodrigues 2024`):** **Social democracy (*associated living*) + bloodless social-economic revolution + constitutional morality**.',
+        explanationHi:
+          '**Rodrigues (2024)** और John Dewey के प्रभाव को दिखाते हुए Ambedkar लोकतंत्र को पहले एक सामाजिक जीवन-पद्धति (*social democracy / Fraternity*) और बिना खून-खराबे के क्रांतिकारी बदलाव का माध्यम मानते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Majoritarian Arithmetic Trap',
@@ -1221,17 +1368,26 @@ const suite: CourseStudySuite = {
         topic: 'States and Minorities (1947): Constitutional State Socialism',
         sourceAnchor: 'B. R. Ambedkar, “States and Minorities,” BAWS Vol. 1 (2020), pp. 392–428',
         stem: 'Why does **Ambedkar** propose in *“States and Minorities”* (`BAWS Vol. 1, pp. 392–428`) to **entrench State Socialism directly into the Constitution** rather than leaving economic policy to ordinary parliamentary legislation?',
+        stemHi: '*“States and Minorities”* (`BAWS Vol. 1`) में **Ambedkar** आर्थिक नीति को साधारण संसदीय कानूनों पर छोड़ने के बजाय **State Socialism को सीधे संविधान में दर्ज करने** का प्रस्ताव क्यों रखते हैं?',
         options: [
           'To abolish parliamentary elections permanently and establish a single-party Soviet dictatorship.',
           'To protect upper-caste landlords’ ancestral estates from any agrarian taxation.',
           'To ensure India relies purely on unregulated laissez-faire private enterprise.',
           'To **prevent shifting communal/conservative legislative majorities from repealing economic justice**, pairing **collective state agriculture and state-owned key industries** directly with **parliamentary democracy**.',
         ],
+        optionsHi: [
+          'संसदीय चुनावों को हमेशा के लिए खत्म करके एक-दलीय सोवियत तानाशाही बनाने के लिए।',
+          'ऊँची जाति के ज़मींदारों की पुश्तैनी ज़मीन को किसी भी कृषि कर से बचाने के लिए।',
+          'यह सुनिश्चित करने के लिए कि भारत पूरी तरह अनियंत्रित निजी उद्यम पर चले।',
+          '**ताकि बदलते सांप्रदायिक या रूढ़िवादी विधायी बहुमत आर्थिक न्याय को खत्म न कर सकें**, और **संसदीय लोकतंत्र** के साथ सीधे **सामूहिक राज्य कृषि और राष्ट्रीयकृत मुख्य उद्योग** जुड़ सकें।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **States and Minorities (`pp. 392–428`)**: Ambedkar realizes that in a caste-ridden society, ordinary parliamentary majorities cannot be trusted to dismantle landlordism or private monopoly. Writing **State Socialism** (`collective farms + state key industries/insurance`) into fundamental constitutional law safeguards **economic democracy alongside parliamentary liberty**.',
         teachingTakeaway:
           '**States & Minorities (`BAWS 1`):** **Constitutional State Socialism + Parliamentary Democracy** shields economic justice from majoritarian repeal.',
+        explanationHi:
+          '*States and Minorities* में Ambedkar समझते थे कि जाति-विभाजित समाज में साधारण विधायी बहुमत ज़मींदारी खत्म नहीं करेगा, इसलिए उन्होंने *State Socialism* को संवैधानिक सुरक्षा कवच देने की बात की।',
         distractorAnalysis: {
           0: {
             trapName: 'Totalitarian Vanguard Confusion',
@@ -1264,17 +1420,26 @@ const suite: CourseStudySuite = {
         topic: 'Gail Omvedt (1994): Ambedkarism vs. Liberalism & Orthodox Marxism',
         sourceAnchor: 'Gail Omvedt, “Ambedkarism: The Theory of Dalit Liberation,” Dalits and the Democratic Revolution (Sage, 1994)',
         stem: '**Assertion (A):** **Gail Omvedt (1994)** characterizes **Ambedkarism** as an autonomous theory of liberation distinct from both colonial/bourgeois liberalism and orthodox Indian Marxism.\n**Reason (R):** While liberalism ignored graded caste domination behind formal legalism and orthodox Marxism reduced caste to passive superstructure, **Ambedkarism** fused **anti-caste cultural-ideological revolution** with **socialist economic transformation** and **independent Dalit-Bahujan political agency**.',
+        stemHi: '**Assertion (A):** **Gail Omvedt (1994)** **Ambedkarism** को औपनिवेशिक/बुर्जुआ उदारवाद और रूढ़िवादी भारतीय मार्क्सवाद दोनों से अलग मुक्ति का एक स्वतंत्र सिद्धांत मानती हैं।\n**Reason (R):** जहाँ उदारवाद ने औपचारिक कानून के पीछे जातिगत वर्चस्व को अनदेखा किया और रूढ़िवादी मार्क्सवाद ने जाति को सिर्फ ऊपरी ढाँचा माना, वहीं **Ambedkarism** ने **जाति-विरोधी सांस्कृतिक-वैचारिक क्रांति** को **समाजवादी आर्थिक बदलाव** और **स्वतंत्र दलित-बहुजन राजनीतिक एजेंसी** से जोड़ा।',
         options: [
           'Both (A) and (R) are true, and (R) provides the exact theoretical basis for (A).',
           '(A) is true, while (R) is false because Omvedt portrays Ambedkar as an orthodox Marxist.',
           '(A) is false because Omvedt views Ambedkarism as a purely cultural-religious sect with no economic critique.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R), (A) का बिल्कुल सही सैद्धांतिक आधार देता है।',
+          '(A) सही है, जबकि (R) गलत है क्योंकि Omvedt Ambedkar को एक रूढ़िवादी मार्क्सवादी बताती हैं।',
+          '(A) गलत है क्योंकि Omvedt Ambedkarism को बिना किसी आर्थिक आलोचना वाला सिर्फ एक सांस्कृतिक पंथ मानती हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Gail Omvedt (`1994`)**: Omvedt demonstrates that **Ambedkarism** neither swallows liberal blindness to caste-power nor accepts Marxist reduction of caste to secondary superstructure—integrating cultural-ideological critique (*Annihilation of Caste / Buddhism*), economic radicalism (*States and Minorities*), and autonomous political mobilization.',
         teachingTakeaway:
           '**Omvedt (1994):** **Ambedkarism** = autonomous **caste + class + cultural-democratic praxis** beyond liberalism & orthodox Marxism.',
+        explanationHi:
+          '**Gail Omvedt (1994)** दिखाती हैं कि Ambedkarism न तो उदारवाद की तरह जाति से आँखें मूँदता है और न ही मार्क्सवाद की तरह जाति को कमतर आँकता है, बल्कि यह जाति + वर्ग + लोकतांत्रिक मुक्ति का मौलिक सिद्धांत है।',
         distractorAnalysis: {
           1: {
             trapName: 'Marxist Assimilation Trap',
@@ -1307,17 +1472,26 @@ const suite: CourseStudySuite = {
         topic: 'Social Boycott, Constitutional Morality & Minorities',
         sourceAnchor: 'B. R. Ambedkar, “States and Minorities” (pp. 392–428); Valerian Rodrigues (2024, pp. 67–105)',
         stem: 'Consider three claims across **Unit 3**:\n(I) In *States and Minorities*, **Ambedkar** proposes making **social boycott** of minorities/Scheduled Castes a **cognizable constitutional offense** because dominant-caste economic and social ostracism nullifies formal citizenship.\n(II) **Ambedkar** borrows the concept of **Constitutional Morality** (`paramount reverence for constitutional forms`) from Greek historian **George Grote**, arguing that in India democracy is still “only a top-dressing on an Indian soil, which is essentially undemocratic.”\n(III) In *States and Minorities*, **Ambedkar** argues that Scheduled Castes enjoy complete territorial concentration like European national minorities and therefore need no special political safeguards.\nWhich claims are accurate?',
+        stemHi: '**Unit 3** के इन तीन दावों को जाँचिए:\n(I) *States and Minorities* में **Ambedkar** अल्पसंख्यकों/Scheduled Castes के **सामाजिक बहिष्कार (social boycott)** को एक संज्ञेय संवैधानिक अपराध बनाने का प्रस्ताव रखते हैं, क्योंकि दबंग जातियों का आर्थिक-सामाजिक बहिष्कार नागरिकता को बेकार कर देता है।\n(II) **Ambedkar** यूनानी इतिहासकार **George Grote** से **Constitutional Morality** की अवधारणा लेते हैं, और कहते हैं कि भारत में लोकतंत्र अभी भी ’मूलतः अलोकतांत्रिक भारतीय ज़मीन पर सिर्फ एक ऊपरी परत’ है।\n(III) *States and Minorities* में **Ambedkar** कहते हैं कि Scheduled Castes के पास यूरोपीय राष्ट्रीय अल्पसंख्यकों की तरह पूरी भौगोलिक एकाग्रता है, इसलिए उन्हें किसी खास राजनीतिक सुरक्षा की ज़रूरत नहीं है।\n\nकौन-से दावे सही हैं?',
         options: [
           '(I) and (III) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'सिर्फ (I) और (III)',
+          'सिर्फ (I) और (II)',
+          'सिर्फ (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**(I)** accurately reflects Ambedkar’s explicit anti-boycott provisions in *States and Minorities* (`BAWS Vol. 1, pp. 392–428`), and **(II)** accurately cites his famous Constituent Assembly / *Idea of Democracy* invocation of **George Grote** (`Rodrigues 2024`). **(III)** is false: Ambedkar stresses Scheduled Castes are **geographically dispersed across every village (`not territorially concentrated`)**, making them uniquely vulnerable to boycott and requiring robust political safeguards.',
         teachingTakeaway:
           '**Unit 3 Precision:** **Anti-boycott law** (`I`) + **Grote’s Constitutional Morality** (`II`) are crucial precisely because SCs are **dispersed, non-territorial minorities** (`¬III`).',
+        explanationHi:
+          '**(I)** (बहिष्कार-रोधी कानून) और **(II)** (George Grote की *Constitutional Morality*) बिल्कुल सही हैं। **(III)** गलत है क्योंकि SCs देश भर में बिखरे हुए अल्पसंख्यक हैं, जिस वजह से उन्हें खास सुरक्षाओं की ज़रूरत पड़ती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Territorial-Minority Misreading',
@@ -1350,17 +1524,26 @@ const suite: CourseStudySuite = {
         topic: 'Ambedkar’s Critique of Laissez-Faire Liberty',
         sourceAnchor: 'B. R. Ambedkar, “States and Minorities,” BAWS Vol. 1 (2020), pp. 392–428',
         stem: 'In *“States and Minorities”* (`BAWS Vol. 1, pp. 392–428`), how does **Ambedkar** critique classical **laissez-faire** liberal rights (`“freedom of contract”`) from the standpoint of the unemployed and landless worker?',
+        stemHi: '*“States and Minorities”* (`BAWS Vol. 1`) में **Ambedkar** एक बेरोज़गार और भूमिहीन मज़दूर के नज़रिए से क्लासिकल **laissez-faire** उदारवादी अधिकारों (`“freedom of contract”`) की आलोचना कैसे करते हैं?',
         options: [
           'He argues private capitalists always pay fair wages voluntarily once state regulations are removed.',
           'He insists fundamental rights should protect only property owners’ freedom against state taxation.',
           'He observes that under economic inequality, **“liberty” without economic security** simply means the freedom of employers to dictate harsh terms while workers must **surrender basic rights merely to avoid starvation**.',
           'He concludes that constitutional fundamental rights are useless and should be deleted entirely.',
         ],
+        optionsHi: [
+          'वे कहते हैं कि सरकारी नियम हटाते ही निजी पूंजीपति हमेशा अपनी मर्ज़ी से सही मज़दूरी देते हैं।',
+          'वे ज़ोर देते हैं कि मौलिक अधिकार केवल संपत्ति मालिकों की आज़ादी को टैक्स से बचाने के लिए होने चाहिए।',
+          'वे दिखाते हैं कि आर्थिक असमानता में **बिना आर्थिक सुरक्षा के ’आज़ादी’** का मतलब सिर्फ मालिकों द्वारा कड़े नियम थोपने की आज़ादी है, जबकि मज़दूरों को **भूख से बचने के लिए अपने बुनियादी अधिकार छोड़ने पड़ते हैं**।',
+          'वे निष्कर्ष निकालते हैं कि संवैधानिक मौलिक अधिकार बेकार हैं और उन्हें पूरी तरह हटा देना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **States and Minorities (`pp. 392–428`)**: Asking *“To whom and for whom is this liberty?”*, Ambedkar exposes how unregulated private property turns formal liberty into **dictatorship of the employer/landlord**—hence genuine liberty requires **Constitutional State Socialism** securing livelihood.',
         teachingTakeaway:
           '**“To Whom Is This Liberty?” (`BAWS 1`):** Formal freedom without economic security = **private tyranny over the propertyless**.',
+        explanationHi:
+          '*States and Minorities* में Ambedkar पूछते हैं—’यह आज़ादी किसके लिए और किसके खिलाफ है?’—और दिखाते हैं कि आर्थिक सुरक्षा के बिना औपचारिक स्वतंत्रता केवल मालिकों और ज़मींदारों की निजी तानाशाही बन जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Free-Market Optimism',
@@ -1395,17 +1578,26 @@ const suite: CourseStudySuite = {
         topic: 'D. R. Nagaraj (2014): Self-Purification vs. Self-Respect',
         sourceAnchor: 'D. R. Nagaraj, “Self-Purification vs. Self-Respect,” The Flaming Feet (2014), pp. 21–60',
         stem: 'In **D. R. Nagaraj’s (2014)** *“Self-Purification vs. Self-Respect”* (`The Flaming Feet, pp. 21–60`), what is the fundamental philosophical divergence between **Gandhi’s** and **Ambedkar’s** approaches to untouchability?',
+        stemHi: '**D. R. Nagaraj (2014)** के *“Self-Purification vs. Self-Respect”* में छुआछूत को लेकर **Gandhi** और **Ambedkar** के तरीकों के बीच बुनियादी दार्शनिक अंतर क्या है?',
         options: [
           'Gandhi demanded immediate abolition of Hinduism, whereas Ambedkar defended *varṇāśrama* dharma.',
           'Both thinkers agreed identically that untouchables should depend solely on upper-caste charity.',
           'Ambedkar rejected all constitutional law, whereas Gandhi demanded separate electorates for Dalits.',
           'Gandhi framed untouchability as a **moral sin of upper-caste Hindus requiring *Self-Purification* (*ātmaśuddhi*) within Hinduism**, whereas Ambedkar framed it as a **structural denial of rights requiring Dalit *Self-Respect* (*svābhimāna*), political autonomy, and exit from Hinduism**.',
         ],
+        optionsHi: [
+          'Gandhi ने हिंदू धर्म को तुरंत खत्म करने की माँग की, जबकि Ambedkar ने *varṇāśrama* धर्म का बचाव किया।',
+          'दोनों इस बात पर पूरी तरह सहमत थे कि अछूतों को केवल सवर्णों की दया पर निर्भर रहना चाहिए।',
+          'Ambedkar ने सभी संवैधानिक कानूनों को ठुकराया, जबकि Gandhi ने दलितों के लिए अलग निर्वाचन क्षेत्रों की माँग की।',
+          'Gandhi ने छुआछूत को **हिंदू धर्म के अंदर सवर्णों के आत्म-शुद्धिकरण (*Self-Purification*) की ज़रूरत वाला नैतिक पाप** माना, जबकि Ambedkar ने इसे **दलित आत्म-सम्मान (*Self-Respect*), राजनीतिक स्वायत्तता और हिंदू धर्म से बाहर निकलने की ज़रूरत वाला अधिकारों का ढाँचागत हनन** माना।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **D. R. Nagaraj (`2014, pp. 21–60`)**: Nagaraj’s classic essay contrasts **Gandhian *Self-Purification*** (`centering savarṇa penance, temple reform, and “Harijan” patronage`) with **Ambedkarite *Self-Respect*** (`centering autonomous Dalit agency, political rights, and spiritual-religious exit`), exposing the crisis of agency built into Gandhian reform.',
         teachingTakeaway:
           '**Nagaraj (2014):** Gandhi = ***Self-Purification*** (*savarṇa* penance inside Hinduism); Ambedkar = ***Self-Respect*** (Dalit rights, autonomy, exit).',
+        explanationHi:
+          '**Nagaraj (2014)** इस टकराव को बहुत साफ रखते हैं: गांधी का **Self-Purification** सवर्ण पश्चाताप और ’हरिजन’ संरक्षण पर टिका था, जबकि Ambedkar का **Self-Respect** दलितों के अपने अधिकारों, स्वायत्तता और धर्म-परिवर्तन (*Navayāna*) पर।',
         distractorAnalysis: {
           0: {
             trapName: 'Total Role Reversal',
@@ -1438,17 +1630,26 @@ const suite: CourseStudySuite = {
         topic: 'Gopal Guru (2015): Modern Moral Idealism',
         sourceAnchor: 'Gopal Guru (2015), “Bhimrao Ramji’s Modern Moral Idealism: A Metaphysics of Emancipation,” pp. 737–749',
         stem: 'What does **Gopal Guru (2015)** mean by calling Ambedkar’s philosophy a **“Modern Moral Idealism: A Metaphysics of Emancipation”** (`Oxford Handbook of Indian Philosophy, pp. 737–749`)?',
+        stemHi: '**Gopal Guru (2015)** द्वारा Ambedkar के दर्शन को **“Modern Moral Idealism: A Metaphysics of Emancipation”** कहने का क्या मतलब है?',
         options: [
           'Ambedkar rejects Brahmanical metaphysics of innate karmic hierarchy to establish a **normative horizon of universal human dignity, anti-humiliation, and egalitarian emancipation** driving constitutionalism and *Navayāna* Buddhism.',
           'Ambedkar adopts Advaita Vedānta’s claim that the physical world is an illusion (*māyā*) and caste oppression is unreal.',
           'Ambedkar argues human beings have no moral duties and should pursue purely cynical material self-interest.',
           'Ambedkar confines Dalit politics strictly to short-term electoral bargaining without moral principles.',
         ],
+        optionsHi: [
+          'Ambedkar जन्म-आधारित कर्म की ब्राह्मणवादी तत्वमीमांसा को ठुकराकर **सार्वभौमिक मानवीय गरिमा, अपमान-विरोध और समतामूलक मुक्ति का एक मानक क्षितिज** स्थापित करते हैं, जो संविधानवाद और *Navayāna* बौद्ध धर्म को चलाता है।',
+          'Ambedkar Advaita Vedānta के इस दावे को मानते हैं कि भौतिक संसार एक *māyā* है और जातिगत शोषण अवास्तविक है।',
+          'Ambedkar तर्क देते हैं कि इंसानों का कोई नैतिक कर्तव्य नहीं है और उन्हें सिर्फ स्वार्थी भौतिक लाभ देखना चाहिए।',
+          'Ambedkar दलित राजनीति को बिना नैतिक सिद्धांतों के केवल अल्पकालिक चुनावी सौदेबाजी तक सीमित रखते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Gopal Guru (`2015, pp. 737–749`)**: **Moral Idealism** in Guru’s essay denotes Ambedkar’s refusal to surrender normative ideals (`dignity, equality, emancipation`) to empirical caste power or fatalistic metaphysics—forging a **counter-metaphysics of emancipation** out of the lived experience of humiliation.',
         teachingTakeaway:
           '**Gopal Guru (2015):** **Modern Moral Idealism** = **normative metaphysics of dignity & emancipation** opposing karmic hierarchy and cynical pragmatism.',
+        explanationHi:
+          '**Gopal Guru (2015)** के अनुसार यहाँ *Moral Idealism* का मतलब भौतिक दुनिया को नकारना नहीं, बल्कि सहे गए अपमान के खिलाफ मानवीय गरिमा और बराबरी के उच्च नैतिक आदर्शों को दार्शनिक केंद्र में रखना है।',
         distractorAnalysis: {
           1: {
             trapName: 'Epistemological Idealism Confusion',
@@ -1481,17 +1682,26 @@ const suite: CourseStudySuite = {
         topic: 'Aishwary Kumar (2020): War without End, Time and Stasis',
         sourceAnchor: 'Aishwary Kumar (2020), “War without End, or, Ambedkar, Time and Stasis,” OUP',
         stem: '**Assertion (A):** In *“War without End, or, Ambedkar, Time and Stasis”* (`2020`), **Aishwary Kumar** argues that Ambedkar exposes the apparent civilizational peace of caste society as an ongoing, concealed **civil war (*stasis*)**.\n**Reason (R):** Rather than accepting cyclical *sanātana* stillness or waiting indefinitely for upper-caste moral gradualism, Ambedkar mobilizes **ruptural historical time, force of reason, and constitutional-ethical insurgency** (`maitrī` against `hiṃsā`) to break *stasis*.',
+        stemHi: '**Assertion (A):** *“War without End, or, Ambedkar, Time and Stasis”* (`2020`) में **Aishwary Kumar** कहते हैं कि Ambedkar जाति समाज की दिखने वाली शांति को एक लगातार चलते हुए छिपे **गृहयुद्ध (*stasis*)** के रूप में उजागर करते हैं।\n**Reason (R):** चक्रीय *sanātana* ठहराव को मानने या सवर्णों के धीमे नैतिक सुधार का इंतज़ार करने के बजाय, Ambedkar *stasis* को तोड़ने के लिए **विखंडनकारी ऐतिहासिक समय (ruptural historical time), तर्क की शक्ति और संवैधानिक-नैतिक विद्रोह** (`maitrī` बनाम `hiṃsā`) को सक्रिय करते हैं।',
         options: [
           '(A) is true, while (R) is false because Kumar claims Ambedkar endorsed timeless cyclical stasis.',
           'Both (A) and (R) are true, and (R) synthesizes Kumar’s philosophical reading of Ambedkar’s radical temporality.',
           '(A) is false because Kumar argues caste society exhibited genuine peaceful harmony until modern politics arrived.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) सही है, जबकि (R) गलत है क्योंकि Kumar कहते हैं कि Ambedkar ने चक्रीय ठहराव का समर्थन किया।',
+          '(A) और (R) दोनों सही हैं, और (R) Ambedkar की क्रांतिकारी समय-चेतना पर Kumar के दार्शनिक विश्लेषण को जोड़ता है।',
+          '(A) गलत है क्योंकि Kumar कहते हैं कि आधुनिक राजनीति से पहले जाति समाज में सच्चा शांतिपूर्ण सद्भाव था।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Aishwary Kumar (`2020`)**: Kumar demonstrates how Ambedkar diagnoses caste not as settled order, but as **unending structural hostility (*war without end / stasis*)**, confronting cyclical Hindu stillness with **ruptural temporality**, political urgency, and transformative constitutional-Buddhist force.',
         teachingTakeaway:
           '**Aishwary Kumar (2020):** Caste harmony = masked **stasis / war without end**; Ambedkar deploys **ruptural time & counter-force** to break cyclical stagnation.',
+        explanationHi:
+          '**Aishwary Kumar (2020)** दिखाते हैं कि जाति व्यवस्था कोई शांत व्यवस्था नहीं बल्कि एक जमा हुआ युद्ध (*stasis*) है, जिसे Ambedkar समय की पुरानी चक्रीय धारा को तोड़कर (*ruptural time*) चुनौती देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Stasis Endorsement Inversion',
@@ -1524,17 +1734,26 @@ const suite: CourseStudySuite = {
         topic: 'Nagaraj’s Dialectical Assessment of Gandhi & Ambedkar',
         sourceAnchor: 'D. R. Nagaraj, “Self-Purification vs. Self-Respect,” The Flaming Feet (2014), pp. 21–60',
         stem: 'Evaluate three nuanced propositions from **D. R. Nagaraj’s (2014)** *“Self-Purification vs. Self-Respect”* (`pp. 21–60`):\n(I) **Nagaraj** argues that Gandhi’s *Self-Purification* paradigm risked reducing Dalits (*“Harijans”*) to passive wards of upper-caste guilt while shielding *varṇa* hierarchy.\n(II) **Nagaraj** contends that Ambedkar and Gandhi remained completely hermetically sealed from one another, exerting zero intellectual or moral influence across their debate.\n(III) **Nagaraj** suggests their fierce collision triggered **mutual transformation**: pushing Gandhi later in life toward stronger rejection of caste endogamy, while deepening Ambedkar’s lifelong quest for an emancipatory spiritual-cultural home (**Navayāna Buddhism**).\nWhich propositions accurately reflect Nagaraj?',
+        stemHi: '**D. R. Nagaraj (2014)** के *“Self-Purification vs. Self-Respect”* से जुड़े इन तीन बारीक कथनों को जाँचिए:\n(I) **Nagaraj** कहते हैं कि गांधी के *Self-Purification* मॉडल में *varṇa* श्रेणी को बचाते हुए दलितों (’हरिजनों’) को सवर्णों के अपराधबोध का निष्क्रिय पात्र बनाने का खतरा था।\n(II) **Nagaraj** मानते हैं कि Ambedkar और Gandhi एक-दूसरे से पूरी तरह कटे रहे और उनकी बहस का आपस में कोई वैचारिक या नैतिक असर नहीं पड़ा।\n(III) **Nagaraj** सुझाते हैं कि उनके तीखे टकराव से **आपसी बदलाव (mutual transformation)** हुआ: गांधी बाद में *caste endogamy* के खिलाफ अधिक कड़े हुए, जबकि Ambedkar की एक आध्यात्मिक-सांस्कृतिक घर (**Navayāna Buddhism**) की खोज और गहरी हुई।\n\nकौन-से कथन Nagaraj को सही दिखाते हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'सिर्फ (I) और (II)',
+          'सिर्फ (II) और (III)',
+          'सिर्फ (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**(I)** captures Nagaraj’s unsparing critique of Gandhian paternalism (`Self-Purification` sidelining Dalit agency), and **(III)** captures Nagaraj’s signature hermeneutic insight into **dialectical mutual transformation** across their confrontation. **(II)** is false—it directly contradicts Nagaraj’s central thesis of dynamic cross-pollination amidst fundamental opposition.',
         teachingTakeaway:
           '**Nagaraj’s Nuance (`2014`):** Opposed in **agency (`I`)**, yet **dialectically transformative** (`III`: Gandhi’s late shift on caste; Ambedkar’s *Navayāna* turn).',
+        explanationHi:
+          '**(I)** (गांधीवादी पितृसत्ता की आलोचना) और **(III)** (दोनों के बीच *dialectical mutual transformation*) Nagaraj की सबसे प्रसिद्ध अंतर्दृष्टियाँ हैं। कथन **(II)** बिल्कुल उल्टा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Polarized Isolation Fallacy',
@@ -1567,17 +1786,26 @@ const suite: CourseStudySuite = {
         topic: 'Synthesizing Unit 4: Kumar, Guru & Nagaraj on Ambedkar’s Legacy',
         sourceAnchor: 'Kumar (2020); Guru (2015); Nagaraj (2014)',
         stem: 'Which synthesis best connects **Aishwary Kumar (2020)**, **Gopal Guru (2015)**, and **D. R. Nagaraj (2014)** in **Unit 4**?',
+        stemHi: '**Unit 4** में **Aishwary Kumar (2020)**, **Gopal Guru (2015)**, और **D. R. Nagaraj (2014)** को कौन-सा संश्लेषण सबसे बेहतर जोड़ता है?',
         options: [
           'All three interpret Ambedkar strictly as a loyal disciple of British colonial utilitarianism with no critique of modernity or religion.',
           'All three conclude that Ambedkar’s thought became obsolete after India’s 1950 Constitution was enacted.',
           'All three treat caste as a minor economic accident curable purely by free-market industrialization.',
           'Together they reveal Ambedkar as a foundational theorist who **disrupted civilizational *stasis* (`Kumar`)**, forged a **normative *metaphysics of emancipation* (`Guru`)**, and **shifted anti-caste ethics from upper-caste *self-purification* to autonomous Dalit *self-respect* (`Nagaraj`)**.',
         ],
+        optionsHi: [
+          'तीनों Ambedkar को केवल ब्रिटिश औपनिवेशिक उपयोगितावाद का एक वफादार शिष्य मानते हैं।',
+          'तीनों निष्कर्ष निकालते हैं कि 1950 के संविधान के बाद Ambedkar के विचार पुराने पड़ गए।',
+          'तीनों जाति को सिर्फ बाज़ारू औद्योगीकरण से ठीक होने वाली एक मामूली आर्थिक दुर्घटना मानते हैं।',
+          'तीनों मिलकर Ambedkar को एक ऐसे मौलिक विचारक के रूप में दिखाते हैं जिन्होंने **सभ्यतागत *stasis* को तोड़ा (`Kumar`)**, **मुक्ति की एक मानक तत्वमीमांसा गढ़ी (`Guru`)**, और **जाति-विरोधी नैतिकता को सवर्ण *self-purification* से हटाकर स्वतंत्र दलित *self-respect* पर खड़ा किया (`Nagaraj`)**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Synthesizes Unit 4’s three prescribed contemporary interpreters cleanly: **Kumar (2020)** theorizes temporality and rupture against *stasis*; **Guru (2015)** reconstructs Ambedkar’s *modern moral idealism* against humiliation; and **Nagaraj (2014)** frames the *Self-Purification vs. Self-Respect* dialectic on political-spiritual agency.',
         teachingTakeaway:
           '**Unit 4 Triad:** **Kumar** (`Time vs. Stasis`) + **Guru** (`Moral Idealism / Dignity`) + **Nagaraj** (`Self-Purification vs. Self-Respect`).',
+        explanationHi:
+          'Option **D** (index 3) Unit 4 के तीनों समकालीन व्याख्याकारों—**Kumar** (समय बनाम *stasis*), **Guru** (नैतिक आदर्शवाद व गरिमा), और **Nagaraj** (*Self-Purification* बनाम *Self-Respect*)—को बिल्कुल सटीक जोड़ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Colonial-Derivative Caricature',
@@ -1611,6 +1839,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Core Concepts in Caste, Untouchability & Annihilation',
         instruction: 'Match each Ambedkarite concept (`Column A`) with its exact philosophical characterization (`Column B`).',
+        instructionHi:
+          'हर Ambedkarite अवधारणा (`Column A`) को उसके सही दार्शनिक विवरण (`Column B`) से मिलाइए।',
         columnAHeader: 'Concept / Diagnosis',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1619,24 +1849,32 @@ const suite: CourseStudySuite = {
             left: 'Division of Laborers (`Annihilation of Caste`)',
             right: 'Hereditary, involuntary enclosure of workers by parentage, graded one above another and detached from aptitude.',
             rationale: 'Exposes why caste cannot be defended as benign economic specialization (`BAWS Vol. 1, pp. 50–80`).',
+            rationaleHi:
+              '**Division of Laborers (`AoC`)** काम के बजाय जन्म के आधार पर मज़दूरों को बिना काबिलियत के ऊँच-नीच में बंद करने की व्यवस्था है।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Graded Inequality (`Rodrigues 2024`)',
             right: 'Ascending scale of reverence and descending scale of contempt that blocks solidarity among subordinated castes.',
             rationale: 'Explains caste’s internal self-stabilizing mechanism (`Rodrigues 2024, pp. 67–105`).',
+            rationaleHi:
+              '**Graded Inequality (`Rodrigues 2024`)** सम्मान के चढ़ते और तिरस्कार के उतरते क्रम से दबे वर्गों की एकजुटता रोकती है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Endogamy & Śāstric Sanctity',
             right: 'Twin structural and ideological pillars sustaining caste (`requiring inter-marriage and repudiation of scriptural infallibility`).',
             rationale: 'Shows why inter-dining alone fails while *śāstras* and endogamy remain intact.',
+            rationaleHi:
+              '**Endogamy & Śāstric Sanctity** जाति को टिकाने वाले वे दो स्तंभ हैं जिन्हें तोड़ने के लिए अंतर-जातीय विवाह और ग्रंथों की अचूकता नकारना ज़रूरी है।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Social Endosmosis (`Fraternity`)',
             right: 'Free, mobile communication of ideas, habits, and fellowship across groups—defining an Ideal Democratic Society.',
             rationale: 'Borrowed from Dewey and linked directly to Liberty, Equality, and Fraternity in *AoC*.',
+            rationaleHi:
+              '**Social Endosmosis (`Fraternity`)** समूहों के बीच विचारों और मेलजोल का मुक्त बहाव है जो एक आदर्श लोकतांत्रिक समाज बनाता है।',
           },
         ],
       },
@@ -1646,6 +1884,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Hindu Social Order vs. Saddhamma',
         instruction: 'Match each category from *BAWS Vol. 3* and *BAWS Vol. 11* (`Column A`) with its exact definition (`Column B`).',
+        instructionHi:
+          '*BAWS Vol. 3* और *BAWS Vol. 11* की हर श्रेणी (`Column A`) को उसकी सही परिभाषा (`Column B`) से मिलाइए।',
         columnAHeader: 'Term / Principle',
         columnBHeader: 'Ambedkarite Definition',
         pairs: [
@@ -1654,24 +1894,32 @@ const suite: CourseStudySuite = {
             left: 'Hindu Social Order (`BAWS Vol. 3`)',
             right: 'Social order founded on inequality as normative rule—negating Equality, Liberty, and Fraternity.',
             rationale: 'Contrasts with a Free Social Order treating the individual as an end (`pp. 94–115`).',
+            rationaleHi:
+              '**Hindu Social Order (`BAWS Vol. 3`)** असमानता को मुख्य नियम मानकर *Equality, Liberty, और Fraternity* को नकारता है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Religion (`vs. Dhamma`)',
             right: 'Personal, supernatural, God/soul/mokṣa-focused creed distinct from horizontal social ethics.',
             rationale: 'Ambedkar contrasts vertical man-to-God Religion with social man-to-man Dhamma (`BAWS Vol. 11`).',
+            rationaleHi:
+              '**Religion (`vs. Dhamma`)** सामाजिक नैतिकता से अलग निजी, पारलौकिक और ईश्वर/आत्मा/मोक्ष-केंद्रित मत है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Saddhamma (`BAWS Vol. 11`)',
             right: 'True Dhamma cleansing the mind via prajñā and building a kingdom of righteousness by breaking caste/gender barriers.',
             rationale: 'Combines inward moral purification with outward social reconstruction (`pp. 281–309`).',
+            rationaleHi:
+              '**Saddhamma (`BAWS Vol. 11`)** *prajñā* से मन को साफ करने और जाति/लिंग की दीवारें तोड़कर न्याय का राज्य बनाने वाला *Dhamma* है।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Karuṇā & Maitrī',
             right: 'Active loving-kindness toward suffering humans and universal fellowship extending to all beings.',
             rationale: 'Supplies the living emotional-ethical root of constitutional Fraternity beyond negative *ahiṃsā*.',
+            rationaleHi:
+              '**Karuṇā & Maitrī** दुखियों के प्रति सक्रिय करुणा और सबके प्रति विश्व-बंधुत्व हैं जो संवैधानिक *Fraternity* की जड़ देते हैं।',
           },
         ],
       },
@@ -1681,6 +1929,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Democracy, State Socialism & Ambedkarism',
         instruction: 'Match each political-philosophical concept (`Column A`) with its primary textual anchor and thesis (`Column B`).',
+        instructionHi:
+          'हर राजनीतिक-दार्शनिक अवधारणा (`Column A`) को उसके मुख्य पाठ और सिद्धांत (`Column B`) से मिलाइए।',
         columnAHeader: 'Political-Economic Concept',
         columnBHeader: 'Textual Thesis',
         pairs: [
@@ -1689,24 +1939,32 @@ const suite: CourseStudySuite = {
             left: 'Social Democracy (`Rodrigues 2024`)',
             right: 'Mode of associated living grounded in Liberty, Equality, and Fraternity—indispensable foundation for political democracy.',
             rationale: 'Without social democracy, “one man, one vote” collides fatally with social-economic inequality.',
+            rationaleHi:
+              '**Social Democracy (`Rodrigues 2024`)** *Liberty, Equality, Fraternity* पर टिका साझा जीवन है, जो राजनीतिक लोकतंत्र की अनिवार्य नींव है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Constitutional Morality (`via George Grote`)',
             right: 'Paramount reverence for constitutional norms, self-restraint, and peaceful opposition over partisan or mob shortcut.',
             rationale: 'Ambedkar stresses constitutional morality must be cultivated because Indian soil is not naturally democratic.',
+            rationaleHi:
+              '**Constitutional Morality (`via George Grote`)** भीड़तंत्र या दलीय शॉर्टकट के बजाय संवैधानिक नियमों के प्रति गहरा सम्मान और आत्म-संयम है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Constitutional State Socialism (`States & Minorities`)',
             right: 'Collective state agriculture and state-owned key industries written into constitutional law alongside parliamentary democracy.',
             rationale: 'Protects landless minorities from landlord exploitation and ordinary majoritarian repeal (`pp. 392–428`).',
+            rationaleHi:
+              '**Constitutional State Socialism** संसदीय लोकतंत्र के साथ सामूहिक खेती और राष्ट्रीयकृत उद्योगों को सीधे संविधान में दर्ज करता है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Ambedkarism (`Gail Omvedt 1994`)',
             right: 'Autonomous theory of Dalit liberation integrating anti-caste cultural rupture, socialism, and independent Dalit agency.',
             rationale: 'Transcends both caste-blind orthodox Marxism and hierarchy-tolerant bourgeois liberalism.',
+            rationaleHi:
+              '**Ambedkarism (`Gail Omvedt 1994`)** जाति-विरोधी सांस्कृतिक विद्रोह, समाजवाद और स्वतंत्र दलित एजेंसी को जोड़ने वाला मुक्ति दर्शन है।',
           },
         ],
       },
@@ -1716,6 +1974,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Contemporary Debates & Thinker Pairings',
         instruction: 'Match each scholarly interpreter or paradigm (`Column A`) with their distinctive philosophical thesis (`Column B`).',
+        instructionHi:
+          'हर समकालीन व्याख्याकार या मॉडल (`Column A`) को उसके खास दार्शनिक सिद्धांत (`Column B`) से मिलाइए।',
         columnAHeader: 'Interpreter / Paradigm',
         columnBHeader: 'Distinctive Philosophical Thesis',
         pairs: [
@@ -1724,24 +1984,32 @@ const suite: CourseStudySuite = {
             left: 'Aishwary Kumar (`2020`)',
             right: 'Diagnoses caste as concealed “war without end / stasis,” broken by Ambedkar’s ruptural temporality and constitutional force.',
             rationale: 'From *“War without End, or, Ambedkar, Time and Stasis”* in *Oxford Handbook of Comparative Political Theory*.',
+            rationaleHi:
+              '**Aishwary Kumar (`2020`)** जाति को छिपे हुए ’war without end / stasis’ के रूप में देखते हैं जिसे Ambedkar का *ruptural time* तोड़ता है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Gopal Guru (`2015`)',
             right: 'Interprets Ambedkar’s thought as Modern Moral Idealism—a metaphysics of emancipation rooted in dignity and anti-humiliation.',
             rationale: 'From *Oxford Handbook of Indian Philosophy* (`pp. 737–749`).',
+            rationaleHi:
+              '**Gopal Guru (`2015`)** Ambedkar के चिंतन को गरिमा और अपमान-विरोध पर टिकी मुक्ति की तत्वमीमांसा (*Modern Moral Idealism*) कहते हैं।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Self-Purification (`Gandhi via Nagaraj 2014`)',
             right: 'Views untouchability as a moral sin of caste Hindus requiring savarṇa penance and reform inside Hinduism.',
             rationale: 'Critiqued by Nagaraj (`pp. 21–60`) for centering upper-caste agency and casting Dalits as passive “Harijans.”',
+            rationaleHi:
+              '**Self-Purification (`Gandhi via Nagaraj 2014`)** छुआछूत को सवर्णों का पाप मानकर हिंदू धर्म के अंदर प्रायश्चित और सुधार पर ज़ोर देता है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Self-Respect (`Ambedkar via Nagaraj 2014`)',
             right: 'Centers Dalit political autonomy, legal rights, and exit from Hinduism rather than upper-caste benevolence.',
             rationale: 'Yet its clash with Gandhi also pushed both thinkers toward deeper mutual transformation (`Navayāna` & late Gandhi).',
+            rationaleHi:
+              '**Self-Respect (`Ambedkar via Nagaraj 2014`)** सवर्ण दया के बजाय दलित राजनीतिक स्वायत्तता, कानूनी अधिकारों और धर्म-परिवर्तन को केंद्र में रखता है।',
           },
         ],
       },
@@ -1756,6 +2024,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain why **Dr. B. R. Ambedkar** rejects the economic defense of caste as a “division of labor” in *Annihilation of Caste* (`BAWS Vol. 1, pp. 50–80`), substituting the phrase **“division of laborers.”**',
+        questionHi:
+          '*Annihilation of Caste* (`BAWS Vol. 1`) में **Dr. B. R. Ambedkar** जाति को ’division of labor’ कहकर किए जाने वाले आर्थिक बचाव को क्यों ठुकराते हैं और इसकी जगह **“division of laborers”** क्यों कहते हैं?',
         keyTermsToInclude: [
           'Division of labor vs. division of laborers',
           'Hereditary parentage vs. natural aptitude',
@@ -1769,6 +2039,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Annihilation of Caste* (`BAWS Vol. 1, pp. 50–80`), **Dr. B. R. Ambedkar** dismantles the popular nationalist defense that caste is simply a benign **division of labor** indispensable to civilized society.\n\nAmbedkar demonstrates that **caste is not a division of labor; it is a “division of laborers.”** A rational division of labor allocates tasks functionally according to individual capacity, personal choice, and changing economic demand. Caste, by contrast, carves human beings into **watertight, hereditary compartments** graded one above another. Occupations are fixed permanently by **parental lineage** before birth, completely ignoring **natural aptitude** and forbidding upward or lateral mobility during economic change.\n\nCrucially, this division degrades not just tasks but human beings: certain forms of manual labor become permanently stamped with ritual pollution, breeding aversion toward work and paralyzing innovation. Worse still, caste generates an **“anti-social spirit”**—rendering Hindu society a fragmented cluster of mutually repelling cliques where **public spirit, public charity, and shared public opinion** die at each *jāti* boundary.',
+        simpleAnswerHi:
+          'शुरुआत उस बचाव से करें जो जाति को समाज का एक कुशल और पुराना आर्थिक बंटवारा मानता है। इसके बाद **Ambedkar** का मुख्य अंतर (*pp. 50–80*) स्पष्ट करें कि *division of labor* काम को काबिलियत से बाँटता है, जबकि जाति एक **division of laborers** है—जो इंसान को जन्म से ही बिना उसकी क्षमता और पसंद के ऊँच-नीच के बंद खानों में कैद कर देती है। अंत में इसके सामाजिक-आर्थिक नुकसान लिखें: यह शारीरिक श्रम के प्रति घृणा पैदा करती है, आर्थिक गतिशीलता रोकती है और समाज-विरोधी भावना को जन्म देती है।',
         examinerNote:
           'Contrast **task-specialization (`division of labor`)** cleanly with **hereditary, graded person-enclosure (`division of laborers`)**, and mention **aptitude + anti-social spirit**.',
         sourceAnchor: 'B. R. Ambedkar, “Annihilation of Caste,” BAWS Vol. 1 (GOI, 2020), pp. 50–80',
@@ -1781,6 +2053,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Synthesize **Valerian Rodrigues’s (2024)** analysis of **graded inequality and untouchability** (`pp. 67–105`) with **Ambedkar’s** constructive remedies in *Annihilation of Caste* (`pp. 50–80`), explaining why **endogamy** and **śāstric authority** must be dismantled to build an Ideal Society.',
+        questionHi:
+          '**Valerian Rodrigues (2024)** के **graded inequality और untouchability** वाले विश्लेषण को *Annihilation of Caste* में **Ambedkar** के समाधानों से जोड़िए, और बताइए कि एक आदर्श समाज बनाने के लिए **endogamy** और **śāstric authority** को खत्म करना क्यों ज़रूरी है।',
         keyTermsToInclude: [
           'Graded inequality (ascending reverence, descending contempt)',
           'Spatial-ritual segregation & structural subjection',
@@ -1795,6 +2069,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 1 of DSE 29 pairs **Valerian Rodrigues’s (2024)** structural anatomy of caste oppression with **Ambedkar’s** philosophical roadmap for its annihilation.\n\n**1. Graded Inequality & Untouchability as Structural Subjection (`Rodrigues 2024, pp. 67–105`):** Unlike binary class oppression (`rich vs. poor`), **graded inequality** arranges castes along an **ascending scale of reverence and descending scale of contempt**. Because almost every non-Dalit caste enjoys superiority over someone beneath it, subordinate strata cling to caste pride rather than uniting against the apex—permanently isolating Untouchables. **Rodrigues** emphasizes that **untouchability** is not personal rudeness or simple economic poverty; it is a **totalizing regime of spatial segregation** (`banishment to village margins`), ritual purity–pollution stigma, and constant exposure to collective boycott.\n\n**2. Why Superficial Reform & *Chāturvarṇya* Fail (`AoC`, BAWS Vol. 1, pp. 50–80):** Against reformers offering inter-caste dinners or reviving Vedic **Chāturvarṇya** (`four varṇas by worth`), Ambedkar delivers two decisive diagnoses:\n- **Endogamy Over Commensality:** Inter-dining never breaks caste bloodlines; only **inter-caste marriage** fuses segregated kinships and attacks caste’s generative core.\n- **Incoherence of *Chāturvarṇya*:** Grading millions dynamically by merit is administratively impossible without penal demotion, while the **Woman Question** (`whether a married woman takes her husband’s varṇa or retains her own`) wrecks the scheme internally.\n\n**3. Destroying *Śāstric* Authority for an Ideal Society:** Because people practice caste out of religious obedience (*“the enemy is not the people, but the Śāstras which teach them the religion of caste”*), Ambedkar insists emancipation requires **repudiating the divine infallibility of the *Vedas* and *Smṛtis***. Only then can India realize an **Ideal Society** marked by **social endosmosis**—free communication and fellowship across groups—embodying **Liberty, Equality, and Fraternity**.',
+        simpleAnswerHi:
+          'इस 10 नंबर के उत्तर में पहले **Rodrigues (2024)** की व्याख्या रखें कि कैसे *graded inequality* (सम्मान का चढ़ता और तिरस्कार का उतरता क्रम) तथा अलग बस्ती वाली *structural untouchability* अछूतों को अलग-थलग रखती है और बीच की जातियों को एकजुट नहीं होने देती। फिर इसे **AoC** से जोड़ें कि क्यों सिर्फ *inter-dining* या *Chāturvarṇya* सुधार नाकाफी हैं क्योंकि *endogamy* जाति की जान है। अंत में Ambedkar का दोहरा समाधान लिखें: अंतर-जातीय विवाह से *endogamy* तोड़ना, *śāstras* की अचूकता को नकारना, और **social endosmosis (Fraternity)** पर टिका आदर्श लोकतांत्रिक समाज बनाना।',
         examinerNote:
           'Ensure **both** Rodrigues (`graded inequality + spatial-structural untouchability`) and *AoC* (`endogamy + Chāturvarṇya critique + śāstras + endosmosis`) are woven seamlessly.',
         sourceAnchor: 'Ambedkar, AoC (BAWS Vol. 1, pp. 50–80); Rodrigues (2024), pp. 67–105',
@@ -1807,6 +2083,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Dhamma** from **Religion** in **Ambedkar’s** *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`), and explain why Ambedkar rejects traditional past-life **karma**.',
+        questionHi:
+          '**Ambedkar** के *The Buddha and His Dhamma* (`BAWS Vol. 11`) में **Dhamma** और **Religion** के बीच फर्क बताइए, और स्पष्ट कीजिए कि Ambedkar पारंपरिक पूर्वजन्म के **karma** को क्यों खारिज करते हैं।',
         keyTermsToInclude: [
           'Religion (personal, God/soul/mokṣa) vs. Dhamma (social, moral)',
           '“Morality is Dhamma and Dhamma is morality”',
@@ -1820,6 +2098,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`), **Ambedkar** draws a sharp philosophical contrast between traditional **Religion** and Buddhist **Dhamma**.\n\n**Religion**, in conventional theology, is private, supernatural, and focused on **God, an immutable soul (*ātman*), prayer, ritual, and otherworldly salvation (*mokṣa*)**. **Dhamma**, by contrast, is **inherently social**: it arises whenever two human beings live together and need fairness, restraint, and mutual care. As Ambedkar famously summarizes, **“morality is Dhamma and Dhamma is morality.”** Unlike state law—which intervenes only when violated by a minority—**Dhamma** acts as the sacred, internalized moral conscience sustaining everyday social life without requiring a Creator God or priestly mediation.\n\nAccordingly, Ambedkar rejects the Brahmanical doctrine of **past-life karma and rebirth**, which told oppressed castes that their degradation was deserved cosmic retribution for forgotten sins. Reclaiming the Buddha’s empirical ethic, he reinterprets **kamma** strictly as **this-worldly moral causation**: present actions form character and reconstruct human society right here.',
+        simpleAnswerHi:
+          'सबसे पहले *BAWS Vol. 11* का मुख्य फर्क लिखें: **Religion** निजी, पारलौकिक और ईश्वर, अमर आत्मा व मोक्ष (*man-to-God*) पर केंद्रित है, जबकि **Dhamma** पूरी तरह सामाजिक और नैतिक (*man-to-man*) है—’नैतिकता ही Dhamma है’। फिर समझाएं कि समाज को बाहरी पुलिस कानून से भी गहरी एक अंदरूनी नैतिक अंतरात्मा की ज़रूरत होती है। अंत में उनके **karma** के खंडन को साफ लिखें कि ब्राह्मणवादी पूर्वजन्म के *karma* ने छुआछूत को पिछले पापों की सज़ा बताकर सही ठहराया था, इसलिए Ambedkar इसकी जगह इसी दुनिया के नैतिक कार्य-कारण को रखते हैं।',
         examinerNote:
           'Highlight the **man-to-God vs. man-to-man** distinction and clearly contrast **fatalistic past-life karma** with **this-worldly moral causation**.',
         sourceAnchor: 'B. R. Ambedkar, The Buddha and His Dhamma, BAWS Vol. 11 (2020), pp. 281–309',
@@ -1832,6 +2112,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine **Ambedkar’s** philosophy of religion across *“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3, pp. 94–115`) and *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`). How does his critique of the **Hindu Social Order** lead to his reconstruction of **Saddhamma** (`prajñā, karuṇā, maitrī`) as a philosophy of righteous social life?',
+        questionHi:
+          '*“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3`) और *The Buddha and His Dhamma* (`BAWS Vol. 11`) के आधार पर **Ambedkar** के धर्म-दर्शन की आलोचनात्मक जाँच कीजिए। **Hindu Social Order** की उनकी आलोचना कैसे **Saddhamma** (`prajñā, karuṇā, maitrī`) के पुनर्निर्माण तक ले जाती है?',
         keyTermsToInclude: [
           'Free Social Order vs. Hindu Social Order (BAWS Vol. 3)',
           'Negation of Equality, Liberty, and Fraternity',
@@ -1848,6 +2130,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Philosophy of Religion as Critique of Social Order:** Most classical philosophies of religion evaluate traditions by their metaphysical proofs of God or mystical experiences of salvation. **Dr. B. R. Ambedkar** executes a Copernican turn: he tests any religion by **its social consequences and normative principles of human association**. Read together, *“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3, pp. 94–115`) and *The Buddha and His Dhamma* (`BAWS Vol. 11, pp. 281–309`) constitute a single dialectical arc—moving from the **critique of institutionalized inequality** to the **reconstruction of righteous social life (*Saddhamma*)**.\n\n**2. Anatomy of the Hindu Social Order (`BAWS Vol. 3, pp. 94–115`):** Ambedkar begins by specifying the two bedrock requirements of a **Free Social Order**: *(i)* every **individual is an end in himself/herself**, and *(ii)* social relations must embody **Liberty, Equality, and Fraternity**. Judged against this standard, the **Hindu Social Order** reveals **inequality as its foundational, official principle**, systematically negating all three democratic ideals:\n- **Absence of Equality:** Rather than treating factual human differences as contingencies to be mitigated, the Hindu Social Order sanctifies **graded inequality** (`varṇa` and `jāti`) as permanent cosmic law, concentrating honor and knowledge at the apex while loading disabilities on *Śūdras* and *Ati-Śūdras*.\n- **Absence of Liberty:** By tying occupation and social rank hereditarily to birth (`svadharma` enforced by *smṛti* codes), it denies individuals freedom of calling, contract, and moral self-development.\n- **Absence of Fraternity:** Endogamy, commensal taboos, and purity–pollution boundaries seal castes off from one another, destroying **social endosmosis** and making collective civic sympathy impossible. Disguised by cosmic **karma**, this order compels victims to blame past lives rather than unjust institutions.\n\n**3. The Turn from Religion to *Dhamma* (`BAWS Vol. 11, pp. 281–309`):** Crucially, Ambedkar’s rejection of the Hindu Social Order did not lead him to pure secular positivism or Marxist anti-religion. While coercive **state law** is necessary to punish crime, law touches only the few who break it; everyday civilization depends on an internalized **moral order**. To build that moral order without returning to priestly superstition, Ambedkar distinguishes **Religion** (`private, supernatural, God/soul/mokṣa-focused`) from **Dhamma** (`inherently social, rational, non-theistic morality governing man-to-man relations`). Rejecting Creator God (*īśvara*), immutable soul (*ātman*), and fatalistic past-life *karma*, he regrounds *kamma* in empirical moral responsibility within this life.\n\n**4. *Saddhamma*: *Prajñā*, *Karuṇā*, *Maitrī* & Social Reconstruction:** At the summit of *BAWS Vol. 11*, **Saddhamma** (“True Dhamma”) unites two inseparable missions:\n- **Inward Cleansing (`Prajñā & Śīla`):** Cultivating rational understanding (*prajñā*) to dispel superstition, dogma, and priestly miracles alongside ethical self-discipline (*śīla*).\n- **Outward Kingdom of Righteousness:** Actively **breaking down all social barriers between man and man** (`caste, class, and gender`), judging human worth strictly by conduct rather than birth. Here Ambedkar elevates **karuṇā** (*compassion for suffering humanity*) and **maitrī** (*universal fellowship extending beyond human boundaries*) above purely negative *ahiṃsā*—providing the spiritual-ethical root of constitutional **Fraternity**.\n\n**5. Critical Evaluation & Conclusion:** Traditionalist Buddhist scholars sometimes charge that Ambedkar’s *Navayāna* secularized *nirvāṇa* and dismissed canonical rebirth, while Neo-Vedāntic defenders claim *Advaita* already teaches spiritual oneness (`cf. Pradeep Gokhale 2020; Kesava Kumar 2020`). Yet Ambedkar’s reply cuts deep: an abstract *Advaita* that left *Manusmṛti’s* social code intact for millennia is ethically bankrupt, while turning *dukkha* into passive otherworldliness betrays the Buddha’s own anti-caste compassion. Through **Saddhamma**, Ambedkar forged a rational, compassionate, and egalitarian philosophy of righteous social life capable of anchoring modern Indian democracy.',
+        simpleAnswerHi:
+          '20 नंबर के इस निबंध में दिखाएं कि Ambedkar किसी भी धर्म को उसके सामाजिक नतीजों और मानवीय मूल्यों से परखते हैं। पहले भाग में *BAWS Vol. 3* के आधार पर *Free Social Order* की तुलना *Hindu Social Order* से करें और दिखाएं कि वह *Equality, Liberty, और Fraternity* तीनों को नकारता है। दूसरे भाग में *BAWS Vol. 11* से समझाएं कि हिंदू धर्म को छोड़ने के बाद भी समाज को *Dhamma* की ज़रूरत क्यों है (*law* बनाम *Dhamma*, और *Religion* बनाम *Dhamma*)। तीसरे भाग में **Saddhamma** के दो लक्ष्यों और **prajñā, karuṇā, maitrī** की व्याख्या करें, और अंत में *Navayāna* पर पारंपरिक बौद्धों या नव्य-वेदांतियों की आपत्तियों का संतुलित जवाब दें।',
         examinerNote:
           'Balance **BAWS Vol. 3** (`Free vs. Hindu Social Order + 3 negations`) and **BAWS Vol. 11** (`Religion vs. Dhamma + karma critique + Saddhamma’s twin goals + prajñā/karuṇā/maitrī`) with critical scholarly evaluation.',
         sourceAnchor: 'Ambedkar, BAWS Vol. 3 (pp. 94–115) & Vol. 11 (pp. 281–309); Gokhale (2020); Kesava Kumar (2020)',
@@ -1860,6 +2144,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Ambedkar’s** distinction between **political democracy** and **social democracy** (`associated mode of living`), and state the significance of **constitutional morality** as discussed by **Valerian Rodrigues (2024)**.',
+        questionHi:
+          '**Valerian Rodrigues (2024)** के अनुसार **Ambedkar** द्वारा **political democracy** और **social democracy** (`associated mode of living`) के बीच किए गए अंतर को समझाइए, और **constitutional morality** का महत्व बताइए।',
         keyTermsToInclude: [
           'Social democracy vs. political democracy',
           'Associated mode of living (John Dewey / Fraternity)',
@@ -1873,6 +2159,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Valerian Rodrigues’s (2024)** *“The Idea of Democracy”* (`pp. 67–105`), Ambedkar’s democratic theory rests on a decisive distinction between **political democracy** and **social democracy**.\n\n**Political democracy** refers to formal governmental institutions—universal suffrage (`one person, one vote`), representative parliaments, and cabinet accountability. **Social democracy**, by contrast, is a deeper way of life: borrowing **John Dewey’s** phrase, Ambedkar defines it as **“a mode of associated living, of conjoint communicated experience”** rooted in **Liberty, Equality, and Fraternity**. Ambedkar warns that political democracy alone is dangerously fragile if social life remains governed by caste hierarchy (`one person, unequal human worth`), because structural exclusion will eventually explode or hollow out democratic institutions.\n\nTo bridge this gap, Ambedkar emphasizes **Constitutional Morality** (`invoking Greek historian George Grote`): an ethical discipline of **paramount reverence for constitutional forms**, self-restraint by majorities, respect for minority rights, and allegiance to peaceful democratic opposition—essential where society’s inherited soil is undemocratic.',
+        simpleAnswerHi:
+          'शुरुआत दोनों के साफ अंतर से करें: **political democracy** का मतलब वोट देने का अधिकार, संसद और चुनाव हैं, जबकि **social democracy** (*John Dewey* के हवाले से *associated living*) *Liberty, Equality, और Fraternity* पर टिका साझा सामाजिक जीवन है। फिर Ambedkar की चेतावनी लिखें कि गहरी सामाजिक-आर्थिक असमानता के बीच राजनीतिक बराबरी लंबे समय तक नहीं टिक सकती। अंत में **George Grote** से ली गई **constitutional morality** समझाएं कि भारत की गैर-लोकतांत्रिक ज़मीन पर संवैधानिक नियमों का सम्मान और आत्म-संयम लोकतंत्र बचाने के लिए कितना ज़रूरी है।',
         examinerNote:
           'Include **Dewey’s associated living**, **Grote’s constitutional morality**, and the structural tension between **political equality and social inequality**.',
         sourceAnchor: 'Valerian Rodrigues (2024), “The Idea of Democracy,” pp. 67–105; cf. Scott Stroud (2023)',
@@ -1885,6 +2173,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Ambedkar’s** blueprint of **Constitutional State Socialism** in *“States and Minorities”* (`BAWS Vol. 1, pp. 392–428`), and bring it into dialogue with **Gail Omvedt’s (1994)** formulation of **Ambedkarism**.',
+        questionHi:
+          '*“States and Minorities”* (`BAWS Vol. 1`) में **Ambedkar** के **Constitutional State Socialism** के मॉडल का विश्लेषण कीजिए, और इसे **Gail Omvedt (1994)** के **Ambedkarism** से जोड़िए।',
         keyTermsToInclude: [
           'Critique of laissez-faire (“to whom is this liberty?”)',
           'Constitutional State Socialism + Parliamentary Democracy',
@@ -1898,6 +2188,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Taken together, **Ambedkar’s** 1947 memorandum *“States and Minorities”* (`BAWS Vol. 1, pp. 392–428`) and **Gail Omvedt’s (1994)** *“Ambedkarism: The Theory of Dalit Liberation”* establish Ambedkar as an original theorist of **socio-economic democracy**.\n\n**1. Constitutional State Socialism (`States and Minorities`):** Challenging classical liberals who treat fundamental rights merely as limits on the state, Ambedkar asks *“To whom and for whom is this liberty?”* Under unregulated **laissez-faire** capitalism and landlordism, formal “freedom of contract” forces unemployed or landless Dalits to surrender basic rights just to eat. Consequently, **Article II, Section II** proposes **Constitutional State Socialism**: *(a)* state ownership of key/basic industries and insurance, and *(b)* state acquisition of all agricultural land (`with debenture compensation`), organized into **collective farms** leased to villagers **without distinction of caste or creed**—eradicating landlord, tenant, and landless-laborer exploitation. Crucially, Ambedkar **writes State Socialism into the Constitution** so shifting communal majorities cannot repeal it, while strictly **pairing it with Parliamentary Democracy** (`rejecting one-party dictatorship`). Recognizing that Scheduled Castes live scattered across villages vulnerable to retaliation, he also demands **political safeguards** and makes **social boycott a cognizable offense**.\n\n**2. Gail Omvedt (1994) on *Ambedkarism*:** In *Dalits and the Democratic Revolution*, **Omvedt** shows how *States and Minorities* exemplifies **Ambedkarism** as an **autonomous revolutionary theory**. Where colonial and upper-caste liberals tolerated caste behind formal law, and orthodox Marxists dismissed caste as secondary superstructure, **Ambedkarism** united **economic socialism** with **anti-caste cultural revolution** and **independent Dalit-Bahujan political organization**—proving economic justice and caste annihilation are inseparable pillars of democratic revolution.',
+        simpleAnswerHi:
+          'इस 10 नंबर के उत्तर के पहले हिस्से में *States and Minorities* को खोलकर रखें: कैसे *laissez-faire* आज़ादी भूमिहीन मज़दूरों को मालिकों की गुलामी में धकेलती है, और क्यों Ambedkar संसदीय लोकतंत्र के साथ सामूहिक खेती, राष्ट्रीयकृत उद्योगों और बहिष्कार-रोधी कानून को सीधे संविधान में लिखना चाहते थे ताकि साधारण बहुमत इसे बदल न सके। दूसरे हिस्से में इसे **Gail Omvedt (1994)** के **Ambedkarism** से जोड़ें, जो साबित करती हैं कि Ambedkar ने आर्थिक वर्ग-क्रांति को जाति-विरोधी सांस्कृतिक विद्रोह और स्वतंत्र दलित एजेंसी के साथ जोड़कर उदारवाद और रूढ़िवादी मार्क्सवाद दोनों की सीमाओं को तोड़ा।',
         examinerNote:
           'Detail **collective farms + key industries + constitutional entrenchment + parliamentary democracy + anti-boycott**, then link cleanly to **Omvedt’s dual critique of liberalism and orthodox Marxism**.',
         sourceAnchor: 'Ambedkar, “States and Minorities” (BAWS Vol. 1, pp. 392–428); Omvedt (1994)',
@@ -1910,6 +2202,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Gopal Guru’s (2015)** characterization of Ambedkar’s philosophy as **“Modern Moral Idealism: A Metaphysics of Emancipation”** (`pp. 737–749`).',
+        questionHi:
+          '**Gopal Guru (2015)** द्वारा Ambedkar के दर्शन को **“Modern Moral Idealism: A Metaphysics of Emancipation”** कहे जाने की व्याख्या कीजिए।',
         keyTermsToInclude: [
           'Modern Moral Idealism vs. Brahmanical karmic metaphysics',
           'Metaphysics of Emancipation',
@@ -1923,6 +2217,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Bhimrao Ramji’s Modern Moral Idealism: A Metaphysics of Emancipation”* (`The Oxford Handbook of Indian Philosophy, 2015, pp. 737–749`), **Gopal Guru** argues that Ambedkar’s enduring contribution lies not merely in pragmatic welfare concessions, but in constructing a **Modern Moral Idealism**.\n\nClassical Brahmanical metaphysics justified social hierarchy through cosmic categories of *guṇa*, ritual purity, and past-life *karma*—rendering degradation seemingly natural and confinement permanent. **Ambedkar** dismantles that deterministic ontology by establishing an alternative **metaphysics of emancipation**. Here, “moral idealism” does not mean denying the physical world; it denotes an uncompromising **normative horizon centered on universal human dignity, self-respect (*ātmābhimāna*), and moral equality** that refuses to compromise with upper-caste prejudice.\n\nCrucially, **Guru** shows this idealism arises directly out of the embodied **experience of humiliation and untouchability**, converting epistemic pain into an egalitarian moral imperative embodied in both **modern constitutional personhood** and **Navayāna Buddhism**.',
+        simpleAnswerHi:
+          'शुरुआत इससे करें कि कैसे क्लासिकल ब्राह्मणवादी तत्वमीमांसा ने *karma* और *guṇa* के ज़रिए जातिगत ऊँच-नीच को दैवीय या स्वाभाविक बना दिया था। इसके मुकाबले **Gopal Guru (2015)** के **Modern Moral Idealism** को परिभाषित करें—जो किसी भौतिक संसार को नकारने वाला अद्वैतवाद नहीं, बल्कि सार्वभौमिक मानवीय गरिमा, बराबरी और मुक्ति की एक नैतिक तत्वमीमांसा है। अंत में दिखाएं कि समाज में सहे गए जीवंत अपमान (*humiliation*) से निकला यह आदर्शवाद एक साथ उनके संविधानवाद और *Navayāna* बौद्ध धर्म दोनों को चलाता है।',
         examinerNote:
           'Clarify that **Moral Idealism** in Guru means **normative dignity and anti-humiliation counter-metaphysics**, NOT Advaita/Berkeleyan denial of physical matter.',
         sourceAnchor: 'Gopal Guru (2015), The Oxford Handbook of Indian Philosophy, pp. 737–749',
@@ -1935,6 +2231,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the contemporary philosophical debate on Ambedkar’s thought in **Unit 4**, bringing **D. R. Nagaraj’s (2014)** *“Self-Purification vs. Self-Respect”* (`pp. 21–60`) into dialogue with **Aishwary Kumar (2020)** (*“War without End, or, Ambedkar, Time and Stasis”*) and **Gopal Guru (2015)**.',
+        questionHi:
+          '**Unit 4** में Ambedkar के चिंतन पर समकालीन दार्शनिक बहस का मूल्यांकन कीजिए—जिसमें **D. R. Nagaraj (2014)** (*“Self-Purification vs. Self-Respect”*) को **Aishwary Kumar (2020)** (*“War without End, or, Ambedkar, Time and Stasis”*) और **Gopal Guru (2015)** के साथ संवाद में लाया गया हो।',
         keyTermsToInclude: [
           'Self-Purification (ātmaśuddhi) vs. Self-Respect (svābhimāna) — Nagaraj 2014',
           'Agency crisis of “Harijan” patronage & mutual transformation',
@@ -1951,6 +2249,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Situating Ambedkar in Contemporary Philosophy:** Unit 4 moves beyond exegesis of Ambedkar’s primary texts to examine how contemporary political theorists and philosophers interpret his radical break with Indian orthodoxy and Gandhian nationalism. Across **D. R. Nagaraj (2014)**, **Aishwary Kumar (2020)**, and **Gopal Guru (2015)**, a vivid picture emerges: Ambedkar emerges as a philosopher of **autonomous self-respect**, **ruptural historical time**, and **moral-metaphysical emancipation**.\n\n**2. D. R. Nagaraj (`2014, pp. 21–60`): *Self-Purification vs. Self-Respect*:** In *The Flaming Feet*, **Nagaraj** elevates the **Gandhi–Ambedkar clash** from tactical politics (`the 1932 Poona Pact`) into a conflict of two moral ontologies:\n- **Gandhi’s Paradigm of *Self-Purification* (*Ātmaśuddhi*):** Treating untouchability as a moral *“blot on Hinduism,”* Gandhi placed primary redemptive agency on the **upper-caste Hindu self**—urging penance, temple entry, and *Harijan* service while preserving an idealized *varṇa* framework. **Nagaraj** identifies its fatal structural flaw: by making oppressors the active heroes of reform, *Self-Purification* cast Untouchables as **passive wards (*Harijans*)** dependent on upper-caste guilt.\n- **Ambedkar’s Paradigm of *Self-Respect* (*Svābhimāna*):** Ambedkar flatly refused humiliating charity (*“we do not want your pity; we want our rights”*). Framing untouchability as a **structural violation of citizenship and dignity**, *Self-Respect* demanded **independent political representation (`separate electorates`), constitutional power, and ultimate exit from Hinduism (`1935/1956`)**.\n- **Mutual Transformation:** Uniquely, **Nagaraj** adds that neither thinker left the other untouched: Ambedkar’s relentless critique pushed the late Gandhi to abandon orthodox *varṇa* defenses and endorse inter-caste marriage, while Gandhi’s challenge regarding spiritual-cultural belonging deepened Ambedkar’s quest for an indigenous moral home—culminating in **Navayāna Buddhism**.\n\n**3. Aishwary Kumar (`2020`): *“War without End, or, Ambedkar, Time and Stasis”*:** Where Gandhian defenders often celebrate timeless civilizational peace and gradual inner conversion, **Aishwary Kumar** reveals why Ambedkar rejected moral waiting. Reading Ambedkar within comparative political theory, Kumar argues caste society is **never peaceful**: beneath *sanātana* stillness lies an unending, normalized **civil war (*stasis*)** waged daily against Untouchables. Against cyclical repetition and gradualist delay, Ambedkar mobilizes **ruptural historical time**—deploying **reason, collective protest, conversion, and constitutionalism** (`rooted in maitrī rather than hiṃsā`) to crack *stasis* open in the present.\n\n**4. Gopal Guru (`2015, pp. 737–749`): *Modern Moral Idealism*:** Completing this triad, **Gopal Guru** demonstrates that Ambedkar’s critique of *stasis* and demand for *self-respect* are not reducible to crude interest-group bargaining. Challenging Brahmanical metaphysics (`karma, guṇa, scriptural birth-rank`), Ambedkar articulated a **Modern Moral Idealism—a metaphysics of emancipation** grounded in the lived phenomenology of humiliation. Normative ideals of **human dignity and equal moral worth** operate simultaneously across **the Indian Constitution** and **Navayāna Buddhism**, demanding that reality rise to justice.\n\n**5. Critical Evaluation & Synthesis:** Tension persists among these interpreters: strict Ambedkarites question whether **Nagaraj** overstates Gandhi’s receptivity or softens the coercive trauma of the 1932 Poona fast, whereas **Kumar** and **Guru** emphasize the **irreconcilable normative break** required to end structural humiliation. Read together, however, Unit 4’s three thinkers clarify why Ambedkar’s philosophy remains vital: **Kumar** explains the urgency of **time against stasis**; **Nagaraj** clarifies why **autonomous self-respect** must never yield to paternalistic penance; and **Guru** secures the universal **moral idealism** that turns Dalit liberation into human emancipation.',
+        simpleAnswerHi:
+          '20 नंबर के इस निबंध में Unit 4 के तीनों समकालीन विचारकों को एक साथ पिरोकर दिखाएं कि आज के राजनीतिक-दर्शन में Ambedkar की क्या जगह है। पहले भाग में **D. R. Nagaraj (2014)** का *Self-Purification* (गांधी) बनाम *Self-Respect* (Ambedkar) और उनके *mutual transformation* का विश्लेषण रखें। दूसरे भाग में **Aishwary Kumar (2020)** के ज़रिए दिखाएं कि कैसे Ambedkar जाति की झूठी शांति को एक रुके हुए गृहयुद्ध (*stasis*) के रूप में उजागर करके *ruptural time* और संवैधानिक शक्ति से तोड़ते हैं। तीसरे भाग में **Gopal Guru (2015)** के *Modern Moral Idealism* को जोड़ें, और निष्कर्ष में Nagaraj के सांस्कृतिक-आध्यात्मिक मेलजोल तथा Kumar/Guru की क्रांतिकारी संवैधानिक राजनीति के बीच के तनाव का मूल्यांकन करें।',
         examinerNote:
           'Weave all three Unit 4 authors (**Nagaraj 2014**, **Kumar 2020**, **Guru 2015**) into a coherent comparative argument, highlighting both Nagaraj’s *mutual transformation* thesis and the structural tension over agency and gradualism.',
         sourceAnchor: 'Nagaraj (2014, pp. 21–60); Kumar (2020); Guru (2015, pp. 737–749)',

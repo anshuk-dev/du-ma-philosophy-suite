@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             'Empirical historians and Political Process theorists object that Touraine’s elevated criterion arbitrarily excludes localized survival protests, bread riots, or pragmatic trade-union wage strikes that nonetheless trigger systemic change.',
           counterReply:
             'Touraine clarifies that his framework provides an analytical hierarchy rather than dismissing everyday struggles: concrete protests frequently begin as defensive or political grievances and only mature into full social movements when they challenge underlying historicity.',
+          simpleSummaryHi:
+            'Alain Touraine (1985) के मुताबिक समाज कोई स्थिर मशीन या सिर्फ Parsons जैसा consensus नहीं है, बल्कि वह लगातार खुद अपनी संस्कृति, ज्ञान और नैतिकता—यानी अपनी historicity—पैदा करता है। असली social movement तभी बनता है जब I–O–T triad (Identity, Opposition और shared Totality/historicity) एक साथ मौजूद हों। Critics कहते हैं कि इससे आम रोजमर्रा के विरोध बाहर छूट जाते हैं, पर Touraine स्पष्ट करते हैं कि आम संघर्ष भी विकसित होकर historicity की लड़ाई तक पहुंच सकते हैं।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'Hard structuralists worry that elevating “framing” and “culture” slips back toward psychological subjectivism and weakens rigorous causal prediction.',
           counterReply:
             'Moss & Snow demonstrate that framing is a measurable, publicly observable discursive process (bridging, amplification, alignment) grounded inside organizational networks—neither private psychology nor structureless idealism.',
+          simpleSummaryHi:
+            'Moss और Snow (2016) दिखाते हैं कि दुख, गरीबी और अन्याय समाज में लगभग हमेशा रहते हैं, लेकिन आंदोलन हर जगह नहीं होते। इसका मतलब है कि सिर्फ शिकायतें (grievances) काफी नहीं हैं; आंदोलन खड़ा करने के लिए संगठनात्मक संसाधन (RMT), राजनीतिक मौके (POS) और सबसे जरूरी, लोगों को अन्याय व समाधान समझाने वाली सांस्कृतिक framing जरूरी है। कट्टर संरचनावादी इसे subjectivism कहते हैं, लेकिन framing असल में सार्वजनिक और मापी जाने वाली प्रक्रिया है।',
         },
       ],
       technicalLexicon: [
@@ -212,6 +216,8 @@ const suite: CourseStudySuite = {
           tradition: 'Actionalist Sociology (Alain Touraine 1985)',
           literalMeaning: 'Society’s capacity to act upon and produce itself historically.',
           technicalMeaning: 'The ensemble of cultural models (knowledge, investment, ethical norms) determining how a society constructs its social practices—constituting the ultimate stake contested by true social movements.',
+          simpleMeaningHi:
+            'Historicity का मतलब है समाज की वह क्षमता जिससे वह खुद अपने ज्ञान, निवेश और नैतिक नियमों के जरिए अपना इतिहास और सामाजिक ढांचा गढ़ता है। सच्चे सामाजिक आंदोलन इसी historicity पर नियंत्रण के लिए संघर्ष करते हैं।',
           contrastTerm: 'Mere Institutional Reform / Defensive Crisis Reaction',
           sourceAnchor: 'Alain Touraine (1985), pp. 749–787',
         },
@@ -220,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Actionalist Theory (Alain Touraine 1985)',
           literalMeaning: 'Self, Adversary, and Shared Cultural Field.',
           technicalMeaning: 'Three constitutive principles defining a social movement: who the actor claims to be (I), the social adversary it confronts (O), and the shared historicity stake (T) both seek to direct.',
+          simpleMeaningHi:
+            'Touraine के अनुसार हर सच्चा सामाजिक आंदोलन तीन चीजों से बनता है: खुद की पहचान (Identity), एक स्पष्ट विरोधी (Opposition), और वह साझा सांस्कृतिक मैदान (Totality / historicity) जिस पर दोनों कब्जा करना चाहते हैं।',
           contrastTerm: 'Unstructured Crowd Contagion',
           sourceAnchor: 'Alain Touraine (1985), pp. 749–787',
         },
@@ -228,6 +236,8 @@ const suite: CourseStudySuite = {
           tradition: 'Comparative Movement Sociology (della Porta & Diani 2006)',
           literalMeaning: 'Web of overlapping informal ties unified by a shared “we.”',
           technicalMeaning: 'Analytical criteria distinguishing social movements both from single bureaucratic organizations (parties/NGOs) and from transient protest episodes or riots.',
+          simpleMeaningHi:
+            'यह मानदंड सामाजिक आंदोलनों को किसी एक औपचारिक पार्टी/NGO और अचानक भड़के दंगे, दोनों से अलग करता है। इसमें कई अनौपचारिक समूहों का गहरा नेटवर्क होता है जो एक साझा ’हम’ (collective identity) की भावना से जुड़ा रहता है।',
           contrastTerm: 'Single Formal Organization / Episodic Riot',
           sourceAnchor: 'della Porta & Diani (2006), pp. 1–32',
         },
@@ -236,6 +246,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cultural & Framing Theory (Moss & Snow 2016)',
           literalMeaning: 'Blaming, Solving, and Urging collective action.',
           technicalMeaning: 'Three core interpretive tasks performed by movements to convert passive grievances into collective protest: attributing blame, specifying remedies, and furnishing an urgent rationale for action.',
+          simpleMeaningHi:
+            'आंदोलनों द्वारा लोगों को जोड़ने के तीन वैचारिक काम: Diagnostic (समस्या और दोषी की पहचान), Prognostic (समाधान और रणनीति बताना), और Motivational (जुड़ने के लिए नैतिक अपील करना), ताकि लोग दुख को किस्मत न मानें।',
           contrastTerm: 'Naturalized / Fatalistic Acceptance of Hardship',
           sourceAnchor: 'Moss & Snow (2016), pp. 547–569',
         },
@@ -373,6 +385,8 @@ const suite: CourseStudySuite = {
             'Revolutionary insurrectionists (and Maoists) object that deferring confrontation to cultural “trench warfare” accommodates parliamentary legalism and leaves the state’s coercive military monopoly intact.',
           counterReply:
             'Gramsci’s War of Position does not renounce political confrontation or state transformation; it pairs cultural counter-hegemony with organized subaltern power so coercive victory is not immediately reversed by hostile civil-society consent.',
+          simpleSummaryHi:
+            'Antonio Gramsci समझाते हैं कि आधुनिक राज्य सिर्फ पुलिस-फौज (Political Society) से नहीं चलता, बल्कि स्कूल, मीडिया और धर्म जैसे Civil Society के जरिए लोगों की सहमति (Hegemony) जीतकर ’common sense’ बनाता है। यहां तक कि संकट आने पर भी शासक ऊपर से Passive Revolution (trasformismo) करके सत्ता बचा लेते हैं। इसलिए सिर्फ सत्ता पर अचानक कब्जा (War of Maneuver) काफी नहीं, बल्कि organic intellectuals के जरिए Civil Society में लंबा सांस्कृतिक संघर्ष (War of Position) लड़ना जरूरी है।',
         },
         {
           id: 'u2_a2',
@@ -392,6 +406,8 @@ const suite: CourseStudySuite = {
             'Committed Indian Maoists and orthodox Marxists argue that reading Naxalbari as a stepping-stone to academic postcolonialism depoliticizes continuing agrarian exploitation and revolutionary class struggle.',
           counterReply:
             'Seth (2006) does not endorse erasing political economy; he reconstructs an intellectual genealogy explaining *how* the 1960s Maoist rupture exposed Eurocentric blindspots and reshaped South Asian radical theory.',
+          simpleSummaryHi:
+            'Gavin Kitching (1988) मार्क्स के दर्शन को practical-critical ’praxis’ के रूप में पढ़ते हैं जहां इंसान काम और संघर्ष से दुनिया व खुद को बदलता है। संजय सेठ (Sanjay Seth, 2006) दिखाते हैं कि 1960 के दशक में भारत के नक्सलबाड़ी (Maoist) उभार ने पुरानी CPI/CPI(M) की यांत्रिक stage-theory को तोड़कर किसान agency को आगे रखा। जब यह सशस्त्र आंदोलन राज्य के दमन और बिखराव से जूझा, तो इसी संकट से भारत में Subaltern Studies और postcolonial critique का जन्म हुआ।',
         },
       ],
       technicalLexicon: [
@@ -400,6 +416,8 @@ const suite: CourseStudySuite = {
           tradition: 'Marxism / Hegelian-Marxist Critique (Gavin Kitching 1988)',
           literalMeaning: 'Conscious, world-transforming practical human activity.',
           technicalMeaning: 'Kitching’s reading of Marx (*Theses on Feuerbach*) wherein active sensuous labor mediates between human consciousness and material conditions, dissolving both idealism and passive determinism.',
+          simpleMeaningHi:
+            'Kitching की व्याख्या के अनुसार मार्क्स के दर्शन में praxis का मतलब है इंसान की सचेत और व्यावहारिक गतिविधि, जो एक साथ बाहरी भौतिक हालात और इंसान की अपनी चेतना दोनों को बदलती है—यह निष्क्रिय नियतिवाद के खिलाफ है।',
           contrastTerm: 'Contemplative Materialism / Mechanical Determinism',
           sourceAnchor: 'Gavin Kitching (1988), pp. 7–35',
         },
@@ -408,6 +426,8 @@ const suite: CourseStudySuite = {
           tradition: 'Italian Marxism (Antonio Gramsci)',
           literalMeaning: 'Moral, cultural, and intellectual leadership winning consent.',
           technicalMeaning: 'Rule secured across Civil Society when subordinate classes internalize elite values as natural “common sense,” complementing coercive Political Society.',
+          simpleMeaningHi:
+            'Hegemony वह नैतिक, सांस्कृतिक और बौद्धिक नेतृत्व है जिसके जरिए शासक वर्ग Civil Society (स्कूल, मीडिया, धर्म) में आम सहमति जीतता है ताकि लोग सत्ता के मूल्यों को अपना ’common sense’ मान लें—सिर्फ डंडे से नहीं।',
           contrastTerm: 'Pure Domination / Naked Coercion',
           sourceAnchor: 'Unit 2 Syllabus Topic 3 (Gramsci)',
         },
@@ -416,6 +436,8 @@ const suite: CourseStudySuite = {
           tradition: 'Italian Marxism (Antonio Gramsci)',
           literalMeaning: 'Molecular top-down transformation without popular upheaval.',
           technicalMeaning: 'Strategy whereby ruling elites implement state-led modernization and co-opt subaltern leaders (*trasformismo*) to preserve foundational power relations while preempting grassroots revolution.',
+          simpleMeaningHi:
+            'जब जन-क्रांति का खतरा बढ़ता है, तो शासक वर्ग ऊपर से खुद कुछ सुधार लागू करके और विरोधी नेताओं को अपने में मिलाकर (trasformismo) बदलाव लाता है, ताकि नीचे की असली क्रांति रुक जाए और पुरानी सत्ता बची रहे।',
           contrastTerm: 'Active Jacobin / Subaltern Counter-Hegemonic Rupture',
           sourceAnchor: 'Unit 2 Syllabus Topic 3 (Gramsci)',
         },
@@ -424,6 +446,8 @@ const suite: CourseStudySuite = {
           tradition: 'Post-Marxism (Laclau & Mouffe; Unit 2 Topic 2)',
           literalMeaning: 'Contingent linking of plural struggles without an economic center.',
           technicalMeaning: 'Post-Marxist model replacing economic class essentialism with hegemonic “chains of equivalence” uniting diverse democratic antagonisms.',
+          simpleMeaningHi:
+            'Post-Marxism (Laclau & Mouffe) मानता है कि राजनीति केवल आर्थिक वर्ग से तय नहीं होती; बल्कि अलग-अलग लोकतांत्रिक संघर्ष (नारीवाद, जाति, पर्यावरण) आपस में संवाद और गठबंधन (chains of equivalence) बनाकर साझा बदलाव लाते हैं।',
           contrastTerm: 'Orthodox Class Essentialism / Economic Determinism',
           sourceAnchor: 'Unit 2 Syllabus Topic 2 (Post Marxism)',
         },
@@ -638,6 +662,8 @@ const suite: CourseStudySuite = {
             'Both Congress political nationalists (prioritizing anti-colonial independence first) and orthodox Marxists (treating caste as superstructural false consciousness dissolved by industrial class struggle) accused Ambedkar of dividing the anti-imperialist or working-class front.',
           counterReply:
             'Ambedkar (and Omvedt 1994) rejoined that an anti-colonial or socialist movement leaving untouchability and endogamy untouched merely transfers power to upper-caste elites—turning “freedom” into unchallenged savarna hegemony.',
+          simpleSummaryHi:
+            'B. R. Ambedkar का तर्क है कि जाति काम का नहीं बल्कि ’division of laborers’ और graded inequality का ढांचा है, जहां हर जाति किसी से ऊपर और किसी से नीचे होने की वजह से एकजुट वर्ग-संघर्ष नहीं कर पाती। चूंकि जाति को पवित्र हिंदू śāstras से वैधता मिलती है, इसलिए न सिर्फ अंग्रेजों से आजादी और न अकेले आर्थिक समाजवाद इसे मिटा सकता है। असली लोकतंत्र और क्रांति के लिए पहले śāstras की सत्ता तोड़कर Fraternity (social endosmosis) लानी होगी।',
         },
         {
           id: 'u3_a2',
@@ -657,6 +683,8 @@ const suite: CourseStudySuite = {
             'Universalists worry that foregrounding caste and community divisions undermines broad coalition-building across all women on shared bodily rights and legal equality.',
           counterReply:
             'Tharu & Niranjana clarify that genuine coalitions only arise by interrogating asymmetric power among women (`Dalit feminist standpoints`), not by pretending dominant savarna experience speaks for everyone.',
+          simpleSummaryHi:
+            'Tharu और Niranjana (1994) दिखाती हैं कि भारत में पितृसत्ता हमेशा जाति से जुड़ी रहती है (Brahmanical Patriarchy, Geetha 2007)। 1990 के दशक में Mandal आरक्षण विरोधी आंदोलन और Hindutva लामबंदी में सवर्ण महिलाओं की सक्रिय भागीदारी ने साबित कर दिया कि सिर्फ ’universal woman’ मान लेने से ऊंची जाति का विशेषाधिकार छिप जाता है और हर महिला सक्रियता अपने आप मुक्तिदायी नहीं होती। इसलिए नारीवादी सिद्धांत को जाति, वर्ग और सांप्रदायिकता-विरोधी संघर्षों से जोड़कर चलना होगा।',
         },
       ],
       technicalLexicon: [
@@ -666,6 +694,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ambedkarite Political Philosophy (B. R. Ambedkar 1979)',
           literalMeaning: 'Ranked hierarchy dividing workers themselves rather than tasks.',
           technicalMeaning: 'Ambedkar’s diagnosis of caste as an ascending scale of reverence and contempt enforcing hereditary occupation via endogamy, blocking collective solidarity.',
+          simpleMeaningHi:
+            'Ambedkar के मुताबिक जाति काम का बंटवारा नहीं बल्कि मजदूरों का जन्म-आधारित ऊंच-नीच वाला बंटवारा (division of laborers) है। इस ’graded inequality’ में हर सीढ़ी दूसरी से ऊपर या नीचे होने से एकजुटता नहीं बन पाती।',
           contrastTerm: 'Functional Division of Labor / Social Endosmosis',
           sourceAnchor: 'B. R. Ambedkar (1979), Annihilation of Caste, pp. 25–96',
         },
@@ -674,6 +704,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Feminist Theory (V. Geetha 2007; Nivedita Menon)',
           literalMeaning: 'Patriarchal governance braided into caste purity and endogamy.',
           technicalMeaning: 'Structural mechanism policing women’s sexuality, unpaid reproductive labor, and kinship choices to safeguard patrilineal property and caste purity.',
+          simpleMeaningHi:
+            'यह व्यवस्था पितृसत्ता और जाति की शुद्धता को आपस में बांधती है। पैतृक संपत्ति और जाति की पवित्रता बचाने के लिए महिलाओं की यौनिकता, शादी के चुनाव और बिना वेतन के घरेलू काम पर कड़ा नियंत्रण रखा जाता है।',
           contrastTerm: 'Caste-Blind Liberal Formal Equality',
           sourceAnchor: 'V. Geetha (2007, pp. 4–29); Nivedita Menon (pp. 225–233)',
         },
@@ -683,6 +715,8 @@ const suite: CourseStudySuite = {
           tradition: 'Navayāna Buddhism (B. R. Ambedkar 1992)',
           literalMeaning: 'Critical Insight, Universal Compassion, Equality, Loving-Kindness.',
           technicalMeaning: 'Ambedkar’s rational moral reconstruction of Buddhism as a socially transformative ethic removing structural dukkha and grounding democratic fraternity.',
+          simpleMeaningHi:
+            'Ambedkar ने बुद्ध के धर्म को एक तर्कशील सामाजिक नैतिकता (Saddhamma) के रूप में फिर से गढ़ा—जो Prājñā (समझ), Karuṇā (करुणा) और Samatā/Maitrī (बराबरी व भाईचारा) के जरिए समाज के ढांचागत दुख मिटाती है।',
           contrastTerm: 'Fatalistic Karma-Samsāra Caste Theodicy (Adhamma)',
           sourceAnchor: 'B. R. Ambedkar (1992), The Buddha and His Dhamma, pp. 272–388',
         },
@@ -691,6 +725,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Dalit Studies (S. M. Michael 1999; Anand Teltumbde)',
           literalMeaning: 'Egalitarian dignity (mānuṣkī) versus elite symbolic assimilation.',
           technicalMeaning: 'Tension between an anti-caste vision of structural justice/human dignity and Post-Ambedkar identity-only politics co-opted by electoral parties and neoliberal capitalism.',
+          simpleMeaningHi:
+            'यह तनाव दिखाता है कि कैसे मानवीय गरिमा (mānuṣkī) और ढांचागत न्याय के असली दलित विजन को चुनावी पार्टियों और नवउदारवादी पूंजीवाद ने महज प्रतीकात्मक पहचान (symbolic co-optation) में बदलकर कमजोर किया है।',
           contrastTerm: 'Hollow Symbolism & Sub-Caste Fragmentation',
           sourceAnchor: 'S. M. Michael (1999, pp. 99–117); Anand Teltumbde',
         },
@@ -806,6 +842,8 @@ const suite: CourseStudySuite = {
             'Developmental statists argue that street protests obstructing sanctioned dams, mines, or power plants paralyze elected governments and harm national economic growth.',
           counterReply:
             'Swain replies that overriding affected citizens without accountability turns elected majorities into technocratic coercion; genuine democratic development requires equitable negotiation and consent.',
+          simpleSummaryHi:
+            'Ashok Swain (1997) बताते हैं कि अमीर पश्चिमी देशों की ’post-materialist’ प्रकृति-रक्षा के उलट, भारत के पर्यावरण आंदोलन (Chipko, Narmada, Chilika) किसानों, मछुआरों और आदिवासियों की रोजी-रोटी और अस्तित्व की लड़ाई हैं। शांतिपूर्ण प्रदर्शन, अदालती लड़ाइयों और जागरूकता के जरिए ये आंदोलन हाशिए के नागरिकों को सक्रिय बनाते हैं और सरकार की जवाबदेही तय करते हैं। इसलिए अगर कोई प्रोजेक्ट न भी रुके, तब भी ये आंदोलन चुनाव के बीच में लोकतंत्र को नीचे से मजबूत (democratic consolidation) करते हैं।',
         },
         {
           id: 'u4_a2',
@@ -825,6 +863,8 @@ const suite: CourseStudySuite = {
             'Proponents of mega-dams and nuclear power argue that strict local veto power would prevent every national infrastructure or low-carbon energy project due to localized NIMBY resistance.',
           counterReply:
             'Equitable development does not defend selfish NIMBYism by elites—it protects vulnerable subsistence communities from bearing catastrophic survival sacrifices through transparent impact audits, genuine alternatives, and democratic consent.',
+          simpleSummaryHi:
+            'Narmada Bachao Andolan और Kudankulam परमाणु विरोधी आंदोलन दोनों दिखाते हैं कि बड़े बांधों और न्यूक्लियर प्लांट का भारी व अपरिवर्तनीय खतरा स्थानीय आदिवासियों व मछुआरों को झेलना पड़ता है, जबकि फायदा शहरों को मिलता है। जब सरकार सुरक्षा रिपोर्ट छिपाती है, ग्राम सभाओं को दरकिनार करती है और विरोधियों पर देशद्रोह लगाती है, तो विकास अपनी लोकतांत्रिक वैधता खो देता है। इसलिए ’Equitable Development’ का तकाजा है कि ऐसे प्रोजेक्ट्स में पारदर्शिता और प्रभावितों की पूर्व सहमति (consent) अनिवार्य हो।',
         },
       ],
       technicalLexicon: [
@@ -833,6 +873,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Environmental Politics (Ashok Swain 1997)',
           literalMeaning: 'Deepening democracy into durable participatory civic culture.',
           technicalMeaning: 'Process whereby grassroots movements institutionalize citizen accountability, non-violent political agency, and protection of marginalized communities beyond formal election days.',
+          simpleMeaningHi:
+            'Democratic Consolidation का अर्थ है लोकतंत्र को सिर्फ पांच साल के चुनावों तक सीमित न रखकर, जमीनी आंदोलनों के जरिए रोजमर्रा की नागरिक भागीदारी, अहिंसक जवाबदेही और हाशिए के लोगों की सुरक्षा तक गहरा करना।',
           contrastTerm: 'Minimalist Procedural Electoralism / Technocratic State',
           sourceAnchor: 'Ashok Swain (1997), pp. 818–832',
         },
@@ -841,6 +883,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ecological & Development Ethics (Unit 4 Topic 1)',
           literalMeaning: 'Fair distribution of ecological costs and developmental benefits.',
           technicalMeaning: 'Normative standard demanding sustainable, participatory upliftment rather than growth models that enrich urban/industrial sectors while displacing tribal and rural subsistence communities.',
+          simpleMeaningHi:
+            'Equitable Development कहता है कि विकास की कीमत और फायदा बराबर बंटे और प्रभावितों की भागीदारी हो—इसके उलट Extractivism में शहरों व उद्योगों के फायदे के लिए आदिवासियों और ग्रामीणों को उजाड़ा जाता है।',
           contrastTerm: 'Top-Down Technocratic Mega-Development',
           sourceAnchor: 'Unit 4 Syllabus Topic 1; Swain (1997)',
         },
@@ -849,6 +893,8 @@ const suite: CourseStudySuite = {
           tradition: 'Political Ecology (Ashok Swain 1997)',
           literalMeaning: 'Ecological protest rooted in everyday material survival.',
           technicalMeaning: 'Pattern of Indian ecological struggles defending forests, rivers, and coastal commons as life-sustaining bases of peasant, Adivasi, and fisher livelihoods.',
+          simpleMeaningHi:
+            'पश्चिमी देशों के शौकिया ’post-materialist’ पर्यावरणवाद के उलट, भारत के पर्यावरण आंदोलन जंगल, नदी और समुद्र जैसे जीवन के साधनों पर टिकी किसानों, आदिवासियों और मछुआरों की रोजी-रोटी व अस्तित्व की लड़ाई हैं।',
           contrastTerm: 'Affluent Western Post-Materialist Preservationism',
           sourceAnchor: 'Ashok Swain (1997), pp. 818–832',
         },
@@ -857,6 +903,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Nuclear & Democratic Ethics (Unit 4 Topics 2–3)',
           literalMeaning: 'Denying local communities credible voice over catastrophic hazards.',
           technicalMeaning: 'Ethical failure wherein centralized atomic authorities withhold safety knowledge, dismiss coastal fishers’ livelihood expertise, and impose irreversible radiological risks without consent.',
+          simpleMeaningHi:
+            'Kudankulam के संदर्भ में इसका अर्थ है जब परमाणु अधिकारी सुरक्षा जानकारी छिपाते हैं, तटीय मछुआरों के जीवन-अनुभव को अनसुना करते हैं और उनकी सहमति के बिना जानलेवा विकिरण का खतरा उन पर थोपते हैं।',
           contrastTerm: 'Prior Informed Consent & Precautionary Governance',
           sourceAnchor: 'Unit 4 Syllabus Topics 2–3 (Anti-Nuclear, Kudamkulam)',
         },
@@ -875,17 +923,26 @@ const suite: CourseStudySuite = {
         topic: 'della Porta & Diani (2006): Analytical Boundaries of Social Movements',
         sourceAnchor: 'Donatella della Porta & Mario Diani (2006), Social Movements: An Introduction, pp. 1–32',
         stem: 'According to **Donatella della Porta and Mario Diani (2006)**, which combination of features distinguishes a genuine **social movement** both from a formal political party/NGO and from an isolated street riot?',
+        stemHi: '**Donatella della Porta और Mario Diani (2006)** के अनुसार, कौन-सी विशेषताओं का मेल एक सच्चे **social movement** को किसी औपचारिक राजनीतिक पार्टी/NGO और एक अकेले सड़क के दंगे, दोनों से अलग करता है?',
         options: [
           'Sustained **conflictual relations with clearly identified opponents**, **dense informal networks** linking diverse actors without single-organization monopoly, and a **shared collective identity** across events.',
           'Strict hierarchical party discipline, unified electoral candidate slates, and complete ideological consensus with governing ministries.',
           'Spontaneous, uncoordinated emotional outbreaks lasting a single evening without durable organizational ties or shared identity.',
           'Purely consensus-based charitable volunteering that avoids naming any political or structural adversary.',
         ],
+        optionsHi: [
+          'स्पष्ट रूप से पहचाने गए विरोधियों के साथ लगातार **conflictual relations**, किसी एक संगठन के एकाधिकार के बिना **dense informal networks**, और घटनाओं के पार एक **shared collective identity**।',
+          'सख्त पदानुक्रम वाला पार्टी अनुशासन, एकीकृत चुनावी टिकट और सत्तारूढ़ मंत्रालयों के साथ पूरी वैचारिक सहमति।',
+          'बिना किसी टिकाऊ संगठनात्मक जुड़ाव या साझा पहचान के एक ही शाम को होने वाले अचानक, अनियोजित भावनात्मक विस्फोट।',
+          'पूरी तरह सहमति पर आधारित परोपकारी स्वयंसेवा जो किसी भी राजनीतिक या ढांचागत विरोधी का नाम लेने से बचती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Chapter 1 (`pp. 1–32`), **della Porta & Diani** define social movements explicitly through those three criteria: conflictual interaction against opponents (`excluding purely consensual charity`), dense informal networks (`excluding single hierarchical organizations`), and shared collective identity extending beyond single protest events (`excluding episodic riots`).',
         teachingTakeaway:
           '**Movement = Conflict + Informal Network + Collective Identity (`della Porta & Diani 2006`)**—never collapse a movement into one party/SMO or an episodic crowd!',
+        explanationHi:
+          'della Porta और Diani (2006) सामाजिक आंदोलन को ठीक तीन शर्तों से परिभाषित करते हैं: विरोधियों के साथ टकराव वाला रिश्ता (जो इसे सामान्य एनजीओ-चैरिटी से अलग करता है), घना अनौपचारिक नेटवर्क (जो इसे किसी एक पार्टी से अलग करता है), और साझा सामूहिक पहचान (जो इसे क्षणिक भीड़-दंगे से अलग करती है)। इसलिए Option (0) बिल्कुल सटीक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Organizational Collapse',
@@ -918,17 +975,26 @@ const suite: CourseStudySuite = {
         topic: 'Alain Touraine (1985): Historicity & The I–O–T Triad',
         sourceAnchor: 'Alain Touraine (1985), “An Introduction to the Study of Social Movements,” pp. 749–787',
         stem: 'In **Alain Touraine’s (1985)** actionalist framework, what does the **`Totality` (`T`)** pole of his **Identity–Opposition–Totality (`I–O–T`)** triad represent?',
+        stemHi: '**Alain Touraine (1985)** के actionalist ढांचे में, उनके **Identity–Opposition–Totality (`I–O–T`)** त्रिकोण का **`Totality` (`T`)** सिरा क्या दर्शाता है?',
         options: [
           'A totalitarian state apparatus that crushes all autonomous civil-society associations.',
           'The **shared cultural-historical field (`historicity`)**—the central models of knowledge, investment, and ethics over which both the social movement (`I`) and its adversary (`O`) contend.',
           'Total tactical withdrawal of activists from cultural life into isolated religious communes.',
           'Complete statistical enumeration of every individual protester participating in street rallies.',
         ],
+        optionsHi: [
+          'एक सर्वसत्तावादी (totalitarian) राज्य तंत्र जो सभी स्वतंत्र नागरिक-समाज संगठनों को कुचल देता है।',
+          '**साझा सांस्कृतिक-ऐतिहासिक मैदान (`historicity`)**—यानी ज्ञान, निवेश और नैतिकता के वे केंद्रीय मॉडल जिन पर नियंत्रण के लिए आंदोलन (`I`) और उसका विरोधी (`O`) दोनों लड़ते हैं।',
+          'कार्यकर्ताओं द्वारा सांस्कृतिक जीवन से पूरी तरह कटकर अलग-थलग धार्मिक कम्यूनों में चला जाना।',
+          'सड़क रैलियों में हिस्सा लेने वाले हर एक प्रदर्शनकारी की पूरी सांख्यिकीय गिनती।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Touraine (1985, pp. 749–787)** insists that genuine social movements are defined by the **I–O–T triad**: **Identity** (self-definition), **Opposition** (the adversary), and **Totality**—the overarching cultural stake (**historicity**) shared as the battleground by both conflicting actors (`distinguishing true movements from mere defensive crisis reactions or narrow pressure-group bargaining`).',
         teachingTakeaway:
           '**Touraine’s `Totality` ≠ Totalitarianism:** It denotes the **shared cultural historicity stake** contested from opposing sides by `Identity` and `Opposition`!',
+        explanationHi:
+          'Touraine के सिद्धांत में ’Totality’ का मतलब totalitarianism बिल्कुल नहीं है! बल्कि I (खुद की पहचान) और O (विरोधी) दोनों जिस साझा सांस्कृतिक-ऐतिहासिक दिशा (historicity) को अपने हिसाब से मोड़ने के लिए लड़ते हैं, वही Totality (T) है। इसलिए Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Verbal Resonance Trap',
@@ -961,17 +1027,26 @@ const suite: CourseStudySuite = {
         topic: 'Moss & Snow (2016): Resource Mobilization vs. Classical Strain Models',
         sourceAnchor: 'Dana M. Moss & David A. Snow (2016), “Theorizing Social Movements,” pp. 547–569',
         stem: 'Evaluate the following claims grounded in **Dana M. Moss and David A. Snow (2016)**:\nAssertion [A]: **Resource Mobilization Theory (`RMT`)** broke with Classical Strain/Breakdown models by arguing that chronic grievances alone cannot explain when and where social movements emerge.\nReason [R]: Because grievances exist broadly across societies at most times, collective action depends crucially on entrepreneurial SMOs aggregating material/organizational resources and overcoming free-rider dilemmas alongside political opportunities and interpretive framing.',
+        stemHi: '**Dana M. Moss और David A. Snow (2016)** के आधार पर इन दावों को परखिए:\nAssertion [A]: **Resource Mobilization Theory (`RMT`)** ने Classical Strain/Breakdown मॉडलों से नाता तोड़ा और तर्क दिया कि केवल पुरानी शिकायतें (grievances) यह नहीं समझा सकतीं कि सामाजिक आंदोलन कब और कहां पैदा होंगे।\nReason [R]: चूंकि समाज में ज्यादातर समय शिकायतें आम रहती हैं, इसलिए सामूहिक कार्रवाई मुख्य रूप से उद्यमी SMOs द्वारा संसाधन जुटाने, free-rider समस्या हल करने, राजनीतिक मौकों और व्याख्यात्मक framing पर निर्भर करती है।',
         options: [
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] provides the exact theoretical explanation for [A].',
           'Both [A] and [R] are true, but [R] contradicts [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R] बिल्कुल ठीक से [A] की सैद्धांतिक व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] का खंडन करता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both `[A]` and `[R]` state the core paradigm shift mapped by **Moss & Snow (2016, pp. 547–569)**: **RMT** treated structural discontent as relatively ubiquitous and shifted causal explanation toward organizational resources, SMOs, selective incentives against free-riding, political opportunities (`POS`), and collective framing.',
         teachingTakeaway:
           '**Ubiquitous Grievances + Variable Mobilization:** **RMT/POS/Framing (`Moss & Snow 2016`)** explain *how* dry grievances ignite into sustained movements.',
+        explanationHi:
+          'Moss & Snow (2016) बताते हैं कि RMT ने यह बड़ा बदलाव किया: समाज में असंतोष तो हमेशा रहता है, लेकिन आंदोलन तभी खड़ा होता है जब संगठन (SMOs) संसाधन जुटाएं, राजनीतिक अवसरों का फायदा उठाएं और framing से लोगों को जोड़ें। इस तरह [A] और [R] दोनों सही हैं और [R], [A] की सही व्याख्या करता है—अतः Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Organizational Oversight',
@@ -1004,17 +1079,26 @@ const suite: CourseStudySuite = {
         topic: 'Actionalist Structural Criteria in Touraine (1985) & Framing Tasks',
         sourceAnchor: 'Alain Touraine (1985), pp. 749–787; Moss & Snow (2016), pp. 547–569',
         stem: 'Let `C(x)` mean “collective action `x` contests societal historicity via the `I–O–T` triad (`Touraine 1985`)”, `D(x)` mean “`x` relies purely on structural determinism without actor agency”, and `P(x)` mean “`x` solely bargains over routine institutional budgets”. Which formal thesis captures **Touraine’s actionalist demarcation**?',
+        stemHi: 'मान लें `C(x)` का अर्थ है “सामूहिक कार्रवाई `x` `I–O–T` त्रिकोण के जरिए सामाजिक historicity को चुनौती देती है (`Touraine 1985`)”, `D(x)` का अर्थ है “`x` बिना किसी कर्ता की एजेंसी के शुद्ध संरचनात्मक नियतिवाद पर निर्भर है”, और `P(x)` का अर्थ है “`x` केवल नियमित संस्थागत बजट पर मोलभाव करती है”। कौन-सा औपचारिक कथन **Touraine के actionalist अलगाव** को सटीक दिखाता है?',
         options: [
           '`∀x (P(x) → C(x))` — every institutional budget negotiation automatically constitutes a social movement contesting historicity.',
           '`∀x (C(x) → D(x))` — social movements occur only when mechanical economic laws eliminate human choice.',
           '`∀x (¬C(x) ↔ (I(x) ∧ O(x) ∧ T(x)))` — the I–O–T triad identifies passive functional conformity.',
           '`∀x (C(x) → ¬D(x) ∧ ¬P(x))` — true social movements contesting historicity are irreconcilable both with mechanical structural determinism and with mere routine institutional pressure-politics.',
         ],
+        optionsHi: [
+          '`∀x (P(x) → C(x))` — हर संस्थागत बजट बातचीत अपने आप historicity को चुनौती देने वाला सामाजिक आंदोलन बन जाती है।',
+          '`∀x (C(x) → D(x))` — सामाजिक आंदोलन तभी होते हैं जब यांत्रिक आर्थिक नियम मानवीय चुनाव को खत्म कर दें।',
+          '`∀x (¬C(x) ↔ (I(x) ∧ O(x) ∧ T(x)))` — I-O-T त्रिकोण निष्क्रिय कार्यात्मक अनुकूलन को पहचानता है।',
+          '`∀x (C(x) → ¬D(x) ∧ ¬P(x))` — historicity के लिए लड़ने वाले सच्चे सामाजिक आंदोलन यांत्रिक संरचनात्मक नियतिवाद और महज नियमित दबाव-राजनीति, दोनों से अलग और बेमेल हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Touraine (1985)** explicitly distinguishes true social movements (`C(x)`) from *(i)* mere organizational/political pressure inside fixed institutional rules (`P(x)`) and *(ii)* deterministic frameworks denying actor agency (`D(x)`), making `C(x) → (¬D(x) ∧ ¬P(x))` the precise structural demarcation.',
         teachingTakeaway:
           '**Touraine’s Double Front:** Actionalism rejects **mechanical determinism (`¬D`)** on one side and reduces **routine pressure bargaining (`¬P`)** below genuine historicity struggles on the other.',
+        explanationHi:
+          'Touraine का actionalism दो छोरों से लड़ता है: एक तरफ वह यांत्रिक नियतिवाद (D) को खारिज करता है जो इंसान की एजेंसी छीनता है, और दूसरी तरफ वह महज संस्थागत बजट मोलभाव (P) को असली सामाजिक आंदोलन मानने से इनकार करता है। इसलिए `C(x) → ¬D(x) ∧ ¬P(x)` वाला Option (3) बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Typology Collapse',
@@ -1047,17 +1131,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Integrated Synthesis: Touraine, della Porta & Diani, Moss & Snow',
         sourceAnchor: 'Touraine (1985); della Porta & Diani (2006); Moss & Snow (2016)',
         stem: 'Assess the following propositions synthesizing **Unit 1 (*General Features of Social Movements*)**:\n(I) **Moss & Snow’s (2016)** overview of **Multi-Institutional Politics** extends movement analysis beyond the state to show struggles targeting cultural, religious, corporate, and scientific institutions.\n(II) **Diagnostic, Prognostic, and Motivational framing** respectively assign blame for injustice, propose remedies/strategies, and articulate urgent moral calls to participate.\n(III) **Alain Touraine (1985)** endorses Talcott Parsons’s structural-functionalism as the ideal explanatory model for post-industrial social movements.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 (*General Features of Social Movements*)** को जोड़ने वाले इन तीन कथनों का मूल्यांकन कीजिए:\n(I) **Moss & Snow (2016)** का **Multi-Institutional Politics** विश्लेषण आंदोलन के दायरे को केवल राज्य से आगे बढ़ाकर धार्मिक, सांस्कृतिक, कॉर्पोरेट और वैज्ञानिक संस्थानों के खिलाफ संघर्षों तक ले जाता है।\n(II) **Diagnostic, Prognostic और Motivational framing** क्रमशः अन्याय का दोष तय करती हैं, समाधान/रणनीति सुझाती हैं, और भाग लेने की तात्कालिक नैतिक अपील करती हैं।\n(III) **Alain Touraine (1985)** औद्योगिक-उत्तर सामाजिक आंदोलनों की व्याख्या के लिए Talcott Parsons के structural-functionalism को आदर्श मॉडल मानते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements `(I)` and `(II)` faithfully represent **Moss & Snow (2016, pp. 547–569)**. Statement `(III)` directly reverses **Touraine (1985)**, whose entire actionalist sociology attacks Parsonian structural-functionalism for viewing social protest merely as maladjustment or norm-deviance.',
         teachingTakeaway:
           '**Unit 1 Audit:** **Framing Triad (`D/P/M`)** + **Multi-Institutional Politics (`Moss & Snow`)** hold; **Touraine** breaks sharply *against* Parsonian functionalism!',
+        explanationHi:
+          'कथन (I) और (II) Moss & Snow (2016) के Multi-Institutional Politics और Snow & Benford के तीन framing कामों को सही बताते हैं। कथन (III) बिल्कुल उल्टा है क्योंकि Touraine का पूरा दर्शन ही Parsons के यथास्थितिवादी functionalism पर हमला है—इसलिए Option (0) सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Partial Framing Omission',
@@ -1092,17 +1185,26 @@ const suite: CourseStudySuite = {
         topic: 'Gavin Kitching (1988) & Sunalini Kumar: Marxian Praxis & Socialism',
         sourceAnchor: 'Gavin Kitching (1988), pp. 7–35; Sunalini Kumar, “Socialism,” pp. 245–257',
         stem: 'According to **Gavin Kitching’s (1988)** reading of **Karl Marx’s philosophy of praxis** (paired with **Sunalini Kumar’s** account of socialism), how does Marx transcend both Hegelian idealism and passive contemplative materialism?',
+        stemHi: '**Gavin Kitching (1988)** द्वारा की गई **Karl Marx के philosophy of praxis** की व्याख्या (**Sunalini Kumar** के समाजवाद विश्लेषण के साथ) के अनुसार, मार्क्स कैसे हेगेल के आदर्शवाद और निष्क्रिय चिंतनशील भौतिकवाद दोनों से आगे निकलते हैं?',
         options: [
           'By asserting that eternal Platonic ideas automatically govern wage rates without any human labor or political struggle.',
           'By grounding history in **sensuous practical-critical activity (`praxis`)**, wherein human beings transform both material conditions and their own consciousness simultaneously—supporting socialism’s normative goals of **substantive equality, cooperation, and community**.',
           'By defending unregulated laissez-faire market competition as the highest expression of human solidarity.',
           'By declaring that workers must patiently wait for mechanical economic crises without organizing unions or political parties.',
         ],
+        optionsHi: [
+          'यह दावा करके कि शाश्वत प्लेटोनीय विचार बिना किसी मानवीय श्रम या राजनीतिक संघर्ष के अपने आप मजदूरी की दरें तय करते हैं।',
+          'इतिहास को **सचेत व्यावहारिक-आलोचनात्मक गतिविधि (`praxis`)** पर टिकाकर, जिसमें इंसान एक साथ भौतिक परिस्थितियों और अपनी चेतना दोनों को बदलते हैं—और समाजवाद के **ठोस बराबरी, सहयोग और समुदाय** के आदर्शों को आधार देते हैं।',
+          'बिना किसी नियम वाली laissez-faire बाजार प्रतिस्पर्धा को मानवीय एकजुटता की सबसे ऊंची अभिव्यक्ति बताकर।',
+          'यह घोषणा करके कि मजदूरों को यूनियन या पार्टी बनाए बिना यांत्रिक आर्थिक संकटों का धैर्य से इंतजार करना चाहिए।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *Karl Marx and the Philosophy of Praxis* (`pp. 7–35`), **Gavin Kitching** demonstrates how Marx’s *Theses on Feuerbach* replace contemplative spectatorship with **praxis** (`simultaneous self-and-world transformation through labor and struggle`), aligning with **Sunalini Kumar’s (`pp. 245–257`)** core socialist ideals of equality, solidarity, and cooperative social control.',
         teachingTakeaway:
           '**Kitching (1988):** **Praxis** unites consciousness and material change—refuting *both* Hegelian idealism and passive fatalistic materialism!',
+        explanationHi:
+          'Kitching (1988) दिखाते हैं कि *Theses on Feuerbach* में मार्क्स ’praxis’ के जरिए दोनों चरमों को पार करते हैं: न तो दुनिया सिर्फ विचारों से बदलती है और न ही इंसान परिस्थितियों का मूक दर्शक है, बल्कि सक्रिय श्रम व संघर्ष दोनों को बदलता है। यही समाजवाद के बराबरी और सहयोग के मूल्यों से जुड़ता है, इसलिए Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Idealist Reversal',
@@ -1135,17 +1237,26 @@ const suite: CourseStudySuite = {
         topic: 'Antonio Gramsci: Hegemony, Civil Society & War of Position',
         sourceAnchor: 'Unit 2 Syllabus Topic 3: Gramsci’s Theory of Hegemony and Passive Revolution',
         stem: 'Why does **Antonio Gramsci** insist that movements in modern constitutional states with dense civil societies must wage a **War of Position (*guerra di posizione*)** rather than relying solely on a **War of Maneuver (*guerra manovrata*)**?',
+        stemHi: '**Antonio Gramsci** क्यों जोर देते हैं कि घने नागरिक समाज वाले आधुनिक संवैधानिक राज्यों में आंदोलनों को केवल **War of Maneuver (*guerra manovrata*)** पर निर्भर रहने के बजाय **War of Position (*guerra di posizione*)** लड़ना चाहिए?',
         options: [
           'Because Gramsci believes modern states possess zero military or police forces.',
           'Because Gramsci rejects class struggle completely in favor of medieval feudal guild loyalty.',
           'Because dominant classes rule through **hegemony** anchored across **civil-society trenches** (`schools, media, religion, common sense`), meaning a sudden frontal seizure of parliament collapses unless counter-hegemonic consent is organized by **organic intellectuals**.',
           'Because a War of Maneuver only works in societies with universal internet access.',
         ],
+        optionsHi: [
+          'क्योंकि Gramsci का मानना है कि आधुनिक राज्यों के पास कोई सेना या पुलिस बल होता ही नहीं।',
+          'क्योंकि Gramsci मध्ययुगीन सामंती श्रेणियों की वफादारी के पक्ष में वर्ग-संघर्ष को पूरी तरह खारिज कर देते हैं।',
+          'क्योंकि शासक वर्ग **नागरिक समाज की खंदकों** (`स्कूल, मीडिया, धर्म, common sense`) में जमी **hegemony** के जरिए राज करते हैं, जिसका मतलब है कि **organic intellectuals** द्वारा प्रति-वर्चस्व वाली सहमति बनाए बिना संसद पर अचानक कब्जा भी टिक नहीं पाएगा।',
+          'क्योंकि War of Maneuver केवल उन्हीं समाजों में काम करता है जहां सबके पास इंटरनेट की सुविधा हो।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Gramsci** contrasts 1917 Russia (`weak civil society, exposed coercive state` → **War of Maneuver**) with modern democracies where **civil society** functions like deep defensive trenches protecting ruling-class **hegemony**. Durable transformation requires a patient **War of Position** building **counter-hegemony** through **organic intellectuals** alongside political struggle.',
         teachingTakeaway:
           '**Gramsci’s Core Insight:** `Coercion (Political Society) + Consent (Civil Society) = Integral State` ⇒ Deep civil societies demand a **War of Position**!',
+        explanationHi:
+          'Gramsci 1917 के रूस (जहां Civil Society कमजोर थी, इसलिए War of Maneuver सफल रहा) और आधुनिक लोकतंत्रों के बीच फर्क करते हैं। आधुनिक राज्यों में स्कूल, मीडिया और संस्कृति सहमति की मजबूत खंदकें हैं, इसलिए टिकाऊ बदलाव के लिए पहले Civil Society में War of Position जीतना जरूरी है—अतः Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Soft-Power Caricature',
@@ -1178,17 +1289,26 @@ const suite: CourseStudySuite = {
         topic: 'Gramsci’s Passive Revolution & Trasformismo',
         sourceAnchor: 'Unit 2 Syllabus Topic 3: Gramsci’s Theory of Hegemony and Passive Revolution',
         stem: 'Consider the following two statements on **Antonio Gramsci’s** concept of **Passive Revolution (*rivoluzione passiva*)**:\nAssertion [A]: In Gramscian theory, **Passive Revolution** denotes progressive transformation enacted *by* grassroots workers strictly through non-violent Gandhian civil disobedience.\nReason [R]: Through **trasformismo** and state-led reforms from above, ruling elites absorb subaltern demands and co-opt opposition intellectuals so that social modernization occurs without a genuine popular-revolutionary rupture in class power.',
+        stemHi: '**Antonio Gramsci** की **Passive Revolution (*rivoluzione passiva*)** की अवधारणा पर इन दो कथनों को परखिए:\nAssertion [A]: ग्राम्शी के सिद्धांत में, **Passive Revolution** का अर्थ जमीनी मजदूरों द्वारा पूरी तरह अहिंसक गांधीवादी सविनय अवज्ञा के जरिए लाया गया प्रगतिशील बदलाव है।\nReason [R]: **trasformismo** और ऊपर से राज्य-नेतृत्व वाले सुधारों के जरिए, शासक अभिजात वर्ग निचले तबकों की मांगों को सोख लेते हैं और विपक्षी बुद्धिजीवियों को अपने में मिला लेते हैं ताकि सत्ता के बुनियादी वर्ग-संबंध टूटे बिना ही आधुनिकीकरण हो जाए।',
         options: [
           'Both [A] and [R] are true, and [R] explains [A].',
           'Both [A] and [R] are true, but [R] does not explain [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, while [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं करता।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, जबकि [R] सही है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '`[A]` commits the classic linguistic trap—confusing “passive” with “non-violent bottom-up Gandhi-style action.” In **Gramsci**, **Passive Revolution** (`explained accurately in [R]`) is **revolution-restoration from *above***: elites modernize state structures and co-opt subaltern leadership (*trasformismo*) specifically to **preempt and neutralize radical popular revolution**!',
         teachingTakeaway:
           '**Exam Trap Shield:** **Passive Revolution (`Gramsci`) = Top-down Elite Co-optation (*trasformismo*)**, NOT bottom-up non-violent protest!',
+        explanationHi:
+          'परीक्षा में अक्सर ’passive’ शब्द से भ्रम होता है कि इसका मतलब गांधीवादी अहिंसक आंदोलन है—यही जाल [A] में है, जो गलत है। असल में [R] बिल्कुल सही है: Passive Revolution का मतलब ऊपर से शासकों द्वारा किए गए सुधार और opposition को co-opt करना (trasformismo) है ताकि नीचे से असली क्रांति न हो। इसलिए Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'False Definition Acceptance',
@@ -1221,17 +1341,26 @@ const suite: CourseStudySuite = {
         topic: 'Post-Marxism vs. Orthodox Economic Determinism',
         sourceAnchor: 'Unit 2 Syllabus Topic 2: Post Marxism',
         stem: 'Let `E` denote “relations of economic production”, `I` denote “collective political identity (`e.g., feminist, ecological, anti-caste, worker`)”, and `⇒` denote “necessarily determines uniquely”. Which logical contrast isolates **Post-Marxism (`Laclau & Mouffe`)** against **Orthodox Economic Determinism**?',
+        stemHi: 'मान लें `E` का अर्थ है “आर्थिक उत्पादन के संबंध”, `I` का अर्थ है “सामूहिक राजनीतिक पहचान (`जैसे नारीवादी, पारिस्थितिक, जाति-विरोधी, मजदूर`)”, और `⇒` का अर्थ है “अनिवार्य रूप से अकेले तय करता है”। कौन-सा तार्किक फर्क **Orthodox Economic Determinism** के मुकाबले **Post-Marxism (`Laclau & Mouffe`)** को अलग करता है?',
         options: [
           'Orthodox determinism assumes `E ⇒ I` (`single privileged class subject`), whereas **Post-Marxism** asserts `¬(E ⇒ I)`: political identities arise contingently through **discursive hegemonic articulation** (`chains of equivalence`) advancing **radical and plural democracy**.',
           'Post-Marxism asserts `E ⇒ I` even more rigidly, claiming technology eliminates all non-economic struggles.',
           'Post-Marxism claims `¬I` universally—arguing no collective identities or democratic demands can ever be constructed.',
           'Orthodox determinism asserts `I ⇒ E`—holding poetic slogans create factory machinery directly without material labor.',
         ],
+        optionsHi: [
+          'रूढ़िवादी नियतिवाद `E ⇒ I` (`एक विशेषाधिकार प्राप्त वर्ग कर्ता`) मानता है, जबकि **Post-Marxism** `¬(E ⇒ I)` कहता है: राजनीतिक पहचानें **discursive hegemonic articulation** (`chains of equivalence`) के जरिए संयोगवश बनती हैं जो **radical and plural democracy** को आगे बढ़ाती हैं।',
+          'Post-Marxism `E ⇒ I` को और भी कठोरता से मानता है, और दावा करता है कि तकनीक सभी गैर-आर्थिक संघर्षों को मिटा देती है।',
+          'Post-Marxism सार्वभौमिक रूप से `¬I` का दावा करता है—यह तर्क देते हुए कि कभी कोई सामूहिक पहचान या लोकतांत्रिक मांग बन ही नहीं सकती।',
+          'रूढ़िवादी नियतिवाद `I ⇒ E` मानता है—यानी काव्यात्मक नारे बिना भौतिक श्रम के सीधे फैक्ट्री की मशीनें बना देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Post-Marxism** (Unit 2 Topic 2, canonically articulated by **Ernesto Laclau and Chantal Mouffe**) rejects economic essentialism (`¬(E ⇒ I)`): collective emancipatory subjects are not guaranteed in advance by factory class position alone, but forged contingently through **discursive chains of equivalence** uniting plural democratic struggles.',
         teachingTakeaway:
           '**Post-Marxism Logic:** Reject **`Base ⇒ Identity` Essentialism** → Embrace **Contingent Discursive Articulation & Radical Plural Democracy**!',
+        explanationHi:
+          'Laclau और Mouffe का Post-Marxism इस बात से इनकार करता है कि केवल आर्थिक वर्ग (`E`) अपने आप एकमात्र क्रांतिकारी पहचान (`I`) तय कर देता है (`¬(E ⇒ I)`)। इसके बजाय वे बताते हैं कि अलग-अलग लोकतांत्रिक संघर्ष आपसी संवाद (discursive articulation) और समानता की लड़ियों से जुड़कर व्यापक राजनीति रचते हैं—इसलिए Option (0) सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Orthodox Reversal',
@@ -1264,17 +1393,26 @@ const suite: CourseStudySuite = {
         topic: 'Mao’s Cultural Revolution, Naxalbari & Sanjay Seth (2006)',
         sourceAnchor: 'Unit 2 Topics 4–5; Sanjay Seth (2006), pp. 589–605',
         stem: 'Audit three historical-philosophical claims linking **Mao’s Cultural Revolution** and **Indian Marxist Movements (`Sanjay Seth 2006`)**:\n(I) **Mao’s theory of the Cultural Revolution** maintained that class struggle persists *after* seizing state power and nationalizing property—requiring mass mobilization against entrenched bureaucratic privilege and bourgeois ideology inside the party itself.\n(II) According to **Sanjay Seth (2006)**, the 1967 **Naxalbari** Maoist rupture with orthodox CPI/CPI(M) stage-theory elevated militant peasant agency—and its subsequent crisis helped catalyze **Subaltern Studies** and **postcolonial theory** in India.\n(III) **Sanjay Seth (2006)** concludes that Indian Maoism wholly endorsed British colonial historiography and rejected peasant insurgency.\nWhich statements hold accurately?',
+        stemHi: '**Mao की Cultural Revolution** और **भारतीय मार्क्सवादी आंदोलनों (`Sanjay Seth 2006`)** को जोड़ने वाले इन तीन ऐतिहासिक-दार्शनिक दावों की जांच कीजिए:\n(I) **माओ के Cultural Revolution के सिद्धांत** ने माना कि राज्य-सत्ता पर कब्जे और संपत्ति के राष्ट्रीयकरण के *बाद* भी वर्ग-संघर्ष जारी रहता है—जिसके लिए खुद पार्टी के भीतर जमे नौकरशाही विशेषाधिकार और पूंजीवादी विचारधारा के खिलाफ जन-लामबंदी जरूरी है।\n(II) **Sanjay Seth (2006)** के अनुसार, 1967 में **नक्सलबाड़ी** के माओवादी विद्रोह ने पारंपरिक CPI/CPI(M) की stage-theory से नाता तोड़कर जुझारू किसान एजेंसी को ऊपर रखा—और उसके बाद के संकट ने भारत में **Subaltern Studies** और **postcolonial theory** को जन्म देने में मदद की।\n(III) **Sanjay Seth (2006)** निष्कर्ष निकालते हैं कि भारतीय माओवाद ने ब्रिटिश औपनिवेशिक इतिहासलेखन का पूरा समर्थन किया और किसान विद्रोह को खारिज किया।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '`(I)` accurately summarizes Mao’s anti-revisionist thesis on continuing class struggle in the superstructure, while `(II)` precisely captures **Sanjay Seth’s (2006, pp. 589–605)** central thesis connecting the Indian “Sixties” (**Naxalbari** Maoism) dialectically to the rise of **Subaltern Studies & postcolonialism**. `(III)` blatantly inverts both Naxalbari and Seth.',
         teachingTakeaway:
           '**Seth (2006) Bridge:** **Maoist Anti-Stageism (`Naxalbari`)** → **Crisis of Vanguardist Teleology** → **Subaltern Studies & Postcolonial Critique**!',
+        explanationHi:
+          'कथन (I) माओ के Cultural Revolution के मुख्य तर्क (सत्ता के बाद भी वैचारिक वर्ग-संघर्ष) को सही दिखाता है, और (II) Sanjay Seth (2006) की मुख्य थीसिस को पकड़ता है कि कैसे नक्सलबाड़ी के उभार और संकट ने Subaltern Studies का रास्ता खोला। कथन (III) बिल्कुल उल्टा है, अतः Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Indian Postcolonial Bridge',
@@ -1309,17 +1447,26 @@ const suite: CourseStudySuite = {
         topic: 'Patriarchy (Geetha 2007), Gender (Menon) & Feminist Theories',
         sourceAnchor: 'V. Geetha (2007), pp. 4–29; Nivedita Menon, pp. 225–233',
         stem: 'Integrating **V. Geetha (2007)** on **Patriarchy** with **Nivedita Menon** on **Gender**, which analytical insight separates **Radical and Dalit Feminism** from classical **Liberal Feminism**?',
+        stemHi: '**Patriarchy** पर **V. Geetha (2007)** और **Gender** पर **Nivedita Menon** के विचारों को जोड़ते हुए, कौन-सी विश्लेषणात्मक समझ **Radical और Dalit Feminism** को शास्त्रीय **Liberal Feminism** से अलग करती है?',
         options: [
           'Liberal Feminism rejects women’s voting rights, whereas Radical Feminism opposes all criticism of male family privilege.',
           'Dalit Feminism claims caste hierarchy completely ended in 1947, leaving only European gender stereotypes.',
           'While **Liberal Feminism** prioritizes equal public legal rights within existing institutions, **Radical Feminism** politicizes private intimacy and sexuality (*“the personal is political”*), and **Dalit Feminism** shows how **Brahmanical patriarchy** fuses gender subordination inextricably with **caste endogamy and labor**.',
           'Both Radical and Dalit Feminism argue biological chromosomes rigidly lock women into domestic unpaid care forever.',
         ],
+        optionsHi: [
+          'Liberal Feminism महिलाओं के वोट देने के अधिकार को नकारता है, जबकि Radical Feminism पुरुष पारिवारिक विशेषाधिकार की हर आलोचना का विरोध करता है।',
+          'Dalit Feminism का दावा है कि 1947 में जातिगत ऊंच-नीच पूरी तरह खत्म हो गई, और सिर्फ यूरोपीय लैंगिक रूढ़ियां बची हैं।',
+          'जहां **Liberal Feminism** मौजूदा संस्थाओं के भीतर समान सार्वजनिक कानूनी अधिकारों को प्राथमिकता देता है, वहीं **Radical Feminism** निजी जीवन और यौनिकता का राजनीतिकरण करता है (*“the personal is political”*), और **Dalit Feminism** दिखाता है कि कैसे **Brahmanical patriarchy** लैंगिक अधीनता को **जातीय अंतर्विवाह (endogamy) और श्रम** के साथ अटूट रूप से जोड़ती है।',
+          'Radical और Dalit Feminism दोनों तर्क देते हैं कि जैविक गुणसूत्र महिलाओं को हमेशा के लिए बिना वेतन वाले घरेलू काम में बांध देते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Geetha (2007, pp. 4–29)** and **Menon (`pp. 225–233`)** clarify these exact theoretical lines: **Liberal Feminism** targets legal/civil parity; **Socialist Feminism** binds patriarchy to capitalist unpaid reproduction; **Radical Feminism** foregrounds sexuality/intimacy power; and **Dalit Feminism** exposes how caste endogamy and differential violence divide women structurally.',
         teachingTakeaway:
           '**Feminist Compass:** **Liberal** (public rights) | **Socialist** (capital + unpaid care) | **Radical** (personal/sexuality) | **Dalit** (caste–patriarchy nexus)!',
+        explanationHi:
+          'Geetha और Menon नारीवाद की इन धाराओं का साफ नक्शा खींचती हैं: Liberal नारीवाद कानूनी बराबरी चाहता है, Radical नारीवाद घर-परिवार और यौनिकता की राजनीति (’personal is political’) खोलता है, और Dalit नारीवाद दिखाता है कि भारत में पितृसत्ता को जाति और अंतर्विवाह (Brahmanical patriarchy) से अलग करके नहीं समझा जा सकता। इसलिए Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Double Inversion',
@@ -1352,17 +1499,26 @@ const suite: CourseStudySuite = {
         topic: 'Tharu & Niranjana (1994) & Krishnaraj (2012): Crisis of Savarna Feminist Universalism',
         sourceAnchor: 'Susie Tharu & Tejaswini Niranjana (1994); Maithreyi Krishnaraj (2012, pp. 325–333)',
         stem: 'In **Susie Tharu and Tejaswini Niranjana’s (1994)** *“Problems for a Contemporary Theory of Gender,”* what theoretical crisis did the 1990s **Mandal anti-reservation agitation** and **right-wing Hindutva mobilization** expose inside Indian feminist theory?',
+        stemHi: '**Susie Tharu और Tejaswini Niranjana (1994)** के *“Problems for a Contemporary Theory of Gender”* में, 1990 के दशक के **Mandal आरक्षण-विरोधी आंदोलन** और **दक्षिणपंथी Hindutva लामबंदी** ने भारतीय नारीवादी सिद्धांत के भीतर कौन-सा सैद्धांतिक संकट उजागर किया?',
         options: [
           'They proved women in India never participate in street protests or public politics.',
           'They confirmed that upper-caste Hindu women naturally represent every Dalit, Adivasi, and minority woman equally without contradiction.',
           'They demonstrated that **Maithreyi Krishnaraj’s** 1970s autonomous women’s phase was actually led exclusively by British colonial administrators.',
           'They shattered the illusion of an **unmarked “universal Indian woman”**—showing upper-caste women mobilizing against reservations in civic/merit language while right-wing forces appropriated female militancy, proving **female agency is not inherently emancipatory without anti-caste and anti-communal critique**.',
         ],
+        optionsHi: [
+          'उन्होंने साबित किया कि भारत में महिलाएं कभी सड़क के विरोध प्रदर्शनों या सार्वजनिक राजनीति में हिस्सा नहीं लेतीं।',
+          'उन्होंने पुष्टि की कि ऊंची जाति की हिंदू महिलाएं बिना किसी विरोधाभास के हर दलित, आदिवासी और अल्पसंख्यक महिला का स्वाभाविक प्रतिनिधित्व करती हैं।',
+          'उन्होंने दिखाया कि 1970 के दशक का **Maithreyi Krishnaraj** वाला स्वायत्त महिला चरण वास्तव में केवल ब्रिटिश औपनिवेशिक प्रशासकों द्वारा चलाया गया था।',
+          'उन्होंने एक **अचिह्नित “सर्वव्यापी भारतीय महिला”** के भ्रम को तोड़ दिया—यह दिखाकर कि ऊंची जाति की महिलाएं नागरिकता/योग्यता की भाषा में आरक्षण के खिलाफ उतरीं जबकि दक्षिणपंथी ताकतों ने महिला आक्रामकता का इस्तेमाल किया, जिससे साबित हुआ कि **जाति-विरोधी और सांप्रदायिकता-विरोधी आलोचना के बिना महिला सक्रियता अपने आप मुक्तिदायी नहीं होती**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Tharu & Niranjana (1994)** show the 1990s conjuncture (**Mandal, Hindutva, Neoliberalism**) shattered older secular-humanist feminism (`whose second wave Krishnaraj 2012 traces back to the 1970s`): upper-caste women defended caste privilege under unmarked citizen-merit rhetoric, while communal movements recruited assertive women—forcing feminism to center **caste, class, and secular justice** (`matching Mohanty 2004`).',
         teachingTakeaway:
           '**Tharu & Niranjana (1994):** **“Agency” ≠ Emancipation** automatically; Mandal & Hindutva exposed how unmarked “Woman” masked **upper-caste privilege**!',
+        explanationHi:
+          'Tharu और Niranjana (1994) दिखाती हैं कि 1990 में जब सवर्ण महिलाएं मंडल आरक्षण के विरोध में उतरीं और दक्षिणपंथी आंदोलनों में शामिल हुईं, तो ’सभी औरतें एक जैसी पीड़ित हैं’ वाला पुराना नारीवादी भ्रम टूट गया। इससे साफ हुआ कि gender के साथ जाति और सांप्रदायिक राजनीति की जांच करना अनिवार्य है—अतः Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Blindness',
@@ -1395,17 +1551,26 @@ const suite: CourseStudySuite = {
         topic: 'B. R. Ambedkar (1979): Annihilation of Caste & Scriptural Authority',
         sourceAnchor: 'B. R. Ambedkar (1979), Annihilation of Caste (BAWS Vol. 1, pp. 25–96)',
         stem: 'Evaluate the following propositions from **B. R. Ambedkar’s *Annihilation of Caste* (`1979`)**:\nAssertion [A]: Ambedkar contends that caste cannot be abolished merely through political self-rule or economic redistribution while the sacred authority of Hindu *śāstras* upholding *varṇa* and endogamy remains intact.\nReason [R]: Caste is not an efficient division of labor but a **graded inequality** and hereditary **division of laborers** sanctified as religious duty—preventing working-class solidarity and requiring the moral repudiation of *śāstra* authority alongside social endosmosis (**Fraternity**).',
+        stemHi: '**B. R. Ambedkar** की *Annihilation of Caste* (`1979`) के आधार पर इन कथनों का मूल्यांकन कीजिए:\nAssertion [A]: Ambedkar का तर्क है कि जब तक *varṇa* और अंतर्विवाह को सही ठहराने वाले हिंदू *śāstras* की पवित्र सत्ता बनी रहेगी, तब तक केवल राजनीतिक स्वराज या आर्थिक पुनर्वितरण से जाति खत्म नहीं हो सकती।\nReason [R]: जाति काम का कुशल बंटवारा नहीं बल्कि एक **graded inequality** और धार्मिक कर्तव्य के रूप में पवित्र किया गया आनुवंशिक **division of laborers** है—जो मजदूर वर्ग की एकजुटता रोकती है और सामाजिक घुलने-मिलने (**Fraternity**) के साथ *śāstra* की सत्ता के नैतिक त्याग की मांग करती है।',
         options: [
           'Both [A] and [R] are true, and [R] directly explains [A].',
           'Both [A] and [R] are true, but [R] contradicts [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, while [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R] सीधे [A] की व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] का खंडन करता है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, जबकि [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Directly grounded in **Ambedkar (`1979, pp. 25–96`)**: both `[A]` and `[R]` express Ambedkar’s core thesis against both Congress nationalists and orthodox socialists—economic or political shifts fail unless **caste’s sacred religious legitimacy (`śāstras`)** and **endogamous graded inequality** are directly annihilated.',
         teachingTakeaway:
           '**Ambedkar (`1979`):** **Caste = Graded Division of Laborers** grounded in **Sacred *Śāstras*** ⇒ Emancipation demands **social reform & Fraternity (`endosmosis`)**!',
+        explanationHi:
+          'Ambedkar (1979) का यह मूल तर्क कांग्रेस के राजनीतिक राष्ट्रवाद और रूढ़िवादी समाजवादियों दोनों के खिलाफ था: चूंकि जाति एक धार्मिक रूप से पवित्र ’graded inequality’ है, इसलिए सिर्फ सत्ता हस्तांतरण या आर्थिक बदलाव से यह नहीं टूटेगी; इसके लिए śāstras की वैधता खत्म कर Fraternity स्थापित करनी होगी। इसलिए Option (0) बिल्कुल सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Causal Link',
@@ -1438,17 +1603,26 @@ const suite: CourseStudySuite = {
         topic: 'Interlocking Power (Mohanty 2004) & Ambedkar’s Dhamma (1992)',
         sourceAnchor: 'Manoranjan Mohanty (2004, pp. 106–130); Ambedkar (1992, pp. 272–388); Omvedt (1994)',
         stem: 'Let `K` denote abolishing capitalist class inequality, `J` denote annihilating caste hierarchy, `G` denote dismantling patriarchy, and `E` denote genuine social emancipation (`creative society / social democracy`). Which conditional captures **Manoranjan Mohanty’s (2004)** interlocking framework alongside **Gail Omvedt’s (1994)** and **Ambedkar’s (1992)** synthesis?',
+        stemHi: 'मान लें `K` का अर्थ है पूंजीवादी वर्ग असमानता खत्म करना, `J` का अर्थ है जातिगत ऊंच-नीच को मिटाना, `G` का अर्थ है पितृसत्ता को ध्वस्त करना, और `E` का अर्थ है सच्ची सामाजिक मुक्ति (`creative society / social democracy`)। कौन-सा कथन **Manoranjan Mohanty (2004)** के अंतर्संबंधित ढांचे को **Gail Omvedt (1994)** और **Ambedkar (1992)** के संश्लेषण के साथ सटीक रूप से पकड़ता है?',
         options: [
           '`K → E` — abolishing private capital alone is strictly sufficient for caste and gender liberation without touching `J` or `G`.',
           '`E → (K ∧ J ∧ G)` — genuine social emancipation requires transforming **interlocking dimensions of class, caste, and gender power together** (`rooted in Ambedkarite Prājñā, Karuṇā, and Samatā rather than single-axis reductionism`).',
           '`J → ¬G` — annihilating caste necessarily requires intensifying patriarchal control over women’s marriage.',
           '`(¬K ∧ ¬J) → E` — preserving both class exploitation and graded caste inequality maximizes democratic fraternity.',
         ],
+        optionsHi: [
+          '`K → E` — `J` या `G` को छुए बिना अकेले निजी पूंजी को खत्म करना जाति और लैंगिक मुक्ति के लिए पूरी तरह काफी है।',
+          '`E → (K ∧ J ∧ G)` — सच्ची सामाजिक मुक्ति के लिए **वर्ग, जाति और लिंग की आपस में जुड़ी सत्ता के सभी आयामों को एक साथ बदलना** जरूरी है (`जो किसी एक धुरी के सरलीकरण के बजाय Ambedkarite Prājñā, Karuṇā और Samatā से जुड़ा है`)।',
+          '`J → ¬G` — जाति को मिटाने के लिए अनिवार्य रूप से महिलाओं के विवाह पर पितृसत्तात्मक नियंत्रण को तेज करना पड़ता है।',
+          '`(¬K ∧ ¬J) → E` — वर्ग शोषण और श्रेणीबद्ध जाति असमानता दोनों को बनाए रखने से लोकतांत्रिक भाईचारा अधिकतम होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Mohanty (`2004, pp. 106–130`)** proves **class, caste, and gender** form interlocking axes of power: genuine emancipation (`E`) necessitates dismantling all three (`E → (K ∧ J ∧ G)`), harmonizing directly with **Omvedt’s (1994)** account of **Ambedkarism** as an integral democratic revolution and **Ambedkar’s (1992)** *Saddhamma* (**Prājñā, Karuṇā, Samatā/Maitrī**).',
         teachingTakeaway:
           '**Anti-Reductionist Necessity:** **`E → (Class ∧ Caste ∧ Gender)`** (`Mohanty 2004 + Omvedt 1994 + Ambedkar 1992`)—no single-axis shortcut suffices!',
+        explanationHi:
+          'Manoranjan Mohanty (2004) दिखाते हैं कि वर्ग, जाति और लिंग सत्ता की अलग-अलग लेकिन आपस में गुंथी हुई कड़ियां हैं। इसलिए अगर सच्ची मुक्ति (`E`) चाहिए, तो तीनों का खात्मा (`K ∧ J ∧ G`) जरूरी है—यही बात Gail Omvedt और Ambedkar की समग्र दृष्टि से मेल खाती है, अतः Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Class-Only Sufficiency Error',
@@ -1481,17 +1655,26 @@ const suite: CourseStudySuite = {
         topic: 'Pre- vs. Post-Ambedkar Dalit Movements, S. M. Michael (1999) & Anand Teltumbde',
         sourceAnchor: 'S. M. Michael (1999, pp. 99–117); Anand Teltumbde, “Theorising Dalit Movement”; Ambedkar (1992)',
         stem: 'Evaluate three critical theses regarding **Dalit Movements** (`Pre-Ambedkar, Post-Ambedkar, and Problems with Dalit Movements`):\n(I) **Pre-Ambedkar anti-caste struggles** spanned egalitarian Bhakti dissenters (*Ravidas, Chokhamela, Kabir*) and modern non-Brahmin rationalists (*Jyotiba Phule, Iyothee Thass, Narayana Guru, EVR Periyar*), challenging Brahmanical hierarchy prior to Ambedkar’s national-constitutional synthesis.\n(II) **S. M. Michael (1999)** highlights a **Dalit vision of a just society** centered on **human dignity (*mānuṣkī*), equality, and self-respect**, challenging *karma–dharma* hierarchy.\n(III) **Anand Teltumbde** celebrates contemporary **Post-Ambedkar identity symbolism and neoliberal privatization** as having already dissolved structural caste-class oppression.\nWhich statements hold accurately?',
+        stemHi: '**Dalit Movements** (`Pre-Ambedkar, Post-Ambedkar, और Problems with Dalit Movements`) पर तीन आलोचनात्मक दावों को परखिए:\n(I) **Pre-Ambedkar जाति-विरोधी संघर्षों** में बराबरी वाले भक्ति असंतुष्ट (*Ravidas, Chokhamela, Kabir*) और आधुनिक गैर-ब्राह्मण तर्कवादी (*Jyotiba Phule, Iyothee Thass, Narayana Guru, EVR Periyar*) शामिल थे, जिन्होंने अंबेडकर के राष्ट्रीय-संवैधानिक संश्लेषण से पहले ही ब्राह्मणवादी क्रम को चुनौती दी।\n(II) **S. M. Michael (1999)** एक ऐसे **न्यायपूर्ण समाज के दलित विजन** को उभारते हैं जो *karma–dharma* की ऊंच-नीच को चुनौती देते हुए **मानवीय गरिमा (*mānuṣkī*), बराबरी और आत्मसम्मान** पर टिका है।\n(III) **Anand Teltumbde** समकालीन **Post-Ambedkar पहचान प्रतीकवाद और नवउदारवादी निजीकरण** की इस बात के लिए तारीफ करते हैं कि इन्होंने ढांचागत जाति-वर्ग उत्पीड़न को पहले ही खत्म कर दिया है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`(I)` and `(II)` accurately reflect **Pre-Ambedkar genealogy** (`also echoed in Suggested Readings like Geetha & Rajadurai 1999`) and **S. M. Michael (1999, pp. 99–117)**. Statement `(III)` sharply inverts **Anand Teltumbde**, who warns fiercely that **Post-Ambedkar identity-only politics, middle-class co-optation, sub-caste divisions, and neoliberalism** threaten to derail structural Dalit emancipation!',
         teachingTakeaway:
           '**Teltumbde’s Warning:** Don’t confuse **Post-Ambedkar symbolic co-optation & neoliberalism** with liberation—anti-caste politics requires **material political economy**!',
+        explanationHi:
+          'कथन (I) Pre-Ambedkar परंपरा को और (II) S. M. Michael के mānuṣkī व गरिमा वाले दलित विजन को सही दर्शाते हैं। कथन (III) बिल्कुल उल्टा है क्योंकि Anand Teltumbde पोस्ट-अंबेडकर प्रतीकवाद और नवउदारवाद की तीखी आलोचना करते हैं कि वे असली भौतिक मुक्ति को भटकाते हैं—इसलिए Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Michael (1999) Vision',
@@ -1526,17 +1709,26 @@ const suite: CourseStudySuite = {
         topic: 'Ashok Swain (1997): Livelihood Ecology vs. Post-Materialism',
         sourceAnchor: 'Ashok Swain (1997), “Democratic Consolidation? Environmental Movements in India,” pp. 818–832',
         stem: 'How does **Ashok Swain (1997)** refute the Western sociological thesis that environmental movements arise primarily from affluent **“post-materialist”** aesthetic values?',
+        stemHi: '**Ashok Swain (1997)** इस पश्चिमी समाजशास्त्रीय दावे को कैसे खारिज करते हैं कि पर्यावरण आंदोलन मुख्य रूप से अमीर लोगों के **“post-materialist”** सौंदर्य मूल्यों से पैदा होते हैं?',
         options: [
           'By arguing that Indian protesters strictly oppose clean drinking water and agricultural irrigation.',
           'By showing that Indian environmentalism originated solely inside urban luxury nature clubs.',
           'By claiming India possesses zero forests, rivers, or tribal populations dependent on ecosystems.',
           'By proving Indian ecological movements (*Chipko, Silent Valley, Narmada, Chilika*) are **material livelihood and survival struggles** led by rural peasants, fisherfolk, and **Adivasis** defending vital commons against destructive extractivism.',
         ],
+        optionsHi: [
+          'यह तर्क देकर कि भारतीय प्रदर्शनकारी साफ पीने के पानी और कृषि सिंचाई का सख्त विरोध करते हैं।',
+          'यह दिखाकर कि भारतीय पर्यावरणवाद की शुरुआत केवल शहरी लग्जरी नेचर क्लबों के भीतर हुई थी।',
+          'यह दावा करके कि भारत में पारिस्थितिकी तंत्र पर निर्भर कोई जंगल, नदी या आदिवासी आबादी ही नहीं है।',
+          'यह साबित करके कि भारतीय पारिस्थितिक आंदोलन (*Chipko, Silent Valley, Narmada, Chilika*) ग्रामीण किसानों, मछुआरों और **Adivasis** के नेतृत्व वाले **भौतिक आजीविका और अस्तित्व के संघर्ष** हैं जो विनाशकारी दोहन के खिलाफ अपने साझा संसाधनों की रक्षा करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Ashok Swain (`1997, pp. 818–832`)** shows directly why post-materialist theory fails in India: grassroots movements erupt not after wealth satisfies basic needs, but precisely because commercial logging, mega-dams, and industrial projects threaten **immediate material survival (`water, land, forests, fisheries`)** of poor rural communities.',
         teachingTakeaway:
           '**Swain (1997):** Indian Environmentalism = **Material Livelihood & Survival Justice** (`≠ affluent Western post-materialist hobby`).',
+        explanationHi:
+          'Ashok Swain (1997) दिखाते हैं कि पश्चिमी ’post-materialist’ सिद्धांत भारत में फेल हो जाता है क्योंकि यहां जंगल, नदी और जमीन बचानी कोई अमीरी का शौक नहीं, बल्कि आदिवासियों, किसानों और मछुआरों के पेट पालने और जिंदा रहने की सीधी लड़ाई है। इसलिए Option (3) बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Development Caricature',
@@ -1569,17 +1761,26 @@ const suite: CourseStudySuite = {
         topic: 'Equitable Development & Narmada Bachao Andolan (NBA)',
         sourceAnchor: 'Unit 4 Syllabus Topics 1–2; Ashok Swain (1997)',
         stem: 'Philosophically, what core critique of top-down development did the **Narmada Bachao Andolan (`NBA`)** articulate in contesting the **Sardar Sarovar mega-dam project**?',
+        stemHi: 'दार्शनिक रूप से, **Sardar Sarovar मेगा-डैम प्रोजेक्ट** का विरोध करते हुए **Narmada Bachao Andolan (`NBA`)** ने ऊपर से थोपे गए विकास की कौन-सी मुख्य आलोचना सामने रखी?',
         options: [
           'It exposed **asymmetric distribution of developmental costs and benefits**—where **Adivasi and peasant communities** suffer irreversible submergence and inadequate rehabilitation without **prior informed consent**, demanding **equitable, accountable, sustainable development**.',
           'It argued that electricity and drinking water should be banned completely across Western India.',
           'It supported unlimited dam construction provided foreign banks funded displacement silently.',
           'It claimed river ecosystems belong exclusively to urban industrial corporations.',
         ],
+        optionsHi: [
+          'इसने **विकास की लागत और फायदों के असमान बंटवारे** को उजागर किया—जहां **Adivasi और किसान समुदाय** बिना **पूर्व सूचित सहमति (prior informed consent)** के अपरिवर्तनीय डूब और अधूरे पुनर्वास को झेलते हैं—और **न्यायपूर्ण, जवाबदेह व टिकाऊ विकास** की मांग की।',
+          'इसने तर्क दिया कि पूरे पश्चिमी भारत में बिजली और पीने के पानी पर पूरी तरह प्रतिबंध लगा देना चाहिए।',
+          'इसने बिना शोर मचाए विस्थापन के लिए विदेशी बैंकों से पैसे मिलने पर असीमित बांध निर्माण का समर्थन किया।',
+          'इसने दावा किया कि नदी पारिस्थितिकी तंत्र केवल शहरी औद्योगिक निगमों की संपत्ति हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**NBA** became the flagship philosophical challenge to technocratic Nehruvian mega-dams: forcing recognition of uncounted displaced **Adivasis**, ecological damage (`waterlogging/salinization`), absence of **informed democratic consent**, and the imperative of **Equitable Development** (`driving the World Bank’s historic withdrawal after the Morse Review`).',
         teachingTakeaway:
           '**NBA’s Core Principle:** **“Development” without Equitable Cost-Sharing, Rehabilitation & Informed Consent** collapses into coercive internal displacement!',
+        explanationHi:
+          'NBA ने नेहरूवादी मेगा-डैम मॉडल की एकतरफा सोच को चुनौती दी: विकास का फायदा शहर और बड़े उद्योग उठाएं और अपनी जमीन-जंगल खोने की पूरी कीमत बिना ठीक पुनर्वास और बिना सहमति के आदिवासी चुकाएं, यह अन्याय है। Option (0) इसी न्यायपूर्ण और जवाबदेह विकास की मांग को सटीक रखता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Luddite Strawman',
@@ -1612,17 +1813,26 @@ const suite: CourseStudySuite = {
         topic: 'Ashok Swain (1997): Democratic Consolidation Thesis',
         sourceAnchor: 'Ashok Swain (1997), “Democratic Consolidation? Environmental Movements in India,” pp. 818–832',
         stem: 'Assess the following claims regarding **Ashok Swain’s (1997)** central thesis:\nAssertion [A]: Environmental movements in India contribute positively to **democratic consolidation** even when they fail to permanently halt a specific mega-project.\nReason [R]: Through peaceful mobilization, cross-regional alliances, legal interventions, and resistance to opaque bureaucracies, these struggles politically empower marginalized tribal and rural citizens and enforce institutional accountability beyond periodic elections.',
+        stemHi: '**Ashok Swain (1997)** की मुख्य थीसिस से जुड़े इन दावों का मूल्यांकन कीजिए:\nAssertion [A]: भारत में पर्यावरण आंदोलन **लोकतांत्रिक सुदृढ़ीकरण (democratic consolidation)** में सकारात्मक योगदान देते हैं, भले ही वे किसी खास मेगा-प्रोजेक्ट को हमेशा के लिए न रोक पाएं।\nReason [R]: शांतिपूर्ण लामबंदी, अंतर-क्षेत्रीय गठबंधनों, कानूनी हस्तक्षेप और अपारदर्शी नौकरशाही के विरोध के जरिए ये संघर्ष हाशिए के आदिवासी और ग्रामीण नागरिकों को राजनीतिक रूप से सशक्त बनाते हैं और नियमित चुनावों से परे संस्थागत जवाबदेही लागू करते हैं।',
         options: [
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] provides the exact explanation for [A].',
           '[A] is false, while [R] is true.',
           'Both [A] and [R] are false.',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या करता है।',
+          '[A] गलत है, जबकि [R] सही है।',
+          '[A] और [R] दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'This captures **Swain’s (`1997, pp. 818–832`)** exact central thesis: measuring democracy solely by immediate policy wins misses how environmental movements **institutionalize active civic agency, rights awareness, and state accountability from below (`consolidation`)**.',
         teachingTakeaway:
           '**Swain’s Consolidation Mechanism:** Even amid partial policy defeats, ecological struggles **train active citizens and curb bureaucratic impunity** between elections!',
+        explanationHi:
+          'Swain (1997) की मुख्य बात यही है कि लोकतंत्र की सफलता सिर्फ प्रोजेक्ट रुकने या चलने से नहीं मापी जाती। पर्यावरण आंदोलन चुनावों के बीच भी आम ग्रामीणों और आदिवासियों को अधिकारों के प्रति जागरूक करते हैं और राज्य की मनमानी पर रोक लगाते हैं—इसलिए दोनों सही हैं और Option (1) ठीक बैठता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanism Blindness',
@@ -1655,17 +1865,26 @@ const suite: CourseStudySuite = {
         topic: 'Anti-Nuclear Risk, Epistemic Injustice & Kudankulam Ethics',
         sourceAnchor: 'Unit 4 Syllabus Topics 2–3: Anti-Nuclear, Kudamkulam movement',
         stem: 'Let `R(a)` mean “project `a` imposes irreversible catastrophic risk (`radiation / marine collapse`)”, `K(a)` mean “affected coastal citizens possess transparent safety data & epistemic standing”, and `C(a)` mean “affected citizens give free prior informed consent”. Which ethical principle captures the **Kudankulam anti-nuclear democratic critique** against purely utilitarian state energy calculations (`U(a) > 0`)?',
+        stemHi: 'मान लें `R(a)` का अर्थ है “परियोजना `a` अपरिवर्तनीय विनाशकारी खतरा (`विकिरण / समुद्री तबाही`) थोपती है”, `K(a)` का अर्थ है “प्रभावित तटीय नागरिकों के पास पारदर्शी सुरक्षा डेटा और epistemic अधिकार हैं”, और `C(a)` का अर्थ है “प्रभावित नागरिक स्वतंत्र पूर्व सूचित सहमति देते हैं”। कौन-सा नैतिक सिद्धांत राज्य की शुद्ध उपयोगितावादी ऊर्जा गणना (`U(a) > 0`) के खिलाफ **Kudankulam परमाणु-विरोधी लोकतांत्रिक आलोचना** को पकड़ता है?',
         options: [
           '`U(a) > 0 → Legitimate(a)` — aggregate national megawatt projections alone justify overriding any local survival risk.',
           '`R(a) → ¬K(a)` — high technological risk ethically requires withholding safety data from local fisherfolk to avoid panic.',
           '`Legitimate(a) → (K(a) ∧ C(a))` — imposing potentially irreversible radiological risk (`R(a)`) without **epistemic transparency (`K`) and informed democratic consent (`C`)** violates democratic justice, exposing **securitization/sedition charges** as coercive.',
           '`¬C(a) → Legitimate(a)` — projects are morally stronger whenever local coastal residents protest against them.',
         ],
+        optionsHi: [
+          '`U(a) > 0 → Legitimate(a)` — अकेले कुल राष्ट्रीय मेगावाट के आंकड़े किसी भी स्थानीय अस्तित्व के खतरे को दरकिनार करने के लिए काफी हैं।',
+          '`R(a) → ¬K(a)` — उच्च तकनीकी जोखिम के कारण घबराहट से बचने के लिए स्थानीय मछुआरों से सुरक्षा डेटा छिपाना नैतिक रूप से जरूरी है।',
+          '`Legitimate(a) → (K(a) ∧ C(a))` — **ज्ञान की पारदर्शिता (`K`) और सूचित लोकतांत्रिक सहमति (`C`)** के बिना संभावित अपरिवर्तनीय विकिरण जोखिम (`R(a)`) थोपना लोकतांत्रिक न्याय का उल्लंघन है, जिससे **सुरक्षाकरण/देशद्रोह के मुकदमे** दमनकारी साबित होते हैं।',
+          '`¬C(a) → Legitimate(a)` — जब भी स्थानीय तटीय निवासी विरोध करते हैं तो परियोजनाएं नैतिक रूप से ज्यादा मजबूत हो जाती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'The **Kudankulam (`Kudamkulam`) struggle** challenges pure aggregate technocratic utilitarianism (`Option A`) and state secrecy (`Option B`): democratic legitimacy under irreversible technological risk (`R(a)`) requires **epistemic fairness (`K(a)`)** and **informed consent (`C(a)`)**, exposing sedition charges against peaceful coastal communities as anti-democratic.',
         teachingTakeaway:
           '**Kudankulam Ethics:** **`Legitimacy → Transparency (K) ∧ Consent (C)`**—aggregate electricity claims cannot override **irreversible local risk & epistemic exclusion**!',
+        explanationHi:
+          'Kudankulam संघर्ष इस बात पर जोर देता है कि सिर्फ देश भर के लिए बिजली (`U(a) > 0`) का तर्क देकर तटीय मछुआरों से सुरक्षा डेटा (`K`) छिपाना और बिना उनकी सहमति (`C`) के उन पर परमाणु खतरा थोपना व देशद्रोह लगाना लोकतांत्रिक न्याय के खिलाफ है। इसलिए `Legitimate(a) → (K(a) ∧ C(a))` वाला Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Technocratic Utilitarianism',
@@ -1698,17 +1917,26 @@ const suite: CourseStudySuite = {
         topic: 'DSE 18 Capstone Cross-Synthesis Across All Four Units',
         sourceAnchor: 'Full DSE 18 Synthesis (Units 1–4: Touraine, Gramsci, Ambedkar, Tharu & Niranjana, Swain)',
         stem: 'Verify three cross-unit philosophical syntheses connecting **all four Units of DSE 18**:\n(I) Both **Narmada Bachao Andolan** and **Kudankulam** illustrate **Alain Touraine’s (1985)** claim that contemporary movements contest **historicity**—asking whose model of “development,” technological risk, and human dignity shapes society’s future.\n(II) **Swain’s (1997)** analysis of grassroots environmental networks educating peripheral citizens echoes **Antonio Gramsci’s** insight that durable democracy requires active **counter-hegemonic civil society** rather than passive electoral consent.\n(III) Combining **Ambedkar (1979/1992)**, **Mohanty (2004)**, and **Unit 4** demonstrates that equitable ecological survival must remain wholly disconnected from caste, class, and gender justice.\nWhich statements are accurate?',
+        stemHi: '**DSE 18 की चारों इकाइयों** को जोड़ने वाले इन तीन अंतर-इकाई दार्शनिक संश्लेषणों की जांच कीजिए:\n(I) **Narmada Bachao Andolan** और **Kudankulam** दोनों **Alain Touraine (1985)** के इस दावे को दिखाते हैं कि समकालीन आंदोलन **historicity** के लिए लड़ते हैं—यह पूछते हुए कि “विकास,” तकनीकी जोखिम और मानवीय गरिमा का किसका मॉडल समाज का भविष्य तय करेगा।\n(II) हाशिए के नागरिकों को शिक्षित करने वाले जमीनी पर्यावरणीय नेटवर्क पर **Swain (1997)** का विश्लेषण **Antonio Gramsci** की इस समझ को दोहराता है कि टिकाऊ लोकतंत्र के लिए निष्क्रिय चुनावी सहमति के बजाय सक्रिय **counter-hegemonic civil society** चाहिए।\n(III) **Ambedkar (1979/1992)**, **Mohanty (2004)** और **Unit 4** को जोड़ने से साबित होता है कि न्यायपूर्ण पारिस्थितिक अस्तित्व को जाति, वर्ग और लैंगिक न्याय से पूरी तरह अलग रखा जाना चाहिए।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '`(I)` and `(II)` execute genuine doctoral synthesis bridging **Touraine (`historicity`)**, **Gramsci (`civil-society counter-hegemony`)**, and **Swain (`democratic consolidation` in NBA/Kudankulam)**. Statement `(III)` violates the core spirit of **Mohanty (`Class–Caste–Gender`)** and Indian environmental justice (`where displacement and ecological harm strike Adivasis, Dalits, and rural women disproportionately`).',
         teachingTakeaway:
           '**DSE 18 Master Arc:** **Touraine (`Historicity`)** + **Gramsci (`Counter-Hegemony`)** + **Ambedkar/Mohanty/Feminists (`Caste–Class–Gender`)** + **Swain (`Equitable Livelihood Ecology`)** converge in **substantive democratic citizenship**!',
+        explanationHi:
+          'कथन (I) NBA/Kudankulam को Touraine की historicity से और (II) Swain के जमीनी लोकतंत्र को Gramsci की counter-hegemony से सही जोड़ते हैं। कथन (III) पूरे कोर्स की आत्मा के उलट है क्योंकि जाति, वर्ग, लिंग और पर्यावरण का न्याय आपस में जुड़ा है—इसलिए Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Gramsci–Swain Bridge',
@@ -1742,6 +1970,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Defining and Theorizing Social Movements',
         instruction: 'Match each Unit 1 theorist or concept accurately with its defining philosophical contribution.',
+        instructionHi:
+          'Unit 1 के प्रत्येक विचारक या अवधारणा को उसके मुख्य दार्शनिक योगदान से मिलाइए।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Theoretical Contribution',
         pairs: [
@@ -1750,30 +1980,40 @@ const suite: CourseStudySuite = {
             left: 'della Porta & Diani (2006)',
             right: 'Defines movements via conflictual opponents, dense informal networks, and shared collective identity',
             rationale: 'Cleanly distinguishes social movements from formal single parties/NGOs and episodic crowds.',
+            rationaleHi:
+              'della Porta & Diani (2006) आंदोलनों को विरोधियों के साथ टकराव, घने अनौपचारिक नेटवर्क और साझा सामूहिक पहचान से परिभाषित करते हैं, जिससे वे पार्टी और दंगे दोनों से अलग दिखते हैं।',
           },
           {
             id: 'p2',
             left: 'Alain Touraine (1985): Historicity',
             right: 'Cultural models of knowledge, investment, and ethics contested via the Identity–Opposition–Totality triad',
             rationale: 'Elevates social movements above defensive reactions into agents of societal self-production.',
+            rationaleHi:
+              'Alain Touraine (1985) की Historicity से आशय ज्ञान, निवेश और नैतिकता के उन सांस्कृतिक मॉडलों से है जिनके लिए Identity–Opposition–Totality त्रिकोण के जरिए संघर्ष होता है।',
           },
           {
             id: 'p3',
             left: 'Actionalism vs. Functionalism',
             right: 'Rejects both Parsonian norm-consensus and deterministic Marxism that strip actors of creative conflict',
             rationale: 'Forms the methodological backbone of Touraine’s sociology of action.',
+            rationaleHi:
+              'Actionalism बनाम Functionalism में Parsons के मानक-सहमति मॉडल और नियतिवादी मार्क्सवाद दोनों को नकारा जाता है, क्योंकि वे कर्ता की रचनात्मक संघर्ष क्षमता को छीन लेते हैं।',
           },
           {
             id: 'p4',
             left: 'Resource Mobilization & POS (Moss & Snow 2016)',
             right: 'Explains movement emergence through SMO resource aggregation, free-rider solutions, and elite political cracks',
             rationale: 'Overcomes Classical Strain theories that mistakenly linked protest directly to raw deprivation.',
+            rationaleHi:
+              'Resource Mobilization व POS (Moss & Snow 2016) बताते हैं कि सिर्फ दुख से नहीं, बल्कि SMO द्वारा संसाधन जुटाने, free-rider हल करने और राजनीतिक दरारों से आंदोलन निकलते हैं।',
           },
           {
             id: 'p5',
             left: 'Diagnostic / Prognostic / Motivational Framing',
             right: 'Interpretive tasks attributing blame, prescribing remedies, and urging moral participation',
             rationale: 'Demonstrates why objective opportunities remain inert without collective meaning-making.',
+            rationaleHi:
+              'Diagnostic / Prognostic / Motivational Framing वे व्याख्यात्मक काम हैं जो दोष तय करते हैं, समाधान बताते हैं और नैतिक भागीदारी की अपील करके अवसरों में जान फूंकते हैं।',
           },
         ],
       },
@@ -1783,6 +2023,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Marxism, Gramsci, Post-Marxism & Indian Maoism',
         instruction: 'Match each Unit 2 concept or author cleanly with its precise theoretical role.',
+        instructionHi:
+          'Unit 2 की प्रत्येक अवधारणा या लेखक को उसकी सटीक सैद्धांतिक भूमिका से मिलाइए।',
         columnAHeader: 'Thinker / Category',
         columnBHeader: 'Philosophical Significance',
         pairs: [
@@ -1791,30 +2033,40 @@ const suite: CourseStudySuite = {
             left: 'Gavin Kitching (1988): Praxis',
             right: 'Sensuous practical-critical activity transforming objective conditions and human consciousness simultaneously',
             rationale: 'Rescues historical materialism from passive mechanical determinism.',
+            rationaleHi:
+              'Gavin Kitching (1988) का Praxis दिखाता है कि सचेत व्यावहारिक गतिविधि एक साथ बाहरी हालात और इंसान की चेतना बदलती है, जिससे यांत्रिक नियतिवाद टूटता है।',
           },
           {
             id: 'p2',
             left: 'Sunalini Kumar: Socialism',
             right: 'Normative commitments to substantive equality, cooperative social production, and human community',
             rationale: 'Maps shared ideals across evolutionary democratic socialism and revolutionary Marxism.',
+            rationaleHi:
+              'Sunalini Kumar के अनुसार Socialism की बुनियाद ठोस बराबरी, सहकारी सामाजिक उत्पादन और मानवीय समुदाय की नैतिक प्रतिबद्धता में है।',
           },
           {
             id: 'p3',
             left: 'Gramsci: War of Position',
             right: 'Protracted counter-hegemonic cultural and intellectual struggle across resilient civil-society trenches',
             rationale: 'Required where ruling classes secure consent rather than relying exclusively on exposed coercion.',
+            rationaleHi:
+              'Gramsci का War of Position बताता है कि जहां शासक वर्ग सहमति से राज करते हैं, वहां Civil Society की खंदकों में लंबा सांस्कृतिक-बौद्धिक संघर्ष जरूरी है।',
           },
           {
             id: 'p4',
             left: 'Gramsci: Passive Revolution',
             right: 'Elite modernization from above co-opting opposition leaders (trasformismo) to prevent popular rupture',
             rationale: 'Often mistakenly confused with non-violent grassroots protest—actually names top-down elite containment.',
+            rationaleHi:
+              'Gramsci का Passive Revolution ऊपर से अभिजात वर्ग द्वारा किए गए आधुनिकीकरण और विपक्षी नेताओं को मिलाने (trasformismo) का नाम है ताकि लोकप्रिय क्रांति रुक जाए।',
           },
           {
             id: 'p5',
             left: 'Sanjay Seth (2006): Indian Sixties',
             right: 'Traces how Naxalbari Maoism broke orthodox stageism and later fed into Subaltern Studies and postcolonialism',
             rationale: 'Bridges Indian Marxist revolutionary praxis to contemporary postcolonial critique.',
+            rationaleHi:
+              'Sanjay Seth (2006) दिखाते हैं कि कैसे 1960 के दशक के नक्सलबाड़ी माओवाद ने यांत्रिक stage-theory तोड़ी और बाद में Subaltern Studies व postcolonialism का रास्ता खोला।',
           },
         ],
       },
@@ -1824,6 +2076,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Gender, Brahmanical Patriarchy & Anti-Caste Revolution',
         instruction: 'Match each Unit 3 text or concept accurately with its exact argument.',
+        instructionHi:
+          'Unit 3 के प्रत्येक पाठ या अवधारणा को उसके सटीक तर्क से मिलाइए।',
         columnAHeader: 'Text / Thinker',
         columnBHeader: 'Core Analytical Insight',
         pairs: [
@@ -1832,30 +2086,40 @@ const suite: CourseStudySuite = {
             left: 'V. Geetha (2007) & Nivedita Menon',
             right: 'Patriarchy organizes labor, kinship, and sexuality structurally while cultural power constructs even “sex” binaries',
             rationale: 'Extends feminism past simple biological-sex versus cultural-gender dualisms.',
+            rationaleHi:
+              'V. Geetha (2007) और Nivedita Menon दिखाती हैं कि पितृसत्ता श्रम, रिश्तेदारी व यौनिकता को ढांचागत रूप से बांधती है और सांस्कृतिक सत्ता जैविक ’sex’ द्वंद्व भी गढ़ती है।',
           },
           {
             id: 'p2',
             left: 'Tharu & Niranjana (1994)',
             right: 'Mandal and Hindutva exposed how unmarked “universal womanhood” masked savarna caste privilege and right-wing agency',
             rationale: 'Demands self-critical anti-caste, anti-communal feminist theory.',
+            rationaleHi:
+              'Tharu और Niranjana (1994) के अनुसार मंडल और हिंदुत्व ने उजागर किया कि अचिह्नित ’सर्वव्यापी महिला’ की धारणा सवर्ण विशेषाधिकार और दक्षिणपंथी एजेंसी को छिपाती थी।',
           },
           {
             id: 'p3',
             left: 'Ambedkar (1979): Annihilation of Caste',
             right: 'Caste is a graded division of laborers sanctified by śāstras, requiring scriptural repudiation and Fraternity',
             rationale: 'Explains why neither political reform nor class economics alone dissolves caste.',
+            rationaleHi:
+              'Ambedkar (1979) की Annihilation of Caste साबित करती है कि जाति śāstras से पवित्र ’division of laborers’ है, जिसके अंत के लिए ग्रंथों का त्याग और Fraternity जरूरी है।',
           },
           {
             id: 'p4',
             left: 'Ambedkar (1992): Buddha and His Dhamma',
             right: 'Reconstructs Dhamma as rational social ethics (Prājñā, Karuṇā, Samatā) against fatalistic karma theodicy',
             rationale: 'Frames Navayāna Buddhism as social-moral transformation removing structural dukkha.',
+            rationaleHi:
+              'Ambedkar (1992) की Buddha and His Dhamma भाग्यवादी कर्म-सिद्धांत के खिलाफ Dhamma को Prājñā, Karuṇā और Samatā वाली तर्कशील सामाजिक नैतिकता बनाती है।',
           },
           {
             id: 'p5',
             left: 'Anand Teltumbde vs. Co-optation',
             right: 'Warns against Post-Ambedkar symbolic identity politics, sub-caste splits, and neoliberal depoliticization',
             rationale: 'Insists anti-caste struggles integrate cultural dignity with structural anti-capitalist political economy.',
+            rationaleHi:
+              'Anand Teltumbde पोस्ट-अंबेडकर प्रतीकात्मक पहचान राजनीति, उप-जातीय बंटवारे और नवउदारवाद के खिलाफ चेतावनी देकर इसे भौतिक राजनीतिक अर्थव्यवस्था से जोड़ने पर बल देते हैं।',
           },
         ],
       },
@@ -1865,6 +2129,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Ecological Struggles, NBA & Kudankulam Ethics',
         instruction: 'Match each Unit 4 concept or struggle with its exact philosophical dimension.',
+        instructionHi:
+          'Unit 4 की प्रत्येक अवधारणा या संघर्ष को उसके सटीक दार्शनिक आयाम से मिलाइए।',
         columnAHeader: 'Concept / Struggle',
         columnBHeader: 'Ecological & Democratic Stakes',
         pairs: [
@@ -1873,30 +2139,40 @@ const suite: CourseStudySuite = {
             left: 'Livelihood Ecology (Swain 1997)',
             right: 'Defends forests, rivers, and commons as material survival bases rather than affluent post-materialist leisure',
             rationale: 'Overturns Inglehart-style Western generalizations when applied to Indian movements.',
+            rationaleHi:
+              'Livelihood Ecology (Swain 1997) बताता है कि भारत के आंदोलन अमीर ’post-materialist’ शौक नहीं बल्कि जंगल, नदी और साझा संसाधनों से जुड़े जीवन-यापन की रक्षा हैं।',
           },
           {
             id: 'p2',
             left: 'Democratic Consolidation (Swain 1997)',
             right: 'Grassroots mobilization deepens accountability and empowers peripheral citizens even despite policy setbacks',
             rationale: 'Measures democratic health beyond five-year electoral rituals.',
+            rationaleHi:
+              'Democratic Consolidation (Swain 1997) दिखाता है कि प्रोजेक्ट न रुकने पर भी जमीनी लामबंदी जवाबदेही बढ़ाती है और पांच-साला चुनावों से आगे लोकतंत्र को मजबूत करती है।',
           },
           {
             id: 'p3',
             left: 'Narmada Bachao Andolan (NBA)',
             right: 'Challenges asymmetric Adivasi mega-dam displacement, ecological harm, and absence of prior informed consent',
             rationale: 'Forced global accountability standards and challenged top-down technocratic developmentalism.',
+            rationaleHi:
+              'Narmada Bachao Andolan (NBA) ने आदिवासियों के असमान विस्थापन, पारिस्थितिक नुकसान और पूर्व सूचित सहमति की कमी के खिलाफ आवाज उठाकर तकनीकी विकासवाद को चुनौती दी।',
           },
           {
             id: 'p4',
             left: 'Kudankulam Anti-Nuclear Movement',
             right: 'Protests catastrophic radiological risk, coastal marine threat, atomic secrecy, and sedition against local fishers',
             rationale: 'Highlights intergenerational justice and epistemic injustice in high-risk energy politics.',
+            rationaleHi:
+              'Kudankulam Anti-Nuclear Movement अपरिवर्तनीय विकिरण खतरे, समुद्री आजीविका की सुरक्षा, परमाणु गोपनीयता और मछुआरों पर देशद्रोह के खिलाफ पीढ़ीगत व ज्ञानगत न्याय की मांग करता है।',
           },
           {
             id: 'p5',
             left: 'Equitable Development Principle',
             right: 'Demands ecological costs and benefits be fairly shared through participatory consent rather than extractivism',
             rationale: 'Unifies NBA, Chipko, and anti-nuclear struggles under democratic citizenship.',
+            rationaleHi:
+              'Equitable Development Principle मांग करता है कि विकास की लागत और लाभ का बंटवारा दोहन के बजाय सहभागी सहमति से न्यायपूर्ण ढंग से हो।',
           },
         ],
       },
@@ -1911,6 +2187,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How do **Donatella della Porta and Mario Diani (2006)** distinguish a **social movement** from formal organizations and episodic protests, and how does **Alain Touraine’s (1985)** **Identity–Opposition–Totality (`I–O–T`) triad** deepen that definition?',
+        questionHi:
+          '**Donatella della Porta और Mario Diani (2006)** एक **social movement** को औपचारिक संगठनों और क्षणिक विरोधों से कैसे अलग करते हैं, और **Alain Touraine (1985)** का **Identity–Opposition–Totality (`I–O–T`) त्रिकोण** इस परिभाषा को कैसे गहरा करता है?',
         keyTermsToInclude: [
           'Conflictual relations with opponents',
           'Dense informal networks (≠ single SMO/party)',
@@ -1925,6 +2203,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 1 of *Social Movements: An Introduction* (`2006, pp. 1–32`), **Donatella della Porta and Mario Diani** define a social movement as a distinct social process marked by three interlocking characteristics. First, actors engage in **conflictual relations with clearly identified opponents**, aiming to promote or resist social change rather than performing consensus-based philanthropy. Second, coordination flows across **dense informal networks** connecting individuals, collectives, and organizations—preventing any single formal party or NGO (`SMO`) from monopolizing the movement. Third, participants sustain a **shared collective identity** that binds disparate campaigns across time, separating movements from isolated riots or transient protests.\n\n**Alain Touraine (1985)** deepens this sociological criterion into a normative-philosophical theory of **actionalism** (*Social Research*, pp. 749–787). Rejecting both Parsonian structural-functionalism and mechanical determinism, Touraine distinguishes defensive crisis reactions and routine institutional bargaining from **social movements properly so called**, which contest control over **historicity**—the cultural models of knowledge, investment, and ethics through which a society produces itself. Every true movement exhibits the **I–O–T triad**: **Identity** (`who the actor is`), **Opposition** (`the structural adversary`), and **Totality** (`the shared cultural field of historicity both rivals struggle to orient`).',
+        simpleAnswerHi:
+          'della Porta और Diani (2006) सामाजिक आंदोलन को तीन मुख्य लक्षणों से पहचानते हैं: पहला, किसी स्पष्ट विरोधी के साथ टकराव वाला रिश्ता (जो इसे सामान्य चैरिटी नेटवर्क से अलग करता है); दूसरा, किसी एक पार्टी या NGO के एकाधिकार के बिना फैला हुआ घना अनौपचारिक नेटवर्क; और तीसरा, अलग-अलग घटनाओं के पार एक साझा सामूहिक पहचान (जो इसे अचानक भड़की भीड़ या दंगे से अलग करती है)। Alain Touraine (1985) इस समाजशास्त्रीय पहचान को दार्शनिक गहराई देते हैं: उनके मुताबिक सच्चा सामाजिक आंदोलन केवल छोटे सुधार या संकट पर प्रतिक्रिया नहीं करता, बल्कि वह समाज के भविष्य को गढ़ने वाली सांस्कृतिक दिशा—यानी historicity—पर नियंत्रण के लिए लड़ता है। इसमें I–O–T त्रिकोण काम करता है: खुद की पहचान (Identity), नामित विरोधी (Opposition), और वह साझा सांस्कृतिक-ऐतिहासिक मैदान (Totality, न कि totalitarianism) जिस पर दोनों अपने-अपने मॉडल थोपना चाहते हैं।',
         examinerNote:
           'Award full credit for crisp separation of **networks vs. single SMO** (`della Porta & Diani`) and defining **Totality as contested historicity** (`never totalitarianism`) in **Touraine**.',
         sourceAnchor: 'della Porta & Diani (2006), pp. 1–32; Alain Touraine (1985), pp. 749–787',
@@ -1937,6 +2217,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace the evolution of social movement theorizing analyzed by **Dana M. Moss and David A. Snow (2016)**—from **Classical Strain models** through **Resource Mobilization (`RMT`)**, **Political Process (`POS`)**, and **Framing/Multi-Institutional Politics**—and show how it complements **Alain Touraine’s (1985)** actionalism.',
+        questionHi:
+          '**Dana M. Moss और David A. Snow (2016)** द्वारा विश्लेषित सामाजिक आंदोलन सिद्धांत के विकास—**Classical Strain मॉडलों** से **Resource Mobilization (`RMT`)**, **Political Process (`POS`)** और **Framing/Multi-Institutional Politics** तक—को स्पष्ट कीजिए और दिखाइए कि यह **Alain Touraine (1985)** के actionalism का पूरक कैसे है।',
         keyTermsToInclude: [
           'Classical Strain / Breakdown & Relative Deprivation',
           'Resource Mobilization Theory (RMT) & Free-Rider Problem',
@@ -1952,6 +2234,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Theorizing Social Movements”* (`2016, pp. 547–569`), **Dana M. Moss and David A. Snow** chronicle a decisive philosophical and empirical transformation in how scholars explain collective action. Mid-twentieth-century **Classical Strain and Breakdown models** viewed movements as non-rational emotional contagions triggered automatically when rapid modernization or economic crisis generated social strain and relative deprivation. Yet this approach pathologized protesters as irrational and stumbled over an elementary empirical puzzle: structural injustice, inequality, and hardship exist chronically across countless societies where sustained mobilization never occurs.\n\n**1. Resource Mobilization (`RMT`) and Political Process (`POS`):** During the 1970s, **Resource Mobilization Theory** reversed the classical assumption: treating grievances as relatively constant across social life, theorists focused on how entrepreneurial **Social Movement Organizations (`SMOs`)** aggregate funding, leadership, communications, and interpersonal networks while overcoming **Mancur Olson’s free-rider dilemma** through selective incentives and solidary commitments. Complementing RMT’s organizational lens, **Political Process Theory** (`Political Opportunity Structures — POS`) examined macro-institutional contexts—shifts in regime openness, fractures among ruling elites, alliance availability, declining state repression capacity, and historically transmitted **repertoires of contention**—determining when collective action becomes politically viable and sustainable.\n\n**2. The Cultural-Framing Turn and Multi-Institutional Politics:** However, **Moss and Snow (2016)** expose a critical blindspot inside purely structural RMT and POS models: neither abundant organizational resources nor “objective” political openings automatically ignite protest unless actors *collectively interpret* conditions as unjust, unnatural, and changeable through human action. **Framing theory** (`Snow & Benford`) restores active meaning-making through three discursive tasks: **Diagnostic framing** (identifying the social wrong and attributing blame to specific culpable agents or structures), **Prognostic framing** (articulating plausible remedies, goals, and tactical strategies), and **Motivational framing** (issuing a compelling moral rationale for urgent participation), sustained through **frame alignment** (*bridging, amplification, extension, and transformation*), moral shocks, emotions, and negotiated collective identity (`Melucci`). Furthermore, **Multi-Institutional Politics** (`Armstrong & Bernstein`) demonstrates that power does not reside exclusively in state parliaments: contemporary movements actively contest corporations, religious hierarchies, media narratives, scientific authority, and family norms.\n\n**3. Bridging Moss & Snow with Alain Touraine (`1985`):** Together, these perspectives resolve the sterile philosophical divide between blind structural determinism and disembodied idealism. Whereas **Moss and Snow (2016)** specify *how* structural resources, political opportunities, and interpretive framing generate sustained mobilization across diverse state and non-state institutions, **Alain Touraine’s (1985)** actionalism illuminates the deeper normative horizon of those struggles: transforming concrete disputes into historical contests over **historicity** (`Identity–Opposition–Totality`), where collective actors consciously shape the cultural, ethical, and cognitive orientations governing society’s ongoing self-production.',
+        simpleAnswerHi:
+          'Moss और Snow (2016) दिखाते हैं कि सामाजिक आंदोलनों की समझ कैसे बदली: 20वीं सदी के मध्य में Classical Strain/Breakdown मॉडल विरोध प्रदर्शनों को आर्थिक तनाव से उपजे अतार्किक भावनात्मक उबाल की तरह देखते थे। इसके खिलाफ Resource Mobilization Theory (RMT) ने तर्क दिया कि समाज में शिकायतें तो हमेशा रहती हैं, इसलिए आंदोलन तब खड़ा होता है जब संगठित SMOs संसाधन जुटाते हैं और free-rider समस्या हल करते हैं; फिर Political Process (POS) ने इसमें राज्य की राजनीतिक दरारों और अवसरों को जोड़ा। आगे चलकर सांस्कृतिक मोड़ ने स्पष्ट किया कि संसाधन और अवसर तब तक बेकार हैं जब तक Diagnostic (दोष), Prognostic (समाधान) और Motivational (अपील) framing के जरिए लोगों को जोड़ा न जाए, और Multi-Institutional Politics ने संघर्षों को राज्य से आगे बढ़ाकर धर्म, कॉर्पोरेट और संस्कृति तक देखा। यही व्यापक दृष्टिकोण Touraine के actionalism से जुड़ता है, क्योंकि दोनों मिलकर दिखाते हैं कि कैसे जमीनी ढांचे और सांस्कृतिक अर्थ-निर्माण मिलकर समाज की historicity को चुनौती देते हैं।',
         examinerNote:
           'Reward precise distinctions among **Strain, RMT, POS, and Diagnostic/Prognostic/Motivational Framing**, plus an explicit bridge linking **Multi-Institutional Politics** to **Touraine’s historicity**.',
         sourceAnchor: 'Moss & Snow (2016), pp. 547–569; Alain Touraine (1985), pp. 749–787',
@@ -1964,6 +2248,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Antonio Gramsci’s** concepts of **Hegemony** and **Passive Revolution (*trasformismo*)**, and briefly contrast them with **Post-Marxism’s** critique of class essentialism.',
+        questionHi:
+          '**Antonio Gramsci** की **Hegemony** और **Passive Revolution (*trasformismo*)** की अवधारणाओं को समझाइए, और संक्षेप में इनकी तुलना **Post-Marxism** की वर्ग-अनिवार्यवाद (class essentialism) की आलोचना से कीजिए।',
         keyTermsToInclude: [
           'Political Society (Coercion) vs. Civil Society (Consent)',
           'Hegemony (Egemonia) & Organic Intellectuals',
@@ -1978,6 +2264,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Antonio Gramsci’s** political philosophy (*Unit 2 Topic 3*), modern state power extends far beyond police and military coercion (**Political Society**) into schools, media, religion, and civic associations (**Civil Society**). Dominant classes sustain power primarily through **Hegemony (*egemonia*)**—intellectual and moral leadership persuading subordinate groups to accept elite dominance as natural “common sense,” reinforced by traditional intellectuals. Because civil-society consent shields the state like defensive trenches, Gramsci warns that sudden frontal insurrection (**War of Maneuver**) fails in complex democracies unless movements build durable **counter-hegemony** through a patient **War of Position** led by **organic intellectuals**.\n\nWhen crises threaten ruling-class hegemony, elites deploy **Passive Revolution (*rivoluzione passiva*)**: enacting cautious modernization from above while absorbing opposition demands and co-opting subaltern leaders (**trasformismo**) to prevent genuine bottom-up revolution. **Post-Marxism** (`Laclau & Mouffe`, *Unit 2 Topic 2*) extends Gramsci’s anti-economism one decisive step further: discarding even Gramsci’s residual premise that hegemonic centers must belong to a single fundamental economic class, Post-Marxists theorize political subjects as contingently constructed through **discursive articulation** (**chains of equivalence** across feminist, ecological, anti-caste, and labor struggles) pursuing **radical and plural democracy**.',
+        simpleAnswerHi:
+          'Antonio Gramsci आधुनिक राज्य को ’Integral State’ मानते हैं जो दो हिस्सों से चलता है: पुलिस-सेना वाला दमनकारी Political Society और स्कूल, मीडिया व धर्म वाला Civil Society। शासक वर्ग मुख्य रूप से ’Hegemony’ के जरिए राज करते हैं—यानी वे अपने organic intellectuals के माध्यम से Civil Society में ऐसा ’common sense’ गढ़ते हैं कि आम लोग स्वेच्छा से उनके शासन को स्वाभाविक मान लें; इसलिए संकट में भी अभिजात वर्ग ऊपर से सुधार लाकर और विरोधी नेताओं को अपने में मिलाकर (trasformismo) ’Passive Revolution’ कर देते हैं ताकि असली जन-क्रांति टल जाए (यह अहिंसक गांधीवादी विरोध नहीं, बल्कि ऊपर से नियंत्रण है)। ऐसे घने समाज में अचानक कब्जे (War of Maneuver) के बजाय लंबा सांस्कृतिक संघर्ष (War of Position) जरूरी होता है। आगे चलकर Laclau और Mouffe का Post-Marxism इसी ग्राम्शियन hegemony को और आगे बढ़ाता है, लेकिन आर्थिक वर्ग-अनिवार्यवाद (class essentialism) को छोड़कर मानता है कि नारीवाद, पर्यावरण और जाति-विरोध जैसे विभिन्न संघर्ष discursive articulation के जरिए जुड़ते हैं।',
         examinerNote:
           'Credit clear definitions of **Integral State**, **Passive Revolution (*from above*, not pacifism)**, and **Post-Marxism’s break with class essentialism**.',
         sourceAnchor: 'Unit 2 Topics 2–3 (Post Marxism; Gramsci’s Theory of Hegemony and Passive Revolution)',
@@ -1990,6 +2278,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the philosophical evolution of **Marxist Movements** across **Unit 2**: from **Marx’s Philosophy of Praxis (`Kitching 1988`)** and **Normative Socialism (`Kumar`)**, through **Gramscian Hegemony**, **Post-Marxism**, and **Mao’s Cultural Revolution**, to **Indian Maoism and the Postcolonial Turn (`Sanjay Seth 2006`)**.',
+        questionHi:
+          '**Unit 2** में **मार्क्सवादी आंदोलनों** के दार्शनिक विकास का आलोचनात्मक मूल्यांकन कीजिए—**Marx के Philosophy of Praxis (`Kitching 1988`)** और **Normative Socialism (`Kumar`)** से लेकर **Gramscian Hegemony**, **Post-Marxism** और **Mao की Cultural Revolution** होते हुए **भारतीय माओवाद और Postcolonial Turn (`Sanjay Seth 2006`)** तक।',
         keyTermsToInclude: [
           'Philosophy of Praxis (Kitching 1988; Theses on Feuerbach)',
           'Substantive Equality, Solidarity & Alienation (Kumar)',
@@ -2007,6 +2297,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Central Philosophical Tension of Marxist Movements:** Across the twentieth century, Marxist theory and revolutionary practice repeatedly confronted a decisive philosophical dilemma: *if capitalism operates through iron historical laws, why do workers frequently acquiesce to domination—and how much autonomous causal weight belongs to human agency, cultural consent, political ideology, and non-class identities?* **Unit 2 of DSE 18** tracks five interlocking philosophical developments addressing this dilemma without abandoning human emancipation.\n\n**2. Foundations: Philosophy of Praxis (`Kitching 1988`) & Normative Socialism (`Kumar`):** In *Karl Marx and the Philosophy of Praxis* (`1988, pp. 7–35`), **Gavin Kitching** demolishes the influential caricature of Marx as a mechanical economic determinist. Reconstructing Marx’s philosophical break with both Hegelian idealism (`which treats pure concepts as history’s prime movers`) and Feuerbachian contemplative materialism (`which portrays human beings as passive mirrors of external matter`), Kitching foregrounds **praxis**—conscious, sensuous, practical-critical human activity. Through collective labor and political struggle, human beings transform external material conditions *and simultaneously transform their own consciousness, capacities, and social needs* (`Theses on Feuerbach`). Historical materialism therefore views contradictions between productive forces and property relations not as automatic clockwork laws operating behind human backs, but as historical terrains resolved through active class praxis. Where capitalist wage-labor generates fourfold **alienation (*Entfremdung*)**—estranging producers from the product, the act of laboring, human species-being (*Gattungswesen*), and fellow workers—and **ideology** disguises contingent bourgeois class privileges as eternal natural order, revolutionary praxis reclaims collective democratic self-determination.\n\nComplementing Kitching’s epistemological and historical foundation, **Sunalini Kumar** (*“Socialism”*, `pp. 245–257`) articulates socialism’s enduring normative architecture. Exposing how liberal formal legal equality coexists peacefully with brutal property disparities, socialism champions **substantive equality of condition, cooperative non-exploitative production, and human community/solidarity** over atomistic possessive individualism—spanning both evolutionary democratic socialism (`Fabian and welfare-state reformism`) and revolutionary Marxism.\n\n**3. Cultural Consent and Discourse: Gramsci & Post-Marxism:** When Western European capitalism survived severe twentieth-century crises intact, **Antonio Gramsci** (`Unit 2 Topic 3`) transformed Marxist political theory by conceiving the **Integral State** as **Political Society (coercion) + Civil Society (consent)**—famously defining it as hegemony protected by the armor of coercion. Dominant classes rule stably not through naked police violence alone, but through **Hegemony (*egemonia*)**: intellectual and moral leadership across schools, churches, newspapers, legal norms, and everyday culture that persuades subaltern classes to experience elite interests as natural “common sense,” organized largely by **traditional intellectuals**. Because complex democracies sit behind dense civil-society trenches rather than an exposed autocracy like 1917 Czarist Russia, Gramsci argued that sudden insurrectionary **War of Maneuver (*guerra manovrata*)** collapses unless preceded and accompanied by a protracted **War of Position (*guerra di posizione*)**, wherein **organic intellectuals** cultivate counter-hegemonic consciousness across society. Simultaneously, Gramsci diagnosed **Passive Revolution (*rivoluzione passiva*)**: during structural crises, elites execute cautious state-led modernization from above while absorbing partial demands and co-opting opposition leaders (**trasformismo**) to neutralize genuine subaltern rupture.\n\n**Post-Marxism** (`Unit 2 Topic 2`, canonically developed by Ernesto Laclau & Chantal Mouffe) pushed Gramsci’s anti-economism to its radical breaking point. Rejecting classical Marxism’s residual axiom that economic relations ultimately determine political consciousness—and abandoning the notion of a single pre-ordained industrial proletariat—Post-Marxists treat collective identities as contingently forged through **discursive articulation**. Diverse struggles (`workers, feminists, ecologists, racial and caste minorities`) construct provisional solidarity not from a shared economic essence, but via **hegemonic chains of equivalence** dedicated to **radical and plural democracy**.\n\n**4. Superstructural Militancy: Mao’s Cultural Revolution & Indian Naxalbari (`Seth 2006`):** Taking an activist revolutionary path directly opposing bureaucratic Soviet economism, **Mao Zedong’s theory of the Cultural Revolution** (`Unit 2 Topic 4`) advanced a bold thesis: **even after seizing state power and nationalizing productive property, class struggle continues inside socialist society, culture, and the Communist Party itself!** Fearing entrenched party officials (“capitalist roaders”) would rebuild bureaucratic hierarchy under the banner of technical efficiency, Mao championed **politics and ideology in command** (*“Red over Expert”*), the **Mass Line** (*from the masses, to the masses*), and continuous mass mobilization against entrenched hierarchical habits (“Four Olds”)—though unleashing grave authoritarian excesses and institutional chaos.\n\nIn *“From Maoism to postcolonialism? The Indian ‘Sixties’, and beyond”* (`2006, pp. 589–605`), **Sanjay Seth** traces a remarkable intellectual bridge linking **Maoism** directly to **Indian Marxist Movements** (`Unit 2 Topic 5`) and **postcolonial theory**. During India’s “Long Sixties,” the **1967 Naxalbari peasant uprising** (*CPI(ML)*, Charu Mazumdar) rebelled sharply against the orthodox parliamentary stageism of the CPI and CPI(M), which insisted India’s “semi-feudal, semi-colonial” society must await capitalist maturation before socialist rupture. Drawing on Mao’s peasant-based protracted war and voluntarist revolutionary spirit, Indian Maoists treated **rural subaltern agency and immediate ideological-political rupture**—rather than urban factory formulas—as the true motor of transformation. Crucially, **Seth (2006)** exposes the dialectical irony that followed: when severe state repression shattered Naxalbari’s initial insurgency and internal sectarianism gripped the movement in the 1970s, radical Indian scholars recognized that even Maoism remained tethered to Eurocentric Marxist historical teleology. Out of that very crisis of Indian Maoism emerged **Subaltern Studies** (*Ranajit Guha*) and **postcolonial theory**, investigating peasant religiosity, community consciousness, and non-Western political modernity on autonomous terms.\n\n**5. Critical Synthesis:** Evaluating Unit 2 comprehensively reveals why Marxism remains vibrant precisely through internal self-critique. Without **Kitching’s praxis** and **Kumar’s normative solidarity**, socialism risks collapsing into authoritarian technocracy; without **Gramsci’s hegemony**, movements misread civil-society consent and fall prey to *trasformismo*; yet both **Post-Marxism** and the **postcolonial turn** carry a serious counter-risk warned against by materialists: detaching cultural discourse entirely from capitalist political economy leaves scattered identities vulnerable before global capital. A rigorous philosophy of movements holds **material exploitation, hegemonic consent, and plural subaltern agency** in dynamic, non-reductive equilibrium.',
+        simpleAnswerHi:
+          'Unit 2 इस मूल दार्शनिक सवाल से जूझता है कि अगर इतिहास आर्थिक नियमों से चलता है, तो इंसान की सचेत एजेंसी, संस्कृति और राजनीति की क्या भूमिका है। शुरुआत में Gavin Kitching (1988) मार्क्स को ’Philosophy of Praxis’ के रूप में पढ़ते हैं जहां व्यावहारिक श्रम व संघर्ष एक साथ भौतिक हालात और चेतना को बदलते हैं, जबकि Sunalini Kumar समाजवाद के बराबरी व समुदाय वाले नैतिक लक्ष्यों को सामने रखती हैं। इसके बाद Gramsci दिखाते हैं कि Civil Society में सहमति (Hegemony), War of Position और Passive Revolution की अनदेखी करके यांत्रिक अर्थवाद से क्रांति नहीं हो सकती; वहीं Post-Marxism आर्थिक वर्ग को अकेला केंद्र मानने से इनकार कर विभिन्न लोकतांत्रिक संघर्षों के discursive गठबंधन की बात करता है। दूसरी तरफ, Mao की Cultural Revolution कहती है कि सत्ता पाने के बाद भी पार्टी के अंदर वैचारिक वर्ग-संघर्ष जारी रहता है—और Sanjay Seth (2006) दिखाते हैं कि कैसे भारत में 1967 के नक्सलबाड़ी माओवाद ने पुरानी stage-theory तोड़ी, और फिर उसके बिखराव से Subaltern Studies और postcolonial critique का जन्म हुआ। अंत में, यह पूरी यात्रा सिखाती है कि भौतिक राजनीतिक अर्थव्यवस्था को बिना छोड़े सांस्कृतिक एजेंसी और सबाल्टर्न आवाजों को साथ लेकर चलना जरूरी है।',
         examinerNote:
           'Top-band 20-mark essays systematically integrate **all five syllabus topics**: **Praxis/Socialism (`Kitching/Kumar`)**, **Gramsci (`Hegemony, War of Position, Passive Revolution`)**, **Post-Marxism (`discourse/radical democracy`)**, **Mao’s Cultural Revolution**, and **Sanjay Seth (2006) on Naxalbari → Subaltern/Postcolonial turn**.',
         sourceAnchor: 'Kitching (1988, pp. 7–35); Kumar (pp. 245–257); Gramsci; Seth (2006, pp. 589–605)',
@@ -2019,6 +2311,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How do **V. Geetha (2007)** and **Nivedita Menon** conceptualize **patriarchy, gender, and sexuality**, and why do **Susie Tharu and Tejaswini Niranjana (1994)** argue Indian feminist theory needed radical self-interrogation in the 1990s?',
+        questionHi:
+          '**V. Geetha (2007)** और **Nivedita Menon** **पितृसत्ता, लिंग और यौनिकता** की अवधारणा कैसे रखती हैं, और **Susie Tharu व Tejaswini Niranjana (1994)** क्यों मानती हैं कि 1990 के दशक में भारतीय नारीवादी सिद्धांत को गहरे आत्म-मंथन की जरूरत पड़ी?',
         keyTermsToInclude: [
           'Patriarchy as structural kinship, property & labor system (Geetha 2007)',
           'Sex/Gender binary & heteronormativity (Menon)',
@@ -2033,6 +2327,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Patriarchy* (`2007, pp. 4–29`), **V. Geetha** refuses to treat patriarchy as individual male prejudice or biological fate. Instead, she maps it as a shifting structural order governing patrilineal property, unpaid domestic and care labor, kinship authority, and sexual regulation—braided in India with caste hierarchy (**Brahmanical patriarchy**), where controlling women’s sexuality safeguards caste purity through endogamy. Pushing feminist theory further in *“Gender”* (`pp. 225–233`), **Nivedita Menon** explains not only how cultural *gender* roles are imposed onto bodies, but how medical, legal, and cultural power produces even the supposedly natural binary of **biological sex** and enforces compulsory heterosexuality.\n\nWhile **Maithreyi Krishnaraj (2012)** traces a century of women’s reform and 1970s autonomous mobilization, **Susie Tharu and Tejaswini Niranjana (1994)** diagnose an acute theoretical crisis during the 1990s (**Mandal, Hindutva, and neoliberalism**). Mainstream Indian feminism had implicitly centered the upper-caste middle-class Hindu woman as the **unmarked “universal woman.”** When savarna women marched against Mandal caste reservations using civic “merit” rhetoric, and when right-wing Hindutva mobilized militant female agency against religious minorities, feminist theory was forced to confront that **female agency is not automatically emancipatory**—demanding an explicitly anti-caste, anti-communal intersectional theory.',
+        simpleAnswerHi:
+          'V. Geetha (2007) पितृसत्ता को किसी पुरुष की व्यक्तिगत बुराई या जैविक नियति नहीं मानतीं, बल्कि इसे एक बदलती हुई ऐतिहासिक व्यवस्था बताती हैं जो संपत्ति, बिना वेतन के घरेलू व देखभाल श्रम, रिश्तेदारी और यौनिकता को नियंत्रित करती है—और भारत में यह जाति की शुद्धता व अंतर्विवाह (Brahmanical patriarchy) से गहराई से जुड़ी है। Nivedita Menon इस बहस को आगे ले जाकर दिखाती हैं कि न केवल सामाजिक ’gender’, बल्कि जिसे हम प्राकृतिक जैविक ’sex’ (स्त्री-पुरुष द्वंद्व) मानते हैं, वह भी सत्ता और विमर्शों द्वारा ही गढ़ा जाता है। इस संदर्भ में Tharu और Niranjana (1994) 1990 के दशक के दो बड़े मोड़ों—मंडल आरक्षण विरोधी आंदोलन और Hindutva लामबंदी—का हवाला देकर कहती हैं कि तब सवर्ण महिलाओं ने अपनी जातिगत विशेषाधिकार बचाने के लिए नारीवादी व नागरिक भाषा का इस्तेमाल किया। इससे ’अचिह्नित सर्वव्यापी महिला’ का भ्रम टूट गया और यह साफ हुआ कि जाति-विरोधी व सांप्रदायिकता-विरोधी समझ के बिना नारीवादी एजेंसी अपने आप मुक्तिदायी नहीं बनती।',
         examinerNote:
           'Verify precision on **Geetha’s structural labor/kinship focus**, **Menon’s critique of natural “sex” itself**, and **Tharu & Niranjana’s Mandal/Hindutva critique**.',
         sourceAnchor: 'V. Geetha (2007, pp. 4–29); Nivedita Menon (pp. 225–233); Tharu & Niranjana (1994)',
@@ -2045,6 +2341,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Analyze the philosophical architecture of **Ambedkarite Anti-Caste Emancipation**—spanning **B. R. Ambedkar’s *Annihilation of Caste* (`1979`)** and ***The Buddha and His Dhamma* (`1992`)**, **Gail Omvedt (`1994`)**, and **S. M. Michael (`1999`)**—and evaluate **Pre- and Post-Ambedkar trajectories** in light of **Manoranjan Mohanty (`2004`)** and **Anand Teltumbde’s** structural critique.',
+        questionHi:
+          '**Ambedkarite Anti-Caste Emancipation** के दार्शनिक ढांचे का विश्लेषण कीजिए—**B. R. Ambedkar** की *Annihilation of Caste* (`1979`) और *The Buddha and His Dhamma* (`1992`), **Gail Omvedt (`1994`)**, और **S. M. Michael (`1999`)** के हवाले से—और **Manoranjan Mohanty (`2004`)** व **Anand Teltumbde** की संरचनात्मक आलोचना की रोशनी में **Pre- और Post-Ambedkar दौर** का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Graded Inequality & Division of Laborers (Ambedkar 1979)',
           'Repudiation of Śāstras & Social Endosmosis / Fraternity',
@@ -2062,6 +2360,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Unfinished Indian Revolution:** At the philosophical heart of **DSE 18 Unit 3** stands a decisive confrontation with modern Indian political thought: *why did both elite anti-colonial nationalism and orthodox Marxist class politics fail to dismantle the deepest structural hierarchy of Indian civilization?* Through **B. R. Ambedkar’s** two foundational texts—*Annihilation of Caste* (`1979, pp. 25–96`) and *The Buddha and His Dhamma* (`1992, pp. 272–388`)—read alongside **Gail Omvedt (`1994`)**, **Manoranjan Mohanty (`2004`)**, **S. M. Michael (`1999`)**, and **Anand Teltumbde**, the anti-caste movement emerges not as a narrow sectarian demand, but as a comprehensive philosophy of **social democracy, moral reconstruction, and substantive human equality**.\n\n**2. Annihilation of Caste (`1979`): Graded Inequality and the Sanctity of *Śāstras*:** In his undelivered 1936 presidential address, **Ambedkar** refutes conservative apologies claiming *cāturvarṇya* merely organizes social efficiency through a benign **division of labor** (*śrama-vibhāga*). Instead, caste enforces a hereditary, coercive **division of laborers** (*śramikāñcī vibhāgaṇī*), assigning human beings permanent status and occupation by birth regardless of aptitude or choice, policed strictly through **endogamy** (*revealing why controlling women’s sexuality and marriage serves as the structural hinge of caste reproduction, a nexus later deepened in V. Geetha’s analysis of Brahmanical patriarchy*). Worse still, caste operates through **graded inequality**—an ascending scale of reverence and descending scale of contempt in which almost every subordinate caste guards relative superiority over someone lower. Because graded hierarchy destroys mutual trust and shared moral feeling, **caste prevents working-class solidarity**, explaining Ambedkar’s warning to Indian socialists that class revolution cannot succeed unless caste is first broken.\n\nCrucially, Ambedkar traces caste’s persistence to its **sacred religious legitimation**: ordinary economic classes hold no divine aura, whereas caste draws normative authority from **authoritative Hindu *śāstras***. Consequently, Congress nationalists demanding political *swaraj* prior to social reform—and Mahatma Gandhi’s defense of an idealized, non-hierarchical *varṇāśrama* purged merely of untouchability—leave the root disease untouched. As Ambedkar proved in his famous rejoinder to Gandhi, *varṇa* itself acts as the parent ideology producing outcastes; attempting to reform caste morally while honoring the scriptures that consecrate birth-based hierarchy ends in futility. Genuine emancipation therefore requires **repudiating the scriptural sanctity of *śāstras***, cultivating **social endosmosis** (`fluid inter-dining, inter-marriage, and free civic association`), and grounding national life in **Liberty, Equality, and Fraternity**—which Ambedkar defines explicitly as **social democracy**.\n\n**3. Navayāna Dhamma (`1992`) & Omvedt’s Integral Ambedkarism (`1994`):** Rejecting sterile secularism divorced from ethical community, **Ambedkar (`1992, pp. 272–388`)** reconstructs a positive social morality in *The Buddha and His Dhamma*. Demythologizing traditional karmic fatalism (`which blamed oppressed people’s suffering on past-life sins`) and passive monastic withdrawal, Ambedkar separates **Dhamma** from ritualized supernatural **religion** and oppressive **Adhamma**: **Saddhamma** rests on **Prājñā** (*rational critical inquiry free from blind dogma*), **Karuṇā** (*active universal compassion*), and **Samatā/Maitrī** (*equality and loving-kindness extending across all beings*), dedicated directly to removing human-created social *dukkha*. Crucially, this social-ethical vision empowers Dalit women as equal moral agents rather than subordinated guardians of caste purity (`reinforcing Dalit-feminist critiques of Brahmanical patriarchy alongside Geetha 2007 and Tharu & Niranjana 1994`). In *“Ambedkarism”* (`1994, pp. 107–163`), **Gail Omvedt** shows that uniting *Annihilation of Caste*, *The Buddha and His Dhamma*, and Ambedkar’s state-socialist economic blueprint (*States and Minorities*) establishes **Ambedkarism** as an original Indian **democratic revolution**—providing a richer philosophical synthesis than either Gandhian paternalism or Eurocentric Marxism.\n\n**4. Pre- and Post-Ambedkar Trajectories & The Dalit Vision (`Michael 1999`):** Ambedkarite philosophy stands within a deep historical lineage. **Pre-Ambedkar anti-caste movements** encompassed medieval Bhakti dissenters (*Chokhamela, Ravidas, Kabir*) who challenged priestly mediation and ritual hierarchy, alongside nineteenth- and early twentieth-century non-Brahmin rationalists—**Jyotiba Phule’s** *Satyashodhak Samaj*, **Iyothee Thass**, **Narayana Guru**, and **EVR Periyar’s** Self-Respect Movement—who exposed Brahmanical historiography, dismantled priestly monopolies, and cultivated subaltern self-respect. Drawing from this rich continuum, **S. M. Michael (`1999, pp. 99–117`)** contrasts hierarchical *karma–dharma* and purity-pollution cosmology with the **Dalit vision of a just society**: a transformative counter-culture anchored in **human dignity (*mānuṣkī*), rational inquiry, collective solidarity, equitable access to resources, and universal social equality**.\n\n**5. Interlocking Power (`Mohanty 2004`) & Teltumbde’s Structural Warning (`Problems with Dalit Movements`):** Yet **Post-Ambedkar history** confronts acute internal crises—spanning the fragmentation of the Republican Party of India (`RPI`), the radical literary-militant surge of the **Dalit Panthers** in the 1970s (`linking caste oppression with global anti-imperialist struggles`), and subsequent electoral consolidations (`BAMCEF/BSP`). Viewing these struggles alongside Indian women’s movements (`Tharu & Niranjana 1994`; `Krishnaraj 2012`), **Manoranjan Mohanty (`2004, pp. 106–130`)** theorizes **interlocking dimensions of power** (**class, caste, and gender**): genuine social transformation toward a *creative society* cannot prioritize any single axis while leaving others intact. Pressing this materialist scrutiny directly upon contemporary Dalit politics, **Anand Teltumbde** (*“Theorising Dalit Movement”*) delivers a trenchant critique of **Post-Ambedkar deviations**: warning that **elite middle-class co-optation, sub-caste mutual rivalries, hollow symbolic monumentalism, and uncritical alignment with neoliberal privatization** drain Ambedkarism of its revolutionary edge. As neoliberal policies dismantle public employment and education—hollowing out constitutional reservations while agrarian dispossession, landlessness, and violent atrocities persist—Teltumbde insists the Dalit movement must integrate **cultural anti-caste annihilation** with **anti-capitalist structural political economy**, recovering the militant coalition-building of the early Dalit Panthers rather than settling for token parliamentary accommodation or state-sponsored symbolism.\n\n**6. Conclusion:** Synthesizing Unit 3’s monumental archive yields one unmistakable philosophical verdict: neither caste-blind class politics nor savarna universalist feminism nor depoliticized Dalit symbolism can secure genuine substantive equality. Realizing Ambedkar’s democratic republic demands weaving **annihilation of graded inequality and *Maitrī*-centered social ethics** seamlessly together with **feminist dismantling of Brahmanical patriarchy (`Geetha/Menon`, `Tharu & Niranjana`)** and **Mohanty’s and Teltumbde’s structural anti-capitalist political economy**.',
+        simpleAnswerHi:
+          'Ambedkar इस बात को उजागर करते हैं कि अभिजात राष्ट्रवाद और रूढ़िवादी मार्क्सवाद दोनों भारत की सबसे गहरी संरचना—जाति—को तोड़ने में नाकाम रहे। *Annihilation of Caste* (1979) में वे दिखाते हैं कि जाति काम का नहीं बल्कि मजदूरों का आनुवंशिक बंटवारा और ’graded inequality’ है, जो हिंदू śāstras से पवित्र वैधता पाती है; इसलिए केवल आर्थिक बदलाव काफी नहीं, बल्कि śāstras को नकारकर अंतर्जातीय विवाह और Fraternity (social endosmosis) लानी होगी। *The Buddha and His Dhamma* (1992) में वे पुराने भाग्यवादी कर्म-सिद्धांत को हटाकर Prājñā, Karuṇā और Samatā पर टिका Navayāna Dhamma रचते हैं, जिसे Gail Omvedt (1994) एक समग्र सांस्कृतिक-आर्थिक क्रांति बताती हैं। वहीं प्री-अंबेडकर दौर (कबीर, रविदास, फुले, पेरियार) की विरासत और S. M. Michael (1999) द्वारा रेखांकित मानवीय गरिमा (mānuṣkī) के दलित विजन के मुकाबले, पोस्ट-अंबेडकर राजनीति में Anand Teltumbde तीखी चेतावनी देते हैं कि महज प्रतीकात्मक पहचान की राजनीति और नवउदारवाद ने दलित आंदोलन को भटका दिया है। इसलिए Manoranjan Mohanty (2004) के अनुसार सच्ची मुक्ति के लिए वर्ग, जाति और लिंग की आपस में जुड़ी सत्ता को एक साथ बदलना होगा।',
         examinerNote:
           'Distinction-band answers systematically integrate **Ambedkar (1979 & 1992)**, **Omvedt (1994)**, **Michael (1999)**, **Mohanty (2004)**, **Teltumbde**, and clear contrast of **Pre- vs. Post-Ambedkar trajectories**.',
         sourceAnchor: 'Ambedkar (1979, 1992); Omvedt (1994); Michael (1999); Mohanty (2004); Teltumbde',
@@ -2074,6 +2374,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does **Ashok Swain (1997)** reject Western **“post-materialist”** explanations of environmentalism in India, and how does he argue Indian ecological struggles foster **democratic consolidation**?',
+        questionHi:
+          '**Ashok Swain (1997)** भारत में पर्यावरणवाद की पश्चिमी **“post-materialist”** व्याख्या को क्यों खारिज करते हैं, और वे कैसे तर्क देते हैं कि भारतीय पारिस्थितिक संघर्ष **लोकतांत्रिक सुदृढ़ीकरण (democratic consolidation)** को बढ़ावा देते हैं?',
         keyTermsToInclude: [
           'Post-materialism vs. Livelihood/Survival struggles',
           'Equitable access to forests, rivers, and commons',
@@ -2088,6 +2390,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Democratic Consolidation? Environmental Movements in India”* (`Asian Survey, 1997, pp. 818–832`), **Ashok Swain** refutes Western sociological models claiming environmentalism arises only once material wealth satisfies basic survival needs (**“post-materialist values”**). In India, landmark ecological struggles—from *Chipko* and *Silent Valley* to *Chilika*, *Baliapal*, and *Narmada Bachao Andolan*—are driven by **marginalized peasants, fisherfolk, and Adivasis fighting for immediate material survival**. When state-commercial extractivism encloses forests, rivers, and coastal commons, rural communities resist asymmetric development that exports industrial profits upward while dumping ecological devastation locally—demanding **equitable, sustainable access to life-supporting resources**.\n\nCrucially, **Swain (1997)** argues these grassroots struggles serve as vital engines of **democratic consolidation**. Democracy cannot endure meaningfully merely as five-year electoral rituals while opaque bureaucracies override vulnerable citizens. Through peaceful *satyāgraha*, constitutional litigation, and cross-regional alliances linking rural villages with urban scientists and activists, Indian environmental movements educate marginalized citizens in democratic rights, force institutional transparency, and widen participatory spaces—strengthening India’s democratic fabric from below even when particular mega-projects are not ultimately halted.',
+        simpleAnswerHi:
+          'Ashok Swain (1997) पश्चिमी समाजशास्त्र के इस दावे को खारिज करते हैं कि पर्यावरण की चिंता तभी पैदा होती है जब अमीरी आने से बुनियादी जरूरतें पूरी हो जाएं (’post-materialist values’)। भारत में Chipko, Silent Valley, Chilika और Narmada जैसे आंदोलन किसी अमीर शौक से नहीं, बल्कि इसलिए फूटते हैं क्योंकि जंगल, नदी और तटीय संसाधन किसानों, मछुआरों और आदिवासियों के रोजमर्रा के जीवन व रोजी-रोटी के आधार हैं। Swain के अनुसार, ये संघर्ष भले ही हमेशा किसी बड़े प्रोजेक्ट को न रोक पाएं, फिर भी वे लोकतंत्र को नीचे से गहरा (democratic consolidation) करते हैं। शांतिपूर्ण संवैधानिक विरोध, कानूनी दखल और शहरी कार्यकर्ताओं के साथ गठबंधन बनाकर ये आंदोलन दूरदराज के हाशिए पर पड़े नागरिकों को सक्रिय बनाते हैं और चुनावों के बीच भी अपारदर्शी नौकरशाही को जवाबदेह ठहराते हैं।',
         examinerNote:
           'Reward sharp rejection of **post-materialism** in favor of **livelihood survival**, plus explicit statement of **Swain’s democratic consolidation mechanism**.',
         sourceAnchor: 'Ashok Swain (1997), Asian Survey 37(9), pp. 818–832',
@@ -2100,6 +2404,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare the philosophical and democratic issues raised by the **Narmada Bachao Andolan (`NBA`)** and the **Kudankulam (`Kudamkulam`) Anti-Nuclear Movement**, evaluating how both contest **technocratic developmentalism** in favor of **Equitable Development (`Swain 1997`)**.',
+        questionHi:
+          '**Narmada Bachao Andolan (`NBA`)** और **Kudankulam (`Kudamkulam`) परमाणु-विरोधी आंदोलन** द्वारा उठाए गए दार्शनिक और लोकतांत्रिक सवालों की तुलना कीजिए, और मूल्यांकन कीजिए कि दोनों कैसे **Equitable Development (`Swain 1997`)** के पक्ष में **तकनीकी विकासवाद** को चुनौती देते हैं।',
         keyTermsToInclude: [
           'Equitable Development vs. Technocratic Mega-Development',
           'Narmada Bachao Andolan (Sardar Sarovar, Adivasi displacement)',
@@ -2115,6 +2421,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Together, the **Narmada Bachao Andolan (`NBA`)** and the **Kudankulam (`Kudamkulam`) anti-nuclear movement** illuminate the deepest philosophical stakes of **Unit 4 (*Environmental Movements*)**: questioning whether an elected developmental state enjoys moral legitimacy to impose irreversible ecological and livelihood sacrifices upon marginalized citizens in the name of aggregate national progress.\n\n**1. Equitable Development and NBA’s Critique of Mega-Dams:** Grounded in **Ashok Swain’s (1997)** insight that Indian environmentalism represents material livelihood survival rather than affluent conservation, **NBA** challenged the **Sardar Sarovar mega-dam** as an emblem of top-down Nehruvian technocratic extractivism. While hydroelectricity and canal irrigation flowed predominantly toward urban industrial centers and wealthy commercial agriculture, **Adivasi and rural farming communities** across the Narmada valley suffered permanent submergence of ancestral lands, fractured kinship commons, and chronically inadequate rehabilitation. Philosophically, NBA demanded **Equitable Development**: transparent cost-benefit accounting that incorporates ecological destruction and cultural loss, fair **Prior Informed Consent**, and decentralized watershed harvesting alternatives—successfully compelling international accountability (`including the World Bank’s withdrawal following independent review`) even where domestic courts allowed dam construction to proceed.\n\n**2. Kudankulam and the Philosophy of Nuclear Risk:** While sharing NBA’s insistence on livelihood justice and grassroots accountability, the **Kudankulam** struggle led by coastal fishing communities in Tamil Nadu introduces sharper ethical dilemmas distinct to **anti-nuclear resistance**:\n- **Asymmetric Catastrophic Risk & Intergenerational Justice:** Unlike localized infrastructure or even reversible dam disputes, nuclear reactors carry **low-probability, catastrophic, irreversible radiological hazards** (`amplified globally after Fukushima 2011`) alongside radioactive waste remaining toxic across millennia—imposing silent burdens onto **unborn future generations** who exercised zero consent or energy consumption.\n- **Livelihood Knowledge vs. Technocratic Secrecy (`Epistemic Injustice`):** Local fisherfolk raised grounded, pragmatic objections regarding hot-water ocean discharge degrading marine fisheries, coastal tsunami vulnerability, and unworkable emergency evacuation plans. Yet centralized atomic agencies withheld safety audits behind statutory secrecy while dismissing villagers’ lived ecological expertise as “ignorant”—violating **epistemic fairness** and democratic transparency.\n- **Securitization vs. Democratic Consent:** Rather than facilitating **Swain’s democratic consolidation** through open public deliberation, state authorities deployed heavy policing and **sedition charges**, recasting peaceful coastal dissent as “anti-national sabotage.”\n\n**3. Synthesis:** Read together, **NBA** and **Kudankulam** expose a structural crisis inside technocratic developmentalism: treating peripheral Adivasis and coastal fisherfolk as expendable obstacles rather than equal co-authors of public policy. Both struggles concretely advance **Course Outcome 4** and **Swain’s (1997)** democratic consolidation thesis: genuine **Equitable Development** requires placing ecological sustainability, precautionary caution under catastrophic technological risk, epistemic transparency, fair cost-sharing, and active citizen **consent** at the non-negotiable core of democratic citizenship.',
+        simpleAnswerHi:
+          'Narmada Bachao Andolan (NBA) और Kudankulam परमाणु-विरोधी आंदोलन दोनों इस बुनियादी दार्शनिक सवाल को उठाते हैं कि क्या कोई चुनी हुई सरकार कुल राष्ट्रीय फायदे के नाम पर कुछ हाशिए के नागरिकों की जिंदगी और आजीविका दांव पर लगा सकती है। NBA ने Sardar Sarovar बांध के खिलाफ दिखाया कि कैसे विकास की कीमत—जमीन डूबना, संस्कृति उजड़ना और अधूरा पुनर्वास—आदिवासियों व किसानों को झेलनी पड़ी, जबकि बिजली व सिंचाई का फायदा शहरों और बड़े उद्योगों को मिला, और प्रभावितों से पूर्व सूचित सहमति (prior informed consent) तक नहीं ली गई। वहीं Kudankulam आंदोलन ने एक अलग परमाणु-नैतिक संकट को उजागर किया: अपरिवर्तनीय विकिरण का खतरा, तटीय मछुआरों के समुद्र पर आजीविका का संकट, सुरक्षा ऑडिट छिपाकर किया जाने वाला epistemic injustice और शांतिपूर्ण प्रदर्शनकारियों पर देशद्रोह के मुकदमे। इस तरह दोनों आंदोलन Ashok Swain (1997) के Equitable Development और लोकतांत्रिक सुदृढ़ीकरण की मिसाल हैं, जो मांग करते हैं कि विकास पारदर्शी, सहभागी और न्यायपूर्ण हो।',
         examinerNote:
           'Strong answers clearly compare **NBA’s Adivasi displacement/rehabilitation focus** against **Kudankulam’s irreversible nuclear risk, marine livelihood, secrecy/epistemic injustice, and sedition tensions**, tied cleanly to **Swain (1997)**.',
         sourceAnchor: 'Unit 4 Topics 1–3 (Equitable Development, NBA, Anti-Nuclear, Kudamkulam); Swain (1997)',

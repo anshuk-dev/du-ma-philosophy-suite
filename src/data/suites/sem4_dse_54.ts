@@ -183,6 +183,8 @@ const suite: CourseStudySuite = {
             'Liberals (Rawls in *Political Liberalism*; Gutmann 2003) reply that “priority of the self over ends” is a **political** conception of citizenship (capable of revising public rules), not a **metaphysical** claim that human beings lack thick personal loyalties in private life.',
           counterReply:
             'Sandel maintains that political neutrality itself covertly favors unencumbered choice over constitutive duties—for example, treating religious or familial obligations as mere personal “preferences” rather than binding moral claims in public deliberation.',
+          simpleSummaryHi:
+            'Sandel का तर्क है कि Rawls का deontological liberalism यह मानता है कि ’the right’ (न्याय) ’the good’ (अच्छे जीवन) से पहले आता है, जिसके लिए एक ऐसा ’unencumbered self’ (सारे रिश्तों और पहचानों से कटा हुआ व्यक्ति) मानना पड़ता है जिसके पास गहरे नैतिक चिंतन का कोई आधार ही नहीं बचता। फिर भी Rawls का अपना Difference Principle प्राकृतिक प्रतिभाओं को ’common asset’ (साझा संपत्ति) मानता है, जो असल में एक गहरे साझा समुदाय के बिना मुमकिन नहीं है। जब उदारवादी (Rawls, Gutmann) कहते हैं कि यह सिर्फ नागरिकता की राजनीतिक धारणा है, तो Sandel जवाब देते हैं कि राजनीतिक तटस्थता भी अनजाने में सामुदायिक कर्तव्यों के ऊपर व्यक्तिगत चुनाव को थोप देती है।',
         },
         {
           id: 'u1_a2',
@@ -200,6 +202,8 @@ const suite: CourseStudySuite = {
             'Hard-line communitarians (Alasdair MacIntyre) object that modern liberal society really *is* morally incoherent beyond repair, so cosmetic “periodic correction” only prolongs moral fragmentation.',
           counterReply:
             'Walzer counters that modern citizens genuinely value liberal rights of exit and dissent (`against oppressive communities`), meaning any sustainable communitarianism today must be voluntarily sustained *inside* a liberal framework.',
+          simpleSummaryHi:
+            'Walzer दिखाते हैं कि communitarians उदारवाद पर दो आपस में टकराने वाले हमले करते हैं: पहला (Argument A) कि उदारवादी समाज की ’Four Mobilities’ ने सचमुच इंसानों को अकेला और अलग-थलग कर दिया है, और दूसरा (Argument B) कि उदारवादी सिद्धांत झूठ बोलता है क्योंकि इंसान असल में हमेशा समुदाय से जुड़े रहते हैं। चूँकि ये दोनों दावे एक-दूसरे की हद काटते हैं, इसलिए communitarianism उदारवाद को हमेशा के लिए हटा नहीं सकता बल्कि उसके भीतर बार-बार आने वाले सुधारक (periodic corrective) की तरह काम करता है। जब MacIntyre जैसे कट्टर communitarians कहते हैं कि उदारवादी समाज पूरी तरह टूट चुका है, तो Walzer जवाब देते हैं कि आज के नागरिक दमनकारी समुदायों से बाहर निकलने और विरोध करने की उदारवादी आज़ादी को भी सचमुच महत्व देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -208,6 +212,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Western Political Philosophy (Kant / Rawls / Sandel 1984)',
           literalMeaning: 'From Greek deon (“duty / obligation”) + logos; liberalism grounded in binding moral duty rather than consequences.',
           technicalMeaning: 'The view that society is best arranged when governed by principles of justice (`the right`) that do not presuppose any particular conception of the good life (`the good`).',
+          simpleMeaningHi:
+            'Deontological Liberalism का मतलब है ऐसा उदारवाद जहाँ न्याय के नियम (’the right’) अच्छे जीवन के किसी खास विचार (’the good’) से ऊपर और स्वतंत्र रखे जाते हैं। यह किसी एक खास नैतिक लक्ष्य पर टिकी राजनीति (Teleological / Perfectionist Politics) के उलट है।',
           contrastTerm: 'Teleological / Perfectionist Politics',
           sourceAnchor: 'Sandel (1984), Intro, pp. 1–12',
         },
@@ -216,6 +222,8 @@ const suite: CourseStudySuite = {
           tradition: 'Communitarian Critique (Sandel 1984)',
           literalMeaning: 'A self “without burdens or ties” prior to chosen goals.',
           technicalMeaning: 'Sandel’s critical label for the Rawlsian moral subject who stands detached from all constitutive communal ties, historical duties, and inherited identities behind the veil of ignorance.',
+          simpleMeaningHi:
+            'Unencumbered Self, Sandel का दिया हुआ आलोचनात्मक शब्द है जो Rawls के उस काल्पनिक व्यक्ति को बताता है जो ’veil of ignorance’ के पीछे अपने सारे पारिवारिक, सामुदायिक और ऐतिहासिक बंधनों से पूरी तरह कटा हुआ है। इसका उलट Situated या Encumbered Self है।',
           contrastTerm: 'Situated / Encumbered Self',
           sourceAnchor: 'Sandel (1984), Intro, pp. 1–12',
         },
@@ -224,6 +232,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Political Philosophy (PDF spelling: “Commutarianism”)',
           literalMeaning: 'From Latin communitas (“shared fellowship / community”).',
           technicalMeaning: 'A family of critiques (Sandel, Walzer, Taylor, MacIntyre) arguing that moral reasoning, individual identity, and political justice are embedded in shared communal practices, traditions, and conceptions of the good.',
+          simpleMeaningHi:
+            'Communitarianism (Sandel, Walzer, Taylor, MacIntyre) वह धारा है जो मानती है कि इंसान की पहचान, नैतिक सोच और न्याय हमेशा साझा समुदायों, परंपराओं और रिश्तों के भीतर ही बनते हैं। यह अलग-थलग व्यक्तिवाद (Atomistic Individualism) का विरोध करती है।',
           contrastTerm: 'Atomistic / Procedural Individualism',
           sourceAnchor: 'Walzer (1990), pp. 6–23; Syllabus Unit 1',
         },
@@ -232,6 +242,8 @@ const suite: CourseStudySuite = {
           tradition: 'Post-Rawlsian Political Philosophy (Learning Outcome 2; Suggested: Estlund 2020, Laurence 2021)',
           literalMeaning: 'Principles for a fully just, compliant world vs. principles for actual unjust worlds.',
           technicalMeaning: 'Rawlsian ideal theory models justice assuming strict compliance and favorable conditions; non-ideal (practical) political philosophy diagnoses ongoing oppression, partial compliance, and agents of change.',
+          simpleMeaningHi:
+            'Rawlsian Ideal Theory यह मानकर न्याय के नियम बनाती है कि हर कोई नियमों का पूरा पालन करेगा और हालात अनुकूल हैं, जबकि Non-Ideal (व्यावहारिक) राजनीतिक दर्शन असली दुनिया में मौजूद अन्याय, शोषण और बदलाव के तरीकों पर काम करता है।',
           contrastTerm: 'Utopophobia / Practical Critique (Unit 2 Mills)',
           sourceAnchor: 'DSE 54 Learning Outcome 2; Matravers & Pike (2003); Mills (2017)',
         },
@@ -356,6 +368,8 @@ const suite: CourseStudySuite = {
             'Defenders of ideal theory (Rawls; Estlund 2020) argue that ideal theory never denies real-world injustice; it simply clarifies the ultimate long-term target (`realistic utopia`) before non-ideal theory addresses transition.',
           counterReply:
             'Mills responds that in practice, Western analytical philosophy spent decades perfecting ideal abstractions while producing virtually zero work on racial reparations or white supremacy—proving the “temporary deferral” became permanent ideological evasion.',
+          simpleSummaryHi:
+            'Charles W. Mills ’ideal-as-normative’ (अन्याय परखने के नैतिक मानक) और ’ideal-as-idealized-model’ (बिना किसी उत्पीड़न वाला काल्पनिक समाज) में साफ फर्क करते हैं। असल दुनिया के उदारवादी समाज नस्लीय वर्चस्व (white supremacy) और ऐतिहासिक शोषण से बने हैं, इसलिए सिर्फ idealized-model से न्याय सोचना नस्ल, white ignorance और पुराने अन्यायों को पर्दे के पीछे छुपाकर एक विचारधारा (ideology) की तरह काम करता है। जब Rawls और Estlund के समर्थक कहते हैं कि ideal theory सिर्फ दूर का लक्ष्य दिखाती है, तो Mills जवाब देते हैं कि दशकों तक इस आदर्श मॉडल पर काम करने के बावजूद पश्चिमी दर्शन ने नस्लीय न्याय और क्षतिपूर्ति पर लगभग कुछ नहीं लिखा।',
         },
         {
           id: 'u2_a2',
@@ -373,6 +387,8 @@ const suite: CourseStudySuite = {
             'Some Dalit activists object that opening the “Dalit Feminist Standpoint” to non-Dalit allies risks allowing savarna academics to co-opt Dalit women’s autonomous voice.',
           counterReply:
             'Rege clarifies that non-Dalit feminists cannot “claim” Dalit lived experience as their own; rather, adopting the standpoint means dismantling their own savarna privilege and centering Dalit women’s leadership in shared anti-caste praxis.',
+          simpleSummaryHi:
+            'Sharmila Rege कहती हैं कि भारत के मुख्यधारा के नारीवाद ने सवर्ण (upper-caste) महिलाओं के अनुभव को ही ’हर औरत’ का अनुभव मान लिया और जाति-पितृसत्ता को छुपा दिया। दूसरी तरफ, दलित महिलाओं की बात को सिर्फ एक अलग सांस्कृतिक ’आवाज़’ (identity silo) में बंद कर देने से सवर्ण नारीवादियों की जाति-विरोधी ज़िम्मेदारी खत्म हो जाती है; इसलिए दलित महिलाओं के संघर्ष से उपजा Dalit Feminist Standpoint अपनाना ज़रूरी है। जब कुछ दलित कार्यकर्ता आशंका जताते हैं कि इससे सवर्ण शिक्षाविद दलित अनुभव पर कब्ज़ा कर लेंगे, तो Rege साफ करती हैं कि गैर-दलित नारीवादी दलित अनुभव पर दावा नहीं कर सकतीं, बल्कि इस standpoint का मतलब अपने खुद के जातिगत विशेषाधिकारों को तोड़ना है।',
         },
       ],
       technicalLexicon: [
@@ -381,6 +397,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Race Theory / Political Philosophy (Charles W. Mills 2017)',
           literalMeaning: 'Liberalism structurally shaped by racial hierarchy.',
           technicalMeaning: 'Mills’s thesis that historical liberalism did not merely fail to live up to color-blind ideals, but actively constituted personhood, property, and contract rights along racialized white-supremacist lines (*the Racial Contract*).',
+          simpleMeaningHi:
+            'Racial Liberalism, Charles W. Mills की वह समझ है कि ऐतिहासिक पश्चिमी उदारवाद सिर्फ रंग-भेद न मिटा पाने में नाकाम नहीं हुआ, बल्कि उसने शुरुआत से ही इंसान होने, संपत्ति और अधिकारों की परिभाषा को श्वेत वर्चस्व (Racial Contract) के ढाँचे में गढ़ा था।',
           contrastTerm: 'Deracialized / Color-Blind Liberalism',
           sourceAnchor: 'Mills (2017), pp. xiii–xxi',
         },
@@ -389,6 +407,8 @@ const suite: CourseStudySuite = {
           tradition: 'Non-Ideal Political Philosophy (Charles W. Mills 2017)',
           literalMeaning: 'Treating an idealized, oppression-free model as neutral reality.',
           technicalMeaning: 'The ideological distortion produced when political philosophy uses `ideal-as-idealized-model` (abstracting away real domination, strict-compliance errors, and cognitive bias) to silence corrective and non-ideal justice.',
+          simpleMeaningHi:
+            'Ideal Theory as Ideology उस वैचारिक भटकाव को कहते हैं जब दर्शन बिना उत्पीड़न वाले काल्पनिक मॉडल (ideal-as-idealized-model) को ही निष्पक्ष मान लेता है और असली दुनिया के ऐतिहासिक अन्याय व सुधारात्मक न्याय (rectificatory justice) को दबा देता है।',
           contrastTerm: 'Non-Ideal / Rectificatory Theory (and Ideal-as-Normative)',
           sourceAnchor: 'Mills (2017), pp. 72–90',
         },
@@ -397,6 +417,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Feminist & Anti-Caste Philosophy (Sharmila Rege 2024)',
           literalMeaning: 'An achieved epistemic-political vantage point rooted in Dalit women’s anti-caste struggle.',
           technicalMeaning: 'Rege’s emancipatory alternative to both upper-caste “savarna sisterhood” and relativistic identity silos: an analytical framework analyzing how caste and patriarchy co-constitute social domination.',
+          simpleMeaningHi:
+            'Dalit Feminist Standpoint (DFS), Sharmila Rege का दिया हुआ एक अर्जित राजनीतिक-वैचारिक नज़रिया है जो दलित महिलाओं के संघर्ष से उपजता है और दिखाता है कि जाति व पितृसत्ता साथ मिलकर शोषण करते हैं—यह सवर्ण universalism और संकीर्ण पहचान की राजनीति दोनों से आगे है।',
           contrastTerm: 'Savarna Universalism / Depoliticized Cultural Pluralism',
           sourceAnchor: 'Rege (2024), pp. 154–170',
         },
@@ -405,6 +427,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Social & Political Theory (Unit 2; Young 2009)',
           literalMeaning: 'Injustice embedded in social institutions and background rules rather than single bad acts.',
           technicalMeaning: 'Systemic vulnerability to domination or deprivation produced by the combined operation of socio-legal institutions, norms, and division of labor—even without explicit malicious intent by every participant.',
+          simpleMeaningHi:
+            'Structural Injustice वह व्यवस्थागत अन्याय है जो किसी एक व्यक्ति की बुरी नीयत से नहीं, बल्कि सामाजिक संस्थाओं, कानूनों, मानदंडों और श्रम के बँटवारे के मिले-जुले काम से पूरे समूहों को शोषण और कमज़ोरी की हालत में धकेल देता है।',
           contrastTerm: 'Interactional / Discrete Individual Wrong',
           sourceAnchor: 'Unit 2 Topic 1; Young (2009, Suggested)',
         },
@@ -529,6 +553,8 @@ const suite: CourseStudySuite = {
             'Procedural liberals (e.g., Anthony Appiah, Jürgen Habermas) argue that prioritizing collective cultural survival pressures individuals to conform to scripted group identities (`replacing one tyranny with another`).',
           counterReply:
             'Taylor insists Liberalism 2 strictly safeguards freedom of speech, exit, and conscience—meaning cultural preservation expands available linguistic/cultural choices without coercing dissenting citizens.',
+          simpleSummaryHi:
+            'Charles Taylor का तर्क है कि इंसानी पहचान संवाद (dialogical) से बनती है—दूसरों से मिलने वाली पहचान (recognition) या गलत पहचान (misrecognition) हमें गहराई से गढ़ती है, इसलिए लगातार misrecognition या जबरन मिला लेना असली नैतिक चोट है। सिर्फ प्रक्रिया वाले Liberalism 1 में अल्पसंख्यक भाषा या संस्कृति के बचने की जगह नहीं रहती, इसलिए Taylor ’Liberalism 2’ सुझाते हैं जो बुनियादी व्यक्तिगत अधिकारों की पूरी रक्षा करते हुए सामूहिक सांस्कृतिक संरक्षण को भी जगह देता है। जब Appiah या Habermas कहते हैं कि इससे व्यक्तियों पर परंपरा मानने का दबाव बढ़ेगा, तो Taylor जवाब देते हैं कि Liberalism 2 अभिव्यक्ति, अंतरात्मा और बाहर निकलने की आज़ादी को हर हाल में सुरक्षित रखता है।',
         },
         {
           id: 'u3_a2',
@@ -546,6 +572,8 @@ const suite: CourseStudySuite = {
             'If recognition is inherently relational (`Hegel / Taylor`), can self-respect be sustained if surrounding institutions and dominant groups continue practicing exclusion?',
           counterReply:
             'Guru explains that “rejection of rejection” is not solitary stoicism; it initiates collective anti-caste solidarity and institutional transformation (`Phule–Ambedkarite mobilization`) while refusing psychological surrender in the meantime.',
+          simpleSummaryHi:
+            'Gopal Guru दिखाते हैं कि जातीय अपमान (humiliation) दबे हुए लोगों के नैतिक दर्जे को गिराकर उनके भीतर हीनता भरना चाहता है। अगर वंचित वर्ग खुद को साबित करने के लिए सवर्ण वर्चस्व से recognition (मान्यता) माँगेगा, तो सम्मान का पैमाना फिर भी अपमान करने वाले के हाथ में ही रहेगा; इसलिए असली आत्मसम्मान (self-respect) ’rejection of rejection’—यानी अपमान करने वाले की पूरी मूल्य-व्यवस्था को खारिज करने—से पैदा होता है। अगर कोई पूछे कि क्या बिना बाहरी संस्थागत बदलाव के आत्मसम्मान टिक सकता है, तो Guru जवाब देते हैं कि rejection of rejection कोई अकेली चुप्पी (stoicism) नहीं, बल्कि सामूहिक जाति-विरोधी एकजुटता और संस्थागत बदलाव की शुरुआत है।',
         },
       ],
       technicalLexicon: [
@@ -554,6 +582,8 @@ const suite: CourseStudySuite = {
           tradition: 'Multiculturalism & Hegelian Political Theory (Charles Taylor 1995)',
           literalMeaning: 'Political struggles demanding public acknowledgment of equal dignity and distinct identity.',
           technicalMeaning: 'Taylor’s framework showing how dialogical human identity makes misrecognition a serious moral harm, generating both the universal politics of equal dignity and the particular politics of cultural difference.',
+          simpleMeaningHi:
+            'Politics of Recognition, Charles Taylor का वह ढाँचा है जो दिखाता है कि चूँकि इंसानी पहचान संवाद (dialogical) से बनती है, इसलिए गलत पहचान (misrecognition) असली नुकसान है—इससे एक तरफ बराबर सम्मान (equal dignity) और दूसरी तरफ सांस्कृतिक फर्क (politics of difference) की राजनीति निकलती है।',
           contrastTerm: 'Misrecognition / Non-Recognition',
           sourceAnchor: 'Taylor (1995), pp. 25–73',
         },
@@ -562,6 +592,8 @@ const suite: CourseStudySuite = {
           tradition: 'Multicultural Constitutionalism (Charles Taylor 1995)',
           literalMeaning: 'Procedural rights-only liberalism vs. rights-plus-cultural-survival liberalism.',
           technicalMeaning: 'Liberalism 1 restricts the state to neutral individual rights with no collective goals; Liberalism 2 permits collective cultural survival (`e.g., language laws`) so long as fundamental individual liberties remain inviolable.',
+          simpleMeaningHi:
+            'Liberalism 1 राज्य को सिर्फ तटस्थ व्यक्तिगत अधिकारों तक सीमित रखता है और किसी सामूहिक लक्ष्य की इजाज़त नहीं देता, जबकि Liberalism 2 बुनियादी व्यक्तिगत आज़ादी की पक्की रक्षा करते हुए अल्पसंख्यक भाषा या संस्कृति को बचाने जैसे सामूहिक लक्ष्य की अनुमति देता है।',
           contrastTerm: 'Strict Procedural Neutrality',
           sourceAnchor: 'Taylor (1995), pp. 25–73',
         },
@@ -570,6 +602,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Political Philosophy (Gopal Guru 2009)',
           literalMeaning: 'Active lowering or moral diminishment (`tiraskāra / avahēlanā`).',
           technicalMeaning: 'In Guru’s caste-centered analysis, a relational, asymmetrical moral injury that strips a person of dignity and seeks to produce internalized inferiority—distinct from mere economic deprivation or neutral misrecognition.',
+          simpleMeaningHi:
+            'Gopal Guru के जाति-केंद्रित विश्लेषण में Humiliation (अपमान / तिरस्कार) सिर्फ गरीबी या सामान्य अनदेखी नहीं है, बल्कि एक असमान नैतिक चोट है जो व्यक्ति की गरिमा छीनकर उसके भीतर हीनता भरने की कोशिश करती है। इसका सीधा उलट Self-Respect (आत्माभिमान) है।',
           contrastTerm: 'Self-Respect (Ātmābhimāna)',
           sourceAnchor: 'Guru (2009), pp. 209–225',
         },
@@ -578,6 +612,8 @@ const suite: CourseStudySuite = {
           tradition: 'Anti-Caste Political Philosophy (Gopal Guru 2009)',
           literalMeaning: 'Double negation: refusing to accept the dominant order’s refusal of one’s humanity.',
           technicalMeaning: 'The autonomous moral-political act by which humiliated subjects repudiate the legitimacy of upper-caste evaluative norms, foregrounding self-respect without begging the oppressor’s recognition.',
+          simpleMeaningHi:
+            'Rejection of Rejection वह दोहरा नकार है जिसमें अपमानित व्यक्ति सवर्ण व्यवस्था द्वारा अपनी इंसानियत को खारिज किए जाने को ही खारिज कर देता है—यानी शोषक से मान्यता की भीख माँगे बिना अपना स्वतंत्र आत्मसम्मान खड़ा करता है।',
           contrastTerm: 'Dependent / Begged Recognition',
           sourceAnchor: 'Guru (2009), pp. 209–225',
         },
@@ -702,6 +738,8 @@ const suite: CourseStudySuite = {
             'Juridical-liberal theorists object that Foucault blurs legitimate democratic regulation (`public health laws enacted by consent`) with oppressive disciplinary domination (`prisons/surveillance`).',
           counterReply:
             'Foucault replies that genealogy does not claim all biopower is identically evil; rather, it exposes the unseen mechanisms of normalization operating *beneath* formal legal consent.',
+          simpleSummaryHi:
+            'Foucault दिखाते हैं कि पुरानी sovereign सत्ता छीनने और दंड देने से चलती थी—’जान लेना या जीने देना’ (’take life or let live’)। लेकिन 17वीं-18वीं सदी से आधुनिक सत्ता ने जीवन को सँवारने और नियंत्रित करने (’make live or let die’) का रूप ले लिया, जिसके दो हिस्से हैं—शरीर का अनुशासन (anatomo-politics) और आबादी का प्रबंधन (biopolitics)—जो कानून के बजाय लगातार चलने वाले आंकड़ों और मानकों (norms) से समाज चलाते हैं। जब उदारवादी कहते हैं कि इससे लोकतांत्रिक स्वास्थ्य कानून और दमनकारी नियंत्रण एक जैसे मान लिए जाते हैं, तो Foucault जवाब देते हैं कि genealogy हर biopower को एक जैसा बुरा नहीं कहती, बल्कि कानून के पीछे काम करने वाले छुपे सामान्यीकरण (normalization) को उजागर करती है।',
         },
         {
           id: 'u4_a2',
@@ -719,6 +757,8 @@ const suite: CourseStudySuite = {
             'Cosmopolitan liberals argue that international human rights treaties (`post-1948 UN framework`) break the 1789 link between citizenship and human rights, empowering courts to protect non-citizens.',
           counterReply:
             'Agamben observes that even today, enforcement of refugee and migrant rights remains overwhelmingly hostage to sovereign border exceptions, offshore camps, and purely humanitarian management of bare life.',
+          simpleSummaryHi:
+            'Agamben दिखाते हैं कि 1789 के Rights of Man ने अधिकारों को प्राकृतिक जन्म (’Man’) से जोड़ा, लेकिन संप्रभुता तुरंत ’Nation’ (राष्ट्र) को सौंप दी। जन्म को सीधे राष्ट्रीय नागरिकता से जोड़ने के कारण जैसे ही किसी व्यक्ति से नागरिकता छिनती है (जैसे stateless refugee), वह शुद्ध ’इंसान’ (bare life / zoē) बनकर भी सारे कानूनी अधिकार खो देता है। जब cosmopolitan उदारवादी कहते हैं कि 1948 के बाद के UN मानवाधिकार संधियों ने नागरिकता और अधिकारों की इस कड़ी को तोड़ दिया है, तो Agamben दिखाते हैं कि आज भी शरणार्थियों और प्रवासियों के अधिकार सीमाओं के संप्रभु अपवाद और शिविरों (camps) के रहमोकरम पर टिके हैं।',
         },
       ],
       technicalLexicon: [
@@ -727,6 +767,8 @@ const suite: CourseStudySuite = {
           tradition: 'Continental / Post-Structuralist Political Philosophy (Michel Foucault 2013)',
           literalMeaning: 'Power over biological life (`bios` + power).',
           technicalMeaning: 'Modern power that fosters, optimizes, and administers life (“make live and let die”) across two poles: individual bodily discipline (`anatomo-politics`) and demographic regulation (`biopolitics of population`).',
+          simpleMeaningHi:
+            'Biopower वह आधुनिक सत्ता है जो जीवन को बढ़ाने और सँभालने (’make live and let die’) पर काम करती है—इसके दो ध्रुव हैं: व्यक्तिगत शरीर का अनुशासन (anatomo-politics) और पूरी आबादी का प्रबंधन (biopolitics)। यह पुरानी sovereign सत्ता (’take life or let live’) के उलट है।',
           contrastTerm: 'Sovereign Power (“Take life or let live”)',
           sourceAnchor: 'Foucault in Campbell & Sitze (2013), pp. 41–60',
         },
@@ -735,6 +777,8 @@ const suite: CourseStudySuite = {
           tradition: 'Genealogy of Power (Michel Foucault 2013)',
           literalMeaning: 'A society governed primarily through statistical and behavioral norms rather than royal decrees.',
           technicalMeaning: 'The historical effect of biopower in which regulatory apparatuses (`medicine, pedagogy, statistics`) measure, rank, and correct populations continuously, displacing purely juridical sovereignty.',
+          simpleMeaningHi:
+            'Normalizing Society, biopower से बना वह आधुनिक समाज है जहाँ राजा के हुक्म या तलवार के कानून से ज़्यादा दवा, शिक्षा और आंकड़ों के ज़रिए लोगों को लगातार नापा, तुलना किया और ’सामान्य’ (normal) बनाया जाता है।',
           contrastTerm: 'Juridical / Sovereign Law of the Sword',
           sourceAnchor: 'Foucault in Campbell & Sitze (2013), pp. 41–60',
         },
@@ -743,6 +787,8 @@ const suite: CourseStudySuite = {
           tradition: 'Biopolitical Philosophy (Aristotle via Giorgio Agamben 2013)',
           literalMeaning: 'Greek zoē (“simple biological living”) vs. bios (“politically qualified form of life”).',
           technicalMeaning: 'Agamben’s foundational distinction showing how modern sovereignty captures bare biological life (`bare life` / `nuda vita`) inside politics while stripping it of political protection in spaces of exception.',
+          simpleMeaningHi:
+            'Agamben यूनानी शब्दों Zoē (साधारण जैविक जीवन) और Bios (राजनीतिक-सभ्य जीवन) के फर्क से दिखाते हैं कि आधुनिक संप्रभुता कैसे अपवाद के क्षेत्रों में bare life (nuda vita) को राजनीति के भीतर खींचकर भी कानूनी सुरक्षा से वंचित कर देती है।',
           contrastTerm: 'Qualified Political Life (Bios)',
           sourceAnchor: 'Agamben in Campbell & Sitze (2013), pp. 152–160',
         },
@@ -751,6 +797,8 @@ const suite: CourseStudySuite = {
           tradition: 'Biopolitics & Critique of Human Rights (Arendt / Agamben 2013)',
           literalMeaning: 'Stateless human being reduced outside citizenship; localized zone of exception.',
           technicalMeaning: 'For Agamben, the refugee breaks the trinity of state–nation–territory (`birth → citizen`), exposing the collapse of the Rights of Man when reduced to pure biological survival (`bare life`) inside camps.',
+          simpleMeaningHi:
+            'Agamben के अनुसार Refugee (शरणार्थी) राज्य-राष्ट्र-क्षेत्र (’जन्म → नागरिक’) की कड़ी को तोड़ देता है, जिससे साफ दिखता है कि नागरिकता छिनते ही ’Rights of Man’ खत्म हो जाते हैं और इंसान camps में सिर्फ bare life बनकर रह जाता है।',
           contrastTerm: 'Sovereign Citizen (Nation–Birth Nexus)',
           sourceAnchor: 'Agamben in Campbell & Sitze (2013), pp. 152–160',
         },
@@ -772,17 +820,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michael Sandel (1984), Intro pp. 1–12; Matravers & Pike (2003), pp. 1–4',
         stem:
           'In **Michael Sandel’s (1984)** characterization of **deontological liberalism**, what does the claim that **“the right is prior to the good”** mean?',
+        stemHi: '**Michael Sandel (1984)** द्वारा **deontological liberalism** की व्याख्या में इस दावे का क्या अर्थ है कि **“the right is prior to the good”**?',
         options: [
           'Principles of justice do not presuppose any particular conception of the good life and act as a neutral framework within which individuals choose their own ends.',
           'Economic property rights always override democratic legislation, even when citizens vote for public welfare programs.',
           'Morality consists purely in maximizing aggregate pleasure across society regardless of individual entitlements.',
           'Traditional religious virtues must first be enforced by the state before individual civil liberties can safely be granted.',
         ],
+        optionsHi: [
+          'न्याय के सिद्धांत अच्छे जीवन की किसी एक खास धारणा पर निर्भर नहीं होते, बल्कि एक तटस्थ ढाँचा बनाते हैं जिसके भीतर व्यक्ति अपने लक्ष्य खुद चुनते हैं।',
+          'आर्थिक संपत्ति के अधिकार हमेशा लोकतांत्रिक कानूनों के ऊपर रहते हैं, चाहे नागरिक जनकल्याण योजनाओं के लिए वोट ही क्यों न दें।',
+          'नैतिकता का मतलब सिर्फ व्यक्तिगत अधिकारों की परवाह किए बिना पूरे समाज का कुल सुख बढ़ाना है।',
+          'नागरिक आज़ादी देने से पहले राज्य को पारंपरिक धार्मिक गुणों को सख्ती से लागू करना चाहिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Sandel (1984, pp. 1–12) defines **deontological liberalism** by two linked claims about the priority of the right: first, individual rights cannot be sacrificed for the general welfare (anti-utilitarianism); second, the principles of justice must be justified **independently of any single comprehensive vision of the good life** (`neutral framework`).',
         teachingTakeaway:
           '**Right > Good** means justice sets fair, neutral rules first—leaving citizens free to pursue diverse visions of the good inside those rules.',
+        explanationHi:
+          'Sandel के अनुसार deontological liberalism में ’right > good’ के दो जुड़े हुए मतलब हैं: पहला, आम भलाई के लिए व्यक्ति के अधिकारों की बलि नहीं दी जा सकती; और दूसरा, न्याय के नियम अच्छे जीवन के किसी खास विचार पर आधारित न होकर तटस्थ होते हैं ताकि लोग अपने लक्ष्य खुद चुन सकें।',
         distractorAnalysis: {
           1: {
             trapName: 'Libertarian Reduction Trap',
@@ -810,17 +867,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michael Sandel (1984), Liberalism and Its Critics, Intro pp. 1–12',
         stem:
           'How does **Michael Sandel (1984)** expose an internal contradiction inside **John Rawls’s** own theory of justice (*A Theory of Justice*)?',
+        stemHi: '**Michael Sandel (1984)** किस तरह **John Rawls** की *A Theory of Justice* के भीतर ही एक अंदरूनी विरोधाभास (internal contradiction) उजागर करते हैं?',
         options: [
           'Rawls rejects the veil of ignorance in Part III while relying upon it in Part I.',
           'Rawls’s Difference Principle treats natural talents as a “common asset” requiring deep communal sharing, yet his moral psychology posits an “unencumbered self” detached from constitutive community.',
           'Rawls defends direct democracy in ancient Athens while rejecting constitutional courts.',
           'Rawls borrows Aristotle’s virtue ethics wholesale while claiming to follow Thomas Hobbes.',
         ],
+        optionsHi: [
+          'Rawls भाग III में veil of ignorance को खारिज करते हैं जबकि भाग I में उस पर निर्भर रहते हैं।',
+          'Rawls का Difference Principle प्राकृतिक प्रतिभाओं को ’common asset’ मानकर गहरे सामुदायिक साझापन की माँग करता है, जबकि उनका नैतिक मनोविज्ञान एक ’unencumbered self’ मानता है जो हर साझा समुदाय से कटा हुआ है।',
+          'Rawls प्राचीन एथेंस के प्रत्यक्ष लोकतंत्र का बचाव करते हैं लेकिन संवैधानिक अदालतों को खारिज करते हैं।',
+          'Rawls, Thomas Hobbes के अनुयायी होने का दावा करते हुए अरस्तू के virtue ethics को ज्यों का त्यों अपना लेते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Sandel’s brilliant immanent critique (`1984, Intro pp. 1–12`; expanded in *Liberalism and the Limits of Justice*) shows that treating my talents as a **common asset** (`Difference Principle`) presupposes a **constitutive “we”** (`shared communal self-understanding`), which contradicts the atomized **unencumbered self** standing prior to its ends.',
         teachingTakeaway:
           'Sandel does not merely dislike individualism from outside—he argues **Rawls’s egalitarian Difference Principle secretly relies on the very constitutive community Rawls’s metaphysics denies**.',
+        explanationHi:
+          'Sandel की अंदरूनी आलोचना (immanent critique) बहुत पैनी है: वे दिखाते हैं कि अपनी प्रतिभाओं को ’common asset’ (साझा संपत्ति) मानने के लिए एक गहरे साझा ’हम’ (constitutive community) की ज़रूरत होती है—जो Rawls के अलग-थलग ’unencumbered self’ के बिल्कुल उलट है।',
         distractorAnalysis: {
           0: {
             trapName: 'Fabricated Textual Split',
@@ -848,17 +914,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michael Walzer (1990), “The Communitarian Critique of Liberalism,” pp. 6–23',
         stem:
           'Consider the following two statements regarding **Michael Walzer’s (1990)** essay *“The Communitarian Critique of Liberalism”*:\n**Assertion [A]:** Communitarians simultaneously claim that liberal practice produces an atomized society of dissociated individuals AND that liberal theory falsely denies how deeply embedded human selves actually are.\n**Reason [R]:** Because these two claims partly undercut each other, Walzer concludes that communitarianism functions best as a periodic self-corrective within liberalism rather than its permanent replacement.',
+        stemHi: '**Michael Walzer (1990)** के लेख *“The Communitarian Critique of Liberalism”* पर इन दो कथनों को देखें:\n**Assertion [A]:** Communitarians एक ही समय यह दावा करते हैं कि उदारवादी व्यवहार ने अलग-थलग व्यक्तियों का बिखरा समाज बना दिया है और यह भी कि उदारवादी सिद्धांत झूठा है क्योंकि इंसान असल में समुदाय में गहराई से जुड़े होते हैं।\n**Reason [R]:** चूँकि ये दोनों दावे आंशिक रूप से एक-दूसरे को काटते हैं, इसलिए Walzer निष्कर्ष निकालते हैं कि communitarianism उदारवाद का स्थायी विकल्प बनने के बजाय उसके भीतर समय-समय पर आने वाले सुधारक (periodic self-corrective) के रूप में सबसे अच्छा काम करता है।',
         options: [
           'Both [A] and [R] are true, and [R] is FALSE as an explanation of [A] because Walzer wants to abolish liberalism completely.',
           '[A] is true, but [R] is false because Walzer argues liberal society has zero capacity for self-correction.',
           'Both [A] and [R] are true, and [R] accurately captures Walzer’s thesis on periodic communitarian correction.',
           '[A] is false because communitarians only ever attack Rawls’s veil of ignorance, never modern social mobility.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की गलत व्याख्या है क्योंकि Walzer उदारवाद को पूरी तरह मिटाना चाहते हैं।',
+          '[A] सच है, लेकिन [R] गलत है क्योंकि Walzer मानते हैं कि उदारवादी समाज में खुद को सुधारने की कोई क्षमता नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R] समय-समय पर होने वाले communitarian सुधार पर Walzer के सिद्धांत को सटीक दिखाता है।',
+          '[A] गलत है क्योंकि communitarians सिर्फ Rawls के veil of ignorance पर हमला करते हैं, आधुनिक सामाजिक गतिशीलता पर कभी नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Political Theory* (`1990, pp. 6–23`), **Walzer** diagnoses precisely these two mutually inconsistent communitarian arguments—social atomization (`Four Mobilities`) vs. deep embeddedness—and argues that while liberalism continually subverts old bonds, **communitarian movements periodically re-emerge inside liberal modernity to repair civic solidarity without destroying liberal freedoms**.',
         teachingTakeaway:
           '**Walzer (1990):** Communitarianism is neither utterly victorious nor obsolete—it is a **recurrent corrective** inside a self-subverting liberal order.',
+        explanationHi:
+          'Walzer (1990) ठीक यही दिखाते हैं कि एक तरफ communitarians कहते हैं उदारवाद ने हमें अकेला बना दिया (Four Mobilities), और दूसरी तरफ कहते हैं कि हम असल में समुदाय से जुड़े हुए हैं। इसलिए communitarianism उदारवाद को हमेशा के लिए खत्म नहीं करता, बल्कि जब उदारवादी गतिशीलता रिश्तों को ज़्यादा ढीला कर देती है तो सुधारक बनकर बार-बार लौटता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Liberal Overread of Walzer',
@@ -886,17 +961,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Matravers & Pike (2003); Sandel (1984); Suggested: Gutmann (2003), Estlund (2020)',
         stem:
           'Evaluate the following statements about Unit 1 debates between **Liberalism** and **Communitarianism**:\n**I.** Amy Gutmann (Suggested) objects that strong communitarianism can endanger marginalized internal dissenters by sacralizing inherited community norms.\n**II.** Michael Walzer’s “Four Mobilities” describe how geographic, social, marital, and political movement weaken inherited ties in liberal societies.\n**III.** Sandel’s “unencumbered self” affirms that moral agents are wholly constituted by family and caste duties with zero capacity for critical reflection.\n\nWhich of the above statements are **correct**?',
+        stemHi: '**Liberalism** और **Communitarianism** पर Unit 1 की बहस से जुड़े इन कथनों को परखें:\n**I.** Amy Gutmann (Suggested) आपत्ति जताती हैं कि कट्टर communitarianism पुराने सामुदायिक नियमों को पवित्र मानकर समुदाय के भीतर के वंचित असहमति रखने वालों को खतरे में डाल सकता है।\n**II.** Michael Walzer की “Four Mobilities” बताती हैं कि भौगोलिक, सामाजिक, वैवाहिक और राजनीतिक गतिशीलता उदारवादी समाजों में पुराने रिश्तों को कैसे कमज़ोर करती है।\n**III.** Sandel का “unencumbered self” यह मानता है कि नैतिक व्यक्ति पूरी तरह परिवार व जाति के कर्तव्यों से बंधे होते हैं और उनमें आलोचनात्मक चिंतन की कोई क्षमता नहीं होती।\nइनमें से कौन-से कथन **सही** हैं?',
         options: [
           'I and III only',
           'II and III only',
           'I, II, and III',
           'I and II only',
         ],
+        optionsHi: [
+          'सिर्फ I और III',
+          'सिर्फ II और III',
+          'I, II, और III तीनों',
+          'सिर्फ I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I** and **II** are accurate: **Gutmann** warns against romanticizing oppressive communities (`protecting internal critics`), and **Walzer (1990)** explicitly traces the **Four Mobilities** (`geographic, social, marital, political`). Statement **III** gets Sandel’s terminology backwards: the **“unencumbered self”** is Sandel’s critical label for *Rawls’s detached chooser*, NOT Sandel’s own ideal—and even Sandel’s situated self retains interpretive reflection.',
         teachingTakeaway:
           'Never attribute the **“unencumbered self”** to Sandel as *his* view—it is his **polemical name for Rawls’s detached subject**!',
+        explanationHi:
+          'कथन I (Gutmann की चेतावनी कि दमनकारी समुदायों का महिमामंडन नहीं होना चाहिए) और कथन II (Walzer की Four Mobilities) बिल्कुल सही हैं। कथन III गलत है क्योंकि ’unencumbered self’ Sandel का अपना विचार नहीं है, बल्कि यह Rawls के अलग-थलग व्यक्ति के लिए Sandel का दिया गया आलोचनात्मक नाम है।',
         distractorAnalysis: {
           0: {
             trapName: 'Terminology Inversion + Missed Walzer',
@@ -924,17 +1008,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michael Walzer (1990), Political Theory 18(1), pp. 6–23',
         stem:
           'Let `U(x)` mean “Human agents in modern liberal society are actually unencumbered, isolated atoms,” and let `L` mean “Liberal theory accurately represents human moral agency.” Using **Walzer’s (1990)** diagnosis of the two communitarian arguments, which formal tension best captures why neither critique alone destroys liberalism?',
+        stemHi: 'मान लें `U(x)` = “आधुनिक उदारवादी समाज में इंसान सचमुच अलग-थलग, unencumbered अणु हैं,” और `L` = “उदारवादी सिद्धांत मानवीय नैतिकता का सही वर्णन करता है।” **Walzer (1990)** द्वारा बताए गए दो communitarian तर्कों के आधार पर कौन-सा तार्किक तनाव सबसे सही दिखाता है कि अकेली कोई एक आलोचना उदारवाद को क्यों नहीं गिराती?',
         options: [
           'Critique 1 asserts U(x) as an empirical indictment of liberal society (`U(x) ∧ Bad`), while Critique 2 asserts ¬U(x) ∧ ¬L (`liberalism misdescribes embedded selves`); together they cannot both hold unconditionally without contradiction (`U(x) ∧ ¬U(x)`).',
           'Critique 1 asserts ¬U(x) → L, while Critique 2 asserts L → U(x), jointly proving that Rawlsian contractarianism is logically tautological.',
           'Both critiques assert ∀x (U(x) ↔ ¬U(x)), proving modern political philosophy is meaningless positivism.',
           'Critique 1 rejects ideals altogether (`¬Normative`), while Critique 2 endorses classical utilitarianism (`Max Welfare`).',
         ],
+        optionsHi: [
+          'Critique 1 उदारवादी समाज पर अनुभवजन्य आरोप लगाते हुए `U(x)` (`U(x) ∧ Bad`) मानता है, जबकि Critique 2 `¬U(x) ∧ ¬L` (`उदारवाद जुड़े हुए इंसान का गलत वर्णन करता है`) मानता है; दोनों एक साथ बिना शर्त सच होने पर विरोधाभास (`U(x) ∧ ¬U(x)`) पैदा करते हैं।',
+          'Critique 1 `¬U(x) → L` मानता है और Critique 2 `L → U(x)` मानता है, जिससे Rawlsian समझौतावाद तार्किक पुनरुक्ति साबित होता है।',
+          'दोनों आलोचनाएँ `∀x (U(x) ↔ ¬U(x))` मानती हैं, जिससे आधुनिक राजनीतिक दर्शन अर्थहीन positivism साबित होता है।',
+          'Critique 1 सभी आदर्शों (`¬Normative`) को खारिज करता है, जबकि Critique 2 पारंपरिक उपयोगितावाद (`Max Welfare`) का समर्थन करता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Walzer (`1990, pp. 6–23`) points out the exact structural tension: **Critique 1** condemns liberal *reality* for actually producing atomized, unencumbered individuals (`U(x)`), whereas **Critique 2** condemns liberal *theory* as false because real humans remain deeply embedded (`¬U(x)`). In full strength, `U(x)` and `¬U(x)` contradict—revealing that each captures only one side of modern ambivalence.',
         teachingTakeaway:
           'Walzer’s diagnostic elegance: **Critique 1 blames liberalism for making us atomized (`U`); Critique 2 mocks liberalism for thinking we are atomized (`¬U`)**!',
+        explanationHi:
+          'Walzer का विश्लेषण बड़ा साफ है: पहली आलोचना उदारवाद को दोष देती है कि उसने हमें अलग-थलग बना दिया (`U(x)`), और दूसरी आलोचना उदारवाद का मज़ाक उड़ाती है कि वह हमें अलग-थलग समझता है जबकि हम जुड़े हुए हैं (`¬U(x)`)। दोनों को एक साथ पूरी तरह सच मानने से `U(x) ∧ ¬U(x)` का सीधा टकराव पैदा होता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Invalid Tautology Twist',
@@ -966,17 +1059,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Charles W. Mills [PDF: Mill] (2017), “The Critique of Racial Liberalism,” pp. xiii–xxi',
         stem:
           'In **Charles W. Mills’s (2017)** *Black Rights and White Wrongs*, what does the concept of **“Racial Liberalism”** signify?',
+        stemHi: '**Charles W. Mills (2017)** की *Black Rights and White Wrongs* में **“Racial Liberalism”** की अवधारणा का क्या अर्थ है?',
         options: [
           'A post-1960s affirmative action program designed exclusively by Black conservative thinkers.',
           'The historical reality that mainstream Euro-American liberalism structurally encoded racial hierarchy—defining full personhood and rights in white terms rather than merely failing to apply color-blind ideals.',
           'A purely linguistic flaw in John Locke’s prose that had no effect on colonialism or slavery.',
           'The thesis that all liberal rights must be abolished in favor of feudal caste custom.',
         ],
+        optionsHi: [
+          '1960 के बाद का एक आरक्षण कार्यक्रम जिसे सिर्फ अश्वेत रूढ़िवादी विचारकों ने बनाया।',
+          'यह ऐतिहासिक हकीकत कि मुख्यधारा के यूरो-अमेरिकी उदारवाद ने सिर्फ रंग-भेदी चूक नहीं की, बल्कि संरचनात्मक रूप से नस्लीय ऊँच-नीच को अपने भीतर गढ़ा—जहाँ पूर्ण व्यक्ति और अधिकारों की परिभाषा श्वेत मानकों में तय थी।',
+          'John Locke के लेखन की एक साधारण भाषाई गलती जिसका उपनिवेशवाद या गुलामी पर कोई असर नहीं पड़ा।',
+          'यह सिद्धांत कि सामंती जातिगत रिवाजों के लिए सभी उदारवादी अधिकार खत्म कर दिए जाएँ।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *“The Critique of Racial Liberalism”* (`2017, pp. xiii–xxi`), **Charles W. Mills** rejects the comforting textbook story that historical liberalism was simply a color-blind ideal marred by accidental hypocrisy. Instead, liberalism evolved as **racial liberalism**: an actual socio-political contract (`the Racial Contract`) that restricted full moral personhood to whites while rationalizing slavery and colonial domination.',
         teachingTakeaway:
           '**Mills (2017):** Racism inside historical liberalism was **structural (`Racial Liberalism`)**, not an incidental oversight.',
+        explanationHi:
+          'Mills उस आसान किताबों वाली कहानी को खारिज करते हैं कि उदारवाद तो रंग-भेद से मुक्त आदर्श था बस लागू करने में चूक हो गई। उनके अनुसार ऐतिहासिक उदारवाद ने नस्लीय वर्चस्व (Racial Contract) को अपनी बुनियादी संरचना के भीतर ही शामिल किया था।',
         distractorAnalysis: {
           0: {
             trapName: 'Modern Policy Confusion',
@@ -1004,17 +1106,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Charles W. Mills (2017), “Ideal Theory as Ideology,” pp. 72–90',
         stem:
           'In *“Ideal Theory as Ideology”* (`2017, pp. 72–90`), **Charles W. Mills** draws a decisive distinction between two meanings of “ideal.” Which statement accurately captures his target?',
+        stemHi: '*“Ideal Theory as Ideology”* (`2017, pp. 72–90`) में **Charles W. Mills** “ideal” के दो अर्थों में निर्णायक फर्क करते हैं। कौन-सा कथन उनके असली निशाने को सही बताता है?',
         options: [
           'Mills rejects all normative moral ideals (`ideal-as-normative`) because political philosophy should become purely descriptive sociology.',
           'Mills accepts `ideal-as-idealized-model` for race relations while rejecting normative ideals for economic class.',
           'Mills affirms `ideal-as-normative` (normative standards needed to judge injustice) while criticizing `ideal-as-idealized-model` (abstracting away real oppression, white ignorance, and historical injustice).',
           'Mills claims Rawls’s original position explicitly foregrounds colonialism and racial reparations in Part I.',
         ],
+        optionsHi: [
+          'Mills सभी नैतिक मानकों (`ideal-as-normative`) को खारिज करते हैं क्योंकि राजनीतिक दर्शन को सिर्फ वर्णनात्मक समाजशास्त्र बन जाना चाहिए।',
+          'Mills नस्लीय संबंधों के लिए `ideal-as-idealized-model` स्वीकार करते हैं लेकिन आर्थिक वर्ग के लिए नैतिक मानक खारिज करते हैं।',
+          'Mills `ideal-as-normative` (अन्याय को परखने के लिए ज़रूरी नैतिक मानक) का समर्थन करते हैं, जबकि `ideal-as-idealized-model` (असली उत्पीड़न, white ignorance और ऐतिहासिक अन्याय को गायब कर देने वाले मॉडल) की आलोचना करते हैं।',
+          'Mills का दावा है कि Rawls की original position पहले भाग में ही उपनिवेशवाद और नस्लीय क्षतिपूर्ति को प्रमुखता से रखती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *“Ideal Theory as Ideology”* (`pp. 72–90`), **Mills** carefully clarifies that any critical theory needs **moral ideals (`ideal-as-normative`)** to condemn injustice. What turns political philosophy into **ideology** is **`ideal-as-idealized-model`**: constructing theory around idealized capacities, idealized institutions, strict compliance, and silence on structural oppression.',
         teachingTakeaway:
           '**Mills rejects `ideal-as-idealized-model` (`fantasy of no oppression`), NOT `ideal-as-normative` (`moral standards of justice`)!**',
+        explanationHi:
+          'Mills साफ कहते हैं कि किसी भी आलोचनात्मक सिद्धांत को अन्याय पहचानने के लिए नैतिक मानकों (`ideal-as-normative`) की ज़रूरत होती है। वे सिर्फ `ideal-as-idealized-model` का विरोध करते हैं, जो एक बिना शोषण वाली काल्पनिक दुनिया मानकर असली दुनिया के नस्लीय और ऐतिहासिक अन्याय को छिपा देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Positivist / Realist Misreading',
@@ -1042,17 +1153,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Sharmila Rege [PDF: Rage] (2024), “Debating Dalit Difference,” pp. 154–170',
         stem:
           'Examine the following two statements based on **Sharmila Rege’s (2024)** *“Debating Dalit Difference”*:\n**Assertion [A]:** Rege rejects both “savarna feminist universalism” (which erases caste inside an unmarked notion of womanhood) and purely additive or relativistic “identity politics” (which isolates Dalit women’s difference as an untranslatable cultural niche).\n**Reason [R]:** For Rege, a **Dalit Feminist Standpoint** is an achieved emancipatory political-epistemic position—grounded in Dalit women’s struggles against Brahmanical patriarchy—that obliges non-Dalit feminists to interrogate their own caste privilege rather than retreat from anti-caste solidarity.',
+        stemHi: '**Sharmila Rege (2024)** के लेख *“Debating Dalit Difference”* के आधार पर नीचे दिए दो कथनों को परखें:\n**Assertion [A]:** Rege “सवर्ण नारीवादी सार्वभौमिकता” (जो अचिह्नित स्त्रीत्व के भीतर जाति को मिटा देती है) और शुद्ध सापेक्षवादी या अलग-थलग “पहचान की राजनीति” (जो दलित महिलाओं के फर्क को एक बंद सांस्कृतिक कोने में सीमित करती है) दोनों को खारिज करती हैं।\n**Reason [R]:** Rege के लिए **Dalit Feminist Standpoint** ब्राह्मणवादी पितृसत्ता के खिलाफ दलित महिलाओं के संघर्ष पर टिका एक अर्जित मुक्तिदायी राजनीतिक-वैचारिक नज़रिया है—जो गैर-दलित नारीवादियों को जाति-विरोधी एकजुटता से हटने के बजाय अपने जातिगत विशेषाधिकारों की जाँच करने को बाध्य करता है।',
         options: [
           '[A] is false because Rege endorses savarna sisterhood as completely adequate without caste categories.',
           '[A] is true, but [R] is false because Rege insists only upper-caste feminists can theorize standpoint epistemology.',
           'Both [A] and [R] are true, but [R] contradicts [A] because standpoint theory forbids non-Dalit participation.',
           'Both [A] and [R] are true, and [R] provides the exact constructive rationale behind [A].',
         ],
+        optionsHi: [
+          '[A] गलत है क्योंकि Rege जातिगत श्रेणियों के बिना सवर्ण sisterhood को पूरी तरह पर्याप्त मानती हैं।',
+          '[A] सच है, लेकिन [R] गलत है क्योंकि Rege ज़ोर देती हैं कि सिर्फ सवर्ण नारीवादी ही standpoint epistemology बना सकती हैं।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का खंडन करता है क्योंकि standpoint theory गैर-दलित भागीदारी पर रोक लगाती है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] के पीछे का सटीक रचनात्मक तर्क देता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *“Debating Dalit Difference”* (`2024, pp. 154–170`), **Sharmila Rege** steers carefully between two traps: **erasing caste** inside upper-caste feminism AND **depoliticizing Dalit difference** into an exclusionary “voice” that lets savarna feminists off the hook. By defining **Dalit Feminist Standpoint** as an *achieved political commitment* rooted in Dalit women’s material struggle, Rege makes anti-caste transformation a central responsibility for Indian feminism as a whole.',
         teachingTakeaway:
           '**Rege (2024):** Difference must become an **emancipatory Standpoint**, neither erased by savarna universalism nor quarantined in powerless identity silos.',
+        explanationHi:
+          'Rege दो जालों से बचती हैं—एक तो सवर्ण नारीवाद द्वारा जाति को मिटा देना, और दूसरा दलित फर्क को एक बंद पहचान में समेटकर गैर-दलितों को ज़िम्मेदारी से मुक्त कर देना। Dalit Feminist Standpoint इस फर्क को एक साझा मुक्तिदायी दृष्टिकोण में बदलता है, इसलिए [R], [A] की सटीक व्याख्या है।',
         distractorAnalysis: {
           0: {
             trapName: 'Savarna Blindness Reversal',
@@ -1080,17 +1200,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Mills (2017); Rege (2024); Suggested: Young (2009)',
         stem:
           'Which of the following statements accurately reflect **Unit 2 (*Structural Injustice and Politics of Difference*)**?\n**I.** Iris Marion Young (Suggested) distinguishes structural injustice from isolated individual wrongs, emphasizing how background institutional processes systematically place groups under domination.\n**II.** In Charles W. Mills’s critique, “white ignorance” and cognitive distortion are treated as accidental quirks unrelated to ideal theory’s omissions.\n**III.** Sharmila Rege engages Phule–Ambedkarite thought to demonstrate that caste and patriarchy are co-constitutive rather than merely additive layers.',
+        stemHi: '**Unit 2 (*Structural Injustice and Politics of Difference*)** के बारे में इनमें से कौन-से कथन सही हैं?\n**I.** Iris Marion Young (Suggested) व्यवस्थागत अन्याय (structural injustice) को अलग-थलग व्यक्तिगत गलतियों से अलग करती हैं, और दिखाती हैं कि संस्थागत प्रक्रियाएँ कैसे पूरे समूहों को वर्चस्व के नीचे रखती हैं।\n**II.** Charles W. Mills की आलोचना में “white ignorance” और संज्ञानात्मक विकृति को ideal theory की चूकों से असंबंधित महज़ इत्तेफ़ाक माना गया है।\n**III.** Sharmila Rege, Phule–Ambedkarite चिंतन के सहारे दिखाती हैं कि जाति और पितृसत्ता अलग-अलग जुड़ी परतें नहीं बल्कि एक-दूसरे को गढ़ने वाली (co-constitutive) व्यवस्थाएँ हैं।',
         options: [
           'I and III only',
           'I and II only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I और III',
+          'सिर्फ I और II',
+          'सिर्फ II और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements **I** and **III** are completely accurate (`Young 2009` defines structural injustice as institutionalized socio-legal vulnerability; `Rege 2024` draws on Phule–Ambedkarite critique to show caste and gender co-constitute Brahmanical patriarchy). Statement **II** is false: **Mills (2017)** explicitly links ideal theory’s idealized cognitive sphere to **white ignorance**—arguing that idealization actively reproduces dominant-group blindness.',
         teachingTakeaway:
           'For **Mills (2017)**, an “idealized cognitive sphere” inside ideal theory actively masks **white ignorance**—it is structural, not an innocent quirk.',
+        explanationHi:
+          'कथन I (Young का structural injustice) और कथन III (Rege का Phule–Ambedkarite जाति-पितृसत्ता विश्लेषण) बिल्कुल सही हैं। कथन II गलत है क्योंकि Mills के लिए white ignorance कोई छोटा इत्तेफ़ाक नहीं बल्कि एक संरचनात्मक चीज़ है जिसे ideal theory का ’idealized cognitive sphere’ सक्रिय रूप से छुपाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Overlooking Cognitive Ideology',
@@ -1118,17 +1247,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Charles W. Mills (2017), pp. 72–90',
         stem:
           'Let `N` = “Theory uses normative moral standards,” `M` = “Theory relies exclusively on an oppression-free idealized model,” and `I` = “Theory functions as exclusionary ideology masking real domination.” Which conditional schema most faithfully formalizes **Charles W. Mills’s (2017)** position in *“Ideal Theory as Ideology”*?',
+        stemHi: 'मान लें `N` = “सिद्धांत नैतिक मानकों का उपयोग करता है,” `M` = “सिद्धांत सिर्फ उत्पीड़न-मुक्त काल्पनिक मॉडल पर निर्भर है,” और `I` = “सिद्धांत असली वर्चस्व को छुपाने वाली बहिष्कारी विचारधारा की तरह काम करता है।” कौन-सा सूत्र *“Ideal Theory as Ideology”* में **Charles W. Mills (2017)** के मत को सबसे सही दिखाता है?',
         options: [
           'N → I (`Any theory using normative ideals necessarily functions as ideology`)',
           '(N ∧ ¬M) ↔ Non-Ideal Corrective Justice, whereas (M ∧ Silence on Oppression) → I',
           '¬N ∧ M → Emancipatory Non-Ideal Justice',
           'I ↔ (N ∧ ¬M)',
         ],
+        optionsHi: [
+          '`N → I` (यानी नैतिक आदर्शों का उपयोग करने वाला हर सिद्धांत अपने आप विचारधारा बन जाता है)',
+          '`(N ∧ ¬M) ↔ Non-Ideal Corrective Justice`, जबकि `(M ∧ उत्पीड़न पर चुप्पी) → I` (नैतिक मानक रखना पर काल्पनिक मॉडल छोड़ना सही न्याय है)',
+          '`¬N ∧ M → Emancipatory Non-Ideal Justice` (नैतिक मानक छोड़कर सिर्फ काल्पनिक मॉडल अपनाने से मुक्ति मिलती है)',
+          '`I ↔ (N ∧ ¬M)` (विचारधारा ठीक वही है जहाँ नैतिक मानक हों और काल्पनिक मॉडल न हो)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Mills (`2017, pp. 72–90`) explicitly protects **normative standards (`N`)** while rejecting **exclusive reliance on an oppression-free idealized model (`M`)**: thus `(N ∧ ¬M)` characterizes non-ideal rectificatory justice, whereas `M` combined with silence on actual racial/structural oppression yields ideology (`I`).',
         teachingTakeaway:
           'Keep `N` (`normative moral ideals`), drop `M` (`oppression-free fantasy model`), and confront historical domination directly!',
+        explanationHi:
+          'Mills नैतिक मानकों (`N`) को बचाकर रखते हैं और सिर्फ उत्पीड़न-मुक्त काल्पनिक मॉडल (`M`) को छोड़ने को कहते हैं। इसलिए `(N ∧ ¬M)` सही non-ideal सुधारात्मक न्याय को दिखाता है, जबकि `M` के साथ असली उत्पीड़न पर चुप्पी विचारधारा (`I`) को जन्म देती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Normative Collapse',
@@ -1160,17 +1298,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Charles Taylor (1995), “The Politics of Recognition,” pp. 25–73',
         stem:
           'According to **Charles Taylor (1995)**, why did the modern **Politics of Recognition** emerge from the collapse of pre-modern **“honour”**?',
+        stemHi: '**Charles Taylor (1995)** के अनुसार आधुनिक **Politics of Recognition** पूर्व-आधुनिक **“honour”** के टूटने से क्यों उभरी?',
         options: [
           'Because pre-modern honour was already distributed equally to every peasant and artisan, making democracy unnecessary.',
           'Because human identity is purely monological (`formed in total isolation`), requiring no feedback from others.',
           'Because honour is intrinsically hierarchical and exclusive, whereas modern democracy grounded universal “dignity” alongside a dialogical need for authentic identity.',
           'Because Hegel proved that master–slave recognition occurs only in economic markets, never in culture or language.',
         ],
+        optionsHi: [
+          'क्योंकि पूर्व-आधुनिक honour पहले से ही हर किसान और कारीगर में बराबर बँटा था, जिससे लोकतंत्र गैर-ज़रूरी हो गया।',
+          'क्योंकि इंसानी पहचान पूरी तरह monological (अकेलेपन में बनी) होती है और उसे दूसरों की प्रतिक्रिया की ज़रूरत नहीं होती।',
+          'क्योंकि honour मूल रूप से ऊँच-नीच और बहिष्कार पर टिका था, जबकि आधुनिक लोकतंत्र ने सार्वभौमिक ’dignity’ के साथ प्रामाणिक पहचान (authentic identity) की संवादात्मक (dialogical) ज़रूरत को जन्म दिया।',
+          'क्योंकि Hegel ने साबित किया था कि मालिक-गुलाम की पहचान सिर्फ आर्थिक बाज़ारों में होती है, संस्कृति या भाषा में नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Taylor (`1995, pp. 25–73`) explains that **honour** in the *ancien régime* was fundamentally hierarchical (for some to have honour, others must lack it). Modernity replaced it with **universal dignity** (`equal citizenship`) and **authenticity**, creating recognition struggles precisely because human identity is **dialogical**—meaning misrecognition inflicts real inner distortion.',
         teachingTakeaway:
           '**Honour** requires inequality; **Dignity** demands universal equality; **Dialogical Identity** makes misrecognition a genuine harm.',
+        explanationHi:
+          'Taylor बताते हैं कि पुराने दौर का honour असमानता पर टिका था—कुछ को honour तभी मिलता था जब बाकियों के पास न हो। आधुनिकता ने इसकी जगह सबको मिलने वाली universal dignity और संवाद से बनने वाली (dialogical) पहचान को रखा, जिससे misrecognition एक गंभीर नैतिक मुद्दा बन गया।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Reversal Trap',
@@ -1198,17 +1345,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Charles Taylor (1995), “The Politics of Recognition,” pp. 25–73',
         stem:
           'In **Charles Taylor’s (1995)** discussion of Quebec and multicultural curricula, how does **Liberalism 2** differ from **Liberalism 1**, and what does Taylor propose regarding the value of diverse cultures?',
+        stemHi: '**Charles Taylor (1995)** की क्यूबेक (Quebec) और बहुसांस्कृतिक पाठ्यक्रम की चर्चा में **Liberalism 2**, **Liberalism 1** से कैसे अलग है, और विभिन्न संस्कृतियों के मूल्य पर Taylor क्या प्रस्ताव रखते हैं?',
         options: [
           'Liberalism 2 abolishes free speech and fair trials whenever a majority culture feels threatened, and demands automatic praise for every cultural practice.',
           'Liberalism 1 promotes state-funded minority language survival, while Liberalism 2 forbids any collective goals.',
           'Taylor insists that Western liberal proceduralism is completely neutral across every religion and civilization.',
           'Liberalism 2 permits collective goals such as cultural survival provided fundamental individual rights are protected, and defends a starting “presumption of equal worth” rather than condescending automatic praise.',
         ],
+        optionsHi: [
+          'जब भी बहुसंख्यक संस्कृति को खतरा लगे तो Liberalism 2 अभिव्यक्ति की आज़ादी और निष्पक्ष मुकदमे खत्म कर देता है, और हर सांस्कृतिक प्रथा की बिना सोचे तारीफ़ की माँग करता है।',
+          'Liberalism 1 राज्य द्वारा अल्पसंख्यक भाषा के संरक्षण को बढ़ावा देता है, जबकि Liberalism 2 किसी भी सामूहिक लक्ष्य पर रोक लगाता है।',
+          'Taylor ज़ोर देते हैं कि पश्चिमी उदारवादी प्रक्रिया हर धर्म और सभ्यता के लिए पूरी तरह तटस्थ है।',
+          'Liberalism 2 बुनियादी व्यक्तिगत अधिकारों की रक्षा करते हुए सांस्कृतिक संरक्षण जैसे सामूहिक लक्ष्यों की अनुमति देता है, और बिना जाँचे झूठी तारीफ़ के बजाय ’बराबर मूल्य की शुरुआती मान्यता (presumption of equal worth)’ का बचाव करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Taylor (`1995, pp. 25–73`) defines **Liberalism 2** (applied to Quebec’s survival of French) as distinguishing **fundamental liberties** (which remain inviolable) from lesser privileges (`e.g., commercial signage`), allowing collective cultural survival. On multicultural canons, he rejects both Eurocentric dismissal and patronizing “automatic A+ praise,” defending a **starting presumption** of equal worth tested via **Gadamerian fusion of horizons**.',
         teachingTakeaway:
           '**Liberalism 2** = inviolable core rights + collective cultural survival; **Equal Worth** = a respectful *starting presumption*, not unexamined flattery.',
+        explanationHi:
+          'Taylor का Liberalism 2 (क्यूबेक में फ्रेंच भाषा बचाने के संदर्भ में) बुनियादी अधिकारों को पूरी तरह सुरक्षित रखते हुए कम महत्वपूर्ण नीतियों में सांस्कृतिक संरक्षण की अनुमति देता है। साथ ही, वे दूसरी संस्कृतियों को पहले से बिना समझे झूठी वाहवाही देने के बजाय सम्मानजनक शुरुआती खुलेपन (presumption of equal worth) की बात करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Authoritarian & PC-Relativist Distortion',
@@ -1236,17 +1392,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Gopal Guru (2009), “Rejection of Rejection: Foregrounding Self-Respect,” pp. 209–225',
         stem:
           'Evaluate the following pair of statements from **Gopal Guru’s (2009)** *“Rejection of Rejection: Foregrounding Self-Respect”*:\n**Assertion [A]:** For Gopal Guru, caste humiliation cannot be overcome merely by begging the upper-caste oppressor for benevolent recognition.\n**Reason [R]:** Conditional or paternalistic recognition granted from above keeps the moral criterion of human worth controlled by the humiliator, whereas grounding self-respect requires an autonomous “rejection of rejection.”',
+        stemHi: '**Gopal Guru (2009)** के लेख *“Rejection of Rejection: Foregrounding Self-Respect”* पर नीचे दिए कथनों को परखें:\n**Assertion [A]:** Gopal Guru के अनुसार जातीय अपमान (caste humiliation) को सिर्फ सवर्ण शोषक से उदार मान्यता (benevolent recognition) की भीख माँगकर खत्म नहीं किया जा सकता।\n**Reason [R]:** ऊपर से दया के रूप में दी गई शर्तबंद मान्यता इंसानी कद्र का पैमाना अपमान करने वाले के हाथ में ही छोड़ देती है, जबकि आत्मसम्मान की नींव के लिए स्वायत्त “rejection of rejection” ज़रूरी है।',
         options: [
           'Both [A] and [R] are true, and [R] is the exact philosophical explanation of [A].',
           'Both [A] and [R] are true, but [R] is unrelated to [A] because Guru equates humiliation strictly with income poverty.',
           '[A] is true, but [R] is false because Guru insists upper-caste charity is the only foundation for Dalit self-respect.',
           '[A] is false because Guru argues caste society grants equal dignity automatically.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सटीक दार्शनिक व्याख्या है।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R] का [A] से कोई संबंध नहीं है क्योंकि Guru अपमान को सिर्फ आय की गरीबी मानते हैं।',
+          '[A] सच है, लेकिन [R] गलत है क्योंकि Guru ज़ोर देते हैं कि सवर्ण दान ही दलित आत्मसम्मान की एकमात्र नींव है।',
+          '[A] गलत है क्योंकि Guru कहते हैं कि जाति व्यवस्था अपने आप सबको बराबर गरिमा देती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *Humiliation: Claims and Context* (`2009, pp. 209–225`), **Gopal Guru** sharply differentiates **grounding self-respect** from begging recognition within an asymmetrical caste hierarchy. Because paternalistic recognition leaves authority in the oppressor’s hands, emancipated subjectivity emerges through **“rejection of rejection”**—repudiating the humiliator’s purity-pollution standards altogether.',
         teachingTakeaway:
           '**Guru (2009):** Do not anchor **self-respect** in the humiliator’s condescending approval; forge it through **“rejection of rejection.”**',
+        explanationHi:
+          'Gopal Guru साफ फर्क करते हैं: असमान जाति व्यवस्था में ऊपर से दी गई दयालु मान्यता (paternalistic recognition) असल में अपमान करने वाले के वर्चस्व को बनाए रखती है। सच्चा आत्मसम्मान तभी खड़ा होता है जब वंचित वर्ग उस पूरी अपमानजनक व्यवस्था को ही खारिज कर दे (’rejection of rejection’)।',
         distractorAnalysis: {
           1: {
             trapName: 'Economic Reduction Trap',
@@ -1274,17 +1439,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Taylor (1995); Guru (2009); Suggested: Kymlicka (2007), Parekh (2003)',
         stem:
           'Examine the following statements regarding Unit 3 theories of **Multiculturalism, Recognition, and Self-Respect**:\n**I.** Will Kymlicka (Suggested) defends group-differentiated minority rights by arguing that secure societal cultures serve as a “context of choice” enabling individual autonomy.\n**II.** Bhikhu Parekh (Suggested) argues that liberal monism can adequately judge all non-Western traditions without intercultural dialogue.\n**III.** Comparing Taylor and Guru highlights how Western recognition models presuppose symmetrical mutual acknowledgment, whereas Indian anti-caste critique foregrounds autonomous self-respect against structural humiliation.\n\nWhich of the above statements are **correct**?',
+        stemHi: '**Multiculturalism, Recognition और Self-Respect** पर Unit 3 के सिद्धांतों से जुड़े इन कथनों को जाँचें:\n**I.** Will Kymlicka (Suggested) समूह-विशिष्ट अल्पसंख्यक अधिकारों का बचाव करते हैं क्योंकि सुरक्षित सामाजिक संस्कृतियाँ व्यक्तिगत आज़ादी के लिए ’context of choice’ देती हैं।\n**II.** Bhikhu Parekh (Suggested) तर्क देते हैं कि उदारवादी एकवाद (liberal monism) बिना किसी अंतर-सांस्कृतिक संवाद के सभी गैर-पश्चिमी परंपराओं का सही मूल्यांकन कर सकता है।\n**III.** Taylor और Guru की तुलना दिखाती है कि पश्चिमी recognition मॉडल बराबरी के आपसी सम्मान की उम्मीद करते हैं, जबकि भारतीय जाति-विरोधी चिंतन व्यवस्थागत अपमान के खिलाफ स्वतंत्र आत्मसम्मान को आगे रखता है।\nइनमें से कौन-से कथन **सही** हैं?',
         options: [
           'I and II only',
           'I and III only',
           'II and III only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I और II',
+          'सिर्फ I और III',
+          'सिर्फ II और III',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** (`Kymlicka’s “context of choice”` defense of minority rights within liberalism) and **III** (`Taylor’s dialogical recognition vs. Guru’s rejection of caste humiliation`) are accurate. Statement **II** is false: **Bhikhu Parekh (2003)** explicitly *critiques* liberal monoculturalism/monism and champions **pluralist intercultural dialogue**.',
         teachingTakeaway:
           '**Kymlicka** = culture as *context of choice*; **Parekh** = critique of liberal monism via *intercultural dialogue*; **Guru** = *rejection of rejection*.',
+        explanationHi:
+          'कथन I (Kymlicka का ’context of choice’) और कथन III (Taylor बनाम Guru का फर्क) बिल्कुल सही हैं। कथन II गलत है क्योंकि Bhikhu Parekh उदारवादी एकवाद (liberal monism) की कड़ी आलोचना करते हैं और बहुसांस्कृतिक समाजों के लिए गहरे अंतर-सांस्कृतिक संवाद (intercultural dialogue) पर ज़ोर देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Parekh Position Inversion',
@@ -1312,17 +1486,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Gopal Guru (2009), pp. 209–225',
         stem:
           'Why is **Gopal Guru’s (2009)** concept of **“rejection of rejection”** *not* reducible to solitary psychological stoicism (*“simply ignoring insults inside one’s own mind”*)?',
+        stemHi: '**Gopal Guru (2009)** की **“rejection of rejection”** की अवधारणा को सिर्फ अकेले मानसिक संतोष (solitary psychological stoicism, जैसे *“अपने मन में अपमान को बस अनदेखा कर देना”*) तक क्यों नहीं घटाया जा सकता?',
         options: [
           'Because Guru argues that only constitutional courts, never humiliated citizens, can reject caste norms.',
           'Because Guru urges Dalits to imitate upper-caste purity rituals in order to gain social prestige.',
           'Because the “rejection of rejection” is a moral-political act rooted in anti-caste solidarity (`Phule–Ambedkarite tradition`) that delegitimizes the humiliator’s normative hierarchy and transforms social institutions.',
           'Because Guru claims humiliation exists only inside ancient Sanskrit poetry and not in modern democracy.',
         ],
+        optionsHi: [
+          'क्योंकि Guru कहते हैं कि सिर्फ संवैधानिक अदालतें ही जातिगत नियमों को खारिज कर सकती हैं, अपमानित नागरिक नहीं।',
+          'क्योंकि Guru दलितों से कहते हैं कि सामाजिक प्रतिष्ठा पाने के लिए वे सवर्ण शुद्धता के रीति-रिवाजों की नकल करें।',
+          'क्योंकि “rejection of rejection” जाति-विरोधी एकजुटता (`Phule–Ambedkarite परंपरा`) में जड़ा हुआ एक नैतिक-राजनीतिक कर्म है जो अपमान करने वाले की मूल्य-व्यवस्था को अवैध ठहराता है और सामाजिक संस्थाओं को बदलता है।',
+          'क्योंकि Guru दावा करते हैं कि अपमान सिर्फ प्राचीन संस्कृत काव्य में है, आधुनिक लोकतंत्र में नहीं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Guru (`2009, pp. 209–225`) avoids both traps: begging upper-caste recognition *and* retreating into passive inner stoicism. Drawing on **Phule and Ambedkar**, **“rejection of rejection”** is an active, collective **moral-political repudiation** of caste supremacy that builds autonomous self-respect (`ātmābhimāna`) and challenges public hierarchies.',
         teachingTakeaway:
           '**Rejection of rejection ≠ silent stoicism**: it is active **Phule–Ambedkarite political self-assertion** delegitimizing caste hierarchy.',
+        explanationHi:
+          'Guru दोनों कमजोर रास्तों को छोड़ते हैं—न तो सवर्ण मान्यता की भीख माँगना और न ही चुपचाप मन के भीतर सब सह लेना। Phule और Ambedkar की परंपरा से जुड़कर ’rejection of rejection’ एक सक्रिय, सामूहिक और राजनीतिक आत्म-अभिव्यक्ति है जो जातिगत ऊँच-नीच की वैधता को तोड़ती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Top-Down Legalism Trap',
@@ -1354,17 +1537,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michel Foucault, “Right of Death and Power over Life,” in Campbell & Sitze (2013), pp. 41–60',
         stem:
           'How does **Michel Foucault (2013)** summarize the historical shift from classical **sovereign power** to modern **biopower**?',
+        stemHi: '**Michel Foucault (2013)** पारंपरिक **sovereign power** से आधुनिक **biopower** की ओर हुए ऐतिहासिक बदलाव को कैसे संक्षेप में बताते हैं?',
         options: [
           'From administering public hospitals and demographics (`make live`) to royal public executions (`take life`).',
           'From purely economic class struggle to constitutional separation of legislative and judicial branches.',
           'From religious morality in churches to complete absence of power in modern liberal democracies.',
           'From the sovereign right to “take life or let live” to the biopolitical power to “foster life (`make live`) or disallow it to the point of death (`let die`).”',
         ],
+        optionsHi: [
+          'सार्वजनिक अस्पतालों व आबादी के प्रबंधन (`make live`) से शाही सार्वजनिक फाँसियों (`take life`) की ओर।',
+          'शुद्ध आर्थिक वर्ग संघर्ष से विधायिका और न्यायपालिका के संवैधानिक बँटवारे की ओर।',
+          'चर्च की धार्मिक नैतिकता से आधुनिक उदारवादी लोकतंत्रों में सत्ता की पूरी अनुपस्थिति की ओर।',
+          'संप्रभु अधिकार “जान लेना या जीने देना” (“take life or let live”) से उस जैव-राजनीतिक सत्ता की ओर जो “जीवन को बढ़ावा देती है (`make live`) या उसे मृत्यु के भरोसे छोड़ देती है (`let die`)”।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *“Right of Death and Power over Life”* (`Campbell & Sitze 2013, pp. 41–60`), **Foucault** contrasts classical sovereignty—which operated asymmetrically as seizure (`“take life or let live”`)—with modern **biopower**, which administers and optimizes biological life across bodies and populations (`“foster life or disallow it to the point of death”`).',
         teachingTakeaway:
           '**Sovereign Power** = *take life or let live*; **Biopower** = *make live or disallow to death*.',
+        explanationHi:
+          'Foucault का यह सूत्र परीक्षा के लिए बहुत अहम है: पुरानी संप्रभु सत्ता (sovereign power) छीनने और मृत्युदंड देने (’take life or let live’) पर टिकी थी, जबकि आधुनिक biopower जीवन को बढ़ाने, सुधारने और आबादी को संभालने (’make live or let die’) पर काम करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Chronological Formula Reversal',
@@ -1392,17 +1584,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Michel Foucault (2013), pp. 41–60',
         stem:
           'In **Foucault’s** account (*Campbell & Sitze 2013, pp. 41–60*), what are the **two poles** around which modern **power over life** developed, and why did **sex** become a central political target?',
+        stemHi: '**Foucault** की व्याख्या (*Campbell & Sitze 2013, pp. 41–60*) में जीवन पर आधुनिक सत्ता किन **दो ध्रुवों (two poles)** के इर्द-गिर्द विकसित हुई, और **sex (यौनिकता)** एक मुख्य राजनीतिक केंद्र क्यों बन गया?',
         options: [
           'Anatomo-politics of the human body (`discipline`) and biopolitics of the population (`regulation`), with sex lying precisely at the crossroads of individual bodily discipline and population reproduction.',
           'Legislative sovereignty and judicial review, with sex serving solely as a private moral distraction.',
           'Divine right of kings and feudal taxation, with sex excluded from public statistics until 1950.',
           'Bare life (`zoē`) and the concentration camp (`bios`), with sex replaced by parliamentary voting.',
         ],
+        optionsHi: [
+          'मानव शरीर की anatomo-politics (`अनुशासन`) और आबादी की biopolitics (`नियमन`), जहाँ sex ठीक व्यक्तिगत शारीरिक अनुशासन और आबादी के प्रजनन के चौराहे पर स्थित है।',
+          'विधायी संप्रभुता और न्यायिक समीक्षा, जहाँ sex सिर्फ एक निजी नैतिक भटकाव है।',
+          'राजाओं का दैवी अधिकार और सामंती कर, जहाँ 1950 तक sex को सार्वजनिक आंकड़ों से बाहर रखा गया।',
+          'Bare life (`zoē`) और यातना शिविर (`bios`), जहाँ संसदीय वोटिंग ने sex की जगह ले ली।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Foucault (`pp. 41–60`) traces power over life along **two linked poles**: (1) **anatomo-politics of the human body** (`17th c.`, disciplinary optimization of the body-machine) and (2) **biopolitics of the population** (`18th c.`, regulatory demographics of birth, health, longevity). **Sex** sits right at their intersection—linking individual bodily control to species reproduction.',
         teachingTakeaway:
           '**Two Poles (`Foucault`)**: *Anatomo-politics* (`body-machine / discipline`) + *Biopolitics* (`species-body / population`)—bridged by **sexuality**.',
+        explanationHi:
+          'Foucault दिखाते हैं कि जीवन पर सत्ता के दो जुड़े हुए ध्रुव हैं: (1) 17वीं सदी से व्यक्तिगत शरीर को मशीन की तरह अनुशासित करने वाली **anatomo-politics**, और (2) 18वीं सदी से जन्म-मृत्यु और सेहत के ज़रिए आबादी संभालने वाली **biopolitics**। चूँकि sex शरीर के अनुशासन और आबादी की बढ़ोतरी दोनों से जुड़ा है, इसलिए वह इस सत्ता का केंद्रीय पुल बन गया।',
         distractorAnalysis: {
           1: {
             trapName: 'Juridical Reduction Trap',
@@ -1430,17 +1631,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Giorgio Agamben, “Biopolitics and the Rights of Man,” in Campbell & Sitze (2013), pp. 152–160',
         stem:
           'Evaluate the following statements regarding **Giorgio Agamben’s (2013)** *“Biopolitics and the Rights of Man”*:\n**Assertion [A]:** Rather than standing purely outside sovereign power, the 1789 *Declaration of the Rights of Man and Citizen* inscribes bare natural life (`zoē`) directly into the foundation of the nation-state.\n**Reason [R]:** Because the Declaration transfers sovereignty to the “Nation” (etymologically tied to *nasci*, “to be born”), bare natural birth immediately becomes the bearer of national sovereignty—causing human rights to collapse whenever a refugee is stripped of citizenship.',
+        stemHi: '**Giorgio Agamben (2013)** के लेख *“Biopolitics and the Rights of Man”* पर नीचे दिए कथनों को परखें:\n**Assertion [A]:** संप्रभु सत्ता से बाहर खड़े होने के बजाय, 1789 का *Declaration of the Rights of Man and Citizen* शुद्ध प्राकृतिक जीवन (`zoē`) को सीधे राष्ट्र-राज्य की नींव के भीतर दर्ज कर देता है।\n**Reason [R]:** चूँकि यह घोषणापत्र संप्रभुता को “Nation” (जिसका मूल शब्द *nasci*, यानी ’जन्म लेना’ है) को सौंपता है, इसलिए प्राकृतिक जन्म तुरंत राष्ट्रीय संप्रभुता का वाहक बन जाता है—जिसके कारण शरणार्थी से नागरिकता छिनते ही मानवाधिकार ढह जाते हैं।',
         options: [
           '[A] is true, but [R] is false because Agamben credits the 1789 Declaration with permanently protecting stateless refugees.',
           'Both [A] and [R] are true, and [R] accurately explains the biopolitical mechanism argued in [A].',
           '[A] is false because Agamben adopts Aristotle’s strict separation between biological `zoē` and politics with no modern overlap.',
           'Both [A] and [R] are true, but [R] undermines [A] because “nation” has no connection to birth in Agamben’s text.',
         ],
+        optionsHi: [
+          '[A] सच है, लेकिन [R] गलत है क्योंकि Agamben 1789 के घोषणापत्र को राज्यविहीन शरणार्थियों की स्थायी रक्षा का श्रेय देते हैं।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] में बताए गए जैव-राजनीतिक तंत्र की सटीक व्याख्या करता है।',
+          '[A] गलत है क्योंकि Agamben बिना किसी आधुनिक मेल के जैविक `zoē` और राजनीति के बीच अरस्तू का सख्त अलगाव मानते हैं।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] को कमज़ोर करता है क्योंकि Agamben के पाठ में ’nation’ का जन्म से कोई रिश्ता नहीं है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *“Biopolitics and the Rights of Man”* (`pp. 152–160`), **Agamben** highlights the crucial hinge between **Man** (`bare natural birth`, `nascita`) and **Citizen** (`Nation`, from *nasci*, to be born). By making natural birth the immediate foundation of national sovereignty, the 1789 Declaration binds `zoē` to the nation-state—so when **refugees** lose nationality and stand as “pure bare humanity,” their human rights vanish into humanitarian exception.',
         teachingTakeaway:
           '**Agamben’s Hinge:** *Man* (`birth / nascita`) → *Nation* (`nasci`) → *Citizen*. Strip away **Citizen**, and **Man’s** rights evaporate!',
+        explanationHi:
+          'Agamben इस छिपी हुई कड़ी को सामने लाते हैं: Man (जन्म / nascita) → Nation (nasci) → Citizen। जैसे ही आधुनिक राज्य प्राकृतिक जन्म को नागरिकता से जोड़ता है, वैसे ही नागरिकता छिनने पर (जैसे शरणार्थी के मामले में) ’Rights of Man’ भी गायब हो जाते हैं—इसलिए [R], [A] को पूरी तरह स्पष्ट करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Optimistic Rights Inversion',
@@ -1468,17 +1678,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Foucault (2013), pp. 41–60; Agamben (2013), pp. 152–160',
         stem:
           'Which of the following claims accurately reflect **Unit 4 (*Biopolitics and Rights of Man*)**?\n**I.** Foucault argues that modern biopolitical wars are unusually lethal because populations are mobilized to slaughter others in the name of the biological survival of their own species/population.\n**II.** Agamben contends that purely humanitarian relief organizations—when they treat refugees solely as biological bodies needing survival without political voice—unknowingly mirror the sovereign separation of bare life (`zoē`) from political life (`bios`).\n**III.** Both Foucault and Agamben agree that classical juridical law completely eliminated all disciplinary and normalizing mechanisms after 1789.\n\nSelect the correct option:',
+        stemHi: '**Unit 4 (*Biopolitics and Rights of Man*)** के बारे में कौन-से दावे सही हैं?\n**I.** Foucault कहते हैं कि आधुनिक जैव-राजनीतिक युद्ध इतने घातक इसलिए होते हैं क्योंकि पूरी आबादी को अपनी प्रजाति या जनसंख्या के जैविक बचाव के नाम पर दूसरों के सामूहिक संहार के लिए लगाया जाता है।\n**II.** Agamben का तर्क है कि शुद्ध मानवीय सहायता संगठन (humanitarianism)—जब वे शरणार्थियों को राजनीतिक आवाज़ के बिना सिर्फ जीवित रखने लायक जैविक शरीर मानते हैं—तो अनजाने में संप्रभु सत्ता द्वारा किए गए bare life (`zoē`) और राजनीतिक जीवन (`bios`) के अलगाव को ही दोहराते हैं।\n**III.** Foucault और Agamben दोनों सहमत हैं कि 1789 के बाद पारंपरिक कानूनी ढाँचे ने सभी अनुशासनात्मक और सामान्यीकरण (normalizing) तंत्रों को पूरी तरह खत्म कर दिया।\nसही विकल्प चुनें:',
         options: [
           'I only',
           'II and III only',
           'I and II only',
           'I, II, and III',
         ],
+        optionsHi: [
+          'सिर्फ I',
+          'सिर्फ II और III',
+          'सिर्फ I और II',
+          'I, II, और III तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **I** (`Foucault 2013, pp. 41–60`: biological survival justifies mass slaughter) and **II** (`Agamben 2013, pp. 152–160`: humanitarianism’s secret solidarity with sovereign separation of bare life) are exact textual insights. Statement **III** is false: Foucault argues the exact reverse—**normalizing mechanisms increasingly colonized and displaced purely juridical law** after the 18th century.',
         teachingTakeaway:
           '**Foucault:** Normalization displaces pure juridical law; **Agamben:** Purely biological humanitarianism mirrors the sovereign split of `zoē` from `bios`.',
+        explanationHi:
+          'कथन I (Foucault का आधुनिक युद्धों पर विश्लेषण) और कथन II (Agamben की शुद्ध जैविक humanitarianism की आलोचना) बिल्कुल सटीक हैं। कथन III गलत है क्योंकि Foucault इसके ठीक उलट दिखाते हैं कि आधुनिक दौर में अनुशासन और normalization ने शुद्ध पुराने कानून की जगह ले ली है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Agamben Surprise',
@@ -1506,17 +1725,26 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Foucault (2013); Agamben (2013)',
         stem:
           'Let `S(x)` = “`x` holds sovereign citizenship within a nation-state,” `Z(x)` = “`x` possesses bare biological life (`zoē`),” and `R(x)` = “`x` enjoys enforceable human rights.” Which formal diagnostic contrasts **Ideal Liberal Universalism** against **Giorgio Agamben’s (2013) Biopolitical Critique** of the Rights of Man?',
+        stemHi: 'मान लें `S(x)` = “`x` के पास राष्ट्र-राज्य की संप्रभु नागरिकता है,” `Z(x)` = “`x` के पास मात्र जैविक जीवन (`zoē`) है,” और `R(x)` = “`x` को लागू होने वाले मानवाधिकार मिले हैं।” कौन-सा तार्किक सूत्र **आदर्श उदारवादी सार्वभौमिकता** और **Giorgio Agamben (2013) की जैव-राजनीतिक आलोचना** का सही फर्क दिखाता है?',
         options: [
           'Liberalism asserts ∀x (S(x) → ¬R(x)), whereas Agamben asserts ∀x (Z(x) → R(x)).',
           'Both Liberalism and Agamben assert ∀x (Z(x) ↔ S(x)) with zero refugees possible.',
           'Liberalism asserts ∀x (R(x) → ¬Z(x)), claiming human rights only apply to non-biological angels.',
           'Liberalism asserts ∀x (Z(x) → R(x)) (“mere humanity guarantees rights”), whereas Agamben diagnoses real sovereign politics as ∀x (R(x) → S(x)), leaving stateless bare life (`Z(x) ∧ ¬S(x)`) without enforceable rights (`¬R(x)`).',
         ],
+        optionsHi: [
+          'उदारवाद `∀x (S(x) → ¬R(x))` मानता है, जबकि Agamben `∀x (Z(x) → R(x))` मानते हैं (यानी नागरिकता से अधिकार छिनते हैं)।',
+          'उदारवाद और Agamben दोनों `∀x (Z(x) ↔ S(x))` मानते हैं जहाँ कोई शरणार्थी संभव ही नहीं है।',
+          'उदारवाद `∀x (R(x) → ¬Z(x))` मानता है, यानी मानवाधिकार सिर्फ गैर-जैविक फरिश्तों पर लागू होते हैं।',
+          'उदारवाद `∀x (Z(x) → R(x))` (“सिर्फ इंसान होना अधिकारों की गारंटी है”) मानता है, जबकि Agamben असली संप्रभु राजनीति को `∀x (R(x) → S(x))` के रूप में दिखाते हैं, जिससे राज्यविहीन bare life (`Z(x) ∧ ¬S(x)`) बिना लागू होने वाले अधिकारों (`¬R(x)`) के रह जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Ideal human-rights doctrine claims **mere biological humanity guarantees rights** (`∀x (Z(x) → R(x))`). Following Arendt, **Agamben (2013, pp. 152–160)** shows that actual sovereign nation-state law enforces rights **only via national citizenship** (`∀x (R(x) → S(x))`); consequently, the **refugee** (`Z(x) ∧ ¬S(x)`) proves `¬R(x)`, exposing the breakdown of the Rights of Man.',
         teachingTakeaway:
           '**Agamben’s Diagnostic Modus Tollens:** If enforceable rights depend on citizenship (`R → S`), then stateless bare life (`Z ∧ ¬S`) suffers `¬R`—shattering naive `Z → R`!',
+        explanationHi:
+          'आदर्श मानवाधिकार सिद्धांत दावा करता है कि सिर्फ इंसान होना अधिकार देता है (`Z → R`)। लेकिन Agamben (Arendt के सहारे) दिखाते हैं कि असल दुनिया में अधिकार सिर्फ नागरिकता से मिलते हैं (`R → S`), इसलिए Modus Tollens से जब नागरिकता नहीं (`¬S`) तो राज्यविहीन शरणार्थी के पास लागू होने वाले अधिकार भी नहीं बचते (`¬R`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Position Swap Error',
@@ -1547,6 +1775,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Thinkers, Concepts & Communitarian Debates',
         instruction: 'Match each Unit 1 thinker or concept (`Column A`) with its exact philosophical thesis (`Column B`).',
+        instructionHi:
+          'Unit 1 के हर विचारक या अवधारणा (`Column A`) को उसके सटीक दार्शनिक सिद्धांत (`Column B`) से मिलाएँ।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Core Philosophical Thesis',
         pairs: [
@@ -1555,30 +1785,40 @@ const suite: CourseStudySuite = {
             left: 'Derek Matravers & Jon Pike (2003)',
             right: 'Introduces the revival of normative political philosophy after positivism around justice and rival frameworks',
             rationale: 'Matravers [PDF: Maltravers] & Pike (2003, pp. 1–4) map how post-Rawlsian political philosophy returned to normative questions of justice.',
+            rationaleHi:
+              'Matravers और Pike (2003) दिखाते हैं कि positivism के बाद Rawls के साथ न्याय और प्रतिस्पर्धी सिद्धांतों के इर्द-गिर्द normative राजनीतिक दर्शन कैसे फिर से जीवंत हुआ।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Deontological Liberalism (`Sandel 1984`)',
             right: 'Asserts the priority of the right over the good via a neutral procedural framework',
             rationale: 'Sandel (1984, pp. 1–12) defines Rawlsian/Kantian liberalism around priority of justice (`the right`) over contested visions of virtue (`the good`).',
+            rationaleHi:
+              'Sandel (1984) deontological liberalism को उस ढाँचे के रूप में परिभाषित करते हैं जहाँ न्याय (’the right’) अच्छे जीवन (’the good’) से ऊपर और तटस्थ होता है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'The Unencumbered Self (`Sandel`)',
             right: 'Critical diagnosis of a detached choosing agent standing prior to all constitutive ends',
             rationale: 'Sandel argues that Rawls’s moral psychology strips away the constitutive communal ties needed even for Rawls’s own Difference Principle.',
+            rationaleHi:
+              'The Unencumbered Self, Sandel द्वारा Rawls के उस अलग-थलग व्यक्ति की आलोचना है जो अपने सभी सामुदायिक बंधनों से पहले और बाहर खड़ा माना जाता है।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Periodic Communitarianism (`Walzer 1990`)',
             right: 'Diagnoses two clashing communitarian critiques, casting communitarianism as a recurring corrective inside liberalism',
             rationale: 'Walzer (1990, pp. 6–23) shows communitarianism perpetually returns to mend civic ties loosened by liberal mobility without abolishing liberal freedom.',
+            rationaleHi:
+              'Walzer (1990) दो टकराती communitarian आलोचनाओं को दिखाकर कहते हैं कि communitarianism उदारवाद के भीतर बार-बार आने वाले सुधारक की तरह काम करता है।',
           },
           {
             id: 'u1_m1_p5',
             left: 'The Four Mobilities (`Walzer 1990`)',
             right: 'Geographic, social, marital, and political movement explaining real-world fragmentation of inherited solidarity',
             rationale: 'Walzer uses the Four Mobilities to explain why Critique 1 (`atomization`) resonates alongside Critique 2 (`embeddedness`).',
+            rationaleHi:
+              'Walzer की Four Mobilities (भौगोलिक, सामाजिक, वैवाहिक और राजनीतिक गतिशीलता) बताती हैं कि उदारवादी समाज में पुराने रिश्ते सचमुच कैसे ढीले पड़ते हैं।',
           },
         ],
       },
@@ -1588,6 +1828,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Structural Injustice, Racial Liberalism & Dalit Feminist Standpoint',
         instruction: 'Match each Unit 2 concept or theorist (`Column A`) with its primary-text diagnosis (`Column B`).',
+        instructionHi:
+          'Unit 2 के हर विचार या विचारक (`Column A`) को उसके मूल पाठ के सटीक विश्लेषण (`Column B`) से मिलाएँ।',
         columnAHeader: 'Theorist / Concept',
         columnBHeader: 'Diagnostic Contribution',
         pairs: [
@@ -1596,30 +1838,40 @@ const suite: CourseStudySuite = {
             left: 'Racial Liberalism (`Mills 2017`)',
             right: 'Liberal contractarianism structurally constituted personhood along white-supremacist lines rather than mere accidental omission',
             rationale: 'Charles W. Mills (2017, pp. xiii–xxi) demonstrates how historical liberalism encoded racial domination into its core ontology.',
+            rationaleHi:
+              'Charles W. Mills (2017) का Racial Liberalism बताता है कि ऐतिहासिक उदारवाद ने सिर्फ अनजाने में चूक नहीं की, बल्कि व्यक्ति और अधिकारों को श्वेत वर्चस्व के ढाँचे में गढ़ा।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Ideal-as-Idealized-Model (`Mills 2017`)',
             right: 'Ideological abstraction assuming strict compliance and no historic oppression, erasing corrective justice',
             rationale: 'Mills (2017, pp. 72–90) distinguishes this ideological model from indispensable `ideal-as-normative` moral standards.',
+            rationaleHi:
+              'Ideal-as-Idealized-Model वह वैचारिक अमूर्तता है जो बिना उत्पीड़न वाली दुनिया मानकर सुधारात्मक न्याय को गायब कर देती है—जिसे Mills, ideal-as-normative से अलग करते हैं।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Savarna Feminist Universalism (`Rege 2024`)',
             right: 'False homogenization of “Indian woman” around upper-caste experience, invisibilizing caste-patriarchy',
             rationale: 'Sharmila Rege (2024, pp. 154–170) exposes how mainstream Indian feminism treated upper-caste women’s experience as unmarked universal womanhood.',
+            rationaleHi:
+              'Sharmila Rege (2024) दिखाती हैं कि सवर्ण नारीवादी सार्वभौमिकता ने ऊँची जाति की औरतों के अनुभव को ही हर भारतीय महिला का अनुभव मानकर जाति-पितृसत्ता को छुपा दिया।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Dalit Feminist Standpoint (`Rege 2024`)',
             right: 'An achieved anti-caste, anti-patriarchal political-epistemic position beyond both erasure and narrow identity silos',
             rationale: 'Rege converts “talking differently” from relativistic voice politics into an emancipatory standpoint reorganizing feminist solidarity.',
+            rationaleHi:
+              'Dalit Feminist Standpoint वह अर्जित जाति-विरोधी और पितृसत्ता-विरोधी नज़रिया है जो न तो जाति को मिटाता है और न ही दलित महिलाओं को बंद पहचान में समेटता है।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Structural Injustice (`Young 2009`)',
             right: 'Systemic group vulnerability generated by background institutions and division of labor without requiring individual malice',
             rationale: 'Iris Marion Young (2009, Suggested) anchors Unit 2’s shift from isolated interactional wrongs to institutional processes.',
+            rationaleHi:
+              'Iris Marion Young (2009) का Structural Injustice बताता है कि संस्थागत नियम और श्रम-विभाजन किसी एक की बुरी नीयत के बिना भी पूरे समूहों को शोषण में धकेलते हैं।',
           },
         ],
       },
@@ -1629,6 +1881,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Recognition, Multiculturalism & Grounding of Self-Respect',
         instruction: 'Match each Unit 3 category (`Column A`) with its precise theoretical function (`Column B`).',
+        instructionHi:
+          'Unit 3 की हर श्रेणी (`Column A`) को उसकी सटीक सैद्धांतिक भूमिका (`Column B`) से मिलाएँ।',
         columnAHeader: 'Category / Distinction',
         columnBHeader: 'Theoretical Function',
         pairs: [
@@ -1637,30 +1891,40 @@ const suite: CourseStudySuite = {
             left: 'Dialogical Identity (`Taylor 1995`)',
             right: 'Selfhood formed through ongoing interaction and struggle with significant others, making misrecognition a real harm',
             rationale: 'Charles Taylor (1995, pp. 25–73) traces recognition as a vital human need rather than optional politeness.',
+            rationaleHi:
+              'Taylor (1995) की Dialogical Identity बताती है कि हमारी पहचान दूसरों के साथ संवाद और संघर्ष में बनती है, इसलिए गलत पहचान (misrecognition) असली नैतिक चोट है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Liberalism 2 (`Taylor 1995`)',
             right: 'Substantive liberalism allowing collective cultural survival while strictly protecting fundamental individual liberties',
             rationale: 'Contrasted with procedural Liberalism 1 in Taylor’s analysis of Quebec language and minority survival.',
+            rationaleHi:
+              'Liberalism 2, प्रक्रियावादी Liberalism 1 से अलग है क्योंकि यह बुनियादी व्यक्तिगत आज़ादी बचाते हुए अल्पसंख्यक भाषा या संस्कृति के संरक्षण जैसे सामूहिक लक्ष्य की अनुमति देता है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Presumption of Equal Worth (`Taylor 1995`)',
             right: 'A starting methodological openness tested through Gadamerian fusion of horizons, avoiding condescending praise',
             rationale: 'Taylor argues cultures merit an initial presumption of worth—not automatic unexamined applause.',
+            rationaleHi:
+              'Presumption of Equal Worth दूसरी संस्कृतियों की बिना समझे झूठी तारीफ़ नहीं, बल्कि गहरे संवाद (Gadamerian fusion of horizons) के लिए सम्मानजनक शुरुआती खुलापन है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Humiliation (`Guru 2009`)',
             right: 'Asymmetrical caste assault attacking moral personhood and attempting to induce internalized inferiority',
             rationale: 'Gopal Guru (2009, pp. 209–225) differentiates moral humiliation from purely material deprivation.',
+            rationaleHi:
+              'Gopal Guru (2009) के अनुसार Humiliation सिर्फ आर्थिक कमी नहीं, बल्कि एक असमान जातीय प्रहार है जो गरिमा छीनकर भीतर हीनता भरना चाहता है।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Rejection of Rejection (`Guru 2009`)',
             right: 'Double negation repudiating the humiliator’s hierarchy to ground autonomous self-respect (`ātmābhimāna`)',
             rationale: 'Guru grounds self-respect in oppressed subjects’ own refusal rather than begged upper-caste recognition.',
+            rationaleHi:
+              'Rejection of Rejection वह दोहरा नकार है जिसमें वंचित वर्ग सवर्ण मान्यता की भीख माँगे बिना अपमान करने वाले की व्यवस्था को खारिज कर स्वतंत्र आत्मसम्मान (ātmābhimāna) गढ़ते हैं।',
           },
         ],
       },
@@ -1670,6 +1934,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Sovereignty, Biopower & The Rights of Man',
         instruction: 'Match each Unit 4 biopolitical term (`Column A`) with its exact operational definition (`Column B`).',
+        instructionHi:
+          'Unit 4 के हर जैव-राजनीतिक शब्द (`Column A`) को उसकी सटीक परिभाषा (`Column B`) से मिलाएँ।',
         columnAHeader: 'Biopolitical Category',
         columnBHeader: 'Operational Mechanism',
         pairs: [
@@ -1678,30 +1944,40 @@ const suite: CourseStudySuite = {
             left: 'Classical Sovereign Power (`Foucault`)',
             right: 'Asymmetrical power of seizure expressed in the formula “take life or let live”',
             rationale: 'Foucault (in Campbell & Sitze 2013, pp. 41–60) models pre-modern sovereignty around subtraction and the sword.',
+            rationaleHi:
+              'Foucault के अनुसार Classical Sovereign Power छीनने और दंड देने की असमान सत्ता थी जिसका सूत्र है—’जान लेना या जीने देना’ (’take life or let live’)।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Anatomo-politics (`Foucault`)',
             right: 'Disciplinary pole of biopower treating the individual body as a machine to optimize utility and docility',
             rationale: 'The first pole of modern power over life (`17th century onward`), operating in schools, barracks, and workshops.',
+            rationaleHi:
+              'Anatomo-politics आधुनिक biopower का पहला ध्रुव है जो 17वीं सदी से स्कूल, बैरक और कारखानों में व्यक्ति के शरीर को मशीन की तरह अनुशासित करता है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Biopolitics of Population (`Foucault`)',
             right: 'Regulatory pole managing the species-body through birth rates, mortality, hygiene, and statistical norms',
             rationale: 'The second pole (`mid-18th century onward`), uniting with discipline around sexuality and creating a normalizing society.',
+            rationaleHi:
+              'Biopolitics of Population दूसरा ध्रुव है जो 18वीं सदी के मध्य से जन्म दर, मृत्यु दर, स्वच्छता और आंकड़ों के ज़रिए पूरी आबादी को नियंत्रित करता है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Zoē vs. Bios (`Agamben 2013`)',
             right: 'Ancient distinction between bare biological living and politically qualified life, collapsed in modern sovereignty',
             rationale: 'Agamben (2013, pp. 152–160) shows how modern politics captures bare life (`zoē`) inside sovereign exception.',
+            rationaleHi:
+              'Agamben (2013) दिखाते हैं कि कैसे आधुनिक संप्रभुता ने साधारण जैविक जीवन (zoē) और राजनीतिक जीवन (bios) की प्राचीन सीमा तोड़कर bare life को अपवाद में कैद कर दिया।',
           },
           {
             id: 'u4_m1_p5',
             left: 'The Refugee & 1789 Declaration (`Agamben`)',
             right: 'Exposes the hidden hinge `birth (nascita) → nation → citizen` when human rights collapse outside nationality',
             rationale: 'Drawing on Arendt, Agamben proves stateless refugees turn “inalienable Rights of Man” into a crisis of sovereign exception.',
+            rationaleHi:
+              'Agamben के अनुसार शरणार्थी (Refugee) 1789 के घोषणापत्र की छिपी कड़ी `birth (nascita) → nation → citizen` को उजागर करता है क्योंकि नागरिकता जाते ही मानवाधिकार खत्म हो जाते हैं।',
           },
         ],
       },
@@ -1719,6 +1995,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Michael Sandel’s (1984)** critique of the **“unencumbered self”** in deontological liberalism, and show how he turns **John Rawls’s Difference Principle** against Rawls’s own moral psychology.',
+        questionHi:
+          'Deontological liberalism में **“unencumbered self”** की **Michael Sandel (1984)** की आलोचना समझाएँ, और दिखाएँ कि वे **John Rawls के Difference Principle** को खुद Rawls के नैतिक मनोविज्ञान के खिलाफ कैसे मोड़ते हैं।',
         keyTermsToInclude: [
           'Deontological liberalism (priority of right over good)',
           'Unencumbered self (prior to its ends)',
@@ -1732,6 +2010,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In his Introduction to *Liberalism and Its Critics* (`1984, pp. 1–12`), **Michael Sandel** diagnoses **deontological liberalism**—exemplified by John Rawls—as resting on two linked premises: justice (`the right`) holds strict priority over particular visions of virtue (`the good`), and moral agents must therefore be conceived as **“unencumbered selves”** standing prior to, and detached from, their ends, roles, and communal attachments.\n\n**The Ontological Critique:** Sandel argues that stripping a person of all constitutive ties behind the veil of ignorance does not yield a pure moral chooser; it leaves a characterless abstraction incapable of genuine moral depth. Certain loyalties—to family, history, or civic community—are not mere possessions we “choose” like consumer goods; they partly **constitute who we are**.\n\n**The Immanent Contradiction (`Difference Principle`):** Crucially, Sandel turns Rawls’s own egalitarianism against him. Rawls’s **Difference Principle** asks citizens to treat their natural talents as a **“common asset”** for the benefit of the least advantaged. Yet why would atomized, unencumbered individuals owe deep mutual sharing to one another unless they already belong to a **constitutive community** (`a shared “we”`)? Thus, deontological liberalism either collapses into thin proceduralism or covertly borrows communitarian solidarity.',
+        simpleAnswerHi:
+          '**Michael Sandel (1984)** बताते हैं कि John Rawls का **deontological liberalism** दो बातों पर टिका है—पहला, न्याय (**the right**) अच्छे जीवन (**the good**) से पहले आता है; और दूसरा, इसे चुनने वाला व्यक्ति एक **unencumbered self** है जो अपने सारे सामुदायिक, पारिवारिक और ऐतिहासिक रिश्तों से पहले व बाहर खड़ा है। Sandel की आलोचना है कि ऐसा अलग-थलग व्यक्ति नैतिक रूप से खोखला होता है, क्योंकि गहरी पहचान और साझा लगाव के बिना वह सार्थक आत्म-चिंतन ही नहीं कर सकता। इसके बाद Sandel अपनी सबसे पैनी अंदरूनी आलोचना (immanent critique) रखते हैं: खुद Rawls का **Difference Principle** प्राकृतिक प्रतिभाओं को पूरे समाज की साझा संपत्ति (**common asset**) मानता है। लेकिन मेरे हुनर को सबकी साझा संपत्ति मानने के लिए एक गहरे साझा समुदाय (constitutive community) का होना ज़रूरी है—जो Rawls के अपने अलग-थलग ’unencumbered self’ के बिल्कुल विपरीत है।',
         examinerNote:
           'Ensure clear distinction between **priority of right over good**, the **unencumbered self**, and how the **Difference Principle (`common asset`)** exposes Rawls’s hidden communal premise.',
         sourceAnchor: 'Michael Sandel (1984), Liberalism and Its Critics, Introduction, pp. 1–12',
@@ -1744,6 +2024,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine **Michael Walzer’s (1990)** diagnosis of the **“two mutually contradictory communitarian critiques”** of liberalism, and evaluate his conclusion that communitarianism serves as a **periodic self-corrective within liberal society** rather than its permanent replacement.',
+        questionHi:
+          '**Michael Walzer (1990)** द्वारा बताई गई उदारवाद की **“दो आपस में टकराने वाली communitarian आलोचनाओं”** की जाँच करें, और उनके इस निष्कर्ष का मूल्यांकन करें कि communitarianism उदारवादी समाज का स्थायी विकल्प नहीं बल्कि उसके भीतर समय-समय पर आने वाला **आत्म-सुधारक (periodic self-corrective)** है।',
         keyTermsToInclude: [
           'Critique 1: Liberal practice creates atomization (Four Mobilities)',
           'Critique 2: Liberal theory misdescribes embedded selves',
@@ -1759,6 +2041,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Communitarian Critique of Liberalism”* (`Political Theory 18(1), 1990, pp. 6–23`), **Michael Walzer** steps back from the trench warfare between Rawlsians and communitarians (`Sandel 1984`) to ask a probing meta-question: why does communitarianism constantly recur in modern politics yet never permanently supplant liberalism?\n\n**1. The Two Mutually Contradictory Critiques:** Walzer demonstrates that communitarians habitually fire two incompatible arguments at the same target:\n- **Critique 1 (Liberalism Is All Too True in Practice):** Liberal capitalism and the **“Four Mobilities”**—geographic, social, marital, and political movement—genuinely dissolve traditional bonds, producing lonely, dissociated individuals (`atomism`).\n- **Critique 2 (Liberalism Is False in Theory):** Against the Rawlsian “unencumbered self,” human beings never invent themselves *ex nihilo*; we remain deeply constituted by shared languages, families, and cultural traditions.\n\n**2. Mutual Undercutting & Partial Truth:** Walzer’s logical insight is devastating: if Critique 2 is wholly true (we remain unbreakably embedded), Critique 1’s alarm over total atomization is exaggerated; conversely, if Critique 1 is wholly true (modern individuals really are detached), then liberal individualism accurately describes modern life! Each critique is only **partially true**—we are *“partly”* constituted and *“partly”* mobile.\n\n**3. Periodic Self-Correction Inside Liberalism:** Because liberal freedoms continually erode thick solidarities (`liberalism as a self-subverting doctrine`), dissociated citizens periodically experience alienation and rebuild civic, religious, or local associations (`communitarianism as periodic correction`). Yet Walzer insists modern citizens rightly refuse to surrender liberal rights of exit and dissent (`echoing Amy Gutmann’s warning against oppressive traditional communities`)—meaning communitarianism improves liberalism from within rather than replacing it.\n\n**4. Critical Assessment (Bridging to Unit 2):** While Walzer resolves the internal Western debate elegantly, **Unit 2** theorists (**Charles W. Mills, Sharmila Rege**) expose a major blind spot in his benign “shared civic community”: when communities themselves are structured by **racial supremacy or Brahmanical caste-patriarchy**, gentle “periodic correction” leaves structural injustice intact, demanding radical non-ideal and emancipatory critique.',
+        simpleAnswerHi:
+          '**Sandel (1984)** और **Matravers & Pike (2003)** की पृष्ठभूमि के बाद **Michael Walzer (1990)** यह बड़ा सवाल पूछते हैं कि communitarianism बार-बार क्यों लौटता है पर उदारवाद को पूरी तरह खत्म क्यों नहीं कर पाता। Walzer दो टकराने वाली आलोचनाएँ दिखाते हैं: **Critique 1** कहती है कि उदारवादी समाज की **Four Mobilities** (भौगोलिक, सामाजिक, वैवाहिक और राजनीतिक गतिशीलता) ने सचमुच इंसानों को अकेला और अलग-थलग बना दिया है; जबकि **Critique 2** कहती है कि उदारवादी सिद्धांत झूठा है क्योंकि इंसान असल में हमेशा समुदाय और परंपरा से जुड़े होते हैं। दोनों एक-दूसरे को सीमित करते हैं—न तो हम पूरी तरह अकेले हैं और न ही आज के नागरिक दमनकारी समुदायों से बाहर निकलने की उदारवादी आज़ादी छोड़ना चाहते हैं। इसलिए Walzer निष्कर्ष निकालते हैं कि जब उदारवादी गतिशीलता रिश्तों को ज़्यादा तोड़ देती है, तब communitarianism एक **periodic corrective** बनकर समाज को संभालता है। अंत में **Amy Gutmann** (समुदाय के भीतर असहमति की रक्षा) और Unit 2 के **Mills व Rege** (जाति-नस्ल के ढाँचागत अन्याय) के ज़रिए Walzer की सीमाएँ भी दिखाएँ।',
         examinerNote:
           'Top marks require articulating **both** Walzerian critiques accurately, naming the **Four Mobilities**, explaining **self-subversion/self-correction**, and adding a sharp critical transition to **structural inequality (`Unit 2`)**.',
         sourceAnchor: 'Michael Walzer (1990), Political Theory 18(1), pp. 6–23; Sandel (1984); Gutmann (2003, Suggested)',
@@ -1771,6 +2055,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Charles W. Mills’s (2017)** concepts of **`ideal-as-normative`** and **`ideal-as-idealized-model`**, and explain why he indicts Rawlsian ideal theory as **ideology**.',
+        questionHi:
+          '**Charles W. Mills (2017)** की अवधारणाओं **`ideal-as-normative`** और **`ideal-as-idealized-model`** के बीच फर्क समझाएँ, और बताएँ कि वे Rawlsian ideal theory को **ideology** क्यों कहते हैं।',
         keyTermsToInclude: [
           'Racial Liberalism / Racial Contract',
           'Ideal-as-normative vs. Ideal-as-idealized-model',
@@ -1784,6 +2070,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Black Rights and White Wrongs* (`2017, pp. xiii–xxi & 72–90`), **Charles W. Mills** (printed *“Charles Mill”* in the DU syllabus) refutes the common misunderstanding that anti-ideal theorists reject all moral values. He separates two fundamentally different senses of “ideal”:\n\n1. **`Ideal-as-Normative`:** Moral standards and evaluative ideals (`equality, non-domination, rectificatory fairness`) needed to judge any actual society. **Mills wholly affirms this**, since condemning white supremacy requires moral criteria.\n2. **`Ideal-as-Idealized-Model`:** Theorizing justice by inventing an exemplary society stripped of coercion, strict non-compliance, white ignorance, and historic oppression.\n\n**Why Ideal-as-Model Becomes Ideology:** Mills demonstrates that treating an oppression-free model as the primary starting point of political philosophy is not an innocent simplification—it acts as **ideology** (`serving dominant white interests`). By positing idealized social ontology, idealized institutions, an idealized cognitive sphere (`ignoring white ignorance`), and near-total silence on slavery and colonialism, ideal theory renders real-world **Racial Liberalism** invisible and sidelines **non-ideal, rectificatory justice**.',
+        simpleAnswerHi:
+          '*Black Rights and White Wrongs* (2017) में **Charles W. Mills** इस गलतफहमी को दूर करते हैं कि वे हर तरह के नैतिक आदर्शों के खिलाफ हैं। वे ’ideal’ के दो बिल्कुल अलग अर्थ बताते हैं: (1) **`ideal-as-normative`**—वे ज़रूरी नैतिक मानक (बराबरी, न्याय, गैर-वर्चस्व) जिनके बिना हम किसी अन्याय को गलत ही नहीं कह सकते, जिनका Mills पूरा समर्थन करते हैं; और (2) **`ideal-as-idealized-model`**—एक ऐसा काल्पनिक समाज मान लेना जहाँ सब लोग नियम मानते हैं (`strict compliance`) और कोई ऐतिहासिक शोषण, नस्लवाद या white ignorance मौजूद नहीं है। Mills दिखाते हैं कि यह दूसरा मॉडल **ideology** की तरह काम करता है क्योंकि यह असली दुनिया के **Racial Liberalism** और ऐतिहासिक अन्याय को पर्दे के पीछे छुपा देता है। इसलिए वे वास्तविक दुनिया के अन्याय को ठीक करने वाले **non-ideal / rectificatory justice** की माँग करते हैं।',
         examinerNote:
           'Always verify that the answer explicitly **preserves `ideal-as-normative`** while condemning **`ideal-as-idealized-model`** as ideological evasion.',
         sourceAnchor: 'Charles W. Mills (2017), Black Rights and White Wrongs, pp. xiii–xxi & pp. 72–90',
@@ -1796,6 +2084,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically analyze how **Unit 2 (*Structural Injustice and Politics of Difference*)** dismantles abstract liberal and feminist universalism through **Charles W. Mills’s (2017)** critique of **Racial Liberalism** and **Sharmila Rege’s (2024)** formulation of a **Dalit Feminist Standpoint**—evaluating the shift toward **practical, non-ideal political philosophy**.',
+        questionHi:
+          'आलोचनात्मक विश्लेषण करें कि **Unit 2 (*Structural Injustice and Politics of Difference*)** किस तरह **Charles W. Mills (2017)** की **Racial Liberalism** की आलोचना और **Sharmila Rege (2024)** के **Dalit Feminist Standpoint** के ज़रिए अमूर्त उदारवादी व नारीवादी सार्वभौमिकता को तोड़ती है—और **व्यावहारिक, non-ideal राजनीतिक दर्शन** की ओर इस बदलाव का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Difference-blind universalism vs. Structural Injustice (Young 2009)',
           'Racial Liberalism & White Wrongs (Mills 2017, pp. xiii–xxi)',
@@ -1813,6 +2103,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Beyond Communitarian Consensus to Structural Domination**\nWhile Unit 1 challenged Rawlsian liberalism for neglecting communal attachments (`Sandel, Walzer`), **Unit 2** mounts a far deeper indictment: abstract universalism does not merely overlook “community”—it masks **structural injustice** built on race, caste, and gender domination. Bridging **Iris Marion Young’s (2009)** structural framework, **Charles W. Mills’s (2017)** *Black Rights and White Wrongs*, and **Sharmila Rege’s (2024)** *“Debating Dalit Difference,”* Unit 2 executes DSE 54’s decisive shift toward **practical, non-ideal political philosophy**.\n\n**2. Why Difference-Blind Universalism Entrenches Structural Injustice**\nLiberal justice promises neutral, identical treatment for every unmarked individual. Yet as **Young (2009)** clarifies, **structural injustice** is not an occasional violation by an evil actor; it is the systematic vulnerability of entire social groups generated by laws, division of labor, property inheritance, and cultural norms. When background structures are profoundly unequal, proclaiming “difference-blindness” freezes historical privilege in place and turns dominant group experience (`white male; upper-caste woman/man`) into the hidden norm of “universal humanity.”\n\n**3. Charles W. Mills: Racial Liberalism & Ideal Theory as Ideology (`2017`)**\nIn *“The Critique of Racial Liberalism”* (`pp. xiii–xxi`), **Charles W. Mills** (PDF: *“Charles Mill”*) dismantles the reassuring myth that historical liberalism was an impartial universal doctrine merely marred by accidental hypocrisy. Drawing on his *Racial Contract* framework, Mills demonstrates that classical Euro-American liberalism developed as **Racial Liberalism**: an ideological and legal order that restricted full moral personhood to whites while normalizing colonial conquest and chattel slavery.\n\nIn *“Ideal Theory as Ideology”* (`pp. 72–90`), Mills extends this structural critique directly into post-Rawlsian analytic philosophy. Crucially, Mills does *not* reject **normative ideals (`ideal-as-normative`)**—condemning racism demands moral standards. Rather, he attacks **`ideal-as-idealized-model`**: constructing justice theory by imagining an oppression-free society with idealized institutions, idealized cognitive spheres (`erasing white ignorance`), and strict compliance. Far from being neutral abstraction, idealized modeling operates as **ideology**: it silences historical white wrongs and marginalizes **non-ideal, rectificatory justice**. Even when defenders like **David Estlund (2020, Suggested)** warn against “utopophobia” (arguing ideal targets guide real action), Mills retorts that medical diagnosis need not invent an immortal fantasy body—diagnosing concrete oppression generates urgent corrective duties here and now.\n\n**4. Sharmila Rege: Debating Dalit Difference & Dalit Feminist Standpoint (`2024`)**\nIn the Indian context, **Sharmila Rege** (PDF: *“Rage, Sharmila”*) executes an equally transformative critique in *“Debating Dalit Difference”* (`2024, pp. 154–170`). Rege confronts a double erasure: mainstream Indian feminism centered middle-class, upper-caste (“savarna”) women as the unmarked subject of “Indian sisterhood,” treating caste as an additive afterthought; meanwhile, mainstream Dalit politics often centered male Dalit experience.\n\nYet Rege refuses to stop at celebrating “difference.” Engaging **Gopal Guru’s** thesis that *“Dalit women talk differently,”* Rege warns against two fatal traps:\n- **Trap 1 (Additive Multiculturalism / Tokenism):** Simply adding a “Dalit chapter” leaves Brahmanical feminist theory intact.\n- **Trap 2 (Relativistic Voice / Identity Politics):** Treating Dalit difference as an exclusive, untranslatable cultural possession allows upper-caste feminists to say, *“Only Dalit women can speak on caste,”* conveniently excusing savarna feminism from confronting Brahmanical patriarchy!\n\nTo break this impasse, Rege draws on **Phule–Ambedkarite thought** and feminist standpoint epistemology to propose a **Dalit Feminist Standpoint (`DFS`)**. Crucially, a standpoint is *not* an automatic birthright; it is an **achieved epistemic-political position** rooted in Dalit women’s material struggle against co-constitutive caste and gender oppression. While non-Dalit feminists cannot claim Dalit lived experience as their own—a boundary later Dalit feminists rightly guard against appropriation—they bear a political duty to adopt an anti-caste feminist standpoint by dismantling savarna privilege and reorganizing feminist solidarity around Dalit women’s emancipation.\n\n**5. Conclusion: Toward Practical Political Philosophy (`Agents of Change`)**\nRead together, **Mills** and **Rege** fulfill DSE 54’s second Learning Outcome: shifting political philosophy from sterile armchair idealizations toward **practical, non-ideal inquiry** (`cf. Ben Laurence 2021, Agents of Change`). Both thinkers prove that justice cannot be theorized by pretending race or caste never happened; authentic emancipation begins inside concrete struggles against structural domination.',
+        simpleAnswerHi:
+          'यह 20 अंकों का मुख्य निबंध है। शुरुआत Unit 1 से Unit 2 की ओर बदलाव से करें: Sandel और Walzer सिर्फ समुदाय की कमी पर बहस कर रहे थे, लेकिन **Iris Marion Young (2009)** के **structural injustice** के साथ Unit 2 दिखाती है कि ’difference-blind’ (फर्क को अनदेखा करने वाली) तटस्थता असल में नस्ल, जाति और लिंग के व्यवस्थागत शोषण को छुपाती है। पहले मुख्य भाग में **Charles W. Mills (2017)** को रखें: **Racial Liberalism** (उदारवाद में नस्लीय वर्चस्व की ऐतिहासिक जड़ें) और **ideal-as-normative बनाम ideal-as-idealized-model** का फर्क, जिससे Rawlsian आदर्शवाद ideology बनता है। दूसरे भाग में **Sharmila Rege (2024)** को विस्तार से समझाएँ: कैसे मुख्यधारा का सवर्ण नारीवाद जाति को मिटाता है, कैसे शुद्ध पहचान की राजनीति दलित फर्क को एक कोने में बंद करती है, और कैसे Phule–Ambedkarite संघर्ष से उपजा **Dalit Feminist Standpoint** जाति और पितृसत्ता को साथ जोड़कर देखता है। निष्कर्ष में Mills और Rege की तुलना करते हुए दिखाएँ कि व्यावहारिक non-ideal राजनीतिक दर्शन कैसे अमूर्त तटस्थता से निकलकर असली ऐतिहासिक अन्याय को सुधारने का रास्ता देता है।',
         examinerNote:
           'A 20-mark distinction answer must weave **Mills’s two concepts (`Racial Liberalism` + `ideal-as-model vs. ideal-as-normative`)** seamlessly with **Rege’s triple critique (`savarna erasure`, `anti-tokenist warning against narrow voice politics`, and `achieved Dalit Feminist Standpoint`)**, while connecting **Young (2009)** and **Estlund/Laurence**.',
         sourceAnchor: 'Mills (2017), pp. xiii–xxi & 72–90; Rege (2024), pp. 154–170; Suggested: Young (2009), Estlund (2020), Laurence (2021)',
@@ -1825,6 +2117,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Charles Taylor’s (1995)** **Politics of Equal Dignity** with his **Politics of Difference**, and explain how **Liberalism 2** attempts to reconcile individual rights with cultural survival.',
+        questionHi:
+          '**Charles Taylor (1995)** के **Politics of Equal Dignity** और **Politics of Difference** की तुलना करें, और समझाएँ कि **Liberalism 2** व्यक्तिगत अधिकारों और सांस्कृतिक संरक्षण के बीच संतुलन कैसे बनाता है।',
         keyTermsToInclude: [
           'Dialogical identity & Misrecognition',
           'Honour vs. Universal Dignity',
@@ -1838,6 +2132,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Politics of Recognition”* (`1995, pp. 25–73`), **Charles Taylor** grounds recognition politics in **dialogical identity**: because human selfhood is forged in ongoing interaction with significant others, persistent **misrecognition** inflicts genuine moral distortion.\n\nAs hierarchical pre-modern **honour** collapsed into modern universal **dignity** alongside Herderian **authenticity**, recognition split into two competing politics:\n1. **Politics of Equal Dignity (`Universalism`):** Demands identical, difference-blind rights and non-discrimination for every citizen.\n2. **Politics of Difference:** Demands acknowledging and preserving each group’s distinct cultural identity rather than assimilating minorities into a dominant majority norm.\n\n**Taylor’s Liberalism 2 Solution:** Strict procedural liberalism (**Liberalism 1**) forbids the state from pursuing collective cultural goals. Rejecting the myth that proceduralism is culturally neutral, Taylor defends **Liberalism 2**: a democracy may legitimately pursue collective **cultural survival** (`e.g., Quebec’s French-language laws`) provided it strictly distinguishes and protects **fundamental, inviolable rights** (`life, free speech, fair trial`) for all internal minorities.',
+        simpleAnswerHi:
+          '**Charles Taylor (1995)** अपनी चर्चा **dialogical identity** से शुरू करते हैं—इंसान की पहचान दूसरों के साथ संवाद से बनती है, इसलिए गलत पहचान (**misrecognition**) सच्चा नैतिक नुकसान पहुँचाती है। पुराने ऊँच-नीच वाले **honour** के टूटने से आधुनिकता में दो धाराएँ निकलीं: **Politics of Equal Dignity**, जो सबको बिना किसी भेदभाव के एक जैसे सार्वभौमिक अधिकार (`difference-blind`) देती है; और **Politics of Difference**, जो हर समूह की अनूठी सांस्कृतिक पहचान को सार्वजनिक मान्यता देने की माँग करती है। प्रक्रियावादी **Liberalism 1** किसी सामूहिक सांस्कृतिक लक्ष्य को नहीं मानता, इसलिए Taylor (क्यूबेक में फ्रेंच भाषा के उदाहरण से) **Liberalism 2** का प्रस्ताव रखते हैं: इसमें दो स्तर होते हैं—बुनियादी व्यक्तिगत आज़ादियाँ (बोलने, धर्म और निष्पक्ष मुकदमे के अधिकार) हर हाल में अछूती रहती हैं, जबकि कम बुनियादी नीतियों में अल्पसंख्यक संस्कृति व भाषा को बचाने के सामूहिक लक्ष्य अपनाए जा सकते हैं।',
         examinerNote:
           'Keep the **Honour vs. Dignity** root and the **two-tier distinction inside Liberalism 2** (`fundamental rights vs. lesser collective policies`) crisp and visible.',
         sourceAnchor: 'Charles Taylor (1995), “The Politics of Recognition,” pp. 25–73',
@@ -1850,6 +2146,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Bring **Gopal Guru’s (2009)** theory of **humiliation** and **“rejection of rejection”** into critical dialogue with **Charles Taylor’s (1995)** **Politics of Recognition**, assessing why caste subordination problematizes Western multiculturalism.',
+        questionHi:
+          '**Gopal Guru (2009)** के **अपमान (humiliation)** और **“rejection of rejection”** के सिद्धांत को **Charles Taylor (1995)** के **Politics of Recognition** के साथ आलोचनात्मक संवाद में रखें, और मूल्यांकन करें कि जातीय अधीनता पश्चिमी बहुसंस्कृतिवाद (multiculturalism) को क्यों चुनौती देती है।',
         keyTermsToInclude: [
           'Dialogical recognition & mutual symmetry (Taylor 1995)',
           'Asymmetry of caste humiliation (Guru 2009)',
@@ -1865,6 +2163,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 3 stages one of the sharpest North–South encounters in DSE 54 by pairing **Charles Taylor’s (1995)** Western multicultural recognition framework with **Gopal Guru’s (2009)** Indian philosophy of **humiliation and self-respect**.\n\n**1. Taylor’s Dialogical Recognition:** In *“The Politics of Recognition”* (`pp. 25–73`), **Taylor** argues that human identity is dialogically constituted; hence, misrecognition cripples groups by projecting demeaning images onto them. Drawing on Hegel’s master–slave dialectic and Herderian authenticity, Taylor proposes overcoming misrecognition through mutual acknowledgment (`equal dignity + politics of difference`) and a Gadamerian **fusion of horizons**.\n\n**2. Gopal Guru on Humiliation (`2009, pp. 209–225`):** In *“Rejection of Rejection: Foregrounding Self-Respect,”* **Guru** reveals why Western recognition models misfire under **Indian caste hierarchy**. Caste **humiliation** (`tiraskāra / avahēlanā`) is not mere cultural misunderstanding between roughly equal linguistic communities (like Quebec vs. Anglophone Canada), nor merely economic deprivation. It is an institutional system of purity and pollution engineered to strip oppressed castes of moral standing and compel **internalized inferiority**.\n\n**3. Why Begging Recognition Reproduces Subordination:** Guru exposes a fatal trap inside recognition-seeking politics: if the humiliated Dalit waits for the dominant caste or patronizing state to “recognize” her worth, **the oppressor retains sovereign authority as the judge of human value**. Upper-caste recognition frequently arrives as condescending tolerance (*“we accept you if you remain grateful”*), leaving structural dependency intact.\n\n**4. Grounding Self-Respect via “Rejection of Rejection”:** Following the **Phule–Ambedkarite tradition**, Guru argues that authentic **self-respect (`ātmābhimāna`)** emerges through a radical **double negation—the “rejection of rejection.”** The humiliated subject refuses the legitimacy of the humiliator’s evaluative norms altogether, asserting moral equality independently of upper-caste validation. Crucially, this is *not* lonely mental stoicism; it fuels egalitarian **anti-caste counter-publics** and constitutional struggles—complementing yet radicalizing **Kymlicka’s** and **Parekh’s** liberal multiculturalism.',
+        simpleAnswerHi:
+          'पहले भाग में **Charles Taylor (1995)** का संवादात्मक (dialogical) recognition मॉडल रखें: पहचान आपसी मान्यता से बनती है और misrecognition से चोट लगती है, जिसका इलाज बराबरी के सांस्कृतिक संवाद और Liberalism 2 में है। दूसरे भाग में **Gopal Guru (2009)** को रखें: भारत के जातीय संदर्भ में **humiliation** सिर्फ आर्थिक गरीबी या सांस्कृतिक अनदेखी नहीं, बल्कि एक असमान नैतिक प्रहार है जो दबे लोगों में हीनता भरना चाहता है। यहाँ निर्णायक मोड़ आता है—Taylor का मॉडल मानता है कि दोनों पक्ष आपसी मान्यता दे सकते हैं, लेकिन Guru दिखाते हैं कि सवर्ण वर्चस्व से दयालु मान्यता की भीख माँगने से कद्र का पैमाना शोषक के हाथ में ही रहता है। इसलिए Guru **“rejection of rejection”** (अपमान करने वाले की पूरी मूल्य-व्यवस्था को खारिज करना) के ज़रिए स्वतंत्र आत्मसम्मान (**ātmābhimāna**) खड़ा करते हैं। अंत में साफ करें कि यह कोई अकेली चुप्पी (stoicism) नहीं, बल्कि Phule–Ambedkarite सामूहिक जाति-विरोधी एकजुटता और संस्थागत बदलाव की राजनीति है।',
         examinerNote:
           'High-scoring answers explicitly state *both* shared ground (`moral injury matters beyond money`) and the decisive break (`Taylor seeks mutual cultural recognition vs. Guru’s autonomous “rejection of rejection” against asymmetric caste humiliation`).',
         sourceAnchor: 'Charles Taylor (1995), pp. 25–73; Gopal Guru (2009), pp. 209–225',
@@ -1877,6 +2177,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Michel Foucault’s (2013)** distinction between **sovereign power** and **biopower**, detailing the **two poles** of power over life and why modernity produces a **normalizing society**.',
+        questionHi:
+          '**Michel Foucault (2013)** का **sovereign power** और **biopower** के बीच का फर्क समझाएँ, जीवन पर सत्ता के **दो ध्रुवों (two poles)** का विवरण दें, और बताएँ कि आधुनिकता एक **normalizing society** क्यों बनाती है।',
         keyTermsToInclude: [
           'Sovereign power: “take life or let live”',
           'Biopower: “make live and let die”',
@@ -1891,6 +2193,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Right of Death and Power over Life”* (`Campbell & Sitze 2013, pp. 41–60`), **Michel Foucault** charts a historic transformation in modern politics. Classical **sovereign power** functioned fundamentally as a right of subtraction and seizure—crystallized in the asymmetrical formula **“take life or let live.”** Beginning in the seventeenth and eighteenth centuries, power reorganized around the administration and optimization of biological existence—**biopower**, governed by the inverted motto **“foster life (`make live`) or disallow it to the point of death (`let die`).”**\n\n**The Two Poles of Biopower:**\n1. **Anatomo-politics of the Human Body (`17th c.`):** Treats the individual body as a machine—training docility and utility through disciplinary institutions (`schools, barracks, workshops, prisons`).\n2. **Biopolitics of the Population (`mid-18th c.`):** Regulates the collective **species-body** through statistics of birth rates, longevity, public health, and housing (`bridged with Pole 1 via sexuality`).\n\nBecause managing life requires continuous measurement rather than episodic prohibitions of the sword, juridical law recedes into a **normalizing society**—paradoxically unleashing total modern wars fought in the name of the biological survival of populations.',
+        simpleAnswerHi:
+          '**Michel Foucault (2013)** आधुनिक सत्ता में आए एक बड़े बदलाव को दो मशहूर सूत्रों से समझाते हैं। पुरानी **sovereign power** छीनने और दंड देने पर टिकी थी—उसका सूत्र था **“जान लेना या जीने देना” (“take life or let live”)**। इसके उलट 17वीं-18वीं सदी से उभरी आधुनिक **biopower** जीवन को संभालने और बढ़ाने पर काम करती है—उसका सूत्र है **“जीवन को बढ़ावा देना या मृत्यु के भरोसे छोड़ देना” (“make live or let die”)**। यह सत्ता **दो ध्रुवों** पर चलती है: (1) **Anatomo-politics** (स्कूल, अस्पताल और कारखानों में व्यक्ति के शरीर का अनुशासन), और (2) **Biopolitics of the population** (जन्म दर, मृत्यु दर, सेहत और आंकड़ों के ज़रिए पूरी आबादी का नियमन)—जहाँ **sex (यौनिकता)** इन दोनों का मुख्य पुल बनता है। इस बदलाव से तलवार के पुराने कानून की जगह लगातार नाप-तौल और मानकों वाली **normalizing society** ले लेती है, और आधुनिक युद्ध अपनी आबादी के जैविक बचाव के नाम पर और अधिक घातक बन जाते हैं।',
         examinerNote:
           'Keep Foucault’s exact two formulas and the exact names of both poles (`anatomo-politics` and `biopolitics of the population`) crystal clear.',
         sourceAnchor: 'Michel Foucault, “Right of Death and Power over Life,” in Campbell & Sitze (2013), pp. 41–60',
@@ -1903,6 +2207,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Michel Foucault’s (2013)** genealogy of **biopower** with **Giorgio Agamben’s (2013)** critique of **“Biopolitics and the Rights of Man”**—evaluating how bare life (`zoē`), the **1789 Declaration**, and the figure of the **refugee** expose the limits of liberal human-rights universalism across **DSE 54**.',
+        questionHi:
+          '**Michel Foucault (2013)** की **biopower** की genealogy और **Giorgio Agamben (2013)** की *“Biopolitics and the Rights of Man”* की आलोचना का समन्वय करें—और मूल्यांकन करें कि bare life (`zoē`), **1789 का घोषणापत्र** और **शरणार्थी (refugee)** की स्थिति पूरे **DSE 54** में उदारवादी मानवाधिकार सार्वभौमिकता की सीमाओं को कैसे उजागर करती है।',
         keyTermsToInclude: [
           'Sovereignty (“take life or let live”) vs. Biopower (“make live and let die”)',
           'Anatomo-politics, Biopolitics of population & Normalizing society (Foucault 2013)',
@@ -1920,6 +2226,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Excavating the Biological Threshold of Modern Politics**\nAcross Units 1–3 of **DSE 54**, contemporary political philosophy progressively stripped away the illusions of neutral liberalism—exposing the fiction of the unencumbered self (**Sandel, Walzer**), racial and caste ideologies (**Mills, Rege**), and the injury of humiliation (**Taylor, Guru**). **Unit 4** pushes that critique to its deepest ontological bedrock: **how does modern politics capture biological life itself, and why do supposedly universal “Rights of Man” fail the most vulnerable human beings?** Answering this requires bringing **Michel Foucault’s** *“Right of Death and Power over Life”* (`pp. 41–60`) together with **Giorgio Agamben’s** *“Biopolitics and the Rights of Man”* (`pp. 152–160`) in Campbell & Sitze’s *Biopolitics: A Reader* (`2013`).\n\n**2. Foucault: From Sovereign Sword to Biopower and Normalization**\nFoucault marks a decisive threshold in Western modernity. Classical **sovereign power** was fundamentally a power of seizure over wealth, land, and bodies, epitomized in the asymmetrical formula **“take life or let live.”** Beginning in the seventeenth and eighteenth centuries, political power underwent a profound inversion into **biopower**: **“the power to foster life (`make live`) or disallow it to the point of death (`let die`).”**\n\nBiopower unfolded along two complementary poles:\n- **Anatomo-politics of the Human Body:** Disciplinary optimization of individual bodies (`schools, hospitals, factories, prisons`).\n- **Biopolitics of the Population:** Regulatory administration of the species-body (`birth rates, mortality, sanitation, life expectancy`).\n\nBoth poles intersected in **sexuality** (`disciplining bodies while governing population`). Crucially, Foucault explains two haunting paradoxes of modernity. First, juridical law (`legal/illegal`) yields to a **normalizing society** (`continuous statistical and medical norms`, echoed in *Governmentality*, 1991). Second, far from making modernity peaceful, biopower unleashed unprecedented mass slaughter: once wars are fought for the **biological survival of populations**, entire peoples are exterminated as “hygienic” threats to species life.\n\n**3. Agamben: Bare Life (`Zoē`), Birth, and the Crisis of the 1789 Rights of Man**\nWhere Foucault viewed biopower as a distinctively modern successor to sovereignty, **Giorgio Agamben (2013, pp. 152–160)** unites Foucault with **Hannah Arendt’s** study of statelessness to argue that **sovereignty and biopolitics were fused from the very birth of modern democracy**.\n\nStarting from Aristotle’s classical distinction between **`zoē`** (`the bare fact of biological living common to animals and humans`) and **`bios`** (`a qualified, politically structured way of life in the polis`), Agamben examines the **1789 French *Declaration of the Rights of Man and Citizen***. Why does the title pair *Man* and *Citizen*? Look at Article 3: sovereignty resides fundamentally in the **Nation** (derived etymologically from Latin *nasci*, “to be born”). Immediately, **bare natural birth (`nascita`)** becomes the hidden hinge transferring biological life (`zoē`) directly into national citizenship (`bios`). **“Man” disappears into “Citizen”**.\n\n**4. The Refugee, the Camp & the Trap of Pure Humanitarianism**\nHere Agamben harvests Hannah Arendt’s shattering paradox: the exact moment **refugees** are stripped of nationality and appear before modern states as pure, naked human beings—supposedly the exact subject of “inalienable Rights of Man”!—**their rights evaporate**. Historically, fascist regimes always *denationalized* minorities (`stripping citizenship`) before sending them to **camps**, reducing them to **bare life (`nuda vita`)** outside legal protection. Even more provocatively, Agamben warns that **purely humanitarian organizations**—when they treat refugees strictly as apolitical biological bodies needing food and shelter—unknowingly maintain the **same sovereign separation between bare life (`zoē`) and political agency (`bios`)**.\n\n**5. Critical Evaluation & Cross-Unit Synthesis**\nCritics (`such as Seyla Benhabib or Jacques Rancière`) object that Agamben’s bleak diagnosis risks overlooking how excluded groups repeatedly **reclaim** human-rights language as an insurgent weapon from below (`rather than passively submitting to sovereign capture`). Yet even with that democratic corrective, Unit 4 illuminates the entire arc of DSE 54 with blinding clarity: **Mills’s** racialized non-persons, **Rege’s** marginalized Dalit women, **Guru’s** humiliated subjects, and **Agamben’s** stateless refugees all expose how modern “universal” rights repeatedly split humanity between privileged citizens (`bios`) and disposable **bare life (`zoē`)**—making radical, non-ideal, anti-hierarchical politics indispensable.',
+        simpleAnswerHi:
+          'इस 20 अंकों के समापन निबंध की शुरुआत **DSE 54** के पूरे सफर से करें—Sandel/Walzer (Unit 1), Mills/Rege (Unit 2) और Taylor/Guru (Unit 3) के बाद Unit 4 आधुनिक राजनीति की सबसे गहरी जैविक परत को खोलती है। पहले भाग में **Foucault (2013)** के दो सूत्र (`take life or let live` बनाम `make live or let die`), दो ध्रुव (`anatomo-politics` व `biopolitics of population`), यौनिकता की भूमिका और **normalizing society** को साफ समझाएँ। दूसरे भाग में **Agamben (2013)** द्वारा Foucault और Hannah Arendt को जोड़ने का तरीका दिखाएँ: प्राचीन यूनानी `zoē` बनाम `bios` के फर्क से आगे बढ़ते हुए 1789 के *Rights of Man* ने प्राकृतिक जन्म (**nascita**) को सीधे राष्ट्र (**nation / nasci**) और **नागरिक (citizen)** से जोड़ दिया। तीसरे भाग में **refugee (शरणार्थी)**, **biopolitical camp** और शुद्ध जैविक **humanitarianism** की आलोचना रखें—कि नागरिकता छिनते ही मानवाधिकार कैसे ढह जाते हैं। अंत में लोकतांत्रिक मानवाधिकार समर्थकों के जवाब परखते हुए पूरे DSE 54 के संदर्भ में निष्कर्ष दें कि असली न्याय के लिए कानून, समुदाय, जाति-नस्ल विरोध और जैव-राजनीतिक सतर्कता सबकी ज़रूरत है।',
         examinerNote:
           'This capstone 20-mark essay should demonstrate complete command of **Foucault’s (`pp. 41–60`) two formulas and two poles**, **Agamben’s (`pp. 152–160`) `zoē`/`bios`, `nascita → nation`, `refugee`, and `humanitarianism` critique**, plus a sharp critical rejoinder and integration across **Units 1–4**.',
         sourceAnchor: 'Foucault & Agamben in Campbell & Sitze (Eds., 2013), pp. 41–60 & 152–160; Suggested: Foucault (1991)',

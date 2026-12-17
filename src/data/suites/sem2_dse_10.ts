@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             '**G. E. Moore’s Shift & Huemer’s Direct Realism**: Knowing `"I have two hands"` rests vastly *more securely* than questionable skeptical Closure/Veil premises (`turning Modus Tollens backwards into Moorean Modus Ponens!`).',
           counterReply:
             'Hard skeptics (`Stroud`) argue claiming `"Here is a hand"` begs the question against BIV doubts unless independent non-circular verification defeats the Veil—pushing Unit 2 & 3 into **Tracking** and **Foundationalism** debates.',
+          simpleSummaryHi:
+            'Michael Huemer (2001) दिखाते हैं कि Cartesian संदेहवाद हमारे अंदरूनी अनुभव के **BIV** जैसा होने और **Epistemic Closure (`अगर K(P) और P → Q तो K(Q)`)** को जोड़कर काम करता है: चूँकि हमें यह नहीं पता कि हम बिना हाथ वाले BIV नहीं हैं, इसलिए हमें यह भी नहीं पता कि हमारे पास हाथ हैं। Indirect Realism का **Veil of Perception** इसे और गहरा कर देता है क्योंकि मन सीधे सिर्फ अंदरूनी तस्वीरों को देखता है। इसके जवाब में Moore और Huemer कहते हैं कि हाथ होने का ज्ञान किसी दर्शन की अटकल से कहीं ज़्यादा पक्का है, जबकि Stroud जैसे कट्टर संदेहवादी आरोप लगाते हैं कि बाहर की दुनिया को बिना अलग सबूत के मान लेना circular (begging the question) है।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'Epistemologists (`Crispin Wright`) charge **"Transmission Failure"**: warrant for `"Here is a hand"` already presupposes no-dream/external-world trust, failing to justify `¬Dream` non-circularly.',
           counterReply:
             'Immediate-justification theorists (`Pryor, Huemer`) respond that perceptual seemings grant non-inferential default justification cleanly *until* positive evidence shows deception—no circular pre-check required!',
+          simpleSummaryHi:
+            'G. E. Moore अपने External-World Proof में साफ रोशनी में दोनों हाथ दिखाकर दावा करते हैं कि यह पक्का ज्ञान है कि हाथ मौजूद हैं, और एक सही तर्क के तीनों नियम (अलग premise, ज्ञात premise, और valid deduction) यहाँ पूरे होते हैं। इसके अलावा वे **Moorean Shift** से दिखाते हैं कि जब कोई दार्शनिक संदेहवाद रोज़मर्रा के पक्के सच (`"मैं यहाँ खड़ा हूँ"`) से टकराए, तो ज़्यादा कमजोर दार्शनिक premise को ही छोड़ना समझदारी है। हालांकि Crispin Wright **Transmission Failure** की आलोचना करते हैं कि हाथ दिखने का भरोसा पहले ही बिना सपने वाली दुनिया को मानकर चलता है, जिस पर Pryor और Huemer जवाब देते हैं कि आँखों का सीधा दिखना बिना किसी विरोधी सबूत के अपने आप शुरुआती जायज आधार (default justification) देता है।',
         },
       ],
       technicalLexicon: [
@@ -212,6 +216,8 @@ const suite: CourseStudySuite = {
           tradition: 'Modern Epistemology Critique (Michael Huemer 2001)',
           literalMeaning: 'Mental curtain of private sense-ideas separating minds from physical objects.',
           technicalMeaning: 'Representationalist trap holding we immediately perceive strictly private mental copies (`sense-data`), inadvertently locking out empirical verification of external tables/hands.',
+          simpleMeaningHi:
+            '**Veil of Perception (`Indirect Realism`)** वह जाल है जहाँ हम बाहरी मेज़-कुर्सी के बजाय सीधे अपने मन की निजी तस्वीरों (`sense-data`) को देखते हैं, जिससे बाहरी दुनिया की सच्चाई की जांच करना नामुमकिन हो जाता है और Direct Realism से अलग संदेहवाद जीतता है।',
           contrastTerm: 'Direct Realism / Naive Realism',
           sourceAnchor: 'Michael Huemer (2001), Ch. II',
         },
@@ -220,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Skepticism Debate (Huemer / Nozick)',
           literalMeaning: 'Knowledge extends cleanly across known logical entailments.',
           technicalMeaning: 'Principle stating `[K(P) & K(P → Q)] → K(Q)`: exploited by Cartesian skeptics against `¬BIV`, championed by Mooreans, and explicitly rejected by Robert Nozick’s Tracking Theory.',
+          simpleMeaningHi:
+            '**Epistemic Closure Principle (`[K(P) & K(P → Q)] → K(Q)`)** कहता है कि अगर आप P जानते हैं और जानते हैं कि P से Q निकलता है तो आप Q भी जानते हैं—जिसका इस्तेमाल संदेहवादी `¬BIV` के खिलाफ और Mooreans उसके पक्ष में करते हैं, जबकि Nozick इसे छोड़ देते हैं।',
           contrastTerm: 'Nozickian Closure Failure',
           sourceAnchor: 'Huemer (2001); Nozick (2008), pp. 255–279',
         },
@@ -228,6 +236,8 @@ const suite: CourseStudySuite = {
           tradition: 'Common-Sense Epistemology (G. E. Moore 2008)',
           literalMeaning: 'Flipping a skeptic’s Modus Tollens deduction backwards via relative certainty.',
           technicalMeaning: 'Responding to `K(Hands) → K(¬BIV), ¬K(¬BIV) ⊢ ¬K(Hands)` by observing `K(Hands)` stands *far more certain* than skeptical premises—converting conclusion cleanly into `K(¬BIV)`!',
+          simpleMeaningHi:
+            '**The Moorean Shift** संदेहवादी के *Modus Tollens* को पलटने की चाल है: चूँकि सामान्य ज्ञान (`"मेरे हाथ हैं"`) किसी दार्शनिक संदेहवादी बात से कहीं ज़्यादा पक्का है, इसलिए संदेह की बात को ही गलत माना जाता है।',
           contrastTerm: 'Cartesian Radical Doubt (`Modus Tollens`)',
           sourceAnchor: 'G. E. Moore (2008), Certainty, pp. 31–34',
         },
@@ -236,6 +246,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Epistemology (Huemer / Gettier setup)',
           literalMeaning: 'Knowledge without absolute mathematical impossibility of error.',
           technicalMeaning: 'Infallibilism equates knowledge with zero conceivable chance of error (`handing victory to skepticism`); Fallibilism grants justified beliefs can count as knowledge even while logically fallible (`triggering Gettier luck puzzles`).',
+          simpleMeaningHi:
+            '**Fallibilism vs. Infallibilism** का फर्क यही है कि Infallibilism गलती की शून्य गुंजाइश माँगकर संदेहवाद को जिता देता है, जबकि **Fallibilism** मानता है कि गलती की हल्की संभावना रहते हुए भी जायज विश्वास ज्ञान बन सकता है (`जिससे Gettier की समस्या जन्म लेती है`)।',
           contrastTerm: 'Cartesian Indubitable Certainty',
           sourceAnchor: 'Huemer (2001); Gettier (1963)',
         },
@@ -373,6 +385,8 @@ const suite: CourseStudySuite = {
             'Early responses proposed **"No False Lemmas"** (`add Condition 4: belief must not rest on any false premise q`).',
           counterReply:
             'Fake-Barn County cases (`Goldman`) and **Śrīharṣa’s** deeper skepticism defeat `"No False Lemmas"` cleanly (`direct eyesight on the single real barn among 99 facades uses ZERO false steps yet still fails knowledge by environmental luck!`).',
+          simpleSummaryHi:
+            'Edmund Gettier (1963) साबित करते हैं कि क्लासिक **JTB (`Justified True Belief`)** ज्ञान की पूरी परिभाषा नहीं हो सकता, क्योंकि **Fallibilism** की वजह से कोई किसी गलत बात (`q`: Jones को नौकरी मिलेगी) को जायज मान सकता है और उससे निकले नतीजे (`r`: जिसके 10 सिक्के हैं उसे नौकरी मिलेगी) तक सही तर्क से पहुँच सकता है—और फिर किसी अनजान संयोग से खुद Smith के जेब में 10 सिक्के होने से `r` सच निकल जाता है। इस तरह सारी शर्तें पूरी होकर भी सिर्फ संयोग से सच होने की वजह से वह ज्ञान नहीं कहलाता। शुरू में लोगों ने **"No False Lemmas"** की चौथी शर्त जोड़नी चाही, पर Goldman के Fake-Barn County और **Śrīharṣa** की पुरानी मिसालों ने इसे भी तोड़ दिया।',
         },
         {
           id: 'u2_a2',
@@ -392,6 +406,8 @@ const suite: CourseStudySuite = {
             'Kripke, Sosa, and DeRose indict denying Closure as yielding the **"Abominable Conjunction"** (*"I know I have two hands, yet I don’t know I’m not a handless BIV"*), plus Kripke’s colored-barn contradiction.',
           counterReply:
             'Nozick defends non-closure as the precise structural reason skepticism feels simultaneously seductive (`we can’t track ¬BIV`) yet impotent against ordinary perception (`we track hands sensitively!`).',
+          simpleSummaryHi:
+            'Robert Nozick Gettier की समस्या और संदेहवाद दोनों से एक साथ निपटने के लिए Method `M` पर टिकी दो शर्तें रखते हैं: **Sensitivity (`अगर p झूठ होता तो S इसे न मानता`)** और **Adherence (`अगर p सच होता तो S इसे मानता`)**। Gettier मामलों (`10 सिक्के, Fake Barns, रुकी हुई घड़ी`) में अगर बात झूठ भी होती तो इंसान वही मानता रहता, इसलिए वे ज्ञान नहीं गिने जाते; इसी तरह सामान्य बातों (`हाथ होना`) में हम संवेदनशील हैं पर दूर की BIV दुनिया में हम वही भ्रम मानते रहेंगे, इसलिए **Epistemic Closure** को छोड़कर दोनों बातें संभल जाती हैं। हालांकि Kripke, Sosa और DeRose इसे **"Abominable Conjunction"** (`मुझे पता है मेरे हाथ हैं पर यह नहीं पता कि मैं BIV नहीं हूँ`) कहकर घेरते हैं, जिसे Nozick संदेहवाद की ताकत और कमजोरी दोनों का सही नक्शा बताकर स्वीकार करते हैं।',
         },
       ],
       technicalLexicon: [
@@ -400,6 +416,8 @@ const suite: CourseStudySuite = {
           tradition: 'Post-1963 Analytic Epistemology (Edmund Gettier 1963)',
           literalMeaning: 'Justified false premise accidentally coinciding with unrelated truth.',
           technicalMeaning: 'Demonstrates `JTB` is insufficient for Knowledge via Fallibilism + Closure (`10 coins / Barcelona`), initiating decades of epistemic anti-luck, tracking, and virtue epistemology.',
+          simpleMeaningHi:
+            '**Gettier Double-Luck Counterexample** दिखाता है कि Fallibilism और Closure के चलते एक जायज पर गलत आधार से निकला विश्वास संयोग से सच होने पर भी ज्ञान नहीं बनता, जिससे `JTB` अपर्याप्त साबित होता है।',
           contrastTerm: 'Infallible Epistemic Warrant',
           sourceAnchor: 'Edmund Gettier (1963), Analysis 23(6): 121–123',
         },
@@ -408,6 +426,8 @@ const suite: CourseStudySuite = {
           tradition: 'Externalist Modal Epistemology (Robert Nozick 2008)',
           literalMeaning: 'Would you still believe p if p happened to be false?',
           technicalMeaning: 'Subjunctive conditional `¬p □→ ¬B(p)` (via Method M): distinguishes real knowledge (`hands`) from Gettier luck and `¬BIV`, forcing Nozick’s famous rejection of Epistemic Closure.',
+          simpleMeaningHi:
+            '**Sensitivity Condition (`¬p □→ ¬B(p)`)** पूछती है कि अगर `p` झूठ होता तो क्या आप फिर भी `p` मानते? यह शर्त Gettier संयोग और `¬BIV` को अलग करती है, पर इसकी वजह से Nozick को **Epistemic Closure** छोड़ना पड़ता है।',
           contrastTerm: 'Safety Condition / Epistemic Closure',
           sourceAnchor: 'Robert Nozick (2008), pp. 255–279',
         },
@@ -416,6 +436,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critique of Closure Failure (DeRose / Kripke on Nozick)',
           literalMeaning: 'Claiming to know hands while admitting ignorance of handless BIV status.',
           technicalMeaning: 'Notorious intuitive cost resulting when Nozick drops Closure (`"I know I’m standing in Delhi, yet don’t know I’m not dreaming on Mars"`).',
+          simpleMeaningHi:
+            '**The Abominable Conjunction** वह अजीब कीमत है जो Nozick को Closure छोड़ने पर चुकानी पड़ती है: *"मुझे पता है कि मैं दिल्ली में खड़ा हूँ, पर यह नहीं पता कि मैं मंगल पर सोया हुआ BIV नहीं हूँ"*।',
           contrastTerm: 'Closure-Preserving Skepticism or Mooreanism',
           sourceAnchor: 'Nozick (2008) / Skepticism literature',
         },
@@ -424,6 +446,8 @@ const suite: CourseStudySuite = {
           tradition: 'Indian Advaita–Dissident Epistemology (Jonardon Ganeri 2017)',
           literalMeaning: 'Pre-Gettier demolition of rigid knowledge definitions into practical trust.',
           technicalMeaning: '12th-century thinker Śrīharṣa exposed *Nyāya* via Fog-mistaken-for-Smoke over real Fire and Gambler’s 5 Shells, arguing invariant definitions (`lakṣaṇa`) collapse into fallible pragmatic **Assurance**.',
+          simpleMeaningHi:
+            '12वीं सदी के भारतीय दार्शनिक **Śrīharṣa** ने *Nyāya* के पक्के ज्ञान लक्षणों (*lakṣaṇa*) को कोहरे को धुआँ समझकर आग निकालने और जुआरी के 5 कौड़ियों वाले Gettier-जैसे उदाहरणों से तोड़ा, और इंसान के पास केवल व्यावहारिक भरोसे (**Assurance**) को बचा बताया।',
           contrastTerm: 'Navya-Nyāya Causal Definitions (*Gaṅgeśa*)',
           sourceAnchor: 'Jonardon Ganeri (2017), Oxford Handbook of Indian Philosophy',
         },
@@ -550,6 +574,8 @@ const suite: CourseStudySuite = {
             'Moderate foundationalists (`BonJour 2017`) counter that non-doxastic **conscious sensory acquaintance** (`not mindless blind physics, yet pre-linguistic conscious presentation`) provides genuine non-inferential epistemic reason without conceptual bootstrapping.',
           counterReply:
             'Neo-Sellarsians (`McDowell, Brandom`) reply that conscious visual appearances already *actualize* conceptual capacities (`or require inferential reliability checks before conferring propositional warrant`).',
+          simpleSummaryHi:
+            'Wilfrid Sellars अपनी मशहूर दुविधा से **"The Myth of the Given"** पर हमला करते हैं: ज्ञान और सही ठहराने की दुनिया यानी **Logical Space of Reasons** में वही चीज़ कारण बन सकती है जिसमें भाषा और concepts की समझ हो। अगर इंद्रियों से मिलने वाला कोई "Given" बिना concept का कच्चा एहसास है तो वह किसी बात को सही नहीं ठहरा सकता, और अगर उसमें पहले से `"यह लाल दिखता है"` जैसी समझ शामिल है तो वह दूसरों पर निर्भर हो गया, यानी नींव नहीं रहा। BonJour (2017) जवाब में कहते हैं कि बिना भाषा वाली सचेत **sensory acquaintance** अंधी भौतिक टक्कर नहीं होती, जबकि McDowell और Brandom मानते हैं कि सचेत दिखने में भी हमारी conceptual क्षमता पहले से काम कर रही होती है।',
         },
         {
           id: 'u3_a2',
@@ -569,6 +595,8 @@ const suite: CourseStudySuite = {
             'Coherentists (`Davidson, BonJour-1985`) try building an internal **"Observation Requirement"** (`requiring beliefs triggered involuntarily in experience`) without violating the Myth of the Given.',
           counterReply:
             'BonJour (`2017`) himself concedes that purely *internal* observation rules still rely circularly on trusting we hold reliable beliefs *about* our observations—prompting his celebrated return to moderate experiential foundationalism!',
+          simpleSummaryHi:
+            'Laurence BonJour दिखाते हैं कि **Pure Coherentism** केवल विचारों के आपसी तालमेल को आधार मानती है, जिससे दो बड़े खतरे पैदा होते हैं: एक तो पूरी तरह मनगढ़ंत पर अंदर से एकदम सुसंगत कई कहानियाँ या भ्रम भी पूरे "justified" कहलाएँगे (**Alternative Fairytales**), और दूसरे, बिना बाहरी अनुभव के इनपुट के वह जाल असली दुनिया से बिल्कुल कटा रहेगा (**Isolation Objection**)। Coherentists ने इसके जवाब में अंदरूनी **"Observation Requirement"** जोड़ने की कोशिश की, लेकिन 2017 में खुद BonJour मानते हैं कि अपने ही अवलोकनों के सही होने का भरोसा भी फिर से बाहरी वास्तविकता की माँग करता है, जो अंत में **Moderate Foundationalism** या **Reliabilism** की ओर ले जाता है।',
         },
       ],
       technicalLexicon: [
@@ -577,6 +605,8 @@ const suite: CourseStudySuite = {
           tradition: 'Analytic Epistemology Critique (Wilfrid Sellars 2008)',
           literalMeaning: 'Illusion of self-justifying pre-conceptual sensory bedrock.',
           technicalMeaning: 'Sellars’s famous diagnosis exposing how empiricist sense-data theories conflate non-conceptual causal stimulation with normative propositional justification inside the Space of Reasons.',
+          simpleMeaningHi:
+            '**The Myth of the Given** Sellars का वह निदान है जो दिखाता है कि बिना भाषा-समझ वाली इंद्रियों की कच्ची चोटें **Space of Reasons** के अंदर किसी बात को सही ठहराने की नींव नहीं बन सकतीं।',
           contrastTerm: 'Logical Space of Reasons / Self-Correcting Science',
           sourceAnchor: 'Wilfrid Sellars (2008), pp. 94–98',
         },
@@ -585,6 +615,8 @@ const suite: CourseStudySuite = {
           tradition: 'Wilfrid Sellars (2008)',
           literalMeaning: 'Normative domain of conceptual justification and inference.',
           technicalMeaning: 'Domain where states qualify as knowledge strictly because agents possess conceptual competence to *justify and answer for claims*—contrasting sharply with purely mechanical causal physics.',
+          simpleMeaningHi:
+            '**The Logical Space of Reasons** तर्क और जिम्मेदारी की वह दुनिया है जहाँ कोई बात केवल तब ज्ञान बनती है जब इंसान कारण देकर उसका जवाब दे सके—जो भौतिक विज्ञान के अंधे कारण-नियमों से बिल्कुल अलग है।',
           contrastTerm: 'Pure Causal Space of Empirical Physics',
           sourceAnchor: 'Sellars (2008), pp. 95–98',
         },
@@ -593,6 +625,8 @@ const suite: CourseStudySuite = {
           tradition: 'Pyrrhonian / Modern Epistemology (BonJour 2017)',
           literalMeaning: 'Three dead-ends threatening any chain of reasons.',
           technicalMeaning: 'Every inferential chain threatens **(1) Infinite Regress**, **(2) Vicious Circularity**, or **(3) Arbitrary Dogmatic Stop**—driving the debate between Foundationalism and Coherentism.',
+          simpleMeaningHi:
+            '**Agrippan Trilemma (`Epistemic Regress`)** हर तर्क की जंजीर के सामने आने वाले तीन रास्ते हैं—अनंत सिलसिला, गोल चक्कर, या मनमानी रोक—जिससे निकलने के लिए Foundationalism और Coherentism जूझते हैं।',
           contrastTerm: 'Moderate Foundationalism / Coherentist Web',
           sourceAnchor: 'Laurence BonJour (2017), pp. 117–142',
         },
@@ -601,6 +635,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critique of Coherentism (BonJour 2017)',
           literalMeaning: 'Internal consistency cuts the belief web off from external reality.',
           technicalMeaning: 'Shows pure Coherentism cannot prevent an ultra-consistent dream, novel, or delusion from scoring fully "justified" without real empirical sensory constraints (`"Fairytale Objection"`).',
+          simpleMeaningHi:
+            '**The Isolation Objection** Pure Coherentism पर यह हमला है कि अगर सिर्फ विचारों का आपसी मेल देखा जाए तो बाहरी अनुभव के बिना कोई सुसंगत सपना या कहानी भी पूरा "justified" मान लिया जाएगा।',
           contrastTerm: 'Empirically Constrained Experiential Input',
           sourceAnchor: 'Laurence BonJour (2017), pp. 128–138',
         },
@@ -738,6 +774,8 @@ const suite: CourseStudySuite = {
             '**Jaegwon Kim’s Normativity Knockout**: Traditional epistemology isn’t merely causal description (`what happens in synapses`); it is irreducibly **normative (`what counts as justified/good vs. bad reasoning`)**—dropping normativity abandons epistemology rather than solving it!',
           counterReply:
             'Quineans offer **instrumental hypothetical normativity** (`engineering rules predicting effective science`), while **Alvin Goldman (2008)** upgrades Naturalism cleanly by tying **Normative Justification directly to Process Reliability**!',
+          simpleSummaryHi:
+            'W. V. O. Quine साबित करते हैं कि Hume के चलते सारे अनुभव से पक्का वैज्ञानिक नियम नहीं निकल सकता (*Doctrinal failure*) और Carnap के विपरीत विज्ञान के वाक्य अकेले नहीं बल्कि पूरे समूह में अनुभव से जाँचे जाते हैं (*Conceptual failure / Holism*)। इसलिए First Philosophy छोड़कर epistemology को मनोविज्ञान और प्राकृतिक विज्ञान के एक हिस्से के रूप में बदल देना (**Naturalized Epistemology**) चाहिए। इस पर **Jaegwon Kim** कड़ा एतराज उठाते हैं कि विज्ञान केवल *क्या होता है* बताता है जबकि epistemology *क्या मानना सही है* (**normative justification**) पूछती है—जिसका जवाब Quineans व्यावहारिक नियमों से और **Alvin Goldman (2008)** **Process Reliabilism** से देते हैं।',
         },
         {
           id: 'u4_a2',
@@ -757,6 +795,8 @@ const suite: CourseStudySuite = {
             'Strict externalists (`Goldman`) point to young children and non-reflective everyday perception (`"toddlers know faces reliably without internal essays!"`) to argue internalism demands impossible intellectual gymnastics.',
           counterReply:
             'Contemporary **Virtue & Hybrid Epistemologists (`Sosa, Greco, Haack`)** blend **normative agent competence (`fixing Norman`)** with **external truth-reliability (`fixing pure introspection traps`)**!',
+          simpleSummaryHi:
+            'Alvin Goldman के अनुसार कोई विश्वास तभी justified है जब वह किसी भरोसेमंद सच पैदा करने वाली दिमागी प्रक्रिया से बने, लेकिन इस पर दो तरफ से हमले होते हैं: **Norman the Clairvoyant** का केस दिखाता है कि बिना किसी सबूत के सिर्फ 100% सही भविष्यवाणी करने वाली शक्ति होने से ही वह justified नहीं हो जाता (Sufficiency failure), जबकि **New Evil Demon** दिखाता है कि पूरी सावधानी से आँखों का इस्तेमाल करने वाला पीड़ित शून्य सफलता के बावजूद justified लगता है (Necessity failure)। Goldman बच्चों और सहज अनुभव के भरोसे का हवाला देकर बचाव करते हैं, और आज के **Virtue व Hybrid Epistemologists (`Sosa, Greco, Haack`)** **No-Defeater** तथा सामान्य-दुनिया की योग्यता जोड़कर इन दोनों पक्षों में संतुलन बनाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -765,6 +805,8 @@ const suite: CourseStudySuite = {
           tradition: 'Naturalized Epistemology (W. V. O. Quine 2008)',
           literalMeaning: 'Abandoning Cartesian reductions to study cognition within empirical science.',
           technicalMeaning: 'Because Humean truth-deduction (*Doctrinal*) and Carnapian sense-translation (*Conceptual*) fail, Quine folds epistemology directly inside causal psychology (`critiqued by Kim for losing Normativity`).',
+          simpleMeaningHi:
+            '**Replacement Naturalism** Quine का वह कदम है जहाँ Hume (`Doctrinal`) और Carnap (`Conceptual`) के फेल होने के बाद वे दर्शन की armchair नींव छोड़कर epistemology को मनोविज्ञान के अंदर ले आते हैं—जिस पर Kim **Normativity** खोने का आरोप लगाते हैं।',
           contrastTerm: 'Cartesian Armchair First Philosophy',
           sourceAnchor: 'W. V. O. Quine (2008), pp. 528–537',
         },
@@ -773,6 +815,8 @@ const suite: CourseStudySuite = {
           tradition: 'Normative Naturalist Epistemology (Alvin Goldman 2008)',
           literalMeaning: 'Justified beliefs trace to reliable truth-producing cognitive mechanisms.',
           technicalMeaning: 'Externalist criterion grounding epistemic justification in high statistical truth-ratios of belief-forming mechanisms (`fixing Kim’s normativity challenge to Quine`), tested via Norman & Evil Demon.',
+          simpleMeaningHi:
+            '**Process Reliabilism** बाहरी नजरिया (**Externalism**) है जो किसी विश्वास को तभी justified मानता है जब उसे बनाने वाली दिमागी मशीनरी ज्यादातर सच पैदा करती हो—जो Kim की normativity चिंता का जवाब देते हुए Norman व Evil Demon की परीक्षा से गुजरती है।',
           contrastTerm: 'Internalist Evidential Accessibility',
           sourceAnchor: 'Alvin Goldman (2008), pp. 333–347',
         },
@@ -781,6 +825,8 @@ const suite: CourseStudySuite = {
           tradition: 'Conee & Feldman Critique of Goldman (2008)',
           literalMeaning: 'Ambiguity over specifying exact process type setting truth ratio.',
           technicalMeaning: 'Every concrete cognitive episode instantiates infinitely broad or narrow process types (`"eyesight"` vs. `"looking at elm in twilight fog"`), leaving no obvious objective basis fixing reliability scores.',
+          simpleMeaningHi:
+            '**The Generality Problem** Reliabilism की यह मुश्किल है कि किसी एक पल के देखने को अनगिनत अलग-अलग स्तरों (`"आँखों से देखना"` बनाम `"धुंधले शाम में पेड़ देखना"`) में बाँटा जा सकता है, जिससे सटीक सत्य-दर तय करना कठिन हो जाता है।',
           contrastTerm: 'Unique Process-Token Determination',
           sourceAnchor: 'Goldman (2008) / Conee & Feldman literature',
         },
@@ -789,6 +835,8 @@ const suite: CourseStudySuite = {
           tradition: 'Metaphilosophy & Naturalism (Wesley Buckwalter 2024)',
           literalMeaning: 'Empirically auditing philosophical case-intuitions across diverse subjects.',
           technicalMeaning: 'Tests classic cases (`Gettier, Fake Barns, Stakes, Norman`) across demographics and framing setups (`confirming robust cross-cultural anti-luck cores alongside contextual/stakes sensitivity`).',
+          simpleMeaningHi:
+            '**Experimental Epistemology (`X-Phi`)** `Gettier, Fake Barns` और `Norman` जैसे दार्शनिक उदाहरणों को आम लोगों पर जाँचकर देखती है कि किस हिस्से में सबकी समझ एक जैसी है (`जैसे Gettier संयोग को नकारना`) और कहाँ संदर्भ या दांव का असर पड़ता है।',
           contrastTerm: 'Pure Armchair Intuition Certainty',
           sourceAnchor: 'Wesley Buckwalter (2024), Contemporary Debates in Epistemology 3rd ed.',
         },
@@ -807,17 +855,26 @@ const suite: CourseStudySuite = {
         topic: 'Michael Huemer (2001): Indirect Realism & Veil of Perception',
         sourceAnchor: 'Michael Huemer (2001), Skepticism and the Veil of Perception, Ch. II',
         stem: 'According to **Michael Huemer (2001)**, why does **Indirect Realism ("The Veil of Perception")** hand an easy victory over external reality directly to the radical **Skeptic**?',
+        stemHi: '**Michael Huemer (2001)** के अनुसार, **Indirect Realism ("The Veil of Perception")** बाहरी दुनिया के मामले में कट्टर **Skeptic** को इतनी आसानी से जीत कैसे दिला देता है?',
         options: [
           'Because claiming we immediately experience strictly **private inner mental representations ("sense-data")** creates an impenetrable curtain blocking direct contact with physical objects—leaving no non-circular check proving external causes aren’t an Evil Demon.',
           'Because Indirect Realism teaches human eyeballs emit solid physical laser beams.',
           'Because Direct Realists agree human beings can never see tables or chairs cleanly.',
           'Because physical brains inside skulls have zero optical nerves.',
         ],
+        optionsHi: [
+          'क्योंकि यह मानने से कि हम सीधे केवल **निजी अंदरूनी मानसिक तस्वीरों ("sense-data")** को देखते हैं, एक ऐसा पर्दा खिंच जाता है जो असली भौतिक चीज़ों से सीधा संपर्क रोक देता है—और यह जाँचने का कोई रास्ता नहीं बचता कि इनके पीछे कोई Evil Demon तो नहीं।',
+          'क्योंकि Indirect Realism सिखाता है कि इंसानी आँखें ठोस लेजर किरणें छोड़ती हैं।',
+          'क्योंकि Direct Realists भी मानते हैं कि इंसान कभी मेज़ या कुर्सी को साफ नहीं देख सकता।',
+          'क्योंकि खोपड़ी के अंदर के दिमाग में कोई देखने वाली नसें ही नहीं होतीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Verbatim **Huemer (2001, Ch. II)**: locking awareness permanently inside a private inner movie screen (`Sense-Data / Veil of Perception`) turns external trees into forever unobservable hidden causes—making Brain-in-a-Vat illusions un-refutable unless replaced by **Direct Realism & Phenomenal Conservatism**!',
         teachingTakeaway:
           '**Veil Trap (`Huemer 2001`):** `Awareness stops at inner sense-ideas` ⇒ **No peek behind the curtain** ⇒ Skeptic wins effortlessly!',
+        explanationHi:
+          '**Huemer (2001, Ch. II)** बताते हैं कि अगर हमारी सीधी पहुँच सिर्फ मन के अंदर की निजी स्क्रीन (`Veil of Perception`) तक ही है, तो असली पेड़ और मेज़ हमेशा पर्दे के पीछे छिपे रहते हैं। इससे बिना गोल चक्कर में फँसे BIV या Evil Demon के शक को काटना नामुमकिन हो जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Physics Nonsense',
@@ -850,17 +907,26 @@ const suite: CourseStudySuite = {
         topic: 'G. E. Moore (2008): Three Conditions of Proof & Unproven Known Premises',
         sourceAnchor: 'G. E. Moore (2008), "Proof of an External World," pp. 26–28',
         stem: 'When critics complain *"Wait, Moore—you didn’t prove your opening premise **`Here is one hand`**!"*, how does **G. E. Moore (2008)** defend his *Proof of an External World*?',
+        stemHi: 'जब आलोचक शिकायत करते हैं *"रुको Moore—तुमने अपना पहला premise **`Here is one hand`** तो साबित ही नहीं किया!"*, तो **G. E. Moore (2008)** अपने *Proof of an External World* का बचाव कैसे करते हैं?',
         options: [
           'He concedes completely that nobody can know `"Here is one hand"` without proving every assumption backward infinitely.',
           'He clarifies a **thing can be *KNOWN* with complete direct certainty (`"Here is one hand"`) without needing a prior deductive proof** (`stopping infinite regress`), while his hand-argument fulfills all three criteria of rigorous **Proof**.',
           'He cites an ancient Sanskrit theorem demonstrating mathematical triangles create human palms.',
           'He declares `"Here is one hand"` literally means the exact same statement as `"No Brain-in-a-Vat exists."`',
         ],
+        optionsHi: [
+          'वे पूरी तरह मान लेते हैं कि बिना अनंत पीछे तक हर बात साबित किए कोई `"Here is one hand"` नहीं जान सकता।',
+          'वे साफ करते हैं कि **बिना पहले deductive proof दिए भी किसी बात को पूरे यकीन के साथ *जाना* जा सकता है (`"Here is one hand"`)**, जिससे अनंत सिलसिला रुकता है, और उनका हाथ वाला तर्क एक पक्के **Proof** की तीनों शर्तें पूरी करता है।',
+          'वे एक प्राचीन ग्रंथ का हवाला देते हैं कि गणितीय त्रिभुज इंसानी हाथ बनाते हैं।',
+          'वे कहते हैं कि `"Here is one hand"` का सीधा मतलब यही है कि कोई Brain-in-a-Vat नहीं है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Moore (`pp. 26–28`)**: *"How absurd it would be to suggest that I did not KNOW it, but only believed it, and that perhaps it was not the case!"* Moore distinguishes **knowing** (`possible directly without prior argument!`) sharply from **deductively proving**—checking all 3 conditions (`distinct conclusion, known premise, valid deduction`) cleanly!',
         teachingTakeaway:
           '**Moore’s Nuance:** `Known with certainty` ≠ `Must first be proven deductively` (`"Here is one hand"` = known directly; proves external things exist)!',
+        explanationHi:
+          '**Moore (`pp. 26–28`)** साफ फर्क करते हैं कि किसी बात को सीधे **जानना** (`knowing`) और उसे किसी तर्क से **सिद्ध करना** (`proving`) दो अलग बातें हैं। हमें अपना हाथ दिखना किसी सबूत के बिना ही पक्का पता होता है, और उसी से बाहरी दुनिया का होना साबित हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Capitulation Error',
@@ -893,17 +959,26 @@ const suite: CourseStudySuite = {
         topic: 'The Moorean Shift (`Certainty`, pp. 31–34)',
         sourceAnchor: 'G. E. Moore (2008), "Certainty," pp. 31–34',
         stem: 'Which exact logical counter-maneuver defines **The Moorean Shift** against Cartesian Dream/BIV Skepticism?',
+        stemHi: 'Cartesian Dream या BIV संदेहवाद के खिलाफ **The Moorean Shift** की सटीक तार्किक चाल क्या है?',
         options: [
           'Rejecting formal logical *Modus Ponens* and *Modus Tollens* as meaningless grammar rules.',
           'Admitting skeletal philosophical skepticism holds 100% higher rational certainty than human eyes.',
           'Taking the skeptic’s own valid link (`If I don’t know ¬Dreaming, I don’t know I’m standing`) and **reversing it via comparative certainty**: since `"I know I am standing here speaking"` is vastly **more certain** than any abstract skeptical premise, the skeptical doubt must be false!',
           'Banishing philosophical inquiry completely inside physics clinics.',
         ],
+        optionsHi: [
+          'तर्क के *Modus Ponens* और *Modus Tollens* नियमों को बेकार व्याकरण मानकर छोड़ देना।',
+          'यह मान लेना कि संदेहवाद की दार्शनिक बात हमारी आँखों से 100% ज़्यादा पक्की है।',
+          'संदेहवादी की ही सही कड़ी (`अगर मुझे ¬Dreaming नहीं पता, तो मुझे खड़ा होना भी नहीं पता`) को **तुलनात्मक पक्केपन (comparative certainty) से पलट देना**: चूँकि `"मैं यहाँ खड़ा होकर बोल रहा हूँ"` किसी भी दार्शनिक अटकल से कहीं **ज़्यादा पक्का** है, इसलिए संदेहवादी की शर्त ही गलत होनी चाहिए।',
+          'दर्शन की पढ़ाई को हमेशा के लिए अस्पतालों तक सीमित कर देना।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book **Moorean Shift (`Certainty`, pp. 31–34)**: any deduction can either run forward (`P → Q, P ⊢ Q`) or backward (`¬Q ⊢ ¬P`). Because **ordinary perceptual truths (`"Here is a hand"`) hold far higher rational plausibility than skeptical brain-in-a-vat puzzles**, rationality rejects the abstract skeptical premise (`¬K(¬Dream)`), rather than surrendering common sense!',
         teachingTakeaway:
           '**Moorean Shift Logic:** Compare certainty of **Common Sense (`Hands`)** vs. **Skeptical Premise** → Reverse *Modus Tollens* cleanly back onto skepticism!',
+        explanationHi:
+          '**Moorean Shift (`Certainty`, pp. 31–34)** संदेहवादी के *Modus Tollens* को उल्टा चलाता है। जब आम समझ की सच्चाई (`मेरे हाथ हैं`) किसी अमूर्त दार्शनिक शक से कहीं ज़्यादा मजबूत हो, तो तर्क उसी शक के खिलाफ चला जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Logic Confusion',
@@ -936,17 +1011,26 @@ const suite: CourseStudySuite = {
         topic: 'Transmission Failure Critique of Moore (`Wright / Stroud`)',
         sourceAnchor: 'Huemer (2001); Moore (2008) commentary',
         stem: 'Why do contemporary critics (`Crispin Wright, Barry Stroud`) charge **G. E. Moore’s "Here is one hand" argument** with **"Warrant Transmission Failure"** against a committed skeptic?',
+        stemHi: 'समकालीन आलोचक (`Crispin Wright, Barry Stroud`) कट्टर संदेहवादी के सामने **G. E. Moore के "Here is one hand"** तर्क पर **"Warrant Transmission Failure"** का आरोप क्यों लगाते हैं?',
         options: [
           'Because speaking out loud uses physical sound waves rather than optical photons.',
           'Because Moore’s lecture omitted naming his left thumb specifically.',
           'Because Moore assumed mathematical fractions cannot represent probabilities.',
           'Because your perceptual warrant for believing `"Here is one hand"` *already presupposes* trusting that senses aren’t trapped inside a deceptive dream/BIV—so deducing `"¬Dream / External World"` from `"Here is one hand"` **fails to transmit new independent warrant** to a listener already doubting sense reliability!',
         ],
+        optionsHi: [
+          'क्योंकि जोर से बोलने में रोशनी के बजाय आवाज की तरंगें इस्तेमाल होती हैं।',
+          'क्योंकि Moore ने अपने भाषण में बाएँ अंगूठे का नाम नहीं लिया।',
+          'क्योंकि Moore ने मान लिया कि गणित के भिन्न (fractions) संभावना नहीं दिखा सकते।',
+          'क्योंकि `"Here is one hand"` पर भरोसा करने का आधार *पहले ही* यह मानकर चलता है कि इंद्रियाँ किसी सपने/BIV के धोखे में नहीं हैं—इसलिए उससे `"बाहरी दुनिया है"` निकालना उस श्रोता को **कोई नया स्वतंत्र आधार नहीं दे पाता** जो पहले से इंद्रियों पर शक कर रहा है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Elite **Unit 1 critique**: Compare `"If I’m paying for groceries (`E`), I’m not dreaming (`¬D`)!"` Even if `E` validly entails `¬D`, you only hold initial warrant to accept `E` *given antecedent background trust that senses track reality (`¬D`)*—so warrant fails cleanly to transmit across the inference against a committed skeptic (`distinguishing valid logic from epistemic circularity`!).',
         teachingTakeaway:
           '**Transmission Failure:** Deductively valid (`Hand ⊢ External World`) ≠ **Non-circular epistemic warrant** if trusting `"Hand"` already assumed external sense-reliability!',
+        explanationHi:
+          'Wright और Stroud की यह बारीक आलोचना दिखाती है कि अगर किसी premise (`यहाँ हाथ है`) पर भरोसा करने की शर्त ही यही हो कि हम सपना नहीं देख रहे, तो उस premise से `हम सपना नहीं देख रहे` साबित करने से संदेहवादी को कोई नया गैर-circular भरोसा नहीं मिलता।',
         distractorAnalysis: {
           0: {
             trapName: 'Physics Wordplay',
@@ -979,17 +1063,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Triad: Huemer, Moore & Skeptical Closure',
         sourceAnchor: 'Michael Huemer (2001); G. E. Moore (2008)',
         stem: 'Verify three nuanced propositions spanning **Unit 1 (*Introduction*)**:\n(I) The Skeptic (`Closure + ¬K(¬BIV) ⊢ ¬K(Hands)`), the Moorean (`Closure + K(Hands) ⊢ K(¬BIV)`), and the Tracking Theorist (`Nozick`: `K(Hands) + ¬K(¬BIV) ⊢ ¬Closure`) map the three logical exits out of the **Skeptical Inconsistent Triad**.\n(II) **Michael Huemer (2001)** blames Indirect Realism’s **"Veil of Perception"** for creating gratuitous skeptical imprisonment over external physical objects.\n(III) **G. E. Moore (2008)** concludes ordinary empirical facts (`"I am wearing shoes"`) carry *lower* epistemic certainty than abstract Cartesian Demon skepticism.\nWhich statements hold accurately?',
+        stemHi: '**Unit 1 (*Introduction*)** से जुड़े इन तीन कथनों की जाँच कीजिए:\n(I) Skeptic (`Closure + ¬K(¬BIV) ⊢ ¬K(Hands)`), Moorean (`Closure + K(Hands) ⊢ K(¬BIV)`), और Tracking Theorist (`Nozick`: `K(Hands) + ¬K(¬BIV) ⊢ ¬Closure`) **Skeptical Inconsistent Triad** से बाहर निकलने के तीन तार्किक रास्ते दिखाते हैं।\n(II) **Michael Huemer (2001)** बाहरी चीज़ों पर संदेहवाद को बढ़ावा देने के लिए Indirect Realism के **"Veil of Perception"** को जिम्मेदार मानते हैं।\n(III) **G. E. Moore (2008)** नतीजा निकालते हैं कि आम अनुभव की बातें (`"मैं जूते पहने हूँ"`) Cartesian संदेहवाद से *कम* पक्की होती हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) only',
           '(I) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II)',
+          'केवल (I)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '(I) and (II) organize **Unit 1–2** cleanly (`Skeptical Triad + Veil critique`). Statement (III) turns **G. E. Moore’s** signature thesis backwards—Moore famously proves common-sense certainty sits **vastly *HIGHER*** (`never lower!`) than skeptical philosophical abstractions!',
         teachingTakeaway:
           '**Unit 1 Architectural Summary:** **Skeptical Triad** cleanly sorts **Skeptic (`¬Hands`)**, **Moore/Huemer (`K(¬BIV)`)**, and **Nozick (`¬Closure`)**; Moore ranks common sense **HIGHER**, not lower!',
+        explanationHi:
+          '(I) और (II) Unit 1 के मुख्य नक्शे (`Skeptical Triad` और Huemer का `Veil` विश्लेषण) को बिल्कुल सही दिखाते हैं। (III) गलत है क्योंकि Moore का पूरा जोर इसी बात पर है कि आम अनुभव की सच्चाई संदेहवाद से *कहीं ज़्यादा पक्की* होती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Triad Structure',
@@ -1024,17 +1117,26 @@ const suite: CourseStudySuite = {
         topic: 'Edmund Gettier (1963): Two Underlying Assumptions Exposing JTB',
         sourceAnchor: 'Edmund Gettier (1963), Analysis 23(6): 121–123',
         stem: 'Which **two explicit structural principles** does **Edmund Gettier (1963)** invoke to build his counterexamples showing **Justified True Belief (`JTB`) is NOT sufficient for Knowledge**?',
+        stemHi: '**Justified True Belief (`JTB`) ज्ञान के लिए काफी नहीं है**, यह दिखाने के लिए **Edmund Gettier (1963)** किन **दो साफ सिद्धांतों** का इस्तेमाल करते हैं?',
         options: [
           'Cartesian absolute Infallibility (`beliefs can never be false`) + Rejection of deductive inference.',
           '**(1) Epistemic Fallibilism** (`it is possible to be justified in believing a **false** proposition`) AND **(2) Justification Closure under Deduction** (`deducing r competently from justified q yields justification for r`)—letting accidental luck align r true.',
           'Behaviorist elimination of conscious belief + Random guessing without any evidence.',
           'Complete abolition of truth-values from logic.',
         ],
+        optionsHi: [
+          'पूर्ण Cartesian अचूकता (`विश्वास कभी गलत नहीं हो सकता`) + तार्किक निष्कर्ष से इनकार।',
+          '**(1) Epistemic Fallibilism** (`किसी **गलत** बात में भी जायज विश्वास संभव है`) और **(2) Justification Closure under Deduction** (`जायज विश्वास q से सही तर्क द्वारा निकला r भी जायज होता है`)—जिससे अनजान संयोग से r सच हो सकता है।',
+          'सचेत विश्वास को खत्म करना + बिना किसी सबूत के अंधा तुक्का मारना।',
+          'तर्क से सच और झूठ के मान को पूरी तरह हटा देना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Text-book precision on **Gettier (1963, p. 121)**: Gettier isn’t cheating with dumb ungrounded guesses! His two bullets on page 121 stipulate **(1) justified false belief** (`boss assures Jones gets job; Ford habits`) + **(2) deductive entailment preserving justification** (`10 coins / Barcelona`), letting unrelated luck make the conclusion accidentally true without Knowledge!',
         teachingTakeaway:
           '**Gettier Engine:** `Fallible Justification` + `Deductive Justification Closure` + `Canceling Lucky Truth` = **JTB without Knowledge**!',
+        explanationHi:
+          '**Gettier (1963, p. 121)** दिखाते हैं कि आप किसी गलत बात (`Jones को नौकरी मिलेगी`) के लिए पूरा ठोस सबूत रख सकते हैं (`Fallibilism`), और उससे सही तर्क से नया निष्कर्ष निकाल सकते हैं (`Closure`)—जो इत्तेफाक से किसी दूसरी वजह से सच हो जाए पर ज्ञान न बने।',
         distractorAnalysis: {
           0: {
             trapName: 'Infallibility Inversion',
@@ -1067,17 +1169,26 @@ const suite: CourseStudySuite = {
         topic: 'Robert Nozick (2008): Sensitivity, BIV Failure & Non-Closure',
         sourceAnchor: 'Robert Nozick (2008), Epistemology: An Anthology, pp. 255–279',
         stem: 'Using **Robert Nozick’s (2008) Sensitivity Condition (`If p were false, S wouldn’t believe p`: ¬ p □→ ¬ B(p))**, why do you **KNOW** `"I am sitting reading right now"` (`H`) yet **FAIL TO KNOW** `"I am not a deceived Brain-in-a-Vat"` (`¬BIV`)?',
+        stemHi: '**Robert Nozick (2008) की Sensitivity Condition (`अगर p झूठ होता, तो S इसे नहीं मानता`: `¬p □→ ¬B(p)`)** से कैसे साबित होता है कि आप **`"मैं अभी बैठकर पढ़ रहा हूँ"` (`H`) तो जानते हैं**, पर **`"मैं कोई धोखा खाया Brain-in-a-Vat नहीं हूँ"` (`¬BIV`) नहीं जानते**?',
         options: [
           'Because Nozick claims sitting bodies are completely invisible to biological eyeballs.',
           'Because reading philosophy makes humans lose logical deduction ability automatically.',
           'Because in nearest worlds where `H` is false (`walking outside instead`), you **wouldn’t believe `H`** (**Sensitive ⇒ Knows `H`**), whereas in nearest worlds where `¬BIV` is false (`you ARE a vat brain!`), virtual signals ensure **you WOULD STILL believe `¬BIV`** (**Insensitive ⇒ Ignores `¬BIV`**)—breaking **Epistemic Closure**!',
           'Because Sensitivity states *"If p WERE true, S wouldn’t believe p."*',
         ],
+        optionsHi: [
+          'क्योंकि Nozick मानते हैं कि बैठे हुए शरीर आँखों को कभी दिखते ही नहीं।',
+          'क्योंकि दर्शन पढ़ने से इंसान की तार्किक क्षमता अपने आप खत्म हो जाती है।',
+          'क्योंकि पास की उन दुनियाओं में जहाँ `H` गलत है (`जैसे बाहर टहलना`), आप **`H` को नहीं मानेंगे** (**Sensitive ⇒ `H` का ज्ञान**), जबकि सबसे पास की उस दुनिया में जहाँ `¬BIV` गलत है (`आप सचमुच BIV हैं`), नकली सिग्नल की वजह से **आप फिर भी `¬BIV` मानते रहेंगे** (**Insensitive ⇒ `¬BIV` का अज्ञान**)—जिससे **Epistemic Closure** टूटती है।',
+          'क्योंकि Sensitivity कहती है *"अगर p सच होता, तो S इसे नहीं मानता"*।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Razor-sharp **Nozick (`2008`)** logic! Nearest `¬H` worlds sit calmly next door (`standing up in your room`), where you notice immediately (`Sensitivity ✅`); nearest `BIV` worlds jump to vat-neuroscience simulations feeding identical illusion signals, where you remain deceived (`Sensitivity ❌`)! Accepting *both* requires boldly rejecting **Epistemic Closure**!',
         teachingTakeaway:
           '**Nozick’s Subjunctive Split:** **Hands/Reading** tracks nearest falsity sensitively ✅; **`¬BIV`** tracks nearest falsity (`actually being BIV`) *insensitively* ❌ ⇒ **No Closure**!',
+        explanationHi:
+          'Nozick के मुताबिक `H` के गलत होने की सबसे नजदीकी स्थिति बस कमरे से बाहर जाना है, जहाँ आप तुरंत समझ जाएँगे (`Sensitive`)। लेकिन `¬BIV` के गलत होने (यानी सचमुच BIV होने) पर भी आपको सब कुछ वैसा ही लगेगा (`Insensitive`), इसलिए Closure टूटती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Physical Absurdity',
@@ -1110,17 +1221,26 @@ const suite: CourseStudySuite = {
         topic: 'Jonardon Ganeri (2017): Śrīharṣa’s Pre-Gettier Cases & "Assurance"',
         sourceAnchor: 'Jonardon Ganeri (2017), Oxford Handbook of Indian Philosophy',
         stem: 'How does 12th-century Indian philosopher **Śrīharṣa** (`analyzed by Jonardon Ganeri 2017`) anticipate **Edmund Gettier** against *Nyāya* definitions of knowledge (*pramā*), and what alternative orientation does he propose?',
+        stemHi: '12वीं सदी के भारतीय दार्शनिक **Śrīharṣa** (`Jonardon Ganeri 2017 द्वारा विश्लेषित`) ने *Nyāya* की ज्ञान परिभाषा (*pramā*) के खिलाफ **Edmund Gettier** से पहले ही कैसी मिसालें दीं, और वे क्या विकल्प सुझाते हैं?',
         options: [
           'Śrīharṣa praises *Nyāya*’s verbal definition of *pramā* as 100% immune to all accidental luck.',
           'Śrīharṣa declares Indian philosophy contains zero discussions of inference (*anumāna*) or perception (*pratyakṣa*).',
           'Śrīharṣa asserts blind gamblers always achieve infallible Vedic omniscience automatically.',
           'Śrīharṣa crafts Gettier-type counterexamples (`inferring hidden real fire mistakenly via white **mountain fog mistaken for smoke**, & a gambler guessing **5 hidden shells** accurately`) proving invariant definitions (`lakṣaṇa`) of knowledge collapse—leaving human inquiry purely with fallible practical **Assurance**!',
         ],
+        optionsHi: [
+          'Śrīharṣa ने *Nyāya* की *pramā* परिभाषा की तारीफ की कि वह हर संयोग से 100% सुरक्षित है।',
+          'Śrīharṣa ने कहा कि भारतीय दर्शन में अनुमान (*anumāna*) या प्रत्यक्ष (*pratyakṣa*) की कोई चर्चा नहीं है।',
+          'Śrīharṣa ने दावा किया कि अंधे जुआरियों को अपने आप वेद का अचूक ज्ञान मिल जाता है।',
+          'Śrīharṣa ने Gettier जैसी मिसालें दीं (`पहाड़ पर सफेद **कोहरे को धुआँ समझकर** नीचे छिपी असली आग का अनुमान लगाना, और एक जुआरी का **छिपी 5 कौड़ियों** का सही तुक्का`)—यह साबित करते हुए कि ज्ञान की अचूक परिभाषा (`lakṣaṇa`) टूट जाती है और कामकाज केवल सुधार-योग्य व्यावहारिक **Assurance** पर चलता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Text-book comparative epistemology (`Ganeri 2017`)! Centring **Śrīharṣa’s *Khaṇḍanakhaṇḍakhādya*** (`800 years before Analysis 1963!`), Ganeri shows both **Fog-for-Smoke accidental fire** and **Gambler’s 5-Shells guess** dismantle every attempted *Nyāya* boundary (`lakṣaṇa`), replacing rigid definitional infallibility with pragmatic working **Assurance (*vyavahāra* confidence pending defeat)**!',
         teachingTakeaway:
           '**Śrīharṣa (`Ganeri 2017`):** **Fog-mistaken-for-Smoke + Gambler’s 5 Shells** anticipated Gettier cleanly ⇒ abandon rigid `lakṣaṇa` for revisable **Assurance**!',
+        explanationHi:
+          '**Ganeri (2017)** दिखाते हैं कि Śrīharṣa ने अपने ग्रंथ *Khaṇḍanakhaṇḍakhādya* में `Analysis 1963` से 800 साल पहले ही कोहरे-आग और जुआरी की 5 कौड़ियों वाले Gettier मामले रखकर *Nyāya* के कठोर `lakṣaṇa` को तोड़ा और व्यावहारिक भरोसे (**Assurance**) की बात की।',
         distractorAnalysis: {
           0: {
             trapName: 'Nyāya Victory Flip',
@@ -1153,17 +1273,26 @@ const suite: CourseStudySuite = {
         topic: 'Why "No False Lemmas" Fails Environmental Luck (`Fake Barn County`)',
         sourceAnchor: 'Gettier aftermath (`Nozick 2008` / `Goldman`)',
         stem: 'Suppose Henry drives smoothly past **99 identical papier-mâché barn facades** in Fake Barn County (`without knowing about fakes!`), stops straight in front of **the ONE single real wooden barn**, sees it clearly, and thinks *"That’s a barn!"* Why does this case (`Goldman` / discussed alongside `Nozick`) defeat the **"No False Lemmas"** rescue of `JTB`?',
+        stemHi: 'मान लीजिए Henry Fake Barn County में **99 नकली गत्ते के बाड़ों** के आगे से अनजान गुजरकर **एकमात्र असली लकड़ी के बाड़े** के सामने रुकता है, उसे साफ देखता है और सोचता है *"यह एक बाड़ा (barn) है!"* यह केस (`Goldman`) `JTB` को बचाने वाले **"No False Lemmas"** समाधान को क्यों हराता है?',
         options: [
           'Because Henry forms *"That’s a barn"* **directly via clean perception containing ZERO false intermediate reasoning steps (`no false lemma!`)**, yet his true belief remains lucky enough to fail **Safety/Sensitivity** (`had he glanced slightly earlier, he’d have called cardboard real!`).',
           'Because Henry deliberately lied to his son about cardboard walls.',
           'Because papier-mâché facades literally transform into oak timber barns inside real forests.',
           'Because Henry holds zero visual eyes or belief about barns.',
         ],
+        optionsHi: [
+          'क्योंकि Henry ने *"यह बाड़ा है"* **सीधे साफ आँखों से देखकर माना और इसमें कोई गलत बीच का तर्क नहीं था (`zero false lemma`)**, फिर भी माहौल के संयोग से उसका विश्वास किस्मत पर टिका था जो **Safety/Sensitivity** में फेल हो जाता है।',
+          'क्योंकि Henry ने अपने बेटे से गत्ते की दीवारों के बारे में जानबूझकर झूठ बोला।',
+          'क्योंकि जंगलों में नकली गत्ते अपने आप असली लकड़ी के बाड़े बन जाते हैं।',
+          'क्योंकि Henry की आँखें ही नहीं थीं और न उसे बाड़े पर कोई विश्वास था।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Crucial post-Gettier evolution (`explaining why we need Nozick Sensitivity / Goldman Safety rather than simple "No False Lemmas"`!): In **Smith’s 10 Coins**, Smith relied on a **false premise (`Jones gets job`)**; in **Fake Barn County**, Henry performs **ZERO false inference steps**—his luck is **environmental** (`one inch left = cardboard deception!`), caught cleanly by modal Sensitivity/Safety (`"would easily have believed falsely!"`)!',
         teachingTakeaway:
           '**Fake Barn Knockout:** **Zero false premises (`passes No-False-Lemmas`!)**, yet **Environmental Luck** defeats Knowledge (`needs Sensitivity/Safety`)!',
+        explanationHi:
+          'Gettier के `10 Coins` केस में Smith एक गलत premise पर टिका था (`No False Lemmas` उसे रोक सकता था), लेकिन **Fake Barn** केस में Henry सीधे असली बाड़े को देखकर मानता है और बीच में कोई गलत बात नहीं होती—फिर भी नकली बाड़ों से घिरे होने की किस्मत ज्ञान नहीं बनने देती।',
         distractorAnalysis: {
           1: {
             trapName: 'Dishonesty Invention',
@@ -1196,17 +1325,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 2 Critical Check: Nozick’s Method M, Kripke’s Red Barn & Śrīharṣa',
         sourceAnchor: 'Robert Nozick (2008); Jonardon Ganeri (2017)',
         stem: 'Inspect three nuanced details from **Unit 2 (*The Definition of Knowledge*)**:\n(I) **Nozick’s Grandmother Case** forces indexing **Sensitivity** specifically to the **belief-forming Method *M*** (`using eyes directly vs. trusting family gossip`), preventing absurd denial of normal sight.\n(II) **Saul Kripke** noted a tricky anomaly inside Nozick’s framework: if Fake Barn County holds exclusively **green cardboard facades** while real barns are **red**, seeing a real **red barn** lets you know `"That is a red barn"` (`no fake red barns exist!`) yet supposedly **FAIL to know `"That is a barn"` (`Abominable Red-Barn puzzle`)**!\n(III) **Nozick’s Tracking Theory** cleanly preserves **Epistemic Closure** without any concessions to skeptics.\nWhich claims hold accurately?',
+        stemHi: '**Unit 2 (*The Definition of Knowledge*)** से जुड़ी इन तीन बारीकियों को परखिए:\n(I) **Nozick का Grandmother Case** बताता है कि **Sensitivity** को विश्वास बनाने वाले खास तरीके **Method *M*** (`खुद आँखों से देखना` बनाम `परिवार की बात मानना`) से जोड़ना क्यों जरूरी है।\n(II) **Saul Kripke** ने Nozick के मॉडल में एक अजीब गड़बड़ निकाली: अगर Fake Barn County में सिर्फ **हरे नकली बाड़े** हों और असली बाड़े **लाल** हों, तो एक **लाल बाड़े** को देखकर आप `"यह लाल बाड़ा है"` तो जान लेंगे पर `"यह बाड़ा है"` **नहीं जान पाएँगे** (`Red-Barn puzzle`)।\n(III) **Nozick की Tracking Theory** संदेहवादियों को कोई छूट दिए बिना **Epistemic Closure** को पूरी तरह बचाए रखती है।\nइनमें से कौन-से दावे सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Elite technical mastery of **Nozick (2008)**: **(I)** explains *why* Method *M* appears inside his formula (`Grandmother eyes vs. phone`), and **(II)** captures **Kripke’s ingenious Red-Barn counterexample** against bare Sensitivity! Statement (III) reverses Nozick completely: **Nozick famously *REJECTS* Epistemic Closure** specifically over `BIV` scenarios!',
         teachingTakeaway:
           '**Nozick Frontier Nuances:** Method `M` (`Grandmother`) + **Kripke Red-Barn anomaly** + explicit **Rejection of Closure** (`refuting III`).',
+        explanationHi:
+          '(I) और (II) बिल्कुल सटीक हैं: दादी का उदाहरण Method `M` की जरूरत दिखाता है और Kripke का लाल बाड़ा (`Red Barn`) Sensitivity की एक मशहूर समस्या उजागर करता है। लेकिन (III) गलत है क्योंकि Nozick खुलेआम **Epistemic Closure** को छोड़ देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Kripke Critique',
@@ -1241,17 +1379,26 @@ const suite: CourseStudySuite = {
         topic: 'Wilfrid Sellars (2008): The Myth of the Given & Space of Reasons',
         sourceAnchor: 'Wilfrid Sellars (2008), Epistemology: An Anthology, pp. 94–98',
         stem: 'What foundational epistemological error does **Wilfrid Sellars (2008)** unmask under the label **"The Myth of the Given"**?',
+        stemHi: '**Wilfrid Sellars (2008)** **"The Myth of the Given"** के नाम से ज्ञानशास्त्र की किस बुनियादी गलती का पर्दाफाश करते हैं?',
         options: [
           'Assuming empirical scientists should collect real experimental telescope measurements.',
           'Rejecting formal logical reasoning in favor of silent sensory intuition.',
           'Conflating **non-conceptual causal sensory hits (`neurons/raw sensations`)** with **epistemic justification**, forgetting that placing any state as knowledge locates it inside the conceptual **Logical Space of Reasons**.',
           'Denying physical objects ever interact causally with human retinas or eardrums.',
         ],
+        optionsHi: [
+          'यह मान लेना कि वैज्ञानिकों को दूरबीन से असली प्रयोग और नाप-जोख करनी चाहिए।',
+          'खामोश इंद्रिय-अनुभव के पक्ष में तार्किक सोच को खारिज कर देना।',
+          '**बिना किसी concept वाली इंद्रियों की भौतिक चोट (`neurons/कच्चा एहसास`)** को **epistemic justification** के बराबर मान लेना—यह भूलते हुए कि किसी भी चीज़ को ज्ञान का आधार बनने के लिए conceptual **Logical Space of Reasons** के अंदर आना पड़ता है।',
+          'यह इनकार करना कि बाहरी चीज़ें कभी हमारी आँखों या कानों पर असर डालती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Verbatim **Sellars (2008, pp. 94–98)**: classical empiricism wants **pre-conceptual raw sensory impressions** (`outside conceptual norms!`) to act simultaneously like **justificatory premises** (`inside the Logical Space of Reasons`). Sellars proves raw causal stimulation cannot justify propositions without learned conceptual mastery (`making pure non-conceptual foundations mythical`)!',
         teachingTakeaway:
           '**Myth of the Given (`Sellars`):** **Causal Physics ≠ Epistemic Reasons**; pure unconceptualized sensations can’t justify inside the **Space of Reasons**!',
+        explanationHi:
+          '**Sellars (2008, pp. 94–98)** साफ करते हैं कि पुराने empiricists एक असंभव बात चाहते थे: एक तरफ कच्चा अनुभव बिना किसी सीखे हुए concept के हो, और दूसरी तरफ वह तार्किक कारण की तरह हमारे विश्वास को सही भी ठहराए। भौतिक कारण **Space of Reasons** की जगह नहीं ले सकते।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Science Caricature',
@@ -1284,17 +1431,26 @@ const suite: CourseStudySuite = {
         topic: 'Sellars (2008): Why Empirical Science Doesn’t Need Static Foundations',
         sourceAnchor: 'Wilfrid Sellars (2008), pp. 96–98',
         stem: 'At the famous climax of **"Does Empirical Knowledge Have a Foundation?" (`2008, pp. 97–98`)**, if there is NO infallible static "Given" base beneath observation reports, how does **Wilfrid Sellars** insist empirical science stays rational rather than arbitrary?',
+        stemHi: '**"Does Empirical Knowledge Have a Foundation?" (`2008, pp. 97–98`)** के मशहूर अंत में, अगर अवलोकन के नीचे कोई अचूक स्थिर "Given" नींव नहीं है, तो **Wilfrid Sellars** के अनुसार अनुभवजन्य विज्ञान मनमाना होने के बजाय तार्किक कैसे बना रहता है?',
         options: [
           'By relying strictly on pure unverified dogmatic faith decrees issued by ancient academies.',
           'By asserting every observation report is 100% logically infallible anyway regardless of theory.',
           'By abandoning all testing and treating comic novels identically to chemistry.',
           'Because **empirical knowledge is a *self-correcting enterprise*** capable of putting **ANY single belief in jeopardy (`scrutinizing and revising even basic observation reports when global conflict demands`)—though NOT all beliefs at once!**',
         ],
+        optionsHi: [
+          'प्राचीन अकादमियों के बिना जाँचे अंधे आदेशों पर निर्भर रहकर।',
+          'यह मानकर कि सिद्धांत चाहे कुछ भी कहें, हर अवलोकन रिपोर्ट 100% अचूक ही होती है।',
+          'सारी जाँच बंद करके कॉमिक किताबों और केमिस्ट्री को एक जैसा मानकर।',
+          'क्योंकि **अनुभवजन्य ज्ञान एक *self-correcting enterprise* (खुद को सुधारने वाला सिलसिला) है** जो जरूरत पड़ने पर **किसी भी एक दावे को सवालों के घेरे में रखकर बदल सकता है (`यहाँ तक कि बुनियादी अवलोकन को भी`)—बस सबको एक साथ नहीं!**',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Immortal **Sellars quote (`pp. 97–98`)**: replacing static pyramid foundations cleanly with dynamic Neurath-like revision—*"Science is rational **not** because it has a foundation, **but** because it is a **self-correcting enterprise which can put any claim in jeopardy, though not all at once**"* (`echoing holistic coherence + empirical constraint`!).',
         teachingTakeaway:
           '**Sellars’s Verdict:** Rationality = **Self-Correcting Enterprise** (`put any single claim in jeopardy, never all at once`), NOT frozen infallible floors!',
+        explanationHi:
+          '**Sellars (`pp. 97–98`)** का यह प्रसिद्ध वाक्य स्थिर नींव की जगह गतिशील सुधार को रखता है: विज्ञान इसलिए तार्किक नहीं कि उसके नीचे कोई पक्की जमीन है, बल्कि इसलिए कि वह एक *self-correcting enterprise* है जो किसी भी बात को जाँचकर सुधार सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dogmatism Trap',
@@ -1327,17 +1483,26 @@ const suite: CourseStudySuite = {
         topic: 'Laurence BonJour (2017): Agrippan Trilemma & Pure Coherentism Cracks',
         sourceAnchor: 'Laurence BonJour (2017), Blackwell Guide to Epistemology, pp. 117–142',
         stem: 'According to **Laurence BonJour (2017)**, what fatal vulnerability undermines **Pure Coherentism** (`holding solely internal relations among beliefs justify empirical knowledge without direct sensory input`)?',
+        stemHi: '**Laurence BonJour (2017)** के अनुसार, **Pure Coherentism** (`कि बिना सीधे इंद्रिय-इनपुट के सिर्फ विश्वासों का आपसी तालमेल ही अनुभवजन्य ज्ञान को सही ठहराता है`) में कौन-सी जानलेवा कमजोरी है?',
         options: [
           'The **Isolation & Alternative-System Objections**: an intricate fictional novel or completely coherent paranoid delusion disconnected from external reality would achieve full "justification" without touching the real physical world!',
           'That Pure Coherentists forbid beliefs from contradicting one another inside logic.',
           'That Pure Coherentism establishes absolute Cartesian indubitable foundations instantly.',
           'That no two beliefs can ever share any explanatory connection inside human minds.',
         ],
+        optionsHi: [
+          '**Isolation & Alternative-System Objections**: कोई बेहद पेचीदा मनगढ़ंत कहानी या पूरी तरह सुसंगत पागलपन का भ्रम भी जो असल बाहरी दुनिया से बिल्कुल कटा हो, बिना दुनिया को छुए पूरा "justified" मान लिया जाएगा।',
+          'कि Pure Coherentists तर्क में विश्वासों को आपस में टकराने से मना करते हैं।',
+          'कि Pure Coherentism तुरंत Cartesian अचूक नींव खड़ी कर देता है।',
+          'कि इंसानी मन में कोई भी दो विश्वास आपस में कभी जुड़ ही नहीं सकते।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Text-book **BonJour (`2017, pp. 128–138`)** critique that eventually pushed BonJour himself back toward moderate foundationalism: pure internal belief-harmony lacks empirical friction (`**Isolation Objection**`) and leaves equally self-consistent alternate storybooks (`**Alternative Fairytales Objection**`) indistinguishable from genuine science!',
         teachingTakeaway:
           '**Coherentism’s Fatal Crack (`BonJour 2017`):** Internal consistency without **external sensory anchoring** allows **Isolated Coherent Fairytales**!',
+        explanationHi:
+          '**BonJour (`2017, pp. 128–138`)** खुद दिखाते हैं कि केवल अंदरूनी तालमेल (`coherence`) से बाहरी दुनिया से जुड़ाव पक्का नहीं होता (**Isolation Objection**), और एक जैसी सुसंगत पर झूठी कहानियों (**Fairytales**) के बीच चुनने का कोई आधार नहीं बचता।',
         distractorAnalysis: {
           1: {
             trapName: 'Opposite Trait',
@@ -1370,17 +1535,26 @@ const suite: CourseStudySuite = {
         topic: 'BonJour’s Meta-Justification Dilemma Against Naive Foundationalism',
         sourceAnchor: 'Laurence BonJour (2017), pp. 119–128',
         stem: '**Assertion (A):** In **BonJour’s (2017)** dialectical audit, even **Moderate Foundationalism** (`claiming non-inferential "basic beliefs" hold defeasible justification`) faces a sharp dilemma regarding **why** basic beliefs are likely true.\n**Reason (R):** If a subject possesses *zero conscious reason* linking basic belief B to truth, trusting B looks **epistemically arbitrary** (`dogmatic leap`); yet if the subject *does* hold a justifying premise `"Sensory beliefs of kind K reliably track truth"`, then B’s justification immediately turns **inferential (`re-igniting the Regress`!)**.',
+        stemHi: '**Assertion (A):** **BonJour (2017)** के विश्लेषण में **Moderate Foundationalism** (`कि बिना तर्क के "basic beliefs" में बदलाव-योग्य आधार होता है`) के सामने भी एक तीखी दुविधा आती है कि ये basic beliefs सच के करीब *क्यों* हैं।\n**Reason (R):** अगर व्यक्ति के पास basic belief `B` को सच से जोड़ने का *कोई सचेत कारण न हो*, तो `B` पर भरोसा **मनमाना (arbitrary)** लगता है; और अगर वह `"इस तरह के इंद्रिय-विश्वास ज्यादातर सच होते हैं"` जैसा कोई कारण रखे, तो `B` का आधार तुरंत **inferential हो जाता है (`जिससे Regress फिर शुरू हो जाता है`)**।',
         options: [
           'Both (A) and (R) are true, yet (R) solves regress via Pure Coherentism effortlessly.',
           'Both (A) and (R) are true, and (R) states **BonJour’s classic Meta-Justification Dilemma** accurately (`motivating BonJour’s later turn to direct conscious acquaintance`).',
           '(A) is false because basic empirical beliefs never face any internalist challenge.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, पर (R) Pure Coherentism से regress को आसानी से हल कर देता है।',
+          '(A) और (R) दोनों सही हैं, और (R) **BonJour के क्लासिक Meta-Justification Dilemma** को सटीक बताता है (`जिसने BonJour को बाद में direct conscious acquaintance की ओर मोड़ा`)।',
+          '(A) गलत है क्योंकि बुनियादी अनुभवजन्य विश्वासों पर कभी कोई अंदरूनी सवाल नहीं उठता।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **BonJour (`2017 / 1978`)** razor trap! That **Meta-Justificatory Ascent Argument** (`arbitrary if lacking meta-truth insight; inferential if possessing meta-truth premise`) forced BonJour eventually to argue **direct conscious non-doxastic acquaintance** (`holding truth-conducive phenomenal content directly in consciousness without forming an extra propositional meta-premise!`).',
         teachingTakeaway:
           '**BonJour’s Foundationalism Fork:** `No truth-link awareness = Arbitrary`; `Meta-premise link = Inferential Regress` → Cure: **Direct Conscious Acquaintance** (`or Unit 4 Reliabilism!`).',
+        explanationHi:
+          'BonJour का यह **Meta-Justificatory Ascent Argument** बुनियादी विश्वासों को दो पाटों में फँसाता है: बिना कारण मानो तो अंधा भरोसा, और कारण बताओ तो वह फिर से किसी और बात पर निर्भर होकर **regress** खड़ा कर देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Coherentism Blindness',
@@ -1413,17 +1587,26 @@ const suite: CourseStudySuite = {
         topic: 'Sellars vs. BonJour on Conscious Acquaintance & Crossword Foundherentism',
         sourceAnchor: 'Sellars (2008); BonJour (2017), pp. 117–142',
         stem: 'How does **Laurence BonJour’s later (`2017`) defense of Moderate Foundationalism via *Direct Conscious Acquaintance*** try answering **Wilfrid Sellars’s (2008) Myth of the Given** without reverting to naive Cartesian sense-data?',
+        stemHi: '**Laurence BonJour (2017)** का बाद वाला *Direct Conscious Acquaintance* आधारित **Moderate Foundationalism** **Wilfrid Sellars (2008) के Myth of the Given** का जवाब बिना पुराने Cartesian sense-data में लौटे कैसे देने की कोशिश करता है?',
         options: [
           'By asserting non-conscious unconscious stomach enzymes logically infer physics theorems.',
           'By throwing out sensory experience totally and embracing pure Coherentism.',
           'By distinguishing **brute blind physical causation** (`which can’t justify`) from **direct first-person conscious awareness (`acquaintance` with built-in phenomenal character — e.g., actually feeling sharp pain or redness)**, proposing non-doxastic experiential awareness grounds fallible empirical beliefs directly (`debated fiercely by Sellarsians!`).',
           'By affirming every perceptual hallucination holds 100% infallible mathematical certainty.',
         ],
+        optionsHi: [
+          'यह दावा करके कि पेट के अचेत एंजाइम तार्किक ढंग से भौतिकी के नियम निकालते हैं।',
+          'इंद्रिय-अनुभव को पूरी तरह फेंककर शुद्ध Coherentism अपनाकर।',
+          '**अंधे भौतिक कारण** (`जो सही नहीं ठहरा सकते`) और **सीधे सचेत अनुभव (`acquaintance`, जिसमें खुद का एहसास शामिल है—जैसे तेज दर्द या लालिमा महसूस करना)** के बीच फर्क करके, ताकि बिना पूरे शब्द-वाक्य बनाए ही सचेत अनुभव शुरुआती विश्वासों को आधार दे सके (`जिस पर Sellarsians से तीखी बहस जारी है`)।',
+          'यह मानकर कि हर इंद्रिय-भ्रम में 100% गणित जैसी अचूकता होती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Subtle **BonJour (`2017`) ↔ Sellars (`2008`)** frontier! BonJour argues Sellars’s dichotomy (`"either blind meaningless physics OR full propositional conceptual belief"`) skips **conscious phenomenal acquaintance** (`feeling pain or seeing red expanse directly`—neither blind clockwork nor full articulated sentence!), offering fallible yet non-arbitrary empirical footing (`while Neo-Sellarsians counter even acquaintance demands conceptual uptake inside the Space of Reasons`!).',
         teachingTakeaway:
           '**Frontier Dispute:** Does **Direct Conscious Acquaintance (`BonJour 2017`)** sit cleanly *between* brute physics and articulated beliefs—or collapse right back into **Sellars’s Myth of the Given**?',
+        explanationHi:
+          '**BonJour (2017)** कहते हैं कि Sellars ने केवल दो ही रास्ते माने—या तो अंधा भौतिक शरीर या फिर पूरे वाक्यों वाले विचार—और बीच के **direct conscious acquaintance** को छोड़ दिया। दर्द या लाल रंग को सीधे महसूस करना अपने आप में सचेत और सच दिखाने वाला अनुभव है, हालांकि Sellarsians अभी भी इस पर बहस करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Physics Confusion',
@@ -1458,17 +1641,26 @@ const suite: CourseStudySuite = {
         topic: 'W. V. O. Quine (2008): Epistemology Naturalized',
         sourceAnchor: 'W. V. O. Quine (2008), Epistemology: An Anthology, pp. 528–537',
         stem: 'What radical transformation of the entire discipline does **W. V. O. Quine (2008)** propose in *"Epistemology Naturalized"* after documenting the collapse of **Carnapian sense-datum reductions**?',
+        stemHi: '**Carnap के sense-datum रूपांतरण** के फेल होने के बाद **W. V. O. Quine (2008)** *"Epistemology Naturalized"* में पूरे विषय में कौन-सा क्रांतिकारी बदलाव करने का प्रस्ताव रखते हैं?',
         options: [
           'Returning to Platonic timeless Forms completely detached from physical sense organs.',
           'Banning cognitive psychology and experimental science out of all universities forever.',
           'Defending Descartes’s infallible Evil-Demon proof strictly via armchair logic.',
           'Abandoning traditional armchair foundationalist **"First Philosophy"** cleanly so epistemology falls into place simply as a **descriptive empirical chapter of psychology and natural science** (`tracing scientifically how retinal stimulation yields rich world-theory`).',
         ],
+        optionsHi: [
+          'इंद्रियों से पूरी तरह कटे Plato के शाश्वत Forms की ओर लौट जाना।',
+          'सभी विश्वविद्यालयों से मनोविज्ञान और प्रयोग आधारित विज्ञान को हमेशा के लिए बंद करा देना।',
+          'सिर्फ armchair तर्क से Descartes के Evil Demon वाले सबूत का बचाव करना।',
+          'पारंपरिक **"First Philosophy"** को साफ तौर पर छोड़कर epistemology को **मनोविज्ञान और प्राकृतिक विज्ञान के एक वर्णनात्मक हिस्से** के रूप में रख देना (`ताकि वैज्ञानिक ढंग से देखा जा सके कि इंद्रियों के छोटे इनपुट से दुनिया का पूरा सिद्धांत कैसे बनता है`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Text-book **Quine (`pp. 528–537`)**: *"Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science."* Having shown both **Doctrinal** (`Humean certainty`) and **Conceptual** (`Carnapian Aufbaul translation + holism`) reductions fail, Quine embraces studying human cognition **from inside empirical science itself**!',
         teachingTakeaway:
           '**Quine’s Revolution (`2008`):** First-Philosophy reductions (`Hume/Carnap`) failed ⇒ Study **"meager sensory input → torrential output"** empirically inside **Natural Science**!',
+        explanationHi:
+          '**Quine (`pp. 528–537`)** का मशहूर ऐलान है कि जब Hume का पक्का निगमन और Carnap का अनुवाद दोनों फेल हो गए, तो epistemology को आकाश में नींव ढूँढने के बजाय मनोविज्ञान और प्राकृतिक विज्ञान के भीतर एक अध्याय बन जाना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Platonist Inversion',
@@ -1501,17 +1693,26 @@ const suite: CourseStudySuite = {
         topic: 'Jaegwon Kim’s Normativity Objection Against Quine (`Quine 2008`)',
         sourceAnchor: 'Quine (2008) debate / Jaegwon Kim ("What is Naturalized Epistemology?")',
         stem: 'Why does **Jaegwon Kim** object famously that **Quine’s Replacement Naturalism** *"changes the subject"* rather than actually answering traditional epistemological questions?',
+        stemHi: '**Jaegwon Kim** यह मशहूर आरोप क्यों लगाते हैं कि **Quine का Replacement Naturalism** असली सवालों का जवाब देने के बजाय *"विषय ही बदल देता है"* (`changes the subject`)?',
         options: [
           'Because traditional epistemology is irreducibly **normative (`evaluating justification, good vs. bad reasons, what we OUGHT to believe`)**, whereas purely descriptive causal psychology merely catalogs *how* brains factually operate (`including cognitive illusions and superstition!`).',
           'Because Quine refused to read scientific physiology textbooks.',
           'Because human brains lack neurons or sensory retinal nerve receptors.',
           'Because psychology prohibits running controlled scientific experiments.',
         ],
+        optionsHi: [
+          'क्योंकि पारंपरिक epistemology बुनियादी रूप से **normative (`क्या सही या गलत कारण हैं, हमें क्या मानना चाहिए`)** है, जबकि सिर्फ वर्णन करने वाला मनोविज्ञान केवल यह गिनता है कि दिमाग *असल में कैसे चलता है* (`जिसमें अंधविश्वास और भ्रम भी शामिल हैं`)।',
+          'क्योंकि Quine ने शारीरिक विज्ञान की किताबें पढ़ने से मना कर दिया था।',
+          'क्योंकि इंसानी दिमाग में न्यूरॉन या आँखों की नसें होती ही नहीं हैं।',
+          'क्योंकि मनोविज्ञान में नियंत्रित वैज्ञानिक प्रयोग करने की मनाही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact **Kim Normativity Objection**: *"Take **justification/normativity** away from epistemology, and there is no epistemology left!"* Psychology describes equally neutrally *how* paranoid delusions AND Newton’s physics form causally—only **normative criteria** (`answered naturalistically later by Alvin Goldman’s Process Reliabilism!`) explain why Newton counts as **justified** while delusions fail!',
         teachingTakeaway:
           '**Kim vs. Quine:** **Justification is Normative (`OUGHT`)**; descriptive causal psychology (`IS`) abandons normative appraisal—requiring **Goldman’s Reliabilist rescue**!',
+        explanationHi:
+          'Kim का प्रसिद्ध निचोड़ है कि अगर epistemology से **justification और normativity (`OUGHT`)** निकाल दें, तो वह बचती ही नहीं। मनोविज्ञान केवल विवरण (`IS`) देता है—वह पागलपन और विज्ञान बनने की प्रक्रिया दोनों का समान रूप से वर्णन करता है, पर सही-गलत का फर्क नहीं करता।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Bio Error',
@@ -1544,17 +1745,26 @@ const suite: CourseStudySuite = {
         topic: 'Alvin Goldman (2008): Process Reliabilism & Norman the Clairvoyant',
         sourceAnchor: 'Alvin Goldman (2008), pp. 333–347; BonJour Norman Critique',
         stem: 'How does **Alvin Goldman (2008)** preserve normative **Epistemic Justification** inside Naturalism, and what specific flaw does **BonJour’s "Norman the Clairvoyant"** expose inside bare unrestricted **Process Reliabilism**?',
+        stemHi: '**Alvin Goldman (2008)** Naturalism के भीतर **Epistemic Justification** को कैसे बचाते हैं, और **BonJour का "Norman the Clairvoyant"** बेरोक-टोक **Process Reliabilism** में कौन-सी कमी उजागर करता है?',
         options: [
           'Goldman demands total Cartesian internal access to every syllable of logic; Norman proves children never learn perception.',
           'Goldman grounds **Justification** externally in **truth-conducive cognitive Process Reliability (`high truth-output ratio`)**; **Norman (`100% reliable psychic power operating with ZERO supporting evidence and against scientific sanity`)** seems **unjustified** despite high reliability (`showing bare reliability needs No-Defeater safeguards`)!',
           'Goldman declares unreliable random coin-flipping processes 100% justified whenever luck matches truth.',
           'Norman proves Evil Demons always guarantee human beliefs reach 100% objective truth.',
         ],
+        optionsHi: [
+          'Goldman तर्क के हर अक्षर तक पूरी Cartesian अंदरूनी पहुँच माँगते हैं; Norman साबित करता है कि बच्चे कभी देखना नहीं सीखते।',
+          'Goldman **Justification** को बाहर से **सच पैदा करने वाली दिमागी प्रक्रिया के भरोसे (`Process Reliability`)** पर टिकाते हैं; जबकि **Norman (`बिना किसी सबूत के और विज्ञान के खिलाफ काम करने वाली 100% सटीक मानसिक शक्ति`)** ज्यादा सटीक होकर भी **unjustified** लगता है (`जो दिखाता है कि सिर्फ सटीकता के साथ No-Defeater शर्त भी जरूरी है`)।',
+          'Goldman कहते हैं कि सिक्का उछालकर तुक्का लगने पर भी वह 100% justified है।',
+          'Norman साबित करता है कि Evil Demon हमेशा इंसानी विश्वासों को 100% सच बनाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Text-book mastery of **Goldman (2008)** & **Norman**! Goldman solves Kim’s normativity puzzle (`evaluating cognitive mechanisms via truth-conducive reliability ratios`), letting young kids know cleanly without philosophical essays. **BonJour’s Norman** reveals why external reliability **by itself (`without Negative Coherence / No-Defeater checks`)** permits epistemically reckless dogmatism!',
         teachingTakeaway:
           '**Goldman + Norman:** `Justification = Reliable Cognitive Process` (`Externalist Naturalism`) → **Norman** exposes why reckless un-evidenced flashes need a **No-Defeater check**!',
+        explanationHi:
+          '**Goldman (2008)** Process Reliabilism से Kim की normativity समस्या हल करते हैं (`अच्छी प्रक्रिया वह है जो सच दे`)। लेकिन **Norman** का केस दिखाता है कि अगर किसी के पास बिना किसी सबूत या समझ के कोई 100% सही अतींद्रिय शक्ति काम करे, तो हम उसे justified नहीं मानते—यानी **No-Defeater** जैसी शर्त चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Internalist Swap',
@@ -1587,17 +1797,26 @@ const suite: CourseStudySuite = {
         topic: 'Wesley Buckwalter (2024): Auditing Epistemic Thought Experiments & X-Phi',
         sourceAnchor: 'Wesley Buckwalter (2024), Guide to Thought Experiments in Epistemology',
         stem: 'What balanced verdict does **Wesley Buckwalter (2024)** offer regarding **Experimental Philosophy (`X-Phi`) audits** of classic epistemic **Thought Experiments (`Gettier, Fake Barns, Stakes`)**?',
+        stemHi: 'क्लासिक **Thought Experiments (`Gettier, Fake Barns, Stakes`)** की **Experimental Philosophy (`X-Phi`)** जाँच पर **Wesley Buckwalter (2024)** कौन-सा संतुलित फैसला देते हैं?',
         options: [
           'That empirical surveys show zero humans anywhere across Earth recognize differences between lucky guesses and real knowledge.',
           'That epistemologists must burn every thought experiment book and ban asking hypothetical questions permanently.',
           'While early X-Phi sparked panic over demographic variation, rigorous replications confirm **robust cross-cultural rejection of core Gettier luck**, alongside **genuine contextual/framing sensitivities (`e.g. Fake Barns & Stakes`)** proving empirical cognitive scrutiny strengthens armchair theorizing!',
           'That only university logic professors know what common English words like "know" mean.',
         ],
+        optionsHi: [
+          'कि सर्वे दिखाते हैं कि धरती पर किसी भी इंसान को तुक्के और असली ज्ञान का फर्क नहीं पता।',
+          'कि दार्शनिकों को हर काल्पनिक उदाहरण वाली किताब जलाकर सवाल पूछना बंद कर देना चाहिए।',
+          'हालाँकि शुरुआती X-Phi से सांस्कृतिक बदलावों को लेकर घबराहट फैली थी, पक्के दोहराए गए प्रयोग दिखाते हैं कि **हर संस्कृति में लोग Gettier के संयोग को एकमत से खारिज करते हैं**, जबकि **Fake Barns और Stakes में संदर्भ व प्रस्तुति का असली असर दिखता है** (`जो साबित करता है कि अनुभवजन्य जाँच दार्शनिक सोच को मजबूत बनाती है`)।',
+          'कि सिर्फ विश्वविद्यालय के तर्कशास्त्र के प्रोफेसर ही जानते हैं कि `"know"` शब्द का मतलब क्या है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Accurate **2024 Buckwalter** synthesis: rejecting *both* hasty 2001 panic (`"Gettier varies totally wildly across cultures!"`) *and* blind armchair arrogance (`"testing folk intuitions is irrelevant"`), **Buckwalter (2024)** documents resilient cross-cultural **Gettier anti-luck intuitions** *alongside* real sensitivity across **Fake Barn environmental luck** and **pragmatic stakes framing**—marrying **Quinean empiricism** fruitfully to conceptual epistemology!',
         teachingTakeaway:
           '**Buckwalter (2024):** Cross-cultural replications validate **core Gettier anti-luck** universally while exposing framing complexity on **Fake Barns / Stakes** (`constructive X-Phi!`).',
+        explanationHi:
+          '**Buckwalter (2024)** दोनों अतियों को खारिज करते हैं: न तो Gettier के मामले संस्कृति के हिसाब से पूरी तरह बिखरते हैं (बल्कि वे हर जगह मजबूत हैं), और न ही आम लोगों की समझ बेकार है—बल्कि `Fake Barns` और `Stakes` जैसी बारीकियाँ दार्शनिक सिद्धांतों को बेहतर बनाती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Relativist Hyperbole',
@@ -1630,17 +1849,26 @@ const suite: CourseStudySuite = {
         topic: 'Full DSE 10 Cross-Synthesis (`Skepticism, Śrīharṣa, Sellars & Naturalism`)',
         sourceAnchor: 'Full DSE 10 (Huemer, Moore, Gettier, Nozick, Ganeri, Sellars, BonJour, Quine, Goldman, Buckwalter)',
         stem: 'Audit three integrative theses connecting **all four Units of DSE 10**:\n(I) **Quine’s (`2008`)** appeal to **Otto Neurath’s Boat** (`repairing epistemology from inside empirical science without Cartesian foundational bedrock`) directly echoes **Wilfrid Sellars’s (`2008`)** characterization of science as a **"self-correcting enterprise capable of putting any single claim in jeopardy—never all at once."**\n(II) Both **Robert Nozick (`2008` Method *M* tracking)** and **Alvin Goldman (`2008` Process Reliabilism)** adopt **Epistemic Externalism**, allowing subjects to possess knowledge/justification without consciously reciting meta-justifying theories.\n(III) **Śrīharṣa (`Ganeri 2017`)** champions infallible Cartesian foundationalist definitions (`lakṣaṇa`) proving absolute eternal certainty across human *vyavahāra*.\nWhich statements hold accurately?',
+        stemHi: '**DSE 10 की चारों Units** को जोड़ने वाले इन तीन बड़े दावों को जाँचिए:\n(I) **Quine (2008)** का **Otto Neurath’s Boat** वाला उदाहरण (`बिना Cartesian नींव के विज्ञान के अंदर से ही उसकी मरम्मत करना`) सीधे **Wilfrid Sellars (2008)** के विज्ञान को **"self-correcting enterprise"** बताने से जुड़ता है।\n(II) **Robert Nozick (`2008`, Method *M*)** और **Alvin Goldman (`2008`, Process Reliabilism)** दोनों **Epistemic Externalism** अपनाते हैं, जिससे इंसान बिना ऊँचे सिद्धांत रटे भी जान सकता है।\n(III) **Śrīharṣa (`Ganeri 2017`)** इंसानी कामकाज में अचूक Cartesian नींव वाली परिभाषाओं (`lakṣaṇa`) का समर्थन करते हैं।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) forge dazzling analytical synthesis connecting **Sellars ↔ Quine** (`holistic non-foundational self-correction`) and **Nozick ↔ Goldman** (`Externalist modal/process tracking overcoming internalist regresses`)! Statement (III) violently inverts **Śrīharṣa (`Ganeri 2017`)**, who **destroys** infallible *lakṣaṇa* definitions to leave fallible pragmatic **Assurance**!',
         teachingTakeaway:
           '**DSE 10 Master Compass:** `Sellars ↔ Quine` (`self-correcting Neurath Ship`) + `Nozick ↔ Goldman` (`Externalism`) + **Śrīharṣa (`Anti-Lakṣaṇa Assurance`)**!',
+        explanationHi:
+          '(I) (`Sellars ↔ Quine` का बिना नींव वाला सुधार) और (II) (`Nozick ↔ Goldman` का Externalism) पूरे कोर्स की बेहतरीन कड़ियाँ हैं। लेकिन (III) गलत है क्योंकि Śrīharṣa किसी भी अचूक `lakṣaṇa` परिभाषा को पूरी तरह तोड़ते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Externalist Twin',
@@ -1674,6 +1902,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Skepticism, Veil of Perception & The Moorean Shift',
         instruction: 'Match each Unit 1 problem or rebuttal accurately with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 1 की हर समस्या या जवाब को उसके सटीक दार्शनिक रूप से मिलाइए।',
         columnAHeader: 'Term / Argument',
         columnBHeader: 'Epistemic Characterization',
         pairs: [
@@ -1682,30 +1912,40 @@ const suite: CourseStudySuite = {
             left: 'Veil of Perception (Huemer 2001)',
             right: 'Indirect realism treating awareness as private mental images, blocking direct verification of outer chairs',
             rationale: 'Forces skepticism unless replaced by Direct Realism and Phenomenal Conservatism.',
+            rationaleHi:
+              '**Veil of Perception (Huemer 2001)** मानता है कि हम सीधे मन की निजी तस्वीरों को देखते हैं, जिससे बाहरी चीज़ों की सीधी जाँच रुक जाती है।',
           },
           {
             id: 'p2',
             left: 'Epistemic Closure Skeptical Trap',
             right: 'Moves via Modus Tollens from failing to rule out BIV scenarios to losing knowledge of ordinary hands',
             rationale: 'Generates the core Triad forcing Mooreans vs. Nozickians apart.',
+            rationaleHi:
+              '**Epistemic Closure Skeptical Trap** BIV की संभावना को नकार न पाने से *Modus Tollens* चलाकर सामान्य हाथों के ज्ञान को भी छीन लेता है।',
           },
           {
             id: 'p3',
             left: 'Moore’s Three Proof Conditions',
             right: 'Distinct conclusion, known certain premise Here is a hand, and valid deductive entailment',
             rationale: 'Clarifies why knowing a premise directly needs no prior infinite proof.',
+            rationaleHi:
+              '**Moore’s Three Proof Conditions** दिखाती हैं कि अलग निष्कर्ष, बिना पहले सबूत के जाना गया `Here is a hand`, और सही deduction एक पूरा सबूत बनाते हैं।',
           },
           {
             id: 'p4',
             left: 'The Moorean Shift (Certainty)',
             right: 'Inverts skeptical Modus Tollens by ranking common sense far more certain than abstract skeptical premises',
             rationale: 'Preserves external-world knowledge rationally even without refuting skeptics on their rules.',
+            rationaleHi:
+              '**The Moorean Shift** आम समझ के पक्केपन को दार्शनिक संदेहवाद से ऊपर रखकर *Modus Tollens* को संदेहवाद पर ही पलट देता है।',
           },
           {
             id: 'p5',
             left: 'Warrant Transmission Failure',
             right: 'Warns trusting hand perception already presupposes no-dreaming reliability against committed skeptics',
             rationale: 'Contemporary Wright/Stroud audit separating valid deduction from circular epistemic persuasiveness.',
+            rationaleHi:
+              '**Warrant Transmission Failure** चेतावनी देती है कि कट्टर संदेहवादी के सामने हाथ देखकर बाहरी दुनिया साबित करना पहले से इंद्रियों के भरोसे पर टिका है।',
           },
         ],
       },
@@ -1715,6 +1955,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Post-Gettier Epistemology, Nozick & Śrīharṣa (`Ganeri 2017`)',
         instruction: 'Match each definition test or counterexample cleanly with its exact theoretical lesson.',
+        instructionHi:
+          'ज्ञान की परिभाषा की हर कसौटी या उदाहरण को उसके सही सबक से मिलाइए।',
         columnAHeader: 'Case / Theory',
         columnBHeader: 'Philosophical Lesson',
         pairs: [
@@ -1723,30 +1965,40 @@ const suite: CourseStudySuite = {
             left: 'Gettier 10 Coins / Barcelona Cases',
             right: 'Combines fallible justified false premise with deductive closure and freak coincidence to defeat JTB',
             rationale: 'Proves Justified True Belief is strictly insufficient for genuine knowledge.',
+            rationaleHi:
+              '**Gettier 10 Coins / Barcelona** में जायज गलत आधार, सही तर्क और अनजान संयोग मिलकर दिखाते हैं कि `JTB` ज्ञान के लिए काफी नहीं।',
           },
           {
             id: 'p2',
             left: 'Fake Barn County vs. No False Lemmas',
             right: 'Direct sight of sole real barn amid cardboard facades holds zero false inference yet fails knowledge',
             rationale: 'Exposes environmental luck defeating simple anti-false-lemma fixes.',
+            rationaleHi:
+              '**Fake Barn County** दिखाता है कि बिना किसी गलत बीच के तर्क (`No False Lemmas`) के भी सिर्फ माहौल के संयोग से ज्ञान रुक जाता है।',
           },
           {
             id: 'p3',
             left: 'Nozick Sensitivity (`¬p -> ¬Bp`)',
             right: 'Requires tracking falsehood across nearest worlds via Method M, dropping Epistemic Closure on BIVs',
             rationale: 'Saves K(Hands) while conceding ¬K(¬BIV), risking the Abominable Conjunction.',
+            rationaleHi:
+              '**Nozick Sensitivity (`¬p → ¬Bp`)** Method `M` से `Hands` का ज्ञान बचाती है पर BIV पर फेल होकर Closure छोड़ने को मजबूर करती है।',
           },
           {
             id: 'p4',
             left: 'Śrīharṣa’s Fog-Mistaken-for-Smoke Case',
             right: '12th-century Indian pre-Gettier trap where mist inferred as smoke luckily hits hidden real fire',
             rationale: 'Refuted rigid Nyāya pramā definitions centuries prior to Gettier (Ganeri 2017).',
+            rationaleHi:
+              '**Śrīharṣa का कोहरे-धुएँ वाला केस** Gettier से सदियों पहले दिखाता है कि गलत संकेत से संयोग से असली आग पकड़ लेना ज्ञान नहीं बनता।',
           },
           {
             id: 'p5',
             left: 'Knowledge as Assurance (Śrīharṣa)',
             right: 'Abandons guaranteed invariant lakṣaṇa boundaries for revisable practical confidence in action',
             rationale: 'Reflects Advaita dialectical critique dismantling dogmatic realist certainty.',
+            rationaleHi:
+              '**Knowledge as Assurance (Śrīharṣa)** अचूक `lakṣaṇa` सीमाओं को छोड़कर सुधार-योग्य व्यावहारिक भरोसे से काम चलाने की बात करता है।',
           },
         ],
       },
@@ -1756,6 +2008,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Foundationalism, Myth of the Given & Coherentism',
         instruction: 'Match each Unit 3 argument cleanly to Wilfrid Sellars (2008) or Laurence BonJour (2017).',
+        instructionHi:
+          'Unit 3 के हर तर्क को Wilfrid Sellars (2008) या Laurence BonJour (2017) से सही मिलाइए।',
         columnAHeader: 'Concept / Dilemma',
         columnBHeader: 'Epistemological Significance',
         pairs: [
@@ -1764,30 +2018,40 @@ const suite: CourseStudySuite = {
             left: 'Myth of the Given (Sellars 2008)',
             right: 'Conflates raw non-conceptual sensory stimulation with normative reasons inside the Space of Reasons',
             rationale: 'Proves brute physical hits cannot justify propositions without learned conceptual capacity.',
+            rationaleHi:
+              '**Myth of the Given (`Sellars`)** कच्ची भौतिक चोटों को **Space of Reasons** के अंदर तार्किक आधार समझने की गलती उजागर करता है।',
           },
           {
             id: 'p2',
             left: 'Self-Correcting Enterprise',
             right: 'Holds empirical science stays rational by revising any claim piecemeal rather than via infallible floors',
             rationale: 'Reconciles empirical accountability smoothly with anti-foundationalist holism.',
+            rationaleHi:
+              '**Self-Correcting Enterprise** बताता है कि विज्ञान अचूक नींव के बजाय किसी भी दावे को बारी-बारी जाँचकर सुधारने से तार्किक रहता है।',
           },
           {
             id: 'p3',
             left: 'Agrippan Regress Trilemma',
             right: 'Forces inferential justification toward infinite chain, vicious circle, arbitrary stop, or non-inferential base',
             rationale: 'Central structural dilemma motivating Foundationalism vs. Coherentism.',
+            rationaleHi:
+              '**Agrippan Regress Trilemma** हर तर्क श्रृंखला को अनंत कड़ियों, गोल चक्कर या मनमानी रोक के सामने लाकर Foundationalism व Coherentism की लड़ाई चलाता है।',
           },
           {
             id: 'p4',
             left: 'Isolation & Fairytale Objections',
             right: 'Proves internal belief consistency without sensory world-input leaves coherent fiction equal to truth',
             rationale: 'Exposes Pure Coherentism’s fatal detachment from external empirical reality.',
+            rationaleHi:
+              '**Isolation & Fairytale Objections** साबित करते हैं कि बिना बाहरी अनुभव के Pure Coherentism मनगढ़ंत कहानियों को भी सच के बराबर मान लेता है।',
           },
           {
             id: 'p5',
             left: 'BonJour’s 2017 Acquaintance Turn',
             right: 'Abandons earlier coherentism for moderate direct conscious sensory acquaintance grounding fallible beliefs',
             rationale: 'Bridges experience and belief without demanding Cartesian infallibility.',
+            rationaleHi:
+              '**BonJour का 2017 Acquaintance Turn** पुरानी Coherentism छोड़कर सीधे सचेत इंद्रिय-अनुभव से बिना अचूकता के बुनियादी विश्वासों को आधार देता है।',
           },
         ],
       },
@@ -1797,6 +2061,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Naturalism (`Quine`), Reliabilism (`Goldman`) & X-Phi (`Buckwalter 2024`)',
         instruction: 'Match each Unit 4 naturalist theory or critique cleanly with its precise issue.',
+        instructionHi:
+          'Unit 4 के हर naturalist सिद्धांत या आलोचना को उसके सही मुद्दे से मिलाइए।',
         columnAHeader: 'Thinker / Objection',
         columnBHeader: 'Analytical Issue',
         pairs: [
@@ -1805,30 +2071,40 @@ const suite: CourseStudySuite = {
             left: 'Quine’s Collapse Diagnosis (`2008`)',
             right: 'Concludes Humean truth-deduction and Carnapian sense-translation both fail, folding into psychology',
             rationale: 'Turns epistemology from First Philosophy into empirical cognitive inquiry inside Neurath’s Boat.',
+            rationaleHi:
+              '**Quine’s Collapse Diagnosis (`2008`)** Hume और Carnap दोनों के फेल होने पर epistemology को Neurath’s Boat की तरह मनोविज्ञान में ले जाता है।',
           },
           {
             id: 'p2',
             left: 'Jaegwon Kim’s Normativity Objection',
             right: 'Charges descriptive replacement psychology loses evaluative justification and thus changes the subject',
             rationale: 'Clarifies why causal brain descriptions alone fail to sort good from bad evidence.',
+            rationaleHi:
+              '**Jaegwon Kim’s Normativity Objection** आरोप लगाता है कि सिर्फ दिमाग के काम का वर्णन करने से सही-गलत मूल्यांकन छूट जाता है।',
           },
           {
             id: 'p3',
             left: 'Goldman Process Reliabilism',
             right: 'Preserves normative naturalism by measuring truth-conducive reliability of cognitive belief mechanisms',
             rationale: 'Awards infants and perception non-reflective external justification.',
+            rationaleHi:
+              '**Goldman Process Reliabilism** सच पैदा करने वाली दिमागी प्रक्रिया के भरोसे से Naturalism के अंदर normativity को वापस लाती है।',
           },
           {
             id: 'p4',
             left: 'Norman Clairvoyant vs. New Evil Demon',
             right: 'Tests sufficiency via reckless 100% ESP versus necessity via faultless 0%-reliable Demon victims',
             rationale: 'Demonstrates bare truth-ratio needs No-Defeater and Normal-World refinements.',
+            rationaleHi:
+              '**Norman vs. New Evil Demon** दिखाते हैं कि सिर्फ सत्य-दर काफी नहीं (`Norman`) और न ही हमेशा जरूरी (`Demon`), इसलिए **No-Defeater** आदि जोड़ने पड़ते हैं।',
           },
           {
             id: 'p5',
             left: 'Wesley Buckwalter (2024) X-Phi Audit',
             right: 'Documents cross-cultural core Gettier robustness alongside pragmatic stakes sensitivity in thought experiments',
             rationale: 'Applies naturalistic empirical rigor straight back onto armchair philosophical methodology.',
+            rationaleHi:
+              '**Wesley Buckwalter (2024) X-Phi Audit** प्रयोगों से दिखाता है कि Gettier हर संस्कृति में मजबूत है, पर Fake Barns और Stakes में संदर्भ का असर पड़ता है।',
           },
         ],
       },
@@ -1843,6 +2119,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the **Cartesian–Closure Skeptical Argument** (`Michael Huemer 2001`) and analyze how **G. E. Moore (2008)** deploys **"Proof of an External World"** and **The Moorean Shift** in reply (`noting the Transmission Failure concern`).',
+        questionHi:
+          '**Cartesian–Closure Skeptical Argument** (`Michael Huemer 2001`) समझाइए और विश्लेषण कीजिए कि **G. E. Moore (2008)** इसके जवाब में **"Proof of an External World"** और **The Moorean Shift** कैसे इस्तेमाल करते हैं (`Transmission Failure` की चिंता का जिक्र करते हुए)।',
         keyTermsToInclude: [
           'BIV / Dream Indistinguishability',
           'Epistemic Closure Principle',
@@ -1857,6 +2135,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter II of *Skepticism and the Veil of Perception* (`2001`), **Michael Huemer** traces skepticism’s magnetic pull to combining **indistinguishable Brain-in-a-Vat (`BIV`) illusions**, the **Epistemic Closure Principle** (`[K(P) ∧ K(P → Q)] → K(Q)`), and **Indirect Realism’s "Veil of Perception"** (`confining minds behind private inner sense-ideas`): if I don’t know I’m not a handless BIV (`¬K(¬BIV)`), Closure strips away ordinary knowledge of my hands (`¬K(Hands)`).\n\nIn *"Proof of an External World"* (`pp. 26–28`) and *"Certainty"* (`pp. 31–34`), **G. E. Moore (2008)** meets this head-on by raising both hands: *"Here is one hand... therefore external things exist."* Satisfying all three proof conditions (`distinct conclusion, known premise, deductive entailment`), Moore stresses we can **know** immediate perceptual premises cleanly *without* requiring infinite prior proof! Most boldly, **The Moorean Shift** turns skeptical logic upside-down: since `"I know I have hands"` holds radically **higher epistemic certainty** than dubious philosophical dream arguments, we reject the skeptic’s premise via reverse *Modus Tollens* (`concluding K(¬BIV)`). Although critics (**Crispin Wright**) argue perceptual warrant fails **Transmission** across `Hands → ¬BIV` to unconvinced skeptics (`presupposing external reliability upfront`), Moore—reinforced by Huemer’s Direct Realism—vindicates everyday rational confidence.',
+        simpleAnswerHi:
+          'Huemer (2001) दिखाते हैं कि संदेहवाद **BIV** के एक जैसे लगने वाले अनुभव, **Epistemic Closure** और Indirect Realism के **Veil of Perception** को जोड़कर हमें यह मानने पर मजबूर करता है कि हमें हाथों का भी ज्ञान नहीं (`¬K(¬BIV) ⊢ ¬K(Hands)`)। जवाब में **G. E. Moore** पहले अपने हाथ दिखाकर कहते हैं कि किसी बात को सीधे जानने के लिए पहले उसका तर्क देना जरूरी नहीं, और इस तरह उनका हाथ वाला तर्क Proof की तीनों शर्तें पूरी करता है। दूसरे, `Certainty` में **Moorean Shift** लगाकर वे तर्क को पलट देते हैं—क्योंकि आम समझ (`"यहाँ हाथ है"`) किसी भी दार्शनिक शक से कहीं ज़्यादा पक्की है। अंत में **Crispin Wright** की **Transmission Failure** आलोचना का ध्यान रखना जरूरी है कि इंद्रियों पर पहले से शक करने वाले के सामने यह तर्क नया स्वतंत्र भरोसा नहीं दे पाता।',
         examinerNote:
           'Credit clean contrast uniting **Closure Skepticism**, **Unproven Known Premise (`not infinite regress`)**, **Relative-Certainty Shift**, and **Transmission Failure**.',
         sourceAnchor: 'Michael Huemer (2001), Ch. II; G. E. Moore (2008), pp. 26–34',
@@ -1869,6 +2149,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate the **Cartesian–Closure Skeptical Challenge** as formulated by **Michael Huemer (2001)** alongside **G. E. Moore’s (2008)** *"Proof of an External World"* and *"Certainty"*, assessing whether the **Moorean Shift** and **Direct Realism** defeat skeptical arguments without circular **Transmission Failure**.',
+        questionHi:
+          '**Michael Huemer (2001)** के **Cartesian–Closure Skeptical Challenge** और **G. E. Moore (2008)** के *"Proof of an External World"* व *"Certainty"* का गहराई से मूल्यांकन कीजिए—जाँचते हुए कि क्या **Moorean Shift** और **Direct Realism** बिना circular **Transmission Failure** में फँसे संदेहवाद को हराते हैं।',
         keyTermsToInclude: [
           'Cartesian Brain-in-a-Vat (BIV) Indistinguishability',
           'Epistemic Closure Principle [K(P) ∧ K(P→Q)] → K(Q)',
@@ -1885,6 +2167,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Architecture of Modern Skepticism:** Radical external-world skepticism acquires explosive force not from wild paranoia, but from a razor-sharp deductive paradox reconstructed systematically by **Michael Huemer (`2001, Ch. II`)**:\n- **Premise 1 (`Skeptical Ignorance`):** I do not know that I am not a bodiless **Brain in a Vat (`¬K(¬BIV)`)**, because any vat-electrode signal duplicates ordinary sensory appearances (`Indistinguishability`).\n- **Premise 2 (`Epistemic Closure`):** If I know I have two hands (`K(Hands)`), and I know having hands entails I am not a handless brain in a vat (`K(Hands → ¬BIV)`), then I must know I am not a BIV (`K(¬BIV)`).\n- **Conclusion:** Since I lack knowledge of `¬BIV`, **I do not know I have two hands (`¬K(Hands)`)**!\n\n**2. Huemer’s Diagnosis: Breaking the "Veil of Perception":** In *Skepticism and the Veil of Perception*, **Michael Huemer** exposes the hidden engine rendering Premise 1 overwhelmingly intuitive: classical **Indirect / Representative Realism (`Locke, Descartes`)** interposes private mental *"sense-data / appearances"* between our minds and external tables like an opaque **Veil of Perception**. Once minds remain confined solely to inner impressions, bridging safely from *inside the curtain* out to real material trees becomes virtually impossible! Huemer counters via **Direct Realism** and **Phenomenal Conservatism**: perceptual awareness puts us in direct cognitive contact with physical objects (`appearing as it does provides prima facie defeasible justification unless positive grounds defeat it`), erasing the skeptic’s gratuitous *"prove your senses aren’t hallucinating first!"* burden.\n\n**3. G. E. Moore’s Double Defense (`Proof` and `Certainty`, 2008):** Stepping onto the stage decades earlier in *"Proof of an External World"* (`pp. 26–28`) and *"Certainty"* (`pp. 31–34`), **G. E. Moore** executes two audacious moves:\n- **First, Distinguishing Proof from Knowledge:** Holding up his hands cleanly (*"Here is one hand, and here is another..."*), Moore demonstrates his argument satisfies every strict logical condition of genuine proof: *(i)* distinct conclusion (`External objects exist`) from premise (`Two hands exist`), *(ii)* deductive validity, and *(iii)* genuinely **known** premises! When critics protest *"Wait—you never proved you aren’t dreaming!"*, Moore catches the fatal confusion smoothly: **I can KNOW a concrete perceptual truth without having first built a deductive proof for every remote background presupposition (`blocking infinite regress`)!**\n- **Second, The Moorean Shift (`Certainty`):** Notice Moore and the skeptic share the *exact same conditional premise* (`If I don’t know I’m awake / not a BIV, then I don’t know I’m standing here`). Logic alone cannot tell which end breaks! So Moore asks rationally: **Which belief possesses greater epistemic certainty—that abstract philosophical skepticism rests on flawless assumptions, OR that right now I am standing with two hands?** Because concrete perceptual clarity crushes speculative philosophy in rational credibility, **The Moorean Shift** reverses skeptical *Modus Tollens* into affirming *I know I’m not a BIV!*\n\n**4. The Critical Verdict (`Transmission Failure` vs. `Closure Denial`):** **Crispin Wright** challenges Moore sharply via **Transmission Failure**: even if `"Hands"` entails `"¬BIV"` deductively, perceptual evidence (`hands appearing visually`) can ONLY give warrant for `"Hands"` **if one is ALREADY entitled to dismiss `BIV` hallucinations** (`making Moore’s hand-proof rationally question-begging to convert a skeptic!`). Compare **Robert Nozick’s (`Unit 2`)** rival surgery (`sacrificing Epistemic Closure altogether via Sensitivity`) alongside **Huemer & James Pryor’s Epistemic Liberalism** (`arguing immediate perceptual seemings genuinely defeat skepticism without prior anti-BIV certificates`). Ultimately, **Moore (2008)** and **Huemer (2001)** prove that **philosophical skepticism cannot hide behind "neutral common sense"**: rejecting everyday perceptual knowledge always costs vastly more epistemic plausibility than questioning abstract skeptical heuristics.',
+        simpleAnswerHi:
+          'यह 20 अंकों का जवाब तीन हिस्सों में सधेगा: पहले **Huemer (2001)** के हिसाब से संदेहवाद का ढाँचा (`BIV + Epistemic Closure`) और **Veil of Perception** से पैदा होने वाली कैद (`सिर्फ अंदरूनी sense-data दिखने से बाहरी दुनिया तक पहुँच न रहना`) समझाइए, जिसे Huemer **Direct Realism** और **Phenomenal Conservatism** से तोड़ते हैं। दूसरे हिस्से में **Moore (2008)** के दोनों कदम स्पष्ट कीजिए—एक तरफ **knowing vs. proving** का फर्क (अनंत सबूत की जरूरत न होना) और दूसरी तरफ **Moorean Shift** (आम समझ की तुलनात्मक मजबूती से *Modus Tollens* को संदेहवाद पर पलटना)। तीसरे हिस्से में **Wright और Stroud** की **Transmission Failure** और dogmatism वाली आलोचना दिखाइए, और निष्कर्ष निकालिए कि संदेहवादी की शर्तों पर न सही, लेकिन आम तार्किक जिम्मेदारी के लिहाज से Moore और Direct Realism संदेहवाद को संतुलित रूप से कमजोर करते हैं।',
         examinerNote:
           'Top-band 20-mark scripts systematically synthesize **BIV Closure Triad**, **Huemer’s Veil Critique**, **Moore’s `Proof ≠ Infinite Prior Proof` + `Moorean Shift`**, and **Crispin Wright’s Transmission Failure** (`plus clean preview of Nozick/Liberalism`).',
         sourceAnchor: 'Michael Huemer (2001), Ch. II; G. E. Moore (2008), pp. 26–34',
@@ -1897,6 +2181,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare **Edmund Gettier’s (1963)** **10 Coins / Barcelona** counterexamples against `JTB` with **12th-century Indian philosopher Śrīharṣa’s (`Jonardon Ganeri 2017`)** pre-Gettier refutations of *Nyāya* (`pramā`).',
+        questionHi:
+          '`JTB` के खिलाफ **Edmund Gettier (1963)** की **10 Coins / Barcelona** मिसालों की तुलना 12वीं सदी के भारतीय दार्शनिक **Śrīharṣa (`Jonardon Ganeri 2017`)** द्वारा *Nyāya* (`pramā`) के खंडन से कीजिए।',
         keyTermsToInclude: [
           'JTB (Fallibilism + Deductive Closure)',
           'Smith, Jones & 10 Coins / Barcelona',
@@ -1911,6 +2197,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In 1963 (*Analysis*, pp. 121–123), **Edmund Gettier** dismantled the tripartite consensus (`Knowledge = Justified True Belief`) using two **Double-Luck** thought experiments grounded on **Fallibilism** (`rational justification for a false belief`) plus **Deductive Closure**: Smith rightly deduces *"Whoever gets the job has 10 coins"* from false premise `"Jones gets the job"`—coming out **accidentally true** solely because Smith himself unknowingly wins with 10 coins in his own pocket (`similarly deducing "Ford ∨ Barcelona" safely when Brown happens randomly into Barcelona!`).\n\nRemarkably, **Jonardon Ganeri (2017)** documents that Indian Advaitin dialectician **Śrīharṣa (*Khaṇḍanakhaṇḍakhādya*)** shattered *Nyāya*’s formal definitions of knowledge (**pramā**) nearly **eight centuries earlier** using the identical logical trap! In Śrīharṣa’s mountain case, an observer mistakes **white morning fog** for smoke (`false inferential indicator!`), applies *Nyāya*’s valid invariable concomitance (*vyāpti*), and concludes *"Fire burns on that mountain"*—which turns out **purely accidentally true** thanks to concealed fire burning behind the mist! Pairing this with a **Gambler blindly guessing five cowrie shells** correctly, Śrīharṣa rejects rigid invariant definitions (**lakṣaṇa-khaṇḍana**) altogether (`even motivating *Navya-Nyāya* Gaṅgeśa’s causal revisions`), re-grounding everyday inquiry cleanly in fallible, revisable **Assurance (`vyavahāra`)**.',
+        simpleAnswerHi:
+          '**Gettier (1963)** ने **Fallibilism** और **Deductive Closure** से **Double-Luck** के दो प्रसिद्ध उदाहरण दिए: `10 Coins` में Smith जायज पर गलत बात (`Jones को नौकरी मिलेगी`) से सही तर्क निकालता है और अनजान संयोग से खुद के जेब में 10 सिक्के होने से वह बात सच निकल जाती है। **Ganeri (2017)** दिखाते हैं कि इससे 800 साल पहले ही काशी के **Śrīharṣa** ने *Nyāya* के ज्ञान लक्षणों (`pramā`) के खिलाफ ठीक ऐसे ही उदाहरण रखे थे—जैसे पहाड़ पर सफेद कोहरे को धुआँ समझकर आग का अनुमान लगाना (जहाँ संयोग से सचमुच आग हो), या जुआरी का छिपी 5 कौड़ियों का सही तुक्का। फर्क उनके नतीजे में है: Gettier के बाद पश्चिम में बेहतर परिभाषा ढूँढी गई, जबकि Śrīharṣa ने हर अचूक `lakṣaṇa` परिभाषा को बेकार बताकर केवल सुधार-योग्य व्यावहारिक **Assurance** को स्वीकार किया।',
         examinerNote:
           'Award full credit for accurately tracing **Double Luck** across **Gettier (10 Coins/Barcelona)** AND **Śrīharṣa (Fog–Fire + 5 Shells)** plus **Assurance vs. Lakṣaṇa**.',
         sourceAnchor: 'Edmund Gettier (1963), pp. 121–123; Jonardon Ganeri (2017)',
@@ -1923,6 +2211,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Edmund Gettier’s (1963)** demolition of **Justified True Belief (`JTB`)** alongside **Jonardon Ganeri’s (2017)** exposition of **12th-century Indian philosopher Śrīharṣa**, explaining why **Robert Nozick’s (2008) Tracking Theory** rejects **Closure** yet runs into **Kripke/DeRose** objections.',
+        questionHi:
+          '**Edmund Gettier (1963)** द्वारा **Justified True Belief (`JTB`)** के खंडन और **Jonardon Ganeri (2017)** द्वारा **Śrīharṣa** की व्याख्या का विश्लेषण कीजिए—और बताइए कि **Robert Nozick (2008) की Tracking Theory** **Closure** को क्यों छोड़ती है तथा किन **Kripke/DeRose** आपत्तियों में फँसती है।',
         keyTermsToInclude: [
           'Fallibilism + Deductive Closure (Gettier 10 Coins / Barcelona)',
           'Śrīharṣa’s Fog-over-Fire & Gambler’s 5 Shells (Ganeri 2017)',
@@ -1937,6 +2227,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 2 (`The Definition of Knowledge`) weaves Western post-1963 analysis seamlessly together with medieval Indian dialectics—showing why accidental true belief haunts every crisp definition of knowledge.\n\n**1. Gettier (1963) & Environmental Luck:** Under classical tripartite `JTB`, **Edmund Gettier (`Analysis 1963`)** applied two realistic premises—**Fallibilism** (`strong justification for a false lemma q`) plus **Justification Closure** (`deducing r from q`)—constructing double-luck anomalies (`Smith winning the job while unknowingly carrying 10 coins`; `Brown happening into random Barcelona`). Worse still, Henry spotting the single real barn amid 99 **Fake Barn facades** uses *zero false reasoning steps*, dismantling naive *"No False Lemmas"* fixes!\n\n**2. Śrīharṣa’s Indian Priority (`Jonardon Ganeri 2017`):** Centuries before 1963, Advaitin dialectician **Śrīharṣa (*Khaṇḍanakhaṇḍakhādya*)** shattered *Nyāya*’s formal *pramā* definitions (`lakṣaṇa`) identically: mistaking billowing **mountain fog for fire-smoke** accurately concludes `"Fire on the hill!"` purely when accidental concealed fire burns beneath fog (`plus a gambler’s lucky guess of **five cowrie shells**`)! Despairing of airtight necessary-and-sufficient definitions, Śrīharṣa reinterprets human knowing pragmatically as **revisable working "Assurance"** (`vyavahāra`), sparking centuries of *Navya-Nyāya* causal rebuttals (*Gaṅgeśa*).\n\n**3. Nozick’s Tracking Solution & Costs (`2008, pp. 255–279`):** Replacing justification with **Truth-Tracking** (`Truth, Belief, Sensitivity ¬p □→ ¬B(p), Adherence p □→ B(p)` indexed to **Method *M*** solving Grandmother eyes-vs.-phone cases), **Robert Nozick** rules out Gettier and Fake Barns cleanly! Astonishingly, **Sensitivity** saves `K(Hands)` while failing `K(¬BIV)` (`vat sensations hold in nearest BIV worlds!`)—forcing Nozick to **abandon Epistemic Closure**, provoking both **DeRose’s "Abominable Conjunction"** indictment (`"I know Hands yet don’t know I’m not a handless BIV"`) and **Kripke’s Red-Barn paradox**.',
+        simpleAnswerHi:
+          'पहले **Gettier (1963)** की Fallibilism + Closure वाली दोहरी किस्मत (`10 Coins / Barcelona`) और फिर **Fake Barn County** दिखाइए कि कैसे पर्यावरण का संयोग "No False Lemmas" को भी फेल कर देता है। इसके बाद **Śrīharṣa (`Ganeri 2017`)** के कोहरे-आग और 5 कौड़ियों वाले उदाहरणों से जोड़कर दिखाइए कि कैसे भारतीय और पश्चिमी विश्लेषण दोनों `JTB` से आगे जाते हैं। इसके जवाब में **Robert Nozick (2008)** Method `M` के साथ **Sensitivity (`¬p □→ ¬B(p)`)** और Adherence लाते हैं, जो Gettier और Fake Barns को आसानी से बाहर कर देती है। लेकिन इसकी बड़ी कीमत यह है कि पास की दुनिया में हम हाथों को लेकर संवेदनशील हैं पर BIV होने पर भी वही भ्रम देखेंगे—इसलिए Nozick **Epistemic Closure** छोड़ देते हैं, जिससे **Abominable Conjunction** (`DeRose`) और **Red Barn Puzzle** (`Kripke`) जैसी गंभीर आपत्तियाँ खड़ी होती हैं।',
         examinerNote:
           'Compare **Gettier’s false-lemma double luck** cleanly alongside **Śrīharṣa’s Fog–Fire & 5 Shells (`Ganeri 2017`)** and **Nozick’s non-closure trade-offs**.',
         sourceAnchor: 'Gettier (1963); Nozick (2008), pp. 255–279; Ganeri (2017)',
@@ -1949,6 +2241,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Wilfrid Sellars’s (2008)** critique of **"The Myth of the Given"** (`Space of Reasons vs. Causation`) and explain how **Laurence BonJour’s (2017)** dialectic contrasts **Foundationalism** and **Pure Coherentism**.',
+        questionHi:
+          '**Wilfrid Sellars (2008)** की **"The Myth of the Given"** की आलोचना (`Space of Reasons vs. Causation`) लिखिए और बताइए कि **Laurence BonJour (2017)** का तर्कशास्त्र **Foundationalism** और **Pure Coherentism** की तुलना कैसे करता है।',
         keyTermsToInclude: [
           'Myth of the Given dilemma',
           'Logical Space of Reasons vs. physical causation',
@@ -1963,6 +2257,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Does Empirical Knowledge Have a Foundation?"* (`2008, pp. 94–98`), **Wilfrid Sellars** refutes classical empiricist sense-data (`"The Myth of the Given"`) by separating **causal biology** sharply from the normative **Logical Space of Reasons**. Either an immediate "Given" sensation lacks all learned concepts (`a bare physical impulse incapable of justifying beliefs`) OR it already deploys conceptual competence (`making it fallible and socially grounded, NOT pre-conceptual bedrock!`). Rather than abandoning empirical truth, Sellars crowns **empirical science as a rational self-correcting enterprise** (`capable of challenging any single report piecemeal, never all simultaneously`).\n\nIn *"The dialectic of foundationalism and coherentism"* (`2017`), **Laurence BonJour** extends this tension through the **Agrippan Trilemma** (`regress, circularity, arbitrary stop`): naive Foundationalism struggles against Sellars’s dilemma (`if basic beliefs lack conscious truth-grounds, they appear arbitrary; if supported by meta-beliefs, regress resumes!`), while **Pure Coherentism** (`Neurath’s floating belief-web`) collapses against the **Isolation & Alternative-Fairytale Objections** (`pure fiction achieves high consistency without tracking external facts!`)—ultimately prompting BonJour’s celebrated shift back toward **direct non-doxastic conscious sensory acquaintance**.',
+        simpleAnswerHi:
+          '**Sellars (2008)** के अनुसार ज्ञान हमेशा **Logical Space of Reasons** के अंदर आता है जहाँ कारण और भाषा के concepts चलते हैं; इसलिए इंद्रियों की कोई बिना-concept वाली कच्ची चोट या तो सिर्फ भौतिक कारण है (जो तर्क नहीं दे सकती) या उसमें पहले से अवधारणाएँ शामिल हैं (जिससे वह "Given" नहीं बचती)। इसके बजाय वे विज्ञान को एक **self-correcting enterprise** मानते हैं जो बारी-बारी किसी भी दावे को सुधार सकता है। दूसरी तरफ **BonJour (2017)** **Agrippan Trilemma** से दिखाते हैं कि Foundationalism या तो मनमाना बनता है या meta-regress में फँसता है, जबकि **Pure Coherentism** बाहरी अनुभव से कट जाने के कारण **Isolation और Fairytale Objections** के आगे ढह जाती है—जो बाद में उन्हें सुधार के लिए सचेत acquaintance की ओर ले जाता है।',
         examinerNote:
           'Ensure crystal separation of **Causal Physics (`outside Space of Reasons`)** from **Normative Justification**, plus **Isolation Objection** against Coherentism.',
         sourceAnchor: 'Wilfrid Sellars (2008), pp. 94–98; Laurence BonJour (2017), pp. 117–142',
@@ -1975,6 +2271,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Laurence BonJour’s (2017)** **Agrippan Dialectic between Foundationalism and Coherentism** (`comparing Sellars’s 2008 self-correcting enterprise`), explaining why BonJour ultimately left pure **Coherentism** for **Conscious Sensory Acquaintance** (`and noting Susan Haack’s Foundherentism`).',
+        questionHi:
+          '**Laurence BonJour (2017)** की **Foundationalism और Coherentism के बीच Agrippan बहस** का विश्लेषण कीजिए (`Sellars के 2008 self-correcting enterprise से तुलना करते हुए`), और बताइए कि BonJour ने अंततः **Pure Coherentism** छोड़कर **Conscious Sensory Acquaintance** क्यों अपनाया (`Susan Haack के Foundherentism का जिक्र करते हुए`)।',
         keyTermsToInclude: [
           'Agrippan Trilemma (Regress, Circularity, Dogmatic Stop)',
           'Sellarsian Meta-Justification Dilemma',
@@ -1989,6 +2287,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The dialectic of foundationalism and coherentism"* (`2017, pp. 117–142`), **Laurence BonJour** demonstrates why the **Agrippan Epistemic Regress Problem** repeatedly forces epistemologists to oscillate between two deeply flawed extremes.\n\n**1. The Foundationalist Impasse:** Inferential chains (`B₁` justified by `B₂` by `B₃`...) cannot stretch infinitely inside finite minds, travel in tiny circular loops, or halt dogmatically at arbitrary hunches. **Foundationalism** stops regress via non-inferentially basic beliefs (`classical Cartesian sense-data`). Yet **Wilfrid Sellars (2008)** springs his famous dilemma: *either* raw sensory impressions lack concepts completely (`so causal physics stays silent inside the Logical Space of Reasons`), *or* basic beliefs depend on **meta-beliefs** certifying their reliability (`immediately reviving inferential regress!`).\n\n**2. Pure Coherentism & Its Fatal Isolation (`Neurath’s Ship`):** Rejecting foundations altogether, **Coherentism** models justification holistically as mutual consistency and explanatory fit inside a floating web (`Neurath’s Boat`). Crucially, however, **BonJour** exposes three decisive breaks tearing **Pure Coherentism** apart: first, the **Isolation Objection** (`a sealed coherent paranoid dream or brilliant sci-fi novel displays textbook internal consistency without touching physical reality!`); second, **Alternative Equally Coherent Systems** (`innumerable incompatible coherent webs compete equally!`); third, absent perceptual input, sensory observation collapses into blind arbitrary belief.\n\n**3. The Synthesis (`Acquaintance` & `Foundherentism`):** Stunningly, BonJour abandoned his own earlier Coherentism (`1985`) by **`1999/2017`**, embracing **Moderate Foundationalism** built on **direct non-doxastic conscious sensory acquaintance** (`not raw dead physical photons, yet real experiential awareness`). Paired cleanly with **Sellars’s self-correcting enterprise** and **Susan Haack’s Crossword Foundherentism** (`experiential clues mutually cross-checked by coherent intersecting words`), Unit 3 bridges the armchair impasse cleanly before **Quine’s Unit 4 Naturalism**.',
+        simpleAnswerHi:
+          '**Agrippan Regress Problem** कारणों की श्रृंखला को अनंत, गोल चक्कर या बिना आधार वाली रोक की ओर धकेलता है। **BonJour (2017)** पहले दिखाते हैं कि Foundationalism कैसे Sellars के **Myth of the Given** और खुद उनके **Meta-Justification Dilemma** (अगर कोई कारण न हो तो अंधा, और हो तो फिर regress) में फँसता है। लेकिन फिर वे दिखाते हैं कि खुद उनकी पुरानी पसंद **Pure Coherentism** भी **Isolation** और **Alternative Fairytales** की वजह से असल दुनिया से जुड़ने में नाकाम रहती है। इसलिए BonJour नाटकीय बदलाव करते हुए **Direct Conscious Acquaintance** (सीधे सचेत अनुभव, जैसे दर्द या रंग का एहसास) को अपनाते हैं ताकि बिना अचूकता का दावा किए अनुभव से शुरुआती आधार मिल सके—जिसकी तुलना **Sellars** के self-correction और **Susan Haack** के **Foundherentism** (जहाँ अनुभव और विचारों का तालमेल एक क्रॉसवर्ड पहेली की तरह साथ काम करते हैं) से की जा सकती है।',
         examinerNote:
           'Highlight **BonJour’s genuine philosophical shift** (`Coherentism → Conscious Acquaintance`) and clean exposition of the **Isolation / Alternative-Fairytale** objections.',
         sourceAnchor: 'Laurence BonJour (2017), pp. 117–142; Wilfrid Sellars (2008), pp. 94–98',
@@ -2001,6 +2301,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Alvin Goldman’s (2008)** **Process Reliabilism** as a naturalistic bridge past **Quine**, and show how **Norman the Clairvoyant** (`BonJour`) and **The New Evil Demon** test its limits.',
+        questionHi:
+          '**Alvin Goldman (2008)** की **Process Reliabilism** को Quine से आगे जाने वाले एक naturalistic पुल के रूप में समझाइए, और दिखाइए कि **Norman the Clairvoyant** (`BonJour`) तथा **The New Evil Demon** इसकी सीमाओं की कैसी परीक्षा लेते हैं।',
         keyTermsToInclude: [
           'Process Reliabilism (High Truth-Ratio)',
           'Belief-Dependent vs. Belief-Independent Processes',
@@ -2015,6 +2317,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unlike **Quine’s (`2008`)** radical replacement deleting epistemic `"oughts"`, **Alvin Goldman’s (2008)** *"What is Justified Belief?"* (`pp. 333–347`) preserves normative evaluation inside **Naturalism** via **Externalist Process Reliabilism**: a belief is justified iff formed/sustained by cognitive processes possessing a **high objective truth-ratio** (`raw reliability for perception; conditional truth-preservation for reasoning`). Toddlers and animals can hold justified visual beliefs effortlessly without articulating meta-arguments.\n\nHowever, **Internalists (`BonJour, Cohen, Lehrer`)** launch two classic counterexamples:\n1. **Norman the Clairvoyant (`Sufficiency Fail`):** Possessing 100% reliable ESP without *any* awareness of psychic ability (`while holding strong cultural evidence against ESP`), Norman’s blind psychic hunches seem **epistemically irresponsible (`unjustified`)** despite statistical reliability.\n2. **The New Evil Demon (`Necessity Fail`):** Sensory twins inside Cartesian demon simulations use meticulous rational care yet suffer 0% truth-ratios—intuitively looking **justified yet unlucky**.\n\n**Goldman’s Refinements:** Adding a **Negative No-Undefeated-Defeater constraint** disqualifies Norman cleanly (`violating internal coherence against ESP`), while indexing truth-ratios to **Normal Worlds (`ours`)** rehabilitates deceived demon twins (`leaving only the **Generality Problem** of carving natural process types!`).',
+        simpleAnswerHi:
+          '**Quine (2008)** ने normativity छोड़कर epistemology को मनोविज्ञान बना दिया था, जिस पर **Jaegwon Kim** ने विषय बदलने का आरोप लगाया। **Alvin Goldman (2008)** **Process Reliabilism** लाकर Naturalism के भीतर ही normativity वापस लाते हैं: विश्वास तभी justified है जब उसे बनाने वाली दिमागी प्रक्रिया का सच देने का औसत ऊँचा हो (जिससे बच्चे भी बिना दार्शनिक तर्क दिए ज्ञान रख सकते हैं)। लेकिन इसकी परीक्षा दो तीखे उदाहरणों से होती है: **Norman the Clairvoyant** (100% सटीक अतींद्रिय शक्ति, पर कोई सबूत न होने से unjustified—**sufficiency failure**) और **New Evil Demon** (ईमानदार इंद्रिय-प्रयोग के बावजूद 0% सफलता, पर फिर भी justified लगता है—**necessity failure**)। इनके हल के लिए Goldman को **No-Defeater** और **Normal-World** जैसे सुधार जोड़ने पड़ते हैं।',
         examinerNote:
           'Verify sharp contrast between **Norman (`sufficiency failure`)** and **New Evil Demon (`necessity failure`)** plus Goldman’s dual fixes.',
         sourceAnchor: 'Alvin Goldman (2008), pp. 333–347',
@@ -2027,6 +2331,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Unit 4 (`Quine 2008`, `Goldman 2008`, `Buckwalter 2024`)** across the complete **DSE 10** arc (`Skepticism, Gettier/Śrīharṣa, Foundations`)—evaluating whether **Naturalism and Externalist Reliabilism** cure armchair foundationalism without surrendering **Normative Epistemic Accountability** (`Kim, Norman, Evil Demon, X-Phi`).',
+        questionHi:
+          'पूरे **DSE 10** पाठ्यक्रम (`Skepticism, Gettier/Śrīharṣa, Foundations`) के आर-पार **Unit 4 (`Quine 2008`, `Goldman 2008`, `Buckwalter 2024`)** का आलोचनात्मक निचोड़ लिखिए—मूल्यांकन करते हुए कि क्या **Naturalism और Externalist Reliabilism** बिना **Normative Epistemic Accountability** (`Kim, Norman, Evil Demon, X-Phi`) खोए armchair नींव की मुश्किलों को हल करते हैं।',
         keyTermsToInclude: [
           'Quine’s Doctrinal & Conceptual Collapse (Hume / Carnap–Holism)',
           'Replacement Naturalism & Neurath’s Boat (Sellars bridge)',
@@ -2044,6 +2350,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Armchair Exhaustion to Naturalized Inquiry:** Across Units 1–3 of **DU DSE 10**, traditional armchair epistemology encountered three profound barriers: Cartesian skepticism locked minds behind a **Veil of Perception (`Huemer 2001`)** only partly resisted by **Moorean Shifts**; **Gettier (`1963`)** and **Śrīharṣa (`Ganeri 2017`)** exposed deep fragility inside tidy `JTB` definitions; and **Sellars (`2008`)** plus **BonJour (`2017`)** demonstrated *neither* infallible pre-conceptual `"Given"` floors *nor* sealed Pure Coherentism stabilizes empirical truth cleanly. **Unit 4** turns dramatically toward **Naturalism**: bringing cognitive science, reliabilist engineering, and empirical surveys directly inside epistemology.\n\n**2. Quine’s Radical Replacement (`2008`) & The Normativity Crisis (`Kim`):** In *"Epistemology Naturalized,"* **W. V. O. Quine** declares Cartesian–Carnapian First Philosophy bankrupt on two fronts: **Doctrinal reduction** failed Hume (`finite observations never logically prove universal laws`), while **Conceptual reduction** failed Carnap (`because theoretical webs meet sensory evidence holistically` — **Duhem–Quine**!). Rather than inventing fantasy foundations, Quine urges studying **inside empirical psychology** how physical stimuli generate rich science—mirroring **Wilfrid Sellars’s self-correcting enterprise** cleanly aboard **Neurath’s Ship** (`repairing planks while afloat!`).\n\nYet **Jaegwon Kim** delivers a lethal rejoinder exposing the Achilles’ heel of *pure Replacement Naturalism*: epistemology essentially asks **normative** questions (*"What counts as **good/justified** evidence rather than foolish superstition?"*). A purely descriptive neuroscience charting causal firings explains hallucinations identically to Nobel breakthroughs—**abandoning normativity changes the subject instead of solving epistemology!**\n\n**3. Alvin Goldman’s Normative Rescue (`2008`): Process Reliabilism Under Siege:** **Alvin Goldman** brilliantly bridges Kim’s gap (`keeping normativity strictly within scientific naturalism`): **Justified Belief** equals belief formed/sustained via **cognitively reliable processes (`possessing high statistical truth-ratios`)** (`conditional reliability for inference; raw reliability for observation`). Externalism naturally credits toddlers, vision, and animal cognition without impossible Cartesian introspection!\n\nStill, **Internalists (`BonJour, Lehrer, Cohen`)** launch three ferocious counter-assaults:\n- **Norman the Clairvoyant (`Sufficiency Fail`):** Possessing covert 100% reliable psychic waves while ignoring zero supporting reasons (and counter-evidence against ESP!) makes Norman look **epistemically irresponsible**, proving bare reliability insufficient without a **Negative Coherence / No-Defeater check**.\n- **New Evil Demon (`Necessity Fail`):** Deceived demon-twins reasoning carefully with impeccable visual evidence intuitively hold **justified belief** even when world truth-ratios hit zero (`nudging Goldman toward Normal-World reliability indexing`).\n- **Generality Problem (`Conee & Feldman`):** How broadly (`"human vision"`) vs. narrowly (`"dusk-fog elm glance"`) do we carve causal process types?\n\n**4. Turning Naturalism Onto Philosophy’s Own Mirror (`Wesley Buckwalter 2024`):** Notice the dazzling reflexive climax closing Unit 4: virtually every paper from Unit 1 onward relied upon intuitive verdicts over **Thought Experiments** (`Gettier coins, Fake Barns, Norman, Nozick’s Grandmother`)! **Wesley Buckwalter (2024)** synthesizes **Experimental Philosophy (`X-Phi`)** auditing philosophical intuitions scientifically: rescuing epistemology *both* from 2001 panic (`cross-cultural replications confirm wide robust human sensitivity to core **Gettier accidental luck**!`) *and* from complacent armchair dogma (`demonstrating Fake-Barn safety and stakes intuitions respond dynamically to contextual framing and pragmatic action!`).\n\n**5. Final Verdict:** Integrating DSE 10’s four arcs yields an authentic twenty-first-century epistemology: discard Cartesian infallibility (`Huemer/Sellars/Quine`), integrate **Goldman’s external process reliability** cleanly with **internalist No-Defeater responsibility** and **BonJour/Haack experiential–coherent cross-checking**, remember **Śrīharṣa’s pre-Gettier warning (`Assurance over brittle lakṣaṇa hubris`)**, and continuously keep armchair thought experiments honest under **Buckwalter’s empirical X-Phi scrutiny**.',
+        simpleAnswerHi:
+          'Units 1–3 के अंत तक पारंपरिक armchair epistemology तीन मोर्चों पर अटकती दिखती है: **Veil of Perception (`Huemer`)** और BIV संदेहवाद, **Gettier (`1963`) / Śrīharṣa (`Ganeri 2017`)** द्वारा `JTB` और `lakṣaṇa` का टूटना, और **Sellars–BonJour** का Foundationalism बनाम Coherentism गतिरोध। **Unit 4** में **Quine (`2008`)** Hume व Carnap के फेल होने पर Neurath’s Boat की तरह विज्ञान के भीतर उतरते हैं (जो Sellars के self-correction से मिलता है), पर **Kim** की Normativity चुनौती खड़ी होती है। **Goldman (`2008`)** Process Reliabilism से normativity को बचाते हैं, हालांकि **Norman**, **New Evil Demon** और **Generality Problem** दिखाते हैं कि शुद्ध बाहरी सत्य-दर के साथ आंतरिक **No-Defeater** और **Virtue** शर्तें भी जरूरी हैं। अंत में **Wesley Buckwalter (`2024`)** का **X-Phi** दिखाता है कि खुद दार्शनिक उदाहरणों की वैज्ञानिक जाँच से Core Gettier की सार्वभौमिकता और `Fake Barns / Stakes` की बारीकियाँ साफ होती हैं—जिससे एक संतुलित **Normative Naturalist** दृष्टिकोण सामने आता है।',
         examinerNote:
           'Distinction-level mastery weaves **Quine’s Doctrinal/Conceptual split**, **Kim’s Normativity critique**, **Goldman’s 3 specific challenges (`Norman, Evil Demon, Generality`)**, **Buckwalter’s nuanced X-Phi findings**, AND direct cross-links to **Huemer/Moore/Gettier/Nozick/Śrīharṣa/Sellars/BonJour**.',
         sourceAnchor: 'Full DSE 10 Synthesis: Huemer, Moore, Gettier, Nozick, Ganeri (Śrīharṣa), Sellars, BonJour, Quine, Goldman, Buckwalter (2024)',

@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'Both animal ethicists (`Singer/Regan`) and deep/biocentric ecologists (`Taylor/Leopold`) charge P1 with unjustified arbitrary bias (**speciesism / human chauvinism**), while ecological economists note ecological tipping points defy smooth marginal pricing.',
           counterReply:
             'Baxter bites the anthropocentric bullet explicitly (`"my criteria are oriented to people, not penguins"`), arguing only human beings participate in moral/legal reciprocity and bear practical economic responsibility.',
+          simpleSummaryHi:
+            'William Baxter का कहना है कि नैतिक मूल्य सिर्फ इंसानों (penguins नहीं) के पास हैं और प्रदूषण को पूरी तरह शून्य करने में इतना पैसा खर्च होगा कि शिक्षा व स्वास्थ्य जैसे इंसानी कल्याण घट जाएंगे; इसलिए सही नीति वही है जहाँ सफाई की लागत और इंसानी फायदा बराबर हों (**MC = MB**, यानी **optimal pollution**)। Singer/Regan और Taylor/Leopold इस पर **speciesism / human chauvinism** का आरोप लगाते हैं, पर Baxter साफ कहते हैं कि उनकी कसौटी ’people, not penguins’ है क्योंकि नैतिक समुदाय में केवल इंसान भाग लेते हैं।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'Virtue-anthropocentrists reply that the Last Man’s act proves only an ugly character defect in *him*, not rights held by trees.',
           counterReply:
             'Non-anthropocentrists answer that wanton destruction reveals character vice *precisely because* complex living ecosystems possess intrinsic worth meriting restraint rather than empty indifference.',
+          simpleSummaryHi:
+            'Nelson (2004) का **’Last Man’** प्रयोग दिखाता है कि अगर पृथ्वी पर आखिरी जीवित इंसान मरने से ठीक पहले बेवजह सारे जंगल और जीव जला दे (जबकि कोई भविष्य का इंसान नुकसान झेलने वाला नहीं बचेगा), तो भी हम इसे घोर अनैतिक मानते हैं—जिससे साबित होता है कि प्रकृति का अपना **intrinsic value** है। Virtue-anthropocentrists कहते हैं कि यह काम केवल उस इंसान के बुरे चरित्र को दिखाता है, न कि पेड़ों के अधिकारों को; पर non-anthropocentrists जवाब देते हैं कि बेवजह नष्ट करना बुरा चरित्र *इसीलिए* है क्योंकि प्रकृति की अपनी कीमत है।',
         },
       ],
       technicalLexicon: [
@@ -201,6 +205,8 @@ const suite: CourseStudySuite = {
           tradition: 'Environmental Philosophy (Nelson 2004; Baxter 1994)',
           literalMeaning: 'Human-centeredness in moral valuation.',
           technicalMeaning: 'The ethical view granting intrinsic moral standing *solely* to human beings (`Strong`: consumer utility — Baxter; `Weak`: intergenerational/aesthetic stewardship — Norton), leaving nature instrumentally valuable.',
+          simpleMeaningHi:
+            'वह नैतिक दृष्टिकोण जो मानता है कि असली और सीधा नैतिक मूल्य केवल इंसानों के पास है—**Strong** में प्रकृति सिर्फ उपभोग का साधन है (Baxter) और **Weak** में भविष्य की पीढ़ियों व सौंदर्य के लिए देखभाल पर जोर है (Norton)। यह प्रकृति को अपने आप में कीमती मानने वाले **Non-Anthropocentrism / Ecocentrism** के विपरीत है।',
           contrastTerm: 'Non-Anthropocentrism / Ecocentrism',
           sourceAnchor: 'Nelson (2004), Encyclopedia of World Environmental History 1: 445–449',
         },
@@ -209,6 +215,8 @@ const suite: CourseStudySuite = {
           tradition: 'Environmental Axiology (Nelson 2004)',
           literalMeaning: 'Worth as an end in itself vs. worth as a useful tool.',
           technicalMeaning: 'Intrinsic value attaches to a being or system for its own sake regardless of usefulness; instrumental value measures usefulness strictly toward another agent’s goals (`e.g. timber revenue`).',
+          simpleMeaningHi:
+            '**Intrinsic Value** का मतलब है किसी चीज का अपने आप में कीमती होना (चाहे वह किसी के काम आए या न आए), जबकि **Instrumental Value** का मतलब है किसी दूसरे के मकसद को पूरा करने का उपयोगी साधन होना (जैसे लकड़ी बेचकर पैसा कमाना)। यह सिर्फ **Commodity / Resource Value** से बिल्कुल अलग है।',
           contrastTerm: 'Pure Commodity / Resource Value',
           sourceAnchor: 'Nelson (2004), pp. 446–448',
         },
@@ -217,6 +225,8 @@ const suite: CourseStudySuite = {
           tradition: 'Welfare Economics & Environmental Law (Baxter 1994)',
           literalMeaning: 'Economically efficient positive level of pollutant emissions.',
           technicalMeaning: 'The threshold of environmental contamination where the marginal human welfare gain from eliminating one more unit equals the marginal economic opportunity cost (`never zero!`).',
+          simpleMeaningHi:
+            'प्रदूषण का वह स्तर जहाँ प्रदूषण को एक इकाई और कम करने से मिलने वाला इंसानी कल्याण का फायदा और उस पर आने वाली आर्थिक लागत बराबर हो जाएं (**MC = MB**)—इसलिए आर्थिक तर्क से यह कभी शून्य नहीं होता। यह **Absolute Zero-Discharge Mandate** के खिलाफ है।',
           contrastTerm: 'Absolute Zero-Discharge Mandate',
           sourceAnchor: 'William F. Baxter (1994), People or Penguins',
         },
@@ -225,6 +235,8 @@ const suite: CourseStudySuite = {
           tradition: 'Pragmatic Environmentalism (Nelson 2004 context)',
           literalMeaning: 'Farsighted human self-interest favoring conservation.',
           technicalMeaning: 'Argues aggressive environmental preservation for biodiversity, climate stability, and unborn human posterity strictly on long-term human-welfare grounds without non-human intrinsic rights.',
+          simpleMeaningHi:
+            'यह दूरदर्शी इंसानी स्वार्थ पर आधारित नजरिया है जो बिना जानवरों या पेड़ों को स्वतंत्र अधिकार दिए, लंबे समय में इंसानी कल्याण, जलवायु स्थिरता और आने वाली पीढ़ियों के लिए पर्यावरण बचाने का समर्थन करता है। यह **Biocentric Individualism / Deep Ecology** से अलग है।',
           contrastTerm: 'Biocentric Individualism / Deep Ecology',
           sourceAnchor: 'Nelson (2004), Environmental Ethics overview',
         },
@@ -351,6 +363,8 @@ const suite: CourseStudySuite = {
             'Critics argue equal inherent worth between humans, mosquitos, and bacteria paralyzes everyday medicine, sanitation, and survival.',
           counterReply:
             'Taylor replies that *equal inherent worth* (`fundamental attitude`) allows **justified conflict-resolution principles (`self-defense, basic human survival vs. luxury trivialities`)** without inflating humans into cosmic superiors.',
+          simpleSummaryHi:
+            'Paul Taylor कहते हैं कि हर जीवित प्राणी (पौधा, कीड़ा, जीवाणु) एक **teleological center of life** है जिसकी अपनी जैविक भलाई है, और मनुष्य किसी तार्किक आधार पर उनसे श्रेष्ठ नहीं है—इसलिए **Respect for Nature** के तहत सबका **equal inherent worth** है और हमारे ऊपर चार *prima facie* कर्तव्य हैं। आलोचक कहते हैं कि मच्छर और इंसान को बराबर मानने से दवा और खेती रुक जाएगी, पर Taylor जवाब देते हैं कि बुनियादी दृष्टिकोण बराबरी का रहते हुए भी **self-defense और basic human survival** जैसे टकराव सुलझाने के नियम मौजूद हैं।',
         },
         {
           id: 'u2_a2',
@@ -370,6 +384,8 @@ const suite: CourseStudySuite = {
             'Animal rights theorists (`Tom Regan`) charge Leopold’s holistic maxim with "environmental fascism" for subordinating individual sentient lives whenever aggregate ecosystem stability demands culling.',
           counterReply:
             'Contemporary Leopoldians (`Callicott`) defend the Land Ethic as *additive* (`supplementing rather than canceling individual human/animal protections`) while guiding urgent collective conservation.',
+          simpleSummaryHi:
+            'Aldo Leopold दिखाते हैं कि नैतिकता धीरे-धीरे परिवार से समुदाय तक बढ़ी है, और पारिस्थितिकी विज्ञान (ecology) साबित करता है कि इंसान मिट्टी, पानी, पौधों और जानवरों की **biotic pyramid** का ही हिस्सा है; इसलिए सही काम वही है जो **biotic community की integrity, stability और beauty** को बचाए। Tom Regan इस holism को **’environmental fascism’** कहते हैं क्योंकि यह समुदाय के नाम पर अकेले जानवर की बलि दे सकता है, जिस पर Callicott जैसे विचारक जवाब देते हैं कि Land Ethic पुराने व्यक्तिगत अधिकारों को मिटाती नहीं बल्कि उन्हें पूरा करती (additive) है।',
         },
       ],
       technicalLexicon: [
@@ -378,6 +394,8 @@ const suite: CourseStudySuite = {
           tradition: 'Biocentric Individualism (Paul Taylor 1981)',
           literalMeaning: 'A living entity directed naturally toward its own survival and flourishing.',
           technicalMeaning: 'Any unified biological organism whose physiological growth and behavior aim consistently at maintaining its existence and species reproduction (`even without consciousness/sentience`), grounding inherent worth.',
+          simpleMeaningHi:
+            'कोई भी जीवित प्राणी जिसका शरीर और व्यवहार अपने आप अपने जीवन को बचाने, बढ़ने और प्रजनन करने की दिशा में काम करता है—भले ही उसमें चेतना या दर्द का एहसास न हो—और इसी से उसका **inherent worth** तय होता है। यह निर्जीव चीजों या पूरे **Ecosystem Whole** से अलग है।',
           contrastTerm: 'Inanimate Artifact / Ecosystem Whole',
           sourceAnchor: 'Taylor (1981), Environmental Ethics 3: 206–210',
         },
@@ -386,6 +404,8 @@ const suite: CourseStudySuite = {
           tradition: 'Biocentric Ethics (Paul Taylor 1981)',
           literalMeaning: 'Factual ecological worldview grounding a fundamental moral attitude.',
           technicalMeaning: 'The Biocentric Outlook (`4 descriptive beliefs rejecting human superiority`) rationally justifies the normative attitude of Respect for Nature (`generating duties of non-maleficence, non-interference, fidelity, restitution`).',
+          simpleMeaningHi:
+            '**Biocentric Outlook** चार तथ्यात्मक विश्वासों का नजरिया है जो इंसान की श्रेष्ठता को खारिज करता है, और इसी तार्किक आधार पर **Respect for Nature** का नैतिक रवैया पैदा होता है (जिससे चार कर्तव्य निकलते हैं)। यह प्रकृति पर कब्जा करने वाले **Anthropocentric Dominionism** के उलट है।',
           contrastTerm: 'Anthropocentric Dominionism',
           sourceAnchor: 'Taylor (1981), Environmental Ethics 3: 197–218',
         },
@@ -394,6 +414,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ecocentric Holism (Aldo Leopold 1966)',
           literalMeaning: 'Interlocking ecological circuit of energy across soils, waters, flora, and fauna.',
           technicalMeaning: 'Leopold’s structural model of nature as an interconnected fountain of energy rising from soil through plants, herbivores, and predators back to soil—expanded into the primary moral community.',
+          simpleMeaningHi:
+            'Leopold का मॉडल जो प्रकृति को मिट्टी से पौधों, शाकाहारियों और मांसाहारियों से होकर फिर मिट्टी में लौटने वाले ऊर्जा के एक जुड़े हुए चक्र (**Biotic Community**) के रूप में देखता है। यह जमीन को टुकड़ों में बंटी निजी संपत्ति (**Atomistic Property**) मानने के खिलाफ है।',
           contrastTerm: 'Atomistic Property / Isolated Individual',
           sourceAnchor: 'Aldo Leopold (1966), A Sand County Almanac, pp. 217–241',
         },
@@ -402,6 +424,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critique of Ecocentric Holism (Regan vs. Leopold)',
           literalMeaning: 'Sacrificing individual rights exclusively for collective ecosystem stability.',
           technicalMeaning: 'Tom Regan’s sharp charge against strict holistic Land Ethics whose maxim threatens to override innocent individual animals’ (or humans’) inherent right to life purely for aggregate biotic beauty/balance.',
+          simpleMeaningHi:
+            'Tom Regan का वह कड़ा आरोप है जो वे Leopold की holistic Land Ethic पर लगाते हैं—कि अगर केवल पूरे ecosystem की सुंदरता या स्थिरता को सर्वोपरि मान लिया जाए, तो मासूम व्यक्तिगत जानवरों (या इंसानों) के जीने का अधिकार खतरे में पड़ सकता है। यह **Deontological Individual Rights** से टकराता है।',
           contrastTerm: 'Deontological Individual Rights',
           sourceAnchor: 'Regan (1985) / Leopold (1966) debate',
         },
@@ -528,6 +552,8 @@ const suite: CourseStudySuite = {
             'Rights theorists (`Tom Regan`) argue utilitarian equal consideration still treats animals (and humans) as replaceable vessels whenever aggregate pleasure or medical payoffs outweigh individual harm.',
           counterReply:
             'Singer responds by retaining preference-utilitarian flexibility—accepting rare extreme life-saving trade-offs while noting that in practice 99.9% of human–animal exploitation causes colossal suffering for trivial culinary preference.',
+          simpleSummaryHi:
+            'Peter Singer (Bentham के आधार पर) कहते हैं कि बराबरी का मतलब एक जैसा व्यवहार नहीं बल्कि **Equal Consideration of Interests** है, और हितों की असली सीमा **sentience** (सुख-दुख महसूस करने की क्षमता) है; *Marginal Cases* दिखाते हैं कि बुद्धि के नाम पर जानवरों को बाहर करने से शिशु और गंभीर रूप से अक्षम इंसान भी बाहर हो जाएंगे—इसलिए **speciesism** नस्लवाद जितना ही गलत है। Tom Regan एतराज करते हैं कि utilitarianism कुल सुख बढ़ाने के लिए व्यक्तियों को बदलने लायक मान लेता है, पर Singer कहते हैं कि व्यवहार में यह 99.9% शोषण को खत्म करता है।',
         },
         {
           id: 'u3_a2',
@@ -547,6 +573,8 @@ const suite: CourseStudySuite = {
             'Utilitarians object that granting absolute inviolable rights paralyzes urgent life-saving tradeoffs (`and struggles to specify where "subject-of-a-life" cuts off along evolutionary spectra`).',
           counterReply:
             'Regan clarifies via his **Worst-Off / Miniride and Lifeboat principles** that extreme rare life-vs.-life emergencies differ cleanly from routine commercial exploitation (`where trivial taste never justifies lethal harm`).',
+          simpleSummaryHi:
+            'Tom Regan के अनुसार, जो प्राणी विश्वास, इच्छा, याददाश्त और भविष्य के अनुभव रखते हैं वे **subjects-of-a-life** हैं और उन सबका **equal inherent value** है; इसलिए किसी को भी सिर्फ संसाधन के रूप में इस्तेमाल करना गलत है—चाहे कत्ल बिना दर्द का ही क्यों न हो—और हमें सुधार नहीं बल्कि **total abolition** चाहिए। Utilitarians कहते हैं कि पक्के अधिकारों से संकट के समय फैसला लेना असंभव हो जाता है, पर Regan अपने **Miniride और Lifeboat principles** से स्पष्ट करते हैं कि दुर्लभ जान-बचाने वाले संकट रोजमर्रा के व्यवसाय से बिल्कुल अलग हैं।',
         },
       ],
       technicalLexicon: [
@@ -555,6 +583,8 @@ const suite: CourseStudySuite = {
           tradition: 'Utilitarian Animal Ethics (Richard Ryder / Peter Singer 2002)',
           literalMeaning: 'Arbitrary moral discrimination based strictly on species membership.',
           technicalMeaning: 'A prejudice or bias of attitude in favor of the interests of members of one’s own species and against those of members of other species (`formally parallel to racism and sexism`).',
+          simpleMeaningHi:
+            'केवल प्रजाति (species) के आधार पर अपने वर्ग के हितों का पक्ष लेना और दूसरी प्रजाति के समान दुख को कम आंकना—जो तर्क के स्तर पर बिल्कुल नस्लवाद (racism) और लिंगवाद (sexism) जैसा पक्षपात है। इसके ठीक उलट **Equal Consideration of Sentient Interests** है।',
           contrastTerm: 'Equal Consideration of Sentient Interests',
           sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
         },
@@ -563,6 +593,8 @@ const suite: CourseStudySuite = {
           tradition: 'Consequentialist Egalitarianism (Singer 2002)',
           literalMeaning: 'Weighing comparable pain/welfare equally regardless of who feels it.',
           technicalMeaning: 'Moral requirement that an X amount of suffering counts equally inside deliberation regardless of gender, race, or species—permitting *different* practical treatments (`pigs need comfort, not ballots`).',
+          simpleMeaningHi:
+            'यह नैतिक मांग कि समान मात्रा के दर्द या दुख को बराबर महत्व दिया जाए, चाहे वह किसी भी लिंग, नस्ल या प्रजाति को हो—भले ही अलग-अलग जरूरतों के हिसाब से व्यावहारिक व्यवहार अलग हो (जैसे सूअरों को आराम चाहिए, वोट का अधिकार नहीं)। यह **Identical Factual/Legal Treatment** से अलग है।',
           contrastTerm: 'Identical Factual/Legal Treatment',
           sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
         },
@@ -571,6 +603,8 @@ const suite: CourseStudySuite = {
           tradition: 'Deontological Animal Rights (Tom Regan 1985)',
           literalMeaning: 'Conscious individual whose life goes well or badly for itself.',
           technicalMeaning: 'Regan’s criterion identifying beings possessing beliefs, desires, memory, perception, emotion, intentionality, and temporal identity—grounding **equal inherent value** (`for both moral agents and moral patients`).',
+          simpleMeaningHi:
+            'Regan की वह कसौटी जो ऐसे चेतन जीवों की पहचान करती है जिनमें विश्वास, इच्छाएं, याददाश्त, भावना और भविष्य का एहसास होता है—और इसी से उन्हें **equal inherent value** मिलता है। यह उन्हें उपयोगितावाद के खाली बर्तन (**Utilitarian Receptacle**) या संसाधन मानने के खिलाफ है।',
           contrastTerm: 'Utilitarian Receptacle / Instrumental Resource',
           sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 22–26',
         },
@@ -579,6 +613,8 @@ const suite: CourseStudySuite = {
           tradition: 'Deontological Ethics (Tom Regan 1985)',
           literalMeaning: 'Accountable actor vs. vulnerable recipient of moral duty.',
           technicalMeaning: 'Moral agents possess rational reflection making them accountable for duty (`normal adults`); Moral patients (`human infants, adult mammals`) lack moral accountability yet possess equal **inherent value** and direct moral rights.',
+          simpleMeaningHi:
+            '**Moral agents** वे समझदार वयस्क हैं जो अपने नैतिक कर्तव्यों के लिए जिम्मेदार होते हैं, जबकि **Moral patients** (जैसे छोटे बच्चे या कई स्तनधारी जानवर) जिम्मेदारी नहीं उठा सकते पर उनमें बराबर **inherent value** होता है और हमारी नैतिक सुरक्षा के हकदार हैं। यह Kant के **Indirect Duty** से आगे जाता है।',
           contrastTerm: 'Kantian Indirect Duty Recipient',
           sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 18–25',
         },
@@ -705,6 +741,8 @@ const suite: CourseStudySuite = {
             'Skeptics argue ancient pre-industrial sacred groves and Vedic verses cannot answer modern industrial toxic pollution and global carbon crises.',
           counterReply:
             'James answers via Chipko and contemporary Yamunā movements that living indigenous moral metaphors (*"tree as living kin," "Earth’s limit against greed"*) mobilize communities far more powerfully than imported technocratic abstractions alone.',
+          simpleSummaryHi:
+            'George A. James दिखाते हैं कि भारत में *Bhūmi-Sūkta*, जैन *ahiṃsā* और बौद्ध *pratītyasamutpāda* जैसी गहरी पारिस्थितिक परंपराओं के बावजूद गंगा और यमुना जैसी पवित्र नदियां भारी प्रदूषित हैं, क्योंकि कई बार **ritual purity** और संसार को *māyā* मानने की सोच ने भौतिक सफाई से दूरी बना ली है। कुछ संदेहवादी कहते हैं कि प्राचीन मंत्र आधुनिक औद्योगिक जहर का इलाज नहीं कर सकते, पर James *Chipko* और यमुना आंदोलनों के जरिए दिखाते हैं कि स्वदेशी नैतिक प्रतीक आज भी सक्रिय पर्यावरण सुधार को ताकत देते हैं।',
         },
         {
           id: 'u4_a2',
@@ -724,6 +762,8 @@ const suite: CourseStudySuite = {
             'Pragmatic ethicists object that self-dismemberment is impossible as a general rule (`predators must hunt prey continuously in wild ecosystems`).',
           counterReply:
             'Howard clarifies that epic hyperbole functions **not as literal ecological policing of wild birds**, but as a moral mirror shaming human arrogance by proving small non-human lives outweigh casual human privilege.',
+          simpleSummaryHi:
+            'Veena Howard *महाभारत* के **Hawk and Dove** (राजा शिबि) प्रसंग का विश्लेषण करके दिखाती हैं कि यहाँ एक तरफ शरण में आए कबूतर की रक्षा (*śaraṇāgata-rakṣā*) का धर्म है और दूसरी तरफ भूखे बाज के बच्चों का जीवन-धर्म (*svadharma*)—यह **dharma-saṅkaṭa** तब सुलझता है जब शिबि किसी पक्षी की बलि देने के बजाय खुद अपना मांस तराजू पर रखते हैं। व्यावहारिक आलोचक कहते हैं कि हर शिकारी को रोकने के लिए आत्म-बलिदान संभव नहीं है, पर Howard स्पष्ट करती हैं कि यह कथा जंगली पक्षियों के नियम बनाने के लिए नहीं बल्कि इंसानी अहंकार को चुनौती देने और करुणा का आदर्श दिखाने के लिए है।',
         },
       ],
       technicalLexicon: [
@@ -733,6 +773,8 @@ const suite: CourseStudySuite = {
           tradition: 'Vedic Indian Philosophy (James 2014)',
           literalMeaning: 'Cosmic moral-natural order and Earth-hymn (*Atharvaveda XII.1*).',
           technicalMeaning: '*Ṛta* binds natural seasons, sacrifice, and human ethics into one harmonic cosmos; *Bhūmi-Sūkta* reveres Earth as sacred nurturing Mother requiring sustainable non-injurious digging/harvest.',
+          simpleMeaningHi:
+            '**Ṛta** ऋतुओं, यज्ञ और मानव नैतिकता को एक ब्रह्मांडीय व्यवस्था में जोड़ता है, जबकि **Bhūmi-Sūkta** पृथ्वी को पोषण देने वाली पवित्र माँ मानकर बिना नुकसान पहुँचाए सीमित उपयोग की सीख देता है। यह प्रकृति को जड़ और शोषण के लायक मानने वाली **Cartesian Inert Matter** की सोच के उलट है।',
           contrastTerm: 'Cartesian Inert Exploitable Matter',
           sourceAnchor: 'George A. James (2014), pp. 4–8',
         },
@@ -742,6 +784,8 @@ const suite: CourseStudySuite = {
           tradition: 'Buddhist Philosophy (James 2014)',
           literalMeaning: 'Interdependent arising of all phenomena.',
           technicalMeaning: 'Doctrine denying isolated self-existent essences (*svabhāva*); every human, tree, river, and insect exists solely within mutually sustaining ecological and causal relationships.',
+          simpleMeaningHi:
+            'यह बौद्ध सिद्धांत मानता है कि किसी भी चीज का अलग और स्वतंत्र अस्तित्व (*svabhāva*) नहीं है; हर इंसान, पेड़, नदी और कीड़ा आपसी कारण-संबंधों और पर्यावरण के सहारे ही अस्तित्व में है। यह अलग-थलग **Atomistic Anthropocentric Individualism** के खिलाफ है।',
           contrastTerm: 'Atomistic Anthropocentric Individualism',
           sourceAnchor: 'George A. James (2014), pp. 8–12',
         },
@@ -751,6 +795,8 @@ const suite: CourseStudySuite = {
           tradition: 'Mahābhārata Narrative Ethics (Howard 2018)',
           literalMeaning: 'Crisis of conflicting moral duties; duty to protect refugees.',
           technicalMeaning: 'The tragic ethical impasse (`King Śibi`) where protecting a fleeing dove (*śaraṇāgata-rakṣā*) directly conflicts with the pursuing hawk’s survival *svadharma*, resolved through self-sacrifice.',
+          simpleMeaningHi:
+            'राजा शिबि की वह कठिन नैतिक स्थिति जहाँ शरण में आए कबूतर को बचाने का कर्तव्य (*śaraṇāgata-rakṣā*) और पीछा करते बाज के जीवन-निर्वाह (*svadharma*) का कर्तव्य आपस में टकराते हैं, जिसका हल वे आत्म-बलिदान से निकालते हैं। यह किसी आसान **Single-Rule Utilitarian Trade-Off** से अलग है।',
           contrastTerm: 'Single-Rule Utilitarian Trade-Off',
           sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
         },
@@ -760,6 +806,8 @@ const suite: CourseStudySuite = {
           tradition: 'Jain & Gandhian Environmentalism (James 2014)',
           literalMeaning: 'Non-possessiveness / non-hoarding.',
           technicalMeaning: 'Voluntary self-limitation of material consumption (`"need, not greed"`) serving as an ethical antidote to modern consumer-driven planetary exhaustion.',
+          simpleMeaningHi:
+            'गांधीवादी सोच के अनुसार जरूरत से ज्यादा जमा न करना और अपनी भौतिक खपत पर स्वेच्छा से रोक लगाना (’need, not greed’), जो आज के उपभोक्तावादी पर्यावरणीय संकट का नैतिक जवाब है। यह असीमित इच्छाएं पूरी करने (**Unlimited Consumer Preference Satisfaction**) के उलट है।',
           contrastTerm: 'Unlimited Consumer Preference Satisfaction',
           sourceAnchor: 'George A. James (2014), pp. 18–22',
         },
@@ -778,17 +826,26 @@ const suite: CourseStudySuite = {
         topic: 'Nelson (2004): Intrinsic Value vs. Instrumental Value',
         sourceAnchor: 'Michael P. Nelson (2004), Encyclopedia of World Environmental History 1: 445–449',
         stem: 'According to **Michael P. Nelson (2004)**, what separates **non-anthropocentric environmental ethics** from even an enlightened **anthropocentrist** conservationist?',
+        stemHi: '**Michael P. Nelson (2004)** के अनुसार, **non-anthropocentric environmental ethics** को एक समझदार **anthropocentrist** संरक्षणवादी से कौन-सी बात अलग करती है?',
         options: [
           'Non-anthropocentrists ascribe direct **intrinsic value** to non-human entities (`value independent of human utility`), whereas anthropocentrists value nature exclusively for direct or indirect human welfare.',
           'Non-anthropocentrists forbid humans from drinking clean river water under any circumstances.',
           'Anthropocentrists insist industrial factories must deliberately wipe out all national parks immediately.',
           'There is zero theoretical difference—every environmentalist believes plants and stones feel human emotions identically.',
         ],
+        optionsHi: [
+          'Non-anthropocentrists मानवेतर जीवों और प्रकृति को सीधा **intrinsic value** (इंसानी उपयोग से स्वतंत्र मूल्य) देते हैं, जबकि anthropocentrists प्रकृति को केवल सीधे या परोक्ष इंसानी कल्याण के लिए कीमती मानते हैं।',
+          'Non-anthropocentrists किसी भी परिस्थिति में इंसानों के साफ नदी का पानी पीने पर रोक लगाते हैं।',
+          'Anthropocentrists जोर देते हैं कि कारखानों को तुरंत सभी राष्ट्रीय उद्यानों को नष्ट कर देना चाहिए।',
+          'दोनों में कोई सैद्धांतिक फर्क नहीं है—हर पर्यावरणविद् मानता है कि पौधे और पत्थर इंसानों की तरह ही भावनाएं महसूस करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Nelson (`pp. 445–448`) centers environmental ethics squarely on **axiological standing**: **Anthropocentrism** (`even farsighted prudential conservation`) assigns value strictly via *human interests*; **Non-anthropocentrism** grants direct **intrinsic moral worth** to non-human organisms or ecosystems themselves.',
         teachingTakeaway:
           '**Anthropocentrism vs. Non-Anthropocentrism:** Dividing line = whether nature holds **intrinsic worth** beyond human benefit!',
+        explanationHi:
+          'Nelson (pp. 445–448) सारा विभाजन मूल्य के आधार पर करते हैं: **Anthropocentrism** (चाहे भविष्य के लिए ही क्यों न हो) केवल इंसानी हितों से मूल्य तय करता है, जबकि **Non-anthropocentrism** प्रकृति को अपने आप में **intrinsic worth** देता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Survival Caricature',
@@ -821,17 +878,26 @@ const suite: CourseStudySuite = {
         topic: 'William F. Baxter (1994): "Optimal Pollution"',
         sourceAnchor: 'William F. Baxter (1994), "People or Penguins: The Case for Optimal Pollution"',
         stem: 'Why does **William F. Baxter (1994)** reject the goal of **"zero pollution"** in *People or Penguins*?',
+        stemHi: '**William F. Baxter (1994)** *People or Penguins* में **"zero pollution"** के लक्ष्य को क्यों खारिज करते हैं?',
         options: [
           'Because Baxter believes penguins actually enjoy swimming inside toxic oil spills.',
           'Because moral value belongs solely to humans (`"people, not penguins"`), and driving pollution literally to zero imposes extreme economic opportunity costs outstripping marginal human welfare gains.',
           'Because Baxter rejects economics altogether in favor of Jain non-violence (*ahiṃsā*).',
           'Because physical technology cannot filter any industrial waste whatsoever.',
         ],
+        optionsHi: [
+          'क्योंकि Baxter मानते हैं कि पेंगुइन को सचमुच जहरीले तेल के रिसाव में तैरने में मजा आता है।',
+          'क्योंकि नैतिक मूल्य केवल इंसानों के पास है (’people, not penguins’), और प्रदूषण को बिल्कुल शून्य पर लाने में आने वाली भारी आर्थिक लागत इंसानी कल्याण के मामूली फायदे से बहुत ज्यादा हो जाती है।',
+          'क्योंकि Baxter जैन अहिंसा के पक्ष में अर्थशास्त्र को पूरी तरह खारिज करते हैं।',
+          'क्योंकि भौतिक तकनीक किसी भी औद्योगिक कचरे को छान ही नहीं सकती।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Baxter pairs **unapologetic strong anthropocentrism** (*"my criteria are oriented to people, not penguins"*) with **marginal cost–benefit economics**: once marginal abatement cost (`healthcare, housing, living standards sacrificed`) exceeds marginal human benefit from cleaner water/air, society reaches an **optimal nonzero level of pollution**.',
         teachingTakeaway:
           '**Baxter’s Formula:** `Human-Only Value + Scarcity / Marginal Cost–Benefit` ⇒ **Optimal Pollution (`MB = MC`)**, NOT zero!',
+        explanationHi:
+          'Baxter साफ तौर पर **strong anthropocentrism** और **marginal cost–benefit** तर्क को जोड़ते हैं: जब आखिरी थोड़ा-सा प्रदूषण हटाने की कीमत (अस्पताल, घर, जीवन स्तर का नुकसान) उससे मिलने वाले फायदे से बढ़ जाए, तो **optimal pollution (MB = MC)** ही सही है, शून्य नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Invention',
@@ -864,17 +930,26 @@ const suite: CourseStudySuite = {
         topic: 'Strong vs. Weak Anthropocentrism & The Last-Man Test',
         sourceAnchor: 'Nelson (2004); Baxter (1994)',
         stem: 'How does the **"Last Man" thought experiment** (`where the sole dying human willfully incinerates all remaining redwoods, oceans, and whales moments before dying peacefully`) challenge **William Baxter’s** anthropocentrism?',
+        stemHi: '**"Last Man" thought experiment** (जहाँ पृथ्वी का आखिरी मरता हुआ इंसान शांत मौत से ठीक पहले बचे हुए सारे जंगल, समुद्र और व्हेल जला दे) **William Baxter** के anthropocentrism को कैसे चुनौती देता है?',
         options: [
           'It proves trees will physically grow rockets and colonize Mars after humans vanish.',
           'It demonstrates that industrial corporations always overestimate economic profits.',
           'Since zero present or future humans can ever be harmed by this destruction, our strong intuitive condemnation suggests **nature holds non-instrumental intrinsic worth** independent of human observers.',
           'It shows only that Baxter opposes taxation on factory waste.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि इंसानों के गायब होने के बाद पेड़ खुद रॉकेट बनाकर मंगल ग्रह पर बस जाएंगे।',
+          'यह दिखाता है कि औद्योगिक कंपनियां हमेशा आर्थिक मुनाफे को बढ़ा-चढ़ाकर आंकती हैं।',
+          'चूंकि इस विनाश से किसी भी वर्तमान या भविष्य के इंसान को नुकसान नहीं पहुँच सकता, फिर भी हमारी गहरी नैतिक समझ इसे गलत मानती है—जो दिखाता है कि **प्रकृति में इंसानी उपयोग से परे non-instrumental intrinsic worth है**।',
+          'यह केवल इतना दिखाता है कि Baxter कारखाने के कचरे पर टैक्स के खिलाफ हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'By stipulating **zero human injury** (`last person dies immediately afterwards, leaving zero future people or lost revenue`), any genuine moral outrage against wanton destruction breaks clean outside **both strong and weak anthropocentric boundaries**—pointing directly toward **intrinsic natural worth**.',
         teachingTakeaway:
           '**Last-Man Test:** `Zero human harm yet morally atrocious` ⇒ **Anthropocentrism misses real non-human worth!**',
+        explanationHi:
+          'इस प्रयोग में किसी भी इंसान (मौजूदा या भविष्य के) को रत्ती भर नुकसान नहीं होता, फिर भी जानबूझकर प्रकृति को मिटाना हमें घोर अनैतिक लगता है। यही बात strong और weak दोनों तरह के anthropocentrism की कमी को सामने लाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sci-Fi Distractor',
@@ -907,17 +982,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Foundations: Nelson (2004) & Baxter (1994)',
         sourceAnchor: 'Nelson (2004); Baxter (1994)',
         stem: 'Consider three claims regarding **Unit 1 (*Introduction to Environmental Ethics*)**:\n(I) **Rachel Carson’s *Silent Spring* (1962)** and **Lynn White Jr.’s (1967)** essay critiquing anthropocentric dominionism helped ignite modern academic environmental ethics (`Nelson 2004`).\n(II) **William Baxter (1994)** endorses polluting rivers freely even when pollution causes severe human asthma and collapses drinking-water supplies.\n(III) **Weak / Prudential Anthropocentrism** defends ecological preservation primarily on long-term human aesthetic, scientific, and intergenerational welfare grounds.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 (*Introduction to Environmental Ethics*)** के बारे में इन तीन कथनों पर विचार करें:\n(I) **Rachel Carson की *Silent Spring* (1962)** और **Lynn White Jr. (1967)** के निबंध ने आधुनिक शैक्षणिक environmental ethics को शुरू करने में मदद की (`Nelson 2004`)।\n(II) **William Baxter (1994)** नदियों को बेरोकटोक प्रदूषित करने का समर्थन करते हैं, भले ही उससे इंसानों को गंभीर अस्थमा हो जाए और पीने का पानी खत्म हो जाए।\n(III) **Weak / Prudential Anthropocentrism** मुख्य रूप से दीर्घकालिक मानवीय सौंदर्य, विज्ञान और भविष्य की पीढ़ियों के कल्याण के आधार पर पर्यावरण संरक्षण का समर्थन करता है।\nइनमें से कौन-से कथन सटीक हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) are cleanly verified in **Nelson (2004)** and basic Unit 1 distinctions. (II) is false: **Baxter** vigorously demands stopping pollution **whenever human health/welfare costs exceed cleanup costs**—he objects strictly to safeguarding non-human organisms *beyond* human welfare (`people > penguins`).',
         teachingTakeaway:
           '**Baxter Guard:** Baxter *opposes* pollution harming humans (`asthma, dirty water`), yet grounds *all* restraint strictly in human costs/benefits.',
+        explanationHi:
+          '(I) और (III) Nelson (2004) के आधार पर बिल्कुल सही हैं। कथन (II) गलत है क्योंकि **Baxter** साफ कहते हैं कि जब प्रदूषण इंसानों की सेहत या पानी को नुकसान पहुँचाए (और नुकसान सफाई से बड़ा हो), तो उसे रोकना ही चाहिए—बस उनकी कसौटी केवल इंसानी लागत-फायदा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -950,17 +1034,26 @@ const suite: CourseStudySuite = {
         topic: 'Baxter vs. Pragmatic Convergence Critique',
         sourceAnchor: 'Nelson (2004); Baxter (1994)',
         stem: '**Assertion (A):** Non-anthropocentrists (`such as Nelson 2004`) warn that relying purely on **anthropocentric cost–benefit reasoning (`Baxter`)** leaves biodiversity permanently vulnerable whenever artificial human substitutes replace natural ecosystem functions.\n**Reason (R):** Under strict anthropocentric instrumentalism, if laboratory pollinators or synthetic recreation completely replicate the human utility once provided by wild bees or rainforests at lower cost, saving the remaining living habitats loses its economic justification.',
+        stemHi: '**Assertion (A):** Non-anthropocentrists (जैसे Nelson 2004) चेतावनी देते हैं कि सिर्फ **anthropocentric cost–benefit तर्क (Baxter)** पर निर्भर रहने से जैव-विविधता हमेशा खतरे में रहती है जब भी कृत्रिम मानवीय विकल्प प्रकृति की जगह ले लें।\n**Reason (R):** सख्त anthropocentric उपयोगितावाद के तहत, अगर प्रयोगशाला के परागणक (pollinators) या कृत्रिम मनोरंजन कम खर्च में जंगली मधुमक्खियों या वर्षावनों जैसा ही इंसानी फायदा देने लगें, तो असली प्राकृतिक आवासों को बचाने का आर्थिक तर्क खत्म हो जाता है।',
         options: [
           'Both (A) and (R) are true, and (R) exposes the exact normative vulnerability of purely instrumental valuation.',
           'Both (A) and (R) are true, but (R) is unrelated to (A).',
           '(A) is true, but (R) is false because Baxter attributes eternal sacred intrinsic value to bees.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, और (R) केवल उपयोगिता-आधारित मूल्यांकन की सटीक नैतिक कमजोरी को उजागर करता है।',
+          '(A) और (R) दोनों सही हैं, लेकिन (R) का (A) से कोई संबंध नहीं है।',
+          '(A) सही है, लेकिन (R) गलत है क्योंकि Baxter मधुमक्खियों को अनंत पवित्र intrinsic value देते हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both claims hold cleanly and illustrate the deepest philosophical flaw inside **instrumental convergence**: instrumental reasons (`"we need trees for oxygen/bees for almonds"`) vanish automatically if synthetic engineering ever supplies cheaper substitutes—leaving **intrinsic value** as nature’s only durable principled shield!',
         teachingTakeaway:
           '**Substitute Vulnerability:** Pure **instrumental conservation** collapses the moment artificial tech mimics wild utility more cheaply!',
+        explanationHi:
+          'दोनों कथन सही हैं और यह **instrumental valuation** की सबसे बड़ी कमजोरी दिखाते हैं: अगर हम प्रकृति को सिर्फ इसलिए बचाते हैं कि वह हमें ऑक्सीजन या परागण देती है, तो जिस दिन तकनीक सस्ता विकल्प दे देगी, उस दिन प्रकृति को बचाने की वजह खत्म हो जाएगी।',
         distractorAnalysis: {
           1: {
             trapName: 'Causal Disconnect Error',
@@ -995,17 +1088,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul Taylor (1981): "Teleological Center of Life"',
         sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3: 197–218',
         stem: 'What does **Paul W. Taylor (1981)** mean by calling a non-sentient plant or insect a **"teleological center of life"**?',
+        stemHi: '**Paul W. Taylor (1981)** एक बिना चेतना वाले पौधे या कीड़े को **"teleological center of life"** कहकर क्या मतलब निकालते हैं?',
         options: [
           'That trees consciously debate moral philosophy and sign legal petitions.',
           'That every individual living organism is a unified biological system directed naturally toward preserving its own survival, flourishing, and reproduction—possessing a "good of its own" even without conscious feelings.',
           'That rivers, glaciers, and empty quartz rocks reproduce biologically just like mammals.',
           'That human beings sit strictly above plants and animals at the apex of biological creation.',
         ],
+        optionsHi: [
+          'कि पेड़ सचेत रूप से नैतिक दर्शन पर बहस करते हैं और कानूनी याचिकाओं पर हस्ताक्षर करते हैं।',
+          'कि हर एक जीवित प्राणी एक एकीकृत जैविक प्रणाली है जो प्राकृतिक रूप से अपने जीवन, विकास और प्रजनन को बनाए रखने की दिशा में काम करती है—यानी बिना सचेत भावनाओं के भी उसकी ’अपनी एक भलाई’ (good of its own) होती है।',
+          'कि नदियाँ, ग्लेशियर और खाली क्वार्ट्ज चट्टानें भी स्तनधारियों की तरह जैविक प्रजनन करती हैं।',
+          'कि इंसान जैविक सृष्टि के शिखर पर पौधों और जानवरों से बिल्कुल ऊपर बैठते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Taylor (`1981, pp. 206–210`) decouples moral worth cleanly from conscious pain/language (`unlike Singer/Regan`): biological goal-directed activity (`roots seeking water, healing tissue, resisting drought`) shows every living organism possesses **its own objective good (`teleological center of life`)**, grounding **biocentric respect for nature**!',
         teachingTakeaway:
           '**Taylor’s Criterion:** Not `"can it feel pain?"` or `"can it think?"`, but **`is it a living biological teleological center of life?`** (`includes trees, omits rocks!`).',
+        explanationHi:
+          'Taylor (pp. 206–210) नैतिक मूल्य को दर्द या भाषा से अलग करते हैं: जड़ों का पानी ढूंढना या सूखे से लड़ना दिखाता है कि हर जीवित प्राणी का अपना जैविक लक्ष्य और भलाई है—इसलिए पेड़ इसमें शामिल हैं, पर चट्टानें नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anthropomorphic Strawman',
@@ -1038,17 +1140,26 @@ const suite: CourseStudySuite = {
         topic: 'Aldo Leopold (1966): Criterion of the Land Ethic',
         sourceAnchor: 'Aldo Leopold (1966), A Sand County Almanac, p. 240',
         stem: 'Which famous holistic maxim serves as **Aldo Leopold’s** central normative rule in *"The Land Ethic"* (*A Sand County Almanac*)?',
+        stemHi: '*"The Land Ethic"* (*A Sand County Almanac*) में **Aldo Leopold** का मुख्य मानक नियम (holistic maxim) कौन-सा है?',
         options: [
           '"Act only to maximize net pain-free consumer enjoyment across human economies."',
           '"Every isolated individual mosquito holds an inviolable moral right over whole watersheds."',
           '"A thing is right when it tends to preserve the **integrity, stability, and beauty of the biotic community**. It is wrong when it tends otherwise."',
           '"Leave every living animal strictly unculled regardless of habitat collapse."',
         ],
+        optionsHi: [
+          '"केवल मानव अर्थव्यवस्थाओं में दर्द-रहित उपभोक्ता आनंद को अधिकतम करने के लिए कार्य करें।"',
+          '"हर एक मच्छर के पास पूरे जलग्रहण क्षेत्र (watersheds) से ऊपर एक अटूट नैतिक अधिकार है।"',
+          '"कोई चीज तब सही है जब वह **biotic community की integrity, stability, और beauty** को बचाए रखने की प्रवृत्ति रखती है। जब वह इसके उलट जाती है तो गलत है।"',
+          '"आवास के ढहने की परवाह किए बिना हर जीवित जानवर को बिल्कुल अछूता छोड़ दें।"',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Leopold’s canonical sentence (`A Sand County Almanac`, pp. 224–225 / 1966 p. 240) defines **Ecocentric Holism**: moral rightness shifts away from isolated individuals or monetary property toward systemic preservation of the **integrity, stability, and beauty of the entire biotic community** (`soils, waters, plants, animals`).',
         teachingTakeaway:
           '**Leopold’s Golden Rule:** Right = preserves **integrity, stability, & beauty of the biotic community** (`whole system > individual parts`).',
+        explanationHi:
+          'यही Leopold का प्रसिद्ध सूत्र है (1966, p. 240) जो **Ecocentric Holism** की नींव रखता है: सही-गलत की कसौटी किसी अकेले जीव या पैसे के बजाय पूरे **biotic community** की अखंडता, स्थिरता और सुंदरता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Baxter Confusion',
@@ -1081,17 +1192,26 @@ const suite: CourseStudySuite = {
         topic: 'Taylor vs. Leopold: Abiotic Nature & Moral Unit',
         sourceAnchor: 'Paul Taylor (1981); Aldo Leopold (1966)',
         stem: 'Which comparison draws the **exact philosophical boundary** dividing **Paul Taylor (1981)** from **Aldo Leopold (1966)**?',
+        stemHi: 'कौन-सी तुलना **Paul Taylor (1981)** और **Aldo Leopold (1966)** के बीच की **सटीक दार्शनिक सीमा** खींचती है?',
         options: [
           'Taylor endorses human superiority (`"people over penguins"`), whereas Leopold endorses market economics.',
           'Taylor focuses purely on whole geological landscapes (`soils/rivers`), whereas Leopold considers only mammals.',
           'Both thinkers embrace identical holistic criteria prioritizing whole ecosystems over every individual organism.',
           'Taylor defends **Biocentric Individualism** (`each living organism as teleological center, excluding abiotic rocks/rivers`), whereas Leopold defends **Ecocentric Holism** (`moral priority on integrated biotic communities including soils and waters`).',
         ],
+        optionsHi: [
+          'Taylor मानवीय श्रेष्ठता (’people over penguins’) का समर्थन करते हैं, जबकि Leopold बाजार अर्थशास्त्र का।',
+          'Taylor केवल पूरे भूवैज्ञानिक परिदृश्यों (मिट्टी/नदियों) पर ध्यान देते हैं, जबकि Leopold केवल स्तनधारियों पर विचार करते हैं।',
+          'दोनों विचारक एक ही समग्र (holistic) कसौटी अपनाते हैं जो हर व्यक्तिगत जीव से ऊपर पूरे ecosystems को रखती है।',
+          'Taylor **Biocentric Individualism** (हर जीवित प्राणी को teleological center मानते हुए, निर्जीव चट्टानों/नदियों को बाहर रखकर) का समर्थन करते हैं, जबकि Leopold **Ecocentric Holism** (जिसमें मिट्टी और पानी सहित पूरी biotic community को नैतिक प्राथमिकता मिलती है) का बचाव करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'This crisp split sits at the heart of Unit 2: **Taylor** = **Biocentric Individualist** (`morality centers on *individual living organisms*, excluding inanimate soils/water and resisting sacrificing individuals merely for abstract wholes`); **Leopold** = **Ecocentric Holist** (`morality centers on the *integrated land community*, explicitly including abiotic soils/waters alongside flora and fauna`).',
         teachingTakeaway:
           '**Clean Split:** **Taylor** = *Individual Living Organisms* (no abiotic soils); **Leopold** = *Holistic Land Community* (includes soils & waters!).',
+        explanationHi:
+          'Unit 2 का यही साफ विभाजन है: **Taylor** व्यक्तिवादी (individualist) हैं जो सिर्फ जीवित प्राणियों पर ध्यान देते हैं (निर्जीव मिट्टी-पानी को छोड़कर), जबकि **Leopold** समग्रतावादी (holist) हैं जो मिट्टी और पानी सहित पूरे समुदाय को केंद्र में रखते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Total Misattribution',
@@ -1124,17 +1244,26 @@ const suite: CourseStudySuite = {
         topic: 'Regan’s "Environmental Fascism" Objection to Leopold',
         sourceAnchor: 'Leopold (1966) vs. Regan (1985)',
         stem: 'Why does animal-rights philosopher **Tom Regan** charge **Aldo Leopold’s holistic Land Ethic** with risking **"environmental fascism"**?',
+        stemHi: 'पशु-अधिकार दार्शनिक **Tom Regan** आखिर **Aldo Leopold की holistic Land Ethic** पर **"environmental fascism"** के खतरे का आरोप क्यों लगाते हैं?',
         options: [
           'Because placing ultimate moral priority on **collective ecosystem integrity/stability** threatens to strip innocent individual sentient animals (or even human populations) of inviolable rights whenever culling individuals benefits the "biotic whole."',
           'Because Aldo Leopold opposed banning national parks in North America.',
           'Because Leopold favored industrial coal mining over wilderness preservation.',
           'Because Regan argues all fascist regimes loved protecting wolf populations.',
         ],
+        optionsHi: [
+          'क्योंकि **सामूहिक ecosystem की अखंडता/स्थिरता** को सबसे ऊपर रखने से खतरा रहता है कि जब भी ’biotic whole’ को फायदा हो, तो मासूम व्यक्तिगत संवेदनशील जानवरों (या इंसानों) के जीने के अधिकार छीन लिए जाएं।',
+          'क्योंकि Aldo Leopold ने उत्तरी अमेरिका में राष्ट्रीय उद्यानों पर प्रतिबंध लगाने का विरोध किया था।',
+          'क्योंकि Leopold ने जंगल संरक्षण के ऊपर औद्योगिक कोयला खनन को प्राथमिकता दी थी।',
+          'क्योंकि Regan का तर्क है कि सभी फासीवादी शासनों को भेड़ियों की आबादी बचाना पसंद था।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *The Case for Animal Rights* (`echoed across Unit 2–3 debates`), Regan calls radical holistic subordination of individuals to the **"biotic community"** *environmental fascism*: if an individual holds moral status strictly *because* they sustain community balance (`just like individual citizens subordinated to a totalitarian state`), shooting healthy deer—or culling excess human communities—could look holistically "right"!',
         teachingTakeaway:
           '**Holism vs. Individual Rights:** If `System Integrity > Individual Life`, **innocent individuals become disposable** (`Regan’s "environmental fascism" charge`).',
+        explanationHi:
+          'Regan की चेतावनी साफ है: अगर अकेले जीव का महत्व केवल इस बात से तय हो कि वह पूरे समुदाय के लिए कितना उपयोगी है, तो संतुलन के नाम पर किसी भी बेगुनाह जानवर या इंसान की बलि देना सही ठहराया जा सकता है—जिसे वे *environmental fascism* कहते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Factual Inversion',
@@ -1167,17 +1296,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul Taylor (1981): Four Tenets & Priority Rules Nuance',
         sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3: 197–218',
         stem: 'Inspect three precise claims about **Paul Taylor’s *Ethics of Respect for Nature***:\n(I) Taylor’s **Biocentric Outlook** asserts that humans are members of Earth’s life-community on equal terms with non-human organisms and rejects claims of **inherent human superiority**.\n(II) Respect for nature generates four moral duties: **Non-maleficence, Non-interference, Fidelity (`no deception/trapping`), and Restitutive Justice**.\n(III) Because every mosquito and human holds equal inherent worth, Taylor strictly forbids swatting a malaria-carrying mosquito or harvesting wheat for basic survival (`zero conflict resolution allowed`).\nWhich claims hold accurately?',
+        stemHi: '**Paul Taylor के *Ethics of Respect for Nature*** के बारे में इन तीन सटीक कथनों को जांचें:\n(I) Taylor का **Biocentric Outlook** मानता है कि इंसान गैर-मानव जीवों के साथ बराबरी की शर्तों पर पृथ्वी के जीवन-समुदाय के सदस्य हैं और **inherent human superiority** के दावों को खारिज करता है।\n(II) Respect for nature से चार नैतिक कर्तव्य निकलते हैं: **Non-maleficence, Non-interference, Fidelity (धोखा न देना/जाल में न फंसाना), और Restitutive Justice**।\n(III) चूंकि हर मच्छर और इंसान का मूल्य बराबर है, इसलिए Taylor बुनियादी जीवित रहने के लिए मलेरिया फैलाने वाले मच्छर को मारने या गेहूं काटने पर भी सख्त रोक लगाते हैं (टकराव सुलझाने की कोई छूट नहीं)।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (II) state Taylor’s core **Biocentric Outlook** and **four duties of Respect for Nature** (`1981`) accurately! (III) is the most common exam trap: Taylor explicitly balances **equal inherent worth** with **priority principles** (`Self-Defense` against lethal harms; `Basic Survival Interests` over non-basic luxury!)—humans don’t have to starve passively!',
         teachingTakeaway:
           '**Taylor Trap Guard:** `Equal inherent worth ≠ Suicide!` Taylor’s **Self-Defense & Basic Needs rules** allow eating/defense while outlawing vanity/luxury destruction!',
+        explanationHi:
+          '(I) और (II) Taylor के **Biocentric Outlook** और चारों कर्तव्यों को ठीक से बताते हैं। (III) परीक्षा में अक्सर आने वाला जाल है: Taylor साफ तौर पर **Self-Defense और Basic Needs** जैसे priority rules देते हैं ताकि बराबरी का मतलब आत्महत्या न बन जाए।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Selection',
@@ -1212,17 +1350,26 @@ const suite: CourseStudySuite = {
         topic: 'Peter Singer (2002): "Equal Consideration" vs. Identical Treatment',
         sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
         stem: 'When **Peter Singer** titles his famous essay *"All animals are equal,"* what exact moral thesis is he defending?',
+        stemHi: 'जब **Peter Singer** अपने प्रसिद्ध निबंध का शीर्षक *"All animals are equal"* रखते हैं, तो वे ठीक किस नैतिक सिद्धांत का बचाव कर रहे होते हैं?',
         options: [
           'Every animal species possesses identical intelligence, language skills, and political desires.',
           'Dogs and pigs deserve equal legal right to drive cars and vote in parliamentary elections.',
           'All **sentient beings** deserve **equal consideration of their comparable interests** (`e.g., an equal intensity of pain receives equal moral weight`), even though differing biological capacities dictate differing practical treatment.',
           'Only domesticated house pets hold moral importance while wild animals hold zero standing.',
         ],
+        optionsHi: [
+          'हर पशु प्रजाति में एक जैसी बुद्धि, भाषा कौशल और राजनीतिक इच्छाएं होती हैं।',
+          'कुत्तों और सूअरों को कार चलाने और संसदीय चुनावों में वोट देने का बराबर कानूनी अधिकार मिलना चाहिए।',
+          'सभी **sentient beings** अपने समान हितों पर **equal consideration** (बराबर विचार, जैसे समान स्तर के दर्द को बराबर नैतिक वजन मिलना) के हकदार हैं, भले ही अलग जैविक क्षमताओं के कारण व्यवहार अलग हो।',
+          'केवल पालतू घरेलू जानवरों का ही नैतिक महत्व है जबकि जंगली जानवरों की कोई हैसियत नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Singer distinguishes **Equal Consideration of Interests** (`prescriptive equality: like pain weighs identically regardless of DNA`) sharply from **Identical Treatment** (`pigs don’t vote; humans aren’t given nests!`). Treating sentience (`"Can they suffer?"`) as the boundary renders **speciesism** indefensible just like racism/sexism.',
         teachingTakeaway:
           '**Singer’s Clarity:** `Equal Consideration of Interests ≠ Identical Treatment` (`pigs suffer pain like us, so don’t torture them—no voting required!`).',
+        explanationHi:
+          'Singer **Equal Consideration of Interests** और **Identical Treatment** में साफ फर्क करते हैं। सूअरों को वोट की जरूरत नहीं, लेकिन अगर उन्हें इंसान जितना ही दर्द होता है, तो उस दर्द को अनदेखा करना पक्षपात (**speciesism**) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Factual Uniformity Myth',
@@ -1255,17 +1402,26 @@ const suite: CourseStudySuite = {
         topic: 'Tom Regan (1985): Rejection of Utilitarianism & Reformism',
         sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 13–26',
         stem: 'Why does **Tom Regan (1985)** reject **Peter Singer’s utilitarianism** as an adequate defense of animals, demanding **"empty cages, not larger cages"**?',
+        stemHi: '**Tom Regan (1985)** जानवरों की रक्षा के लिए **Peter Singer के utilitarianism** को अपर्याप्त मानकर क्यों खारिज करते हैं और **"empty cages, not larger cages"** की मांग करते हैं?',
         options: [
           'Because Regan defends factory farming whenever bacon tastes especially pleasant.',
           'Because Regan denies non-human animals feel physical pain at all (`Cartesianism`).',
           'Because Regan argues only adult human **moral agents** hold rights.',
           'Because utilitarianism treats individuals merely as **"receptacles" of pleasure/pain** (`allowing painful exploitation or painless slaughter whenever aggregate utility tips positive`), whereas **subjects-of-a-life** hold inviolable **equal inherent value** barring resource exploitation outright.',
         ],
+        optionsHi: [
+          'क्योंकि Regan जब भी बेकन खास स्वादिष्ट लगे तब factory farming का बचाव करते हैं।',
+          'क्योंकि Regan इस बात से इंकार करते हैं कि मानवेतर जानवर किसी भी तरह का शारीरिक दर्द महसूस करते हैं।',
+          'क्योंकि Regan का तर्क है कि केवल वयस्क मानव **moral agents** के पास ही अधिकार होते हैं।',
+          'क्योंकि utilitarianism व्यक्तियों को केवल सुख-दुख का बर्तन (**receptacles**) मानता है (जिससे कुल फायदा बढ़ने पर दर्द रहित कत्ल या शोषण संभव रहता है), जबकि **subjects-of-a-life** के पास अटूट **equal inherent value** है जो संसाधन के रूप में इस्तेमाल पर ही रोक लगाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Regan’s deontological critique hits utilitarianism’s soft underbelly (`pp. 18–25`): **aggregating consequences** cannot secure *individual justice* (`allowing happy animals to be killed painlessly and replaced, or harmed if net collective gains look huge`)! Only **inherent rights** for **subjects-of-a-life** require **total abolition**.',
         teachingTakeaway:
           '**Regan vs. Singer:** Utilitarian **"cups of pleasure"** leave individuals open to trade-off/replacement → **Inherent Value Rights** demand **abolition**!',
+        explanationHi:
+          'Regan (pp. 18–25) utilitarianism की इस कमजोरी पर चोट करते हैं कि वह कुल सुख का हिसाब लगाते हुए किसी खुश जानवर को भी बिना दर्द के मारकर बदलने की इजाजत दे सकता है; इसके उलट **inherent value** पूरे शोषण को जड़ से खत्म (**abolition**) करने की मांग करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Reversal',
@@ -1298,17 +1454,26 @@ const suite: CourseStudySuite = {
         topic: 'Argument from Marginal Cases (`Singer & Regan`)',
         sourceAnchor: 'Singer (2002); Regan (1985)',
         stem: 'How does the **"Argument from Marginal Cases"** (`comparing non-human mammals with human infants or severely cognitively impaired adults`) function in **Singer** and **Regan**?',
+        stemHi: '**Singer** और **Regan** दोनों के तर्कों में **"Argument from Marginal Cases"** (जहाँ मानवेतर स्तनधारियों की तुलना मानव शिशुओं या गंभीर रूप से अक्षम वयस्कों से की जाती है) कैसे काम करता है?',
         options: [
           'It proves that any rationalist criterion (`language, algebra, social-contract reasoning`) advanced to justify denying moral equality to pigs/chimps equally strips standing from human infants and profoundly disabled humans—exposing biological **speciesism**.',
           'It argues society ought to exploit severely cognitively disabled humans in medical labs alongside dogs.',
           'It claims animals know how to draft legal constitutions cleanly.',
           'It denies human babies possess any moral protections before age eighteen.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि सूअरों या चिंपैंजी को नैतिक बराबरी से बाहर करने के लिए जो भी तार्किक कसौटी (भाषा, गणित, सामाजिक अनुबंध) रखी जाती है, वह मानव शिशुओं और गंभीर अक्षम मनुष्यों को भी बाहर कर देती है—जिससे जैविक **speciesism** उजागर होता है।',
+          'यह तर्क देता है कि समाज को कुत्तों के साथ-साथ गंभीर अक्षम मनुष्यों पर भी मेडिकल लैब में प्रयोग करने चाहिए।',
+          'यह दावा करता है कि जानवर बिना किसी गलती के कानूनी संविधान लिखना जानते हैं।',
+          'यह अठारह साल की उम्र से पहले मानव शिशुओं को किसी भी नैतिक सुरक्षा से वंचित करता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both Singer and Regan deploy **species-overlap consistency**: **no cognitive standard** sits cleanly above *all* animals without accidentally casting out vulnerable humans (*moral patients*)! Since we rightly refuse to experiment on orphaned human babies despite lower IQ than an adult chimpanzee, excluding the chimp purely for DNA proves blatant **speciesism**.',
         teachingTakeaway:
           '**Marginal Cases Logic:** Lift **animals up** to consistent dignity alongside **human moral patients (`infants/disabled`)**, dismantling arbitrary IQ barriers!',
+        explanationHi:
+          'Singer और Regan दिखाते हैं कि ऐसी कोई बुद्धि-आधारित रेखा नहीं है जो सभी इंसानों को अंदर और सभी जानवरों को बाहर रखे। चूंकि हम मानव शिशुओं और अक्षम व्यक्तियों (**moral patients**) को सुरक्षा देते हैं, तो वैसे ही गुणों वाले जानवरों को बाहर रखना सिर्फ **speciesism** है।',
         distractorAnalysis: {
           1: {
             trapName: 'Leveling-Down Distortion',
@@ -1341,17 +1506,26 @@ const suite: CourseStudySuite = {
         topic: 'Regan’s "Subject-of-a-Life" vs. Painless Humane Farming',
         sourceAnchor: 'Tom Regan (1985), In Defense of Animals',
         stem: '**Assertion (A):** Even a small pastoral farm raising happy free-range cows outdoors and slaughtering them instantaneously without a flicker of physical pain remains **categorically immoral** under **Tom Regan’s (1985)** animal rights framework.\n**Reason (R):** For Regan, painless slaughter still commits a fundamental violation by cutting short a **subject-of-a-life’s** future welfare and treating an inherently valuable being solely as a replaceable commercial resource.',
+        stemHi: '**Assertion (A):** **Tom Regan (1985)** के पशु-अधिकार ढांचे के तहत, एक छोटा फार्म जो गायों को खुले में खुश रखकर बिना एक पल के भी शारीरिक दर्द के मारता है, वह भी **पूरी तरह अनैतिक** है।\n**Reason (R):** Regan के लिए, दर्द-रहित हत्या भी एक बुनियादी उल्लंघन है क्योंकि यह एक **subject-of-a-life** के भविष्य के कल्याण को काटती है और एक अनमोल जीव को महज बदलने लायक व्यावसायिक संसाधन बनाती है।',
         options: [
           'Both (A) and (R) are true, yet (R) rejects animal rights.',
           'Both (A) and (R) are true, and (R) explains why **abolition** (`not merely humane slaughter`) follows from inherent value.',
           '(A) is false because Regan enthusiastically encourages humane "happy meat."',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, फिर भी (R) पशु अधिकारों को खारिज करता है।',
+          '(A) और (R) दोनों सही हैं, और (R) समझाता है कि inherent value से **abolition** (केवल मानवीय कत्ल नहीं) क्यों निकलता है।',
+          '(A) गलत है क्योंकि Regan खुशी से मानवीय ’happy meat’ को बढ़ावा देते हैं।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Assertion (A) and Reason (R) pinpoint the precise radical edge of **Tom Regan (1985)**: reducing pain (`humane slaughter / welfarism`) **never makes using an inherently valuable subject-of-a-life as human food morally acceptable**—death itself constitutes a profound deprivation (`harm of death`) destroying a conscious individual’s future!',
         teachingTakeaway:
           '**Why Regan Rejects "Happy Meat":** **Painless killing ≠ Harmless!** Prematurely killing a **subject-of-a-life** violates their inherent right even with zero pain!',
+        explanationHi:
+          'यही Regan की सबसे तीखी और क्रांतिकारी बात है: दर्द कम कर देना (’humane slaughter’) किसी **subject-of-a-life** को खाने की चीज बनाने को सही नहीं ठहरा सकता, क्योंकि बिना दर्द के भी उसकी जिंदगी और भविष्य छीनना अन्याय है।',
         distractorAnalysis: {
           0: {
             trapName: 'Logical Non-Sequitur',
@@ -1384,17 +1558,26 @@ const suite: CourseStudySuite = {
         topic: 'Regan’s Lifeboat Exception vs. Equal Inherent Value',
         sourceAnchor: 'Tom Regan (1983/1985), Animal Rights edge cases',
         stem: 'If four humans and one dog occupy a sinking lifeboat that can hold only four survivors (`and one must go overboard`), how does **Tom Regan** justify saving the four humans **without contradicting his doctrine of equal inherent value**?',
+        stemHi: 'यदि डूबती हुई लाइफबोट में चार इंसान और एक कुत्ता सवार हैं जो केवल चार ही लोगों को संभाल सकती है (और एक को बाहर फेंकना होगा), तो **Tom Regan** अपने **equal inherent value** के सिद्धांत का खंडन किए बिना चार इंसानों को बचाना कैसे सही ठहराते हैं?',
         options: [
           'By admitting humans actually possess double the inherent worth of dogs whenever storms happen.',
           'By abandoning rights theory altogether and becoming a strict Benthamite utilitarian.',
           'By distinguishing **equal inherent value** (`both humans and dogs hold equal dignity`) from **degree of harm from death**: since human lives generally encompass vastly richer cognitive possibilities and lifelong projects (`greater loss from death`), throwing the dog overboard inflicts the **comparatively lesser harm** in that tragic forced emergency—never justifying routine labs or steaks!',
           'By asserting dogs cannot swim and have zero survival instincts.',
         ],
+        optionsHi: [
+          'यह मानकर कि जब भी तूफान आता है तो इंसानों का inherent worth कुत्तों से दोगुना हो जाता है।',
+          'अधिकार सिद्धांत को पूरी तरह छोड़कर एक सख्त Benthamite utilitarian बनकर।',
+          '**equal inherent value** (दोनों की गरिमा बराबर है) और **मृत्यु से होने वाले नुकसान की मात्रा (degree of harm from death)** के बीच फर्क करके: चूंकि मानव जीवन में अधिक जटिल संभावनाएं और योजनाएं होती हैं, इसलिए कुत्ते को बाहर करना उस मजबूर आपातकाल में **तुलनात्मक रूप से कम नुकसान** पहुँचाता है—यह प्रयोगशालाओं या मांस के लिए बिल्कुल छूट नहीं देता!',
+          'यह कहकर कि कुत्ते तैर नहीं सकते और उनमें जीने की कोई प्रवृत्ति नहीं होती।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Classic advanced M.A. nuance (`Regan’s famous Lifeboat Reply`)! Notice how carefully Regan preserves **equal inherent value**: saving 4 humans over 1 dog stems **NOT** from claiming humans sit above dogs in intrinsic superiority (`which would reopen lab testing!`), **but** from comparing the **magnitude of harm death inflicts (`loss of rich human opportunities > loss of canine life`)**—and notice even throwing one human over to save five humans follows identical logic cleanly!',
         teachingTakeaway:
           '**Lifeboat Guard (`Regan`):** **Equal Inherent Value** stays intact! Saving humans in extreme *life-for-life* boats tracks **comparative *harm of death***—offering ZERO cover for steaks or lab toxicity!',
+        explanationHi:
+          'Regan का प्रसिद्ध **Lifeboat Reply** बहुत बारीक है: वे कुत्ते के **inherent value** को कम नहीं आंकते, बल्कि आपातकाल में मृत्यु से होने वाले **harm** (खोई हुई संभावनाओं) की तुलना करते हैं—और साफ चेतावनी देते हैं कि यह तर्क सामान्य शोषण पर लागू नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Superiority Collapse',
@@ -1429,17 +1612,26 @@ const suite: CourseStudySuite = {
         topic: 'George A. James (2014): Sacred Texts vs. Ecological Crisis in India',
         sourceAnchor: 'George A. James (2014), Environmental Philosophy in Asian Traditions, pp. 3–24',
         stem: 'What central tension in contemporary India does **George A. James (2014)** examine in *"Environment and Environmental Philosophy in India"*?',
+        stemHi: '**George A. James (2014)** *"Environment and Environmental Philosophy in India"* में समकालीन भारत के किस मुख्य तनाव का विश्लेषण करते हैं?',
         options: [
           'That classical Sanskrit poetry contains zero verses mentioning earth, water, trees, or non-violence.',
           'That modern environmental pollution vanishes automatically wherever rivers carry religious names.',
           'That Jain and Buddhist thinkers strictly rejected non-violence (`ahiṃsā`) toward plants and animals.',
           'The stark paradox between India’s deep **sacred/philosophical ecological heritage (`Vedic Bhūmi, Jain ahiṃsā, Buddhist interdependence, Gandhian aparigraha`)** and severe real-world contamination (`e.g. polluted sacred rivers like Yamunā/Gaṅgā`), shaped by divorcing **ritual purity (`or world-denying māyā`)** from material ecology.',
         ],
+        optionsHi: [
+          'कि शास्त्रीय संस्कृत कविता में पृथ्वी, पानी, पेड़ों या अहिंसा का जिक्र करने वाला एक भी श्लोक नहीं है।',
+          'कि नदियों को धार्मिक नाम मिलने पर आधुनिक पर्यावरण प्रदूषण अपने आप गायब हो जाता है।',
+          'कि जैन और बौद्ध विचारकों ने पौधों और जानवरों के प्रति अहिंसा (*ahiṃsā*) को सख्ती से खारिज कर दिया था।',
+          'भारत की गहरी **पवित्र/दार्शनिक पारिस्थितिक विरासत (*Vedic Bhūmi, Jain ahiṃsā, Buddhist interdependence, Gandhian aparigraha*)** और गंभीर वास्तविक प्रदूषण (जैसे यमुना/गंगा का मैला होना) के बीच का तीखा विरोधाभास, जो **ritual purity (या संसार को *māyā* मानने)** को भौतिक पर्यावरण से अलग कर देने से पैदा हुआ है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'James (`pp. 3–24`) refuses both flat romanticism (`"India was always eco-utopia"`) and crude dismissal (`"religion ruined the rivers"`): engaging **Lance Nelson, Vasudha Narayanan, and David Haberman**, he shows how **transcendent ritual purity (`"Ganga Maa cannot truly be defiled"`)** masked industrial/sewage devastation—calling for activating **embodied ecological traditions (`Viśiṣṭādvaita`, *Bhūmi*, *Chipko*, *Gandhian restraint*)**.',
         teachingTakeaway:
           '**James (2014) Paradox:** Rich **Vedic/Jain/Buddhist/Gandhian** wisdom exists alongside polluted sacred rivers because **ritual purity** often disconnects from **material hygiene**!',
+        explanationHi:
+          'James (pp. 3–24) न तो अंधी तारीफ करते हैं और न ही परंपरा को पूरी तरह खारिज करते हैं; वे दिखाते हैं कि जब **ritual purity** को नदी की भौतिक सफाई से अलग कर दिया जाता है, तो पवित्र मानी जाने वाली नदियां भी गंदगी से भर जाती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Erasure',
@@ -1472,17 +1664,26 @@ const suite: CourseStudySuite = {
         topic: 'Veena R. Howard (2018): The Hawk and the Dove (`King Śibi`)',
         sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
         stem: 'In **Veena R. Howard’s (2018)** reading of the *Mahābhārata’s* **"Hawk and Dove"** parable (`King Śibi`), what makes the conflict a profound ***dharma-saṅkaṭa*** (`ethical predicament`) rather than a simple battle between "good" and "evil"?',
+        stemHi: '**Veena R. Howard (2018)** के *महाभारत* की **"Hawk and Dove"** कथा (राजा शिबि) के विश्लेषण में, क्या बात इस टकराव को अच्छाई और बुराई की सीधी लड़ाई के बजाय एक गहरा ***dharma-saṅkaṭa*** बनाती है?',
         options: [
           'Because **both the Dove and the Hawk defend compelling *dharma* obligations**: the King must shelter terrified refugees (**śaraṇāgata-rakṣā**), yet the Hawk legitimately appeals to cosmic **svadharma** (`feeding itself and hungry fledglings with natural prey`)—forcing Śibi to transcend easy bird trade-offs via **self-sacrifice**.',
           'Because King Śibi believes neither bird holds any soul and executes them both immediately.',
           'Because the Dove secretly admits hunting and eating smaller hawks.',
           'Because the Hawk volunteers happily to become a pure herbivore overnight.',
         ],
+        optionsHi: [
+          'क्योंकि **कबूतर और बाज दोनों ही मजबूत *dharma* कर्तव्यों का बचाव करते हैं**: राजा को डरे हुए शरणार्थी की रक्षा करनी है (**śaraṇāgata-rakṣā**), वहीं बाज भी अपने और अपने भूखे बच्चों के जीवन के प्राकृतिक **svadharma** की सही दलील देता है—जिससे शिबि को पक्षियों की अदला-बदली छोड़ **self-sacrifice** करना पड़ता है।',
+          'क्योंकि राजा शिबि मानते हैं कि किसी भी पक्षी में आत्मा नहीं है और दोनों को तुरंत मार देते हैं।',
+          'क्योंकि कबूतर चुपके से स्वीकार करता है कि वह छोटे बाजों का शिकार करके उन्हें खाता है।',
+          'क्योंकि बाज खुशी-खुशी रातों-रात पूरी तरह शाकाहारी बनने के लिए तैयार हो जाता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Howard (`pp. 122–129`) spotlights how the epic avoids cartoonish villains! The **Hawk speaks impeccable *dharma*** (`starving an innocent predator’s chicks violates ahiṃsā too!`); the **Dove invokes non-negotiable refugee protection**. King Śibi refuses to measure bird weights coldly or play God over innocent lives—cutting **his own flesh** (`until his whole body rests on the scale`) to satisfy *both* claims non-violently!',
         teachingTakeaway:
           '**King Śibi’s Dilemma:** **Refugee-protection (*śaraṇāgata*) vs. Predator *svadharma*** → **Radical Self-Sacrifice** (`not trading one small life against another`).',
+        explanationHi:
+          'Howard (pp. 122–129) दिखाती हैं कि महाकाव्य में बाज कोई खलनायक नहीं है—उसके अपने बच्चे भूखे हैं और उसका **svadharma** भी वैध है। चूंकि दोनों तरफ धर्म है, इसलिए यह असली **dharma-saṅkaṭa** है जिसका हल शिबि खुद अपना शरीर देकर निकालते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Heartless Cynicism',
@@ -1515,17 +1716,26 @@ const suite: CourseStudySuite = {
         topic: 'George A. James (2014): Lance Nelson’s Critique vs. Immanent Ecological Traditions',
         sourceAnchor: 'George A. James (2014), pp. 10–17',
         stem: 'Why does scholar **Lance Nelson** (`discussed critically by George A. James 2014`) worry about relying on **classical Śaṅkara *Advaita Vedānta*** as an environmental philosophy?',
+        stemHi: 'विद्वान **Lance Nelson** (जिन पर George A. James 2014 में आलोचनात्मक चर्चा करते हैं) **शास्त्रीय शंकराचार्य के *Advaita Vedānta*** को पर्यावरण दर्शन के रूप में इस्तेमाल करने पर चिंता क्यों जताते हैं?',
         options: [
           'Because *Advaita Vedānta* commands followers to dump factory mercury directly into sacred ponds.',
           'Because strict **world-negating illusionism (`calling empirical rivers/forests secondary *māyā* to be transcended toward disembodied liberation`)** can inadvertently devalue everyday material conservation unless balanced by immanent **Viśiṣṭādvaita, Śākta, or Bhakti** sensibilities.',
           'Because Advaita affirms rigid Western Cartesian dualism separating immortal humans from automated meat-machines.',
           'Because Mahatma Gandhi completely rejected the Upaniṣads during the independence struggle.',
         ],
+        optionsHi: [
+          'क्योंकि *Advaita Vedānta* अपने अनुयायियों को कारखानों का पारा सीधे पवित्र तालाबों में डालने का आदेश देता है।',
+          'क्योंकि सख्त **संसार-निषेधक मायावाद (भौतिक नदियों/जंगलों को *māyā* मानकर उससे परे निकल जाने की सोच)** अनजाने में रोजमर्रा के भौतिक संरक्षण की कीमत कम कर सकता है, जब तक कि इसे **Viśiṣṭādvaita, Śākta, या Bhakti** जैसी संसार-स्वीकार करने वाली संवेदनाओं से संतुलित न किया जाए।',
+          'क्योंकि Advaita कड़े पश्चिमी Cartesian dualism को मानता है जो अमर इंसानों को स्वचालित मांस-मशीनों से अलग करता है।',
+          'क्योंकि महात्मा गांधी ने स्वतंत्रता संग्राम के दौरान उपनिषदों को पूरी तरह अस्वीकार कर दिया था।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'James engages **Lance Nelson’s** razor-sharp caution (`pp. 12–15`): *non-duality (`all is Brahman`)* sounds green—**unless "all is Brahman" reduces empirical muddy nature into disposable *māyā* (`like a snake mistaken for a rope`)!** Yet James counters cleanly via **Viśiṣṭādvaita (`cosmos as divine body`)**, **Bhakti river reverence (`Yamunā Devī`)**, and **Gandhi’s embodied karma-yoga**!',
         teachingTakeaway:
           '**Advaita Ambiguity (`Nelson via James`):** *World-affirming non-duality* helps ecology, whereas *world-denying *māyā* escapism* breeds neglect!',
+        explanationHi:
+          'James, Lance Nelson की इस बारीक चेतावनी को रखते हैं (pp. 12–15): ’सब कुछ ब्रह्म है’ सुनने में हरा-भरा लगता है, लेकिन अगर इससे कीचड़-भरी असली नदियां और जंगल महज **māyā** लगें, तो देखभाल कमजोर पड़ सकती है—इसलिए *Viśiṣṭādvaita* या *Bhakti* का संतुलन जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hostile Fabrication',
@@ -1558,17 +1768,26 @@ const suite: CourseStudySuite = {
         topic: 'Veena R. Howard (2018): Why the Dove Outweighs Śibi’s Flesh',
         sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 123–130',
         stem: 'What philosophical significance does **Veena R. Howard (2018)** draw from the dramatic detail where the tiny **Dove mysteriously outweighs strip after strip of King Śibi’s own flesh** on the balance scale?',
+        stemHi: '**Veena R. Howard (2018)** उस नाटकीय प्रसंग से क्या दार्शनिक अर्थ निकालती हैं जहाँ छोटा-सा **कबूतर तराजू के पलड़े पर राजा शिबि के अपने मांस के टुकड़ों से भी भारी** पड़ता जाता है?',
         options: [
           'It proves medieval Indian scales had defective metal weights.',
           'It teaches that human rulers should permanently eliminate all birds of prey across forests.',
           'It symbolizes the **non-calculable, incomparable moral worth of even the tiniest threatened life**, subverting arrogant anthropocentric arithmetic (`"a bird isn’t worth a king’s thumb"`) until Śibi offers his entire moral self in radical solidarity.',
           'It demonstrates that Baxter’s market cost–benefit equation effortlessly solves every tragic epic conflict.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि मध्यकालीन भारतीय तराजू में खराब धातु के बाट होते थे।',
+          'यह सिखाता है कि मानव शासकों को जंगलों से सभी शिकारी पक्षियों को हमेशा के लिए खत्म कर देना चाहिए।',
+          'यह सबसे छोटे संकटग्रस्त जीवन के भी **गैर-मापनीय, अतुलनीय नैतिक मूल्य** का प्रतीक है, जो अहंकारी मानवीय हिसाब-किताब (’एक राजा के अंगूठे बराबर एक चिड़िया’) को तोड़ देता है जब तक शिबि पूरी करुणा में अपना समूचा अस्तित्व नहीं सौंप देते।',
+          'यह दिखाता है कि Baxter का बाजार लागत-फायदा समीकरण हर दुखद महाकाव्य के टकराव को आसानी से सुलझा देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'What a memorable narrative insight (`Howard 2018`)! If flesh equaled flesh by mere ounces, a 200-gram cut of royal thigh would settle the Hawk cleanly (`reducing moral duty into cheap butcher-weight!`). Because **the tiny Dove keeps tipping the pan downward against endless flesh**, the parable shatters **quantitative biological ranking**—revealing **total sacrificial compassion (*ahiṃsā / karuṇā*)**!',
         teachingTakeaway:
           '**Tipping Scale Symbol (`Howard`):** Tiny **Dove outweighs King’s flesh** ⇒ living worth resists **cold quantitative butcher-math**!',
+        explanationHi:
+          'Howard (2018) दिखाती हैं कि अगर नैतिकता सिर्फ किलो-ग्राम के हिसाब से चलती, तो जरा-से मांस से काम हो जाता। छोटे कबूतर का पलड़ा भारी होना बताता है कि किसी जीव की कीमत ठंडे गणित या सौदेबाजी से नहीं नापी जा सकती।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Mechanical Distractor',
@@ -1601,17 +1820,26 @@ const suite: CourseStudySuite = {
         topic: 'Full DSE 7 Synthesis: Indian Ethics vs. Western Frameworks',
         sourceAnchor: 'James (2014); Howard (2018); Taylor; Leopold; Singer; Regan',
         stem: 'Verify three nuanced claims comparing **Unit 4 (`Indian Traditions`)** against **Units 1–3 (`Western Environmental & Animal Ethics`)**:\n(I) **Jain philosophy** aligns closely with **Paul Taylor’s biocentrism** by extending ethical non-injury (*ahiṃsā*) across non-sentient plant, water, and earth-bodies (`ekendriya`), whereas **Buddhist *Pratītyasamutpāda*** parallels **Aldo Leopold’s** relational interconnectedness.\n(II) While Western animal ethicists (`Singer, Regan`) begin inside battles proving animals even *enter* the moral circle against Cartesian mechanism, the *Mahābhārata’s* **"Hawk and Dove"** parable presents animals directly as **articulate *dharma*-speakers** contesting ethical duties.\n(III) Indian tradition solves all contemporary ecological pollution automatically simply through reciting *Bhūmi-Sūkta* without needing policy changes or material stewardship.\nWhich statements hold accurately?',
+        stemHi: '**Unit 4 (Indian Traditions)** की तुलना **Units 1–3 (Western Environmental & Animal Ethics)** से करने वाले इन तीन बारीक कथनों को सत्यापित करें:\n(I) **जैन दर्शन** गैर-संवेदनशील पौधों, जल और पृथ्वी-काय जीवों (*ekendriya*) तक नैतिक अहिंसा (*ahiṃsā*) बढ़ाकर **Paul Taylor के biocentrism** के करीब आता है, जबकि **बौद्ध *Pratītyasamutpāda*** **Aldo Leopold** की संबंधात्मक परस्पर निर्भरता से मेल खाता है।\n(II) जहाँ पश्चिमी पशु-नीतिशास्त्री (`Singer, Regan`) जानवरों को नैतिक दायरे में लाने की लड़ाई से शुरुआत करते हैं, वहीं *महाभारत* की **"Hawk and Dove"** कथा जानवरों को सीधे नैतिक कर्तव्यों पर बहस करने वाले **सचेत *dharma*-वक्ताओं** के रूप में पेश करती है।\n(III) भारतीय परंपरा बिना किसी नीतिगत बदलाव या भौतिक देखभाल के केवल *Bhūmi-Sūkta* का पाठ करने से ही आज के सारे पर्यावरण प्रदूषण को अपने आप हल कर देती है।\nइनमें से कौन-से कथन सटीक हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) present razor-sharp verified comparisons anchoring **Unit 4** in **DSE 7’s cross-cultural arc**! (III) fails flatly against **George A. James’s (2014)** core diagnosis of India’s **sacred–polluted paradox** (`reciting hymns while rivers fill with industrial sewage changes nothing without material stewardship and Gandhian restraint`)!',
         teachingTakeaway:
           '**DSE 7 Synthesis:** **Jain ↔ Taylor** (`non-sentient life matters`); **Buddhism ↔ Leopold** (`interdependence`); **Śibi** (`animals speak *dharma*`) — yet **texts alone fail without concrete action (`James 2014`)**!',
+        explanationHi:
+          '(I) और (II) पूर्वी और पश्चिमी दर्शन के बीच बिल्कुल सटीक पुल बनाते हैं (जैन ↔ Taylor; बौद्ध ↔ Leopold; शिबि कथा में जानवरों की आवाज)। कथन (III) George A. James (2014) के मुख्य निष्कर्ष के उलट है क्योंकि सिर्फ मंत्र पढ़ने से नदियां साफ नहीं होतीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Epic Contrast',
@@ -1645,6 +1873,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Axiology of Nature — Nelson (2004) & Baxter (1994)',
         instruction: 'Match each environmental ethics term with its precise philosophical characterization.',
+        instructionHi:
+          'पर्यावरण नीतिशास्त्र के प्रत्येक शब्द को उसकी सटीक दार्शनिक व्याख्या से मिलाएं।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1653,30 +1883,40 @@ const suite: CourseStudySuite = {
             left: 'Strong Anthropocentrism (Baxter 1994)',
             right: 'Only human beings count directly; non-human animals and habitats hold purely instrumental preference value',
             rationale: 'Anchors Baxter’s manifesto: people, not penguins, determine environmental policy.',
+            rationaleHi:
+              'Baxter का **Strong Anthropocentrism** केवल इंसानों को सीधा नैतिक महत्व देता है और बाकी जीवों व प्रकृति को सिर्फ इंसानी पसंद का साधन मानता है।',
           },
           {
             id: 'p2',
             left: 'Optimal Pollution (MC = MB)',
             right: 'Positive nonzero pollution threshold balancing marginal human cleanup costs against marginal human welfare gains',
             rationale: 'Explains why Baxter calls literally zero pollution economically and socially irrational.',
+            rationaleHi:
+              '**Optimal Pollution (MC = MB)** बताता है कि सफाई की लागत और इंसानी फायदे के संतुलन के चलते प्रदूषण का सही स्तर सकारात्मक होता है, शून्य नहीं।',
           },
           {
             id: 'p3',
             left: 'Intrinsic Value (Nelson 2004)',
             right: 'Non-instrumental moral standing held by natural entities for their own sake apart from human utility',
             rationale: 'Central dividing line separating non-anthropocentric ecology from resource economics.',
+            rationaleHi:
+              'Nelson के अनुसार **Intrinsic Value** वह गैर-उपयोगितावादी नैतिक हैसियत है जो प्रकृति में इंसानी फायदे से अलग अपने आप मौजूद रहती है।',
           },
           {
             id: 'p4',
             left: 'Weak / Prudential Anthropocentrism',
             right: 'Defends wilderness conservation via elevated human aesthetics, science, and duties to future human generations',
             rationale: 'Rejects greedy market destruction while still locating ultimate moral standing within humans.',
+            rationaleHi:
+              '**Weak / Prudential Anthropocentrism** अंतिम मूल्य इंसानों में रखते हुए भी सौंदर्य, विज्ञान और भविष्य की पीढ़ियों के लिए संरक्षण का बचाव करता है।',
           },
           {
             id: 'p5',
             left: 'Last-Man Thought Experiment',
             right: 'Tests moral wrongness of destroying the biosphere when zero present or future humans remain to be harmed',
             rationale: 'Exposes intuitive moral standing inside living nature beyond human utility.',
+            rationaleHi:
+              '**Last-Man Thought Experiment** दिखाता है कि जब कोई इंसान नुकसान उठाने वाला न बचे तब भी प्रकृति को मिटाना गलत लगता है—यानी प्रकृति में स्वतंत्र मूल्य है।',
           },
         ],
       },
@@ -1686,6 +1926,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Biocentrism (`Taylor 1981`) vs. Ecocentric Holism (`Leopold 1966`)',
         instruction: 'Match each normative principle or critique cleanly to its exact theorist.',
+        instructionHi:
+          'प्रत्येक मानक सिद्धांत या आलोचना को उसके सटीक विचारक से मिलाएं।',
         columnAHeader: 'Principle / Concept',
         columnBHeader: 'Exact Philosophical Role',
         pairs: [
@@ -1694,30 +1936,40 @@ const suite: CourseStudySuite = {
             left: 'Teleological Center of Life (Taylor)',
             right: 'Individual living organism pursuing survival and biological flourishing even without conscious pain',
             rationale: 'Extends inherent moral worth cleanly across plants, insects, and microbes while excluding rocks.',
+            rationaleHi:
+              'Taylor का **Teleological Center of Life** बिना दर्द की चेतना वाले पौधों और सूक्ष्मजीवों को भी उनके जैविक विकास के कारण नैतिक मूल्य देता है (चट्टानों को नहीं)।',
           },
           {
             id: 'p2',
             left: 'Biocentric Egalitarianism',
             right: 'Rejects circular species-bias claiming rational human language confers inherent cosmic superiority',
             rationale: 'Fourth core tenet of Taylor’s Biocentric Outlook uniting Earth’s living community.',
+            rationaleHi:
+              '**Biocentric Egalitarianism** इस पक्षपाती दावे को खारिज करता है कि इंसानी भाषा या तर्क हमें ब्रह्मांड में जन्मजात श्रेष्ठता देते हैं।',
           },
           {
             id: 'p3',
             left: 'The Land Ethic Maxim (Leopold)',
             right: 'Judges actions right when preserving integrity, stability, and beauty of the biotic community',
             rationale: 'Shifts primary moral priority onto whole ecological systems including abiotic soils and water.',
+            rationaleHi:
+              'Leopold का **Land Ethic Maxim** पूरे biotic community (जिसमें मिट्टी और पानी भी शामिल हैं) की अखंडता, स्थिरता और सुंदरता को सही-गलत की कसौटी बनाता है।',
           },
           {
             id: 'p4',
             left: 'The Land Pyramid',
             right: 'Collective energy circuit flowing through soil, flora, herbivores, carnivores, and decomposition',
             rationale: 'Ecological model demanding Homo sapiens act as plain citizen rather than conqueror.',
+            rationaleHi:
+              '**The Land Pyramid** मिट्टी, पौधों, जीवों और अपघटन के बीच ऊर्जा का वह चक्र है जो इंसान से विजेता नहीं बल्कि एक साधारण नागरिक बनने की मांग करता है।',
           },
           {
             id: 'p5',
             left: 'Environmental Fascism Charge (Regan)',
             right: 'Warns holism risks sacrificing innocent individual animals solely for collective community balance',
             rationale: 'Exposes deepest normative friction between individual rights/biocentrism and Leopoldian holism.',
+            rationaleHi:
+              'Regan का **Environmental Fascism Charge** चेतावनी देता है कि समग्रतावाद समुदाय के संतुलन के नाम पर बेगुनाह व्यक्तिगत जानवरों की बलि दे सकता है।',
           },
         ],
       },
@@ -1727,6 +1979,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Sentientism (`Singer 2002`) vs. Animal Rights (`Regan 1985`)',
         instruction: 'Match each animal ethics distinction cleanly with its accurate conceptual position.',
+        instructionHi:
+          'पशु नीतिशास्त्र के प्रत्येक भेद को उसकी सटीक वैचारिक स्थिति से मिलाएं।',
         columnAHeader: 'Concept / Debate Point',
         columnBHeader: 'Exact Theoretical Meaning',
         pairs: [
@@ -1735,30 +1989,40 @@ const suite: CourseStudySuite = {
             left: 'Speciesism (Singer)',
             right: 'Discriminating against comparable suffering strictly due to species DNA, paralleling racism and sexism',
             rationale: 'Violates the Principle of Equal Consideration of Sentient Interests.',
+            rationaleHi:
+              'Singer के अनुसार **Speciesism** सिर्फ प्रजाति के DNA के आधार पर समान दुख के प्रति भेदभाव करना है, जो नस्लवाद और लिंगवाद के बराबर है।',
           },
           {
             id: 'p2',
             left: 'Benthamite Sentience Test',
             right: 'Anchors moral interests in capacity to experience suffering and enjoyment rather than speech or reason',
             rationale: 'Rejects rationalist exclusion without implying animals require voting ballots.',
+            rationaleHi:
+              '**Benthamite Sentience Test** भाषण या तर्क के बजाय सुख-दुख महसूस करने की क्षमता को नैतिक हितों का आधार बनाता है।',
           },
           {
             id: 'p3',
             left: 'Subject-of-a-Life (Regan)',
             right: 'Conscious animal possessing beliefs, desires, memory, and future-sense holding equal inherent value',
             rationale: 'Protects moral patients against being treated as disposable utilitarian pleasure receptacles.',
+            rationaleHi:
+              'Regan का **Subject-of-a-Life** उन चेतन जानवरों को **equal inherent value** देता है जिनमें विश्वास, याददाश्त और भविष्य की भावना होती है।',
           },
           {
             id: 'p4',
             left: 'Empty Cages Mandate (Regan)',
             right: 'Demands total abolition of commercial animal agriculture and lab use rather than humane welfare tweaks',
             rationale: 'Even totally painless killing strips an inherently valuable subject-of-a-life of its future.',
+            rationaleHi:
+              '**Empty Cages Mandate** मानवीय सुधारों के बजाय व्यावसायिक पशुपालन और लैब प्रयोगों के पूर्ण उन्मूलन की मांग करता है क्योंकि दर्द-रहित कत्ल भी भविष्य छीनता है।',
           },
           {
             id: 'p5',
             left: 'Lifeboat Harm Distinction',
             right: 'Permits saving humans over a dog strictly in forced emergencies via greater death-harm, never labs/food',
             rationale: 'Demonstrates how Regan protects equal inherent value against routine exploitation.',
+            rationaleHi:
+              '**Lifeboat Harm Distinction** केवल मजबूर आपातकाल में मौत के बड़े नुकसान के आधार पर इंसान को बचाने की इजाजत देता है, रोजमर्रा के मांस या लैब के लिए नहीं।',
           },
         ],
       },
@@ -1768,6 +2032,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Indian Environmental Philosophy (`James 2014`) & Parables (`Howard 2018`)',
         instruction: 'Match each Indian philosophical concept or episode to its exact environmental/ethical teaching.',
+        instructionHi:
+          'प्रत्येक भारतीय दार्शनिक अवधारणा या प्रसंग को उसकी सटीक पर्यावरणीय/नैतिक सीख से मिलाएं।',
         columnAHeader: 'Text / Concept',
         columnBHeader: 'Ethical & Ecological Meaning',
         pairs: [
@@ -1776,30 +2042,40 @@ const suite: CourseStudySuite = {
             left: 'Bhūmi-Sūkta (Atharvaveda XII.1)',
             right: 'Vedic hymn revering Earth as living Mother whose vital spots must heal rapidly after sustainable digging',
             rationale: 'Grounds cosmic harmony (Ṛta) and ecological restraint inside early Indian philosophy.',
+            rationaleHi:
+              '**Bhūmi-Sūkta** पृथ्वी को जीवित माँ के रूप में पूजता है और *Ṛta* (ब्रह्मांडीय व्यवस्था) के तहत सीमित, गैर-विनाशकारी उपयोग की सीख देता है।',
           },
           {
             id: 'p2',
             left: 'Sacred-vs.-Polluted Paradox (James 2014)',
             right: 'Explains how disembodied ritual purity or māyā detachment leaves sacred rivers polluted with sewage',
             rationale: 'Calls for embodied Viśiṣṭādvaita, Bhakti stewardship, and Gandhian material reform.',
+            rationaleHi:
+              'James का **Sacred-vs.-Polluted Paradox** समझाता है कि शरीर-परे शुद्धता या *māyā* की सोच कैसे पवित्र नदियों को गंदगी में छोड़ देती है।',
           },
           {
             id: 'p3',
             left: 'King Śibi’s Dharma-Saṅkaṭa (Howard 2018)',
             right: 'Collision between king’s refugee duty to a dove and a pursuing hawk’s legitimate survival svadharma',
             rationale: 'Dramatizes non-human animals as articulate moral agents beyond human utility math.',
+            rationaleHi:
+              'राजा शिबि का **Dharma-Saṅkaṭa** (Howard) शरणार्थी कबूतर की रक्षा और बाज के जीवन-धर्म (*svadharma*) की टक्कर के जरिए जानवरों को नैतिक वक्ता दिखाता है।',
           },
           {
             id: 'p4',
             left: 'Tipping Scale / Self-Sacrifice Motif',
             right: 'Proves a tiny vulnerable creature’s life carries non-calculable worth defeating cheap physical bargaining',
             rationale: 'Transcends speciesist calculation via radical karuṇā and ahiṃsā.',
+            rationaleHi:
+              '**Tipping Scale / Self-Sacrifice Motif** साबित करता है कि एक नन्हे जीव की जान का मूल्य तराजू के भौतिक वजन या सौदेबाजी से परे होता है।',
           },
           {
             id: 'p5',
             left: 'Gandhian Aparigraha & Chipko',
             right: 'Unites voluntary consumption restraint against human greed with grassroots peasant tree-protection',
             rationale: 'Shows indigenous Indian philosophy powering active ecological justice.',
+            rationaleHi:
+              '**Gandhian Aparigraha & Chipko** लालच के खिलाफ उपभोग पर संयम और जमीनी स्तर पर पेड़ों की रक्षा की सक्रिय परंपरा को जोड़ते हैं।',
           },
         ],
       },
@@ -1815,6 +2091,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **William F. Baxter’s (1994)** case for **"Optimal Pollution"** in *People or Penguins*, and summarize the strongest **non-anthropocentric objection** raised against him (`Nelson 2004`).',
+        questionHi:
+          '*People or Penguins* में **William F. Baxter (1994)** के **"Optimal Pollution"** के तर्क को समझाएं, और उनके खिलाफ उठाई गई सबसे मजबूत **non-anthropocentric आपत्ति** (`Nelson 2004`) का सारांश लिखें।',
         keyTermsToInclude: [
           'Human-centered anthropocentrism ("people, not penguins")',
           'Instrumental value of nature',
@@ -1829,6 +2107,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"People or Penguins: The Case for Optimal Pollution"* (1994), **William F. Baxter** offers an unapologetic **strong anthropocentrist** defense of market-oriented environmental policy. Declaring explicitly *"my criteria are oriented to people, not penguins,"* Baxter denies any independent moral rights to non-human creatures or landscapes. Wild animals and forests merit preservation **strictly as instrumental goods** whenever they sustain human health, economic production, or aesthetic enjoyment.\n\nCrucially, Baxter does **not** endorse unchecked toxic dumping—he supports pollution charges wherever emissions damage net human welfare (`e.g., respiratory disease or ruined fisheries`). Rather, rejecting **zero pollution** as utopian economic folly, Baxter applies **marginal opportunity-cost analysis**: scrubbing the final 1% of emissions costs astronomically more (`diverting funds from schools, food, and healthcare`) than the small extra human welfare gained. Society should therefore settle at an **optimal positive level of pollution**, where marginal cleanup cost equals marginal human benefit (`MC = MB`).\n\n**Non-Anthropocentric Critique (`Nelson 2004`):** Critics expose two severe ethical cracks in Baxter’s position. First, the **Last Man thought experiment** shows that needlessly torching redwoods and penguins when zero humans remain still feels deeply wrong—proving **nature holds intrinsic moral worth**. Second, tying nature purely to instrumental utility leaves wildlife helpless if synthetic engineering ever replicates ecosystems more cheaply.',
+        simpleAnswerHi:
+          'सबसे पहले Baxter का मुख्य आधार रखें: **केवल इंसानों का नैतिक मूल्य** (’people, not penguins’)—यानी प्रकृति तभी मायने रखती है जब वह इंसानी सेहत, भोजन या आनंद से जुड़ी हो। फिर समझाएं कि वे **’zero pollution’** को आर्थिक रूप से गलत क्यों मानते हैं: आखिरी थोड़ा कचरा हटाने में इतना पैसा लगेगा जो अस्पतालों, स्कूलों और जीवन स्तर से कट जाएगा, इसलिए सही बिंदु **MC = MB (Optimal Pollution)** है। अंत में **Nelson (2004)** की गैर-मानव-केंद्रित आलोचना जोड़ें कि यह मनमाना मानवीय पक्षपात है—जिसे *Last Man* प्रयोग दिखाता है कि बिना किसी इंसान को नुकसान पहुँचाए भी प्रकृति को नष्ट करना नैतिक रूप से गलत है।',
         examinerNote:
           'Make sure to avoid caricaturing Baxter as "pro-poison"—highlight his exact marginal cost–benefit **MC = MB** logic clearly before criticizing his exclusive anthropocentrism.',
         sourceAnchor: 'William F. Baxter (1994), People or Penguins; Michael P. Nelson (2004), Environmental Ethics',
@@ -1841,6 +2121,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Contrast **Strong Anthropocentrism (`Baxter`)**, **Weak/Prudential Anthropocentrism (`Nelson 2004 survey`)**, and **Non-Anthropocentric Intrinsic Value**—evaluating whether enlightened long-term human self-interest suffices for environmental protection (`Convergence Thesis`).',
+        questionHi:
+          '**Strong Anthropocentrism (`Baxter`)**, **Weak/Prudential Anthropocentrism (`Nelson 2004 survey`)**, और **Non-Anthropocentric Intrinsic Value** के बीच तुलना करें—और जांचें कि क्या दूरदर्शी दीर्घकालिक मानवीय स्वार्थ पर्यावरण सुरक्षा के लिए पर्याप्त है (**Convergence Thesis**)।',
         keyTermsToInclude: [
           'Strong vs. Weak Anthropocentrism',
           'Intrinsic vs. Instrumental Value',
@@ -1855,6 +2137,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Modern environmental ethics begins by mapping **who counts inside the moral circle (`Michael P. Nelson 2004`)**. Three distinct frameworks divide philosophers:\n\n**1. Strong Anthropocentrism (`William Baxter 1994`):** Views non-human nature purely as raw commodity or scenic utility calibrated by current market/preference welfare. When saving species yields no net measurable human surplus (`MC > MB`), exploitation prevails.\n\n**2. Weak / Prudential Anthropocentrism:** Rejects short-sighted greed (`recognizing wild ecosystems nurture spiritual awe, future scientific cures, and unborn human posterity`). **Bryan Norton’s Convergence Hypothesis** even argues that smart, farsighted anthropocentrists endorse nearly identical conservation treaties as deep ecologists—making metaphysical debates over "intrinsic value" practically redundant!\n\n**3. Non-Anthropocentric Intrinsic Value:** Insists sentient animals, living organisms (`Paul Taylor`), or whole biotic communities (`Aldo Leopold`) command direct moral consideration **for their own sake**, independent of human consumption.\n\n**Why Enlightened Anthropocentrism Falls Short:** Despite practical policy overlap today, philosophical prudence fails three decisive stress-tests:\n- **The Technological Substitute Trap:** If synthetic pollination drones and climate-controlled domes ever outperform bees and rainforests cheaply, **enlightened human self-interest gives wild biodiversity zero remaining moral shield**!\n- **Invisible / Uncharismatic Species:** Rare blind cave beetles or deep-ocean microbes offering zero medicine, beauty, or measurable tourist cash drop clean off weak anthropocentrism’s radar (`yet extinction feels morally impoverished`).\n- **The Last-Man Argument:** Destroying the entire living biosphere moments before the final human dies peacefully harms *zero* humans (`present or future`), yet remains self-evidently vicious—confirming **intrinsic non-human worth** anchors durable environmental ethics.',
+        simpleAnswerHi:
+          'तीनों दार्शनिक दृष्टिकोणों को साफ परिभाषित करके शुरुआत करें: **Strong Anthropocentrism** (Baxter की बाजार-लागत गणना), **Weak/Prudential Anthropocentrism** (सौंदर्य और भविष्य की मानवीय पीढ़ियों की देखभाल), और **Non-Anthropocentric Intrinsic Value** (प्रकृति का अपना स्वतंत्र मूल्य)। फिर **Convergence Hypothesis** समझाएं कि व्यावहारिक लोग क्यों कहते हैं कि दूरदर्शी मानवीय स्वार्थ भी अंततः वही पेड़-जंगल बचाएगा। लेकिन यह पर्याप्त नहीं है, जिसे तीन ठोस परीक्षणों से खारिज करें: *(1)* **Artificial substitute / pollinator drone test** (अगर तकनीक सस्ता विकल्प दे दे तो संरक्षण रुक जाएगा), *(2)* गैर-आकर्षक जीव या कीड़े जिनका कोई सीधा आर्थिक या सौंदर्य उपयोग नहीं, और *(3)* **Last-Man** परिदृश्य।',
         examinerNote:
           'Including **all three counter-tests** (`tech substitutes, non-charismatic beetles, Last-Man scenario`) shows strong M.A. philosophical command over the Convergence debate.',
         sourceAnchor: 'Nelson (2004), Encyclopedia of World Environmental History; Baxter (1994)',
@@ -1869,6 +2153,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Compare **Paul Taylor’s (1981) Biocentric Individualism** with **Aldo Leopold’s (1966) Ecocentric Land Ethic**, highlighting **two concrete areas** where their prescriptions clash.',
+        questionHi:
+          '**Paul Taylor (1981) के Biocentric Individualism** की तुलना **Aldo Leopold (1966) के Ecocentric Land Ethic** से करें, और **दो ठोस क्षेत्रों** को उजागर करें जहाँ उनके नियम आपस में टकराते हैं।',
         keyTermsToInclude: [
           'Teleological center of life (Taylor)',
           'Biocentric Outlook / 4 rules of respect',
@@ -1883,6 +2169,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Although **Paul W. Taylor (1981)** and **Aldo Leopold (1966)** fiercely unite against human-centered anthropocentrism, they divide sharply over **the basic unit of moral concern**:\n\n- **Paul Taylor’s Biocentric Individualism:** Assigns equal **inherent worth** strictly to **individual living organisms** (`plants, animals, microbes`), since every organism acts as a **teleological center of life** pursuing its own biological survival. Rooted in his four-part **Biocentric Outlook** (`which rejects human superiority as circular`), respect demands *non-maleficence, non-interference, fidelity, and restitutive justice*.\n- **Aldo Leopold’s Ecocentric Holism:** Expands moral citizenship to **"soils, waters, plants, and animals, or collectively: the land,"** defining rightness strictly by preserving the **"integrity, stability, and beauty of the biotic community."**\n\n**Two Decisive Practical Clashes:**\n**(1) Abiotic Entities:** Because soils, glaciers, and rivers lack biological *teleology*, **Taylor excludes abiotic water/rocks** from direct inherent worth, whereas **Leopold** honors soils and waters directly as structural limbs of the **Land Pyramid**.\n**(2) Wildlife Culling vs. Rare Orchids:** When non-native goats or overpopulated deer threaten ecosystem erosion, **Leopoldian holism authorizes shooting excess individuals** to restore biotic balance—whereas **Taylor’s egalitarian individualism** protects each individual goat equally, resisting lethal culling (drawing Regan’s famous warning against holistic `"environmental fascism"`).',
+        simpleAnswerHi:
+          'दोनों विचारक anthropocentrism के खिलाफ एकजुट हैं, पर नैतिक चिंता की बुनियादी इकाई को लेकर बंटे हैं। **Paul Taylor** का **Biocentric Individualism** हर अकेले जीवित प्राणी (पौधे, जानवर, सूक्ष्मजीव) को **teleological center of life** होने के नाते बराबर **inherent worth** देता है। वहीं **Aldo Leopold** का **Ecocentric Holism** पूरे **biotic community** की अखंडता, स्थिरता और सुंदरता को सबसे ऊपर रखता है। दोनों के बीच दो स्पष्ट टकराव हैं: *(1)* **निर्जीव मिट्टी और नदियों की हैसियत** (Leopold इन्हें समुदाय में शामिल करते हैं, जबकि Taylor जीवित न होने से बाहर रखते हैं), और *(2)* **व्यक्ति बनाम समूह** (पारिस्थितिकी बचाने के लिए हिरणों की संख्या कम करना Leopold के लिए सही हो सकता है, पर Taylor व्यक्तिगत जीव के अधिकार के लिए इसे चुनौती देते हैं)।',
         examinerNote:
           'Keep strict precision: **Taylor = individual living beings (no abiotic soils)**; **Leopold = whole community (includes abiotic soils/waters)**.',
         sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3; Aldo Leopold (1966), A Sand County Almanac',
@@ -1895,6 +2183,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically assess **Paul Taylor’s (1981) *Respect for Nature*** and **Aldo Leopold’s (1966) *Land Ethic*** alongside **Tom Regan’s (1985)** charge of **"environmental fascism,"** proposing how an adequate environmental philosophy reconciles **individual living/sentient rights** with **holistic ecosystem integrity**.',
+        questionHi:
+          '**Paul Taylor (1981) के *Respect for Nature*** और **Aldo Leopold (1966) के *Land Ethic*** का आलोचनात्मक मूल्यांकन **Tom Regan (1985)** के **"environmental fascism"** वाले आरोप के साथ करें, और बताएं कि एक अच्छा पर्यावरण दर्शन **व्यक्तिगत जीवित/संवेदनशील अधिकारों** और **समग्र ecosystem की अखंडता** में तालमेल कैसे बिठा सकता है।',
         keyTermsToInclude: [
           'Teleological centers of life & 4 Biocentric Outlook tenets',
           'Conflict-resolution rules (Self-Defense vs. Basic Needs)',
@@ -1912,6 +2202,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Human Exclusion to the Holism–Individualism Dilemma:** Once environmental ethics rejects **Baxter’s** narrow anthropocentrism, philosophy confronts an urgent structural fracture: **who exactly is the non-human bearer of intrinsic moral value?** Does ethical standing reside inside **individual biological organisms (`Paul Taylor 1981`)**, inside **sentient individual minds (`Tom Regan 1985`)**, or inside **holistic ecological systems (`Aldo Leopold 1966`)**? Examining both foundations alongside Regan’s explosive charge of **"environmental fascism"** illuminates how modern ecology must balance both.\n\n**2. Paul Taylor’s Biocentric Individualism (`Environmental Ethics 1981`):** Taylor grounds inherent worth universally inside **every living organism**, demonstrating that plants, fungi, and insects act as **teleological centers of life** striving to maintain biological homeostasis and reproduce—even lacking conscious awareness. This reality anchors his **Biocentric Outlook** across four claims: *(1)* humans belong equally within Earth’s life-community; *(2)* all species interdepend dynamically; *(3)* every organism holds a unique biological good; and *(4)* claiming human intellect makes us cosmically "superior" commits **circular anthropocentric bias** (`cheetahs run faster; oaks photosynthesize`). Consequently, holding **Respect for Nature** binds humans to *non-maleficence, non-interference, fidelity, and restitutive justice*. Crucially—defending Taylor against caricature—later priority principles (`Self-Defense`, `Basic Survival vs. Luxury Vanity`, `Minimum Wrong`) let humans clear parasites or farm basic food **without** reducing other species to worthless commodities.\n\n**3. Aldo Leopold’s Ecocentric Land Ethic (`A Sand County Almanac 1966`):** Trained as an ecological forester watching deer irruptions chew down mountainsides after wolf eradication, **Aldo Leopold** diagnoses a fatal gap inside *all* pure individualisms (`whether human, animal-rights, or biocentric`): an atomistic ethic protecting isolated beings fails to grasp **living systems**! Expanding ethics outward like a deepening social conscience, Leopold includes **"soils, waters, plants, and animals"**—picturing nature as an energy **Land Pyramid** rather than inert property. Humans become **"plain member and citizen,"** bound by Leopold’s celebrated maxim: *rightness preserves the **integrity, stability, and beauty of the biotic community**; wrongness damages it*.\n\n**4. The Collision & Tom Regan’s "Environmental Fascism" Indictment:** Yet look sharply at what happens when **Taylor/Regan’s individualism** collides head-on with **Leopold’s holism**:\n- **Species vs. Individual Parity:** For **Taylor**, one single common invasive weed holds identical individual inherent worth as one last surviving native orchid (`failing to explain intuitive urgency saving rare endangered species!`); for **Leopold**, losing an endangered keystone species harms **community stability**, justifying decisive removal of destructive invasives.\n- **Sentient Lives vs. Collective Wholes (`Regan 1985`):** Because Leopold’s bare formula honors wholes over parts, **Tom Regan** famously indicts pure holism as **"environmental fascism"**! If individual organisms matter strictly insofar as they maintain systemic ecological beauty/stability, wouldn’t shooting thousands of healthy sentient deer—or hypothetically forcing population-culling on over-consuming humans!—become morally permissible whenever ecosystems stabilize?\n\n**5. Toward a Non-Fascistic Pluralist Synthesis:** Neither extreme solves ecological reality cleanly alone: unyielding individual pacifism watches feral goats turn islands into barren rock, while unchecked holism erodes hard-won sentient protections. **J. Baird Callicott’s "accretion" synthesis** alongside multi-scale environmental ethics resolves the clash responsibly: **ethical layers accumulate (`rather than erasing inner circles`)**. Individual human dignity and **Regan/Taylor protections against gratuitous killing** remain strict baseline presumptions (`never casually trumped by scenery`), requiring conservationists to exhaust **non-lethal habitat protection, predator reintroduction, and fertility management first**—invoking holistic intervention **only** under verified existential ecosystem collapse where protecting biotic survival safeguards the living home all future individuals depend upon.',
+        simpleAnswerHi:
+          'भूमिका में रखें कि anthropocentrism छोड़ने के बाद असली सवाल उठता है: स्वतंत्र मूल्य किसमें है—अकेले जीव में या पूरे तंत्र में? पहले खंड में **Taylor (1981)** का *Biocentric Outlook*, चारों कर्तव्य और बुनियादी जरूरत/आत्मरक्षा वाले नियम समझाएं। दूसरे खंड में **Leopold (1966)** का समुदाय विस्तार, *Land Pyramid* (निर्जीव मिट्टी-पानी सहित) और Land Ethic का मुख्य नियम रखें। तीसरे खंड में **Tom Regan** की **’environmental fascism’** वाली आलोचना को आक्रामक प्रजातियों या हिरणों को मारने जैसे उदाहरणों से परखें। अंत में **Callicott के ’accretion’ मॉडल** और एक *nested ethics* का समाधान दें जो मानवीय और व्यक्तिगत अधिकारों को बनाए रखते हुए पूरे ecosystem की सेहत का ध्यान रखता है।',
         examinerNote:
           'Rewarded M.A. structure explicitly addresses: *(1)* Taylor’s *priority escape* from anti-food paralysis, *(2)* Leopold’s *abiotic soil/water* inclusion, *(3)* Regan’s exact *environmental fascism* critique, and *(4)* *pluralist accretion* (`Callicott`).',
         sourceAnchor: 'Taylor (1981); Leopold (1966); Regan (1985)',
@@ -1926,6 +2218,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Peter Singer’s (2002)** utilitarian criterion of **Sentience / Equal Consideration** with **Tom Regan’s (1985)** deontological **"Subject-of-a-Life"** argument for **Animal Rights**.',
+        questionHi:
+          '**Peter Singer (2002)** के उपयोगितावादी मानदंड **Sentience / Equal Consideration** की तुलना **Tom Regan (1985)** के कर्तव्यवादी (deontological) **"Subject-of-a-Life"** वाले पशु-अधिकार तर्क से करें।',
         keyTermsToInclude: [
           'Jeremy Bentham ("Can they suffer?")',
           'Speciesism & Equal Consideration of Interests',
@@ -1940,6 +2234,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Though **Peter Singer (2002)** and **Tom Regan (1985)** both condemn factory farming and **speciesism** (`deploying the Argument from Marginal Cases to expose arbitrary rationalist exclusions`), their normative foundations clash sharply:\n\n**1. Peter Singer’s Utilitarian Sentientism:** Following Jeremy Bentham (*"Can they suffer?"*), Singer rests moral considerability cleanly on **sentience**—arguing identical suffering deserves **equal consideration of interests** across species (`NOT identical treatment like letting pigs vote!`). However, as a **consequentialist**, Singer treats individuals functionally as sites where pleasure and pain aggregate—rendering utilitarian theory historically vulnerable to permitting painless animal killing (`"replaceability"`) or rare extreme medical experiments if collective pleasure outweighs harm.\n\n**2. Tom Regan’s Deontological Rights Abolitionism:** Rejecting Singer’s `"receptacle"` model, Regan argues mentally complex animals (`mammals >1 year, birds`) with beliefs, desires, memory, emotional life, and future sense are **subjects-of-a-life** holding **equal inherent value** (`on par with human moral patients like infants`). Treating inherently valuable individuals as mere human food or research resources violates basic moral rights **even if performed painlessly**—leading Regan to reject soft welfarist `"happy meat"` tweaks and demand **total abolition: "empty cages, not larger cages."**',
+        simpleAnswerHi:
+          'दोनों विचारक factory farming और **speciesism** की निंदा करने में साथ हैं (और *Argument from Marginal Cases* का इस्तेमाल करते हैं), लेकिन उनकी नैतिक नींव बिल्कुल अलग है। **Peter Singer** Bentham के सूत्र (*"Can they suffer?"*) के आधार पर **sentience** को कसौटी मानते हैं और **Equal Consideration of Interests** की बात करते हैं—पर उपयोगितावाद के कारण सिद्धांततः अधिक कुल खुशी के लिए ’बदलाव’ या दर्द-रहित कत्ल की गुंजाइश रह जाती है। इसके उलट **Tom Regan** चेतन, याददाश्त और भविष्य की भावना रखने वाले जानवरों को **subjects-of-a-life** मानकर उन्हें अटूट **equal inherent value** देते हैं। यही कारण है कि दोनों का सबसे बड़ा विभाजन **दर्द-रहित कत्ल** पर दिखता है: Regan सुधार नहीं बल्कि **"empty cages" (total abolition)** मांगते हैं।',
         examinerNote:
           'Clearly isolate **Sentience (`Singer`) vs. Subject-of-a-life (`Regan`)** and explain why **painless slaughter** divides them cleanly.',
         sourceAnchor: 'Peter Singer (2002); Tom Regan (1985), In Defense of Animals',
@@ -1952,6 +2248,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze how the **Argument from Marginal Cases** supports both **Singer** and **Regan**, and evaluate **Regan’s Lifeboat Case** as an internal defense against the charge that equal inherent value leads to absurd paralysis.',
+        questionHi:
+          'विश्लेषण करें कि **Argument from Marginal Cases** किस प्रकार **Singer** और **Regan** दोनों का समर्थन करता है, और **Regan के Lifeboat Case** का इस आरोप के खिलाफ बचाव के रूप में मूल्यांकन करें कि बराबर inherent value से अव्यावहारिक गतिरोध पैदा होता है।',
         keyTermsToInclude: [
           'Moral agents vs. Moral patients',
           'Species overlap / Marginal cases consistency',
@@ -1967,6 +2265,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'One of animal ethics’ most formidable dialectical weapons against traditional anthropocentrism is the **Argument from Marginal Cases**, deployed jointly by **Peter Singer (2002)** and **Tom Regan (1985)**.\n\n**1. Breaking Rationalist Species Barriers:** Classical contractarians (`Kant, Hobbes, Rawls`) restrict primary rights strictly to **moral agents** capable of abstract rationality, linguistic contracts, or moral accountability. Yet Singer and Regan demonstrate **species overlap**: adult chimpanzees, dolphins, and pigs unmistakably outstrip newborn human infants or severely cognitively impaired elders in problem-solving and autonomous communication! Either we strip moral standing from vulnerable human **moral patients** (`unthinkable!`), or we concede rationality is **not** a prerequisite for direct moral dignity. Once intellectual thresholds drop away, excluding a chimpanzee purely for lacking *Homo sapiens* chromosomes stands exposed as arbitrary **speciesism**.\n\n**2. Testing the Extreme Edge: Regan’s Lifeboat Case:** If humans and mammals share **equal inherent value**, critics confront Regan with an extreme forced triage: *four humans and one dog occupy a leaky lifeboat holding only four—must we draw random straws (`treating dog and human survival chances 50/50`)?!* Regan refuses that trap *without* abandoning animal equality! He distinguishes **inherent moral worth (`equal across agents and patients`)** from the **magnitude of harm caused by premature death**: because a typical human life holds far richer, complex future opportunities than a canine life, **death inflicts an objectively greater deprivation on any human than on the dog**.\n\n**3. Guarding the Moral Fence:** Crucially, Regan’s Lifeboat concession grants **zero license** for factory farming, fur coats, or routine toxicity experiments! In a sinking boat, all five face inescapable mortal crisis; in a grocery aisle or cosmetics lab, human convenience never remotely equates to mortal loss—leaving **abolition** rock-solid.',
+        simpleAnswerHi:
+          'सबसे पहले **Argument from Marginal Cases** समझाएं: अगर कोई कहता है कि भाषा, तर्क या सामाजिक अनुबंध की कमी की वजह से जानवरों को अधिकार नहीं मिलने चाहिए, तो यही कसौटी मानव शिशुओं और गंभीर रूप से अक्षम वयस्कों को भी बाहर कर देगी। इसलिए उन्हें सुरक्षा देना और समान स्तर के जानवरों को बाहर रखना शुद्ध **speciesism** साबित होता है। फिर **Lifeboat Challenge** रखें: अगर 4 इंसानों और 1 कुत्ते का बराबर inherent value है, तो क्या कुत्ते को बचाना गलत नहीं होगा? आखिर में **Regan का सटीक उत्तर** लिखें: वे कुत्ते के **inherent value** को कम किए बिना **मौत से होने वाले नुकसान (comparative harm of death)** में फर्क करते हैं—इंसान के लिए मौत ज्यादा संभावनाएं खत्म करती है—और यह केवल दुर्लभ आपातकाल के लिए है, मांस या प्रयोगशाला के लिए नहीं।',
         examinerNote:
           'Explain *precisely* how Regan saves humans in the lifeboat **via comparative death-harm**, NEVER by downgrading the dog’s inherent value.',
         sourceAnchor: 'Peter Singer (2002); Tom Regan (1985)',
@@ -1981,6 +2281,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze **Veena R. Howard’s (2018)** ethical interpretation of **"The Hawk and the Dove"** (*Mahābhārata* story of **King Śibi**), explaining what it teaches regarding **interspecies *dharma-saṅkaṭa*** and **animal moral standing**.',
+        questionHi:
+          '*महाभारत* की **"The Hawk and the Dove"** (राजा शिबि) कथा पर **Veena R. Howard (2018)** की नैतिक व्याख्या का विश्लेषण करें, और समझाएं कि यह **interspecies *dharma-saṅkaṭa*** और **animal moral standing** के बारे में क्या सिखाती है।',
         keyTermsToInclude: [
           'Śaraṇāgata-rakṣā (refugee protection duty)',
           'Hawk’s Svadharma & survival right',
@@ -1995,6 +2297,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Lessons from ‘The Hawk and the Dove’"* (*Sophia* 57(1), 2018), **Veena R. Howard** turns to **King Śibi’s** famed *Mahābhārata* trial (`Śyena–Kapota`) as an extraordinary classical meditation on interspecies **dharma-saṅkaṭa** (`agonizing collision of legitimate moral duties`).\n\nWhen a panicked dove lands in Śibi’s lap claiming royal sanctuary (**śaraṇāgata-rakṣā**), the pursuing hawk refuses to back down passively: both animals converse directly as **articulate philosophical interlocutors**, not mute Cartesian machines! The hawk argues compellingly from **svadharma**—by robbing predators of divinely ordained prey, Śibi starves the hawk and its innocent nestlings. Neither bird represents evil; protecting one harms the other.\n\n**Ethical Significance:** Rather than calculating coldly *"is a dove or a hawk worth more?"* (`Baxter/utilitarian trade-off`), Śibi accepts personal cost—slicing his own royal flesh onto the scale to equal the dove’s weight. When the tiny fragile dove mysteriously **outweighs massive strips of royal flesh** until Śibi offers his entire body, the epic subverts **anthropocentric biological hierarchy**: a tiny threatened non-human life carries **incomparable moral gravity**, calling human moral agents not to play tyrant over wild ecosystems, but to practice fearless compassion (**karuṇā**) and self-sacrifice (**ahiṃsā**).',
+        simpleAnswerHi:
+          'सबसे पहले इस महाकाव्य की नैतिक दुविधा को संक्षेप में रखें: एक डरा हुआ कबूतर राजा शिबि से शरण मांगता है (**śaraṇāgata-rakṣā**), वहीं पीछा करने वाला बाज भी अपने और अपने भूखे बच्चों के लिए प्राकृतिक शिकार (**svadharma**) की वैध दलील देता है। इसके बाद Howard (2018) द्वारा उजागर की गई **दो खास दार्शनिक बातें** लिखें: *(1)* यहाँ जानवर केवल मूक शिकार नहीं बल्कि धर्म पर बहस करने वाले **सचेत दार्शनिक वक्ता** हैं, और *(2)* तराजू पर छोटे कबूतर का राजा के मांस से भारी पड़ना दिखाता है कि किसी भी छोटे जीवन का मूल्य भौतिक तौल या लागत-फायदे से नहीं नापा जा सकता। अंत में बताएं कि यह कथा जंगली शिकार पर रोक लगाने के बजाय इंसान को **आत्म-संयम और करुणा** का पाठ पढ़ाती है।',
         examinerNote:
           'Check that both **Hawk’s valid *svadharma* argument** and the **symbolic weight-scale insight** are clearly stated.',
         sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
@@ -2007,6 +2311,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Evaluate the resources, internal paradoxes, and contemporary global relevance of **Indian Environmental & Animal Philosophy** (`George A. James 2014` & `Veena R. Howard 2018`), placing South Asian concepts (**Ṛta, Bhūmi-Sūkta, Ahiṃsā, Pratītyasamutpāda, King Śibi, Gandhian Aparigraha**) into systematic dialogue with **Western frameworks (`Baxter, Taylor, Leopold, Singer, Regan`)**.',
+        questionHi:
+          '**Indian Environmental & Animal Philosophy** (`George A. James 2014` और `Veena R. Howard 2018`) के संसाधनों, आंतरिक विरोधाभासों और समकालीन वैश्विक प्रासंगिकता का मूल्यांकन करें—दक्षिण एशियाई अवधारणाओं (**Ṛta, Bhūmi-Sūkta, Ahiṃsā, Pratītyasamutpāda, King Śibi, Gandhian Aparigraha**) को **पश्चिमी ढांचों (`Baxter, Taylor, Leopold, Singer, Regan`)** के साथ व्यवस्थित संवाद में रखते हुए।',
         keyTermsToInclude: [
           'Vedic Ṛta & Bhūmi-Sūkta (Atharvaveda XII.1)',
           'Jain ekendriya ahiṃsā & Buddhist pratītyasamutpāda',
@@ -2024,6 +2330,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Re-Framing Planetary Ethics Cross-Culturally:** Western environmental and animal ethics historically marched outward along an evolutionary staircase—struggling first to defeat **William Baxter’s** economic anthropocentrism, then debating whether individual life (**Paul Taylor, Tom Regan**), sentient suffering (**Peter Singer**), or holistic ecosystems (**Aldo Leopold**) hold supreme worth. Pairing **George A. James (2014)** and **Veena R. Howard (2018)** puts South Asia’s millennia-old treatises and epic narratives into rigorous, unsentimental conversation with those exact Western debates.\n\n**2. Classical Indian Foundations & Western Structural Kinship (`James 2014`):**\n- **Vedic Cosmic Harmony (`Ṛta` & *Bhūmi-Sūkta*):** *Atharvaveda* XII.1 addresses Mother Earth (*Pṛthivī*) directly as fragile living home rather than dead Newtonian matter, praying: *"Whatever I dig from thee, O Earth, may that quickly grow back; let me not strike thy vital spots"*—anticipating sustainable ecological limits centuries before Leopold.\n- **Jain *Ahiṃsā* & Taylor’s Biocentrism:** Long before **Paul Taylor’s (1981)** *teleological centers of life*, Jain ontology identified **single-sense (`ekendriya`) life forms** permeating earth, water, fire, air, and vegetation—commanding uncompromising **ahiṃsā** even toward silent non-sentient organisms!\n- **Buddhist *Pratītyasamutpāda* & Leopold’s Land Pyramid:** Dependent co-arising dissolves the mythical sovereign ego conquering nature from outside—echoing **Leopold’s (1966)** shift transforming *Homo sapiens* into **"plain member and citizen"** inside an interconnected web.\n- **Gandhi & *Chipko* Against Market Appetite (`Baxter` Counter):** Where **William Baxter (1994)** treats unlimited human consumption preference as an unchallengeable starting baseline (`optimizing pollution around market growth`), **Gandhian *aparigraha*** (*"Earth provides enough for everyone’s need, never everyone’s greed"*) and peasant women hugging trees during **Chipko** challenge consumption appetite itself at the root!\n\n**3. Resisting Romanticism: The Sacred-vs.-Polluted Paradox:** Crucially, **George A. James (2014)** refuses nostalgic myths pretending ancient hymns cured modern India. Confronting **deadly sewage choking venerated rivers (`Yamunā, Gaṅgā`)** alongside **Lance Nelson’s** sharp warning about **world-negating *Advaita māyā***, James pinpoints an acute hazard: **when sacredness means purely invisible *ritual purity* ("Ganga Maa transcends physical grime"), devotion insulates polluters against ecological urgency!** Activating Indian ethics today demands **world-affirming *Viśiṣṭādvaita* (`universe as sacred body of God`), *Bhakti* bodily care (`Haberman, Narayanan`), and concrete civic sanitation**, never passive chanting.\n\n**4. Animal Ethics Beyond Cold Utility & Contracts: King Śibi (`Veena Howard 2018`):** In **Unit 3**, **Singer** battles utilitarian replaceability while **Regan** defends individual rights inside extreme *Lifeboat* edge cases. **Veena R. Howard (2018)** shows how the *Mahābhārata’s* **"Hawk and Dove"** parable reframes non-human ethics altogether:\n- Unlike Cartesian mute objects needing humans to champion them through *Marginal Cases*, **both Dove and Hawk argue sophisticated *dharma* directly**.\n- Unlike **Baxter’s pricing** or **utilitarian calculation**, **King Śibi refuses to trade off one innocent bird against another**; when refugee protection (**śaraṇāgata-rakṣā**) collides against the Hawk’s natural predation (**svadharma**), Śibi steps onto the scale himself—watching the tiny Dove miraculously outweigh strips of royal thigh until he offers **his whole self**!\n- Notice the revolutionary inversion: where Western dominionism used human uniqueness as **license to dominate ("people > penguins")**, epic *dharma* turns higher human moral reflection into a **heavier duty of self-sacrifice, protection, and non-violent mercy (`karuṇā`)**.\n\n**5. Global Verdict:** Synthesizing DSE 7 yields a uniquely mature planetary ethic—combining **Leopold’s/Buddhist systemic holism**, **Taylor’s/Jain respect for individual life**, **Regan’s inviolable shield against commercial animal cruelty (`"empty cages"`)**, **King Śibi’s compassionate humility**, and **Gandhian *aparigraha* allied cleanly with grounded civic material activism**.',
+        simpleAnswerHi:
+          'शुरुआत पश्चिमी संकीर्णता से बाहर निकलकर एक अंतर-सांस्कृतिक संवाद की जरूरत से करें। पहले भाग में **James (2014)** के जरिए भारत के समृद्ध पारिस्थितिक संसाधनों—**Ṛta और Bhūmi-Sūkta**, जैन **ahiṃsā (ekendriya)** जो Taylor से जुड़ता है, बौद्ध **Pratītyasamutpāda** जो Leopold के करीब है, और गांधीजी का **aparigraha** (Baxter के उपभोग के खिलाफ)—को प्रस्तुत करें। दूसरे भाग में **Sacred-vs.-Polluted Paradox** और **Lance Nelson** की *māyā* वाली चेतावनी पर ईमानदार समीक्षा करें कि कैसे कर्मकांडी शुद्धता नदी की सफाई से कट गई। तीसरे भाग में **Howard (2018)** की राजा शिबि कथा को Singer और Regan से जोड़कर दिखाएं कि कैसे जानवरों को सीधे *dharma*-वक्ता माना गया। निष्कर्ष में एक ऐसा संतुलित वैश्विक मॉडल बनाएं जो भारतीय आध्यात्मिक-सामुदायिक जड़ों को व्यावहारिक नीति और भौतिक न्याय से जोड़े।',
         examinerNote:
           'A truly distinction-level 20-mark conclusion balances **deep appreciation (`Ṛta, Jain ekendriya, Pratītyasamutpāda, Śibi, Chipko`)** cleanly alongside **critical realism (`Lance Nelson’s māyā critique, Yamunā ritual-purity paradox`)** and tight comparisons to **all four Units**.',
         sourceAnchor: 'Full DSE 7 Synthesis: Nelson (2004), Baxter (1994), Taylor (1981), Leopold (1966), Singer (2002), Regan (1985), James (2014), Howard (2018)',

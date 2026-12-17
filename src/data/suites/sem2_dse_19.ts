@@ -185,6 +185,8 @@ const suite: CourseStudySuite = {
             'Critical theorists (**Miller, Gramsci**) object that a universal “symbolic human essence” smooths over class hierarchies, labor exploitation, and unequal material control over cultural symbols.',
           counterReply:
             'Cassirer’s neo-Kantian claim operates at a *transcendental* level (`identifying the capacity for symbolic meaning-making as condition for any culture`), leaving concrete political struggles over *who controls* symbolic forms open for **Unit 2’s critique of hegemony**.',
+          simpleSummaryHi:
+            'Ernst Cassirer (1944) कहते हैं कि इंसान के स्वभाव को सिर्फ ’animal rationale’ (तार्किक प्राणी) कहना अधूरा है, क्योंकि इसमें मिथक, कला, धर्म और कविता छूट जाते हैं। असल में इंसान अपने अनुभव और प्रतिक्रिया के बीच भाषा, कला, विज्ञान और मिथक की एक लचीली प्रतीकात्मक दुनिया (symbolic universe) बनाता है, इसलिए वह ’animal symbolicum’ है। Critical theorists इसे वर्ग-भेद भुलाने वाला बताते हैं, पर Cassirer का दावा एक बुनियादी मानवीय क्षमता के बारे में है, न कि ऐतिहासिक अन्याय को ढकने के बारे में।',
         },
         {
           id: 'u1_a2',
@@ -204,6 +206,8 @@ const suite: CourseStudySuite = {
             'Analytic purists warn that collapsing theory into a “way of life” or political intervention compromises impartial conceptual truth.',
           counterReply:
             'Kemling and Kellner clarify that critical self-awareness of one’s own cultural standpoint *reduces* hidden ideological bias (`unlike unexamined “neutrality”`), preserving analytical rigor inside concrete history.',
+          simpleSummaryHi:
+            'Jared Kemling (2022) और Douglas Kellner (Miller 2001 में) समझाते हैं कि दर्शन किसी खाली आसमान से संस्कृति को बाहर से देखने वाला तमाशबीन नहीं है, बल्कि वह खुद संस्कृति के भीतर ही पैदा होता है। संस्कृति के Descriptive, Critical, Process और Teleological विश्लेषण तब तक अधूरे हैं जब तक दर्शन खुद एक जीवंत अभ्यास (Cultural Philosophy—Hadot और Dewey की तरह) न बने। इसमें अपनी स्थिति के प्रति सजग रहने से तटस्थता कम नहीं होती, बल्कि छिपे हुए पूर्वाग्रह दूर होते हैं।',
         },
       ],
       technicalLexicon: [
@@ -212,6 +216,8 @@ const suite: CourseStudySuite = {
           tradition: 'Neo-Kantian Philosophy of Culture (Ernst Cassirer 1944)',
           literalMeaning: 'Symbol-making and symbol-interpreting animal.',
           technicalMeaning: 'Cassirer’s replacement for *animal rationale*: humans inhabit a mediated “symbolic universe” (language, myth, art, religion, science) separating stimulus from immediate animal response.',
+          simpleMeaningHi:
+            'Cassirer ने ’animal rationale’ के बजाय इंसान को ’animal symbolicum’ कहा। इसका मतलब है कि इंसान और बाहरी दुनिया के बीच भाषा, मिथक, कला, धर्म और विज्ञान से बना एक ’प्रतीकात्मक ब्रह्मांड’ काम करता है।',
           contrastTerm: 'Animal Rationale (Classical Rationalism)',
           sourceAnchor: 'Ernst Cassirer (1944), An Essay on Man, pp. 63–71',
         },
@@ -220,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Neo-Kantian Cultural Philosophy (Cassirer 1944)',
           literalMeaning: 'Distinct formative energy of human spirit shaping meaningful reality.',
           technicalMeaning: 'Not a passive copy of pre-given objects, but an autonomous mode of objectification (`myth, language, art, science`) possessing its own internal grammar while contributing to a functional human whole.',
+          simpleMeaningHi:
+            'Symbolic Form किसी बाहरी चीज की निष्क्रिय नकल नहीं है, बल्कि मानवीय चेतना की वह सक्रिय रचनात्मक शक्ति है जो मिथक, भाषा, कला और विज्ञान जैसे अलग-अलग अर्थपूर्ण संसार गढ़ती है।',
           contrastTerm: 'Substantialist Essence (Static Metaphysical Soul)',
           sourceAnchor: 'Ernst Cassirer (1944), pp. 63–71',
         },
@@ -228,6 +236,8 @@ const suite: CourseStudySuite = {
           tradition: 'Pragmatist / Hadotian Philosophy of Culture (Jared Kemling 2022)',
           literalMeaning: 'Philosophy practiced as a living cultural activity rather than detached commentary.',
           technicalMeaning: 'The fifth and culminating mode in Kemling’s typology: turning philosophical insights inward so philosophy itself operates self-consciously as a transformative cultural way of life alongside Descriptive, Critical, Process, and Teleological modes.',
+          simpleMeaningHi:
+            'Kemling की पांच श्रेणियों में Cultural Philosophy सबसे ऊंचा चरण है, जहां दर्शन संस्कृति पर बाहर से बैठकर टिप्पणी करने के बजाय खुद एक जीवंत, जीवन-बदलने वाले सांस्कृतिक अभ्यास के रूप में जिया जाता है।',
           contrastTerm: 'Detached Spectator Philosophy of Culture',
           sourceAnchor: 'Jared Kemling (2022), pp. 17–38',
         },
@@ -236,6 +246,8 @@ const suite: CourseStudySuite = {
           tradition: 'Interdisciplinary Cultural Studies (Toby Miller 2001 / Douglas Kellner)',
           literalMeaning: 'Ordinary, power-laden lived meaning-making vs. aristocratic high-art canon.',
           technicalMeaning: 'Rejecting elitist Matthew Arnoldian “Civilization,” Cultural Studies analyzes everyday artifacts, media, and ethnography as arenas of struggle, while Kellner (`pp. 139–153`) insists philosophical critique remains essential to prevent uncritical populism.',
+          simpleMeaningHi:
+            'Matthew Arnold की अभिजात ’Civilization’ (सिर्फ ऊंची कला) के खिलाफ Cultural Studies रोजमर्रा की आम जिंदगी, मीडिया और सत्ता के रिश्तों का अध्ययन करता है, जिसमें Kellner दर्शन की नैतिक आलोचना भी जोड़ते हैं।',
           contrastTerm: 'Elitist High-Culture Canon (“Civilization”)',
           sourceAnchor: 'Toby Miller (2001), pp. 139–215',
         },
@@ -384,6 +396,8 @@ const suite: CourseStudySuite = {
             'Critical theorists (`Adorno, Gramsci`) object that Judge William’s ethical marriage and civic duty falsely equate existential freedom with comfortable bourgeois respectability while ignoring material class unfreedom.',
           counterReply:
             'Even within Kierkegaard’s dialectic, the Ethical is never the final word (`leading eventually to the Religious sphere`); yet structurally, Judge William proves **uncommitted irony cannot sustain coherent agency**.',
+          simpleSummaryHi:
+            'Kierkegaard के *Either/Or II* में Judge William दिखाते हैं कि Aesthetic जीवन (पल भर के मूड, आनंद और बिना जिम्मेदारी की संभावनाओं पर टिके रहना) बाहरी किस्मत पर निर्भर होने के कारण भीतर से निराशा (despair) में डूबा रहता है। सच्चा व्यक्तित्व बनने के लिए इंसान को समय के साथ निरंतरता और कर्तव्य चुनते हुए Ethical दायरे में ’खुद को चुनना’ (choosing to choose) पड़ता है। यह नैतिक चुनाव सौंदर्य या खुशी को नष्ट नहीं करता, बल्कि उसे मालिक के पद से हटाकर एक नया और गहरा रूप देता है।',
         },
         {
           id: 'u2_a2',
@@ -403,6 +417,8 @@ const suite: CourseStudySuite = {
             'Cultural Studies theorists (**Miller 2001**, **Storey 2009**) object that audiences are active decoders who forge subcultural resistance out of commercial media rather than obediently swallowing dominant meanings.',
           counterReply:
             'Adorno & Horkheimer grant tactical pleasures exist, yet argue **structural freedom of *choice* inside pre-filtered menus (`pseudo-individuality`) must not be confused with genuine structural *autonomy*** over cultural production.',
+          simpleSummaryHi:
+            'Walter Benjamin (1936) को उम्मीद थी कि फिल्म और फोटोग्राफी जैसी तकनीकी पुनरुत्पादन कला का अभिजात ’aura’ तोड़कर जन-जागरूकता लाएगी। लेकिन Adorno और Horkheimer (2016) जवाब देते हैं कि एकाधिकारवादी पूंजीवाद में मनोरंजन एक ’Culture Industry’ की तरह चलता है, जो ऊपर से एक जैसे घिसे-पिटे फॉर्मूले और ’pseudo-individuality’ (नकली आजादी) थोपता है। भले ही दर्शक अपनी छोटी-मोटी पसंद चुनें, पर पहले से तय मेनू के भीतर चुनना असली आजादी नहीं बल्कि खाली समय में भी गुलामी जारी रखना है।',
         },
       ],
       technicalLexicon: [
@@ -411,6 +427,8 @@ const suite: CourseStudySuite = {
           tradition: 'Existential Philosophy (Søren Kierkegaard 1987)',
           literalMeaning: 'Immediate sensory/poetic enjoyment vs. committed moral self-choice.',
           technicalMeaning: 'In *Either/Or II*, the Aesthetic (`personified by “A”`) fragments selfhood across shifting moods and hidden despair; the Ethical (`Judge William`) chooses oneself absolutely across temporal continuity, dethroning and preserving the aesthetic.',
+          simpleMeaningHi:
+            'Kierkegaard के *Either/Or II* में Aesthetic जीवन पल भर के मूड और छिपी निराशा में भटकता है, जबकि Ethical जीवन समय के साथ जिम्मेदारी और खुद को चुनकर सौंदर्य को नए रूप में सहेजता है।',
           contrastTerm: 'Religious Sphere (Faith / Leap Beyond Universal Duty)',
           sourceAnchor: 'Søren Kierkegaard (1987), Either/Or, Vol. II, pp. 155–205',
         },
@@ -419,6 +437,8 @@ const suite: CourseStudySuite = {
           tradition: 'Western Marxism (Antonio Gramsci 2003)',
           literalMeaning: 'Moral and intellectual leadership exercised through active social consent.',
           technicalMeaning: 'Unlike naked state coercion (`Political Society`), ruling classes exercise hegemony across **Civil Society** (`schools, media, churches`) organized by **organic intellectuals**, shaping everyday *senso comune* until challenged by a counter-hegemonic War of Position.',
+          simpleMeaningHi:
+            'Gramsci के अनुसार राज्य की सीधी पुलिस-ताकत के उलट, Cultural Hegemony का मतलब है स्कूल, मीडिया और धर्म में काम करने वाले organic intellectuals के जरिए लोगों की सक्रिय सहमति और ’common sense’ जीत लेना।',
           contrastTerm: 'Direct State Coercion / Domination (Political Society)',
           sourceAnchor: 'Antonio Gramsci (2003), Selections from the Prison Notebooks, pp. 5–43',
         },
@@ -427,6 +447,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Theory / Aesthetics (Walter Benjamin 1936)',
           literalMeaning: 'Unique phenomenon of a distance, however close an artwork may be.',
           technicalMeaning: 'Rooted in ritual **cult value** and unrepeatable presence in time/space; eroded by photography and film (`mechanical reproduction`), shifting art toward **exhibition value** and creating the political fork between fascism (`aestheticizing politics`) and communism (`politicizing art`).',
+          simpleMeaningHi:
+            'Aura किसी कलाकृति की वह अनूठी, समय-स्थान से बंधी दूरी और पवित्र उपस्थिति (cult value) है। फोटोग्राफी और फिल्म जैसी तकनीकी पुनरुत्पादन इसे मिटाकर कला को सबके लिए ’exhibition value’ में बदल देती है।',
           contrastTerm: 'Mechanical Reproducibility / Optical Unconscious',
           sourceAnchor: 'Walter Benjamin (1936), “The Work of Art in the Age of Mechanical Reproduction,” pp. 1–26',
         },
@@ -435,6 +457,8 @@ const suite: CourseStudySuite = {
           tradition: 'Frankfurt School Critical Theory (Adorno & Horkheimer 2016)',
           literalMeaning: 'Top-down industrial administration of entertainment and mass culture.',
           technicalMeaning: 'Enforces standardized formulas while fabricating superficial differences (`pseudo-individuality`) so leisure prolongs alienated labor, transforming Enlightenment reason into deceptive mass conformity.',
+          simpleMeaningHi:
+            'Adorno और Horkheimer के मुताबिक Culture Industry मनोरंजन को एक फैक्ट्री की तरह ऊपर से चलाती है। यह एक जैसे फॉर्मूलों पर थोड़ा नकली बदलाव (pseudo-individuality) थोपकर खाली समय को भी कामकाज जैसी गुलामी बना देती है।',
           contrastTerm: 'Autonomous Avant-Garde Art / Subcultural Resistance',
           sourceAnchor: 'Adorno & Horkheimer (2016), Dialectic of Enlightenment, pp. 120–167',
         },
@@ -605,6 +629,8 @@ const suite: CourseStudySuite = {
             'Habermas and Seyla Benhabib argue that abandoning universal normative criteria altogether leaves resistance powerless to distinguish democratic paralogy from fascist rule-breaking.',
           counterReply:
             'Lyotard clarifies that honoring a *justice of multiplicities* explicitly forbids silencing other players’ right to speak (`anti-terror`), providing an ethical boundary without reinstalling an authoritarian grand narrative.',
+          simpleSummaryHi:
+            'Jean-François Lyotard (1984) बताते हैं कि उत्तर-आधुनिक दौर में ज्ञान को वैध ठहराने वाली बड़ी कहानियां (metanarratives—जैसे ज्ञानोदय की मुक्ति या मार्क्सवादी इतिहास) अपना भरोसा खो चुकी हैं, और उनकी जगह कंप्यूटर-पूंजीवाद के ’Performativity’ (केवल दक्षता और मुनाफा) ने ले ली है। इसके जवाब में वे Habermas की सर्वसम्मति (consensus) को भी ठुकराते हैं क्योंकि वह विविध भाषाओं पर दबाव डालती है। इसके बजाय वे ’Paralogy’ का समर्थन करते हैं—यानी स्थापित नियमों को तोड़ने वाले रचनात्मक कदम जो मतभेद और बहुलता का सम्मान करें।',
         },
         {
           id: 'u3_a2',
@@ -624,6 +650,8 @@ const suite: CourseStudySuite = {
             'Marxist critics (`Ahmad`) complain Bhabha’s hybridity ignores material class violence; postcolonial critics warn Jameson’s Marxism submerges local agency under Western totality.',
           counterReply:
             'Reading **Jameson** alongside **Bhabha** prevents both blind spots: **Cognitive Mapping** tracks global capital while **Third Space Hybridity** prevents cultural nationalism and Eurocentric reductionism.',
+          simpleSummaryHi:
+            'Fredric Jameson (1991) उत्तर-आधुनिक संस्कृति (pastiche, भावनाओं की कमी और दिशाभ्रम) को ’Late Capitalism’ के बहुराष्ट्रीय सांस्कृतिक तर्क के रूप में देखते हैं, जिसे समझने के लिए ’Cognitive Mapping’ जरूरी है। दूसरी तरफ Homi Bhabha (2004) दिखाते हैं कि औपनिवेशिक या वैश्विक सत्ता कभी अपनी शुद्ध नकल नहीं बना पाती; ’Third Space’ में अनुवाद और ’Mimicry’ के दौरान एक दुविधा पैदा होती है जो सत्ता के दावों को भीतर से तोड़ती है। दोनों को साथ पढ़ने से हम वैश्विक पूंजी की ताकत और स्थानीय प्रतिरोध की एजेंसी दोनों को देख पाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -632,6 +660,8 @@ const suite: CourseStudySuite = {
           tradition: 'Frankfurt School / Critical Theory (Jürgen Habermas 1991)',
           literalMeaning: 'Open civic realm mediating between private civil society and the state.',
           technicalMeaning: 'Emerged in 18th-century coffeehouses, salons, and press as rational-critical debate bracketing social status; subsequently corroded into **refeudalization** as commercial mass media and PR restored staged spectacle before passive consumers.',
+          simpleMeaningHi:
+            'Habermas का Bourgeois Public Sphere 18वीं सदी के कॉफीहाउस और प्रेस में बना वह खुला मंच था जहां लोग सामाजिक हैसियत भूलकर तर्क से राज्य पर बहस करते थे; बाद में PR और मीडिया के तमाशे से इसका ’refeudalization’ हो गया।',
           contrastTerm: 'Subaltern Counterpublics (Fraser) / Staged Publicity',
           sourceAnchor: 'Jürgen Habermas (1991), Structural Transformation of the Public Sphere, pp. 1–56',
         },
@@ -640,6 +670,8 @@ const suite: CourseStudySuite = {
           tradition: 'Poststructuralism / Genealogy (Michel Foucault 1991)',
           literalMeaning: 'All-seeing architectural and social mechanism of internalized surveillance.',
           technicalMeaning: 'Modeled on Bentham’s prison tower: productive power/knowledge (*savoir-pouvoir*) combining hierarchical observation, normalizing judgment, and examination so subjects police themselves into **docile bodies**.',
+          simpleMeaningHi:
+            'Foucault ने Bentham की जेल (Panopticon) के मॉडल से दिखाया कि आधुनिक सत्ता (power/knowledge) लगातार निगरानी, जांच और मानकीकरण के जरिए लोगों से खुद ही अपने ऊपर पहरा लगवाकर ’docile bodies’ बनाती है।',
           contrastTerm: 'Sovereign Juridical Power (Public Spectacle of Torture)',
           sourceAnchor: 'Michel Foucault (1991), Discipline and Punish, pp. 195–228',
         },
@@ -648,6 +680,8 @@ const suite: CourseStudySuite = {
           tradition: 'Postmodern Philosophy (Jean-François Lyotard 1984)',
           literalMeaning: 'Overarching master story legitimating all knowledge and historical progress.',
           technicalMeaning: 'Postmodernity’s hallmark is *incredulity toward metanarratives* (`Enlightenment emancipation, Hegelian total spirit`), exposing technocratic **Performativity** (`efficiency`) while championing rule-breaking **Paralogy** (`creative dissensus`) over forced consensus.',
+          simpleMeaningHi:
+            'Lyotard के मुताबिक उत्तर-आधुनिकता बड़ी कहानियों (metanarratives) पर अविश्वास है। यह दक्षता वाली ’Performativity’ और जबरदस्ती की सहमति के खिलाफ भाषा के खेलों में नियम तोड़ने वाले रचनात्मक कदम (Paralogy) का पक्ष लेती है।',
           contrastTerm: 'Performativity Criterion / Habermasian Consensus',
           sourceAnchor: 'Jean-François Lyotard (1984), The Postmodern Condition, pp. 18–37, 53–60, 71–82',
         },
@@ -656,6 +690,8 @@ const suite: CourseStudySuite = {
           tradition: 'Postcolonial Cultural Theory (Homi K. Bhabha 2004)',
           literalMeaning: 'In-between space of cultural enunciation where pure origins dissolve.',
           technicalMeaning: 'Colonial **Mimicry** (`“almost the same, but not quite”`) produces **ambivalence** that simultaneously resembles and menaces dominant authority; the **Third Space** reveals all cultural identity as performatively negotiated **hybridity** rather than fixed essence.',
+          simpleMeaningHi:
+            'Bhabha कहते हैं कि औपनिवेशिक ’Mimicry’ (’लगभग वैसा ही, पर बिल्कुल नहीं’) सत्ता के लिए एक खतरा पैदा करती है। ’Third Space’ वह बीच की जगह है जहां कोई भी संस्कृति शुद्ध न रहकर मिली-जुली (hybrid) और प्रदर्शनकारी बनती है।',
           contrastTerm: 'Cultural Essentialism / Binary Pure Origins',
           sourceAnchor: 'Homi K. Bhabha (2004), The Location of Culture, pp. 1–27, 121–131, 245–282, 338–367',
         },
@@ -815,6 +851,8 @@ const suite: CourseStudySuite = {
             'Materialists (`Jameson`, `Sasaki & Baba`) object that real bodily poverty, structural exclusion, and cultural marginalization cannot be reduced to weightless circulating images.',
           counterReply:
             'Baudrillard insists hyperreality does not deny physical pain—it diagnoses how power, politics, and deterrence (`e.g. nuclear strategy, Watergate, simulated scandals`) operate by abolishing real political alternatives inside self-referential simulations.',
+          simpleSummaryHi:
+            'Jean Baudrillard (1994) के मुताबिक पुरानी विचारधारा-आलोचना मानती थी कि तस्वीरें सच को दिखाती या छिपाती हैं, लेकिन आज के हाइपरमॉडर्न दौर में छवि के चार चरणों के बाद हम ’Precession of Simulacra’ में जीते हैं। यहां मॉडल और संकेत बिना किसी असली संदर्भ के खुद ही अपनी ’Hyperreality’ पैदा करते हैं, और Disneyland जैसे बनावटी नखलिस्तान इसलिए बनाए जाते हैं ताकि हमें यह एहसास न हो कि पूरा बाहर का समाज ही हाइपररियल हो चुका है। यह शारीरिक गरीबी को नकारना नहीं, बल्कि यह दिखाना है कि आज सत्ता और राजनीति कैसे सिमुलेशन के जरिए काम करती हैं।',
         },
         {
           id: 'u4_a2',
@@ -834,6 +872,8 @@ const suite: CourseStudySuite = {
             'Cynical hypermodernists argue any local survival or popular subculture is quickly repackaged as another exotic window inside global digital capitalism.',
           counterReply:
             '**Sasaki & Baba’s** category of **Cultural Distancing**—paired with **Storey’s** Gramscian understanding of popular culture as an ongoing *arena of hegemony*—shows actors actively erect selective boundaries resisting co-optation.',
+          simpleSummaryHi:
+            'Byung-Chul Han (2022) कहते हैं कि ’Hyperculture’ ने जगहों की दूरी मिटाकर जड़ों वाले यात्रियों को स्क्रीन ताकने वाले ’window creatures’ बना दिया है, जबकि John Storey (2009) दिखाते हैं कि शुद्ध ’folk culture’ खुद मध्यवर्गीय राष्ट्रवादियों की गढ़ी हुई कल्पना थी। लेकिन Sasaki और Baba (2024) साबित करते हैं कि ’culture-as-toolkit’ वाली भोली सोच के उलट, हाशिए के समूह सत्ता के चार दबावों (extermination, isolation, exiting, distancing) के बीच भी निष्क्रिय नहीं रहते। वे अपनी परंपराओं को चुनकर, बचाकर और सांस्कृतिक दूरी बनाकर सक्रिय ’cultural survival’ और स्वायत्तता हासिल करते हैं।',
         },
       ],
       technicalLexicon: [
@@ -842,6 +882,8 @@ const suite: CourseStudySuite = {
           tradition: 'Contemporary Continental Philosophy (Byung-Chul Han 2022)',
           literalMeaning: 'Hyperlinked, de-sited culture turning monads into outward screen browsers.',
           technicalMeaning: 'Globalization erases spatial distance (`“There becomes another Here”`), stripping place and *aura* so **Pilgrims** (`Heidegger/Bauman`) become **Hypercultural Tourists** and inward **Leibnizian Monads** become de-internalized **Window Creatures**.',
+          simpleMeaningHi:
+            'Byung-Chul Han के अनुसार वैश्विक हाइपरलिंक्ड दुनिया ने दूरी मिटा दी है (’There becomes another Here’), जिससे जड़ों की तलाश करने वाले ’pilgrims’ पर्यटक बन गए हैं और भीतर झांकने वाले Leibnizian monads बाहर स्क्रीन देखते ’window creatures’ हो गए हैं।',
           contrastTerm: 'Rooted Pilgrim / Windowless Leibnizian Monad',
           sourceAnchor: 'Byung-Chul Han (2022), Hyperculture: Culture and Globalization, pp. 29–43',
         },
@@ -850,6 +892,8 @@ const suite: CourseStudySuite = {
           tradition: 'Postmodern / Hypermodern Theory (Jean Baudrillard 1994)',
           literalMeaning: 'Models generating reality prior to any original referent.',
           technicalMeaning: 'Culmination of four phases of the image (`reflects → masks → masks absence → pure simulacrum`), where simulation abolishes true/false binaries and third-order spectacles like Disneyland deter recognition that everyday society is already hyperreal.',
+          simpleMeaningHi:
+            'Baudrillard की Hyperreality तब बनती है जब संकेत (simulacra) चार चरण पार करके बिना किसी असली आधार के खुद ही सच से ज्यादा असली दुनिया रचने लगते हैं—जैसे Disneyland असली अमेरिका की कमी को छिपाने का नाटक करता है।',
           contrastTerm: 'Dissimulation / Referential Representation',
           sourceAnchor: 'Jean Baudrillard (1994), “The Precession of Simulacra,” pp. 3–25',
         },
@@ -858,6 +902,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Organization & Cultural Theory (I. Sasaki & S. Baba 2024)',
           literalMeaning: 'Power-structured exclusion dynamics and active subaltern self-preservation.',
           technicalMeaning: 'Revises power-blind “culture-as-toolkit” models by mapping four marginalization dynamics (**cultural extermination, isolation, exiting, distancing**) alongside active strategies of **cultural survival** and **cultural autonomy**.',
+          simpleMeaningHi:
+            'Sasaki और Baba ने ’culture-as-toolkit’ वाली सीधी धारणा को सुधारा और दिखाया कि हाशिए पर पड़े समुदाय चार दबावों (extermination, isolation, exiting, distancing) के बीच भी सक्रिय रूप से सांस्कृतिक अस्तित्व और स्वायत्तता बचाते हैं।',
           contrastTerm: 'Unconstrained “Culture-as-Toolkit” Model',
           sourceAnchor: 'I. Sasaki & S. Baba (2024), Organization Theory 5(1): 1–29',
         },
@@ -866,6 +912,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cultural Studies Genealogy (John Storey 2009)',
           literalMeaning: 'Manufacturing “organic rural folk tradition” as the pure foil to urban mass culture.',
           technicalMeaning: 'Demonstrates that “folk culture” was historically *invented* by middle-class Romantic nationalists (`Herder`, collectors like `Cecil Sharp`) to fabricate authentic national roots—setting up popular culture as an ongoing Gramscian arena of hegemony and globalization.',
+          simpleMeaningHi:
+            'John Storey दिखाते हैं कि ’लोक संस्कृति’ (folk culture) कोई शुद्ध प्राचीन चीज नहीं थी, बल्कि मध्यवर्गीय रूमानी राष्ट्रवादियों द्वारा गढ़ी गई कल्पना थी ताकि शहरी लोकप्रिय संस्कृति (popular culture) को उसका उल्टा दिखाया जा सके।',
           contrastTerm: 'Ahistorical Organic Purity of “The Folk”',
           sourceAnchor: 'John Storey (2009), Inventing Popular Culture, pp. 1–15, 63–77',
         },
@@ -883,17 +931,26 @@ const suite: CourseStudySuite = {
         topic: 'Ernst Cassirer (1944): Animal Symbolicum vs. Animal Rationale',
         sourceAnchor: 'Ernst Cassirer (1944), An Essay on Man, pp. 63–71',
         stem: 'Why does **Ernst Cassirer (1944)** propose replacing the classical definition of humanity as *animal rationale* with ***animal symbolicum***?',
+        stemHi: '**Ernst Cassirer (1944)** मानवता की शास्त्रीय परिभाषा *animal rationale* को बदलकर ***animal symbolicum*** रखने का प्रस्ताव क्यों देते हैं?',
         options: [
           'Because formal reason alone cannot capture myth, religion, art, and poetry—whereas **symbolic mediation** unifies *all* distinctively human cultural forms functionally.',
           'Because Cassirer denies that logic and science play any valid role in modern human culture.',
           'Because human beings possess an immutable metaphysical soul-substance hidden beneath biological behavior.',
           'Because human beings respond instantaneously to physical stimuli without any intervening mental medium.',
         ],
+        optionsHi: [
+          'क्योंकि अकेला औपचारिक तर्क मिथक, धर्म, कला और कविता को नहीं पकड़ सकता—जबकि **प्रतीकात्मक मध्यस्थता (symbolic mediation)** कार्य के स्तर पर *सभी* विशिष्ट मानवीय सांस्कृतिक रूपों को जोड़ती है।',
+          'क्योंकि Cassirer इस बात से इनकार करते हैं कि आधुनिक मानव संस्कृति में तर्क और विज्ञान की कोई वैध भूमिका है।',
+          'क्योंकि मनुष्यों के पास जैविक व्यवहार के नीचे छिपा हुआ एक अपरिवर्तनीय आध्यात्मिक आत्मा-तत्व होता है।',
+          'क्योंकि मनुष्य बिना किसी बीच के मानसिक माध्यम के भौतिक उत्तेजनाओं पर तुरंत प्रतिक्रिया करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *An Essay on Man* (pp. 63–71), **Cassirer (1944)** shows that *animal rationale* narrows humanity to abstract logical intellect, leaving out myth, ritual, metaphor, and art. Replacing it with ***animal symbolicum*** locates humanity’s functional unity in the **symbolic system** inserted between biological stimulus and response across *all* cultural forms.',
         teachingTakeaway:
           '**Cassirer (1944):** *Animal symbolicum* expands *animal rationale* to encompass myth, art, language, religion, and science as a **functional** (`not substantial`) unity.',
+        explanationHi:
+          'Cassirer (1944) समझाते हैं कि *animal rationale* इंसान को सिर्फ अमूर्त तार्किक बुद्धि तक सीमित कर देता है, जिससे मिथक, कला और धर्म बाहर रह जाते हैं। *animal symbolicum* मानवीय संस्कृति की उन सभी विधाओं को एक साझा प्रतीकात्मक कार्य (functional unity) में पिरोता है—इसलिए Option (0) सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Rationalist Misreading',
@@ -926,17 +983,26 @@ const suite: CourseStudySuite = {
         topic: 'Jared Kemling (2022): Five Forms of Philosophy of Culture',
         sourceAnchor: 'Jared Kemling (2022), “Toward a ‘Cultural Philosophy’: Five Forms of Philosophy of Culture,” pp. 17–38',
         stem: 'In **Jared Kemling’s (2022)** taxonomy of the five forms of philosophy of culture, what decisive shift distinguishes **“Cultural Philosophy”** from the first four forms (`Descriptive, Critical, Process, Teleological`)?',
+        stemHi: '**Jared Kemling (2022)** के संस्कृति दर्शन के पांच रूपों के वर्गीकरण में, कौन-सा निर्णायक बदलाव **“Cultural Philosophy”** को पहले चार रूपों (`Descriptive, Critical, Process, Teleological`) से अलग करता है?',
         options: [
           'It rejects critical analysis of power and returns exclusively to neutral empirical cataloging of artifacts.',
           'It abandons all engagement with lived habits in order to build pure formal logic.',
           'It stops treating philosophy as an external spectator theorizing *about* culture and practices **philosophy itself as an embodied cultural activity and transformative way of life**.',
           'It equates culture strictly with elite European fine arts and classical philology.',
         ],
+        optionsHi: [
+          'यह सत्ता की आलोचनात्मक जांच को खारिज कर केवल कलाकृतियों की तटस्थ सूची बनाने लौट जाता है।',
+          'यह शुद्ध औपचारिक तर्क गढ़ने के लिए जीवन की आदतों से हर तरह का जुड़ाव छोड़ देता है।',
+          'यह दर्शन को संस्कृति *के बारे में* सिद्धांत बनाने वाले बाहरी दर्शक की तरह देखना बंद कर देता है और **दर्शन को खुद एक जीवंत सांस्कृतिक गतिविधि और जीवन बदलने वाले तरीके** के रूप में अपनाता है।',
+          'यह संस्कृति को पूरी तरह यूरोपीय ललित कलाओं और शास्त्रीय भाषाविज्ञान के बराबर मानता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Correct! Drawing on Pierre Hadot, John Dewey, Douglas Anderson, and Cassirer, **Kemling (2022, pp. 17–38)** argues that Descriptive, Critical, Process, and Teleological approaches largely remain *philosophies of culture* (`looking outward at cultural objects`). **Cultural Philosophy** turns insight inward so philosophy actively reshapes public life and habits as a lived **way of life**.',
         teachingTakeaway:
           '**Kemling (2022):** **Philosophy *of* Culture** analyzes culture as an object; **Cultural Philosophy** embodies philosophy itself as transformative cultural practice.',
+        explanationHi:
+          'Kemling (2022) Hadot, Dewey और Cassirer के हवाले से कहते हैं कि पहले चार तरीके संस्कृति को बाहर से (’philosophy *of* culture’) देखते हैं। पांचवां चरण—Cultural Philosophy—दर्शन को खुद एक जीने योग्य और बदलने वाली सांस्कृतिक गतिविधि बना देता है, इसलिए Option (2) सटीक है।',
         distractorAnalysis: {
           0: {
             trapName: 'Descriptive Regression',
@@ -969,17 +1035,26 @@ const suite: CourseStudySuite = {
         topic: 'Ernst Cassirer (1944): Signals vs. Symbols & Cultural Studies',
         sourceAnchor: 'Ernst Cassirer (1944), pp. 63–71; Toby Miller (2001), pp. 139–215',
         stem: 'Consider the following Assertion `[A]` and Reason `[R]` regarding **Unit 1**:\n**Assertion [A]:** According to **Ernst Cassirer (1944)**, a Pavlovian bell triggering salivation and Helen Keller realizing that *“water”* names a liquid across all contexts illustrate the exact same linguistic operation.\n**Reason [R]:** **Toby Miller’s (2001)** *A Companion to Cultural Studies* (`including Douglas Kellner’s philosophical intervention`) argues that everyday material artifacts, anthropology, and media practices must be examined alongside philosophy as power-laden lived culture.',
+        stemHi: '**Unit 1** के संदर्भ में इन Assertion `[A]` और Reason `[R]` पर विचार कीजिए:\n**Assertion [A]:** **Ernst Cassirer (1944)** के अनुसार, लार टपकाने वाली पावलोवियन घंटी और Helen Keller का यह समझना कि *“water”* हर स्थिति में एक तरल पदार्थ का नाम है, बिल्कुल एक ही भाषाई प्रक्रिया को दिखाते हैं।\n**Reason [R]:** **Toby Miller (2001)** की *A Companion to Cultural Studies* (`Douglas Kellner के दार्शनिक हस्तक्षेप सहित`) का तर्क है कि रोजमर्रा की भौतिक चीजों, नृविज्ञान और मीडिया अभ्यासों को दर्शन के साथ सत्ता से जुड़ी जीवंत संस्कृति के रूप में देखा जाना चाहिए।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**[A] is decisively false**, whereas **[R] is true**! **Cassirer (1944)** explicitly invokes **Helen Keller** to demonstrate the opposite gulf: a Pavlovian bell operates as a fixed physical **signal/sign** tied to an immediate stimulus, whereas discovering *“water”* is a **symbol** (`flexible, universal, meaningful across contexts`) unlocking the human symbolic universe. Meanwhile, **[R]** accurately captures **Toby Miller (2001, pp. 139–215)** and **Douglas Kellner’s** two-way bridge between philosophy and cultural studies.',
         teachingTakeaway:
           '**Cassirer:** **Signals** (`physical operators`) ≠ **Symbols** (`universal designators`, e.g., Helen Keller). **Miller/Kellner (2001):** Philosophy + Cultural Studies interrogate lived media & power.',
+        explanationHi:
+          'Cassirer (1944) तो पावलोव की घंटी (एक भौतिक ’signal’) और Helen Keller के ’water’ शब्द (एक सार्वभौम ’symbol’) के बीच के गहरे फर्क को दिखाने के लिए ही यह उदाहरण देते हैं, इसलिए [A] बिल्कुल गलत है। वहीं [R] Miller और Kellner की Cultural Studies वाली बात को सही रखता है—अतः Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Signal–Symbol Conflation',
@@ -1012,17 +1087,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Logic of Cassirer’s Functional Unity & Kemling’s Five Forms',
         sourceAnchor: 'Cassirer (1944), pp. 63–71; Kemling (2022), pp. 17–38',
         stem: 'Let `D(x)` denote “analyzes cultural works neutrally,” `C(x)` denote “exposes power/ideology,” `P(x)` denote “treats culture as ongoing relational flux,” `T(x)` denote “evaluates culture by normative human aims (*Bildung*),” and `W(x)` denote “turns philosophy inward as an embodied lived way of life.” Which formal schema accurately captures **Jared Kemling’s (2022)** progression toward **Cultural Philosophy** alongside **Cassirer’s (1944)** functional definition?',
+        stemHi: 'मान लें `D(x)` का अर्थ है “सांस्कृतिक रचनाओं का तटस्थ विश्लेषण”, `C(x)` का अर्थ है “सत्ता/विचारधारा उजागर करना”, `P(x)` का अर्थ है “संस्कृति को निरंतर प्रवाह मानना”, `T(x)` का अर्थ है “मानवीय लक्ष्यों (*Bildung*) से मूल्यांकन”, और `W(x)` का अर्थ है “दर्शन को भीतर मोड़कर जीने की शैली बनाना”। कौन-सा औपचारिक खाका **Jared Kemling (2022)** की **Cultural Philosophy** और **Cassirer (1944)** की कार्यात्मक परिभाषा को सही पकड़ता है?',
         options: [
           'Cultural Philosophy ≡ `D(x) ∧ ¬C(x) ∧ ¬W(x)` (`excluding critique and lived practice`).',
           'Cassirer’s Unity ≡ `∃s (SubstantialEssence(s) ∧ ∀y (Culture(y) → IdenticalCopy(y, s)))`.',
           'Kemling’s Five Forms are strictly mutually contradictory (`∀x (D(x) → ¬C(x) ∧ ¬P(x))`).',
           'Cultural Philosophy synthesizes external inquiry (`D, C, P, T`) into `W(x)` (`enacted cultural praxis`), while Cassirer defines human unity functionally (`∀u (HumanUnity(u) ↔ FunctionalTensionOfSymbolicForms(u))`) rather than via static substance.',
         ],
+        optionsHi: [
+          'Cultural Philosophy ≡ `D(x) ∧ ¬C(x) ∧ ¬W(x)` (`आलोचना और जीवंत अभ्यास को छोड़कर`)।',
+          'Cassirer’s Unity ≡ `∃s (SubstantialEssence(s) ∧ ∀y (Culture(y) → IdenticalCopy(y, s)))`।',
+          'Kemling के पांचों रूप आपस में पूरी तरह विरोधी हैं (`∀x (D(x) → ¬C(x) ∧ ¬P(x))`)।',
+          'Cultural Philosophy बाहरी जांच (`D, C, P, T`) को `W(x)` (`जीवंत सांस्कृतिक अभ्यास`) में समेटती है, जबकि Cassirer मानवीय एकता को स्थिर तत्व के बजाय कार्यात्मक रूप से (`∀u (HumanUnity(u) ↔ FunctionalTensionOfSymbolicForms(u))`) परिभाषित करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D captures both thinkers with exact logical fidelity: **Kemling’s (`2022`)** fifth form (**Cultural Philosophy**) does not erase descriptive, critical, process, or teleological inquiry, but embeds them inside `W(x)` (`enacted way of life`), while **Cassirer (`1944`)** replaces static substantialist definitions with **functional dialectical unity** across diverse symbolic forms.',
         teachingTakeaway:
           '**Formal Distinction:** **Kemling’s** `Cultural Philosophy` subsumes `D, C, P, T` into lived `W(x)`; **Cassirer’s** unity is **functional (`≠ substantial`)**.',
+        explanationHi:
+          'Kemling की Cultural Philosophy पहले चार तरीकों को मिटाती नहीं बल्कि उन्हें जीने की शैली `W(x)` में समाहित कर लेती है, और Cassirer मानव एकता को किसी जड़ पदार्थ के बजाय प्रतीकात्मक रूपों के रचनात्मक कार्यात्मक तनाव में देखते हैं। यही Option (3) में बिल्कुल सटीक लिखा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Negated Praxis Error',
@@ -1055,17 +1139,26 @@ const suite: CourseStudySuite = {
         topic: 'Full Unit 1 Synthesis (`Cassirer, Kemling, Miller/Kellner`)',
         sourceAnchor: 'Cassirer (1944); Kemling (2022); Miller (2001), pp. 139–215',
         stem: 'Evaluate the following three statements regarding **Unit 1 (`Introduction to Culture`)**:\n(I) **Ernst Cassirer (1944)** holds that the unity linking myth, religion, language, art, and science is a *functional* unity of formative energy rather than uniformity of doctrine.\n(II) In **Toby Miller (2001)**, **Douglas Kellner (`pp. 139–153`)** argues that Cultural Studies needs philosophy’s normative critique just as philosophy needs Cultural Studies’ grounding in media, materiality, and lived power.\n(III) **Jared Kemling (2022)** rejects *Teleological* philosophy of culture altogether because *Bildung* (`self-cultivation`) belongs solely to biology, not culture.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 (`Introduction to Culture`)** के बारे में इन तीन कथनों का मूल्यांकन कीजिए:\n(I) **Ernst Cassirer (1944)** मानते हैं कि मिथक, धर्म, भाषा, कला और विज्ञान को जोड़ने वाली एकता सिद्धांत की एकरूपता नहीं बल्कि रचनात्मक ऊर्जा की *कार्यात्मक* एकता है।\n(II) **Toby Miller (2001)** में, **Douglas Kellner (`pp. 139–153`)** तर्क देते हैं कि Cultural Studies को दर्शन की नैतिक आलोचना की जरूरत है, ठीक वैसे ही जैसे दर्शन को मीडिया, भौतिकता और जमीनी सत्ता की समझ की जरूरत है।\n(III) **Jared Kemling (2022)** संस्कृति के *Teleological* दर्शन को सिरे से नकारते हैं क्योंकि *Bildung* (`आत्म-विकास`) केवल जीव विज्ञान की चीज है, संस्कृति की नहीं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**(I) and (II) are thoroughly accurate!** Cassirer locates unity in shared symbolic *function* across agonistic forms, and Kellner (in Miller 2001) champions mutual dialogue between Critical Philosophy and Cultural Studies. **(III) is false**: Kemling explicitly includes **Teleological Philosophy of Culture (`Bildung`, aims, freedom)** as the fourth legitimate form guiding culture toward flourishing.',
         teachingTakeaway:
           '**Unit 1 Mastery:** Cassirer (`functional symbolic unity`) + Miller/Kellner (`reciprocal Philosophy ↔ Cultural Studies intervention`) + Kemling (`Teleological *Bildung* as Form 4`).',
+        explanationHi:
+          'कथन (I) Cassirer की कार्यात्मक एकता और (II) Kellner के दर्शन-Cultural Studies संवाद को बिल्कुल सही दिखाते हैं। कथन (III) गलत है क्योंकि Kemling *Bildung* वाले Teleological दृष्टिकोण को संस्कृति दर्शन का चौथा महत्वपूर्ण रूप मानते हैं—इसलिए Option (0) सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Teleological *Bildung* in (III)',
@@ -1100,17 +1193,26 @@ const suite: CourseStudySuite = {
         topic: 'Søren Kierkegaard (1987): The Aesthetic vs. The Ethical Spheres',
         sourceAnchor: 'Søren Kierkegaard (1987), Either/Or, Vol. II, pp. 155–205',
         stem: 'In **Kierkegaard’s *Either/Or*, Volume II (1987, pp. 155–205)**, how does **Judge William** explain the relationship between the **Ethical Sphere** and the **Aesthetic Sphere**?',
+        stemHi: '**Kierkegaard** की *Either/Or*, Volume II (`1987, pp. 155–205`) में, **Judge William** **Ethical Sphere** और **Aesthetic Sphere** के बीच के रिश्ते को कैसे समझाते हैं?',
         options: [
           'The Ethical completely eradicates beauty, sensuous joy, and romantic feeling as inherently sinful.',
           'The Aesthetic is **dethroned from sovereign mastery yet preserved and transfigured** when an individual chooses oneself ethically in temporal continuity and commitment.',
           'The Aesthetic and the Ethical are identical names for maximizing fleeting pleasure through poetic detachment.',
           'An aesthete enters the Ethical automatically just by aging, without any inward choice.',
         ],
+        optionsHi: [
+          'Ethical दायरा सुंदरता, इंद्रिय सुख और रूमानी भावना को स्वभाव से पाप मानकर पूरी तरह मिटा देता है।',
+          'जब व्यक्ति समय की निरंतरता और प्रतिबद्धता में नैतिक रूप से खुद को चुनता है, तो Aesthetic को **सर्वोच्च मालिक के पद से हटाया जाता है फिर भी उसे सहेजकर नया रूप (transfigure)** दिया जाता है।',
+          'Aesthetic और Ethical काव्यमय अलगाव के जरिए पल भर का सुख बढ़ाने के ही दो एक जैसे नाम हैं।',
+          'एक aesthete बिना किसी भीतरी चुनाव के केवल उम्र बढ़ने भर से अपने आप Ethical में पहुंच जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Classic **Either/Or Vol. II (`pp. 155–205`)** insight! Judge William repeatedly stresses to “A” that choosing the Ethical is NOT ascetic annihilation of beauty or joy: by *choosing oneself* in responsibility and continuity across time, **the Aesthetic is dethroned and transfigured** (`not destroyed`).',
         teachingTakeaway:
           '**Kierkegaard (`Either/Or II`):** Ethical self-choice **dethrones** (`yet preserves/transfigures`) the Aesthetic, rescuing the self from hidden despair.',
+        explanationHi:
+          'Judge William ’A’ को समझाते हैं कि नैतिकता अपनाने का मतलब सुंदरता या प्रेम को मारना नहीं है। बल्कि जब व्यक्ति जिम्मेदारी और समय की निरंतरता में खुद को चुनता है, तो Aesthetic केवल संकीर्ण मालिक नहीं रहता बल्कि सुरक्षित होकर निखर जाता है—इसलिए Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ascetic Abolition Myth',
@@ -1143,17 +1245,26 @@ const suite: CourseStudySuite = {
         topic: 'Antonio Gramsci (2003): Intellectuals, Civil Society & Cultural Hegemony',
         sourceAnchor: 'Antonio Gramsci (2003), Selections from the Prison Notebooks, pp. 5–43',
         stem: 'According to **Antonio Gramsci’s *Prison Notebooks* (2003, pp. 5–43)**, what does his celebrated claim *“All men are intellectuals, one could therefore say: but not all men have in society the function of intellectuals”* entail for **Cultural Hegemony**?',
+        stemHi: '**Antonio Gramsci** की *Prison Notebooks* (`2003, pp. 5–43`) के अनुसार, उनके प्रसिद्ध कथन *“सभी मनुष्य बुद्धिजीवी हैं, लेकिन समाज में सभी के पास बुद्धिजीवी की भूमिका नहीं होती”* का **Cultural Hegemony** के लिए क्या अर्थ निकलता है?',
         options: [
           'Only university professors and priests possess genuine capacity for abstract thought.',
           'Intellectuals float completely free above economic classes, serving purely timeless truth.',
           'Hegemony is maintained exclusively by police and military coercion inside **Political Society**.',
           'Every fundamental social class produces its own **organic intellectuals** who organize consent, ideology, and common sense (*senso comune*) across **Civil Society**.',
         ],
+        optionsHi: [
+          'केवल विश्वविद्यालय के प्रोफेसरों और पुजारियों में ही अमूर्त चिंतन करने की सच्ची क्षमता होती है।',
+          'बुद्धिजीवी आर्थिक वर्गों से पूरी तरह ऊपर हवा में तैरते हुए केवल शाश्वत सत्य की सेवा करते हैं।',
+          'Hegemony को केवल **Political Society** के भीतर पुलिस और सैन्य बल द्वारा ही बनाए रखा जाता है।',
+          'हर बुनियादी सामाजिक वर्ग अपने **organic intellectuals** पैदा करता है जो **Civil Society** में सहमति, विचारधारा और आम समझ (*senso comune*) को संगठित करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **Gramsci (`2003, pp. 5–43`)** exegesis! Because every human engages in reflective thought, the category of “intellectual” is defined NOT by innate brainpower, **but by organizational social function**—specifically how **organic intellectuals** articulate a class’s worldview across civil society (`schools, press, unions, associations`) to build or contest **cultural hegemony**.',
         teachingTakeaway:
           '**Gramsci (`2003`):** Intellectuals are defined by **social function**; **organic intellectuals** build **consent/hegemony** in **Civil Society** (`distinct from Political Society coercion`).',
+        explanationHi:
+          'Gramsci बताते हैं कि ’बुद्धिजीवी’ होना किसी दिमागी गुण से नहीं बल्कि समाज में निभाई जाने वाली संगठनात्मक भूमिका से तय होता है। हर बड़ा वर्ग अपने organic intellectuals गढ़ता है जो Civil Society में सहमति और Hegemony तैयार करते हैं—अतः Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Traditional Intellectual Illusion',
@@ -1186,17 +1297,26 @@ const suite: CourseStudySuite = {
         topic: 'Walter Benjamin (1936): Aura, Mechanical Reproduction & Politics',
         sourceAnchor: 'Walter Benjamin (1936), “The Work of Art in the Age of Mechanical Reproduction,” pp. 1–26',
         stem: 'Evaluate the Assertion `[A]` and Reason `[R]` on **Walter Benjamin (1936)**:\n**Assertion [A]:** Mechanical reproduction (`photography and cinema`) withers an artwork’s **aura** by replacing sacred **cult value** with democratic **exhibition value**.\n**Reason [R]:** Benjamin concludes in his Epilogue that because fascism responds to mass mobilization by **aestheticizing politics** (`turning war into spectacle`), revolutionary politics must respond by **politicizing art**.',
+        stemHi: '**Walter Benjamin (1936)** पर इस Assertion `[A]` और Reason `[R]` का मूल्यांकन कीजिए:\n**Assertion [A]:** यांत्रिक पुनरुत्पादन (`फोटोग्राफी और सिनेमा`) पवित्र **cult value** की जगह लोकतांत्रिक **exhibition value** लाकर कलाकृति के **aura** को खत्म कर देता है।\n**Reason [R]:** Benjamin अपने Epilogue में निष्कर्ष निकालते हैं कि चूंकि फासीवाद जन-लामबंदी का जवाब **राजनीति का सौंदर्यीकरण (aestheticizing politics)** (`युद्ध को तमाशा बनाकर`) करके देता है, इसलिए क्रांतिकारी राजनीति को **कला का राजनीतिकरण (politicizing art)** करके जवाब देना चाहिए।',
         options: [
           'Both [A] and [R] are true, and [R] coheres cleanly as the culminating political consequence of [A]’s transformation of art.',
           'Both [A] and [R] are true, yet Benjamin strictly condemns photography and cinema as purely reactionary bourgeois tools.',
           '[A] is true, but [R] is false (`Benjamin urged aestheticizing politics for emancipation`).',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] में हुए कला के बदलाव के अंतिम राजनीतिक परिणाम के रूप में ठीक जुड़ता है।',
+          '[A] और [R] दोनों सही हैं, फिर भी Benjamin फोटोग्राफी और सिनेमा की शुद्ध प्रतिक्रियावादी पूंजीवादी औजार कहकर सख्त निंदा करते हैं।',
+          '[A] सही है, लेकिन [R] गलत है (`Benjamin ने मुक्ति के लिए राजनीति के सौंदर्यीकरण की मांग की`)।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A nails **Benjamin’s (1936, pp. 1–26)** famous arc from opening thesis to Epilogue! Once technological reproduction liquidates unique ritual presence (**aura** / **cult value**), art shifts toward mass **exhibition value** and shock-montage (`the optical unconscious`). Fascism hijacks this energy by **aestheticizing politics** (`spectacularizing war while preserving property relations`); emancipation counters by **politicizing art**.',
         teachingTakeaway:
           '**Benjamin (1936):** Loss of **Aura** (`cult → exhibition value`) sets up the famous Epilogue binary: Fascism **aestheticizes politics** vs. Communism **politicizes art**.',
+        explanationHi:
+          'Benjamin (1936) के पूरे निबंध की यही प्रसिद्ध कड़ी है: तकनीकी पुनरुत्पादन से ritual aura मिटता है और कला जनता के सामने exhibition value के रूप में आती है, जिससे Epilogue का बड़ा राजनीतिक फैसला निकलता है—फासीवाद के aestheticizing politics के जवाब में कला का राजनीतिकरण। इसलिए Option (0) बिल्कुल सटीक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Adorno Projection',
@@ -1229,17 +1349,26 @@ const suite: CourseStudySuite = {
         topic: 'Adorno & Horkheimer (2016): The Culture Industry & Pseudo-Individuality',
         sourceAnchor: 'Adorno & Horkheimer (2016), Dialectic of Enlightenment, pp. 120–167',
         stem: 'Why did **Theodor W. Adorno and Max Horkheimer (2016, pp. 120–167)** deliberately replace the phrase *“mass culture”* with ***“The Culture Industry”***?',
+        stemHi: '**Theodor W. Adorno और Max Horkheimer (2016, pp. 120–167)** ने जानबूझकर *“mass culture”* वाक्यांश की जगह ***“The Culture Industry”*** शब्द का इस्तेमाल क्यों किया?',
         options: [
           'Because they believed Hollywood films spontaneously express authentic working-class folk creativity.',
           'Because they wanted to celebrate how assembly-line standardization finally made avant-garde modernism profitable.',
           'To expose that modern commercial entertainment is **administered top-down like a factory**—enforcing conformity through **standardization** and **pseudo-individuality** rather than rising organically from the masses.',
           'To argue that amusement has no ideological link whatsoever to industrial work or Enlightenment rationality.',
         ],
+        optionsHi: [
+          'क्योंकि उनका मानना था कि हॉलीवुड फिल्में स्वाभाविक रूप से मजदूर वर्ग की सच्ची लोक-रचनात्मकता को व्यक्त करती हैं।',
+          'क्योंकि वे इस बात का जश्न मनाना चाहते थे कि असेंबली-लाइन मानकीकरण ने आखिरकार प्रयोगवादी आधुनिकता को मुनाफे वाला बना दिया।',
+          'यह उजागर करने के लिए कि आधुनिक व्यावसायिक मनोरंजन **एक फैक्ट्री की तरह ऊपर से चलाया जाता है**—जो जनता के बीच से स्वाभाविक रूप से उभरने के बजाय **standardization** और **pseudo-individuality** के जरिए अनुकूलता थोपता है।',
+          'यह तर्क देने के लिए कि मनोरंजन का औद्योगिक काम या ज्ञानोदय के तर्कवाद से कोई भी वैचारिक संबंध नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Frankfurt School** precision! Adorno & Horkheimer specifically coined **“Culture Industry”** (`pp. 120–167`) to reject the comforting illusion that commercial film, radio, and pop formulas rise democratically from *“the masses.”* Instead, monopoly capitalism manufactures entertainment from above (`standardization` + superficial **pseudo-individuality**), turning leisure into a numbing extension of mechanized labor.',
         teachingTakeaway:
           '**Adorno & Horkheimer (`2016`):** **Culture Industry** ≠ spontaneous folk culture; it enforces **standardization + pseudo-individuality** (`freedom to choose what is always the same`).',
+        explanationHi:
+          '’Mass culture’ सुनने में ऐसा लगता था मानो वह आम लोगों के बीच से अपने आप पैदा हुई हो। इस भ्रम को तोड़ने के लिए Adorno & Horkheimer ने ’Culture Industry’ नाम चुना, ताकि दिखे कि यह मनोरंजन एक फैक्ट्री की तरह ऊपर से एकरूपता और नकली आजादी (pseudo-individuality) थोपता है—इसलिए Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Populist Inversion',
@@ -1272,17 +1401,26 @@ const suite: CourseStudySuite = {
         topic: 'Full Unit 2 Cross-Synthesis (`Kierkegaard, Gramsci, Benjamin, Adorno & Horkheimer`)',
         sourceAnchor: 'Kierkegaard (1987); Gramsci (2003); Benjamin (1936); Adorno & Horkheimer (2016)',
         stem: 'Examine three integrative theses across **Unit 2 (`Enlightenment, Modernity, and Culture`)**:\n(I) **Walter Benjamin (1936)** defines *aura* as *“the unique phenomenon of a distance, however close it may be”*, tracing how reproduction shifts art from **cult value** to **exhibition value**.\n(II) **Adorno & Horkheimer (2016)** argue that the **Culture Industry** preserves genuine tragic resistance by refusing pre-digested plots and predictable formulas.\n(III) Both **Gramsci (`2003` Cultural Hegemony in Civil Society)** and **Adorno & Horkheimer (`2016` Culture Industry)** explain how modern capitalist order secures mass compliance without relying solely on brute police force.\nWhich statements are accurate?',
+        stemHi: '**Unit 2 (`Enlightenment, Modernity, and Culture`)** को जोड़ने वाली इन तीन थीसिस की जांच कीजिए:\n(I) **Walter Benjamin (1936)** *aura* को *“दूरी की एक अनूठी घटना, चाहे वह कितनी भी पास हो”* के रूप में परिभाषित करते हैं और दिखाते हैं कि पुनरुत्पादन कला को **cult value** से **exhibition value** की ओर ले जाता है।\n(II) **Adorno & Horkheimer (2016)** तर्क देते हैं कि **Culture Industry** पहले से तय कहानियों और घिसे-पिटे फॉर्मूलों को ठुकराकर सच्चे दुखांत प्रतिरोध को बचाए रखती है।\n(III) **Gramsci (`2003` Civil Society में Cultural Hegemony)** और **Adorno & Horkheimer (`2016` Culture Industry)** दोनों समझाते हैं कि आधुनिक पूंजीवादी व्यवस्था केवल क्रूर पुलिस बल पर निर्भर हुए बिना आम सहमति कैसे हासिल करती है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) and (III) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (I) और (III)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**(I) and (III)** nail Unit 2! (I) quotes **Benjamin’s** exact structural definition of *aura* and shift to *exhibition value*; (III) identifies the shared Western Marxist breakthrough uniting **Gramsci** (`hegemonic consent across Civil Society`) and **Adorno & Horkheimer** (`ideological pacification via the Culture Industry`). **(II) is false**—the Culture Industry enforces total **formulaic schematism** (`every ending known in advance`), crushing tragic negation!',
         teachingTakeaway:
           '**Unit 2 Bridge:** **Gramsci** (`Civil Society consent`) + **Adorno/Horkheimer** (`Culture Industry standardization`) vs. **Benjamin** (`emancipatory exhibition value`) & **Kierkegaard** (`existential self-choice`).',
+        explanationHi:
+          'कथन (I) Benjamin की aura की परिभाषा और (III) Gramsci व Adorno-Horkheimer की सहमति-निर्माण की साझा समझ को सही पकड़ते हैं। कथन (II) बिल्कुल गलत है क्योंकि Culture Industry तो हर विरोध को कुचलकर घिसे-पिटे फॉर्मूले ही बेचती है—इसलिए Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Culture Industry in (II)',
@@ -1317,17 +1455,26 @@ const suite: CourseStudySuite = {
         topic: 'Jürgen Habermas (1991): Bourgeois Public Sphere & Refeudalization',
         sourceAnchor: 'Jürgen Habermas (1991), Structural Transformation of the Public Sphere, pp. 1–56',
         stem: 'In **Jürgen Habermas’s *Structural Transformation of the Public Sphere* (1991, pp. 1–56)**, what does **“refeudalization”** of the public sphere mean?',
+        stemHi: '**Jürgen Habermas** की *Structural Transformation of the Public Sphere* (`1991, pp. 1–56`) में, सार्वजनिक क्षेत्र (public sphere) के **“refeudalization”** का क्या अर्थ है?',
         options: [
           'The literal restoration of hereditary monarchy and medieval serfdom across European parliaments.',
           'The expansion of coffeehouses so working-class women gained full parliamentary representation in 1750.',
           'The degeneration of rational-critical public debate into staged mass-media spectacle, advertising, and PR manipulation before passive citizen-consumers (`resembling feudal display before subjects`).',
           'The elimination of all commercial newspapers in favor of purely oral university disputations.',
         ],
+        optionsHi: [
+          'पूरे यूरोप की संसदों में आनुवंशिक राजशाही और मध्यकालीन दासप्रथा की वास्तविक बहाली।',
+          'कॉफीहाउस का इतना विस्तार कि 1750 में मजदूर वर्ग की महिलाओं को संसद में पूरा प्रतिनिधित्व मिल गया।',
+          'तर्कसंगत-आलोचनात्मक सार्वजनिक बहस का गिरकर निष्क्रिय नागरिक-उपभोक्ताओं के सामने मंचित मास-मीडिया तमाशे, विज्ञापन और PR हेरफेर में बदल जाना (`जो प्रजा के सामने सामंती प्रदर्शन जैसा लगता है`)।',
+          'पूरी तरह मौखिक विश्वविद्यालय बहसों के पक्ष में सभी व्यावसायिक अखबारों का खात्मा।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact **Habermas (`1991, pp. 1–56`)**! After emerging out of literary salons and coffeehouses where private citizens bracketed social status to debate state authority rationally, the bourgeois public sphere underwent structural **refeudalization**: corporate mass media and public-relations experts replaced critical dialogue with **staged publicity** performed *before* passive spectators—mirroring pre-modern feudal monarchs displaying grandeur rather than answering to rational argument.',
         teachingTakeaway:
           '**Habermas (`1991`):** **Bourgeois Public Sphere** (`rational debate bracketing status`) → **Refeudalization** (`staged PR spectacle before passive consumers`).',
+        explanationHi:
+          'Habermas (1991) दिखाते हैं कि कभी सैलून और कॉफीहाउस में लोग हैसियत भूलकर सत्ता से तार्किक बहस करते थे। बाद में जब व्यावसायिक मीडिया और PR ने लोगों को तार्किक नागरिक से घटाकर तमाशा देखने वाला उपभोक्ता बना दिया, तो उसी को वे ’refeudalization’ कहते हैं—अतः Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Feudalism Error',
@@ -1360,17 +1507,26 @@ const suite: CourseStudySuite = {
         topic: 'Michel Foucault (1991): Panopticism & Disciplinary Power/Knowledge',
         sourceAnchor: 'Michel Foucault (1991), Discipline and Punish, pp. 195–228',
         stem: 'In **Michel Foucault’s *Discipline and Punish* (1991, pp. 195–228)**, why does Jeremy Bentham’s **Panopticon** serve as the master diagram of modern **disciplinary power**?',
+        stemHi: '**Michel Foucault** की *Discipline and Punish* (`1991, pp. 195–228`) में, जेरेमी बेंथम का **Panopticon** आधुनिक **अनुशासनात्मक सत्ता (disciplinary power)** का मुख्य मॉडल क्यों बनता है?',
         options: [
           'Because uncertain, permanent visibility makes inmates internalize surveillance and become the principle of their own subjection, uniting **hierarchical observation**, **normalizing judgment**, and **the examination** into productive **power/knowledge**.',
           'Because it proves modern prisons rely strictly on brutal public executions to terrify sovereign subjects.',
           'Because disciplinary power is purely repressive (`saying “No”`), never producing new identities, truths, or clinical sciences.',
           'Because prisoners in a Panopticon collaborate freely in an egalitarian Habermasian public sphere.',
         ],
+        optionsHi: [
+          'क्योंकि अनिश्चित, स्थायी दृश्यता कैदियों के भीतर निगरानी को बैठा देती है जिससे वे खुद अपनी अधीनता का माध्यम बन जाते हैं, और **hierarchical observation**, **normalizing judgment** तथा **examination** मिलकर उत्पादक **power/knowledge** रचते हैं।',
+          'क्योंकि यह साबित करता है कि आधुनिक जेलें प्रजा को डराने के लिए पूरी तरह क्रूर सार्वजनिक फांसियों पर निर्भर हैं।',
+          'क्योंकि अनुशासनात्मक सत्ता केवल दमनकारी (`“ना” कहने वाली`) है, जो कभी नई पहचान, सत्य या विज्ञान पैदा नहीं करती।',
+          'क्योंकि Panopticon में कैदी एक बराबरी वाले Habermasian public sphere में खुलकर सहयोग करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Textbook **Foucault (`1991, pp. 195–228`)**! Since inmates in backlit cells can never verify whether the central tower is occupied at any instant, surveillance becomes **automatic and internalized** (`“he becomes the principle of his own subjection”`). Through observation, normalizing judgment, and examination, modern institutions *produce* truth-regimes, dossiers, and disciplined souls—proving **power and knowledge (`savoir-pouvoir`) directly imply one another**.',
         teachingTakeaway:
           '**Foucault (`1991`):** **Panopticism** induces internalized surveillance; power is **productive** (`generating knowledge, norms, and docile subjects`), not merely repressive.',
+        explanationHi:
+          'Foucault (1991) समझाते हैं कि Panopticon के केंद्रीय टावर में कोई देख रहा है या नहीं, कैदी यह जान नहीं पाता—इसलिए वह हर पल खुद पर पहरा रखने लगता है। यह सत्ता सिर्फ दबाती नहीं, बल्कि ज्ञान, नियम और ’docile subjects’ भी पैदा करती है—इसलिए Option (0) बिल्कुल सटीक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Sovereign Torture Confusion',
@@ -1403,17 +1559,26 @@ const suite: CourseStudySuite = {
         topic: 'Jean-François Lyotard (1984): Metanarratives, Performativity & Paralogy',
         sourceAnchor: 'Jean-François Lyotard (1984), The Postmodern Condition, pp. 18–37, 53–60, 71–82',
         stem: 'Assess Assertion `[A]` and Reason `[R]` concerning **Jean-François Lyotard’s *The Postmodern Condition* (1984)**:\n**Assertion [A]:** Lyotard defines the postmodern simply as **incredulity toward metanarratives**, arguing that post-industrial knowledge is increasingly legitimated by **performativity** (`maximizing system input/output efficiency`) rather than truth or universal emancipation.\n**Reason [R]:** Consequently, Lyotard endorses **Jürgen Habermas’s** ideal of universal rational consensus as the sole democratic antidote to technocratic performativity.',
+        stemHi: '**Jean-François Lyotard** की *The Postmodern Condition* (`1984`) पर Assertion `[A]` और Reason `[R]` को परखिए:\n**Assertion [A]:** Lyotard उत्तर-आधुनिकता को सीधे **बड़ी कहानियों के प्रति अविश्वास (incredulity toward metanarratives)** बताते हैं, और तर्क देते हैं कि उत्तर-औद्योगिक ज्ञान को सत्य या सार्वभौम मुक्ति के बजाय **performativity** (`सिस्टम के इनपुट/आउटपुट की दक्षता बढ़ाना`) से वैध ठहराया जाता है।\n**Reason [R]:** नतीजतन, Lyotard तकनीकी performativity के एकमात्र लोकतांत्रिक इलाज के रूप में **Jürgen Habermas** के सार्वभौम तार्किक सर्वसम्मति के आदर्श का समर्थन करते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] correctly explains [A].',
           'Both [A] and [R] are true, but [R] does NOT explain [A].',
           '[A] is false, but [R] is true.',
           '[A] is true, but [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं करता।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**[A] is completely true, whereas [R] is false!** While **Lyotard (`1984`)** diagnoses both the collapse of grand **metanarratives** and the rise of technocratic **performativity**, he explicitly **rejects Habermas’s call for universal consensus** as outmoded terror suppressing heterogeneous **language games**! Instead, Lyotard champions **Paralogy**—rule-breaking dissensus that multiplies novel moves.',
         teachingTakeaway:
           '**Lyotard (`1984`):** **Incredulity toward metanarratives** + critique of **Performativity** → champions **Paralogy (`dissensus`)**, explicitly rejecting **Habermasian Consensus**!',
+        explanationHi:
+          'Lyotard के बारे में [A] बिल्कुल सही है (metanarratives का पतन और performativity का उदय), लेकिन [R] पूरी तरह गलत है! Lyotard ने तो Habermas की सार्वभौम सर्वसम्मति (consensus) को भाषा के खेलों पर आतंक बताकर खारिज किया और इसके बदले असहमति वाले ’Paralogy’ का समर्थन किया। इसलिए Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'False Habermas–Lyotard Alliance',
@@ -1446,17 +1611,26 @@ const suite: CourseStudySuite = {
         topic: 'Deleuze & Guattari (2013): Rhizome vs. Arborescent Model',
         sourceAnchor: 'Gilles Deleuze & Félix Guattari (2013), A Thousand Plateaus, pp. 1–27',
         stem: 'In the opening plateau (*“Introduction: Rhizome”*) of **Deleuze & Guattari’s *A Thousand Plateaus* (2013, pp. 1–27)**, which contrast accurately distinguishes the **Rhizome** from the **Arborescent (`Tree-Root`)** model?',
+        stemHi: '**Deleuze & Guattari** की *A Thousand Plateaus* (`2013, pp. 1–27`) के शुरुआती अध्याय (*“Introduction: Rhizome”*) में, कौन-सा फर्क **Rhizome** को **Arborescent (`Tree-Root`)** मॉडल से ठीक अलग करता है?',
         options: [
           'A Rhizome possesses a single deep central taproot and binary vertical hierarchy, whereas an Arborescent tree spreads horizontally without center.',
           'A Rhizome operates through horizontal **connection, heterogeneity, multiplicity (`n − 1`), asignifying rupture, and open cartographic mapping** (`generating lines of flight`), whereas the Arborescent model imposes binary roots and static **tracings**.',
           'Deleuze & Guattari endorse Arborescent tree-logic as the sole valid method for postmodern philosophy.',
           '“Lines of flight” refers exclusively to commercial airline routes analyzed in Habermasian salons.',
         ],
+        optionsHi: [
+          'Rhizome में एक गहरी केंद्रीय जड़ और ऊर्ध्वाधर पदानुक्रम होता है, जबकि Arborescent पेड़ बिना किसी केंद्र के क्षैतिज रूप से फैलता है।',
+          'Rhizome क्षैतिज **जुड़ाव, विविधता, बहुलता (`n − 1`), गैर-संकेतक टूटन (asignifying rupture), और खुले नक्शे (`cartography`)** से काम करता है (`जो lines of flight पैदा करता है`), जबकि Arborescent मॉडल दोतरफा जड़ें और स्थिर **tracings** थोपता है।',
+          'Deleuze & Guattari उत्तर-आधुनिक दर्शन के एकमात्र वैध तरीके के रूप में Arborescent पेड़-तर्क का समर्थन करते हैं।',
+          '“Lines of flight” का मतलब केवल उन व्यावसायिक हवाई मार्गों से है जिनका विश्लेषण Habermasian सैलून में हुआ।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Option B accurately states **Deleuze & Guattari’s (`2013, pp. 1–27`)** six principles of the **Rhizome** (`connection, heterogeneity, multiplicity — subtracting the One as n − 1, asignifying rupture, cartography, decalcomania`). Unlike vertical **Arborescent** roots and static **tracings**, a **Rhizome** forms an open **map** capable of **deterritorialization** and **lines of flight**.',
         teachingTakeaway:
           '**Deleuze & Guattari (`2013`):** **Rhizome** = non-hierarchical **map**, multiplicity (`n − 1`), **asignifying rupture**, **lines of flight** (`vs. Arborescent Tree & Tracing`).',
+        explanationHi:
+          'Deleuze & Guattari (2013) ने ऊंच-नीच वाले पेड़ (Arborescent) मॉडल के खिलाफ अदरक/घास की जड़ (Rhizome) का रूपक दिया—जो कहीं से भी जुड़ सकता है, विविधता (`n − 1`) बनाता है, और स्थिर नकल (tracing) के बजाय खुलने वाला नक्शा (map) व ’lines of flight’ रचता है। इसलिए Option (1) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Tree–Rhizome Swapped',
@@ -1489,17 +1663,26 @@ const suite: CourseStudySuite = {
         topic: 'Fredric Jameson (1991) & Homi K. Bhabha (2004): Late Capitalism vs. Hybridity',
         sourceAnchor: 'Jameson (1991), pp. 1–54; Bhabha (2004), pp. 1–27, 121–131, 245–282, 338–367',
         stem: 'Evaluate three advanced claims uniting **Fredric Jameson (1991)** and **Homi K. Bhabha (2004)**:\n(I) **Jameson (1991)** diagnoses postmodern **Pastiche** as *“blank parody”*—imitating dead historical styles without parody’s satirical moral anchor—paired with a **waning of affect** (`replacing deep modernist alienation with impersonal floating intensities`).\n(II) In **Bhabha’s *The Location of Culture* (2004)**, colonial **Mimicry** (`“almost the same, but not quite”`) produces **ambivalence** that simultaneously resembles and menaces colonial authority inside the **Third Space of Enunciation**.\n(III) Both **Jameson** and **Bhabha** define **Hybridity** as mixing two originally pure, self-identical national essences (`Culture A + Culture B`) like stable building blocks.\nWhich statements hold strictly accurately?',
+        stemHi: '**Fredric Jameson (1991)** और **Homi K. Bhabha (2004)** को जोड़ने वाले इन तीन उन्नत दावों की जांच कीजिए:\n(I) **Jameson (1991)** उत्तर-आधुनिक **Pastiche** को *“blank parody”*—बिना व्यंग्यात्मक नैतिक आधार के मृत ऐतिहासिक शैलियों की नकल—और **waning of affect** (`गहरे आधुनिकतावादी अलगाव की जगह तैरती हुई अवैयक्तिक तीव्रताओं का आना`) के रूप में देखते हैं।\n(II) **Bhabha** की *The Location of Culture* (`2004`) में, औपनिवेशिक **Mimicry** (`“लगभग वैसा ही, पर बिल्कुल नहीं”`) एक ऐसी **ambivalence** पैदा करती है जो **Third Space of Enunciation** के भीतर औपनिवेशिक सत्ता से मिलती भी है और उसे डराती भी है।\n(III) **Jameson** और **Bhabha** दोनों **Hybridity** को दो मूल रूप से शुद्ध, एकसमान राष्ट्रीय सार (`Culture A + Culture B`) को ईंटों की तरह मिलाने के रूप में परिभाषित करते हैं।\nकौन-से कथन बिल्कुल सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**(I) and (II)** demonstrate high-grade mastery of **Jameson (`1991`)** (`pastiche as blank parody + waning of affect toward floating intensities`) and **Bhabha (`2004`)** (`colonial mimicry’s ambivalent menace inside the Third Space`). **(III) is false**—for Bhabha, the **Third Space** actively *deconstructs* the very myth of pure, self-identical original cultures (`so hybridity is NOT mixing two pre-existing pure essences!`).',
         teachingTakeaway:
           '**Jameson (`1991`):** **Pastiche (`blank parody`)** + **Waning of affect** + **Cognitive Mapping**. **Bhabha (`2004`):** **Mimicry** + **Third Space Hybridity** (`shattering essentialist “pure origins”`).',
+        explanationHi:
+          'कथन (I) Jameson के pastiche व waning of affect को और (II) Bhabha के mimicry व Third Space को सटीक रखते हैं। कथन (III) बिल्कुल गलत है क्योंकि Bhabha शुद्ध ’Culture A + Culture B’ जैसे किसी भी सांस्कृतिक सारवाद (essentialism) को सिरे से तोड़ते हैं—अतः Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Bhabha’s Mimicry',
@@ -1534,17 +1717,26 @@ const suite: CourseStudySuite = {
         topic: 'Masao Miyoshi & Fredric Jameson (1998): Globalization as Philosophical Issue',
         sourceAnchor: 'Miyoshi & Jameson (1998), “Notes on Globalization as a Philosophical Issue,” pp. 54–78',
         stem: 'In *“Notes on Globalization as a Philosophical Issue”* (*The Cultures of Globalization*, 1998, pp. 54–78), why does **Fredric Jameson** (`with co-editor Masao Miyoshi`) treat **globalization** as a deeply contradictory philosophical phenomenon?',
+        stemHi: '*“Notes on Globalization as a Philosophical Issue”* (*The Cultures of Globalization*, `1998, pp. 54–78`) में, **Fredric Jameson** (`सह-संपादक Masao Miyoshi के साथ`) **वैश्वीकरण** को एक गहरे विरोधाभासी दार्शनिक विषय के रूप में क्यों देखते हैं?',
         options: [
           'Because globalization immediately abolished all corporate monopolies and restored medieval craft guilds.',
           'Because global media networks have made national identity politics disappear completely.',
           'Because globalization operates strictly in economics without ever affecting film, philosophy, or culture.',
           'Because globalization fluctuates between **cultural celebration** (`borderless communicational integration`) and **economic standardization** (`transnational export of American consumer culture eroding local traditions`).',
         ],
+        optionsHi: [
+          'क्योंकि वैश्वीकरण ने तुरंत सभी कॉर्पोरेट एकाधिकारों को खत्म कर मध्यकालीन शिल्प संघों को बहाल कर दिया।',
+          'क्योंकि वैश्विक मीडिया नेटवर्क ने राष्ट्रीय पहचान की राजनीति को पूरी तरह गायब कर दिया है।',
+          'क्योंकि वैश्वीकरण पूरी तरह अर्थशास्त्र में काम करता है और कभी फिल्म, दर्शन या संस्कृति को प्रभावित नहीं करता।',
+          'क्योंकि वैश्वीकरण **सांस्कृतिक उत्सव** (`सीमा-रहित संचार एकीकरण`) और **आर्थिक मानकीकरण** (`स्थानीय परंपराओं को मिटाने वाले अमेरिकी उपभोक्तावाद के अंतरराष्ट्रीय निर्यात`) के बीच झूलता रहता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Accurate **Jameson (`1998, pp. 54–78`)** analysis! Mapping four permutations across **cultural vs. economic** and **celebratory vs. critical** stances, Jameson shows globalization cannot be judged simplistically as pure multicultural harmony: transnational corporate dominance (`Hollywood, consumer branding, financial deregulation`) systematically threatens local cultural autonomy even as it advertises “borderless communication.”',
         teachingTakeaway:
           '**Jameson/Miyoshi (`1998`):** Globalization splits between **communicational integration** and **corporate standardization** (`cultural imperialism vs. local defense`).',
+        explanationHi:
+          'Jameson (1998) वैश्वीकरण के चारों पहलुओं (सांस्कृतिक बनाम आर्थिक और प्रशंसा बनाम आलोचना) को रखकर दिखाते हैं कि यह एक साथ दो विपरीत काम करता है: एक ओर दुनिया को संचार से जोड़ता है, और दूसरी ओर अमेरिकी कॉर्पोरेट मानकीकरण से स्थानीय संस्कृतियों को मिटाता है। इसलिए Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Capitalist Utopia Error',
@@ -1577,17 +1769,26 @@ const suite: CourseStudySuite = {
         topic: 'Byung-Chul Han (2022): Hyperculture, Pilgrims/Tourists & Window Creatures',
         sourceAnchor: 'Byung-Chul Han (2022), Hyperculture: Culture and Globalization, pp. 29–43',
         stem: 'In **Byung-Chul Han’s *Hyperculture: Culture and Globalization* (2022, pp. 29–43)**, how does **hyperculture** transform **Zygmunt Bauman’s “pilgrim”** and **Leibniz’s “windowless monad”**?',
+        stemHi: '**Byung-Chul Han** की *Hyperculture: Culture and Globalization* (`2022, pp. 29–43`) में, **hyperculture** **Zygmunt Bauman के “pilgrim”** और **Leibniz के “windowless monad”** को कैसे बदल देती है?',
         options: [
           'Hyperculture locks individuals even deeper inside windowless monadic souls so they journey strictly as pilgrims toward a single sacred homeland.',
           'By de-distancing space so **“There becomes just another Here”**, hyperculture turns destination-bound **pilgrims into immanent *tourists*** and turns inward windowless monads into outward-browsing ***window creatures*** stripped of interiority and aura.',
           'Han urges modern societies to outlaw digital screens and revive medieval pilgrimage routes by force.',
           'Leibniz originally used “windowless monads” to celebrate hyperlinked smartphones in global airports.',
         ],
+        optionsHi: [
+          'Hyperculture व्यक्तियों को बिना खिड़की वाले मोनैडिक आत्माओं के भीतर और गहरा बंद कर देती है ताकि वे केवल एक पवित्र मातृभूमि की ओर तीर्थयात्री बनकर चलें।',
+          'दूरी को मिटाकर ताकि **“There सिर्फ एक और Here बन जाए”**, hyperculture मंजिल की तलाश करने वाले **pilgrims को वर्तमान के *tourists*** में बदल देती है और भीतर झांकने वाले बिना खिड़की के monads को आंतरिकता व aura से खाली बाहर देखने वाले ***window creatures*** बना देती है।',
+          'Han आधुनिक समाजों से डिजिटल स्क्रीन पर रोक लगाने और बलपूर्वक मध्यकालीन तीर्थ मार्गों को पुनर्जीवित करने की अपील करते हैं।',
+          'Leibniz ने मूल रूप से वैश्विक हवाई अड्डों में हाइपरलिंक्ड स्मार्टफोन की तारीफ करने के लिए “windowless monads” शब्द इस्तेमाल किया था।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Spot-on **Han (`2022, pp. 29–43`, Chs. 10–11)**! Against Bauman’s claim that moderns remain *pilgrims* (`always on the way toward a distant “There”`), **Han** argues **hyperculture** flattens distance and *aura*: *“There is just another Here.”* We become **hypercultural tourists** content inside pure immanence—and instead of **Leibniz’s windowless inward monads**, digital screens transform us into de-internalized **“window creatures”** browsing a global cultural pool.',
         teachingTakeaway:
           '**Han (`2022`):** **Hyperculture** (`“There = another Here”`) turns **Pilgrims → Tourists** and **Leibniz’s Windowless Monads → outward Window Creatures**.',
+        explanationHi:
+          'Han (2022) कहते हैं कि जब हर दूर की जगह (’There’) स्क्रीन के जरिए यहीं (’Here’) आ जाती है, तो गहरी खोज करने वाला तीर्थयात्री (pilgrim) महज सैलानी (tourist) बन जाता है और लाइब्निज के ’windowless monads’ बाहरी दुनिया की खिड़कियों में झांकने वाले ’window creatures’ बन जाते हैं। इसलिए Option (1) बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Metaphors',
@@ -1620,17 +1821,26 @@ const suite: CourseStudySuite = {
         topic: 'Jean Baudrillard (1994): Precession of Simulacra & Disneyland',
         sourceAnchor: 'Jean Baudrillard (1994), “The Precession of Simulacra,” pp. 3–25',
         stem: 'Analyze Assertion `[A]` and Reason `[R]` on **Jean Baudrillard’s *“The Precession of Simulacra”* (1994, pp. 3–25)**:\n**Assertion [A]:** According to **Baudrillard**, **simulation** differs fundamentally from **dissimulation**: dissimulation leaves the Reality Principle intact (`pretending not to have what one has`), whereas simulation destroys the real/imaginary boundary (`feigning to have what one lacks`).\n**Reason [R]:** Consequently, **Disneyland** exists as an innocent childhood sanctuary that proves the surrounding cities of Los Angeles and America remain untouched by hyperreality.',
+        stemHi: '**Jean Baudrillard** के *“The Precession of Simulacra”* (`1994, pp. 3–25`) पर Assertion `[A]` और Reason `[R]` का विश्लेषण कीजिए:\n**Assertion [A]:** **Baudrillard** के अनुसार, **simulation** मूल रूप से **dissimulation** से अलग है: dissimulation यथार्थ के सिद्धांत को बचाए रखता है (`जो है उसे न होने का दिखावा करना`), जबकि simulation सच/कल्पना की सीमा खत्म कर देता है (`जो नहीं है उसके होने का आभास रचकर असली लक्षण पैदा करना`)।\n**Reason [R]:** नतीजतन, **Disneyland** बचपन के एक मासूम अभयारण्य के रूप में मौजूद है जो साबित करता है कि लॉस एंजिल्स और अमेरिका के आसपास के शहर hyperreality से अछूते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] explains [A].',
           'Both [A] and [R] are true, but [R] does NOT explain [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं करता।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**[A] is true** (`exact Baudrillard distinction, pp. 3–5`: *dissimulation* leaves the real intact; *simulation* produces symptoms dissolving real vs. false). **[R] is famously FALSE!** For Baudrillard (`pp. 12–13`), **Disneyland** functions as a **third-order deterrence machine** (`“childish” fantasy space`) specifically to make adults believe Los Angeles and America outside its walls are “real”—when in reality **all of Los Angeles and America belong to the hyperreal order of simulation**!',
         teachingTakeaway:
           '**Baudrillard (`1994`):** **Simulation ≠ Dissimulation**; **Disneyland** masks the *absence* of real America (`deterrence hiding universal Hyperreality`).',
+        explanationHi:
+          'Baudrillard का simulation बनाम dissimulation का फर्क [A] में बिल्कुल सही है। लेकिन [R] पूरी तरह उल्टा है! Baudrillard के मुताबिक Disneyland इसलिए बनाया गया है ताकि वह यह झूठा भरोसा दिलाए कि उसके बाहर का अमेरिका ’असली’ है, जबकि सच यह है कि पूरा अमेरिका ही hyperreal हो चुका है—इसलिए Option (2) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disneyland Deterrence Trap',
@@ -1663,17 +1873,26 @@ const suite: CourseStudySuite = {
         topic: 'I. Sasaki & S. Baba (2024): Shades of Cultural Marginalization & Survival/Autonomy',
         sourceAnchor: 'I. Sasaki & S. Baba (2024), “Shades of Cultural Marginalization: Cultural Survival and Autonomy Processes,” Organization Theory 5(1): 1–29',
         stem: 'How do **I. Sasaki and S. Baba (2024)** revise the conventional **“culture-as-toolkit”** perspective through their typology of **four shades of cultural marginalization**?',
+        stemHi: '**I. Sasaki और S. Baba (2024)** **सांस्कृतिक हाशियाकरण के चार रंगों (four shades of cultural marginalization)** की अपनी श्रेणी के जरिए पारंपरिक **“culture-as-toolkit”** दृष्टिकोण को कैसे सुधारते हैं?',
         options: [
           'They embed cultural toolkits inside **unequal power structures** (`extermination, isolation, exiting, distancing`) while demonstrating that marginalized groups are **active agents** deploying **cultural survival** and **cultural autonomy** processes.',
           'They argue every individual across society has unconstrained, equal access to pick any cultural habit freely without institutional barriers.',
           'They conclude marginalized groups remain completely passive victims incapable of modifying or safeguarding heritage.',
           'They equate all cultural marginalization strictly with physical extermination (`denying subtle pressures like isolation, exiting, or defensive distancing`).',
         ],
+        optionsHi: [
+          'वे सांस्कृतिक टूलकिट को **असमान सत्ता संरचनाओं** (`extermination, isolation, exiting, distancing`) के भीतर रखकर दिखाते हैं कि हाशिए के समूह **सक्रिय कर्ता** हैं जो **cultural survival** और **cultural autonomy** की प्रक्रियाएं चलाते हैं।',
+          'वे तर्क देते हैं कि समाज के हर व्यक्ति के पास बिना किसी संस्थागत बाधा के कोई भी सांस्कृतिक आदत चुनने की असीमित और बराबर पहुंच है।',
+          'वे निष्कर्ष निकालते हैं कि हाशिए के समूह पूरी तरह निष्क्रिय पीड़ित हैं जो अपनी विरासत को बदलने या बचाने में असमर्थ हैं।',
+          'वे सभी सांस्कृतिक हाशियाकरण को केवल शारीरिक विनाश के बराबर मानते हैं (`isolation, exiting या defensive distancing जैसे सूक्ष्म दबावों को नकारते हुए`)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Precise **Sasaki & Baba (`2024, pp. 1–29`)** synthesis! Integrating critical cultural theory with institutional analysis, they expose how the standard “culture-as-toolkit” metaphor overlooks asymmetrical power. Mapping **four shades**—**cultural extermination, cultural isolation, cultural exiting, and cultural distancing**—they highlight how marginalized actors nonetheless exercise strategic agency to safeguard heritage (**cultural survival**) and reclaim self-direction (**cultural autonomy**).',
         teachingTakeaway:
           '**Sasaki & Baba (`2024`):** Power-constrained toolkits across **4 Shades (`Extermination, Isolation, Exiting, Distancing`)** → active **Cultural Survival & Autonomy**.',
+        explanationHi:
+          'Sasaki & Baba (2024) दिखाते हैं कि हर किसी के पास बराबर सांस्कृतिक विकल्प (’toolkit’) नहीं होते, बल्कि हाशिए के लोगों को extermination, isolation, exiting और distancing जैसी चार बाधाओं का सामना करना पड़ता है—फिर भी वे हारने के बजाय अपनी संस्कृति बचाने की सक्रिय रणनीतियां चलाते हैं। इसलिए Option (0) सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Uncritical Toolkit Assumption',
@@ -1706,17 +1925,26 @@ const suite: CourseStudySuite = {
         topic: 'Full DSE 19 / Unit 4 Synthesis (`Storey, Baudrillard, Han, Sasaki & Baba, Jameson`)',
         sourceAnchor: 'Storey (2009); Sasaki & Baba (2024); Baudrillard (1994); Han (2022); Miyoshi & Jameson (1998)',
         stem: 'Assess three capstone claims uniting **Unit 4** (`and the full DSE 19 trajectory`):\n(I) **John Storey (2009, pp. 1–15, 63–77)** demonstrates that **“folk culture”** was historically *invented* by modern middle-class Romantic nationalists (`e.g., Herder, Cecil Sharp`) to construct an unspoiled organic contrast to industrial **popular/mass culture**.\n(II) **Jean Baudrillard’s (1994)** third phase of the image **masks the *absence* of a profound reality**, whereas the fourth phase bears **no relation to any reality whatsoever (`pure simulacrum`)**.\n(III) **Byung-Chul Han (2022)** praises **The Culture Industry’s** factory assembly lines (`Adorno & Horkheimer`) as the true embodiment of **Ernst Cassirer’s** ethical *animal symbolicum*.\nWhich statements hold accurately?',
+        stemHi: '**Unit 4** (`और पूरे DSE 19 के सफर`) को जोड़ने वाले इन तीन अंतिम दावों को परखिए:\n(I) **John Storey (2009)** साबित करते हैं कि **“folk culture”** को आधुनिक मध्यवर्गीय रूमानी राष्ट्रवादियों (`जैसे Herder, Cecil Sharp`) ने औद्योगिक **popular/mass culture** के सामने एक अनछुए प्राकृतिक विरोध के रूप में ऐतिहासिक रूप से *गढ़ा (invented)* था।\n(II) **Jean Baudrillard (1994)** की छवि का तीसरा चरण **एक गहरे यथार्थ की *अनुपस्थिति* को छिपाता है**, जबकि चौथे चरण का **किसी भी यथार्थ से कोई संबंध नहीं होता (`pure simulacrum`)**।\n(III) **Byung-Chul Han (2022)** **The Culture Industry** की फैक्ट्री असेंबली लाइनों (`Adorno & Horkheimer`) की **Ernst Cassirer** के नैतिक *animal symbolicum* के सच्चे रूप के रूप में प्रशंसा करते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**(I) and (II)** capture Unit 4 with doctoral precision! **Storey (`2009`)** exposes “folk culture” itself as a modern Romantic/nationalist *invention* setting up popular culture as an arena of hegemony; **Baudrillard (`1994`)** strictly orders Phase 3 (`masks absence of profound reality`) prior to Phase 4 (`pure simulacrum`). **(III) is absurdly false**—Han analyzes digital networked **Hyperculture** (`window creatures/tourists`), not praising Adorno & Horkheimer’s factory Culture Industry as Cassirer’s ideal!',
         teachingTakeaway:
           '**DSE 19 Capstone:** **Storey (`2009`)** (`“folk culture” as modern invention`) + **Baudrillard (`1994`)** (`4 phases → pure simulacrum`) + **Sasaki & Baba (`2024`)** (`marginalized survival/autonomy`) + **Han (`2022`)** (`hyperculture`).',
+        explanationHi:
+          'कथन (I) Storey के ’folk culture’ के गढ़े जाने के तर्क को और (II) Baudrillard की छवि के तीसरे व चौथे चरण को बिल्कुल ठीक पकड़ते हैं। कथन (III) बिल्कुल बेतुका और उल्टा है क्योंकि न Han और न ही Adorno-Cassirer Culture Industry को नैतिक मानते हैं—अतः Option (3) सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Baudrillard Phases in (II)',
@@ -1750,6 +1978,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Symbolic Forms, Five Modes & Cultural Studies',
         instruction: 'Match each Unit 1 concept or thinker accurately with its core philosophical thesis.',
+        instructionHi:
+          'Unit 1 की प्रत्येक अवधारणा या विचारक को उसके मुख्य दार्शनिक सिद्धांत से मिलाइए।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Philosophical Thesis',
         pairs: [
@@ -1758,30 +1988,40 @@ const suite: CourseStudySuite = {
             left: 'Animal Symbolicum (Cassirer 1944)',
             right: 'Replaces animal rationale to unify myth, language, art, religion, and science functionally',
             rationale: 'Humans mediate physical reality through a universal symbolic universe between stimulus and response.',
+            rationaleHi:
+              'Cassirer (1944) का Animal Symbolicum ’animal rationale’ की जगह लेकर मिथक, भाषा, कला, धर्म और विज्ञान को एक साझा प्रतीकात्मक कार्य में जोड़ता है।',
           },
           {
             id: 'p2',
             left: 'Signals vs. Symbols (Helen Keller)',
             right: 'Distinguishes fixed physical Pavlovian triggers from flexible, universal meaningful concepts',
             rationale: 'Illustrates how entering the symbolic sphere unlocks human cultural freedom.',
+            rationaleHi:
+              'Helen Keller के उदाहरण से Signals बनाम Symbols का फर्क दिखता है: एक स्थिर शारीरिक प्रतिक्रिया (पावलोव) है जबकि दूसरा लचीला सार्वभौम अर्थ है।',
           },
           {
             id: 'p3',
             left: 'Descriptive & Critical Modes (Kemling 2022)',
             right: 'Catalogs symbolic structures while exposing hidden ideological distortions and power asymmetries',
             rationale: 'Forms 1 and 2 of Kemling’s five-fold map of Philosophy of Culture.',
+            rationaleHi:
+              'Kemling (2022) के Descriptive और Critical तरीके प्रतीकात्मक ढांचों को दर्ज करते हैं और उनके पीछे छिपी विचारधारा व सत्ता की असमानता उजागर करते हैं।',
           },
           {
             id: 'p4',
             left: 'Cultural Philosophy (Kemling 2022)',
             right: 'Shifts philosophy from detached theorizing about culture to an embodied lived way of life',
             rationale: 'Kemling’s culminating fifth form uniting Hadotian praxis and Deweyan inquiry.',
+            rationaleHi:
+              'Kemling (2022) की Cultural Philosophy दर्शन को बाहर से संस्कृति पर सोचने से हटाकर एक जिया जाने वाला जीवन-अभ्यास (Hadot और Dewey की तरह) बनाती है।',
           },
           {
             id: 'p5',
             left: 'Kellner’s Intervention (in Miller 2001)',
             right: 'Bridges normative philosophical critique with media, anthropology, and lived cultural power',
             rationale: 'Prevents both ivory-tower philosophy and uncritical pop-culture relativism.',
+            rationaleHi:
+              'Miller (2001) में Kellner का हस्तक्षेप दर्शन की नैतिक आलोचना को मीडिया, नृविज्ञान और जमीनी सांस्कृतिक सत्ता की समझ से जोड़ता है।',
           },
         ],
       },
@@ -1791,6 +2031,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Existence Spheres, Hegemony, Aura & Culture Industry',
         instruction: 'Match each Unit 2 thinker/concept cleanly with its precise mechanism in modernity.',
+        instructionHi:
+          'Unit 2 के प्रत्येक विचारक/अवधारणा को आधुनिकता में उसकी सटीक कार्यप्रणाली से मिलाइए।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Modern Cultural Mechanism',
         pairs: [
@@ -1799,30 +2041,40 @@ const suite: CourseStudySuite = {
             left: 'Kierkegaard: Aesthetic vs. Ethical (1987)',
             right: 'Mood-driven immediacy marked by despair vs. self-choice that dethrones yet preserves beauty',
             rationale: 'Judge William’s critique of “A” in Either/Or Vol. II (pp. 155–205).',
+            rationaleHi:
+              'Kierkegaard (1987) के Aesthetic बनाम Ethical मेंJudge William दिखाते हैं कि पल भर के मूड में छिपी निराशा के मुकाबले नैतिक आत्म-चुनाव सौंदर्य को नए रूप में बचाता है।',
           },
           {
             id: 'p2',
             left: 'Gramsci: Civil Society Hegemony (2003)',
             right: 'Wins active consent via schools, media, and organic intellectuals rather than pure police force',
             rationale: 'Distinguishes War of Position across Civil Society from Political Society coercion.',
+            rationaleHi:
+              'Gramsci (2003) की Civil Society Hegemony दिखाती है कि सत्ता केवल पुलिस बल से नहीं बल्कि स्कूलों, मीडिया और organic intellectuals की सक्रिय सहमति से चलती है।',
           },
           {
             id: 'p3',
             left: 'Benjamin: Loss of Aura (1936)',
             right: 'Mechanical reproduction dissolves ritual cult distance into mass exhibition value and politicized art',
             rationale: 'Contrasts fascist aestheticization of politics with revolutionary politicization of art.',
+            rationaleHi:
+              'Benjamin (1936) का Loss of Aura बताता है कि तकनीकी पुनरुत्पादन पवित्र दूरी को खत्म कर कला को जन-प्रदर्शनी और राजनीति के मैदान में लाता है।',
           },
           {
             id: 'p4',
             left: 'Adorno & Horkheimer: Culture Industry (2016)',
             right: 'Top-down standardization and pseudo-individuality prolonging factory passivity into leisure',
             rationale: 'Explains why Enlightenment rationality reverts into deceptive mass conformity.',
+            rationaleHi:
+              'Adorno और Horkheimer (2016) की Culture Industry ऊपर से मानकीकरण व नकली आजादी थोपकर खाली समय में भी फैक्ट्री जैसी निष्क्रियता जारी रखती है।',
           },
           {
             id: 'p5',
             left: 'Gramsci: Organic vs. Traditional Intellectuals',
             right: 'Contrasts thinkers who organize a rising class’s worldview with scholars claiming classless neutrality',
             rationale: 'Follows from “all men are intellectuals, not all hold the social function.”',
+            rationaleHi:
+              'Gramsci के Organic बनाम Traditional Intellectuals उन विचारकों में फर्क करते हैं जो किसी वर्ग का नजरिया गढ़ते हैं बनाम वे जो खुद को वर्ग-निरपेक्ष बताते हैं।',
           },
         ],
       },
@@ -1832,6 +2084,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Public Sphere, Panopticism, Rhizome, Postmodernity & Hybridity',
         instruction: 'Match each Unit 3 theorist accurately with his signature postmodern diagnostic concept.',
+        instructionHi:
+          'Unit 3 के प्रत्येक सिद्धांतकार को उसकी विशिष्ट उत्तर-आधुनिक नैदानिक अवधारणा से मिलाइए।',
         columnAHeader: 'Unit 3 Thinker',
         columnBHeader: 'Diagnostic Concept & Argument',
         pairs: [
@@ -1840,30 +2094,40 @@ const suite: CourseStudySuite = {
             left: 'Jürgen Habermas (1991)',
             right: 'Bourgeois Public Sphere bracketing social status before degrading into PR-driven refeudalization',
             rationale: 'Traces coffeehouse/salon rational-critical debate to mass-mediated consumer display.',
+            rationaleHi:
+              'Jürgen Habermas (1991) कॉफीहाउस व सैलून के तार्किक Bourgeois Public Sphere के PR-आधारित तमाशे (refeudalization) में गिरने की कहानी रखते हैं।',
           },
           {
             id: 'p2',
             left: 'Michel Foucault (1991)',
             right: 'Panopticism uniting observation, normalizing judgment, and examination into productive power/knowledge',
             rationale: 'Inmates internalize the unseen central watchtower gaze into docile self-policing.',
+            rationaleHi:
+              'Michel Foucault (1991) का Panopticism दिखाता है कि अनिश्चित निगरानी, मानकीकरण और जांच मिलकर लोगों से खुद पर पहरा लगवाने वाली power/knowledge रचती है।',
           },
           {
             id: 'p3',
             left: 'Deleuze & Guattari (2013)',
             right: 'Horizontal multi-entry Rhizome, asignifying rupture, maps, and deterritorializing lines of flight',
             rationale: 'Dismantles vertical Arborescent tree-roots and static tracings.',
+            rationaleHi:
+              'Deleuze & Guattari (2013) का क्षैतिज Rhizome, गैर-संकेतक टूटन, नक्शे और lines of flight ऊर्ध्वाधर पेड़ (Arborescent) मॉडल को ध्वस्त करते हैं।',
           },
           {
             id: 'p4',
             left: 'Jean-François Lyotard (1984)',
             right: 'Incredulity toward metanarratives exposing technocratic performativity and defending paralogy',
             rationale: 'Rejects Habermasian forced consensus in favor of creative dissensus in language games.',
+            rationaleHi:
+              'Jean-François Lyotard (1984) बड़ी कहानियों पर अविश्वास करते हुए दक्षतावादी Performativity की आलोचना करते हैं और मतभेद वाले Paralogy का बचाव करते हैं।',
           },
           {
             id: 'p5',
             left: 'Jameson (1991) & Bhabha (2004)',
             right: 'Late-capitalist pastiche/cognitive mapping paired with ambivalent colonial mimicry in the Third Space',
             rationale: 'Juxtaposes macro-economic totality with anti-essentialist postcolonial hybridity.',
+            rationaleHi:
+              'Jameson (1991) व Bhabha (2004) एक साथ Late Capitalist pastiche/cognitive mapping और Third Space में दुविधा पैदा करने वाली colonial mimicry को रखते हैं।',
           },
         ],
       },
@@ -1873,6 +2137,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Globalization, Hyperculture, Simulacra, Marginalization & Folk Invention',
         instruction: 'Match each Unit 4 author cleanly with his or her hypermodern cultural thesis.',
+        instructionHi:
+          'Unit 4 के प्रत्येक लेखक को उसकी हाइपरमॉडर्न सांस्कृतिक थीसिस से मिलाइए।',
         columnAHeader: 'Unit 4 Author(s)',
         columnBHeader: 'Hypermodern Thesis',
         pairs: [
@@ -1881,30 +2147,40 @@ const suite: CourseStudySuite = {
             left: 'Miyoshi & Jameson (1998)',
             right: 'Diagnoses globalization’s split between borderless media promise and corporate standardization',
             rationale: 'Frames the philosophical paradox of global cultural imperialism vs. local identity.',
+            rationaleHi:
+              'Miyoshi & Jameson (1998) वैश्वीकरण के भीतर सीमा-रहित मीडिया के वादे और कॉर्पोरेट सांस्कृतिक मानकीकरण के बीच के गहरे विरोधाभास को दिखाते हैं।',
           },
           {
             id: 'p2',
             left: 'Byung-Chul Han (2022)',
             right: 'Hyperculture erases spatial distance, turning pilgrims into tourists and monads into window creatures',
             rationale: '“There becomes just another Here” without Heideggerian origin or Leibnizian interiority.',
+            rationaleHi:
+              'Byung-Chul Han (2022) की Hyperculture स्थान की दूरी मिटाकर तीर्थयात्रियों (pilgrims) को पर्यटक और मोनैड्स को स्क्रीन ताकते ’window creatures’ बनाती है।',
           },
           {
             id: 'p3',
             left: 'Jean Baudrillard (1994)',
             right: 'Precession of Simulacra across 4 sign phases where Disneyland deters seeing all America as hyperreal',
             rationale: 'Simulation abolishes true/false boundaries as the map precedes the territory.',
+            rationaleHi:
+              'Jean Baudrillard (1994) छवि के 4 चरणों में Precession of Simulacra दिखाते हैं, जहां Disneyland बाकी अमेरिका की hyperreality को छिपाने का काम करता है।',
           },
           {
             id: 'p4',
             left: 'I. Sasaki & S. Baba (2024)',
             right: 'Revises power-blind toolkits via 4 shades of marginalization and active survival/autonomy processes',
             rationale: 'Extermination, isolation, exiting, and distancing elicit strategic agency.',
+            rationaleHi:
+              'I. Sasaki & S. Baba (2024) सत्ता-निरपेक्ष टूलकिट मॉडल को सुधारकर हाशियाकरण के 4 रूप और सक्रिय सांस्कृतिक अस्तित्व व स्वायत्तता दिखाते हैं।',
           },
           {
             id: 'p5',
             left: 'John Storey (2009)',
             right: 'Exposes “folk culture” as a Romantic-nationalist invention constructing “popular culture” as its Other',
             rationale: 'Traces Herder and Cecil Sharp while re-framing popular culture as hegemonic/global arena.',
+            rationaleHi:
+              'John Storey (2009) ’folk culture’ को एक रूमानी-राष्ट्रवादी आविष्कार बताते हैं जिसे ’popular culture’ को कमतर दिखाने के लिए गढ़ा गया था।',
           },
         ],
       },
@@ -1919,6 +2195,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain why **Ernst Cassirer (1944)** redefines humanity from *animal rationale* to ***animal symbolicum***, and show how **Jared Kemling (2022)** extends philosophy of culture into **“Cultural Philosophy.”**',
+        questionHi:
+          'समझाइए कि **Ernst Cassirer (1944)** मानवता को *animal rationale* से बदलकर ***animal symbolicum*** क्यों कहते हैं, और दिखाइए कि **Jared Kemling (2022)** दर्शन को **“Cultural Philosophy”** तक कैसे बढ़ाते हैं।',
         keyTermsToInclude: [
           'Animal Symbolicum vs. Animal Rationale',
           'Signal vs. Symbol (Helen Keller)',
@@ -1933,6 +2211,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *An Essay on Man* (1944, pp. 63–71), **Ernst Cassirer** rejects defining human nature through an introspected metaphysical substance or solely as *animal rationale*. Reason represents only one cultural achievement alongside myth, religion, language, and art. Between biological stimulus and reaction, human beings weave a **symbolic universe** (`illustrated by Helen Keller distinguishing universal symbols from fixed Pavlovian signals`). Humanity must therefore be defined **functionally** as ***animal symbolicum***: a creature whose diverse, even conflicting cultural works cohere through a shared symbolic formative activity.\n\nBuilding directly on this insight, **Jared Kemling (2022, pp. 17–38)** maps **five forms of philosophy of culture**—**Descriptive** (`cataloging cultural forms`), **Critical** (`exposing ideological distortion`), **Process** (`relational pragmatism`), **Teleological** (`normative ideals like *Bildung*`), and **Cultural Philosophy**. Kemling argues the first four remain incomplete if philosophy pretends to stand outside culture as a detached spectator. Embodying Hadotian and Deweyan praxis, **Cultural Philosophy** recognizes philosophy itself as an active cultural practice and transformative **way of life**.',
+        simpleAnswerHi:
+          'Ernst Cassirer (1944) कहते हैं कि इंसान को केवल तार्किक प्राणी (animal rationale) मान लेना काफी नहीं है, क्योंकि तर्क तो मानव संस्कृति का सिर्फ एक हिस्सा है जबकि मिथक, भाषा, धर्म और कला इसमें छूट जाते हैं। Helen Keller के उदाहरण से वे दिखाते हैं कि जानवर शारीरिक संकेतों (signals) पर प्रतिक्रिया करते हैं, पर इंसान प्रतीकों (symbols) की एक लचीली दुनिया बनाता है—इसलिए वह ’animal symbolicum’ है और इन सभी रूपों की एकता किसी जड़ तत्व की नहीं बल्कि रचनात्मक कार्य की (functional) एकता है। Jared Kemling (2022) इसी समझ को आगे बढ़ाते हुए दर्शन के पांच स्तर बताते हैं: Descriptive, Critical, Process और Teleological तरीकों में दर्शन संस्कृति को बाहर से (’philosophy *of* culture’) देखता है, लेकिन पांचवां स्तर—Cultural Philosophy—दर्शन को खुद एक जिया जाने वाला, जीवन बदलने वाला सांस्कृतिक अभ्यास (Hadot और Dewey की तरह) बना देता है।',
         examinerNote:
           'Reward sharp precision separating **signals (`biological`) vs. symbols (`universal`)**, **functional vs. substantial unity**, and **Philosophy *of* Culture vs. Cultural Philosophy**.',
         sourceAnchor: 'Ernst Cassirer (1944), pp. 63–71; Jared Kemling (2022), pp. 17–38',
@@ -1945,6 +2225,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Synthesize **Unit 1 (`Introduction to Culture`)** by comparing **Ernst Cassirer’s (1944)** neo-Kantian theory of symbolic forms, **Jared Kemling’s (2022)** *Cultural Philosophy*, and **Toby Miller’s (2001)** Cultural Studies (`including Douglas Kellner’s philosophical intervention`) on the meaning of culture and power.',
+        questionHi:
+          '**Ernst Cassirer (1944)** के प्रतीकात्मक रूपों के नव-कांटियन सिद्धांत, **Jared Kemling (2022)** की *Cultural Philosophy*, और **Toby Miller (2001)** की Cultural Studies (`Douglas Kellner के दार्शनिक हस्तक्षेप सहित`) की तुलना करते हुए **Unit 1 (`Introduction to Culture`)** का संश्लेषण कीजिए।',
         keyTermsToInclude: [
           'Animal Symbolicum & Symbolic Mediation',
           'Functional Unity (Cassirer)',
@@ -1959,6 +2241,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**Unit 1** establishes the philosophical architecture of **DSE 19** by moving systematically from **symbolic form** (`Cassirer`), through **methodological self-reflection** (`Kemling`), into **power-laden materiality and media** (`Miller/Kellner`).\n\n**1. Cassirer: Culture as Symbolic Mediation (`1944, pp. 63–71`):** Rejecting classical essentialism (*animal rationale* as static substance), **Ernst Cassirer** defines humanity through its objective historical works as ***animal symbolicum***. Expanding Uexküll’s biological receptor-effector circle, humans insert a symbolic system (`language, myth, art, religion, science`) that renders reality mediated rather than immediate. Crucially, Cassirer identifies humanity’s unity not as monolithic uniformity, **but as a functional harmony generated across diverse, conflicting symbolic forms**.\n\n**2. Kemling: From Detached Spectator to Cultural Philosophy (`2022, pp. 17–38`):** While Cassirer maps the symbolic terrain brilliantly, **Jared Kemling** asks *how* philosophers themselves inhabit culture. Outlining **Descriptive**, **Critical**, **Process**, and **Teleological (`Bildung`)** approaches, Kemling diagnoses a persistent academic blind spot: treating culture merely as an external specimen (`Philosophy of Culture`). Drawing on Hadot and Dewey, his fifth form—**Cultural Philosophy**—insists philosophy recognize itself as an active cultural force reshaping everyday habits and public life.\n\n**3. Miller & Kellner: Beyond Elite Civilization (`2001, pp. 139–215`):** Yet neo-Kantian symbolism and lived praxis still risk ignoring **who controls symbols and media**. **Toby Miller’s** *A Companion to Cultural Studies* (`spanning philosophy, archaeology, anthropology, and media studies`) rejects the elitist nineteenth-century divide equating culture with European high **Civilization**. In the opening intervention (`pp. 139–153`), **Douglas Kellner** builds a vital two-way bridge: Cultural Studies pulls philosophy out of timeless abstractions into material power, media circuits, and lived struggle, while **Philosophy supplies Cultural Studies with normative critique** so analyzing popular media never degenerates into uncritical celebration of consumer capitalism—setting up **Unit 2’s** battles over Hegemony and the Culture Industry.',
+        simpleAnswerHi:
+          'Unit 1 संस्कृति के अध्ययन की एक मजबूत नींव तैयार करता है जो प्रतीकात्मक रचना से शुरू होकर जमीनी सत्ता के विश्लेषण तक जाती है। पहले चरण में Cassirer (1944) दिखाते हैं कि संस्कृति कोई ऊपरी सजावट नहीं बल्कि वह प्रतीकात्मक माध्यम (भाषा, मिथक, कला, विज्ञान) है जिसके जरिए इंसान (’animal symbolicum’) अपनी पूरी दुनिया रचता है। दूसरे चरण में Kemling (2022) इस अध्ययन के तरीकों को व्यवस्थित करते हैं—तटस्थ वर्णन (Descriptive), विचारधारा पर प्रहार (Critical), प्रवाह (Process) और आत्म-विकास (Teleological) से आगे बढ़ते हुए वे Cultural Philosophy को खुद एक जीवंत अभ्यास बनाते हैं। तीसरे चरण में Toby Miller और Douglas Kellner (2001) Matthew Arnold की अभिजात ’Civilization’ को तोड़कर रोजमर्रा के मीडिया, बाजार और नृविज्ञान को केंद्र में लाते हैं, जहां दर्शन को सत्ता की ठोस भौतिकता समझनी पड़ती है और Cultural Studies को दर्शन के नैतिक मानदंडों की जरूरत होती है।',
         examinerNote:
           'Strong 10-mark answers weave all three readings into a **single developmental arc (`symbolic mediation → embodied praxis → interdisciplinary power critique`)** rather than three disconnected summaries.',
         sourceAnchor: 'Cassirer (1944), pp. 63–71; Kemling (2022), pp. 17–38; Miller (2001), pp. 139–215',
@@ -1971,6 +2255,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Søren Kierkegaard’s (1987)** **Aesthetic vs. Ethical** spheres of existence (`Either/Or Vol. II`) with **Antonio Gramsci’s (2003)** concept of **Cultural Hegemony** (`Prison Notebooks`) as two distinct critiques of modern bourgeois culture.',
+        questionHi:
+          'आधुनिक बुर्जुआ संस्कृति की दो अलग-अलग आलोचनाओं के रूप में **Søren Kierkegaard (1987)** के **Aesthetic बनाम Ethical** जीवन के दायरे (`Either/Or Vol. II`) और **Antonio Gramsci (2003)** की **Cultural Hegemony** (`Prison Notebooks`) की तुलना कीजिए।',
         keyTermsToInclude: [
           'Aesthetic Immediacy & Hidden Despair (“A”)',
           'Ethical Self-Choice & Dethronement (Judge William)',
@@ -1985,6 +2271,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Either/Or*, Volume II (1987, pp. 155–205), **Søren Kierkegaard** (`via Judge William`) diagnoses modern fragmentation as an existential deadlock inside the **Aesthetic Sphere**. Living by passing mood, irony, and uncommitted possibility leaves the aesthete dependent on fickle fortune—breeding hidden **despair**. Entering the **Ethical Sphere** requires **choosing to choose**: taking absolute historical responsibility for oneself, which **dethrones yet transfigures** aesthetic beauty rather than destroying it.\n\nWriting from fascist imprisonment, **Antonio Gramsci (2003, pp. 5–43)** shifts the critique of modernity from inward conscience to collective power. Ruling classes maintain stability less through **Political Society** (`police/military coercion`) than through **Cultural Hegemony** across **Civil Society** (`schools, churches, press, associations`), manufacturing active consent by shaping everyday *senso comune*. Because every fundamental social group generates **organic intellectuals** who organize its worldview (`even though “all men are intellectuals” in thought`), emancipation demands not purely private ethical choice, **but an organized counter-hegemonic War of Position transforming civil society from within**.',
+        simpleAnswerHi:
+          'आधुनिक समाज के बिखराव को समझने के लिए Kierkegaard और Gramsci दो बिल्कुल अलग रास्ते चुनते हैं—एक भीतर व्यक्तिगत चुनाव का और दूसरा बाहर सामाजिक संरचना का। Kierkegaard (1987) Judge William के जरिए दिखाते हैं कि Aesthetic जीवन—जो सिर्फ पल भर के मूड, लोभ और बिना बंधन की संभावनाओं पर टिका है—किस्मत के भरोसे रहने के कारण छिपी हुई निराशा (despair) पैदा करता है; इससे निकलने के लिए Ethical दायरे में ’खुद को चुनना’ जरूरी है, जो सौंदर्य को नष्ट न करके उसे समय व जिम्मेदारी के साथ नया रूप देता है। इसके उलट Gramsci (2003) व्यक्ति से हटकर संरचना पर ध्यान देते हैं: वे दिखाते हैं कि आधुनिक राज्य सिर्फ पुलिस-सेना (Political Society) से नहीं, बल्कि स्कूल, मीडिया और धर्म (Civil Society) में organic intellectuals के जरिए बनाई गई Cultural Hegemony (सहमति) से चलता है—जिसे तोड़ने के लिए एक संगठित ’War of Position’ की जरूरत होती है।',
         examinerNote:
           'Verify accurate treatment of **Judge William’s dethronement-not-destruction** of the aesthetic alongside **Gramsci’s Civil/Political Society** and **organic intellectuals**.',
         sourceAnchor: 'Kierkegaard (1987), pp. 155–205; Gramsci (2003), pp. 5–43',
@@ -1997,6 +2285,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically compare **Walter Benjamin’s (1936)** *“The Work of Art in the Age of Mechanical Reproduction”* with **Theodor W. Adorno and Max Horkheimer’s (2016)** *“The Culture Industry: Enlightenment as Mass Deception,”* evaluating both through **Antonio Gramsci’s (2003)** theory of **Cultural Hegemony**.',
+        questionHi:
+          '**Walter Benjamin (1936)** के *“The Work of Art in the Age of Mechanical Reproduction”* और **Theodor W. Adorno व Max Horkheimer (2016)** के *“The Culture Industry: Enlightenment as Mass Deception”* की आलोचनात्मक तुलना कीजिए, और **Antonio Gramsci (2003)** के **Cultural Hegemony** के सिद्धांत के जरिए दोनों का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Aura (Unique Presence in Time & Space)',
           'Cult Value vs. Exhibition Value & Optical Unconscious',
@@ -2014,6 +2304,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Crisis of Modern Mass Culture:** Enlightenment modernity promised rational autonomy (`Kierkegaard’s ethical self-choice`), yet the twentieth century confronted mechanized cinema, radio, propaganda, and fascist rallies. **Unit 2** stages one of philosophy’s sharpest internal debates: **Walter Benjamin (1936)** sees mechanical reproduction shattering elitist ritual into democratic critique, whereas **Adorno & Horkheimer (2016)** indict the **Culture Industry** for turning Enlightenment reason into totalitarian mass deception. Reading both through **Antonio Gramsci (2003)** clarifies the exact stakes of cultural struggle.\n\n**2. Walter Benjamin: Decay of Aura and Politicizing Art (`1936, pp. 1–26`):** For **Benjamin**, traditional artworks were anchored in **ritual and cult value**, radiating an **aura**—*“the unique phenomenon of a distance, however close it may be.”* Mechanical reproduction (`photography, cinema`) detaches copies from singular time and space, shattering tradition and elevating **exhibition value**. Far from mourning this loss nostalgically, Benjamin discovers emancipatory potential: cinematic close-ups and slow-motion unlock an **“optical unconscious”**, while collective film reception replaces solitary aristocratic contemplation with simultaneous, distracted-yet-critical testing (`comparable to spectators judging athletic technique`). Crucially, technology remains politically contested: **fascism** responds by **aestheticizing politics** (`rendering mass rallies and imperialist war into sublime spectacles while leaving property structures untouched`); revolutionary critique must counter by **politicizing art**.\n\n**3. Adorno & Horkheimer: The Culture Industry as Mass Deception (`2016, pp. 120–167`):** Writing amid wartime American studio monopolies, **Adorno & Horkheimer** violently challenge Benjamin’s optimism. Deliberately discarding *“mass culture”* (`which implies spontaneous creation from below`), they coin **“The Culture Industry”** to expose top-down industrial administration:\n- **Total Standardization:** Film, radio, and magazines run like assembly lines where every plot resolution and musical cadence is pre-digested before audience attention even engages.\n- **Pseudo-Individuality:** Superficial variations (`star personas, slight jazz syncopations, consumer tiers`) fabricate the illusion of unique personal taste—leaving audiences strictly *“free to choose what is always the same.”*\n- **Amusement as Prolongation of Labor:** Rather than awakening revolutionary shock (`Benjamin`), commercial fun demands passive conformity so exhausted workers return numbed yet compliant to factory schedules. Enlightenment’s promise of autonomous reason thus collapses back into deterministic **myth**.\n\n**4. Gramscian Mediation (`2003, pp. 5–43`):** Neither pure technological euphoria nor airtight fatalism captures lived history cleanly—and **Antonio Gramsci’s Cultural Hegemony** provides the crucial dialectical hinge. For Gramsci, culture operates neither as a purely emancipatory medium (`Benjamin’s cinema`) nor as an omnipotent brainwashing machine (`Adorno’s Culture Industry`), **but as an uneven battlefield of negotiated consent inside Civil Society**. While corporate monopolies undeniably weaponize **senso comune** (`validating Adorno & Horkheimer`), subordinate classes generate their own **organic intellectuals** who forge critical **good sense** (`preserving Benjamin’s politicization of art`) through a patient **War of Position**.\n\n**5. Conclusion:** Reconciling **Benjamin**, **Adorno & Horkheimer**, and **Gramsci** leaves an enduring critical criterion for **DSE 19**: mass media’s progressive potential (`Benjamin`) remains systematically thwarted whenever ownership and algorithms remain concentrated in corporate monopolies (`Adorno & Horkheimer`)—requiring counter-hegemonic organization (`Gramsci`) to convert technical reproducibility into genuine democratic **good sense**.',
+        simpleAnswerHi:
+          'आधुनिक मशीनी संस्कृति को लेकर फ्रैंकफर्ट स्कूल के भीतर Benjamin और Adorno-Horkheimer के बीच सबसे तीखी बहस मिलती है। Walter Benjamin (1936) उम्मीद भरी नजर से देखते हैं कि फोटोग्राफी और सिनेमा जैसी तकनीकी पुनरुत्पादन कला के अभिजात, रस्मी ’aura’ (cult value) को तोड़कर उसे जनता के लिए ’exhibition value’ में बदलती है—जिससे फासीवाद के ’राजनीति के सौंदर्यीकरण’ के मुकाबले ’कला का राजनीतिकरण’ करने की लोकतांत्रिक संभावना खुलती है। इसके ठीक उलट Adorno और Horkheimer (2016) मानते हैं कि पूंजीवादी एकाधिकार के तहत यह संस्कृति एक ’Culture Industry’ बन गई है, जो जनता से उभरने के बजाय ऊपर से एक जैसे फॉर्मूले और ’pseudo-individuality’ थोपकर खाली समय में भी लोगों को मानसिक रूप से गुलाम बनाती है। इन दोनों अतियों को Gramsci (2003) की Cultural Hegemony संतुलित करती है: मनोरंजन उद्योग न तो पूरी तरह निष्क्रिय ब्रेनवॉश है और न अपने आप क्रांतिकारी, बल्कि Civil Society एक ऐसा संघर्ष का मैदान है जहां organic intellectuals के जरिए वैकल्पिक और प्रति-वर्चस्व वाली कला गढ़ी जा सकती है।',
         examinerNote:
           'Distinction essays contrast **Benjamin’s *aura* / cult vs. exhibition / politicized art**, **Adorno & Horkheimer’s standardization / pseudo-individuality**, and **Gramsci’s Civil Society / organic intellectuals** seamlessly.',
         sourceAnchor: 'Benjamin (1936), pp. 1–26; Adorno & Horkheimer (2016), pp. 120–167; Gramsci (2003), pp. 5–43',
@@ -2026,6 +2318,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Jürgen Habermas’s (1991)** account of the **Bourgeois Public Sphere and Refeudalization** with **Michel Foucault’s (1991)** analysis of **Panopticism** (`Discipline and Punish`).',
+        questionHi:
+          '**Jürgen Habermas (1991)** के **Bourgeois Public Sphere व Refeudalization** के विवरण की तुलना **Michel Foucault (1991)** के **Panopticism** (`Discipline and Punish`) के विश्लेषण से कीजिए।',
         keyTermsToInclude: [
           'Bourgeois Public Sphere (Öffentlichkeit)',
           'Status-Bracketing & Rational-Critical Debate',
@@ -2040,6 +2334,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *The Structural Transformation of the Public Sphere* (1991, pp. 1–56), **Jürgen Habermas** locates modernity’s democratic promise in the **Bourgeois Public Sphere (`Öffentlichkeit`)**: emerging from eighteenth-century coffeehouses, salons, and critical journals, private citizens bracketed inherited rank to submit state power to rational-critical argument. Over time, commercial media monopolies and public-relations management induced **refeudalization**—restoring staged publicity performed before passive spectators rather than active critical citizens (`while critics like Nancy Fraser also note the original bourgeois sphere excluded women and workers`).\n\nBy stark contrast, **Michel Foucault** in *Discipline and Punish* (1991, pp. 195–228) rejects Habermas’s faith in non-coercive Enlightenment rationality. Through Jeremy Bentham’s **Panopticon**, modern institutions (`prisons, schools, clinics, factories`) operate through **productive disciplinary power/knowledge (`savoir-pouvoir`)**. Combining **hierarchical observation**, **normalizing judgment**, and **the examination**, uncertain constant visibility forces individuals to internalize surveillance and govern themselves as **docile bodies**. Thus, while Habermas seeks to rescue uncorrupted communicative reason from commercial distortion, Foucault exposes “rational normalcy” itself as an engine of disciplinary subjection.',
+        simpleAnswerHi:
+          'आधुनिकता की तर्कशीलता पर Habermas और Foucault एक-दूसरे से बिल्कुल विपरीत निष्कर्ष पर पहुंचते हैं। Jürgen Habermas (1991) 18वीं सदी के कॉफीहाउस, सैलून और स्वतंत्र प्रेस में एक ऐसे ’Bourgeois Public Sphere’ की लोकतांत्रिक संभावना देखते हैं जहां निजी नागरिकों ने सामाजिक पद को किनारे रखकर तार्किक बहस से राज्य की सत्ता को जवाबदेह बनाया—हालांकि बाद में व्यावसायिक मीडिया, विज्ञापन और PR के तमाशे ने इसे नागरिक बहस से गिराकर ’refeudalization’ में बदल दिया। इसके विपरीत, Michel Foucault (1991) खुद आधुनिक ’तर्क’ और ज्ञान संस्थानों को ही सत्ता का जाल मानते हैं: वे बेंथम के Panopticon के जरिए दिखाते हैं कि लगातार अनिश्चित निगरानी, मानकीकरण (normalizing judgment) और परीक्षा (examination) कैसे उत्पादक ’power/knowledge’ रचते हैं, जिससे लोग खुद ही अपने भीतर पहरेदार बैठाकर ’docile bodies’ बन जाते हैं। सीधे शब्दों में, जहां Habermas स्वतंत्र संवाद की वापसी चाहते हैं, वहीं Foucault दिखाते हैं कि तथाकथित ’तर्कसंगत’ संस्थान खुद ही सूक्ष्म अनुशासन के यंत्र हैं।',
         examinerNote:
           'Check clear explanation of **Refeudalization** (`PR spectacle`, not literal medieval kings) and **Foucault’s productive (`not merely repressive`) Power/Knowledge**.',
         sourceAnchor: 'Jürgen Habermas (1991), pp. 1–56; Michel Foucault (1991), pp. 195–228',
@@ -2052,6 +2348,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze how **Jean-François Lyotard (1984)** (`metanarratives & paralogy`) and **Deleuze & Guattari (2013)** (`rhizome & lines of flight`) shatter modernist foundationalism, and evaluate their tension with **Fredric Jameson’s (1991)** **Late Capitalism** and **Homi K. Bhabha’s (2004)** **Third Space Hybridity**.',
+        questionHi:
+          'विश्लेषण कीजिए कि कैसे **Jean-François Lyotard (1984)** (`metanarratives और paralogy`) तथा **Deleuze & Guattari (2013)** (`rhizome और lines of flight`) आधुनिकतावादी आधारवाद को तोड़ते हैं, और **Fredric Jameson (1991)** के **Late Capitalism** व **Homi K. Bhabha (2004)** के **Third Space Hybridity** के साथ उनके तनाव का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Incredulity Toward Metanarratives & Performativity',
           'Paralogy vs. Consensus (Lyotard)',
@@ -2066,6 +2364,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**Unit 3** captures the decisive philosophical rupture of **Postmodernism** across anti-foundational dismantling (`Lyotard, Deleuze & Guattari`), structural Marxist critique (`Jameson`), and postcolonial enunciation (`Bhabha`).\n\n**1. Breaking Modernist Hierarchies (`Lyotard` & `Deleuze & Guattari`):** In *The Postmodern Condition* (`1984`), **Jean-François Lyotard** defines postmodernity as **incredulity toward metanarratives** (`both Enlightenment emancipation and Hegelian speculative totality`). Stripped of grand validation, knowledge fragments into incompatible **language games** hijacked by computerized **performativity** (`efficiency optimization`). Rejecting Habermasian consensus as coercive silencing, Lyotard champions **paralogy** (`rule-breaking invention`). Paralleling this horizontally, **Deleuze & Guattari (2013, pp. 1–27)** replace **Arborescent (`vertical root-tree`)** hierarchies and static **tracings** with the **Rhizome**: a multi-entry **map** of heterogeneity, multiplicity (`n − 1`), asignifying rupture, and deterritorializing **lines of flight**.\n\n**2. Jameson’s Marxist Counter-Diagnosis (`1991, pp. 1–54`):** Does celebrating rhizomes and fragmented language games automatically liberate us? **Fredric Jameson** flashes a stark warning: postmodernism is the **cultural dominant of multinational Late Capitalism** (`Mandel’s third phase`). What looks like playful pluralism masks **depthlessness** (`Warhol vs. Van Gogh`), **waning of affect** (`floating impersonal intensities replacing deep angst`), **pastiche** (`blank parody without critical norms`), and disorienting **hyperspace** (`Hotel Bonaventure`). Rather than surrendering to fragmentation, Jameson calls for **Cognitive Mapping** so subjects regain systemic political orientation inside global capital.\n\n**3. Bhabha’s Third Space Synthesis (`2004`):** Where Jameson risks subsuming non-Western agency under Western economic totality, **Homi K. Bhabha** uncovers subversion inside cultural translation itself. Imperial authority demanding colonized imitation inadvertently breeds **colonial mimicry** (*“almost the same, but not quite”*)—a menacing **ambivalence** fracturing colonial mastery. Operating inside an interstitial **Third Space of Enunciation**, **Hybridity** neither mirrors Jameson’s flat consumer pastiche nor mixes two pure pre-existing essences, **instead dismantling cultural essentialism at its colonial root**.',
+        simpleAnswerHi:
+          'Unit 3 दिखाता है कि कैसे उत्तर-आधुनिक विचारकों ने आधुनिकता की केंद्रीकृत और ऊंच-नीच वाली व्यवस्थाओं को तोड़ा। Jean-François Lyotard (1984) घोषित करते हैं कि ज्ञानोदय या पूर्ण इतिहास जैसी बड़ी कहानियों (metanarratives) पर अब भरोसा नहीं रहा; आज कंप्यूटर-पूंजीवाद ज्ञान को ’Performativity’ (दक्षता) से तौलता है, जिसका जवाब Habermas की सर्वसम्मति नहीं बल्कि स्थानीय भाषा-खेलों में नियम तोड़ने वाली रचनात्मक असहमति (Paralogy) है। इसी तरह Deleuze और Guattari (2013) जड़-पेड़ (Arborescent) वाले ढांचे की जगह क्षैतिज, बहु-प्रवेशी ’Rhizome’ रखते हैं, जो स्थिर नकल (tracing) के बजाय खुलने वाला नक्शा और मुक्तिदायी ’lines of flight’ रचता है। लेकिन Fredric Jameson (1991) आगाह करते हैं कि इस विखंडन, pastiche (’blank parody’) और भावनाओं की कमी को बिना Late Capitalism के संदर्भ के उत्सव की तरह नहीं मनाना चाहिए, बल्कि ’Cognitive Mapping’ से वैश्विक पूंजी को समझना जरूरी है। दूसरी ओर, Homi Bhabha (2004) औपनिवेशिक mimicry और ’Third Space’ के जरिए यह साबित करते हैं कि शुद्ध पहचान के दावे टूटने से स्थानीय एजेंसियां सत्ता को भीतर से चुनौती दे सकती हैं।',
         examinerNote:
           'Superior essays avoid treating Unit 3 thinkers as identical “postmodernists,” foregrounding **Jameson’s Marxist critique** of postmodern celebration alongside **Bhabha’s Third Space intervention**.',
         sourceAnchor: 'Lyotard (1984); Deleuze & Guattari (2013); Jameson (1991); Bhabha (2004)',
@@ -2078,6 +2378,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Jean Baudrillard’s (1994)** **four phases of the image** (`including Disneyland as deterrence`) alongside **Byung-Chul Han’s (2022)** diagnosis of **Hyperculture** (`pilgrims/tourists` and `window creatures`).',
+        questionHi:
+          '**Jean Baudrillard (1994)** की **छवि के चार चरणों** (`Disneyland को deterrence के रूप में शामिल करते हुए`) और **Byung-Chul Han (2022)** के **Hyperculture** (`pilgrims/tourists` और `window creatures`) के निदान को समझाइए।',
         keyTermsToInclude: [
           'Precession of Simulacra (Map Precedes Territory)',
           'Simulation vs. Dissimulation',
@@ -2091,6 +2393,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Precession of Simulacra”* (1994, pp. 3–25), **Jean Baudrillard** argues that hypermodern models precede and generate reality rather than mirroring it (`inverting Borges’s map fable`). Unlike **dissimulation** (`leaving reality intact`), **simulation** dissolves true/false binaries across **four successive phases of the image**: first, reflecting a profound reality; second, masking and denaturing reality; third, **masking the *absence* of a profound reality**; and fourth, functioning as a **pure simulacrum** bearing no relation to reality whatsoever (**Hyperreality**). Crucially, **Disneyland** operates at the third order as a **deterrence machine**: staging an imaginary childish zone so visitors leave convinced surrounding Los Angeles and America remain “real.”\n\nComplementing Baudrillard’s ontology of simulation, **Byung-Chul Han’s *Hyperculture*** (2022, pp. 29–43) maps the spatial and subjective collapse of globalization. Stripped of geographic soil and *aura*, distance implodes so **“There becomes just another Here.”** Consequently, Han rejects Bauman’s notion of modern **pilgrims** (`heading toward a sacred distant origin`), showing humans become **hypercultural tourists** content inside flat immanence—while digital screens turn **Leibniz’s inward windowless monads** inside out into de-internalized **window creatures** grazing global signs.',
+        simpleAnswerHi:
+          'Jean Baudrillard (1994) बताते हैं कि आज के दौर में मॉडल और संकेत सच की नकल नहीं करते बल्कि खुद सच से पहले आकर अपनी ’Hyperreality’ रचते हैं। जो dissimulation (असली को छिपाना) था, वह अब simulation में बदलकर सच और झूठ की सीमा मिटा चुका है; इसमें छवि के चार चरण दिखते हैं—पहले यह गहरे सच को दर्शाती है, फिर उसे ढकती या बिगाड़ती है, तीसरे चरण में यह सच के *न होने* को छिपाती है (जैसे Disneyland यह भ्रम रचता है कि बाहर का अमेरिका असली है), और चौथे चरण में इसका किसी भी वास्तविकता से कोई रिश्ता नहीं रहता (’pure simulacrum’)। इसी से जुड़ते हुए Byung-Chul Han (2022) कहते हैं कि डिजिटल वैश्वीकरण वाली ’Hyperculture’ ने जगहों की दूरी मिटा दी है (’There सिर्फ एक और Here बन गया है’)। इसके चलते गहरे अर्थ की तलाश में चलने वाले तीर्थयात्री (pilgrims) सतही सैलानी (tourists) बन गए हैं और आंतरिक गहराई वाले Leibnizian monads बाहर स्क्रीन ताकते ’window creatures’ में बदल गए हैं।',
         examinerNote:
           'Check accurate ordering of **all 4 phases of the image**, **Disneyland’s deterrence function**, and **Han’s exact foils (`Bauman/Heidegger’s pilgrim` & `Leibniz’s windowless monad`)**.',
         sourceAnchor: 'Jean Baudrillard (1994), pp. 3–25; Byung-Chul Han (2022), pp. 29–43',
@@ -2103,6 +2407,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 4 (`Hypermodernism / Hyperculture`)** across **Miyoshi & Jameson (1998)**, **Byung-Chul Han (2022)**, **Jean Baudrillard (1994)**, **I. Sasaki & S. Baba (2024)**, and **John Storey (2009)**—evaluating whether hypermodern globalization and simulation annihilate cultural authenticity and marginalized agency (`linking back to Cassirer, Gramsci, and Bhabha`).',
+        questionHi:
+          '**Miyoshi & Jameson (1998)**, **Byung-Chul Han (2022)**, **Jean Baudrillard (1994)**, **I. Sasaki & S. Baba (2024)** और **John Storey (2009)** के जरिए **Unit 4 (`Hypermodernism / Hyperculture`)** का संश्लेषण कीजिए—और मूल्यांकन कीजिए कि क्या हाइपरमॉडर्न वैश्वीकरण और सिमुलेशन सांस्कृतिक प्रामाणिकता और हाशिए के लोगों की एजेंसी को खत्म कर देते हैं (`Cassirer, Gramsci और Bhabha से जोड़ते हुए`)।',
         keyTermsToInclude: [
           'Globalization Paradox: Cultural Integration vs. Economic Standardization (Jameson/Miyoshi)',
           'Hyperculture: Tourists & Window Creatures (Han)',
@@ -2120,6 +2426,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Hypermodern Reckoning (`From Symbolic Forms to Hyperculture`):** Across **DSE 19**, human culture shifts from **Cassirer’s** symbolic mediation (`Unit 1`) and Enlightenment modernity’s battles over **hegemony and the Culture Industry** (`Unit 2`), through postmodern fragmentation and **Third Space Hybridity** (`Unit 3`), into the hyper-connected labyrinth of **Hypermodernism (`Unit 4`)**. Faced with borderless digital screens, globalized markets, and synthetic simulations, a pressing philosophical question arises: *Does hypermodernity liquidate both authentic local culture and political agency?* Synthesizing all five Unit 4 readings yields a sharp answer: **hypermodernity dissolves mythical essentialism without erasing asymmetric power or subaltern agency**.\n\n**2. Contradictory Globalization, Hyperculture & Simulacra (`Jameson/Miyoshi, Han, Baudrillard`):** In *The Cultures of Globalization* (`1998, pp. 54–78`), **Fredric Jameson (`with Masao Miyoshi`)** diagnoses globalization’s core philosophical split: philosophically heralded as borderless communicational integration, it operates materially as transnational corporate standardization (`exporting American consumer media at local expense`).\n- **Byung-Chul Han (`2022, pp. 29–43`)** radicalizes this spatial implosion under the concept **Hyperculture**. Freed from geographic origin and ritual *aura*, distance collapses so *“There becomes just another Here.”* Against Bauman’s claim that moderns remain **pilgrims**, Han shows hypercultural subjects behave as **tourists** wandering immanence—and against **Leibniz’s inward windowless monads**, networked screens turn subjects into de-internalized **window creatures**.\n- **Jean Baudrillard (`1994, pp. 3–25`)** pushes this transformation into ontology: under the **precession of simulacra**, models generate reality beforehand (`map precedes territory`). Tracing four sign orders from faithful reflection through ideological masking (`Phase 2`) and masking the *absence* of reality (`Phase 3`, where **Disneyland** deters recognition that all of America is fake) to **pure simulacrum (`Phase 4`)**, Baudrillard warns that traditional truth/illusion binaries implode.\n\n**3. Exposing the Myth of “Untouched Folk Culture” (`John Storey 2009`):** One tempting reaction to **Han** and **Baudrillard** is romantic nostalgia: mourning an unspoiled pre-industrial “folk culture” murdered by global mass media. **John Storey (`2009, pp. 1–15, 63–77`)** shatters this nostalgia cleanly! In *“Popular Culture as Folk Culture”*, Storey demonstrates that “the folk” was never a pristine historical relic—it was **invented** in the eighteenth and nineteenth centuries by urban middle-class Romantic nationalists (**Herder**, **Cecil Sharp**), who selectively curated rural ballads to construct purified national roots (*Volk*) precisely as a foil against industrial “mass/popular culture.” Echoing **Gramsci (`Unit 2`)** and **Bhabha (`Unit 3`)**, Storey reframes popular and global culture not as lost purity, **but as a contested arena of hegemony and negotiation**.\n\n**4. Power Asymmetries & Subaltern Survival (`Sasaki & Baba 2024`):** Equally vital, **Innan Sasaki and Sofiane Baba (`2024, pp. 1–29`)** expose the blind spot inside cheerful globalist theories of fluid “window tourism” (`Han`) and power-blind sociology’s **“culture-as-toolkit”** metaphor. Not everyone enjoys equal liberty to browse cultural windows! Integrating power hierarchies directly into cultural theory, they map **four shades of cultural marginalization**: **cultural extermination** (`active erasure`), **cultural isolation** (`segregation/exclusion`), **cultural exiting** (`forced assimilation/suppression`), and **cultural distancing** (`deliberate boundary-building against co-optation`). Crucially, marginalized communities refuse passive victimhood: even under severe pressure, they actively edit and mobilize constrained toolkits to sustain **cultural survival** and rebuild **cultural autonomy**.\n\n**5. Final Verdict:** Bringing **DSE 19** full circle, hypermodernity neither confirms effortless digital cosmopolitanism nor traps humanity permanently inside hopeless simulacra. **Cassirer’s** symbol-making animal (`Unit 1`) endures amid **Gramsci’s** civil-society struggles (`Unit 2`) and **Bhabha’s** ambivalent **Third Space** (`Unit 3`): rejecting fabricated “folk” purity (**Storey 2009**) while tracking corporate globalization (**Jameson 1998**) and hyperreal media (**Baudrillard 1994, Han 2022**), philosophy of culture finds concrete ethical renewal in the **survival and autonomy processes** forged by marginalized communities on the ground (**Sasaki & Baba 2024**).',
+        simpleAnswerHi:
+          'DSE 19 का अंतिम पड़ाव (Unit 4) Cassirer के प्रतीकात्मक मानव, Gramsci की Hegemony और Bhabha के Third Space से आगे बढ़कर आज की हाइपरमॉडर्न दुनिया का हिसाब लेता है। एक ओर Miyoshi और Jameson (1998) वैश्वीकरण के भीतर सीमा-रहित संवाद और कॉर्पोरेट मानकीकरण के विरोधाभास को दिखाते हैं; Byung-Chul Han (2022) दिखाते हैं कि कैसे Hyperculture दूरी और aura मिटाकर pilgrims को tourists और लोगों को window creatures बनाती है; और Baudrillard (1994) छवि के चार चरणों व Disneyland के जरिए साबित करते हैं कि Hyperreality ने सच और झूठ की सीमा ही धुंधली कर दी है। लेकिन क्या इससे असली सांस्कृतिक एजेंसी पूरी तरह खत्म हो गई? John Storey (2009) पहले इस भ्रम को तोड़ते हैं कि कभी कोई शुद्ध ’folk culture’ थी—जिसे खुद आधुनिक राष्ट्रवादियों ने गढ़ा था, और असल लोकप्रिय संस्कृति हमेशा से ग्राम्शियन संघर्ष का मैदान रही है। अंत में Sasaki और Baba (2024) साबित करते हैं कि हाशिए पर पड़े समुदाय सत्ता के चार दबावों (extermination, isolation, exiting, distancing) के बावजूद निष्क्रिय नहीं हैं, बल्कि वे अपनी परंपराओं का चुनाव और बचाव करके सक्रिय ’cultural survival’ और स्वायत्तता रचते रहते हैं।',
         examinerNote:
           'Top-band essays systematically integrate **all 5 Unit 4 sources** (`Miyoshi & Jameson, Han, Baudrillard, Sasaki & Baba, Storey`) AND weave explicit backward bridges to **Cassirer, Gramsci, Adorno, Jameson, and Bhabha**.',
         sourceAnchor: 'Full Unit 4 & DSE 19 Synthesis: Miyoshi & Jameson (1998); Han (2022); Baudrillard (1994); Sasaki & Baba (2024); Storey (2009)',

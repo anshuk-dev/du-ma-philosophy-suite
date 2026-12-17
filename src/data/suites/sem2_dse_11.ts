@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'Syntactic cartographers argue **epistemic modals systematically outscope tense/aspect** differently from **root/circumstantial modals (`"He must have stolen it"` vs. `"He had to be brave"`)**—suggesting structural syntax differences too.',
           counterReply:
             'Syntactic height (`above vs. below Tense/Aspect`) neatly determines *which* contextual **Modal Base (`epistemic evidence at utterance` vs. `past physical facts`)** feeds **the single shared Kratzerian quantifier**, keeping lexical semantics unified!',
+          simpleSummaryHi:
+            'Kai von Fintel (2005) और Angelika Kratzer बताते हैं कि `"must"` या `"may"` जैसे शब्द अलग-अलग संदर्भों (Epistemic, Deontic, Circumstantial) में एक ही जैसी जोड़ी बनाते हैं, इसलिए उनके लिए शब्दकोश में कई अलग-अलग अर्थ मानना फिजूलखर्ची है। इसके बजाय ये शब्द हमेशा एक ही quantifier (`∀` या `∃`) रहते हैं जिन्हें बातचीत का **Modal Base (`f`)** और **Ordering Source (`g`)** तय करते हैं। जब syntactic आलोचक कहते हैं कि epistemic modals वाक्य में Tense से ऊपर काम करते हैं, तो जवाब यही है कि वाक्य में उनकी ऊँची या नीची जगह बस यह चुनती है कि कौन-सा contextual `f` (बोलने के वक्त का सबूत या पुरानी परिस्थिति) लागू होगा।',
         },
         {
           id: 'u1_a2',
@@ -195,6 +197,8 @@ const suite: CourseStudySuite = {
             '**Arthur Smullyan (1948) & Saul Kripke (1971):** `"The number of planets"` is a **definite description** (`not a pure singular name`!): read wide-scope (`[ιx: Planets(x)] □(x > 7)`), substitution holds cleanly!',
           counterReply:
             'Even after eliminating descriptions Russell-style (`leaving only rigid variables x`), `∃x □(x > 7)` *still* relies on **bare objects having non-trivial necessary features (`x > 7`) regardless of representation**—leaving Quine’s deeper metaphysical diagnosis (`quantified modal logic requires essentialism!`) intact, as **Kripke proudly accepts**!',
+          simpleSummaryHi:
+            'W. V. O. Quine (1953) `□(9 > 7)` सच होने और `9 = the number of planets` सच होने के बावजूद `□(the number of planets > 7)` के गलत निकलने से दिखाते हैं कि `□` एक **referentially opaque** संदर्भ बनाता है। इसलिए जब **Grade 3** में बाहर के quantifier से अंदर के variable (`∃x □(x > 7)`) को बाँधा जाता है, तो चीज़ को उसके वर्णन के बजाय अपने आप में (`essentially`) वैसा मानना पड़ता है। Smullyan और Kripke कहते हैं कि `"number of planets"` नाम नहीं बल्कि description है जिसे wide-scope पर रखने से वाक्य सच रहता है, पर Quine की मुख्य बात फिर भी कायम रहती है कि शुद्ध variables `x` पर भी `∃x □(x > 7)` के लिए **Aristotelian Essentialism** मानना ही पड़ता है।',
         },
       ],
       technicalLexicon: [
@@ -204,6 +208,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dual contextual parameters restricting & ranking worlds',
           technicalMeaning:
             'The **Modal Base (`f`)** maps a world `w` to the set of propositions establishing *relevant facts/evidence* (defining accessible worlds `∩f(w)`), while the **Ordering Source (`g`)** provides ideals/laws ranking those accessible worlds so modals quantify over only the *closest/best* worlds.',
+          simpleMeaningHi:
+            '**Modal Base (`f`)** बातचीत में लागू होने वाले तथ्यों या सबूतों से संभव दुनियाओं का दायरा चुनता है, जबकि **Ordering Source (`g`)** उन दुनियाओं को कानून, नैतिकता या आदर्श के हिसाब से क्रम में लगाता है—जिससे बिना हर बार नया शब्द माने हर तरह की modality समझ आ जाती है।',
           contrastTerm: 'Unrestricted Alethic Necessity',
           sourceAnchor: 'Kai von Fintel (2005), pp. 22–24',
         },
@@ -213,6 +219,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Escalating logical commitments to necessity',
           technicalMeaning:
             '**Grade 1:** `"is necessary"` as a metalinguistic predicate on quoted sentences; **Grade 2:** `□` as an unquantified sentence operator; **Grade 3:** variables outside `□` binding into `□` (`∃x □Fx`), forcing essentialism.',
+          simpleMeaningHi:
+            '**Three Grades of Modal Involvement** Quine के तीन स्तर हैं: **Grade 1** उद्धरण (quotes) में वाक्य पर predicate लगाता है, **Grade 2** बंद वाक्य पर `□` लगाता है, और **Grade 3** बाहर से `□` के अंदर variable बाँधता है (`∃x □Fx`)—जिससे सीधे Essentialism आ जाता है।',
           contrastTerm: 'Extensional First-Order Logic',
           sourceAnchor: 'W. V. O. Quine (1953), pp. 65–81',
         },
@@ -222,6 +230,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Context blocking co-referential substitution',
           technicalMeaning:
             'A linguistic or logical context (`quotes, belief reports, □`) inside which swapping two expressions picking out the **same object** (`"9"` and `"number of planets"`) can flip the sentence’s truth value.',
+          simpleMeaningHi:
+            '**Referential Opacity** वह भाषाई या तार्किक घेरा (`quotes, belief, □`) है जिसके भीतर एक ही चीज़ के दो नाम (`"9"` और `"number of planets"`) आपस में बदलने से पूरे वाक्य का सच-झूठ पलट सकता है—जो **Referential Transparency** के उलट है।',
           contrastTerm: 'Referential Transparency',
           sourceAnchor: 'W. V. O. Quine (1953), pp. 68–76',
         },
@@ -231,6 +241,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Concerning the saying vs. concerning the thing',
           technicalMeaning:
             '***De Dicto*** attaches modality to a **closed proposition** (`□∀x(Bx → Ux)`); ***De Re*** attaches a modal property directly to an **object independent of description** (`∃x □(x > 7)`).',
+          simpleMeaningHi:
+            '**De Dicto** में आवश्यकता पूरे बंद कथन पर लगती है (`□∀x(Bx → Ux)`), जबकि **De Re** में कोई आवश्यक गुण वर्णन से आजाद होकर सीधे उस ठोस चीज़ से जुड़ता है (`∃x □(x > 7)`)।',
           contrastTerm: 'Semantic Scope Ambiguity',
           sourceAnchor: 'von Fintel (2005); Quine (1953)',
         },
@@ -358,6 +370,8 @@ const suite: CourseStudySuite = {
             '*"Surely I can conceive waking up tomorrow finding Hesperus and Phosphorus are two separate moons!"*',
           counterReply:
             'You conceive an **epistemic counterpart situation** where *some* distinct planet-pair looks like evening/morning stars (`qualitatively indistinguishable to observers`)—you do **NOT** conceive **that very planet Venus failing to equal itself**!',
+          simpleSummaryHi:
+            'Saul Kripke (1971) हर चीज़ के खुद से आवश्यक रूप से एक होने (`∀x □(x = x)`) और **Leibniz’s Law** को मिलाकर साबित करते हैं कि अगर `x = y` तो `□(x = y)` भी सच होगा। चूँकि `"Hesperus"` और `"Phosphorus"` दोनों **Rigid Designators** हैं जो हर संभव दुनिया में शुक्र ग्रह (Venus) को ही चुनते हैं और अनुभव से दोनों एक साबित हुए हैं, इसलिए `□(Hesperus = Phosphorus)` **Metaphysically Necessary** होते हुए भी **A Posteriori** है। अगर कोई कहे कि वह दोनों के अलग होने की कल्पना कर सकता है, तो Kripke जवाब देते हैं कि आप बस एक **epistemic counterpart** स्थिति की कल्पना कर रहे हैं जहाँ दो दूसरे दिखने में एक जैसे तारे अलग हों, न कि खुद Venus के अपने से अलग होने की।',
         },
         {
           id: 'u2_a2',
@@ -378,6 +392,8 @@ const suite: CourseStudySuite = {
             'If `P = B`, how can `□(P = B)` fail without violating Kripke’s **Necessity of Identity**?',
           counterReply:
             'Lewis keeps **strict `=`** valid (`∀x∀y(x=y → □_unimodal(x=y))` relative to ONE fixed counterpart relation!), explaining apparent divergence as **linguistic shift between two distinct counterpart filters (`PC` vs. `BC`)** triggered by different nouns (`"person"` vs. `"body"`)!',
+          simpleSummaryHi:
+            'David Lewis (1971) इस उलझन को सुलझाते हैं कि अगर हमारी दुनिया में व्यक्ति `P` अपने शरीर `B` के बराबर (`P = B`) है, तो ऐसा कैसे लगता है कि `P` किसी दूसरे शरीर में जा सकता है (`◇(P ≠ B)`), जबकि Kripke के हिसाब से `P = B` से `□(P = B)` निकलना चाहिए। Lewis अलग-अलग दुनियाओं में एक ही चीज़ के मौजूद होने (`trans-world identity`) के बजाय **Counterpart Relations** लाते हैं: `"Person"` बोलने पर दिमाग-याददाश्त वाला **Personal-Counterpart (`PC`)** चुना जाता है और `"Body"` बोलने पर **Bodily-Counterpart (`BC`)**। जब कोई पूछता है कि `P = B` होने पर भी `□(P = B)` कैसे टूटता है, तो Lewis साफ करते हैं कि एक तय counterpart संबंध में तो `=` अब भी अटल है, बस अलग-अलग संज्ञाएँ एक ही वाक्य में अलग similarity पैमाने चालू कर देती हैं।',
         },
       ],
       technicalLexicon: [
@@ -387,6 +403,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Term locked rigidly onto one referent',
           technicalMeaning:
             'An expression (`proper name, natural-kind term`) that designates the **exact same object in every possible world in which that object exists**, contrasting with non-rigid definite descriptions (`"the US President in 1970"`).',
+          simpleMeaningHi:
+            '**Rigid Designator** वह नाम या शब्द (`जैसे "Nixon", "Hesperus"`) है जो हर उस संभव दुनिया में ठीक उसी एक चीज़ को चुनता है जहाँ वह चीज़ मौजूद है, जबकि गैर-rigid वर्णन (`"the US President"`) अलग दुनियाओं में बदलते रहते हैं।',
           contrastTerm: 'Non-Rigid / Accidental Designator',
           sourceAnchor: 'Saul A. Kripke (1971), pp. 144–150',
         },
@@ -396,6 +414,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Necessary truth discovered through empirical experience',
           technicalMeaning:
             'Propositions like `"Hesperus = Phosphorus"` or `"Water is H₂O"` that hold **necessarily in all possible worlds** yet can only be verified empirically (`not a priori from pure armchair meaning`).',
+          simpleMeaningHi:
+            '**A Posteriori Necessity** वे सच हैं (`जैसे "Hesperus = Phosphorus"` या `"Water = H₂O"`) जो हर संभव दुनिया में अनिवार्य रूप से सच हैं, पर जिन्हें सिर्फ बैठकर सोचने के बजाय अनुभव और विज्ञान से ही जाना जा सकता है।',
           contrastTerm: 'Contingent A Priori',
           sourceAnchor: 'Saul A. Kripke (1971), pp. 150–155',
         },
@@ -405,6 +425,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Similarity proxy replacing trans-world identity',
           technicalMeaning:
             'A context-sensitive **similarity relation** linking an individual `x` in our world to another concrete individual `y` in world `w`; **not transitive** and **not guaranteed unique**, allowing multiple counterparts (`personal` vs. `bodily`).',
+          simpleMeaningHi:
+            '**Counterpart Relation** Lewis का वह लचीला समानता (similarity) संबंध है जो अलग दुनियाओं में किसी एक व्यक्ति की एक ही पहचान (`trans-world identity`) मानने की जगह काम करता है; यह transitive नहीं है और एक से अधिक भी हो सकता है।',
           contrastTerm: 'Trans-World Numerical Identity',
           sourceAnchor: 'David Lewis (1971), pp. 204–210',
         },
@@ -414,6 +436,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Material/biological origin is necessary to an object',
           technicalMeaning:
             'Kripke’s modal thesis (`p. 155–160`) that a material artifact (`wooden table`) or organism could **not** have originated from utterly different initial matter or parents (`could not originally be made of ice`).',
+          simpleMeaningHi:
+            '**Origin Essentialism** Kripke का वह सिद्धांत है कि कोई भी भौतिक चीज़ (`लकड़ी की मेज़`) या जीव बिल्कुल अलग शुरुआती सामग्री (`जैसे बर्फ`) या बिल्कुल अलग माता-पिता से पैदा नहीं हो सकता था।',
           contrastTerm: 'Haecceitism / Anti-Essentialism',
           sourceAnchor: 'Saul A. Kripke (1971), pp. 155–160',
         },
@@ -551,6 +575,8 @@ const suite: CourseStudySuite = {
             'Add a **"sparse / intrinsic property" filter** to `□(Ex → Fx)` so trivial extrinsic facts (`2+2=4`, `not Taj Mahal`) get disqualified cleanly!',
           counterReply:
             'Even **intrinsic or seemingly sparse properties** still smuggle non-essential necessary consequences (`e.g. "Socrates’s brain exists" OR "Socrates ∈ {Socrates}"` — which involves *just* Socrates and his singleton set! — proved fatal in **Kit Fine 1994**)!',
+          simpleSummaryHi:
+            'Robertson और Atkins (2018) दिखाते हैं कि **Existential Modal Essence** (`□(Exists(x) → Fx)`) भी **Essence** को ठीक से नहीं पकड़ पाती, क्योंकि हर उस दुनिया में जहाँ Socrates मौजूद हैं, `2 + 2 = 4` सच है और Socrates `ताजमहल नहीं` हैं। लेकिन गणित का नियम या किसी इमारत से अलग होना Socrates के बुनियादी स्वभाव (**essence**) के बारे में कुछ भी नहीं बताता। अगर कोई इस फार्मूले में केवल "intrinsic या sparse" गुणों की शर्त जोड़कर बचाव करना चाहे, तो भी वह फेल होता है क्योंकि `"Socrates ∈ {Socrates}"` या ऐसे ही अनचाहे जरूरी संबंध फिर भी अंदर घुस आते हैं—जो Unit 4 में **Kit Fine** के बदलाव की जमीन तैयार करता है।',
         },
         {
           id: 'u3_a2',
@@ -570,6 +596,8 @@ const suite: CourseStudySuite = {
             '**Timothy Williamson (`Necessitism`):** Wrong! One actual **non-concrete individual** *presently exists right now* (`merely lacking spatial flesh`) who *could* have become Wittgenstein’s child (`saving BF and constant-domain S5`)!',
           counterReply:
             'Invoking millions of silent **non-concrete yet actual people** (`including non-concrete unicorns and golden mountains!`) stretches **"actual existence"** until Actualism becomes virtually indistinguishable from **Possibilism**!',
+          simpleSummaryHi:
+            'Contingent **Actualism** के अनुसार हमारा `∃x` सिर्फ **असली (actual)** दुनिया की चीज़ों पर चलता है; चूँकि Wittgenstein के कोई संतान नहीं हुई, इसलिए `◇∃x Fx` (`संभव था कि उनकी कोई संतान होती`) सच है पर हमारी दुनिया में कोई ऐसा व्यक्ति नहीं जो उनका बच्चा हो सकता था (`¬∃x ◇Fx`), जिससे **Barcan Formula (`BF`)** गलत साबित होता है। इसके जवाब में **Timothy Williamson (`Necessitism`)** कहते हैं कि संभावित लोग अभी भी हमारे बीच **non-concrete** रूप से *actually* मौजूद हैं, जिस पर Actualists का कहना है कि हजारों बिना शरीर वाले वास्तविक इंसानों और यूनिकॉर्न को मानना "actual existence" के सीधे अर्थ को जरूरत से ज़्यादा खींच देता है।',
         },
       ],
       technicalLexicon: [
@@ -579,6 +607,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Necessary conditional on the object’s existence',
           technicalMeaning:
             'The classical modal formula defining `F` as essential to `x` iff **`□(Exists(x) → Fx)`** (`"necessarily, whenever x exists, x has F"`), upgrading `□Fx` for contingent things yet failing hyperintensional tests.',
+          simpleMeaningHi:
+            '**Existential Modal Essence** (`□(Exists(x) → Fx)`) बताता है कि `F` तब `x` का अनिवार्य गुण है जब `x` के होने पर `F` हमेशा साथ हो—जो `□Fx` की तुलना में नश्वर चीज़ों को बचाता तो है, पर `Finean` सूक्ष्मताओं में फेल हो जाता है।',
           contrastTerm: 'Finean Real-Definition Essence',
           sourceAnchor: 'Robertson & Atkins (2018), SEP',
         },
@@ -588,6 +618,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Essential kind vs. essential starting origin',
           technicalMeaning:
             '**Sortal Essentialism** (`substance-kind`) holds an object belongs essentially to its fundamental kind (`"human"`, `"oak"`), while **Origin Essentialism** holds an object essentially derives from its original matter/gametes.',
+          simpleMeaningHi:
+            '**Sortal Essentialism** चीज़ को उसकी बुनियादी किस्म (`"human", "oak"`) से जोड़ता है, जबकि **Origin Essentialism** उसकी शुरुआती उत्पत्ति (माता-पिता या मूल सामग्री) से—दोनों ही आकस्मिक गुणों से अलग हैं।',
           contrastTerm: 'Accidental Property / Haecceitism',
           sourceAnchor: 'Robertson & Atkins (2018), SEP',
         },
@@ -597,6 +629,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Only the actual exists vs. mere possibilities also exist',
           technicalMeaning:
             '**Actualism** maintains everything in our widest existential domain is **actual (`¬∃x ¬Actual(x)`)**; **Possibilism** (`e.g. Lewis`) holds non-actual **possibilia** also genuinely belong in our ontological domain.',
+          simpleMeaningHi:
+            '**Actualism** कहता है कि अस्तित्व में मौजूद हर चीज़ वास्तविक (actual) है (`¬∃x ¬Actual(x)`), जबकि **Possibilism (`Lewis`)** केवल संभावित चीज़ों (`possibilia`) को भी सबसे बड़े `∃x` के दायरे में गिनता है।',
           contrastTerm: 'Necessitism (Williamson) / Meinongianism',
           sourceAnchor: 'Takashi Yagisawa (2018), SEP',
         },
@@ -606,6 +640,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Commuting universal/existential quantifiers across □ and ◇',
           technicalMeaning:
             '**BF:** `∀x□Fx → □∀xFx` (`equivalent to ◇∃xFx → ∃x◇Fx`, enforcing **no increasing domains**); **CBF:** `□∀xFx → ∀x□Fx` (`enforcing **no shrinking domains**`).',
+          simpleMeaningHi:
+            '**Barcan Formula (`BF`: `∀x□Fx → □∀xFx`)** नई बाहरी चीज़ों के बढ़ने पर रोक लगाता है (`no increasing domains`), जबकि **Converse Barcan Formula (`CBF`)** मौजूदा चीज़ों के गायब होने पर (`no shrinking domains`)—और दोनों बदलते दायरे वाले **Variable-Domain Semantics** से टकराते हैं।',
           contrastTerm: 'Variable-Domain Semantics (Kripke 1963)',
           sourceAnchor: 'Takashi Yagisawa (2018), SEP',
         },
@@ -733,6 +769,8 @@ const suite: CourseStudySuite = {
             'Refine Modalism by excluding *impure/extrinsic* properties (`such as mentioning `{Socrates}` or `Eiffel Tower``) so only **intrinsic necessary properties** count as essential!',
           counterReply:
             'Even **purely intrinsic or logically closed traits** fail: `being human or not-being-human` is intrinsic yet non-explanatory, and **Socrates being a member of `{Socrates}`** isn’t excluded cleanly without already begging what belongs to *Socrates’s* intrinsic nature (`Fine 1994, p. 7–8`)!',
+          simpleSummaryHi:
+            'Kit Fine (1994) Modalism (`□(Exists(x) → Fx)`) को एक मशहूर **hyperintensional** उदाहरण से तोड़ते हैं: `Socrates` और उनका singleton set `{Socrates}` हर संभव दुनिया में साथ ही मौजूद रहते हैं, इसलिए Modalism के हिसाब से दोनों की essence में एक-दूसरे का होना बराबर आना चाहिए। लेकिन हमारी सीधी समझ बताती है कि Socrates का होना `{Socrates}` की **real definition / essence** में आता है, जबकि `{Socrates}` का सदस्य होना Socrates के इंसान होने या उनके स्वभाव में बिल्कुल नहीं आता। बाहरी या अशुद्ध गुण हटाने की कोशिश करने पर भी `Socrates ताजमहल नहीं हैं` या तार्किक रूप से बंद गुण फँसाते रहते हैं, इसलिए **Essence** पहले आता है और `□` उसी से निकलता है।',
         },
         {
           id: 'u4_a2',
@@ -752,6 +790,8 @@ const suite: CourseStudySuite = {
             '**"Too Few Dispositions" & "Alien Worlds" Objection:** How can actual particles hold a disposition for *"totally alien laws of physics (`or double the initial mass of the universe`)"*?',
           counterReply:
             'Either deny that metaphysically disconnected *"alien laws"* count as genuine *de re* possibilities (`revising `S5` intuitions along scientific essentialism!`) OR attribute maximally general **universal potentialities** to the total cosmos (`Vetter 2011, pp. 750–752`).',
+          simpleSummaryHi:
+            'Barbara Vetter (2011) और उनके साथी बिना समानांतर दुनियाओं (possible worlds) के ही `◇` और `□` को हमारे अपने संसार की ठोस चीज़ों में मौजूद **Dispositions / Potentialities** (`जैसे काँच का टूटने की क्षमता`) पर टिकाते हैं। चूँकि जो शक्तियाँ हमें भौतिक विज्ञान में पहले से माननी हैं उन्हीं से `◇P` समझ आ जाता है, यह तरीका काफी किफायती और Actualist है। इसके सामने सबसे बड़ा हमला **"Too Few Dispositions / Alien Worlds"** का है कि हमारे यहाँ के कण उन बिल्कुल अनजान भौतिक नियमों की संभावना कैसे पैदा करेंगे जो यहाँ मौजूद ही नहीं हैं—जिसका जवाब Vetter या तो यह कहकर देती हैं कि ऐसी बिल्कुल कटी हुई "alien" बातें असली *de re* संभावना ही नहीं हैं, या फिर संयुक्त/क्रमिक क्षमताओं (iterated potentialities) को बढ़ाकर देती हैं।',
         },
       ],
       technicalLexicon: [
@@ -761,6 +801,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'What a thing is by its own nature',
           technicalMeaning:
             'The primitive **hyperintensional** account of what an object fundamentally *is* (`□_x p`: `"p holds in virtue of x’s identity"`), strictly finer-grained than `□` and serving as the explanatory ground of metaphysical necessity.',
+          simpleMeaningHi:
+            '**Finean Real Definition (Essence)** वह मूल **hyperintensional** समझ है कि कोई चीज़ अपनी पहचान से असल में *क्या है* (`□_x p`), जो `□` से कहीं ज़्यादा बारीक है और खुद आवश्यकता को जन्म देती है।',
           contrastTerm: 'Modal Reductionism of Essence',
           sourceAnchor: 'Kit Fine (1994), pp. 9–15',
         },
@@ -770,6 +812,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'One-way essence despite two-way modal necessity',
           technicalMeaning:
             'Socrates and his singleton set `{Socrates}` necessarily co-exist (`□`), yet **having Socrates** belongs strictly to `{Socrates}`’s essence while **being a member of `{Socrates}`** does NOT belong to Socrates’s essence.',
+          simpleMeaningHi:
+            '**The `{Socrates}` Asymmetry Counterexample** दिखाता है कि `Socrates` और `{Socrates}` हमेशा साथ रहते हुए भी (दोतरफा `□`) केवल एकतरफा essence रखते हैं: Socrates होना `{Socrates}` का सार है, पर `{Socrates}` में होना Socrates का नहीं।',
           contrastTerm: 'Symmetrical Co-Necessity',
           sourceAnchor: 'Kit Fine (1994), pp. 4–5',
         },
@@ -779,6 +823,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Localized, non-conditional capacity to be or do',
           technicalMeaning:
             'A graded **one-place modal property** (`"potential to M"`, e.g. `"to break"`) immune to Stimulus-Masking (`unlike brittle "if struck, breaks"` conditionals) used by Vetter to define `◇` without possible worlds.',
+          simpleMeaningHi:
+            '**Potentiality** Vetter का एक-पक्षीय गुण (`"टूटने की क्षमता"`) है जो `"अगर चोट लगी तो टूटेगा"` जैसी शर्तों के बिना सीधे काम करता है, जिससे **Masking** और अपने आप होने वाले radioactive क्षय की दिक्कतें बच जाती हैं।',
           contrastTerm: 'Simple Conditional Analysis (Lewis)',
           sourceAnchor: 'Barbara Vetter (2011), pp. 746–753',
         },
@@ -788,6 +834,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Possibilities with zero actual disposition-bearers',
           technicalMeaning:
             'Counterfactual scenarios involving entirely alien particles, different physical constants, or larger cosmic totalities whose possibility seems ungrounded by any **actual worldly object’s** causal power.',
+          simpleMeaningHi:
+            '**Alien Possibility / "Too Few Dispositions"** वे काल्पनिक दुनियाएँ हैं जहाँ हमारे यहाँ से बिल्कुल अलग कण या भौतिक नियम हों—जिनकी संभावना को आज की दुनिया की वास्तविक शक्तियों से समझाना Dispositionalism की सबसे कड़ी परीक्षा है।',
           contrastTerm: 'Iterated Joint Potentiality',
           sourceAnchor: 'Barbara Vetter (2011), pp. 749–752',
         },
@@ -806,16 +854,25 @@ const suite: CourseStudySuite = {
         topic: 'von Fintel (2005): Modal Base vs. Ordering Source',
         sourceAnchor: 'Kai von Fintel (2005), pp. 21–25',
         stem: 'In **Kai von Fintel’s (2005)** Kratzerian semantics for natural-language modals (`must, might, ought`), how are diverse **modal flavors (`Epistemic, Deontic, Circumstantial`)** unified without treating `"must"` as multiple unrelated words?',
+        stemHi: '**Kai von Fintel (2005)** के Kratzerian अर्थशास्त्र में, `"must"` को कई अलग-अलग शब्द माने बिना उसके अलग **modal flavors (`Epistemic, Deontic, Circumstantial`)** को एक साथ कैसे जोड़ा जाता है?',
         options: [
           'The modal keeps one quantificational force (`necessity = ∀, possibility = ∃`) while conversational context supplies two parameters: a **Modal Base (`f`)** and an **Ordering Source (`g`)**.',
           'Each flavor (`deontic`, `epistemic`, `physical`) requires its own separate dictionary entry sharing accidental spelling.',
           'All English modals express strictly **alethic logical necessity (`□`)** once spoken aloud outside legal courts.',
           'Natural-language modals lack quantificational truth conditions entirely and function merely as emotional imperatives.',
         ],
+        optionsHi: [
+          'Modal शब्द हमेशा एक ही मात्रा (`necessity = ∀, possibility = ∃`) रखता है, जबकि बातचीत का संदर्भ दो चीजें देता है: **Modal Base (`f`)** और **Ordering Source (`g`)**।',
+          'हर flavor (`deontic`, `epistemic`, `physical`) के लिए शब्दकोश में अलग-अलग संयोगी शब्द रखने पड़ते हैं।',
+          'अदालत के बाहर बोलते ही सभी अंग्रेजी modals केवल तार्किक आवश्यकता (`□`) बताने लगते हैं।',
+          'प्राकृतिक भाषा के modals में कोई सच-झूठ की शर्त नहीं होती और वे केवल भावनात्मक आदेश होते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**von Fintel (2005, pp. 21–25)** explains Angelika Kratzer’s landmark analysis: `"must"` stays univocally **universal (`∀`)**, while context fills **`f` (`Modal Base`: relevant background facts/evidence)** and **`g` (`Ordering Source`: laws/ideals ranking accessible worlds)**.',
         teachingTakeaway: 'One quantificational engine (`∀`/`∃`) + two contextual parameters (`f`, `g`).',
+        explanationHi:
+          '**von Fintel (`2005, pp. 21–25`)** दिखाते हैं कि Angelika Kratzer के मॉडल में `"must"` हमेशा universal (`∀`) रहता है, और संदर्भ से मिलने वाले **`f` (तथ्य/सबूत)** तथा **`g` (कानून/आदर्श)** मिलकर अलग-अलग अर्थ निकालते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Accidental Polysemy Error',
@@ -842,16 +899,25 @@ const suite: CourseStudySuite = {
         topic: 'Quine (1953): Three Grades of Modal Involvement',
         sourceAnchor: 'W. V. O. Quine (1953), pp. 65–81',
         stem: 'In **W. V. O. Quine’s *"Three grades of modal involvement"* (`1953`)**, which exact logical leap forces modal logic into **Aristotelian Essentialism** via **Referential Opacity**?',
+        stemHi: '**W. V. O. Quine के *"Three grades of modal involvement"* (`1953`)** में कौन-सी सटीक तार्किक छलांग **Referential Opacity** के जरिए modal logic को **Aristotelian Essentialism** की ओर धकेलती है?',
         options: [
           '**Grade 1:** Attaching the metalinguistic predicate `"is-necessary"` directly to quoted closed sentences.',
           '**Grade 3:** Quantifying into modal contexts (`e.g. ∃x □(x > 7)`) across opaque boundaries.',
           '**Grade 2:** Applying `"□"` purely to unquantified closed propositional formulas.',
           'Defining **Epistemic Possibility** via speaker evidence in everyday English conversation.',
         ],
+        optionsHi: [
+          '**Grade 1:** उद्धरण चिह्नों (quotes) में रखे बंद वाक्यों पर `"is-necessary"` नाम का predicate लगाना।',
+          '**Grade 3:** अपारदर्शी (opaque) modal सीमाओं के पार `□` के अंदर तक variables को बाँधना (`e.g. ∃x □(x > 7)`)।',
+          '**Grade 2:** बिना quantifier वाले बंद वाक्यों के आगे केवल `"□"` लगाना।',
+          'आम अंग्रेजी बातचीत में वक्ता के सबूत के आधार पर **Epistemic Possibility** तय करना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Quine (`1953, pp. 65–81`)** traces **Grade 1** (`predicate on sentence quotes`), **Grade 2** (`statement operator on closed propositions`), and **Grade 3** (`quantifying-in: binding variables from outside □ to inside □`). Only **Grade 3** demands treating properties as **essentially belonging to bare objects regardless of description**!',
         teachingTakeaway: '**Grade 1 (`Quotes`) → Grade 2 (`Operator`) → Grade 3 (`Quantifying-In = Essentialism`)**.',
+        explanationHi:
+          '**Quine (`1953, pp. 65–81`)** दिखाते हैं कि Grade 1 और Grade 2 से तो काम चल सकता है, लेकिन **Grade 3** (`quantifying-in`, यानी बाहर के `∃x` से `□` के अंदर `x` को बाँधना) में वर्णन से हटकर खुद चीज़ के अनिवार्य गुण मानने पड़ते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Grade 1 Safe-Zone Mistake',
@@ -878,16 +944,25 @@ const suite: CourseStudySuite = {
         topic: 'Referential Opacity: 9 vs. The Number of Planets',
         sourceAnchor: 'W. V. O. Quine (1953), pp. 68–76',
         stem: 'Consider Quine’s famous substitution failure:\n`1. □(9 > 7)` (`True`)\n`2. 9 = the number of planets` (`True`)\n`3. □(the number of planets > 7)` (`False`)\nWhat does the breakdown of step `(3)` demonstrate?',
+        stemHi: 'Quine की इस मशहूर गड़बड़ी पर गौर करें:\n`1. □(9 > 7)` (`True`)\n`2. 9 = the number of planets` (`True`)\n`3. □(the number of planets > 7)` (`False`)\nतीसरे कदम `(3)` के गलत निकलने से क्या साबित होता है?',
         options: [
           'Astronomers miscounted Jupiter’s moons in 1953, rendering empirical identity `9 = planets` strictly illogical.',
           'First-order arithmetic (`>`) is itself an inconsistent formal language.',
           'Modal operator **`□`** creates a **referentially opaque context** where co-referential terms fail **salva veritate** substitution.',
           'Number `9` possesses different numeric magnitudes depending upon which galaxy an observer inhabits.',
         ],
+        optionsHi: [
+          '1953 में खगोलशास्त्रियों ने बृहस्पति के चंद्रमा गलत गिने थे, जिससे `9 = planets` अतार्किक हो गया।',
+          'सामान्य अंकगणित (`>`) खुद में एक विरोधाभासी भाषा है।',
+          'Modal operator **`□`** एक **referentially opaque context** बनाता है जहाँ एक ही चीज़ को बताने वाले दो शब्दों को आपस में बदलने से सच सुरक्षित नहीं रहता (`salva veritate` फेल होता है)।',
+          'अलग-अलग आकाशगंगाओं में जाने पर संख्या `9` का मान बदल जाता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'When replacing `"9"` with `"the number of planets"` (`referring identically to 9`!) flips `□(9 > 7)` from **True** to **False**, **`□`** proves **referentially opaque** (`violating extensional substitutivity salvo veritate`).',
         teachingTakeaway: '**Opacity** = identical reference fails to guarantee preserved truth inside `□`.',
+        explanationHi:
+          'जब `"9"` की जगह उसी को बताने वाला शब्द `"the number of planets"` रखने से `□(9 > 7)` सच से झूठ हो जाता है, तो साफ हो जाता है कि **`□`** एक **referentially opaque** घेरा है जहाँ साधारण प्रतिस्थापन नियम काम नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: 'Empirical Planet-Count Distraction',
@@ -914,16 +989,25 @@ const suite: CourseStudySuite = {
         topic: 'De Dicto vs. De Re Modal Distinction',
         sourceAnchor: 'Kai von Fintel (2005); W. V. O. Quine (1953)',
         stem: 'Evaluate the following statements about ***De Dicto*** and ***De Re*** modality:\n1. *De Dicto* necessity (`□∃x Fx`) evaluates the truth of a **closed proposition** inside modal scope.\n2. *De Re* necessity (`∃x □Fx`) attributes a **necessary property directly to an object**, regardless of how it is described.\n3. Resolving `"The number of planets > 7"` via wide-scope ***De Re*** (`[ιx: Px] □(x > 7)`) preserves truth, yet still commits the logician metaphysically to **essential properties of objects**.\n\nWhich are **CORRECT**?',
+        stemHi: '***De Dicto*** और ***De Re*** modality के बारे में इन कथनों को जाँचिए:\n1. *De Dicto* necessity (`□∃x Fx`) modal दायरे के भीतर एक पूरे **बंद कथन** के सच को परखती है।\n2. *De Re* necessity (`∃x □Fx`) किसी चीज़ के वर्णन की परवाह किए बिना **सीधे उस वस्तु पर** एक आवश्यक गुण लगाती है।\n3. wide-scope ***De Re*** (`[ιx: Px] □(x > 7)`) से `"number of planets > 7"` की सच्चाई व्याकरण में तो बच जाती है, पर तर्कशास्त्री पर फिर भी **वस्तुओं के essential गुण** मानने की जिम्मेदारी आ जाती है।\nइनमें से कौन-से सही हैं?',
         options: [
           'Only 1',
           'Only 1 and 2',
           'Only 2 and 3',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 1 और 2',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three capture Unit 1 accurately: **1** defines *de dicto*, **2** defines *de re*, and **3** summarizes **Smullyan/Kripke’s syntactic scope defense (`wide-scope de re`)** *plus* **Quine’s lasting insight** that *de re* objectual modality assumes essentialism (`later embraced by Kripke & Fine`).',
         teachingTakeaway: 'Scope logic salvages syntax cleanly (`3`), leaving real *de re* metaphysics center-stage.',
+        explanationHi:
+          'तीनों कथन Unit 1 के निचोड़ को सही दिखाते हैं: पहले दो *de dicto* व *de re* की परिभाषा हैं, और तीसरा बताता है कि Smullyan/Kripke के scope सुधार के बावजूद *de re* के लिए असली **essential properties** की जरूरत खत्म नहीं होती।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted De Re & Scope Synthesis',
@@ -950,16 +1034,25 @@ const suite: CourseStudySuite = {
         topic: 'Kratzer–von Fintel Ordering Sources',
         sourceAnchor: 'Kai von Fintel (2005), pp. 23–25',
         stem: '**Assertion (`A`):** In Kratzerian semantics (**von Fintel 2005**), deontic obligations (`"ought"`) cannot be modeled accurately using only a **Modal Base (`f`)** without an **Ordering Source (`g`)**.\n**Reason (`R`):** Unsorted universal quantification over purely ideal worlds (`where zero crimes ever happen`) breaks conditional duties like ***"If you injured someone, you ought to help them"*** (*Good Samaritan / Contrary-to-Duty paradoxes*).',
+        stemHi: '**Assertion (`A`):** Kratzerian अर्थशास्त्र (**von Fintel 2005**) में, कर्तव्यों (`"ought"`) को बिना **Ordering Source (`g`)** के सिर्फ **Modal Base (`f`)** से ठीक तरह नहीं समझाया जा सकता।\n**Reason (`R`):** सिर्फ उन आदर्श दुनियाओं पर सार्वभौमिक नियम (`∀`) लगाने से जहाँ कभी कोई जुर्म नहीं होता, शर्त वाले कर्तव्य टूट जाते हैं—जैसे ***"अगर तुमने किसी को चोट पहुँचाई है, तो तुम्हें उसकी मदद करनी चाहिए"*** (*Good Samaritan / Contrary-to-Duty paradoxes*)।',
         options: [
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           'Both `A` and `R` are true, but `R` is NOT the correct explanation of `A`.',
           '`A` is true, but `R` is false.',
           '`A` is false, but `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Both `A` and `R` hold (`von Fintel 2005, pp. 23–25`)**: fixing **fact `f` (`you DID injure someone`)** while ranking those remaining injured-worlds by **legal ideal `g` (`Ordering Source`)** solves conditional and contrary-to-duty obligations cleanly!',
         teachingTakeaway: '**Ordering Source (`g`)** ranks real constrained alternatives by closeness to ideals.',
+        explanationHi:
+          '**von Fintel (`2005, pp. 23–25`)** समझाते हैं कि अगर पहले तथ्य `f` से वह दुनिया चुनी जाए जहाँ चोट लग चुकी है, और फिर आदर्श `g` (**Ordering Source**) से उन बची हुई दुनियाओं में सबसे बेहतर (मदद करने वाली) दुनिया ऊपर रखी जाए, तभी ऐसे कर्तव्य सही बैठते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Unlinked Explanation Error',
@@ -988,16 +1081,25 @@ const suite: CourseStudySuite = {
         topic: 'Kripke (1971): Rigid Designators',
         sourceAnchor: 'Saul A. Kripke (1971), pp. 144–150',
         stem: 'According to **Saul A. Kripke (1971)** in *"Identity and necessity"*, what defines a **Rigid Designator** (`e.g. "Nixon"`, `"Hesperus"`)?',
+        stemHi: '*"Identity and necessity"* में **Saul A. Kripke (1971)** के अनुसार **Rigid Designator** (`जैसे "Nixon", "Hesperus"`) की सही परिभाषा क्या है?',
         options: [
           'A descriptive phrase summarizing all famous biographical traits of an individual.',
           'An expression that **designates the exact same object in every possible world in which that object exists**.',
           'A logical constant proving the designated entity exists **necessarily as an immortal being across all worlds**.',
           'A linguistic label whose referent shifts freely across counterfactual scenarios based on who wins an election.',
         ],
+        optionsHi: [
+          'किसी व्यक्ति के जीवन की सभी मशहूर बातों को समेटने वाला एक वर्णनात्मक वाक्यांश।',
+          'एक ऐसा शब्द जो **हर उस संभव दुनिया में ठीक उसी एक वस्तु को चुनता है जिसमें वह वस्तु मौजूद है**।',
+          'एक ऐसा तार्किक चिह्न जो साबित करता है कि वह वस्तु **सभी दुनियाओं में अमर और अनिवार्य रूप से मौजूद** है।',
+          'एक ऐसा नाम जिसका संदर्भ चुनाव जीतने वाले के हिसाब से हर काल्पनिक स्थिति में बदल जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Kripke (`1971, p. 145`)** defines a rigid designator strictly **world-relative to existence (`weak rigidity`)**: it refers to the **very same object** across all worlds containing it (`never turning `"Nixon"` into eternal necessary existence!`).',
         teachingTakeaway: '**Rigid ≠ Necessarily Existent**! Nixon is rigid (`same person across worlds`), NOT immortal.',
+        explanationHi:
+          '**Kripke (`1971, p. 145`)** की परिभाषा में rigid होना नश्वर वस्तुओं को अमर नहीं बनाता; इसका मतलब सिर्फ इतना है कि जिन दुनियाओं में Nixon मौजूद हैं, उनमें `"Nixon"` हमेशा उन्हीं की ओर इशारा करेगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Descriptivist Equivocation',
@@ -1024,16 +1126,25 @@ const suite: CourseStudySuite = {
         topic: 'Kripke (1971): Epistemic vs. Metaphysical Distinctions',
         sourceAnchor: 'Saul A. Kripke (1971), pp. 149–156',
         stem: 'In **Kripke (1971)**, what does the astronomical discovery **`"Hesperus = Phosphorus"`** famously prove about philosophical categories?',
+        stemHi: '**Kripke (1971)** में, खगोलशास्त्र की खोज **`"Hesperus = Phosphorus"`** दर्शन की श्रेणियों के बारे में क्या मशहूर बात साबित करती है?',
         options: [
           'Everything empirically discovered (`a posteriori`) is automatically metaphysically **contingent**.',
           'Only mathematical tautologies qualify as genuinely **necessary** truths.',
           'A statement can be **Metaphysically Necessary (`true in all worlds`)** yet known strictly **A Posteriori (`empirically`)**.',
           'Because `"Hesperus"` and `"Phosphorus"` carry distinct meanings, `Hesperus = Phosphorus` holds **contingently**.',
         ],
+        optionsHi: [
+          'कि अनुभव से जानी जाने वाली हर बात (`a posteriori`) अपने आप **contingent** होती है।',
+          'कि केवल गणित के खाली नियम ही सचमुच **necessary** होते हैं।',
+          'कि कोई कथन **Metaphysically Necessary (`हर दुनिया में सच`)** होते हुए भी पूरी तरह **A Posteriori (`अनुभव से जाना गया`)** हो सकता है।',
+          'क्योंकि `"Hesperus"` और `"Phosphorus"` के अर्थ अलग हैं, इसलिए उनका एक होना **contingent** है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Because both names **rigidly designate Venus** and `Hesperus = Phosphorus` actually, **Necessity of Identity** delivers `□(Hesperus = Phosphorus)`—proving **Necessary *A Posteriori*** truths exist and splitting **epistemology** from **metaphysics**!',
         teachingTakeaway: '**`A Posteriori` (`how known`) ≠ `Contingent` (`how reality could be`)**!',
+        explanationHi:
+          'चूँकि दोनों नाम **rigidly** शुक्र ग्रह को चुनते हैं और असल में वे एक ही हैं, इसलिए **Necessity of Identity** से उनका एक होना हर दुनिया में अनिवार्य (`□`) है—भले ही इंसान ने इसे दूरबीन और अनुभव (**a posteriori**) से जाना हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Humean-Positivist Dogma',
@@ -1060,16 +1171,25 @@ const suite: CourseStudySuite = {
         topic: 'David Lewis (1971): Counterparts of Persons and Bodies',
         sourceAnchor: 'David Lewis (1971), pp. 203–211',
         stem: 'How does **David Lewis (1971)** resolve the tension between **materialist identity (`Person P = Body B` in our world)** and the intuition that **`P` could exist without `B` (`or occupy a distinct body`)**?',
+        stemHi: '**David Lewis (1971)** इस तनाव को कैसे सुलझाते हैं कि एक तरफ हमारी दुनिया में **`Person P = Body B`** सच है और दूसरी तरफ लगता है कि **`P` बिना `B` के (`या दूसरे शरीर में`) रह सकता था**?',
         options: [
           'By asserting Cartesian dualism (`non-physical souls inhabit bodies here`).',
           'By claiming a **concrete human body literally stretches continuously across multiple parallel worlds** via **trans-world identity**.',
           'By banning *de re* modal statements about persons altogether as meaningless nonsense.',
           'By keeping **`P = B` strictly true here**, while letting `"person"` and `"body"` invoke **distinct similarity-based Counterpart Relations (`PC` vs. `BC`)** across other worlds.',
         ],
+        optionsHi: [
+          'Cartesian द्वैतवाद मानकर कि यहाँ शरीर के अंदर गैर-भौतिक आत्मा रहती है।',
+          'यह दावा करके कि एक ही **ठोस इंसानी शरीर** कई समानांतर दुनियाओं में **trans-world identity** से फैला रहता है।',
+          'व्यक्तियों के बारे में *de re* modal वाक्यों को पूरी तरह अर्थहीन घोषित करके।',
+          'यहाँ **`P = B` को पूरी तरह सच रखते हुए**, और अन्य दुनियाओं के लिए `"person"` तथा `"body"` के जरिए **अलग-अलग समानता वाले Counterpart Relations (`PC` बनाम `BC`)** चुनवाकर।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**David Lewis (`1971, pp. 203–211`)** honors *both* actual physicalism (`P = B`) AND body-swap conceivability (`◇(P ≠ B)`) cleanly because calling `"P"` selects **personal counterparts (`memory/character`)** while `"B"` selects **bodily counterparts (`physical continuity`)**—which can point to *two different people* inside another world!',
         teachingTakeaway: '**Actual `P = B` + Context-Shifted Counterpart Relations (`PC` vs. `BC`)** dissolves the puzzle cleanly.',
+        explanationHi:
+          '**David Lewis (`1971, pp. 203–211`)** वास्तविक दुनिया में `P = B` मानते हैं, पर दूसरी दुनियाओं में `"व्यक्ति"` कहने से याददाश्त-चरित्र (`PC`) और `"शरीर"` कहने से जैविक शरीर (`BC`) की समानता खोजकर इस उलझन को बिना द्वैतवाद के सुलझाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Cartesian Dualist Rescue',
@@ -1096,16 +1216,25 @@ const suite: CourseStudySuite = {
         topic: 'Lewis vs. Kripke on Trans-World Identity',
         sourceAnchor: 'David Lewis (1971), pp. 204–208; Saul A. Kripke (1971), pp. 146–148',
         stem: '**Assertion (`A`):** Unlike strict numerical identity (`=`), **David Lewis’s (1971) Counterpart Relation** is **neither transitive nor strictly one-to-one** across possible worlds.\n**Reason (`R`):** Under **Modal Realism**, worlds are **concrete spatio-temporally isolated realms** whose individuals remain strictly **world-bound**, so cross-world correspondence rests on **graded qualitative similarity** (`allowing splits or two distinct counterparts in one world`).',
+        stemHi: '**Assertion (`A`):** सख्त गणितीय बराबर (`=`) के उलट, **David Lewis (1971) का Counterpart Relation** अलग-अलग दुनियाओं के पार **न तो transitive है और न ही पक्का एक-से-एक (`one-to-one`)**।\n**Reason (`R`):** **Modal Realism** में दुनियाएँ **ठोस और एक-दूसरे से अलग-थलग जगत** हैं जिनकी चीज़ें अपनी दुनिया में ही बँधी (`world-bound`) रहती हैं, इसलिए दुनियाओं के पार संबंध **ग्रेड वाली गुण-समानता** पर चलता है (`जिससे एक ही दुनिया में दो अलग counterparts भी मिल सकते हैं`)।',
         options: [
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           'Both `A` and `R` are true, but `R` is NOT the correct explanation of `A`.',
           '`A` is true, but `R` is false.',
           '`A` is false, but `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Both `A` and `R` hold (`Lewis 1971`)**: because concrete universes share zero inhabitants (**`R`**, avoiding Leibniz’s Law contradiction when traits change!), cross-world talk relies on **graded similarity (`Counterparts`)**, which naturally need NOT be transitive or 1-to-1 (**`A`**).',
         teachingTakeaway: '**Concrete Worlds (`R`) → World-Bound Objects → Non-Transitive Similarity Counterparts (`A`)**.',
+        explanationHi:
+          'Lewis के **Modal Realism** में एक ही व्यक्ति दो अलग ठोस दुनियाओं में नहीं रह सकता (वरना गुण बदलने पर Leibniz’s Law टूटेगा)। इसलिए संबंध केवल समानता (**similarity**) से जुड़ता है—जो न transitive होती है और न हमेशा इकलौती।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Modal Ontology',
@@ -1132,16 +1261,25 @@ const suite: CourseStudySuite = {
         topic: 'Kripke’s Stipulation vs. Telescopes & Origin Essentialism',
         sourceAnchor: 'Saul A. Kripke (1971), pp. 146–164',
         stem: 'Consider **Saul Kripke’s (1971)** metaphysics of **Possible Worlds and Origin**:\n1. Kripke insists possible worlds are **stipulated counterfactual ways *this* world could have been**, NOT concrete foreign planets peered at through telescopes.\n2. Using **Origin Essentialism**, Kripke argues a wooden lectern could **not** originally have been sculpted out of pure frozen water (`ice`) from the start.\n3. Kripke derives **Contingent *A Priori*** impossibility by asserting *every* empirical truth is metaphysically necessary (`Spinozistic determinism`).\n\nWhich statement(s) accurately reflect **Kripke (1971)**?',
+        stemHi: '**Possible Worlds और Origin** पर **Saul Kripke (1971)** के विचारों को जाँचिए:\n1. Kripke जोर देते हैं कि possible worlds दूरबीन से देखे जाने वाले दूसरे ग्रह नहीं, बल्कि **इसी दुनिया के हो सकने वाले stipulated (कल्पित) तरीके** हैं।\n2. **Origin Essentialism** के जरिए Kripke कहते हैं कि लकड़ी का बना पोडियम शुरू से **शुद्ध जमी हुई बर्फ** से नहीं बना हो सकता था।\n3. Kripke हर अनुभवजन्य सच को अनिवार्य मानकर Spinoza जैसा **नियतिवाद (determinism)** अपनाते हैं।\nइनमें से कौन-सा **Kripke (1971)** को सही बताता है?',
         options: [
           'Only 1',
           'Only 1 and 2',
           'Only 2 and 3',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 1 और 2',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **1** (`possible worlds are stipulated`) and **2** (`wooden lectern origin essentialism`, `pp. 155–160`) are flagship Kripkean theses! Statement **3** is false: Kripke rejects determinism, distinguishing contingent empirical facts (`Nixon losing in 1968`) from necessary identities/origins (`plus giving **Contingent *A Priori*** examples like `"Stick S is 1 meter"`!`).',
         teachingTakeaway: '**Stipulation + Origin Essentialism (`1, 2`)** without Spinozistic determinism (`NOT 3`).',
+        explanationHi:
+          'कथन 1 (`possible worlds` कल्पना/stipulation से बनते हैं) और 2 (`wooden lectern` का मूल बर्फ नहीं हो सकता, `pp. 155–160`) Kripke के मुख्य सिद्धांत हैं। कथन 3 गलत है क्योंकि Kripke आम संयोगी तथ्यों को आवश्यक नहीं मानते।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Origin Essentialism',
@@ -1170,16 +1308,25 @@ const suite: CourseStudySuite = {
         topic: 'Robertson & Atkins (2018): Categorical vs. Existential Modal Essence',
         sourceAnchor: 'Robertson & Atkins (2018), SEP',
         stem: 'Why do metaphysicians surveyed by **Robertson & Atkins (2018)** reject **Categorical Modal Essentialism (`□Fx`)** (`"F is essential to Socrates iff Socrates has F in EVERY possible world"`) in favor of **Existential Modal Essentialism (`□(Exists(x) → Fx)`)**?',
+        stemHi: '**Robertson & Atkins (2018)** के सर्वेक्षण में तत्वमीमांसक **Categorical Modal Essentialism (`□Fx`: हर संभव दुनिया में F)** को छोड़कर **Existential Modal Essentialism (`□(Exists(x) → Fx)`)** क्यों अपनाते हैं?',
         options: [
           'Because `□Fx` makes *"being a fried egg"* falsely count as essential to Socrates.',
           'Because categorical `□Fx` automatically forces Modal Realism to affirm talking donkeys.',
           'Because **contingent beings (`like Socrates`) fail to exist in every possible world**, so requiring `Fx` even where Socrates does not exist strips him of nearly all essential properties (`like humanity`).',
           'Because **Quine (1953)** already endorsed `□Fx` inside Grade 1 semantic predicates.',
         ],
+        optionsHi: [
+          'क्योंकि `□Fx` से *"तला हुआ अंडा होना"* गलत तरीके से Socrates का आवश्यक गुण बन जाता है।',
+          'क्योंकि `□Fx` अपने आप Modal Realism को बोलने वाले गधों को मानने पर मजबूर करता है।',
+          'क्योंकि **Socrates जैसे नश्वर प्राणी हर संभव दुनिया में मौजूद ही नहीं होते**, इसलिए हर दुनिया में `Fx` माँगने पर उनके पास इंसान होने जैसा कोई भी आवश्यक गुण नहीं बचेगा।',
+          'क्योंकि **Quine (1953)** ने पहले ही Grade 1 में `□Fx` को मान लिया था।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Contingent things (`Socrates, oaks, tables`) lack `F` in worlds where they **never exist at all**! Upgrading to **Existential Necessity (`□(Exists(x) → Fx)`)** evaluates `F` strictly across worlds **where `x` actually exists** (`Robertson & Atkins 2018`).',
         teachingTakeaway: '**`□(Exists(x) → Fx)`** rescues essential properties for **contingent beings**.',
+        explanationHi:
+          'चूँकि नश्वर चीज़ें उन दुनियाओं में होती ही नहीं जहाँ वे पैदा नहीं हुईं, इसलिए `□Fx` हमेशा फेल होता है। **Existential Necessity (`□(Exists(x) → Fx)`)** गुण को केवल उन्हीं दुनियाओं में जाँचती है जहाँ `x` वास्तव में मौजूद है।',
         distractorAnalysis: {
           0: {
             trapName: 'Trivialization Direction Swap',
@@ -1206,16 +1353,25 @@ const suite: CourseStudySuite = {
         topic: 'Quine’s Mathematical Cyclist Puzzle',
         sourceAnchor: 'Robertson & Atkins (2018), SEP',
         stem: 'How does **Essentialism (`Robertson & Atkins 2018`)** neutralize **Quine’s `"Rational-Yet-Two-Legged Cyclist"` paradox**?',
+        stemHi: '**Essentialism (`Robertson & Atkins 2018`)** Quine के **"बुद्धिमान पर दो-पैर वाले साइकिल चालक" (`Rational-Yet-Two-Legged Cyclist`)** वाले विरोधाभास को कैसे खत्म करता है?',
         options: [
           'By granting that cyclists really cease being humans whenever they ride bicycles.',
           'By abolishing mathematical objects from modal predicate logic.',
           'By embracing **Conventionalist Meaning-Rules** tying essence purely to how someone happens to be labeled.',
           'By grounding essence in **the concrete individual (`this human being`) rather than contingent job/activity descriptions (`"cyclist"`, `"mathematician"`)**, showing `"cyclist"` was never an essential predicate.',
         ],
+        optionsHi: [
+          'यह मानकर कि साइकिल चलाते ही साइकिल चालक सचमुच इंसान नहीं रहते।',
+          'Modal predicate logic से गणितीय वस्तुओं को हटाकर।',
+          'केवल नामकरण के मनमाने नियमों को मानकर जो लेबल के हिसाब से essence बदलें।',
+          'Essence को **"साइकिल चालक" या "गणितज्ञ" जैसे अस्थायी काम के वर्णनों के बजाय सीधे उस ठोस व्यक्ति (`इस इंसान`) से जोड़कर**—जिससे साफ होता है कि "साइकिल चालक" कभी आवश्यक गुण था ही नहीं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Quine’s cyclist contradiction only strikes if essences attach to **linguistic descriptions** (`"qua cyclist"` vs. `"qua mathematician"`). Realist **Sortal/Object Essentialism** attaches **rational humanity directly to the living person** while treating both `"cyclist"` and `"mathematician"` as accidental traits!',
         teachingTakeaway: '**Essences attach to objects (`human`), NOT shifting social labels (`cyclist`/`mathematician`)**.',
+        explanationHi:
+          'Quine का विरोधाभास सिर्फ तब बनता है जब आप "साइकिल चालक के रूप में" या "गणितज्ञ के रूप में" शब्दों से essence जोड़ें। वास्तविक **Sortal/Object Essentialism** इंसान की समझदारी को सीधे उस जीवित व्यक्ति से जोड़ता है, न कि उसके पेशे के लेबल से।',
         distractorAnalysis: {
           0: {
             trapName: 'Sortal Collapse Mistake',
@@ -1242,16 +1398,25 @@ const suite: CourseStudySuite = {
         topic: 'Yagisawa (2018): Actualism vs. Possibilism',
         sourceAnchor: 'Takashi Yagisawa (2018), SEP',
         stem: 'How does **Possibilism (`e.g. Lewis`, surveyed by Yagisawa 2018)** fundamentally diverge from **Actualism** regarding the quantifier **`∃x`** (`"there exists"` / `"there is"`)?',
+        stemHi: '`∃x` (`"there exists"`) के मामले में **Possibilism (`जैसे Lewis`, Yagisawa 2018 द्वारा विश्लेषित)** **Actualism** से बुनियादी तौर पर कैसे अलग है?',
         options: [
           '**Possibilism** lets widest quantification range over **unactualized possible objects (`possibilia`)** while treating **"actual"** indexically (`here in our world`), whereas **Actualism** restricts everything in existence strictly to **what is actual**.',
           '**Possibilism** affirms only abstract mathematical sets exist, whereas **Actualism** affirms concrete parallel worlds.',
           '**Actualism** quantifies freely over ghosts and Sherlock Holmes inside real spatial coordinates.',
           'Both positions agree completely on ontology and differ purely on whether `S4` or `S5` holds.',
         ],
+        optionsHi: [
+          '**Possibilism** सबसे बड़े quantifier को **गैर-वास्तविक संभावित चीज़ों (`possibilia`)** पर भी चलाता है और `"actual"` को सिर्फ हमारे जगत का सूचक (`indexical`) मानता है, जबकि **Actualism** अस्तित्व में आने वाली हर चीज़ को **जो वास्तविक (actual) है** उसी तक सीमित रखता है।',
+          '**Possibilism** मानता है कि सिर्फ गणितीय sets मौजूद हैं, जबकि **Actualism** ठोस समानांतर दुनियाएँ मानता है।',
+          '**Actualism** भूतों और Sherlock Holmes को असली भौतिक जगहों में गिनता है।',
+          'दोनों में सत्ता को लेकर कोई मतभेद नहीं है, फर्क सिर्फ `S4` या `S5` नियम का है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Yagisawa (2018, SEP)** defines **Actualism** as `everything that exists is actual` (`"there are NO merely possible things"`), whereas **Possibilism** includes unactualized **possibilia** inside our broadest domain of `∃x` (`treating "actual" purely indexically like "here"`).',
         teachingTakeaway: '**Actualism:** `∃ = Actual`. **Possibilism:** `∃ ⊃ Actual` (`"actual"` is indexical)!',
+        explanationHi:
+          '**Yagisawa (2018, SEP)** के मुताबिक **Actualism** का सीधा सिद्धांत है कि जो कुछ है वह actual है, जबकि **Possibilism** केवल संभावित पर अनजन्मी चीज़ों (`possibilia`) को भी `∃x` के दायरे में गिनकर `"actual"` को सिर्फ `"यहाँ हमारी दुनिया में"` जैसा indexical बताता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Ontology Labels',
@@ -1278,16 +1443,25 @@ const suite: CourseStudySuite = {
         topic: 'Barcan Formula (`BF`) vs. Converse Barcan (`CBF`) Domain Conditions',
         sourceAnchor: 'Takashi Yagisawa (2018), SEP',
         stem: 'In **Kripke’s Variable-Domain modal semantics (`each world w has domain D(w)`)**, which exact domain condition validates the **Barcan Formula (`BF: ∀x□Fx → □∀xFx`, equivalently `◇∃xFx → ∃x◇Fx`)**?',
+        stemHi: '**Kripke के Variable-Domain modal semantics (`हर दुनिया w का अपना दायरा D(w)`)** में कौन-सी शर्त **Barcan Formula (`BF: ∀x□Fx → □∀xFx`, या `◇∃xFx → ∃x◇Fx`)** को वैध बनाती है?',
         options: [
           '**Increasing Domains (`D(w) ⊆ D(w′)`)** — actual objects can never cease to exist in accessible counterfactual worlds.',
           '**Anti-Expansion / Decreasing Domains (`D(w′) ⊆ D(w)`)** — accessible counterfactual worlds cannot contain any *new* objects absent from the home world `w`.',
           'Empty worlds containing zero individuals (`D(w) = ∅`) at every node.',
           'Intransitive accessibility relations forbidding `S4` iteration.',
         ],
+        optionsHi: [
+          '**बढ़ते दायरे (`D(w) ⊆ D(w′)`)** — यानी असली दुनिया की चीज़ें दूसरी दुनियाओं में गायब नहीं हो सकतीं।',
+          '**न बढ़ने वाले / घटते दायरे (`D(w′) ⊆ D(w)`)** — यानी पहुंच में आने वाली काल्पनिक दुनियाओं में कोई ऐसी *नई* चीज़ नहीं हो सकती जो मूल दुनिया `w` में न हो।',
+          'ऐसी खाली दुनियाएँ जिनमें किसी भी बिंदु पर कोई व्यक्ति न हो (`D(w) = ∅`)।',
+          'ऐसे संबंध जो `S4` को दोहराने से रोकें।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**`BF` (`◇∃xFx → ∃x◇Fx`)** requires **Anti-Expansion (`D(w′) ⊆ D(w)`)**: if `w′` contained a brand-new alien object (`not in D(w)`), `◇∃xFx` would hold while `∃x◇Fx` failed! (`D(w) ⊆ D(w′)` validates the **Converse Barcan Formula, `CBF`** instead.)',
         teachingTakeaway: '**`BF` = No New Objects (`D(w′) ⊆ D(w)`)**; **`CBF` = No Vanishing Objects (`D(w) ⊆ D(w′)`)**!',
+        explanationHi:
+          '**`BF`** का अर्थ है कि अगर किसी दुनिया में `F` होना संभव है, तो अभी यहाँ कोई ऐसी चीज़ होनी चाहिए जो `F` हो सके—जो तभी चलेगा जब दूसरी दुनिया में कोई नई अनजानी चीज़ (`D(w′) ⊈ D(w)`) न जोड़ी जाए। (`D(w) ⊆ D(w′)` से **CBF** वैध होता है)।',
         distractorAnalysis: {
           0: {
             trapName: 'BF vs. CBF Domain Reversal',
@@ -1314,16 +1488,25 @@ const suite: CourseStudySuite = {
         topic: 'Williamson’s Necessitism vs. Contingent Actualism',
         sourceAnchor: 'Takashi Yagisawa (2018), SEP',
         stem: '**Assertion (`A`):** **Timothy Williamson’s *Necessitism*** preserves constant-domain quantified **S5** (`making both BF and CBF valid!`) while formally classifying himself inside **Actualism**.\n**Reason (`R`):** Necessitism posits that *"merely possible people"* (`like Wittgenstein’s unborn child`) **actually exist right now**—merely as **contingently non-concrete** entities (`lacking spatial physical presence unless conceived`).',
+        stemHi: '**Assertion (`A`):** **Timothy Williamson का *Necessitism*** खुद को औपचारिक रूप से **Actualism** के भीतर रखते हुए भी एकसमान दायरे वाले **S5** को बचाता है (`जिससे BF और CBF दोनों वैध रहते हैं`)।\n**Reason (`R`):** Necessitism मानता है कि *"केवल संभावित लोग"* (`जैसे Wittgenstein की अनजन्मी संतान`) **अभी इसी वक्त सचमुच *actually* मौजूद हैं**—बस वे **संयोग से बिना शरीर (`contingently non-concrete`)** के हैं।',
         options: [
           'Both `A` and `R` are true, but `R` is NOT the correct explanation of `A`.',
           '`A` is true, but `R` is false.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           '`A` is false, but `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Both `A` and `R` hold (`Yagisawa 2018`)**: by treating *"unactualized"* candidates as **actual, necessarily existing, contingently non-concrete objects (`R`)**, **Williamson** freezes world domains constant—validating **BF, CBF, and constant-domain S5 (`A`)**!',
         teachingTakeaway: '**Necessitism:** `□∀x□∃y(y=x)` (`actual non-concrete objects stabilize domains for BF + CBF`).',
+        explanationHi:
+          '**Williamson (`Yagisawa 2018`)** संभावित लोगों को भी वास्तविक पर अ-भौतिक (`non-concrete`) मानकर सभी दुनियाओं के दायरे को बराबर (constant) कर देते हैं, जिससे बिना *Actualism* छोड़े **BF, CBF और S5** सब बच जाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Stabilization',
@@ -1352,16 +1535,25 @@ const suite: CourseStudySuite = {
         topic: 'Kit Fine (1994): The `{Socrates}` Counterexample',
         sourceAnchor: 'Kit Fine (1994), pp. 4–5',
         stem: 'What exact thesis does **Kit Fine’s (1994)** famous comparison of **Socrates** and his singleton set **`{Socrates}`** refute?',
+        stemHi: '**Kit Fine (1994)** की **Socrates** और उनके singleton set **`{Socrates}`** की मशहूर तुलना किस सटीक सिद्धांत को गलत साबित करती है?',
         options: [
           'The mathematical axiom that every individual corresponds to a unique singleton set.',
           'Saul Kripke’s claim that Socrates could not have been born to entirely different parents.',
           'W. V. O. Quine’s distinction between Grade 1 semantic predicates and Grade 2 operators.',
           'The **Modal Reductionist analysis of Essence (`□(Exists(x) → Fx)`)**, because `Socrates ∈ {Socrates}` holds with identical necessity for both yet belongs solely to `{Socrates}`’s **essence**.',
         ],
+        optionsHi: [
+          'गणित का यह नियम कि हर व्यक्ति के लिए एक अनोखा singleton set होता है।',
+          'Saul Kripke का यह दावा कि Socrates बिल्कुल अलग माता-पिता से पैदा नहीं हो सकते थे।',
+          'W. V. O. Quine का Grade 1 और Grade 2 के बीच का फर्क।',
+          '**Essence के Modal Reductionist विश्लेषण (`□(Exists(x) → Fx)`)** को, क्योंकि `Socrates ∈ {Socrates}` दोनों के लिए बराबर जरूरी है फिर भी वह केवल `{Socrates}` के **essence** में आता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *"Essence and modality"* (**1994, pp. 4–5**), **Fine** shows `□(Ex → Socrates ∈ {Socrates})` holds with **symmetrical modal necessity**, yet **asymmetrically** belongs ONLY to **`{Socrates}`’s essence** (`not Socrates’s`!)—proving **Essence is finer-grained (`hyperintensional`) than Necessity `□`**!',
         teachingTakeaway: '**`{Socrates}` proves Necessity `□` is blind to explanatory asymmetry inside Essence!**',
+        explanationHi:
+          '**Fine (`1994, pp. 4–5`)** दिखाते हैं कि जरूरत (`□`) दोनों तरफ से बराबर है (जब भी Socrates हैं, `{Socrates}` है और उसमें वे हैं), लेकिन `{Socrates}` का होना Socrates की परिभाषा में नहीं आता—यानी **Essence** आवश्यकता से ज़्यादा सूक्ष्म है।',
         distractorAnalysis: {
           0: {
             trapName: 'Set-Theory Denial Error',
@@ -1388,16 +1580,25 @@ const suite: CourseStudySuite = {
         topic: 'Kit Fine (1994): Explanatory Priority (Essence → Necessity)',
         sourceAnchor: 'Kit Fine (1994), pp. 9–15',
         stem: 'After demolishing modal accounts of essence, how does **Kit Fine (1994)** positively define **Metaphysical Necessity (`□p`)**?',
+        stemHi: 'Essence की modal परिभाषाओं को तोड़ने के बाद **Kit Fine (1994)** **Metaphysical Necessity (`□p`)** को सकारात्मक रूप से कैसे परिभाषित करते हैं?',
         options: [
           '`p` is **Metaphysically Necessary (`□p`)** iff `p` is **true in virtue of the natures/essences of all objects** (`so Essence grounds Necessity, reversing 20th-century modal orthodoxy`).',
           '`p` is **Metaphysically Necessary** iff `p` holds across concrete Lewisian worlds regardless of objects’ natures.',
           '`p` is **Metaphysically Necessary** iff `p` is stipulated as an arbitrary dictionary rule inside English.',
           '**Metaphysical Necessity** does not exist at all and should be eliminated from human logic.',
         ],
+        optionsHi: [
+          '`p` तभी **Metaphysically Necessary (`□p`)** है जब `p` **सभी वस्तुओं की प्रकृति/essences के कारण सच हो** (`यानी 20वीं सदी की सोच को पलटते हुए Essence से Necessity निकलती है`)।',
+          '`p` तभी आवश्यक है जब वह वस्तुओं के स्वभाव से अलग Lewis की ठोस दुनियाओं में सच हो।',
+          '`p` तभी आवश्यक है जब उसे अंग्रेजी शब्दकोश के एक मनमाने नियम के रूप में तय किया गया हो।',
+          '**Metaphysical Necessity** नाम की कोई चीज़ होती ही नहीं और इसे तर्क से हटा देना चाहिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Fine (`1994, pp. 9–14`)** flips modal metaphysics inside out: **Real Definition / Essence (`□_x p`)** is primitive, and **Metaphysical Necessity (`□p`)** becomes derivative—just the total set of truths flowing from **the identities/natures of all things**!',
         teachingTakeaway: '**Copernican Shift:** `Essence` comes **first** (`hyperintensional`); `Metaphysical □` flows **from Essence**!',
+        explanationHi:
+          '**Fine (`1994, pp. 9–14`)** पूरी दिशा पलट देते हैं: **Real Definition / Essence (`□_x p`)** बुनियादी है, और जो कुछ सभी चीज़ों की प्रकृति से निकलता है वही **Metaphysical Necessity (`□p`)** बन जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Lewisian Reduction Confusion',
@@ -1424,16 +1625,25 @@ const suite: CourseStudySuite = {
         topic: 'Barbara Vetter (2011): Potentiality vs. Conditional Dispositions',
         sourceAnchor: 'Barbara Vetter (2011), pp. 746–753',
         stem: 'Why does **Barbara Vetter (`2011`)** urge Dispositionalists grounding **modality without possible worlds** to adopt **Potentiality (`"capacity to φ"`)** rather than rigid **Stimulus → Manifestation conditionals (`"if struck, breaks"`)**?',
+        stemHi: '**Barbara Vetter (`2011`)** बिना समानांतर दुनियाओं के modality को आधार देने वाले Dispositionalists से यह क्यों कहती हैं कि वे **`"अगर चोट लगे, तो टूटेगा"` (`Stimulus → Manifestation`)** जैसी शर्तों के बजाय **Potentiality (`"φ करने की क्षमता"`)** अपनाएँ?',
         options: [
           'Because conditional statements never occur inside physics textbooks.',
           'Because **masks (`packing foam blocking breakage`), finks, and un-triggered phenomena (`spontaneous radioactive decay`)** falsify stimulus conditionals, whereas **graded potentiality** matches **`◇`** cleanly.',
           'Because only **Potentiality** requires invoking **David Lewis’s parallel concrete universes** as truthmakers.',
           'Because conditional dispositions strictly contradict Aristotle’s *Categories*.',
         ],
+        optionsHi: [
+          'क्योंकि भौतिकी की किताबों में कभी शर्त वाले वाक्य नहीं आते।',
+          'क्योंकि **masks (`फोम पैकिंग जो टूटने से रोक दे`), finks और बिना किसी ट्रिगर की घटनाएँ (`अपने आप होने वाला radioactive क्षय`)** शर्त वाले वाक्यों को गलत साबित कर देती हैं, जबकि **graded potentiality** सीधे **`◇`** से मेल खाती है।',
+          'क्योंकि केवल **Potentiality** में ही **David Lewis की समानांतर दुनियाओं** को सच साबित करने के लिए लाना पड़ता है।',
+          'क्योंकि शर्त वाले गुण Aristotle की *Categories* के खिलाफ जाते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In **Vetter (2011, pp. 746–753)**, standard `if stimulus S, then manifestation M` analyses fail against **masks** (`styrofoam prevents fragile glass shattering even when dropped`) and **stimulus-less decay** (`radium`!). Grounding **`◇`** in **one-place Potentiality (`"to break"`)** bypasses stimulus traps completely!',
         teachingTakeaway: '**Potentiality (`"capacity to M"`)** beats fragile `If S → M` against **Masks & Spontaneous Decay**!',
+        explanationHi:
+          '**Vetter (`2011, pp. 746–753`)** दिखाती हैं कि फोम में लिपटा काँच गिरने पर न टूटने (`mask`) के बावजूद नाजुक है, और रेडियम बिना किसी बाहरी टक्कर के खुद टूटता है—इसलिए शर्तों (`If S → M`) की जगह सीधे **Potentiality** (`कर सकने की ताकत`) लेना कहीं बेहतर है।',
         distractorAnalysis: {
           0: {
             trapName: 'Empirical Usage Misdiagnosis',
@@ -1460,16 +1670,25 @@ const suite: CourseStudySuite = {
         topic: 'Evaluating Dispositionalist Modality (`Vetter 2011`)',
         sourceAnchor: 'Barbara Vetter (2011), pp. 742–754',
         stem: 'Assess the following claims about **Dispositionalist Modality (`Borghini–Williams, Jacobs, Vetter 2011`)**:\n1. All surveyed Dispositionalists share an **Actualist commitment**, locating modal truthmakers strictly inside **actual worldly objects (`not parallel worlds`)**.\n2. The **"`Too Few Dispositions` / Alien Possibilities"** objection asks how actual Earthly quarks can ground the possibility of entirely alien physical laws or doubled cosmic matter.\n3. Both **Jacobs (`2010`)** and **Vetter (`2011`)** affirm **David Lewis’s Modal Realism** as the ultimate foundation of powers.\n\nWhich are **CORRECT**?',
+        stemHi: '**Dispositionalist Modality (`Borghini–Williams, Jacobs, Vetter 2011`)** के बारे में इन दावों को जाँचिए:\n1. सर्वेक्षण किए गए सभी Dispositionalists **Actualist** हैं और संभावनाओं की जड़ समानांतर दुनियाओं के बजाय **वास्तविक दुनिया की वस्तुओं** में रखते हैं।\n2. **"`Too Few Dispositions` / Alien Possibilities"** वाली आपत्ति पूछती है कि पृथ्वी के कण बिल्कुल अनजान भौतिक नियमों या दोगुने ब्रह्मांड की संभावना कैसे पैदा करेंगे।\n3. **Jacobs (`2010`)** और **Vetter (`2011`)** दोनों शक्तियों की आखिरी नींव के रूप में **David Lewis का Modal Realism** स्वीकार करते हैं।\nइनमें से कौन-से सही हैं?',
         options: [
           'Only 1',
           'Only 2',
           'Only 1 and 2',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 1 और 2',
+          '1, 2, और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **1** (`Actualist rejection of parallel worlds`) and **2** (`the "Too Few Dispositions / Alien Laws" challenge`, `pp. 749–752`) accurately summarize **Vetter (2011)**! Statement **3** is completely false: the *entire project* builds **Modality *Without* Possible Worlds** against Lewis!',
         teachingTakeaway: '**Actualist Powers + Alien-Laws Objection (`1, 2`)** vs. **Anti-Lewisian stance (`NOT 3`)**.',
+        explanationHi:
+          'कथन 1 (`Actualism`) और 2 (`Too Few Dispositions` की समस्या, `pp. 749–752`) **Vetter (2011)** का सटीक सारांश हैं। कथन 3 बिल्कुल गलत है क्योंकि यह पूरा आंदोलन ही Lewis की समानांतर दुनियाओं से बचने के लिए बना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Alien-Laws Objection',
@@ -1496,16 +1715,25 @@ const suite: CourseStudySuite = {
         topic: 'Fine (1994) vs. Quine (1953): Closing the DSE 11 Circle',
         sourceAnchor: 'W. V. O. Quine (1953); Kit Fine (1994); Barbara Vetter (2011)',
         stem: '**Assertion (`A`):** **Kit Fine’s (1994)** essentialist program answers **W. V. O. Quine’s (1953)** diagnosis of modal logic in a strikingly **anti-reductionist** spirit.\n**Reason (`R`):** Rather than hiding essence inside *de dicto* rules or external possible worlds, **Fine** agrees with Quine that **modality presupposes Essence (`real nature`)**—and bravely accepts **Essentialism as our foundational primitive** from which `□` derives.',
+        stemHi: '**Assertion (`A`):** **Kit Fine (1994)** का essentialist कार्यक्रम **W. V. O. Quine (1953)** के modal logic वाले निदान का एक **anti-reductionist** (बिना किसी और चीज़ में घटाए) जवाब देता है।\n**Reason (`R`):** *De dicto* नियमों या बाहरी दुनियाओं के पीछे छिपने के बजाय **Fine** Quine की यह बात मान लेते हैं कि **modality के मूल में Essence (`असली प्रकृति`) है**—और वे निडर होकर **Essentialism को ही बुनियादी आधार** स्वीकार कर लेते हैं जिससे `□` निकलता है।',
         options: [
           'Both `A` and `R` are true, but `R` is NOT the correct explanation of `A`.',
           '`A` is true, but `R` is false.',
           '`A` is false, but `R` is true.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Both `A` and `R` capture the grand arc of DSE 11**: Quine (`1953`) warned `"quantified modality leads straight to Aristotelian Essentialism"` (`trying to scare logicians off!`); **Fine (`1994`)** accepts Quine’s premise cleanly (`R`), boldly putting **Essence before `□`** (`A`)!',
         teachingTakeaway: '**Quine (`Modality → Essentialism`, scare!)** inverted by **Fine (`Essence → Modality`, triumph!)**.',
+        explanationHi:
+          'Quine (`1953`) ने चेतावनी दी थी कि quantified modality सीधे **Aristotelian Essentialism** तक ले जाएगी (ताकि लोग इससे दूर रहें), लेकिन **Fine (`1994`)** उसी बात को पलटकर गर्व से **Essence** को ही `□` से पहले का बुनियादी सच मान लेते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Arc Synthesis',
@@ -1533,6 +1761,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Linguistic Modals & Quine’s Three Grades',
         instruction: 'Match each **Unit 1 concept or puzzle** (`Column A`) to its exact **theoretical definition or source** (`Column B`).',
+        instructionHi:
+          'Unit 1 की हर अवधारणा या पहेली को उसके सटीक सिद्धांत या स्रोत से मिलाइए।',
         columnAHeader: 'Unit 1 Concept / Puzzle',
         columnBHeader: 'Exact Theoretical Account',
         pairs: [
@@ -1541,30 +1771,40 @@ const suite: CourseStudySuite = {
             left: 'Modal Base (f) + Ordering Source (g)',
             right: 'Dual conversational parameters in Kratzer–von Fintel semantics unifying epistemic, deontic, and circumstantial modals',
             rationale: '**von Fintel (2005, pp. 22–25)** keeps modal force univocal while swapping `f` and `g`.',
+            rationaleHi:
+              '**Modal Base (`f`) + Ordering Source (`g`)** Kratzer–von Fintel मॉडल में वे दो संदर्भ कारक हैं जो एक ही `must` से epistemic और deontic दोनों अर्थ निकालते हैं।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Grade 1 Modal Involvement',
             right: 'Attaching the semantical predicate is-necessary strictly to quoted sentence-names inside an extensional metalanguage',
             rationale: '**Quine (1953)** treats Grade 1 as quoting closed sentences without modal operators.',
+            rationaleHi:
+              '**Grade 1 Modal Involvement** में `is-necessary` को केवल उद्धरण (quotes) में रखे बंद वाक्य-नामों पर predicate की तरह लगाया जाता है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Grade 3 Modal Involvement',
             right: 'Quantifying across opaque modal operators into open formulas, committing logicians to Aristotelian Essentialism',
             rationale: 'Binding `∃x □Fx` across `□` breaks extensional transparency unless objects possess essence.',
+            rationaleHi:
+              '**Grade 3 Modal Involvement** `□` के अंदर तक variables को बाँधता है (`∃x □Fx`), जिससे **Aristotelian Essentialism** मानना अनिवार्य हो जाता है।',
           },
           {
             id: 'u1_m1_p4',
             left: '9 = The Number of Planets',
             right: 'Quinean substitution failure proving necessity-contexts are referentially opaque rather than purely extensional',
             rationale: 'Swapping co-referential terms flips `□(9 > 7)` from True into `□(planets > 7)` False.',
+            rationaleHi:
+              '**`9 = The Number of Planets`** Quine का वह उदाहरण है जो दिखाता है कि `□` के भीतर एक ही चीज़ के नाम बदलने से सच-झूठ पलट जाता है (`referential opacity`)।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Epistemic vs. Deontic Modality',
             right: 'Necessity or possibility gauged against speaker evidence versus moral, legal, or institutional norms',
             rationale: '**von Fintel (2005)** distinguishes evidential reasoning (`"must have rained"`) from obligations (`"must obey"`).',
+            rationaleHi:
+              '**Epistemic vs. Deontic Modality** वक्ता के सबूतों (`बारिश हुई होगी`) और नैतिक/कानूनी नियमों (`मानना चाहिए`) पर टिकी संभावना या आवश्यकता को अलग करती है।',
           },
         ],
       },
@@ -1574,6 +1814,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Kripke (1971) vs. David Lewis (1971)',
         instruction: 'Match each **Unit 2 theory or example** (`Column A`) to its exact **philosophical thesis** (`Column B`).',
+        instructionHi:
+          'Unit 2 के हर सिद्धांत या उदाहरण को उसके सही दार्शनिक दावे से मिलाइए।',
         columnAHeader: 'Unit 2 Tool / Example',
         columnBHeader: 'Metaphysical Role',
         pairs: [
@@ -1582,30 +1824,40 @@ const suite: CourseStudySuite = {
             left: 'Rigid Designator (Kripke 1971)',
             right: 'Name picking out the exact same individual in every possible world where that individual exists',
             rationale: '**Kripke (1971, p. 145)** separates rigid names (`"Nixon"`) from non-rigid descriptions.',
+            rationaleHi:
+              '**Rigid Designator (`Kripke 1971`)** हर उस दुनिया में ठीक उसी व्यक्ति को चुनता है जहाँ वह मौजूद है, न कि वर्णनों की तरह बदलता है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Hesperus = Phosphorus',
             right: 'Metaphysically necessary identity known strictly a posteriori through empirical astronomical observation',
             rationale: 'Pairs **Necessity of Identity** with rigid designators to break `Necessary = A Priori`.',
+            rationaleHi:
+              '**`Hesperus = Phosphorus`** अनुभव से जाना गया (**a posteriori**) पर फिर भी हर दुनिया में सच (**necessary**) रहने वाला पहचान-कथन है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Wooden Lectern vs. Ice',
             right: 'Kripkean Origin Essentialism proving a material artifact could not originally come from wholly alien matter',
             rationale: '**Kripke (1971, pp. 155–160)** anchors material identity inside actual material origin.',
+            rationaleHi:
+              '**Wooden Lectern vs. Ice** Kripke का **Origin Essentialism** दिखाता है कि लकड़ी की मेज़ शुरू से बर्फ से नहीं बनी हो सकती थी।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Counterpart Relation (Lewis 1971)',
             right: 'Context-sensitive non-transitive qualitative similarity replacing literal trans-world identity across concrete realms',
             rationale: 'Saves Leibniz’s Law inside **Modal Realism** while keeping objects world-bound.',
+            rationaleHi:
+              '**Counterpart Relation (`Lewis 1971`)** ठोस अलग दुनियाओं में एक ही पहचान के बजाय गैर-transitive समानता से दुनियाओं को जोड़ता है।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Personal vs. Bodily Counterparts',
             right: 'Twin similarity filters allowing actual physicalism P = B to coexist cleanly with body-swap modal intuitions',
             rationale: '**David Lewis (1971, pp. 203–211)** shows noun shifts switch counterpart criteria without dualism.',
+            rationaleHi:
+              '**Personal vs. Bodily Counterparts** Lewis को वास्तविक दुनिया में `P = B` मानते हुए भी शरीर बदलने की कल्पना को सच दिखाने देते हैं।',
           },
         ],
       },
@@ -1615,6 +1867,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Essentialism, Possibilia & Barcan Formulas',
         instruction: 'Match each **Unit 3 technical construct** (`Column A`) to its **exact logical or ontological meaning** (`Column B`).',
+        instructionHi:
+          'Unit 3 की हर तकनीकी अवधारणा को उसके सटीक तार्किक या सत्तात्मक अर्थ से मिलाइए।',
         columnAHeader: 'Unit 3 Construct',
         columnBHeader: 'Exact Logical / Ontological Definition',
         pairs: [
@@ -1623,30 +1877,40 @@ const suite: CourseStudySuite = {
             left: 'Existential Modal Essence',
             right: 'Defining F as essential to x whenever x cannot exist in any world without possessing F',
             rationale: '`□(Exists(x) → Fx)` rescues humanity for contingent mortals (`Robertson & Atkins 2018`).',
+            rationaleHi:
+              '**Existential Modal Essence (`□(Exists(x) → Fx)`)** नश्वर वस्तुओं के लिए उनकी मौजूदगी की दुनियाओं तक ही अनिवार्य गुण जाँचकर उन्हें बचाती है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Quine’s Cyclist Paradox',
             right: 'Contradiction triggered only when essence attaches wrongly to shifting social labels rather than the object',
             rationale: '`"Rational"` and `"two-legged"` are accidental to roles, resolving the paradox (`Robertson & Atkins`).',
+            rationaleHi:
+              '**Quine’s Cyclist Paradox** तब खत्म होता है जब essence अस्थायी काम (`"साइकिल चालक"`) के बजाय खुद उस इंसान से जोड़ा जाए।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Actualism vs. Possibilism',
             right: 'Dispute over whether everything inside our widest existential quantifier is actual or includes mere possibilia',
             rationale: '**Takashi Yagisawa (2018)** contrasts Actualists (`∃ = Actual`) vs. Possibilists (`Lewis`).',
+            rationaleHi:
+              '**Actualism vs. Possibilism** इस बात की लड़ाई है कि सबसे बड़े `∃x` में केवल वास्तविक चीज़ें आती हैं या केवल संभावित `possibilia` भी।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Barcan Formula (BF)',
             right: 'Principle forbidding accessible counterfactual worlds from adding new objects absent from our actual world',
             rationale: '`◇∃xFx → ∃x◇Fx` validates only under anti-expansion domains (`D(w′) ⊆ D(w)`).',
+            rationaleHi:
+              '**Barcan Formula (`BF`)** तभी चलता है जब दूसरी दुनियाओं में कोई नई चीज़ न जोड़ी जाए (`D(w′) ⊆ D(w)`)।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Converse Barcan Formula (CBF)',
             right: 'Principle forbidding existing actual objects from failing to exist inside any accessible counterfactual world',
             rationale: '`□∀xFx → ∀x□Fx` validates only under increasing domains (`D(w) ⊆ D(w′)`).',
+            rationaleHi:
+              '**Converse Barcan Formula (`CBF`)** तभी चलता है जब हमारी दुनिया की कोई मौजूदा चीज़ दूसरी दुनिया में गायब न हो (`D(w) ⊆ D(w′)`)।',
           },
         ],
       },
@@ -1656,6 +1920,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Kit Fine (1994) & Barbara Vetter (2011)',
         instruction: 'Match each **Unit 4 post-modal breakthrough** (`Column A`) to its **exact philosophical function** (`Column B`).',
+        instructionHi:
+          'Unit 4 की हर post-modal उपलब्धि को उसके सटीक दार्शनिक काम से मिलाइए।',
         columnAHeader: 'Unit 4 Breakthrough',
         columnBHeader: 'Philosophical Function',
         pairs: [
@@ -1664,30 +1930,40 @@ const suite: CourseStudySuite = {
             left: 'Socrates and Singleton {Socrates}',
             right: 'Finean hyperintensional counterexample proving two-way necessity masks one-way directional essence',
             rationale: '`□` holds symmetrically, while **Essence** goes solely from `{Socrates}` to Socrates (`Fine 1994`).',
+            rationaleHi:
+              '**Socrates और `{Socrates}`** Fine का वह उदाहरण है जहाँ दोतरफा आवश्यकता होने के बावजूद essence सिर्फ एकतरफा (`{Socrates} → Socrates`) चलता है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Finean Priority Inversion',
             right: 'Treating Real Definition as primitive and explaining metaphysical necessity as truth grounded in all things’ natures',
             rationale: '**Kit Fine (1994, pp. 9–15)** puts **Essence first** and derives **`□` second**.',
+            rationaleHi:
+              '**Finean Priority Inversion** Real Definition (**Essence**) को पहले रखकर **Metaphysical Necessity (`□`)** को उसी से उत्पन्न मानती है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Socrates Not Equal to Eiffel Tower',
             right: 'Necessary truth about Socrates excluded from his essence because foreign landmarks do not define human nature',
             rationale: 'Exposes the irrelevance flaw inside `□(Exists(x) → Fx)`.',
+            rationaleHi:
+              '**Socrates ≠ Eiffel Tower** दिखाता है कि हर जरूरी सच (`□(Ex → Fx)`) किसी चीज़ के मूल स्वभाव का हिस्सा नहीं हो सकता।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Vetter’s Graded Potentiality',
             right: 'One-place localized power operator anchoring possibility directly inside actual objects without stimulus conditionals',
             rationale: '**Barbara Vetter (2011)** evades **masks, finks, and spontaneous decay** cleanly.',
+            rationaleHi:
+              '**Vetter’s Graded Potentiality** शर्तों (`If S → M`) को छोड़कर सीधे चीज़ों की शक्तियों पर संभावना टिकाती है जिससे masks की दिक्कत खत्म होती है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Too Few Dispositions Objection',
             right: 'Challenge asking how actual Earthly entities can ground utterly alien physical laws or doubled cosmic matter',
             rationale: '**Vetter (2011, pp. 749–752)** highlights alien possibilities as Dispositionalism’s sharpest test.',
+            rationaleHi:
+              '**Too Few Dispositions Objection** पूछता है कि आज के भौतिक कण बिल्कुल नए और अनजान भौतिक नियमों की संभावना कैसे दे सकते हैं।',
           },
         ],
       },
@@ -1702,6 +1978,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Briefly explain **W. V. O. Quine’s (1953)** **Three Grades of Modal Involvement**, clarifying why ONLY **Grade 3** drags modal logic into **Aristotelian Essentialism**.',
+        questionHi:
+          '**W. V. O. Quine (1953)** के **Three Grades of Modal Involvement** को संक्षेप में समझाइए, और साफ कीजिए कि केवल **Grade 3** ही modal logic को **Aristotelian Essentialism** में क्यों घसीटता है।',
         keyTermsToInclude: [
           'Grade 1 (semantical predicate on quotes)',
           'Grade 2 (statement operator □)',
@@ -1716,6 +1994,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Three grades of modal involvement"* (1953, pp. 65–81), **W. V. O. Quine** classifies modal logic across three ascending tiers of commitment:\n\n1. **Grade 1 (`Semantical Predicate`):** `"Is-necessary"` applies strictly to **quoted closed sentence-names** (`e.g. Nec(‘9 > 7’)`). Though dependent on dubious analyticity, it stays inside safe extensional metalanguage.\n2. **Grade 2 (`Statement Operator`):** **`□`** (`Necessarily`) becomes an object-language prefix attaching to **unquantified closed propositions** (`□(9 > 7)`), avoiding bound cross-boundary variables.\n3. **Grade 3 (`Quantifying-In`):** External quantifiers reach inside modal scope (`∃x □(x > 7)`).\n\nOnly **Grade 3** crashes into **Aristotelian Essentialism**. Why? Modal operators are **referentially opaque**: substituting co-referential expressions inside `□(9 > 7)` (`using true astronomical identity 9 = the number of planets`) turns truth into falsity (`□(the number of planets > 7)` is false!). To make `∃x □(x > 7)` objectively true or false *of the bare object itself*, regardless of whether we name it `"9"` or `"planet-count"`, logicians must claim some traits (`> 7`) belong **essentially** to the object while others (`counting planets`) are **accidental**—reviving Quine’s dreaded Aristotelian metaphysics.',
+        simpleAnswerHi:
+          '**Quine (1953)** modal तर्क के तीन बढ़ते स्तर बताते हैं: **Grade 1** में `"is-necessary"` उद्धरण (`quotes`) में रखे बंद वाक्यों पर लगने वाला शब्द है, और **Grade 2** में `□` किसी बंद वाक्य के बाहर लगने वाला चिह्न है—जहाँ तक वर्णन के बदलाव से कोई बड़ा संकट नहीं आता। लेकिन **Grade 3** में बाहर के quantifier से `□` के अंदर मौजूद variable को बाँधा (`∃x □(x > 7)`) जाता है। यहीं **Referential Opacity** (`□(9 > 7)` सच पर `□(number of planets > 7)` झूठ) फूटती है: चूँकि `x` पर कोई वर्णन नहीं है, इसलिए हमें मानना पड़ता है कि वह वस्तु खुद अपने आप में (`essentially`) कुछ गुण रखती है और कुछ संयोग से—यही **Aristotelian Essentialism** है।',
         examinerNote:
           'Verify sharp demarcation across **all 3 Grades** and exact derivation linking **Opacity (`9 = planets`) → Grade 3 Essentialism**.',
         sourceAnchor: 'W. V. O. Quine (1953), pp. 65–81',
@@ -1728,6 +2008,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Show how **Kai von Fintel (2005)** unifies **Epistemic, Deontic, and Circumstantial modals** via **Kratzer’s Modal Base and Ordering Source**, and explain how Unit 1’s linguistic **`de dicto` / `de re`** split prepares **Unit 2’s possible-worlds debates**.',
+        questionHi:
+          'दिखाइए कि कैसे **Kai von Fintel (2005)** Kratzer के **Modal Base और Ordering Source** से **Epistemic, Deontic और Circumstantial modals** को एक करते हैं, और समझाइए कि Unit 1 का भाषाई **`de dicto` / `de re`** फर्क **Unit 2 के possible-worlds विवादों** की तैयारी कैसे करता है।',
         keyTermsToInclude: [
           'Univocal quantifiers (∀ necessity / ∃ possibility)',
           'Epistemic, Deontic, Circumstantial, Bouletic',
@@ -1742,6 +2024,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Natural language uses remarkably compact verbs like *"must"*, *"might"*, and *"ought"* across wildly unrelated arenas—detective guesses (**Epistemic**), legal mandates (**Deontic**), personal wishes (**Bouletic**), and physical laws (**Circumstantial**). In *"Modality and language"* (2005, pp. 20–27), **Kai von Fintel** showcases **Angelika Kratzer’s** elegant solution: modals are **univocal quantifiers over possible worlds** (`necessity = ∀`, `possibility = ∃`) whose interpretation relies strictly on two contextual sliders.\n\nFirst, the **Modal Base (`f`)** maps the utterance world `w` to a body of factual assumptions (`evidence available to a detective` for epistemic `"must"`, or `current physical biology` for circumstantial `"hydrangeas can grow here"`), isolating **accessible worlds (`∩f(w)`)**. Second, an **Ordering Source (`g`)** ranks those accessible worlds according to **laws, duties, or stereotypical normality**. Crucially, **`g`** rescues **contrary-to-duty obligations** (*"If you injured someone, you must help them"*): strictly ideal law-abiding worlds contain zero accidents, breaking bare modal logic—whereas ordering *accessible injury worlds (`f`)* by *closest compliance with duty (`g`)* yields exact conditional verdicts.\n\nCrucially, this semantic machinery connects Unit 1 straight to Quine’s **Grade 3 challenge**. Everyday syntax systematically exhibits ***de dicto* vs. *de re* scope ambiguity**: *"The champion must train daily"* means either *de dicto* (`rules require whoever wins to train`) or *de re* (`this concrete athlete is bound to train`). Resolving **`9 = planets`** syntactically via *de re* scope frees natural-language semantics—yet leaves **Unit 2’s** central question open: *what anchors an individual `x` across worlds in `∃x □Fx`?*',
+        simpleAnswerHi:
+          '**von Fintel (2005)** Angelika Kratzer के मॉडल से दिखाते हैं कि `"must"` और `"may"` को हर अर्थ के लिए अलग शब्द मानने के बजाय उन्हें हमेशा `∀` और `∃` रखा जाता है, जबकि संदर्भ से दो पैरामीटर जुड़ते हैं: **Modal Base (`f`)** जो प्रासंगिक तथ्य या सबूत देता है, और **Ordering Source (`g`)** जो कानून, नैतिकता या सामान्य नियम के हिसाब से दुनियाओं को क्रम देता है (जिससे *Good Samaritan* जैसे शर्तिया कर्तव्य भी सुलझते हैं)। यही संभव दुनियाओं वाला ढाँचा जब **Quine (`1953`)** के *de dicto* (`□` पूरे कथन पर) बनाम *de re* (`□` सीधे वस्तु पर) वाले सवाल से टकराता है, तो Unit 2 का मुख्य सवाल खड़ा होता है कि अलग-अलग दुनियाओं में किसी एक ही वस्तु (`x`) को पहचानने के नियम (**Kripke के Rigid Designators** बनाम **Lewis की Counterpart Theory**) क्या होंगे।',
         examinerNote:
           'Check exact functional contrast between **Modal Base (`f`)** and **Ordering Source (`g`)** plus clean bridge to *de re* scope.',
         sourceAnchor: 'Kai von Fintel (2005), pp. 20–27; W. V. O. Quine (1953), pp. 65–81',
@@ -1754,6 +2038,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Saul Kripke’s (1971)** proof that **`Hesperus = Phosphorus`** is **Metaphysically Necessary yet A Posteriori**, clearing away the common misreading that Kripke treats empirical illusions as illusory worlds.',
+        questionHi:
+          '**Saul Kripke (1971)** के इस सबूत को फिर से लिखिए कि **`Hesperus = Phosphorus`** **Metaphysically Necessary होते हुए भी A Posteriori** है, और उस आम गलतफहमी को दूर कीजिए कि Kripke अनुभव के भ्रमों को अलग दुनिया मान लेते हैं।',
         keyTermsToInclude: [
           'Rigid Designator',
           'Self-Identity Necessity ∀x□(x=x)',
@@ -1768,6 +2054,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Identity and necessity"* (1971, pp. 135–164), **Saul Kripke** rigorously decouples **epistemology (`a priori / a posteriori`)** from **metaphysics (`necessary / contingent`)** through two crisp steps.\n\nFirst, **Formal Proof of Necessary Identity:** Every entity is necessarily self-identical (`∀x □(x = x)`). By **Leibniz’s Law (`Indiscernibility of Identicals`)**, if `x = y`, anything true of `x`—including the modal property *being necessarily identical to `x`*—must also hold of `y`, yielding `∀x∀y (x = y → □(x = y))`.\n\nSecond, **Applying Rigid Designation:** Unlike accidental descriptions (`"the morning bright spot"`), proper names like **`"Hesperus"`** and **`"Phosphorus"`** act as **Rigid Designators**, hooking onto the **exact same planet (`Venus`)** across every counterfactual world where Venus exists. Once telescopes establish **empirically (`a posteriori`)** that `Hesperus = Phosphorus`, necessity follows automatically: `□(Hesperus = Phosphorus)`!\n\nWhy does `"Wait—couldn’t astronauts have found two distinct planets?"` fool us? Kripke clarifies we merely imagine an **epistemic doppelgänger world** where observers witness identical sky sightings generated by **two different planets**—never **Venus failing to equal Venus**!',
+        simpleAnswerHi:
+          '**Kripke (1971)** ज्ञान के तरीके (`a priori / a posteriori`) को सत्ता की स्थिति (`necessary / contingent`) से दो कदमों में अलग करते हैं: पहले, हर चीज़ खुद के समान जरूरी होती है (`∀x □(x = x)`), जिससे **Leibniz’s Law** लगाकर `∀x∀y(x = y → □(x = y))` निकलता है। दूसरे, `"Hesperus"` और `"Phosphorus"` दोनों **Rigid Designators** हैं जो हर उस दुनिया में जहाँ वह ग्रह मौजूद है सिर्फ **Venus** को ही चुनते हैं; और चूँकि खगोलशास्त्र ने अनुभव (**a posteriori**) से दोनों को एक पाया है, इसलिए उनका एक होना **Metaphysically Necessary (`□`)** है। रही बात इसकी कि हम दोनों को अलग होने की कल्पना कैसे कर लेते हैं—तो Kripke साफ करते हैं कि तब हम खुद Venus के अलग होने की नहीं, बल्कि एक **epistemic counterpart** स्थिति की कल्पना कर रहे होते हैं जहाँ कोई दो दूसरे तारे शाम और सुबह ठीक वैसे ही दिखते हों।',
         examinerNote:
           'Ensure **Weak Rigidity (`where x exists`)** and **exact epistemic counterpart explanation** appear clearly.',
         sourceAnchor: 'Saul A. Kripke (1971), pp. 135–164',
@@ -1780,6 +2068,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically contrast **Saul Kripke’s (1971)** **Possible-Worlds Stipulation & Essentialism** against **David Lewis’s (1971)** **Modal Realism & Counterpart Theory**, evaluating how each addresses **Trans-World Identity, Humphrey’s Objection, and the Person–Body Problem**.',
+        questionHi:
+          '**Saul Kripke (1971)** के **Possible-Worlds Stipulation & Essentialism** की तुलना **David Lewis (1971)** के **Modal Realism & Counterpart Theory** से कीजिए—मूल्यांकन करते हुए कि दोनों **Trans-World Identity, Humphrey’s Objection और Person–Body Problem** को कैसे संभालते हैं।',
         keyTermsToInclude: [
           'Stipulated vs. Discovered Worlds (Kripke)',
           'Rigid Designation & Origin Essentialism',
@@ -1796,6 +2086,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Metaphysical Stakes of Unit 2:** Answering **W. V. O. Quine’s (1953)** demand to clarify quantifying across possible worlds (`∃x □Fx`) splits contemporary analytic metaphysics down a historic fault line represented cleanly by **Saul A. Kripke (1971)** and **David Lewis (1971)**.\n\n**2. Saul Kripke: Worlds as Stipulated Counterfactual Ways & Origin Essentialism (`1971, pp. 135–164`):** Kripke dismantles the `"Possible Worlds as Distant Planets"` picture through two linked arguments. First, **Rigid Designation & Necessary Identity** lock proper names directly onto actual individuals (`yielding Necessary A Posteriori identities like Hesperus = Phosphorus`). Second, Kripke confronts the false riddle of **"Trans-World Identification"**: critics asked how logicians identify `"Nixon"` inside a foreign universe if his appearance, career, or weight change! Kripke counters sharply that **possible worlds are NOT uncovered through Jules Verne telescopes—they are STIPULATED!** When I ask *"What if Nixon had lost?"*, I stipulate by definition that the counterfactual world concerns **our very own Richard Nixon** (`fixing identity directly by fiat`)—and what remains invariant across stipulations isn’t superficial descriptions (`"wearing glasses"`), but **Original Material & Biological Origin (`Origin Essentialism`: this wooden lectern couldn’t originally be ice)**.\n\n**3. David Lewis: Concrete Modal Realism & Counterpart Theory (`1971, pp. 203–211`):** **David Lewis** rejects Kripke’s `"stipulative"` stance at its root: **other possible worlds exist literally as concrete, spatio-temporally isolated universes** just as solid as Earth! Crucially, inside concrete worlds, **strict trans-world numerical identity explodes Leibniz’s Law**: if one numerical person sat literally inside *two* concrete worlds (`having 5 fingers in w₁ and 6 fingers in w₂`), one object would both have and lack a sixth finger! Lewis therefore seals every object strictly inside **one concrete world (`world-bound`)**, decoding *de re* `"Kripke could have had 6 fingers"` as: **another distinct concrete individual in another world—selected via qualitative similarity (`Counterpart Relation`)—has 6 fingers**.\n\n**4. Solving the Person–Body Paradox via Multiple Counterpart Filters (`Lewis 1971`):** Look at how brilliantly Lewis deploys **Counterparts** inside *"Counterparts of persons and their bodies"*. Materialists hold **Person `P` = Living Body `B`** inside our actual world; yet Cartesian intuition insists `P` might swap bodies (`while B gets left behind or killed`), threatening `P = B` under Kripke’s `∀x∀y(x=y → □(x=y))`! Unlike trans-world `=`, Lewis’s **Counterpart Relation** is **neither transitive nor unique, and depends upon which sortal filter context picks**. Saying `"Person P"` activates the **Personal-Counterpart relation (`PC`, weighting psychological/memory similarity)**, while `"Body B"` activates the **Bodily-Counterpart relation (`BC`, weighting cellular continuity)**! Inside one counterfactual brain-swap world, **`PC` tracks the memory-recipient** while **`BC` tracks the abandoned torso**—letting `P = B` stand strictly true in reality while validating `"I could inhabit another body"` cleanly without Cartesian souls!\n\n**5. Mutual Reckoning (`Humphrey` vs. `Reductive Parsimony`):** Kripke’s stinging **"Humphrey Objection"** strikes straight at Lewis’s heart: when Hubert Humphrey sighs *"I could have won in 1968"*, he cares about **himself winning**, NOT some disconnected stranger resembling him across another universe! Lewis fires back deftly: *First*, under **four-dimensionalist persistence** (`treating persons as chains of time-slices`), worrying about `"my pain tomorrow"` already works via **similarity/causal representation across distinct stages** (`just like Counterparts across worlds!`); *second*, Kripke’s stipulative abstractionism leaves **primitive modal notions (`consistent counterfactuals`) unexplained**, whereas Lewis’s multiverse purchases a non-circular **reductive analysis** of modality, counterfactuals, and properties.\n\n**6. Critical Verdict:** Whether one prefers **Kripke’s commonsense Actualist stipulation** (`preserving personal directness at the cost of primitive modality and Mind-Body origin puzzles`) or **Lewis’s towering systematic economy** (`saving Leibniz’s Law and physicalist P = B at the cost of concrete talking donkeys`), **Kripke (1971)** and **Lewis (1971)** permanently transformed modal metaphysics from dry syntax into rich ontology.',
+        simpleAnswerHi:
+          'Quine के **Grade 3 (`∃x □Fx`)** सवाल का जवाब Unit 2 में दो बड़े ध्रुवों में बँटता है। **Kripke (1971)** possible worlds को दूरबीन से देखे जाने वाले अलग ग्रह नहीं बल्कि हमारी इसी दुनिया के **stipulated** (कल्पित) विकल्प मानते हैं, जहाँ **Rigid Designators** और **Origin Essentialism** (`लकड़ी की मेज़ बनाम बर्फ`) से एक ही व्यक्ति अलग स्थितियों में पहचाना जाता है; इसी आधार पर वे Lewis पर **Humphrey’s Objection** उठाते हैं कि Humphrey को तो खुद इस बात की चिंता होती है कि *वह* जीत सकता था, न कि किसी और दुनिया में उसका कोई *दूसरा* हमशक्ल! इसके उलट **Lewis (1971)** हर दुनिया को ठोस व अलग-थलग मानकर **Leibniz’s Law** बचाने के लिए व्यक्ति को अपनी दुनिया में बाँध देते हैं और **Counterpart Theory** लाते हैं, जिससे **Person = Body** सच रहते हुए भी `PC` (मानसिक समानता) और `BC` (शारीरिक समानता) से शरीर-अदला-बदली की सहज समझ बच जाती है। दोनों की तुलना बताती है कि Kripke में हमारी सहज पहचान सुरक्षित रहती है पर modality मूल मानी जाती है, जबकि Lewis modality को घटा तो देते हैं पर ठोस बहु-जगतों की भारी कीमत चुकाते हैं।',
         examinerNote:
           'Top-band answer must trace **Kripkean Stipulation (`anti-telescope`) + Origin Essentialism**, **Lewis’s Leibniz-Law defense of world-bounding**, **exact `PC` vs. `BC` distinction**, and **Humphrey vs. Primitive Modality trade-off**.',
         sourceAnchor: 'Saul A. Kripke (1971), pp. 135–164; David Lewis (1971), pp. 203–211',
@@ -1808,6 +2100,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Categorical (`□Fx`)** and **Existential (`□(Exists(x) → Fx)`)** modal characterizations of **Essence (`Robertson & Atkins 2018`)**, explaining one decisive objection each faces.',
+        questionHi:
+          '**Essence (`Robertson & Atkins 2018`)** की **Categorical (`□Fx`)** और **Existential (`□(Exists(x) → Fx)`)** modal परिभाषाओं में फर्क कीजिए, और दोनों के सामने आने वाली एक-एक निर्णायक आपत्ति बताइए।',
         keyTermsToInclude: [
           'Categorical Modal Essence (□Fx)',
           'Existential Modal Essence □(Ex → Fx)',
@@ -1822,6 +2116,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Essential vs. accidental properties"* (`2018, SEP`), **Teresa Robertson and Philip Atkins** trace two standard modal attempts to formalize **Essence**:\n\n1. **Categorical Modal Essence (`□Fx`):** Declares `F` essential to `x` iff `x` has `F` across **all possible worlds**. This collapses instantly for contingent individuals: because Socrates might never have been conceived, he lacks *every* empirical property (`even being human!`) in Socrates-free worlds—leaving only absurd logical truths.\n2. **Existential Modal Essence (`□(Exists(x) → Fx)`):** Repairs that failure by conditionalizing upon existence: `F` is essential iff `x` possesses `F` across **every world where `x` actually exists**. That cleanly preserves **Sortal (`human`)** and **Origin** traits.\n\n**Decisive Flaw of `□(Exists(x) → Fx)`:** Pure modal necessity remains **too coarse-grained (`hyperintensionally blind`)**! In every world where Socrates exists, `2 + 2 = 4`, `Socrates ≠ Taj Mahal`, and `Socrates ∈ {Socrates}` also hold automatically—falsely smearing utterly trivial truths and external mathematical landmarks into Socrates’s intimate **essence**, setting up **Kit Fine’s (1994)** revolution.',
+        simpleAnswerHi:
+          '**Robertson और Atkins (2018)** Essence को modal तर्क में उतारने के दो तरीके दिखाते हैं: पहली **Categorical (`□Fx`)** कहती है कि `F` किसी चीज़ `x` का अनिवार्य गुण तभी है जब `x` के पास `F` *हर* संभव दुनिया में हो—पर यह Socrates जैसे नश्वर जीवों पर तुरंत टूट जाती है क्योंकि जिन दुनियाओं में Socrates पैदा ही नहीं हुए, वहाँ वे इंसान या कुछ भी नहीं हैं। इसे बचाने के लिए दूसरी परिभाषा **Existential (`□(Exists(x) → Fx)`)** केवल उन्हीं दुनियाओं को देखती है जहाँ `x` *मौजूद* है, जिससे Sortal और Origin वाले गुण बच जाते हैं। लेकिन इसके खिलाफ भी निर्णायक **Hyperintensional/Relevance आपत्ति** खड़ी होती है: हर उस दुनिया में जहाँ Socrates हैं, `2 + 2 = 4` भी सच है और `Socrates ≠ ताजमहल` भी—पर ये बातें Socrates के असली स्वभाव (**essence**) के बारे में कुछ नहीं बतातीं।',
         examinerNote:
           'Check exact symbolic formulas (`□Fx` vs. `□(Ex → Fx)`) and clear statement of **why `□(Ex → Fx)` fails**.',
         sourceAnchor: 'Teresa Robertson & Philip Atkins (2018), SEP',
@@ -1834,6 +2130,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine the clash between **Actualism, Possibilism, and Williamson’s Necessitism (`Yagisawa 2018`)** through the lens of the **Barcan Formula (`BF`)** and **Converse Barcan Formula (`CBF`)** inside **Kripke’s Variable-Domain Semantics**.',
+        questionHi:
+          '**Kripke के Variable-Domain Semantics** में **Barcan Formula (`BF`)** और **Converse Barcan Formula (`CBF`)** के नजरिए से **Actualism, Possibilism और Williamson के Necessitism (`Yagisawa 2018`)** के टकराव की जाँच कीजिए।',
         keyTermsToInclude: [
           'Actualism vs. Possibilism',
           'Possibilia',
@@ -1848,6 +2146,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'As **Takashi Yagisawa (2018)** maps in *"Possible objects"* (`SEP`), whether reality contains **unactualized *possibilia*** (`unborn twins, flying horses`) turns directly on quantified modal logic’s two Barcan principles. **Actualists** insist our widest existential quantifier (`∃x`) ranges strictly over **actual objects**, whereas **Possibilists (`e.g. Lewis`)** admit **non-actual possible entities** while treating `"actual"` purely as an indexical pointing to *this* world.\n\n**Saul Kripke’s (1963) Variable-Domain Semantics** explains why **Contingent Actualism** must reject **both** classic axioms connecting `∀/∃` with `□/◇`:\n- **The Barcan Formula (`BF: ∀x□Fx → □∀xFx` / `◇∃xFx → ∃x◇Fx`):** Holds solely when accessible counterfactual worlds add **NO new entities (`D(w′) ⊆ D(w)`)**. Yet childless Ludwig Wittgenstein clearly *could* have fathered a biological child (`◇∃x Cx`), while no **actually existing entity (`∃x`)** right now *could* have been Wittgenstein’s offspring—refuting **`BF`**!\n- **The Converse Barcan Formula (`CBF: □∀xFx → ∀x□Fx` / `∃x◇Fx → ◇∃xFx`):** Holds solely when actual entities **never fail to exist (`D(w) ⊆ D(w′)`)**. Yet every contingent mortal (`Socrates`) fails to exist inside worlds where their parents never met—refuting **`CBF`**!\n\nTo escape patched variable-domain free logic without adopting Lewis’s concrete universes, **Timothy Williamson (`Necessitism`)** reclaims **Constant Domains (`saving BF, CBF, and pure S5`)** by claiming *every* merely possible person **actually exists right now**—not spatially, but as **contingently non-concrete objects (`lacking mass/extension`)**! Critics (`Yagisawa`) object wryly that stuffing actual reality with millions of silent non-concrete unicorns and unborn cousins merely disguises **Possibilism** inside Actualist clothing.',
+        simpleAnswerHi:
+          '**Yagisawa (2018)** के मुताबिक **Actualism** केवल वास्तविक चीज़ों को मानता है (`∃ = Actual`), जबकि **Possibilism (`Lewis`)** केवल संभावित (`possibilia`) को भी गिनता है। Kripke के Variable-Domain मॉडल में **`BF` (`◇∃xFx → ∃x◇Fx`)** तभी वैध होता है जब काल्पनिक दुनियाओं में कोई नई चीज़ न बढ़ सके (`D(w′) ⊆ D(w)`), जो Wittgenstein की अनजन्मी संतान के उदाहरण से Actualism में टूट जाता है; वहीं **`CBF` (`□∀xFx → ∀x□Fx`)** तभी वैध होता है जब कोई वास्तविक चीज़ किसी दुनिया से गायब न हो सके (`D(w) ⊆ D(w′)`), जो हमारी नश्वरता से टकराता है। इस बीच **Timothy Williamson** **Necessitism** लाकर दावा करते हैं कि हर संभावित वस्तु अभी *actually* मौजूद है, बस वह **contingently non-concrete** (बिना शरीर) है—जिससे सभी दुनियाओं के दायरे बराबर रहकर `BF`, `CBF` और स्थिर `S5` सब बच जाते हैं, हालांकि Actualists इसे वास्तविकता के अर्थ को बहुत खींचना मानते हैं।',
         examinerNote:
           'Reward crystal-clear alignment of **`BF` ↔ `D(w′) ⊆ D(w)`** (`alien child example`) and **`CBF` ↔ `D(w) ⊆ D(w′)`** (`contingent mortality`).',
         sourceAnchor: 'Takashi Yagisawa (2018), Possible Objects, SEP',
@@ -1860,6 +2160,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Barbara Vetter’s (2011)** motivation for developing **Modality Without Possible Worlds** (`via Dispositions/Potentialities`) and identify the sharpest objection (`"Too Few Dispositions"`) confronting her project.',
+        questionHi:
+          '**Barbara Vetter (2011)** की **Modality Without Possible Worlds** (`Dispositions/Potentialities` के जरिए) बनाने की वजह समझाइए, और उनके मॉडल के सामने आने वाली सबसे तीखी आपत्ति (`"Too Few Dispositions"`) स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Actualist Truthmakers (against parallel worlds)',
           'Borghini–Williams & Jacobs vs. Vetter Potentiality',
@@ -1874,6 +2176,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Recent work: Modality without possible worlds"* (2011, pp. 742–754), **Barbara Vetter** surveys an exciting **Actualist** revolution pioneered alongside **Andrea Borghini, Neil Williams, and Jonathan Jacobs**: **explain `◇P` (`possibility`) and `□P` (`necessity = ¬◇¬P`) purely through actual causal powers inside our own world**, deleting parallel possible worlds completely! Why travel to an alternate universe to confirm *"this crystal glass could break"* when its fragile molecular lattice (`its real power`) sits right on the table?\n\nCrucially, **Vetter** advances this program by shifting from brittle **Stimulus–Manifestation conditionals (`"if dropped, it shatters"`)** to **one-place Potentiality (`"it has the potential to break"`)**: **masks** (`wrapping fragile glass in dense foam`) stop conditional breaking without erasing fragility, and spontaneous nuclear decay occurs with zero trigger (`meaning Potentiality tracks ◇P directly!`).\n\nHowever, Vetter confronts the program’s sharpest test—**"Too Few Dispositions / Alien Possibilities"**: actual Earthly quarks hold powers only for *our* physics, leaving it deeply puzzling what real worldly object grounds possibilities involving **doubled cosmic mass or completely alien laws of nature**, forcing either **universal global potentialities** or principled limits on `S5` conceivability.',
+        simpleAnswerHi:
+          '**Vetter (`2011, pp. 742–754`)** Borghini–Williams और Jacobs के काम को आगे बढ़ाते हुए कहती हैं कि `"यह काँच टूट सकता है"` जैसे दावों को समझाने के लिए हमें समानांतर दुनियाओं के बजाय सीधे हमारी इसी **Actual** दुनिया की वस्तुओं में मौजूद वास्तविक शक्तियों से `◇` और `□` को निकालना चाहिए। वे पुराने `"अगर चोट लगे तो टूटेगा"` वाले conditional विश्लेषण की जगह सीधे एक-पक्षीय **Potentiality (`"टूटने की क्षमता"`)** चुनती हैं, क्योंकि यह **masks** (`पैकिंग फोम`) और बिना किसी बाहरी ट्रिगर के होने वाले **radioactive क्षय** से बच जाती है। हालांकि उनके सामने सबसे तीखी चुनौती **"Too Few Dispositions / Alien Possibilities"** की है कि आज की धरती पर मौजूद कण उन बिल्कुल अलग भौतिक नियमों या बड़े ब्रह्मांड की संभावना को कैसे आधार दे सकते हैं जिनकी शक्ति यहाँ किसी वस्तु के पास है ही नहीं।',
         examinerNote:
           'Look for accurate distinction between **Conditional Dispositions vs. Vetter’s Potentiality** (`masks/decay`) plus **Alien Laws** objection.',
         sourceAnchor: 'Barbara Vetter (2011), Analysis 71(4): 742–754',
@@ -1886,6 +2190,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **DSE 11 (*Modality*)** around **Kit Fine’s (1994)** **Copernican Turn from Modality to Essence** and **Barbara Vetter’s (2011)** **Dispositional Potentiality**, tracing how they answer **W. V. O. Quine’s (1953) Skepticism** and supersede **Kripke–Lewis Possible Worlds (`1971`)**.',
+        questionHi:
+          '**Kit Fine (1994)** के **Modality से Essence की तरफ Copernican Turn** और **Barbara Vetter (2011)** की **Dispositional Potentiality** के इर्द-गिर्द **DSE 11 (*Modality*)** का निचोड़ लिखिए—दिखाते हुए कि ये **W. V. O. Quine (1953)** के संदेहवाद का जवाब कैसे देते हैं और **Kripke–Lewis Possible Worlds (`1971`)** से आगे कैसे बढ़ते हैं।',
         keyTermsToInclude: [
           'Quine’s Opacity & Aristotelian Essentialism warning (1953)',
           'Kripke’s Rigid Designators & Lewis’s Counterparts (1971)',
@@ -1903,6 +2209,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Historical Arc of *DSE 11 (`Modality`)*:** Few graduate courses trace as tightly unified a philosophical revolution as **DSE 11**. Across four units, students watch **possible-worlds semantics** rise to rescue logic from empiricist skepticism, reign supreme for three decades (`Kripke` and `Lewis`), crack under hyperintensional paradoxes (`Robertson & Atkins; Yagisawa`), and finally surrender explanatory primacy back to **Aristotle’s twin concepts of Essence (`Kit Fine 1994`) and Potentiality (`Barbara Vetter 2011`)**.\n\n**2. From Language & Skepticism to Possible-Worlds Hegemony (`Units 1–3`):** In **Unit 1**, **Kai von Fintel (2005)** displays possible worlds triumphantly inside natural-language semantics (`unifying epistemic, deontic, and circumstantial modals via Kratzer’s Modal Base `f` + Ordering Source `g``). Simultaneously, **W. V. O. Quine (1953)** blows the whistle on **Grade 3 quantified modal logic (`∃x □Fx`)**: because **`□`** is **referentially opaque** (`□(9 > 7)` true while `□(number of planets > 7)` false), quantifying across modal operators forces logicians to embrace **"Aristotelian Essentialism"**—treating objects as carrying intrinsic natures apart from wording!\n\n**Unit 2** saw **Saul Kripke (1971)** and **David Lewis (1971)** boldly answer Quine by building industrial-strength **Possible-Worlds Metaphysics**. Kripke’s **Rigid Designators**, **Necessity of Identity**, and **Origin Essentialism** broke `Necessary = A Priori` (`Hesperus = Phosphorus`), grounding trans-world identity inside **actual counterfactual stipulation** rather than telescope-peering. **David Lewis** responded with uncompromising **Modal Realism** and **Counterpart Theory** (`saving Leibniz’s Law inside concrete universes and reconciling physicalist `Person = Body` via `PC` vs. `BC` counterpart filters`). Yet **Unit 3** exposed deep fractures inside the possible-worlds paradigm: **Takashi Yagisawa (2018)** charted how rejecting **Barcan (`BF`)** and **Converse Barcan (`CBF`)** entangles Actualists and Possibilists in shadowy *possibilia*, while **Teresa Robertson & Philip Atkins (2018)** proved even **Existential Modal Essence (`□(Exists(x) → Fx)`)** stays **too coarse-grained** (`accepting `2+2=4` and `not the Taj Mahal` as Socrates’s `"essence"`!`).\n\n**3. Kit Fine’s Copernican Inversion (`1994, pp. 1–16`):** **Kit Fine** turns Unit 3’s irritation into an irreversible demolition. Comparing **Socrates** and his singleton set **`{Socrates}`**, Fine proves modal necessity runs **symmetrically (`□(Exists(Socrates) ↔ Socrates ∈ {Socrates})`)** whereas explanatory **Essence (`what a thing fundamentally IS`)** flows strictly **one-way**: containing Socrates defines **`{Socrates}`**, while belonging inside set-brackets contributes *zero* to what **Socrates** is! Backed by **`Socrates ≠ Eiffel Tower`** and **`2+2=4`**, Fine proves **Essence is hyperintensional**—refuting modal reductionism once and for all. Boldly, Fine flips explanatory direction (`p. 9–15`): treat **Real Definition (`□_x p`: true in virtue of `x`’s identity)** as primitive, and define **Metaphysical Necessity (`□p`)** derivatively as truths flowing from the **essences of ALL objects** (`mathematics from numbers’ natures; Hesperus = Phosphorus from Venus’s identity`). Notice how gracefully Fine answers **Quine (1953)**: yes, Quine was right that modality commits us to **Aristotelian Essentialism**—not as an embarrassing side-effect, but as the rightful source of `□`!\n\n**4. Barbara Vetter’s Potentiality Program (`2011, pp. 742–754`):** While Fine anchors **Necessity (`□`)** inside static identities (`Essence`), **Barbara Vetter** surveys the parallel **Dispositionalist (`Borghini–Williams, Jacobs, Vetter`)** assault anchoring **Possibility (`◇`)** directly inside actual worldly **Causal Powers / Potentialities**—**Modality *without* Possible Worlds**! Rather than consulting disconnected Lewisian doppelgängers (`whose failures triggered Kripke’s Humphrey complaint`), `"this crystal vase can break"` is made true *right here* by the **vase’s molecular potentiality (`robust against stimulus-masking foams and spontaneous decay unlike brittle conditionals`)**! Crucially, Vetter honestly registers the program’s hardest frontier: **"`Too Few Dispositions` / Alien Laws"**—whether actual physical particles possess sufficiently sweeping *iterated potentialities* to ground entirely alien physical constants.\n\n**5. Unified Verdict (`Essence + Potentiality`):** Together, **Fine (`Essence → □`, excelling at logic, math, and identity)** and **Vetter (`Potentiality → ◇`, excelling at physical contingency and causal capacity)** forge a coherent post-modal **Actualist Metaphysics**: modality ceases to float inside ghostly realms or parallel universes, settling cleanly back inside **what real things *ARE* (`Fine`)** and **what real things *CAN DO* (`Vetter`)**.',
+        simpleAnswerHi:
+          'DSE 11 का पूरा सफर एक खूबसूरत गोल चक्कर पूरा करता है: **Unit 1** में `von Fintel` जहाँ भाषा में possible worlds के इस्तेमाल को सँवारते हैं, वहीं `Quine (1953)` **Grade 3** और **Referential Opacity** से डराते हैं कि यह सीधे **Essentialism** की ओर ले जाएगा। **Unit 2** में `Kripke` और `Lewis` (`1971`) possible worlds (`stipulation + rigid designators` बनाम `Modal Realism + counterparts`) से *de re* modality को बचाते हैं, लेकिन **Unit 3** में `Robertson & Atkins` (`□(Ex → Fx)` का कचरा घुसना) और `Yagisawa` (`BF/CBF` बनाम `Necessitism`) दिखाते हैं कि केवल possible worlds से न तो Essence की सूक्ष्मता पकड़ में आती है और न ही अनजन्मी संभावनाओं की समस्या। आखिरकार **Unit 4** में **Kit Fine (`1994`)** `{Socrates}` और `≠ Eiffel Tower` से साबित करते हैं कि **Essence** पहले है और `□` उसी से निकलती है (Quine के डर को ही जीत बनाते हुए); जबकि **Barbara Vetter (`2011`)** **Potentiality** से बिना किसी समानांतर दुनिया के भौतिक संभावनाओं को वास्तविक दुनिया में उतार देती हैं—इस तरह `Fine` तार्किक/सत्तात्मक आवश्यकताओं को और `Vetter` प्राकृतिक शक्तियों को संभालकर possible worlds से आगे का रास्ता दिखाती हैं।',
         examinerNote:
           'Comprehensive 20-mark synthesis requires tracing **all 4 Units cleanly (`von Fintel & Quine → Kripke & Lewis → Robertson/Atkins & Barcan → Fine & Vetter`)**, highlighting **Quine-to-Fine inversion** and **Fine (`□`) + Vetter (`◇`) complementarity**.',
         sourceAnchor: 'Full DSE 11 Synthesis: von Fintel, Quine, Kripke, Lewis, Robertson & Atkins, Yagisawa, Fine, Vetter',

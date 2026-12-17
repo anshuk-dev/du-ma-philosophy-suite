@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'Advaita Vedānta and Sāṃkhya critics object that the argument proves only that the five *phenomenal* aggregates are non-self; it cannot refute a non-empirical witness-self (*sākṣī* / *puruṣa*) that *observes* the five aggregates.',
           counterReply:
             'Karunadasa and Collins point out that early Buddhism rejects unverifiable metaphysical posits beyond experience: the *Sabba Sutta* defines “the all” purely as sense-bases and objects, and *sabbe dhammā anattā* explicitly extends non-selfhood to every knowable *dhamma* including *nibbāna*.',
+          simpleSummaryHi:
+            '*Anattalakkhaṇa Sutta* (SN 22.59) में बुद्ध दिखाते हैं कि अगर कोई असली *ātman* (स्व) होता, तो वह स्थायी होता, दुख से मुक्त होता और उस पर हमारा पूरा नियंत्रण (*vasavattana*) चलता। लेकिन पाँचों *khandhas* (*rūpa, vedanā, saññā, saṅkhāra, viññāṇa*) पर हमारा नियंत्रण नहीं चलता, वे अनित्य हैं, और अनुभव में उनके अलावा कोई छठा तत्व नहीं मिलता—इसलिए हर aggregate के बारे में कहना पड़ता है: "यह मेरा नहीं, यह मैं नहीं, यह मेरा *attā* नहीं"। Advaita Vedānta और Sāṃkhya के इस objection पर कि शायद इन पाँचों के परे कोई अदृश्य *Ātman* हो, Karunadasa और Collins जवाब देते हैं कि प्रारंभिक बौद्ध धर्म अनुभव के परे अपरीक्षणीय कल्पनाओं को खारिज करता है (*Sabba Sutta*)।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'Vacchagotta-style critics (SN 44.10) worry that refusing to affirm an enduring self collapses straight into annihilationism (*“I cease completely”*) or evades a straightforward ontological answer.',
           counterReply:
             'Collins shows that *“annihilation”* presupposes a real self to be annihilated. Once *sakkāyadiṭṭhi* is abandoned, there is no destroyed entity—only the conditioned cessation of craving-driven rebirth (*dukkha-nirodha*).',
+          simpleSummaryHi:
+            '*Paṭiccasamuppāda* (प्रतीत्यसमुत्पाद) दिखाता है कि **शाश्वतवाद (*sassatavāda*)** और **उच्छेदवाद (*ucchedavāda*)** दोनों असल में एक ही गलती—*sakkāyadiṭṭhi* (स्थायी *attā* होने का भ्रम)—पर टिके हैं: एक कहता है वह आत्मा सदा रहेगी, दूसरा कहता है वह मरने पर नष्ट हो जाएगी। बौद्ध धर्म स्थायी पदार्थ की जगह कारण-प्रत्यय से चलने वाली प्रक्रिया (*idappaccayatā*) रखकर दोनों अतियों को काटता है और बिना *ātman* के नैतिक व कर्म-निरंतरता समझाता है। Vacchagotta जैसी चिंता पर कि आत्मा न मानने से उच्छेदवाद आ जाएगा, Collins स्पष्ट करते हैं कि "नष्ट होने" के लिए पहले कोई स्थायी आत्मा होनी चाहिए; जब *sakkāyadiṭṭhi* ही नहीं, तो कुछ नष्ट नहीं होता—केवल कारण-प्रवाह चलता है।',
         },
       ],
       technicalLexicon: [
@@ -203,6 +207,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-self, without an enduring essence or soul (*na + attā*).',
           technicalMeaning:
             'The universal mark of all phenomena (*sabbe dhammā anattā*) denying any permanent, autonomous, unitary owner or metaphysical essence (*ātman*) inside or behind the five aggregates.',
+          simpleMeaningHi:
+            '**Anattā / Anātman** (अनात्म) सभी धर्मों का सार्वभौमिक लक्षण है (*sabbe dhammā anattā*) जो पाँचों *khandhas* के भीतर या पीछे किसी भी स्थायी, स्वतंत्र, एकल स्वामी या *ātman* के अस्तित्व को नकारता है। इसका उलट *Attā / Ātman* और *Sakkāyadiṭṭhi* है।',
           contrastTerm: 'Attā / Ātman (and Sakkāyadiṭṭhi)',
           sourceAnchor: 'Karunadasa (2018), Ch. 4; SN 22.59',
         },
@@ -213,6 +219,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Five heaps, bundles, or aggregates.',
           technicalMeaning:
             'The exhaustive classification of psycho-physical existence into *rūpa* (materiality), *vedanā* (feeling), *saññā* (perception), *saṅkhāra* (volitional formations), and *viññāṇa* (consciousness), leaving no remainder for an *ātman*.',
+          simpleMeaningHi:
+            '**Pañcakkhandha / Pañcaskandha** (पाँच स्कंध) मानव अस्तित्व का संपूर्ण मनो-भौतिक वर्गीकरण है: *rūpa* (भौतिक रूप), *vedanā* (वेदना), *saññā* (संज्ञा/पहचान), *saṅkhāra* (संस्कार/इच्छाएं) और *viññāṇa* (विज्ञान/चेतना)—इनके बाहर कोई स्थायी *Ātman* या *Pudgala* नहीं बचता।',
           contrastTerm: 'Pudgala / Ātman (putative unitary bearer)',
           sourceAnchor: 'Karunadasa (2018), Ch. 4; SN 22.59',
         },
@@ -223,6 +231,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dependent co-arising / conditioned origination.',
           technicalMeaning:
             'The causal law (*“this being, that arises”*) explaining continuity of experience, rebirth, and suffering without an unchanging substance—establishing the Middle Way.',
+          simpleMeaningHi:
+            '**Paṭiccasamuppāda** (प्रतीत्यसमुत्पाद) वह कारण-नियम है (*"यह होने पर वह होता है"*) जो बिना किसी स्थायी आत्मा के अनुभव, कर्म, दुख और पुनर्जन्म की निरंतरता समझाता है, और **शाश्वतवाद (*Sassatavāda*)** व **उच्छेदवाद (*Ucchedavāda*)** के बीच का मध्यमार्ग (Middle Way) बनाता है।',
           contrastTerm: 'Sassatavāda (Eternalism) & Ucchedavāda (Annihilationism)',
           sourceAnchor: 'Karunadasa (2018), Ch. 4; MN 38',
         },
@@ -233,6 +243,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conventional speech / worldly designation vs. identity-view.',
           technicalMeaning:
             '*Vohāra* legitimizes everyday personal pronouns (*“I,” “person”*) for pragmatic and ethical speech, whereas *sakkāyadiṭṭhi* is the deluded reification of those pronouns into a real self-substance.',
+          simpleMeaningHi:
+            '**Vohāra / Sammuti** का मतलब है रोज़मर्रा की व्यावहारिक भाषा, जिसमें "मैं" या "व्यक्ति" जैसे शब्दों का सही उपयोग होता है (जो *Paramattha* परम विश्लेषण से अलग है), जबकि **Sakkāyadiṭṭhi** इन शब्दों को एक वास्तविक स्थायी आत्मा मान लेने का भ्रम है।',
           contrastTerm: 'Paramattha (Ultimate mode of analysis)',
           sourceAnchor: 'Collins (1982), Ch. 2; MN 2',
         },
@@ -359,6 +371,8 @@ const suite: CourseStudySuite = {
             'If no numerically identical *viññāṇa* persists from life to life or even childhood to old age, how can MN 38 itself speak of consciousness “descending into the womb” at conception?',
           counterReply:
             'Harvey (1993) explains that “descending” refers to the causal transmission of a *conditioned, constantly changing consciousness-stream* propelled by craving (*taṇhā*) and *saṅkhāra*s, not the relocation of a static, unchanging soul-monad.',
+          simpleSummaryHi:
+            'MN 38 में भिक्षु Sāti ने दावा किया कि एक ही अपरिवर्तनशील *viññāṇa* (चेतना) जन्म-जन्मांतर में भटकती है। बुद्ध आग और ईंधन की उपमा से इसे काटते हैं: जैसे आग अपने ईंधन (लकड़ी, घास, उपले) पर निर्भर करती है, वैसे ही *viññāṇa* भी इंद्रिय और विषय के संपर्क पर निर्भर होकर क्षण-क्षण पैदा होती है—इसलिए वह स्थायी *ātman* नहीं हो सकती। इस सवाल पर कि फिर MN 38 खुद गर्भ में चेतना के "उतरने" की बात क्यों करता है, Peter Harvey (1993) समझाते हैं कि यहाँ मतलब किसी स्थायी आत्मा का नहीं, बल्कि कर्म और तृष्णा से प्रेरित बदलती हुई चेतना-धारा के कारण-प्रवाह का है।',
         },
         {
           id: 'u2_a2',
@@ -378,6 +392,8 @@ const suite: CourseStudySuite = {
             'Physicalists argue that once non-physical rebirth processes are admitted, Pāli Buddhism functionally collapses into property or substance dualism.',
           counterReply:
             'Harvey notes that Buddhism denies both *mental substance* and *material substance* (even *rūpa* is an impermanent flux of four dynamic qualities); hence non-reductive distinction between *nāma* and *rūpa* never entails Cartesian *substantival* dualism.',
+          simpleSummaryHi:
+            'Peter Harvey (1993) दिखाते हैं कि Pāli बौद्ध धर्म का मन-शरीर सिद्धांत न तो reductive physicalism/epiphenomenalism है और न ही Cartesian substance dualism। एक ओर *cetanā* (इच्छा/कर्म) शारीरिक क्रियाओं और अगले जन्म के *rūpa* पर असली कारण-प्रभाव डालती है (जो epiphenomenalism को काटता है), और दूसरी ओर *Nalakālapī Sutta* में *viññāṇa* और *nāmarūpa* एक-दूसरे के सहारे खड़ी दो नरकट की गठरियों की तरह परस्पर निर्भर हैं (जो स्वतंत्र substance dualism को काटता है)। Physicalists के इस objection पर कि पुनर्जन्म मानने से यह dualism बन जाता है, Harvey जवाब देते हैं कि बौद्ध धर्म में न तो कोई स्थायी mental substance है और न ही कोई स्थायी material substance—सब कुछ गतिशील प्रक्रियाओं का बहुल प्रवाह है।',
         },
       ],
       technicalLexicon: [
@@ -388,6 +404,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Mind-set/heart, cognitive faculty, discriminative awareness.',
           technicalMeaning:
             'Three functional designations for the conditioned mental process: *citta* emphasizes affective/karmic state, *mano* the sixth coordinating sense-organ, and *viññāṇa* bare object-awareness arising upon contact.',
+          simpleMeaningHi:
+            '**Citta, Mano, Viññāṇa** एक ही गतिशील मानसिक प्रक्रिया के तीन कार्यात्मक पहलू हैं: *citta* भावनात्मक/कर्मिक मनःस्थिति है, *mano* समन्वय करने वाली छठी इंद्रिय है, और *viññāṇa* संपर्क से पैदा होने वाली विषय-चेतना है—यह Sāti के स्थायी आत्मा-जैसे *vijñāna* से बिल्कुल अलग है।',
           contrastTerm: 'Ātman / Vijñāna as eternal soul (Sāti’s heresy)',
           sourceAnchor: 'Karunadasa (2018), Ch. 5; Harvey (1993)',
         },
@@ -398,6 +416,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Mentality-and-materiality (often translated “mind-and-body”).',
           technicalMeaning:
             'In Pāli dependent origination, *nāma* comprises mental factors (*vedanā, saññā, cetanā, phassa, manasikāra*) and *rūpa* comprises the four physical elements and derived bodily form—standing in mutual dependence with *viññāṇa*.',
+          simpleMeaningHi:
+            'Pāli प्रतीत्यसमुत्पाद में **Nāmarūpa** में *nāma* का अर्थ नाम नहीं बल्कि मानसिक तत्व (*vedanā, saññā, cetanā, phassa, manasikāra*) और *rūpa* का अर्थ भौतिक शरीर है—ये दोनों Cartesian *res cogitans* और *res extensa* की तरह अलग नहीं, बल्कि परस्पर निर्भर हैं।',
           contrastTerm: 'Cartesian *res cogitans* vs. *res extensa*',
           sourceAnchor: 'Harvey (1993); Karunadasa (2018), Ch. 5; SN 12.67',
         },
@@ -408,6 +428,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Volition, intention, purposive mental impulse.',
           technicalMeaning:
             'The active factor within *saṅkhārakkhandha* identified by the Buddha directly as *kamma* (AN 6.63); demonstrates genuine causal power of mental states over bodily action and future rebirth.',
+          simpleMeaningHi:
+            '**Cetanā** (चेतना/इच्छा-शक्ति) *saṅkhārakkhandha* का सक्रिय घटक है जिसे बुद्ध ने सीधे *kamma* कहा है (AN 6.63)। यह साबित करता है कि मन कोई शक्तिहीन epiphenomenal छाया नहीं, बल्कि शरीर और भविष्य के जन्म पर असली कारण-प्रभाव डालता है।',
           contrastTerm: 'Epiphenomenal mental byproduct',
           sourceAnchor: 'Karunadasa (2018), Ch. 5; Harvey (1993)',
         },
@@ -418,6 +440,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dependently arisen consciousness.',
           technicalMeaning:
             'The doctrinal thesis that consciousness never exists as a self-subsistent witness or transmigrating entity, but arises only conditionally when sense-organ and object interact.',
+          simpleMeaningHi:
+            '**Paṭiccasamuppanna-viññāṇa** का सिद्धांत कहता है कि चेतना कभी स्वतंत्र या स्थायी यात्री (*anañña-viññāṇa*, जो Sāti की भूल थी) नहीं होती, बल्कि हमेशा इंद्रिय और विषय के संपर्क पर निर्भर होकर ही पैदा होती है।',
           contrastTerm: 'Anañña-viññāṇa (Sāti’s unchanging soul-consciousness)',
           sourceAnchor: 'MN 38; Karunadasa (2018), Ch. 5',
         },
@@ -544,6 +568,8 @@ const suite: CourseStudySuite = {
             'The *Pudgalavādins* object that if persons are merely convenient fictions, no real bearer carries karmic responsibility from deed to fruit across changing moments (*Bhārahāra Sutta*).',
           counterReply:
             'Siderits & LoLordo note the Abhidharma reply: causal connectedness (*santāna*) transmits moral consequences strictly within one continuum—just as a sprout inherits qualities from a decaying seed without needing an eternal “seed-soul” bearing the burden.',
+          simpleSummaryHi:
+            'Abhidharma के Two-Truths (दो सत्य) सिद्धांत के अनुसार परम सत्य (*paramārtha-sat*) वही है जिसे और छोटे हिस्सों में न तोड़ा जा सके (*dharmas*)। जैसे रथ पहियों, धुरी और ढाँचे का व्यावहारिक नाम है, वैसे ही "व्यक्ति" (*person*) भी पाँच *skandhas* की कार्यात्मक व्यवस्था का व्यावहारिक (*saṃvṛti*) नाम है—इसलिए *ātman* किसी भी सत्य में नहीं है, जबकि "व्यक्ति" नैतिक जीवन के लिए व्यावहारिक रूप से उपयोगी है। *Pudgalavādins* के इस objection पर कि फिर कर्म का फल कौन भोगेगा, Siderits और LoLordo Abhidharma का उत्तर देते हैं कि एक ही कारण-धारा (*santāna*) के भीतर कर्म से फल अपने आप जुड़ता है, किसी स्थायी वाहक की ज़रूरत नहीं।',
         },
         {
           id: 'u3_a2',
@@ -563,6 +589,8 @@ const suite: CourseStudySuite = {
             'Orthodox Pāli reductionists object that *viññāṇa* is itself an impermanent, conditioned *khandha* (MN 38, SN 22.59), and reading *nibbāna* as unconditioned witness-consciousness covertly reintroduces an Advaita-style *Ātman*.',
           counterReply:
             'Albahari replies that an Advaita *Ātman* still functions as a metaphysical self-entity (*“Self”*), whereas her *ownerless consciousness* explicitly strips away all subject-object duality, personal boundary, and possessive ego-perspective.',
+          simpleSummaryHi:
+            'Miri Albahari (2011) तर्क देती हैं कि बौद्ध *anattā* का निशाना वह सीमित, काल्पनिक **व्यक्तिगत अहं-स्वामी (bounded personal self)** है जो तृष्णा (*taṇhā*) और उपादान (*upādāna*) से पैदा होता है। अहं के स्वामी का भ्रम हटने का मतलब यह नहीं कि स्वयं साक्षी-चेतना (witnessing awareness) भी शून्य हो जाए—*Udāna* 8.3 ("अजात, असंस्कृत") और *viññāṇaṃ anidassanaṃ* के आधार पर वे *nirvāṇa* को **ownerless consciousness** (स्वामी-रहित चेतना) बताती हैं। जब परंपरागत Pāli reductionists कहते हैं कि *viññāṇa* तो स्वयं अनित्य *khandha* है और यह मॉडल Advaita *Ātman* जैसा है, तो Albahari जवाब देती हैं कि Advaita का *Ātman* अभी भी एक metaphysical "Self" है, जबकि उनकी *ownerless consciousness* हर तरह के व्यक्तिगत स्वामित्व को मिटा देती है।',
         },
       ],
       technicalLexicon: [
@@ -573,6 +601,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Ultimate truth vs. conventional / concealing truth.',
           technicalMeaning:
             'The hermeneutic framework distinguishing what exists irreducibly at the fundamental level (*dharmas* in Abhidharma; *śūnyatā* in Madhyamaka) from pragmatically useful designations (*persons, chariots*).',
+          simpleMeaningHi:
+            '**Paramārtha-satya** (परम सत्य) वे मूल, अविभाज्य तत्व हैं जिन्हें और न तोड़ा जा सके (Abhidharma में *dharmas*, Madhyamaka में *śūnyatā*), जबकि **Saṃvṛti-satya** (संवृति/व्यावहारिक सत्य) रथ और व्यक्ति जैसे उपयोगी सामाजिक नाम हैं—यह *Pudgalavāda* से अलग है।',
           contrastTerm: 'Pudgalavāda (positing person as ultimately real yet ineffable)',
           sourceAnchor: 'Siderits & LoLordo (2019), pp. 301–325',
         },
@@ -583,6 +613,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doctrine of the Person (*pudgala*).',
           technicalMeaning:
             'The controversial intra-Buddhist position holding that the *pudgala* is neither identical with nor distinct from the five aggregates (*avaktavya*), defended to secure moral agency, memory, and liberation.',
+          simpleMeaningHi:
+            '**Pudgalavāda** (पुद्गलवाद) एक गैर-परंपरागत बौद्ध संप्रदाय था जो कर्म, स्मृति और मुक्ति को समझाने के लिए ऐसे वास्तविक *pudgala* (व्यक्ति) को मानता था जो पाँचों *skandhas* से न एक है और न अलग (*avaktavya*)—जिसे Vasubandhu के Abhidharma Reductionism ने काटा।',
           contrastTerm: 'Abhidharma Reductionism (Vasubandhu)',
           sourceAnchor: 'Siderits & LoLordo (2019)',
         },
@@ -593,6 +625,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Existing merely by conceptual designation.',
           technicalMeaning:
             'The ontological status of composite entities like chariots, forests, and persons—conventionally true and pragmatically effective, yet lacking ultimate irreducible reality (*dravya-sat*).',
+          simpleMeaningHi:
+            '**Prajñapti-sat** का अर्थ है केवल वैचारिक नामकरण के रूप में अस्तित्व, जैसे रथ, जंगल या व्यक्ति। ये व्यावहारिक रूप से उपयोगी हैं, लेकिन इनका अंतिम वास्तविक या द्रव्यगत अस्तित्व (**Dravya-sat**) नहीं होता।',
           contrastTerm: 'Dravya-sat (Substantially/ultimately existent)',
           sourceAnchor: 'Siderits & LoLordo (2019)',
         },
@@ -603,6 +637,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Awareness lacking a possessive personal subject-owner.',
           technicalMeaning:
             'Miri Albahari’s model of *nirvāṇa* in which craving (*taṇhā*) and clinging (*upādāna*) cease fabricating an illusory “ego-owner,” leaving non-personal, unconditioned witness-awareness.',
+          simpleMeaningHi:
+            '**Ownerless Consciousness** Miri Albahari का *nirvāṇa* मॉडल है, जिसमें तृष्णा (*taṇhā*) और उपादान (*upādāna*) के शांत होने पर "अहं-स्वामी" का भ्रम मिट जाता है और शुद्ध, स्वामी-रहित साक्षी-चेतना बचती है—यह परंपरागत Theravāda *nirodha* और Siderits के reductionism से अलग है।',
           contrastTerm: 'Orthodox Theravāda *nirodha* / Siderits Reductionism',
           sourceAnchor: 'Albahari (2011), pp. 79–113',
         },
@@ -729,6 +765,8 @@ const suite: CourseStudySuite = {
             'Nyāya and contemporary phenomenologists object that causal *bīja* explains mere third-personal information transfer, not the unified first-personal recognition (*pratisandhāna*) or intrinsic *for-me-ness* of conscious experience.',
           counterReply:
             'Chadha (2023) replies that Vasubandhu’s *mano-viññāṇa* + intra-stream *vāsanā* explain cognitive synthesis cleanly, while “for-me-ness” is exposed as a conceptual error (*ātmavikalpa*) rather than a raw datum of awareness.',
+          simpleSummaryHi:
+            'Vasubandhu (*Abhidharmakośabhāṣya* Ch. 9) *pratyakṣa* (प्रत्यक्ष) और तार्किक लाघव (epistemic parsimony) के ज़रिए *ātman* और *Pudgalavādins* के अवक्तव्य *pudgala* दोनों को खारिज करते हैं। पाँच *skandhas* से अलग कोई *ātman* या *pudgala* कभी प्रत्यक्ष नहीं होता, और स्मृति (*smṛti*), निरंतरता व नैतिक ज़िम्मेदारी को एक ही मानसिक धारा (*santāna*) के भीतर *bīja* और *vāsanā* के कारण-प्रवाह से पूरी तरह समझाया जा सकता है। Nyāya और phenomenologists के इस objection पर कि *bīja* केवल बाहरी सूचना-प्रवाह समझाता है, प्रथम-पुरुष अनुभव ("for-me-ness") नहीं, Monima Chadha (2023) जवाब देती हैं कि Vasubandhu के *mano-viññāṇa* और *vāsanā* संज्ञानात्मक एकता को साफ समझा देते हैं, जबकि "for-me-ness" बाद में बना एक वैचारिक भ्रम (*ātmavikalpa*) है।',
         },
         {
           id: 'u4_a2',
@@ -748,6 +786,8 @@ const suite: CourseStudySuite = {
             'Abhidharma reductionists respond that stream-individuation depends purely on *impersonal causal laws* (mental events conditioned immediately by prior events of the same spatio-temporal body/stream), not on a covert subject.',
           counterReply:
             'Ganeri maintains that causal proximity alone cannot account for the *normative* and *phenomenological* authority of first-person avowals and cross-modal synthesis without recognizing an irreducible subject-perspective (distinct from an eternal soul).',
+          simpleSummaryHi:
+            'Jonardon Ganeri (2016) मानते हैं कि बौद्ध *anattā* एक स्थायी, अमर *ātman*-substance को सफलतापूर्वक काटता है, लेकिन वे कट्टर Abhidharma reductionism की सीमा दिखाते हैं। क्रॉस-मोडल पहचान (*pratisandhāna*: "जिस आम को मैंने पहले देखा, उसी को अभी छू रहा हूँ"), भीतर से आने वाली स्मृति और तर्कसंगत कर्तापन को केवल तीसरे व्यक्ति (third-person) की क्षणिक *dharma* घटनाओं से नहीं समझाया जा सकता—क्योंकि "मेरी ही" कारण-धारा कौन सी है, यह तय करने में ही प्रथम-पुरुष एकता की ज़रूरत पड़ जाती है। जब reductionists कहते हैं कि धारा की पहचान केवल अव्यक्तिगत कारण-नियमों से हो जाती है, तो Ganeri जवाब देते हैं कि केवल कारण-निकटता प्रथम-पुरुष अनुभव के normative और phenomenological अधिकार को नहीं समझा सकती।',
         },
       ],
       technicalLexicon: [
@@ -758,6 +798,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Continuum, stream, unbroken causal series.',
           technicalMeaning:
             'An uninterrupted series of causally linked, momentary psycho-physical events (*dharmas* / *citta-caitta*) that accounts for karmic continuity and memory without any permanent underlying substrate.',
+          simpleMeaningHi:
+            '**Santāna** (संतान/धारा) क्षणिक और कारण-बँधी मनो-भौतिक घटनाओं (*dharmas / citta-caitta*) की एक अटूट श्रृंखला है, जो किसी स्थायी अपरिवर्तनशील *Ātman* के बिना ही कर्म और स्मृति की निरंतरता समझाती है।',
           contrastTerm: 'Kūṭastha-nitya Ātman (Immutable eternal soul)',
           sourceAnchor: 'Chadha (2023), Ch. 2; Vasubandhu AKBh Ch. 9',
         },
@@ -768,6 +810,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Memory/recollection, seed, and latent impression/perfuming.',
           technicalMeaning:
             'The causal mechanism by which an earlier perceptual event leaves a subtle dispositional trace (*bīja / vāsanā*) in its mental stream (*santāna*), giving rise later to recollection (*smṛti*) without an enduring rememberer.',
+          simpleMeaningHi:
+            '**Smṛti & Bīja / Vāsanā** वह कारण-प्रक्रिया है जिसमें पहले का अनुभव अपनी मानसिक धारा (*santāna*) में एक सूक्ष्म छाप (*bīja/vāsanā*) छोड़ता है और बाद में स्मृति (*smṛti*) पैदा करता है—इसके लिए Nyāya जैसी स्थायी आत्मा के गोदाम की ज़रूरत नहीं।',
           contrastTerm: 'Permanent Soul-Storehouse of Memory (Nyāya)',
           sourceAnchor: 'Chadha (2023), Ch. 2',
         },
@@ -778,6 +822,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Joining together, synthesis, cross-temporal/cross-modal recognition.',
           technicalMeaning:
             'The integrative cognitive judgment (*“This object I now touch is the very one I saw earlier”*) cited by Nyāya and Jonardon Ganeri to challenge momentary, ownerless *citta* series.',
+          simpleMeaningHi:
+            '**Pratisandhāna** (प्रतिसंधान) अलग-अलग समय और इंद्रियों के अनुभव को जोड़ने वाला ज्ञान है (*"जिस चीज़ को मैंने पहले देखा, उसी को अभी छू रहा हूँ"*)। Nyāya और Jonardon Ganeri इसे क्षणिक *kṣaṇika-vijñāna* के खिलाफ बड़ी चुनौती के रूप में रखते हैं।',
           contrastTerm: 'Momentary, sense-specific *viññāṇa* (*kṣaṇika-vijñāna*)',
           sourceAnchor: 'Ganeri (2016), pp. 63–76',
         },
@@ -788,6 +834,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Intrinsic pre-reflective self-givenness vs. wholly unowned mental event.',
           technicalMeaning:
             'Phenomenologists (Zahavi) hold that every experience has minimal *for-me-ness*; Chadha’s Vasubandhu denies even this thin subject-marker, treating “mineness” as a post-hoc conceptual illusion (*ātmavikalpa*).',
+          simpleMeaningHi:
+            '**Minimal Self / For-me-ness vs. Selfless Mind:** Zahavi जैसे phenomenologists मानते हैं कि हर अनुभव में कम से कम "मेरे-लिए-पन" (for-me-ness) होता है, लेकिन Chadha के Vasubandhu इसे भी बाद का वैचारिक भ्रम (*ātmavikalpa*) मानकर पूरी तरह subjectless मन की बात करते हैं।',
           contrastTerm: 'Pre-reflective first-person perspective (Ganeri / Zahavi)',
           sourceAnchor: 'Chadha (2023), Ch. 2; Ganeri (2016)',
         },
@@ -806,17 +854,26 @@ const suite: CourseStudySuite = {
         topic: 'Middle Way & Error Shared by Eternalism and Annihilationism',
         sourceAnchor: 'Karunadasa (2018), Ch. 4',
         stem: 'According to Y. Karunadasa’s exposition of early Buddhist *anattā*, what common metaphysical mistake underlies BOTH eternalism (*sassatavāda*) and annihilationism (*ucchedavāda*)?',
+        stemHi: 'प्रारंभिक बौद्ध *anattā* की Y. Karunadasa की व्याख्या के अनुसार, शाश्वतवाद (*sassatavāda*) और उच्छेदवाद (*ucchedavāda*) **दोनों** के पीछे कौन सी साझी तत्वमीमांसीय भूल छिपी है?',
         options: [
           'Both presuppose *sakkāyadiṭṭhi*—the belief in a real, substantial self-entity (*attā*) that either survives eternally or is destroyed at death.',
           'Both deny the moral efficacy of intentional action (*kamma*) and reject empirical perception as a valid source of knowledge.',
           'Both accept *paṭiccasamuppāda* in full while differing solely over how many lifetimes an individual undergoes before *nibbāna*.',
           'Both assert that consciousness (*viññāṇa*) is wholly reducible to physical matter (*rūpa*) organized inside the body.',
         ],
+        optionsHi: [
+          'दोनों *sakkāyadiṭṭhi* को मानकर चलते हैं—यानी एक वास्तविक, स्थायी आत्म-तत्व (*attā*) में विश्वास, जो या तो हमेशा बना रहता है या मृत्यु पर नष्ट हो जाता है।',
+          'दोनों इच्छित कर्म (*kamma*) के नैतिक प्रभाव को नकारते हैं और प्रत्यक्ष अनुभव को ज्ञान का वैध साधन नहीं मानते।',
+          'दोनों *paṭiccasamuppāda* को पूरी तरह स्वीकार करते हैं और केवल इस बात पर असहमत हैं कि *nibbāna* से पहले कितने जन्म होते हैं।',
+          'दोनों दावा करते हैं कि चेतना (*viññāṇa*) पूरी तरह शरीर के भीतर व्यवस्थित भौतिक पदार्थ (*rūpa*) में घट जाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Karunadasa (Ch. 4) emphasizes that *sassatavāda* and *ucchedavāda* look like opposite extremes yet grow from one shared root: *sakkāyadiṭṭhi* (reifying a substantial *attā*). One claims that real self endures forever; the other claims that real self gets annihilated at death. *Paṭiccasamuppāda* dissolves both by denying any static substance to survive or be destroyed.',
         teachingTakeaway:
           'Eternalism and annihilationism are twin symptoms of substance-thinking (*sakkāyadiṭṭhi*); *anattā* + *paṭiccasamuppāda* reject the shared premise rather than siding with annihilation.',
+        explanationHi:
+          'Karunadasa (Ch. 4) स्पष्ट करते हैं कि *sassatavāda* और *ucchedavāda* ऊपर से विपरीत छोर लगते हैं, पर दोनों की जड़ एक ही है: *sakkāyadiṭṭhi* (एक स्थायी *attā* को सच मानना)। *Anattā* और *paṭiccasamuppāda* किसी एक छोर को चुनने के बजाय दोनों की इस साझी गलत नींव को ही हटा देते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Karmic Conflation Trap',
@@ -843,17 +900,26 @@ const suite: CourseStudySuite = {
         topic: 'Scope of Tilakkhaṇa vs. Sabbe Dhammā Anattā',
         sourceAnchor: 'Karunadasa (2018), Ch. 4; SN 22.59; Dhammapada 277–279',
         stem: 'Why does the canonical Pāli formula declare “all conditioned phenomena are impermanent” (*sabbe saṅkhārā aniccā*) and “unsatisfactory” (*dukkhā*), yet widen the third mark to “all phenomena are non-self” (*sabbe dhammā anattā*)?',
+        stemHi: 'प्रामाणिक Pāli सूत्र यह क्यों कहते हैं कि "सभी संस्कृत धर्म अनित्य हैं" (*sabbe saṅkhārā aniccā*) और "दुखद हैं" (*dukkhā*), लेकिन तीसरे लक्षण को बढ़ाकर "सभी धर्म अनात्म हैं" (*sabbe dhammā anattā*) कर देते हैं?',
         options: [
           'Because only physical matter (*rūpa*) is conditioned (*saṅkhāra*), whereas mental events (*vedanā, saññā*) are unconditioned *dhammā*.',
           'Because *saṅkhārā* applies exclusively to past actions, whereas *dhammā* refers solely to future karmic results.',
           'Because the unconditioned (*nibbāna*) is included under *dhammā*—so widening to *sabbe dhammā anattā* blocks turning *nibbāna* into an eternal *ātman*.',
           'Because the Buddha accepted that a transcendent Self (*attā*) exists outside *saṅkhārā* while denying selfhood inside the five aggregates.',
         ],
+        optionsHi: [
+          'क्योंकि केवल भौतिक रूप (*rūpa*) ही संस्कृत (*saṅkhāra*) है, जबकि मानसिक घटनाएं (*vedanā, saññā*) असंस्कृत *dhammā* हैं।',
+          'क्योंकि *saṅkhārā* केवल अतीत के कर्मों पर लागू होता है, जबकि *dhammā* केवल भविष्य के कर्म-फलों को बताता है।',
+          'क्योंकि *dhammā* में असंस्कृत (*nibbāna*) भी शामिल होता है—इसलिए *sabbe dhammā anattā* कहने से *nibbāna* को एक शाश्वत *ātman* मान लेने का रास्ता बंद हो जाता है।',
+          'क्योंकि बुद्ध ने माना कि पाँचों aggregates में तो आत्मा नहीं है, लेकिन *saṅkhārā* के बाहर एक पारलौकिक आत्मा (*attā*) मौजूद है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Karunadasa (Ch. 4) highlights the deliberate shift from *saṅkhārā* (conditioned phenomena) to *dhammā* (all things, conditioned and unconditioned alike). *Nibbāna* is *asaṅkhata* (unconditioned)—so it is neither *anicca* nor *dukkha*—yet it is still a *dhamma* and therefore **anattā** (non-self), preventing any reintroduction of an Upaniṣadic *Ātman/Brahman*.',
         teachingTakeaway:
           'Remember the exact canonical asymmetry: *anicca* and *dukkha* apply to *saṅkhārā*; **anattā applies to ALL *dhammā***—including *nibbāna*.',
+        explanationHi:
+          'Karunadasa (Ch. 4) इस बेहद महत्वपूर्ण शब्द-परिवर्तन पर ध्यान दिलाते हैं: *nibbāna* असंस्कृत (*asaṅkhata*) है, इसलिए वह *anicca* या *dukkha* नहीं है—पर फिर भी वह *anattā* है। इसीलिए तीसरे सूत्र में *saṅkhārā* की जगह व्यापक शब्द **dhammā** रखा गया ताकि कोई *nibbāna* को Upaniṣadic *Ātman* न समझ ले।',
         distractorAnalysis: {
           0: {
             trapName: 'Dualistic Split Trap',
@@ -880,17 +946,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddha’s Silence to Vacchagotta in SN 44.10',
         sourceAnchor: 'Collins (1982), Ch. 2; SN 44.10',
         stem: 'Consider the following Assertion [A] and Reason [R] regarding Steven Collins’s analysis of the Vacchagotta episode (SN 44.10):\n**Assertion [A]:** When Vacchagotta asks whether the self (*attā*) exists or does not exist, the Buddha remains silent rather than affirming or denying.\n**Reason [R]:** Saying “there is a self” would contradict the truth that all *dhammā* are non-self, whereas saying “there is no self” would plunge a confused Vacchagotta into annihilationism (*“formerly I had a self, now it is gone”*).',
+        stemHi: 'Vacchagotta प्रसंग (SN 44.10) के Steven Collins के विश्लेषण पर आधारित इन Assertion [A] और Reason [R] पर विचार करें:\n**Assertion [A]:** जब Vacchagotta पूछता है कि आत्मा (*attā*) है या नहीं है, तो बुद्ध हाँ या ना कहने के बजाय मौन रहते हैं।\n**Reason [R]:** "आत्मा है" कहना इस सत्य के विरुद्ध जाता कि सभी *dhammā* अनात्म हैं, जबकि "आत्मा नहीं है" कहना उलझे हुए Vacchagotta को उच्छेदवाद (*"पहले मेरी आत्मा थी, अब वह नष्ट हो गई"*) में धकेल देता।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A] because the Buddha remained silent solely to express mystical ineffability.',
           'Both [A] and [R] are true, and [R] is the exact explanation given by the Buddha to Ānanda for his silence.',
           '[A] is true, but [R] is false because the Buddha told Ānanda he secretly agreed with Vacchagotta’s belief in a hidden self.',
           '[A] is false, because the Buddha immediately answered Vacchagotta directly with “there is no self.”',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है क्योंकि बुद्ध केवल रहस्यमय अनिर्वचनीयता दिखाने के लिए मौन रहे।',
+          '[A] और [R] दोनों सही हैं, और [R] वही सटीक कारण है जो बुद्ध ने बाद में Ānanda को अपने मौन के बारे में बताया।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि बुद्ध ने Ānanda से कहा कि वे मन ही मन Vacchagotta के छिपे हुए आत्मा-विश्वास से सहमत थे।',
+          '[A] गलत है, क्योंकि बुद्ध ने Vacchagotta को तुरंत सीधा उत्तर दिया था कि "कोई आत्मा नहीं है"।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In SN 44.10 (discussed by Collins 1982, Ch. 2), after Vacchagotta departs, the Buddha explicitly explains both halves of [R] to Ānanda: affirming a self aligns with eternalists and contradicts *sabbe dhammā anattā*, while abruptly denying a self to someone steeped in *attā*-thinking causes annihilationist bewilderment.',
         teachingTakeaway:
           'The Vacchagotta silence is **pedagogical-therapeutic**, not agnosticism about *anattā*; the Buddha unambiguously affirms *sabbe dhammā anattā* to Ānanda.',
+        explanationHi:
+          'SN 44.10 में Vacchagotta के जाने के बाद बुद्ध खुद Ānanda को अपने मौन के यही दोनों कारण समझाते हैं। इससे साफ होता है कि उनका मौन *anattā* पर संदेह नहीं, बल्कि एक करुणामय शैक्षणिक रणनीति (pedagogical-therapeutic choice) था।',
         distractorAnalysis: {
           0: {
             trapName: 'Mystical Agnosticism Trap',
@@ -917,17 +992,26 @@ const suite: CourseStudySuite = {
         topic: 'Collins on Conventional Language (Vohāra) vs. Brahmanical Ātman',
         sourceAnchor: 'Collins (1982), Ch. 2; Karunadasa (2018), Ch. 4',
         stem: 'Which of the following statements accurately capture Steven Collins’s and Y. Karunadasa’s accounts of early Buddhist *anattā*?\nI. Upaniṣadic thought identified *ātman* as the invariant microcosmic essence identical with cosmic *Brahman*, whereas early Buddhism replaced substance-essence with conditioned process.\nII. Everyday personal pronouns (“I,” “mine,” “person”) are condemned by early Pāli texts as strictly false illusions that a liberated *arahant* can never utter.\nIII. In the *Anattalakkhaṇa Sutta* (SN 22.59), lack of sovereign control (*“let my form be thus, let it not be thus”*) serves as a central criterion refuting selfhood in the aggregates.\nIV. *Anattā* functions within early Buddhism as a soteriological critique dissolving ego-clinging (*ahaṅkāra / mamaṅkāra*) rather than merely an abstract ontological puzzle.',
+        stemHi: 'निम्नलिखित में से कौन से कथन प्रारंभिक बौद्ध *anattā* पर Steven Collins और Y. Karunadasa के विचारों को सही रूप से व्यक्त करते हैं?\nI. उपनिषदिक चिंतन ने *ātman* को ब्रह्मांडीय *Brahman* के समान अपरिवर्तनशील सूक्ष्म सार माना, जबकि प्रारंभिक बौद्ध धर्म ने स्थायी पदार्थ की जगह कारण-बँधी प्रक्रिया रखी।\nII. प्रारंभिक Pāli ग्रंथ रोज़मर्रा के व्यक्तिगत सर्वनामों ("मैं", "मेरा", "व्यक्ति") को पूरी तरह झूठे भ्रम बताकर निंदा करते हैं जिन्हें मुक्त *arahant* कभी नहीं बोल सकता।\nIII. *Anattalakkhaṇa Sutta* (SN 22.59) में स्वायत्त नियंत्रण का अभाव (*"मेरा रूप ऐसा हो, ऐसा न हो"*) पाँचों aggregates में आत्म-तत्व को काटने की मुख्य कसौटी है।\nIV. प्रारंभिक बौद्ध धर्म में *anattā* केवल एक अमूर्त तात्विक पहेली नहीं, बल्कि अहं-आसक्ति (*ahaṅkāra / mamaṅkāra*) को गलाने वाली मुक्तिपरक आलोचना है।',
         options: [
           'I and II only',
           'II, III, and IV only',
           'I and III only',
           'I, III, and IV only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II, III, और IV',
+          'केवल I और III',
+          'केवल I, III, और IV',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I, III, and IV are all accurate. Statement II is false: Collins (Ch. 2) specifically explains that early Pāli Buddhism treats everyday pronouns and person-terms as legitimate conventional speech (*vohāra / sammuti*)—used freely even by the Buddha and *arahant*s without ontological delusion (*sakkāyadiṭṭhi*).',
         teachingTakeaway:
           '*Arahant*s still say “I” and “mine” in worldly speech (*vohāra*); liberation removes *ego-clinging*, not grammatical pronouns!',
+        explanationHi:
+          'कथन I, III और IV पूरी तरह सही हैं। कथन II गलत है क्योंकि Collins (Ch. 2) साफ बताते हैं कि मुक्त *arahant* भी रोज़मर्रा के व्यवहार (*vohāra / sammuti*) में "मैं" और "मेरा" शब्दों का सहज उपयोग करते हैं—मुक्ति अहं-आसक्ति को मिटाती है, व्याकरण के सर्वनामों को नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Grammar-Eliminativism Trap',
@@ -954,17 +1038,26 @@ const suite: CourseStudySuite = {
         topic: 'Logical Structure of the Anattalakkhaṇa Argument',
         sourceAnchor: 'SN 22.59; Karunadasa (2018), Ch. 4',
         stem: 'Let `Ax` = “*x* is *attā* (self),” `Cx` = “*x* is subject to autonomous control,” `Ix` = “*x* is impermanent (*anicca*),” and `Kx` = “*x* is one of the five aggregates (*khandha*).” Which formal representation best captures the *Anattalakkhaṇa Sutta* inference?',
+        stemHi: 'मान लीजिए `Ax` = "*x* एक *attā* (आत्मा) है", `Cx` = "*x* स्वायत्त नियंत्रण के अधीन है", `Ix` = "*x* अनित्य (*anicca*) है", और `Kx` = "*x* पाँच *khandhas* में से एक है"। कौन सा औपचारिक तार्किक रूप *Anattalakkhaṇa Sutta* के अनुमान को सबसे सटीक दर्शाता है?',
         options: [
           '∀x (Ax → (Cx ∧ ¬Ix)); ∀x (Kx → (¬Cx ∧ Ix)) ⊢ ∀x (Kx → ¬Ax)',
           '∀x (Kx → Ax); ∀x (Ax → Ix) ⊢ ∃x (Kx ∧ ¬Ix)',
           '∃x (Ax ∧ ¬Kx) ∧ ∀x (Kx → Ix) ⊢ ∀x (Ax → Cx)',
           '∀x (Ix → Ax); ∀x (Kx → ¬Ix) ⊢ ∀x (Kx → Ax)',
         ],
+        optionsHi: [
+          'सही तार्किक अनुमान: ∀x (Ax → (Cx ∧ ¬Ix)); ∀x (Kx → (¬Cx ∧ Ix)) ⊢ ∀x (Kx → ¬Ax)',
+          'वैकल्पिक तार्किक अनुमान: ∀x (Kx → Ax); ∀x (Ax → Ix) ⊢ ∃x (Kx ∧ ¬Ix)',
+          'वैकल्पिक तार्किक अनुमान: ∃x (Ax ∧ ¬Kx) ∧ ∀x (Kx → Ix) ⊢ ∀x (Ax → Cx)',
+          'वैकल्पिक तार्किक अनुमान: ∀x (Ix → Ax); ∀x (Kx → ¬Ix) ⊢ ∀x (Kx → Ax)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In SN 22.59, anything genuinely *attā* must possess sovereign control (`Cx`) and permanence (`¬Ix`). Each of the five aggregates (`Kx`) lacks sovereign control (`¬Cx`) and is impermanent (`Ix`). By universal instantiation and *modus tollens*, none of the aggregates is *attā* (`∀x (Kx → ¬Ax)`).',
         teachingTakeaway:
           'SN 22.59 proceeds by **definitional falsification**: *attā* entails permanence + sovereign control; every *khandha* fails both conditions, hence no *khandha* is *attā*.',
+        explanationHi:
+          'SN 22.59 में जो भी *attā* (`Ax`) है, उसमें स्वायत्त नियंत्रण (`Cx`) और स्थायित्व (`¬Ix`) होना चाहिए। लेकिन हर *khandha* (`Kx`) नियंत्रण-रहित (`¬Cx`) और अनित्य (`Ix`) है। इसलिए *modus tollens* से निष्कर्ष निकलता है कि कोई भी *khandha* *attā* नहीं है (`∀x (Kx → ¬Ax)`)।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Premise Trap',
@@ -993,17 +1086,26 @@ const suite: CourseStudySuite = {
         topic: 'Citta, Mano, and Viññāṇa in Early Pāli Psychology',
         sourceAnchor: 'Karunadasa (2018), Ch. 5; Harvey (1993)',
         stem: 'How do early Pāli texts (as analyzed by Karunadasa Ch. 5) relate the three terms **citta**, **mano**, and **viññāṇa**?',
+        stemHi: 'प्रारंभिक Pāli ग्रंथ (Karunadasa Ch. 5 के विश्लेषण के अनुसार) **citta**, **mano**, और **viññāṇa** इन तीन शब्दों के बीच क्या संबंध बताते हैं?',
         options: [
           'They name three spatially separate chambers inside the brain, only one of which survives physical death.',
           'They denote functionally distinct aspects of one dynamic, conditioned mental process—*citta* (affective/volitional mind-set), *mano* (coordinating cognitive organ), and *viññāṇa* (discriminative object-awareness).',
           'They name the mortal animal soul (*viññāṇa*), the rational personal soul (*mano*), and the immortal divine *Ātman* (*citta*).',
           'They are strict synonyms denoting an unchanging, unconditioned witness consciousness untouched by sensory contact.',
         ],
+        optionsHi: [
+          'वे मस्तिष्क के भीतर तीन अलग-अलग स्थानिक कक्षों के नाम हैं, जिनमें से केवल एक शारीरिक मृत्यु के बाद बचता है।',
+          'वे एक ही गतिशील, कारण-बँधी मानसिक प्रक्रिया के कार्यात्मक रूप से अलग पहलुओं को बताते हैं—*citta* (भावनात्मक/इच्छात्मक मनःस्थिति), *mano* (समन्वय करने वाली संज्ञानात्मक इंद्रिय), और *viññāṇa* (विषय-भेद करने वाली चेतना)।',
+          'वे नश्वर पशु-आत्मा (*viññāṇa*), तर्कशील व्यक्तिगत आत्मा (*mano*), और अमर दिव्य *Ātman* (*citta*) के नाम हैं।',
+          'वे बिल्कुल समानार्थी शब्द हैं जो इंद्रिय-संपर्क से अछूती एक अपरिवर्तनशील, असंस्कृत साक्षी चेतना को दर्शाते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Karunadasa (Ch. 5) shows that while Nikāya passages often group *citta, mano, viññāṇa* together as referring to the changing mental stream, they highlight distinct operational facets: *citta* as emotional/moral disposition, *mano* as the sixth sense-base coordinating cognitive data, and *viññāṇa* as discriminative awareness arising with objects.',
         teachingTakeaway:
           '*Citta, mano,* and *viññāṇa* are **aspectual/functional labels** for a single dynamic mental stream, never three immortal faculties or a permanent soul.',
+        explanationHi:
+          'Karunadasa (Ch. 5) दिखाते हैं कि ये तीन शब्द किसी अमर आत्मा या तीन अलग तत्वों के नाम नहीं, बल्कि एक ही बदलती मानसिक धारा के तीन कार्यात्मक पहलू हैं—भावनात्मक स्थिति (*citta*), छठी समन्वयक इंद्रिय (*mano*) और विषय-ज्ञान (*viññāṇa*)।',
         distractorAnalysis: {
           0: {
             trapName: 'Tripartite Brain-Localization Trap',
@@ -1030,17 +1132,26 @@ const suite: CourseStudySuite = {
         topic: 'Refutation of Sāti in Mahātaṇhāsaṅkhaya Sutta (MN 38)',
         sourceAnchor: 'MN 38; Karunadasa (2018), Ch. 5; Harvey (1993)',
         stem: 'In the *Mahātaṇhāsaṅkhaya Sutta* (MN 38), what specific error of the monk Sāti does the Buddha refute using the simile of fire and its fuel (*log-fire, grass-fire, cow-dung-fire*)?',
+        stemHi: '*Mahātaṇhāsaṅkhaya Sutta* (MN 38) में आग और उसके ईंधन (*लकड़ी की आग, घास की आग, उपले की आग*) की उपमा देकर बुद्ध भिक्षु Sāti की किस खास भूल का खंडन करते हैं?',
         options: [
           'Sāti claimed that mental volition (*cetanā*) has zero causal effect on future physical rebirth.',
           'Sāti claimed that physical form (*rūpa*) alone constitutes the self and ceases completely at bodily death.',
           'Sāti claimed that *nibbāna* can be achieved purely through extreme bodily self-mortification without meditation.',
           'Sāti claimed that the exact same, unchanging consciousness (*viññāṇa*) runs and wanders through rebirths without depending on changing conditions.',
         ],
+        optionsHi: [
+          'Sāti ने दावा किया कि मानसिक इच्छा (*cetanā*) का भविष्य के भौतिक पुनर्जन्म पर कोई कारण-प्रभाव नहीं होता।',
+          'Sāti ने दावा किया कि केवल भौतिक रूप (*rūpa*) ही आत्मा है और शारीरिक मृत्यु पर पूरी तरह नष्ट हो जाता है।',
+          'Sāti ने दावा किया कि ध्यान के बिना केवल कठोर शारीरिक आत्म-यातना से *nibbāna* प्राप्त किया जा सकता है।',
+          'Sāti ने दावा किया कि ठीक वही अपरिवर्तनशील चेतना (*viññāṇa*) बदलती परिस्थितियों पर निर्भर हुए बिना जन्म-जन्मांतर में दौड़ती और भटकती रहती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Sāti asserted *“tadev’idaṃ viññāṇaṃ sandhāvati saṃsarati, anaññaṃ”* (“this very same consciousness runs on and wanders, not another”). Using the fire-and-fuel analogy, the Buddha proved that just as fire is named after its specific fuel, *viññāṇa* arises strictly conditioned by sense-organ and sense-object—never as a self-identical substance.',
         teachingTakeaway:
           'MN 38 is the locus classicus for **paṭiccasamuppanna-viññāṇa**: consciousness is never an independent passenger (*anañña*), always condition-dependent.',
+        explanationHi:
+          'Sāti ने कहा था कि *"ठीक यही एक ही चेतना (*anaññaṃ*) पुनर्जन्मों में भटकती है"*। आग और ईंधन के उदाहरण से बुद्ध ने सिद्ध किया कि चेतना हमेशा कारण-बँधी (**paṭiccasamuppanna-viññāṇa**) होती है, कोई अपरिवर्तनशील यात्री नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Karmic Misattribution Trap',
@@ -1067,17 +1178,26 @@ const suite: CourseStudySuite = {
         topic: 'Peter Harvey on Pāli Buddhism vs. Epiphenomenalism & Dualism',
         sourceAnchor: 'Harvey (1993), “The mind–body relationship in Pāli Buddhism,” pp. 29–41',
         stem: 'Analyze the Assertion [A] and Reason [R] based on Peter Harvey (1993):\n**Assertion [A]:** Pāli Buddhism cannot be classified as either Cartesian substance dualism or epiphenomenalist physicalism.\n**Reason [R]:** On one hand, mental volition (*cetanā*) exerts genuine causal power over bodily action and rebirth (*refuting epiphenomenalism*); on the other hand, *viññāṇa* and *nāmarūpa* are impermanent, reciprocally dependent processes like two leaning sheaves of reeds (*refuting independent substances*).',
+        stemHi: 'Peter Harvey (1993) के आधार पर Assertion [A] और Reason [R] का विश्लेषण करें:\n**Assertion [A]:** Pāli बौद्ध धर्म को न तो Cartesian substance dualism कहा जा सकता है और न ही epiphenomenalist physicalism।\n**Reason [R]:** एक तरफ मानसिक इच्छा (*cetanā*) शारीरिक क्रियाओं और पुनर्जन्म पर वास्तविक कारण-प्रभाव डालती है (*जो epiphenomenalism को काटती है*); दूसरी तरफ *viññāṇa* और *nāmarūpa* एक-दूसरे के सहारे खड़ी दो नरकट की गठरियों जैसी अनित्य, परस्पर निर्भर प्रक्रियाएं हैं (*जो स्वतंत्र पदार्थों को काटती हैं*)।',
         options: [
           'Both [A] and [R] are true, and [R] correctly explains [A].',
           'Both [A] and [R] are true, but [R] does NOT explain [A] because Harvey classifies Pāli Buddhism as idealist monism.',
           '[A] is true, but [R] is false because Pāli Buddhism treats *viññāṇa* as a wholly unconditioned substance capable of existing without *nāmarūpa* in every state.',
           '[A] is false, because Harvey concludes that Pāli Buddhism is strictly identical to Cartesian dualism.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या करता है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की व्याख्या नहीं करता क्योंकि Harvey Pāli बौद्ध धर्म को idealist monism मानते हैं।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Pāli बौद्ध धर्म *viññāṇa* को पूरी तरह असंस्कृत पदार्थ मानता है जो हर अवस्था में *nāmarūpa* के बिना रह सकता है।',
+          '[A] गलत है, क्योंकि Harvey निष्कर्ष निकालते हैं कि Pāli बौद्ध धर्म पूरी तरह Cartesian dualism के समान है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Harvey (1993) explicitly eliminates Cartesian substance dualism, reductive physicalism, epiphenomenalism, and idealist monism. Mental *cetanā/kamma* causes real physical effects (against epiphenomenalism/physicalism), while *viññāṇa* and *nāmarūpa* mutually support each other as non-substantial processes (against Cartesian independent substances).',
         teachingTakeaway:
           'Harvey’s gold-standard formula: **Reciprocal process-dependence (*two reeds leaning*)** with bidirectional mental–physical causation, without mental or material *substances*.',
+        explanationHi:
+          'Harvey (1993) का यह मूल सूत्र है: *cetanā/kamma* की वास्तविक कारण-शक्ति epiphenomenalism और physicalism को खारिज करती है, जबकि *viññāṇa* और *nāmarūpa* की आपसी निर्भरता (*two leaning reeds*) स्वतंत्र Cartesian substances को खारिज करती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Yogācāra-Retrojection Trap',
@@ -1104,17 +1224,26 @@ const suite: CourseStudySuite = {
         topic: 'Nāmarūpa and the Nalakālapī (Two Sheaves of Reeds) Model',
         sourceAnchor: 'Harvey (1993); Karunadasa (2018), Ch. 5; SN 12.67',
         stem: 'Which statements accurately reflect Harvey’s (1993) and Karunadasa’s (2018, Ch. 5) analysis of *nāmarūpa* and *viññāṇa* in Pāli Buddhism?\nI. In the *Nalakālapī Sutta* (SN 12.67), *viññāṇa* and *nāmarūpa* lean against each other like two sheaves of reeds; removing either causes the other to fall.\nII. In Pāli *paṭiccasamuppāda*, *nāma* denotes the personal linguistic proper name assigned at birth, whereas *rūpa* denotes the physical brain.\nIII. Early Buddhism rejects the thesis *“the soul/mind is identical with the body”* (*taṃ jīvaṃ taṃ sarīraṃ*) as well as the thesis *“the soul/mind is a completely separate eternal entity from the body.”*\nIV. Because *cetanā* (volition) is identified as *kamma* (AN 6.63), mental states can causally condition physical health, behavior, and future embodiment.',
+        stemHi: 'कौन से कथन Pāli बौद्ध धर्म में *nāmarūpa* और *viññāṇa* के Harvey (1993) और Karunadasa (2018, Ch. 5) के विश्लेषण को सही दर्शाते हैं?\nI. *Nalakālapī Sutta* (SN 12.67) में *viññāṇa* और *nāmarūpa* दो नरकट की गठरियों की तरह एक-दूसरे पर टिके हैं; किसी एक को हटाने से दूसरा गिर पड़ता है।\nII. Pāli *paṭiccasamuppāda* में *nāma* का अर्थ जन्म के समय रखा गया भाषिक नाम है, जबकि *rūpa* का अर्थ भौतिक मस्तिष्क है।\nIII. प्रारंभिक बौद्ध धर्म *"आत्मा/मन और शरीर एक ही हैं"* (*taṃ jīvaṃ taṃ sarīraṃ*) और *"आत्मा/मन शरीर से पूरी तरह अलग शाश्वत तत्व है"*—इन दोनों विचारों को खारिज करता है।\nIV. चूँकि *cetanā* (इच्छा) को *kamma* कहा गया है (AN 6.63), इसलिए मानसिक अवस्थाएं शारीरिक स्वास्थ्य, व्यवहार और भविष्य के शरीर को कारण रूप से प्रभावित कर सकती हैं।',
         options: [
           'I and II only',
           'II and III only',
           'I, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I, III, और IV',
+          'I, II, III, और IV सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'I, III, and IV are exact textual theses in Harvey (1993) and Karunadasa (Ch. 5). Statement II is false: in Pāli *paṭiccasamuppāda*, *nāma* refers to the four non-material mental factors accompanying consciousness (*vedanā, saññā, cetanā, phassa, manasikāra*), NOT a linguistic proper name, and *rūpa* denotes all materiality (four great elements and derived form), not merely the brain.',
         teachingTakeaway:
           'Never translate Pāli *nāma* inside *nāmarūpa* as “proper name”—in Abhidharma/Nikāya psychology it stands for **mental factors** (*vedanā, saññā, cetanā, phassa, manasikāra*).',
+        explanationHi:
+          'कथन I, III और IV बिल्कुल सही हैं। कथन II गलत है: *nāmarūpa* में *nāma* का मतलब किसी का "proper name" नहीं, बल्कि चेतना के साथ चलने वाले अमूर्त मानसिक तत्व (*vedanā, saññā, cetanā, phassa, manasikāra*) हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Etymological-Literalism Trap',
@@ -1141,17 +1270,26 @@ const suite: CourseStudySuite = {
         topic: 'Eliminating Substance Dualism and Physicalism via Mutual Dependence',
         sourceAnchor: 'Harvey (1993); SN 12.67',
         stem: 'Let `V` = *viññāṇa*, `NR` = *nāmarūpa*, `Dep(x,y)` = “*x* causally/ontologically depends on *y*,” `IndSub(x)` = “*x* is an independent Cartesian substance,” and `Epi(V, NR)` = “*V* has zero causal efficacy over *NR*.” Given the Pāli premises:\n1. `Dep(V, NR) ∧ Dep(NR, V)` (*two sheaves of reeds*)\n2. `∀x (IndSub(x) → ¬∃y Dep(x, y))` (*Cartesian definition of substance*)\n3. `¬Epi(V, NR)` (*cetanā/mind causally conditions physical action and future rūpa*)\nWhich conclusion follows validly?',
+        stemHi: 'मान लीजिए `V` = *viññāṇa*, `NR` = *nāmarūpa*, `Dep(x,y)` = "*x* कारण/अस्तित्व से *y* पर निर्भर है", `IndSub(x)` = "*x* एक स्वतंत्र Cartesian पदार्थ है", और `Epi(V, NR)` = "*V* का *NR* पर कोई कारण-प्रभाव नहीं है"। इन Pāli आधार-वाक्यों को देखें:\n1. `Dep(V, NR) ∧ Dep(NR, V)` (*दो टिकी हुई नरकट की गठरियाँ*)\n2. `∀x (IndSub(x) → ¬∃y Dep(x, y))` (*पदार्थ की Cartesian परिभाषा*)\n3. `¬Epi(V, NR)` (*cetanā/मन शारीरिक क्रिया और भविष्य के rūpa को प्रभावित करता है*)\nइनसे कौन सा निष्कर्ष वैध रूप से निकलता है?',
         options: [
           'IndSub(V) ∧ ¬IndSub(NR)',
           '¬IndSub(V) ∧ ¬IndSub(NR) ∧ ¬Epi(V, NR)',
           'IndSub(V) ∧ IndSub(NR) ∧ Epi(V, NR)',
           'Dep(V, NR) → IndSub(V)',
         ],
+        optionsHi: [
+          'तार्किक निष्कर्ष: IndSub(V) ∧ ¬IndSub(NR) (केवल V स्वतंत्र पदार्थ है)',
+          'तार्किक निष्कर्ष: ¬IndSub(V) ∧ ¬IndSub(NR) ∧ ¬Epi(V, NR) (न V और न NR स्वतंत्र पदार्थ हैं, और न epiphenomenalism सही है)',
+          'तार्किक निष्कर्ष: IndSub(V) ∧ IndSub(NR) ∧ Epi(V, NR) (दोनों स्वतंत्र पदार्थ हैं और मन प्रभावहीन है)',
+          'तार्किक निष्कर्ष: Dep(V, NR) → IndSub(V) (निर्भरता से स्वतंत्रता सिद्ध होती है)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'From Premise 1 (`Dep(V, NR)` and `Dep(NR, V)`) and Premise 2 (an independent substance depends on nothing else), *modus tollens* yields `¬IndSub(V)` and `¬IndSub(NR)` (eliminating Cartesian substance dualism). Combined with Premise 3 (`¬Epi(V, NR)`), both substance dualism and epiphenomenalism are refuted.',
         teachingTakeaway:
           'Mutual dependence (`Dep(V,NR) ∧ Dep(NR,V)`) rules out substantial independence; mental causal efficacy (`¬Epi(V,NR)`) rules out epiphenomenalism.',
+        explanationHi:
+          'आधार-वाक्य 1 और 2 से *modus tollens* द्वारा `¬IndSub(V)` और `¬IndSub(NR)` निकलता है (यानी Cartesian dualism खारिज), और आधार-वाक्य 3 (`¬Epi(V, NR)`) epiphenomenalism को खारिज करता है—अतः विकल्प B ही वैध निष्कर्ष है।',
         distractorAnalysis: {
           0: {
             trapName: 'Asymmetric-Soul Trap',
@@ -1180,17 +1318,26 @@ const suite: CourseStudySuite = {
         topic: 'Persons vs. Selves in Buddhist Reductionism',
         sourceAnchor: 'Siderits & LoLordo (2019), pp. 301–325',
         stem: 'According to Mark Siderits and Antonia LoLordo (2019), how does mainstream Abhidharma Buddhist Reductionism distinguish the ontological status of **selves** (*ātman*) from **persons** (*pudgala*)?',
+        stemHi: 'Mark Siderits और Antonia LoLordo (2019) के अनुसार, मुख्यधारा का Abhidharma Buddhist Reductionism **selves** (*ātman*) और **persons** (*pudgala*) की तात्विक स्थिति में कैसे अंतर करता है?',
         options: [
           'Both selves and persons exist ultimately (*paramārtha-sat*) as indivisible spiritual atoms.',
           'Neither selves nor persons exist in any sense whatsoever, making all everyday moral talk strictly false.',
           'Selves do not exist at all (eliminativism about *ātman*), whereas persons exist *conventionally* (*saṃvṛti-sat*) as useful designations for causally connected *skandha* streams.',
           'Persons do not exist even conventionally, whereas a single cosmic Self (*ātman*) exists ultimately.',
         ],
+        optionsHi: [
+          'Selves और persons दोनों अविभाज्य आध्यात्मिक परमाणुओं के रूप में परम रूप से (*paramārtha-sat*) मौजूद हैं।',
+          'न तो selves और न ही persons किसी भी अर्थ में मौजूद हैं, जिससे रोज़मर्रा की सारी नैतिक बातचीत पूरी तरह झूठी हो जाती है।',
+          'Selves बिल्कुल मौजूद नहीं हैं (*ātman* के बारे में eliminativism), जबकि persons कारण-बँधी *skandha* धाराओं के उपयोगी नाम के रूप में *व्यावहारिक रूप से* (*saṃvṛti-sat*) मौजूद हैं।',
+          'Persons व्यावहारिक रूप से भी मौजूद नहीं हैं, जबकि एक ही ब्रह्मांडीय आत्मा (*ātman*) परम रूप से मौजूद है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Siderits & LoLordo (2019) clearly separate **eliminativism about selves** from **reductionism about persons**: no permanent, unitary *ātman* exists in either truth, whereas “persons” (*like Nāgasena’s chariot*) exist *conventionally* (*saṃvṛti / prajñapti-sat*) by reducing to impersonal *skandha* series.',
         teachingTakeaway:
           'Formula to memorize: **Eliminativist about *Selves* (*ātman*) + Reductionist about *Persons* (*pudgala*) = Abhidharma Middle Position.**',
+        explanationHi:
+          'Siderits और LoLordo का यह प्रसिद्ध सूत्र है: Abhidharma **Selves (*ātman*)** के बारे में **eliminativist** है (वे किसी भी स्तर पर नहीं हैं), और **Persons (*pudgala*)** के बारे में **reductionist** है (वे नागसेन के रथ की तरह व्यावहारिक रूप से मौजूद हैं और मूल *dharmas* में घट जाते हैं)।',
         distractorAnalysis: {
           0: {
             trapName: 'Eternalist-Pluralist Trap',
@@ -1217,17 +1364,26 @@ const suite: CourseStudySuite = {
         topic: 'The Pudgalavāda Position and Fire–Fuel Analogy',
         sourceAnchor: 'Siderits & LoLordo (2019), pp. 301–325',
         stem: 'Why did the heterodox Buddhist school of **Pudgalavāda** (*Vātsīputrīyas / Saṃmitīyas*) describe the person (*pudgala*) as standing in an ineffable (*avaktavya*) relation to the five aggregates, analogous to **fire and fuel**?',
+        stemHi: '**Pudgalavāda** (*Vātsīputrīyas / Saṃmitīyas*) नामक गैर-परंपरागत बौद्ध संप्रदाय ने **आग और ईंधन** की उपमा देकर व्यक्ति (*pudgala*) का पाँचों aggregates से संबंध अवक्तव्य (*avaktavya*) क्यों बताया?',
         options: [
           'To avoid both reducing the person to fleeting, perishable aggregates (*which seemed to threaten karmic continuity and liberation*) and separating the person from the aggregates (*which would turn it into an eternal Brahmanical ātman*).',
           'To prove that the person is physically composed of fire-atoms (*tejas*) inside the heart chakra.',
           'To align Buddhism completely with Nyāya–Vaiśeṣika realism regarding an eternal, all-pervading *ātman*.',
           'To argue along with Nāgārjuna that even ultimate *dharmas* are wholly empty of intrinsic nature (*svabhāva*).',
         ],
+        optionsHi: [
+          'दोनों खतरों से बचने के लिए—न तो व्यक्ति को क्षणभंगुर aggregates में घटाने के लिए (*जिससे कर्म-निरंतरता और मुक्ति खतरे में लगती थी*) और न ही उसे aggregates से पूरी तरह अलग करने के लिए (*जिससे वह शाश्वत ब्राह्मणी ātman बन जाता*)।',
+          'यह साबित करने के लिए कि व्यक्ति भौतिक रूप से हृदय चक्र के भीतर अग्नि-परमाणुओं (*tejas*) से बना है।',
+          'बौद्ध धर्म को शाश्वत, सर्वव्यापी *ātman* संबंधी Nyāya–Vaiśeṣika यथार्थवाद के पूरी तरह अनुरूप बनाने के लिए।',
+          'Nāgārjuna के साथ यह तर्क देने के लिए कि परम *dharmas* भी अपने स्वभाव (*svabhāva*) से पूरी तरह शून्य हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'As Siderits & LoLordo (2019) explain, Pudgalavādins feared that equating the *pudgala* with fleeting *skandha*s made karma/rebirth unintelligible (*uccheda*), while making it utterly distinct from *skandha*s collapsed into Brahmanical *ātman* (*sassata*). Using the fire–fuel analogy, they claimed the *pudgala* is **neither identical with nor different from** the *skandha*s.',
         teachingTakeaway:
           '*Pudgalavāda* tried to steer a middle course by positing a *real* yet *ineffable* (*avaktavya*) person—a move Abhidharmikas and Mādhyamikas rejected as incoherent.',
+        explanationHi:
+          'Pudgalavādins एक बीच का रास्ता निकालना चाहते थे: *skandhas* के समान मानने पर उच्छेदवाद का डर था और उनसे अलग मानने पर *ātman* का—इसलिए उन्होंने वास्तविक पर *avaktavya* (अनिर्वचनीय) *pudgala* की कल्पना की, जिसे Abhidharma और Madhyamaka दोनों ने असंगत बताकर खारिज किया।',
         distractorAnalysis: {
           1: {
             trapName: 'Literal Element Trap',
@@ -1254,17 +1410,26 @@ const suite: CourseStudySuite = {
         topic: 'Madhyamaka Critique of Abhidharma Dharmas',
         sourceAnchor: 'Siderits & LoLordo (2019), pp. 301–325',
         stem: 'Evaluate Assertion [A] and Reason [R] concerning Madhyamaka’s relation to Abhidharma Reductionism:\n**Assertion [A]:** While Abhidharma Reductionism treats *dharmas* as ultimately real (*paramārtha-sat*) and persons as merely conventional, Madhyamaka rejects ultimate intrinsic existence even for *dharmas*.\n**Reason [R]:** According to Madhyamaka, whatever exists in dependence on causes and conditions lacks independent intrinsic nature (*svabhāva*)—so *dharmas*, like chariots and persons, are empty (*śūnya*).',
+        stemHi: 'Abhidharma Reductionism के साथ Madhyamaka के संबंध पर Assertion [A] और Reason [R] का मूल्यांकन करें:\n**Assertion [A]:** जहाँ Abhidharma Reductionism *dharmas* को परम सत्य (*paramārtha-sat*) और व्यक्तियों को केवल व्यावहारिक मानता है, वहीं Madhyamaka *dharmas* के लिए भी परम स्वतंत्र अस्तित्व को नकारता है।\n**Reason [R]:** Madhyamaka के अनुसार, जो कुछ भी कारणों और परिस्थितियों पर निर्भर होकर होता है, उसमें स्वतंत्र स्वभाव (*svabhāva*) नहीं होता—इसलिए रथ और व्यक्ति की तरह *dharmas* भी शून्य (*śūnya*) हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false because Madhyamaka affirms *svabhāva* in elementary *dharmas*.',
           '[A] is false, because Madhyamaka accepts the *pudgala* as ultimately real (*paramārtha-sat*).',
           'Both [A] and [R] are true, and [R] is the exact philosophical basis of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Madhyamaka मूल *dharmas* में *svabhāva* को स्वीकार करता है।',
+          '[A] गलत है, क्योंकि Madhyamaka *pudgala* को परम सत्य (*paramārtha-sat*) मानता है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का सटीक दार्शनिक आधार है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Siderits & LoLordo (2019) highlight this exact divide between Abhidharma and Madhyamaka: Abhidharma grounds conventional persons in ultimately real, *svabhāva*-bearing *dharmas*. Madhyamaka universalizes dependent origination (*pratītyasamutpāda = śūnyatā*), showing that even *dharmas* depend on conditions and conceptual imputation and hence lack *svabhāva*.',
         teachingTakeaway:
           'Abhidharma stops reduction at *dharmas* (*svabhāva-sat*); Madhyamaka shows **dharmas themselves are empty of *svabhāva***.',
+        explanationHi:
+          'Abhidharma reduction को *dharmas* पर रोक देता है और उन्हें *svabhāva*-युक्त मानता है, जबकि Madhyamaka प्रतीत्यसमुत्पाद को सब पर लागू करके दिखाता है कि खुद *dharmas* भी निर्भर होने के कारण *svabhāva* से **शून्य (*śūnya*)** हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected-Truth Trap',
@@ -1291,17 +1456,26 @@ const suite: CourseStudySuite = {
         topic: 'Miri Albahari’s Thesis of Nirvāṇa and Ownerless Consciousness',
         sourceAnchor: 'Albahari (2011), “Nirvana and ownerless consciousness,” pp. 79–113',
         stem: 'Which of the following statements accurately represent Miri Albahari’s (2011) argument in *“Nirvana and Ownerless Consciousness”*?\nI. The illusion of a bounded, enduring personal self is generated by craving (*taṇhā*) and possessive clinging (*upādāna* / sense of ownership).\nII. Eliminating the illusion of a personal *owner* entails the total extinction of all awareness into blank unconsciousness.\nIII. Appealing to Pāli descriptions such as *Udāna* 8.3 (the “unborn, unconditioned”) and *viññāṇaṃ anidassanaṃ*, Albahari models *nirvāṇa* as unconditioned, ownerless witness-consciousness.\nIV. Orthodox Theravāda reductionists criticize Albahari’s model for potentially reintroducing a quasi-Advaitic witness-self despite MN 38’s insistence that *viññāṇa* is conditioned.',
+        stemHi: 'निम्नलिखित में से कौन से कथन Miri Albahari (2011) के लेख *"Nirvana and Ownerless Consciousness"* के तर्क को सही रूप से दर्शाते हैं?\nI. एक सीमित, स्थायी व्यक्तिगत स्व का भ्रम तृष्णा (*taṇhā*) और स्वामित्व की आसक्ति (*upādāna*) से पैदा होता है।\nII. व्यक्तिगत *स्वामी* के भ्रम को मिटाने का मतलब सारी चेतना का कोरी अचेतनता में पूरी तरह नष्ट हो जाना है।\nIII. *Udāna* 8.3 ("अजात, असंस्कृत") और *viññāṇaṃ anidassanaṃ* जैसे Pāli संदर्भों के आधार पर Albahari *nirvāṇa* को असंस्कृत, स्वामी-रहित साक्षी-चेतना के रूप में देखती हैं।\nIV. परंपरागत Theravāda reductionists Albahari के मॉडल की आलोचना करते हैं कि MN 38 द्वारा *viññāṇa* को संस्कृत बताए जाने के बावजूद यह छिपे रूप से Advaitic साक्षी-आत्मा को वापस ला सकता है।',
         options: [
           'I and II only',
           'I, III, and IV only',
           'II and III only',
           'III and IV only',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I, III, और IV',
+          'केवल II और III',
+          'केवल III और IV',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I, III, and IV accurately summarize Albahari’s position and the orthodox counter-critique. Statement II is the exact position Albahari argues *against*: she denies that removing the *owner* destroys *consciousness*, proposing instead that **ownerless witness-consciousness** remains in *nirvāṇa*.',
         teachingTakeaway:
           'Albahari’s core move: **No personal self/owner (anattā)** ≠ **No consciousness**; *nirvāṇa* = unconditioned, non-egoic **ownerless awareness**.',
+        explanationHi:
+          'कथन I, III और IV Albahari के तर्क और उस पर होने वाली परंपरागत आलोचना को बिल्कुल सही रखते हैं। कथन II वही धारणा है जिसका Albahari खंडन करती हैं—उनके अनुसार "स्वामी" (*owner*) मिटता है, लेकिन साक्षी चेतना (*awareness*) नहीं मिटती।',
         distractorAnalysis: {
           0: {
             trapName: 'Annihilationist Misreading of Albahari',
@@ -1328,17 +1502,26 @@ const suite: CourseStudySuite = {
         topic: 'Albahari’s Distinction Between Witnessing and Ego-Ownership',
         sourceAnchor: 'Albahari (2011); Siderits & LoLordo (2019)',
         stem: 'Let `S(x)` = “*x* is a bounded personal self,” `W(c)` = “consciousness *c* is witnessing/aware,” and `O(c)` = “consciousness *c* exhibits ego-ownership (*upādāna*).” Which logical schema captures Miri Albahari’s core modal separation enabling *nirvāṇa* as ownerless consciousness, against orthodox reductionism’s thesis `∀c (W(c) → Conditioned(c))`?',
+        stemHi: 'मान लीजिए `S(x)` = "*x* एक सीमित व्यक्तिगत स्व है", `W(c)` = "चेतना *c* साक्षी/सचेत है", और `O(c)` = "चेतना *c* में अहं-स्वामित्व (*upādāna*) है"। परंपरागत reductionism के सिद्धांत `∀c (W(c) → Conditioned(c))` के मुकाबले, कौन सा तार्किक सूत्र Miri Albahari के *ownerless consciousness* वाले मुख्य विभाजन को दर्शाता है?',
         options: [
           '∀c (W(c) ↔ O(c)) ∧ ¬∃c W(c)',
           '∀c (O(c) → ¬W(c)) ∧ ∃x S(x)',
           '∀c (S_illusion(c) ↔ O(c)) ∧ ◇∃c (W(c) ∧ ¬O(c))',
           '∀c (W(c) → S(c)) ∧ ∀c (¬S(c) → ¬W(c))',
         ],
+        optionsHi: [
+          'तार्किक सूत्र: ∀c (W(c) ↔ O(c)) ∧ ¬∃c W(c) (चेतना और स्वामित्व हमेशा साथ हैं, और कोई चेतना नहीं)',
+          'तार्किक सूत्र: ∀c (O(c) → ¬W(c)) ∧ ∃x S(x) (स्वामित्व से चेतना खत्म होती है और व्यक्तिगत स्व है)',
+          'तार्किक सूत्र: ∀c (S_illusion(c) ↔ O(c)) ∧ ◇∃c (W(c) ∧ ¬O(c)) (अहं-भ्रम स्वामित्व से जुड़ा है, और बिना स्वामित्व की साक्षी-चेतना संभव है)',
+          'तार्किक सूत्र: ∀c (W(c) → S(c)) ∧ ∀c (¬S(c) → ¬W(c)) (चेतना के लिए व्यक्तिगत स्व अनिवार्य है)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Albahari holds that the illusory personal self arises precisely through possessive ownership (`S_illusion ↔ O`), while defending the possibility (`◇`) of unconditioned awareness without ownership (`∃c (W(c) ∧ ¬O(c))`). This directly challenges the orthodox reductionist claim that all consciousness is conditioned and ceases in *parinirvāṇa*.',
         teachingTakeaway:
           'Albahari splits **awareness (`W`)** from **ego-ownership (`O`)**: `◇(W ∧ ¬O)` is the logical spine of *nirvāṇa* as ownerless consciousness.',
+        explanationHi:
+          'Albahari की पूरी दलील **साक्षी-चेतना (`W`)** को **अहं-स्वामित्व (`O`)** से अलग करने पर टिकी है: व्यक्तिगत स्व का भ्रम स्वामित्व से पैदा होता है (`S_illusion ↔ O`), लेकिन बिना स्वामित्व के शुद्ध चेतना (`◇∃c (W(c) ∧ ¬O(c))`) संभव है—यही उनका *nirvāṇa* मॉडल है।',
         distractorAnalysis: {
           0: {
             trapName: 'Equivalence-Collapse Trap',
@@ -1367,17 +1550,26 @@ const suite: CourseStudySuite = {
         topic: 'Vasubandhu’s Explanation of Memory Without a Self',
         sourceAnchor: 'Chadha (2023), Ch. 2; Vasubandhu AKBh Ch. 9',
         stem: 'In Vasubandhu’s Abhidharma metaphysics (as analyzed by Monima Chadha 2023, Ch. 2), how is episodic memory (*smṛti*) possible if there is no enduring self (*ātman*) that experienced the past event and persists to recall it today?',
+        stemHi: 'Vasubandhu के Abhidharma तत्वदर्शन (Monima Chadha 2023, Ch. 2 के विश्लेषण के अनुसार) में, यदि कोई स्थायी आत्मा (*ātman*) नहीं है जिसने अतीत का अनुभव किया हो और आज याद कर रही हो, तो स्मृति (*smṛti*) कैसे संभव होती है?',
         options: [
           'A hidden *pudgala* neither identical with nor different from the aggregates silently transfers the memory across moments.',
           'An eternal *ātman* records past experiences like inscriptions on an unchanging stone tablet.',
           'Memory is an illusion—human beings never actually recall past experiences caused by earlier perceptions.',
           'An earlier perceptual event leaves a causal trace (*bīja / vāsanā*) within the same continuous causal mental stream (*santāna*), giving rise to a later memory-event.',
         ],
+        optionsHi: [
+          'Aggregates से न एक न अलग एक छिपा हुआ *pudgala* चुपचाप एक क्षण से दूसरे क्षण में स्मृति पहुँचा देता है।',
+          'एक शाश्वत *ātman* एक अपरिवर्तनशील पत्थर की पटिया पर शिलालेख की तरह पिछले अनुभवों को दर्ज रखती है।',
+          'स्मृति एक भ्रम है—इंसान वास्तव में कभी भी पिछले अनुभवों के कारण बनी यादों को याद नहीं करते।',
+          'पहले का प्रत्यक्ष अनुभव उसी निरंतर कारण-बँधी मानसिक धारा (*santāna*) के भीतर एक सूक्ष्म कारण-छाप (*bīja / vāsanā*) छोड़ता है, जिससे बाद में स्मृति-घटना पैदा होती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Vasubandhu replaces a persisting soul-bearer with **causal continuity (*santāna*)**: perception at *t₁* produces a subtle transformation (*citta-viśeṣa / bīja / vāsanā*) that propagates causally through successive momentary mental events within the same stream, maturing into recollection (*smṛti*) at *t₂*.',
         teachingTakeaway:
           'Vasubandhu’s formula for memory without a self: **Same causal *santāna* + intra-stream *bīja/vāsanā***, NOT same unchanging *ātman*.',
+        explanationHi:
+          'Vasubandhu स्थायी आत्मा के बजाय **एक ही कारण-धारा (*santāna*)** के भीतर **bīja / vāsanā** के कारण-प्रवाह से स्मृति (*smṛti*) समझाते हैं: *t₁* पर हुआ अनुभव मानसिक धारा में सूक्ष्म बदलाव छोड़ता है जो आगे बढ़कर *t₂* पर याद के रूप में उभरता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Pudgalavādin Solution Trap',
@@ -1404,17 +1596,26 @@ const suite: CourseStudySuite = {
         topic: 'Vasubandhu’s Dilemma Against the Pudgalavādins',
         sourceAnchor: 'Chadha (2023), Ch. 2; Vasubandhu AKBh Ch. 9',
         stem: 'How does Vasubandhu corner the *Pudgalavādins* in Chapter 9 (*Pudgalaviniścaya*) of the *Abhidharmakośabhāṣya* regarding the ontological status of the *pudgala*?',
+        stemHi: '*Abhidharmakośabhāṣya* के अध्याय 9 (*Pudgalaviniścaya*) में Vasubandhu *pudgala* की तात्विक स्थिति के सवाल पर *Pudgalavādins* को कैसे घेरते हैं?',
         options: [
           'He concedes the *pudgala* is ultimately real (*dravya-sat*) while claiming it exists only during deep dreamless sleep.',
           'He forces a dilemma: if real, the *pudgala* is either conditioned (*hence identical with the impermanent skandhas*) or unconditioned (*hence eternal and causally inert like ākāśa, collapsing into ātman*); calling it “neither identical nor different” proves it is merely a conceptual label (*prajñapti*).',
           'He proves that the *pudgala* is directly perceived by the sixth sense-organ (*mano*) only in liberated *arahant*s.',
           'He argues that the *pudgala* exists only in Mahāyāna sūtras and never appears in early Pāli Nikāyas.',
         ],
+        optionsHi: [
+          'वे मान लेते हैं कि *pudgala* परम सत्य (*dravya-sat*) है, बस यह दावा करते हैं कि वह केवल गहरी निद्रा में मौजूद रहता है।',
+          'वे एक दो-तरफ़ा दुविधा रखते हैं: यदि वास्तविक है, तो *pudgala* या तो संस्कृत (*conditioned — यानी अनित्य skandhas के समान*) होगा या असंस्कृत (*unconditioned — यानी ākāśa जैसा शाश्वत और निष्क्रिय, जो ātman बन जाता है*); उसे "न एक न अलग" कहना साबित करता है कि वह केवल वैचारिक नाम (*prajñapti*) है।',
+          'वे साबित करते हैं कि *pudgala* केवल मुक्त *arahant*s की छठी इंद्रिय (*mano*) से प्रत्यक्ष देखा जाता है।',
+          'वे तर्क देते हैं कि *pudgala* केवल महायान सूत्रों में है और प्रारंभिक Pāli Nikāyas में कभी नहीं आता।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Vasubandhu exposes the *Pudgalavādin* middle category (*avaktavya*) as logically untenable for a real substance (*dravya-sat*): every real thing is either conditioned (*saṃskṛta*, like *skandha*s) or unconditioned (*asaṃskṛta*, incapable of karmic activity). Just as “milk” is a label for color, taste, smell, and touch, *pudgala* is merely a *prajñapti* for the *skandha* continuum.',
         teachingTakeaway:
           'Vasubandhu’s milk analogy & ontological fork: if *pudgala* is *dravya-sat*, it must be conditioned or unconditioned—either horn destroys *Pudgalavāda*.',
+        explanationHi:
+          'Vasubandhu *avaktavya* (न समान, न भिन्न) के बीच के रास्ते को तार्किक रूप से बंद कर देते हैं: कोई भी वास्तविक वस्तु (*dravya-sat*) या तो संस्कृत (*saṃskṛta*) होगी या असंस्कृत (*asaṃskṛta*)—दोनों ही छोर *Pudgalavāda* को ध्वस्त कर देते हैं, जिससे सिद्ध होता है कि *pudgala* दूध के नाम जैसा केवल *prajñapti* है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dreamless-Sleep Conflation Trap',
@@ -1441,17 +1642,26 @@ const suite: CourseStudySuite = {
         topic: 'Monima Chadha vs. Minimal Self / For-Me-Ness',
         sourceAnchor: 'Chadha (2023), Selfless Minds, Ch. 2',
         stem: 'Consider Assertion [A] and Reason [R] regarding Monima Chadha’s (2023, Ch. 2) contemporary reconstruction of Vasubandhu:\n**Assertion [A]:** Chadha argues that Vasubandhu’s Abhidharma philosophy rejects even the contemporary phenomenological notion of a “minimal self” or intrinsic pre-reflective *for-me-ness*.\n**Reason [R]:** On Chadha’s reading, momentary *citta-caitta* events are wholly selfless occurrences, and any sense of subjective ownership (*“mineness”*) is a subsequent conceptual distortion (*ātmavikalpa*) rather than a built-in feature of raw conscious experience.',
+        stemHi: 'Vasubandhu के Monima Chadha (2023, Ch. 2) के समकालीन पुनर्निर्माण पर Assertion [A] और Reason [R] पर विचार करें:\n**Assertion [A]:** Chadha तर्क देती हैं कि Vasubandhu का Abhidharma दर्शन समकालीन phenomenology के "minimal self" या स्वाभाविक pre-reflective *for-me-ness* की धारणा को भी खारिज करता है।\n**Reason [R]:** Chadha की व्याख्या के अनुसार, क्षणिक *citta-caitta* घटनाएं पूरी तरह आत्म-रहित (selfless) होती हैं, और किसी भी तरह के व्यक्तिगत स्वामित्व (*"mineness"*) का एहसास कच्चे चेतन अनुभव का स्वाभाविक हिस्सा नहीं, बल्कि बाद की वैचारिक विकृति (*ātmavikalpa*) है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is false, because Chadha argues Vasubandhu enthusiastically endorses Dan Zahavi’s minimal self.',
           'Both [A] and [R] are true, and [R] correctly explains [A].',
           '[A] is true, but [R] is false because Vasubandhu treats *for-me-ness* as an ultimate *paramārtha* dharma.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] गलत है, क्योंकि Chadha कहती हैं कि Vasubandhu उत्साहपूर्वक Dan Zahavi के minimal self का समर्थन करते हैं।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या करता है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Vasubandhu *for-me-ness* को परम *paramārtha* dharma मानते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Selfless Minds* (Ch. 2), Monima Chadha engages Dan Zahavi and Galen Strawson directly, arguing that Vasubandhu’s *no-self* view is thoroughgoing: consciousness needs neither a thick *ātman* nor a thin phenomenological “for-me-ness.” “Mineness” is constructed post-hoc by conceptual error (*vikalpa*), not given pre-reflectively.',
         teachingTakeaway:
           'Chadha’s Vasubandhu goes further than moderate anti-soulists: **not even minimal “for-me-ness” survives as an ultimate feature of consciousness**.',
+        explanationHi:
+          '*Selfless Minds* (Ch. 2) में Monima Chadha दिखाती हैं कि Vasubandhu का अनात्मवाद इतना गहरा है कि वे Dan Zahavi के पतले "minimal self" या *for-me-ness* को भी मूल चेतना का गुण नहीं मानते, बल्कि उसे बाद का वैचारिक भ्रम (*ātmavikalpa*) बताते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal-Disconnect Trap',
@@ -1478,17 +1688,26 @@ const suite: CourseStudySuite = {
         topic: 'Jonardon Ganeri’s Analysis and Critique of Buddhist No-Self',
         sourceAnchor: 'Ganeri (2016), “Buddhist no-self: an analysis and critique,” pp. 63–76',
         stem: 'Which of the following points are central to Jonardon Ganeri’s (2016) critical examination of the Buddhist no-self doctrine?\nI. Refuting an unchanging metaphysical soul-substance (*ātman*) does not automatically eliminate the need for a perspectival first-person subject or integrative agency.\nII. Drawing on Nyāya critiques (*pratisandhāna* / cross-modal synthesis), Ganeri questions how isolated momentary sense-consciousnesses can account for recognizing “the very mango I saw earlier is what I now touch.”\nIII. Explaining episodic memory solely via third-personal causal traces (*bīja*) struggles to explain why the rememberer experiences the recollection *from the inside* as one’s own past.\nIV. Ganeri concludes that Buddhists must abandon all claims about *anicca* and accept an immortal, unconditioned Vedic soul surviving death.',
+        stemHi: 'बौद्ध अनात्म सिद्धांत की Jonardon Ganeri (2016) की आलोचनात्मक जाँच में कौन से बिंदु प्रमुख हैं?\nI. एक अपरिवर्तनशील तात्विक आत्मा-पदार्थ (*ātman*) का खंडन कर देने से प्रथम-पुरुष दृष्टिकोण या एकीकृत कर्तापन की ज़रूरत अपने आप खत्म नहीं हो जाती।\nII. Nyāya की आलोचनाओं (*pratisandhāna* / क्रॉस-मोडल संश्लेषण) के सहारे Ganeri सवाल उठाते हैं कि अलग-अलग क्षणिक इंद्रिय-चेतनाएं "जिस आम को मैंने पहले देखा, उसी को अभी छू रहा हूँ" जैसी पहचान कैसे समझा सकती हैं।\nIII. स्मृति को केवल तीसरे व्यक्ति (third-person) की कारण-छाप (*bīja*) से समझाने में यह स्पष्ट करना कठिन रहता है कि याद करने वाला उस अतीत को *भीतर से* अपने अतीत के रूप में क्यों अनुभव करता है।\nIV. Ganeri निष्कर्ष निकालते हैं कि बौद्धों को *anicca* के सभी दावे छोड़कर मृत्यु के बाद बचने वाली एक अमर, असंस्कृत वैदिक आत्मा को स्वीकार कर लेना चाहिए।',
         options: [
           'I, II, and III only',
           'I and IV only',
           'II and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II, और III',
+          'केवल I और IV',
+          'केवल II और IV',
+          'I, II, III, और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and III capture Ganeri’s (2016) incisive philosophical critique—separating the critique of *ātman*-substance from the problem of first-personal perspective, *pratisandhāna* synthesis, and “from-the-inside” memory/agency. Statement IV is false: Ganeri does NOT endorse an immortal, unconditioned soul-substance; his target is *reductive eliminativism* about subjectivity and agency.',
         teachingTakeaway:
           'Ganeri (2016) honors Buddhism’s victory over **metaphysical substance-*ātman*** while pressing **first-person perspective, *pratisandhāna*, and agency** against strict Abhidharma reductionism.',
+        explanationHi:
+          'कथन I, II और III Ganeri (2016) की तीक्ष्ण और संतुलित आलोचना को सही रखते हैं। कथन IV गलत है क्योंकि Ganeri बौद्ध धर्म द्वारा स्थायी *ātman*-substance के खंडन का सम्मान करते हैं—वे केवल कट्टर reductionism के सामने प्रथम-पुरुष दृष्टिकोण, *pratisandhāna* और agency की चुनौती उठाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Orthodox-Apologetic Misreading Trap',
@@ -1515,17 +1734,26 @@ const suite: CourseStudySuite = {
         topic: 'Ganeri’s Perspectival Irreducibility Challenge to Reductionist Santāna',
         sourceAnchor: 'Ganeri (2016); Chadha (2023), Ch. 2',
         stem: 'Let `Sub(x)` = “*x* is an unchanging metaphysical *ātman*,” `Persp(x)` = “*x* exhibits an irreducible first-person perspective / integrative synthesis (*pratisandhāna*),” and `Red(M)` = “strict impersonal *dharma*-reductionism *M* succeeds completely.” Which formal structure represents **Ganeri’s (2016) critical diagnosis** distinguishing the success of *anattā* against `Sub` from its difficulty against `Persp`?',
+        stemHi: 'मान लीजिए `Sub(x)` = "*x* एक अपरिवर्तनशील तात्विक *ātman* है", `Persp(x)` = "*x* में एक अविभाज्य प्रथम-पुरुष दृष्टिकोण / क्रॉस-मोडल संश्लेषण (*pratisandhāna*) है", और `Red(M)` = "कट्टर अव्यक्तिगत *dharma*-reductionism *M* पूरी तरह सफल है"। कौन सी औपचारिक संरचना **Ganeri (2016) के आलोचनात्मक निष्कर्ष** को दर्शाती है, जो `Sub` के खिलाफ *anattā* की सफलता को `Persp` के खिलाफ उसकी कठिनाई से अलग करती है?',
         options: [
           '(¬∃x Sub(x) → ∀x ¬Persp(x)) ∧ Red(M)',
           '∃x Sub(x) ∧ (∀x Sub(x) → ¬Persp(x))',
           'Red(M) → (∃x Sub(x) ∧ ¬∃x Persp(x))',
           '(¬∃x Sub(x)) ∧ (¬∀x (¬Sub(x) → ¬Persp(x))) ∧ (∃x Persp(x) → ¬Red(M))',
         ],
+        optionsHi: [
+          'तार्किक संरचना: (¬∃x Sub(x) → ∀x ¬Persp(x)) ∧ Red(M) (आत्मा न होने से प्रथम-पुरुष दृष्टिकोण भी खत्म और reductionism सफल)',
+          'तार्किक संरचना: ∃x Sub(x) ∧ (∀x Sub(x) → ¬Persp(x)) (स्थायी आत्मा है और उससे प्रथम-पुरुष दृष्टिकोण खत्म होता है)',
+          'तार्किक संरचना: Red(M) → (∃x Sub(x) ∧ ¬∃x Persp(x)) (reductionism की सफलता से स्थायी आत्मा सिद्ध होती है)',
+          'तार्किक संरचना: (¬∃x Sub(x)) ∧ (¬∀x (¬Sub(x) → ¬Persp(x))) ∧ (∃x Persp(x) → ¬Red(M)) (स्थायी आत्मा नहीं है, पर इससे प्रथम-पुरुष दृष्टिकोण खत्म नहीं होता, और यदि दृष्टिकोण है तो कट्टर reductionism अपर्याप्त है)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Formula D reads: (1) there is no unchanging metaphysical soul-substance (`¬∃x Sub(x)`), (2) lacking a soul-substance does NOT entail lacking an irreducible first-person perspective (`¬∀x (¬Sub(x) → ¬Persp(x))`), and (3) if genuine first-person synthesis/perspective exists (`∃x Persp(x)`), strict impersonal *dharma*-reductionism does not wholly succeed (`¬Red(M)`).',
         teachingTakeaway:
           'The core logical gap exposed by Ganeri: **`¬Sub` does NOT entail `¬Persp`**! Eliminating soul-substance leaves first-person synthesis as a live philosophical challenge.',
+        explanationHi:
+          'विकल्प D ठीक Ganeri का तार्किक अंतर दिखाता है: (1) कोई स्थायी तात्विक आत्मा नहीं है (`¬∃x Sub(x)`), (2) आत्मा न होने से यह साबित नहीं होता कि प्रथम-पुरुष दृष्टिकोण भी नहीं है (`¬Sub` से `¬Persp` नहीं निकलता), और (3) अगर वास्तविक प्रथम-पुरुष दृष्टिकोण मौजूद है, तो कट्टर *dharma*-reductionism पूरी तरह सफल नहीं हो सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Reductionist-Entailment Fallacy',
@@ -1554,6 +1782,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Early Pāli Foundations & Canonical Critiques of Self',
         instruction: 'Match each canonical Pāli concept or textual strategy (Column A) with its precise philosophical role in Unit 1 (Column B).',
+        instructionHi:
+          'Column A में दिए गए हर Pāli सिद्धांत या शास्त्रीय रणनीति को Column B में Unit 1 की उसकी सही दार्शनिक भूमिका से मिलाएँ।',
         columnAHeader: 'Term / Textual Strategy',
         columnBHeader: 'Philosophical Role (Karunadasa Ch. 4 & Collins Ch. 2)',
         pairs: [
@@ -1562,30 +1792,40 @@ const suite: CourseStudySuite = {
             left: 'Anattalakkhaṇa Sutta (SN 22.59)',
             right: 'Refutes *attā* across the five aggregates via impermanence and lack of sovereign control',
             rationale: 'Tests each *khandha* against “Let it be thus / let it not be thus”; failing control and permanence yields *n’etaṃ mama, n’eso ham asmi, na meso attā*.',
+            rationaleHi:
+              '*Anattalakkhaṇa Sutta* (SN 22.59) हर *khandha* को स्वायत्त नियंत्रण और स्थायित्व की कसौटी पर परखकर *n’etaṃ mama, n’eso ham asmi, na meso attā* सिद्ध करता है।',
           },
           {
             id: 'm_u1_p2',
             left: 'Paṭiccasamuppāda',
             right: 'Middle Way explaining karmic continuity without eternalism (*sassatavāda*) or annihilationism (*ucchedavāda*)',
             rationale: 'Replaces static substance-ontology with conditioned process-continuity (*idappaccayatā*).',
+            rationaleHi:
+              '*Paṭiccasamuppāda* स्थायी पदार्थ की जगह कारण-प्रत्यय की निरंतरता (*idappaccayatā*) रखकर शाश्वतवाद और उच्छेदवाद के बीच का मध्यमार्ग देता है।',
           },
           {
             id: 'm_u1_p3',
             left: 'Sabbe dhammā anattā',
             right: 'Extends non-selfhood even to the unconditioned (*nibbāna*), unlike *anicca* and *dukkha*',
             rationale: 'Karunadasa (Ch. 4) highlights how switching from *saṅkhārā* to *dhammā* blocks turning *nibbāna* into an Upaniṣadic *Ātman*.',
+            rationaleHi:
+              'Karunadasa (Ch. 4) दिखाते हैं कि *saṅkhārā* से *dhammā* तक विस्तार करने से असंस्कृत *nibbāna* भी *anattā* में आ जाता है और वह *Ātman* नहीं बनता।',
           },
           {
             id: 'm_u1_p4',
             left: 'Vacchagotta Silence (SN 44.10)',
             right: 'Withholds both “self exists” and “self does not exist” to avoid eternalist contradiction and annihilationist shock',
             rationale: 'Collins (Ch. 2) shows the Buddha explained this pedagogical choice afterward to Ānanda without retreating from *anattā*.',
+            rationaleHi:
+              'Collins (Ch. 2) के अनुसार Vacchagotta के सामने बुद्ध का मौन *anattā* से पीछे हटना नहीं, बल्कि उसे उच्छेदवाद के झटके से बचाने की शैक्षणिक युक्ति थी।',
           },
           {
             id: 'm_u1_p5',
             left: 'Vohāra / Sammuti',
             right: 'Conventional worldly speech legitimizing pronouns (“I,” “person”) without *sakkāyadiṭṭhi*',
             rationale: 'Enlightened beings use ordinary pronouns pragmatically while knowing they refer to no permanent substance.',
+            rationaleHi:
+              '*Vohāra / Sammuti* के ज़रिए ज्ञानी व्यक्ति भी बिना *sakkāyadiṭṭhi* के "मैं" और "व्यक्ति" जैसे व्यावहारिक शब्दों का सही प्रयोग करते हैं।',
           },
         ],
       },
@@ -1595,6 +1835,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Mind, Consciousness, and Mind–Body Reciprocity',
         instruction: 'Match each Pāli psychological concept or philosophical position (Column A) with its accurate analysis (Column B).',
+        instructionHi:
+          'Column A में दिए गए हर Pāli मनोवैज्ञानिक विचार या दार्शनिक पक्ष को Column B में उसके सही विश्लेषण से मिलाएँ।',
         columnAHeader: 'Concept / Position',
         columnBHeader: 'Analytical Characterization (Karunadasa Ch. 5 & Harvey 1993)',
         pairs: [
@@ -1603,30 +1845,40 @@ const suite: CourseStudySuite = {
             left: 'Sāti’s Heresy (MN 38)',
             right: 'Claim that an unchanging, self-identical *viññāṇa* wanders unchanged across rebirths',
             rationale: 'Refuted via the fire-and-fuel analogy: consciousness arises strictly dependent on sense-organ and object.',
+            rationaleHi:
+              'MN 38 में बुद्ध आग और ईंधन की उपमा से Sāti की इस भूल को काटते हैं कि एक ही अपरिवर्तनशील *viññāṇa* पुनर्जन्मों में भटकती है।',
           },
           {
             id: 'm_u2_p2',
             left: 'Nalakālapī (Two Reeds Leaning)',
             right: 'Reciprocal mutual dependence between *viññāṇa* and *nāmarūpa* without independent substances',
             rationale: 'Key textual anchor in Harvey (1993) and Karunadasa (Ch. 5) ruling out Cartesian substance dualism.',
+            rationaleHi:
+              '*Nalakālapī Sutta* की एक-दूसरे पर टिकी दो नरकट की गठरियों की उपमा *viññāṇa* और *nāmarūpa* की आपसी निर्भरता दिखाकर Cartesian dualism को काटती है।',
           },
           {
             id: 'm_u2_p3',
             left: 'Cetanā as Kamma (AN 6.63)',
             right: 'Demonstrates genuine downward causal power of mental volition over physical action and rebirth',
             rationale: 'Central evidence in Harvey (1993) refuting epiphenomenalism and reductive physicalism.',
+            rationaleHi:
+              'AN 6.63 में *cetanā* को *kamma* कहना Harvey (1993) के लिए मुख्य प्रमाण है कि मन शरीर पर असली प्रभाव डालता है, जिससे epiphenomenalism कटता है।',
           },
           {
             id: 'm_u2_p4',
             left: 'Mano (as 6th Sense-Faculty)',
             right: 'Internal coordinating faculty integrating five-sense data and cognizing mental *dhammā*',
             rationale: 'Explains cognitive coordination functionally without positing an immaterial soul-container.',
+            rationaleHi:
+              'छठी इंद्रिय के रूप में *mano* पाँचों इंद्रियों के अनुभव को जोड़ती है और मानसिक विषयों को जानती है—इसके लिए किसी अमर आत्मा की ज़रूरत नहीं।',
           },
           {
             id: 'm_u2_p5',
             left: 'Nāma in Nāmarūpa',
             right: 'Non-material mental factors (*vedanā, saññā, cetanā, phassa, manasikāra*) paired with bodily *rūpa*',
             rationale: 'Harvey (1993) warns against mistranslating *nāma* here as “linguistic proper name.”',
+            rationaleHi:
+              'Harvey चेतावनी देते हैं कि *nāmarūpa* में *nāma* का अर्थ "नाम" नहीं बल्कि *vedanā, saññā, cetanā, phassa, manasikāra* जैसे मानसिक तत्व हैं।',
           },
         ],
       },
@@ -1636,6 +1888,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Persons, Selves, and Soteriological Debates',
         instruction: 'Match each school or contemporary theorist (Column A) with their distinctive thesis on persons, selves, and *nirvāṇa* (Column B).',
+        instructionHi:
+          'Column A में दिए गए हर संप्रदाय या समकालीन चिंतक को Column B में व्यक्ति, आत्मा और *nirvāṇa* पर उसके विशिष्ट सिद्धांत से मिलाएँ।',
         columnAHeader: 'School / Thinker',
         columnBHeader: 'Distinctive Philosophical Thesis',
         pairs: [
@@ -1644,30 +1898,40 @@ const suite: CourseStudySuite = {
             left: 'Abhidharma Reductionism (Siderits & LoLordo)',
             right: 'Selves do not exist at all; persons exist conventionally (*saṃvṛti*) as bundles of ultimate *dharmas*',
             rationale: 'Illustrated by Nāgasena’s chariot in the *Milindapañha*: eliminativism about *ātman*, reductionism about *pudgala*.',
+            rationaleHi:
+              'नागसेन के रथ के उदाहरण की तरह Abhidharma Reductionism *ātman* के बारे में eliminativist है और *pudgala* के बारे में reductionist।',
           },
           {
             id: 'm_u3_p2',
             left: 'Pudgalavāda (Personalists)',
             right: 'Real *pudgala* stands in an ineffable (*avaktavya*) relation—neither same nor different from *skandha*s',
             rationale: 'Used the fire–fuel analogy and *Bhārahāra Sutta* to defend an irreducible bearer of karma and liberation.',
+            rationaleHi:
+              '*Pudgalavāda* ने कर्म और मुक्ति के वाहक को बचाने के लिए आग-ईंधन की उपमा और *avaktavya* (न समान, न भिन्न) *pudgala* का सिद्धांत दिया।',
           },
           {
             id: 'm_u3_p3',
             left: 'Madhyamaka (Nāgārjuna)',
             right: 'Rejects intrinsic essence (*svabhāva*) in both persons and fundamental *dharmas* alike',
             rationale: 'Universalizes dependent origination (*pratītyasamutpāda = śūnyatā*) below Abhidharma’s foundational atoms.',
+            rationaleHi:
+              'Nāgārjuna का Madhyamaka प्रतीत्यसमुत्पाद को सब पर लागू करके व्यक्ति के साथ-साथ मूल *dharmas* को भी *svabhāva* से शून्य (*śūnya*) सिद्ध करता है।',
           },
           {
             id: 'm_u3_p4',
             left: 'Miri Albahari (2011)',
             right: 'Models *nirvāṇa* as unconditioned, ownerless witness-consciousness freed from *taṇhā/upādāna*',
             rationale: 'Distinguishes bounded ego-ownership (illusory) from pure witnessing awareness (unborn *nibbāna*).',
+            rationaleHi:
+              'Miri Albahari (2011) अहं-स्वामित्व (*taṇhā/upādāna*) को शुद्ध साक्षी-चेतना से अलग करके *nirvāṇa* को **ownerless consciousness** बताती हैं।',
           },
           {
             id: 'm_u3_p5',
             left: 'Orthodox Theravāda Critique of Albahari',
             right: 'Insists *viññāṇa* is a conditioned *khandha* that ceases, warning against crypto-Advaita witness-self',
             rationale: 'Grounded in MN 38 and SN 22.59, where all consciousness-types are impermanent and non-self.',
+            rationaleHi:
+              'MN 38 और SN 22.59 के आधार पर परंपरागत Theravāda आलोचक चेतावनी देते हैं कि सभी *viññāṇa* संस्कृत हैं, इसलिए Albahari का मॉडल छिपे Advaita जैसा लग सकता है।',
           },
         ],
       },
@@ -1677,6 +1941,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Vasubandhu’s Selfless Minds & Contemporary Critiques',
         instruction: 'Match each classical or contemporary concept/objection (Column A) with its exact philosophical function in Unit 4 (Column B).',
+        instructionHi:
+          'Column A में दिए गए हर शास्त्रीय या समकालीन concept/objection को Column B में Unit 4 में उसके सही दार्शनिक कार्य से मिलाएँ।',
         columnAHeader: 'Thinker / Mechanism',
         columnBHeader: 'Role in the Vasubandhu–Chadha–Ganeri Debate',
         pairs: [
@@ -1685,30 +1951,40 @@ const suite: CourseStudySuite = {
             left: 'Vasubandhu’s Milk Analogy (AKBh Ch. 9)',
             right: 'Shows “person” (*pudgala*) is a mere conceptual label (*prajñapti*) for bundled properties, not a *dravya*',
             rationale: 'Just as “milk” names color, taste, smell, and touch together, “person” names the *skandha* stream.',
+            rationaleHi:
+              'Vasubandhu के दूध के उदाहरण में जैसे "दूध" रंग, स्वाद, गंध और स्पर्श के समूह का नाम है, वैसे ही "व्यक्ति" पाँच *skandhas* की धारा का केवल *prajñapti* नाम है।',
           },
           {
             id: 'm_u4_p2',
             left: 'Bīja / Vāsanā inside Santāna',
             right: 'Explains episodic memory (*smṛti*) causally within one stream without an enduring rememberer',
             rationale: 'Chadha (2023, Ch. 2) shows intra-stream causal transformations link *t₁* perception to *t₂* recollection.',
+            rationaleHi:
+              'Chadha (2023, Ch. 2) दिखाती हैं कि एक ही *santāna* के भीतर *bīja / vāsanā* का कारण-प्रवाह बिना स्थायी आत्मा के स्मृति (*smṛti*) को जोड़ता है।',
           },
           {
             id: 'm_u4_p3',
             left: 'Chadha’s Critique of “For-Me-Ness”',
             right: 'Rejects even Zahavi’s minimal pre-reflective self as an illusion (*ātmavikalpa*)',
             rationale: 'Defends Vasubandhu’s *Selfless Minds* as thoroughly subjectless *citta-caitta* events.',
+            rationaleHi:
+              'Chadha Vasubandhu का बचाव करते हुए Zahavi के minimal self (*for-me-ness*) को भी बाद का वैचारिक भ्रम (*ātmavikalpa*) बताकर खारिज करती हैं।',
           },
           {
             id: 'm_u4_p4',
             left: 'Pratisandhāna (Nyāya / Ganeri 2016)',
             right: 'Cross-modal synthesis (“I who saw the mango now touch it”) challenging momentary *dharma* streams',
             rationale: 'Presses reductionists to explain first-person integrative unity across distinct sense-modalities.',
+            rationaleHi:
+              'Nyāya और Ganeri (2016) *pratisandhāna* ("जिस आम को देखा उसी को अभी छू रहा हूँ") के ज़रिए क्षणिक इंद्रिय-चेतनाओं की एकता पर सवाल उठाते हैं।',
           },
           {
             id: 'm_u4_p5',
             left: 'Ganeri’s Substance vs. Perspective Distinction',
             right: 'Separates refuting an immortal *ātman*-substance from eliminating first-person subjectivity and agency',
             rationale: 'Core thesis of Ganeri (2016): *anattā* refutes substantial soul-metaphysics yet faces limits against perspectival subjectivity.',
+            rationaleHi:
+              'Ganeri (2016) का मुख्य निष्कर्ष है कि *anattā* स्थायी आत्मा-पदार्थ को तो काट देता है, पर प्रथम-पुरुष subjectivity और agency को पूरी तरह खत्म नहीं कर पाता।',
           },
         ],
       },
@@ -1724,6 +2000,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Explain why early Buddhism calls its teaching on the self a “Middle Way” between eternalism (*sassatavāda*) and annihilationism (*ucchedavāda*), citing Karunadasa (2018, Ch. 4).',
+        questionHi:
+          'Karunadasa (2018, Ch. 4) का हवाला देते हुए समझाइए कि प्रारंभिक बौद्ध धर्म आत्मा पर अपने उपदेश को शाश्वतवाद (*sassatavāda*) और उच्छेदवाद (*ucchedavāda*) के बीच का "मध्यमार्ग (Middle Way)" क्यों कहता है।',
         keyTermsToInclude: [
           'Sassatavāda',
           'Ucchedavāda',
@@ -1738,6 +2016,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 4 of *Early Buddhist Teachings*, Y. Karunadasa demonstrates that the Buddhist doctrine of *anattā* (non-self) does not merely pick one side in classical Indian soul-debates; rather, it articulates a philosophical **Middle Way (*majjhimā paṭipadā*)** that undercuts both **eternalism (*sassatavāda*)** and **annihilationism (*ucchedavāda*)**. Eternalism asserts a permanent, unchanging *ātman* that endures untouched across bodily death, whereas annihilationism asserts a real personal self—typically identified with the physical body—that is totally extinguished at death.\n\nKarunadasa uncovers the hidden premise shared by both extremes: **sakkāyadiṭṭhi** (personality-belief or reification of a substantial self-entity). One can claim an entity is “annihilated” at death only if one first assumes a real self existed to be destroyed! Early Buddhism rejects this shared assumption altogether through **paṭiccasamuppāda** (dependent origination). Existence is neither a static metaphysical core nor chaotic non-continuity; it is an ordered, causally conditioned stream (*“this being, that arises”*). Like a candle flame burning through the night—neither numerically identical from instant to instant nor severed from prior causal fuel—karmic and experiential continuity proceed without any unchanging *attā*. Thus *anattā* refutes eternalism without collapsing into materialist nihilism.',
+        simpleAnswerHi:
+          'Y. Karunadasa (Ch. 4) स्पष्ट करते हैं कि बौद्ध धर्म का *anattā* सिद्धांत "आत्मा है" और "आत्मा नहीं है" के बीच का कोई आधा-अधूरा समझौता नहीं, बल्कि एक गहरा दार्शनिक **मध्यमार्ग (*majjhimā paṭipadā*)** है। **शाश्वतवाद (*sassatavāda*)** मानता है कि एक स्थायी आत्मा मृत्यु के बाद भी हमेशा बनी रहती है, जबकि **उच्छेदवाद (*ucchedavāda*)** मानता है कि एक वास्तविक आत्मा मृत्यु के साथ पूरी तरह नष्ट हो जाती है। Karunadasa का मुख्य बिंदु यह है कि ये दोनों विपरीत दिखने वाले छोर असल में एक ही गलत जड़—**sakkāyadiṭṭhi** (एक स्थायी *attā* को सच मानना)—पर टिके हैं। बौद्ध धर्म **paṭiccasamuppāda** (प्रतीत्यसमुत्पाद) के ज़रिए स्थायी पदार्थ की जगह कारण-बँधी प्रक्रिया (*idappaccayatā*) रखता है: इससे बिना किसी स्थायी आत्मा के ही कर्म और पुनर्जन्म की नैतिक निरंतरता बनी रहती है और दोनों अतियाँ अपने आप टूट जाती हैं।',
         examinerNote:
           'Full 5/5 answers explicitly identify **sakkāyadiṭṭhi** as the common root of both extremes rather than treating *anattā* as “halfway between” soul and no-soul.',
         sourceAnchor: 'Karunadasa, Y. (2018), Early Buddhist Teachings, Ch. 4',
@@ -1750,6 +2030,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'Critically examine the *Anattalakkhaṇa Sutta* (SN 22.59) argument against selfhood in the five aggregates (*pañcakkhandha*), and evaluate the Upaniṣadic objection that a transcendent Self might still exist outside the aggregates (citing Karunadasa 2018 Ch. 4 & Collins 1982 Ch. 2).',
+        questionHi:
+          'पाँच aggregates (*pañcakkhandha*) में आत्म-तत्व के खिलाफ *Anattalakkhaṇa Sutta* (SN 22.59) के तर्क की आलोचनात्मक जाँच कीजिए, और उस उपनिषदिक आपत्ति का मूल्यांकन कीजिए कि aggregates के बाहर कोई पारलौकिक आत्मा फिर भी मौजूद हो सकती है (Karunadasa 2018 Ch. 4 और Collins 1982 Ch. 2 का संदर्भ दें)।',
         keyTermsToInclude: [
           'Pañcakkhandha',
           'Vasavattana (control)',
@@ -1765,6 +2047,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the *Anattalakkhaṇa Sutta* (SN 22.59), the Buddha deconstructs ordinary self-identification by analyzing human existence exhaustively into **five aggregates (*pañcakkhandha*)**: materiality (*rūpa*), feeling (*vedanā*), perception (*saññā*), volitional formations (*saṅkhāra*), and consciousness (*viññāṇa*). Rather than asserting a dogmatic negative, the sutta guides meditative scrutiny through **two interlocking arguments** against taking any aggregate as *attā* (self).\n\nFirst is the **argument from lack of sovereign control (*avasavattana*)**: by Brahmanical definition, a genuine *ātman* must be autonomous master (*īśvara*) free from affliction. Yet none of the five aggregates obeys sovereign command (*“May my body/feeling/consciousness be thus; may it not be thus”*). Aging, pain, and unruly mental states prove we lack absolute mastery over any aggregate. Second is the **argument from impermanence and suffering**: every aggregate—past, present, or future—is impermanent (*anicca*), and what is impermanent and unstable is unsatisfactory (*dukkha*). Hence it is improper to regard any aggregate as *“This is mine, this I am, this is my self”* (*n’etaṃ mama, n’eso ham asmi, na meso attā*).\n\nHowever, an acute Upaniṣadic or Vedāntic critic presses an immediate objection: *“All you have proved is that the empirical five aggregates are not the Self! That agrees entirely with our own Upaniṣadic method of neti neti (‘not this, not this’), which peels away body, mind, and intellect precisely to uncover the transcendent, unconditioned Ātman standing beyond all aggregates!”*\n\nBoth **Karunadasa (2018, Ch. 4)** and **Collins (1982, Ch. 2)** show why early Buddhism deliberately forecloses this transcendent-self escape hatch. First, empirically and epistemically, the five *khandha*s (along with the six sense-bases in the *Sabba Sutta*) exhaust everything discoverable in human experience—positing an unobservable sixth entity outside them is speculative *diṭṭhi* (*MN 2*). Second, Karunadasa emphasizes the decisive canonical shift in the *tilakkhaṇa* formula: while impermanence and suffering apply to *conditioned phenomena* (*sabbe saṅkhārā aniccā / dukkhā*), non-self is extended universally to **all phenomena whatsoever, including the unconditioned *nibbāna* (*sabbe dhammā anattā*)**. Third, Collins notes in *SN 44.10* that when Vacchagotta asked whether the self exists, the Buddha later explained to Ānanda that affirming *“there is a self”* would **directly contradict** the wisdom that *all dhammā are non-self*—silencing any attempt to smuggle an Upaniṣadic *Ātman* back behind *nibbāna*.',
+        simpleAnswerHi:
+          '*Anattalakkhaṇa Sutta* (SN 22.59) में बुद्ध मानव अनुभव को पूरी तरह पाँच aggregates (**pañcakkhandha**—*rūpa, vedanā, saññā, saṅkhāra, viññāṇa*) में बाँटकर दो कड़ी कसौटियाँ लगाते हैं। पहली कसौटी है **स्वायत्त नियंत्रण का अभाव (*vasavattana*)**: अगर कोई *khandha* हमारा *attā* होता, तो वह हमारी इच्छा से चलता (*"मेरा रूप ऐसा हो, ऐसा न हो"*), पर ऐसा नहीं होता। दूसरी कसौटी है **अनित्यता और दुख**: जो अनित्य और दुखद है, उसे "यह मेरा है, यह मैं हूँ, यह मेरा *attā* है" कहना अनुचित है। इस पर उपनिषदिक और Advaita परंपरा (*neti neti*) आपत्ति उठाती है कि यह तर्क केवल पाँच व्यावहारिक aggregates को अनात्म सिद्ध करता है, उनके परे छिपे किसी पारलौकिक *Ātman* को नहीं काटता। इसके जवाब में Karunadasa दिखाते हैं कि बौद्ध धर्म तीसरे लक्षण को *saṅkhārā* से बढ़ाकर **sabbe dhammā anattā** करता है—जिसमें असंस्कृत *nibbāna* भी शामिल है—और Collins बताते हैं कि *Sabba Sutta* व Vacchagotta प्रसंग (SN 44.10) के अनुसार अनुभव से परे किसी अपरीक्षणीय आत्मा की कल्पना न तो तार्किक है और न मुक्ति के लिए उपयोगी।',
         examinerNote:
           'Top-band essays clearly articulate the **Upaniṣadic *neti neti* objection** and counter it using **sabbe dhammā anattā** and **SN 44.10** rather than merely listing the five *khandha*s.',
         sourceAnchor: 'SN 22.59; SN 44.10; Karunadasa (2018), Ch. 4; Collins (1982), Ch. 2',
@@ -1777,6 +2061,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Why does the Buddha reject Sāti’s claim about consciousness (*viññāṇa*) in the *Mahātaṇhāsaṅkhaya Sutta* (MN 38), and how does the fire-and-fuel simile clarify the Buddhist view of mind?',
+        questionHi:
+          '*Mahātaṇhāsaṅkhaya Sutta* (MN 38) में बुद्ध चेतना (*viññāṇa*) के बारे में भिक्षु Sāti के दावे को क्यों खारिज करते हैं, और आग-ईंधन की उपमा मन के बौद्ध दृष्टिकोण को कैसे स्पष्ट करती है?',
         keyTermsToInclude: [
           'Sāti',
           'Viññāṇa',
@@ -1791,6 +2077,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the *Mahātaṇhāsaṅkhaya Sutta* (MN 38), the monk Sāti asserts that the Buddha taught *“it is this very same consciousness (*viññāṇa*) that runs and wanders through the round of rebirths, not another (*anaññaṃ*).”* As Y. Karunadasa (Ch. 5) and Peter Harvey (1993) emphasize, Sāti effectively sneaks an immortal Brahmanical *ātman* back into Buddhism under the Buddhist label *viññāṇa*.\n\nThe Buddha sharply rebukes Sāti, stating categorically: **“Apart from conditions, there is no origination of consciousness”** (*aññatra paccayā natthi viññāṇassa sambhavo*). To make this vivid, he introduces the **fire-and-fuel simile**: a fire is named after the specific condition on which it depends—*log-fire, splinter-fire, grass-fire, or cow-dung-fire*. There is no hidden, unchanging “Fire-Substance” hopping identically from logs to grass; each flame arises solely through its active fuel.\n\nLikewise, consciousness always arises dependently in six distinct modalities—eye-consciousness conditioned by eye and visible form, up to mind-consciousness conditioned by *mano* and mental objects (*dhammā*). Rebirth occurs not via an immutable *viññāṇa* passenger, but via a continuously changing, craving-propelled **conditioned stream of consciousness**. Thus mind in early Buddhism is a dynamic, relational process rather than a permanent soul.',
+        simpleAnswerHi:
+          'MN 38 में भिक्षु Sāti यह गलत दावा करते हैं कि बुद्ध ने सिखाया है कि *"ठीक यही एक ही अपरिवर्तनशील चेतना (*anaññaṃ*) जन्म-जन्मांतर के चक्र में भटकती रहती है"*। जैसा Karunadasa (Ch. 5) और Harvey (1993) बताते हैं, Sāti अनजाने में *viññāṇa* के नाम पर ब्राह्मणी अमर *ātman* को ही वापस ले आए थे। बुद्ध इसे **आग और ईंधन की उपमा** से काटते हैं: जिस तरह लकड़ी से जलने वाली आग लकड़ी की आग और घास से जलने वाली आग घास की आग कहलाती है और बिना ईंधन के नहीं रहती, ठीक उसी तरह छहों प्रकार की इंद्रिय-चेतनाएं (*चक्षु-विज्ञान* से *मनो-विज्ञान* तक) हमेशा इंद्रिय और विषय के संपर्क पर निर्भर होकर ही पैदा होती हैं (**paṭiccasamuppanna-viññāṇa**)। ध्यान रखने वाली बात है कि MN 38 बाद में पुनर्जन्म और चेतना के "गर्भ में उतरने" को स्वीकार करता है—बुद्ध पुनर्जन्म नहीं, बल्कि चेतना की अपरिवर्तनशील, एक ही स्थायी पहचान (*anaññaṃ*) का खंडन करते हैं।',
         examinerNote:
           'Be sure to mention that MN 38 still affirms rebirth via conditioned consciousness later in the sutta—what it refutes is **numerical identity / unchanging substance** (*anaññaṃ*).',
         sourceAnchor: 'MN 38 (Mahātaṇhāsaṅkhaya Sutta); Karunadasa (2018), Ch. 5; Harvey (1993)',
@@ -1803,6 +2091,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200 words',
         question:
           '“Pāli Buddhism is neither Cartesian substance dualism nor reductive physicalism, nor epiphenomenalism.” Critically examine this thesis with reference to Peter Harvey (1993) and Y. Karunadasa (2018, Ch. 5), analyzing *citta, mano, viññāṇa*, *nāmarūpa*, and bidirectional mental–physical causation.',
+        questionHi:
+          '"Pāli बौद्ध धर्म न तो Cartesian substance dualism है, न reductive physicalism, और न ही epiphenomenalism।" Peter Harvey (1993) और Y. Karunadasa (2018, Ch. 5) के संदर्भ में इस कथन की आलोचनात्मक जाँच कीजिए, जिसमें *citta, mano, viññāṇa*, *nāmarūpa* और मन-शरीर की द्वि-दिशात्मक कारणता का विश्लेषण हो।',
         keyTermsToInclude: [
           'Nāmarūpa',
           'Viññāṇa',
@@ -1821,6 +2111,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Introduction: The Mind–Body Puzzle in Pāli Buddhism\nWhen Western philosophers ask how mind relates to body, they typically sort answers into rigid metaphysical camps: **Cartesian substance dualism** (mind and body as two independent substances), **reductive physicalism** (mind identical to brain/matter), **epiphenomenalism** (mind as a causally powerless shadow of matter), or **idealist monism** (matter reduced to mind). In his seminal investigation *“The Mind–Body Relationship in Pāli Buddhism”* (1993), alongside **Y. Karunadasa** (*Early Buddhist Teachings*, Chapter 5), **Peter Harvey** demonstrates that early Pāli Buddhism fits **none** of these standard Western categories. Instead, it articulates a **non-substantialist, reciprocally conditioned process-pluralism** centered on the dynamic coupling of **viññāṇa** (consciousness) and **nāmarūpa** (mentality-and-materiality).\n\n### 2. Early Buddhist Analysis of Mind: Citta, Mano, Viññāṇa, and Nāma\nBefore examining mind–body interaction, Karunadasa (Ch. 5) clarifies what “mind” means in the Pāli Nikāyas. Far from denoting a unitary Cartesian *res cogitans*, mind is analyzed functionally through three overlapping terms—**citta**, **mano**, and **viññāṇa**—and specific accompanying mental factors (**cetasika / nāma**):\n- **Citta** highlights the affective, morally conditioned heart-mind that is purified or defiled by greed, hatred, and wisdom.\n- **Mano** functions as the sixth internal sense-faculty (*manāyatana*) that coordinates inputs from the five physical senses and apprehends mental objects (*dhammā*).\n- **Viññāṇa** signifies discriminative awareness arising strictly in dependence on contact (*phassa*) between sense-organ and object—refuting Sāti’s eternalist claim of an unchanging transmigrating consciousness in **MN 38**.\n\nCrucially, Harvey (1993) and Karunadasa stress that in Pāli *paṭiccasamuppāda*, **nāma** within *nāmarūpa* does not mean “proper name”; it designates the non-material mental processes (*vedanā* feeling, *saññā* perception, *cetanā* volition, *phassa* contact, and *manasikāra* attention), while **rūpa** designates the four great physical elements (*earth, water, fire, air*) and derived bodily materiality. Thus, neither mind nor body is a static thing—both are streams of fleeting events.\n\n### 3. Refutation of Reductive Physicalism and Epiphenomenalism\nSome modern commentators tempted by *anattā* portray early Buddhism as an ancient precursor to neuro-physicalism (*“no soul = mind is just the brain”*). Harvey (1993) marshals decisive canonical counter-evidence:\n1. **Explicit Rejection of Mind–Body Identity:** In texts such as the *Poṭṭhapāda Sutta* (DN 9) and *Avyākata Saṃyutta*, the Buddha explicitly refuses the materialist thesis *“the life-principle/mind is identical with the body”* (*taṃ jīvaṃ taṃ sarīraṃ*), classifying it under the error of **ucchedavāda** (annihilationism).\n2. **Mental Causation Against Epiphenomenalism:** Epiphenomenalism treats mental states as causally impotent steam rising off physical brain-machinery. By contrast, Pāli Buddhism places intentional volition (**cetanā**) at the heart of causal efficacy: *“It is volition, monks, that I call kamma”* (AN 6.63). Mental greed, anger, peace, and meditative concentration (*samādhi*) exert genuine **downward causation** on bodily posture, physiological health, facial radiance, verbal behavior, and—across death—the conditioning of future psycho-physical embodiment (*rūpa*).\n3. **Meditative Autonomy and *Arūpa* Realms:** Refined meditative absorptions (*jhāna*) and immaterial realms demonstrate degrees of mental continuity not exhaustively reducible to gross physical anatomy.\n\n### 4. Refutation of Cartesian Substance Dualism and Idealist Monism\nIf mind is irreducible to body and causally active upon body, does Pāli Buddhism fall into **Cartesian substance dualism**? Harvey (1993) shows why the answer is an emphatic **no**:\n1. **Zero Independent Substances (*Anattā* Applied to Both Poles):** Descartes defines *substance* as a thing requiring nothing else (save God) to exist—so *res cogitans* and *res extensa* are mutually independent essences. In Pāli Buddhism, **neither *nāma/viññāṇa* nor *rūpa* is a substance**. Both are impermanent (*anicca*), conditioned (*saṅkhata*), and composite.\n2. **The *Nalakālapī* Model of Reciprocal Dependence:** In the *Nalakālapī Sutta* (SN 12.67), Sāriputta compares **viññāṇa** and **nāmarūpa** to **two sheaves of reeds leaning against each other**: if either sheaf is removed, the other collapses immediately. In embodied *saṃsāric* existence, consciousness cannot arise without sensory organs and mental factors (*nāmarūpa*), while the living organism cannot remain animated or organized without *viññāṇa*. Interaction is no mystery (unlike Descartes’s pineal-gland puzzle) because mind and body were never ontologically divorced into alien, self-subsistent substances in the first place!\n3. **Rejection of Idealist Monism:** Unlike later Yogācāra interpretations that reduce external materiality to consciousness-only (*cittamātra*), early Pāli texts treat *rūpa* (the four *mahābhūta*s) as genuinely distinct physical processes interacting causally with *nāma* and *viññāṇa*.\n\n### 5. Critical Evaluation\nContemporary physicalists still challenge Harvey’s reconstruction: if mental streams (*citta-santati*) transmit causal momentum into a new biological embryo after bodily death, does Pāli Buddhism not retain a subtle *non-physical dualism*, even if framed in “process” vocabulary? Harvey (1993) replies convincingly that **ontological dualism of *substances*** differs fundamentally from **causal process-pluralism**. Just as electromagnetic energy propagates across distinct physical media without being an unchanging solid object, conditioned mental energy carries karmic structure without requiring an eternal *ātman* or Cartesian *res cogitans*. At the same time, Pāli Buddhism avoids the Cartesian interaction-problem by insisting that in ordinary life, physical contact conditions feeling/perception (*rūpa → nāma/viññāṇa*) while volition shapes bodily action (*cetanā → rūpa*) inside a single interdependent web (*paṭiccasamuppāda*).\n\n### 6. Conclusion\nThrough Karunadasa (Ch. 5) and Harvey (1993), Pāli philosophy of mind emerges as a sophisticated **Middle Way in philosophy of mind**: rejecting physicalist reduction (*taṃ jīvaṃ taṃ sarīraṃ*) via the causal primacy of *cetanā*, while rejecting Cartesian soul-dualism via *anattā*, MN 38, and the mutual dependence of *viññāṇa* and *nāmarūpa* (*two reeds leaning together*).',
+        simpleAnswerHi:
+          'पश्चिमी मन-शरीर दर्शन अक्सर हर सिद्धांत को चार खाँचों—**Cartesian substance dualism**, **reductive physicalism**, **epiphenomenalism**, या **idealism**—में बाँट देता है, लेकिन Harvey (1993) और Karunadasa (Ch. 5) दिखाते हैं कि Pāli बौद्ध धर्म इन चारों से अलग एक **गैर-पदार्थवादी, परस्पर निर्भर प्रक्रिया-बहुलवाद (process-pluralism)** है। पहले भाग में Karunadasa स्पष्ट करते हैं कि *citta* (भावनात्मक स्थिति), *mano* (छठी समन्वयक इंद्रिय) और *viññāṇa* (विषय-चेतना) एक ही बदलती मानसिक धारा के कार्यात्मक पहलू हैं, और *nāmarūpa* में *nāma* का अर्थ नाम नहीं बल्कि मानसिक तत्व (*vedanā, saññā, cetanā, phassa, manasikāra*) हैं। दूसरे भाग में Harvey दिखाते हैं कि बौद्ध धर्म **physicalism और epiphenomenalism** को काटता है क्योंकि यह *"आत्मा और शरीर एक ही हैं"* (*taṃ jīvaṃ taṃ sarīraṃ*) को नकारता है और **AN 6.63** में *cetanā* को *kamma* बताकर मन की शरीर व भविष्य के जन्म पर वास्तविक कारण-शक्ति सिद्ध करता है। तीसरे भाग में यह **Cartesian dualism और idealism** को काटता है क्योंकि **MN 38** (आग-ईंधन) और **SN 12.67** (*Nalakālapī Sutta* — एक-दूसरे पर टिकी दो नरकट की गठरियाँ) दिखाते हैं कि *viññāṇa* और *nāmarūpa* स्वतंत्र पदार्थ नहीं, बल्कि परस्पर निर्भर अनित्य प्रक्रियाएं हैं। 20-अंकीय उत्तर के अंत में इस आलोचनात्मक सवाल पर भी चर्चा करनी चाहिए कि क्या पुनर्जन्म के समय चेतना का प्रवाह बिना dualism में फिसले पूरी तरह सुसंगत रहता है।',
         examinerNote:
           '20-mark excellence requires covering **all four rejected Western theories** (physicalism, epiphenomenalism, Cartesian dualism, idealism) with exact Pāli textual anchors (**MN 38, SN 12.67, AN 6.63, DN 9**).',
         sourceAnchor: 'Harvey (1993), Asian Philosophy 3(1), 29–41; Karunadasa (2018), Ch. 5',
@@ -1833,6 +2125,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Distinguish **persons** from **selves** in Mark Siderits and Antonia LoLordo (2019), and explain why Abhidharma Buddhists are eliminativists about selves yet reductionists about persons.',
+        questionHi:
+          'Mark Siderits और Antonia LoLordo (2019) के अनुसार **persons** और **selves** में अंतर स्पष्ट कीजिए, और बताइए कि Abhidharma बौद्ध selves के बारे में eliminativists होते हुए भी persons के बारे में reductionists क्यों हैं।',
         keyTermsToInclude: [
           'Self (ātman)',
           'Person (pudgala)',
@@ -1847,6 +2141,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Persons and Selves in Buddhist Philosophy”* (2019), **Mark Siderits and Antonia LoLordo** sharpen a distinction vital to understanding Buddhist metaphysics: a **self (*ātman*)** is an enduring, unitary, non-composite substance posited as the ultimate owner of experience, whereas a **person (*pudgala*)** is a temporally extended, morally and socially accountable continuant.\n\nMainstream **Abhidharma Buddhism** applies the **Two Truths** (*saṃvṛti-satya* vs. *paramārtha-satya*) to separate their fates. Only irreducible, causally basic events (**dharmas**) exist *ultimately* (*paramārtha-sat*). Because no permanent, non-composite *ātman* exists at either the ultimate or conventional level, Abhidharma is strictly **eliminativist about selves**—they are total fictions like “unicorn” or “son of a barren woman.”\n\nBy contrast, Abhidharma is **reductionist about persons**. Like Nāgasena’s **chariot** in the *Milindapañha*, a “person” is wholly analyzable into causally linked *skandha*s without any extra ghost-owner—so it is not *ultimately* real. Yet unlike “unicorn,” “person” successfully tracks a real, pragmatically indispensable causal continuum (*santāna*) for organizing ethics, promises, and compassion. Hence persons exist **conventionally (*saṃvṛti-sat / prajñapti-sat*)**, preserving moral responsibility without soul-inflation.',
+        simpleAnswerHi:
+          'Mark Siderits और Antonia LoLordo (2019) एक बेहद ज़रूरी दार्शनिक अंतर साफ करते हैं: **Self (*ātman*)** एक स्थायी, अविभाज्य और अंतिम स्वामी-पदार्थ है, जबकि **Person (*pudgala*)** समय के साथ चलने वाली एक व्यावहारिक, नैतिक और सामाजिक रूप से ज़िम्मेदार निरंतरता है। Abhidharma के **Two Truths** ढाँचे में केवल अविभाज्य मूल *dharmas* ही परम सत्य (*paramārtha-sat*) हैं, जबकि *Milindapañha* में नागसेन के **रथ** की तरह समग्र वस्तुएं केवल व्यावहारिक सत्य (*saṃvṛti-sat*) हैं। चूँकि स्थायी *ātman* न तो परम स्तर पर है और न व्यावहारिक रूप से उपयोगी है, इसलिए Abhidharma **selves के बारे में eliminativist** है (वे बिल्कुल नहीं हैं)। इसके उलट **persons** रथ की तरह कारण-बँधे *dharmas* में घट जाते हैं और नैतिक जीवन के लिए अनिवार्य हैं—इसलिए Abhidharma **persons के बारे में reductionist** है (न कि eliminativist)।',
         examinerNote:
           'Do not conflate **eliminativism** (*persons don’t exist even conventionally*) with **reductionism** (*persons exist conventionally by reducing to dharmas*).',
         sourceAnchor: 'Siderits, M., & LoLordo, A. (2019), pp. 301–325',
@@ -1859,6 +2155,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'Critically evaluate **Miri Albahari’s (2011)** proposal that *nirvāṇa* can be understood as **ownerless witness-consciousness**. How does she reconcile this with *anattā*, and why do orthodox Pāli reductionists challenge her view?',
+        questionHi:
+          '**Miri Albahari (2011)** के इस प्रस्ताव का आलोचनात्मक मूल्यांकन कीजिए कि *nirvāṇa* को **ownerless witness-consciousness** (स्वामी-रहित साक्षी-चेतना) के रूप में समझा जा सकता है। वे इसे *anattā* के साथ कैसे जोड़ती हैं, और परंपरागत Pāli reductionists उनके दृष्टिकोण को क्यों चुनौती देते हैं?',
         keyTermsToInclude: [
           'Ownerless consciousness',
           'Taṇhā & Upādāna',
@@ -1875,6 +2173,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Nirvana and Ownerless Consciousness”* (2011), **Miri Albahari** intervenes in one of the sharpest soteriological debates surrounding *anattā*: if there is no self, what becomes of consciousness in **parinirvāṇa**? Rejecting the standard reductionist view that final *nibbāna* entails the utter cessation of all awareness (which she worries edges dangerously close to *ucchedavāda* annihilationism), Albahari proposes modeling *nirvāṇa* as **unconditioned, ownerless witness-consciousness**.\n\nAlbahari constructs her thesis by separating **two features** ordinarily fused in human self-experience: (1) **pure witnessing awareness** (non-dual conscious luminosity) and (2) **bounded personal ownership** (the feeling *“this thought/pain belongs to ME, a separate enduring entity”*). Drawing on Buddhist psychology, Albahari diagnoses *only* the second feature—personal ownership—as the cognitive illusion generated by **craving (*taṇhā*)** and **possessive clinging (*upādāna*)**. When meditative insight extinguishes *taṇhā* and *upādāna*, the illusory “window-frame” of ego-ownership dissolves completely. Yet awareness itself need not vanish into blank nothingness; rather, it abides as **ownerless consciousness**, stripped of any localized personal subject or ego-perspective. She bolsters this reading by appealing to Pāli descriptions of *nibbāna* as *“unborn, unbecome, unmade, unconditioned”* (*Udāna* 8.3) and to *viññāṇaṃ anidassanaṃ* (“non-manifestative / signless consciousness”) in the *Kevaddha Sutta*.\n\nCrucially, Albahari argues this preserves **anattā**: Buddhism denies a *personal, bounded self-owner*, not awareness as such. However, **orthodox Pāli scholars and Abhidharma reductionists** (Collins, Siderits, Harvey) mount a formidable twofold critique against her proposal:\n- **First (Textual-Doctrinal Pushback):** In canonical texts such as **SN 22.59** and **MN 38**, *viññāṇa* is explicitly classified as one of the **five impermanent, conditioned aggregates (*viññāṇakkhandha*)** that ceases at *nirodha*; *Udāna* 8.3’s “unconditioned” traditionally signifies the *peaceful cessation of conditioned suffering and greed*, not an invariant cosmic substrate of awareness.\n- **Second (Philosophical Boundary Critique):** Critics charge that positing an unconditioned, invariant “witness-consciousness” untouched by changing objects closely mirrors **Advaita Vedānta’s *sākṣī / Ātman***—effectively re-importing a non-Buddhist metaphysical absolute under the name “ownerless.” Whether consciousness without any *for-me-ness* or intentional *khandha*-conditions remains phenomenologically coherent is precisely what leaves Albahari’s proposal at the cutting edge of Unit 3’s debates.',
+        simpleAnswerHi:
+          'Miri Albahari (2011) इस कठिन सवाल का सामना करती हैं कि यदि कोई आत्मा नहीं है, तो *parinirvāṇa* में चेतना का क्या होता है? इस डर से कि सारी चेतना की पूर्ण समाप्ति मानने से बौद्ध धर्म उच्छेदवाद (*ucchedavāda*) के करीब चला जाता है, वे एक नया भेद करती हैं: *anattā* का निशाना सीमित व्यक्तिगत **अहं-स्वामी (ego-owner)** है जो तृष्णा (*taṇhā*) और उपादान (*upādāna*) से बनता है, न कि स्वयं **साक्षी-चेतना (witnessing awareness)**। *Udāna* 8.3 ("अजात, असंस्कृत") और *viññāṇaṃ anidassanaṃ* जैसे Pāli सूत्रों का हवाला देकर वे तर्क देती हैं कि जब स्वामित्व का भ्रम मिटता है, तब असंस्कृत और स्वामी-रहित शुद्ध चेतना बचती है—इस तरह व्यक्तिगत स्व न रहने से *anattā* भी बचा रहता है। इसके खिलाफ परंपरागत Theravāda और reductionist आलोचक **MN 38** और **SN 22.59** का हवाला देते हैं कि हर प्रकार का *viññāṇa* कारण-बँधा और अनित्य *khandha* है, और चेतावनी देते हैं कि Albahari का मॉडल छिपे रूप से Advaita के साक्षी-आत्मा (*crypto-Advaita*) को वापस ला सकता है। एक संतुलित उत्तर दोनों पक्षों की मज़बूती और सीमाओं को निष्पक्ष रूप से तौलता है।',
         examinerNote:
           'Balanced evaluation is key: credit Albahari’s rigorous separation of **ego-ownership (*upādāna*)** from **witnessing**, while explicitly contrasting it with **MN 38** and **SN 22.59**.',
         sourceAnchor: 'Albahari, M. (2011), pp. 79–113; MN 38; SN 22.59',
@@ -1887,6 +2187,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Explain how Vasubandhu (*Abhidharmakośabhāṣya* Ch. 9; Chadha 2023, Ch. 2) refutes the *Pudgalavādins*’ claim that the person (*pudgala*) is “neither identical with nor different from” the five aggregates.',
+        questionHi:
+          'स्पष्ट कीजिए कि Vasubandhu (*Abhidharmakośabhāṣya* Ch. 9; Chadha 2023, Ch. 2) *Pudgalavādins* के इस दावे का खंडन कैसे करते हैं कि व्यक्ति (*pudgala*) पाँच aggregates से "न तो एक है और न ही उनसे अलग है"।',
         keyTermsToInclude: [
           'Pudgala',
           'Dravya-sat vs. Prajñapti-sat',
@@ -1901,6 +2203,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In the ninth chapter (*Pudgalaviniścaya*) of the *Abhidharmakośabhāṣya*—reconstructed by **Monima Chadha** (*Selfless Minds*, 2023, Ch. 2)—**Vasubandhu** dismantles the *Pudgalavādins*’ claim that a real person (*pudgala*) exists in an ineffable (*avaktavya*) relation, neither identical with nor distinct from the five *skandha*s.\n\nVasubandhu traps the Personalist in an exhaustive logical fork: if the *pudgala* is **ultimately real (*dravya-sat*)**, it must be either **conditioned (*saṃskṛta*)** or **unconditioned (*asaṃskṛta*)**. If conditioned, it arises from causes, perishes moment-to-moment, and is identical with the *skandha*s—destroying its status as an enduring bearer. If unconditioned, it cannot change, act, remember, or undergo karmic ripening—collapsing into an inert Brahmanical *ātman*! Calling it “neither same nor different” cannot rescue a real entity.\n\nInstead, Vasubandhu compares *pudgala* to **“milk”**: “milk” is neither identical with white color alone nor something mysteriously floating apart from color, taste, smell, and touch; it is simply a **conceptual designation (*prajñapti-sat*)** for those bundled qualities. Likewise, “person” is merely a convenient label for a selfless causal stream (**santāna**) of *citta-caitta* events.',
+        simpleAnswerHi:
+          '*Abhidharmakośabhāṣya* के नौवें अध्याय (*Pudgalaviniścaya*, जिसे Monima Chadha 2023, Ch. 2 में समझाती हैं) में Vasubandhu *Pudgalavādins* के अवक्तव्य (*avaktavya*) और आग-ईंधन वाले तर्क को दो-तरफ़ा तार्किक दुविधा में फँसाते हैं। Vasubandhu कहते हैं कि कोई भी वास्तविक पदार्थ (*dravya-sat*) या तो **संस्कृत (conditioned)** होगा या **असंस्कृत (unconditioned)**: यदि *pudgala* संस्कृत है तो वह अनित्य *skandhas* से अलग नहीं हो सकता, और यदि वह असंस्कृत है तो *ākāśa* की तरह शाश्वत व कर्म करने में असमर्थ हो जाएगा—जो सीधे ब्राह्मणी *ātman* में बदल जाएगा। इसे और स्पष्ट करने के लिए वे **दूध की उपमा** देते हैं: जैसे "दूध" सफ़ेद रंग, स्वाद, गंध और स्पर्श से अलग कोई रहस्यमयी वस्तु नहीं बल्कि उन्हीं के समूह का नाम है, वैसे ही "व्यक्ति" (*pudgala*) भी पाँच *skandhas* की धारा का केवल एक व्यावहारिक नाम (**prajñapti-sat**) है।',
         examinerNote:
           'The two-horned dilemma (**conditioned vs. unconditioned**) plus the **milk analogy** are the essential hallmarks of Vasubandhu’s refutation.',
         sourceAnchor: 'Vasubandhu, Abhidharmakośabhāṣya Ch. 9; Chadha (2023), Ch. 2',
@@ -1913,6 +2217,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200 words',
         question:
           'Evaluate **Monima Chadha’s (2023, Ch. 2)** defense of Vasubandhu’s *selfless minds* against **Jonardon Ganeri’s (2016)** critique of Buddhist no-self. Does Vasubandhu’s causal-continuum (*santāna*) model successfully answer challenges from episodic memory, cross-modal synthesis (*pratisandhāna*), and first-person subjectivity?',
+        questionHi:
+          '**Jonardon Ganeri (2016)** की बौद्ध अनात्म आलोचना के विरुद्ध Vasubandhu के *selfless minds* के **Monima Chadha (2023, Ch. 2)** के बचाव का मूल्यांकन कीजिए। क्या Vasubandhu का कारण-धारा (*santāna*) मॉडल स्मृति, क्रॉस-मोडल संश्लेषण (*pratisandhāna*) और प्रथम-पुरुष subjectivity की चुनौतियों का सफल उत्तर दे पाता है?',
         keyTermsToInclude: [
           'Santāna',
           'Bīja / Vāsanā',
@@ -1931,6 +2237,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Introduction: The Culminating Debate in DSE 46\nUnit 4 brings the Buddhist no-self tradition to its sharpest philosophical test by pairing **Monima Chadha’s** rigorous contemporary defense of Vasubandhu (*Selfless Minds*, 2023, Chapter 2) with **Jonardon Ganeri’s** searching critique (*“Buddhist No-Self: An Analysis and Critique,”* 2016). While both thinkers agree that Buddhism refutes an eternal, transcendent soul-substance (*ātman*), they collide directly over whether **impersonal causal series (*santāna*) of momentary mental events** can account for memory, cross-modal unity, and first-person subjectivity—or whether strict Abhidharma reductionism leaves an explanatory gap.\n\n### 2. Monima Chadha on Vasubandhu’s Selfless Minds (2023, Ch. 2)\nChadha reconstructs Vasubandhu’s *Abhidharmakośabhāṣya* (especially Chapter 9) as a bold, revisionary phenomenology of **wholly subjectless consciousness**:\n1. **Memory (*Smṛti*) via *Santāna* and *Bīja/Vāsanā*:** Against Brahmanical claims that remembering yesterday’s event proves an enduring witness-self, Vasubandhu argues that a past perception plants a causal trace (**bīja / vāsanā**) transforming the immediate successor moment in the same causal stream (**santāna**). Because causal pathways propagate intra-stream rather than leaping across streams, Devadatta remembers Devadatta’s past without needing any unchanging rememberer.\n2. **Synchronic Unity Without a Container-Self:** Multiple perceptual and affective features feel unified at a single moment not because an inner ego holds them together, but because momentary **citta** (mind) and **caitta** (mental factors) co-arise synchronously sharing one intentional object and mutual causal conditioning (*samprayukta-dharmas*).\n3. **Rejecting Even “Minimal Self / For-Me-Ness”:** Engaging modern phenomenologists (**Dan Zahavi**) and analytic philosophers (**Galen Strawson**), Chadha insists Vasubandhu rejects *even* a thin pre-reflective “for-me-ness.” Raw conscious events occur **selflessly**; the impression that *“this experience happens to ME”* is a post-hoc conceptual fabrication (**ātmavikalpa**) rooted in ingrained ignorance (*satkāyadrṣṭi*).\n\n### 3. Jonardon Ganeri’s Analysis and Critique (2016)\nGaneri (2016) welcomes Buddhism’s refutation of an unchanging metaphysical *ātman*, yet argues that strict reductionist *anattā* slides into an unwarranted elimination of **first-person subjectivity and agency**. Drawing on both classical **Nyāya** (*Nyāyasūtra* / Uddyotakara) and analytic philosophy of mind, Ganeri presses three formidable objections:\n1. **Substance-Self ≠ Perspectival Subject:** Refuting an eternal, unchanging *ātman* does not automatically prove there is no irreducible **first-person point of view** or locus of rational agency. Reductionists treat “no substance” as implying “no subject,” committing a non-sequitur.\n2. **Cross-Modal Synthesis (*Pratisandhāna*):** Echoing classical Nyāya critiques of Vasubandhu, Ganeri highlights everyday perceptual recognition: *“The very mango I saw earlier with my eyes is the one I am now touching with my hand.”* In strict Abhidharma, visual *citta* and tactile *citta* are distinct, momentary, object-specific *dharmas* occurring in different sense-modalities across time. How can isolated, ownerless flashes synthesize *visual* and *tactile* reports into one judgment (*pratisandhāna*) unless there is an integrative subject-standpoint?\n3. **“From-the-Inside” Memory & Rational Agency:** Causal *bīja* transmission explains **information transfer** (like copying a data file or Parfitian *quasi-memory*), yet fails to capture why episodic memory is experienced **from the inside as mine**, or how an agent exercises **normative self-critique** (*stepping back across moments to revise beliefs and abandon craving*).\n\n### 4. Dialectical Evaluation: Who Wins the Exchange?\nHow can Chadha’s Vasubandhu answer Ganeri’s three probes, and where do tensions remain?\n- **On *Pratisandhāna*:** Vasubandhu appeals to **mano-viññāṇa** (the sixth coordinating mental consciousness), which arises immediately following sensory *citta*s to integrate visual and tactile causal inputs sequentially. Ganeri counters that calling *mano-viññāṇa* “just another momentary *dharma*” still begs the question of how a brand-new momentary event experiences *both* past sight and present touch as belonging to one perspective—unless *mano-viññāṇa* inherits a unified first-person frame.\n- **On “From-the-Inside” Memory:** Reductionists invoke **quasi-memory** (*q-memory*): feeling “as if I experienced it” is simply the phenomenological signature produced by intra-stream *vāsanā*, and treating that phenomenology as proof of a real subject begs the question against Vasubandhu’s error-theory (*ātmavikalpa*). Yet Ganeri presses a subtle point: **how do Buddhists individuate which causal chain counts as “one’s own” *santāna* in the first place** without tacitly tracking the first-personal boundaries of a subject-perspective?\n- **On Liberation & Agency:** Paradoxically, Buddhist *praxis* itself asks an aspirant to examine their own mental stream, recognize craving, and transform habits. Chadha holds that *cetanā* and wisdom (*prajñā*) inside the stream perform self-correction purely impersonally; Ganeri counters that rational responsiveness to reasons presupposes genuine agential capacities rather than blind domino-causality.\n\n### 5. Conclusion\nEvaluating Chadha (2023) alongside Ganeri (2016) reveals why DSE 46 remains philosophically alive. Vasubandhu’s *santāna* and *bīja* model offers a remarkably powerful explanatory alternative to **eternal soul-substances**, showing that memory and synchronic unity need no immutable *ātman*. Yet Ganeri’s critique exposes the exact frontier where the debate continues today: whether **first-person perspective, *pratisandhāna* synthesis, and normative agency** can truly be reduced without remainder to impersonal third-person *dharmas*, or whether *anattā* ultimately targets only *substantial ego-reification* while leaving a non-substantial perspectival subject intact.',
+        simpleAnswerHi:
+          'Unit 4 की यह बहस बौद्ध अनात्मवाद की सबसे तीखी आधुनिक परीक्षा है। पहले पक्ष में **Monima Chadha (2023, Ch. 2)** Vasubandhu के *Selfless Minds* का दमदार बचाव करती हैं: एक ही कारण-धारा (**santāna**) के भीतर *bīja/vāsanā* के प्रवाह से स्मृति (*smṛti*, जैसे *q-memory*) और नैतिक ज़िम्मेदारी बिना किसी *ātman* के समझाई जा सकती है; और Vasubandhu तो Zahavi के पतले "minimal self" या *for-me-ness* को भी बाद का वैचारिक भ्रम (**ātmavikalpa**) बताकर पूरी तरह विषय-रहित *citta-caitta* घटनाओं का समर्थन करते हैं। दूसरे पक्ष में **Jonardon Ganeri (2016)** एक निर्णायक अंतर करते हैं: बौद्ध *anattā* स्थायी, अमर *ātman*-substance को तो सफलतापूर्वक काट देता है, लेकिन कट्टर *dharma*-reductionism तीन जगह अटकता है—(क) Nyāya का **pratisandhāna** ("जिस आम को पहले देखा, उसी को अभी छू रहा हूँ" जैसी क्रॉस-मोडल एकता), (ख) स्मृति का केवल बाहरी कारण-प्रवाह नहीं बल्कि *भीतर से* अपना अनुभव होना, और (ग) तर्कसंगत कर्तापन (agency) व प्रथम-पुरुष दृष्टिकोण। 20-अंकीय संतुलित निष्कर्ष में Vasubandhu के प्रति-उत्तर (*mano-viññāṇa*, *vāsanā*, *ātmavikalpa*) और Ganeri की आपत्तियों दोनों को तौलते हुए दिखाना चाहिए कि जहाँ स्थायी आत्मा-पदार्थ का खंडन मज़बूत है, वहीं प्रथम-पुरुष अनुभव की phenomenology आज भी एक जीवंत दार्शनिक बहस है।',
         examinerNote:
           'For a 20-mark distinction answer, show **bidirectional mastery**: defend Vasubandhu’s *santāna/bīja/ātmavikalpa* strongly via Chadha (2023), then test it relentlessly via Ganeri’s (2016) *pratisandhāna*, *from-the-inside* memory, and *substance vs. perspective* distinction.',
         sourceAnchor: 'Chadha, M. (2023), Selfless Minds, Ch. 2; Ganeri, J. (2016), pp. 63–76',

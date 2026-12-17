@@ -172,6 +172,8 @@ const suite: CourseStudySuite = {
             'Beginning logic or Sanskrit/Greek philosophy classes necessarily involve repetitive exercises (`truth tables, technical definitions`) before students can critique systems independently.',
           counterReply:
             'Provisional **skill-scaffolding** counts as authentic teaching only when framed transparently as an instrument for later **rational critique and self-correction**, rather than as an unchallengeable endpoint.',
+          simpleSummaryHi:
+            'R. S. Peters का तर्क है कि असली शिक्षा और philosophy teaching में छात्र की समझ, स्वैच्छिक भागीदारी और तार्किक स्वायत्तता (`autonomy`) जरूरी है। Propaganda भावनाओं से खिलवाड़ करता है, indoctrination विचारों को बिना सवाल के बंद कर देता है, और training बिना समझे मशीनी अभ्यास कराती है — ये तीनों दर्शन की मूल भावना के खिलाफ हैं। अगर कोई कहे कि शुरुआत में logic या संस्कृत के नियम रटने और बार-बार अभ्यास की जरूरत होती है, तो जवाब है कि शुरुआती skill-scaffolding तभी सही teaching मानी जाएगी जब उसका साफ मकसद आगे चलकर स्वतंत्र तार्किक आलोचना सिखाना हो।',
         },
         {
           id: 'u1_a2',
@@ -191,6 +193,8 @@ const suite: CourseStudySuite = {
             'Critics contend that centering power dynamics and emotional inclusion distracts from objective truth-tracking and lowers textual standards.',
           counterReply:
             'Addressing **stereotype threat**, jargon barriers, and power asymmetries removes **non-epistemic distortions** (`anxiety, exclusion`), thereby expanding the pool of sharp counterarguments and elevating genuine rigor.',
+          simpleSummaryHi:
+            'Paulo Freire और bell hooks दिखाते हैं कि ’banking model’ (जहां शिक्षक एकतरफा तथ्य भरता है) छात्रों को निष्क्रिय बना देता है, और कक्षा में सत्ता की असमानता व **stereotype threat** कई पहली पीढ़ी के और marginalized छात्रों को चुप करा देते हैं। इसके उलट problem-posing dialogue और **Universal Design for Learning (`UDL`)** हर छात्र को सवाल करने, असहमत होने और साथ मिलकर तर्क गढ़ने की बराबर जगह देते हैं। जब आलोचक कहते हैं कि inclusion और power पर ध्यान देने से पढ़ाई का स्तर गिर जाएगा, तो जवाब है कि डर और भाषाई बाधाएं हटने से असल में ज्यादा विविध और मजबूत दार्शनिक तर्क सामने आते हैं।',
         },
       ],
       technicalLexicon: [
@@ -199,6 +203,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophy of Education (R. S. Peters 2010)',
           literalMeaning: 'Instilling closed doctrine vs. cultivating reasoned understanding.',
           technicalMeaning: 'Teaching transmits reasons openly so learners gain **intellectual autonomy** to evaluate and dissent; indoctrination fixes beliefs (`even true ones`) as unquestionable by blocking critical scrutiny.',
+          simpleMeaningHi:
+            'Teaching में कारण और तर्क खुले रखे जाते हैं ताकि छात्र खुद सोचकर सहमत या असहमत हो सकें (`intellectual autonomy`), जबकि Indoctrination में विचारों को (चाहे वे सच ही क्यों न हों) बिना सवाल के बंद dogma बना दिया जाता है। यह भावनात्मक Propaganda और बिना चिंतन वाली मशीनी Training से भी अलग है।',
           contrastTerm: 'Propaganda (manipulation) & Training (unreflected drill)',
           sourceAnchor: 'R. S. Peters (2010), The Concept of Education',
         },
@@ -207,6 +213,8 @@ const suite: CourseStudySuite = {
           tradition: 'Process Philosophy of Education (A. N. Whitehead 1929)',
           literalMeaning: 'Motionless, disconnected thoughts stored without living use.',
           technicalMeaning: 'Fragmented facts or memorized philosophical slogans received passively into the mind without being tested, interconnected, or applied to fresh problems.',
+          simpleMeaningHi:
+            'Inert Ideas (A. N. Whitehead) वे बेजान, बिखरे हुए तथ्य या रटे हुए दार्शनिक नारे हैं जिन्हें दिमाग में सिर्फ भर लिया जाता है, लेकिन न उन्हें परखा जाता है और न ही नई समस्याओं में लागू किया जाता है। इसके उलट शिक्षा का लक्ष्य ज्ञान का सक्रिय इस्तेमाल (Active Utilisation of Knowledge) है।',
           contrastTerm: 'Active Utilisation of Knowledge',
           sourceAnchor: 'A. N. Whitehead (1929), The Aims of Education',
         },
@@ -215,6 +223,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Pedagogy (Paulo Freire 1970; bell hooks 1994)',
           literalMeaning: 'Depositing knowledge into passive vaults vs. joint critical inquiry.',
           technicalMeaning: 'Banking pedagogy treats students as empty containers receiving authoritarian deposits; problem-posing education reimagines teachers and learners as co-investigators confronting shared questions through dialogue (`praxis`).',
+          simpleMeaningHi:
+            'Banking Model में छात्र को खाली तिजोरी मानकर शिक्षक ऊपर से जानकारी जमा करता है, जबकि Problem-Posing Education में शिक्षक और छात्र सह-अन्वेषक बनकर संवाद से साझा सवाल हल करते हैं। इसी से जुड़ती है bell hooks की Engaged Transgressive Pedagogy जो कक्षा को जीवंत और सहभागी बनाती है।',
           contrastTerm: 'Engaged Transgressive Pedagogy (bell hooks)',
           sourceAnchor: 'Paulo Freire (1970), Pedagogy of the Oppressed; bell hooks (1994)',
         },
@@ -223,6 +233,8 @@ const suite: CourseStudySuite = {
           tradition: 'Inclusive Philosophy Pedagogy (SBC 11 Unit 1)',
           literalMeaning: 'Built-in multi-channel curriculum access & anxiety under group stereotypes.',
           technicalMeaning: 'UDL embeds **multiple means of engagement, representation, and expression** from the outset for mixed-ability and disabled learners; stereotype threat describes cognitive performance disruption caused by fear of confirming negative group expectations.',
+          simpleMeaningHi:
+            'Universal Design for Learning (`UDL`) में शुरुआत से ही सीखने, समझने और अभिव्यक्ति के कई रास्ते रखे जाते हैं ताकि सभी (दिव्यांग छात्रों सहित) जुड़ सकें, जबकि Stereotype Threat वह मानसिक दबाव है जिसमें किसी समूह के प्रति रूढ़िवादी धारणा सच साबित होने के डर से छात्र का प्रदर्शन प्रभावित होता है। यह एक ही ढर्रे वाले lecture के बिल्कुल विपरीत है।',
           contrastTerm: 'One-Size-Fits-All Lecture & Retroactive Exceptions',
           sourceAnchor: 'SBC 11 Unit 1 Syllabus (Inclusive Philosophy Classroom)',
         },
@@ -414,6 +426,8 @@ const suite: CourseStudySuite = {
             'New teachers facing real classrooms immediately cannot postpone classroom management skills until abstract theory is mastered.',
           counterReply:
             'Dewey welcomes practical skill acquisition *within* a reflective laboratory framework—objecting only when short-term tricks replace ongoing inquiry into subject-matter and student mind.',
+          simpleSummaryHi:
+            'John Dewey शिक्षक प्रशिक्षण के दो मॉडल बताते हैं: **apprenticeship** (जल्दी से कक्षा संभालने के ऊपरी गुर नकल कर लेना) और **laboratory model** (मनोवैज्ञानिक व दार्शनिक समझ के साथ सीखना कि छात्र कैसे सोचते हैं)। जल्दी-जल्दी ऊपरी तरकीबें रटने से नए शिक्षकों की बौद्धिक बढ़त रुक जाती है, इसलिए micro-teaching और portfolio को एक reflective laboratory की तरह चलाना चाहिए। इस आपत्ति पर कि नए शिक्षकों को पहले ही दिन से कक्षा संभालने के व्यावहारिक कौशल चाहिए, Dewey का जवाब है कि वे व्यावहारिक कौशल के खिलाफ नहीं हैं — बस वे चाहते हैं कि ये कौशल छात्रों के दिमाग को समझने की गहरी जांच के भीतर सीखे जाएं।',
         },
         {
           id: 'u2_a2',
@@ -433,6 +447,8 @@ const suite: CourseStudySuite = {
             'Analytic purists worry that emotional immersion in fiction clouds impartial rational judgment and blurs clear deductive distinctions.',
           counterReply:
             'Miller’s pedagogical synthesis pairs **literary perspective-taking** with disciplined **philosophical reflection**, ensuring empathy informs—rather than replaces—principled justification.',
+          simpleSummaryHi:
+            'S. K. Miller का तर्क है कि बहुत सूखे और संक्षिप्त ethical puzzles इंसानी भावनाओं, रिश्तों और जीवंत संदर्भ को हटा देते हैं। इसके उलट समृद्ध साहित्य (literary fiction) छात्रों को अनजाने दृष्टिकोणों और जटिल मानवीय स्थितियों के भीतर ले जाकर उनकी **moral imagination** को तेज करता है, जिससे वे असली नैतिक मामलों की बारीकियां बेहतर पकड़ पाते हैं। जब analytic purists चिंता जताते हैं कि कहानी में डूबने से निष्पक्ष तर्क धुंधला हो जाएगा, तो Miller का जवाब है कि साहित्य को दार्शनिक विश्लेषण के *साथ* जोड़ा जाता है, ताकि सहानुभूति तर्क की जगह न ले बल्कि उसे और सटीक बनाए।',
         },
       ],
       technicalLexicon: [
@@ -441,6 +457,8 @@ const suite: CourseStudySuite = {
           tradition: 'Dialogical & Active Philosophy Pedagogy (Unit 2; Paul & Elder 2006)',
           literalMeaning: 'Question-led examination of assumptions & structured three-step peer reflection.',
           technicalMeaning: 'Socratic questioning uncovers hidden contradictions and refines definitions collaboratively; Think-Pair-Share scaffolds equitable participation by letting students reflect silently (`Think`), rehearse with a peer (`Pair`), and contribute publicly (`Share`).',
+          simpleMeaningHi:
+            'Socratic Method (`Elenchus`) सवालों के जरिए छिपे विरोधाभास उजागर करके अवधारणाओं को निखारता है, और Think-Pair-Share पहले चुपचाप सोचने (`Think`), फिर साथी से आजमाने (`Pair`) और फिर कक्षा में बोलने (`Share`) का मौका देकर बराबरी की भागीदारी बढ़ाता है। यह एकतरफा लेक्चर या अचानक cold-call करने से कहीं बेहतर है।',
           contrastTerm: 'Uninterrupted Monologue / Cold-Call Ambush',
           sourceAnchor: 'SBC 11 Unit 2; Paul & Elder (2006)',
         },
@@ -449,6 +467,8 @@ const suite: CourseStudySuite = {
           tradition: 'Educational Assessment (SBC 11 Unit 2; Stobart 2008)',
           literalMeaning: 'Ongoing diagnostic check vs. final evaluative judgment via explicit criteria.',
           technicalMeaning: 'Formative tasks (`minute papers, concept checks, dialogues`) guide mid-course instructional adjustments; summative tasks (`essays, oral exams, portfolios`) certify achievement against transparent **analytic rubrics** (`scoring reasoning, clarity, evidence`).',
+          simpleMeaningHi:
+            'Formative Assessment (`minute papers, concept checks`) कोर्स के बीच में सीखने की स्थिति जांचकर पढ़ाने का तरीका सुधारने के लिए होता है, जबकि Summative Assessment (`essays, orals, portfolios`) स्पष्ट **analytic rubrics** के आधार पर अंतिम मूल्यांकन करता है। यह अस्पष्ट और मनमाने नंबर देने (impressionistic grading) से अलग है।',
           contrastTerm: 'Opaque Impressionistic Grading',
           sourceAnchor: 'SBC 11 Unit 2; Stobart (2008)',
         },
@@ -457,6 +477,8 @@ const suite: CourseStudySuite = {
           tradition: 'Pragmatist Philosophy of Education (John Dewey 1904)',
           literalMeaning: 'Imitative craft-copying vs. reflective experimental inquiry.',
           technicalMeaning: 'Apprenticeship trains teachers to mimic surface classroom techniques quickly; Dewey’s laboratory model connects classroom practice to deeper psychological and philosophical principles for lifelong adaptive mastery.',
+          simpleMeaningHi:
+            'Apprenticeship मॉडल नए शिक्षकों को जल्दी से ऊपरी कक्षा-कौशल की नकल सिखाता है, जबकि John Dewey का Laboratory मॉडल कक्षा के अनुभव को गहरे मनोवैज्ञानिक व दार्शनिक सिद्धांतों से जोड़कर आजीवन सीखने की क्षमता बनाता है। यह रटी-रटाई teaching recipes से अलग है।',
           contrastTerm: 'Mechanical Teaching Recipes',
           sourceAnchor: 'John Dewey (1904), Teachers College Record, 5(6), 9–30',
         },
@@ -465,6 +487,8 @@ const suite: CourseStudySuite = {
           tradition: 'Reflective Pedagogical Practice (SBC 11 Unit 2)',
           literalMeaning: 'Scaled 10–15 minute practice lesson & curated evidence dossier of teaching.',
           technicalMeaning: 'Micro-teaching allows focused experimentation with peer/instructor rubric feedback; a teaching portfolio integrates a **teaching philosophy statement, lesson plans, assessment tools/rubrics, activities, and reflective self-evaluation**.',
+          simpleMeaningHi:
+            'Micro-Teaching 10–15 मिनट का छोटा अभ्यास पाठ है जिस पर rubric के आधार पर साथियों और शिक्षक से feedback मिलता है, जबकि Teaching Portfolio में teaching philosophy statement, lesson plans, rubrics, गतिविधियां और ईमानदार आत्म-मूल्यांकन शामिल होता है। यह बिना चिंतन वाले साधारण अनुभव से अलग है।',
           contrastTerm: 'Unreflected Teaching Experience',
           sourceAnchor: 'SBC 11 Unit 2 (Theoretical & Practical Components)',
         },
@@ -483,17 +507,26 @@ const suite: CourseStudySuite = {
         topic: 'Teaching vs. Propaganda, Indoctrination, and Training (Unit 1)',
         sourceAnchor: 'R. S. Peters (2010), The Concept of Education; SBC 11 Unit 1',
         stem: 'Which instructional scenario best exemplifies **Training** rather than genuine **Teaching**, **Propaganda**, or **Indoctrination**?',
+        stemHi: 'कौन-सा कक्षा उदाहरण असली **Teaching**, **Propaganda**, या **Indoctrination** के बजाय **Training** को सबसे सटीक दिखाता है?',
         options: [
           'Drilling students to apply truth-table mechanical steps rapidly for an exam without ever discussing what logical validity means or why the rules hold.',
           'Guiding a seminar through competing arguments for moral realism while inviting counterexamples and independent evaluation.',
           'Using emotionally charged slogans and selective distortion to rally students behind a political platform without checking evidence.',
           'Presenting a philosophical doctrine as sacred dogma and penalizing learners who ask critical questions.',
         ],
+        optionsHi: [
+          'परीक्षा के लिए छात्रों को बार-बार truth-table के मशीनी चरण रटवाकर तेज अभ्यास कराना, बिना कभी यह चर्चा किए कि logical validity का मतलब क्या है या वे नियम क्यों काम करते हैं।',
+          'सेमिनार में moral realism के पक्ष-विपक्ष के तर्कों पर चर्चा कराना और छात्रों से counterexamples व स्वतंत्र मूल्यांकन मांगना।',
+          'बिना सबूत जांचे भावनात्मक नारों और चुनिंदा तोड़-मरोड़ से छात्रों को किसी राजनीतिक मंच के पीछे जुटाना।',
+          'किसी दार्शनिक सिद्धांत को पवित्र dogma बताकर पेश करना और सवाल पूछने वाले छात्रों को दंडित करना।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Under **SBC 11 Unit 1** and **R. S. Peters (2010)**, **Training** focuses on repetitive **skill-drill without critical reflection** or conceptual grasp of wider principles—unlike **Teaching** (`autonomy + reasons`), **Propaganda** (`emotional manipulation`), or **Indoctrination** (`closed, unquestioned belief`).',
         teachingTakeaway:
           '**Training = skill-drill minus reflection**; **Indoctrination = closed unquestioned belief**; **Propaganda = manipulation**; **Teaching = autonomous reasoned inquiry**.',
+        explanationHi:
+          '**R. S. Peters (2010)** और **SBC 11 Unit 1** के अनुसार, **Training** का मतलब है बिना आलोचनात्मक समझ या गहरे सिद्धांत जाने सिर्फ किसी कौशल का मशीनी अभ्यास (`skill-drill`)। इसके उलट Teaching में तर्क व स्वायत्तता होती है, Propaganda में भावनात्मक हेरफेर, और Indoctrination में बंद dogma।',
         distractorAnalysis: {
           1: {
             trapName: 'Genuine Teaching Model',
@@ -526,17 +559,26 @@ const suite: CourseStudySuite = {
         topic: 'Peters (2010): Can True Doctrines Still Be Indoctrinated?',
         sourceAnchor: 'R. S. Peters (2010), The Concept of Education',
         stem: '**Assertion [A]:** Even when a philosophy lecturer teaches propositions that happen to be true or logically valid, the activity can still degenerate into **indoctrination**.\n**Reason [R]:** In philosophy of education, the boundary between teaching and indoctrination turns on whether beliefs are transmitted through **open reasons and critical scrutiny** rather than closed authority.',
+        stemHi: '**कथन [A]:** अगर कोई philosophy lecturer ऐसे कथन भी पढ़ाए जो सच या तार्किक रूप से सही हैं, तब भी वह गतिविधि **indoctrination** बन सकती है।\n**कारण [R]:** Philosophy of education में teaching और indoctrination की सीमा इस बात से तय होती है कि विचार **खुले तर्कों और आलोचनात्मक जांच** से दिए जा रहे हैं या बंद सत्ता (closed authority) से।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** explains **[A]** directly: under **R. S. Peters’s (2010)** normative conception of education, **indoctrination** is diagnosed by the *method and epistemic attitude* (`blocking rational scrutiny and cultivating unquestioned belief`), not merely by whether the stated propositions turn out true or false.',
         teachingTakeaway:
           'Truth of content never excuses authoritarian pedagogy: **how** reasons are opened to scrutiny separates **Teaching** from **Indoctrination**.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R], [A] को सीधे समझाता है: **R. S. Peters (2010)** के अनुसार indoctrination सिर्फ इस बात से तय नहीं होता कि बात झूठी है, बल्कि इस तरीके से तय होता है कि क्या छात्रों को उस पर सवाल उठाने की आजादी है। विषय का सच होना तानाशाही पढ़ाई को सही नहीं ठहराता।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Disconnect Trap',
@@ -569,17 +611,26 @@ const suite: CourseStudySuite = {
         topic: 'A. N. Whitehead (1929): “Inert Ideas” & Educational Aims',
         sourceAnchor: 'A. N. Whitehead (1929), The Aims of Education and Other Essays',
         stem: 'In **A. N. Whitehead’s (1929)** *The Aims of Education*, what specifically characterizes **“inert ideas”** that philosophy teachers must guard against?',
+        stemHi: '**A. N. Whitehead (1929)** की *The Aims of Education* में वे कौन-से **“inert ideas”** हैं जिनसे philosophy शिक्षकों को बचना चाहिए?',
         options: [
           'Abstract metaphysical questions concerning time, causality, and universals.',
           'Classical Indian and Greek texts written before the twentieth century.',
           'Ideas merely received into the mind without being utilized, tested, or thrown into fresh combinations.',
           'Conceptual maps and visual diagrams used to organize complex deductive arguments.',
         ],
+        optionsHi: [
+          'समय, कारणता (causality) और universals से जुड़े अमूर्त metaphysical प्रश्न।',
+          'बीसवीं सदी से पहले लिखे गए प्राचीन भारतीय और यूनानी ग्रंथ।',
+          'वे विचार जिन्हें बिना इस्तेमाल किए, बिना परखे या बिना नए संदर्भों में जोड़े बस दिमाग में रख लिया गया हो।',
+          'जटिल deductive तर्कों को व्यवस्थित करने के लिए बनाए गए conceptual maps और visual diagrams।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Whitehead (1929)** defines education as “the acquisition of the art of the utilisation of knowledge” and warns fiercely against **inert ideas**—concepts passively stored in memory without active testing, cross-connection, or real-world application.',
         teachingTakeaway:
           '**Whitehead (1929):** Keep concepts alive by testing, applying, and combining them across contexts rather than letting them sit as memorized exam debris.',
+        explanationHi:
+          '**Whitehead (1929)** शिक्षा को ’ज्ञान के उपयोग की कला सीखना’ कहते हैं और **inert ideas** (बिना परखे या लागू किए बस याद कर लिए गए निष्क्रिय विचार) के खिलाफ सख्त चेतावनी देते हैं। अच्छे शिक्षण में विचारों को लगातार परखा और नए संदर्भों से जोड़ा जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Abstraction Prejudice',
@@ -612,17 +663,26 @@ const suite: CourseStudySuite = {
         topic: 'Aims of Education under NEP 2020 & Indian Knowledge Systems (IKS)',
         sourceAnchor: 'SBC 11 Unit 1 (Aims of Education); Mohanty (1997); Matilal (2002)',
         stem: 'Consider the following statements regarding the **Aims of Education** in **SBC 11 (Unit 1)**:\n**I.** Philosophy pedagogy aligns with NEP 2020’s emphasis on holistic development, multidisciplinary thinking, clarity, reasoning, and communication.\n**II.** Integrating **Indian Knowledge Systems (`IKS`)** means treating classical texts as unquestionable dogma immune to rational scrutiny.\n**III.** Classical Indian traditions such as truth-seeking *vāda* dialogue and *śravaṇa–manana–nididhyāsana* enrich critical inquiry pedagogy.\nWhich of the above statements are **correct**?',
+        stemHi: '**SBC 11 (Unit 1)** में **Aims of Education** से जुड़े इन कथनों पर विचार करें:\n**I.** Philosophy pedagogy NEP 2020 के समग्र विकास, multidisciplinary सोच, स्पष्टता, तर्क और संवाद पर जोर के अनुरूप है।\n**II.** **Indian Knowledge Systems (`IKS`)** को जोड़ने का मतलब है प्राचीन ग्रंथों को ऐसा अटूट dogma मानना जिस पर तार्किक सवाल न हो सकें।\n**III.** सत्य-खोजी *vāda* संवाद और *śravaṇa–manana–nididhyāsana* जैसी प्राचीन भारतीय परंपराएं आलोचनात्मक शिक्षण को समृद्ध करती हैं।\nऊपर दिए गए कौन-से कथन **सही** हैं?',
         options: [
           'Only I and II',
           'Only II and III',
           'I, II, and III',
           'Only I and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III सभी',
+          'केवल I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I** and **III** accurately reflect **SBC 11 Unit 1**: NEP 2020 links philosophy to holistic multidisciplinary critical/ethical reasoning and communication, while **IKS** offers rich dialogical methods (*vāda*, *manana*). Statement **II** is false because treating any tradition as unquestionable dogma reverts to **indoctrination** rather than *pramāṇa*-based critical dialogue.',
         teachingTakeaway:
           '**NEP 2020 + IKS** unites holistic multidisciplinary rigor with classical Indian dialogical inquiry (*vāda*), never uncritical dogma.',
+        explanationHi:
+          'कथन **I** और **III** बिल्कुल सही हैं — NEP 2020 और **IKS** दोनों ही समग्र, multidisciplinary तर्क और *vāda* जैसी संवाद परंपराओं को बढ़ावा देते हैं। कथन **II** गलत है क्योंकि IKS को जोड़ना अंधविश्वास या dogma नहीं बल्कि आलोचनात्मक संवाद का विस्तार है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dogmatic IKS Trap',
@@ -655,17 +715,26 @@ const suite: CourseStudySuite = {
         topic: 'Paulo Freire (1970): Banking Model vs. Problem-Posing Education',
         sourceAnchor: 'Paulo Freire (1970), Pedagogy of the Oppressed (Selected Chapters)',
         stem: 'In **Paulo Freire’s (1970)** *Pedagogy of the Oppressed*, why does the **“banking concept”** of education undermine genuine philosophical liberation?',
+        stemHi: '**Paulo Freire (1970)** की *Pedagogy of the Oppressed* में शिक्षा की **“banking concept”** असली दार्शनिक मुक्ति को क्यों कमजोर करती है?',
         options: [
           'Because it treats students as passive receptacles receiving static teacher “deposits,” suppressing critical consciousness and transforming co-inquiry into authoritarian narration.',
           'Because it encourages students to collaborate in small groups before hearing the instructor’s definitive interpretation.',
           'Because it relies excessively on Socratic questioning and open-ended thought experiments instead of written examinations.',
           'Because it prioritizes multidisciplinary ethics over memorization of syllogistic rules.',
         ],
+        optionsHi: [
+          'क्योंकि यह छात्रों को स्थिर शिक्षक-जमा (deposits) स्वीकार करने वाले निष्क्रिय बर्तन की तरह मानती है, जिससे आलोचनात्मक चेतना दबती है और सह-अन्वेषण तानाशाही व्याख्यान बन जाता है।',
+          'क्योंकि यह शिक्षक की अंतिम व्याख्या सुनने से पहले छात्रों को छोटे समूहों में साथ काम करने को प्रेरित करती है।',
+          'क्योंकि यह लिखित परीक्षाओं के बजाय Socratic सवालों और खुले thought experiments पर बहुत ज्यादा निर्भर रहती है।',
+          'क्योंकि यह syllogism के नियम रटने से ज्यादा multidisciplinary ethics को महत्व देती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Freire (1970)** critiques **banking education** because it positions the teacher as the sole knowing subject depositing static knowledge into allegedly ignorant, passive students—extinguishing critical creativity (`conscientização`) and demanding **problem-posing dialogue** in its place.',
         teachingTakeaway:
           '**Freire (1970):** Replace one-way **banking deposits** with **problem-posing dialogue** where teacher and learners co-investigate questions critically.',
+        explanationHi:
+          '**Freire (1970)** banking मॉडल की आलोचना इसलिए करते हैं क्योंकि यह शिक्षक को अकेला ज्ञानी और छात्रों को निष्क्रिय मानकर उनकी आलोचनात्मक रचनात्मकता (`conscientização`) खत्म कर देता है। इसका सही विकल्प **problem-posing dialogue** है।',
         distractorAnalysis: {
           1: {
             trapName: 'Collaborative Misidentification',
@@ -698,17 +767,26 @@ const suite: CourseStudySuite = {
         topic: 'Inclusive Philosophy Classrooms: bell hooks (1994), Stereotype Threat & UDL',
         sourceAnchor: 'bell hooks (1994), Teaching to Transgress; SBC 11 Unit 1',
         stem: 'A postgraduate instructor notices first-generation and non-major students falling silent during ethics seminars out of fear of looking “unsuited for philosophy.” Combining **bell hooks (1994)** with **Universal Design for Learning (`UDL`)**, which proactive strategy addresses both **stereotype threat** and diverse learning needs without lowering analytical rigor?',
+        stemHi: 'एक postgraduate शिक्षक देखते हैं कि पहली पीढ़ी के और non-major छात्र इस डर से ethics सेमिनार में चुप रहते हैं कि वे ’दर्शन के लायक नहीं’ दिखेंगे। **bell hooks (1994)** और **Universal Design for Learning (`UDL`)** को जोड़ते हुए कौन-सी सक्रिय रणनीति बिना स्तर गिराए **stereotype threat** और विविध जरूरतों दोनों को हल करती है?',
         options: [
           'Eliminating primary philosophical texts completely so students only discuss informal personal opinions.',
           'Implementing **UDL** multiple modes of representation and expression (`glossaries, tiered reading scaffolds, Think-Pair-Share`) alongside explicit norms of respectful debate that name and dismantle classroom power dynamics.',
           'Cold-calling silent students aggressively without warning to force rapid verbal fluency.',
           'Grading non-majors exclusively on attendance while reserving rigorous argument feedback only for philosophy majors.',
         ],
+        optionsHi: [
+          'मूल दार्शनिक पाठों को पूरी तरह हटा देना ताकि छात्र सिर्फ अनौपचारिक निजी राय पर बात करें।',
+          '**UDL** के तहत प्रस्तुति और अभिव्यक्ति के कई माध्यम (`glossaries, tiered reading scaffolds, Think-Pair-Share`) अपनाना और सम्मानजनक बहस के साफ नियम बनाना जो कक्षा के सत्ता-असंतुलन को तोड़ें।',
+          'बिना चेतावनी दिए चुप छात्रों से अचानक सख्त सवाल पूछना ताकि वे जल्दी बोलना सीखें।',
+          'Non-majors को सिर्फ हाजिरी पर नंबर देना और गंभीर तर्क-feedback केवल philosophy majors तक सीमित रखना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**SBC 11 Unit 1** and **bell hooks (1994)** emphasize that **UDL** (`multiple means of engagement, representation, and expression`), conceptual scaffolding, and explicit dialogue norms counter **stereotype threat** and **power asymmetries** while holding *all* students to high philosophical reasoning standards.',
         teachingTakeaway:
           '**Inclusion + Rigor:** Use **UDL scaffolding** and **engaged dialogue norms** (`hooks 1994`) to defeat **stereotype threat**, never lowering standards or abandoning texts.',
+        explanationHi:
+          '**bell hooks (1994)** और **UDL** दिखाते हैं कि स्तर गिराए बिना या मूल पाठ छोड़े बिना भी **UDL scaffolding** (शब्दावली, Think-Pair-Share, कई माध्यम) और सम्मानजनक संवाद नियमों से **stereotype threat** और सत्ता की बाधाओं को दूर किया जा सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Rigor Caricature',
@@ -741,17 +819,26 @@ const suite: CourseStudySuite = {
         topic: 'Formalizing Pedagogical Demarcation & Teaching Arguments vs. Views',
         sourceAnchor: 'R. S. Peters (2010); SBC 11 Unit 1 (Effective Teaching Methodologies)',
         stem: 'Let `T(x)` mean “activity x constitutes genuine philosophy teaching,” `A(x)` mean “x makes underlying arguments and reasons open to critical scrutiny,” and `U(x)` mean “x cultivates learner autonomy.” If **SBC 11 Unit 1** entails the normative rule `∀x [T(x) → (A(x) ∧ U(x))]`, which inference follows **validly** when an instructor presents a philosopher’s position strictly as a memorized slogan without reasons (`¬A(c)`)?',
+        stemHi: 'मान लीजिए `T(x)` का अर्थ है “गतिविधि x असली philosophy teaching है”, `A(x)` का अर्थ है “x तर्कों और कारणों को आलोचनात्मक जांच के लिए खुला रखती है”, और `U(x)` का अर्थ है “x छात्र की स्वायत्तता (`autonomy`) बढ़ाती है”। यदि **SBC 11 Unit 1** का नियम `∀x [T(x) → (A(x) ∧ U(x))]` है, तो जब कोई शिक्षक किसी दार्शनिक का विचार बिना कारण बताए सिर्फ रटने वाले नारे की तरह पेश करे (`¬A(c)`), तब कौन-सा निष्कर्ष **वैध** रूप से निकलता है?',
         options: [
           'T(c) holds provided the memorized slogan happens to be historically accurate.',
           'U(c) must hold automatically whenever students repeat the slogan fluently.',
           '¬T(c): the activity fails to constitute genuine philosophy teaching (`by Modus Tollens`).',
           '¬A(c) proves the activity must be emotional propaganda rather than training or indoctrination.',
         ],
+        optionsHi: [
+          'यदि रटा हुआ नारा ऐतिहासिक रूप से सही है तो `T(c)` सही माना जाएगा।',
+          'जब भी छात्र नारा फर्राटे से दोहरा दें तो `U(c)` अपने आप सही हो जाएगा।',
+          '`¬T(c)`: **Modus Tollens** के अनुसार वह गतिविधि असली philosophy teaching नहीं है।',
+          '`¬A(c)` साबित करता है कि वह गतिविधि training या indoctrination नहीं बल्कि भावनात्मक propaganda ही होनी चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'From `∀x [T(x) → (A(x) ∧ U(x))]` and `¬A(c)`, we get `¬(A(c) ∧ U(c))`, which by **Modus Tollens** entails **`¬T(c)`** (`the activity fails to constitute genuine philosophy teaching`). Notice **Unit 1’s** maxim: **teach arguments, not mere views**, regardless of whether the slogan is historically true!',
         teachingTakeaway:
           '**Logic of Pedagogy:** Since `Teaching → (Open Reasons ∧ Autonomy)`, dropping reasons (`¬A`) falsifies genuine teaching (`¬T`) by **Modus Tollens**.',
+        explanationHi:
+          '`∀x [T(x) → (A(x) ∧ U(x))]` और `¬A(c)` से `¬(A(c) ∧ U(c))` निकलता है, और **Modus Tollens** से सीधे **`¬T(c)`** सिद्ध होता है। यानी बिना कारण और जांच के सिर्फ निष्कर्ष या नारा रटवाना असली philosophy teaching नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical-Fact Excuse',
@@ -784,17 +871,26 @@ const suite: CourseStudySuite = {
         topic: 'Expository/Dialogical Balance & Ethical AI / OER Integration',
         sourceAnchor: 'SBC 11 Unit 1 (Effective Teaching Methodologies & Technology, AI, Ethical Use)',
         stem: '**Assertion [A]:** Combining brief **expository scaffolding** and **AI-assisted argument visualization** with **dialogical primary-text inquiry** can improve accessibility without collapsing into `Freire’s` banking model.\n**Reason [R]:** Responsible philosophy pedagogy uses **OERs** and **AI tools** (`concept mapping, tiered drafts`) strictly as transparent supports—explicitly guarding against **cognitive dependency, plagiarism/originality loss, and student data privacy breaches**.',
+        stemHi: '**कथन [A]:** संक्षिप्त **expository scaffolding** और **AI-assisted argument visualization** को संवादात्मक मूल-पाठ अध्ययन के साथ जोड़ने से पढ़ाई बिना Freire के banking model में गिरे ज्यादा सुलभ बन सकती है।\n**कारण [R]:** जिम्मेदार philosophy pedagogy **OERs** और **AI tools** (`concept mapping, tiered drafts`) का इस्तेमाल सिर्फ पारदर्शी सहारे के तौर पर करती है — और **cognitive dependency, plagiarism/originality के नुकसान, और student data privacy** के खतरों से साफ बचाव रखती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** explains **[A]**: neither crisp **expository framing** nor **AI argument-visualization** is inherently authoritarian; when deployed with the **Unit 1 ethical safeguards** (`preventing dependency, preserving originality, protecting data privacy`), they scaffold students *into* autonomous primary-text dialogue.',
         teachingTakeaway:
           '**Ethical Tech Balance:** **Expository scaffolds + AI concept maps + OERs** empower dialogue only when **dependency, integrity, and privacy** are actively protected.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R], [A] की सटीक व्याख्या करता है। संक्षिप्त व्याख्या, OERs और AI concept maps संवाद को तभी मजबूत करते हैं जब dependency, मौलिकता (integrity) और privacy की नैतिक सीमाओं का सख्ती से पालन किया जाए।',
         distractorAnalysis: {
           0: {
             trapName: 'Split-Clause Error',
@@ -829,17 +925,26 @@ const suite: CourseStudySuite = {
         topic: 'Active Pedagogical Approaches: Think-Pair-Share & Concept Mapping (Unit 2)',
         sourceAnchor: 'SBC 11 Unit 2 (Alternative Pedagogical Approaches for Inquiry)',
         stem: 'Which pairing accurately matches a **Unit 2 active inquiry method** with its primary pedagogical function in philosophy classes?',
+        stemHi: 'कौन-सा जोड़ा **Unit 2 की active inquiry method** को दर्शन कक्षा में उसके मुख्य शैक्षणिक कार्य से सही मिलाता है?',
         options: [
           '**Gamification** — replacing all primary textual reading permanently with graded multiple-choice trivia.',
           '**Think-Pair-Share** — giving students silent reflection time, low-stakes partner testing, and structured readiness before whole-class sharing.',
           '**Role-Playing** — prohibiting students from ever defending positions they personally disagree with.',
           '**Socratic Method** — lecturing uninterruptedly for sixty minutes to maximize syllabus coverage.',
         ],
+        optionsHi: [
+          '**Gamification** — सभी मूल पाठों को हमेशा के लिए हटाकर सिर्फ graded multiple-choice trivia कराना।',
+          '**Think-Pair-Share** — छात्रों को पहले शांत चिंतन का समय, फिर साथी के साथ कम दबाव में अभ्यास, और उसके बाद पूरी कक्षा में बोलने की तैयारी देना।',
+          '**Role-Playing** — छात्रों को उन विचारों का बचाव करने से रोकना जिनसे वे निजी तौर पर असहमत हैं।',
+          '**Socratic Method** — पूरा पाठ्यक्रम खत्म करने के लिए लगातार साठ मिनट बिना रुके भाषण देना।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Think-Pair-Share** systematically boosts reflective and equitable participation (`Unit 2`): learners organize thoughts individually (`Think`), rehearse and refine reasons with a peer (`Pair`), and speak confidently into the plenary (`Share`), helping quieter students enter dialogue.',
         teachingTakeaway:
           '**Think-Pair-Share** lowers participation anxiety and elevates comment quality before open-floor discussion.',
+        explanationHi:
+          '**Think-Pair-Share** तीन आसान चरणों (`Think → Pair → Share`) से झिझक कम करता है, शांत छात्रों को आवाज देता है और पूरी कक्षा में होने वाली बहस की गुणवत्ता बढ़ाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Trivia Reductionism',
@@ -872,17 +977,26 @@ const suite: CourseStudySuite = {
         topic: 'S. K. Miller (2024): Literature & the Moral Imagination',
         sourceAnchor: 'S. K. Miller (2024), Using literature to improve the moral imagination, Journal of Philosophy in Schools, 11(2), 79–91',
         stem: 'According to **S. K. Miller (2024)** (*“Using literature to improve the moral imagination”*), why is integrating literary narratives pedagogically valuable alongside standard ethical philosophy?',
+        stemHi: '**S. K. Miller (2024)** (*“Using literature to improve the moral imagination”*) के अनुसार, मानक नैतिक दर्शन के साथ साहित्यिक कहानियों को जोड़ना शैक्षणिक रूप से क्यों उपयोगी है?',
         options: [
           'Because fiction spares students from needing to formulate valid deductive moral principles.',
           'Because literary works supply fixed moral commandments that eliminate classroom disagreement.',
           'Because immersive narrative develops students’ **moral imagination**, sharpening empathy and perception of complex human perspectives across ethical dilemmas.',
           'Because literature replaces the need for thought experiments or Socratic discussion in ethics courses.',
         ],
+        optionsHi: [
+          'क्योंकि कहानियां छात्रों को वैध deductive नैतिक सिद्धांत बनाने की मेहनत से बचाती हैं।',
+          'क्योंकि साहित्यिक कृतियां ऐसे तय नैतिक आदेश देती हैं जो कक्षा के मतभेद खत्म कर देते हैं।',
+          'क्योंकि गहरी कथाएं छात्रों की **moral imagination** विकसित करती हैं, जिससे नैतिक दुविधाओं में सहानुभूति और जटिल मानवीय दृष्टिकोणों की समझ तेज होती है।',
+          'क्योंकि साहित्य ethics के कोर्स में thought experiments और Socratic चर्चा की जरूरत खत्म कर देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**S. K. Miller (2024)** demonstrates that rich literary narratives exercise the **moral imagination**—helping learners inhabit unfamiliar lived perspectives, perceive nuanced moral salience, and bring deeper ethical sensitivity to philosophical reflection.',
         teachingTakeaway:
           '**Miller (2024):** Literature enriches moral philosophy by training the **moral imagination** (`empathy + contextual perception`), complementing analytical principles.',
+        explanationHi:
+          '**S. K. Miller (2024)** दिखाते हैं कि साहित्य **moral imagination** को निखारता है — यह छात्रों को अलग-अलग मानवीय अनुभवों और बारीक नैतिक पहलुओं को समझने में मदद करता है, जो दार्शनिक विश्लेषण को खत्म नहीं बल्कि और गहरा बनाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Principle False Dilemma',
@@ -915,17 +1029,26 @@ const suite: CourseStudySuite = {
         topic: 'Lesson Plan Architecture & Measurable Learning Outcomes (Unit 2)',
         sourceAnchor: 'SBC 11 Unit 2 (Planning and Designing Teaching)',
         stem: 'Evaluate the following statements on **Planning and Designing Philosophy Teaching** (`Unit 2`):\n**I.** Learning outcomes should be clear and measurable (`e.g., “reconstruct and test one objection to Mill’s Harm Principle”`) rather than vague (`“appreciate Mill”`).\n**II.** Authentic philosophical assignments include **reflection journals, argument reconstructions, mini-dialogues, and case-based responses**.\n**III.** Secondary commentaries should completely replace primary philosophical texts in undergraduate and postgraduate lesson plans.\nWhich statements are **correct**?',
+        stemHi: '**Planning and Designing Philosophy Teaching** (`Unit 2`) पर इन कथनों का मूल्यांकन करें:\n**I.** Learning outcomes स्पष्ट और मापने योग्य होने चाहिए (जैसे “Mill के Harm Principle पर एक आपत्ति गढ़ना और जांचना”), न कि अस्पष्ट (जैसे “Mill की सराहना करना”)।\n**II.** प्रामाणिक दार्शनिक असाइनमेंट्स में **reflection journals, argument reconstructions, mini-dialogues, और case-based responses** शामिल हैं।\n**III.** Undergraduate और postgraduate पाठ योजनाओं में secondary commentaries को पूरी तरह primary philosophical texts की जगह ले लेनी चाहिए।\nकौन-से कथन **सही** हैं?',
         options: [
           'Only I',
           'Only II and III',
           'I, II, and III',
           'Only I and II',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'I, II, और III सभी',
+          'केवल I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **I** and **II** reflect **Unit 2’s** exact guidance on measurable outcomes and varied philosophical assignments (`reflection journals, argument reconstructions, mini-dialogues, case-based responses`). Statement **III** is false: lesson planning deliberately balances **primary vs. secondary texts** so learners engage direct philosophical arguments.',
         teachingTakeaway:
           'Write **measurable action outcomes**, select **balanced primary + secondary readings**, and diversify assignments (`journals, reconstructions, mini-dialogues, cases`).',
+        explanationHi:
+          'कथन **I** और **II** Unit 2 के मापने योग्य learning outcomes और विविध assignments के बिल्कुल अनुरूप हैं। कथन **III** गलत है क्योंकि दर्शन शिक्षण में primary texts को हटाना नहीं, बल्कि उन्हें संतुलित secondary मदद के साथ पढ़ाना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -958,17 +1081,26 @@ const suite: CourseStudySuite = {
         topic: 'Classroom Management: Dominant Voices, Conflict & Time (Unit 2)',
         sourceAnchor: 'SBC 11 Unit 2 (Classroom Management Strategies)',
         stem: '**Assertion [A]:** Effective classroom management in philosophy seminars requires active strategies to balance **dominant and silent voices**, moderate conflict, and track time.\n**Reason [R]:** Without deliberate facilitation norms (`such as steelmanning rival views, Think-Pair-Share, and time-boxing`), a few vocal speakers can monopolize discussion while sharper minority objections remain unspoken.',
+        stemHi: '**कथन [A]:** Philosophy सेमिनार में प्रभावी classroom management के लिए **ज्यादा बोलने वाले और शांत रहने वाले छात्रों** में संतुलन, मतभेद का संचालन और समय प्रबंधन की सक्रिय रणनीतियां चाहिए।\n**कारण [R]:** जानबूझकर बनाए गए facilitation नियमों (जैसे विरोधी विचार को मजबूती से रखना यानी steelmanning, Think-Pair-Share और time-boxing) के बिना कुछ मुखर छात्र पूरी चर्चा पर कब्जा कर लेते हैं और अल्पमत के पैने तर्क अनकहे रह जाते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** directly explains **[A]**: encouraging a culture of respectful inquiry (`Unit 2`) demands structured facilitation so dominant voices do not crowd out reflective peers, heated divergence stays productive, and sessions reach synthesis on time.',
         teachingTakeaway:
           'Inclusive facilitation (`steelmanning + Think-Pair-Share + time-boxing`) turns polarized or lopsided talk into genuine collective inquiry.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R], [A] की सीधी वजह है। Steelmanning, Think-Pair-Share और time-boxing जैसी facilitation तकनीकें एकतरफा या गरमागरम बातचीत को संतुलित और सार्थक सामूहिक जांच में बदल देती हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Missing Explanatory Link',
@@ -1001,17 +1133,26 @@ const suite: CourseStudySuite = {
         topic: 'Formative vs. Summative Assessment & Rubric Alignment (Unit 2)',
         sourceAnchor: 'SBC 11 Unit 2 (Designing Effective Assessments); Stobart (2008)',
         stem: 'Midway through a module on Indian epistemology, an instructor collects ungraded **two-minute papers** asking *“Which step in Nyāya inference (anumāna) still feels unclear?”*—and adjusts the next lecture accordingly before students write their final graded essay. How should this pedagogical sequence be classified?',
+        stemHi: 'Indian epistemology के मॉड्यूल के बीच में एक शिक्षक बिना अंकों वाला **two-minute paper** लेते हैं — *“Nyāya अनुमान (anumāna) का कौन-सा चरण अभी भी अस्पष्ट लग रहा है?”* — और अंतिम graded निबंध से पहले उसी के हिसाब से अगला लेक्चर बदलते हैं। इस क्रम को कैसे वर्गीकृत किया जाएगा?',
         options: [
           'A **summative portfolio** followed by retroactive **training**.',
           'An **opaque holistic judgment** replacing the need for analytic rubrics.',
           'A **formative diagnostic assessment** informing mid-course instruction before a **summative assessment** evaluated via an aligned rubric.',
           'A **propaganda check** ensuring all students adopt identical interpretive beliefs.',
         ],
+        optionsHi: [
+          'एक **summative portfolio** और उसके बाद पिछली **training**।',
+          'एक अस्पष्ट holistic निर्णय जो analytic rubrics की जरूरत खत्म कर देता है।',
+          'एक **formative diagnostic assessment** जो बीच कोर्स में पढ़ाने का तरीका सुधारता है, और उसके बाद aligned rubric से जांचा जाने वाला **summative assessment**।',
+          'एक **propaganda check** जो सुनिश्चित करता है कि सभी छात्र एक जैसी व्याख्या मानें।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Unit 2** explicitly contrasts **formative assessments** (`dialogues, minute papers, concept checks`—low-stakes diagnostics guiding real-time teaching) with **summative assessments** (`essays, oral exams, portfolios`—evaluating cumulative mastery against learning-aligned **rubrics**).',
         teachingTakeaway:
           '**Formative = mid-course diagnostic compass** (`minute papers, concept checks`); **Summative = end-point mastery evaluation** (`essays, orals, portfolios`).',
+        explanationHi:
+          '**Unit 2** साफ फर्क करता है: **formative assessment** (`minute papers, concept checks`) कम दबाव वाली बीच की जांच है जिससे शिक्षक तुरंत अपनी क्लास सुधारते हैं, जबकि **summative assessment** (`essays, orals, portfolios`) अंत में rubric के आधार पर सीखने का मूल्यांकन करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Summative Mislabeling',
@@ -1044,17 +1185,26 @@ const suite: CourseStudySuite = {
         topic: 'Constructive Alignment & Dewey’s Laboratory Theory–Practice Inference',
         sourceAnchor: 'John Dewey (1904), Teachers College Record; SBC 11 Unit 2',
         stem: 'Let `L(p)` mean “practice-teaching program p treats classroom practice as a reflective **laboratory** (`Dewey 1904`)” and `S(p)` mean “program p integrates subject-matter inquiry with observation of learners’ minds (`not mere surface imitation`).” Given `∀p [L(p) → S(p)]` and **constructive alignment** (`every summative assessment A must test its stated learning outcome O`), suppose a philosophy teaching practicum grades trainees *solely* on vocal volume and chalkboard handwriting while claiming to certify **Deweyan laboratory competence**. What fails logically?',
+        stemHi: 'मान लीजिए `L(p)` का अर्थ है “practice-teaching कार्यक्रम p कक्षा अभ्यास को reflective **laboratory** (`Dewey 1904`) मानता है” और `S(p)` का अर्थ है “कार्यक्रम p विषय-वस्तु की जांच को छात्रों के मन के अवलोकन से जोड़ता है (न कि सिर्फ ऊपरी नकल)”। यदि `∀p [L(p) → S(p)]` और **constructive alignment** (हर summative assessment अपने तय learning outcome को ही जांचे) लागू हों, और कोई practicum **Deweyan laboratory competence** का प्रमाणपत्र देते हुए छात्रों को *सिर्फ* आवाज की तेजी और ब्लैकबोर्ड की लिखावट पर अंक दे, तो तार्किक रूप से क्या विफल होता है?',
         options: [
           'The practicum violates **constructive alignment** (`assessing surface habits rather than reflective diagnosis S`) and collapses back into Dewey’s **apprenticeship** model.',
           'The practicum satisfies `L(p)` cleanly because handwriting and vocal volume exhaust philosophical pedagogy.',
           'From `L(p) → S(p)`, observing `¬S(p)` proves `L(p)` is empirically impossible in universities.',
           'Constructive alignment applies only to multiple-choice exams, never to micro-teaching rubrics.',
         ],
+        optionsHi: [
+          'वह practicum **constructive alignment** तोड़ता है (चिंतनशील समझ `S` के बजाय ऊपरी आदतें जांचकर) और वापस Dewey के **apprenticeship** मॉडल में गिर जाता है।',
+          'वह practicum `L(p)` को पूरी तरह पूरा करता है क्योंकि लिखावट और आवाज ही दार्शनिक शिक्षण का पूरा सार हैं।',
+          '`L(p) → S(p)` से `¬S(p)` दिखने का मतलब है कि विश्वविद्यालयों में `L(p)` अनुभवजन्य रूप से असंभव है।',
+          'Constructive alignment केवल multiple-choice परीक्षाओं पर लागू होता है, micro-teaching rubrics पर नहीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Evaluating trainees purely on surface delivery tricks (`¬S`) fails **Modus Tollens** against `L(p) → S(p)` (`showing the practicum is NOT genuine Deweyan laboratory practice`) and breaks **constructive alignment** (`assessing superficial technique rather than reflective integration of theory and student cognition`). That is precisely the **apprenticeship** error **Dewey (1904)** critiques!',
         teachingTakeaway:
           '**Alignment + Dewey (1904):** Micro-teaching rubrics must assess **conceptual diagnosis and inquiry facilitation** (`S`), not empty surface mannerisms (`apprenticeship`).',
+        explanationHi:
+          'सिर्फ ऊपरी हावभाव या लिखावट जांचना (`¬S`) `L(p) → S(p)` के खिलाफ **Modus Tollens** से दिखाता है कि यह Deweyan laboratory (`L`) नहीं है, और **constructive alignment** भी टूट जाता है क्योंकि तय लक्ष्य के बजाय सतही आदतों को परखा जा रहा है।',
         distractorAnalysis: {
           1: {
             trapName: 'Apprenticeship Fallacy',
@@ -1087,17 +1237,26 @@ const suite: CourseStudySuite = {
         topic: 'John Dewey (1904): Apprenticeship vs. Laboratory View of Practice',
         sourceAnchor: 'John Dewey (1904), The relation of theory to practice in education, Teachers College Record, 5(6), 9–30',
         stem: '**Assertion [A]:** **John Dewey (1904)** warns that premature emphasis on immediate **“apprenticeship”** mastery of classroom routines can arrest a teacher’s long-term intellectual growth.\n**Reason [R]:** When novice teachers fixate too early on imitating external management tricks to keep order, they stop investigating the deeper **psychological and subject-matter principles** explaining how students actually think.',
+        stemHi: '**कथन [A]:** **John Dewey (1904)** चेतावनी देते हैं कि कक्षा की दिनचर्या पर तुरंत **“apprenticeship”** महारत हासिल करने पर बहुत जल्दी जोर देने से शिक्षक का दीर्घकालिक बौद्धिक विकास रुक सकता है।\n**कारण [R]:** जब नए शिक्षक अनुशासन बनाए रखने के लिए शुरुआत में ही बाहरी तरकीबों की नकल में अटक जाते हैं, तो वे उन गहरे **मनोवैज्ञानिक और विषयगत सिद्धांतों** की जांच बंद कर देते हैं जो बताते हैं कि छात्र असल में कैसे सोचते हैं।',
         options: [
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both **[A]** and **[R]** are true, and **[R]** states the exact core argument of **Dewey (1904)**: treating practice teaching as **apprenticeship** (`copying immediate external habits`) trades lasting **laboratory** insight into learners’ minds and subject-matter structure for brittle, short-lived technical polish.',
         teachingTakeaway:
           '**Dewey (1904):** Use practice teaching as an intellectual **laboratory** to study *how minds learn ideas*, not as an **apprenticeship** copying surface tricks.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] **Dewey (1904)** के मुख्य तर्क को सीधे व्यक्त करता है। अभ्यास-शिक्षण को ऊपरी तरकीबों की नकल (`apprenticeship`) के बजाय यह समझने की **laboratory** बनाना चाहिए कि छात्रों का मन विचारों को कैसे ग्रहण करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Theory–Practice Split',
@@ -1130,17 +1289,26 @@ const suite: CourseStudySuite = {
         topic: 'Micro-Teaching & Professional Teaching Portfolio Components (Unit 2)',
         sourceAnchor: 'SBC 11 Unit 2 (Creating a Teaching Portfolio & Practical Components)',
         stem: 'Which of the following statements accurately characterize **Micro-Teaching** and a **Philosophy Teaching Portfolio** in **SBC 11 Unit 2**?\n**I.** Micro-teaching involves a focused 10–15 minute teaching demonstration evaluated via a structured rubric with peer and instructor feedback.\n**II.** Essential Teaching Portfolio artifacts include a **teaching philosophy statement, lesson plan samples, assessment tools/rubrics, engagement activities, and reflection journals**.\n**III.** A strong Teaching Portfolio omits self-critique or failed lesson revisions so the candidate appears flawless to evaluators.\nSelect the **correct** option:',
+        stemHi: '**SBC 11 Unit 2** में **Micro-Teaching** और **Philosophy Teaching Portfolio** के बारे में कौन-से कथन सही हैं?\n**I.** Micro-teaching में 10–15 मिनट का केंद्रित शिक्षण प्रदर्शन होता है जिसे structured rubric, सहपाठियों और शिक्षक के feedback से जांचा जाता है।\n**II.** Teaching Portfolio के मुख्य हिस्सों में **teaching philosophy statement, lesson plan samples, assessment tools/rubrics, engagement activities, और reflection journals** शामिल हैं।\n**III.** एक अच्छे Teaching Portfolio में आत्म-आलोचना या असफल पाठ के सुधार हटा दिए जाते हैं ताकि उम्मीदवार परीक्षकों को पूरी तरह त्रुटिहीन दिखे।\n**सही** विकल्प चुनें:',
         options: [
           'Only I',
           'Only I and II',
           'Only II and III',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II, और III सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **I** and **II** match **Unit 2’s** exact specifications for **Micro-Teaching Sessions** (`10–15 minute demo + structured rubric + peer/instructor feedback`) and **Teaching Portfolio Submission** (`teaching statement, lesson plans, assessment tools/rubrics, reflection journals, activities`). Statement **III** is false because **reflective practice and self-evaluation**—learning candidly from what stalled—is the portfolio’s philosophical heart.',
         teachingTakeaway:
           '**Micro-Teaching + Portfolio:** Pair **10–15m rubric-reviewed demos** with a **reflective portfolio** (`statement, plans, rubrics, activities, honest self-evaluation`).',
+        explanationHi:
+          'कथन **I** और **II** Unit 2 के Micro-Teaching और Teaching Portfolio की सटीक शर्तों से मेल खाते हैं। कथन **III** गलत है क्योंकि ईमानदार आत्म-मूल्यांकन और सुधार (`reflection journals`) ही एक मजबूत पोर्टफोलियो की जान होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Portfolio Omission',
@@ -1174,6 +1342,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Normative Foundations, Thinkers & Inclusive Pedagogy',
         instruction: 'Match each Unit 1 thinker or pedagogical concept accurately to its defining philosophical contribution.',
+        instructionHi:
+          'Column A के हर Unit 1 विचारक या शैक्षणिक अवधारणा को Column B के उसके मुख्य दार्शनिक योगदान से मिलाइए।',
         columnAHeader: 'Thinker / Pedagogical Concept',
         columnBHeader: 'Core Educational Principle',
         pairs: [
@@ -1182,30 +1352,40 @@ const suite: CourseStudySuite = {
             left: 'R. S. Peters (2010)',
             right: 'Distinguishes reasoned education cultivating autonomy from propaganda, indoctrination, and unreflective training',
             rationale: 'Anchors teaching as an ethical, witting, and dialogical initiation into rational standards.',
+            rationaleHi:
+              'R. S. Peters (`2010`) स्वायत्तता और तर्क पर आधारित असली शिक्षा को propaganda, indoctrination और बिना चिंतन वाली training से साफ अलग करते हैं।',
           },
           {
             id: 'p2',
             left: 'A. N. Whitehead (1929)',
             right: 'Warns against “inert ideas” stored passively without active testing or utilization',
             rationale: 'Defines education as the art of utilizing living ideas across multidisciplinary contexts.',
+            rationaleHi:
+              'A. N. Whitehead (`1929`) बिना परखे या लागू किए दिमाग में पड़े रहने वाले ’inert ideas’ के खिलाफ आगाह करते हैं और ज्ञान के सक्रिय उपयोग पर जोर देते हैं।',
           },
           {
             id: 'p3',
             left: 'Paulo Freire (1970)',
             right: 'Critiques the “banking model” of one-way deposits in favor of problem-posing dialogue',
             rationale: 'Transforms teacher and student into co-investigators confronting shared critical questions.',
+            rationaleHi:
+              'Paulo Freire (`1970`) एकतरफा ’banking model’ की आलोचना करते हुए सह-अन्वेषण पर टिके problem-posing dialogue को आगे बढ़ाते हैं।',
           },
           {
             id: 'p4',
             left: 'bell hooks (1994)',
             right: 'Advances engaged pedagogy confronting classroom power dynamics, bias, and silent exclusion',
             rationale: 'Builds inclusive spaces of respectful disagreement and mutual intellectual presence.',
+            rationaleHi:
+              'bell hooks (`1994`) ऐसी engaged pedagogy पेश करती हैं जो कक्षा के सत्ता-असंतुलन, पक्षपात और चुप्पी को तोड़कर समावेशी संवाद बनाती है।',
           },
           {
             id: 'p5',
             left: 'UDL & Ethical AI / OERs',
             right: 'Provides multi-modal access and argument visualization while guarding privacy, originality, and autonomy',
             rationale: 'Prevents cognitive dependency and removes barriers for mixed-ability and disabled learners.',
+            rationaleHi:
+              'UDL और Ethical AI/OERs विभिन्न क्षमताओं वाले छात्रों को कई माध्यमों से सुलभता और argument visualization देते हैं, साथ ही privacy, मौलिकता और स्वायत्तता की रक्षा करते हैं।',
           },
         ],
       },
@@ -1215,6 +1395,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Inquiry Methods, Assessment & Reflective Practice',
         instruction: 'Match each Unit 2 pedagogical approach, theorist, or tool accurately to its classroom function.',
+        instructionHi:
+          'Column A के हर Unit 2 शैक्षणिक तरीके, विचारक या उपकरण को Column B के उसके कक्षा-कार्य से मिलाइए।',
         columnAHeader: 'Method / Theorist / Tool',
         columnBHeader: 'Operational Classroom Role',
         pairs: [
@@ -1223,30 +1405,40 @@ const suite: CourseStudySuite = {
             left: 'S. K. Miller (2024)',
             right: 'Uses literary narratives to cultivate the moral imagination and perspective-taking in ethics',
             rationale: 'Enriches abstract moral dilemmas with concrete human depth and contextual salience.',
+            rationaleHi:
+              'S. K. Miller (`2024`) नैतिक दर्शन में साहित्यिक कहानियों के जरिए moral imagination और दूसरे के दृष्टिकोण को समझने की क्षमता बढ़ाते हैं।',
           },
           {
             id: 'p2',
             left: 'John Dewey (1904)',
             right: 'Contrasts imitative “apprenticeship” tricks with reflective “laboratory” integration of theory and practice',
             rationale: 'Grounds teaching growth in studying how learners’ minds engage philosophical subject-matter.',
+            rationaleHi:
+              'John Dewey (`1904`) ऊपरी नकल वाले ’apprenticeship’ मॉडल की तुलना सिद्धांत और अभ्यास को जोड़ने वाले चिंतनशील ’laboratory’ मॉडल से करते हैं।',
           },
           {
             id: 'p3',
             left: 'Think-Pair-Share & Role-Play',
             right: 'Scaffolds quieter learners and builds intellectual charity by arguing classic positions in character',
             rationale: 'Balances dominant and silent voices while deepening collaborative inquiry.',
+            rationaleHi:
+              'Think-Pair-Share और Role-Play शांत छात्रों को सहारा देते हैं और किसी भूमिका में क्लासिक पक्ष रखकर बौद्धिक उदारता (intellectual charity) बढ़ाते हैं।',
           },
           {
             id: 'p4',
             left: 'Formative Check vs. Analytic Rubric',
             right: 'Pairs low-stakes minute papers with explicit criterion-based grading and actionable feedback',
             rationale: 'Aligns ongoing diagnostic adaptation with transparent summative evaluation.',
+            rationaleHi:
+              'Formative Check बनाम Analytic Rubric बीच कोर्स के कम दबाव वाले minute papers को अंत में स्पष्ट मानदंड वाले पारदर्शी मूल्यांकन और उपयोगी feedback से जोड़ता है।',
           },
           {
             id: 'p5',
             left: 'Micro-Teaching & Teaching Portfolio',
             right: 'Combines 10–15 minute rubric-reviewed practice lessons with a statement, plans, rubrics, and reflections',
             rationale: 'Operationalizes iterative self-evaluation as an ongoing philosophy educator.',
+            rationaleHi:
+              'Micro-Teaching और Teaching Portfolio 10–15 मिनट के rubric-समीक्षित अभ्यास पाठ को statement, lesson plans, rubrics और आत्म-चिंतन के साथ जोड़ता है।',
           },
         ],
       },
@@ -1261,6 +1453,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Differentiate **teaching** cleanly from **propaganda, indoctrination, and training** in philosophy, drawing on **R. S. Peters (2010)**.',
+        questionHi:
+          '**R. S. Peters (2010)** के आधार पर दर्शन में **teaching** को **propaganda, indoctrination, और training** से स्पष्ट रूप से अलग कीजिए।',
         keyTermsToInclude: [
           'Epistemic autonomy and critical inquiry',
           'Propaganda (manipulation bypassing scrutiny)',
@@ -1275,6 +1469,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Drawing on **R. S. Peters’s (2010)** *The Concept of Education*, authentic **teaching** is an intellectual, dialogical, and ethical activity that treats learners as rational agents. Rather than merely transmitting conclusions, teaching philosophy cultivates **autonomy, critical reflection, and open inquiry** by exposing premises, evidence, and counterarguments to public scrutiny.\n\nThis normative standard distinguishes teaching sharply from three defective lookalikes:\n1. **Propaganda (`Manipulation`):** Seeks to steer belief or action through emotional triggers, slogans, or selective framing while bypassing reflective verification.\n2. **Indoctrination (`Unquestioned Belief`):** Presents doctrines as closed absolutes immune to criticism, discouraging rival interpretations through authority or social pressure. Crucially, even *true* philosophical claims can be indoctrinated if learners are forbidden from questioning their grounds.\n3. **Training (`Skill-Drill without Reflection`):** Produces narrow technical fluency—such as mechanically filling truth tables or reciting definitions—without helping the learner understand *why* the rules hold or critically evaluate their significance.\n\nWhile philosophy classes may use brief technical practice as scaffolding, such drills serve education only when they empower students to question, reconstruct, and evaluate arguments independently.',
+        simpleAnswerHi:
+          'शुरुआत **R. S. Peters (2010)** की *The Concept of Education* से करें: असली **teaching** एक बौद्धिक, संवादात्मक और नैतिक प्रक्रिया है जो छात्रों को तार्किक कर्ता मानकर उनमें **autonomy** और खुली जांच की क्षमता जगाती है। फिर बाकी तीनों से साफ फर्क दिखाएं: **Propaganda** तर्क के बजाय भावनात्मक हेरफेर से सहमति खींचता है; **Indoctrination** सवाल पूछने का दरवाजा बंद करके किसी विचार को अटूट dogma बना देता है; और **Training** बिना गहरे सिद्धांत समझे सिर्फ किसी कौशल का मशीनी अभ्यास कराती है। Examiner के लिए यह महत्वपूर्ण बारीकी जरूर लिखें कि अगर कोई सच बात भी बिना आलोचना और counter-evidence के थोपी जाए, तो वह teaching नहीं बल्कि indoctrination बन जाती है।',
         examinerNote:
           'State all four terms explicitly and highlight *how* content is transmitted (`open scrutiny vs. closed authority`) rather than content truth alone.',
         sourceAnchor: 'R. S. Peters (2010), The Concept of Education; SBC 11 Unit 1',
@@ -1287,6 +1483,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain how **Paulo Freire (1970)**, **bell hooks (1994)**, **Universal Design for Learning (`UDL`)**, and **ethical AI/OER integration** together overcome abstraction anxiety and exclusion in the philosophy classroom.',
+        questionHi:
+          'समझाइए कि **Paulo Freire (1970)**, **bell hooks (1994)**, **Universal Design for Learning (`UDL`)**, और **ethical AI/OER integration** मिलकर दर्शन कक्षा में अमूर्तता के डर (abstraction anxiety) और बहिष्कार (exclusion) को कैसे दूर करते हैं।',
         keyTermsToInclude: [
           'Student fears (abstraction, jargon, dense texts)',
           'Banking Model vs. Problem-Posing Education (Freire 1970)',
@@ -1302,6 +1500,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Many first-generation learners, non-majors, and students with disabilities experience philosophy classrooms as alienating spaces dominated by **dense texts, technical jargon, and intimidating abstraction**. Overcoming these barriers without sacrificing analytical rigor requires uniting critical pedagogy (**Paulo Freire 1970; bell hooks 1994**) with proactive **Universal Design for Learning (`UDL`)** and ethical digital scaffolding.\n\n**1. Dismantling Authoritarian Silence (`Freire` & `hooks`):** In *Pedagogy of the Oppressed* (`1970`), **Paulo Freire** exposes the **banking model**, wherein an all-knowing lecturer deposits static information into passive students. His **problem-posing education** turns teacher and learners into co-investigators through dialogue. **bell hooks (`1994`, *Teaching to Transgress*)** deepens this insight by exposing how unacknowledged gender, class, and institutional **power dynamics**—alongside **stereotype threat** (`anxiety about confirming negative group assumptions`)—silence capable learners. Engaged pedagogy builds explicit norms of attentive listening and charitable disagreement so every student holds epistemic standing.\n\n**2. Proactive Access via UDL & Scaffolding:** Rather than waiting for last-minute individual exceptions, **UDL** builds flexibility into baseline course design across three channels: **multiple means of engagement** (`everyday cases, podcasts, role-play`), **multiple means of representation** (`screen-reader-accessible PDFs, glossaries, rewritten tiered paragraphs, visual concept maps`), and **multiple means of expression** (`oral defenses, reflection journals, argument maps alongside essays`), complemented by specific disability accommodations. Crucially, instructors balance brief **expository orientation** (`clarifying historical stakes and key terms`) with **dialogical inquiry**, teaching **arguments rather than mere views** so students read primary texts actively.\n\n**3. Ethical OERs and AI Tools:** **Open Educational Resources (`OERs`)**, philosophy podcasts, and **AI tools** can assist teachers and learners in **concept mapping, drafting tiered explanations, and visualizing argument structure**. Yet Unit 1 insists on three strict ethical boundaries: **avoiding cognitive dependency** (`students must still analyze texts themselves`), **ensuring integrity and originality** (`verifying sources and rejecting ghostwritten prose`), and **protecting data privacy** (`never uploading private student work into unvetted platforms`). Together, these practices transform intimidating lecture halls into inclusive, intellectually rigorous communities.',
+        simpleAnswerHi:
+          'पहले समस्या की जड़ बताएं कि पहली पीढ़ी के छात्र, non-majors और दिव्यांग छात्र कठिन शब्दावली, भारी अमूर्तता, **stereotype threat** और कक्षा की सत्ता असमानता के कारण अक्सर अलग-थलग पड़ जाते हैं। फिर **Freire (1970)** के banking model के विरोध को **bell hooks (1994)** की **engaged pedagogy** (आपसी संवेदनशीलता और सम्मानजनक बहस) के साथ जोड़ें। व्यावहारिक स्तर पर **UDL** (`multiple means of engagement, representation, and expression`), tiered reading और दिव्यांग अनुकूलन को समझाएं ताकि स्तर गिराए बिना सबको बराबर अवसर मिले। अंत में दिखाएं कि **OERs और AI tools** (`concept mapping, tiered summaries`) तभी मददगार हैं जब **cognitive dependency, plagiarism/originality और data privacy** की तीनों नैतिक सीमाएं सख्ती से लागू हों।',
         examinerNote:
           'Connect *both* theorists (`Freire` + `hooks`) cleanly to practical Unit 1 mechanisms (`UDL`, `stereotype threat`, `tiered rewriting`, and the three AI ethics pillars).',
         sourceAnchor: 'Paulo Freire (1970); bell hooks (1994); SBC 11 Unit 1',
@@ -1314,6 +1514,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **formative** and **summative assessments** in philosophy and explain how **analytic rubrics** and **actionable feedback** align evaluation with learning objectives.',
+        questionHi:
+          'दर्शन में **formative** और **summative assessments** की तुलना कीजिए, और समझाइए कि **analytic rubrics** तथा **actionable feedback** मूल्यांकन को learning objectives से कैसे जोड़ते हैं।',
         keyTermsToInclude: [
           'Constructive alignment with learning objectives',
           'Formative assessment (dialogues, minute papers, concept checks)',
@@ -1328,6 +1530,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Under **SBC 11 Unit 2** (`Stobart 2008`), effective philosophical assessment begins with **constructive alignment**: every task must evaluate the exact reasoning competency promised in the lesson’s learning objectives (`for example, testing argument reconstruction rather than rote date recall`).\n\nTwo complementary assessment modes serve distinct pedagogical moments:\n- **Formative Assessments (`Assessment FOR Learning`):** Low-stakes, ongoing probes—such as **Socratic dialogues, one-minute papers, and quick concept checks**—conducted during instruction. They diagnose misconceptions immediately so the teacher can clarify stumbling blocks before high-stakes grading.\n- **Summative Assessments (`Assessment OF Learning`):** Cumulative evaluations—such as **analytical essays, structured oral examinations, and comprehensive portfolios**—measuring overall mastery at a unit’s or course’s conclusion.\n\nTo prevent subjective or opaque grading, **analytic rubrics** decompose philosophical quality into transparent criteria (`e.g., conceptual precision, premise–conclusion structure, primary-text grounding, charitable handling of objections`). Paired with **constructive, actionable feedback**—identifying specific inferential gaps and concrete next steps rather than vague praise or bare letter grades—rubrics turn evaluation itself into a powerful engine of philosophical growth.',
+        simpleAnswerHi:
+          'शुरुआत **constructive alignment** के सिद्धांत से करें (`Unit 2; Stobart 2008`): हर परीक्षा या कार्य को ठीक वही दार्शनिक कौशल आंकना चाहिए जो पाठ के मापने योग्य उद्देश्य में तय किया गया है (जैसे तारीखें रटने के बजाय तर्क का पुनर्निर्माण)। फिर दोनों मूल्यांकनों का अंतर उदाहरण सहित रखें: **Formative assessment** (`minute papers, concept checks, dialogues`) कम दबाव वाला, बीच कोर्स का diagnostic औजार है जिससे शिक्षक तुरंत पढ़ाने का तरीका सुधारते हैं, जबकि **Summative assessment** (`essays, oral exams, portfolios`) अंत में कुल दक्षता प्रमाणित करता है। अंत में बताएं कि **analytic rubrics** (स्पष्टता, तार्किक वैधता, मूल पाठ की समझ के साफ पैमाने) और **actionable feedback** अंक देने को पारदर्शी बनाते हैं और छात्र को ठीक-ठीक बताते हैं कि आगे क्या सुधारना है।',
         examinerNote:
           'Include concrete Unit 2 examples (`minute papers, concept checks` vs. `essays, oral exams, portfolios`) and show *why* formative tasks stay low-stakes.',
         sourceAnchor: 'SBC 11 Unit 2 (Designing Effective Assessments); Stobart (2008)',
@@ -1340,6 +1544,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **SBC 11 (*Teaching Methodologies in Philosophy*)** into a coherent philosophy-teacher preparation framework uniting **Unit 1’s normative and inclusive aims (`Peters 2010`, `Whitehead 1929`, `Freire 1970`, `hooks 1994`)** with **Unit 2’s active inquiry methods (`S. K. Miller 2024`, Socratic dialogue, concept mapping), lesson/classroom design, rubric-aligned assessment, and John Dewey’s (`1904`) laboratory model of micro-teaching and reflective portfolios**.',
+        questionHi:
+          '**SBC 11 (*Teaching Methodologies in Philosophy*)** को एक सुसंगत philosophy-teacher preparation framework में समन्वित कीजिए — जिसमें **Unit 1 के नैतिक व समावेशी लक्ष्य (`Peters 2010`, `Whitehead 1929`, `Freire 1970`, `hooks 1994`)** और **Unit 2 के सक्रिय शिक्षण तरीके (`S. K. Miller 2024`, Socratic संवाद, concept mapping), पाठ व कक्षा प्रबंधन, rubric-आधारित मूल्यांकन, तथा John Dewey (`1904`) का laboratory micro-teaching व reflective portfolio मॉडल** एक साथ जुड़ें।',
         keyTermsToInclude: [
           'Teaching vs. Propaganda, Indoctrination & Training (Peters 2010)',
           'Anti-Inert Ideas (Whitehead 1929), NEP 2020 & IKS (vāda)',
@@ -1358,6 +1564,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Pedagogy as Applied Philosophy**\nKnowingly or unknowingly, every philosophy classroom enacts a theory of knowledge, power, and human agency. **DU SBC 11 (*Teaching Methodologies in Philosophy*)** trains postgraduate students to replace accidental habits with a principled, reflective pedagogical framework—bridging the normative foundations of **Unit 1** and the operational planning, facilitation, and assessment craft of **Unit 2**.\n\n**2. Normative Demarcation and Living Aims (`Peters 2010`; `Whitehead 1929`; `NEP 2020 / IKS`)**\nAny coherent philosophy pedagogy begins by defining what authentic teaching excludes. Following **R. S. Peters (2010)**, teaching initiates learners wittingly into public standards of reason to cultivate **intellectual autonomy**—standing diametrically opposed to **propaganda** (`emotional manipulation`), **indoctrination** (`closing doctrines against critique, even when claims happen to be true`), and **training** (`mechanical skill-drills devoid of reflection`). Against **A. N. Whitehead’s (1929)** warning over **“inert ideas”**—memorized slogans detached from living inquiry—**NEP 2020** calls for holistic, multidisciplinary reasoning, ethical discernment, and clear communication. Here **Indian Knowledge Systems (`IKS`)** offer tested pedagogical models: the progressive rhythm of *śravaṇa–manana–nididhyāsana* (`attentive listening, critical examination, reflective internalization`) and the *Nyāya* distinction elevating truth-seeking **vāda** dialogue above sophistical *jalpa* or destructive *vitaṇḍā*.\n\n**3. Inclusive Classrooms and Ethical Scaffolding (`Freire 1970`; `hooks 1994`; `UDL`; `AI Ethics`)**\nNormative ideals fail if classroom structures silently exclude novices, non-majors, or disabled students frightened by dense abstraction and jargon. **Paulo Freire (1970)** diagnoses authoritarian **banking pedagogy**—depositing static summaries into passive student receptacles—and proposes co-investigative **problem-posing dialogue**. **bell hooks (1994)** extends this critique by exposing how unspoken social power dynamics and **stereotype threat** mute marginalized speakers unless instructors foster **engaged pedagogy** rooted in respectful disagreement and attentive listening. Practically, **Universal Design for Learning (`UDL`)** embeds **multiple means of engagement, representation, and expression** (`tiered reading rewrites, screen-reader accessibility, glossaries, varied assessment formats`), while balancing brief **expository orientation** (`teaching arguments rather than mere views`) with dialogical exploration. Digital **OERs**, multimedia explainers, and **AI tools** (`for concept mapping and argument visualization`) widen access only when governed by three strict ethical duties: preventing **cognitive dependency**, safeguarding **originality and integrity**, and protecting **student data privacy**.\n\n**4. Active Inquiry, Lesson Architecture, and Seminar Facilitation (`Unit 2`; `Miller 2024`)**\nUnit 2 translates these commitments into classroom choreography:\n- **Active Inquiry Methodologies:** Instructors weave together **Socratic questioning** (`probing assumptions and counterexamples`), **concept mapping and pictorial argument diagrams** (`making inferential structure visible`), **thought experiments** (`across ethics, metaphysics, and Indian examples`), **role-playing** (`defending rival schools charitably`), **Think-Pair-Share** (`giving hesitant thinkers low-stakes partner rehearsal`), **peer teaching**, and **gamification**. Crucially, **S. K. Miller (2024)** demonstrates that pairing analytical dilemmas with **literature** exercises the **moral imagination**, cultivating empathy and contextual sensitivity that dry schematic puzzles omit.\n- **Lesson Design & Classroom Management:** Effective sessions rest on **clear, measurable learning outcomes**, thoughtful pairing of **primary and secondary readings**, and varied tasks (`reflection journals, argument reconstructions, mini-dialogues, case-based responses`). During live seminars, instructors protect equity through **time-boxing**, rebalancing **dominant and silent voices**, and steelmanning opposing positions so conflict sharpens reasoning rather than shutting down dialogue.\n\n**5. Aligned Assessment and Dewey’s (`1904`) Laboratory Synthesis**\nGrading must reinforce the same autonomy that discussion prizes. **Constructive alignment** pairs low-stakes **formative assessments** (`dialogues, minute papers, concept checks`) with transparent **summative assessments** (`essays, oral exams, portfolios`) evaluated through **analytic rubrics** and **actionable feedback**. Finally, **John Dewey (1904)** supplies the capstone philosophy of teacher development: practical training must never degenerate into **apprenticeship** (`mindlessly mimicking a veteran’s surface management tricks`), which stunts adaptability. Instead, **10–15 minute micro-teaching demonstrations**, peer/instructor rubric feedback, and a curated **Teaching Portfolio** (`teaching philosophy statement, lesson plans, assessment rubrics, engagement activities, and honest reflection journals`) operate as a **reflective laboratory**—testing pedagogical hypotheses against real student thinking.\n\n**6. Conclusion**\nUnited across Units 1 and 2, **SBC 11** redefines teaching philosophy not as performing solitary brilliance before passive rows, but as designing inclusive, evidence-driven, and ethically accountable **laboratories of shared inquiry** in which both students and educators continuously examine—and improve—how thought comes alive.',
+        simpleAnswerHi:
+          'प्रस्तावना में स्थापित करें कि दर्शन पढ़ाना खुद एक दार्शनिक अभ्यास है जिसमें ज्ञान, सत्ता और स्वायत्तता के सिद्धांत काम करते हैं। पहले हिस्से में Unit 1 की नींव रखें — **Peters (2010)** की तार्किक स्वायत्तता (indoctrination/propaganda/training से बचाव), **Whitehead (1929)** का inert ideas विरोध, और NEP 2020/IKS (*vāda*) की संवाद परंपरा। दूसरे हिस्से में समावेशी ढांचा जोड़ें — **Freire (1970)** का problem-posing dialogue, **hooks (1994)** की engaged pedagogy, **UDL** और नैतिक AI/OER उपयोग। तीसरे हिस्से में Unit 2 की कक्षा रणनीतियां लाएं — Socratic elenchus, Think-Pair-Share, concept mapping, **S. K. Miller (2024)** की साहित्य-आधारित **moral imagination**, मापने योग्य outcomes और समावेशी facilitation। आखिर में constructive alignment, formative/summative rubrics और **Dewey (1904)** के **laboratory model** (micro-teaching + ईमानदार reflective portfolio) से निबंध को एक आजीवन चिंतनशील दर्शन-शिक्षक के दृष्टिकोण पर समेटें।',
         examinerNote:
           'Reward essays that weave *all six* Essential Readings (`Peters 2010`, `Whitehead 1929`, `Freire 1970`, `hooks 1994`, `Miller 2024`, `Dewey 1904`) organically with Unit 1–2 practical components (`UDL`, `AI ethics`, `Socratic/Concept Mapping/Think-Pair-Share`, `Formative/Summative Rubrics`, `Micro-Teaching`, `Portfolio`).',
         sourceAnchor: 'Full SBC 11 Synthesis: Peters (2010), Whitehead (1929), Freire (1970), hooks (1994), Miller (2024), Dewey (1904)',

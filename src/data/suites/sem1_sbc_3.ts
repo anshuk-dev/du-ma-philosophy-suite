@@ -195,6 +195,8 @@ const suite: CourseStudySuite = {
             'Specialist scholars (`McPeck`) maintain general critical thinking doesn’t exist separately outside specific subject expertise (`physics vs. poetry criticism`).',
           counterReply:
             'Lau affirms concrete subject facts remain necessary, yet proves cross-disciplinary **consistency auditing, relevance checking, and bias metacognition** transfer fruitfully across all professions.',
+          simpleSummaryHi:
+            'Joe Y. F. Lau का तर्क है कि ढेर सारे तथ्य रट लेना (`encyclopedic trivia`) हमें तार्किक गलतियों से नहीं बचाता, इसलिए असली बौद्धिक विकास के लिए **Creativity** और **Critical Thinking** का साथ होना ज़रूरी है। बिना क्रिएटिविटी के केवल आलोचना करने से नए विचार नहीं आते, और बिना तार्किक जांच के क्रिएटिविटी सिर्फ बिखरी कल्पना बनकर रह जाती है—इसलिए दोनों को `metacognition` के साथ जोड़कर सीखना चाहिए। कुछ विद्वान (`McPeck`) कहते हैं कि सामान्य critical thinking जैसी कोई चीज़ विषय के बाहर नहीं होती, जिस पर Lau जवाब देते हैं कि विषय का ज्ञान ज़रूरी होते हुए भी संगति जांचना (`consistency auditing`) और bias पकड़ना हर क्षेत्र में काम आता है।',
         },
         {
           id: 'u1_a2',
@@ -214,6 +216,8 @@ const suite: CourseStudySuite = {
             'Pragmatic debaters insist adversarial advocacy ("defending one’s assigned side fiercely regardless of merit") improves public debate without needing personal intellectual humility.',
           counterReply:
             'Paul & Elder show adversarial sophistry wins applause while leaving participants blind to their own biased **Assumptions** and **Points of View**, whereas **Intellectual Empathy** (`understanding rivals better than they expect`) sharpens truth for everyone.',
+          simpleSummaryHi:
+            'Paul और Elder का कहना है कि केवल तर्कशास्त्र और fallacies के नियम जानना (`8 Elements + 9 Standards`) काफी नहीं है, क्योंकि चालाक लोग इनका इस्तेमाल सिर्फ अपने स्वार्थ और पूर्वाग्रहों को बचाने (`Weak-Sense`) के लिए कर सकते हैं। जब तक हम **Universal Intellectual Standards** को खुद पर भी बराबर लागू न करें और **Intellectual Humility, Empathy और Integrity** जैसे गुण न अपनाएं, तब तक चिंतन केवल वाक्पटुता (`sophistry`) बना रहता है। जो लोग कहते हैं कि बहस में बस अपना पक्ष दमदार रखना काफी है, उन्हें जवाब मिलता है कि ऐसी कट्टर वकालत से लोग अपने ही अंधे `Assumptions` को कभी नहीं देख पाते।',
         },
       ],
       technicalLexicon: [
@@ -222,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Philosophical Pedagogy (Joe Lau 2011)',
           literalMeaning: 'Higher-order thinking that critically monitors one’s own thinking.',
           technicalMeaning: 'Turning clarity, relevance, and bias-detection standards inward upon one’s own reasoning habits (`checking hidden assumptions and self-serving errors rather than solely attacking rivals`).',
+          simpleMeaningHi:
+            'अपनी ही सोच पर बाहर से नज़र रखकर उसकी स्पष्टता, प्रासंगिकता और छिपे पक्षपात (`biases`) को जांचना `Metacognition` कहलाता है—यह रट्टू तोता बनने (`passive memorization`) से बिल्कुल उलट है।',
           contrastTerm: 'Passive Fact-Memorization',
           sourceAnchor: 'Joe Y. F. Lau (2011), pp. 1–28',
         },
@@ -230,6 +236,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Pedagogy (Paul & Elder 2021)',
           literalMeaning: 'Truth-seeking virtuous reflection versus egocentric rhetorical weaponization.',
           technicalMeaning: 'Weak-sense applies logical tools solely asymmetrically to score debate points against others; Strong-sense demands symmetrical **Intellectual Humility, Empathy, and Integrity** auditing one’s own beliefs equally.',
+          simpleMeaningHi:
+            '`Weak-Sense` चिंतक तर्क का इस्तेमाल केवल दूसरों को हराने के लिए करते हैं, जबकि `Strong-Sense Critical Thinking` का मतलब `Intellectual Humility, Empathy और Integrity` के साथ अपने ही विचारों की निष्पक्ष जांच करना है।',
           contrastTerm: 'Sophistic Eristic Debate',
           sourceAnchor: 'Paul & Elder (2021), pp. 105–125',
         },
@@ -238,6 +246,8 @@ const suite: CourseStudySuite = {
           tradition: 'Elements of Thought (Paul & Elder 2021)',
           literalMeaning: 'Upstream taken-for-granted basis, mental conclusion step, downstream entailments.',
           technicalMeaning: 'Assumptions sit unexamined *behind* thought; Inferences are active *conclusions* minds draw from cues (`minds infer!`); Implications are logical/practical *consequences* flowing from claims (`statements imply!`).',
+          simpleMeaningHi:
+            '`Assumption` वह अनदेखी पृष्ठभूमि है जिसे हम पहले से मान लेते हैं, `Inference` वह नतीजा है जो इंसान का दिमाग सबूत से निकालता है (`minds infer!`), और `Implication` वह परिणाम है जो बात से आगे निकलता है (`statements imply!`)।',
           contrastTerm: 'Direct Observable Information',
           sourceAnchor: 'Paul & Elder (2021), pp. 85–115',
         },
@@ -246,6 +256,8 @@ const suite: CourseStudySuite = {
           tradition: 'Universal Intellectual Standards (Paul & Elder 2021)',
           literalMeaning: 'Truthfulness versus granularity versus pertinence to the question at hand.',
           technicalMeaning: 'An absurd claim can be numerically ultra-detailed (`precise`) yet factually false (`inaccurate`), or 100% factually true (`accurate`) yet wholly unrelated (`irrelevant`) to settling the Question at Issue.',
+          simpleMeaningHi:
+            'कोई बात बेहद बारीक (`Precise`) होने के बावजूद सच (`Accurate`) से कोसों दूर हो सकती है, या 100% सच होने पर भी मुद्दे से कटी हुई (`Irrelevant`) हो सकती है—और इन सबसे पहले `Clarity` यानी बात का साफ समझ आना ज़रूरी है।',
           contrastTerm: 'Clarity (Gateway Standard)',
           sourceAnchor: 'Paul & Elder (2021), pp. 105–115',
         },
@@ -514,6 +526,8 @@ const suite: CourseStudySuite = {
             'Strict formal logicians reply that validity and soundness define objective deductive proof cleanly without introducing messy conversational "dialectics."',
           counterReply:
             'Vaidya & Erickson clarify Stage 1 & 2 handle *semantic entailment*, whereas **Stage 3 guards *epistemic persuasiveness and rational non-circularity***—essential in living critical reasoning.',
+          simpleSummaryHi:
+            'Vaidya और Erickson दिखाते हैं कि कोई तर्क सिर्फ `Stage-1 Validity` और `Stage-2 Premise Truth` पास करके भी कमज़ोर हो सकता है—जैसे गोल-गोल घूमता तर्क (`"P सच है क्योंकि P सच है"`) या विरोधी सबूतों को छिपाकर (`cherry-picking`) केवल मनपसंद सच चुन लेना। चूंकि असली तर्क का मकसद बिना गोल घुमाए और सभी सबूतों का सामना करते हुए संदेह मिटाना है, इसलिए एक अलग **Stage-3 Dialectical Appraisal** ज़रूरी है। कट्टर औपचारिक तर्कशास्त्री कहते हैं कि validity और soundness अपने आप में पर्याप्त हैं, लेकिन लेखक साफ करते हैं कि Stage 1–2 तकनीकी अर्थ देखते हैं जबकि **Stage 3** तार्किक ईमानदारी और `Total Evidence` की रक्षा करता है।',
         },
         {
           id: 'u2_a2',
@@ -533,6 +547,8 @@ const suite: CourseStudySuite = {
             'Following Gregory Vlastos (1982), commentators note **Elenchus** proves only that the belief-set `{P, Q, R}` is mutually inconsistent—never automatically *which* premise is false or what positive truth replaces P.',
           counterReply:
             'Wyss & Socratic defenders reply that testing deep candidates relentlessly over repeated dialectical rounds (**Republic** / *Meno*) progressively filters durable ethical insight while purging weak *doxa*.',
+          simpleSummaryHi:
+            'Peter Wyss समझाते हैं कि सुकरात का **Elenchus** ऊपर से भाषण थोपने के बजाय सामने वाले के *अपने ही* माने हुए विचारों से विरोधाभास निकालता है। जब तक लोगों को झूठा घमंड (*false conceit of wisdom*) रहता है कि वे सब जानते हैं, तब तक सच्ची खोज शुरू नहीं हो सकती—इसलिए **Aporeia** (असमंजस या निरुत्तर होना) अहंकार तोड़कर सकारात्मक संवाद का दरवाज़ा खोलता है। Gregory Vlastos जैसे विद्वान नोट करते हैं कि Elenchus सिर्फ यह बताता है कि `{P, Q, R}` का समूह असंगत है न कि ठीक कौन सा वाक्य गलत है, जिस पर Wyss कहते हैं कि *Republic* और *Meno* जैसी लंबी **Dialectics** से ही सही बात छनकर बाहर आती है।',
         },
       ],
       technicalLexicon: [
@@ -541,6 +557,8 @@ const suite: CourseStudySuite = {
           tradition: 'Argument Diagramming (Vaidya & Erickson 2011)',
           literalMeaning: 'Mutually interdependent premises versus independent parallel reasons.',
           technicalMeaning: 'Linked premises (`1 + 2 → 3`) require joint cooperation—falsifying one collapses the link completely (`e.g. deduction`); Convergent premises (`1 → 3` and `2 → 3` separately) supply independent lines of partial support.',
+          simpleMeaningHi:
+            '`Linked Premises` (`1 + 2 → 3`) आपस में जुड़ी होती हैं कि एक टूटी तो पूरा निष्कर्ष गिर जाए, जबकि `Convergent Premises` (`1 → 3` और `2 → 3`) अलग-अलग स्वतंत्र सहारे देती हैं ताकि एक कटने पर भी दूसरा बचा रहे।',
           contrastTerm: 'Serial Sub-Argument Chain',
           sourceAnchor: 'Vaidya & Erickson (2011), pp. 14–28',
         },
@@ -549,6 +567,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critical Reasoning Diagnostics (Vaidya & Erickson 2011)',
           literalMeaning: 'Justifying disputed truth versus clarifying uncontested causal origin.',
           technicalMeaning: 'Both frequently use `"because"`/`"therefore"`; Arguments aim to persuade doubtful listeners THAT a contested conclusion holds, whereas Explanations assume event X occurred and tell WHY/HOW X happened.',
+          simpleMeaningHi:
+            'दोनों में `’क्योंकि’` शब्द आ सकता है, पर `Argument` किसी विवादित निष्कर्ष को सच साबित करने की कोशिश है, जबकि `Explanation` किसी मानी हुई घटना के होने का कारण (`WHY/HOW`) बताता है।',
           contrastTerm: 'Unsupported Narrative Description',
           sourceAnchor: 'Vaidya & Erickson (2011), pp. 6–14',
         },
@@ -557,6 +577,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ancient & Critical Philosophy (Wyss 2014; Vlastos)',
           literalMeaning: 'Testing coherence strictly via questioning partner’s own commitments.',
           technicalMeaning: 'Socratic method eliciting auxiliary beliefs from an interlocutor’s own worldview to reveal contradiction inside their proposed definition (`Euthyphro`), exposing untested *doxa*.',
+          simpleMeaningHi:
+            'सामने वाले की ही मान्यताओं से सवाल पूछ-पूछकर उनके भीतर छिपे विरोधाभास को सामने लाना (`Euthyphro` की तरह) `Socratic Elenchus` है—जो केवल बहस जीतने की `Eristic Sophistry` से बिल्कुल अलग है।',
           contrastTerm: 'Eristic Sophistry (Winning for Ego)',
           sourceAnchor: 'Peter Wyss (2014), Oxford Handout 3; Riggio (2017)',
         },
@@ -565,6 +587,8 @@ const suite: CourseStudySuite = {
           tradition: 'Platonic–Socratic Dialectic (Wyss 2014)',
           literalMeaning: 'State of being at a loss / having "no passage" forward.',
           technicalMeaning: 'Healthy cognitive clearing caused by successful *elenchus*: breaking illusory dogmatic confidence (`thinking one knows what one doesn’t`) so collaborative **Dialectic** can genuinely begin.',
+          simpleMeaningHi:
+            'सफल `Elenchus` के बाद जब झूठे ज्ञान का घमंड टूटता है और इंसान उलझन में रुककर सोचने लगता है, तो उस रचनात्मक असमंजस को `Aporeia` कहते हैं—यही आगे के सहयोगी `Dialectic` की शुरुआत है।',
           contrastTerm: 'Dogmatic Conceit (`Doxa`) / Nihilistic Skepticism',
           sourceAnchor: 'Peter Wyss (2014), Oxford Handout 3',
         },
@@ -583,17 +607,26 @@ const suite: CourseStudySuite = {
         topic: 'Joe Lau (2011): Critical Thinking vs. Creativity & Memorization',
         sourceAnchor: 'Joe Y. F. Lau (2011), pp. 1–28',
         stem: 'In **Joe Y. F. Lau’s (2011)** *An Introduction to Critical Thinking and Creativity*, how do **Critical Thinking** and **Creativity** actually relate?',
+        stemHi: '**Joe Y. F. Lau (`2011`)** की किताब *An Introduction to Critical Thinking and Creativity* में **Critical Thinking** और **Creativity** का आपसी रिश्ता कैसा बताया गया है?',
         options: [
           'They operate as mutually supporting allies: **Creativity** generates novel ideas/hypotheses, while **Critical Thinking** rigorously evaluates consistency, relevance, and clarity (`and both stand distinct from passive trivia memorization`).',
           'They are eternal deadly enemies—becoming creative forces you to abandon rational logic forever.',
           'Critical thinking consists strictly of memorizing huge encyclopedia dates quickly without asking questions.',
           'Critical thinking requires mocking every rival’s feelings aggressively without checking facts.',
         ],
+        optionsHi: [
+          'दोनों एक-दूसरे के मददगार साथी हैं: **Creativity** नए विचार और परिकल्पनाएं बनाती है, जबकि **Critical Thinking** उनकी संगति, प्रासंगिकता और स्पष्टता जांचती है (और ये दोनों ही कोरे रटने से अलग हैं)।',
+          'दोनों जन्मजात दुश्मन हैं—रचनात्मक बनने के लिए आपको हमेशा तर्कशास्त्र छोड़ना पड़ता है।',
+          'Critical thinking का मतलब बिना कोई सवाल पूछे बस मोटी किताबों की तारीखें याद करना है।',
+          'Critical thinking का मतलब बिना तथ्य जांचे हर विरोधी की भावनाओं का मज़ाक उड़ाना है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Lau’s subtitle itself (*Think More, Think Better*, pp. 1–28) dissolves the false wall separating logic from imagination: **Creativity** expands possibilities while **Critical Thinking** audits quality (`testing assumptions, consistency, metacognition`), freeing minds from blind rote memorization and rude cynicism alike!',
         teachingTakeaway:
           '**Lau (2011):** `Creativity` (`novel synthesis`) + `Critical Judgment` (`clear logical auditing`) = Partners (`NOT opposites`, NOT rote trivia, NOT cynical hostility!).',
+        explanationHi:
+          'Lau (`pp. 1–28`) तर्क और कल्पना के बीच की नकली दीवार गिराते हैं: **Creativity** नए रास्ते खोलती है और **Critical Thinking** उनकी गुणवत्ता परखती है। ये दोनों न तो विरोधी हैं, न ही सिर्फ तथ्य रटने या झगड़ा करने के तरीके।',
         distractorAnalysis: {
           1: {
             trapName: 'False Dichotomy Stereotype',
@@ -626,17 +659,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul & Elder (2021): Elements of Thought vs. Intellectual Standards',
         sourceAnchor: 'Richard Paul & Linda Elder (2021), pp. 85–125',
         stem: 'In **Paul & Elder’s (2021)** framework, what fundamentally separates the **8 Elements of Thought** from the **Universal Intellectual Standards**?',
+        stemHi: '**Paul & Elder (`2021`)** के ढांचे में **8 Elements of Thought** और **Universal Intellectual Standards** के बीच बुनियादी फर्क क्या है?',
         options: [
           'The 8 Elements apply strictly to physics textbooks whereas Standards apply strictly to poetry.',
           'The **8 Elements** (`Purpose, Question, Info, Inference, Concepts, Assumptions, Implications, Point of View`) describe the structural parts present in **ALL human thinking** (`flawed or brilliant`), whereas the **Intellectual Standards** (`Clarity, Accuracy, Precision, Relevance, Depth, Breadth, Logic, Fairness`) are normative criteria judging **how well** those parts function.',
           'The Intellectual Standards list personal character flaws whereas Elements describe emotions.',
           'Only philosophers possess Points of View or Assumptions; ordinary speakers never hold them.',
         ],
+        optionsHi: [
+          '8 Elements केवल भौतिकी की किताबों पर लगते हैं जबकि Standards केवल कविता पर लगते हैं।',
+          '**8 Elements** (`Purpose, Question, Info, Inference, Concepts, Assumptions, Implications, Point of View`) **हर इंसानी सोच** (अच्छी या बुरी) के हिस्से बताते हैं, जबकि **Intellectual Standards** (`Clarity, Accuracy, Relevance, Fairness` आदि) यह जांचते हैं कि वे हिस्से **कितने सही** काम कर रहे हैं।',
+          'Intellectual Standards व्यक्तिगत चरित्र की कमियां गिनते हैं जबकि Elements भावनाओं के नाम हैं।',
+          'केवल दार्शनिकों के पास Points of View या Assumptions होते हैं; आम लोगों के पास कभी नहीं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Core distinction (`pp. 85–125`): **Elements = Descriptive Anatomy** (`even a biased rumor has Purpose, Question, Info, Assumptions, Inferences!`); **Standards = Quality Audit Tools** testing whether our Purpose is fair, Info accurate, Assumptions justified, and Inferences logical!',
         teachingTakeaway:
           '**Paul & Elder Matrix:** **8 Elements** = Parts inside *every* thought; **9 Standards** = Evaluative tests auditing quality!',
+        explanationHi:
+          'सीधे शब्दों में (`pp. 85–125`): **Elements = सोच की बनावट (`Anatomy`)**, जो किसी झूठी अफवाह में भी होते हैं; और **Standards = गुणवत्ता की कसौटी**, जिनसे हम परखते हैं कि जानकारी सटीक, निष्पक्ष और गहराई वाली है या नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Artificial Genre Split',
@@ -669,17 +711,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul & Elder (2021): Accuracy vs. Precision vs. Relevance',
         sourceAnchor: 'Paul & Elder (2021), pp. 105–115',
         stem: 'Consider this sentence uttered during a campus fee debate: *"Because Jupiter’s orbital semi-major axis measures precisely 778,547,200 kilometers (`correct figure!`), library closing hours should stay at 8 PM."* Which **Intellectual Standard (`Paul & Elder 2021`)** does this reasoning blatantly violate?',
+        stemHi: 'कैंपस फीस की बहस में कहा गया यह वाक्य पढ़ें: *"चूंकि बृहस्पति (`Jupiter`) की कक्षा की औसत त्रिज्या ठीक 778,547,200 किलोमीटर है (बिल्कुल सही आंकड़ा!), इसलिए लाइब्रेरी रात 8 बजे बंद होनी चाहिए।"* यह तर्क किस **Intellectual Standard (`Paul & Elder 2021`)** को साफ तौर पर तोड़ता है?',
         options: [
           'Accuracy (`because the astronomer number is completely false`).',
           'Precision (`because kilometers are vague guesses`).',
           '**Relevance** (`the figure is both 100% Accurate AND ultra-Precise, yet bears zero logical connection to library hours!`).',
           'Clarity (`because the words are unreadable gibberish`).',
         ],
+        optionsHi: [
+          'Accuracy (क्योंकि खगोल विज्ञान वाला आंकड़ा पूरी तरह झूठा है)।',
+          'Precision (क्योंकि किलोमीटर बहुत मोटा अंदाज़ा है)।',
+          '**Relevance** (आंकड़ा 100% सटीक और बेहद बारीक होने के बावजूद लाइब्रेरी के समय से इसका कोई तार्किक संबंध नहीं है!)।',
+          'Clarity (क्योंकि शब्द पढ़ने लायक ही नहीं हैं)।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Crystal-clear test of **Standards independence (`Paul & Elder 2021`)**: **Clarity (`understandable`), Accuracy (`factually true`), and Precision (`exact km figure`)** ALL pass easily here—yet the claim drops dead on **Relevance** (`zero bearing on the Question at Issue!`).',
         teachingTakeaway:
           '**Independent Standards:** A true, crystal-clear, hyper-precise statistic (`Jupiter’s orbit!`) fails completely if it lacks **Relevance** (`or Depth / Breadth`)!',
+        explanationHi:
+          'यह `Standards` की स्वतंत्रता का बहुत बढ़िया उदाहरण है: यहाँ **Clarity** (साफ वाक्य), **Accuracy** (तथ्य सच है), और **Precision** (बिल्कुल सटीक नंबर) तीनों पास हैं—लेकिन **Relevance** यानी मुद्दे से जुड़ाव शून्य होने के कारण पूरा तर्क बेकार हो जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Conflated Standards',
@@ -712,17 +763,26 @@ const suite: CourseStudySuite = {
         topic: 'SBC 3 Diagnostic: Assumptions vs. Inferences vs. Implications',
         sourceAnchor: 'Paul & Elder (2021), pp. 95–120',
         stem: 'Seeing a dark rain-soaked umbrella leaning beside her roommate’s wet coat in the hallway (`Cue`), Priya concludes *"It must be pouring outside right now (`X`)"* while assuming silently *"Umbrellas only get dripping wet outdoors from falling rain (`not spilled tea or shower pranks`) (`Y`)"*. If Priya consequently cancels the outdoor picnic (`Z`), classify **X**, **Y**, and **Z** cleanly:',
+        stemHi: 'हॉलवे में अपनी रूममेट के गीले कोट के पास एक भीगी हुई छतरी (`Cue`) देखकर प्रिया नतीजा निकालती है, *"बाहर अभी पक्का तेज़ बारिश हो रही होगी (`X`)"*, और चुपचाप मान लेती है *"छतरियाँ घर के बाहर बारिश से ही भीगती हैं, किसी के चाय गिराने या मज़ाक से नहीं (`Y`)"*। इसके बाद वह बाहर पिकनिक का प्लान रद्द कर देती है (`Z`)। **X, Y, और Z** को सही क्रम में पहचानें:',
         options: [
           'X = Assumption; Y = Implication; Z = Direct Observation.',
           'X = Implication; Y = Deduction; Z = Inference.',
           'X = Fact; Y = Inference; Z = Assumption.',
           'X = **Inference** (`mind’s conclusion step drawn from wet cues`); Y = **Assumption** (`unstated background belief taken for granted`); Z = **Practical Implication/Consequence** (`flowing downstream from X`).',
         ],
+        optionsHi: [
+          'X = Assumption; Y = Implication; Z = Direct Observation।',
+          'X = Implication; Y = Deduction; Z = Inference।',
+          'X = Fact; Y = Inference; Z = Assumption।',
+          'X = **Inference** (`सबूत देखकर दिमाग द्वारा निकाला गया निष्कर्ष`); Y = **Assumption** (`पीछे छिपी अनकही मान्यता`); Z = **Practical Implication/Consequence** (`X से आगे निकलने वाला परिणाम`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Verbatim diagnostic mastery (`Paul & Elder pp. 95–120`): **Assumption (`Y`)** operates *upstream* taken for granted (`no shower prank`), **Inference (`X`)** is the *active mental leap* drawn from sensory evidence (`"it’s raining!"`), and **Implication (`Z`)** flows *downstream* as logical/practical consequence (`cancel picnic`). Remember: **minds *infer*; claims/acts *imply*!**',
         teachingTakeaway:
           '**Upstream–Step–Downstream:** `Background Assumption` + `Cue` → `Mind’s Inference` → `Downstream Implication`.',
+        explanationHi:
+          '`Paul & Elder` (`pp. 95–120`) के अनुसार यह क्रम हमेशा ध्यान रखें: पीछे छिपी बिना जांची मान्यता **Assumption (`Y`)** है, सबूत देखकर दिमाग का सोचा गया कदम **Inference (`X`)** है, और उसके आधार पर लिया गया फैसला या नतीजा **Implication (`Z`)** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Triad Rotation Error',
@@ -755,17 +815,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul & Elder (2021): Breadth vs. Depth Standards',
         sourceAnchor: 'Paul & Elder (2021), pp. 110–120',
         stem: 'When evaluating a multi-faceted debate over mandatory urban car bans, what specific gap distinguishes lacking **Breadth** from lacking **Depth** (`Paul & Elder 2021`)?',
+        stemHi: 'शहर में कारों पर अनिवार्य पाबंदी लगाने की बहस में **Breadth** की कमी और **Depth** की कमी (`Paul & Elder 2021`) के बीच ठीक क्या फर्क है?',
         options: [
           'Lacking **Breadth** means ignoring **alternative viewpoints (`disabled commuters, night-shift workers, rural freight`)**, whereas lacking **Depth** means skimming superficial slogans **without confronting structural complexity (`battery supply chains, grid capacity, zoning roots`)**.',
           'Breadth measures word-count length in paragraphs while Depth measures tiny font size.',
           'Breadth opposes exploring diverse perspectives while Depth opposes complex causation.',
           'Both words mean strictly identical grammatical clarity.',
         ],
+        optionsHi: [
+          '**Breadth** की कमी का मतलब **दूसरे दृष्टिकोणों** (`दिव्यांग यात्री, नाइट-शिफ्ट कर्मचारी, ग्रामीण माल ढुलाई`) को नज़रअंदाज़ करना है, जबकि **Depth** की कमी का मतलब जमीनी जटिलताओं (`ग्रिड क्षमता, सप्लाई चेन, शहरी प्लानिंग`) में जाए बिना सतही नारे लगाना है।',
+          'Breadth पैराग्राफ के शब्दों की लंबाई नापती है जबकि Depth छोटे फॉन्ट का आकार।',
+          'Breadth अलग-अलग विचार सुनने से रोकती है और Depth गहरे कारण खोजने से।',
+          'दोनों शब्दों का मतलब बिल्कुल एक जैसा व्याकरणिक स्पष्टीकरण है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Paul & Elder’s crisp two-axis contrast: **Depth** drives **vertically down** beneath shallow clichés (`"Just ban cars tomorrow!"`) into underlying structural complexities; **Breadth** looks **horizontally sideways** to ask *"Whose legitimate perspective or opposing argument did we exclude?"*',
         teachingTakeaway:
           '**2D Geometry of Critique:** **Depth** = *Vertical root complexity*; **Breadth** = *Horizontal inclusion of rival perspectives*.',
+        explanationHi:
+          'Paul और Elder इसे दो दिशाओं में समझाते हैं: **Depth** ऊपर के नारों से **नीचे गहराई** में जाकर जड़ें और जटिलताएं देखती है, जबकि **Breadth** **दाएं-बाएं फैलकर** पूछती है कि इस मामले से जुड़े दूसरे पक्षों या दृष्टिकोणों को सुना गया या नहीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Formatting Distractor',
@@ -798,17 +867,26 @@ const suite: CourseStudySuite = {
         topic: 'Paul & Elder (2021): Strong-Sense vs. Weak-Sense Critical Thinking',
         sourceAnchor: 'Richard Paul & Linda Elder (2021), pp. 115–125',
         stem: 'Why do **Paul & Elder (2021)** warn teachers and philosophers against training **Weak-Sense Critical Thinkers** (`capable lawyers/debaters who spot fallacies instantly`)?',
+        stemHi: '**Paul & Elder (`2021`)** शिक्षकों और दार्शनिकों को **Weak-Sense Critical Thinkers** (ऐसे तेज़ वकील या वक्ता जो तुरंत कमियां पकड़ लें) तैयार करने से क्यों आगाह करते हैं?',
         options: [
           'Because weak-sense thinkers never manage to memorize deductive rules or spot strawmen.',
           'Because without **Intellectual Humility, Empathy, and Integrity**, sharp logical skills become **sophistic weapons used ruthlessly to defend personal/tribal prejudices while dismantling only opponents’ errors** (`Strong-Sense requires symmetrical self-audit!`).',
           'Because logic rules fail whenever applied inside courtrooms or civic debates.',
           'Because Strong-Sense critical thinking demands abandoning all logical consistency.',
         ],
+        optionsHi: [
+          'क्योंकि weak-sense चिंतक कभी भी तर्क के नियम या strawman नहीं पकड़ पाते।',
+          'क्योंकि **Intellectual Humility, Empathy और Integrity** के बिना तेज़ तार्किक कौशल केवल **निजी या गुटीय पक्षपात बचाने और सिर्फ दूसरों की गलतियां काटने के स्वार्थी हथियार** बन जाते हैं (`Strong-Sense` में खुद की निष्पक्ष जांच ज़रूरी है!)।',
+          'क्योंकि अदालतों या नागरिक बहसों में तर्क के नियम काम ही नहीं करते।',
+          'क्योंकि Strong-Sense चिंतन में सारी तार्किक संगति छोड़नी पड़ती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Crucial **Paul & Elder** moral–epistemic insight: intelligence *without* intellectual character simply builds **clever rationalizers (`Sophists`)**! True **Strong-Sense Critical Thinking** pairs technical rigor cleanly with **Intellectual Humility (`knowing when I might be wrong`)**, **Intellectual Empathy (`reconstructing rivals generously`)**, and **Fairness**.',
         teachingTakeaway:
           '**Strong-Sense Formula:** `Logical Skill` + **`Symmetrical Self-Scrutiny & Empathy`** (vs. `Weak-Sense = logic as partisan weapon`).',
+        explanationHi:
+          'बौद्धिक चरित्र के बिना तेज़ बुद्धि सिर्फ चालाक तर्क गढ़ने वाले (`Sophists`) पैदा करती है। असली **Strong-Sense Critical Thinking** में तकनीकी कुशलता के साथ `Intellectual Empathy` और खुद को भी उसी तराजू पर तौलने की ईमानदारी होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Incompetence Confusion',
@@ -841,17 +919,26 @@ const suite: CourseStudySuite = {
         topic: 'Gateway Role of Clarity & Semantic Precision (`Lau / Paul & Elder`)',
         sourceAnchor: 'Lau (2011); Paul & Elder (2021), pp. 105–112',
         stem: 'Why do **Paul & Elder (2021)** call **Clarity** the indispensable **"Gateway Standard"** ahead of testing **Accuracy (`Truth`)** or **Logic**?',
+        stemHi: '**Paul & Elder (`2021`)** **Clarity** को **Accuracy (`Truth`)** या **Logic** जांचने से पहले का ज़रूरी **"Gateway Standard"** क्यों कहते हैं?',
         options: [
           'Because poets always prefer vague unreadable statements over simple phrasing.',
           'Because clear sentences automatically turn false claims 100% factually true.',
           'Because **you cannot even verify whether an obscure, ambiguous claim (`e.g. "Democracy needs true holistic optimization"`) is True (`Accurate`) or Valid (`Logical`) until clarifying what the words actually assert!**',
           'Because Clarity eliminates the need for any empirical research or data.',
         ],
+        optionsHi: [
+          'क्योंकि कवि हमेशा सरल भाषा के बजाय अस्पष्ट वाक्य पसंद करते हैं।',
+          'क्योंकि साफ वाक्य लिखते ही हर झूठा दावा अपने आप 100% सच बन जाता है।',
+          'क्योंकि **जब तक किसी धुंधले, उलझे हुए दावे (`जैसे "लोकतंत्र को सच्चे समग्र अनुकूलन की ज़रूरत है"`) का असली मतलब साफ न हो, आप यह जांच ही नहीं सकते कि वह सच (`Accurate`) है या तार्किक (`Logical`)!**',
+          'क्योंकि Clarity होने पर किसी भी अनुभवजन्य शोध या डेटा की ज़रूरत नहीं रहती।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Fundamental epistemological principle (`Paul & Elder p. 107; Lau p. 12`): **vague fog is immune to falsification** (`not even wrong!`). Only once ambiguous jargon is unpacked clearly (`Clarity`) can investigators meaningfully check **Accuracy**, **Relevance**, or **Consistency**!',
         teachingTakeaway:
           '**Clarity First:** You can’t verify Truth (`Accuracy`) or Logic of a statement while its meaning still floats in ambiguous fog!',
+        explanationHi:
+          '`Paul & Elder (p. 107)` और `Lau (p. 12)` बताते हैं कि धुंधली बात को तो गलत भी साबित नहीं किया जा सकता (`not even wrong!`)। जब तक जटिल शब्दावली को खोलकर बात साफ (`Clarity`) न की जाए, तब तक सच या तर्क की जांच शुरू ही नहीं हो सकती।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Clarity Caricature',
@@ -884,17 +971,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Complete Synthesis: Lau (2011) & Paul & Elder (2021)',
         sourceAnchor: 'Joe Lau (2011); Paul & Elder (2021)',
         stem: 'Audit three precise claims from **Unit 1 (*Introduction To Critical Thinking*)**:\n(I) Even **validly structured** and **highly precise** rhetoric collapses on **Universal Intellectual Standards** if it cherry-picks facts without **Breadth (`fair counter-viewpoints`)** or lacks **Depth (`root causal analysis`)**.\n(II) In **Paul & Elder (2021)**, because **Point of View** sits among the **8 Elements**, every human inquiry approaches problems through some disciplinary or cultural frame—requiring self-awareness rather than pretending to speak from zero perspective.\n(III) Using the phrase `"the lab data inferred higher pollution"` follows exact philosophical terminology for distinguishing data cues from human reasoning.\nWhich statements are valid?',
+        stemHi: '**Unit 1 (*Introduction To Critical Thinking*)** के इन तीन सटीक दावों की जांच करें:\n(I) तार्किक रूप से सही और बेहद बारीक बात भी **Universal Intellectual Standards** पर फेल हो जाती है अगर वह बिना **Breadth (`विरोधी पक्ष`)** या बिना **Depth (`गहरे कारण`)** के सिर्फ चुनिंदा तथ्य दिखाए।\n(II) **Paul & Elder (`2021`)** में चूंकि **Point of View** 8 Elements में शामिल है, इसलिए हर इंसान किसी न किसी फ्रेम से सोचता है—ज़रूरत इस बात की है कि हम अपने नजरिए को लेकर सचेत रहें, न कि निष्पक्ष होने का झूठा दिखावा करें।\n(III) `’लैब डेटा ने ज़्यादा प्रदूषण infer किया’` लिखना डेटा के संकेतों और इंसानी तर्क के बीच फर्क करने की बिल्कुल सटीक दार्शनिक शब्दावली है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(III) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) demonstrate genuine mastery of **Paul & Elder’s Standards & Elements** (`Breadth/Depth checks + honest Point-of-View awareness`). Statement (III) traps the classic semantic blunder: **lab data never *infers***—data *implies / indicates*, whereas **conscious researchers *infer* conclusions from data**!',
         teachingTakeaway:
           '**Semantic Vigilance:** Data/claims **imply** (`indicate`); thinking minds **infer**! Never say `"the graph inferred..."`.',
+        explanationHi:
+          '(I) और (II) `Paul & Elder` की पूरी समझ दिखाते हैं (`Breadth/Depth` की ज़रूरत और अपने `Point of View` की ईमानदार पहचान)। कथन (III) में क्लासिक शब्दावली की गलती है: **डेटा कभी *infer* नहीं करता**—डेटा या सबूत **`imply`** (संकेत) करते हैं, और **`infer`** केवल सोचने वाला इंसान करता है!',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Point-of-View Element',
@@ -929,17 +1025,26 @@ const suite: CourseStudySuite = {
         topic: 'Vaidya & Erickson (2011): Argument vs. Explanation ("Because" Trap)',
         sourceAnchor: 'Anand Vaidya & A. Erickson (2011), pp. 6–15',
         stem: 'Compare two sentences both containing the indicator word **"because"**:\n*(1)* **"The city reservoir dropped 3 meters *because* monsoon rainfall failed for eight straight weeks."** (`after everyone verified empty gauges on the news`)\n*(2)* **"We must restrict industrial groundwater pumping immediately, *because* depleted city reservoirs threaten emergency summer collapse."**\nHow does **Vaidya & Erickson (2011)** classify (1) vs. (2)?',
+        stemHi: '**"because"** शब्द वाले इन दो वाक्यों की तुलना करें:\n*(1)* **"शहर का जलाशय 3 मीटर नीचे चला गया *क्योंकि* लगातार आठ हफ्ते मानसून की बारिश नहीं हुई।"** (जब सबने न्यूज़ पर खाली बांध देख लिया हो)\n*(2)* **"हमें औद्योगिक भूजल दोहन तुरंत रोकना होगा, *क्योंकि* घटते जलाशयों से गर्मियों में भारी संकट आ सकता है।"**\n**Vaidya & Erickson (`2011`)** (1) और (2) को कैसे वर्गीकृत करते हैं?',
         options: [
           'Both (1) and (2) are pure deductive Arguments because both contain the word `"because"`.',
           '(1) is an **Explanation** (`giving a causal account *why* an already uncontested fact happened`), whereas (2) is an **Argument** (`offering reasons *justifying* a normative/contested conclusion`).',
           '(1) is an Argument whereas (2) is purely an uncontested Narrative Story.',
           'Neither contains premises, conclusions, causes, or rational coherence.',
         ],
+        optionsHi: [
+          'दोनों (1) और (2) शुद्ध deductive Arguments हैं क्योंकि दोनों में `’क्योंकि’` आया है।',
+          '(1) एक **Explanation** है (पहले से मानी जा चुकी बात के होने का *कारण* बताना), जबकि (2) एक **Argument** है (किसी विवादित/नीतिगत निष्कर्ष को *सही ठहराने के कारण* देना)।',
+          '(1) एक Argument है जबकि (2) केवल एक बिना विवाद की कहानी है।',
+          'दोनों में न कोई आधार है, न निष्कर्ष, न कोई तार्किक जुड़ाव।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Vaidya & Erickson (`pp. 6–15`)** epistemic criterion: `"because"` serves **two distinct roles**! In **(1)**, `"the reservoir dropped 3 meters"` isn’t in dispute—the sentence **Explains** *causal mechanism why*; in **(2)**, `"we must restrict industrial pumping"` IS contested policy—using depleted reservoirs as **justificatory Premise** inside an **Argument**!',
         teachingTakeaway:
           '**Epistemic Check:** Don’t trust `"because"` blindly! Ask: **Is it explaining *HOW/WHY uncontested fact X occurred* (`Explanation`) or giving *REASONS proving disputed C* (`Argument`)?**',
+        explanationHi:
+          '`Vaidya & Erickson (pp. 6–15)` का नियम साफ है: सिर्फ `’because’` देखकर फैसला न करें। वाक्य `(1)` में `3 मीटर पानी घटने` पर कोई विवाद नहीं, बस कारण बताया गया है (`Explanation`); जबकि `(2)` में `पंपिंग रोकने` के फैसले को सही साबित किया जा रहा है (`Argument`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanical Indicator Trap',
@@ -972,17 +1077,26 @@ const suite: CourseStudySuite = {
         topic: 'Vaidya & Erickson (2011): Linked (`+`) vs. Convergent Diagramming',
         sourceAnchor: 'Anand Vaidya & A. Erickson (2011), pp. 14–28',
         stem: 'Consider this short ethical argument:\n`[1] Killing innocent people solely for mild entertainment is always wrong. [2] Roman gladiatorial games killed innocent captives purely for spectator amusement. Therefore, [3] Roman gladiatorial games were morally wrong.`\nUnder **Vaidya & Erickson’s (2011)** diagramming rules, how do premises `[1]` and `[2]` support conclusion `[3]`?',
+        stemHi: 'इस छोटे नैतिक तर्क को देखें:\n`[1] केवल हल्के मनोरंजन के लिए निर्दोष लोगों को मारना हमेशा गलत है। [2] रोमन ग्लैडिएटर खेलों में दर्शकों के मज़े के लिए निर्दोष कैदियों को मारा जाता था। इसलिए, [3] रोमन ग्लैडिएटर खेल नैतिक रूप से गलत थे।`\n**Vaidya & Erickson (`2011`)** के diagramming नियमों में `[1]` और `[2]` निष्कर्ष `[3]` का समर्थन कैसे करते हैं?',
         options: [
           'As **Convergent (`Independent`)** premises (`each standing alone independently without the other`).',
           'Strictly as a non-argumentative causal Explanation.',
           'As **Linked (`Dependent`)** premises (**`[1 + 2] → [3]`**) because *without* the general moral rule `[1]`, empirical fact `[2]` proves no moral judgment—and *without* historical fact `[2]`, principle `[1]` never mentions Rome!',
           'As a serial chain where `[1] → [2] → [3]`.',
         ],
+        optionsHi: [
+          '**Convergent (`Independent`)** premises के रूप में (हर एक बिना दूसरे के अकेले खड़ा है)।',
+          'पूरी तरह एक गैर-तार्किक कारण बताने वाले Explanation के रूप में।',
+          '**Linked (`Dependent`)** premises के रूप में (**`[1 + 2] → [3]`**) क्योंकि सामान्य नैतिक नियम `[1]` के बिना तथ्य `[2]` कोई नैतिक फैसला नहीं दे सकता—और तथ्य `[2]` के बिना नियम `[1]` में रोम का ज़िक्र ही नहीं है!',
+          'एक सीधी श्रृंखला के रूप में जहाँ `[1] → [2] → [3]`।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book **Elimination Test (`Vaidya & Erickson pp. 16–24`)**! Notice the classic **Is–Ought / Universal–Particular Lock**: `[1]` gives the universal norm (`entertainment killing = wrong`), `[2]` applies the factual instance (`gladiators = entertainment killing`). Knock out *either* `[1]` or `[2]`, and the inference to `[3]` drops cleanly to zero (`making them strictly **Linked [1+2] → [3]**`)!',
         teachingTakeaway:
           '**Linked Elimination Test:** Delete Premise 1 mentally—does Premise 2 alone yield zero support for C? If YES ⇒ **Linked (`[1 + 2] → [3]`)**!',
+        explanationHi:
+          'यहाँ **Elimination Test** (`pp. 16–24`) लगाएं: अगर आप `[1]` को हटा दें, तो सिर्फ `[2]` (कैदियों को मारा गया) यह साबित नहीं करता कि वह नैतिक रूप से गलत था; और `[2]` हटाने पर `[1]` रोम तक पहुँचता ही नहीं। दोनों मिलकर ही निष्कर्ष संभालते हैं, इसलिए यह **Linked** ढांचा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Convergent Confusion',
@@ -1015,17 +1129,26 @@ const suite: CourseStudySuite = {
         topic: 'Vaidya & Erickson (2011): Convergent Support Pattern',
         sourceAnchor: 'Anand Vaidya & A. Erickson (2011), pp. 16–26',
         stem: 'Now apply **Vaidya & Erickson’s Elimination Test** to this everyday policy passage:\n`[1] Public metro rail slashes downtown carbon emissions dramatically. [2] Furthermore, metro transit spares commuters from exhausting gridlock stress. Therefore, [3] funding expanded urban metro rail makes sense.`\nHow must `[1]` and `[2]` be diagrammed toward `[3]`?',
+        stemHi: 'अब इसी **Elimination Test** को इस नीतिगत तर्क पर लागू करें:\n`[1] पब्लिक मेट्रो रेल शहर के कार्बन उत्सर्जन को बहुत कम करती है। [2] इसके अलावा, मेट्रो यात्रियों को ट्रैफिक जाम के थकाऊ तनाव से बचाती है। इसलिए, [3] शहरी मेट्रो के विस्तार पर पैसा लगाना समझदारी है।`\n`[1]` और `[2]` का `[3]` से क्या संबंध दिखाया जाएगा?',
         options: [
           'As strict Linked premises where disproving commuter stress destroys the environmental argument completely.',
           'As purely unlinked circular assumptions (*Petitio Principii*).',
           'As an impossible self-contradiction (*Aporeia*).',
           'As **Convergent (`Independent`)** premises (`two separate arrows [1] → [3] and [2] → [3]`): even if stress reduction failed (`[2]` falsified), environmental carbon cuts (`[1]`) continue supplying independent partial support for `[3]`!',
         ],
+        optionsHi: [
+          'कट्टर Linked premises के रूप में जहाँ तनाव कम न होने पर पर्यावरण वाला तर्क भी टूट जाए।',
+          'केवल बिना जुड़े गोल-गोल घूमने वाली मान्यताओं (*Petitio Principii*) के रूप में।',
+          'एक असंभव आत्म-विरोधाभास (*Aporeia*) के रूप में।',
+          '**Convergent (`Independent`)** premises के रूप में (`दो अलग तीर [1] → [3] और [2] → [3]`): भले ही तनाव कम होने वाली बात `[2]` गलत निकल जाए, कार्बन में कमी `[1]` फिर भी अकेले `[3]` को स्वतंत्र सहारा देती रहेगी!',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Cleanest contrast against the previous question! Here **`[1]`** (`carbon cuts`) and **`[2]`** (`stress relief`) act like two separate steel cables supporting `[3]` (**Convergent**): cutting one cable weakens total persuasion yet **never collapses the other independent reason to zero**!',
         teachingTakeaway:
           '**Convergent Independence:** Each independent reason arrow stands on its own feet (`if [2] turns false, [1] still pulls independently for [3]`).',
+        explanationHi:
+          'पिछले सवाल से साफ फर्क देखें: यहाँ `[1]` (कार्बन कटौती) और `[2]` (तनाव में राहत) निष्कर्ष `[3]` को थामे हुए दो अलग रस्सियों की तरह हैं। एक के टूटने पर दूसरा कारण अपने पैरों पर खड़ा रहता है, इसलिए यह **Convergent** ढांचा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Linked Over-Applying',
@@ -1058,17 +1181,26 @@ const suite: CourseStudySuite = {
         topic: 'Vaidya & Erickson (2011): Why Soundness Needs Stage-3 Dialectics',
         sourceAnchor: 'Anand Vaidya & A. Erickson (2011), pp. 30–43',
         stem: 'According to **Vaidya & Erickson’s Three-Stage Appraisal Strategy (`Logic → Truth → Dialectics`)**, why can an argument still **FAIL Stage 3 (`Dialectical Evaluation`)** *even after* passing **Stage 1 (`Deductively Valid`)** and **Stage 2 (`All True Premises` — technically "Sound")**?',
+        stemHi: '**Vaidya & Erickson के Three-Stage Appraisal (`Logic → Truth → Dialectics`)** के मुताबिक, कोई तर्क **Stage 1 (`Deductively Valid`)** और **Stage 2 (`All True Premises` — तकनीकी रूप से ’Sound’)** पास करने के बाद भी **Stage 3 (`Dialectical Evaluation`) में FAIL** क्यों हो सकता है?',
         options: [
           'Because a circular argument (`"P; therefore P"`) or an inductive cherry-picking claim (`suppressing strong counter-evidence`) can satisfy Stage-1 Validity and Stage-2 Truth superficially while **failing to provide non-circular dialectical justification or Total Evidence engagement (`Stage 3`)**!',
           'Because every true deductive syllogism fails all three stages automatically.',
           'Because Stage 3 ignores logical contradictions completely.',
           'Because Vaidya & Erickson define Soundness as having strictly false premises.',
         ],
+        optionsHi: [
+          'क्योंकि गोल-गोल घूमता तर्क (`"P; इसलिए P"`) या बड़े विरोधी सबूतों को छिपाकर चुनिंदा सच पेश करना Stage-1 Validity और Stage-2 Truth तो ऊपर से पास कर लेते हैं, लेकिन **बिना गोल घुमाए सही जवाब देने और Total Evidence का सामना करने (`Stage 3`) में फेल हो जाते हैं!**',
+          'क्योंकि हर सच्चा निगमन तर्क अपने आप तीनों चरणों में फेल हो जाता है।',
+          'क्योंकि Stage 3 तार्किक विरोधाभासों को पूरी तरह नज़रअंदाज़ करता है।',
+          'क्योंकि Vaidya & Erickson के हिसाब से Soundness का मतलब हमेशा झूठे premises होना है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Crucial textbook nuance (`pp. 30–43`)! Notice **`p ⊢ p`** (`or "this sacred oracle speaks truth because it says so"`, if true) technically guarantees **impossible-for-premise-true-and-conclusion-false (`Stage 1 Valid + Stage 2 True`)**, yet remains **epistemically worthless (`Stage 3 Circular / Cherry-Picked`)**—proving why real-world critical thinking demands **Stage-3 Dialectical Breadth and Non-Circularity**!',
         teachingTakeaway:
           '**Beyond Formal Soundness (`Stage 3`):** Logic (`1`) + True Premises (`2`) can still hide **Circularity (`p ⊢ p`)** or **Cherry-Picking (`Violating Total Evidence`)**, caught strictly at **Stage 3**!',
+        explanationHi:
+          '`pp. 30–43` की यह बारीक बात बहुत महत्वपूर्ण है: अगर `P` सच हो, तो `’P इसलिए P’` तकनीकी रूप से Valid और Sound दोनों है, लेकिन संवाद में किसी का संदेह दूर नहीं करता (`circular`)। इसी तरह चुनिंदा सच दिखाकर बड़ा काउंटर-सबूत छिपाना भी **Stage 3** में पकड़ा जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Skeptical Nonsense',
@@ -1101,17 +1233,26 @@ const suite: CourseStudySuite = {
         topic: 'Peter Wyss (2014): Socratic Elenchus & Aporeia in Euthyphro / Meno',
         sourceAnchor: 'Peter Wyss (2014), Oxford Handout 3; Riggio (2017)',
         stem: 'In **Peter Wyss’s (2014)** account of the **Socratic Method**, what constructive role does **Aporeia** (`"perplexity / being at a loss"`) play right after Socratic **Elenchus** exposes contradiction in *Euthyphro* or *Meno*?',
+        stemHi: '**Peter Wyss (`2014`)** के **Socratic Method** के वर्णन में, *Euthyphro* या *Meno* में **Elenchus** द्वारा विरोधाभास उजागर होने के ठीक बाद **Aporeia** (उलझन / निरुत्तर होने) की क्या रचनात्मक भूमिका होती है?',
         options: [
           'It proves objective truth does not exist anywhere and orders students to quit thinking.',
           'It lets Socrates insult interlocutors solely for cheap public entertainment (`Eristic`).',
           'It acts as a **healing cognitive purgation shattering false conceit of knowing (*doxa*)** (`e.g. realizing "I didn’t actually understand Piety!"`), motivating humble, collaborative **Dialectical inquiry** forward.',
           'It memorizes rigid textbook definitions uncritically without ever questioning assumptions.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि सच कहीं होता ही नहीं और छात्रों को सोचना बंद करने को कहता है।',
+          'यह सुकरात को सस्ते सार्वजनिक मनोरंजन (`Eristic`) के लिए लोगों का मज़ाक उड़ाने देता है।',
+          'यह **झूठे ज्ञान के घमंड (*doxa*) को तोड़ने वाली एक सुधारक मानसिक सफाई** की तरह काम करता है (जैसे यह एहसास होना कि ’मुझे तो न्याय का सही मतलब पता ही नहीं था!’), जिससे विनम्र और सहयोगी **Dialectical खोज** आगे बढ़ती है।',
+          'यह बिना कोई सवाल उठाए किताब की परिभाषाओं को रटवाता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Verbatim **Wyss (2014, pp. 1–3)**: **Aporeia** (`literally "no clear path"`) isn’t despairing dead-end nihilism! Think of Socrates’ famous **Meno torpedo-fish shock**: stinging away cocky pseudo-knowledge (`"I know Justice perfectly!"`) converts arrogant complacency into **wonder and honest shared search (`Dialectic`)**!',
         teachingTakeaway:
           '**Constructive *Aporeia*:** Purges **false certainty** → Awakens authentic **humble inquiry (`Dialectic`)**, NEVER nihilism or mean debate victory!',
+        explanationHi:
+          '`Wyss (2014, pp. 1–3)` साफ करते हैं कि **Aporeia** कोई निराशावादी शून्यवाद नहीं है। जैसे *Meno* में टारपीडो मछली का झटका झूठे अहंकार को सुन्न करके असली सीखने की प्यास जगाता है, वैसे ही *Aporeia* अहंकार मिटाकर सच्ची दार्शनिक खोज शुरू कराती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Nihilist Misreading',
@@ -1144,17 +1285,26 @@ const suite: CourseStudySuite = {
         topic: 'How Socratic Elenchus Operates (`Premise Ownership`, Wyss 2014 / Riggio 2017)',
         sourceAnchor: 'Peter Wyss (2014); Ronald E. Riggio (2017)',
         stem: 'Which **methodological rule** makes **Socratic *Elenchus*** fundamentally different from delivering an outside dogmatic lecture or quoting authoritative textbooks?',
+        stemHi: 'कौन सा **methodological नियम** **Socratic *Elenchus*** को किसी बाहरी उपदेश या किताबों के रटे-रटाए उद्धरण देने से बुनियादी तौर पर अलग बनाता है?',
         options: [
           'Socrates always refuses to ask any questions and reads aloud strictly from scrolls.',
           'Socrates asks listeners to ignore their own convictions completely and memorize Plato’s Forms instantaneously.',
           'Socrates guarantees every initial opinion held by respondents is infallibly true.',
           'Socrates begins **strictly from the respondent’s *own* sincerely held premises**, drawing out logical implications (`auxiliary beliefs`) until **their own commitments contradict their opening definition (`¬P`)**!',
         ],
+        optionsHi: [
+          'सुकरात कभी कोई सवाल पूछने से मना करते हैं और सिर्फ पत्रों से पढ़कर सुनाते हैं।',
+          'सुकरात श्रोताओं से कहते हैं कि अपनी मान्यताएं भूलकर तुरंत प्लेटो के Forms रट लें।',
+          'सुकरात गारंटी देते हैं कि सुनने वालों की हर शुरुआती राय हमेशा अचूक सच होती है।',
+          'सुकरात **पूरी तरह से सामने वाले के *अपने ही* ईमानदारी से माने गए premises** से शुरू करते हैं, और उसी में से नतीजे निकालते हुए दिखाते हैं कि **उन्हीं के अपने विचार उनकी शुरुआती परिभाषा (`¬P`) से टकरा रहे हैं!**',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact rule of **Socratic *Elenchus* (`Wyss 2014; Vlastos 1982`)**: `"Say strictly what YOU truly believe!"` Because the contradiction emerges cleanly out of **the speaker’s *own* accepted beliefs (`not imported outside authorities`)**, the interlocutor cannot dismiss the refutation as partisan bias—forcing honest **Aporeia** and deeper self-examination!',
         teachingTakeaway:
           '**Elenchus Rule (`Internal Refutation`):** Start strictly from **the partner’s own premises** (`"say what you believe!"`) → show how *their own* beliefs clash with their thesis!',
+        explanationHi:
+          '**Socratic *Elenchus*** (`Wyss 2014`; `Vlastos 1982`) की सुनहरी शर्त यही है: ’सिर्फ वही कहो जो *तुम* सच में मानते हो!’ चूंकि विरोधाभास किसी बाहरी किताब के बजाय खुद वक्ता की अपनी मान्यताओं से निकलता है, इसलिए सामने वाले के पास भागने की कोई जगह नहीं बचती।',
         distractorAnalysis: {
           0: {
             trapName: 'Lecture Inversion',
@@ -1187,17 +1337,26 @@ const suite: CourseStudySuite = {
         topic: 'Vlastos / Wyss Nuance: Limits of Pure Elenchus Alone',
         sourceAnchor: 'Peter Wyss (2014); Gregory Vlastos (1982, Suggested Reading)',
         stem: '**Assertion (A):** As logicians note (`Vlastos 1982 / Wyss 2014`), exposing a logical contradiction between an interlocutor’s opening thesis P and auxiliary commitments Q, R proves strictly that the **joint set `{P, Q, R}` cannot all be true**, rather than automatically establishing which single premise is false.\n**Reason (R):** Because logical consistency requires only rejecting *at least one* member of an inconsistent belief cluster, positive philosophical confidence demands **continued constructive Dialectics** testing auxiliary assumptions across broad inquiries (`rather than stopping at a single clever catch`).',
+        stemHi: '**Assertion (A):** जैसा कि तर्कशास्त्री (`Vlastos 1982 / Wyss 2014`) बताते हैं, किसी के शुरुआती विचार `P` और सहायक मान्यताओं `Q, R` के बीच विरोधाभास दिखाना सिर्फ यह साबित करता है कि **पूरा समूह `{P, Q, R}` एक साथ सच नहीं हो सकता**, न कि यह कि ठीक `P` ही झूठा है।\n**Reason (R):** चूंकि तार्किक संगति के लिए इस असंगत समूह के *कम से कम एक* सदस्य को छोड़ना ज़रूरी होता है, इसलिए पक्के दार्शनिक भरोसे के लिए एक चालाक पकड़ पर रुकने के बजाय **लगातार रचनात्मक Dialectics** से सहायक मान्यताओं को जांचते रहना पड़ता है।',
         options: [
           'Both (A) and (R) are true, and (R) identifies *why* Socratic Elenchus leads into ongoing Dialectic (`as seen in Plato’s Republic`).',
           'Both (A) and (R) are true, yet (R) advocates abandoning logic forever.',
           '(A) is false because finding one contradiction automatically guarantees every positive alternative theorem unconditionally.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सच हैं, और (R) बताता है कि *क्यों* Socratic Elenchus आगे चलकर लगातार Dialectic (`जैसे Plato की Republic में`) की तरफ बढ़ता है।',
+          '(A) और (R) दोनों सच हैं, लेकिन (R) हमेशा के लिए तर्क छोड़ने की वकालत करता है।',
+          '(A) झूठा है क्योंकि एक विरोधाभास मिलते ही हर सकारात्मक सिद्धांत बिना शर्त साबित हो जाता है।',
+          '(A) और (R) दोनों झूठे हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Brilliant **M.A.-level logical–Socratic synthesis (`Vlastos 1982` + `Wyss 2014`)**! Technically in propositional logic, discovering `P ∧ Q ∧ R ⊢ \bot` proves solely `¬P ∨ ¬Q ∨ ¬R` (`maybe Q got guessed carelessly instead of thesis P!`). Recognizing this **Problem of the Elenchus** explains precisely *why* Plato moves past brief negative cross-examinations (`Euthyphro`) into sustained constructive **Dialectics (`Meno, Republic`)** testing *every* premise coherently!',
         teachingTakeaway:
           '**Vlastos Insight (`Elenchus → Dialectic`):** Inconsistency inside `{P, Q, R}` means *at least one fails* (`not guaranteed solely P!`), motivating patient cumulative **Dialectic**.',
+        explanationHi:
+          'तर्कशास्त्र में `P ∧ Q ∧ R` से विरोधाभास आने का मतलब सिर्फ `¬P ∨ ¬Q ∨ ¬R` होता है—हो सकता है सहायक मान्यता `Q` में गलती हुई हो, न कि `P` में! इसी कमी को पूरा करने के लिए सुकरात *Elenchus* से आगे बढ़कर *Republic* जैसी गहरी **Dialectic** करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Conclusive Flip',
@@ -1230,17 +1389,26 @@ const suite: CourseStudySuite = {
         topic: 'Full SBC 3 Capstone Integration (`Units 1 & 2`)',
         sourceAnchor: 'Lau (2011); Paul & Elder (2021); Vaidya & Erickson (2011); Wyss (2014)',
         stem: 'Verify three integrative propositions across **SBC 3 (*Critical Thinking and Abstract Thought*)**:\n(I) Diagramming whether premises are **Linked (`[1+2] → 3`)** or **Convergent (`[1]→3, [2]→3`)** directly clarifies **Stage 1–2 Appraisal**: falsifying *one* premise ruins a Linked bridge immediately, whereas a Convergent pillar still survives independently.\n(II) **Paul & Elder’s Intellectual Empathy** directly complements **Socratic Dialectic (`Wyss`)** by demanding thinkers step inside an opponent’s assumptions fairly before testing coherence.\n(III) True **Socratic Dialectic** mirrors competitive **Sophistic Eristic** (`aiming strictly to crush rivals silently via Stage-3 cherry-picking and weak-sense rhetoric`).\nWhich propositions hold accurately?',
+        stemHi: '**SBC 3 (*Critical Thinking and Abstract Thought*)** के इन तीन एकीकृत कथनों की जांच करें:\n(I) यह दिखाना कि premises **Linked (`[1+2] → 3`)** हैं या **Convergent (`[1]→3, [2]→3`)**, सीधे **Stage 1–2 Appraisal** को साफ करता है: एक premise झूठा होने पर Linked पुल तुरंत गिर जाता है, जबकि Convergent स्तंभ स्वतंत्र रूप से टिके रहते हैं।\n(II) **Paul & Elder की Intellectual Empathy** सीधे **Socratic Dialectic (`Wyss`)** की मदद करती है क्योंकि दोनों ही जांच करने से पहले विरोधी की मान्यताओं के भीतर निष्पक्षता से उतरने की मांग करते हैं।\n(III) सच्ची **Socratic Dialectic** असल में प्रतिस्पर्धी **Sophistic Eristic** की नकल है (जिसका मकसद Stage-3 में चुनिंदा सबूत और weak-sense वाक्पटुता से सामने वाले को कुचलना है)।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (II) forge deep conceptual unity tying **Unit 1 (`Paul & Elder Intellectual Empathy / Lau metacognition`)** directly into **Unit 2 (`Vaidya & Erickson Linked/Convergent robustness` + `Wyss Socratic Dialectic`)**! Statement (III) violently inverts Socratic philosophy into its arch-enemy (**Eristic Sophistry / Weak-Sense manipulation**)!',
         teachingTakeaway:
           '**SBC 3 Unified Core:** `Diagram Link Stability` + `3-Stage Audit (Logic/Truth/Total-Evidence)` + `Intellectual Empathy & Constructive Aporeia` (vs. Eristic Sophistry!).',
+        explanationHi:
+          '(I) और (II) खूबसूरती से `Unit 1` और `Unit 2` को जोड़ते हैं (`Linked/Convergent` मजबूती और `Intellectual Empathy + Socratic Dialectic`)। कथन (III) बिल्कुल उल्टा है क्योंकि सुकरात का संवाद सत्य खोजने के लिए है, न कि `Sophistic Eristic` की तरह अहंकार के लिए दूसरों को कुचलने के लिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Virtue–Dialectic Bridge',
@@ -1274,6 +1442,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Critical Elements, Standards & Triad (Lau / Paul & Elder)',
         instruction: 'Match each Unit 1 diagnostic tool or standard accurately with its exact role.',
+        instructionHi:
+          'Unit 1 के हर जांच उपकरण या मानक को उसके ठीक काम से मिलाएं।',
         columnAHeader: 'Concept / Standard',
         columnBHeader: 'Exact Diagnostic Role',
         pairs: [
@@ -1282,30 +1452,40 @@ const suite: CourseStudySuite = {
             left: 'Clarity (Gateway Standard)',
             right: 'Must be achieved first because vague ambiguous statements cannot even be tested for truth or logic',
             rationale: 'Paul & Elder position Clarity ahead of Accuracy, Relevance, and Logic.',
+            rationaleHi:
+              '`Clarity (Gateway Standard)` सबसे पहले ज़रूरी है क्योंकि जब तक धुंधले वाक्य का अर्थ साफ न हो, तब तक उसके सच या तर्क की जांच हो ही नहीं सकती (`Paul & Elder`)।',
           },
           {
             id: 'p2',
             left: 'Breadth vs. Depth Standards',
             right: 'Examines diverse rival viewpoints horizontally versus probing underlying structural complexity vertically',
             rationale: 'Prevents both one-sided echo chambers and shallow slogan-thinking.',
+            rationaleHi:
+              '`Breadth` क्षैतिज रूप से अलग-अलग पक्षों की राय देखती है, जबकि `Depth` सतही नारों से नीचे जाकर गहरी जटिलताओं की पड़ताल करती है।',
           },
           {
             id: 'p3',
             left: 'Assumption vs. Inference vs. Implication',
             right: 'Upstream unverified premise versus mind’s conclusion leap versus downstream logical consequence',
             rationale: 'Disciplines analysis and prevents confusing active human inferring with what data implies.',
+            rationaleHi:
+              '`Assumption` पीछे छिपी बिना जांची मान्यता है, `Inference` दिमाग द्वारा निकाला निष्कर्ष है, और `Implication` आगे निकलने वाला परिणाम—यह फर्क डेटा और इंसान का अंतर बचाता है।',
           },
           {
             id: 'p4',
             left: 'Strong-Sense Critical Thinking',
             right: 'Pairs formal fallacy-spotting with symmetrical Intellectual Humility, Empathy, and Integrity',
             rationale: 'Protects reason from degrading into Weak-Sense sophistic self-defense.',
+            rationaleHi:
+              '`Strong-Sense Critical Thinking` तार्किक पकड़ को `Intellectual Humility, Empathy और Integrity` से जोड़ती है ताकि तर्क स्वार्थी हथियार न बने।',
           },
           {
             id: 'p5',
             left: 'Creativity + Critical Thinking (Lau 2011)',
             right: 'Combines divergent novel ideation cleanly with convergent logical auditing and metacognition',
             rationale: 'Refutes false dichotomies pitting dry critical logic against imagination.',
+            rationaleHi:
+              '`Creativity + Critical Thinking` (`Lau 2011`) नए विचार बनाने और उनकी सख्त जांच करने को एक साथ जोड़ती है, न कि उन्हें विरोधी मानती है।',
           },
         ],
       },
@@ -1315,6 +1495,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Diagramming, 3-Stage Appraisal & Socratic Method',
         instruction: 'Match each Unit 2 analytical technique or Socratic concept to its exact definition.',
+        instructionHi:
+          'Unit 2 की हर विश्लेषणात्मक तकनीक या सुकराती अवधारणा को उसकी सटीक परिभाषा से जोड़ें।',
         columnAHeader: 'Technique / Socratic Concept',
         columnBHeader: 'Exact Characterization',
         pairs: [
@@ -1323,30 +1505,40 @@ const suite: CourseStudySuite = {
             left: 'Argument vs. Explanation (Vaidya)',
             right: 'Supplying reasons to prove disputed conclusion versus giving causal origin of already accepted fact',
             rationale: 'Stops mechanical mislabeling of sentences containing the keyword because.',
+            rationaleHi:
+              '`Argument` विवादित निष्कर्ष साबित करने के कारण देता है, जबकि `Explanation` मानी जा चुकी घटना की वजह बताता है—इससे केवल `’because’` देखकर होने वाली गलती रुकती है।',
           },
           {
             id: 'p2',
             left: 'Linked vs. Convergent Diagramming',
             right: 'Jointly interdependent premises collapsing if one fails versus independent parallel pillars of support',
             rationale: 'Resolved cleanly via the single-premise Elimination Test.',
+            rationaleHi:
+              '`Linked vs. Convergent Diagramming` को `Elimination Test` से सुलझाया जाता है कि एक premise हटने पर पूरा तर्क गिरता है या बाकी सहारे बने रहते हैं।',
           },
           {
             id: 'p3',
             left: 'Stage 3 Dialectical Appraisal',
             right: 'Checks circularity and suppressed total-evidence counterexamples even after formal validity passes',
             rationale: 'Catches technically sound yet unpersuasive tautologies like P therefore P.',
+            rationaleHi:
+              '`Stage 3 Dialectical Appraisal` यह देखता है कि तकनीकी रूप से `valid` होने के बाद भी तर्क `P इसलिए P` जैसा गोल-गोल या चुनिंदा सबूत वाला तो नहीं है।',
           },
           {
             id: 'p4',
             left: 'Socratic Elenchus (Wyss 2014)',
             right: 'Derives self-contradiction strictly out of interlocutor’s own sincerely endorsed beliefs',
             rationale: 'Avoids dogmatic authoritarian imposition while testing internal consistency.',
+            rationaleHi:
+              '`Socratic Elenchus` (`Wyss 2014`) बाहर से हुक्म चलाने के बजाय सामने वाले के ही माने हुए विचारों से विरोधाभास निकालता है।',
           },
           {
             id: 'p5',
             left: 'Aporeia vs. Eristic Sophistry',
             right: 'Constructive perplexity clearing false conceit for cooperative dialectic versus competitive victory ego',
             rationale: 'Transforms bewilderment (Meno/Euthyphro) into shared philosophical discovery.',
+            rationaleHi:
+              '`Aporeia` अहंकार मिटाकर सहयोगी खोज का रास्ता खोलती है, जबकि `Eristic Sophistry` केवल बहस में अहंकार की जीत चाहती है।',
           },
         ],
       },
@@ -1361,6 +1553,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Differentiate clearly between **Assumptions**, **Inferences**, and **Implications** (`Paul & Elder 2021`), illustrating with an everyday example—and clarify the grammar-logic rule distinguishing **`"infer"`** from **`"imply"`**.',
+        questionHi:
+          '**Assumptions**, **Inferences**, और **Implications** (`Paul & Elder 2021`) के बीच साफ अंतर बताएं, एक रोज़मर्रा का उदाहरण दें—और **`"infer"`** बनाम **`"imply"`** का व्याकरण-तर्क नियम समझाएं।',
         keyTermsToInclude: [
           'Elements of Thought (Paul & Elder)',
           'Assumptions (upstream taken-for-granted basis)',
@@ -1375,6 +1569,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Inside **Paul & Elder’s (2021, pp. 85–125) Elements of Thought**, untangling **Assumptions**, **Inferences**, and **Implications** turns fuzzy instinct into transparent critical reflection:\n\n1. **Assumption (`Upstream Foundation`):** What a thinker silently accepts as already settled **without verification**—operating beneath consciousness (`e.g., hearing footsteps outside at 1 AM while **assuming** nobody living in the building works night-shifts`).\n2. **Inference (`Active Mental Step`):** The cognitive leap drawn from sensory cues (`footsteps`) paired with background assumptions → *"Someone unfamiliar is prowling near my lock!"*\n3. **Implication (`Downstream Consequence`):** What follows logically or practically *forward* if that claim holds (`e.g., phoning campus security risks falsely alarming an innocent returning neighbor!`).\n\nCrucially, remember the analytical grammar rule separating direction: **Thinking minds *infer*** (`drawing conclusions upstream-to-step`), whereas **utterances, facts, and premises *imply*** (`pointing toward downstream entailments`). Never write `"the footsteps inferred a burglar"`—only human minds infer!',
+        simpleAnswerHi:
+          'Paul और Elder के अनुसार इन तीनों का एक साफ प्रवाह होता है: **Assumption** वह अनकही पृष्ठभूमि है जिसे हम बिना जांचे मान लेते हैं; **Inference** वह सक्रिय निष्कर्ष है जो हमारा दिमाग किसी संकेत से निकालता है; और **Implication** वे नतीजे हैं जो उस बात से आगे निकलते हैं। उदाहरण के लिए, आधी रात को दरवाज़े पर भारी कदमों की आहट सुनकर यह मान लेना कि ’इतनी रात को पड़ोसी नहीं आते’ (`Assumption`), यह सोचना कि ’बाहर कोई अजनबी या खतरा हो सकता है’ (`Inference`), और फिर पुलिस को फोन करने या सतर्क होने की ज़रूरत पैदा होना (`Implication`)। ध्यान रहे कि **इंसानी दिमाग हमेशा `infer` करते हैं** जबकि **तथ्य या आंकड़े हमेशा `imply` करते हैं**—परीक्षा में कभी यह न लिखें कि ’ग्राफ ने infer किया’।',
         examinerNote:
           'Always verify clean spatial flow (**Assumption → Inference → Implication**) and exact **Infer (`agent`) vs. Imply (`evidence/claim`)** distinction.',
         sourceAnchor: 'Richard Paul & Linda Elder (2021), pp. 85–125; SBC 3 Unit 1 Practical Core',
@@ -1387,6 +1583,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze how **Paul & Elder’s (2021) Universal Intellectual Standards** (`Clarity, Accuracy, Precision, Relevance, Depth, Breadth, Logic, Fairness`) pair with **Intellectual Virtues (`Strong-Sense Critical Thinking`)** and **Joe Lau’s (2011) Creativity–Metacognition partnership** to guard abstract thought from sophisticated self-deception.',
+        questionHi:
+          'विश्लेषण करें कि **Paul & Elder (`2021`) के Universal Intellectual Standards** किस तरह **Intellectual Virtues (`Strong-Sense`)** और **Joe Lau (`2011`) के Creativity–Metacognition** के साथ मिलकर सोच को चालाक आत्म-छल से बचाते हैं।',
         keyTermsToInclude: [
           '8 Elements vs. 9 Intellectual Standards',
           'Clarity as Gateway Standard',
@@ -1401,6 +1599,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Smart individuals do not escape dogmatism automatically—often higher intelligence simply builds fancier excuses (**MySide rationalization**)! Uniting **Joe Y. F. Lau (2011)** with **Paul & Elder (2021, pp. 85–125)** shows why authentic critical thinking requires **two shields operating together**: **auditing structural Standards** AND **cultivating Intellectual Virtues + Metacognition**.\n\n**1. Standards Auditing Independent Dimensions (`Paul & Elder`):** While all thinking uses the **8 Elements** (`Purpose, Question, Info, Assumptions, Concepts, Inferences, Implications, Point of View`), quality holds only when checked against distinct **Intellectual Standards**. **Clarity** serves as the **Gateway Standard**—ambiguous jargon cannot even be tested for truth! Beyond clarity, standards operate independently: a figure can be factually **Accurate** and **Precise** (`"Jupiter orbits at 778,547,200 km"`) yet carry zero **Relevance** to tuition bills; equally, a focused specialist proof can show impressive **Depth** (`mechanical complexity`) while failing **Breadth** (`ignoring affected workers’ viewpoints`).\n\n**2. Why Technique Needs *Strong-Sense* Virtues & Metacognition (`Paul & Elder + Lau`):** Crucially, mastering logic and fallacies strictly as argumentative ammunition produces **Weak-Sense Critical Thinkers** (`merely modern sophists crushing opponents without questioning their own unexamined Points of View!`). **Strong-Sense Critical Thinking** demands **Intellectual Humility** (`admitting limits`), **Intellectual Empathy** (`reconstructing rival positions fairly`), and **Integrity** (`requiring identical rigor from one’s own pet beliefs`). Paired with **Joe Lau’s (2011)** insight uniting **Metacognitive self-scrutiny** with **imaginative Creativity**, reason becomes simultaneously disciplined, generative, and genuinely truth-seeking.',
+        simpleAnswerHi:
+          'ज़्यादा बुद्धिमान होना हमें अंधविश्वास या पक्षपात से नहीं बचाता—कई बार तेज़ दिमाग केवल अपने पक्ष में बड़े बहाने गढ़ता है। पहले `Elements` (सोच के हिस्से) और `Intellectual Standards` (गुणवत्ता के पैमाने) का अंतर समझाएं, और उदाहरण से दिखाएं कि कैसे `Accuracy` और `Precision` होने के बावजूद कोई दावा `Irrelevant` हो सकता है। इसके बाद **Weak-Sense** (तर्क से केवल विरोधियों को हराना) और **Strong-Sense** (`Humility, Empathy, Integrity` से खुद को जांचना) का फर्क लिखें, और इसे **Joe Lau** की `Creativity + Metacognition` साझेदारी से जोड़ें। परीक्षक खासतौर पर `Accurate + Precise ≠ Relevant` वाला उदाहरण और `Strong-Sense` चरित्र-निर्माण की स्पष्टता देखते हैं।',
         examinerNote:
           'Reward sharp illustration proving **Standards independence** (`Accurate + Precise ≠ Relevant`) AND clear **Weak-Sense vs. Strong-Sense** character analysis.',
         sourceAnchor: 'Joe Y. F. Lau (2011), pp. 1–28; Richard Paul & Linda Elder (2021), pp. 85–125',
@@ -1413,6 +1613,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Vaidya & Erickson’s (2011)** distinction between **Arguments** and **Explanations**, and show how the **Elimination Test** cleanly separates **Linked** from **Convergent** argument structures across **Three-Stage Appraisal**.',
+        questionHi:
+          '**Vaidya & Erickson (`2011`)** के **Arguments बनाम Explanations** के अंतर को समझाएं, और दिखाएं कि **Elimination Test** कैसे **Three-Stage Appraisal** में **Linked** और **Convergent** ढांचों को साफ अलग करता है।',
         keyTermsToInclude: [
           'Contested conclusion vs. Uncontested causal fact',
           'Because/Therefore ambiguity',
@@ -1427,6 +1629,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Logic and Critical Reasoning* (`2011, pp. 6–43`), **Anand Vaidya and A. Erickson** establish precision tools before passing judgment on complex prose.\n\n**1. Arguments vs. Explanations:** Indicator words like `"because"` and `"therefore"` deceive beginners regularly! When someone states `"The bridge collapsed because corroded cables snapped,"` everyone agrees the bridge already fell—that sentence is a causal **Explanation**, NOT a persuasive argument! An **Argument** exists strictly when reasons justify **whether a contested claim (`C`) is true or ought to be accepted**.\n\n**2. Linked vs. Convergent Diagramming:** Running the **Elimination Test** clarifies vulnerability effortlessly: assume Premise 1 is false. Inside `[1] Every mammal breathes oxygen + [2] Whales are mammals → [3] Whales breathe oxygen`, falsifying `[1]` leaves bare `[2]` helpless (`zero logical bridge to [3]`), proving `[1 + 2]` are **Linked (`Dependent`)**. Conversely, inside `[1] Solar power lowers bills` + `[2] Solar cuts emissions → [3] Install solar`, refuting lower bills (`[1]`) still leaves emission cuts (`[2]`) motivating installation—making them **Convergent (`Independent`)**. Checking **Three-Stage Appraisal** (`1: Valid/Strong link → 2: True premises → 3: Non-circular & dialectically complete`) finishes structural scrutiny.',
+        simpleAnswerHi:
+          'शुरुआत में बताएं कि `’because’` और `’therefore’` दोनों जगह आते हैं: **Explanation** पहले से मानी हुई घटना (`पुल क्यों गिरा`) का कारण बताता है, जबकि **Argument** किसी विवादित दावे (`हमें नियम बदलना चाहिए`) को साबित करने के कारण देता है। फिर **Elimination Test** समझाएं: एक premise को अस्थायी रूप से हटाकर देखें—अगर बचे हुए premise से निष्कर्ष को *कोई* सहारा न मिले (जैसे `Universal नियम + Particular तथ्य`), तो वह **Linked** है और एक टूटने पर पूरा पुल गिर जाता है; अगर हर कारण अकेले भी कुछ ताकत रखे, तो वह **Convergent** है। अंत में बताएं कि Stage 1–2 में Linked की विफलता पूरा तर्क गिराती है, और **Stage 3** गोल-गोल घूमने व चुनिंदा सबूत को पकड़ता है।',
         examinerNote:
           'Demand clear demonstration of **Linked collapse (`Universal + Particular`) vs. Convergent survival** via explicit elimination testing.',
         sourceAnchor: 'Anand Vaidya & A. Erickson (2011), pp. 6–43',
@@ -1439,6 +1643,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 1 (`Lau 2011`, `Paul & Elder 2021`)** and **Unit 2 (`Vaidya & Erickson 2011`, `Wyss 2014`, `Riggio 2017`)** to evaluate how **formal structural argument appraisal (`Diagramming + Stages 1–3`)** and **living Socratic Method (`Elenchus, Aporeia, Dialectic` in *Euthyphro* and *Republic*)** complement each other across critical thinking and abstract philosophy.',
+        questionHi:
+          '**Unit 1 (`Lau 2011`, `Paul & Elder 2021`)** और **Unit 2 (`Vaidya & Erickson 2011`, `Wyss 2014`, `Riggio 2017`)** को मिलाकर मूल्यांकन करें कि **तर्क के औपचारिक ढांचे (`Diagramming + Stages 1–3`)** और **जीवंत Socratic Method (`Elenchus, Aporeia, Dialectic`)** दर्शन और आलोचनात्मक चिंतन में कैसे एक-दूसरे के पूरक हैं।',
         keyTermsToInclude: [
           'Creative–Critical Metacognition (Lau)',
           '8 Elements & 9 Intellectual Standards + Strong-Sense Virtues',
@@ -1456,6 +1662,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Bridging Paper Diagrams and Living Dialogue:** Students sometimes encounter logic courses split awkwardly into two disconnected camps: dry textbook checklists of boxes and arrows on one side, or romantic praise for open philosophical conversation on the other. **DU SBC 3 (*Critical Thinking and Abstract Thought*)** bridges that divide deliberately—showing how **reflective conceptual hygiene (`Lau 2011; Paul & Elder 2021`)**, **structural Argument Diagramming & Three-Stage Appraisal (`Vaidya & Erickson 2011`)**, and **Socratic *Elenchus–Aporeia–Dialectic* (`Wyss 2014; Riggio 2017`)** interlock as progressive layers of one coherent art of inquiry.\n\n**2. Internal Foundations — Creative Metacognition & Intellectual Standards (`Unit 1`):** Genuine abstraction begins before diagramming a single sentence. **Joe Y. F. Lau (2011)** dismantles both rote encyclopedic memorization and sterile cynicism—demonstrating that critical rigor *feeds* **Creativity** (`generating hypotheses and pruning flaws cleanly`) through vigilant **Metacognition**. **Paul & Elder (2021)** operationalize that self-audit across **8 Elements of Thought** (`Purpose, Question, Info, Concepts, Assumptions, Inferences, Implications, Point of View`) governed by **9 Universal Intellectual Standards**. Sorting **upstream Assumptions** from **active Inferences** (`minds infer!`) and **downstream Implications** (`claims imply!`), verifying **Clarity** before Accuracy/Precision/Relevance, and pairing **Depth** (`root structure`) with **Breadth** (`rival standpoints`) protects reasoners against turning logic into **Weak-Sense Sophistry** (`demanding **Strong-Sense Humility, Empathy, and Integrity**`).\n\n**3. Structural Dissection — Diagramming & Three-Stage Appraisal (`Vaidya & Erickson 2011`):** Once claims enter public texts, **Vaidya & Erickson** enforce architectural discipline:\n- *Filtering Explanations:* Separating causal histories of uncontested events from persuasive **Arguments** (`preventing "because" confusion`).\n- *Visual Mapping (`Linked vs. Convergent`):* Running the Elimination Test locates exact structural fragility (`falsifying one Linked premise collapses `[1+2] → 3` immediately, whereas Convergent arguments preserve independent cables`).\n- *Beyond Bare Soundness (`Stages 1–3`):* Most profoundly, **Three-Stage Appraisal** refuses to stop at **Stage-1 Validity** and **Stage-2 Premise Truth**. Even `"P, therefore P"` can look technically Valid and Sound while staying completely **uninformative and question-begging**; only **Stage 3 (`Dialectical Appraisal`)** enforces non-circularity, **Total Evidence completeness**, and rigorous anticipation of counter-arguments!\n\n**4. Dialogical Ignition — Socratic Elenchus, Aporeia & Dialectic (`Wyss 2014; Riggio 2017`):** Notice where written Stage-3 appraisal points directly: straight into **living Dialectical dialogue**! In **Plato’s *Euthyphro*, *Meno*, and *Republic***:\n- **Elenchus** demands *Premise Ownership* (`"State what YOU sincerely believe"`), probing internal assumptions until the speaker’s *own* auxiliary beliefs collide against their proud definition.\n- **Aporeia** (`fruitful perplexity`) cleanses dogmatic arrogance (`clearing illusory *doxa*`), waking authentic curiosity (*Meno*) rather than nihilism or rude sophistic **Eristic** victory.\n- Answering **Gregory Vlastos’s (1982)** famous insight—that refuting `{P, Q, R}` merely reveals at least one inconsistency (`never mechanically handing over positive truth overnight`)—Plato embeds brief *elenchus* directly inside sustained **Dialectics**, rebuilding clearer definitions collaboratively.\n\n**5. Unified Inquiry Protocol:** Together, SBC 3 arms thinkers from every angle: **clarify Elements and Standards cleanly (`Unit 1`) → strip Explanations, diagram Linked/Convergent bonds, and execute 3-Stage Appraisal (`Vaidya & Erickson`) → engage hidden worldview Assumptions charitably through Socratic *Elenchus* and Dialectic (`Wyss/Riggio`)**. Neither rigid formalists nor empty talkers match a thinker fluent in both!',
+        simpleAnswerHi:
+          'यह `20-mark` का प्रश्न कागज़ी तर्क-चित्रों और जीवंत दार्शनिक संवाद के बीच की नकली दूरी को पाटता है। पहले **Unit 1** से दिखाएं कि **Lau** की `creativity + metacognition` और **Paul–Elder** के `Elements, Standards, व Strong-Sense Virtues` अंदरूनी मानसिक अनुशासन तैयार करते हैं। फिर **Unit 2** में **Vaidya & Erickson** के तरीके (`Explanation vs. Argument`, `Linked/Convergent Elimination Test`, और `Stage-3 Total Evidence`) से तर्क की बाहरी संरचना जांचें, और इसे **Wyss (`2014`)** व **Riggio** के जीवंत सुकराती संवाद से जोड़ें—जहाँ *Elenchus* सामने वाले की ही मान्यताओं से अहंकार तोड़कर *Aporeia* लाता है और *Republic/Meno* जैसी *Dialectic* शुरू करता है। अंत में एक एकीकृत मॉडल दिखाएं कि दोनों मिलकर ही सतही वाद-विवाद (`eristic`) से बचकर सच्ची दार्शनिक समझ देते हैं।',
         examinerNote:
           'Verify clean synthesis bridging **Lau + Paul/Elder (`Elements/Standards/Strong-Sense`)**, **Vaidya/Erickson (`Explanation/Linked–Convergent/Stage-3 Dialectics`)**, and **Wyss/Riggio (`Elenchus/Aporeia/Vlastos`)** seamlessly.',
         sourceAnchor: 'Full SBC 3 Synthesis: Lau (2011), Paul & Elder (2021), Vaidya & Erickson (2011), Wyss (2014), Riggio (2017)',

@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'Pragmatists note raw experience (`A.1` itself admits!) often cures individual sick patients *more reliably* than young theoretical scholars lacking empirical acquaintance.',
           counterReply:
             'Aristotle agrees explicitly (`A.1, 981a15`) regarding isolated singular actions (`because action touches *particulars*!`), yet proves overall mastery combines practical familiarity with **universal causal insight**—which *Sophía* crowns at the highest universal tier.',
+          simpleSummaryHi:
+            'Aristotle कहते हैं कि सिर्फ अनुभव (**Empeiria**) से हमें यह तो पता चलता है कि कोई दवा काम करती है, लेकिन **Technē / Epistēmē** हमें *क्यों* (universal causes) का कारण बताती है और इसे दूसरों को सिखाया भी जा सकता है। सबसे ऊपर **Sophía (First Philosophy)** है, जो किसी कामचलाऊ फायदे के लिए नहीं बल्कि अपने आप में सबसे ऊँचे पहले कारणों को जानने के लिए पढ़ी जाती है। हालांकि Pragmatists याद दिलाते हैं कि अकेले बीमार के इलाज में अनुभवी वैद्य किताब पढ़ने वाले नौसिखिए से बेहतर निकलता है (`A.1`), Aristotle इस बात को मानते हुए भी साबित करते हैं कि असली और पूरी महारत universal causes जानने में ही है।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Modern historians caution Aristotle reads earlier thinkers (`Heraclitus, Pythagoreans, Plato`) anachronistically through his own preferred causal vocabulary.',
           counterReply:
             'Aristotle explicitly uses predecessors **dialectically (`as preliminary hypothesis testers` leading into Book `B`’s *aporiai*)**, preserving their genuine discoveries while exposing real explanatory gaps (`how static Forms move things`).',
+          simpleSummaryHi:
+            'इस argument में Aristotle दिखाते हैं कि किसी भी चीज़ की पैदाइश और टिकाऊपन को पूरी तरह समझने के लिए **Four Causes (`aitiai`)**—Material, Formal, Efficient और Final—सबकी जरूरत होती है। पहले के Ionian विचारकों (`Thales, Anaximenes`) ने सिर्फ Material substrate देखा और Plato के Forms में भी Efficient कारण गायब रहा, जबकि `A.10` में दिखता है कि किसी ने कोई पाँचवाँ cause कभी खोजा ही नहीं। आधुनिक इतिहासकार कहते हैं कि Aristotle ने पुराने दार्शनिकों को अपने ढाँचे में ढालकर देखा, जिस पर जवाब यही है कि वे उनका इस्तेमाल **dialectical** तरीके से (`Book B` के *aporiai* की तैयारी के लिए) करते हैं ताकि उनकी असली झलक को एक पूरे सिस्टम में जोड़ा जा सके।',
         },
       ],
       technicalLexicon: [
@@ -191,6 +195,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Epistemology (Metaphysics A.1)',
           literalMeaning: 'Accumulated practical familiarity versus causal rational science/craft.',
           technicalMeaning: '*Empeiria* tracks remembered particulars (`knowing THAT fire burns or herb cured Socrates`), useful clinically yet unteachable; *Technē* grasps universal causes (`knowing WHY`), enabling systematic instruction.',
+          simpleMeaningHi:
+            '**Empeiria** अनुभव से याद की हुई खास बातों का हुनर है (`यह पता होना कि यह दवा Socrates को ठीक करती है`), जो इलाज में तो काम आता है पर सिखाया नहीं जा सकता; जबकि **Technē / Epistēmē** universal कारण (`WHY`) जानती है और सबसे ऊँचे सिद्धांतों की **Sophía** से अलग है।',
           contrastTerm: 'Sophía (Highest First Principles)',
           sourceAnchor: 'Metaphysics Book A, Ch. 1 (981a1–b15)',
         },
@@ -200,6 +206,8 @@ const suite: CourseStudySuite = {
           tradition: 'Origin of Metaphysics (Metaphysics A.2)',
           literalMeaning: 'Perplexed awe at puzzling reality.',
           technicalMeaning: 'Disinterested intellectual impulse sparking philosophy once practical survival leisure arrives—rising from simple geometric/eclipse puzzles up to first principles of the universe.',
+          simpleMeaningHi:
+            '**Thauma (`Philosophical Wonder`)** दुनिया की अजीबोगरीब बातों को देखकर होने वाली वह हैरानी है जो रोज़मर्रा की जरूरतों से ऊपर उठकर बिना किसी स्वार्थ के दर्शन की शुरुआत करती है, न कि सिर्फ कामचलाऊ कारीगरी की जरूरत।',
           contrastTerm: 'Mere Utilitarian Craft Need',
           sourceAnchor: 'Metaphysics Book A, Ch. 2 (982b12–21)',
         },
@@ -209,6 +217,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Metaphysics (Book A.3 & A.10)',
           literalMeaning: 'Four fundamental modes of answering "Why?"',
           technicalMeaning: 'Explanatory tetrad covering **Material** (`out of which`), **Formal** (`essence/pattern`), **Efficient** (`originator of motion`), and **Final** (`purpose / for the sake of which`).',
+          simpleMeaningHi:
+            '**Four Causes (`Aitiai`)** किसी चीज़ के `"क्यों?"` का जवाब देने के चार बुनियादी तरीके हैं—**Material**, **Formal**, **Efficient**, और **Final**—जो पुराने Ionian दार्शनिकों के एकतरफा Materialism से कहीं ज़्यादा पूरे हैं।',
           contrastTerm: 'Single-Factor Ionian Materialism',
           sourceAnchor: 'Metaphysics Book A, Ch. 3 & Ch. 10',
         },
@@ -218,6 +228,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotle (Metaphysics A.2)',
           literalMeaning: 'Supreme disinterested contemplation of first causes.',
           technicalMeaning: 'Universal, exact, teachable science pursued purely for its own free sake (`"the only free science"`), studying the highest principles and divine primary causes.',
+          simpleMeaningHi:
+            '**Sophía (`Wisdom / First Philosophy`)** सबसे ऊँचे कारणों और ईश्वर-समान पहले सिद्धांतों का ऐसा निस्वार्थ, सटीक और सिखाने योग्य ज्ञान है जिसे किसी कामधंधे के बजाय सिर्फ अपने लिए (`"the only free science"`) चाहा जाता है।',
           contrastTerm: 'Instrumental Productive Arts',
           sourceAnchor: 'Metaphysics Book A, Ch. 2 (982a–983a)',
         },
@@ -344,6 +356,8 @@ const suite: CourseStudySuite = {
             'Modern Humean critics distinguish *simultaneous sustaining regresses* from endless past *temporal sequences* (`an eternal cosmos of chicken–egg cycles needing no first cosmic egg!`), arguing infinite temporal succession creates zero logical paradox.',
           counterReply:
             'Aristotelian commentators (`Ross, Aquinas`) clarify **α.2** accepts endless *horizontal* temporal generation (`eternal cosmic motion`) while decisively proving **vertical simultaneous ontological dependence (`instrument → mover`)** cannot dispense with a Primary Unmoved Ground.',
+          simpleSummaryHi:
+            'Book `α.2` में Aristotle `First → Intermediate → Last` की कड़ी से दिखाते हैं कि बीच वाली हर चीज़ अपनी ताकत के लिए First से जुड़ी होती है, इसलिए अगर कोई First Term न हो और बीच की कड़ियाँ अनंत तक चलती रहें तो कहीं से कोई असर शुरू ही नहीं होगा। इसी तरह अनंत **Final** लक्ष्य मकसद को खत्म कर देते हैं और अनंत **Formal** हिस्से परिभाषा को नामुमकिन बनाकर वैज्ञानिक ज्ञान (**epistēmē**) को रोक देते हैं। Humean आलोचक समय के अनंत सिलसिले (`मुर्गी-अंडा`) की बात उठाते हैं, लेकिन Ross और Aquinas साफ करते हैं कि `α.2` समय में चलने वाले *horizontal* अनंत चक्रों को मानता है और सिर्फ एक साथ टिकाए रखने वाले *vertical* अनंत regress को रोकता है।',
         },
         {
           id: 'u2_a2',
@@ -363,6 +377,8 @@ const suite: CourseStudySuite = {
             'Nominalists escape the dilemma by denying genuine universal essences altogether (`reducing science purely to linguistic mental tags`).',
           counterReply:
             'Aristotle argues bare mental convention leaves scientific necessity unexplained—resolving the aporia constructively inside **Book `Z` & `H`** via **immanent Hylomorphic Form and Actuality**.',
+          simpleSummaryHi:
+            'Book Beta का यह मशहूर **Aporia #8** दो उल्टी ताकतों के बीच फँसता है: एक तरफ केवल ठोस व्यक्ति या चीज़ें (`this bronze sphere, Socrates`) ही असली स्वतंत्र सत्ता लगती हैं, लेकिन दूसरी तरफ पक्का ज्ञान (**epistēmē**) हमेशा **universals** (`"human", "triangle"`) का होता है। उधर Plato की तरह अलग से timeless Universals मान लेने पर दुनिया बेवजह दोगुनी हो जाती है (`Third Man` जैसा संकट)। इस गाँठ को सुलझाने के लिए Aristotle `Book Z` और `H` में दिखाते हैं कि **Form (*eidos*)** बाहर तैरने के बजाय ठोस चीज़ों के *अंदर* रहकर उन्हें एकजुट और समझने लायक बनाता है (जिसे सिर्फ दिमागी नाम मानने वाला Nominalism नहीं समझा सकता)।',
         },
       ],
       technicalLexicon: [
@@ -372,6 +388,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Dialectics (Metaphysics Book Beta)',
           literalMeaning: 'Impasse / equal balance of opposing plausible arguments.',
           technicalMeaning: 'Deliberately constructed deadlock presenting strong arguments pro and con (`15 structural knots in Book B`) so philosophy diagnoses exact constraints before solving First Philosophy.',
+          simpleMeaningHi:
+            '**Aporia (`Dialectical Knot`)** दो मजबूत पर उल्टी दलीलों के बीच फँसी वह बराबरी की उलझन है जिसे Aristotle जानबूझकर (`Book B` में 15 गाँठें) पहले सामने रखते हैं ताकि बिना जाँचे अंधे दावे करने के बजाय सही शर्तें साफ हो जाएँ।',
           contrastTerm: 'Dogmatic Assertion Un-Audited',
           sourceAnchor: 'Metaphysics Book B, Ch. 1 (995a24–b4)',
         },
@@ -381,6 +399,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Methodology (Metaphysics α.3)',
           literalMeaning: 'Exactness / mathematical precision adapted cleanly to subject.',
           technicalMeaning: 'Methodological rule forbidding demanding disembodied geometric rigor inside material physical/ethical studies—requiring each discipline’s method strictly match its material/immaterial nature.',
+          simpleMeaningHi:
+            '**Akribologia (`Domain-Matched Exactness`)** वह नियम है कि हर विषय से उसकी प्रकृति के हिसाब से ही सटीकता माँगनी चाहिए—यानी बदलते भौतिक पदार्थों या ethics में शुद्ध geometry जैसी कठोरता नहीं थोपनी चाहिए।',
           contrastTerm: 'Blanket Cartesian Geometric Uniformity',
           sourceAnchor: 'Metaphysics Book α, Ch. 3 (995a14–20)',
         },
@@ -390,6 +410,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotle (Metaphysics α.1 & A.2)',
           literalMeaning: 'Sensible immediacy to humans vs. intrinsic intelligibility of principles.',
           technicalMeaning: 'Concrete physical objects are easiest for *us* to grasp initially, whereas luminous universal First Causes are intrinsically clearest *by nature*—dazzling mortals like midday light dazzles bats’ eyes.',
+          simpleMeaningHi:
+            'हम इंसान पहले इंद्रियों से दिखने वाली ठोस चीज़ों (`priority to us`) को आसानी से पकड़ते हैं, जबकि असल में सबसे साफ **First Causes (`priority by nature`)** हमारी आँखों को वैसे ही चौंधिया देते हैं जैसे दिन की तेज धूप चमगादड़ (`Bats’ Eyes`) को।',
           contrastTerm: 'Equating Sensory Familiarity With Ontological Priority',
           sourceAnchor: 'Metaphysics Book α, Ch. 1 (993b7–11)',
         },
@@ -399,6 +421,8 @@ const suite: CourseStudySuite = {
           tradition: 'Metaphysics of First Principles (Book α.2)',
           literalMeaning: 'Vertical chains cannot run back without a primary non-derivative source.',
           technicalMeaning: 'Proves intermediate causes (`stick pushed by hand`) lose all efficacy if no Primary First exists across Material, Efficient, Final, and Formal definition lines.',
+          simpleMeaningHi:
+            '**Impossibility of Infinite Causal Regress** साबित करता है कि कारणों की खड़ी कड़ी (`vertical chain`, जैसे हाथ से चलती छड़ी) बिना एक बुनियादी **Primary First** के काम नहीं कर सकती—चाहे Material, Efficient, Final या Formal परिभाषा की बात हो।',
           contrastTerm: 'Unfounded Infinite Vertical Chain',
           sourceAnchor: 'Metaphysics Book α, Ch. 2 (994a1–b31)',
         },
@@ -514,6 +538,8 @@ const suite: CourseStudySuite = {
             'Scotist/Univocalist logicians maintain deductive syllogisms bridging sensible bodies and divine reality require one flat univocal common concept of Being rather than focal analogy.',
           counterReply:
             'Aristotelians maintain **pros hen** ordering avoids flattening Substance and fleeting Qualities into fake parity while remaining strictly determinate enough for causal scientific grounding.',
+          simpleSummaryHi:
+            'Book `Γ.2` में Aristotle मानते हैं कि **"Being" (*to on*)** कोई एक सीधा biological genus (`जैसे Animal`) नहीं हो सकता, वरना हर फर्क खुद Being से अलग कुछ नहीं रह पाएगा; लेकिन अगर Being के अलग-अलग मतलब सिर्फ संयोग (`riverbank vs. cash bank`) हों तो Metaphysics नाम का एक विज्ञान भी नहीं बन पाएगा। इसका रास्ता वे **Pros Hen ("Focal Meaning")** से निकालते हैं: जैसे `"healthy"` दवा, खाने और चेहरे पर अलग-अलग तरीके से लगते हुए भी सब **एक मुख्य Health** की तरफ इशारा करते हैं, वैसे ही सारे qualities और quantities मुख्य **Substance (*Ousia*)** से जुड़कर Being कहलाते हैं। Scotist आलोचकों के एकसमान univocal concept की माँग के जवाब में Aristotelians कहते हैं कि *pros hen* फर्क को मिटाए बिना एक सटीक और पक्का वैज्ञानिक ढाँचा देता है।',
         },
         {
           id: 'u3_a2',
@@ -533,6 +559,8 @@ const suite: CourseStudySuite = {
             'Modern **dialetheists** (`Graham Priest`) argue rejecting *Explosion* keeps `"human"` determinate even while permitting isolated semantic contradictions (`The Liar Paradox`) cleanly.',
           counterReply:
             'Aristotelians emphasize **`Γ.4` specifically locks down determinate *Substance / Essential predicates*** inside ontology (`preventing contradictory identity collapse of concrete things and practical choices`) rather than artificial pure semantic strings.',
+          simpleSummaryHi:
+            'Book `Γ.4` में Aristotle बताते हैं कि **Law of Non-Contradiction (`LNC`: `¬(P ∧ ¬P)`)** को किसी ऊँचे premise से सीधे prove करना circular होगा, इसलिए वे **Elenchus** (सामने वाले की बात से उसी को घेरना) अपनाते हैं। इसमें LNC को न मानने वाले को बस **एक पक्का अर्थ वाला शब्द** (`जैसे "human"`) बोलने को कहा जाता है—जिसका मतलब `"two-footed animal"` अपने आप `"not-two-footed-animal"` को बाहर कर देता है, वरना बात का कोई मतलब ही नहीं बचेगा। आधुनिक **dialetheists** (`Graham Priest`) कहते हैं कि Explosion नियम हटा देने पर कुछ विरोधाभासों में भी शब्द अर्थपूर्ण रह सकते हैं, जिस पर Aristotelians का जवाब है कि `Γ.4` खास तौर पर ontology में **Substance / Essential predicates** को पक्का लॉक करता है ताकि चीज़ों की पहचान न घुले।',
         },
       ],
       technicalLexicon: [
@@ -542,6 +570,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian First Philosophy (Metaphysics Γ.1)',
           literalMeaning: 'Investigating entities simply insofar as they ARE.',
           technicalMeaning: 'Universal ontological standpoint distinguishing Metaphysics from specialized sciences (`physics, math`): abstracts from particular motion/quantity to ask what belongs to all existence fundamentally (`centering on Ousia`).',
+          simpleMeaningHi:
+            '**Being *qua* Being (`To On hē On`)** वह सबसे बड़ा नजरिया है जो physics या geometry जैसे खास विषयों से अलग हटकर हर चीज़ को सिर्फ इस बात पर देखता है कि वह *अस्तित्व में है*—जिसका केंद्र **Ousia** है।',
           contrastTerm: 'Special Sciences (`Physics, Biology, Geometry`)',
           sourceAnchor: 'Metaphysics Book Γ, Ch. 1 (1003a21–32)',
         },
@@ -551,6 +581,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Semantics & Ontology (Γ.2)',
           literalMeaning: 'Called by one term in diverse ways pointing toward ONE focal core.',
           technicalMeaning: 'Semantic bridge between flat univocity and sheer chance ambiguity (`illustrated by "Healthy"`): qualities and relations count as "Beings" strictly in reference to primary **Substance (`Ousia`)**.',
+          simpleMeaningHi:
+            '**Pros Hen Homonymy (`Focal Meaning`)** एक जैसा शब्द कई तरीकों से बोलते हुए भी उन सबको एक केंद्र से जोड़ने का तरीका है (`जैसे "Healthy"`), जिससे हर quality और relation बिना एकसमान genus बने सीधे **Substance (`Ousia`)** से जुड़ता है।',
           contrastTerm: 'Univocal Genus / Pure Chance Equivocation',
           sourceAnchor: 'Metaphysics Book Γ, Ch. 2 (1003a33–b19)',
         },
@@ -560,6 +592,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Logic & Metaphysics (Γ.4)',
           literalMeaning: 'Refutative proof turning opponent’s own meaningful word against denial.',
           technicalMeaning: 'Because foundational axioms (`LNC`) cannot be deduced from higher premises without circularity, Aristotle proves LNC negatively: demanding the skeptic signify ONE definite word instantly presupposes non-contradictory essence.',
+          simpleMeaningHi:
+            '**Elenctic Demonstration (`LNC Defence`)** बुनियादी नियम **LNC** को सीधे किसी ऊँचे तर्क से सिद्ध करने के बजाय विरोधी को सिर्फ एक पक्का अर्थ वाला शब्द बोलने के लिए कहकर उसी की बात से उसे खारिज करने का तरीका है।',
           contrastTerm: 'Direct Deductive Apodeixis',
           sourceAnchor: 'Metaphysics Book Γ, Ch. 4 (1006a11–b34)',
         },
@@ -569,6 +603,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Semantics & Logic (Metaphysics Γ.7)',
           literalMeaning: 'No middle between affirmation and denial; truth matches reality.',
           technicalMeaning: 'Law of Excluded Middle forbids intermediate truth-values between affirming and denying `P` of `S`, grounded in Aristotle’s truth formula (`"To say of what IS that it IS"`).',
+          simpleMeaningHi:
+            '**Correspondence Truth & LEM (`Γ.7`)** कहता है कि जो *है* उसे *है* कहना सच है, और किसी बात के मानने और न मानने के बीच कोई तीसरा रास्ता (**Law of Excluded Middle**) नहीं होता—जो Protagoras के हर बात को सच मानने वाले relativism के उलट है।',
           contrastTerm: 'Protagorean Relativist Truth-Pluralism',
           sourceAnchor: 'Metaphysics Book Γ, Ch. 7 (1011b23–28)',
         },
@@ -684,6 +720,8 @@ const suite: CourseStudySuite = {
             'As **David Bostock (1994)** highlights, **Z.13** appears to clash with **Z.4–11 & Book B (`Aporia 8`)**: if knowledge strictly requires **universals** while `Z.17` crowns **Form** as *ousia*, isn’t Form forced to be either unknowable particular OR banned universal?',
           counterReply:
             'Leading Aristotelians resolve via **Individual Forms (`Frede–Patzig`: Socrates’s own numerically distinct *tode ti* form-instance)** OR distinguishing **substance *of* a thing (`causal form shared specifically, not numerically as one Platonic thing`)** from separated Platonic Universals.',
+          simpleSummaryHi:
+            'Book `Z.13` में Aristotle साबित करते हैं कि कोई भी **Universal (*katholou*)** असली **Primary Substance (*Ousia*)** नहीं बन सकता, क्योंकि किसी चीज़ का *ousia* सिर्फ उसी का अपना खास (**idion**) होता है जबकि Universal स्वभाव से कई चीज़ों में एक साथ रहता है। इसके अलावा Primary Substance एक तयशुदा ठोस **"this" (*tode ti*)** होता है, न कि आम तरह का **"such" (*poionde*)**। **David Bostock (1994)** दिखाते हैं कि यह बात `Z.4–11` और `Book B` के *Aporia 8* (`जहाँ ज्ञान universals माँगता है`) से टकराती दिखती है, जिसे विद्वान **Individual Forms (`Frede–Patzig`: हर व्यक्ति का अपना *tode ti* form-instance)** या दोनों पहलुओं के फर्क से सुलझाते हैं।',
         },
         {
           id: 'u4_a2',
@@ -703,6 +741,8 @@ const suite: CourseStudySuite = {
             'David Bostock notes the bronze analogy glides smoothly over artifacts, whereas living **biological proximate matter (`flesh/bones`)** ceases functioning (`turning merely homonymous`) once Form (`Soul`) departs at death.',
           counterReply:
             'Aristotle still treats **living functional bodily tissues (`organic potentiality`)** as unified directly by **Soul-Actuality (`De Anima`)**—preserving non-reductive biological holism while replacing static Platonic glue.',
+          simpleSummaryHi:
+            'Book `Eta Ch. 6 (H.6)` में Aristotle इस पुरानी पहेली को सुलझाते हैं कि **Matter (`bronze / Genus`)** और **Form (`sphere-shape / Differentia`)** आपस में कैसे चिपकते हैं—क्योंकि अगर उन्हें दो अलग टुकड़े मानें तो उन्हें जोड़ने के लिए एक और अनंत गोंद चाहिए होगी। वे बताते हैं कि तैयार **Proximate Matter** अपने पूरे रूप के लिए **Potentiality (*dynamis*)** है और **Form** उसी की **Actuality (*energeia*)** है; ये दोनों एक ही चीज़ की दो अवस्थाएँ हैं, इसलिए बाहर से किसी बंधन की जरूरत नहीं। Bostock पूछते हैं कि निर्जीव काँसे की तुलना में जीवित शरीर (`माँस-हड्डी`) तो जान जाने पर बेकार हो जाता है, जिस पर जवाब यह है कि जीवित ऊतकों की functional क्षमता को भी **Soul-Actuality (`De Anima`)** सीधे अंदर से एक रखती है।',
         },
       ],
       technicalLexicon: [
@@ -712,6 +752,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Ontology (Metaphysics Z.1–Z.17)',
           literalMeaning: 'Primary reality / fundamental "beingness" underpinning all other categories.',
           technicalMeaning: 'Focal anchor (*pros hen*) possessing triple priority in **Definition, Knowledge, and Separable Existence**; investigated via Z.3 candidates (`Essence, Universal, Genus, Substratum`), culminating in Form-Cause (`Z.17`).',
+          simpleMeaningHi:
+            '**Ousia (`Primary Substance`)** वह बुनियादी सत्ता है जो परिभाषा, ज्ञान और स्वतंत्र अस्तित्व में सबसे पहले आती है और बाकी सभी accidental categories (`Quality, Quantity`) को सहारा देती है—जिसकी खोज `Z.3` से आगे बढ़कर **Form** पर रुकती है।',
           contrastTerm: 'Accidental Categories (`Quality, Quantity, Relation`)',
           sourceAnchor: 'Metaphysics Book Z, Ch. 1–3 (Bostock 1994)',
         },
@@ -721,6 +763,8 @@ const suite: CourseStudySuite = {
           tradition: 'Critique of Platonic Universals (Z.13)',
           literalMeaning: 'Concrete determinate individual versus shared general qualification.',
           technicalMeaning: 'Diagnostic boundary blocking universals (`"such-a-kind"` / *poionde*) from counting as genuine primary Substance (`"this definite individual"` / *tode ti*), defeating Plato’s Third Man.',
+          simpleMeaningHi:
+            '**Tode Ti (`"This"`) vs. Poionde (`"Such"`)** वह कसौटी है जो ठोस खास व्यक्ति (`tode ti`) को कई चीज़ों में पाए जाने वाले आम गुण (`poionde`) से अलग करती है, और Plato के अलग Universal Forms को primary substance मानने से रोकती है।',
           contrastTerm: 'Platonic Separate Universal Form',
           sourceAnchor: 'Metaphysics Book Z, Ch. 13 (1038b–1039a)',
         },
@@ -730,6 +774,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotelian Metaphysics (Z.4–Z.6)',
           literalMeaning: '"What it was [is consistently] to be" for a thing.',
           technicalMeaning: 'The intrinsic intelligible formula defining a substance per se (`strictly true of species-forms rather than accidental compounds like "musical pale man"`, identical with primary substances in Z.6).',
+          simpleMeaningHi:
+            '**To Ti Ēn Einai (`Essence`)** किसी चीज़ का वह अंदरूनी ढाँचा या परिभाषा है जो बताती है कि वह असल में *क्या है*—जो किसी संयोगी मेल (`"musical pale man"`) के बजाय species-form और primary substance (`Z.6`) से एक होती है।',
           contrastTerm: 'Accidental Coincidental Property',
           sourceAnchor: 'Metaphysics Book Z, Chs. 4–6 (Bostock 1994)',
         },
@@ -739,6 +785,8 @@ const suite: CourseStudySuite = {
           tradition: 'Aristotle (Metaphysics Book Eta Ch. 6)',
           literalMeaning: 'Potential capacity versus realized active functioning.',
           technicalMeaning: 'Solves Matter–Form & Genus–Differentia unity without Platonic bonding glue: **Proximate Matter IS the potentiality (`dynamis`)** for the **Form which IS its actuality (`energeia`)**.',
+          simpleMeaningHi:
+            '**Dynamis & Energeia (`H.6 Hylomorphic Unity`)** का मतलब है क्षमता और उसका पूरा होकर काम करना: **Proximate Matter** खुद **Form** की *dynamis* है और Form उसकी *energeia*, जिससे Plato के अलग हिस्से चिपकाने वाले `"Participation"` की जरूरत खत्म हो जाती है।',
           contrastTerm: 'Platonic "Participation" (`Methexis`) Regress',
           sourceAnchor: 'Metaphysics Book H, Ch. 6 (1045a–b)',
         },
@@ -757,17 +805,26 @@ const suite: CourseStudySuite = {
         topic: 'Book A.1: Empeiria vs. Technē (`Experience vs. Scientific Craft`)',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Ch. 1 (981a1–24)',
         stem: 'How does **Aristotle (`Metaphysics Book A.1`)** compare an experienced practitioner possessing purely **Empeiria (`knowing THIS herb cured Socrates`)** against a master scientist possessing **Technē / Epistēmē**?',
+        stemHi: '**Aristotle (`Metaphysics Book A.1`)** के अनुसार, सिर्फ **Empeiria** (`यह जानना कि इस जड़ी-बूटी से Socrates ठीक हुआ`) रखने वाले अनुभवी व्यक्ति और **Technē / Epistēmē** जानने वाले मास्टर के बीच क्या तुलना की गई है?',
         options: [
           'Practically, **Empeiria** often heals isolated individuals cleanly (`since actions touch concrete particulars`), yet **Technē/Epistēmē** ranks wiser and higher because it grasps **universal causes (`WHY` cures work)** and can **teach**.',
           'Empeiria always knows deep universal natural causes *better* than Technē without needing perception.',
           'Technē cannot ever be taught to students whereas Empeiria writes formal manuals.',
           'Aristotle asserts animals like bees possess higher abstract *Technē* than human master builders.',
         ],
+        optionsHi: [
+          'कामकाज में **Empeiria** अक्सर अकेले मरीजों को बेहतर ठीक करती है (`क्योंकि काम ठोस व्यक्तियों पर होता है`), लेकिन **Technē/Epistēmē** ज़्यादा समझदार और ऊँची है क्योंकि वह **universal causes (`WHY`)** जानती है और **सिखा सकती** है।',
+          'Empeiria बिना इंद्रियों की मदद के ही प्रकृति के गहरे universal कारणों को Technē से बेहतर जानती है।',
+          'Technē को छात्रों को कभी सिखाया नहीं जा सकता जबकि Empeiria से पक्की किताबें लिखी जाती हैं।',
+          'Aristotle कहते हैं कि मधुमक्खियों जैसे जानवरों में इंसानी मिस्त्रियों से ऊँचा abstract *Technē* होता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Verbatim **Book `A.1` (`981a12–b10`)** exactness! Aristotle honors concrete empirical familiarity honestly (`a veteran nurse often outperforms a book-bound theorist who forgets particulars!`), yet establishes why **Technē** (`knowing universal **WHY**`) ranks wiser (`capable of teaching and explaining causes`).',
         teachingTakeaway:
           '**`A.1` Exact Balance:** **Empeiria** = *Knows THAT* (`skilled in isolated particulars`); **Technē** = *Knows WHY* (`universal causes + teachability` ⇒ higher Wisdom).',
+        explanationHi:
+          'Book `A.1` (`981a12–b10`) में Aristotle साफ मानते हैं कि अकेले मरीज को ठीक करने में अनुभवी व्यक्ति उस किताबी ज्ञानी से आगे निकल जाता है जिसे व्यवहार का पता नहीं। फिर भी **Technē** ऊँची है क्योंकि वह सिर्फ `THAT` नहीं बल्कि `WHY` (universal cause) जानती है और सिखाने लायक होती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Reversed Hierarchy',
@@ -800,17 +857,26 @@ const suite: CourseStudySuite = {
         topic: 'Book A.2: Why Sophía Is Called "The Most Free Science"',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Ch. 2 (982b12–983a10)',
         stem: 'Why does **Aristotle (`Metaphysics Book A.2`)** call First Philosophy (**Sophía / Wisdom**) *"the only free science"* despite its producing zero economic cash or houses directly?',
+        stemHi: '**Aristotle (`Metaphysics Book A.2`)** First Philosophy (**Sophía / Wisdom**) को *"the only free science"* क्यों कहते हैं, जबकि इससे सीधे कोई पैसा या घर नहीं बनता?',
         options: [
           'Because philosophy students receive completely free silver coins in Egyptian temples.',
           'Just as a free citizen exists **for their own sake rather than serving another master’s utility**, **Sophía** pursues pure understanding of primary causes **purely for its own intrinsic sake** (`born of wonder *thauma*, transcending slavish biological necessity`).',
           'Because First Philosophy bans using logical deduction (`leaving scholars free to guess whimsically`).',
           'Because Aristotle considers carpentry and medicine morally evil endeavors.',
         ],
+        optionsHi: [
+          'क्योंकि दर्शन के छात्रों को मिस्र के मंदिरों में बिल्कुल मुफ्त चाँदी के सिक्के मिलते हैं।',
+          'जैसे एक आजाद इंसान **किसी मालिक के काम के लिए नहीं बल्कि अपने लिए** जीता है, वैसे ही **Sophía** पहले कारणों की समझ **सिर्फ अपने खुद के लिए** हासिल करती है (`जो हैरानी *thauma* से पैदा होती है और रोज़मर्रा की गुलामी से ऊपर है`)।',
+          'क्योंकि First Philosophy तर्क का इस्तेमाल बंद कर देती है जिससे विद्वान मनमर्जी के अंदाजे लगा सकें।',
+          'क्योंकि Aristotle बढ़ईगिरी और डॉक्टरी को नैतिक रूप से बुरा काम मानते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Famous `A.2` passage (`982b24–28`)! Useful crafts (`shoemaking, engineering`) serve external masters (`feet, shelter`); **First Philosophy (`Sophía`) exists strictly for its own contemplative excellence** (`like a free human citizen`), making its "uselessness" its supreme dignity (`echoed by Egyptian leisure founding mathematics`!).',
         teachingTakeaway:
           '**`A.2` Free Science:** Pursued strictly for truth’s **own sake** (`outside pragmatic necessity`, sparked by **thauma** wonder) = **Free & Godlike**!',
+        explanationHi:
+          '`A.2` (`982b24–28`) में उपयोगी कलाएँ किसी बाहरी जरूरत या मालिक की सेवा करती हैं, लेकिन **Sophía** किसी और फायदे के बजाय सिर्फ सच जानने के लिए पढ़ी जाती है। इसी वजह से यह एक आजाद नागरिक की तरह `"the only free science"` कहलाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Coin Nonsense',
@@ -843,17 +909,26 @@ const suite: CourseStudySuite = {
         topic: 'Book A.3 & A.10: Auditing Pre-Socratics & Plato on the Four Causes',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Chs. 3 & 10',
         stem: 'When **Aristotle (`Metaphysics A.3 & A.10`)** surveys Pre-Socratic physicists and Plato, what crucial verdict does he deliver regarding his **Four Causes** (`Material, Formal, Efficient, Final`)?',
+        stemHi: 'जब **Aristotle (`Metaphysics A.3 & A.10`)** पुराने Pre-Socratic दार्शनिकों और Plato की पड़ताल करते हैं, तो अपने **Four Causes** (`Material, Formal, Efficient, Final`) के बारे में वे क्या फैसला सुनाते हैं?',
         options: [
           'That Ionians focused strictly on *Final* purpose while completely neglecting physical water or air.',
           'That Plato’s separate Forms successfully explained physical Efficient motion without any gaps.',
           'That earlier thinkers stumbled **"lispingly"** across isolated aspects (`Ionians = Material; Anaxagoras/Empedocles = crude Efficient; Plato = Formal + Material while missing Efficient generation`), **confirming NO thinker ever discovered a distinct fifth cause beyond these four!**',
           'That Pre-Socratic cosmology discovered seven wholly extra types of causes ignored by Aristotle.',
         ],
+        optionsHi: [
+          'कि Ionians ने सिर्फ *Final* मकसद पर ध्यान दिया और पानी या हवा को पूरी तरह छोड़ दिया।',
+          'कि Plato के अलग Forms ने बिना किसी कमी के भौतिक Efficient गति को समझा दिया।',
+          'कि पुराने विचारक इन कारणों के बारे में बच्चों की तरह **"तुतलाते हुए" ("lispingly")** कुछ हिस्सों तक ही पहुँचे (`Ionians = Material; Anaxagoras/Empedocles = अधूरा Efficient; Plato = Formal + Material पर Efficient गायब`), और **किसी ने इनके बाहर कोई पाँचवाँ cause नहीं खोजा**।',
+          'कि Pre-Socratic विचारकों ने सात बिल्कुल अलग नए कारण खोजे जिन्हें Aristotle ने नजरअंदाज किया।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book **Book Alpha `A.10` (`993a11–24`)** conclusion! Every predecessor spoke dimly like children just learning grammar (`"lispingly"`): Milesians gave passive stuff (**Material**); Empedocles/Anaxagoras tossed moving principles awkwardly (**Efficient**); Plato elevated blueprints (**Formal**, omitting dynamic agency); **zero fifth cause ever appeared**!',
         teachingTakeaway:
           '**`A.10` Verdict:** Predecessors **"spoke lispingly"** across these **Four Causes**—validating the tetrad exhaustively without a fifth cause!',
+        explanationHi:
+          '`A.10` (`993a11–24`) का साफ निष्कर्ष यही है कि पिछले सभी दार्शनिक बच्चों की तरह धुंधले ढंग से इन्हीं चार कारणों में से किसी न किसी की ओर इशारा कर रहे थे। किसी भी विचारक ने इन **Four Causes** के अलावा कोई पाँचवाँ बुनियादी कारण नहीं दिखाया।',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Reversal',
@@ -886,17 +961,26 @@ const suite: CourseStudySuite = {
         topic: 'Book A.2: Divine Jealousy Myth & Dual Sense of "Divine Science"',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Ch. 2 (982b28–983a11)',
         stem: 'Why does **Aristotle (`Metaphysics A.2`)** dismiss poets’ fears that pursuing supreme Metaphysics invites **"divine jealousy,"** and what **two senses** make Wisdom **"most divine (*theiotatē*)"**?',
+        stemHi: '**Aristotle (`Metaphysics A.2`)** कवियों के इस डर को क्यों खारिज करते हैं कि सबसे ऊँची Metaphysics पढ़ने से **"ईश्वर की ईर्ष्या" (divine jealousy)** भड़केगी, और किन **दो अर्थों** में Wisdom **"सबसे दिव्य (*theiotatē*)"** है?',
         options: [
           'By noting **"poets tell many lies"** (`divinity holds zero petty envy`); Wisdom is divine both because **(1) God pre-eminently possesses it**, AND **(2) God ranks among first causes as its supreme subject-matter**.',
           'Because Aristotle argues the Divine lacks any intellectual capacity or awareness.',
           'Because only human stone sculptors produce genuine knowledge.',
           'Because Metaphysics solely studies tiny ocean clams rather than primary principles.',
         ],
+        optionsHi: [
+          'यह कहकर कि **"कवि बहुत झूठ बोलते हैं"** (`ईश्वर में छोटी जलन नहीं होती`); Wisdom दिव्य है क्योंकि **(1) ईश्वर के पास यह सबसे बेहतर रूप में है**, और **(2) ईश्वर पहले कारणों में इसके सबसे ऊँचे विषय के रूप में शामिल है**।',
+          'क्योंकि Aristotle मानते हैं कि ईश्वर में किसी भी तरह की बुद्धि या समझ नहीं होती।',
+          'क्योंकि सिर्फ पत्थर तराशने वाले मूर्तिकार ही असली ज्ञान पैदा करते हैं।',
+          'क्योंकि Metaphysics पहले सिद्धांतों के बजाय सिर्फ समुद्र के छोटे जीवों का अध्ययन करती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Verbatim `982b32–983a10`! Rejecting superstitious envy (`"poets tell many lies"`), Aristotle plants the famous dual hinge between **Theology (`concerned with God`)** and **Godlike Wisdom (`possessed fittingly by God`)**, triggering later `Book B/Γ/Λ` harmony!',
         teachingTakeaway:
           '**Dual Divine Sense (`A.2`):** **1.** Science *God possesses*; **2.** Science *about God / First Causes* (`"poets tell many lies!"`).',
+        explanationHi:
+          '`982b32–983a10` में Aristotle अंधविश्वासी डर को `"poets tell many lies"` कहकर हटाते हैं। वे बताते हैं कि यह विज्ञान दो वजहों से सबसे दिव्य है: एक, इसे ईश्वर खुद रखता है, और दो, इसका विषय भी ईश्वर और पहले कारण ही हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Theological Inversion',
@@ -929,17 +1013,26 @@ const suite: CourseStudySuite = {
         topic: 'Book A.1–3 Synthesis: Knowledge Ladder, Wonder & Four Causes',
         sourceAnchor: 'Aristotle, Metaphysics Book Alpha (A), Chs. 1–3, 10',
         stem: 'Assess three precise claims from **Unit 1 (`Metaphysics Book Alpha`)**:\n(I) Aristotle traces philosophy’s origin to **Thauma (`wonder/perplexity`)**, advancing historically from simple practical survival needs to pure theoretical astronomy and ontology.\n(II) For **Aristotle (`A.1`)**, *Empeiria* (`clinical experience`) holds zero usefulness in curing real patients compared to pure geometric axioms.\n(III) Notice **Aristotle’s *Four Causes*** function as *four answers to "Why?"*—meaning one bronze statue simultaneously involves Material, Formal, Efficient, and Final explanation.\nWhich statements hold accurately?',
+        stemHi: '**Unit 1 (`Metaphysics Book Alpha`)** के इन तीन दावों को जाँचिए:\n(I) Aristotle दर्शन की शुरुआत **Thauma (`wonder/perplexity`)** से मानते हैं, जो रोज़मर्रा की जरूरतों के पूरे होने के बाद शुद्ध खगोल और अस्तित्व के सवालों तक बढ़ा।\n(II) **Aristotle (`A.1`)** के लिए, *Empeiria* (`व्यावहारिक अनुभव`) असली मरीजों को ठीक करने में शुद्ध geometry से बिल्कुल बेकार है।\n(III) **Aristotle के *Four Causes*** `"क्यों?"` के चार जवाब हैं—यानी एक काँसे की मूर्ति में Material, Formal, Efficient और Final चारों एक साथ काम करते हैं।\nइनमें से कौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I), (II), and (III)',
           '(II) and (III) only',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          '(I), (II), और (III)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) represent spotless **Book Alpha** understanding (`Thauma origin + holistic non-exclusive Four-Cause integration`). Statement (II) fails **`A.1, 981a13–24`** flatly—where Aristotle explicitly emphasizes **experienced practitioners often succeed better in concrete singular healing** than pure theorists detached from particulars!',
         teachingTakeaway:
           '**`A.1–3` Mastery:** `Thauma` starts philosophy (`I`) + `4 Causes overlap holistically` (`III`), yet **Empeiria excels practically in concrete cases** (`refuting II`).',
+        explanationHi:
+          'कथन (I) (`Thauma` से शुरुआत) और (III) (चारों कारणों का एक साथ लागू होना) Book Alpha के हिसाब से बिल्कुल सही हैं। लेकिन कथन (II) गलत है क्योंकि `A.1` (`981a13–24`) में Aristotle खुद कहते हैं कि अकेले मरीजों को ठीक करने में **Empeiria** बहुत कारगर होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Co-presence',
@@ -974,17 +1067,26 @@ const suite: CourseStudySuite = {
         topic: 'Book α.1 & α.3: "Bats’ Eyes" & Subject-Matter Precision',
         sourceAnchor: 'Aristotle, Metaphysics Book α, Chs. 1 & 3 (993a30–995a20)',
         stem: 'What dual lesson do **Book `α.1`’s "Eyes of Bats" analogy** and **Book `α.3`’s rule on exactness (*akribologia*)** establish for metaphysical inquiry?',
+        stemHi: '**Book `α.1` की "Eyes of Bats" (चमगादड़ की आँखें)** वाली मिसाल और **Book `α.3` का exactness (*akribologia*)** का नियम metaphysical जाँच के लिए कौन-से दो सबक देते हैं?',
         options: [
           'That reality’s first principles are wholly unintelligible gibberish (`impossible for human study`).',
           'That **(1) human intellect feels dazzled by highest principles not because truth lacks clarity, but like bats’ eyes facing blazing sun (`things clearest *by nature* appear dim *to us*`)**; and **(2) one must NOT demand mathematical exactness inside matter-involving sciences (`learning method BEFORE content`)**.',
           'That philosophers must strictly apply pure Euclidean plane geometry to living frogs and human emotions.',
           'That bats possess superior philosophical intelligence compared to human mathematicians.',
         ],
+        optionsHi: [
+          'कि असली सिद्धांत बिल्कुल बकवास और इंसानों के समझने से बाहर हैं।',
+          'कि **(1) सबसे ऊँचे सिद्धांत अंधेरे के बजाय ज़्यादा रोशनी की वजह से हमारी बुद्धि को चौंधियाते हैं, जैसे दिन की धूप चमगादड़ की आँखों को (`जो *by nature* सबसे साफ हैं वे *to us* धुंधले लगते हैं`)**; और **(2) पदार्थ से जुड़े विज्ञानों में गणित जैसी सटीकता नहीं माँगनी चाहिए (`विषय से पहले तरीका सीखें`)**।',
+          'कि दार्शनिकों को मेंढकों और इंसानी भावनाओं पर भी शुद्ध Euclidean geometry लागू करनी चाहिए।',
+          'कि चमगादड़ों में इंसानी गणितज्ञों से ज़्यादा दार्शनिक समझ होती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Double precision check on **Book `α.1 & α.3`**: **`α.1`** flips skepticism cleanly (`our weakness faces excess light, NOT darkness`, aided by collaborative generations hitting the broad doorway of truth!), while **`α.3`** bans confusing physical material contingency with pure immaterial math exactness (**akribologia**)!',
         teachingTakeaway:
           '**`α.1` + `α.3`:** Excess intrinsic clarity dazzles human *bats’ eyes*; match **exactness (`akribologia`)** cleanly to material vs. mathematical domains!',
+        explanationHi:
+          '`α.1` में Aristotle संदेहवाद का जवाब देते हैं कि सच खुद अस्पष्ट नहीं है बल्कि हमारी बुद्धि ही तेज रोशनी के सामने चमगादड़ जैसी कमजोर है। वहीं `α.3` सिखाता है कि हर विषय में एक जैसी सटीकता (`akribologia`) माँगना गलत है क्योंकि भौतिक पदार्थ में बदलाव रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skeptical Inversion',
@@ -1017,17 +1119,26 @@ const suite: CourseStudySuite = {
         topic: 'Book α.2: Why Infinite Regresses Destroy Knowledge (`Formal` & `Final`)',
         sourceAnchor: 'Aristotle, Metaphysics Book α, Ch. 2 (994a1–b31)',
         stem: 'How does **Aristotle (`Metaphysics Book α.2`)** specifically prove infinite regresses are impossible along the **Final (`Goal/Telos`)** AND **Formal (`Definitional Essence`)** causal dimensions?',
+        stemHi: '**Aristotle (`Metaphysics Book α.2`)** खास तौर पर **Final (`Goal/Telos`)** और **Formal (`Definitional Essence`)** कारणों में अनंत सिलसिले (infinite regress) को असंभव कैसे साबित करते हैं?',
         options: [
           'By asserting human mathematicians enjoy counting infinitely large definitions inside sleep.',
           'By admitting there is never any supreme Good or intelligible definition in science.',
           'If goals aimed endlessly (`A strictly for B, B strictly for C ad infinitum`), **no supreme Good (`telos`) exists (`emptying purposeful rational desire`)**; and if **Formal essences contained infinitely divisible parts**, finite human intellect could **never finish knowing anything (`destroying epistēmē`)**!',
           'By limiting *epistēmē* exclusively to physical infinite chains of material mud.',
         ],
+        optionsHi: [
+          'यह कहकर कि गणितज्ञों को नींद में अनंत बड़ी परिभाषाएँ गिनने में मजा आता है।',
+          'यह मानकर कि विज्ञान में कभी कोई आखिरी लक्ष्य या पूरी परिभाषा होती ही नहीं।',
+          'अगर लक्ष्य अनंत तक टलते रहें (`A सिर्फ B के लिए, B सिर्फ C के लिए...`) तो **कोई असली अच्छा लक्ष्य (`telos`) नहीं बचेगा (`समझदारी भरा काम बेकार हो जाएगा`)**; और अगर **Formal essence के अनंत हिस्से हों**, तो सीमित बुद्धि **कभी किसी चीज़ को पूरा जान ही नहीं पाएगी (`epistēmē` खत्म हो जाएगी)**।',
+          'यह कहकर कि *epistēmē* सिर्फ मिट्टी के अनंत भौतिक ढेर तक सीमित है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book **`α.2` (`994b9–27`)**: Notice how tightly Aristotle ties **Rational Action** (`no ultimate final end destroys purpose: "no man of sense would act aiming at infinity"`) AND **Knowledge (`epistēmē`)** (`knowing requires grasping finite definite formal species limits—impossible across actual infinite definitional regresses!`) directly to halting infinite regresses!',
         teachingTakeaway:
           '**`α.2` Fourfold Proof:** Infinite **Final** regress kills *purposeful action*; Infinite **Formal** regress kills *scientific knowledge (`epistēmē`)*!',
+        explanationHi:
+          '`α.2` (`994b9–27`) में Aristotle दिखाते हैं कि अगर कोई आखिरी **Final** लक्ष्य न हो तो कोई भी समझदार इंसान कुछ करेगा ही नहीं। इसी तरह अगर किसी चीज़ की परिभाषा (**Formal essence**) के अनंत हिस्से हों तो हमारी बुद्धि कभी उसका पूरा ज्ञान (**epistēmē**) हासिल नहीं कर सकेगी।',
         distractorAnalysis: {
           0: {
             trapName: 'Infinite Counting Fantasy',
@@ -1060,17 +1171,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Beta (B.1): Methodological Purpose of Aporiai',
         sourceAnchor: 'Aristotle, Metaphysics Book B, Ch. 1 (995a24–b4)',
         stem: 'According to **Aristotle’s famous metaphor in `Metaphysics Book Beta 1`**, why must philosophy stage opposing **Aporiai (`"knots / difficulties"`)** systematically *before* announcing confident theories?',
+        stemHi: '**`Metaphysics Book Beta 1` में Aristotle के मशहूर मुहावरे** के अनुसार, पक्के सिद्धांत बताने से पहले दर्शन को उल्टे **Aporiai (`"गाँठें / मुश्किलें"`)** क्यों सामने रखनी चाहिए?',
         options: [
           'Because Aristotle hopes readers quit studying metaphysics altogether out of frustration.',
           'Because Book Beta belongs chronologically strictly *after* Book Eta as an unimportant footnote.',
           'Because all philosophical propositions carry equal truth regardless of self-contradiction.',
           'Because **"one cannot untie a knot without inspecting how it lies tangled"** (`and walkers who miss the difficulty don’t know which direction to travel or even recognize when they stumble upon truth!`).',
         ],
+        optionsHi: [
+          'क्योंकि Aristotle चाहते हैं कि पाठक परेशान होकर metaphysics पढ़ना छोड़ दें।',
+          'क्योंकि Book Beta समय के हिसाब से Book Eta के बाद लिखी एक बेकार टिप्पणी है।',
+          'क्योंकि विरोधाभास होने के बावजूद हर दार्शनिक बात बराबर सच होती है।',
+          'क्योंकि **"बिना यह देखे कि गाँठ कैसे उलझी है, उसे खोला नहीं जा सकता"** (`और जो रास्ता या मुश्किल नहीं जानता, उसे यह भी पता नहीं चलता कि सही जगह पहुँचने पर वह रुक जाए या नहीं`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Iconic **Book Beta opening (`995a27–36`)**: Aristotle explicitly defends **`aporia` as methodological radar and judge-auditor**: just as hearing *both* rival courtroom attorneys lets a jury adjudicate fairly, inspecting all 15 metaphysical impasses ensures subsequent solutions (**Books `Γ, Z, H, Λ`**) actually resolve deep paradoxes rather than dodging them!',
         teachingTakeaway:
           '**Book `B.1` Metaphors:** **1.** *Untying a tangled knot*; **2.** *Knowing direction before walking*; **3.** *Judge hearing both opposing litigants*!',
+        explanationHi:
+          '`Book B.1` (`995a27–36`) में Aristotle **aporia** को एक दिशा दिखाने वाले रडार और दोनों पक्षों की सुनवाई करने वाले जज की तरह बताते हैं। बिना उलझन समझे यह पहचानना भी नामुमकिन है कि बाद में मिला जवाब सही है या नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Skeptical Confusion',
@@ -1103,17 +1223,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Beta Aporiai: Linking Questions Directly to Gamma & Zeta Solutions',
         sourceAnchor: 'Aristotle, Metaphysics Book B (All Chapters) vs. Books Γ & Z',
         stem: 'Which pairing cleanly matches **Book Beta’s central *Aporiai*** with the exact later Books where Aristotle resolves them?',
+        stemHi: 'कौन-सा जोड़ा **Book Beta के मुख्य *Aporiai*** को उन बाद की किताबों से सही मिलाता है जहाँ Aristotle उन्हें सुलझाते हैं?',
         options: [
           '**Aporiai 1–4** (`one science of all causes, substances, axioms like LNC, & contraries?`) are resolved in **Book Gamma (`Γ.1–4`)**, whereas **Aporiai on Forms, One/Being as substances & Universals vs. Particulars (`Aporia 8/15`)** drive **Book Zeta (`Z.13–17`) & Eta (`H`)**.',
           'Book Beta’s aporiai remain strictly untouched anywhere across Gamma, Zeta, or Eta.',
           'Book Gamma resolves only bronze carpentry crafts while Book Zeta focuses purely on ocean currents.',
           'Book Beta endorses Plato’s separate Forms uncritically without raising any objection.',
         ],
+        optionsHi: [
+          '**Aporiai 1–4** (`क्या सभी कारणों, पदार्थों, LNC जैसे नियमों और उल्टी बातों का एक ही विज्ञान है?`) का हल **Book Gamma (`Γ.1–4`)** में होता है, जबकि **Forms, One/Being और Universals vs. Particulars (`Aporia 8/15`)** वाले सवाल **Book Zeta (`Z.13–17`) और Eta (`H`)** को आगे बढ़ाते हैं।',
+          'Book Beta के aporiai को Gamma, Zeta या Eta में कहीं भी छुआ नहीं गया है।',
+          'Book Gamma सिर्फ काँसे के काम को सुलझाती है जबकि Book Zeta सिर्फ समुद्री लहरों पर बात करती है।',
+          'Book Beta बिना किसी सवाल के Plato के अलग Forms को मान लेती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Seeing `Book B` as the **master structural table-of-contents** for `Γ` and `Z–H` transforms `Aristotle’s Metaphysics` into one crystal-clear logical architecture: **`B` poses Aporiai 1–4 → `Γ` answers via *pros hen* focal science & elenctic LNC**; **`B` poses Aporia 8 (`particulars vs. universals`) → `Z` answers via Form-cause & Z.13 rejection of Platonic universals**!',
         teachingTakeaway:
           '**Architectural Map:** `Book B` = **Question Blueprint** (`Aporiai 1–4` ⇒ **`Γ`**; `Aporiai 5–15` ⇒ **`Z / H / Λ`**)!',
+        explanationHi:
+          '`Book B` पूरी *Metaphysics* का सवालनामा या blueprint है। इसके शुरुआती 1–4 सवाल `Book Γ` में *pros hen* और `LNC` से सुलझते हैं, जबकि `Ousia` और Universals से जुड़े गहरे सवाल `Books Z` और `H` में हल होते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Books Myth',
@@ -1146,17 +1275,26 @@ const suite: CourseStudySuite = {
         topic: 'Vertical vs. Horizontal Infinite Regress in Book α.2',
         sourceAnchor: 'Aristotle, Metaphysics Book α, Ch. 2 (994a1–b31); Ross Commentary',
         stem: '**Assertion (A):** Aristotle’s finite-cause proof in **`α.2` (`First → Intermediate → Last`)** remains fully consistent with his own **Physics/Cosmology thesis that the physical cosmos has existed eternally across infinite past cycles (`fathers begetting sons forever`)**.\n**Reason (R):** Because `α.2` specifically bans **infinite vertical/essential causal grounding (`where simultaneous or species-dependent series lack any ultimate un-derived sustaining principle`)**, whereas mere accidental temporal cycles (`water → cloud → water`) depend upon eternal celestial circularity rather than infinite hierarchical causes.',
+        stemHi: '**Assertion (A):** **`α.2` (`First → Intermediate → Last`)** में अनंत कारणों को रोकने वाला Aristotle का सबूत उनकी इस **Physics/Cosmology** वाली बात से पूरी तरह मेल खाता है कि भौतिक ब्रह्मांड हमेशा से अनंत समय तक चलता आया है (`बाप से बेटा अनंत पीढ़ियों तक`)।\n**Reason (R):** क्योंकि `α.2` खास तौर पर **एक साथ टिकाने वाली अनंत vertical/essential कड़ी** पर रोक लगाता है (`जहाँ बिना किसी मूल आधार के कुछ टिका नहीं रह सकता`), जबकि समय में चलने वाले संयोगी चक्र (`पानी → बादल → पानी`) अनंत ऊर्ध्वाधर कारणों के बजाय आकाशीय गोलाकार गति पर टिके होते हैं।',
         options: [
           'Both (A) and (R) are true, yet (R) rejects First Causes.',
           'Both (A) and (R) are true, and (R) resolves the classic temporal-eternity paradox (`preserving α.2 cleanly alongside eternal physical motion`).',
           '(A) is false because Aristotle asserts the universe popped into existence six days ago out of zero.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, पर (R) पहले कारणों को खारिज करता है।',
+          '(A) और (R) दोनों सही हैं, और (R) समय की अनंतता वाले इस विरोधाभास को साफ सुलझाता है (`α.2 को शाश्वत भौतिक गति के साथ बचाए रखते हुए`)।',
+          '(A) गलत है क्योंकि Aristotle मानते हैं कि ब्रह्मांड छह दिन पहले शून्य से बना।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Elite scholarly nuance (**Ross / Aquinas / Bostock**)! Notice how **`α.2` (`994a22–b6`)** itself notes circular **cyclical exchange (`water ↔ air ↔ earth` or *boy becoming man*)** differs from **essential vertical *First → Intermediate → Last***! Aristotle *never* believed in a finite temporal "Big Bang Day 1" (`ex nihilo`)—his `α.2` regress argument targets **infinite *per se* ontological/species hierarchies** so an eternal Prime Mover & definite *Essences* ground reality!',
         teachingTakeaway:
           '**Advanced `α.2` Guard:** Aristotle affirms **eternal cosmos** (`Physics VIII`) *while* banning **infinite *per se* essential causal ladders** (`requiring First Mover/Essences`)!',
+        explanationHi:
+          'Ross और Aquinas जैसे बड़े भाष्यकार यही बारीक फर्क समझाते हैं: `α.2` (`994a22–b6`) समय में आगे-पीछे घूमने वाले *horizontal* चक्रों को नहीं रोकता। यह सिर्फ एक ही वक्त में या बुनियादी तौर पर टिकाए रखने वाली *vertical per se* अनंत कड़ी पर रोक लगाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Conclusion',
@@ -1191,17 +1329,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Γ.1–2: Being qua Being & Pros Hen ("Healthy") Analogy',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Chs. 1–2 (1003a21–1005a18)',
         stem: 'How does **Aristotle (`Metaphysics Book Γ.2`)** unify **"Being *qua* Being"** into ONE single foundational science *without* making `"Being"` a single rigid genus like `"Animal"`?',
+        stemHi: '**Aristotle (`Metaphysics Book Γ.2`)** `"Being"` को `"Animal"` जैसा एक कड़ा genus बनाए बिना **"Being *qua* Being"** को एक अकेले बुनियादी विज्ञान में कैसे जोड़ते हैं?',
         options: [
           'By asserting `"Being"` is pure arbitrary verbal punning like `"riverbank"` vs. `"cash bank"` (`Homonymy by chance`).',
           'By asserting every accidental color (`greenness, length`) holds equal independent existence without needing Substances.',
           'Through ***Pros Hen* ("Focal Meaning")**: like diverse things called `"healthy"` (`medicine, diet, complexion`) referencing **ONE core health**, all qualities, quantities, and relations are called Beings **focally in relation to primary Substance (*Ousia*)**.',
           'By narrowing Metaphysics strictly to counting physical triangle sizes only.',
         ],
+        optionsHi: [
+          'यह कहकर कि `"Being"` सिर्फ संयोग से बोला जाने वाला एक ही शब्द है जैसे `"नदी का किनारा"` और `"पैसों का बैंक"`।',
+          'यह कहकर कि हरा रंग या लंबाई जैसी हर quality बिना Substance के स्वतंत्र रूप से मौजूद है।',
+          '***Pros Hen* ("Focal Meaning")** के जरिए: जैसे `"healthy"` कही जाने वाली अलग चीज़ें (`दवा, खाना, चेहरा`) **एक मुख्य स्वास्थ्य** से जुड़ती हैं, वैसे ही सभी गुण और संबंध **मुख्य Substance (*Ousia*)** से जुड़कर Being कहलाते हैं।',
+          'Metaphysics को सिर्फ भौतिक त्रिभुजों की गिनती तक सीमित करके।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book **Book Gamma (`Γ.2, 1003a33–b19`)**: `"Being is spoken of in many ways (*pollachōs legetai*), yet always *pros hen* (`with focal reference to ONE nature` — **Ousia**)"`! This steers cleanly right between rigid single-genus univocity and chaotic punning equivocation!',
         teachingTakeaway:
           '**`Γ.2` Middle Way:** Not a **single Genus**, not **accidental Equivocation** ⇒ **`Pros Hen` Focal Unity pointing to `Ousia`** (`like "Healthy"`!).',
+        explanationHi:
+          '`Γ.2` (`1003a33–b19`) का प्रसिद्ध वाक्य है: `"Being कई तरीकों से कहा जाता है, पर हमेशा एक केंद्र (pros hen — Ousia) के संदर्भ में"`। इससे न तो `Being` को एक अकेला genus मानना पड़ता है और न ही यह महज संयोगी शब्दों में बिखरता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Chance Homonymy Trap',
@@ -1234,17 +1381,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Γ.4: Elenctic Defence of the Law of Non-Contradiction',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Ch. 4 (1006a11–b34)',
         stem: 'Why does **Aristotle (`Metaphysics Book Γ.4`)** refuse to give a direct deductive syllogism proving the **Law of Non-Contradiction (`LNC`)**, defending it **elenctically (*apodeixai elenktikōs*)** instead?',
+        stemHi: '**Aristotle (`Metaphysics Book Γ.4`)** **Law of Non-Contradiction (`LNC`)** को सीधे deductive syllogism से सिद्ध करने से क्यों मना करते हैं और इसके बजाय **elenctic (*apodeixai elenktikōs*)** बचाव क्यों चुनते हैं?',
         options: [
           'Because Aristotle secretly believes contradictory propositions (`"Socrates is a man AND not a man simultaneously"`) are often true together.',
           'Because proving LNC requires quoting ancient Homer poets blindly without logical analysis.',
           'Because Aristotle restricts LNC exclusively to wooden triangles in geometry.',
           'Because demanding higher deductive proof for LNC commits **circularity (`assuming LNC in its own deduction`)** and shows lack of *paideia*; forcing the denier simply to **signify ONE definite word** (`"human"`) instantaneously forces them to respect LNC (`else speech collapses into silent vegetable chaos`)!',
         ],
+        optionsHi: [
+          'क्योंकि Aristotle चुपके से मानते हैं कि उल्टी बातें (`"Socrates इंसान है और इंसान नहीं भी है"`) एक साथ सच हो सकती हैं।',
+          'क्योंकि LNC सिद्ध करने के लिए बिना सोचे-समझे Homer की कविताएँ दोहरानी पड़ती हैं।',
+          'क्योंकि Aristotle LNC को सिर्फ geometry के लकड़ी के त्रिभुजों तक सीमित रखते हैं।',
+          'क्योंकि LNC का सीधा सबूत माँगने में **circularity (`सबूत में खुद LNC को पहले से मानना पड़ता है`)** होती है और यह *paideia* (तर्क की बुनियादी समझ) की कमी दिखाता है; विरोधी को बस **एक पक्का शब्द (`"human"`)** बोलने को कहने पर वह खुद LNC से बँध जाता है (`वरना भाषा पौधे जैसी खामोशी में बिखर जाएगी`)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Text-book **Book Gamma (`Γ.4, 1006a6–b34`)** brilliance! Direct syllogistic proof (`apodeixis`) fails because every sound deduction *already presupposes* LNC. Instead, **Elenctic Proof** challenges the skeptic solely to **utter ONE meaningful word (`"human"`)**—meaning `"two-footed animal"` immediately excludes `"not-human"`, trapping contradiction-deniers inside their own meaningful utterance (`"otherwise a man is a trireme and a wall — no better than a vegetable!"`).',
         teachingTakeaway:
           '**`Γ.4` Negative Demonstration:** Direct proof = begs the question (`lacks paideia`); **Elenctic proof** = utter ONE meaningful word ⇒ already bound to **LNC**!',
+        explanationHi:
+          '`Γ.4` (`1006a6–b34`) में सीधा सबूत इसलिए नहीं चल सकता क्योंकि हर सही तर्क पहले ही LNC को मानकर चलता है। इसलिए **Elenctic Proof** विरोधी से सिर्फ एक सार्थक शब्द बोलने को कहता है—उसी से तय हो जाता है कि वह हर उल्टी बात को एक नहीं मान सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Paraconsistent Reversal',
@@ -1277,17 +1433,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Γ.5: Solving Flux & Contraries via Potentiality vs. Actuality',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Ch. 5 (1009a22–38)',
         stem: 'How does **Aristotle (`Metaphysics Book Γ.5`)** resolve Heraclitean/Anaxagorean anxieties (`"Look, cold water becomes warm and living seeds become trees—doesn’t change prove P and ¬P hold simultaneously?!"`) without violating LNC?',
+        stemHi: '**Aristotle (`Metaphysics Book Γ.5`)** Heraclitus और Anaxagoras की इस उलझन को बिना LNC तोड़े कैसे सुलझाते हैं कि *"देखो, ठंडा पानी गर्म हो जाता है और बीज पेड़ बन जाता है—तो क्या बदलाव से P और ¬P एक साथ सच साबित नहीं होते?"*',
         options: [
           'By distinguishing **Potentiality (*dynamis*)** from **Actuality (*energeia*)**: the exact same subject can hold contrary determinations **potentially (`capable of turning cold OR hot`)**, yet NEVER both simultaneously in full realized **actuality**!',
           'By denying change or growth ever takes place inside real nature (`adopting Parmenides completely`).',
           'By declaring Protagoras right that every contradictory hallucination is true simultaneously.',
           'By asserting water never cools or warms anywhere in physics.',
         ],
+        optionsHi: [
+          '**Potentiality (*dynamis*)** और **Actuality (*energeia*)** का फर्क करके: एक ही चीज़ में दो उल्टे गुण **संभावना (potentiality)** में तो हो सकते हैं, पर पूरे **वास्तव (actuality)** में एक ही समय पर दोनों कभी नहीं हो सकते।',
+          'प्रकृति में किसी भी बदलाव या विकास को पूरी तरह नकार कर (`Parmenides को मानकर`)।',
+          'Protagoras को सही मानकर कि हर विरोधाभासी भ्रम एक साथ सच है।',
+          'यह दावा करके कि पानी कभी ठंडा या गर्म होता ही नहीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Classic Aristotelian modal cure (`Γ.5, 1009a32–36`)! Pre-Socratics (`seeing one thing come out of opposites`) wrongly concluded everything ALREADY held both opposites simultaneously in act (`violation of LNC`). Splitting **Dynamis (`potential contrariety`)** from **Energeia (`determinate actual state`)** rescues real physical change *while* protecting LNC cleanly!',
         teachingTakeaway:
           '**Modal Safeguard (`Γ.5`):** **Dynamis (`Potentiality`)** explains becoming; **Energeia (`Actuality`)** preserves **LNC** (`cannot BE hot and cold in act at identical instant & respect`)!',
+        explanationHi:
+          '`Γ.5` (`1009a32–36`) का यह बहुत साफ हल है: पुराने विचारकों ने बदलाव देखकर मान लिया कि चीज़ों में दोनों उल्टे गुण पहले से *actually* मौजूद हैं। Aristotle बताते हैं कि वे केवल *potentially (`dynamis`)* होते हैं, *actually (`energeia`)* एक साथ कभी नहीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Eleatic Freeze Error',
@@ -1320,17 +1485,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Γ.6–7: Self-Refutation of Extreme Relativism & Correspondence Truth',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Chs. 6–7 (1011a–1012a)',
         stem: 'Which classic **Correspondence Definition of Truth** appears directly inside **Book Gamma Chapter 7 (`1011b25`)** while Aristotle defends the **Law of Excluded Middle (`LEM`)**?',
+        stemHi: '**Book Gamma Chapter 7 (`1011b25`)** में **Law of Excluded Middle (`LEM`)** का बचाव करते हुए Aristotle सच (**Correspondence Definition of Truth**) की कौन-सी मशहूर परिभाषा देते हैं?',
         options: [
           '"Truth is simply whatever seems most emotionally soothing to ruling politicians."',
           '**"To say of what IS that it IS NOT, or of what IS NOT that it IS, is FALSE; while to say of what IS that it IS, and of what IS NOT that it IS NOT, is TRUE."**',
           '"Every proposition possesses a third neutral truth-value halfway between Yes and No."',
           '"All claims made by every speaker in history are simultaneously equally true (`Heraclitus`) AND equally false (`Anaxagoras`)."',
         ],
+        optionsHi: [
+          '"सच बस वही है जो राज करने वाले नेताओं को सुनने में अच्छा लगे।"',
+          '**"जो है उसे कहना कि वह नहीं है, या जो नहीं है उसे कहना कि वह है—झूठ है; जबकि जो है उसे कहना कि वह है, और जो नहीं है उसे कहना कि वह नहीं है—सच है।"**',
+          '"हर वाक्य में हाँ और ना के बीच एक तीसरा बीच का सच हमेशा होता है।"',
+          '"इतिहास में हर बोलने वाले के सारे दावे एक साथ बराबर सच और बराबर झूठ हैं।"',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Immortal textbook sentence (`Metaphysics Γ.7, 1011b25–27`!) grounding **Correspondence Theory of Truth** inside **LEM** (`"There cannot be an intermediate between contradictories"`): truth tracks objective being (`saying of what IS that it IS`), destroying *both* `"everything is true"` and `"everything is false"` (`which trivially refutes itself unless its own thesis is false!`).',
         teachingTakeaway:
           '**`Γ.7` Correspondence Anchor:** Saying of what **IS** that it **IS** = **True**; **no third middle** between contradictory affirmation and denial (`LEM`)!',
+        explanationHi:
+          '`Γ.7` (`1011b25–27`) का यह क्लासिक वाक्य Correspondence Theory of Truth की नींव रखता है। इसी आधार पर Aristotle दिखाते हैं कि हाँ और ना के बीच कोई तीसरा मध्यवर्ती सच (`LEM` के खिलाफ) नहीं हो सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Protagorean Sophistry',
@@ -1363,17 +1537,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Γ.4 Pragmatic Argument (`Why Skeptic Walks Straight vs. Cliff`)',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Ch. 4 (1008b12–27)',
         stem: '**Assertion (A):** Right beside his semantic signification proof in **`Γ.4`**, Aristotle advances an unforgettable **pragmatic–action proof** demonstrating that no human denier of LNC genuinely lives by their proclaimed skepticism.\n**Reason (R):** Because if walking straight to the city of Megara held zero distinction from staying home or falling straight down a rocky well/precipice, the LNC-denier would stroll indifferently off cliffs—yet in practice even radical skeptics carefully dodge pits and seek doctors for illness (`revealing underlying belief in determinate essences`).',
+        stemHi: '**Assertion (A):** `Γ.4` में शब्दों के अर्थ वाले सबूत के ठीक साथ Aristotle एक **व्यावहारिक काम (pragmatic-action)** वाला सबूत भी देते हैं कि कोई भी इंसान असल जिंदगी में LNC का इनकार करके जी नहीं सकता।\n**Reason (R):** क्योंकि अगर Megara शहर पैदल जाने में और घर बैठने या सीधे किसी गहरे कुएँ/खाई में गिर जाने में कोई फर्क न होता, तो LNC न मानने वाला बेपरवाही से गड्ढे में गिर पड़ता—लेकिन असल में कट्टर संदेहवादी भी गड्ढों से बचकर चलते हैं और बीमार होने पर डॉक्टर के पास जाते हैं (`जो दिखाता है कि वे अंदर से पक्की पहचान मानते हैं`)।',
         options: [
           'Both (A) and (R) are true, yet (R) argues everyone jumps cheerfully down rocky wells.',
           '(A) is false because Aristotle never mentions Megara or jumping down wells anywhere in Metaphysics.',
           'Both (A) and (R) are true, and (R) captures `1008b14`’s famous pragmatic refutation accurately.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सही हैं, पर (R) कहता है कि हर कोई खुशी से कुएँ में कूद जाता है।',
+          '(A) गलत है क्योंकि Aristotle ने Metaphysics में कभी Megara या कुएँ का जिक्र नहीं किया।',
+          '(A) और (R) दोनों सही हैं, और (R) `1008b14` के इस मशहूर व्यावहारिक खंडन को बिल्कुल सही बताता है।',
+          '(A) और (R) दोनों गलत हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Textual delight from **`Γ.4, 1008b12–27`**! Before Hume wrote *"nature breaks excessive Pyrrhonism at backgammon tables,"* Aristotle proved the identical insight in Megara: *"Why does a man walk to Megara rather than staying home thinking he walked—and why does he step carefully around a well or precipice instead of walking cleanly straight in?!"* Action exposes the skeptic’s **living involuntary commitment to LNC**!',
         teachingTakeaway:
           '**Megara Well Proof (`1008b14`):** Skeptics dodge pits & take medicine—proving **practical action obeys LNC** even while mouths shout denial!',
+        explanationHi:
+          '`Γ.4` (`1008b12–27`) में Aristotle पूछते हैं कि अगर हर बात बराबर है तो कोई इंसान घर पर बैठे रहने के बजाय सचमुच पैदल चलकर Megara क्यों जाता है और रास्ते के कुएँ से बचकर क्यों निकलता है? इंसान के रोज़मर्रा के काम खुद LNC के प्रति उसकी पक्की आस्था साबित करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Action',
@@ -1408,17 +1591,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Z.3: The "Stripping Away" Refutation of Bare Matter as Primary Substance',
         sourceAnchor: 'Aristotle, Metaphysics Book Z, Ch. 3 (1029a10–30, Bostock 1994)',
         stem: 'Why does **Aristotle (`Metaphysics Book Zeta Ch. 3`)** eliminate bare **Matter (`hypokeimenon` left after stripping length, breadth, color, and shape)** as the primary winner for **Substance (*Ousia*)**?',
+        stemHi: '**Aristotle (`Metaphysics Book Zeta Ch. 3`)** लंबाई, चौड़ाई, रंग और आकार हटा देने के बाद बचने वाले कोरे **Matter (`hypokeimenon`)** को **Primary Substance (*Ousia*)** की दौड़ से क्यों बाहर कर देते हैं?',
         options: [
           'Because solid physical bronze cannot ever exist inside human sculpture workshops.',
           'Because Aristotle considers Formless Prime Matter completely identical to Platonic eternal divine Reason.',
           'Because Aristotle abandons all interest in physical bronze, flesh, or bones permanently in Book Eta.',
           'Because once all determinate limits and forms get stripped off mentally, bare Matter remains indeterminate (`possessing neither **Separability (*chōriston*)** nor determinate **Thisness (*tode ti*)**`), whereas Form and Composite better fulfill both hallmarks of *Ousia*!',
         ],
+        optionsHi: [
+          'क्योंकि ठोस भौतिक काँसा मूर्तिकारों की दुकान में कभी मिल ही नहीं सकता।',
+          'क्योंकि Aristotle आकारहीन Prime Matter को Plato के शाश्वत दिव्य विवेक के बराबर मानते हैं।',
+          'क्योंकि Book Eta में Aristotle भौतिक काँसे, माँस और हड्डियों से हमेशा के लिए मुँह मोड़ लेते हैं।',
+          'क्योंकि सारी सीमाएँ और आकार दिमागी तौर पर हटा लेने पर कोरा Matter अनिश्चित रह जाता है (`जिसमें न **Separability (*chōriston*)** बचती है न तयशुदा **Thisness (*tode ti*)**`), जबकि Form और Composite *Ousia* की दोनों शर्तों को बेहतर पूरा करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact **`Z.3` (`1029a26–30`)** elimination logic! Following the **"being the ultimate underlying subject (`hypokeimenon`)"** candidate strictly too far strips away length, quality, and shape—reducing Matter to sheer unintelligible nothing-determinate! Because genuine primary **Ousia** MUST be **Separable (`chōriston`)** and a **Determinate Individual This (`tode ti`)**, **`Z.3`** pivots Aristotle’s quest decisively toward **Essence & Form (`Z.4–17`)**!',
         teachingTakeaway:
           '**`Z.3` Stripping Verdict:** Pure featureless substratum fails **Separability (`chōriston`) & Thisness (`tode ti`)** ⇒ Bare Matter ≠ Primary *Ousia*!',
+        explanationHi:
+          '`Z.3` (`1029a26–30`) दिखाता है कि अगर हर गुण और आकार उतार दें तो नीचे बचा कोरा *hypokeimenon* (Prime Matter) बिल्कुल बे-पहचान हो जाता है। चूँकि Primary *Ousia* को स्वतंत्र (`chōriston`) और खास `this` (`tode ti`) होना चाहिए, कोरा Matter यह दर्जा नहीं पा सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Physical Denial',
@@ -1451,17 +1643,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Z.13: Why "No Universal Can Be Substance"',
         sourceAnchor: 'Aristotle, Metaphysics Book Z, Ch. 13 (1038b8–1039a23, Bostock 1994)',
         stem: 'Which central thesis of **Plato’s Theory of Forms** does **Aristotle (`Metaphysics Z.13`)** directly shatter by arguing **"No Universal (*katholou*) can be Substance (*Ousia*)"**?',
+        stemHi: '**"कोई भी Universal (*katholou*) Substance (*Ousia*) नहीं हो सकता"**—यह तर्क देकर **Aristotle (`Metaphysics Z.13`)** **Plato के Theory of Forms** की किस मुख्य बात को सीधे तोड़ते हैं?',
         options: [
           'He refutes Platonism’s claim that **shared separate Universals (`"Humanity-Itself"`) count as true Substances**, proving a thing’s *ousia* must be **peculiar (*idion*) to it and a definite "This" (*tode ti*)**, whereas universals predicate across many individuals as common kinds (**"Such" / *poionde***).',
           'He proves mathematical concepts like triangle or circle hold zero rational meaning anywhere.',
           'He argues concrete individual animals (`Socrates, horses`) actually vanish cleanly outside human speech.',
           'He endorses Platonic *Third-Man* regresses as coherent metaphysical foundations.',
         ],
+        optionsHi: [
+          'वे Plato के इस दावे को खारिज करते हैं कि **साझा अलग Universals (`"Humanity-Itself"`) असली Substances हैं**, और साबित करते हैं कि किसी चीज़ का *ousia* सिर्फ **उसी का खास (*idion*) और एक पक्का "This" (*tode ti*)** होना चाहिए, जबकि universals कई चीज़ों में आम किस्म (**"Such" / *poionde***) बताते हैं।',
+          'वे साबित करते हैं कि त्रिभुज या वृत्त जैसे गणितीय विचारों का कहीं कोई तार्किक अर्थ नहीं होता।',
+          'वे तर्क देते हैं कि Socrates या घोड़े जैसे ठोस जानवर इंसानी बोलचाल से बाहर गायब हो जाते हैं।',
+          'वे Plato के *Third-Man* अनंत सिलसिले को एक मजबूत दार्शनिक आधार मान लेते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Text-book **Zeta 13 (`1038b8–35`)** takedown of Platonic separate Universals! Because **Substance (`ousia`)** of X is *uniquely proper to X* (`else Socrates & Plato merge numerically into one shared substance!`) and designates a definite **`tode ti` ("this individual")** rather than **`poionde` ("such-a-kind")**, universal shared kinds **cannot be substances**!',
         teachingTakeaway:
           '**`Z.13` Knock-Out:** **Universal (*katholou*)** = shared by many (`"Such"` / *poionde*); **Substance (*Ousia*)** = peculiar (*idion*) & `"This"` (*tode ti*) ⇒ **Zero Universal = Ousia**!',
+        explanationHi:
+          '`Zeta 13` (`1038b8–35`) में Aristotle Plato के अलग Universals पर सीधा हमला करते हैं। अगर दो लोगों का *Ousia* एक ही साझा Universal हो जाए, तो वे दोनों एक ही बन जाएँगे; इसलिए *Ousia* को हमेशा खास (`idion`) और तयशुदा व्यक्ति (`tode ti`) होना जरूरी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Math Misreading',
@@ -1494,17 +1695,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Z.17: The Syllable "BA" & Form as Causal Principle of Unity',
         sourceAnchor: 'Aristotle, Metaphysics Book Z, Ch. 17 (1041b11–33, Bostock 1994)',
         stem: 'What philosophical breakthrough does **Aristotle’s famous syllable example (`"BA"` vs. `"B + A"`)** in **`Metaphysics Zeta 17`** prove about **Primary Substance (`Ousia`)**?',
+        stemHi: '**`Metaphysics Zeta 17`** में **Aristotle के मशहूर अक्षर-समूह उदाहरण (`"BA"` बनाम `"B + A"`)** से **Primary Substance (`Ousia`)** के बारे में कौन-सी बड़ी बात साबित होती है?',
         options: [
           'That physical ink letters literally weigh more when written consecutively without spaces.',
           'That **Form (`Eidos / Primary Substance`) IS NOT just another loose material piece piled beside flesh or bricks**, because adding `"structure"` as another element would demand infinite extra glue; rather Form acts as the **unifying functional Formal Cause explaining WHY parts form a unified living whole!**',
           'That human beings are literally mere disorganized piles of loose skin and carbon atoms without unity.',
           'That syllables possess eternal disembodied Platonic existence apart from speech.',
         ],
+        optionsHi: [
+          'कि स्याही से लिखे अक्षर जब बिना जगह छोड़े साथ लिखे जाते हैं तो उनका वजन बढ़ जाता है।',
+          'कि **Form (`Eidos / Primary Substance`) ईंटों या अक्षरों के बगल में रखा कोई एक और अलग भौतिक टुकड़ा नहीं है**, क्योंकि `"structure"` को एक और टुकड़ा मानने पर उसे जोड़ने के लिए अनंत गोंद चाहिए होगी; बल्कि Form वह **एकजुट करने वाला Formal Cause है जो बताता है कि हिस्से मिलकर एक जीवित पूरी चीज़ *क्यों* बनाते हैं**।',
+          'कि इंसान सचमुच बिना किसी एकता के ढीली चमड़ी और कार्बन के कणों के महज ढेर हैं।',
+          'कि अक्षर बोलचाल से अलग होकर शाश्वत रूप से Plato की दुनिया में रहते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Magnificent **`Z.17` (`1041b11–33`)**! Destroying reductionist atomism cleanly: if `"BA"` were solely `{B, A}` (`pure elements`), knocking `"BA"` apart couldn’t leave `"B"` and `"A"` intact while `"BA"` vanished! Yet treating `"Order/Form"` as a *third element brick* `{B, A, Order}` repeats the exact regress (`what binds B, A, and Order?!`). Hence **Primary Ousia = the non-elemental Formal/Explanatory Cause organizing Matter into an active structured whole!**',
         teachingTakeaway:
           '**`"BA"` ≠ `{B + A}` (`Z.17`):** Adding `"Order"` as a 3rd material piece triggers **infinite regress** ⇒ **Form = Organizing Cause of Being**!',
+        explanationHi:
+          '`Z.17` (`1041b11–33`) दिखाता है कि `"BA"` केवल `B` और `A` का ढेर नहीं है। लेकिन अगर इनके बीच की व्यवस्था (`Order/Form`) को तीसरा भौतिक टुकड़ा मान लें, तो फिर तीनों को जोड़ने वाला चौथा टुकड़ा ढूँढना पड़ेगा—इसलिए **Form** टुकड़ा नहीं, बल्कि जोड़ने वाला कारण है।',
         distractorAnalysis: {
           0: {
             trapName: 'Weight Literalism',
@@ -1537,17 +1747,26 @@ const suite: CourseStudySuite = {
         topic: 'Book Eta (H.6): Dissolving the Matter–Form Glue Problem via Dynamis & Energeia',
         sourceAnchor: 'Aristotle, Metaphysics Book Eta (H), Ch. 6 (1045a7–b23, Bostock 1994)',
         stem: 'In **Metaphysics Book Eta Chapter 6 (`1045b`)**, how does **Aristotle** eliminate the chronic puzzle asking *"What glues Matter (`e.g. bronze` / `Genus`) onto Form (`sphere-shape` / `Differentia`)?"*',
+        stemHi: '**Metaphysics Book Eta Chapter 6 (`1045b`)** में, **Aristotle** इस पुरानी पहेली को कैसे खत्म करते हैं कि *"Matter (`जैसे काँसा / Genus`) को Form (`गोले का आकार / Differentia`) से क्या चिपकाता है?"*',
         options: [
           'By discovering an invisible celestial Platonic Form called "Cosmic Adhesive" holding every brick together.',
           'By admitting concrete composite statues and living animals hold zero genuine unity (`pure illusions`).',
           'By proving **Proximate Matter (`bronze`) IS Potentiality (*dynamis*) and Form (`sphere`) IS Actuality (*energeia*) of the exact same reality**—requiring **zero third-party glue** because potential capacity and realized fulfillment are intrinsically ONE!',
           'By claiming dead corpses and living humans share identical active functional unity.',
         ],
+        optionsHi: [
+          '"Cosmic Adhesive" नाम का एक अदृश्य आकाशीय Platonic Form खोजकर जो हर ईंट को जोड़े रखता है।',
+          'यह मानकर कि काँसे की मूर्तियों और जीवित जानवरों में कोई असली एकता नहीं होती (`वे सिर्फ भ्रम हैं`)।',
+          'यह साबित करके कि **Proximate Matter (`काँसा`) Potentiality (*dynamis*) है और Form (`गोला`) ठीक उसी चीज़ की Actuality (*energeia*) है**—इसलिए किसी **तीसरे गोंद की जरूरत ही नहीं** क्योंकि क्षमता और उसका पूरा होना अपने आप में एक ही हैं।',
+          'यह दावा करके कि मुर्दा शरीर और जिंदा इंसान में एक ही जैसी सक्रिय कार्य-एकता होती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Text-book crowning achievement of **Book Eta `H.6` (`1045b17–21`)**: asking `"Why is the bronze sphere ONE?"` resembles asking *"Why are potentiality-for-roundness and actual-roundness of this bronze ONE?"* They aren’t two separate static toys waiting for external supernatural cement (**Platonic participation `methexis`** fails cleanly!)—they represent **one substance considered across *Dynamis* (Matter/Genus) and *Energeia* (Form/Differentia)**!',
         teachingTakeaway:
           '**`H.6` Hylomorphic Triumph:** **Matter (`Dynamis`) + Form (`Energeia`)** = **Two phases of ONE reality**, vanishing Plato’s eternal participation puzzle!',
+        explanationHi:
+          '`H.6` (`1045b17–21`) का यह निचोड़ है कि यह पूछना कि काँसा और गोलापन एक क्यों हैं, वैसा ही है जैसे पूछना कि गोल होने की क्षमता (`dynamis`) और असली गोलापन (`energeia`) एक क्यों हैं। ये दो अलग चीज़ें नहीं बल्कि एक ही हकीकत के दो पहलू हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Third-Glue Regress Trap',
@@ -1580,17 +1799,26 @@ const suite: CourseStudySuite = {
         topic: 'Scholarly Crux & Full DSE 9 Synthesis (`Bostock 1994`: Z.13 vs. Z.17 / Books A–H)',
         sourceAnchor: 'Metaphysics Books A–H; David Bostock (1994), Clarendon Press',
         stem: 'Audit three landmark philosophical points unifying **DSE 9 (*Aristotle’s Metaphysics*)**:\n(I) As **David Bostock (1994)** underlines, **`Z.13` (`No Universal is Substance`)** creates a famous interpretive crux against **`Z.17` (`Primary Substance = Form`)** and **Book `B` (`Knowledge grasps Universals`)**—leading scholars to debate **Individual Forms (*tode ti*, Frede–Patzig)** vs. non-Platonic **Species-Forms**.\n(II) **Book `Z.4–6`** identifies each primary substance directly with its own **Essence (*to ti ēn einai*)**, eliminating Platonic dualistic separation.\n(III) Notice **Book Eta Ch. 2** distinguishes substances purely via dead random matter without considering active function (`like Threshold vs. Lintel position`).\nWhich propositions hold accurately?',
+        stemHi: '**DSE 9 (*Aristotle’s Metaphysics*)** को जोड़ने वाले इन तीन अहम बिंदुओं को परखिए:\n(I) **David Bostock (1994)** दिखाते हैं कि **`Z.13` (`No Universal is Substance`)**, **`Z.17` (`Primary Substance = Form`)** और **Book `B` (`ज्ञान Universals का होता है`)** के बीच एक मशहूर तनाव पैदा करता है—जिससे विद्वान **Individual Forms (*tode ti*, Frede–Patzig)** बनाम गैर-Platonic **Species-Forms** पर बहस करते हैं।\n(II) **Book `Z.4–6`** हर primary substance को सीधे उसके अपने **Essence (*to ti ēn einai*)** के बराबर मानता है, जिससे Plato का दोहरापन खत्म होता है।\n(III) **Book Eta Ch. 2** पदार्थों को बिना उनके काम या सक्रिय रूप (`जैसे देहली और चौखट की स्थिति`) को देखे सिर्फ बेजान Matter से अलग करता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (II) highlight the finest **Book Z** scholarship (`Bostock 1994; Frede–Patzig`): **`Z.6`** prevents infinite self-alienation by equating primary substances with their Essences, while **`Z.13 ↔ Z.17`** triggers the legendary Individual-vs.-Universal Form puzzle! Statement (III) reverses **`Book H.2`** directly—where **Threshold vs. Lintel** literally teaches **functional/positional Form-actuality (`not bare dead timber`) distinguishes household realities**!',
         teachingTakeaway:
           '**DSE 9 Apex (`Bostock Z–H`):** **`Z.6`** (`Ousia = Essence`) + **`Z.13/17`** (`Individual vs. Universal Form` crux) + **`H.2`** (`Threshold vs. Lintel = Functional Actuality`)!',
+        explanationHi:
+          'कथन (I) `Book Z` के सबसे गहरे विद्वत्तापूर्ण विवाद (`Bostock 1994; Frede–Patzig`) को सही पकड़ता है, और (II) `Z.6` के substance-essence एकता सिद्धांत को। लेकिन (III) गलत है क्योंकि `H.2` में देहली (`threshold`) और चौखट (`lintel`) का फर्क उनकी स्थिति और काम (`actuality`) से ही किया गया है, न कि सिर्फ बेजान Matter से।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed `Z.6` Identity',
@@ -1624,6 +1852,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Epistemic Ascent & Four Causes (Metaphysics Book Alpha)',
         instruction: 'Match each Book Alpha concept cleanly with its exact philosophical characterization.',
+        instructionHi:
+          'Book Alpha की हर अवधारणा को उसके सही दार्शनिक विवरण से मिलाइए।',
         columnAHeader: 'Term / Predecessor',
         columnBHeader: 'Aristotelian Role (Book A)',
         pairs: [
@@ -1632,30 +1862,40 @@ const suite: CourseStudySuite = {
             left: 'Empeiria (`A.1`)',
             right: 'Practical memory of particulars knowing THAT treatments cure without grasping universal causal WHY',
             rationale: 'Frequently heals specific individuals well yet cannot systematically teach universal theory.',
+            rationaleHi:
+              '`A.1` में **Empeiria** सिर्फ खास उदाहरणों की याद पर चलती है जो इलाज तो कर सकती है पर `WHY` न जानने से सिखाई नहीं जा सकती।',
           },
           {
             id: 'p2',
             left: 'Sophía / First Philosophy (`A.2`)',
             right: 'Most universal, teachable, disinterested science of highest first causes born of thauma wonder',
             rationale: 'Called the only free science because it pursues knowledge strictly for its own sake.',
+            rationaleHi:
+              '`A.2` की **Sophía / First Philosophy** हैरानी (*thauma*) से पैदा होकर किसी कामचलाऊ स्वार्थ के बजाय अपने लिए सबसे ऊँचे कारण खोजती है।',
           },
           {
             id: 'p3',
             left: 'Ionians (`Thales, Anaximenes`)',
             right: 'Detected passive Material Causes like water and air while omitting Efficient source of change',
             rationale: 'Praised as early pioneers yet unable to explain dynamic generation.',
+            rationaleHi:
+              '**Ionians (`Thales, Anaximenes`)** ने पानी या हवा जैसा निष्क्रिय Material Cause तो पहचाना, पर बदलाव शुरू करने वाला Efficient Cause छोड़ दिया।',
           },
           {
             id: 'p4',
             left: 'Plato’s Forms Critique (`A.6 & A.9`)',
             right: 'Posited Formal patterns yet failed to explain dynamic Efficient generation inside physical becoming',
             rationale: 'Also generated fatal duplication regresses (Third Man) according to Book A.9.',
+            rationaleHi:
+              '`A.6 & A.9` में **Plato के Forms** पर यही आलोचना है कि वे गति पैदा करने वाले Efficient Cause को नहीं समझाते और *Third Man* regress खड़ा करते हैं।',
           },
           {
             id: 'p5',
             left: 'Book A.10 Exhaustiveness Verdict',
             right: 'Concludes all predecessors spoke lispingly across these exact Four Causes without a fifth',
             rationale: 'Establishes Aristotle’s Material–Formal–Efficient–Final framework as complete.',
+            rationaleHi:
+              '`A.10` का निष्कर्ष यही है कि सभी पुराने विचारकों ने इन्हीं चार कारणों पर तुतलाते हुए बात की, और कोई पाँचवाँ cause नहीं है।',
           },
         ],
       },
@@ -1665,6 +1905,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Regresses (`α.1–3`) & Dialectical Knots (`Book Beta`)',
         instruction: 'Match each Book Alpha the Little or Book Beta concept precisely with its function.',
+        instructionHi:
+          'Book Alpha the Little और Book Beta की हर अवधारणा को उसके सही काम से मिलाइए।',
         columnAHeader: 'Principle / Textual Element',
         columnBHeader: 'Philosophical Function',
         pairs: [
@@ -1673,30 +1915,40 @@ const suite: CourseStudySuite = {
             left: 'Bats’ Eyes Facing Sunlight (`α.1`)',
             right: 'Illustrates that things clearest intrinsically by nature initially dazzle mortal human intellects',
             rationale: 'Explains why metaphysics seems hard without collapsing into skepticism.',
+            rationaleHi:
+              '`α.1` में **चमगादड़ की आँखें** दिखाती हैं कि सबसे साफ बुनियादी सच भी हमारी कमजोरी के कारण शुरू में चकाचौंध पैदा करते हैं।',
           },
           {
             id: 'p2',
             left: 'Akribologia Rule (`α.3`)',
             right: 'Forbids demanding pure mathematical exactness inside sciences involving shifting physical matter',
             rationale: 'Matches philosophical rigor appropriately to immaterial vs. physical objects.',
+            rationaleHi:
+              '`α.3` का **Akribologia** नियम भौतिक और बदलते विषयों में शुद्ध गणित जैसी कठोर सटीकता माँगने से रोकता है।',
           },
           {
             id: 'p3',
             left: 'Formal & Final Regress Bans (`α.2`)',
             right: 'Proves infinite goal chains empty purpose and infinite definitions destroy rational epistēmē',
             rationale: 'Establishes definite un-derived archai across all four explanatory lines.',
+            rationaleHi:
+              '`α.2` के **Formal & Final Regress Bans** साबित करते हैं कि अनंत लक्ष्य और अनंत परिभाषाएँ काम और *epistēmē* दोनों को खत्म कर देते हैं।',
           },
           {
             id: 'p4',
             left: 'Method of Aporiai (`Book B.1`)',
             right: 'Stages balanced opposing dilemmas like untying tangled knots before rushing to solutions',
             rationale: 'Gives philosophy an objective radar showing whether later answers genuinely solve puzzles.',
+            rationaleHi:
+              '`Book B.1` का **Method of Aporiai** पहले दोनों तरफ के मजबूत तर्क रखकर उलझनों को साफ दिखाता है, जैसे गाँठ खोलने से पहले उसे देखना।',
           },
           {
             id: 'p5',
             left: 'Beta Aporia #8 (`Knowledge vs. Particulars`)',
             right: 'Collides individual sensible reality against universal knowledge requirements, guiding Book Z',
             rationale: 'Leads directly to Aristotle’s Form-cause solution replacing separate Platonic Forms.',
+            rationaleHi:
+              '**Beta Aporia #8** ठोस व्यक्तियों और universal ज्ञान के बीच टकराव खड़ा करके सीधे `Book Z` के समाधान की राह तैयार करता है।',
           },
         ],
       },
@@ -1706,6 +1958,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Being qua Being, Pros Hen & LNC Defence (`Book Gamma`)',
         instruction: 'Match each Book Gamma concept cleanly with its precise ontological or logical teaching.',
+        instructionHi:
+          'Book Gamma की हर अवधारणा को उसकी सही तार्किक या ontological शिक्षा से मिलाइए।',
         columnAHeader: 'Gamma Concept / Argument',
         columnBHeader: 'Exact Teaching (Book Γ)',
         pairs: [
@@ -1714,30 +1968,40 @@ const suite: CourseStudySuite = {
             left: 'Pros Hen Focal Meaning (`Γ.2`)',
             right: 'Unifies diverse senses of Being by pointing focally to primary Substance like Healthy points to health',
             rationale: 'Rescues unified Ontology without making Being an impossible single biological genus.',
+            rationaleHi:
+              '`Γ.2` का **Pros Hen** बिना Being को एक biological genus बनाए सभी गुणों को **Ousia** की ओर मोड़कर एक विज्ञान बनाता है।',
           },
           {
             id: 'p2',
             left: 'Rejection of Direct LNC Proof (`Γ.4`)',
             right: 'Warns requesting syllogistic demonstration of the first axiom exhibits circularity and lack of paideia',
             rationale: 'Every valid deduction must already assume non-contradiction to operate.',
+            rationaleHi:
+              '`Γ.4` में **LNC के सीधे सबूत से इनकार** इसलिए है क्योंकि बुनियादी नियम को सिद्ध करने के लिए उसी का सहारा लेना पड़ता है।',
           },
           {
             id: 'p3',
             left: 'Elenctic Signification Trap (`Γ.4`)',
             right: 'Forces denier to signify ONE definite word like Human, immediately presupposing non-contradiction',
             rationale: 'Preventing language collapse where human equals trireme, wall, and silent vegetable.',
+            rationaleHi:
+              '**Elenctic Signification Trap** विरोधी से बस एक पक्का शब्द (`Human`) बोलवाकर साबित करता है कि वह पहले से LNC मान रहा है।',
           },
           {
             id: 'p4',
             left: 'Megara Well Pragmatic Test (`1008b`)',
             right: 'Notes even vocal LNC deniers carefully walk around pits rather than jumping indifferently off cliffs',
             rationale: 'Demonstrates involuntary practical commitment to determinate natures.',
+            rationaleHi:
+              '`1008b` का **Megara Well Test** दिखाता है कि LNC को न मानने का दावा करने वाले भी असल जीवन में कुएँ से बचकर ही चलते हैं।',
           },
           {
             id: 'p5',
             left: 'Dynamis vs. Energeia Fix (`Γ.5`)',
             right: 'Explains change cleanly as contrary potentiality without allowing simultaneous actual contradictions',
             rationale: 'Disarms Heraclitean flux and Protagorean relativism while upholding LEM and Correspondence Truth.',
+            rationaleHi:
+              '`Γ.5` में **Dynamis vs. Energeia** का फर्क बदलाव को बिना एक साथ विरोधाभास माने समझाकर Heraclitus और Protagoras को रोकता है।',
           },
         ],
       },
@@ -1747,6 +2011,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Primary Ousia, Forms & Hylomorphic Unity (`Books Zeta & Eta`)',
         instruction: 'Match each Book Z or H argument accurately with Bostock’s Clarendon text analysis.',
+        instructionHi:
+          'Book Z और H के हर तर्क को Bostock के विश्लेषण से सही मिलाइए।',
         columnAHeader: 'Zeta / Eta Concept',
         columnBHeader: 'Metaphysical Contribution',
         pairs: [
@@ -1755,30 +2021,40 @@ const suite: CourseStudySuite = {
             left: 'Z.3 Stripping Test (`Bare Matter`)',
             right: 'Eliminates indeterminate Prime Matter as primary ousia for lacking Separability and Thisness',
             rationale: 'Redirects search decisively toward Essence and Form in Books Z.4–17.',
+            rationaleHi:
+              '`Z.3` का **Stripping Test** कोरे Prime Matter को Separability और Thisness न होने की वजह से primary *ousia* की दौड़ से बाहर करता है।',
           },
           {
             id: 'p2',
             left: 'Z.6 Identity of Substance & Essence',
             right: 'Equates primary substances directly with their essences to prevent Platonic separation regresses',
             rationale: 'Ensures Socrates’s own defining nature isn’t an external duplicate floating elsewhere.',
+            rationaleHi:
+              '`Z.6` हर primary substance को उसके **Essence** के बराबर मानता है ताकि Plato की तरह वह खुद से अलग होकर regress में न फँसे।',
           },
           {
             id: 'p3',
             left: 'Z.13 Critique of Universals (`Idion / Tode Ti`)',
             right: 'Proves shared predicates cannot be primary substance because ousia is unique and determinate',
             rationale: 'Shatters Platonic Forms while igniting the scholarly Individual-vs.-Species Form debate.',
+            rationaleHi:
+              '`Z.13` साबित करता है कि साझा **Universals** किसी चीज़ के खास और पक्के *tode ti* न होने के कारण primary substance नहीं हो सकते।',
           },
           {
             id: 'p4',
             left: 'Z.17 Syllable BA Argument',
             right: 'Demonstrates Form is the non-elemental causal principle unifying parts rather than an extra material brick',
             rationale: 'Stops infinite structural-glue regresses while distinguishing living things from loose heaps.',
+            rationaleHi:
+              '`Z.17` का **Syllable BA** तर्क दिखाता है कि **Form** ईंटों के बीच रखा कोई अतिरिक्त टुकड़ा नहीं बल्कि उन्हें एक करने वाला कारण है।',
           },
           {
             id: 'p5',
             left: 'H.6 Potentiality–Actuality Unity',
             right: 'Dissolves the Matter–Form bond problem by treating proximate Matter as Dynamis and Form as Energeia',
             rationale: 'Unifies both concrete bronze spheres and Genus–Differentia definitions without Platonic glue.',
+            rationaleHi:
+              '`H.6` में **Proximate Matter = Dynamis** और **Form = Energeia** मान लेने से बिना बाहरी गोंद के मूर्ति और परिभाषा दोनों एक हो जाते हैं।',
           },
         ],
       },
@@ -1793,6 +2069,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Trace Aristotle’s cognitive ascent from perception to **Wisdom (*Sophía*)** in **`Metaphysics A.1–2`**, clarifying why he awards **`Empeiria`** practical effectiveness yet crowns **`Sophía`** as `"the only free science"` (`including his reply to divine jealousy`).',
+        questionHi:
+          '**`Metaphysics A.1–2`** में इंद्रिय-अनुभव से **Wisdom (*Sophía*)** तक Aristotle की ज्ञान-सीढ़ी समझाइए, और साफ कीजिए कि वे **`Empeiria`** को व्यावहारिक असर देते हुए भी **`Sophía`** को `"the only free science"` क्यों कहते हैं (ईश्वर की ईर्ष्या पर उनके जवाब सहित)।',
         keyTermsToInclude: [
           'Aisthēsis → Mnēmē → Empeiria → Technē → Sophía',
           'Knowing THAT vs. Knowing WHY (teachability)',
@@ -1807,6 +2085,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Opening **Metaphysics Book Alpha (`A.1–2`)** with *"All men by nature desire to know,"* **Aristotle** orders human cognition dynamically upward: animal **sensation (*aisthēsis*)** feeds **memory (*mnēmē*)**, which condenses across repeated encounters into practical **experience (*empeiria*)** (`knowing THAT this bitter bark cooled Socrates and Callias`). Interestingly, Aristotle notes honestly (`981a13`) that in isolated clinical practice, experienced practitioners often outperform abstract theorists who ignore concrete particulars! Nevertheless, **craft/science (*technē / epistēmē*)** ranks higher in wisdom because grasping **universal causes (*WHY* remedies work)** enables flexible innovation and **teaching**.\n\nCrowning the summit, **Wisdom (*Sophía*)** investigates the **most universal first principles and highest causes** (*born of **thauma**, philosophical wonder once material leisure like Egyptian astronomy opens*!). Rejecting poets’ superstitious warnings about `"divine jealousy"` (*"poets tell many lies"*, `983a2`), Aristotle honors `Sophía` as **"the only free science"**: unlike utilitarian arts serving external necessities (`food, clothing`), First Philosophy pursues contemplation strictly **for its own intrinsic worth**—at once the science **fitting for God to possess** and studying divine First Causes.',
+        simpleAnswerHi:
+          'Aristotle `A.1` में दिखाते हैं कि जानवरों की इंद्रियाँ (`aisthēsis`) और याददाश्त (`mnēmē`) मिलकर इंसान में अनुभव (**Empeiria**) बनाती हैं, जिससे पता चलता है *कि* कोई दवा काम करती है। हालांकि अकेले मरीज को ठीक करने में अनुभवी वैद्य किताबी नौसिखिए से बेहतर काम कर सकता है (`981a13`), फिर भी **Technē / Epistēmē** ज़्यादा ऊँची है क्योंकि वह कारण (`WHY`) जानती है और सिखाई जा सकती है। इससे ऊपर **Sophía** है जो हैरानी (`thauma`) से शुरू होती है और किसी कामचलाऊ फायदे के बजाय सिर्फ जानने के लिए पढ़ी जाती है—इसलिए इसे `"the only free science"` कहा जाता है। `A.2` में Aristotle कवियों के इस डर को `"poets tell many lies"` कहकर हटाते हैं कि ईश्वर ज्ञान से जलन रखते हैं, और बताते हैं कि यह विज्ञान ईश्वर के पास होने और ईश्वर से जुड़े होने के कारण सबसे दिव्य है।',
         examinerNote:
           'Check accurate mention of **practitioners outperforming dry novices on isolated singulars (`981a13`)** plus both **`thauma`** and **"only free science."**',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Chs. 1–2 (W. D. Ross 1934)',
@@ -1819,6 +2099,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain Aristotle’s **Four Causes (*aitiai*)** in **Book Alpha (`A.3 & A.10`)** and evaluate his diagnostic claim that Ionians, Anaxagoras/Empedocles, and Plato merely spoke `"lispingly"` (`psellizomenoi`) toward his complete causal framework.',
+        questionHi:
+          '**Book Alpha (`A.3 & A.10`)** में Aristotle के **Four Causes (*aitiai*)** समझाइए और उनके इस दावे की जाँच कीजिए कि Ionians, Anaxagoras/Empedocles और Plato उनके पूरे ढाँचे की ओर बस `"तुतलाते हुए"` (`psellizomenoi`) इशारा कर रहे थे।',
         keyTermsToInclude: [
           'Aitiai (explanatory reasons answering "Why?")',
           'Material, Formal, Efficient, Final Causes',
@@ -1833,6 +2115,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Across Chapters 3 through 10 of **Metaphysics Book Alpha**, **Aristotle** turns historical philosophy directly into dialectical preparation for ontology, arguing full scientific understanding (**epistēmē**) of any composite entity requires **Four Causes (*aitiai* — modes of answering "Why?")**: **(1) Material** (*that out of which*, bronze), **(2) Formal** (*definitional essence/pattern*, statue form), **(3) Efficient** (*primary source initiating change*, sculptor), and **(4) Final** (*end/telos for whose sake*, civic honor or natural biological maturity).\n\nAuditing earlier Greek traditions through this lens (`A.3 & A.10`), Aristotle praises pioneers while exposing systematic gaps:\n- **Ionians (`Thales, Anaximenes`):** Recognized solely **Material** principles (`water, air`), failing to explain *why* passive water shifts into fire or flesh (*lacking Efficient agency*).\n- **Empedocles & Anaxagoras (`Love/Strife, Nous`):** Glanced blindly toward **Efficient** power, yet deployed *Nous* awkwardly *"like untrained boxers landing lucky accidental blows"* (`falling back purely onto mechanical collisions whenever convenient`).\n- **Plato (`A.6 & A.9`):** Elevated intelligible **Formal** causes (*Forms*) cleanly above sensory flux, yet by **separating static Forms outside concrete particulars**, left Plato powerless to explain **Efficient generation** (`what puts Form into changing physical matter?`) or dynamic **Final purpose**.\n\nConcluding **`A.10` (`993a15`)**, Aristotle argues predecessors merely **"spoke lispingly (*psellizomenē*)"** about these four causes—never discovering a fifth distinct factor. While contemporary scholars rightly caution Aristotle occasionally reframes Pre-Socratic cosmology into his own idiom, his four-cause synthesis forged Western metaphysics’ most durable analytical baseline.',
+        simpleAnswerHi:
+          'Aristotle कहते हैं कि किसी चीज़ का पूरा वैज्ञानिक ज्ञान (**epistēmē**) पाने के लिए चार कारण (`aitiai`) जानने जरूरी हैं: **Material** (`किस चीज़ से बना`), **Formal** (`क्या रूप/परिभाषा है`), **Efficient** (`बदलाव किसने शुरू किया`), और **Final** (`किस मकसद से बना`)। `A.3–10` में वे दिखाते हैं कि Milesians ने सिर्फ Material substrate देखा, Empedocles और Anaxagoras ने बिना ठीक इस्तेमाल किए अधूरा Efficient कारण छुआ (`untrained boxers`), और Plato के Forms में Formal व Material तो आए पर दुनिया में बदलाव लाने वाला Efficient कारण गायब रहा। `A.10` में वे दावा करते हैं कि सभी पुराने विचारकों ने इन चार कारणों के बाहर कोई पाँचवाँ कारण नहीं खोजा और वे मानो बच्चों की तरह तुतलाकर बोल रहे थे। परीक्षक की नजर से यह भी जोड़ना जरूरी है कि आधुनिक इतिहासकारों की आलोचना के बावजूद Aristotle यह इतिहास सिर्फ अपनी `Book B` की बहस तैयार करने के लिए dialectically इस्तेमाल करते हैं।',
         examinerNote:
           'Make sure *all four causes* are contrasted explicitly against **Milesians (`Material`)**, **Anaxagoras/Empedocles (`untrained boxers / Efficient`)**, and **Plato (`separate Forms lacking Efficient generation`)**.',
         sourceAnchor: 'Aristotle, Metaphysics Book A, Chs. 3 & 10 (Ross 1934)',
@@ -1845,6 +2129,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Aristotle’s (`α.2`) causal-regress argument** banning infinite intermediate chains across the Four Causes, clarifying the crucial distinction between **vertical simultaneous dependence** and **eternal cosmic cycles**.',
+        questionHi:
+          'चारों कारणों में अनंत कड़ियों को रोकने वाला **Aristotle का (`α.2`) causal-regress argument** लिखिए, और एक ही समय टिकाने वाली **vertical dependence** तथा **शाश्वत ब्रह्मांड के चक्रों (eternal cosmic cycles)** के बीच का जरूरी फर्क साफ कीजिए।',
         keyTermsToInclude: [
           'First → Intermediate → Last triadic rule',
           'Material, Efficient, Final & Formal regresses',
@@ -1859,6 +2145,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Book Alpha the Little Chapter 2 (`α.2, 994a1–b31`)**, **Aristotle** demonstrates that explaining reality rationally requires terminating causes in primary un-derived **First Principles (*archai*)**—banning infinite regresses across all four causes.\n\nAnalytically, in any dependent triad **First → Intermediate → Last**, **First** causes Intermediate, and Intermediate carries force purely instrumentally. If a series possessed *no First Term* (`extending back infinitely`), **every member becomes purely intermediate** (`receiving power solely from an un-supplied prior link`), yielding **zero active Efficient causation** (`no motion ever initiates`), **zero Final *Telos*** (`acting infinitely without a good destroys rational deliberation`), **exhausted Material origination**, and **zero Formal definition (`epistēmē`)** (`because finite human minds cannot traverse infinitely many sub-definitions to understand an essence!`).\n\nCrucially, as **W. D. Ross** and **Aquinas** note alongside `α.2`’s distinction of cyclical boy-to-man transformations, banning infinite ***per se* hierarchical dependence (`First → Intermediate`)** contradicts neither circular atmospheric change nor Aristotle’s eternal physical universe—proving eternal cosmos requires timeless vertical **Unmoved First Causes**.',
+        simpleAnswerHi:
+          '`α.2` (`994a1–b31`) में Aristotle `First → Intermediate → Last` की कड़ी से दिखाते हैं कि बीच वाली हर चीज़ सिर्फ First के सहारे काम करती है—इसलिए अगर कोई First Term न हो तो बीच की अनंत कड़ियाँ भी बेअसर हो जाएँगी और कुछ पैदा ही नहीं होगा। इसी तरह **Material** और **Efficient** के अलावा अनंत **Final** लक्ष्य समझदारी भरे काम (`telos`) को खत्म कर देते हैं, और अनंत **Formal** हिस्से परिभाषा को रोककर **epistēmē** को असंभव बनाते हैं। इसका मतलब यह नहीं कि Aristotle ब्रह्मांड की शुरुआत मानते हैं—वे `Physics VIII` में शाश्वत समय और `बाप-बेटे` या `पानी-हवा` जैसे *horizontal* चक्रों को स्वीकार करते हैं। `α.2` केवल एक साथ ऊपर-नीचे टिकाने वाली *vertical per se* अनंत कड़ियों को रोकता है ताकि हर कारण की श्रृंखला एक पक्के **archē** पर टिक सके।',
         examinerNote:
           'Include **all four causal domains (`Material, Efficient, Final, Formal`)** and preserve the **vertical hierarchical vs. horizontal temporal cycles** nuance.',
         sourceAnchor: 'Aristotle, Metaphysics Book α, Ch. 2 (994a1–b31)',
@@ -1871,6 +2159,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Analyze the architectural continuity uniting **Book Beta’s (`B`) Method of *Aporiai*** with **Book Gamma’s (`Γ`) Unified Science of *Being qua Being* (`Pros Hen`), Defence of LNC (`Γ.4`), and Critique of Relativism (`Γ.5–8`)**—demonstrating exactly how Aristotle unties the opening methodological knots of First Philosophy.',
+        questionHi:
+          '**Book Beta (`B`) के Method of *Aporiai*** और **Book Gamma (`Γ`) के *Being qua Being* (`Pros Hen`), LNC के बचाव (`Γ.4`) व Relativism की आलोचना (`Γ.5–8`)** के बीच के गहरे जुड़ाव का विश्लेषण कीजिए—और दिखाइए कि Aristotle First Philosophy की शुरुआती गाँठें कैसे खोलते हैं।',
         keyTermsToInclude: [
           'Method of Aporiai (Book B.1 "untying the knot")',
           'Aporiai 1–4 (Causes, Axioms, Substances, Contraries)',
@@ -1888,6 +2178,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. From Tangled *Aporiai* to Unified First Philosophy:** Casual readers sometimes encounter *Metaphysics* Books Beta (`B`) and Gamma (`Γ`) as disconnected treatises (`one negative list of puzzles, one dry logic manual`). On closer inspection (`W. D. Ross 1934`), **Book Gamma systematically resolves the exact opening *Aporiai* knotted inside Book Beta**—transforming dialectical perplexity directly into the foundational charter of Western Ontology.\n\n**2. Book Beta’s Methodological Imperative (`B.1–6`):** Opening **Book Beta**, Aristotle states a cardinal rule of philosophical method: **you cannot untie a tangled rope blindly (`"nor recognize the treasure even if stumbled upon by luck"`)** without first hearing *both* competing attorneys across **~15 foundational *Aporiai***. Crucially, **the opening four *Aporiai*** threaten the very possibility of Metaphysics itself: *(1)* Can ONE science study all four heterogeneous causes? *(2)* Does that science study **both Substances AND logical axioms (`Law of Non-Contradiction`)**, or do axioms float elsewhere? *(3)* Can ONE science cover perishable stars and physical plants together? *(4)* Does it examine **attributes/contraries (`Same, Other, Equal`)** too? Worse still (`Aporia 7`), `"Being"` fails to work as an ordinary single Genus!\n\n**3. *Being qua Being* & The *Pros Hen* Solution (`Book Γ.1–2`):** Right at **`Γ.1` (`1003a21`)**, Aristotle announces a unified science studying **Being *qua* Being** (*to on hē on*)—cutting *all* reality universally rather than slicing narrow portions (`physics/math`). How does it escape `Aporia 7` (`Being isn’t a Genus` because differentiating properties like `"rational"` already *are* beings!)? In a stroke of semantic genius (**`Γ.2`**), Aristotle introduces ***Pros Hen* Focal Meaning**: just as `"healthy"` describes exercise, urine, diet, and humans *neither univocally identically nor by sheer accidental pun (`bank/bank`)*, **every category (`Quality, Quantity, Relation`) counts as Being strictly by pointing focally toward ONE central primary core—Substance (*Ousia*)!** Because studying any domain encompasses both its core and opposing privations (`health + disease`), **ONE science seamlessly studies Causes, Substances, Being/One (`convertible`), AND Contraries (`Same/Other`)**—solving `Aporiai 1, 3, and 4` cleanly (`and bridging universal Ontology toward `A.2`’s Theology of primary *Ousia*`!).\n\n**4. Axioms, LNC Elenchus & Refuting Relativism (`Γ.3–8`):** Solving **Aporia 2**, **`Γ.3`** proves universal logical axioms (`above all **LNC**: impossible for the same thing to belong and not belong simultaneously in the same respect`) belong squarely to Metaphysics *precisely because they hold across ALL Being qua Being*. Crucially in **`Γ.4`**, seeing that demanding direct syllogistic proof of LNC reveals poor training (*paideia*) and commits circularity, Aristotle mounts two devastating arguments:\n- **The Elenctic Signification Proof:** Simply demand the denier **signify ONE definite word** (`"Human"` = *"two-footed animal"*). Signifying *one determinate essence* instantly rules out `"not-human"` (`else every noun dissolves into infinite soup where human = trireme = wall, turning speech vegetable-mute!` — proving **LNC guards determinate Substance *Ousia***!).\n- **The Megara Practical Argument (`1008b14`):** No living skeptic jumps casually down dangerous wells (`treating pit = flat road`)—exposing involuntary practical adherence to non-contradiction!\nTurning in **`Γ.5–8`** against Heraclitus and Protagoras, Aristotle cures confusion over physical change by invoking **Potentiality (*dynamis*) vs. Actuality (*energeia*)** (`seeds harbor opposites *potentially*, never in simultaneous full *actuality*`), convicts global relativism of immediate self-refutation, and crowns **`Γ.7`** with the **Law of Excluded Middle (`LEM`)** grounded directly in his famous **Correspondence Definition of Truth** (`"saying of what IS that it IS"`).\n\n**5. Critical Evaluation Across Centuries:** Later scholastics (`Duns Scotus`) worried **pros hen** analogy still risks equivocation across divine–human syllogisms (`preferring thin univocal Being`), while contemporary **dialetheists (`Graham Priest`)** reject Aristotle’s leap from isolated Liar paradoxes straight to total Explosion (`"everything becomes true"`). Yet within Aristotelian substance realism, **Book Gamma’s linkage of *pros hen* Ontology with *elenctic* LNC** remains one of history’s mightiest justifications uniting logic, language, and metaphysics.',
+        simpleAnswerHi:
+          'Book Beta और Book Gamma अलग-अलग हिस्से नहीं हैं, बल्कि `Book B` वे 15 उलझी गाँठें (`aporiai`) बुनता है जिन्हें `Book Γ` (और बाद में `Z–H`) सिस्टम से खोलता है। `B.1` में Aristotle बताते हैं कि बिना गाँठ की उलझन देखे कोई नहीं जान सकता कि वह सही हल तक पहुँचा या नहीं, इसलिए `B` के पहले चार सवाल सीधे `Γ` का एजेंडा तय करते हैं। `Γ.1–2` में **Pros Hen ("Focal Meaning")** से `Being` को बिना एकसमान biological genus बनाए मुख्य **Ousia** के इर्द-गिर्द एक विज्ञान के रूप में जोड़ा जाता है (`जैसे "Healthy"`)। इसके बाद `Γ.3–8` में **LNC** का सीधा सबूत देने के बजाय **Elenctic Signification Trap (`"Human"`)** और **Megara के कुएँ** के व्यावहारिक उदाहरण से संदेहवाद तोड़ा जाता है, और **Dynamis–Energeia** तथा **Correspondence Truth** से Heraclitus व Protagoras का जवाब दिया जाता है। अंत में Duns Scotus (univocity) और Graham Priest (dialetheism) जैसी आधुनिक बहसों से इस मॉडल की ताकत दिखाई जा सकती है।',
         examinerNote:
           'This 20-mark architecture scores top band when **explicit links connect specific `Book B` Aporiai (`1–4, 7`) directly onto `Book Γ` (`Γ.2 pros hen, Γ.3 axioms, Γ.4 LNC elenchus/Megara, Γ.5 dynamis/energeia, Γ.7 LEM/Truth`)** plus **Scotus/Dialetheist** critical counters.',
         sourceAnchor: 'Aristotle, Metaphysics Books B & Γ (W. D. Ross 1934)',
@@ -1900,6 +2192,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Aristotle’s (`Metaphysics Book Γ.4`) Elenctic Defence of the Law of Non-Contradiction (`LNC`)**, clarifying why direct demonstration fails and how the **Signification Challenge (`"Human"`)** + **Megara Pragmatic Check** defeat denial.',
+        questionHi:
+          '**Aristotle के (`Metaphysics Book Γ.4`) Elenctic Defence of the Law of Non-Contradiction (`LNC`)** को समझाइए—और साफ कीजिए कि सीधा सबूत क्यों फेल होता है तथा **Signification Challenge (`"Human"`)** और **Megara Pragmatic Check** विरोधी को कैसे हराते हैं।',
         keyTermsToInclude: [
           'LNC temporal & respect qualifiers (Γ.3)',
           'Direct apodeixis vs. Lack of Paideia (circularity)',
@@ -1914,6 +2208,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Metaphysics Book Gamma (`Γ.3–4`)**, **Aristotle** establishes the **Law of Non-Contradiction (`LNC`)**—*"the same attribute cannot at the same time belong and not belong to the same subject and in the same respect"*—as the most certain principle grounding all **Being *qua* Being**.\n\nCrucially, Aristotle warns **`Γ.4, 1006a6`** that demanding direct deductive demonstration (**apodeixis**) of this ultimate axiom shows lack of education (*apaideusia*): every valid deduction presupposes LNC already, making direct proof circular! Instead, he executes an **Elenctic Defence (*apodeixai elenktikōs*)**: **merely ask the skeptic to utter ONE meaningful word (`"Human"`)** rather than assert complex theorems. Because signifying `"Human"` means something definite (`two-footed animal`), it inherently excludes `"not-human"`. Refusing determinate meaning turns every substance indiscriminately into every other (`"human = trireme = wall"`), collapsing coherent language into vegetation (`"no better than a plant!"`). Furthermore, in his famous **Megara pragmatic test (`1008b14`)**, Aristotle notes even fierce LNC deniers walk to Megara rather than staying home and step safely around deep wells instead of dropping off cliffs—exposing inescapable practical commitment to **LNC**!',
+        simpleAnswerHi:
+          '`Γ.3–4` में Aristotle LNC (`एक ही चीज़ पर एक ही समय और एक ही पहलू से कोई गुण हो और न भी हो, ऐसा नहीं हो सकता`) को सभी नियमों की सबसे पक्की नींव बताते हैं। वे कहते हैं कि इसका सीधा deductive सबूत माँगना *apaideusia* (तर्क की समझ न होना) है क्योंकि हर तर्क पहले ही LNC को मानकर चलता है, वरना बात circular हो जाएगी। इसलिए वे **Elenchus** चुनते हैं: विरोधी से बस **एक निश्चित शब्द** (`जैसे "Human"`) बोलने को कहा जाता है, जिसका पक्का अर्थ (`two-footed animal`) अपने आप उल्टे अर्थ से अलग रहेगा वरना बातचीत खत्म होकर इंसान पौधे जैसा मूक हो जाएगा। इसके साथ `1008b14` का **Megara Well Check** दिखाता है कि बोलने में LNC नकारने वाला भी कामकाज में कुएँ में गिरने के बजाय बचकर चलता है, जो साबित करता है कि वह अंदर से पक्की पहचान मानता है।',
         examinerNote:
           'Reward precise distinction between **Direct Demonstration (`rejected`)** and **Elenctic Signification Proof (`executed`)** plus mentioning *apaideusia* and *Megara wells*.',
         sourceAnchor: 'Aristotle, Metaphysics Book Γ, Chs. 3–4 (1005b–1008b)',
@@ -1926,6 +2222,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Book Zeta’s (`Z.13` & `Z.17`, Bostock 1994)** twin milestones—the refutation of **Universals as Substance** and the positive characterization of **Form (`Eidos`) as Causal Principle (`"BA"` syllable)**—evaluating **David Bostock’s** highlight of the resulting **Individual-vs.-Universal Form paradox**.',
+        questionHi:
+          '**Book Zeta (`Z.13` और `Z.17`, Bostock 1994)** के दो बड़े पड़ावों—**Universals के Substance न होने** के तर्क और **Form (`Eidos`) के Causal Principle (`"BA"` syllable)** वाले रूप—का विश्लेषण कीजिए, और **David Bostock** द्वारा उठाए गए **Individual-vs.-Universal Form paradox** को परखिए।',
         keyTermsToInclude: [
           'Z.13 arguments (Idion, Subject condition, Tode Ti vs. Poionde)',
           'Critique of Platonic Third-Man',
@@ -1940,6 +2238,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'The culminating chapters of **Metaphysics Book Zeta (`David Bostock 1994`)** forge Aristotle’s sharpest break with Platonism while exposing one of ancient philosophy’s subtlest interpretive tensions.\n\n**1. `Z.13` — Destroying Platonic Universals as Substance:** Attacking Plato’s claim that transcendent shared Kinds (`Humanity-Itself`) constitute primary reality, **`Z.13`** declares flatly **"no universal (*katholou*) can be substance (*ousia*)"**: *(a)* genuine *ousia* is **peculiar (*idion*)** to its bearer (`else Socrates and Plato become numerically identical!`), whereas universals belong commonly to many; *(b)* *ousia* stands as primary underlying **this (*tode ti*)** rather than a shared qualitative predicate (**"such" / *poionde***); and *(c)* building actual substances out of actual sub-substances unleashes endless **Third-Man** contradictions.\n\n**2. `Z.17` — Rebuilding *Ousia* as Explanatory Formal Cause:** Re-orienting the entire inquiry (`1041a6`), Aristotle asks *"WHY is this heap of flesh and bones (`or letters B + A`) a living human (`or the syllable **BA**`)?"* Clearly **`"BA"` isn’t bare `{B, A}` piled loose**! Nor can `"Form/Order"` act as an extra physical brick (`else you’d need a 4th brick sticking Order to B and A infinitely!` — `1041b19`). Thus **Form (*eidos*) IS NOT a thing-part—it is the non-elemental organizing Cause of Being (`archē`)** uniting material elements into integrated composites.\n\n**3. Bostock’s Zeta Paradox (`Individual vs. Universal Form`):** Wait—if **Primary Substance = Form (`Z.17`)**, yet **no Universal is Substance (`Z.13`)**, AND **`Book B Aporia 8` holds knowledge grasps *Universals***, isn’t Aristotelian Form both non-universal *and* universal?! **David Bostock (1994)** highlights the two rival rescues: **Frede & Patzig** argue Aristotelian Form *itself* is **numerically individual (`tode ti` — Socrates’s distinct soul-instance)**, whereas rivals view Form as **causal species-essence (`non-Platonic functional kind shared in formula without floating as a separate universal substance`)**. Either way, `Z.13–17` transfers ontological primacy decisively from dead separate Forms into **immanent functional Form**!',
+        simpleAnswerHi:
+          '`Book Z` के आखिरी हिस्सों में Aristotle पहले `Z.13` में Plato के अलग Universals पर सीधा वार करते हैं: कोई भी **Universal (`katholou`)** primary substance (`ousia`) नहीं हो सकता क्योंकि किसी चीज़ का *ousia* सिर्फ उसी का खास (**idion**) और एक तयशुदा `"this"` (**tode ti**) होता है, जबकि Universal कई चीज़ों में साझा `"such"` (**poionde**) रहता है। इसके बाद `Z.17` में वे `"BA"` अक्षर-समूह से दिखाते हैं कि **Form (`eidos`)** सामग्री के बगल में रखा कोई अतिरिक्त टुकड़ा नहीं है (वरना अनंत गोंद लगेगी), बल्कि वही असली **Formal Cause** है जो हिस्सों को जोड़कर एक पूरी चीज़ बनाता है। लेकिन जैसा **David Bostock (1994)** बताते हैं, यहाँ एक बड़ा तनाव पैदा होता है: अगर `Z.13` के हिसाब से कोई Universal substance नहीं है और `Z.17` के हिसाब से Form ही primary substance है, तो `Book B` का यह नियम कैसे बचेगा कि ज्ञान Universals का होता है? इसी गुत्थी को सुलझाने के लिए विद्वानों में **Individual Forms (`Frede–Patzig`)** बनाम साझा **Species-Forms** की बहस चलती है।',
         examinerNote:
           'Verify accurate presentation of **both `Z.13` (*tode ti / poionde*)** and **`Z.17` (`"BA"` non-elemental cause)** alongside **Bostock’s Form-Individuality debate**.',
         sourceAnchor: 'Aristotle, Metaphysics Book Z, Chs. 13 & 17 (David Bostock 1994 Clarendon Press)',
@@ -1952,6 +2252,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain how **Book Zeta Ch. 3 (`Stripping Test`)** eliminates bare Matter as primary substance, and how **Book Eta Ch. 6 (`H.6`)** nevertheless restores **Proximate Matter** constructively via **Potentiality (*dynamis*) and Actuality (*energeia*)**.',
+        questionHi:
+          'समझाइए कि कैसे **Book Zeta Ch. 3 (`Stripping Test`)** कोरे Matter को primary substance से हटाता है, और फिर **Book Eta Ch. 6 (`H.6`)** **Potentiality (*dynamis*) और Actuality (*energeia*)** के जरिए **Proximate Matter** को रचनात्मक तरीके से वापस जोड़ता है।',
         keyTermsToInclude: [
           'Z.3 Substratum stripping (Prime Matter)',
           'Separability (chōriston) & Thisness (tode ti)',
@@ -1966,6 +2268,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Across **Books Zeta and Eta (`Bostock 1994`)**, Aristotle executes a dazzling two-step reassessment of **Matter (*hylē*)**: rejecting naive reductive materialism in **`Z.3`**, yet integrating concrete proximate matter into seamless hylomorphic unity in **`H.6`**.\n\n**1. `Z.3` Elimination of Bare Matter:** Testing whether `"ultimate underlying subject"` (*hypokeimenon*) defines primary substance, Aristotle strips away quantity, sensible qualities, and form mentally—exposing mere featureless indeterminacy (`Prime Matter`). Because genuine **Ousia** requires **Separability (*chōriston*)** and determinate **Thisness (*tode ti*)**, stripped matter fails decisively (`privileging Form and Composite above raw stuff`).\n\n**2. `H.1–6` Hylomorphic Resolution:** Crucially, **Book Eta** avoids anti-material disdain: **`H.1`** honors physical stuff as **"substance potentially,"** while **`H.2`** shows functional actuality (`e.g. Threshold vs. Lintel position`) differentiates artifacts and living systems. Finally **`H.6` (`1045b17`)** shatters Plato’s unsolved dilemma (*"What glues bronze/body onto sphere-shape/soul?"*): **Proximate Matter (`bronze`) IS strictly *Potentiality (dynamis)*** for the **Form which IS its *Actuality (energeia)***—they are **one reality across possibility and fulfillment**, needing zero third-party glue!',
+        simpleAnswerHi:
+          '`Z.3` में Aristotle जाँचते हैं कि क्या सबसे नीचे का आधार (`hypokeimenon`) ही primary *ousia* है, लेकिन जब काँसे से लंबाई, रंग और आकार सब दिमागी तौर पर हटा दिए जाते हैं तो नीचे कोरा अनिश्चित Matter बचता है—जिसमें न स्वतंत्र अस्तित्व (`chōriston`) है और न खास पहचान (`tode ti`), इसलिए वह primary substance नहीं बन सकता। लेकिन `Books H.1–6` में Aristotle दिखाते हैं कि साधारण और तैयार **Proximate Matter** बेकार नहीं है, बल्कि क्षमता (`potentiality`) के रूप में substance का हिस्सा है (`H.2` में देहली और चौखट का फर्क भी सक्रिय काम से तय होता है)। आखिर में `H.6` इस पहेली को खत्म कर देता है कि काँसा और गोलापन जुड़ते कैसे हैं: चूँकि तैयार Matter खुद **Dynamis** है और Form उसकी **Energeia** है, दोनों एक ही चीज़ की दो अवस्थाएँ हैं और उन्हें जोड़ने के लिए किसी बाहरी Platonic गोंद की जरूरत नहीं पड़ती।',
         examinerNote:
           'Preserve strict contrast between **Z.3 (`bare stripped substratum ≠ primary ousia`)** and **H.6 (`proximate matter = dynamis united seamlessly to form-energeia`)**.',
         sourceAnchor: 'Aristotle, Metaphysics Books Z.3 & H.1–6 (David Bostock 1994)',
@@ -1978,6 +2282,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Construct an overarching philosophical synthesis of **DSE 9 (*Aristotle’s Metaphysics*, Books `A, α, B, Γ, Z, H`)**, tracing how Aristotle moves from **human wonder (`thauma`) and the Four Causes (`A, α`)** through **Book Beta’s *Aporiai*** and **Book Gamma’s *Pros Hen* / Elenctic Logic (`Γ`)** to crown **Form-as-Actuality (*Ousia* in `Z` & `H`)**—critically evaluating **David Bostock’s (1994)** key commentaries on Books Z–H.',
+        questionHi:
+          '**DSE 9 (*Aristotle’s Metaphysics*, Books `A, α, B, Γ, Z, H`)** का एक पूरा दार्शनिक निचोड़ लिखिए—दिखाते हुए कि कैसे Aristotle **हैरानी (`thauma`) और Four Causes (`A, α`)** से शुरू होकर **Book Beta के *Aporiai*** और **Book Gamma के *Pros Hen* / Elenctic Logic (`Γ`)** से गुजरते हुए **`Z` और `H` में Form-as-Actuality (*Ousia*)** तक पहुँचते हैं—और **David Bostock (1994)** की मुख्य टिप्पणियों का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Wonder (Thauma) → Four Causes (A.1–10) & Finite Archai (α.2)',
           'Method of Aporiai (B.1) & Akribologia (α.3)',
@@ -1995,6 +2301,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. One Progressive Architectural Quest:** Rather than disjointed notes, **Aristotle’s *Metaphysics* (`Books A, α, B, Γ, Z, H`)** executes one tight philosophical ascent: beginning from everyday sense-experience and historical predecessors (**Unit 1**), proving finite foundations and knotting structural puzzles (**Unit 2**), securing unified ontology and logic (**Unit 3**), and excavating the innermost nature of **Substance (*Ousia*)** (**Unit 4**).\n\n**2. Act I — Wonder, Four Causes & Finite Grounds (`Books A & α`):** Rooted in natural curiosity and **wonder (*thauma*)**, Aristotle climbs in **`A.1–2`** past sensory habit (**empeiria** — useful on isolated particulars yet unable to explain *WHY*) and subordinate crafts up to **Wisdom (*Sophía*)**: `"the only free science"`, investigating highest causes purely for their own sake (`dismissing poetic fears of divine envy`). Surveying Pre-Socratics and Plato (`A.3 & A.10`), Aristotle proves earlier thinkers glimpsed dimly (`"lispingly"`) what only his **Four Causes (`Material, Formal, Efficient, Final`)** unify—while **`α.2`** demonstrates infinite *per se* intermediate causal/definitional regresses would abolish motion, rational purpose, and finite **epistēmē**, complemented in **`α.1 & α.3`** by epistemic humility (*"bats’ eyes"* before luminous nature) and **methodological exactness (*akribologia*)** forbidding mathematical reductionism inside material physics.\n\n**3. Act II — Dialectical Knots Unlocked by Focal Being & Logic (`Books B & Γ`):** Before proposing answers, **Book Beta (`B.1–6`)** insists philosophy **"untie the knot first"** via ~15 balanced *Aporiai* (`most poignantly: can ONE science cover all causes, substances, axioms, and universals vs. particulars?`). **Book Gamma (`Γ`)** unlocks the opening methodological knots cleanly:\n- **Pros Hen Focal Unity (`Γ.1–2`):** Though `"Being"` fails to work as one rigid biological Genus, it escapes scattered punning via **focal relation (`pros hen`)**: like `"healthy"` foods and complexions referencing bodily health, attributes exist *strictly in reference to one primary core*—**Substance (*Ousia*)**, uniting Ontology across Being, One, and Contraries.\n- **Elenctic Defence of LNC & LEM (`Γ.3–8`):** Showing direct syllogistic proof of LNC betrays lack of *paideia*, **`Γ.4`** corners skeptics cleanly: signifying **even ONE definite word (`"human"`)** automatically rules out `"not-human"` (`else language collapses into vegetable nonsense and Megara travelers would fall casually down wells!`). Paired with **`Γ.5–7`** splitting **Potentiality (*dynamis*) from Actuality (*energeia*)** to rescue physical change against Heraclitus/Protagoras, **Gamma** cements **Correspondence Truth** and logical foundations.\n\n**4. Act III — Dissecting *Ousia*: Matter, Essence, Form & Actuality (`Books Z & H`, Bostock 1994):** Following Gamma’s arrow straight onto **`Ousia`**, **Books Zeta and Eta** navigate the deepest strata of reality:\n- **Beyond Substratum Matter (`Z.3`):** Stripping quantities, qualities, and shapes exposes indeterminate bare Matter lacking **Separability (*chōriston*)** and **Thisness (*tode ti*)** (`eliminating crude materialism`).\n- **Essence & Anti-Platonism (`Z.4–6, 13`):** Equating primary substances identically with their **Essence (*to ti ēn einai*)** (`Z.6`), Aristotle delivers **`Z.13`’s knockout against Platonic Universals**: no shared general predicate (`"such"` / *poionde*) can be unique peculiar substance (*idion / tode ti*).\n- **Form as Causal Unity (`Z.17`) & Hylomorphic Resolution (`H.2–6`):** Using the syllable **`"BA"`** (`more than loose {B, A}`, yet requiring zero infinite third glue), **`Z.17`** crowns **immanent Formal Cause (`Eidos`)** organizing matter into unified wholes. Finally, **`H.6` (`1045b`)** unites **Zeta** seamlessly by mapping **Proximate Matter (`bronze` / `Genus`)** to **Potentiality (*dynamis*)** and **Form (`sphere` / `Differentia`)** to **Actuality (*energeia*)**—proving composite substances and definitions form intrinsic **unmediated unities**!\n\n**5. Critical Evaluation (`David Bostock 1994` Highlights):** Even after these masterpieces, **Bostock’s** lucid Oxford commentary underscores **two enduring philosophical cruxes** keeping Aristotle alive today: **(i) The `Z.13 ↔ Z.17` Form Paradox** (`how Form as primary Ousia satisfies both **tode ti** individuality [Frede–Patzig] and universal intelligibility [Aporia 8]`); and **(ii) Organism vs. Bronze in `H.6`** (`unlike dead bronze enduring neatly across sphere-shapes, living bodily flesh loses organic identity immediately upon Soul-departure, demanding De Anima’s dynamic teleology`). Coupled with modern engagements from **Duns Scotus** to **paraconsistent logic**, Aristotle’s six books stand unmatched as the structural bedrock of First Philosophy.',
+        simpleAnswerHi:
+          'Aristotle की *Metaphysics* (`A, α, B, Γ, Z, H`) बिखरे हुए नोट्स नहीं बल्कि एक के बाद एक चढ़ती हुई तार्किक इमारत है। पहले पड़ाव (`A & α`) में वे `empeiria` से `sophía` तक ज्ञान को ऊपर उठाते हैं, चार कारणों (`Four Causes`) से पुराने दार्शनिकों के अधूरेपन को जोड़ते हैं, और `α.1–3` में चमगादड़ की आँखों, `akribologia` तथा अनंत `vertical` कारणों की रोक से पक्के `archai` तय करते हैं। दूसरे पड़ाव (`B & Γ`) में `Book B` के 15 *aporiai* रास्ता तय करते हैं, जिन्हें `Γ.2` का **Pros Hen** (सब कुछ **Ousia** की तरफ) और `Γ.4–7` का **Elenctic LNC**, **Megara Well Test**, व **Dynamis–Energeia** संदेहवाद से बचाकर एक बुनियादी विज्ञान बनाते हैं। तीसरे पड़ाव (`Z & H`, Bostock 1994) में `Z.3` कोरे Matter को हटाता है, `Z.6` Substance और Essence को एक करता है, `Z.13` Plato के Universals को तोड़ता है, `Z.17` `"BA"` से Form को संगठन का कारण बताता है, और `H.6` `Dynamis–Energeia` से Matter-Form की एकता पूरी कर देता है। अंत में Bostock के उठाए `Z.13 ↔ Z.17` (Individual vs. Species Form) और जीवित ऊतकों (`flesh/bones`) वाले सवालों पर विचार करके इस पूरे पाठ्यक्रम को एक मजबूत समकालीन मूल्यांकन के साथ समेटना चाहिए।',
         examinerNote:
           'Top 20-mark responses seamlessly stitch **`A.1–10` (`empeiria/sophía/4 causes`) → `α.1–3` (`bats/regress/akribeia`) → `B` (`aporiai`) → `Γ` (`pros hen, elenctic LNC, Megara, Γ.7 truth`) → `Z–H` (`Z.3 stripping, Z.6, Z.13, Z.17 "BA", H.6 dynamis/energeia`)**, explicitly engaging **Bostock’s (1994)** dual cruxes.',
         sourceAnchor: 'Full DSE 9 Synthesis: Aristotle Metaphysics Books A, α, B, Γ, Z, H (Ross 1934; Bostock 1994)',

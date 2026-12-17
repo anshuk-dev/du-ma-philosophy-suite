@@ -2201,6 +2201,20 @@ a:focus-visible {
   }
 }
 
+.bilingual-opt-en {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85em;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.bilingual-match-hi {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--ink-primary);
+}
+
 @media (max-width: 699px) {
   .codex-workbench {
     padding: 16px 14px 44px;

@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             '**Intentionalists (`Siegel, Byrne`)** reject **P2 (`Phenomenal Principle`)**: experiencing `"pinkly/representing pink"` no more requires an actual pink object inside your mind than thinking of a unicorn requires a little ghost unicorn in your skull!',
           counterReply:
             '**Sense-Datum theorists (`Snowdon 2015` analysis)** counter that vivid sensory acquaintance (`seeing red vs. merely imagining red`) demands real qualitative color presence—while **Naïve Realists (`Langsam 2017`)** cut cleanly by rejecting **P3 (`Common Kind`)** via **Disjunctivism** instead!',
+          simpleSummaryHi:
+            'Crane और French (2021) के अनुसार **Argument from Hallucination** यह दिखाता है कि अगर किसी को बिना किसी असली वस्तु के भी बिल्कुल असली जैसा भ्रम (`e.g. pink sphere`) हो सकता है, तो **Phenomenal Principle** के तहत मन के सामने कोई नकली *Sense-Datum* मौजूद होना चाहिए। फिर **Common Kind Assumption** से मान लिया जाता है कि सही देखने और बिल्कुल एक जैसे भ्रम में एक ही तरह की मानसिक अवस्था होती है, जिससे सीधे बाहरी चीज़ देखने वाला **Naïve Direct Realism** हार जाता है। इसका जवाब **Intentionalists** Phenomenal Principle को नकार कर (`भ्रम में भी सिर्फ गलत representation होता है, कोई गुलाबी चीज़ अंदर नहीं बनती`) देते हैं, जबकि Sense-Datum वाले सचेत अनुभव की जीवंतता के लिए असली वस्तु-संपर्क पर अड़े रहते हैं।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             '**Block / Peacocke (`Mental Paint`)** point to **blurry vision** (`seeing blurred without glasses`) or **afterimages**, claiming we directly notice *intrinsic subjective features of visual experience itself* rather than blurry physical edges!',
           counterReply:
             '**Intentionalists (`Tye / Byrne`)** decode blurriness cleanly as **imprecise representational Content (`poor spatial resolution`)**, while **Naïve Realists** analyze it as **graded degraded perceptual acquaintance**—neither needing ghostly mental screens!',
+          simpleSummaryHi:
+            'William Fish (2021, Ch. 1) Moore और Harman की **Phenomenal Transparency** का तर्क देते हैं कि जब हम अपनी आँखों के अनुभव के *अंदर* झाँकने की कोशिश करते हैं, तो हमें बीच में कोई निजी `"mental paint"` या पर्दा नहीं दिखता बल्कि ध्यान सीधे मेज़ के रंग और आकार जैसी **बाहरी दुनिया की खूबियों** पर चला जाता है। चूँकि अनुभव पारदर्शी है और हर सिद्धांत को हमारे असल अनुभव से मेल खाना चाहिए, इसलिए बीच में बैठे हुए **Sense-Data** संदिग्ध हो जाते हैं। जब Block या Peacocke धुंधले दिखने (`blurry vision`) और afterimages को अंदरूनी paint बताते हैं, तो Intentionalists इसे कम विवरण वाले धुंधले Content से और Naïve Realists खराब देखने की हालत में बाहर की चीज़ के धुंधलेपन से समझाते हैं।',
         },
       ],
       technicalLexicon: [
@@ -202,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Apparent conflict between Openness and Deception',
           technicalMeaning:
             'How perceptual experience can appear **directly open to mind-independent physical things** (`Naïve Realism`) if **illusions** and **hallucinations** produce subjectively indistinguishable inner states without physical backing.',
+          simpleMeaningHi:
+            '**The Problem of Perception** यह पहेली है कि अगर भ्रम (**illusion**) और मतिभ्रम (**hallucination**) भी मन के भीतर असली देखने जैसे ही लग सकते हैं, तो हम कैसे मानें कि हमारी सामान्य दृष्टि सीधे बाहरी वास्तविक दुनिया (**Naïve Direct Realism**) से खुली जुड़ी है।',
           contrastTerm: 'Naïve Direct Realism',
           sourceAnchor: 'Crane & French (2021), SEP',
         },
@@ -211,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Misattributed property vs. wholly absent object',
           technicalMeaning:
             '**Illusion** perceives an actual external object (`stick, wall`) as bearing a property `F` it lacks; **Hallucination** involves an apparently perceptual episode where **no corresponding physical target object exists**.',
+          simpleMeaningHi:
+            '**Illusion vs. Hallucination** में बड़ा फर्क यह है कि **Illusion** में सामने असली भौतिक चीज़ (`पानी में मुड़ी दिखती छड़ी`) मौजूद होती है जो गलत गुण दिखाती है, जबकि **Hallucination** (`Macbeth का खंजर`) में बाहर वैसी कोई चीज़ होती ही नहीं।',
           contrastTerm: 'Veridical Perception',
           sourceAnchor: 'Crane & French (2021), SEP',
         },
@@ -220,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sensory appearance guarantees an inner bearer',
           technicalMeaning:
             'The premise asserting that whenever a subject sensibly experiences something appearing `F` (`e.g. red/bent`), there genuinely exists an actual entity before consciousness possessing `F` (`forcing Sense-Data in hallucinations`).',
+          simpleMeaningHi:
+            '**Phenomenal Principle** वह धारणा है कि अगर आपको कोई चीज़ `F` (लाल या गोल) दिख रही है, तो चेतना के सामने सचमुच कोई ऐसी चीज़ मौजूद होनी चाहिए जिसमें वह `F` गुण हो—जो सीधे **Sense-Data** को बुलावा देती है, जबकि **Intentionalism** इसे नकारता है।',
           contrastTerm: 'Intentional Inexistence / Content',
           sourceAnchor: 'Crane & French (2021), SEP',
         },
@@ -229,6 +239,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Looking through experience directly onto world traits',
           technicalMeaning:
             'The introspective finding that attending to visual experience reveals **only properties presented as physical features (`colors, shapes`)**, never intrinsic inner `"mental paint"` (`supporting Intentionalism & Naïve Realism`).',
+          simpleMeaningHi:
+            '**Transparency (Diaphanousness)** अनुभव को भीतर से देखने पर मिलने वाला वह नतीजा है कि हमें बीच में कोई अंदरूनी `"mental paint"` या पर्दा नहीं दिखता, बल्कि नजर सीधे बाहरी वस्तुओं के रंग और आकार पर टिकती है।',
           contrastTerm: 'Mental Paint / Qualia Block',
           sourceAnchor: 'William Fish (2021), Ch. 1',
         },
@@ -366,6 +378,8 @@ const suite: CourseStudySuite = {
             'Patch Sense-Datum Theory (`Ayer`): allow **"sense-data to exceed conscious notice"** (`actually having 48 speckles even though you only noticed "many"`).',
           counterReply:
             'Admitting unperceived sense-datum properties **collapses Sense-Data’s foundational purpose** (`infallible epistemic immediacy`)—turning private mental sense-data as mysterious and fallible as external physical hens!',
+          simpleSummaryHi:
+            'Paul Snowdon (2015) बताते हैं कि **Sense-Datum Theory** इन निजी तत्वों को ठोस Act-Object वस्तुएँ मानती है जिनका होना ही उनके दिखने पर टिका है; लेकिन **The Speckled Hen** (`48 धब्बों वाली मुर्गी`) को एक झलक देखने पर हमें केवल *"बहुत सारे धब्बे"* दिखते हैं, न कि कोई पक्की संख्या `48`। कोई भी असली ठोस वस्तु—भले वह मन के भीतर ही क्यों न हो—बिना किसी तय संख्या के महज `"कई धब्बे"` नहीं हो सकती। जब Ayer ने बचाव में कहा कि Sense-Data में बिना दिखे भी 48 धब्बे हो सकते हैं, तो इससे Sense-Datum का सबसे बड़ा आधार (पूरी और अचूक सचेत जानकारी) ही ढह गया, जिससे **Content View** या **Adverbialism** के लिए रास्ता साफ हुआ।',
         },
         {
           id: 'u2_a2',
@@ -385,6 +399,8 @@ const suite: CourseStudySuite = {
             '**Minimal Content Critics (`Block / Briscoe`):** Training subtly shifts **spatial visual attention and chunking (`low-level figure-ground grouping`)**—requiring zero high-level semantic `"pine-tree"` concepts inside visual content itself!',
           counterReply:
             '**Siegel (`2010`)** concedes careful attention controls remain hard empirically, yet maintains **Gestalt kind-recognition (`like instantly seeing a familiar human face or causal impact`)** transforms holistic visual presentation beyond bare pixel attention!',
+          simpleSummaryHi:
+            'Susanna Siegel (2010) अपने **Method of Phenomenal Contrast** में एक नौसिखिए (`E₁`) और देवदार के पेड़ों को पहचानने वाले विशेषज्ञ (`E₂`) की तुलना करती हैं: दोनों की आँखों के सामने वही पेड़ होते हुए भी प्रशिक्षित व्यक्ति के देखने का कुल अनुभव (`what-it-is-like`) बदल जाता है। अगर इस बदलाव को केवल देखने के बाद के विचारों या बुनियादी रंग-आकार के बदलाव से अलग कर दिया जाए, तो साबित होता है कि ऊँचे स्तर के गुण (`"being a pine tree"`) सीधे **visual Representational Content** के अंदर प्रवेश करते हैं (**Rich Content View**)। Block और Briscoe कहते हैं कि प्रशिक्षण से केवल देखने का ध्यान और समूह बनाने का तरीका (`attention & chunking`) बदलता है, जिस पर Siegel मानती हैं कि नियंत्रण कठिन होने पर भी चेहरे या पेड़ को एक झटके में पहचानना सीधा perceptual अनुभव ही है।',
         },
       ],
       technicalLexicon: [
@@ -394,6 +410,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Private mind-dependent object of immediate sensing',
           technicalMeaning:
             'A non-physical, mind-dependent entity immediately perceived (`Act` of sensing directed onto private `Object`) during veridical, illusory, or hallucinatory experience, mediating external tables.',
+          simpleMeaningHi:
+            '**Sense-Datum (`Act-Object Model`)** मन पर निर्भर एक ऐसा गैर-भौतिक निजी पदार्थ है जिसे हम मेज़ या कुर्सी से पहले सीधे देखते हैं—जिसे **Adverbialism** और **Representational Content** दोनों सिरे से खारिज करते हैं।',
           contrastTerm: 'Adverbial Modification / Representational Content',
           sourceAnchor: 'Paul Snowdon (2015), pp. 118–135',
         },
@@ -403,6 +421,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Indeterminate speckle count refuting mental objects',
           technicalMeaning:
             'Seeing a hen with *"many speckles"* without any definite count contradicts treating sense-data as complete, determinately propertied inner objects whose being equals being perceived.',
+          simpleMeaningHi:
+            '**The Problem of the Speckled Hen** दिखाता है कि बिना सही गिनती (`जैसे 48`) के केवल `"बहुत सारे धब्बे"` दिखना इस बात को तोड़ता है कि Sense-Data पूरी तरह निश्चित गुणों वाली ठोस मानसिक वस्तुएँ हैं।',
           contrastTerm: 'Intentional Indeterminacy (`Content View`)',
           sourceAnchor: 'Paul Snowdon (2015), pp. 125–130',
         },
@@ -412,6 +432,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Perception bears accuracy-evaluable world-content',
           technicalMeaning:
             'The theory that perceptual experiences possess **Representational Content** (`accurate in veridical perception, inaccurate in illusion/hallucination`), capturing intentionality and phenomenal properties without private sense-data.',
+          simpleMeaningHi:
+            '**The Content View (Representationalism)** मानता है कि अनुभव दुनिया के बारे में सटीक या गलत जानकारी (**Representational Content**) रखता है, जिससे बिना खोपड़ी के अंदर नकली चित्र रखे ही भ्रम और सच दोनों समझ आ जाते हैं।',
           contrastTerm: 'Relationalism / Naïve Realism',
           sourceAnchor: 'Susanna Siegel (2010), Ch. 2; Alex Byrne (2009)',
         },
@@ -421,6 +443,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Comparing matched conscious pairs to test Rich Content',
           technicalMeaning:
             'Siegel’s four-step argument contrasting pre-expertise (`E₁`) and post-expertise (`E₂`) experiences (`pine trees`) to argue high-level natural kinds and causation enter visual Content directly.',
+          simpleMeaningHi:
+            '**Method of Phenomenal Contrast** **Susanna Siegel** का वह चार-चरणीय तर्क है जो नौसिखिए (`E₁`) और विशेषज्ञ (`E₂`) के अनुभव की तुलना करके दिखाता है कि पेड़ों की किस्म जैसे ऊँचे गुण भी सीधे दृश्य Content में आते हैं।',
           contrastTerm: 'Sparse Low-Level Conservatism',
           sourceAnchor: 'Susanna Siegel (2010), Ch. 2',
         },
@@ -558,6 +582,8 @@ const suite: CourseStudySuite = {
             '**Alex Byrne (2009) & Singular Content Defenders (`Burge`):** Representational Content can contain **object-dependent / de re singular slots** (`referencing the real glass *via* causal sight without abandoning accuracy conditions!`).',
           counterReply:
             '**Campbell (`2002`)** replies that calling a mental slot *"causally anchored"* (`de re representation`) still treats *consciousness* as an internal filmstrip—leaving unexplained how **experiencing consciously** (`not unconscious retinal tracking like Blindsight!`) puts the physical object directly in view!',
+          simpleSummaryHi:
+            'John Campbell (2002) पूछते हैं कि हम **"वह लाल कप टूट गया" (`THAT red cup`)** जैसा सीधा इशारा करने वाला विचार कैसे बना पाते हैं, और जवाब देते हैं कि इसके लिए पहले हमें पता होना चाहिए कि हम किस चीज़ की बात कर रहे हैं (**Knowledge of Reference**)। अंदरूनी **Representationalism** सिर्फ मन के अंदर का Content देता है, जबकि केवल **तीन-पक्षीय सचेत Acquaintance** (`Subject — Consciousness — Real Cup`, जिसकी कमी **Blindsight** में दिखती है) ही असली कप को विचार के लिए सामने रखती है। Alex Byrne और Burge जवाब में *de re* या वस्तु-आधारित Content का प्रस्ताव रखते हैं, पर Campbell कहते हैं कि सिर्फ कारण से जुड़ा होना भी चेतना को अंदरूनी मान लेता है बजाय खुद उस चीज़ से जुड़ने के।',
         },
         {
           id: 'u3_a2',
@@ -577,6 +603,8 @@ const suite: CourseStudySuite = {
             '**Tye’s Hyphenated Co-Adverbs (`"red-square-ly"`):** Bind traits tightly into non-separable compound adverbs (`"sensing red-square-ly AND blue-triangular-ly"`).',
           counterReply:
             'Compound unbreakable operators fail elementary logical inferences (`why sensing red-square-ly entails sensing redly!`) OR secretly smuggle spatial **object/region placeholders (`Content View` / `Sense-Data`)** back inside grammar!',
+          simpleSummaryHi:
+            'William Fish (2021, Ch. 4) **Frank Jackson की Many-Property Problem** से दिखाते हैं कि साधारण **Adverbialism** (`"मैं लाल और चौकोर ढंग से महसूस करता हूँ"`) क्यों फेल हो जाती है। अगर एक अनुभव `E_A` में **लाल वर्ग + नीला त्रिभुज** हो और दूसरे अलग अनुभव `E_B` में **नीला वर्ग + लाल त्रिभुज**, तो इन्हें केवल क्रिया-विशेषणों से जोड़ने पर दोनों का बिल्कुल एक ही बिना क्रम वाला वाक्य (`redly ∧ squarely ∧ bluely ∧ triangularly`) बन जाता है। Tye ने इन्हें जोड़कर `"red-square-ly"` बनाने का सुझाव दिया, लेकिन इससे यह आसान तार्किक नियम टूटता है कि `"red-square-ly"` से `"redly"` कैसे निकलता है, और चुपके से फिर वही अंदरूनी स्थानिक ढाँचा लाना पड़ता है।',
         },
       ],
       technicalLexicon: [
@@ -586,6 +614,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Consciousness directly includes physical objects themselves',
           technicalMeaning:
             'The view that veridical sensory experience is **fundamentally an unmediated relational Acquaintance** with external physical objects and their properties (`which literally constitute phenomenal character`), rather than inner representations.',
+          simpleMeaningHi:
+            '**Naïve Realism (Relationalism)** मानता है कि सही देखने में कोई अंदरूनी चित्र नहीं होता बल्कि खुद असली भौतिक वस्तुएँ और उनके गुण सीधे हमारी चेतना का हिस्सा (**Acquaintance**) बनते हैं।',
           contrastTerm: 'Representationalism / Sense-Datum Theory',
           sourceAnchor: 'Campbell (2002); Langsam (2017)',
         },
@@ -595,6 +625,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Splitting veridical sight cleanly away from hallucination',
           technicalMeaning:
             'Rejection of the **Common Kind Assumption**: insisting `"S looks to see F"` designates either a genuine **world-involving relational seeing** OR a completely distinct **deceptive hallucination**, sharing zero fundamental mental essence.',
+          simpleMeaningHi:
+            '**Disjunctivism** **Common Kind Assumption** को खारिज करके कहता है कि असली देखना और पूरा मतिभ्रम ऊपर से एक जैसे लगने पर भी अंदर से दो बिल्कुल अलग किस्म की घटनाएँ हैं जिनका कोई साझा मानसिक रूप नहीं।',
           contrastTerm: 'Common Factor / Common Kind Assumption',
           sourceAnchor: 'Harold Langsam (2017), pp. 106–122',
         },
@@ -604,6 +636,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Qualities are modes of sensing rather than inner things',
           technicalMeaning:
             'Eliminates private sense-data particulars by translating `"sensing a red cube"` into monadic **adverbial ways of experiencing (`"sensing redly and cubically"`)**.',
+          simpleMeaningHi:
+            '**Adverbialism** निजी मानसिक चीज़ों (`sense-data`) को हटाने के लिए `"लाल घन देखना"` को देखने के एक तरीके या क्रिया-विशेषण (`"सेंसिंग रेडली और क्यूबिकली"`) में बदल देता है।',
           contrastTerm: 'Act-Object Sense-Datum Model',
           sourceAnchor: 'William Fish (2021), Ch. 4',
         },
@@ -613,6 +647,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Feature-binding ambiguity in simultaneous sensations',
           technicalMeaning:
             'Objection proving unordered adverb conjunctions cannot distinguish seeing a **red square + blue circle** from seeing a **blue square + red circle**, exposing failure to bind properties across locations.',
+          simpleMeaningHi:
+            '**The Many-Property Problem** दिखाता है कि अलग-अलग क्रिया-विशेषणों को जोड़ने से `"लाल वर्ग + नीला वृत्त"` और `"नीला वर्ग + लाल वृत्त"` में फर्क नहीं हो पाता, क्योंकि यह गुणों को सही जगहों से जोड़ने में नाकाम रहता है।',
           contrastTerm: 'Structured Representational Content',
           sourceAnchor: 'William Fish (2021), Ch. 4',
         },
@@ -772,6 +808,8 @@ const suite: CourseStudySuite = {
             '**Susanna Siegel & Fiona Macpherson (`New Look / Penetrability`):** Notice **even *after* ruling out crude judgment errors**, top-down learned concepts (`expertise / banana color-memory`) measurably shift early V1/V4 chromatic neural responses and conscious lightness!',
           counterReply:
             '**Nes, Sundberg & Watzl (`2021`)** show that resolving this stalemate requires clarifying **whether the Perception/Cognition border turns strictly on Encapsulation (`Fodor`), Iconic Format (`Beck`), or Immediate Stimulus-Dependence**—avoiding all-or-nothing definitions!',
+          simpleSummaryHi:
+            'Nes, Sundberg & Watzl (2021) में **Firestone & Scholl** तर्क देते हैं कि **Cognitive Penetrability** तभी मानी जाएगी जब **आँखों की रोशनी (retinal input) और ध्यान (spatial attention) को बिल्कुल स्थिर** रखते हुए भी हमारे विश्वास सीधे दिखने के अनुभव को बदल दें। वे दिखाते हैं कि `"केले ज्यादा पीले दिखना"` या `"भारी बैग पहनने पर पहाड़ी ज्यादा खड़ी दिखना"` जैसे ज्यादातर उदाहरण दरअसल ध्यान खिसकने, फैसले में पक्षपात या याददाश्त की गलतियों की वजह से होते हैं—जबकि **Müller-Lyer** जैसे भ्रम सच जानने के बाद भी नहीं बदलते (**Encapsulation**)। Siegel और Macpherson फिर भी कुछ ऊँचे-से-नीचे असर दिखाती हैं, जिस पर लेखक साफ करते हैं कि यह विवाद इस बात पर भी निर्भर है कि हम Perception और Cognition की सीमा किस नियम से तय करते हैं।',
         },
         {
           id: 'u4_a2',
@@ -791,6 +829,8 @@ const suite: CourseStudySuite = {
             'Doesn’t the **McGurk Effect** prove cross-modal wiring creates flat **hallucinatory misrepresentations (`hearing /da/ when speakers uttered /ba/`)** that unimodal ears alone would have gotten right?!',
           counterReply:
             '**O’Callaghan (`2017`)** responds that every optimal adaptive estimator breaks on **artificial rigged lab conflicts**: an audio tape spliced onto mismatched video deliberately mimics noisy acoustics where lip shapes normally disambiguate speech accurately!',
+          simpleSummaryHi:
+            'Casey O’Callaghan (2017) इस डर को गलत साबित करते हैं कि अलग-अलग इंद्रियों का आपस में मिलना (`जैसे McGurk Effect`) हमारी समझ को भ्रष्ट करता है; वे दिखाते हैं कि हर अकेली इंद्रिय में शोर या कमजोरी होती है, जिसे दिमाग **Bayesian Cue Combination** के जरिए आँख और कान की जानकारी मिलाकर कम कर देता है और भाषा व स्वाद जैसे बहु-इंद्रिय गुणों को पकड़ पाता है। जब पूछा जाता है कि तो फिर **McGurk Effect** में हमें गलत `/da/` क्यों सुनाई देता है, तो O’Callaghan जवाब देते हैं कि यह तो प्रयोगशाला में जानबूझकर गलत जोड़कर बनाया गया नकली मामला है—प्राकृतिक दुनिया में इंद्रियों का यह तालमेल हमारी सटीकता को काफी बढ़ाता है।',
         },
       ],
       technicalLexicon: [
@@ -800,6 +840,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Top-down influence of beliefs on sensory appearances',
           technicalMeaning:
             'Perception is **cognitively penetrable** if beliefs, desires, or concepts directly alter conscious sensory appearances with **stimuli and spatial attention fixed**; **Encapsulation (`Fodor`)** denies such top-down permeability (`e.g. Müller-Lyer`).',
+          simpleMeaningHi:
+            '**Cognitive Penetrability** तब होती है जब **आँख की रोशनी और ध्यान को स्थिर रखकर** भी हमारे विश्वास दिखने के अनुभव को बदल दें; जबकि **Encapsulation (`Fodor`)** कहता है कि शुरुआती इंद्रिय-तंत्र हमारे विचारों से बंद रहता है।',
           contrastTerm: 'Post-Perceptual Judgment / Attention Shift',
           sourceAnchor: 'Nes, Sundberg & Watzl (2021), pp. 165–195',
         },
@@ -809,6 +851,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Analog picture-like representation vs. conceptual language',
           technicalMeaning:
             'Candidate boundary marking **Perception** as **analog/iconic (`every spatial part represents corresponding parts without logical syntax`)** versus **Cognition** as **discursive/propositional (`conceptual predicates & quantifiers`)**.',
+          simpleMeaningHi:
+            '**Iconic Format vs. Propositional Format** **Perception** और **Cognition** के बीच की संभावित सीमा है: देखना तस्वीर की तरह लगातार स्थानिक भागों से जुड़ा (**analog/iconic**) होता है, जबकि सोचना शब्दों और तार्किक वाक्यों (**propositional**) में चलता है।',
           contrastTerm: 'Conceptualism',
           sourceAnchor: 'Nes, Sundberg & Watzl (2021), pp. 176–184',
         },
@@ -818,6 +862,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cross-sensory integration across sight, sound, touch',
           technicalMeaning:
             'Perceptual processing that dynamically integrates inputs across multiple traditional senses (`McGurk speech, flavor, ventriloquism`), enhancing reliability and detecting multimodal objects beyond single channels.',
+          simpleMeaningHi:
+            '**Multimodal Perception** बताता है कि हमारी आँख, कान, नाक और जीभ अलग-अलग कमरों में काम करने के बजाय आपस में जुड़कर (`McGurk भाषण, स्वाद`) अनुभव की सटीकता और गहराई बढ़ाती हैं।',
           contrastTerm: 'Unimodal Five-Senses Isolationism',
           sourceAnchor: 'Casey O’Callaghan (2017), pp. 109–120',
         },
@@ -827,6 +873,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Visual lip motion altering heard phoneme or spatial location',
           technicalMeaning:
             'Landmark illusions (`visual /ga/ + audio /ba/ perceived as unified heard /da/`; `puppet lips capturing sound location`) demonstrating genuine **cross-modal perceptual binding** rather than post-hoc reasoning.',
+          simpleMeaningHi:
+            '**McGurk & Ventriloquist Effects** दिखाते हैं कि होठों की हरकत सीधे सुने जाने वाले अक्षर (`/ga/` + `/ba/` → `/da/`) या आवाज की दिशा को बदल देती है—जो बाद की सोच के बजाय सीधा **cross-modal perceptual binding** है।',
           contrastTerm: 'Channel Independence / Pure Audition',
           sourceAnchor: 'Casey O’Callaghan (2017), pp. 111–116',
         },
@@ -845,16 +893,25 @@ const suite: CourseStudySuite = {
         topic: 'Crane & French (2021): Illusion vs. Hallucination',
         sourceAnchor: 'Tim Crane & Craig French (2021), SEP',
         stem: 'According to **Crane & French (2021)**, what marks the exact structural distinction between a **Perceptual Illusion** and a **Perceptual Hallucination**?',
+        stemHi: '**Crane & French (2021)** के अनुसार, **Perceptual Illusion** और **Perceptual Hallucination** के बीच सटीक संरचनात्मक फर्क क्या है?',
         options: [
           'In an **Illusion**, the perceiver maintains contact with an **existing physical object (`e.g. stick in water`) appearing to hold a property it lacks**; in a **Hallucination**, **no relevant external object exists at all**.',
           'Illusions happen solely during daytime waking vision, whereas hallucinations happen exclusively during sleep dreams.',
           'Illusions involve **Disjunctivism**, whereas hallucinations confirm **Naïve Realism** cleanly.',
           'Hallucinations always involve false linguistic beliefs, whereas illusions involve purely sound waves.',
         ],
+        optionsHi: [
+          '**Illusion** में देखने वाले का संपर्क एक **असली मौजूद भौतिक वस्तु (`जैसे पानी में छड़ी`) से होता है जो कोई गलत गुण दिखाती है**; जबकि **Hallucination** में **बाहर कोई संबंधित वस्तु होती ही नहीं है**।',
+          'Illusions केवल दिन के जागते समय होते हैं, जबकि hallucinations केवल रात के सपनों में होते हैं।',
+          'Illusions में Disjunctivism शामिल होता है, जबकि hallucinations साफ तौर पर Naïve Realism साबित करते हैं।',
+          'Hallucinations में हमेशा गलत भाषाई विश्वास होते हैं, जबकि illusions केवल ध्वनि तरंगों से जुड़े होते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Crane & French (`2021, SEP`)** contrast **Veridical** (`real object + accurate traits`), **Illusion** (`real object `o` exists yet appears `F` falsely`), and **Hallucination** (`no external object `o` exists at all`, e.g. Macbeth’s dagger).',
         teachingTakeaway: '**Illusion = real object, mis-shown property**; **Hallucination = zero target object**.',
+        explanationHi:
+          '**Crane & French (`2021, SEP`)** साफ बाँटते हैं: Illusion में एक असली बाहरी वस्तु `o` मौजूद होती है जो हमें गलत `F` दिखती है (`मुड़ी हुई छड़ी`), जबकि Hallucination (`Macbeth का खंजर`) में कोई बाहरी वस्तु ही नहीं होती।',
         distractorAnalysis: {
           1: {
             trapName: 'Dream Conflation Error',
@@ -881,16 +938,25 @@ const suite: CourseStudySuite = {
         topic: 'Phenomenal Principle vs. Common Kind Assumption',
         sourceAnchor: 'Crane & French (2021), SEP',
         stem: 'In the **Argument from Hallucination** (**Crane & French 2021**), what exact role does **The Common Kind Assumption** perform?',
+        stemHi: '**Argument from Hallucination** (**Crane & French 2021**) में, **The Common Kind Assumption** ठीक क्या काम करता है?',
         options: [
           'It asserts physical atoms carry secondary color properties literally in complete darkness.',
           'It generalizes the inner non-physical nature inferred in **hallucination** cleanly across **veridical perception**, claiming both share the **exact same fundamental mental state type** (`because they feel subjectively indistinguishable`).',
           'It guarantees that every human perception connects transparently to external tables without error.',
           'It rejects brain activity inside visual neuroscience altogether.',
         ],
+        optionsHi: [
+          'यह दावा करता है कि पूरे अंधेरे में भी भौतिक परमाणु अपने आप में रंग रखते हैं।',
+          'यह **hallucination** में मानी गई अंदरूनी गैर-भौतिक मानसिक अवस्था को **veridical perception (असली देखने)** पर भी लागू कर देता है, यह कहकर कि दोनों में **ठीक एक ही बुनियादी मानसिक अवस्था** होती है (`क्योंकि दोनों भीतर से एक जैसे लगते हैं`)।',
+          'यह गारंटी देता है कि हर इंसानी अनुभव बिना किसी गलती के सीधे बाहरी मेजों से जुड़ता है।',
+          'यह विजुअल न्यूरोसाइंस के अंदर दिमाग की गतिविधि को पूरी तरह नकार देता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**The Phenomenal Principle** secures sense-data inside *hallucination*; **The Common Kind Assumption** extends that exact inner mental category universally onto *veridical seeing* (`attacking Direct Openness directly`).',
         teachingTakeaway: '**Phenomenal Principle (`in hallucination`) + Common Kind (`generalized to veridical`)** = Direct Realism defeated!',
+        explanationHi:
+          '**Phenomenal Principle** मतिभ्रम में sense-data लाता है, और फिर **Common Kind Assumption** उस नतीजे को असली देखने तक फैलाकर **Direct Realism** को हर जगह से बाहर कर देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Secondary-Quality Misread',
@@ -917,16 +983,25 @@ const suite: CourseStudySuite = {
         topic: 'William Fish (2021): Transparency & Three Requirements',
         sourceAnchor: 'William Fish (2021), Intro & Ch. 1',
         stem: 'What does **Phenomenal Transparency (`diaphanousness`)** described in **William Fish (`2021, Ch. 1`)** reveal during careful perceptual introspection?',
+        stemHi: '**William Fish (`2021, Ch. 1`)** में वर्णित **Phenomenal Transparency (`diaphanousness`)** ध्यान से अंदर झाँकने पर क्या दिखाती है?',
         options: [
           'Looking inward uncovers private translucent mental screens hovering an inch in front of real chairs.',
           'Experience provides infallible deductive certainty blocking all optical illusions.',
           'Trying to attend to *"experience itself"* slides cleanly right onto **worldly qualities (`surface color, contour, texture`)**—casting doubt on visible inner `"mental paint"` or sense-data.',
           'Visual consciousness carries strictly zero phenomenological character unless accompanied by spoken language.',
         ],
+        optionsHi: [
+          'अंदर झाँकने पर असली कुर्सियों से एक इंच आगे तैरती हुई निजी पारदर्शी स्क्रीन दिखती है।',
+          'अनुभव हमें अचूक तार्किक निश्चितता देता है जिससे सारे भ्रम खत्म हो जाते हैं।',
+          '*"खुद अनुभव"* पर ध्यान लगाने की कोशिश सीधे **दुनिया की खूबियों (`सतह का रंग, आकार, बनावट`)** पर फिसल जाती है—जिससे किसी अंदरूनी `"mental paint"` या sense-data पर संदेह पैदा होता है।',
+          'जब तक भाषा न बोली जाए, देखने की चेतना में कोई भी अनुभवजन्य चरित्र नहीं होता।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Following **Moore** and **Harman**, **Fish (`2021, Ch. 1`)** highlights **Transparency**: introspecting visual consciousness detects *only qualities presented as outer object properties*, never private painted inner curtains!',
         teachingTakeaway: '**Transparency** = introspection sees *through* experience directly to presented outer qualities.',
+        explanationHi:
+          '**Moore** और **Harman** के हवाले से **Fish (`2021, Ch. 1`)** दिखाते हैं कि जब हम अपने देखने के अनुभव को देखने की कोशिश करते हैं, तो हमें भीतर कोई पेंट किया पर्दा नहीं बल्कि केवल वे गुण दिखते हैं जो बाहरी वस्तुओं के लगते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Mental Screen Reification',
@@ -953,16 +1028,25 @@ const suite: CourseStudySuite = {
         topic: 'Fish (2021) Constraints & Disjunctivist Map',
         sourceAnchor: 'Crane & French (2021); William Fish (2021), Ch. 1',
         stem: 'Assess the following propositions from **Unit 1**:\n1. **William Fish (2021)** stresses every theory of perception navigates simultaneous **Phenomenological**, **Epistemological**, and **Metaphysical** demands.\n2. **Intentionalism (`Content View`)**, **Adverbialism**, and **Sense-Datum Theory** all routinely accept **Common Kind** (`shared mental core across veridical sight & matched hallucination`).\n3. **Disjunctivism** rescues **Naïve Realism** cleanly by **affirming** the Common Kind Assumption.\n\nWhich are **CORRECT**?',
+        stemHi: '**Unit 1** के इन तीन कथनों की जाँच कीजिए:\n1. **William Fish (2021)** जोर देते हैं कि perception के हर सिद्धांत को एक साथ **Phenomenological**, **Epistemological** और **Metaphysical** माँगों को पूरा करना होता है।\n2. **Intentionalism (`Content View`)**, **Adverbialism** और **Sense-Datum Theory**—तीनों आमतौर पर **Common Kind** (`सही देखने और मिलते-जुलते मतिभ्रम में एक ही मानसिक बुनियाद`) को मानते हैं।\n3. **Disjunctivism** **Common Kind Assumption** को **स्वीकार करके** **Naïve Realism** को बचाता है।\nइनमें से कौन-से **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           'Only 2 and 3',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 2 और 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`Fish’s 3-demand grid`) and **2** (`all three non-relational models count as Common-Kind theories`) are spotless! Statement **3** is inverted: **Disjunctivism** rescues Naïve Realism specifically by **DENYING** the Common Kind Assumption!',
         teachingTakeaway: '**Common Kind Accepted (`1, 2`)** vs. **Disjunctivism DENIES Common Kind (`NOT 3`)**!',
+        explanationHi:
+          'कथन 1 (`Fish` की तीन कसौटियाँ) और 2 (तीनों गैर-संबंधात्मक सिद्धांत Common Kind मानते हैं) बिल्कुल सही हैं। कथन 3 उल्टा है क्योंकि **Disjunctivism** **Common Kind Assumption** को **इनकार** करके ही Naïve Realism को बचाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Shared Common-Kind Group',
@@ -989,16 +1073,25 @@ const suite: CourseStudySuite = {
         topic: 'Why Hallucination Threatens Naïve Realism More Than Illusion',
         sourceAnchor: 'Crane & French (2021), SEP',
         stem: '**Assertion (`A`):** Historically, **The Argument from Hallucination** poses a deeper metaphysical threat to **Naïve Realism** than **The Argument from Illusion**.\n**Reason (`R`):** During **Illusion** (`e.g. straight stick appearing bent`), a physical stick remains physically present to serve as a **constitutive relational relatum** (`merely looking distorted from optics`), whereas **Hallucination** removes external objects entirely.',
+        stemHi: '**Assertion (`A`):** ऐतिहासिक रूप से, **Argument from Hallucination** **Naïve Realism** के लिए **Argument from Illusion** की तुलना में ज़्यादा गहरा खतरा पैदा करता है।\n**Reason (`R`):** **Illusion** (`जैसे सीधी छड़ी का मुड़ा दिखना`) के दौरान एक भौतिक छड़ी अभी भी मौजूद रहती है जो **संबंध का असली हिस्सा** बन सकती है (`बस प्रकाश के मुड़ने से टेढ़ी दिखती हुई`), जबकि **Hallucination** बाहरी वस्तु को पूरी तरह हटा देता है।',
         options: [
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Both `A` and `R` hold (`Crane & French 2021`)**: a Naïve Realist can explain **Illusion** fairly smoothly as perceiving a real stick *from a refracted perspective* (`object still present!`), whereas **Hallucination (`zero object`)** strips away relational acquaintance completely—forcing Disjunctivism!',
         teachingTakeaway: '**Illusion** keeps the physical relatum (`refracted perspective`); **Hallucination** deletes it entirely.',
+        explanationHi:
+          '**Crane & French (2021)** के हिसाब से दोनों सही हैं: Naïve Realist किसी भ्रम को आसानी से असली वस्तु के बदले हुए नजरिए (`perspective`) के तौर पर समझा सकता है, लेकिन मतिभ्रम में कोई बाहरी वस्तु ही नहीं होती जिससे सीधा संबंध जोड़ा जा सके।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Reasoning Slip',
@@ -1027,16 +1120,25 @@ const suite: CourseStudySuite = {
         topic: 'Paul Snowdon (2015): Core Sense-Datum Commitments',
         sourceAnchor: 'Paul Snowdon (2015), pp. 118–135',
         stem: 'Which combination accurately defines classical **Sense-Datum Theory (`Paul Snowdon 2015`)**?',
+        stemHi: 'कौन-सा विकल्प क्लासिकल **Sense-Datum Theory (`Paul Snowdon 2015`)** की सही परिभाषा देता है?',
         options: [
           'Perception occurs entirely without mental intermediaries; physical apples literally enter visual awareness.',
           'Consciousness directly apprehends **mind-dependent non-physical particulars (`Act-Object`)**, using relativity, time-lag (`extinct stars`), and illusions as motivation—leaving physical objects indirectly inferred or phenomenally constructed.',
           'Visual properties are purely **adverbial modifications (`"sensing redly"`)** eliminating all objects of awareness.',
           'Visual consciousness represents external objects solely via propositional truth-conditions without inner objects.',
         ],
+        optionsHi: [
+          'अनुभव बिना किसी मानसिक बिचौलिए के होता है; भौतिक सेब सचमुच आँखों की चेतना के अंदर घुस आते हैं।',
+          'चेतना सीधे **मन पर निर्भर गैर-भौतिक खास वस्तुओं (`Act-Object`)** को पकड़ती है, जिसके लिए सापेक्षता, time-lag (`बुझे हुए तारे`) और भ्रमों को आधार बनाया जाता है—और बाहरी चीज़ें केवल अनुमान या निर्माण बचती हैं।',
+          'दृश्य गुण केवल **क्रिया-विशेषण बदलाव (`"sensing redly"`)** हैं जो जागरूकता के सभी विषयों को हटा देते हैं।',
+          'चेतना बिना किसी अंदरूनी वस्तु के केवल वाक्यों की सच-शर्तों के जरिए बाहरी चीज़ों को दिखाती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Snowdon (`2015, pp. 118–135`)** characterizes classical **Sense-Datum Theory** via **Act-Object acquaintance with private mind-dependent entities** motivated by Relativity, Time-Lag (`extinct stars`), and Hallucinations.',
         teachingTakeaway: '**Sense-Data = Mind-Dependent Act-Object Particulars** (`Russell, Price, Ayer`).',
+        explanationHi:
+          '**Snowdon (`2015, pp. 118–135`)** क्लासिकल Sense-Datum Theory को निजी मन-आधारित वस्तुओं के **Act-Object** संपर्क के रूप में समझाते हैं, जिसे सापेक्षता, तारों के time-lag और भ्रमों से प्रेरित माना गया था।',
         distractorAnalysis: {
           0: {
             trapName: 'Naïve Realism Confusion',
@@ -1063,16 +1165,25 @@ const suite: CourseStudySuite = {
         topic: 'Snowdon (2015): The Speckled Hen Objection',
         sourceAnchor: 'Paul Snowdon (2015), pp. 125–130',
         stem: 'How does **The Problem of the Speckled Hen (`Chisholm / Ayer`, reviewed in Snowdon 2015)** undermine **Sense-Datum Theory**?',
+        stemHi: '**The Problem of the Speckled Hen (`Chisholm / Ayer`, Snowdon 2015 में चर्चित)** **Sense-Datum Theory** को कैसे कमजोर करती है?',
         options: [
           'Hens cannot reflect ultraviolet light frequencies onto human retinas.',
           'Animals lack sufficient propositional language to report speckle color.',
           'Glancing quickly yields clear consciousness of *"many speckles"* **without presenting any determinate exact integer (`e.g. 48`)**—contradicting treating sense-data as transparent actual objects whose `"Being = Being Perceived"`.',
           'Speckled visual patterns cannot undergo illusory distortion underwater.',
         ],
+        optionsHi: [
+          'मुर्गियाँ इंसानी रेटिना पर अल्ट्रावायलेट किरणें नहीं भेज सकतीं।',
+          'जानवरों के पास धब्बों का रंग बताने के लिए पर्याप्त भाषा नहीं होती।',
+          'एक नजर डालने पर हमें *"बहुत सारे धब्बों"* का साफ अनुभव होता है **बिना कोई पक्की गिनती (`जैसे 48`) दिखे**—जो sense-data को ऐसी पारदर्शी ठोस वस्तु मानने के खिलाफ जाता है जिनका *होना ही दिखना* (`Being = Being Perceived`) हो।',
+          'धब्बेदार पैटर्न पानी के अंदर कभी भ्रम पैदा नहीं कर सकते।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'A concrete object (`even an inner mental sense-datum!`) cannot have indeterminate *"many"` speckles lacking an exact integer count (`N`); yet visually *"48"` never appears! Allowing unperceived sense-datum speckles destroys infallible sensory immediacy (**Snowdon 2015**).',
         teachingTakeaway: '**Speckled Hen** exposes fatal conflict between **Concrete Mental Objects** and **Visual Indeterminacy**!',
+        explanationHi:
+          'किसी भी वास्तविक वस्तु—चाहे वह मानसिक sense-datum ही क्यों न हो—के धब्बों की कोई न कोई पक्की गिनती होनी चाहिए; लेकिन देखने में `"48"` नहीं दिखता। और अगर अनदेखे धब्बे मान लें, तो sense-datum का सबसे बड़ा अचूक प्रत्यक्ष ज्ञान वाला दावा टूट जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Physics Distractor',
@@ -1099,16 +1210,25 @@ const suite: CourseStudySuite = {
         topic: 'Susanna Siegel (2010): Phenomenal Contrast & Rich Content',
         sourceAnchor: 'Susanna Siegel (2010), The Contents of Visual Experience, Ch. 2',
         stem: 'In **Susanna Siegel’s (2010)** *The Contents of Visual Experience*, what does the **Pine-Tree Phenomenal Contrast** experiment seek to establish?',
+        stemHi: '**Susanna Siegel (2010)** की किताब *The Contents of Visual Experience* में **Pine-Tree Phenomenal Contrast** प्रयोग क्या साबित करना चाहता है?',
         options: [
           'That trained botanists hallucinate fictional pinecones across empty skies.',
           'That visual experience carries zero representational accuracy conditions.',
           'That all perceptual experiences collapse cleanly into private non-physical sense-data.',
           'That after ruling out post-visual judgment and low-level shape/color shifts, the felt phenomenological change proves **high-level properties (`"being a pine tree"`) enter visual Representational Content directly**.',
         ],
+        optionsHi: [
+          'कि प्रशिक्षित वनस्पतिशास्त्री खाली आसमान में भी काल्पनिक चीड़ के फल देखते रहते हैं।',
+          'कि दृश्य अनुभव में सटीकता की कोई शर्त नहीं होती।',
+          'कि सभी दृश्य अनुभव अंत में निजी गैर-भौतिक sense-data में सिमट जाते हैं।',
+          'कि देखने के बाद के विचारों और बुनियादी रंग-आकार के बदलाव को अलग रखने पर भी, महसूस होने वाला अंतर साबित करता है कि **ऊँचे स्तर के गुण (`"being a pine tree"`) सीधे दृश्य Representational Content में शामिल होते हैं**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Siegel (`2010, Ch. 2`)** deploys **Phenomenal Contrast (`E₁ novice vs. E₂ trained botanist`)** to defend the **Rich Content View**: high-level natural-kind properties (`"pine tree"`) transform visual phenomenology directly inside perceptual Content!',
         teachingTakeaway: '**Phenomenal Contrast (`Pine Trees`)** = defense of **Rich High-Level Visual Content (`Siegel 2010`)**.',
+        explanationHi:
+          '**Siegel (`2010, Ch. 2`)** नौसिखिए (`E₁`) और विशेषज्ञ (`E₂`) के बीच **Phenomenal Contrast** से **Rich Content View** साबित करती हैं कि प्राकृतिक किस्म जैसे ऊँचे गुण सीधे दृश्य अनुभव की बनावट बदलते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Hallucination Misread',
@@ -1135,16 +1255,25 @@ const suite: CourseStudySuite = {
         topic: 'Alex Byrne (2009): Answering Charles Travis’s "Silent Senses"',
         sourceAnchor: 'Alex Byrne (2009), "Experience and Content," PQ 59: 429–451',
         stem: 'How does **Alex Byrne (2009)** refute **Charles Travis’s** objection (`"the senses are silent like photos—neither wax lemons nor real lemons dictate unique visual Content"`)?',
+        stemHi: '**Alex Byrne (2009)** **Charles Travis** की इस आपत्ति का खंडन कैसे करते हैं कि *"इंद्रियाँ तस्वीरों की तरह खामोश हैं—न मोम का नींबू और न ही असली नींबू कोई एक पक्का दृश्य Content तय करता है"*?',
         options: [
           'By arguing **visual Content specifies low-level chromatic, geometric, and spatial appearance traits** (`shared accurately across real & wax lemons!`), while insisting **illusions like Müller-Lyer** require experience itself to carry **inaccurate Content**.',
           'By surrendering visual Content altogether and returning to Russellian private sense-data.',
           'By claiming visual perception automatically represents hidden genetic botanical DNA inside lemons.',
           'By asserting optical illusions persist solely because humans hold false beliefs even after measuring with rulers.',
         ],
+        optionsHi: [
+          'यह तर्क देकर कि **दृश्य Content निचले स्तर के रंग, ज्यामिति और स्थानिक रूप बताता है** (`जो असली और मोम दोनों नींबुओं में एक जैसे सच हैं`), और **Müller-Lyer जैसे भ्रमों** के लिए खुद अनुभव में **गलत Content** होना जरूरी है।',
+          'दृश्य Content को पूरी तरह छोड़कर वापस Russell के निजी sense-data में लौटकर।',
+          'यह दावा करके कि हमारी आँखें अपने आप नींबू के अंदर का छिपा हुआ बॉटैनिकल DNA देख लेती हैं।',
+          'यह कहकर कि स्केल से नापने के बाद भी भ्रम केवल हमारे गलत विश्वासों की वजह से टिके रहते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Byrne (`2009, pp. 429–451`)** beats Travis neatly on *both* flanks: *(1)* eyesight need NOT represent botanical `"citrus DNA"` (`Content represents low-level yellow-dimpled-ellipsoid traits cleanly`); *(2)* illusions (`Müller-Lyer` persisting against true beliefs!) prove experience *itself* misrepresents inaccurately!',
         teachingTakeaway: '**Illusions persist against true belief + low-level visual Content** defeats *"Silent Senses"* (`Byrne 2009`).',
+        explanationHi:
+          '**Byrne (`2009, pp. 429–451`)** Travis को दो तरफ से घेरते हैं: आँखों को नींबू का `"असली citrus DNA"` दिखाने की जरूरत नहीं (`पीला-खुरदुरा रूप काफी है`), और Müller-Lyer भ्रम सच जानने के बाद भी दिखता रहता है—जो साबित करता है कि अनुभव खुद गलत Content रखता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Retreat Error',
@@ -1171,16 +1300,25 @@ const suite: CourseStudySuite = {
         topic: 'Intentionalism Solving Hallucination Without Mental Paint',
         sourceAnchor: 'Susanna Siegel (2010); Alex Byrne (2009)',
         stem: '**Assertion (`A`):** **Representationalism (`Intentionalism`)** blocks the Argument from Hallucination (`rejecting Sense-Data`) without needing **Disjunctivism**.\n**Reason (`R`):** Under Intentionalism, Macbeth’s hallucinated dagger works **intentionally (`representing "sharp dagger ahead" falsely`)**, just as thinking `"golden mountain"` requires zero tiny golden mountain inside one’s skull (`defeating the Phenomenal Principle`).',
+        stemHi: '**Assertion (`A`):** **Representationalism (`Intentionalism`)** बिना **Disjunctivism** की मदद लिए ही Argument from Hallucination (`Sense-Data को खारिज करते हुए`) को रोक लेता है।\n**Reason (`R`):** Intentionalism के तहत Macbeth का मतिभ्रम वाला खंजर **intentional (`"आगे तेज खंजर"` को गलत ढंग से दिखाते हुए)** तरीके से काम करता है, ठीक वैसे ही जैसे `"सोने का पहाड़"` सोचने के लिए खोपड़ी के अंदर छोटा-सा सोने का पहाड़ होना जरूरी नहीं (`Phenomenal Principle को तोड़ते हुए`)।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Both `A` and `R` capture Unit 2 accurately**: Intentionalism accepts **Common Kind** (`zero Disjunctivism needed!`) yet dissolves **Phenomenal Principle sense-data** cleanly because **misrepresenting `F`** requires no internal **`F` object** (`comparing false thought/representation`)!',
         teachingTakeaway: '**Misrepresenting `F` ≠ Hosting an `F` object (`R`)** ⇒ Kills Sense-Data within **Common Kind** (`A`).',
+        explanationHi:
+          'Intentionalism **Common Kind** को मानता है (उसे Disjunctivism नहीं चाहिए), फिर भी वह Sense-Data से बच जाता है क्योंकि किसी चीज़ का गलत प्रतिनिधित्व करने (`misrepresenting F`) के लिए अंदर कोई असली `F` वस्तु होना जरूरी नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Refutation Bridge',
@@ -1209,16 +1347,25 @@ const suite: CourseStudySuite = {
         topic: 'John Campbell (2002): Relationalism & Demonstrative Reference',
         sourceAnchor: 'John Campbell (2002), Reference and Consciousness',
         stem: 'Why does **John Campbell (`2002`)** argue **Representationalism** cannot match **The Relational View (`Naïve Realism`)** in explaining **conscious demonstrative thought (`"THAT red cup is chipped"`)**?',
+        stemHi: '**John Campbell (`2002`)** यह तर्क क्यों देते हैं कि **सचेत संकेतात्मक विचार (`"THAT red cup is chipped"`)** को समझाने में **Representationalism** **Relational View (`Naïve Realism`)** की बराबरी नहीं कर सकता?',
         options: [
           'Because humans possess zero capacity to form demonstrative pronouns about inanimate ceramic cups.',
           'Because Representationalists deny that eyeballs reflect wavelengths off red cups.',
           'Because internal mental representations presuppose prior **Knowledge of Reference**; only **an unmediated Conscious Acquaintance Relation touching the actual cup itself** (`like contrast with Blindsight`) puts the individual object into view for reference!',
           'Because `John Campbell` proves sense-data objects alone carry genuine referential power.',
         ],
+        optionsHi: [
+          'क्योंकि इंसानों में बेजान चीनी-मिट्टी के कपों के बारे में सर्वनाम बनाने की क्षमता नहीं होती।',
+          'क्योंकि Representationalists मना करते हैं कि आँखें लाल कप से आने वाली रोशनी को पकड़ती हैं।',
+          'क्योंकि अंदरूनी मानसिक प्रतिनिधित्व पहले से ही **Knowledge of Reference** मानकर चलते हैं; केवल **असली कप को छूता हुआ एक सीधा Conscious Acquaintance Relation** (`जो Blindsight से अलग है`) ही उस खास वस्तु को विचार के सामने लाता है।',
+          'क्योंकि John Campbell साबित करते हैं कि केवल sense-data वस्तुओं में ही संदर्भ देने की ताकत होती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Campbell (`2002`)** grounds **Demonstrative Reference (`"THAT cup"`)** in **Acquaintance (`Subject — Consciousness — Real Object`)**: contrasting normal conscious sight against **Blindsight** shows *internal brain accuracy* alone can’t yield rational demonstrative grasp without **relational openness**!',
         teachingTakeaway: '**Campbell (2002):** **Relational Consciousness** grounds **Knowledge of Reference (`"THAT cup"`)** prior to Content!',
+        explanationHi:
+          '**Campbell (`2002`)** दिखाते हैं कि अंदरूनी दिमागी सटीकता (**Blindsight** में भी जो बिना चेतना के होती है) हमें `"वह कप"` सोचने की समझ नहीं देती; इसके लिए चेतना का खुद उस बाहरी कप से **Relational Acquaintance** जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Skeptical Absurdity',
@@ -1245,16 +1392,25 @@ const suite: CourseStudySuite = {
         topic: 'Harold Langsam (2017): Why Intentionalism Still Alienates Us',
         sourceAnchor: 'Harold Langsam (2017), Phil. Explorations 20(1): 106–122',
         stem: 'Why does **Harold Langsam (`2017`)** insist **Common-Factor Intentionalism (`Content View`)** still fails **The Intuitive Case for Naïve Realism** almost as badly as Sense-Data?',
+        stemHi: '**Harold Langsam (`2017`)** इस बात पर जोर क्यों देते हैं कि **Common-Factor Intentionalism (`Content View`)** भी Sense-Data की तरह ही **Naïve Realism के सहज आधार** को पूरा नहीं कर पाता?',
         options: [
           'Because Intentionalists reject the existence of brains completely.',
           'Because Intentionalists treat visual properties strictly as grammatically unanalyzable adverbs.',
           'Because **Siegel (`2010`)** denies humans perceive colors (`claiming we only perceive pine trees`).',
           'Because Intentionalism keeps veridical consciousness **wholly internal/brain-replicable (`same state possible inside an empty vat!`)**, stripping away direct **external object constitution (`Openness & epistemic contact`)**!',
         ],
+        optionsHi: [
+          'क्योंकि Intentionalists दिमाग के अस्तित्व को पूरी तरह नकारते हैं।',
+          'क्योंकि Intentionalists दृश्य गुणों को सिर्फ क्रिया-विशेषण मानते हैं।',
+          'क्योंकि **Siegel (`2010`)** कहती हैं कि इंसान रंग नहीं सिर्फ चीड़ के पेड़ देखते हैं।',
+          'क्योंकि Intentionalism सही देखने की चेतना को भी **पूरी तरह अंदरूनी/दिमाग-आधारित (`खाली टब में रखे दिमाग में भी हूबहू वैसी ही संभव`)** बनाए रखता है, जिससे चेतना में **बाहरी वस्तु की सीधी हिस्सेदारी (`Openness`)** खत्म हो जाती है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Langsam (`2017, pp. 106–122`)** targets the **Common-Factor core** shared across *both* Sense-Data and standard Intentionalism: if an empty-vat brain reproduces the exact same conscious state, real external things play **zero constitutive role in phenomenal consciousness**!',
         teachingTakeaway: '**Langsam (2017):** Vat-replicable **Common Factors** (`even Content`) alienate mind from world (`need Disjunctivism`)!',
+        explanationHi:
+          '**Langsam (`2017, pp. 106–122`)** Sense-Data और Intentionalism दोनों के साझा **Common-Factor** पर हमला करते हैं: अगर एक खाली टब (`vat`) में रखा दिमाग भी ठीक वैसी ही चेतना पैदा कर सकता है, तो बाहरी दुनिया का हमारी चेतना में कोई बुनियादी हिस्सा नहीं बचता।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Neuroscience Strawman',
@@ -1281,16 +1437,25 @@ const suite: CourseStudySuite = {
         topic: 'William Fish (2021, Ch. 4): Adverbialism’s Strategy & Many-Property Refutation',
         sourceAnchor: 'William Fish (2021), Ch. 4',
         stem: 'What logical flaw does **Frank Jackson’s Many-Property Problem** (`William Fish 2021, Ch. 4`) expose inside **Simple Adverbialism (`"I sense redly and squarely"`)**?',
+        stemHi: '**Frank Jackson की Many-Property Problem** (`William Fish 2021, Ch. 4`) **Simple Adverbialism (`"मैं लाल और चौकोर ढंग से महसूस करता हूँ"`)** में कौन-सी तार्किक खामी उजागर करती है?',
         options: [
           'Simple conjoined adverbs fail to distinguish seeing a **Red Square + Blue Triangle** from seeing a **Blue Square + Red Triangle** (`identical unordered adverb conjunction!`) and undermine outward **Transparency**.',
           'Adverbs violate English grammar whenever describing musical pitches rather than colors.',
           'Adverbialism forces philosophers to posit infinitely many concrete parallel universes (`Lewisian worlds`).',
           'Adverbialism asserts that **Blindsight** patients feel vivid qualitative red flashes in conscious vision.',
         ],
+        optionsHi: [
+          'सीधे जोड़े गए क्रिया-विशेषण **लाल वर्ग + नीला त्रिभुज** देखने और **नीला वर्ग + लाल त्रिभुज** देखने में फर्क नहीं कर पाते (`दोनों का बिना क्रम वाला एक ही जोड़ बनता है`) और बाहरी **Transparency** को भी कमजोर करते हैं।',
+          'रंगों के बजाय संगीत के सुरों पर क्रिया-विशेषण लगाने से अंग्रेजी व्याकरण टूट जाता है।',
+          'Adverbialism दार्शनिकों को अनंत समानांतर ब्रह्मांड मानने पर मजबूर करता है।',
+          'Adverbialism दावा करता है कि **Blindsight** मरीजों को चेतना में तेज लाल चमक दिखती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Conjoining `"sensing redly ∧ squarely ∧ bluely ∧ triangularly"` makes `[Red Square + Blue Triangle]` **logically indistinguishable** from `[Blue Square + Red Triangle]` (`Many-Property Problem`, **Fish 2021 Ch. 4**), while converting worldly surfaces into subjective feelings breaks **Transparency**.',
         teachingTakeaway: '**Many-Property Problem** = failure of adverbial syntax to **bind colors cleanly to specific shapes**.',
+        explanationHi:
+          '**Fish (`2021 Ch. 4`)** दिखाते हैं कि अलग-अलग क्रिया-विशेषणों को `∧` से जोड़ने पर दोनों अलग चित्रों का बिल्कुल एक ही वाक्य बन जाता है, यानी **Adverbialism** गुणों को सही आकार से बाँधने (**feature-binding**) में नाकाम रहती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Grammar Over-Limitation',
@@ -1317,16 +1482,25 @@ const suite: CourseStudySuite = {
         topic: 'Naïve Realism vs. Neurobiology ("Same Brain = Same Mind?")',
         sourceAnchor: 'John Campbell (2002); Harold Langsam (2017)',
         stem: 'When neuroscientists stimulate visual cortex `V1/V4` identically during a controlled lab hallucination, how do **Naïve Realist Disjunctivists (`Campbell / Langsam`)** escape the charge of denying modern neuroscience?',
+        stemHi: 'जब न्यूरोवैज्ञानिक प्रयोगशाला में मतिभ्रम के दौरान विजुअल कॉर्टेक्स `V1/V4` को बिल्कुल वैसे ही उत्तेजित करते हैं, तो **Naïve Realist Disjunctivists (`Campbell / Langsam`)** आधुनिक न्यूरोसाइंस को नकारने के आरोप से कैसे बचते हैं?',
         options: [
           'By asserting visual awareness occurs mystically without retinal neurons firing.',
           'By distinguishing **Causal Enabling Brain Activity (`local neural conditions`)** from **Constitutive Experience Architecture**: identical proximate neural activity enables genuine **world-acquaintance** solely when unimpeded physical objects complete the relation (`generating mere *Subjective Indistinguishability* in vat hallucinations`).',
           'By admitting that veridical sight and hallucination share identical internal mental **Sense-Data** (`giving up Naïve Realism`).',
           'By concluding all conscious colors exist strictly as disembodied thoughts inside the hippocampus.',
         ],
+        optionsHi: [
+          'यह दावा करके कि आँखों की नसों के काम किए बिना ही रहस्यमय ढंग से दृष्टि आती है।',
+          '**Causal Enabling Brain Activity (`दिमाग की स्थानीय कारण-स्थिति`)** और **Constitutive Experience Architecture** में फर्क करके: एक जैसी दिमागी गतिविधि तभी असली **world-acquaintance** पैदा करती है जब सामने भौतिक वस्तु इस संबंध को पूरा करे (`वरना vat मतिभ्रम में सिर्फ बाहर से एक जैसा लगना बचता है`)।',
+          'यह मानकर कि असली देखने और मतिभ्रम में एक ही जैसे अंदरूनी **Sense-Data** होते हैं।',
+          'यह नतीजा निकालकर कि सभी सचेत रंग केवल हिप्पोकैम्पस में अमूर्त विचारों के रूप में रहते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Langsam (`2017`)** & **Campbell (`2002`)** separate **proximate causal enabling conditions** (`which neuroscience maps cleanly!`) from **constitutive mental essence** (`which is wide/world-involving in genuine seeing`): identical internal triggers yield distinct relational outcomes (`just like winning a real race vs. tripping over identical leg twitches in sleep`!).',
         teachingTakeaway: '**Local Brain Activity = Enabling Mechanism** (`never forcing Common-Kind mental surrogates`)!',
+        explanationHi:
+          '**Langsam (`2017`)** और **Campbell (`2002`)** दिमाग की गतिविधि को एक **enabling condition** मानते हैं, न कि पूरी चेतना का अंदरूनी रूप। जैसे अच्छी मशीनरी के बावजूद सामने वस्तु न होने पर असली देखना पूरा नहीं होता, वैसे ही दिमाग का एक जैसा चलना Common Kind को मजबूर नहीं करता।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Science Caricature',
@@ -1353,16 +1527,25 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Unit 2 & Unit 3 Perception Theories',
         sourceAnchor: 'Snowdon (2015); Siegel (2010); Byrne (2009); Campbell (2002); Langsam (2017); Fish (2021 Ch. 4)',
         stem: 'Assess the following theoretical pairings across **Units 2–3**:\n1. Both **Sense-Datum Theory** and **Adverbialism** agree veridical sight and hallucination share a fundamental inner mental type (`Common Kind`), yet **Adverbialism** deletes concrete non-physical **Act-Object particulars**.\n2. **John Campbell (2002)** invokes **Blindsight** cases to prove **phenomenal conscious visual attention** (`beyond unconscious neural discrimination`) enables rational demonstrative thought `"that cup"`.\n3. **Harold Langsam (2017)** rejects **both** Sense-Data and Intentionalism because neither grants physical external objects a **constitutive role** inside veridical consciousness.\n\nWhich are **CORRECT**?',
+        stemHi: '**Units 2–3** को जोड़ने वाली इन सैद्धांतिक बातों को जाँचिए:\n1. **Sense-Datum Theory** और **Adverbialism** दोनों मानते हैं कि असली देखने और मतिभ्रम में एक ही बुनियादी मानसिक प्रकार (`Common Kind`) होता है, पर **Adverbialism** गैर-भौतिक **Act-Object वस्तुओं** को हटा देता है।\n2. **John Campbell (2002)** **Blindsight** के मामलों से साबित करते हैं कि अचेत दिमागी पहचान से आगे **सचेत दृश्य ध्यान** ही `"वह कप"` जैसे विचार की ताकत देता है।\n3. **Harold Langsam (2017)** Sense-Data और Intentionalism **दोनों** को खारिज करते हैं क्योंकि दोनों ही सही चेतना में बाहरी भौतिक वस्तुओं को **बुनियादी हिस्सा (constitutive role)** नहीं देते।\nइनमें से कौन-से **सही** हैं?',
         options: [
           'Only 1',
           'Only 2 and 3',
           '1, 2, and 3',
           'Only 1 and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+          'केवल 1 और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Every single statement (`1, 2, 3`) captures Units 2–3 cleanly: Adverbialism eliminates objects while retaining Common Kind (**1**), Campbell uses Blindsight to ground conscious demonstrative Knowledge of Reference (**2**), and Langsam targets Common-Factor internalization across both Sense-Data and Intentionalism (**3**)!',
         teachingTakeaway: '**Complete Unit 2–3 Map:** Act-Object (`Sense-Data`) → Mode (`Adverbialism`) → Accuracy (`Content`) → Relational (`Disjunctivism`).',
+        explanationHi:
+          'तीनों कथन Units 2–3 की पूरी यात्रा को बिल्कुल सटीक जोड़ते हैं: Adverbialism वस्तु हटाता है पर Common Kind रखता है (1), Campbell Blindsight से सचेत जुड़ाव दिखाते हैं (2), और Langsam बाहरी हिस्सेदारी न होने से दोनों अंदरूनी मॉडलों को खारिज करते हैं (3)।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Relational Proofs',
@@ -1391,16 +1574,25 @@ const suite: CourseStudySuite = {
         topic: 'Nes, Sundberg & Watzl (2021): Three Perception/Cognition Criteria',
         sourceAnchor: 'Nes, Sundberg & Watzl (2021), pp. 165–195',
         stem: 'Which set accurately lists the **three prominent candidate boundaries** reviewed by **Nes, Sundberg & Watzl (`2021`)** for separating **Perception** from **Cognition**?',
+        stemHi: 'कौन-सा समूह **Perception** को **Cognition** से अलग करने के लिए **Nes, Sundberg & Watzl (`2021`)** द्वारा जाँचे गए **तीन मुख्य संभावित मापदंडों** को सही दिखाता है?',
         options: [
           'Pure Sense-Data vs. Pure Platonic Forms vs. Afterimages.',
           'Auditory Cochlea vs. Pine-Tree Botany vs. McGurk Phonemes.',
           'Cartesian Doubt vs. Linguistic Grammar vs. Speckled Hens.',
           '**Informational Encapsulation (`Cognitive Impenetrability`)**, **Representational Format (`Iconic/Analog vs. Propositional/Symbolic`)**, and **Stimulus-Dependence (`present causal transducer tracking`)**.',
         ],
+        optionsHi: [
+          'शुद्ध Sense-Data बनाम शुद्ध Platonic Forms बनाम Afterimages।',
+          'कान का कोक्लिया बनाम चीड़ के पेड़ की वनस्पति बनाम McGurk ध्वनियाँ।',
+          'Cartesian संदेह बनाम भाषाई व्याकरण बनाम Speckled Hens।',
+          '**Informational Encapsulation (`Cognitive Impenetrability`)**, **Representational Format (`Iconic/Analog बनाम Propositional/Symbolic`)**, और **Stimulus-Dependence (`मौजूदा भौतिक उत्तेजना से सीधा जुड़ाव`)**।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Nes, Sundberg & Watzl (`2021, Inquiry 66(2): 165–195`)** organize the entire literature cleanly around **(1) Encapsulation/Penetrability**, **(2) Iconic vs. Propositional Format**, and **(3) Stimulus-Dependence / Etiology**!',
         teachingTakeaway: '**3 Perception/Cognition Hallmarks (`Nes et al. 2021`):** `Encapsulation`, `Iconic Format`, `Stimulus-Dependence`.',
+        explanationHi:
+          '**Nes, Sundberg & Watzl (`2021, Inquiry 66(2): 165–195`)** पूरे साहित्य को इन्हीं तीन मुख्य कसौटियों में व्यवस्थित करते हैं: **Encapsulation**, **Iconic vs. Propositional Format**, और **Stimulus-Dependence**।',
         distractorAnalysis: {
           0: {
             trapName: 'Metaphysics Swap',
@@ -1427,16 +1619,25 @@ const suite: CourseStudySuite = {
         topic: 'Cognitive Penetrability vs. Spatial Attention Shift',
         sourceAnchor: 'Nes, Sundberg & Watzl (2021), pp. 169–175',
         stem: 'Why do defenders of perceptual modularity (**Firestone & Scholl**, surveyed in **Nes, Sundberg & Watzl 2021**) disqualify ordinary examples where **hearing a warning shout changes *where* you point your eyes and thus alters what you see** from counting as genuine **Cognitive Penetrability**?',
+        stemHi: 'Modularity के समर्थक (**Firestone & Scholl**, **Nes, Sundberg & Watzl 2021** में चर्चित) ऐसे आम उदाहरणों को असली **Cognitive Penetrability** मानने से क्यों मना करते हैं जहाँ **किसी चेतावनी की आवाज सुनकर आप आँखें घुमाते हैं और इससे आपका देखना बदल जाता है**?',
         options: [
           'Because genuine **Cognitive Penetrability** requires beliefs/desires to alter early visual experience **internally even with retinal input and spatial attention fixed**, whereas shifting eyeballs/attention merely selects a **new external sensory input**!',
           'Because human eyes cannot physically rotate in response to spoken language.',
           'Because visual perception occurs completely offline with eyelids sealed.',
           'Because spatial attention happens strictly inside liver neurons rather than visual cortex.',
         ],
+        optionsHi: [
+          'क्योंकि असली **Cognitive Penetrability** के लिए जरूरी है कि **आँखों पर पड़ने वाली रोशनी और ध्यान को स्थिर रखते हुए** भी विश्वास हमारे शुरुआती अनुभव को भीतर से बदल दें, जबकि आँखें घुमाने से बस **बाहर से आने वाला नया दृश्य इनपुट** चुना जाता है।',
+          'क्योंकि इंसानी आँखें बोली गई भाषा के जवाब में शारीरिक रूप से घूम ही नहीं सकतीं।',
+          'क्योंकि दृश्य अनुभव पलकें बंद रहने पर ही पूरी तरह काम करता है।',
+          'क्योंकि स्थानिक ध्यान विजुअल कॉर्टेक्स के बजाय लिवर की कोशिकाओं में होता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Shifting **spatial attention** (`pointing eyes left instead of right`) simply feeds **different external light** onto the retina—zero evidence of top-down belief rewriting internal perceptual processing (`Firestone & Scholl / Nes et al. 2021`)!',
         teachingTakeaway: '**Changing Attention/Input ≠ Cognitive Penetration** (`must keep retinal stimulus fixed`)!',
+        explanationHi:
+          'अगर आप सुनकर दाएँ से बाएँ देखते हैं, तो रेटिना पर बिल्कुल नई रोशनी पड़ती है—यह अंदरूनी बदलाव नहीं बल्कि सिर्फ **नया इनपुट चुनना (`attention shift`)** है (`Firestone & Scholl / Nes et al. 2021`)।',
         distractorAnalysis: {
           1: {
             trapName: 'Biological Absurdity',
@@ -1463,16 +1664,25 @@ const suite: CourseStudySuite = {
         topic: 'Casey O’Callaghan (2017): Multimodality & Enhancement Thesis',
         sourceAnchor: 'Casey O’Callaghan (2017), pp. 109–120',
         stem: 'What central philosophical claim does **Casey O’Callaghan (`2017`)** defend in *"Enhancement Through Coordination"* regarding illusions like **The McGurk Effect** (`visual /ga/ + audio /ba/ heard as /da/`)?',
+        stemHi: '**The McGurk Effect** (`दिखने वाला /ga/ + सुनाई देने वाला /ba/` का एक साथ `/da/` सुनाई देना) जैसे भ्रमों के बारे में **Casey O’Callaghan (`2017`)** *"Enhancement Through Coordination"* में कौन-सा मुख्य दावा करते हैं?',
         options: [
           'Cross-modal sensory interactions prove human hearing is fundamentally broken and inferior to sight.',
           'Rather than representing chaotic contamination, **cross-modal coordination (`Bayesian cue combination`) systematically *enhances* real-world perceptual reliability, noise reduction, and detection of multimodal properties** (`like speech & flavor`)—only misfiring on rare artificial trick mismatches!',
           'Individual sensory organs operate completely separately inside isolated silos until after conscious thought ends.',
           'Smell and taste play zero role in conscious eating experiences (`only tongue chemo-receptors count`).',
         ],
+        optionsHi: [
+          'अलग-अलग इंद्रियों का मिलना साबित करता है कि इंसानी सुनना देखने से बुनियादी तौर पर घटिया है।',
+          'किसी गड़बड़ या मिलावट के बजाय, **इंद्रियों का आपसी तालमेल (`Bayesian cue combination`) असली दुनिया में अनुभव की विश्वसनीयता बढ़ाता है, शोर घटाता है, और `भाषण व स्वाद` जैसे बहु-इंद्रिय गुणों को पकड़ने में मदद करता है**—सिर्फ दुर्लभ नकली प्रयोगों में चूकता है।',
+          'सचेत सोच खत्म होने तक सभी इंद्रियाँ पूरी तरह अलग-अलग बंद कमरों में काम करती हैं।',
+          'खाने के सचेत स्वाद में गंध और बनावट की कोई भूमिका नहीं होती (`केवल जीभ की कोशिकाएँ काम करती हैं`)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**O’Callaghan (`2017, pp. 109–120`)** defends **Multimodal Enhancement**: cross-sense coordination boosts signal precision beyond any lone sense (`lip-reading in noisy cafés, Ernst–Banks size estimation`), while uniquely accessing genuinely **multimodal features (`flavor, causal crash, speech`)**.',
         teachingTakeaway: '**O’Callaghan (2017):** **Multimodal Coordination** boosts real-world accuracy + reveals **Speech/Flavor** (`McGurk = artificial lab edge`).',
+        explanationHi:
+          '**O’Callaghan (`2017, pp. 109–120`)** दिखाते हैं कि शोर वाले कैफे में होंठ पढ़कर सुनना या स्वाद में गंध का मिलना हमारी सटीकता को किसी अकेली इंद्रिय से कहीं बेहतर बनाता है; McGurk तो बस प्रयोगशाला के उल्टे तालमेल का अपवाद है।',
         distractorAnalysis: {
           0: {
             trapName: 'Pessimistic Contamination Fallacy',
@@ -1499,16 +1709,25 @@ const suite: CourseStudySuite = {
         topic: 'Implications of Multimodality & Penetrability Across Units 1–4',
         sourceAnchor: 'Nes, Sundberg & Watzl (2021); Casey O’Callaghan (2017)',
         stem: 'Evaluate the theoretical connections bridging **Unit 4** back to **Units 1–3**:\n1. Experiencing unified audiovisual phonemes (`/da/` in **McGurk**) and rich **Flavor** challenges fragmented unimodal **Sense-Datum** silos (`pushing toward Multimodal Content or Embodied Relationalism`).\n2. If top-down implicit biases (`Cognitive Penetrability`) subtly color what a subject literally *sees* before deliberation, uncritical reliance on **"just trust immediate Naïve Realism"** faces serious **epistemic risk**.\n3. Both **O’Callaghan (2017)** and **Byrne (2009)** argue conscious visual awareness carries zero accuracy conditions whatsoever.\n\nWhich are **CORRECT**?',
+        stemHi: '**Unit 4** को **Units 1–3** से जोड़ने वाले इन सैद्धांतिक संबंधों को परखिए:\n1. **McGurk** में एक साथ जुड़े हुए ऑडियो-विजुअल ध्वनि (`/da/`) और **Flavor** का अनुभव अलग-अलग इंद्रियों वाले **Sense-Datum** बक्सों को चुनौती देता है (`और Multimodal Content या Embodied Relationalism की ओर ले जाता है`)।\n2. अगर मन के भीतर छिपे पूर्वाग्रह (`Cognitive Penetrability`) सोचने से पहले ही हमारे *देखने* के तरीके को रंग दें, तो **"आँखों से दिखने वाले Naïve Realism पर आँख मूंदकर भरोसा करने"** में गंभीर **ज्ञानमीमांसीय जोखिम** आ जाता है।\n3. **O’Callaghan (2017)** और **Byrne (2009)** दोनों तर्क देते हैं कि सचेत दृश्य अनुभव में सटीकता की कोई शर्त नहीं होती।\nइनमें से कौन-से **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           '1 and 2 only',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 1 और 2',
+          '1, 2, और 3',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **1** (`Multimodality breaks isolated Sense-Datum silos`) and **2** (`Cognitive Penetrability complicates pure innocent Naïve Realist trust`) cleanly synthesize Units 1–4! Statement **3** is starkly false: **Byrne (`2009`)** literally champions **accuracy-evaluable Content**, and **O’Callaghan (`2017`)** champions **accuracy enhancement**!',
         teachingTakeaway: '**Multimodality + Penetrability** enrich Content/Relationalism (`1, 2`) while affirming **Accuracy (`NOT 3`)**!',
+        explanationHi:
+          'कथन 1 (`Multimodality` अकेले sense-data को तोड़ती है) और 2 (`Penetrability` भोले Naïve Realism पर सवाल उठाती है) बेहतरीन जोड़ हैं। कथन 3 पूरी तरह गलत है क्योंकि **Byrne (2009)** खास तौर पर दृश्य Content की सटीकता-शर्तों का बचाव करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Epistemic Risk',
@@ -1535,16 +1754,25 @@ const suite: CourseStudySuite = {
         topic: 'Iconic Format & Predictive Processing (`Unit 4 Capstone`)',
         sourceAnchor: 'Nes, Sundberg & Watzl (2021), Inquiry 66(2): 165–195',
         stem: '**Assertion (`A`):** Even if **Bayesian Predictive Processing** (`top-down priors updating bottom-up prediction error`) complicates rigid **Fodorian Encapsulation**, philosophers need **NOT** conclude there is zero meaningful distinction between **Perception** and **Cognition**.\n**Reason (`R`):** Multiple distinct boundary dimensions (**Nes, Sundberg & Watzl 2021**) remain intact—notably **Iconic / Analog Representational Format** (`spatial continuous tracking`) and **Immediate Causal Stimulus-Dependence** (`contrasting unconstrained abstract belief reasoning`).',
+        stemHi: '**Assertion (`A`):** भले ही **Bayesian Predictive Processing** (`ऊपर की उम्मीदों का नीचे के संकेतों को लगातार सुधारना`) सख्त **Fodorian Encapsulation** को पेचीदा बना दे, दार्शनिकों को यह मानने की जरूरत **नहीं** है कि **Perception** और **Cognition** में कोई फर्क नहीं बचा।\n**Reason (`R`):** **Nes, Sundberg & Watzl (2021)** के बताए कई दूसरे पैमाने फिर भी कायम रहते हैं—खास तौर पर **Iconic / Analog Representational Format** (`निरंतर स्थानिक नक्शा`) और **Immediate Causal Stimulus-Dependence** (`जो बेरोक-टोक अमूर्त विचारों से बिल्कुल अलग है`)।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Both `A` and `R` state Nes, Sundberg & Watzl’s (`2021`) sharpest methodological lesson**: the Perception/Cognition distinction isn’t single-point fragile! Even if strict encapsulation bends (`A`), **Iconic Format** and **Stimulus-Dependence** (`R`) still carve a real functional border!',
         teachingTakeaway: 'When **Encapsulation** bends, **Iconic Format + Stimulus-Dependence (`R`)** still distinguish **Perception** from **Cognition (`A`)**!',
+        explanationHi:
+          '**Nes, Sundberg & Watzl (`2021`)** का सबसे अहम सबक यही है कि Perception और Cognition की सीमा किसी एक अकेली शर्त पर नहीं टिकी: अगर Encapsulation थोड़ा ढीला पड़ भी जाए, तो **Iconic Format** और **Stimulus-Dependence** फिर भी दोनों को अलग रखते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Reasoning Slip',
@@ -1572,6 +1800,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: The Problem of Perception & Key Frameworks',
         instruction: 'Match each **Unit 1 concept or distinction** (`Column A`) to its exact **philosophical characterization** (`Column B`).',
+        instructionHi:
+          'Unit 1 की हर अवधारणा या फर्क को उसकी सटीक दार्शनिक पहचान से मिलाइए।',
         columnAHeader: 'Unit 1 Concept',
         columnBHeader: 'Exact Philosophical Characterization',
         pairs: [
@@ -1580,30 +1810,40 @@ const suite: CourseStudySuite = {
             left: 'Illusion vs. Hallucination',
             right: 'Misattributed property on an existing physical object versus an apparent perception lacking any physical object at all',
             rationale: '**Crane & French (2021)** separate bent sticks (`real stick`) from Macbeth daggers (`zero object`).',
+            rationaleHi:
+              '**Illusion vs. Hallucination** (`Crane & French 2021`) असली वस्तु पर गलत गुण दिखने बनाम बिना किसी बाहरी वस्तु के अनुभव में फर्क करता है।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Phenomenal Principle',
             right: 'Principle inferring that whenever something looks F to consciousness there really exists an immediate mental bearer of F',
             rationale: 'Pivotal premise in the **Argument from Hallucination** attacked cleanly by **Intentionalists**.',
+            rationaleHi:
+              '**Phenomenal Principle** कहता है कि `F` दिखने पर चेतना के सामने सचमुच `F` गुण वाली कोई चीज़ होती है, जिसे **Intentionalists** नकारते हैं।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Common Kind Assumption',
             right: 'Claim that veridical sight and matched brain-identical hallucination share the exact same fundamental mental state type',
             rationale: 'Generalizes inner-screen conclusions across normal sight unless blocked by **Disjunctivism**.',
+            rationaleHi:
+              '**Common Kind Assumption** असली देखने और मतिभ्रम में एक ही मानसिक अवस्था मानकर **Direct Realism** को घेरती है।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Phenomenal Transparency',
             right: 'Introspective observation that attending to experience reveals external surface qualities rather than inner mental paint',
             rationale: '**William Fish (2021, Ch. 1)** cites Moore/Harman’s diaphanousness test.',
+            rationaleHi:
+              '**Phenomenal Transparency (`Fish Ch. 1`)** बताती है कि अंदर झाँकने पर मन के पेंट के बजाय बाहरी सतहों के गुण दिखते हैं।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Epistemological Constraint',
             right: 'Requirement that a theory of perception explain how sight yields non-skeptical justification about external physical objects',
             rationale: '**William Fish (`2021, Ch. 1`)** balances Phenomenological, Epistemological, and Metaphysical demands.',
+            rationaleHi:
+              '**Epistemological Constraint** माँग करती है कि perception का सिद्धांत बताए कि देखना हमें बाहरी दुनिया का जायज ज्ञान कैसे देता है।',
           },
         ],
       },
@@ -1613,6 +1853,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Sense-Data (`Snowdon`) & Content View (`Siegel / Byrne`)',
         instruction: 'Match each **Unit 2 theory, example, or defense** (`Column A`) to its exact **source role** (`Column B`).',
+        instructionHi:
+          'Unit 2 के हर सिद्धांत, उदाहरण या बचाव को उसके सही स्रोत से मिलाइए।',
         columnAHeader: 'Unit 2 Concept / Argument',
         columnBHeader: 'Philosophical Role',
         pairs: [
@@ -1621,30 +1863,40 @@ const suite: CourseStudySuite = {
             left: 'Time-Lag Argument (Snowdon)',
             right: 'Inferring immediate non-physical sense-data from seeing stars whose physical bodies burnt out centuries ago',
             rationale: '**Paul Snowdon (2015)** analyzes Russell/Price’s classical temporal-gap puzzle.',
+            rationaleHi:
+              '**Time-Lag Argument (`Snowdon 2015`)** सदियों पहले बुझे तारों को देखने से तुरंत गैर-भौतिक sense-data होने का नतीजा निकालता है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'The Speckled Hen Problem',
             right: 'Counterexample showing visual awareness of many spots without exact integer count undermines concrete mental objects',
             rationale: 'Defeats `esse est percipi` determinacy inside **Sense-Datum Theory (`Snowdon 2015`)**.',
+            rationaleHi:
+              '**The Speckled Hen Problem** बिना पक्की गिनती के अनेक धब्बे दिखने से मन की ठोस sense-data वस्तुओं की निश्चितता को तोड़ता है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Method of Phenomenal Contrast',
             right: 'Comparing pre-expertise and botanist pine-tree experiences to prove high-level properties enter visual Content directly',
             rationale: '**Susanna Siegel (2010, Ch. 2)** defends **Rich Content** using carefully controlled contrast.',
+            rationaleHi:
+              '**Method of Phenomenal Contrast (`Siegel 2010`)** नौसिखिए और वनस्पतिशास्त्री के अनुभव की तुलना करके **Rich Content** साबित करती है।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Travis Wax-Lemon Objection',
             right: 'Anti-content claim asserting silent senses merely resemble photos without asserting whether a yellow object is real fruit',
             rationale: '**Alex Byrne (`2009`)** answers via low-level chromatic content plus **Müller-Lyer** illusion persistence.',
+            rationaleHi:
+              '**Travis Wax-Lemon Objection** इंद्रियों को तस्वीर की तरह खामोश बताता है, जिसका जवाब **Byrne (2009)** निचले स्तर के Content व भ्रम से देते हैं।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Representational Accuracy Conditions',
             right: 'Property allowing perceptual experience to be true or inaccurate without hosting weird physical sense-data cards inside skulls',
             rationale: 'Core thesis of **The Content View** (`Siegel 2010`; `Byrne 2009`).',
+            rationaleHi:
+              '**Representational Accuracy Conditions** खोपड़ी के अंदर अजीब sense-data रखे बिना ही अनुभव को सही या गलत होने देती हैं।',
           },
         ],
       },
@@ -1654,6 +1906,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Naïve Realism (`Campbell / Langsam`) & Adverbialism (`Fish`)',
         instruction: 'Match each **Unit 3 concept or critique** (`Column A`) to its exact **theoretical mechanism** (`Column B`).',
+        instructionHi:
+          'Unit 3 की हर अवधारणा या आलोचना को उसके सटीक सैद्धांतिक तंत्र से मिलाइए।',
         columnAHeader: 'Unit 3 Construct',
         columnBHeader: 'Exact Philosophical Mechanism',
         pairs: [
@@ -1662,30 +1916,40 @@ const suite: CourseStudySuite = {
             left: 'Knowledge of Reference (Campbell)',
             right: 'Primitive three-place conscious acquaintance with real objects grounding demonstrative thought prior to concepts',
             rationale: '**John Campbell (2002)** explains why conscious sight enables `"THAT object"` thinking unlike Blindsight.',
+            rationaleHi:
+              '**Knowledge of Reference (`Campbell 2002`)** बताता है कि असली वस्तु के साथ सचेत **Acquaintance** ही `"वह कप"` जैसे विचार की नींव रखता है।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Negative Epistemic Disjunctivism',
             right: 'Analyzing perfect hallucination strictly as subjective indistinguishability from genuine world-involving seeing without shared positive core',
             rationale: 'Explains how **Naïve Realism** resists the Common Kind generalization cleanly (`Langsam 2017`).',
+            rationaleHi:
+              '**Negative Epistemic Disjunctivism (`Langsam 2017`)** मतिभ्रम को केवल असली देखने से अंतर न कर पाने की स्थिति मानता है, न कि साझा रूप।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Causal vs. Constitutive Distinction',
             right: 'Allowing identical local brain activation to enable direct world-contact solely when physical objects actually participate',
             rationale: 'Reconciles **Harold Langsam’s (2017) Naïve Realism** with modern visual neuroscience.',
+            rationaleHi:
+              '**Causal vs. Constitutive Distinction** दिमाग की एक जैसी गतिविधि को केवल बाहरी वस्तु होने पर ही असली दृष्टि से जोड़कर न्यूरोसाइंस से मेल बिठाती है।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Adverbialism (Fish Ch. 4)',
             right: 'Eliminating sense-data objects by treating sensed redness as a monadic manner or adverbial mode of sensing',
             rationale: 'Trades Act-Object ontology (`"sensing a red thing"`) for Act-Adverb (`"sensing redly"`).',
+            rationaleHi:
+              '**Adverbialism (`Fish Ch. 4`)** `"लाल चीज़ देखना"` के बजाय `"लाल ढंग से महसूस करना"` मानकर sense-data वस्तुओं को हटाता है।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Frank Jackson Many-Property Test',
             right: 'Ambiguity proving unordered adverbs cannot separate seeing a red square plus blue circle from blue square plus red circle',
             rationale: '**William Fish (2021, Ch. 4)** presents Jackson’s lethal binding puzzle refuting simple Adverbialism.',
+            rationaleHi:
+              '**Frank Jackson Many-Property Test** दिखाता है कि क्रमहीन क्रिया-विशेषण लाल वर्ग + नीले वृत्त और नीले वर्ग + लाल वृत्त में फर्क नहीं कर सकते।',
           },
         ],
       },
@@ -1695,6 +1959,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Perception/Cognition Border & Multimodality',
         instruction: 'Match each **Unit 4 finding or boundary criterion** (`Column A`) to its exact **role** (`Column B`).',
+        instructionHi:
+          'Unit 4 के हर नतीजे या सीमा-नियम को उसकी सटीक भूमिका से मिलाइए।',
         columnAHeader: 'Unit 4 Finding / Criterion',
         columnBHeader: 'Theoretical Function',
         pairs: [
@@ -1703,30 +1969,40 @@ const suite: CourseStudySuite = {
             left: 'Informational Encapsulation',
             right: 'Isolation keeping visual illusions like Müller-Lyer stubbornly intact despite explicit contradictory ruler knowledge',
             rationale: 'Classic Fodorian boundary analyzed critically in **Nes, Sundberg & Watzl (`2021`)**.',
+            rationaleHi:
+              '**Informational Encapsulation** बताती है कि स्केल से सच जानने के बाद भी **Müller-Lyer** जैसे भ्रम क्यों नहीं मिटते।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Firestone-Scholl Attention Guard',
             right: 'Requirement fixing retinal stimulation and spatial eye focus before attributing visual changes to cognitive beliefs',
             rationale: 'Prevents confounding **eye movement/attention shifts** with genuine Cognitive Penetrability.',
+            rationaleHi:
+              '**Firestone-Scholl Attention Guard** पक्का करती है कि आँखें घुमाने या ध्यान बदलने को गलती से **Cognitive Penetrability** न मान लिया जाए।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Iconic Analog Format',
             right: 'Continuous picture-like representation mapping spatial parts directly without propositional connectives or quantifiers',
             rationale: 'Candidate format mark separating Perception from propositional Cognition (**Nes et al. 2021**).',
+            rationaleHi:
+              '**Iconic Analog Format** तस्वीर की तरह लगातार स्थानिक नक्शे से **Perception** को वाक्यों वाले **Cognition** से अलग करता है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Bayesian Multimodal Enhancement',
             right: 'Combining independent eye, ear, and touch estimates weighted by reliability to slash perceptual error below lone senses',
             rationale: '**Casey O’Callaghan (`2017, pp. 109–120`)** turns cross-modal integration into an epistemic strength.',
+            rationaleHi:
+              '**Bayesian Multimodal Enhancement (`O’Callaghan 2017`)** आँख, कान और स्पर्श को मिलाकर किसी एक इंद्रिय से ज़्यादा सटीक जानकारी निकालती है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'McGurk Effect & Flavor Perception',
             right: 'Empirical demonstrations proving sight shapes heard phonemes and smell-plus-texture binds taste inside unified perception',
             rationale: 'Dismantles classical **five-senses silo isolation** (**O’Callaghan 2017**).',
+            rationaleHi:
+              '**McGurk Effect & Flavor Perception** साबित करते हैं कि ध्वनि और स्वाद अलग-अलग कमरों में नहीं बल्कि इंद्रियों के जुड़ाव से बनते हैं।',
           },
         ],
       },
@@ -1741,6 +2017,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **The Problem of Perception (`Crane & French 2021`)**, carefully distinguishing **Veridical Perception, Illusion, and Hallucination**, and identifying the **two main escape routes (`Content View` vs. `Disjunctivism`)**.',
+        questionHi:
+          '**The Problem of Perception (`Crane & French 2021`)** समझाइए—**Veridical Perception, Illusion और Hallucination** में साफ फर्क करते हुए, और इससे बचने के **दो मुख्य रास्तों (`Content View` बनाम `Disjunctivism`)** की पहचान कीजिए।',
         keyTermsToInclude: [
           'Openness / Direct Realism',
           'Illusion (real object, mis-shown F) vs. Hallucination (zero object)',
@@ -1755,6 +2033,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Problem of Perception"* (`SEP 2021`), **Tim Crane & Craig French** diagnose philosophy of perception’s central paradox: normal visual experience feels transparently **Open** to mind-independent tables (`Naïve Realism`), yet **Illusions** (`real objects appearing distorted—e.g. a straight stick looking bent in water`) and **Hallucinations** (`Macbeth seemingly seeing a dagger with **no physical dagger existing**`) feel subjectively indistinguishable from veridical sight!\n\nThe classical **Argument from Hallucination** combines two hinges to topple Direct Realism: **(1) The Phenomenal Principle** (`if something looks F to awareness, some real item—non-physical Sense-Datum—genuinely bears F`); and **(2) The Common Kind Assumption** (`because matched brain activation renders hallucination and veridical sight subjectively indistinguishable, both share the exact same inner mental kind`), concluding perception always touches private sense-data first (`breeding Veil Skepticism`).\n\nTwo dominant rescue paths divide contemporary philosophy: **Representationalists (`Intentionalists`)** accept Common Kind yet **reject the Phenomenal Principle** (`misrepresenting "bent/dagger" needs zero inner bent object`); conversely, **Naïve Realist Disjunctivists** hold fast to physical Openness by **rejecting the Common Kind Assumption** (`denying matched hallucinations share the world-involving mental essence of true seeing`).',
+        simpleAnswerHi:
+          '**Crane और French (2021)** के मुताबिक मुख्य उलझन यह है कि सामान्य देखना हमें सीधे बाहरी दुनिया से जुड़ा (**Openness / Naïve Realism**) लगता है, लेकिन **Illusion** (असली भौतिक वस्तु जैसे पानी में छड़ी का मुड़ा दिखना) और **Hallucination** (Macbeth का खंजर, जहाँ बाहर कोई वस्तु ही नहीं होती) बिल्कुल असली जैसे लग सकते हैं। **Phenomenal Principle** (`F` दिखने से अंदर `F` चीज़ मानना) और **Common Kind Assumption** (`सही देखने और भ्रम में एक ही मानसिक अवस्था मानना`) मिलकर Direct Realism को तोड़ते हैं। इससे बचने के दो मुख्य रास्ते हैं: **Content View (Intentionalists)** Phenomenal Principle को नकारकर कहते हैं कि भ्रम में अंदर कोई वस्तु नहीं बल्कि केवल गलत representation होता है; जबकि **Disjunctivists** Common Kind को नकारकर कहते हैं कि असली देखना और मतिभ्रम दो बिल्कुल अलग प्रकार की अवस्थाएँ हैं।',
         examinerNote:
           'Reward sharp precision separating **Illusion vs. Hallucination**, naming **both hinge premises (`Phenomenal Principle` & `Common Kind`)**, and matching each escape route cleanly.',
         sourceAnchor: 'Tim Crane & Craig French (2021), SEP; William Fish (2021), Ch. 1',
@@ -1767,6 +2047,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Using **William Fish’s (`2021, Intro & Ch. 1`)** three evaluation criteria (**Phenomenological, Epistemological, Metaphysical**) and **Phenomenal Transparency**, explain why no single perceptual theory resolves **Unit 1’s** tensions effortlessly.',
+        questionHi:
+          '**William Fish (`2021, Intro & Ch. 1`)** की तीन कसौटियों (**Phenomenological, Epistemological, Metaphysical**) और **Phenomenal Transparency** का इस्तेमाल करके समझाइए कि कोई भी एक सिद्धांत **Unit 1** के तनावों को आसानी से क्यों नहीं सुलझा पाता।',
         keyTermsToInclude: [
           'Phenomenological Requirement (Vividness & Transparency)',
           'Epistemological Requirement (Empirical Knowledge / Veil Hazard)',
@@ -1781,6 +2063,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Philosophy of Perception: A Contemporary Introduction* (`2021, Intro & Ch. 1`), **William Fish** proves that rival theories of perception persist precisely because three non-negotiable philosophical demands pull in opposing directions.\n\n**1. The Three Benchmarks:** First, **The Phenomenological Requirement** demands explaining sensory vividness (`why seeing red differs cleanly from thinking "red"`) alongside **Phenomenal Transparency** (`Moore/Harman’s observation that introspecting experience exposes solely external surface properties, zero visible "mental screens"`). Second, **The Epistemological Requirement** demands explaining how eyesight justifies knowledge of real physical tables rather than sealing observers behind an unreachable **Veil of Perception**. Third, **The Metaphysical Constraint** reconciles conscious experience with visual neuroscience—specifically **Proximate Same-Cause-Same-Effect (`matched cortical V1/V4 firing in sight and hallucination`)**.\n\n**2. Why Every Theory Pays an Unavoidable Price:**\n- **Sense-Datum Theory** accommodates illusions easily via concrete inner patches, yet **crashes on Transparency** (`we see no painted inner curtains!`), **Spookiness**, and **Epistemology (`Veil Skepticism`)**.\n- **Representationalism (`Intentionalism`)** honors **Transparency** (`content points outward`) and fits **Neuro-Causal Matching (`Common Kind`)** seamlessly—yet struggles explaining *what separates vivid sensory color from cold dry belief* AND leaves **Epistemological Directness** vulnerable to **Brain-in-a-Vat common-factor skepticism**.\n- **Naïve Realism (`Disjunctivism`)** scores highest on **Transparency** and **Epistemic Contact (`objects constitute seeing`)**, yet must defend against **Neuro-Causal Matching** by separating *local neural triggers* sharply from *world-involving constitutive states*.\n\nFish thus reveals Units 2–3 as a disciplined competition balancing Phenomenology, Epistemology, and Causal Neuroscience.',
+        simpleAnswerHi:
+          '**William Fish (2021)** दिखाते हैं कि कोई भी सिद्धांत तीन विरोधी माँगों के बीच खिंचता है: **Phenomenological** (अनुभव की जीवंतता और Moore/Harman की **Transparency**—जहाँ अंदर देखने पर कोई `mental paint` नहीं बल्कि बाहरी गुण दिखते हैं), **Epistemological** (देखने से बाहरी दुनिया का जायज ज्ञान मिलना), और **Metaphysical** (न्यूरोसाइंस और भौतिक मतिभ्रम से मेल बैठना)। जहाँ **Sense-Datum Theory** Transparency और ज्ञान के पर्दे (Veil) पर फेल होती है, वहीं **Intentionalism** Transparency और दिमाग-मिलान जीतकर भी अनुभव की जीवंतता को फीका बना देता है और `vat` से कटने का खतरा झेलता है; दूसरी तरफ **Naïve Realism** अनुभव और ज्ञान को सबसे बेहतर संभालकर भी समान दिमागी मतिभ्रम से जूझने के लिए **Disjunctivism** लेने पर मजबूर होता है।',
         examinerNote:
           'Look for systematic mapping across **all three of Fish’s yardsticks** plus accurate **Transparency** application.',
         sourceAnchor: 'William Fish (2021), Intro & Ch. 1; Crane & French (2021)',
@@ -1793,6 +2077,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize the classical motivations (**Relativity, Time-Lag**) for **Sense-Datum Theory (`Paul Snowdon 2015`)** and explain why **The Speckled Hen Objection** and **Location Paradox** crippled it.',
+        questionHi:
+          '**Sense-Datum Theory (`Paul Snowdon 2015`)** के पारंपरिक कारणों (**Relativity, Time-Lag**) का सारांश लिखिए और बताइए कि **The Speckled Hen Objection** तथा **Location Paradox** ने इसे कैसे अपंग कर दिया।',
         keyTermsToInclude: [
           'Act-Object Structure (Mind-Dependent Sense-Data)',
           'Perceptual Relativity (Tilted Coin) & Time-Lag (Extinct Star)',
@@ -1807,6 +2093,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Sense-Data"* (`2015, pp. 118–135`), **Paul Snowdon** explains why early 20th-century analytic giants (**Russell, Price, Ayer**) posited private non-physical **Sense-Data (`Act-Object particulars`)**. Under **Perceptual Relativity**, a round coin viewed obliquely looks *elliptical* while staying round (`so what actually bears elliptical shape?`); under **The Time-Lag Argument**, a star destroyed 1,000 years ago still glitters tonight (`if zero live star exists right now, what immediate golden spot do we perceive?`).\n\nYet **Snowdon** traces three devastating criticisms that toppled Sense-Data: *(1)* **The Problem of the Speckled Hen (`Chisholm/Ayer`):** Glancing quickly at a speckled hen presents *"numerous speckles"* with **no determinate integer (`neither 47 nor 48`)**—impossible for a concrete object whose `"being equals being perceived"` (`conceding unperceived properties ruins infallibility!`). *(2)* **Spatial Homelessness & Veil Skepticism:** Sense-data sit neither on visual cortex neurons nor in public air, isolating observers behind an indirect **Veil**. *(3)* **J. L. Austin’s linguistic check:** Saying a round coin *looks elliptical from sideways angles* reports normal perspective rather than summoning ghostly oval sense-data!',
+        simpleAnswerHi:
+          '**Paul Snowdon (2015)** समझाते हैं कि **Russell, Price और Ayer** ने **Perceptual Relativity** (तिरछे कोण से गोल सिक्का अंडाकार दिखता है, तो वह अंडाकार गुण किस पर है?) और **Time-Lag** (करोड़ों साल पहले बुझे तारे की रोशनी आज दिखती है, तो आज क्या दिख रहा है?) के चलते **Sense-Data (`Act-Object particulars`)** माने। लेकिन **The Speckled Hen** ने गहरी चोट की: किसी मुर्गी को एक झलक देखने पर केवल `"बहुत सारे धब्बे"` दिखते हैं बिना कोई पक्की गिनती (`48`) दिखे—और अगर बिना दिखे भी 48 धब्बे मान लिए जाएँ, तो अचूक प्रत्यक्ष ज्ञान की पूरी बुनियाद टूट जाती है। इसके साथ **Austin** की आलोचना और **Location Paradox** (ये गैर-भौतिक वस्तुएँ खोपड़ी के बाहर हैं या अंदर?) ने Sense-Datum मॉडल को अस्थिर बना दिया।',
         examinerNote:
           'Ensure accurate exposition of **Time-Lag / Relativity** paired cleanly with **Speckled Hen**.',
         sourceAnchor: 'Paul Snowdon (2015), pp. 118–135',
@@ -1819,6 +2107,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically assess the shift from **Sense-Datum Theory (`Paul Snowdon 2015`)** to **Representational / Content Theories (`Susanna Siegel 2010`, `Alex Byrne 2009`)**, evaluating whether **The Content View** defeats **Charles Travis’s "Silent Senses"** and **Rich-Content skepticism** cleanly without collapsing back into **Mental Intermediaries**.',
+        questionHi:
+          '**Sense-Datum Theory (`Paul Snowdon 2015`)** से **Representational / Content Theories (`Susanna Siegel 2010`, `Alex Byrne 2009`)** की तरफ हुए बदलाव की आलोचनात्मक समीक्षा कीजिए—और परखिए कि क्या **The Content View** बिना फिर से **Mental Intermediaries** में गिरे **Charles Travis की "Silent Senses"** और **Rich-Content** संदेहों को हरा पाता है।',
         keyTermsToInclude: [
           'Act-Object Sense-Data vs. Intentional Content View',
           'Phenomenal Principle Rejection & Speckled Hen Solution',
@@ -1835,6 +2125,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Unit 2’s Historic Transition (`Act-Object → Accuracy Content`):** Few pivots reshaped 20th–21st century philosophy of mind more cleanly than replacing **Classical Sense-Datum Theory** (**Paul Snowdon 2015**) with **Representationalism / The Content View** (**Susanna Siegel 2010**, **Alex Byrne 2009**). Whereas early empiricists filled human minds with non-physical private paint-patches to handle optical illusions, contemporary Intentionalists analyze perception cleanly on the model of **representation (`mental accuracy conditions`)**—seeking external contact *plus* unified explanation of error.\n\n**2. Why Classical Sense-Datum Theory Collapsed (`Snowdon 2015, pp. 118–135`):** Driven by **Perceptual Relativity** (`angled coins looking oval`), **Time-Lag** (`extinct stars`), and **Hallucination**, theorists (`Russell, Price, Ayer`) treated conscious seeing as an **Act-Object Relation** directly perceiving private, mind-dependent objects (**Sense-Data**). Yet **Snowdon** highlights three mortal wounds: first, **The Speckled Hen Problem (`Chisholm/Ayer`)**—glancing at a hen presents *"many speckles"* without any definite integer count, impossible for concrete particulars obeying *esse est percipi*; second, **Spatial & Phenomenal Transparency Failures**—sense-data sit neither on cortical gray matter nor inside public light beams, contradicting Moore’s diaphanousness; third, **Veil Skepticism**—confining direct acquaintance inside private illusions traps external tables behind risky inductive inferences.\n\n**3. Representationalism’s Double Breakthrough (`Byrne 2009` & `Siegel 2010`):** **The Content View** rejects **The Phenomenal Principle** (`UNIT 1`) completely: visual experiences lack inner sense-data nouns; instead, they possess **Accuracy / Truth Conditions (`Representational Content`)** depicting outer reality as standing thus-and-so. Look at two instant victories: **First (`Hallucination & Speckled Hen solved`):** Macbeth’s visual system simply **misrepresents** `"a dagger before me"` (`false Content`) just as `"there are many speckles"` accurately represents **indeterminate abundance** without committing to `"48"`! **Second (`Alex Byrne 2009 vs. Charles Travis’s "Silent Senses"`):** Charles Travis attacked Content Theory playfully using a fake **wax lemon**, arguing photographs/senses sit *"mute and non-committal"* while only post-perceptual *judgments* err. **Byrne (`2009, pp. 429–451`)** strikes back lethally: *(a)* eyesight needn’t represent botanical `"citrus DNA"`—**low-level visual Content (`yellow, dimpled, ellipsoid`)** applies cleanly to both wax and real lemons while leaving species classification to judgment; *(b)* **Müller-Lyer illusions** stubbornly keep looking mismatched *after* ruler proof compels true cognitive belief, proving **inaccurate Content sits right inside perception itself**!\n\n**4. Extending Content to High-Level Kinds (`Susanna Siegel 2010, Ch. 2`):** While **Byrne** emphasizes foundational accuracy, **Susanna Siegel** expands **The Content View** dramatically upward through **The Method of Phenomenal Contrast**: comparing novice `E₁` against a trained botanist `E₂` looking at identical pine forests reveals a vivid *"pop-out"* phenomenological change *even after controlling low-level color arrays and pure non-sensory thoughts*—arguing natural kinds (**`"being a pine tree"`**), causation, and emotion inhabit **Rich Visual Content** (`contested carefully by **Attention/Gestalt** minimalists claiming training shifts spatial attention rather than adding high-level concepts inside early vision`).\n\n**5. Critical Verdict (`Byrne/Siegel vs. Crane & Unit 3 Naïve Realism`):** Even inside representational victories, three sharp challenges remain: **(i) Vividness (`What separates seeing red from thinking "red"`?)**; **(ii) Propositional vs. Iconic Format (`Tim Crane 2009`, *Suggested*: why force visual maps into linguistic sentences?)**; and **(iii) Unit 3’s Common-Factor Trap (`Campbell 2002; Langsam 2017`)**—warning that *if* vat brains duplicate identical visual Content without external apples, Representationalism *still* slips subtly away from unmediated world-openness. Nevertheless, liberating epistemology from **Speckled Hens and Mental Screens** remains Content Theory’s towering achievement.',
+        simpleAnswerHi:
+          'यह 20 अंकों का जवाब **Unit 2** के बड़े बदलाव को चार चरणों में रखेगा: पहले **Snowdon (2015)** के हिसाब से Sense-Data के उदय (`Relativity/Time-Lag`) और पतन (`Speckled Hen`, `Location Paradox`) को दिखाइए। दूसरे में बताइए कि **Intentionalism (`Byrne, Siegel`)** कैसे Phenomenal Principle को तोड़कर बिना अंदरूनी चित्र बनाए सटीकता की शर्तों से मतिभ्रम समझाता है और **Byrne (2009)** कैसे निचले स्तर के रंग-आकार के Content और **Müller-Lyer** भ्रम की जिद से **Travis के Wax Lemon (`Silent Senses`)** का जवाब देते हैं। तीसरे में **Siegel (2010)** के **Pine-Tree Phenomenal Contrast** से **Rich Content View** और उस पर `Block/Briscoe` के `attention` वाले एतराज रखिए। अंत में **Unit 3 (`Campbell/Langsam`)** की ओर इशारा करते हुए दिखाइए कि **Common-Factor Content** अभी भी `vat` में एक जैसा अनुभव होने की वजह से बाहरी दुनिया से सीधे संपर्क (`Openness`) को खोने का जोखिम उठाता है।',
         examinerNote:
           'Full 20-mark excellence requires tracking **Snowdon’s Speckled Hen critique**, **Byrne’s two-part reply to Travis’s Wax Lemon (`low-level Content + Müller-Lyer stubbornness`)**, **Siegel’s Pine-Tree Contrast**, and **Crane/Unit-3 Relational challenges**.',
         sourceAnchor: 'Paul Snowdon (2015); Susanna Siegel (2010), Ch. 2; Alex Byrne (2009)',
@@ -1847,6 +2139,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain why **Adverbialism (`William Fish 2021, Ch. 4`)** replaces sense-data nouns with adverbs (`"senses redly"`), and reconstruct **Frank Jackson’s Many-Property Problem** against it.',
+        questionHi:
+          'समझाइए कि **Adverbialism (`William Fish 2021, Ch. 4`)** sense-data की संज्ञाओं को क्रिया-विशेषण (`"senses redly"`) में क्यों बदलता है, और इसके खिलाफ **Frank Jackson की Many-Property Problem** को समझाइए।',
         keyTermsToInclude: [
           'Act-Object Rejection → Act-Adverb Mode',
           'Chisholm / Ducasse Parsimony',
@@ -1861,6 +2155,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Chapter 4* of *Philosophy of Perception* (`2021`), **William Fish** presents **Adverbialism (`Chisholm, Ducasse`)** as a parsimonious **Common-Kind alternative** rejecting ghostly Sense-Data objects cleanly. Just as `"smiling a wide smile"` describes **how someone smiles (`an adverbial mode`)** rather than summoning a concrete thing called *"A Smile"*, saying Macbeth `"senses pinkly and rat-ly"` removes private inner rat-cards completely—leaving only a conscious subject experiencing in a particular manner.\n\nHowever, **Frank Jackson’s Many-Property Problem** demolishes simple Adverbialism (`Fish 2021, Ch. 4`): compare **Scene A (`Red Square + Blue Triangle`)** directly against **Scene B (`Blue Square + Red Triangle`)**! Translated into standard conjoined adverbs, BOTH visibly distinct scenes yield the **EXACT same unordered conjunction**: `Senses_redly ∧ Senses_squarely ∧ Senses_bluely ∧ Senses_triangularly`! Attempts to weld hyphenated indivisible adverbs (`"red-square-ly"`) either destroy valid inference (`failing to entail "senses redly"`) or re-import spatial **Content** slots—while turning worldly colors into inner adverbial *"ways of feeling"* simultaneously breaks Moore’s **Transparency**!',
+        simpleAnswerHi:
+          '**William Fish (`2021, Ch. 4`)** के अनुसार **Adverbialism** (`Chisholm, Ducasse`) बिना Disjunctivism अपनाए ही ghostly sense-data से बचने के लिए गुणों को अंदरूनी चीज़ के बजाय अनुभव करने के **तरीके (`mode`)** में बदल देता है—जैसे `"बड़ी मुस्कान मुस्कुराना"` में मुस्कान कोई अलग वस्तु नहीं है, वैसे ही `"लाल चीज़ देखना"` केवल `"लाल ढंग से महसूस करना"` (`sensing redly`) है। लेकिन **Frank Jackson की Many-Property Problem** इसे तोड़ देती है: **लाल वर्ग + नीला त्रिभुज** देखने और **नीला वर्ग + लाल त्रिभुज** देखने का Adverbial अनुवाद करने पर दोनों का ठीक एक ही बिना क्रम वाला वाक्य (`redly ∧ squarely ∧ bluely ∧ triangularly`) बनता है। इसे जोड़कर `"red-square-ly"` बनाने की कोशिश करने पर तार्किक entailment (`red-square-ly → redly`) टूट जाता है और बाहरी **Transparency** भी नहीं बचती।',
         examinerNote:
           'Ensure crisp presentation of the **exact 2-object 2-color binding permutation** plus **hyphenated-adverb failure**.',
         sourceAnchor: 'William Fish (2021), Ch. 4',
@@ -1873,6 +2169,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Synthesize **John Campbell’s (`2002`) Relational View** and **Harold Langsam’s (`2017`) Intuitive Defense of Naïve Realism**, explaining how **Disjunctivism** handles matched neural hallucinations (`Causal Enabling vs. Constitutive Mind`).',
+        questionHi:
+          '**John Campbell (`2002`) के Relational View** और **Harold Langsam (`2017`) के Naïve Realism के सहज बचाव** को मिलाइए, और समझाइए कि **Disjunctivism** एक जैसी दिमागी मतिभ्रम स्थितियों (`Causal Enabling vs. Constitutive Mind`) को कैसे संभालता है।',
         keyTermsToInclude: [
           'Three-Place Acquaintance Relation (Campbell)',
           'Knowledge of Reference ("THAT cup") vs. Blindsight',
@@ -1887,6 +2185,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Against every **Common-Kind** approach (`Sense-Data, Adverbialism, and Representationalism`), **John Campbell (`2002`)** and **Harold Langsam (`2017`)** revive **Naïve Realism (`Relationalism`)**: the radical thesis that mind-independent physical objects and their genuine surface features literally **constitute conscious veridical perception (`Subject — Acquaintance — Object`)**.\n\n**1. Campbell’s Reference Proof (`2002`):** Why couldn’t perceptual awareness consist simply of rich internal accuracy representations? **Campbell** attacks via **Knowledge of Reference**: grasping singular demonstrative thoughts (`"THAT ceramic cup is chipped"`) requires *knowing which individual physical object `"that"` selects*! Comparing normal vision against **Blindsight** (`patients discriminating targets unconsciously without rational demonstrative use`) proves conscious visual attention—directly embracing physical objects—grounds demonstrative reference **before** descriptive concepts operate.\n\n**2. Langsam’s Intuitive Epistemic Critique (`2017, pp. 106–122`):** **Harold Langsam** extends this critique directly against **Intentionalism (`Siegel/Byrne`)**: because standard Content theorists affirm the **Common Kind Assumption** (`exact same conscious state achievable via empty-vat brain stimulation!`), real external lemons contribute **zero constitutive reality** inside veridical phenomenology (`re-opening skeptical distance between internal appearance and physical truth`)!\n\n**3. Reconciling Neuroscience via Disjunctivism:** Rather than denying retinal/cortical biology, **Disjunctivists (`Campbell & Langsam`)** cleanly decouple **local neural enabling mechanisms** (`proximate causes`) from **constitutive mental architecture** (`which requires real objects!` ): identical `V1/V4` electrical patterns generate genuine **world-involving seeing** when unimpeded, yet drop to mere **subjectively indistinguishable hallucination (`Negative Disjunctivism`)** inside dark vats.',
+        simpleAnswerHi:
+          'सभी Common-Kind मॉडलों के खिलाफ **John Campbell (`2002`)** तर्क देते हैं कि `"वह लाल कप"` जैसा सीधा संकेतात्मक विचार बनाने के लिए **Knowledge of Reference** चाहिए, जो **Blindsight** जैसी अचेत सटीकता या अंदरूनी Content से नहीं बल्कि खुद असली कप के साथ तीन-पक्षीय सचेत **Acquaintance** से ही मिलता है। **Harold Langsam (`2017`)** इसे और आगे बढ़ाते हैं कि Sense-Data के साथ-साथ **Intentionalism** भी चेतना को `vat`-में-दोहराए-जाने लायक अंदरूनी चीज़ बनाकर बाहरी दुनिया से हमारा सीधा जुड़ाव (`Openness`) छीन लेता है। न्यूरोसाइंस के टकराव से बचने के लिए दोनों **Causal Enabling** (दिमाग का स्थानीय काम जो दृष्टि को संभव बनाता है) और **Constitutive Mind** (सही देखने में खुद बाहरी वस्तु का शामिल होना) में फर्क करते हैं—जिससे बिना दिमाग की भूमिका नकारे मतिभ्रम से असली दृष्टि को अलग रखा जा सके।',
         examinerNote:
           'Highlight **Campbell’s Blindsight / Reference argument**, **Langsam’s anti-Common-Factor extension**, and clean **Enabling vs. Constitutive** neuroscience guard.',
         sourceAnchor: 'John Campbell (2002); Harold Langsam (2017), pp. 106–122',
@@ -1899,6 +2199,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish the **three criteria for the Perception/Cognition boundary (`Nes, Sundberg & Watzl 2021`)**, clarifying why **Spatial Attention Shifts** do **not** establish **Cognitive Penetrability** (`Firestone & Scholl`).',
+        questionHi:
+          '**Perception/Cognition सीमा के तीन मापदंडों (`Nes, Sundberg & Watzl 2021`)** में फर्क कीजिए, और साफ कीजिए कि **Spatial Attention Shifts** **Cognitive Penetrability** (`Firestone & Scholl`) को साबित क्यों **नहीं** करते।',
         keyTermsToInclude: [
           'Informational Encapsulation / Penetrability',
           'Iconic / Analog vs. Propositional Format',
@@ -1913,6 +2215,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"The Perception/Cognition Distinction"* (`Inquiry 2021, pp. 165–195`), **Anders Nes, Kristoffer Sundberg, and Sebastian Watzl** organize the debate over where *seeing* ends and *thinking* begins around **three core markers**:\n1. **Informational Encapsulation:** Early sensory modules (`Fodor`) run autonomously against global beliefs (`thus **Müller-Lyer** lines still visually look unequal after ruler measurement proves equality!`).\n2. **Representational Format:** Perception uses **Iconic/Analog** spatial representations (`mapping continuous geometry directly without logical quantifiers`) whereas Cognition uses **Propositional** conceptual structures.\n3. **Stimulus-Dependence:** Perception tracks present immediate physical causal transducers continuously, unlike uncoupled thought about yesterday or fiction.\n\nCrucially, modularists (**Firestone & Scholl**) warn researchers against confusing **Spatial Attention Shifts** with **Cognitive Penetrability**: if knowing `"A snake sits left!"` snaps your eyes leftward onto green scales, your belief merely **changed which photons struck your retina (`peripheral input selection`)**! Genuine Cognitive Penetrability requires **top-down expectations directly altering conscious sensory appearances while retinal stimulation and spatial attention remain strictly constant**.',
+        simpleAnswerHi:
+          '**Nes, Sundberg और Watzl (`2021, pp. 165–195`)** देखने और सोचने की सीमा पर तीन मुख्य कसौटियाँ रखते हैं: **(1) Informational Encapsulation** (`Fodor`: शुरुआती इंद्रिय-तंत्र हमारे विश्वासों से अप्रभावित रहता है, जैसे सच जानकर भी Müller-Lyer रेखाएँ छोटी-बड़ी दिखती हैं), **(2) Iconic vs. Propositional Format** (`तस्वीर की तरह निरंतर स्थानिक नक्शा बनाम वाक्यात्मक विचार`), और **(3) Stimulus-Dependence** (`मौजूदा बाहरी उत्तेजना से सीधे बंधे रहना`)। इस बहस में **Firestone & Scholl** साफ चेतावनी देते हैं कि किसी आवाज पर मुड़कर देखने या **Spatial Attention** बदलने से जो अनुभव बदलता है वह **Cognitive Penetrability** नहीं है—क्योंकि असली Penetrability तभी मानी जाती है जब **आँखों पर पड़ने वाली रोशनी और ध्यान दोनों को स्थिर रखकर** भी विश्वास हमारे देखने को भीतर से बदल दें।',
         examinerNote:
           'Verify accurate naming of **all 3 criteria** and sharp exclusion of **attention/input shifts**.',
         sourceAnchor: 'Nes, Sundberg & Watzl (2021), pp. 165–195',
@@ -1925,6 +2229,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Unit 4 (`Nes, Sundberg & Watzl 2021`; `Casey O’Callaghan 2017`)** across the complete **DSE 12 (*Philosophy of Perception*)** curriculum—evaluating how **Multimodal Coordination (`McGurk / Flavor`)** and **The Perception/Cognition Border (`Penetrability / Predictive Processing`)** reshape the debate among **Sense-Data (`Snowdon`), Content View (`Siegel / Byrne`), Adverbialism (`Fish`), and Naïve Realism (`Campbell / Langsam`)**.',
+        questionHi:
+          'पूरे **DSE 12 (*Philosophy of Perception*)** पाठ्यक्रम के आर-पार **Unit 4 (`Nes, Sundberg & Watzl 2021`; `Casey O’Callaghan 2017`)** का आलोचनात्मक समन्वय कीजिए—मूल्यांकन करते हुए कि **Multimodal Coordination (`McGurk / Flavor`)** और **Perception/Cognition सीमा (`Penetrability / Predictive Processing`)** **Sense-Data (`Snowdon`), Content View (`Siegel / Byrne`), Adverbialism (`Fish`) और Naïve Realism (`Campbell / Langsam`)** के बीच की बहस को कैसे बदल देते हैं।',
         keyTermsToInclude: [
           'Multimodal Enhancement & Bayesian Cue Integration (O’Callaghan 2017)',
           'McGurk Effect, Ventriloquist Effect & Flavor Perception',
@@ -1942,6 +2248,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Bringing Armchair Perception Into Cognitive Neuroscience (`Units 1–4`):** Classic philosophy of perception (`Units 1–3`) often idealized perception as a passive, solitary eye snapping static RGB images of cups (`allowing easy comparison against private Sense-Data, monochromatic Adverbial modes, or frozen pictorial Content`). **Unit 4** shatters that artificial isolation twice: **Casey O’Callaghan (`2017`)** replaces five sealed sensory silos with dynamic **Multimodal Coordination**, while **Nes, Sundberg, and Watzl (`2021`)** interrogate the fragile boundary dividing **Perception from Cognition**.\n\n**2. O’Callaghan’s Multimodal Enhancement & Impact on Units 2–3 (`2017, pp. 109–120`):** In *"Enhancement Through Coordination,"* **O’Callaghan** proves normal seeing, hearing, and touching operate constitutively interlinked. Watching moving lips inside loud restaurants slashes phonetic ambiguity (**Audiovisual Speech**); eating crisp mint apples merges tongue receptors, retronasal aroma, and ear-crunch into unified **Flavor**; **Bayesian cue weighting (`Ernst & Banks`)** fuses eye and finger variances below either lone organ’s error floor! Skeptics citing **The McGurk Effect** (`visual /ga/ + audio /ba/ perceived as /da/`) or **Ventriloquist Effect** as `"inter-sense interference"` miss ecological design: those rigged studio mismatches expose heuristics evolved specifically to enhance accuracy in real unified physical scenes!\n\nWatch what **Multimodality** does instantly to **Units 2–3**: **Classical Sense-Datum Theory (`Snowdon 2015`)** and **Simple Adverbialism (`Fish 2021, Ch. 4`)** already crumbled internally (`Speckled Hen indeterminacy; Jackson’s Many-Property binding failure`), yet Multimodality strikes a lethal *empirical* blow—how could isolated `"eyeball sense-data"` or `"redly"` adverbs generate a cross-modal audiovisual **`/da/`** phoneme (`demanding unified **Multimodal Representational Content (`Siegel/Byrne`)** OR **Multi-Sensory Worldly Event Acquaintance (`O’Callaghan/Campbell`)**`)?!\n\n**3. Auditing the Perception / Cognition Border (`Nes, Sundberg & Watzl 2021, pp. 165–195`):** Meanwhile, **Nes, Sundberg, and Watzl** connect directly back to **Susanna Siegel’s (`2010`) Rich Pine-Tree Content View**: *does learned cognitive knowledge (`"bananas are yellow"`, `"pine trees"`, `"social threat"`) penetrate inside conscious perception itself?!* **Fodorian Modularists (`Firestone & Scholl`)** defend **Informational Encapsulation**, showing countless `"Penetrability"` studies vanish once **post-perceptual judgment bias and spatial attention/eye-gaze shifts** get controlled—while **Müller-Lyer** stubbornly defies ruler beliefs! Crucially, Nes et al. demonstrate that *even if* **Bayesian Predictive Coding** relaxes strict Encapsulation somewhat, **Iconic / Analog Representational Format** (`continuous spatial mapping lacking logical syntax`) and **Immediate Causal Stimulus-Dependence** continue anchoring **Perception** sharply apart from free-roaming propositional **Cognition**.\n\n**4. The Grand Unit 4 Reckoning: Content View (`Unit 2`) vs. Naïve Realism (`Unit 3`):** Here Unit 4 tilts the **Representationalism (`Byrne/Siegel`) vs. Naïve Realism (`Campbell/Langsam`)** debate intriguingly in both directions:\n- **Challenge to Naïve Realism:** If top-down cognitive expectations or biased emotional priors (`Penetrability`) silently alter phenomenal sight *prior* to conscious reflection (`Siegel’s "Epistemic Hijacking"`), **Harold Langsam’s (`2017`)** promise of pristine, unmediated **Direct Epistemic Openness** loses naive innocence (`requiring empirical critical auditing!`). Likewise, **Predictive Processing** pictures brains computing top-down hypotheses—sounding naturally **Representational (`Common Kind`)**!\n- **Naïve Realism’s Durable Reply:** Following **John Campbell (`2002`)**, **Naïve Realists** counter deftly that cross-modal Bayesian loops and top-down priors remain **sub-personal computational enabling mechanisms** helping the whole conscious organism track and enter genuine **three-place Acquaintance with multimodal real-world events** (`"that noisy bouncing crash"`), preserving **Knowledge of Reference** without inventing internal VR screens!\n\n**5. Unified Verdict:** Synthesizing all four units of **DSE 12** dismantles atomistic **Sense-Data** (`Unit 2`) and pure **Adverbialism** (`Unit 3`), elevating an embodied, empirically informed rivalry between **Structured Multimodal Content (`Siegel / Byrne / O’Callaghan`)** and **Modally-Enabled Relational Disjunctivism (`Campbell / Langsam`)**—both disciplined by **Format and Stimulus boundaries (`Nes et al. 2021`)**.',
+        simpleAnswerHi:
+          'Units 1–3 अक्सर देखने को किसी एक अकेली आँख द्वारा स्थिर तस्वीर खींचने जैसा मानकर चलते थे, जिसे **Unit 4** पूरी तरह बदल देता है। पहले हिस्से में **Casey O’Callaghan (`2017`)** दिखाते हैं कि अलग इंद्रियाँ (**McGurk**, **Flavor**) आपस में मिलकर (`Bayesian Cue Combination`) अनुभव की सटीकता बढ़ाती हैं और भाषण जैसे बहु-इंद्रिय गुण पकड़ती हैं—जो अलग-अलग निजी **Sense-Data** बक्सों और सरल **Adverbialism** के लिए भारी पड़ता है (जबकि Multimodal **Content** और शारीरिक **Relationalism** इसे बेहतर झेलते हैं)। दूसरे हिस्से में **Nes, Sundberg & Watzl (`2021`)** दिखाते हैं कि अगर **Predictive Processing** या **Cognitive Penetrability** से Encapsulation थोड़ा झुके भी (`Firestone–Scholl` की सख्त जाँच के बाद), तो **Iconic Format** और **Stimulus-Dependence** फिर भी Perception को Cognition से अलग रखते हैं—साथ ही यह **Siegel** के Rich Content को बल देता है और **Naïve Realism** को चेतावनी देता है कि छिपे हुए पूर्वाग्रह सीधे "निष्कलंक दिखने" पर सवाल उठा सकते हैं। अंत में एक संतुलित दृष्टिकोण वही है जो इंद्रियों की **Openness**, **Multimodal सटीकता** और **Iconic-Stimulus सीमा** तीनों का सम्मान करे।',
         examinerNote:
           'First-class 20-mark scripts systematically trace **how Unit 4 (`Multimodality + Penetrability/Formats`) impacts ALL FOUR theories from Units 1–3**, balancing **Siegel/Byrne Representational gains** fairly against **Campbell/Langsam Enabling replies**.',
         sourceAnchor: 'Full DSE 12 Synthesis: Crane & French, Fish, Snowdon, Siegel, Byrne, Campbell, Langsam, Nes et al., O’Callaghan',

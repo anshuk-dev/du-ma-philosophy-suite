@@ -187,7 +187,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Grice (1989) and Clark (1971) reply that Strawson mistakes conditions of warranted utterance or conversational appropriateness for semantic truth-conditions: we refuse to utter “If A, then B” upon knowing ¬A not because it is false, but because asserting the weaker conditional when one knows ¬A violates conversational norms of informativeness.',
           counterReply:
-            'Anti-materialists rejoin that even in silent belief or private evaluation—where no hearer is being misled—a rational agent does not assign high credibility to “If it rains, the match will be held” merely upon becoming certain it will not rain.'
+            'Anti-materialists rejoin that even in silent belief or private evaluation—where no hearer is being misled—a rational agent does not assign high credibility to “If it rains, the match will be held” merely upon becoming certain it will not rain.',
+          simpleSummaryHi:
+            'Strawson का तर्क है कि अगर आम बोलचाल का ’If A, then B’ सिर्फ truth-functional hook (A ⊃ B) के बराबर होता, तो सिर्फ ¬A या सिर्फ B के सच होने से ही पूरा conditional साबित मान लिया जाता। लेकिन असल जीवन में लोग ¬A जानकर ’If A, then B’ को यूं ही सच नहीं मान लेते, बल्कि A और B के बीच कोई जोड़ने वाला आधार (grounding connection) चाहते हैं या subjunctive में चले जाते हैं। Grice (1989) और Clark (1971) कहते हैं कि Strawson बोलने की उपयुक्तता को semantic truth-conditions समझ रहे हैं, पर anti-materialists जवाब देते हैं कि अकेले मन में सोचते वक्त भी कोई समझदार व्यक्ति सिर्फ ¬A जानकर ’If A, then B’ पर पूरा भरोसा नहीं करता।',
         },
         {
           id: 'u1_a2',
@@ -207,7 +209,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Frank Jackson (1979) objects that Grice’s implicature fails the cancellability test: one cannot make “If the sun explodes tomorrow, I will be happy” felicitous simply by adding “...and I say this solely because the sun won’t explode.” Furthermore, Grice cannot explain why “If A, then B” is unassertible when A is merely improbable rather than known false.',
           counterReply:
-            'Neo-Griceans (including later defenders like Rieger 2006) contend that Quantity and epistemic-strength norms still constrain conditional assertion under uncertainty, or that some apparent failure of cancellation reflects conflicting conversational pressures rather than semantic falsehood.'
+            'Neo-Griceans (including later defenders like Rieger 2006) contend that Quantity and epistemic-strength norms still constrain conditional assertion under uncertainty, or that some apparent failure of cancellation reflects conflicting conversational pressures rather than semantic falsehood.',
+          simpleSummaryHi:
+            'Grice material conditional (A ⊃ B, यानी ¬A ∨ B) को बचाने के लिए Cooperative Principle और Maxim of Quantity का इस्तेमाल करते हैं। चूंकि ¬A और B दोनों A ⊃ B से ज्यादा जानकारी देने वाले (logically stronger) हैं और बोलने में भी छोटे हैं, इसलिए जब आपको ¬A या B पता हो तब कमजोर A ⊃ B बोलना Maxim of Quantity तोड़ता है और सुनने वाले को गुमराह करता है। इससे यह साफ होता है कि ऐसे वाक्य का अजीब लगना एक cancellable conversational implicature है, जबकि literal truth-condition A ⊃ B ही रहता है; Frank Jackson (1979) इस पर आपत्ति उठाते हैं कि यह implicature cancel नहीं होता, जबकि Neo-Griceans (जैसे Rieger 2006) कहते हैं कि Quantity और epistemic नियम फिर भी conditional assertion को नियंत्रित करते हैं।',
         }
       ],
       technicalLexicon: [
@@ -218,6 +222,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Truth-functional horseshoe connective',
           technicalMeaning:
             'The binary truth-function false if and only if A is true and B is false; equivalent to ¬A ∨ B and ¬(A ∧ ¬B).',
+          simpleMeaningHi:
+            'Material Conditional (Hook, A ⊃ B) वह truth-functional संयोजक है जो केवल तभी गलत होता है जब A सच हो और B गलत हो; यह ¬A ∨ B और ¬(A ∧ ¬B) के बिल्कुल बराबर है और Strict या Variably Strict Conditional से अलग है।',
           contrastTerm: 'Strict Implication / Variably Strict Conditional',
           sourceAnchor: 'Strawson (1952), pp. 78–90; Clark (1971), pp. 33–39'
         },
@@ -227,6 +233,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Counterintuitive validities of ⊃',
           technicalMeaning:
             'Classical entailments such as ¬A ⊢ A ⊃ B and B ⊢ A ⊃ B that are semantically valid for ⊃ yet rejected in ordinary indicative reasoning.',
+          simpleMeaningHi:
+            'Paradoxes of Material Implication classical logic की वे valid नियम-कड़ियाँ हैं (जैसे ¬A ⊢ A ⊃ B और B ⊢ A ⊃ B) जो ⊃ के लिए तो सच हैं, पर आम indicative बोलचाल में बेहद अटपटी लगती हैं; Grice इन्हें सिर्फ conversational oddity मानते हैं।',
           contrastTerm: 'Conversational Oddity (Grice)',
           sourceAnchor: 'Strawson (1952), pp. 78–90; Grice (1989), pp. 58–85'
         },
@@ -236,6 +244,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Content implied by saying, not what is said',
           technicalMeaning:
             'Non-truth-conditional meaning inferred from a speaker’s observance or exploitation of the Cooperative Principle and conversational maxims; characteristically cancellable and calculable.',
+          simpleMeaningHi:
+            'Conversational Implicature वह अतिरिक्त अर्थ है जो किसी वाक्य के सीधे शब्दों (’what is said’) से नहीं, बल्कि Cooperative Principle और बातचीत के नियमों से निकलता है; इसकी खास पहचान यह है कि यह cancellable और calculable होता है।',
           contrastTerm: 'What Is Said / Conventional Implicature',
           sourceAnchor: 'Grice (1989), pp. 22–40'
         },
@@ -245,6 +255,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-truth-functional ground linking A and B',
           technicalMeaning:
             'Grice’s requirement that asserting “If A, then B” conversationally implicates that the speaker has a non-truth-functional basis (inferential or causal) for ruling out A ∧ ¬B without independently knowing ¬A or B.',
+          simpleMeaningHi:
+            'Indirectness Condition Grice की यह शर्त है कि ’If A, then B’ बोलने से यह implication निकलता है कि वक्ता के पास ¬A या B का सीधा सबूत नहीं है, बल्कि A और B के बीच कोई गैर-truth-functional (तार्किक या कारण-कार्य) रिश्ता है।',
           contrastTerm: 'Direct Truth-Functional Grounds (¬A or B)',
           sourceAnchor: 'Grice (1989), pp. 58–85'
         }
@@ -384,7 +396,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Appiah (1984) and Edgington (1986) argue that if speakers evaluate conditionals solely via Pr(Q | P), positing P ⊃ Q as an unobservable semantic substrate creates an artificial gap between belief/assertion and alleged truth-conditions.',
           counterReply:
-            'Jacksonians maintain that distinguishing truth-conditions from assertibility conditions preserves classical logic for embedded contexts while accounting for every probabilistic datum on unembedded assertions.'
+            'Jacksonians maintain that distinguishing truth-conditions from assertibility conditions preserves classical logic for embedded contexts while accounting for every probabilistic datum on unembedded assertions.',
+          simpleSummaryHi:
+            'Frank Jackson दिखाते हैं कि जब हम जानते हैं कि सूरज कल नहीं फटेगा, तो ’अगर सूरज कल फट जाए तो मैच होगा’ जैसा वाक्य ’मैं यह सिर्फ इसलिए कह रहा हूँ क्योंकि सूरज नहीं फटेगा’ जोड़कर भी ठीक (cancel) नहीं किया जा सकता, यानी यह Gricean conversational implicature नहीं है। फिर भी वे Equivalence Thesis (truth-condition = P ⊃ Q) को यह कहकर बचाते हैं कि ’if’ का अपना conventional assertibility नियम है — P जानने पर भी P ⊃ Q में विश्वास का टिका रहना (robustness), जो गणितीय रूप से Pr(P ⊃ Q | P) = Pr(Q | P) के बराबर होता है। Appiah (1984) और Edgington (1986) सवाल उठाते हैं कि जब लोग मूल्यांकन ही Pr(Q | P) से करते हैं तो P ⊃ Q को छिपा अर्थ मानने का क्या फायदा, जबकि Jacksonians कहते हैं कि इससे embedded वाक्यों में classical logic बचा रहता है।',
         },
         {
           id: 'u2_a2',
@@ -403,7 +417,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Materialists (such as Rieger 2006) respond that truth-conditions are primarily determined by truth-theoretic roles in deductive inference and embedding (e.g., disjunctions and negations), not by surface assertibility conditions alone.',
           counterReply:
-            'Appiah and suppositional theorists reply that even in inference and embedding, speakers do not treat “not (if A, then B)” as “A and not B”, confirming that material truth-conditions misdescribe actual semantic competence.'
+            'Appiah and suppositional theorists reply that even in inference and embedding, speakers do not treat “not (if A, then B)” as “A and not B”, confirming that material truth-conditions misdescribe actual semantic competence.',
+          simpleSummaryHi:
+            'Appiah (1984) Jackson के hybrid मॉडल (semantic truth = A ⊃ B, पर assertibility = Pr(B | A)) की कमजोर नस पकड़ते हैं। असल बात यह है कि Pr(A ⊃ B) और Pr(B | A) के मान अक्सर बहुत अलग होते हैं, और अगर किसी वाक्य का कथित semantic अर्थ हमारी rational acceptance, belief या rejection से सीधे जुड़ा ही न हो, तो वह semantic स्तर बेकार हो जाता है। इसलिए Appiah मानते हैं कि Jackson का conventional-implicature बचाव Equivalence Thesis को साबित करने में नाकाम है; Rieger (2006) जैसे materialists जवाब देते हैं कि truth-conditions का असली काम deductive inference और embedding में होता है, जबकि Appiah और suppositionalists कहते हैं कि लोग ’not (if A, then B)’ को भी ’A and not B’ की तरह नहीं लेते।',
         }
       ],
       technicalLexicon: [
@@ -413,6 +429,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Semantic equivalence of “If A, B” and A ⊃ B',
           technicalMeaning:
             'The thesis (defended by Grice, Jackson, and Rieger) that an indicative conditional “If A, then B” has the exact truth-conditions of the material conditional A ⊃ B.',
+          simpleMeaningHi:
+            'Equivalence Thesis वह दावा है (जिसे Grice, Jackson और Rieger बचाते हैं) कि आम indicative ’If A, then B’ के exact truth-conditions वही हैं जो material conditional A ⊃ B के होते हैं — यह Suppositional / Non-Truth-Conditional मत के उलट है।',
           contrastTerm: 'Non-Truth-Conditionalism / Suppositional Theory',
           sourceAnchor: 'Jackson (1979), pp. 565–589; Appiah (1984), pp. 77–81'
         },
@@ -423,6 +441,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Resilience of credence upon learning the antecedent',
           technicalMeaning:
             'A speaker’s belief in P ⊃ Q is robust with respect to P just when Pr(P ⊃ Q | P) remains high; Jackson uses this to derive Adams’s conditional-probability assertibility rule from material truth-conditions.',
+          simpleMeaningHi:
+            'Robustness का मतलब है कि A के सच होने की खबर मिलने पर भी P ⊃ Q पर आपका भरोसा कितना टिका रहता है, यानी Pr(P ⊃ Q | P) ऊँचा रहे। Jackson इसी से material truth-conditions और Adams के conditional-probability नियम को जोड़ते हैं।',
           contrastTerm: 'Unconditional Credence Pr(A ⊃ B)',
           sourceAnchor: 'Jackson (1979), pp. 565–589; Appiah (1984), pp. 77–81'
         },
@@ -432,6 +452,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Norm governing warranted utterance',
           technicalMeaning:
             'The epistemic or probabilistic standard determining when a speaker is justified in uttering a sentence (for Jackson, high Pr(Q | P)), distinguished from the sentence’s semantic truth-conditions.',
+          simpleMeaningHi:
+            'Assertibility Condition वह epistemic या संभाव्यता मानक है जो बताता है कि कोई वाक्य बोलना कब उचित है (Jackson के लिए ऊँचा Pr(Q | P))। यह वाक्य के semantic truth-condition से अलग चीज है।',
           contrastTerm: 'Truth-Condition',
           sourceAnchor: 'Jackson (1979); Rieger (2006)'
         },
@@ -441,6 +463,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Minimal truth-functional conditional + pragmatics',
           technicalMeaning:
             'Adam Rieger’s defense of the classical material conditional (A ⊃ B) as the simplest compositional semantics for indicative conditionals, attributing apparent counterexamples to pragmatic factors.',
+          simpleMeaningHi:
+            'Simple Theory of Conditionals Adam Rieger (2006) का वह बचाव है जो classical material conditional (A ⊃ B) और pragmatics को सबसे सरल व compositional सिद्धांत मानता है, बजाय जटिल possible-worlds या suppositionalism के।',
           contrastTerm: 'Possible-Worlds Semantics / Suppositionalism',
           sourceAnchor: 'Rieger (2006), Analysis 66(3), 233–240'
         }
@@ -569,7 +593,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Materialists (e.g. Grice, Rieger) argue it is simpler to treat A ∨ B ⊢ ¬A ⊃ B as straightforwardly semantically valid, avoiding the extra machinery of splitting validity from reasonable inference.',
           counterReply:
-            'Stalnaker replies that making A ∨ B ⊨ ¬A > B semantically valid brings back the paradoxes of material implication (since A entails A ∨ B, it would also entail ¬A > B, reintroducing the false-antecedent paradox), whereas separating reasonable inference from semantic validity avoids those paradoxes while explaining conversational acceptability.'
+            'Stalnaker replies that making A ∨ B ⊨ ¬A > B semantically valid brings back the paradoxes of material implication (since A entails A ∨ B, it would also entail ¬A > B, reintroducing the false-antecedent paradox), whereas separating reasonable inference from semantic validity avoids those paradoxes while explaining conversational acceptability.',
+          simpleSummaryHi:
+            'Stalnaker दिखाते हैं कि उनकी possible-worlds semantics में ’A ∨ B’ से ’¬A > B’ semantically valid नहीं है, क्योंकि w में A सच होने से जरूरी नहीं कि सबसे नजदीकी ¬A-world f(¬A, w) में B सच हो। लेकिन बातचीत में जब कोई ’A ∨ B’ बोलता है तो context set C अपडेट होकर सिर्फ (A ∨ B)-worlds तक सीमित हो जाता है, और indicative conditional का pragmatic नियम f(¬A, w) को उसी C के अंदर रखता है जहाँ हर ¬A-world में B पक्का सच होगा। इसलिए यह कदम semantically valid न होते हुए भी pragmatically ’reasonable inference’ है; Grice/Rieger इसे सीधे semantically valid मानने को ज्यादा सरल कहते हैं, पर Stalnaker जवाब देते हैं कि ऐसा करने पर material implication के सारे paradoxes वापस आ जाएंगे।',
         },
         {
           id: 'u3_a2',
@@ -588,7 +614,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Some theorists argue that indicative and subjunctive conditionals have distinct semantic mechanisms altogether (e.g., epistemic probability for indicatives vs. objective causal/metaphysical laws for counterfactuals), rather than a single selection function constrained by mood.',
           counterReply:
-            'Stalnaker and von Fintel maintain that modal domain-widening plus conversational backgrounds (epistemic vs. metaphysical/circumstantial) cleanly accounts for the contrast within one unified Kratzer–Stalnaker architecture.'
+            'Stalnaker and von Fintel maintain that modal domain-widening plus conversational backgrounds (epistemic vs. metaphysical/circumstantial) cleanly accounts for the contrast within one unified Kratzer–Stalnaker architecture.',
+          simpleSummaryHi:
+            'Stalnaker और von Fintel समझाते हैं कि indicative conditionals अपनी selection function को बातचीत के मौजूदा context set (common ground) के अंदर ही रखते हैं। लेकिन जब वक्ता किसी ऐसी शर्त A पर विचार करना चाहता है जिसे common ground पहले ही खारिज कर चुका है (जैसे Oswald–Kennedy केस), तो subjunctive का ’fake’ past tense यही संकेत देता है कि अब modal दायरा बढ़ाकर context set से बाहर के worlds देखने की इजाजत है। इस तरह एक ही possible-worlds आधार के रहते हुए भी indicative और subjunctive अलग-अलग truth-value और felicity देते हैं; कुछ आलोचक दोनों के लिए अलग semantic तंत्र मांगते हैं, पर Stalnaker और von Fintel मानते हैं कि domain-widening और conversational backgrounds इसे साफ समझा देते हैं।',
         }
       ],
       technicalLexicon: [
@@ -599,6 +627,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Function picking the closest A-world to w',
           technicalMeaning:
             'A function mapping an antecedent proposition A and evaluation world w to the most similar possible world f(A, w) in which A holds; A > B is true at w iff B holds at f(A, w).',
+          simpleMeaningHi:
+            'Selection Function f(A, w) Stalnaker के मॉडल में वह नियम है जो किसी दुनिया w के सबसे करीब की वह possible world चुनता है जहाँ A सच हो। A > B दुनिया w में तभी सच होता है जब f(A, w) में B सच हो।',
           contrastTerm: 'Material Truth-Function',
           sourceAnchor: 'Stalnaker (1975), pp. 269–286'
         },
@@ -608,6 +638,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Set of worlds compatible with common ground',
           technicalMeaning:
             'The set of possible worlds not yet ruled out by the shared presuppositions of conversational participants; indicative selection must stay within it when A is compatible with it.',
+          simpleMeaningHi:
+            'Context Set उन सभी possible worlds का समूह है जो बातचीत करने वालों की साझा मान्यताओं (common ground) से मेल खाते हैं। Indicative conditionals आमतौर पर f(A, w) को इसी सेट के अंदर सीमित रखते हैं, जबकि subjunctive इससे बाहर जा सकते हैं।',
           contrastTerm: 'Widened Modal Domain (Subjunctive Horizon)',
           sourceAnchor: 'Stalnaker (1975); von Fintel (2012)'
         },
@@ -617,6 +649,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Pragmatically warranted step in context',
           technicalMeaning:
             'An inference whose premise’s assertion updates the context set in a way that guarantees the conclusion is assertible/true across that context, even if the premise does not semantically entail the conclusion across all worlds.',
+          simpleMeaningHi:
+            'Reasonable Inference ऐसा pragmatically उचित अनुमान है जिसमें premise बोलने से context set ऐसे अपडेट होता है कि निष्कर्ष उस context में अपने आप उचित/सच हो जाता है, भले ही वह सभी worlds में semantically valid न हो।',
           contrastTerm: 'Semantic Validity',
           sourceAnchor: 'Stalnaker (1975), pp. 269–286'
         },
@@ -626,6 +660,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Past-tense form signaling modal distance',
           technicalMeaning:
             'The extra layer of past tense in subjunctive conditionals (e.g. “hadn’t killed”, “were here tomorrow”) that does not indicate past time, instead marking counterfactual domain-widening beyond the indicative context set.',
+          simpleMeaningHi:
+            '’Fake’ Past Morphology subjunctive conditionals में इस्तेमाल होने वाला अतिरिक्त past tense है (जैसे ’hadn’t killed’ या ’were here tomorrow’) जो बीते समय को नहीं, बल्कि modal दूरी और context set से बाहर दायरा बढ़ाने को दिखाता है।',
           contrastTerm: 'Temporal Past Tense',
           sourceAnchor: 'von Fintel (2012), pp. 466–477'
         }
@@ -764,7 +800,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Kölbel (2000) and truth-conditionalists object that if conditionals lack truth-conditions, then embedded compounds—especially conjunctions of conditionals and quantified conditionals—cannot be given a systematic compositional semantics (the Frege–Geach problem).',
           counterReply:
-            'Edgington contends that genuine compounds of conditionals are rarer and more constrained than classical syntax suggests, often reducing via Import–Export or conditional-probability combinations, though Kölbel presses that quantified cases remain unresolved.'
+            'Edgington contends that genuine compounds of conditionals are rarer and more constrained than classical syntax suggests, often reducing via Import–Export or conditional-probability combinations, though Kölbel presses that quantified cases remain unresolved.',
+          simpleSummaryHi:
+            'Dorothy Edgington का मुख्य तर्क Adams की Equation से चलता है कि ’If A, then B’ में समझदार व्यक्ति के विश्वास की मात्रा conditional probability Pr(B | A) के बराबर होनी चाहिए। अगर conditional का कोई truth-conditional proposition X होता तो Pr(X) हमेशा Pr(B | A) के बराबर होना चाहिए था, लेकिन material conditional (A ⊃ B) में Pr(A ⊃ B) अक्सर Pr(B | A) से ज्यादा होता है और David Lewis के triviality results दिखाते हैं कि कोई भी दूसरा proposition भी हर जगह यह शर्त पूरी नहीं कर सकता। इसलिए Edgington निष्कर्ष निकालती हैं कि indicative conditionals के truth-conditions नहीं होते, वे सिर्फ supposition के तहत conditional credences जताते हैं; Kölbel (2000) इस पर embedded compounds और quantifiers की बड़ी चुनौती रखते हैं, जबकि Edgington कहती हैं कि असली यौगिक conditionals कम होते हैं और अक्सर Import–Export से सरल हो जाते हैं।',
         },
         {
           id: 'u4_a2',
@@ -783,7 +821,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Expressivists reply that one can formulate a non-truth-conditional probabilistic or three-valued logic (or revise how quantifiers interact with suppositional speech acts) rather than capitulating to classical material implication.',
           counterReply:
-            'Kölbel notes that any such compositional machinery either covertly reintroduces semantic values indistinguishable from truth/satisfaction conditions or still struggles to preserve Edgington’s Equation inside nested compounds.'
+            'Kölbel notes that any such compositional machinery either covertly reintroduces semantic values indistinguishable from truth/satisfaction conditions or still struggles to preserve Edgington’s Equation inside nested compounds.',
+          simpleSummaryHi:
+            'Max Kölbel (2000) Edgington के non-truth-conditional expressivism पर compositional semantics की बड़ी आपत्ति उठाते हैं। आम भाषा में हम अलग-अलग antecedents वाले conditionals को जोड़ते हैं (’(If A, B) ∧ (If C, D)’) और उन्हें quantifiers के अंदर भी रखते हैं (’∀x (if Fx, Gx)’), जिनकी व्याख्या मानक semantics में घटकों के truth/satisfaction conditions से होती है। Edgington ने negation और stacked conditionals के लिए अलग-अलग paraphrases तो दिए हैं, पर वे conjunctions और quantified conditionals के लिए कोई व्यवस्थित नियम नहीं दे पातीं; expressivists तीन-मूल्य या probabilistic logic का सुझाव देते हैं, पर Kölbel कहते हैं कि ऐसा कोई भी compositional तंत्र या तो चुपके से truth-conditions वापस ले आता है या सामान्य तर्क की व्याख्या नहीं कर पाता।',
         }
       ],
       technicalLexicon: [
@@ -794,6 +834,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Evaluating B under the supposition of A',
           technicalMeaning:
             'Edgington’s thesis (building on Ramsey and Adams) that asserting or believing “If A, then B” expresses conditional credence Pr(B | A) rather than a truth-conditional proposition.',
+          simpleMeaningHi:
+            'Suppositional Theory (The Equation) Edgington का सिद्धांत है (Ramsey और Adams पर आधारित) कि ’If A, then B’ कोई truth-conditional proposition नहीं बताता, बल्कि A को मानकर (supposition पर) B की conditional probability Pr(B | A) व्यक्त करता है।',
           contrastTerm: 'Truth-Conditional Equivalence Thesis',
           sourceAnchor: 'Edgington (1986), pp. 3–30; Edgington (2003), pp. 380–401'
         },
@@ -803,6 +845,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Collapse of conditional-probability truth-conditions',
           technicalMeaning:
             'David Lewis’s theorems proving that no propositional truth-condition X can generally satisfy Pr(X) = Pr(B | A) across all rational probability functions without trivializing the probability space.',
+          simpleMeaningHi:
+            'Triviality Results David Lewis के गणितीय प्रमेय हैं जो साबित करते हैं कि कोई भी truth-conditional proposition X सभी rational probability functions में हमेशा Pr(X) = Pr(B | A) पूरा नहीं कर सकता, वरना पूरा probability space बेकार (trivial) हो जाता है।',
           contrastTerm: 'Jacksonian Robustness Hybrid',
           sourceAnchor: 'Edgington (1986), pp. 3–30'
         },
@@ -812,6 +856,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Problem of unasserted embedded clauses',
           technicalMeaning:
             'The challenge demanding that any non-truth-conditional (expressivist) theory explain how conditionals contribute systematically to the meaning of larger sentences when embedded under negation, conjunction, disjunction, or quantifiers.',
+          simpleMeaningHi:
+            'Frege–Geach Problem (for Conditionals) वह बड़ी चुनौती है कि अगर conditionals के truth-conditions नहीं होते, तो negation, conjunction, disjunction या quantifiers के अंदर छिपे unasserted conditional वाक्यों का अर्थ व्यवस्थित ढंग से कैसे बनेगा।',
           contrastTerm: 'Compositional Truth-Conditional Semantics',
           sourceAnchor: 'Kölbel (2000), pp. 97–108'
         },
@@ -822,6 +868,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conditionals inside universal or existential quantifiers',
           technicalMeaning:
             'Statements where a quantifier binds variables inside an embedded conditional clause; pressed by Kölbel (2000) as a decisive test that Edgington’s expressivism cannot handle without satisfaction conditions.',
+          simpleMeaningHi:
+            'Quantified Conditionals वे वाक्य हैं जहाँ कोई universal या existential quantifier अंदरूनी conditional clause के variables को बांधता है (जैसे ∀x (if Fx, Gx))। Kölbel (2000) इसे Edgington के expressivism के खिलाफ निर्णायक परीक्षा मानते हैं।',
           contrastTerm: 'Unembedded Indicative Conditional',
           sourceAnchor: 'Kölbel (2000), pp. 97–108'
         }
@@ -838,17 +886,26 @@ const suite: CourseStudySuite = {
         topic: 'The truth-functional account',
         sourceAnchor: 'Strawson (1952), pp. 78–90',
         stem: 'On the classical truth-functional analysis of “If P, then Q” as the material conditional P ⊃ Q, under which exact combination of truth-values is the conditional false?',
+        stemHi: '’If P, then Q’ के classical truth-functional विश्लेषण यानी material conditional P ⊃ Q में, truth-values के किस सटीक मेल पर यह conditional गलत (false) होता है?',
         options: [
           'When P is true and Q is false',
           'When P is false and Q is false',
           'When P is false and Q is true',
           'When P and Q share no causal or inferential connection'
         ],
+        optionsHi: [
+          'जब P सच (true) हो और Q गलत (false) हो',
+          'जब P गलत (false) हो और Q भी गलत (false) हो',
+          'जब P गलत (false) हो और Q सच (true) हो',
+          'जब P और Q के बीच कोई causal या तार्किक संबंध न हो',
+        ],
         correctIndex: 0,
         correctExplanation:
           'A material conditional P ⊃ Q (equivalent to ¬(P ∧ ¬Q) and ¬P ∨ Q) is false if and only if its antecedent P is true and its consequent Q is false. In all other three rows of the truth-table, P ⊃ Q evaluates to true.',
         teachingTakeaway:
           'The lone falsity row (T/F → F) is the exact point of agreement between material implication and ordinary indicative conditionals; all controversy centers on the ¬P and Q rows.',
+        explanationHi:
+          'सही उत्तर (A) है। Material conditional P ⊃ Q (जो ¬(P ∧ ¬Q) और ¬P ∨ Q के बराबर है) केवल एक ही स्थिति में गलत होता है — जब antecedent P सच हो और consequent Q गलत हो। बाकी तीनों पंक्तियों में यह सच होता है, और विवाद भी उन्हीं ¬P और Q वाली पंक्तियों पर है।',
         distractorAnalysis: {
           1: {
             trapName: 'Conjunction Confusion',
@@ -875,17 +932,26 @@ const suite: CourseStudySuite = {
         topic: 'Material paradoxes of implication',
         sourceAnchor: 'Strawson (1952), pp. 78–90; Clark (1971), pp. 33–39',
         stem: 'Which formal theorem of classical propositional logic captures the “negated conditional paradox” discussed in critiques of translating ordinary “if” by the hook (⊃)?',
+        stemHi: 'Classical propositional logic का कौन-सा प्रमेय ’negated conditional paradox’ को दर्शाता है, जिसकी चर्चा आम ’if’ को hook (⊃) मानने की आलोचनाओं में होती है?',
         options: [
           '¬(P ⊃ Q) ⊢ ¬P ∧ Q',
           '¬(P ⊃ Q) ⊢ P ∧ ¬Q',
           '¬(P ⊃ Q) ⊢ ¬P ∨ ¬Q',
           '¬(P ⊃ Q) ⊢ P ⊃ ¬Q'
         ],
+        optionsHi: [
+          '¬(P ⊃ Q) ⊢ ¬P ∧ Q (P को गलत और Q को सच मानना)',
+          '¬(P ⊃ Q) ⊢ P ∧ ¬Q (P को सच और Q को गलत मानना)',
+          '¬(P ⊃ Q) ⊢ ¬P ∨ ¬Q (P या Q में से किसी एक का गलत होना)',
+          '¬(P ⊃ Q) ⊢ P ⊃ ¬Q (P होने पर Q का गलत होना)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Since P ⊃ Q is equivalent to ¬(P ∧ ¬Q), negating it yields ¬¬(P ∧ ¬Q), i.e., P ∧ ¬Q. Thus, denying a material conditional classically entails affirming its antecedent P and denying Q—a striking mismatch with ordinary denials such as “It is not the case that if you strike the match, it will light.”',
         teachingTakeaway:
           'Check negated conditionals carefully: ¬(P ⊃ Q) forces P to be true, whereas ordinary speakers deny “If P, Q” without committing themselves to P’s occurrence.',
+        explanationHi:
+          'सही उत्तर (B) है। चूंकि P ⊃ Q का अर्थ ¬(P ∧ ¬Q) है, इसलिए उसका negation यानी ¬(P ⊃ Q) सीधे P ∧ ¬Q दे देता है। इसका मतलब है कि material conditional से इनकार करने पर आपको P को सच मानना पड़ता है, जबकि आम बोलचाल में ऐसा नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Reversed Polarity Trap',
@@ -912,17 +978,26 @@ const suite: CourseStudySuite = {
         topic: 'The truth-functional account and Clark’s “Ifs and hooks”',
         sourceAnchor: 'Clark (1971), “Ifs and hooks”, Analysis 32(2), 33–39; Strawson (1952), pp. 78–90',
         stem: 'In “Ifs and hooks” (1971), how does Michael Clark engage with the Strawsonian orthodoxy against equating ordinary “if” with the truth-functional hook (⊃)?',
+        stemHi: '’Ifs and hooks’ (1971) में Michael Clark आम ’if’ को truth-functional hook (⊃) न मानने की Strawsonian परंपरा से कैसे निपटते हैं?',
         options: [
           'He abandons truth-functional logic entirely in favour of Stalnaker’s possible-world selection function.',
           'He argues that indicative conditionals are meaningless speech acts with no truth-values.',
           'He scrutinizes anti-hook counterexamples for non-variable factual conditionals and defends the viability of truth-functional evaluation against hasty ordinary-language rejections.',
           'He proves that conversational implicatures are non-cancellable and must be replaced by conventional robustness.'
         ],
+        optionsHi: [
+          'वे truth-functional logic को पूरी तरह छोड़कर Stalnaker की possible-world selection function अपना लेते हैं।',
+          'वे तर्क देते हैं कि indicative conditionals बेमतलब speech acts हैं जिनका कोई truth-value नहीं होता।',
+          'वे गैर-परिवर्तनीय factual conditionals पर anti-hook उदाहरणों की बारीक जांच करते हैं और जल्दबाजी में की गई ordinary-language आलोचनाओं के खिलाफ truth-functional मूल्यांकन का बचाव करते हैं।',
+          'वे साबित करते हैं कि conversational implicatures cancel नहीं हो सकते और उनकी जगह conventional robustness लेना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Clark (1971) examines the mid-century anti-hook orthodoxy exemplified by Strawson (1952), testing standard objections about negated conditionals and ungrounded antecedents on factual conditionals, and arguing that truth-functional analysis withstands several standard ordinary-language criticisms.',
         teachingTakeaway:
           'Unit 1 pairs Strawson’s critique (1952) with two pro-hook rejoinders: Clark’s analytical defence on factual conditionals (1971) and Grice’s conversational-implicature framework (1989).',
+        explanationHi:
+          'सही उत्तर (C) है। Clark (1971) Strawson (1952) की anti-hook आलोचनाओं — जैसे negated conditionals और ungrounded antecedents — को factual conditionals पर परखते हैं और दिखाते हैं कि truth-functional विश्लेषण को इतनी आसानी से खारिज नहीं किया जा सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Unit 3 Anachronism',
@@ -949,17 +1024,26 @@ const suite: CourseStudySuite = {
         topic: 'Conversational Implicature',
         sourceAnchor: 'Grice (1989), pp. 22–40 & 58–85',
         stem: 'Consider Assertion [A] and Reason [R] in the context of Grice (1989):\n[A]: For Grice, asserting “If P, then Q” when one knows ¬P to be true makes the utterance misleading without rendering it semantically false.\n[R]: Under the Maxim of Quantity, asserting the weaker material conditional P ⊃ Q when one can assert the stronger ¬P conversationally implicates that one lacks grounds for ¬P and possesses an indirect, non-truth-functional ground connecting P to Q.',
+        stemHi: 'Grice (1989) के संदर्भ में Assertion [A] और Reason [R] पर विचार करें:\n[A]: Grice के अनुसार, जब कोई जानता है कि ¬P सच है तब ’If P, then Q’ बोलना बात को गुमराह करने वाला बनाता है, पर उसे semantically गलत नहीं बनाता।\n[R]: Maxim of Quantity के तहत, जब वक्ता ज्यादा मजबूत ¬P बोल सकता है तब कमजोर material conditional P ⊃ Q बोलने से यह conversational implicature निकलता है कि उसके पास ¬P का सबूत नहीं है और P व Q के बीच कोई indirect गैर-truth-functional आधार है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Grice preserves the material conditional P ⊃ Q as “what is said” (so knowing ¬P makes P ⊃ Q literally true, not false), while invoking the Cooperative Principle—specifically the Maxim of Quantity and the Indirectness Condition—to explain why asserting P ⊃ Q when one knows ¬P is pragmatically misleading.',
         teachingTakeaway:
           'In Gricean pragmatics, falsity of conversational implicature does not entail falsity of what is literally said.',
+        explanationHi:
+          'सही उत्तर (D) है। Grice ’what is said’ (semantic अर्थ) के रूप में P ⊃ Q को बचाए रखते हैं, इसलिए ¬P सच होने पर वाक्य literally सच रहता है; लेकिन Maxim of Quantity और Indirectness Condition की वजह से ऐसा बोलना सुनने वाले को pragmatically गुमराह करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Disconnect',
@@ -986,17 +1070,26 @@ const suite: CourseStudySuite = {
         topic: 'Conversational Implicature and Indirectness Condition',
         sourceAnchor: 'Grice (1989), pp. 22–40 & 58–85',
         stem: 'Which of the following statements accurately characterize Grice’s (1989) theory of indicative conditionals?\nI. The “Indirectness Condition” (that a non-truth-functional ground links P and Q) is part of the semantic truth-conditions of “If P, then Q”.\nII. Conversational implicatures generated by the Maxim of Quantity are in principle cancellable without logical contradiction.\nIII. In “Indicative conditionals”, Grice argues that a speaker who knows Q directly should normally assert Q rather than “If P, then Q”.\nIV. Both Strawson (1952) and Grice (1989) hold that ¬P ⊢ “If P, then Q” is semantically valid.',
+        stemHi: 'Grice (1989) की indicative conditionals थ्योरी के बारे में इनमें से कौन-से कथन सही हैं?\nI. ’Indirectness Condition’ (कि P और Q को कोई गैर-truth-functional आधार जोड़ता है) ’If P, then Q’ के semantic truth-conditions का हिस्सा है।\nII. Maxim of Quantity से बनने वाले conversational implicatures बिना तार्किक विरोधाभास के सिद्धांततः cancel किए जा सकते हैं।\nIII. ’Indicative conditionals’ में Grice कहते हैं कि जो वक्ता सीधे Q जानता है, उसे आमतौर पर ’If P, then Q’ के बजाय सीधे Q बोलना चाहिए।\nIV. Strawson (1952) और Grice (1989) दोनों मानते हैं कि ¬P ⊢ ’If P, then Q’ semantically valid है।',
         options: [
           'II and III only',
           'I and III only',
           'II, III, and IV only',
           'I, II, and IV only'
         ],
+        optionsHi: [
+          'केवल II और III',
+          'केवल I और III',
+          'केवल II, III, और IV',
+          'केवल I, II, और IV',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements II and III are accurate: Gricean conversational implicatures are cancellable and driven by Quantity (do not assert the weaker P ⊃ Q when you know ¬P or Q). Statement I is false because Grice makes the Indirectness Condition a conversational implicature, NOT a semantic truth-condition. Statement IV is false because Strawson rejects equating ordinary “if” with the hook.',
         teachingTakeaway:
           'For Grice, the Indirectness Condition belongs strictly to pragmatics (implicature), never semantics (what is said).',
+        explanationHi:
+          'सही उत्तर (A) है। कथन II और III Grice के विचार को सटीक बताते हैं। कथन I गलत है क्योंकि Grice Indirectness Condition को pragmatics (implicature) में रखते हैं, semantics में नहीं; और कथन IV गलत है क्योंकि Strawson ¬P ⊢ ’If P, then Q’ की semantic validity को खारिज करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Semantics–Implicature Collapse',
@@ -1023,17 +1116,26 @@ const suite: CourseStudySuite = {
         topic: 'Conditionals and their assertions',
         sourceAnchor: 'Jackson (1979), “On assertion and indicative conditionals”, Philosophical Review 88(4), 565–589',
         stem: 'In “On assertion and indicative conditionals” (1979), what core thesis does Frank Jackson defend regarding the semantics and assertibility of indicative conditionals?',
+        stemHi: '’On assertion and indicative conditionals’ (1979) में Frank Jackson indicative conditionals के semantics और assertibility के बारे में कौन-सा मुख्य सिद्धांत बचाते हैं?',
         options: [
           'Indicative conditionals have neither truth-conditions nor assertibility conditions.',
           'Indicative conditionals have material truth-conditions (P ⊃ Q), while their assertibility is governed conventionally by conditional probability Pr(Q | P) via robustness.',
           'Indicative conditionals express Stalnaker’s possible-world selection function f(P, w), not P ⊃ Q.',
           'The impropriety of asserting “If P, then Q” when P is very improbable is a purely cancellable Gricean conversational implicature.'
         ],
+        optionsHi: [
+          'Indicative conditionals के न तो truth-conditions होते हैं और न ही assertibility conditions।',
+          'Indicative conditionals के material truth-conditions (P ⊃ Q) होते हैं, जबकि उनकी assertibility robustness के जरिए conventionally conditional probability Pr(Q | P) से तय होती है।',
+          'Indicative conditionals P ⊃ Q नहीं, बल्कि Stalnaker की possible-world selection function f(P, w) व्यक्त करते हैं।',
+          'जब P की संभावना बहुत कम हो तब ’If P, then Q’ बोलने की अनुपयुक्तता सिर्फ एक cancellable Gricean conversational implicature है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Jackson (1979) retains the Equivalence Thesis—that “If P, then Q” has the truth-conditions of P ⊃ Q—while rejecting Grice’s conversational account in favour of a conventional-implicature assertibility rule: robustness of P ⊃ Q with respect to P, which equals high conditional probability Pr(Q | P).',
         teachingTakeaway:
           'Jackson = Material Truth-Conditions (P ⊃ Q) + Conventional Assertibility Condition (high Pr(Q | P)).',
+        explanationHi:
+          'सही उत्तर (B) है। Jackson (1979) Equivalence Thesis (truth-condition = P ⊃ Q) को बनाए रखते हैं, लेकिन Grice की conversational थ्योरी छोड़कर conventional assertibility नियम लाते हैं — यानी P ⊃ Q की robustness, जो ऊँचे Pr(Q | P) के बराबर है।',
         distractorAnalysis: {
           0: {
             trapName: 'Radical Non-Cognitivism Error',
@@ -1060,17 +1162,26 @@ const suite: CourseStudySuite = {
         topic: 'Robustness and conditional probability',
         sourceAnchor: 'Jackson (1979), pp. 565–589',
         stem: 'How does Jackson formally connect “robustness of the material conditional P ⊃ Q with respect to P” to Adams’s conditional-probability assertibility rule?',
+        stemHi: 'Jackson ’P के सापेक्ष material conditional P ⊃ Q की robustness’ को Adams के conditional-probability assertibility नियम से गणितीय रूप से कैसे जोड़ते हैं?',
         options: [
           'Pr(P ⊃ Q | P) = Pr(P) × Pr(Q)',
           'Pr(P ⊃ Q | P) = Pr(¬P) + Pr(Q)',
           'Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) = Pr(Q | P)',
           'Pr(P ⊃ Q | P) = 1 − Pr(P | Q)'
         ],
+        optionsHi: [
+          'Pr(P ⊃ Q | P) = Pr(P) × Pr(Q) के रूप में',
+          'Pr(P ⊃ Q | P) = Pr(¬P) + Pr(Q) के रूप में',
+          'Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) = Pr(Q | P) के रूप में',
+          'Pr(P ⊃ Q | P) = 1 − Pr(P | Q) के रूप में',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Once P is conditioned upon (assuming P holds), ¬P has conditional probability 0, so Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) reduces identically to Pr(Q | P). Thus, one’s belief in P ⊃ Q is robust with respect to learning P just when Pr(Q | P) is high.',
         teachingTakeaway:
           'This elementary identity—Pr(P ⊃ Q | P) = Pr(Q | P)—is the mathematical heart of Jackson’s 1979 paper.',
+        explanationHi:
+          'सही उत्तर (C) है। जब P को मान लिया जाए (conditioning on P), तो ¬P की conditional probability 0 हो जाती है, इसलिए Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) सीधे Pr(Q | P) बन जाता है। यही सरल गणितीय पहचान Jackson (1979) के पेपर का केंद्र है।',
         distractorAnalysis: {
           0: {
             trapName: 'Independence Formula Trap',
@@ -1097,17 +1208,26 @@ const suite: CourseStudySuite = {
         topic: 'Critique of Jackson’s Equivalence Thesis',
         sourceAnchor: 'Appiah (1984), “Jackson on the material conditional”, Australasian Journal of Philosophy 62(1), 77–81',
         stem: 'What is the central thrust of K. A. Appiah’s (1984) critique of Frank Jackson’s material-conditional theory?',
+        stemHi: 'Frank Jackson के material-conditional सिद्धांत पर K. A. Appiah (1984) की आलोचना का मुख्य जोर क्या है?',
         options: [
           'Jackson should abandon conditional probability and return to Strawson’s causal-connection truth-conditions.',
           'Jackson miscalculated the truth-table of P ⊃ Q for false antecedents.',
           'Jackson overlooks that Gricean implicatures are actually conventional rather than conversational.',
           'Splitting truth-conditions (Pr(P ⊃ Q)) from assertibility/acceptance norms (Pr(Q | P)) renders the alleged material truth-conditions semantically and epistemically disconnected from how speakers evaluate conditionals.'
         ],
+        optionsHi: [
+          'Jackson को conditional probability छोड़कर Strawson के causal-connection truth-conditions पर लौट जाना चाहिए।',
+          'Jackson ने गलत antecedents के लिए P ⊃ Q के truth-table की गणना गलत की है।',
+          'Jackson यह भूल जाते हैं कि Gricean implicatures असल में conversational के बजाय conventional होते हैं।',
+          'Truth-conditions (Pr(P ⊃ Q)) को assertibility/acceptance नियमों (Pr(Q | P)) से अलग कर देने से कथित material truth-conditions का वक्ताओं द्वारा conditionals के असली मूल्यांकन से कोई semantic या epistemic संबंध नहीं रह जाता।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Appiah (1984) argues that once assertibility and rational conditional acceptance are governed entirely by Pr(Q | P), retaining P ⊃ Q as the proposition expressed creates an unmotivated gulf between semantic truth-conditions and rational credence/belief revision.',
         teachingTakeaway:
           'Appiah presses the “epiphenomenal truth-condition” objection: if speakers never evaluate conditionals by Pr(P ⊃ Q), why insist P ⊃ Q is what conditionals mean?',
+        explanationHi:
+          'सही उत्तर (D) है। Appiah (1984) की ’epiphenomenal truth-condition’ आपत्ति यही है कि अगर हमारी rational acceptance और assertion पूरी तरह Pr(Q | P) से चलती है, तो P ⊃ Q को छिपा हुआ semantic अर्थ मानने का कोई तार्किक काम नहीं बचता।',
         distractorAnalysis: {
           0: {
             trapName: 'Misplaced Strawsonian Return',
@@ -1134,17 +1254,26 @@ const suite: CourseStudySuite = {
         topic: 'Conventional vs. Conversational Implicature in Conditionals',
         sourceAnchor: 'Jackson (1979), pp. 565–589; Grice (1989)',
         stem: 'Evaluate Assertion [A] and Reason [R] in Jackson’s (1979) critique of Grice:\n[A]: Jackson rejects Grice’s conversational-implicature explanation of why we do not assert “If the sun explodes tomorrow, I will be happy” when we are nearly certain the sun will not explode.\n[R]: Unlike Gricean conversational implicatures, the oddity of asserting that conditional cannot be cancelled by explicitly adding “...and I say this solely because the sun won’t explode tomorrow.”',
+        stemHi: 'Grice पर Jackson (1979) की आलोचना में Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A]: Jackson Grice की उस conversational-implicature व्याख्या को खारिज करते हैं जो बताती है कि सूरज न फटने का पक्का विश्वास होने पर हम ’If the sun explodes tomorrow, I will be happy’ क्यों नहीं बोलते।\n[R]: Gricean conversational implicatures के उलट, इस conditional को बोलने का अजीबपन ’...और मैं यह सिर्फ इसलिए कह रहा हूँ क्योंकि सूरज कल नहीं फटेगा’ जोड़कर भी cancel नहीं किया जा सकता।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Jackson explicitly uses the failure of cancellability as his decisive reason for rejecting Grice’s conversational-implicature account and positing a conventional assertibility rule (robustness / high Pr(Q | P)) attached to the word “if”.',
         teachingTakeaway:
           'Cancellability is the acid test separating Grice (Unit 1: conversational implicature) from Jackson (Unit 2: conventional implicature / assertibility).',
+        explanationHi:
+          'सही उत्तर (A) है। Jackson cancellability के फेल होने को ही Grice के conversational-implicature समाधान को नकारने का निर्णायक सबूत बनाते हैं और इसकी जगह ’if’ से जुड़ा conventional assertibility नियम (robustness / high Pr(Q | P)) रखते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Causal Link Denial',
@@ -1171,17 +1300,26 @@ const suite: CourseStudySuite = {
         topic: 'Saving the original account of conditionals',
         sourceAnchor: 'Rieger (2006), “A simple theory of conditionals”, Analysis 66(3), 233–240; Jackson (1979); Appiah (1984)',
         stem: 'Which of the following statements accurately capture the positions in Unit 2 (“Asserting Conditionals”)?\nI. Adam Rieger’s “simple theory” (2006) defends the classical material conditional (A ⊃ B) plus pragmatics on grounds of semantic simplicity.\nII. On Jackson’s (1979) theory, whenever Pr(P) is very low, Pr(P ⊃ Q) is high even if Pr(Q | P) is low.\nIII. Rieger (2006) abandons the truth-functional hook in favour of a non-truth-conditional expressivism.\nIV. Appiah (1984) endorses Jackson’s defence of the Equivalence Thesis without qualification.',
+        stemHi: 'Unit 2 (’Asserting Conditionals’) के सिद्धांतों को इनमें से कौन-से कथन सही दर्शाते हैं?\nI. Adam Rieger की ’simple theory’ (2006) semantic सरलता के आधार पर classical material conditional (A ⊃ B) और pragmatics का बचाव करती है।\nII. Jackson (1979) के सिद्धांत में, जब Pr(P) बहुत कम हो, तब Pr(Q | P) कम होने के बावजूद Pr(P ⊃ Q) ऊँचा होता है।\nIII. Rieger (2006) truth-functional hook को छोड़कर non-truth-conditional expressivism अपना लेते हैं।\nIV. Appiah (1984) बिना किसी शर्त के Jackson के Equivalence Thesis के बचाव का समर्थन करते हैं।',
         options: [
           'I and IV only',
           'I and II only',
           'II and III only',
           'I, II, and III only'
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I, II, और III',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I and II are both true: Rieger (2006) revives and defends the classical material conditional (“saving the original account”) via theoretical simplicity and pragmatics; and Jackson (1979) explicitly highlights that Pr(P ⊃ Q) ≥ Pr(¬P) is high whenever Pr(P) is low, even if Pr(Q | P) is low. Statements III and IV reverse Rieger’s and Appiah’s actual positions.',
         teachingTakeaway:
           'Keep the three Unit 2 figures sharply separated: Jackson (material truth + conventional robustness), Appiah (critique of Jackson’s material hybrid), Rieger (fresh simplicity defence of material truth + pragmatics).',
+        explanationHi:
+          'सही उत्तर (B) है। कथन I और II बिल्कुल सही हैं: Rieger (2006) सरलता के आधार पर A ⊃ B को बचाते हैं, और Jackson दिखाते हैं कि Pr(P) कम होने पर Pr(P ⊃ Q) ऊँचा रहता है भले Pr(Q | P) कम हो। कथन III और IV उलटे हैं क्योंकि Rieger hook का बचाव करते हैं और Appiah Jackson की आलोचना करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Appiah Reversal',
@@ -1208,17 +1346,26 @@ const suite: CourseStudySuite = {
         topic: 'Analysis of indicative conditionals using possible worlds',
         sourceAnchor: 'Stalnaker (1975), “Indicative conditionals”, Philosophia 5(3), 269–286',
         stem: 'According to Robert Stalnaker’s possible-worlds semantics, when is the conditional “If A, then B” (A > B) true at a possible world w?',
+        stemHi: 'Robert Stalnaker की possible-worlds semantics के अनुसार, conditional ’If A, then B’ (A > B) किसी possible world w में कब सच होता है?',
         options: [
           'When B is true in every possible world in the entire logical space where A is true',
           'When either A is false at w or B is true at w',
           'When B is true at f(A, w), the closest possible world to w in which A is true',
           'When the speaker’s conditional probability Pr(B | A) exceeds 0.5 at w'
         ],
+        optionsHi: [
+          'जब पूरे logical space के हर उस possible world में B सच हो जहाँ A सच है',
+          'जब w में या तो A गलत हो या B सच हो',
+          'जब f(A, w) यानी w के सबसे नजदीकी उस possible world में B सच हो जहाँ A सच है',
+          'जब w में वक्ता की conditional probability Pr(B | A), 0.5 से ज्यादा हो',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Stalnaker models conditionals via a selection function f(A, w) picking the nearest (most similar) world to w where A holds; A > B is true at w iff B is true at f(A, w).',
         teachingTakeaway:
           'Notice the contrast: strict implication quantifies over ALL A-worlds; material implication checks ONLY w; Stalnaker checks the CLOSEST A-world f(A, w).',
+        explanationHi:
+          'सही उत्तर (C) है। Stalnaker selection function f(A, w) से w के सबसे करीब का A-world चुनते हैं और कहते हैं कि A > B दुनिया w में तभी सच है जब उस f(A, w) में B सच हो। यह strict implication (सभी A-worlds) और material implication (सिर्फ w) दोनों से अलग है।',
         distractorAnalysis: {
           0: {
             trapName: 'Strict Implication Trap',
@@ -1245,17 +1392,26 @@ const suite: CourseStudySuite = {
         topic: 'Selection function constraints and paradox blocking',
         sourceAnchor: 'Stalnaker (1975), pp. 269–286',
         stem: 'Which semantic feature of Stalnaker’s selection function f(A, w) guarantees that ¬A does NOT entail A > B, while still ensuring Modus Ponens (A, A > B ⊨ B) remains valid?',
+        stemHi: 'Stalnaker की selection function f(A, w) की कौन-सी semantic विशेषता यह पक्का करती है कि ¬A से A > B नहीं निकलता, जबकि Modus Ponens (A, A > B ⊨ B) फिर भी valid रहता है?',
         options: [
           'f(A, w) always selects the actual world w even when A is false at w.',
           'f(A, w) selects a world where both A and B are false.',
           'f(A, w) is undefined whenever A is false at w.',
           'When A is true at w, Centering ensures f(A, w) = w (validating Modus Ponens); when A is false at w, f(A, w) ≠ w is an A-world where B need not hold (blocking ¬A ⊨ A > B).'
         ],
+        optionsHi: [
+          'f(A, w) हमेशा असली दुनिया w को ही चुनता है, भले ही w में A गलत हो।',
+          'f(A, w) ऐसी दुनिया चुनता है जहाँ A और B दोनों गलत हों।',
+          'जब भी w में A गलत होता है तब f(A, w) अपरिभाषित रहता है।',
+          'जब w में A सच हो तब Centering सुनिश्चित करता है कि f(A, w) = w (जिससे Modus Ponens valid रहता है); और जब w में A गलत हो तब f(A, w) ≠ w एक ऐसा A-world होता है जहाँ B का सच होना जरूरी नहीं (जिससे ¬A ⊨ A > B रुक जाता है)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Centering (if A holds at w, then f(A, w) = w) guarantees that if A and A > B are true at w, then B holds at f(A, w) = w, validating Modus Ponens. Meanwhile, when ¬A holds at w, Success requires f(A, w) to be an A-world (hence ≠ w), and B can easily be false there—blocking the false-antecedent paradox.',
         teachingTakeaway:
           'Two axioms explain Stalnaker’s logic in one breath: Centering (gives Modus Ponens) + Success (forces f(A, w) away from w when ¬A at w, blocking material paradoxes).',
+        explanationHi:
+          'सही उत्तर (D) है। Stalnaker के दो प्रमुख axioms यही काम करते हैं: Centering (A सच हो तो f(A, w) = w) Modus Ponens को बचाता है, और Success (f(A, w) में A सच होना चाहिए) w में ¬A होने पर f(A, w) को w से दूर एक ऐसे A-world में भेजता है जहाँ B गलत हो सकता है, जिससे material paradoxes रुक जाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Collapsed Selection Error',
@@ -1282,17 +1438,26 @@ const suite: CourseStudySuite = {
         topic: 'Context Set and Reasonable Inference',
         sourceAnchor: 'Stalnaker (1975), “Indicative conditionals”, Philosophia 5(3), 269–286',
         stem: 'In Stalnaker (1975), what is the “context set”, and what role does it play in distinguishing indicative from subjunctive conditionals?',
+        stemHi: 'Stalnaker (1975) में ’context set’ क्या है, और indicative तथा subjunctive conditionals में फर्क करने में इसकी क्या भूमिका है?',
         options: [
           'The set of possible worlds compatible with conversational participants’ shared presuppositions; indicative conditionals are pragmatically constrained to select f(A, w) from inside this set when A is compatible with it.',
           'The set of all logically impossible worlds where contradictions hold; only subjunctives use it.',
           'The ordered list of Gricean conversational maxims governing Quantity and Manner.',
           'The set of sentences in a speaker’s memory whose conditional probability equals 1.'
         ],
+        optionsHi: [
+          'यह उन possible worlds का सेट है जो बातचीत करने वालों की साझा मान्यताओं (presuppositions) से मेल खाते हैं; indicative conditionals पर यह pragmatic शर्त होती है कि जब A इस सेट से संगत हो तो f(A, w) इसी के अंदर से चुना जाए।',
+          'यह सभी तार्किक रूप से असंभव worlds का सेट है जहाँ विरोधाभास सच होते हैं; केवल subjunctives इसका उपयोग करते हैं।',
+          'यह Quantity और Manner को नियंत्रित करने वाले Gricean conversational maxims की क्रमबद्ध सूची है।',
+          'यह वक्ता की याददाश्त के उन वाक्यों का सेट है जिनकी conditional probability 1 के बराबर है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Stalnaker defines the context set as the set of possible worlds compatible with what is presupposed (taken for granted) in conversation. Indicative conditionals obey a pragmatic constraint keeping f(A, w) inside the context set whenever A is compatible with it, whereas subjunctives signal that f may look outside the context set.',
         teachingTakeaway:
           'For Stalnaker, the Oswald–Kennedy indicative/subjunctive divergence is pragmatic (inside vs. outside the context set), not a difference in core selection-function semantics.',
+        explanationHi:
+          'सही उत्तर (A) है। Stalnaker के अनुसार context set बातचीत की साझा मान्यताओं से संगत worlds का समूह है। Indicative conditionals f(A, w) को इसी context set के अंदर रखते हैं, जबकि subjunctive morphology इससे बाहर के worlds चुनने का संकेत देती है — यही Oswald–Kennedy के फर्क को समझाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Impossible-World Confusion',
@@ -1319,17 +1484,26 @@ const suite: CourseStudySuite = {
         topic: 'Reasonable inference vs. semantic validity',
         sourceAnchor: 'Stalnaker (1975), pp. 269–286',
         stem: 'Consider Assertion [A] and Reason [R] in Stalnaker (1975):\n[A]: On Stalnaker’s semantics, the inference “Either A or B; therefore if not-A, then B” (A ∨ B / ∴ ¬A > B) is NOT semantically valid, yet it counts as a “reasonable inference”.\n[R]: Asserting “A or B” updates the conversational context set so that A ∨ B holds at every world in it, and the pragmatic constraint on indicative conditionals then forces f(¬A, w) to lie within that updated context set where B must be true.',
+        stemHi: 'Stalnaker (1975) के संदर्भ में Assertion [A] और Reason [R] पर विचार करें:\n[A]: Stalnaker की semantics में ’Either A or B; therefore if not-A, then B’ (A ∨ B / ∴ ¬A > B) अनुमान semantically valid नहीं है, फिर भी यह ’reasonable inference’ कहलाता है।\n[R]: ’A or B’ बोलने से बातचीत का context set ऐसे अपडेट होता है कि उसके हर world में A ∨ B सच होता है, और indicative conditionals का pragmatic नियम f(¬A, w) को उसी अपडेट हुए context set के अंदर रखता है जहाँ B को सच होना ही पड़ता है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Stalnaker explicitly uses the disjunction-to-conditional inference to illustrate “reasonable inference” without semantic validity: asserting A ∨ B restricts the context set to (A ∨ B)-worlds, and the indicative pragmatic constraint forces f(¬A, w) into that set, making ¬A > B true/assertible relative to the updated context.',
         teachingTakeaway:
           'If A ∨ B were semantically equivalent to ¬A > B, Stalnaker’s conditional would collapse back into the material conditional A ⊃ B; “reasonable inference” saves the intuition without collapsing the semantics.',
+        explanationHi:
+          'सही उत्तर (B) है। Stalnaker इसी disjunction-to-conditional उदाहरण से दिखाते हैं कि semantic validity के बिना भी कोई कदम pragmatically reasonable हो सकता है; अगर A ∨ B ⊨ ¬A > B को semantically valid मान लिया जाए, तो Stalnaker का > वापस material conditional ⊃ में ढह जाएगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Mechanism–Fact Split',
@@ -1356,17 +1530,26 @@ const suite: CourseStudySuite = {
         topic: 'Counterfactuals, fake tense, and modal horizons',
         sourceAnchor: 'von Fintel (2012), “Subjunctive conditionals”, pp. 466–477',
         stem: 'Which of the following claims accurately reflect Kai von Fintel’s (2012) analysis of subjunctive/counterfactual conditionals?\nI. Subjunctive conditionals semantically entail that their antecedent is false.\nII. Past-tense morphology in subjunctives (such as “If Maya were here tomorrow...”) often functions as “fake” tense marking modal distance / domain-widening rather than past time.\nIII. On variably strict possible-worlds semantics, Antecedent Strengthening (from A □→ B to (A ∧ C) □→ B) fails, as shown by Sobel sequences.\nIV. Subjunctives can be used in diagnostic arguments where the speaker takes the antecedent to be true (e.g., Anderson’s arsenic example).',
+        stemHi: 'Kai von Fintel (2012) के subjunctive/counterfactual conditionals विश्लेषण को इनमें से कौन-से दावे सही दर्शाते हैं?\nI. Subjunctive conditionals semantically यह entail करते हैं कि उनका antecedent गलत है।\nII. Subjunctives में past-tense रूप (जैसे ’If Maya were here tomorrow...’) अक्सर बीते समय के बजाय modal दूरी / domain-widening दिखाने वाला ’fake’ tense होता है।\nIII. Variably strict possible-worlds semantics में Antecedent Strengthening (A □→ B से (A ∧ C) □→ B) फेल हो जाता है, जैसा Sobel sequences दिखाते हैं।\nIV. Subjunctives का उपयोग ऐसे नैदानिक (diagnostic) तर्कों में भी हो सकता है जहाँ वक्ता antecedent को सच मानता है (जैसे Anderson का arsenic उदाहरण)।',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II, III, and IV only',
           'I, II, III, and IV'
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II, और IV',
+          'केवल II, III, और IV',
+          'I, II, III, और IV चारों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements II, III, and IV are all hallmarks of von Fintel (2012): “fake” past morphology signals modal domain widening rather than temporal pastness; variably strict semantics invalidates Antecedent Strengthening (Sobel sequences); and Anderson’s example shows subjunctives do NOT semantically entail ¬A (Statement I is false).',
         teachingTakeaway:
           'Never equate “subjunctive/counterfactual conditional” with “false antecedent entailed”—falsehood of A is at most a defeasible pragmatic expectation.',
+        explanationHi:
+          'सही उत्तर (C) है। कथन II, III और IV von Fintel (2012) के मुख्य बिंदु हैं — fake past tense, Sobel sequences से Antecedent Strengthening का फेल होना, और Anderson का arsenic उदाहरण। कथन I गलत है क्योंकि subjunctives अपने antecedent का गलत होना semantically entail नहीं करते।',
         distractorAnalysis: {
           0: {
             trapName: '“Counter-to-Fact” Literalism',
@@ -1393,17 +1576,26 @@ const suite: CourseStudySuite = {
         topic: 'Examining Other Approaches: Suppositional Theory',
         sourceAnchor: 'Edgington (1986), “Do conditionals have truth-conditions?”, pp. 3–30; Edgington (2003), pp. 380–401',
         stem: 'According to Dorothy Edgington (1986, 2003), what is the core semantic/epistemic status of an ordinary indicative conditional “If A, then B”?',
+        stemHi: 'Dorothy Edgington (1986, 2003) के अनुसार, आम indicative conditional ’If A, then B’ की मुख्य semantic/epistemic स्थिति क्या है?',
         options: [
           'It expresses the truth-functional material proposition ¬A ∨ B.',
           'It expresses a necessary truth-value true in all closest possible worlds.',
           'It is a meaningless pseudo-sentence lacking both cognitive and inferential roles.',
           'It lacks truth-conditions altogether; instead, asserting or believing it expresses conditional credence—judging B under the supposition of A, measured by Pr(B | A).'
         ],
+        optionsHi: [
+          'यह truth-functional material proposition ¬A ∨ B व्यक्त करता है।',
+          'यह सभी सबसे नजदीकी possible worlds में सच होने वाला एक necessary truth-value व्यक्त करता है।',
+          'यह एक बेमतलब छद्म-वाक्य है जिसकी कोई संज्ञानात्मक या तार्किक भूमिका नहीं है।',
+          'इसके कोई truth-conditions होते ही नहीं; इसके बजाय इसे बोलना या मानना conditional credence — यानी A की supposition पर B का मूल्यांकन, जिसे Pr(B | A) से मापा जाता है — व्यक्त करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Edgington defends a non-truth-conditional, suppositional account: indicative conditionals do not state propositions with truth-conditions, but instead express conditional degrees of belief Pr(B | A) (endorsing B on the supposition A).',
         teachingTakeaway:
           'Edgington’s Equation: Pr(If A, then B) = Pr(B | A), coupled with rejecting truth-conditions for indicative conditionals.',
+        explanationHi:
+          'सही उत्तर (D) है। Edgington एक non-truth-conditional, suppositional सिद्धांत बचाती हैं: indicative conditionals कोई truth-conditional proposition नहीं कहते, बल्कि A को मानकर B के प्रति conditional विश्वास Pr(B | A) (The Equation) जताते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Materialist Confusion',
@@ -1430,17 +1622,26 @@ const suite: CourseStudySuite = {
         topic: 'What if? Questions about Conditionals',
         sourceAnchor: 'Edgington (2003), “What if? Questions about conditionals”, Mind & Language 18(4), 380–401',
         stem: 'In “What if? Questions about conditionals” (2003), how does Edgington use conditional questions (e.g. “If it rains, will we stay inside?”) and empirical reasoning tasks to support her suppositional theory?',
+        stemHi: '’What if? Questions about conditionals’ (2003) में Edgington अपने suppositional सिद्धांत के समर्थन में conditional questions (जैसे ’If it rains, will we stay inside?’) और मनोवैज्ञानिक परीक्षणों का उपयोग कैसे करती हैं?',
         options: [
           'She argues that conditional questions restrict a speech act to the supposition of the antecedent (making no truth-conditional claim about ¬A), matching empirical findings that ordinary thinkers treat ¬A cases as irrelevant rather than verifying.',
           'She shows that conditional questions are truth-functional disjunctions ¬A ∨ ?B.',
           'She concedes to Kölbel that conditional questions prove indicative conditionals must have material truth-conditions.',
           'She argues that conditional questions belong exclusively to subjunctive mood and cannot be asked in the indicative.'
         ],
+        optionsHi: [
+          'वे तर्क देती हैं कि conditional questions किसी speech act को antecedent की supposition तक सीमित करते हैं (¬A के बारे में कोई truth-conditional दावा किए बिना), जो उन अनुभवजन्य निष्कर्षों से मेल खाता है कि आम लोग ¬A मामलों को सच मानने के बजाय अप्रासंगिक (irrelevant) मानते हैं।',
+          'वे दिखाती हैं कि conditional questions असल में truth-functional disjunctions ¬A ∨ ?B होते हैं।',
+          'वे Kölbel के सामने मान लेती हैं कि conditional questions साबित करते हैं कि indicative conditionals के material truth-conditions होने चाहिए।',
+          'वे कहती हैं कि conditional questions केवल subjunctive mood में आते हैं और indicative में नहीं पूछे जा सकते।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Edgington (2003) shows that conditional questions and imperatives transparently restrict an interrogative or directive act to the supposition A, while psychological studies on truth-table evaluation show ordinary reasoners treat ¬A cases as irrelevant (“defective truth-table”) and track conditional probability Pr(B | A).',
         teachingTakeaway:
           'Conditional questions (“If A, is B?”) and conditional imperatives (“If A, do B!”) illustrate suppositional scoping without underlying truth-conditions.',
+        explanationHi:
+          'सही उत्तर (A) है। Edgington (2003) दिखाती हैं कि conditional सवाल और आदेश साफ तौर पर speech act को A की supposition के दायरे में रखते हैं, और truth-table वाले मनोवैज्ञानिक अध्ययन भी बताते हैं कि आम लोग ¬A वाले मामलों को अप्रासंगिक (defective truth-table) मानते हैं, न कि conditional को सच करने वाला।',
         distractorAnalysis: {
           1: {
             trapName: 'Pseudo-Disjunction Fabrication',
@@ -1467,17 +1668,26 @@ const suite: CourseStudySuite = {
         topic: 'Lewisian Triviality and the Equation',
         sourceAnchor: 'Edgington (1986), pp. 3–30',
         stem: 'Why do David Lewis’s triviality results play a pivotal role in Edgington’s argument (1986) against truth-conditional theories of indicative conditionals?',
+        stemHi: 'Indicative conditionals के truth-conditional सिद्धांतों के खिलाफ Edgington (1986) के तर्क में David Lewis के triviality results इतनी अहम भूमिका क्यों निभाते हैं?',
         options: [
           'They prove that Pr(B | A) is always equal to Pr(A ∧ B).',
           'They prove that no proposition X with classical truth-conditions can satisfy Pr(X) = Pr(B | A) across all rational probability distributions without trivializing the probability space.',
           'They prove that material implication A ⊃ B satisfies Pr(A ⊃ B) = Pr(B | A) whenever Pr(A) < 1.',
           'They prove that Modus Ponens is invalid in conditional probability.'
         ],
+        optionsHi: [
+          'वे साबित करते हैं कि Pr(B | A) हमेशा Pr(A ∧ B) के बराबर होता है।',
+          'वे साबित करते हैं कि classical truth-conditions वाला कोई भी proposition X सभी rational probability distributions में Pr(X) = Pr(B | A) को पूरा नहीं कर सकता, वरना पूरा probability space trivial हो जाता है।',
+          'वे साबित करते हैं कि जब भी Pr(A) < 1 हो तब material implication A ⊃ B हमेशा Pr(A ⊃ B) = Pr(B | A) पूरा करता है।',
+          'वे साबित करते हैं कि conditional probability में Modus Ponens अमान्य होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Lewis’s triviality theorems show that if “If A, then B” expressed a proposition X whose probability Pr(X) always equaled Pr(B | A) across rational credence functions closed under conditionalization, only trivial probability spaces (with very few distinguishable values) could exist. Edgington uses this to conclude that “If A, then B” does NOT express a truth-conditional proposition.',
         teachingTakeaway:
           'Triviality + the Equation Pr(If A, B) = Pr(B | A) ⇒ “If A, B” cannot have propositional truth-conditions.',
+        explanationHi:
+          'सही उत्तर (B) है। Lewis के triviality theorems दिखाते हैं कि अगर आप The Equation (Pr(If A, B) = Pr(B | A)) को हर rational credence पर मानते हैं, तो कोई भी truth-conditional proposition X इस भूमिका में फिट नहीं बैठ सकता — इसलिए Edgington truth-conditions को ही छोड़ देती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Joint vs. Conditional Probability Error',
@@ -1504,17 +1714,26 @@ const suite: CourseStudySuite = {
         topic: 'Compounds of Conditionals',
         sourceAnchor: 'Kölbel (2000), “Edgington on compounds of conditionals”, Mind 109(433), 97–108',
         stem: 'Assess Assertion [A] and Reason [R] in Max Kölbel’s (2000) critique of Edgington:\n[A]: Max Kölbel argues that Edgington’s non-truth-conditional expressivism faces a decisive Frege–Geach embedding problem beyond simple negated or iterated conditionals.\n[R]: Edgington’s case-by-case paraphrases for negations and iterated conditionals do not yield a systematic compositional semantics for conjunctions of conditionals with distinct antecedents or for conditionals embedded under quantifiers (e.g. ∀x (if Fx, Gx)).',
+        stemHi: 'Edgington पर Max Kölbel (2000) की आलोचना में Assertion [A] और Reason [R] का मूल्यांकन करें:\n[A]: Max Kölbel तर्क देते हैं कि Edgington के non-truth-conditional expressivism को साधारण negated या iterated conditionals से आगे एक निर्णायक Frege–Geach embedding समस्या का सामना करना पड़ता है।\n[R]: Negations और iterated conditionals के लिए Edgington द्वारा दिए गए अलग-अलग paraphrases अलग antecedents वाले conditionals के conjunctions या quantifiers के अंदर आए conditionals (जैसे ∀x (if Fx, Gx)) के लिए कोई व्यवस्थित compositional semantics नहीं देते।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, but [R] is true.'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] का सही कारण नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] का सही कारण है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Kölbel (2000) grants that Edgington addresses certain negations, disjunctions, and stacked conditionals, but demonstrates that conjunctions of conditionals (especially embedded ones) and quantification into conditional contexts defeat her expressivist framework for want of compositional satisfaction/truth-conditions.',
         teachingTakeaway:
           'Kölbel’s sharpest weapons against Edgington are (1) conjunctions with distinct antecedents and (2) quantified conditionals.',
+        explanationHi:
+          'सही उत्तर (C) है। Kölbel (2000) मानते हैं कि Edgington ने कुछ negations और stacked conditionals पर काम किया है, लेकिन उनके दो सबसे पैने हथियार — अलग antecedents वाले conjunctions और quantified conditionals — दिखाते हैं कि उनके ad hoc paraphrases compositional semantics नहीं दे पाते।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Separation Trap',
@@ -1541,17 +1760,26 @@ const suite: CourseStudySuite = {
         topic: 'Cross-Unit Synthesis: Semantics, Pragmatics, Worlds, and Compounds',
         sourceAnchor: 'DSE 65 Units 1–4 Synthesis (Grice 1989; Jackson 1979; Stalnaker 1975; Edgington 1986; Kölbel 2000)',
         stem: 'Which of the following cross-unit comparisons are philosophically accurate?\nI. Grice (1989), Jackson (1979), and Rieger (2006) all retain P ⊃ Q as the semantic truth-condition of indicative “If P, then Q”.\nII. Stalnaker (1975) rejects P ⊃ Q as the semantic truth-condition of indicative conditionals, substituting f(P, w).\nIII. Both Jackson (1979) and Edgington (1986) treat Pr(Q | P) as governing the acceptability/assertibility of indicative conditionals, while disagreeing on whether conditionals have truth-conditions.\nIV. Kölbel (2000) defends Edgington against all Frege–Geach objections concerning quantified conditionals.',
+        stemHi: 'इनमें से कौन-सी cross-unit तुलनाएं दार्शनिक रूप से सटीक हैं?\nI. Grice (1989), Jackson (1979), और Rieger (2006) तीनों indicative ’If P, then Q’ के semantic truth-condition के रूप में P ⊃ Q को बनाए रखते हैं।\nII. Stalnaker (1975) indicative conditionals के semantic truth-condition के रूप में P ⊃ Q को खारिज करके f(P, w) रखते हैं।\nIII. Jackson (1979) और Edgington (1986) दोनों Pr(Q | P) को indicative conditionals की acceptability/assertibility तय करने वाला मानते हैं, पर इस बात पर असहमत हैं कि conditionals के truth-conditions होते हैं या नहीं।\nIV. Kölbel (2000) quantified conditionals से जुड़ी सभी Frege–Geach आपत्तियों से Edgington का बचाव करते हैं।',
         options: [
           'I and II only',
           'II and III only',
           'I, III, and IV only',
           'I, II, and III only'
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल II और III',
+          'केवल I, III, और IV',
+          'केवल I, II, और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I, II, and III accurately map the entire DSE 65 landscape: Grice, Jackson, and Rieger defend material truth-conditions (with varying pragmatic/assertibility supplements); Stalnaker moves to possible-world selection functions; Jackson and Edgington share the Pr(Q | P) assertibility/credence norm while splitting over truth-conditions. Statement IV is false because Kölbel critiques—rather than defends—Edgington on quantified and compound conditionals.',
         teachingTakeaway:
           'Mastering DSE 65 means tracking exactly where theorists agree (e.g., Jackson & Edgington on Pr(Q | P); Grice, Jackson & Rieger on P ⊃ Q) and where they diverge (truth-conditions vs. non-truth-conditionalism, worlds vs. hooks).',
+        explanationHi:
+          'सही उत्तर (D) है। कथन I, II और III पूरे DSE 65 पाठ्यक्रम का सही नक्शा खींचते हैं: Grice, Jackson, Rieger P ⊃ Q पर टिके हैं; Stalnaker f(P, w) लाते हैं; Jackson और Edgington दोनों Pr(Q | P) मानते हुए भी truth-conditions पर बंटते हैं। कथन IV गलत है क्योंकि Kölbel Edgington के आलोचक हैं, समर्थक नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Bridge Trap',
@@ -1578,6 +1806,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Truth-Functional Hook, Paradoxes, and Gricean Pragmatics',
         instruction: 'Match each thinker or logical principle in Column A with its exact thesis or formula in Column B.',
+        instructionHi:
+          'Column A के हर विचारक या तार्किक सिद्धांत को Column B के उसके सटीक मत या फॉर्मूले से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Exact Thesis / Formal Characterization',
         pairs: [
@@ -1585,31 +1815,41 @@ const suite: CourseStudySuite = {
             id: 'm1_p1',
             left: 'P. F. Strawson (1952)',
             right: 'Argues ordinary “if” requires a grounding connection and resists truth-functional reduction to ⊃',
-            rationale: 'In Introduction to Logical Theory (pp. 78–90), Strawson critiques equating ordinary logical words with truth-functional constants.'
+            rationale: 'In Introduction to Logical Theory (pp. 78–90), Strawson critiques equating ordinary logical words with truth-functional constants.',
+            rationaleHi:
+              'P. F. Strawson (1952) तर्क देते हैं कि आम ’if’ के लिए A और B के बीच grounding connection चाहिए और इसे truth-functional ⊃ में नहीं बदला जा सकता।',
           },
           {
             id: 'm1_p2',
             left: 'M. Clark (1971)',
             right: 'Re-examines “Ifs and hooks”, defending truth-functional evaluation for factual conditionals',
-            rationale: 'Clark (1971, Analysis 32(2), 33–39) pushes back against hasty ordinary-language dismissals of the hook for factual conditionals.'
+            rationale: 'Clark (1971, Analysis 32(2), 33–39) pushes back against hasty ordinary-language dismissals of the hook for factual conditionals.',
+            rationaleHi:
+              'M. Clark (1971) ’Ifs and hooks’ में anti-hook दलीलों की जांच करके factual conditionals के लिए truth-functional मूल्यांकन का बचाव करते हैं।',
           },
           {
             id: 'm1_p3',
             left: 'H. P. Grice (1989)',
             right: 'Saves A ⊃ B semantically by explaining paradoxes via Maxim of Quantity and Indirectness Condition',
-            rationale: 'Grice separates “what is said” (A ⊃ B) from cancellable conversational implicatures.'
+            rationale: 'Grice separates “what is said” (A ⊃ B) from cancellable conversational implicatures.',
+            rationaleHi:
+              'H. P. Grice (1989) A ⊃ B को semantically बचाते हैं और paradoxes को Maxim of Quantity तथा Indirectness Condition के जरिए pragmatics में समझाते हैं।',
           },
           {
             id: 'm1_p4',
             left: 'False-Antecedent Paradox',
             right: '¬P ⊢ P ⊃ Q (any false antecedent makes the material conditional true)',
-            rationale: 'Because P ⊃ Q ≡ ¬P ∨ Q, falsity of P entails truth of P ⊃ Q classically.'
+            rationale: 'Because P ⊃ Q ≡ ¬P ∨ Q, falsity of P entails truth of P ⊃ Q classically.',
+            rationaleHi:
+              'False-Antecedent Paradox का फॉर्मूला ¬P ⊢ P ⊃ Q है, क्योंकि P ⊃ Q ≡ ¬P ∨ Q होने से किसी भी गलत antecedent पर material conditional सच हो जाता है।',
           },
           {
             id: 'm1_p5',
             left: 'Negated Material Conditional',
             right: '¬(P ⊃ Q) ⊢ P ∧ ¬Q (denying P ⊃ Q entails affirming P)',
-            rationale: 'This formal entailment clashes sharply with ordinary denials of indicative conditionals.'
+            rationale: 'This formal entailment clashes sharply with ordinary denials of indicative conditionals.',
+            rationaleHi:
+              'Negated Material Conditional का नियम ¬(P ⊃ Q) ⊢ P ∧ ¬Q है, यानी P ⊃ Q से इनकार करने पर P को सच मानना पड़ता है जो आम बोलचाल से टकराता है।',
           }
         ]
       },
@@ -1619,6 +1859,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 2: Asserting Conditionals and Saving the Material Account',
         instruction: 'Match each Unit 2 thinker or concept with its precise philosophical role.',
+        instructionHi:
+          'Unit 2 के हर विचारक या अवधारणा को उसकी सही दार्शनिक भूमिका से मिलाएं।',
         columnAHeader: 'Thinker / Notion',
         columnBHeader: 'Philosophical Role',
         pairs: [
@@ -1626,25 +1868,33 @@ const suite: CourseStudySuite = {
             id: 'm2_p1',
             left: 'Frank Jackson (1979)',
             right: 'Pairs material truth-conditions (P ⊃ Q) with a conventional assertibility rule of robustness Pr(Q | P)',
-            rationale: 'Jackson rejects Gricean cancellability and proves Pr(P ⊃ Q | P) = Pr(Q | P).'
+            rationale: 'Jackson rejects Gricean cancellability and proves Pr(P ⊃ Q | P) = Pr(Q | P).',
+            rationaleHi:
+              'Frank Jackson (1979) material truth-conditions (P ⊃ Q) को robustness Pr(Q | P) के conventional assertibility नियम से जोड़ते हैं।',
           },
           {
             id: 'm2_p2',
             left: 'K. A. Appiah (1984)',
             right: 'Critiques Jackson’s Equivalence Thesis by exposing the disconnect between Pr(P ⊃ Q) and Pr(Q | P)',
-            rationale: 'Appiah argues that if speakers track Pr(Q | P), material truth-conditions become semantically idle.'
+            rationale: 'Appiah argues that if speakers track Pr(Q | P), material truth-conditions become semantically idle.',
+            rationaleHi:
+              'K. A. Appiah (1984) Pr(P ⊃ Q) और Pr(Q | P) के बीच के फर्क को उजागर करके Jackson की Equivalence Thesis की आलोचना करते हैं।',
           },
           {
             id: 'm2_p3',
             left: 'Adam Rieger (2006)',
             right: 'Mounts a “simple theory” defending classical material implication + pragmatics against intensional rivals',
-            rationale: 'Rieger revives the parsimony and compositionality advantages of A ⊃ B.'
+            rationale: 'Rieger revives the parsimony and compositionality advantages of A ⊃ B.',
+            rationaleHi:
+              'Adam Rieger (2006) अपनी ’simple theory’ के जरिए semantic सरलता और compositionality के आधार पर classical material implication + pragmatics का बचाव करते हैं।',
           },
           {
             id: 'm2_p4',
             left: 'Robustness (Jackson)',
             right: 'Resilience of high credence in P ⊃ Q upon conditionalizing on P',
-            rationale: 'Explains why low-Pr(P) conditionals with low Pr(Q | P) are unassertible despite high Pr(P ⊃ Q).'
+            rationale: 'Explains why low-Pr(P) conditionals with low Pr(Q | P) are unassertible despite high Pr(P ⊃ Q).',
+            rationaleHi:
+              'Robustness (Jackson) का मतलब है कि P जानने पर भी P ⊃ Q पर भरोसा टिका रहना, जिससे यह समझ आता है कि कम Pr(P) होने पर भी कम Pr(Q | P) वाले वाक्य क्यों नहीं बोले जाते।',
           }
         ]
       },
@@ -1654,6 +1904,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Possible Worlds, Context Sets, and Subjunctives',
         instruction: 'Match each possible-worlds concept with its exact definition or diagnostic function.',
+        instructionHi:
+          'Possible-worlds की हर अवधारणा को उसकी सटीक परिभाषा या तार्किक काम से मिलाएं।',
         columnAHeader: 'Concept / Author',
         columnBHeader: 'Definition / Function',
         pairs: [
@@ -1661,31 +1913,41 @@ const suite: CourseStudySuite = {
             id: 'm3_p1',
             left: 'Selection Function f(A, w)',
             right: 'Picks the closest possible world to w in which antecedent A holds',
-            rationale: 'Core semantic operator in Stalnaker (1975): A > B is true at w iff B holds at f(A, w).'
+            rationale: 'Core semantic operator in Stalnaker (1975): A > B is true at w iff B holds at f(A, w).',
+            rationaleHi:
+              'Selection Function f(A, w) Stalnaker का मुख्य ऑपरेटर है जो w के सबसे करीब का ऐसा possible world चुनता है जहाँ A सच हो।',
           },
           {
             id: 'm3_p2',
             left: 'Context Set (Stalnaker)',
             right: 'Set of worlds compatible with conversational participants’ shared presuppositions',
-            rationale: 'Indicative conditionals pragmatically restrict f(A, w) to lie within this set when A is compatible with it.'
+            rationale: 'Indicative conditionals pragmatically restrict f(A, w) to lie within this set when A is compatible with it.',
+            rationaleHi:
+              'Context Set बातचीत करने वालों की साझा मान्यताओं से मेल खाने वाले worlds का सेट है, जिसके अंदर indicative conditionals f(A, w) को सीमित रखते हैं।',
           },
           {
             id: 'm3_p3',
             left: 'Reasonable Inference',
             right: 'Disjunction-to-conditional step (A ∨ B ⇒ ¬A > B) warranted by context-set update without semantic validity',
-            rationale: 'Distinguishes pragmatic assertibility transfer from classical entailment across all worlds.'
+            rationale: 'Distinguishes pragmatic assertibility transfer from classical entailment across all worlds.',
+            rationaleHi:
+              'Reasonable Inference बताता है कि A ∨ B बोलने से context set अपडेट होने के कारण ¬A > B pragmatically उचित हो जाता है, भले ही वह semantically valid न हो।',
           },
           {
             id: 'm3_p4',
             left: '“Fake” Past Morphology (von Fintel)',
             right: 'Past-tense marking in subjunctives signaling modal domain-widening rather than past time',
-            rationale: 'Explains sentences like “If she were here tomorrow, she would help.”'
+            rationale: 'Explains sentences like “If she were here tomorrow, she would help.”',
+            rationaleHi:
+              '’Fake’ Past Morphology (von Fintel) subjunctive में दिखने वाला past tense है जो बीते समय के बजाय modal domain-widening का संकेत देता है।',
           },
           {
             id: 'm3_p5',
             left: 'Anderson’s Arsenic Case',
             right: 'Shows subjunctive conditionals do not semantically entail falsity of their antecedent',
-            rationale: 'Doctors assert “If he had taken arsenic, he would show these symptoms” to argue that he did take arsenic.'
+            rationale: 'Doctors assert “If he had taken arsenic, he would show these symptoms” to argue that he did take arsenic.',
+            rationaleHi:
+              'Anderson’s Arsenic Case साबित करता है कि subjunctive conditionals अपने antecedent के गलत होने को semantically entail नहीं करते, क्योंकि डॉक्टर यह तर्क देने के लिए कि मरीज ने arsenic लिया है, subjunctive बोलते हैं।',
           }
         ]
       },
@@ -1695,6 +1957,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Suppositionalism, Triviality, and Compound Embeddings',
         instruction: 'Match each Unit 4 thesis or problem with its author or technical significance.',
+        instructionHi:
+          'Unit 4 के हर सिद्धांत या समस्या को उसके लेखक या तकनीकी महत्व से मिलाएं।',
         columnAHeader: 'Thesis / Problem',
         columnBHeader: 'Author / Technical Significance',
         pairs: [
@@ -1702,25 +1966,33 @@ const suite: CourseStudySuite = {
             id: 'm4_p1',
             left: 'Edgington (1986)',
             right: 'Uses Adams’s Equation and Lewisian triviality to deny truth-conditions to indicative conditionals',
-            rationale: 'Argues conditionals express conditional credence Pr(B | A) rather than propositions.'
+            rationale: 'Argues conditionals express conditional credence Pr(B | A) rather than propositions.',
+            rationaleHi:
+              'Edgington (1986) Adams की Equation और Lewisian triviality के आधार पर मानती हैं कि indicative conditionals के truth-conditions नहीं होते और वे Pr(B | A) जताते हैं।',
           },
           {
             id: 'm4_p2',
             left: 'Edgington (2003)',
             right: 'Supports suppositionalism via conditional questions, imperatives, and empirical “defective truth-table” findings',
-            rationale: 'Shows “what if?” reasoning brackets ¬A cases rather than verifying the conditional.'
+            rationale: 'Shows “what if?” reasoning brackets ¬A cases rather than verifying the conditional.',
+            rationaleHi:
+              'Edgington (2003) conditional questions, imperatives और मनोवैज्ञानिक ’defective truth-table’ आंकड़ों से अपने suppositionalism को मजबूत करती हैं।',
           },
           {
             id: 'm4_p3',
             left: 'Max Kölbel (2000)',
             right: 'Presses the Frege–Geach challenge via conjunctions of conditionals and quantified conditionals',
-            rationale: 'Argues Edgington’s ad hoc paraphrases for negation and iteration fail to generalize compositionally.'
+            rationale: 'Argues Edgington’s ad hoc paraphrases for negation and iteration fail to generalize compositionally.',
+            rationaleHi:
+              'Max Kölbel (2000) conjunctions of conditionals और quantified conditionals के जरिए Edgington के खिलाफ Frege–Geach चुनौती रखते हैं।',
           },
           {
             id: 'm4_p4',
             left: 'Lewisian Triviality',
             right: 'Proves no propositional truth-condition X can generally satisfy Pr(X) = Pr(B | A)',
-            rationale: 'Blocks attempts to combine truth-conditional semantics with unrestricted adherence to the Equation.'
+            rationale: 'Blocks attempts to combine truth-conditional semantics with unrestricted adherence to the Equation.',
+            rationaleHi:
+              'Lewisian Triviality साबित करता है कि कोई भी truth-conditional proposition X सामान्य रूप से Pr(X) = Pr(B | A) को पूरा नहीं कर सकता।',
           }
         ]
       }
@@ -1734,6 +2006,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Explain the paradoxes of material implication and how Grice (1989) uses the Maxim of Quantity to defend the truth-functional account of indicative conditionals.',
+        questionHi:
+          'Material implication के paradoxes को समझाएं और बताएं कि Grice (1989) indicative conditionals के truth-functional सिद्धांत को बचाने के लिए Maxim of Quantity का उपयोग कैसे करते हैं।',
         keyTermsToInclude: [
           'Material conditional (P ⊃ Q)',
           '¬P ⊢ P ⊃ Q and Q ⊢ P ⊃ Q',
@@ -1749,6 +2023,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'On the classical truth-functional account, “If P, then Q” is analyzed as the material conditional P ⊃ Q (equivalent to ¬P ∨ Q), which is false only when P is true and Q is false. This yields the paradoxes of material implication: from ¬P alone one can validly infer P ⊃ Q (false-antecedent paradox), and from Q alone one can validly infer P ⊃ Q (true-consequent paradox). Thus, “If the moon is made of cheese, 2+2=5” counts as true simply because the antecedent is false.\n\nIn *Studies in the Way of Words* (1989, pp. 22–40, 58–85), H. P. Grice defends P ⊃ Q as the literal semantic meaning (“what is said”) of indicative “if”, attributing the paradoxes to **conversational implicature**. Under the Cooperative Principle, the **Maxim of Quantity** instructs speakers to be as informative as required. Because ¬P and Q are each logically stronger (more informative) than P ⊃ Q without being harder to utter, a speaker who already knows ¬P or knows Q violates Quantity by asserting the weaker conditional. Consequently, asserting “If P, then Q” conversationally implicates that the speaker lacks direct truth-functional grounds for ¬P or Q and possesses instead an indirect, non-truth-functional connection between P and Q (the **Indirectness Condition**). Because conversational implicatures are cancellable and external to truth-conditions, paradoxical conditionals are misleading rather than false.',
+        simpleAnswerHi:
+          'पहले material conditional P ⊃ Q (≡ ¬P ∨ Q) की परिभाषा दें कि यह सिर्फ P सच और Q गलत होने पर गलत होता है। इसी से दो मुख्य paradoxes निकलते हैं: false-antecedent paradox (¬P ⊢ P ⊃ Q) और true-consequent paradox (Q ⊢ P ⊃ Q), जिनके कारण किसी भी गलत बात से या किसी भी सच बात के लिए कोई भी अजीब ’if...then’ सच मान लिया जाता है। Grice (1989) इसे बचाने के लिए literal truth-conditions (’what is said’ = P ⊃ Q) को बातचीत की उपयुक्तता (pragmatics) से अलग करते हैं: Maxim of Quantity कहता है कि जितनी जानकारी जरूरी हो उतनी दें, इसलिए जब आपको मजबूत ¬P या Q पता हो तब कमजोर P ⊃ Q बोलना सुनने वाले को गुमराह करता है और यह conversational implicature पैदा करता है कि आपके पास ¬P/Q का सीधा सबूत नहीं बल्कि कोई indirect संबंध है। चूंकि यह implicature cancellable है, इसलिए P ⊃ Q का semantic अर्थ सुरक्षित रहता है।',
         examinerNote:
           'Reward clear distinction between semantic truth-conditions (“what is said”) and pragmatic implicature, plus accurate statement of Quantity and both core paradoxes.',
         sourceAnchor: 'Grice (1989), pp. 22–40 & 58–85; Strawson (1952), pp. 78–90'
@@ -1761,6 +2037,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1,200 words',
         question:
           'Critically evaluate the debate in Unit 1 over equating ordinary indicative “if” with the truth-functional hook (⊃), drawing on Strawson (1952), Clark (1971), and Grice (1989).',
+        questionHi:
+          'Strawson (1952), Clark (1971), और Grice (1989) के आधार पर Unit 1 की इस बहस का आलोचनात्मक मूल्यांकन करें कि क्या आम बोलचाल का indicative ’if’ truth-functional hook (⊃) के बराबर है।',
         keyTermsToInclude: [
           'Truth-functional constant (⊃)',
           'Strawson’s non-truth-functional grounding',
@@ -1778,6 +2056,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Introduction: The Puzzle of “If” and the Hook\nOne of the foundational debates in post-1950s philosophical logic concerns whether the ordinary-language indicative conditional “If P, then Q” has the same meaning—or at least the same truth-conditions—as the truth-functional material conditional (“the hook”, P ⊃ Q, equivalent to ¬P ∨ Q). Classical logic gains enormous compositional power by treating “if” as a truth-function false solely when P is true and Q is false. Yet everyday reasoning exhibits systematic resistance to that identification. Unit 1 stages the classic confrontation between ordinary-language critique (P. F. Strawson 1952) and two distinct defences of the hook (Michael Clark 1971 and H. P. Grice 1989).\n\n### 2. The Material Conditional and Its Paradoxes\nUnder the truth-functional analysis, P ⊃ Q is fully determined by the truth-values of P and Q: it is false when P is true and Q is false, and true in the remaining three rows. Four notorious “paradoxes of material implication” immediately follow:\n1. **False-Antecedent Paradox (`¬P ⊢ P ⊃ Q`):** Any false antecedent automatically verifies any conditional.\n2. **True-Consequent Paradox (`Q ⊢ P ⊃ Q`):** Any true consequent automatically verifies any conditional.\n3. **Negated Conditional Paradox (`¬(P ⊃ Q) ⊢ P ∧ ¬Q`):** Denying a conditional commits the speaker to affirming its antecedent.\n4. **Conflict of Opposite Consequents:** Whenever P is false, both “If P, then Q” and “If P, then ¬Q” come out true together.\n\nThese are not internal contradictions in classical logic; rather, they reveal a stark gap between classical validity for ⊃ and ordinary speakers’ inferential and evaluative intuitions.\n\n### 3. Strawson’s Ordinary-Language Critique (1952)\nIn *Introduction to Logical Theory* (1952, pp. 78–90), P. F. Strawson compares truth-functional constants (¬, ∧, ∨, ⊃) with their natural-language counterparts and argues that identifying “if... then...” with ⊃ distorts ordinary linguistic practice. While Strawson concedes that a true antecedent paired with a false consequent (P ∧ ¬Q) decisively falsifies an indicative conditional, he denies that ¬P alone or Q alone suffices to make “If P, then Q” true or legitimately assertible. In primary ordinary usage, asserting “If P, then Q” presupposes or requires a non-accidental grounding connection—causal, logical, or rule-based—such that P would serve as a reason or basis for Q. Moreover, when P is discovered to be false, ordinary speakers do not congratulate the conditional on being “trivially true”; they either treat the indicative as inapplicable or shift to a counterfactual construction. For Strawson, the rules of ordinary usage reflect a richer, non-truth-functional logic of “if”.\n\n### 4. Defending the Hook: Clark (1971) and Grice (1989)\nTwo major rejoinders push back against the Strawsonian consensus.\n\nFirst, **Michael Clark’s “Ifs and hooks” (1971)** scrutinizes standard anti-hook arguments as applied to singular factual conditionals. Clark distinguishes rule-like or lawlike generalizations from particular factual conditionals, arguing that several standard objections—such as hesitation to endorse a conditional when ¬P is known, or puzzles about negated conditionals—need not undermine a truth-functional semantics for factual “if” statements once epistemic contexts and conversational point are properly separated from truth-conditions.\n\nSecond, **H. P. Grice (1989, pp. 22–40 & 58–85)** constructs a systematic pragmatic defense of P ⊃ Q by distinguishing **what is said** (semantic truth-conditions) from **what is conversationally implicated** (pragmatics). Assuming P ⊃ Q is what is literally said, Grice invokes the Cooperative Principle and specifically the **Maxim of Quantity** (“make your contribution as informative as is required”). Because ¬P and Q are each strictly stronger and no less concise than P ⊃ Q, a speaker who already knows ¬P or knows Q violates Quantity by asserting the weaker conditional. Furthermore, since one rarely has grounds to rule out P ∧ ¬Q without knowing ¬P or Q unless one possesses a non-truth-functional bridge from P to Q, asserting “If P, then Q” conversationally implicates the **Indirectness Condition**—that such a non-truth-functional ground exists. Crucially, Grice argues this implicature passes standard pragmatic tests such as **cancellability** and **non-detachability**, explaining why paradoxical conditionals sound absurd without sacrificing the clean two-valued semantics of P ⊃ Q.\n\n### 5. Critical Evaluation\nGrice’s separation of semantics from pragmatics is philosophically brilliant: it preserves classical deductive logic (Modus Ponens, Contraposition, Hypothetical Syllogism) while explaining ordinary conversational intuitions under general principles of rational communication rather than ad hoc stipulations about “if”. Yet two deep vulnerabilities remain, propelling the rest of the course. First, as Frank Jackson (1979) will object in Unit 2, the oddity of asserting “If P, then Q” when P is extremely improbable cannot simply be cancelled away in Gricean fashion—and Grice struggles to explain why a conditional is unassertible when ¬P is *merely probable* rather than known. Second, as Strawsonian and later suppositional critics (Edgington 1986) press, even in silent private belief—where no hearer can be misled by a Quantity violation—a rational agent does not believe “If it snows in July, the desert will freeze” merely upon believing it will not snow in July. Thus, while Unit 1 establishes that pragmatic factors explain much of our discomfort with ⊃, it leaves open whether conversational implicature alone can save the truth-functional account.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर को पांच सुव्यवस्थित हिस्सों में लिखें। सबसे पहले semantics बनाम pragmatics का सवाल रखते हुए P ⊃ Q का truth-table और इसके तीनों paradoxes (false-antecedent, true-consequent, और negated conditional ¬(P ⊃ Q) ⊢ P ∧ ¬Q) स्पष्ट करें। फिर Strawson (1952, pp. 78–90) की आलोचना रखें कि आम ’if’ के लिए grounding connection चाहिए और ¬P जानने पर हम conditional को सच नहीं मानते। इसके बाद दो pro-hook बचाव प्रस्तुत करें: पहला, Michael Clark (1971) जो factual conditionals पर anti-hook उदाहरणों की जांच करके hook की उपयोगिता बचाते हैं; और दूसरा, H. P. Grice (1989, pp. 22–40 & 58–85) जो Cooperative Principle, Maxim of Quantity और Indirectness Condition के जरिए अजीबपन को cancellable conversational implicature बताते हैं। अंत में आलोचनात्मक मूल्यांकन करते हुए Unit 2 की ओर पुल बनाएं — दिखाएं कि Jackson की non-cancellability आपत्ति और अकेले मन में सोचने (private belief) की समस्या Grice के बचाव को चुनौती देती है।',
         examinerNote:
           'Top-band essays must accurately cite all three Unit 1 texts (Strawson 1952 pp. 78–90, Clark 1971, Grice 1989 pp. 22–40 & 58–85), clearly explain the Quantity/Indirectness mechanism, and evaluate its limits fairly.',
         sourceAnchor: 'Strawson (1952), pp. 78–90; Clark (1971), pp. 33–39; Grice (1989), pp. 22–40 & 58–85'
@@ -1790,6 +2070,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Explain Frank Jackson’s concept of “robustness” and show how it bridges material truth-conditions (P ⊃ Q) and conditional-probability assertibility Pr(Q | P).',
+        questionHi:
+          'Frank Jackson की ’robustness’ अवधारणा को समझाएं और दिखाएं कि यह material truth-conditions (P ⊃ Q) और conditional-probability assertibility Pr(Q | P) के बीच पुल कैसे बनाती है।',
         keyTermsToInclude: [
           'Equivalence Thesis (P ⊃ Q)',
           'Conventional implicature / assertibility condition',
@@ -1804,6 +2086,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “On assertion and indicative conditionals” (1979), Frank Jackson seeks to rescue the Equivalence Thesis—that “If P, then Q” has the truth-conditions of the material conditional P ⊃ Q—without relying on Grice’s cancellable conversational implicatures. Jackson observes that the assertibility of an indicative conditional tracks the conditional probability Pr(Q | P), not the unconditional probability Pr(P ⊃ Q). Whenever Pr(P) is very low, Pr(P ⊃ Q) = Pr(¬P ∨ Q) is close to 1 even if Pr(Q | P) is near 0; yet such conditionals are unassertible.\n\nTo explain why, Jackson proposes that using the word “if” carries a **conventional assertibility condition** (conventional implicature): the speaker signals that their high degree of belief in P ⊃ Q is **robust with respect to P**—meaning that learning P would not undermine their belief in P ⊃ Q. Formally, robustness with respect to P requires Pr(P ⊃ Q | P) to be high. Because Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) = Pr(Q | P), robustness of the material conditional with respect to its antecedent reduces identically to high conditional probability Pr(Q | P). Thus, Jackson explains probabilistic assertibility data while keeping P ⊃ Q as literal truth-conditions.',
+        simpleAnswerHi:
+          'Jackson (1979) का लक्ष्य Equivalence Thesis (semantic truth-condition = P ⊃ Q) को बचाते हुए Grice की cancellable implicature छोड़कर Adams का conditional-probability assertibility नियम अपनाना है। वे ’robustness’ की परिभाषा इस तरह देते हैं: P ⊃ Q में आपका ऊँचा विश्वास P के सापेक्ष तब robust होता है जब P के सच होने का पता चलने पर भी वह विश्वास ऊँचा बना रहे — यानी Pr(P ⊃ Q | P) ऊँचा हो। अब सरल probability नियम से स्पष्ट करें: Pr(P ⊃ Q | P) = Pr(¬P ∨ Q | P) = Pr(Q | P), क्योंकि P मान लेने पर ¬P की संभावना 0 हो जाती है। यही पहचान बताती है कि सिर्फ ¬P की ऊँची संभावना (कम Pr(P)) के भरोसे हम ’If P, Q’ क्यों नहीं बोल सकते अगर Pr(Q | P) कम हो — साथ ही यह भी साफ रखें कि robustness conventional assertibility है, semantic truth-condition नहीं।',
         examinerNote:
           'Must include the exact mathematical identity Pr(P ⊃ Q | P) = Pr(Q | P) and clearly distinguish conventional assertibility from semantic truth-conditions.',
         sourceAnchor: 'Jackson (1979), Philosophical Review 88(4), 565–589'
@@ -1816,6 +2100,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'Contrast Appiah’s (1984) critique of Jackson’s material-conditional hybrid with Rieger’s (2006) “simple theory” defending the material account.',
+        questionHi:
+          'Jackson के material-conditional hybrid पर Appiah (1984) की आलोचना की तुलना material सिद्धांत का बचाव करने वाली Rieger (2006) की ’simple theory’ से करें।',
         keyTermsToInclude: [
           'Equivalence Thesis',
           'Jackson’s robustness & assertibility split',
@@ -1832,6 +2118,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Unit 2 asks whether the classical material conditional (A ⊃ B) can be saved once Grice’s conversational-implicature defence runs into trouble. Frank Jackson (1979) tries to rescue the Equivalence Thesis by splitting semantic truth-conditions (A ⊃ B) from a conventional assertibility condition—robustness of A ⊃ B under A, which equals conditional probability Pr(B | A). K. A. Appiah (1984) and Adam Rieger (2006) pull this debate in sharply opposite directions.\n\nIn “Jackson on the material conditional” (1984), **Appiah** attacks Jackson’s hybrid for creating an artificial gulf between semantic content and rational psychology. If “If A, then B” literally expresses the proposition A ⊃ B, then a rational agent’s degree of belief in what the sentence says should be Pr(A ⊃ B). Yet by Jackson’s own account, speakers’ acceptance, rejection, and assertion of indicative conditionals systematically track Pr(B | A)—even when Pr(A) is near 0 and Pr(A ⊃ B) approaches 1 while Pr(B | A) is near 0. Appiah argues that an alleged truth-condition that diverges from rational acceptance norms and plays no direct role in ordinary belief revision or conditional evaluation is explanatorily idle: once Pr(B | A) does all the cognitive work, retaining A ⊃ B under a conventional-implicature patch looks ad hoc.\n\nBy contrast, in “A simple theory of conditionals” (2006), **Rieger** mounts a bold counter-offensive (“saving the original account”). Rather than conceding that material implication was refuted by probability puzzles or possible-world semantics, Rieger argues that a straightforward material conditional semantics (A ⊃ B) combined with Gricean-style pragmatic norms remains superior on grounds of **simplicity and systematicity**. Alternative possible-worlds and non-truth-conditional frameworks introduce heavy metaphysical or non-classical machinery (similarity orderings, selection functions, or loss of standard truth-conditions for embeddings) while still facing counterexamples of their own. For Rieger, classical compositional rules (Modus Ponens, ¬A ∨ B ↔ (A ⊃ B), and standard embedding behaviour) provide strong positive reason to keep A ⊃ B and diagnose ordinary oddities pragmatically.\n\nTogether, Appiah and Rieger expose the fundamental methodological dilemma of Unit 2: Appiah prioritizes alignment between meaning and conditional credence Pr(B | A) (pointing forward to Edgington in Unit 4), whereas Rieger prioritizes compositional simplicity and deductive clarity (resisting Unit 3’s possible worlds and Unit 4’s expressivism).',
+        simpleAnswerHi:
+          'पहले संक्षेप में Unit 2 की मुख्य बहस और Jackson (1979) के hybrid मॉडल (truth = A ⊃ B; conventional assertibility = robustness = Pr(B | A)) को स्पष्ट करें। इसके बाद K. A. Appiah (1984) की आलोचना रखें: जब वक्ताओं का rational विश्वास, स्वीकृति और मूल्यांकन पूरी तरह Pr(B | A) पर चलता है और वह Pr(A ⊃ B) से बार-बार बहुत अलग होता है, तो A ⊃ B को छिपा हुआ semantic truth-condition मानने का कोई epistemic काम नहीं रह जाता। दूसरी ओर Adam Rieger (2006) की ’simple theory’ रखें, जो A ⊃ B + pragmatics का सकारात्मक बचाव करती है — वे दिखाते हैं कि classical hook सबसे सरल, parsimonious और compositional है और embedded या deductive तर्कों में बहुत आसानी से काम करता है। अंत में दोनों के बीच के मुख्य संतुलन (Appiah की मनोवैज्ञानिक/संभाव्यता सटीकता बनाम Rieger की formal compositional सरलता) पर निष्कर्ष दें।',
         examinerNote:
           'Reward sharp contrast between Appiah’s epistemic/credence critique of Jackson and Rieger’s positive parsimony/compositionality defence of the material conditional.',
         sourceAnchor: 'Jackson (1979); Appiah (1984), pp. 77–81; Rieger (2006), pp. 233–240'
@@ -1844,6 +2132,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'How does Robert Stalnaker (1975) distinguish “reasonable inference” from semantic validity using the example “A or B; therefore if not-A, then B”?',
+        questionHi:
+          '’A or B; therefore if not-A, then B’ उदाहरण की मदद से समझाएं कि Robert Stalnaker (1975) ’reasonable inference’ को semantic validity से कैसे अलग करते हैं।',
         keyTermsToInclude: [
           'Selection function f(A, w)',
           'Context set',
@@ -1858,6 +2148,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'On Robert Stalnaker’s possible-worlds semantics (1975), “If ¬A, then B” (¬A > B) is true at world w iff B holds at f(¬A, w), the closest ¬A-world to w. Semantically, “A ∨ B” does **not** entail “¬A > B”: at a world where A is true, A ∨ B holds automatically, yet the closest ¬A-world f(¬A, w) could still make B false. Making A ∨ B ⊨ ¬A > B semantically valid would collapse > into the material conditional and reintroduce the false-antecedent paradox (A ⊨ ¬A > B).\n\nNevertheless, inferring “If ¬A, then B” from an assertion of “A or B” strikes us as compelling. Stalnaker explains this by defining a **reasonable inference** via conversational **context sets** (the worlds compatible with shared presuppositions). When a speaker asserts “A or B”, they update the context set so that every remaining world satisfies A ∨ B. For an indicative conditional, Stalnaker’s pragmatic constraint requires that if ¬A is compatible with the context set, f(¬A, w) must be selected from *inside* that context set. Since every ¬A-world inside the updated context set satisfies B, “If ¬A, then B” is guaranteed to be true/assertible relative to that updated context—making the inference pragmatically reasonable without being semantically valid.',
+        simpleAnswerHi:
+          'Stalnaker (1975) की selection-function semantics में ’¬A > B’ किसी दुनिया w में तभी सच है जब w के सबसे करीब के ¬A-world f(¬A, w) में B सच हो। इसलिए A ∨ B से ¬A > B **semantically valid नहीं** है (जहाँ A सच हो वहाँ A ∨ B तो सच होगा, पर f(¬A, w) में B गलत हो सकता है); अगर इसे semantically valid मान लिया जाए तो A ⊨ ¬A > B (material paradox) वापस आ जाएगा और > वापस ⊃ में ढह जाएगा। लेकिन बातचीत में जब वक्ता ’A ∨ B’ कहता है, तो context set अपडेट होकर सिर्फ (A ∨ B)-worlds तक सीमित हो जाता है। Indicative conditionals की pragmatic शर्त f(¬A, w) को उसी अपडेट हुए context set के अंदर रखती है, जहाँ हर ¬A-world में B पक्का सच होगा — इसी कारण यह कदम semantic validity के बिना भी एक **reasonable inference** बन जाता है।',
         examinerNote:
           'Ensure the student explicitly notes why semantic validity of A ∨ B ⊨ ¬A > B would reintroduce A ⊨ ¬A > B.',
         sourceAnchor: 'Stalnaker (1975), Philosophia 5(3), 269–286'
@@ -1870,6 +2162,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600 words',
         question:
           'How do Stalnaker (1975) and von Fintel (2012) account for the difference between indicative and subjunctive (counterfactual) conditionals within a possible-worlds framework?',
+        questionHi:
+          'Possible-worlds ढांचे के अंदर Stalnaker (1975) और von Fintel (2012) indicative और subjunctive (counterfactual) conditionals के फर्क को कैसे समझाते हैं?',
         keyTermsToInclude: [
           'Selection function f(A, w) / variably strict quantification',
           'Context set & pragmatic constraint',
@@ -1885,6 +2179,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'A classic puzzle in possible-worlds semantics is why pairs such as “If Oswald didn’t kill Kennedy, someone else did” (indicative) and “If Oswald hadn’t killed Kennedy, someone else would have” (subjunctive) elicit opposite judgments even though both share the same antecedent and consequent. Rather than positing two unrelated conditional operators, Robert Stalnaker (1975) and Kai von Fintel (2012) explain this divergence through the interaction of a unified possible-worlds semantics with conversational context sets and modal morphology.\n\nIn **Stalnaker (1975)**, both indicative and subjunctive conditionals share the same semantic rule: A > B is true at world w iff B holds at the closest A-world f(A, w). The crucial split is **pragmatic**. Conversation operates against a **context set**—the set of worlds compatible with what participants take for granted (including, in our context, that Kennedy was shot). Indicative conditionals carry a pragmatic constraint: if A is compatible with the context set, f(A, w) must be drawn from *inside* the context set. Thus, picking an Oswald-didn’t-shoot world inside our context set guarantees someone else shot Kennedy. **Subjunctive** mood, by contrast, explicitly signals that f(A, w) is permitted to step *outside* the current context set, suspending presupposed facts such as Kennedy’s assassination and evaluating worlds shaped by broader historical/causal laws.\n\n**Kai von Fintel (2012)** deepens this picture within modern Stalnaker–Lewis–Kratzer semantics. On the variably strict modal account, a subjunctive conditional (A □→ B) quantifies over the closest A-worlds relative to a modal base and ordering source, which accounts for why Antecedent Strengthening fails (Sobel sequences). Linguistically, von Fintel highlights the puzzle of **“fake” past-tense morphology**: extra past tense in “If Oswald *hadn’t* killed Kennedy” or “If she *were* here tomorrow” does not mark past clock time, but instead signals **modal domain-widening**—expanding the modal horizon beyond the worlds currently treated as epistemically live. Finally, von Fintel stresses that “counterfactual” is slightly misleading: as Anderson’s arsenic case demonstrates (“If Jones had taken arsenic, he would show just these symptoms”), subjunctives do not semantically entail ¬A; they simply allow the modal domain to reach outside the default indicative context set.',
+        simpleAnswerHi:
+          'शुरुआत मशहूर Oswald–Kennedy जोड़े से करें (’If Oswald didn’t kill Kennedy, someone else did’ सच लगता है, जबकि ’If Oswald hadn’t killed Kennedy, someone else would have’ गलत लगता है) ताकि यह साफ हो कि एक ही antecedent-consequent वाले indicative और subjunctive अलग मूल्यांकन क्यों देते हैं। Stalnaker (1975) दोनों के लिए एक ही selection-function semantics f(A, w) रखते हैं और फर्क को pragmatic context set से समझाते हैं: indicative में f(A, w) बातचीत के common ground (context set) के अंदर रहता है, जबकि subjunctive morphology इससे बाहर के worlds देखने की इजाजत देती है। फिर Kai von Fintel (2012) का भाषायी विश्लेषण जोड़ें: variably strict modal quantification (□→), Kratzerian restrictor/ordering, और ’fake’ past tense जो बीते समय के बजाय modal domain-widening का संकेत देता है। साथ ही Anderson के arsenic उदाहरण से स्पष्ट करें कि subjunctives अपने antecedent का गलत होना semantically entail नहीं करते।',
         examinerNote:
           'Strong answers connect Stalnaker’s pragmatic context-set account cleanly with von Fintel’s linguistic analysis of fake past tense and modal domain-widening.',
         sourceAnchor: 'Stalnaker (1975), pp. 269–286; von Fintel (2012), pp. 466–477'
@@ -1897,6 +2193,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250 words',
         question:
           'Why does Dorothy Edgington (1986) argue that indicative conditionals do not have truth-conditions?',
+        questionHi:
+          'Dorothy Edgington (1986) क्यों तर्क देती हैं कि indicative conditionals के truth-conditions नहीं होते?',
         keyTermsToInclude: [
           'The Equation: Pr(If A, B) = Pr(B | A)',
           'Suppositional theory / Ramsey test',
@@ -1911,6 +2209,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In “Do conditionals have truth-conditions?” (1986), Dorothy Edgington argues that ordinary indicative conditionals lack truth-conditions altogether. Her argument begins from **the Equation** (inspired by Ramsey and Adams): a rational agent’s degree of belief in “If A, then B” equals the conditional probability **Pr(B | A)** (where Pr(A) > 0). Rather than describing a state of the actual or nearby worlds, uttering “If A, then B” endorses B *under the supposition* of A—much like a conditional bet that is called off if A turns out false.\n\nIf “If A, then B” expressed a proposition X with truth-conditions, rational credence in the conditional would have to equal Pr(X). However, the material conditional A ⊃ B fails dramatically because Pr(A ⊃ B) = Pr(¬A) + Pr(A ∧ B) is always at least Pr(¬A), making A ⊃ B highly probable whenever A is unlikely, even when Pr(B | A) is near zero. Moreover, **David Lewis’s triviality results** demonstrate that *no* truth-conditional proposition—not even a possible-worlds conditional A > B—can satisfy Pr(X) = Pr(B | A) across all rational probability functions without trivializing the probability space. Edgington concludes that indicative conditionals express conditional credences rather than truth-conditional propositions.',
+        simpleAnswerHi:
+          'Edgington (1986) का तर्क **the Equation** (Ramsey और Adams से प्रेरित) से शुरू होता है: ’If A, then B’ में एक समझदार व्यक्ति के विश्वास की मात्रा conditional probability **Pr(B | A)** (जहाँ Pr(A) > 0) के बराबर होती है। उनके नकारात्मक तर्क के दो साफ हिस्से हैं। पहला, material conditional (A ⊃ B) इस Equation पर फेल हो जाता है क्योंकि जब Pr(A) और Pr(B | A) दोनों कम हों, तब भी Pr(A ⊃ B) बहुत ऊँचा रहता है। दूसरा, David Lewis के **triviality results** साबित करते हैं कि कोई भी अन्य truth-conditional proposition X (possible-worlds propositions समेत) सभी rational probability functions में हमेशा Pr(X) = Pr(B | A) को पूरा नहीं कर सकता। इसलिए Edgington निष्कर्ष निकालती हैं कि indicative conditionals कोई truth-evaluable proposition नहीं कहते, बल्कि A की supposition के तहत conditional विश्वास (credence) व्यक्त करते हैं।',
         examinerNote:
           'Clearly state both halves of Edgington’s negative argument: failure of A ⊃ B plus Lewisian triviality against non-truth-functional truth-conditions.',
         sourceAnchor: 'Edgington (1986), Crítica 18(52), 3–30; Edgington (2003), pp. 380–401'
@@ -1923,6 +2223,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1,200 words',
         question:
           'Examine Dorothy Edgington’s suppositional account of conditionals (1986, 2003) and critically assess Max Kölbel’s (2000) objection regarding compounds of conditionals.',
+        questionHi:
+          'Conditionals पर Dorothy Edgington के suppositional सिद्धांत (1986, 2003) का परीक्षण करें और compounds of conditionals के बारे में Max Kölbel (2000) की आपत्ति का आलोचनात्मक मूल्यांकन करें।',
         keyTermsToInclude: [
           'Suppositional theory / The Equation Pr(B | A)',
           'Lewisian triviality results',
@@ -1940,6 +2242,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. Introduction: Dropping Truth-Conditions\nAll theories examined in Units 1–3—whether material-conditional (Grice, Jackson, Rieger) or possible-worlds (Stalnaker, von Fintel)—assume that indicative conditionals express propositions with truth-conditions. In Unit 4, Dorothy Edgington (1986, 2003) breaks decisively with that consensus, arguing that indicative conditionals have **no truth-conditions** at all. Max Kölbel (2000) tests this radical expressivist alternative against the compositional structure of natural language, asking whether a non-truth-conditional theory can survive **compounds of conditionals**.\n\n### 2. Edgington’s Suppositional Theory (1986 & 2003)\nIn *“Do conditionals have truth-conditions?”* (1986, pp. 3–30), Edgington builds on Frank Ramsey and Ernest Adams to defend **the Equation**: a rational speaker’s degree of belief in “If A, then B” equals the conditional probability Pr(B | A) (whenever Pr(A) > 0). To assert “If A, then B” is not to assert that the actual world or the closest possible world satisfies a truth-condition; it is to suppose A and endorse B within that supposition—functionally analogous to a conditional bet that is voided rather than won if A proves false.\n\nWhy does this exclude truth-conditions? First, classical material truth-conditions (A ⊃ B) wildly diverge from Pr(B | A) whenever Pr(A) is low, assigning high probability to absurd conditionals merely because ¬A is likely. Second, **David Lewis’s triviality results** show that *no* truth-conditional proposition X—including Stalnaker’s possible-worlds proposition A > B—can satisfy Pr(X) = Pr(B | A) across all rational probability distributions without collapsing the space of probabilities. Rather than abandoning the Equation, Edgington abandons truth-conditions, explaining deductive argument validity (such as Modus Ponens) via **probabilistic uncertainty preservation**.\n\nIn *“What if? Questions about conditionals”* (2003, pp. 380–401), Edgington reinforces suppositionalism with linguistic and psychological evidence. Conditional questions (“If it rains, will we stay inside?”) and conditional imperatives (“If the bell rings, leave the room!”) clearly do not have truth-conditions; rather, the antecedent A restricts the domain of the speech act to a hypothetical supposition. Likewise, empirical psychology shows that ordinary reasoners treat ¬A cases as irrelevant (“defective truth-tables”) rather than verifying, and effortlessly endorse Import–Export equivalences (“If A and B, C” ↔ “If A, then if B, C”), matching Pr(C | A ∧ B).\n\n### 3. Kölbel’s Critique: The Problem of Compounds (2000)\nAny non-truth-conditional (expressivist) semantics faces the **Frege–Geach embedding problem**: when a conditional appears unasserted inside a complex sentence—under negation, disjunction, conjunction, or quantifiers—how does its meaning contribute compositionally to the whole? In *“Edgington on compounds of conditionals”* (2000, pp. 97–108), Max Kölbel grants that Edgington proposes plausible local accounts for several simple embeddings: she treats “Not (if A, B)” as “If A, not B”, handles iterated conditionals (“If A, then if B, C”) via Import–Export, and offers bespoke readings for certain disjunctions.\n\nHowever, Kölbel argues that Edgington’s framework breaks down on two central syntactic constructions:\n1. **Conjunctions of Conditionals (and Further Embeddings Thereof):** Consider “(If A, then B) and (If C, then D)” where A and C are distinct antecedents (for instance, “If the red button is pressed, the bell rings, and if the blue button is pressed, the light flashes”). In truth-conditional semantics, a conjunction is true iff both conjuncts are true. For Edgington, neither conjunct has a truth-condition, and no single conditional probability Pr(· | ·) captures a pair of conditional suppositions with distinct antecedents—especially when that conjunction itself is negated or embedded inside a larger disjunction.\n2. **Quantification into Conditional Contexts:** Kölbel’s sharpest challenge targets sentences such as “Every student will pass if they study” (`∀x (if x studies, x passes)`) or “Someone will complain if you raise fees” (`∃x (if you raise fees, x complains)`). In standard Tarskian semantics, universal and existential quantifiers operate over open formulas possessing **satisfaction conditions** (truth relative to an assignment of values to variable x). If “if Fx, then Gx” has no truth-conditions—and hence no satisfaction conditions—Edgington’s expressivism lacks a general recursive rule explaining what the quantified sentence means or how we infer from “Every student will pass if they study” to “Priya will pass if she studies.”\n\n### 4. Critical Assessment\nKölbel’s critique exposes the central tension in philosophy of conditionals. Edgington’s suppositionalism fits unembedded indicative conditionals, conditional questions, and conditional credences far better than the material hook, and avoids triviality traps that afflict possible-worlds propositions. Yet Kölbel demonstrates that unembedded fidelity is not enough: natural language treats conditionals as fully embeddable building blocks inside conjunctions and quantificational structures. Unless suppositionalists can construct a systematic compositional semantics (for instance, via three-valued conditional events or non-classical probabilistic semantics that preserve Edgington’s Equation inside quantifiers), truth-conditionalists—whether Stalnakerian possible-worlds theorists or Neo-Gricean materialists like Rieger—retain a powerful compositional advantage.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर में सबसे पहले Unit 4 को Units 1–3 के truth-conditional सिद्धांतों (materialist और possible-worlds) से अलग एक बड़े मोड़ के रूप में रखें। फिर Edgington (1986) का मुख्य ढांचा समझाएं — The Equation Pr(If A, B) = Pr(B | A), material conditional A ⊃ B की विफलता, और Lewisian triviality के जरिए सभी truth-conditional सिद्धांतों का खंडन। इसके बाद Edgington (2003) के अतिरिक्त प्रमाण जोड़ें: conditional questions (’If it rains, will we stay inside?’), conditional imperatives, Import–Export, और मनोवैज्ञानिक ’defective truth-table’ आंकड़े जो दिखाते हैं कि आम लोग ¬A को अप्रासंगिक मानते हैं। अगले भाग में Max Kölbel (2000) की दो-तरफा Frege–Geach चुनौती विस्तार से लिखें: Edgington के ad hoc paraphrases कुछ negations और stacked conditionals तो संभालते हैं, पर अलग antecedents वाले conditionals के **conjunctions** और **quantified conditionals** (∀x (if Fx, Gx)) के लिए कोई व्यवस्थित compositional semantics नहीं दे पाते। अंत में आलोचनात्मक मूल्यांकन करें कि क्या trivalent या conditional-event logics इस खाई को भर सकती हैं या Kölbel का compositional दबाव truth-conditional दृष्टिकोण को फिर मजबूत बनाता है।',
         examinerNote:
           'A doctoral-grade answer must explicitly trace Lewisian triviality in Edgington (1986), conditional questions/psychological data in Edgington (2003), and Kölbel’s exact two-pronged critique (distinct-antecedent conjunctions and quantified conditionals) rather than generic Frege–Geach remarks.',
         sourceAnchor: 'Edgington (1986), pp. 3–30; Edgington (2003), pp. 380–401; Kölbel (2000), pp. 97–108'

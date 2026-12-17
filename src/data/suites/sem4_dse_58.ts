@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'Universalists cite cross-cultural focal-color studies (Berlin & Kay) and universal grammar to argue biological perception and innate syntax determine core concepts identically across all humans.',
           counterReply:
             'Lakoff embraces shared embodied human constraints (*experiential realism*) at the basic neuro-perceptual level, showing relativity operates *above* that shared biological floor in grammatical prototypes, covert categories, and cognitive models.',
+          simpleSummaryHi:
+            'Lakoff (1987, Ch. 18) का तर्क है कि आलोचक अक्सर Whorf की linguistic relativity को गलत ढंग से कठोर **linguistic determinism** बना देते हैं (कि शब्द न होने पर इंसान सोच ही नहीं सकता)। असल में भाषाएँ overt (`phenotypes`) और covert (`cryptotypes`) व्याकरणिक श्रेणियों तथा cognitive models में भिन्न होती हैं, और मोटा-मोटा **translation** संभव होने का मतलब एक जैसी **understanding** नहीं होता — इसलिए embodied *experiential realism* के भीतर मध्यम Whorfian relativity पूरी तरह टिकती है। जब universalists Berlin & Kay के रंग अध्ययन या universal grammar का हवाला देते हैं, तो Lakoff जवाब देते हैं कि बुनियादी जैविक-शारीरिक सीमाएँ साझा होती हैं और भाषायी सापेक्षता उन्हीं के *ऊपर* काम करती है।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'Cognitive scientists argue this denies genuine internal cognitive computation and reduces silent thinking to outward verbal behavior (*behaviorism*).',
           counterReply:
             'Proudfoot clarifies Wittgenstein neither denies silent inner thought nor endorses behaviorism: he denies that *meaning* is a private inner mental entity behind speech, while leaving empirical cognitive-processing effects open to scientific study.',
+          simpleSummaryHi:
+            'Proudfoot (2009) दिखाती हैं कि "क्या भाषा विचार को आकार देती है?" जैसी आम बहसें अक्सर सोच को मन के अंदर चलने वाली किसी निजी representational धारा (Mentalese) की तरह मान लेती हैं। लेकिन Wittgenstein के anti-mentalism के अनुसार कोई निजी अंदरूनी संकेत खुद अपने सही-गलत होने का नियम तय नहीं कर सकता — जटिल अवधारणाओं की पहचान सार्वजनिक और नियम-बद्ध **language-games** में बनती है। जब cognitive scientists इसे behaviorism कहकर आपत्ति करते हैं कि यह मौन चिंतन को नकारता है, तो Proudfoot साफ करती हैं कि Wittgenstein मौन सोच से इनकार नहीं करते, वे बस अर्थ को कोई गुप्त अंदरूनी वस्तु मानने से इनकार करते हैं।',
         },
       ],
       technicalLexicon: [
@@ -202,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Relativity: language-dependent variation in habitual conceptualization; Determinism: strict cognitive imprisonment by language',
           technicalMeaning:
             'Relativity claims grammatical and lexical structures systematically influence attention, memory, and categorization (`moderate/habitual`); determinism claims speakers strictly cannot conceive non-encoded concepts (`widely rejected caricature`).',
+          simpleMeaningHi:
+            '**Linguistic relativity** का मतलब है कि भाषा की व्याकरणिक और शाब्दिक बनावट हमारी आदतन सोच और वर्गीकरण को प्रभावित करती है, जबकि **determinism** यह कठोर दावा है कि बिना शब्द के इंसान कुछ सोच ही नहीं सकता।',
           contrastTerm: 'Objectivist Universalism (Innate Language-Neutral Concepts)',
           sourceAnchor: 'Lakoff (1987), Ch. 18; Whorf (1956)',
         },
@@ -211,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Hidden type (`κρυπτός`) vs. visible surface type (`φαίνω`)',
           technicalMeaning:
             'A *phenotype* is a grammatical category with consistent overt morphological markers (`e.g., plural -s`); a *cryptotype* is a submerged, unmarked grammatical category revealed only via distributional restrictions (`e.g., which verbs accept English un-`), shaping implicit conceptual grouping.',
+          simpleMeaningHi:
+            '**Phenotype** वह व्याकरणिक श्रेणी है जिसके साफ बाहरी चिह्न दिखते हैं (जैसे बहुवचन `-s`), जबकि **cryptotype** एक छिपी हुई श्रेणी है जो केवल शब्दों के प्रयोग और वितरण की पाबंदियों से पता चलती है।',
           contrastTerm: 'Explicit Lexical Vocabulary Item',
           sourceAnchor: 'Lakoff (1987), Ch. 18',
         },
@@ -220,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Mapping expressions between languages vs. grasping a concept from inside a cognitive model',
           technicalMeaning:
             'Lakoff’s pivotal distinction proving two languages can admit rough practical *translation* (`shared coarse reference`) without sharing internal *conceptual understanding* (`idealized cognitive models and metaphors`), blocking Davidson’s quick anti-relativist inference.',
+          simpleMeaningHi:
+            'Lakoff का मुख्य अंतर: दो भाषाओं के बीच कामचलाऊ **translation** (मोटा बाहरी संदर्भ मिलना) संभव होने का यह मतलब नहीं कि दोनों के अंदरूनी cognitive models और **understanding** भी एक जैसे हैं।',
           contrastTerm: 'Radical Untranslatability / Incommensurability',
           sourceAnchor: 'Lakoff (1987), Ch. 18',
         },
@@ -229,6 +239,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Rule-governed activity intertwining speech and action (`Sprachspiel`)',
           technicalMeaning:
             'Wittgenstein’s model locating linguistic meaning in public, norm-governed use within a *form of life*, rejecting *mentalism* (`meaning as private inner image or Mentalese symbol`) without collapsing into crude behaviorism.',
+          simpleMeaningHi:
+            'Wittgenstein का विचार कि शब्दों का अर्थ किसी निजी अंदरूनी तस्वीर या Mentalese प्रतीक में नहीं (**anti-mentalism**), बल्कि हमारे जीवन-रूपों में चलने वाले सार्वजनिक और नियम-बद्ध **language-games** में होता है।',
           contrastTerm: 'Cartesian Mentalism / Augustinian Picture of Meaning',
           sourceAnchor: 'Proudfoot (2009), pp. 163–183; Wittgenstein (1967)',
         },
@@ -355,6 +367,8 @@ const suite: CourseStudySuite = {
             'Piaget argued egocentric speech simply reflects cognitive immaturity (`inability to adopt another’s perspective`) and withers away as socialized dialogue matures.',
           counterReply:
             'Vygotsky’s experimental reversals (`deaf-peer and noise conditions cutting egocentric speech; obstacle conditions doubling it`) prove egocentric speech presupposes social communication *and* actively steers problem-solving until internalized.',
+          simpleSummaryHi:
+            'Vygotsky (1986/1934, Ch. 7) का तर्क है कि बचपन में व्यावहारिक सोच (*pre-linguistic*) और सामाजिक ध्वनियाँ (*pre-intellectual*) अलग-अलग धाराओं से शुरू होती हैं, और प्रयोग दिखाते हैं कि बच्चों की **egocentric speech** मुश्किल काम आने पर बढ़ जाती है पर सुनने वाला न होने पर घट जाती है। उम्र बढ़ने पर यही बोलचाल बाहर से कम होकर संक्षिप्त, केवल विधेय वाली (**predication**) **inner speech** में बदल जाती है, जिसके ज़रिए विचार शब्दों में केवल व्यक्त नहीं होता बल्कि पूरा होता है। जब Piaget इसे अपरिपक्वता कहकर मानते हैं कि यह धीरे-धीरे खत्म हो जाती है, तो Vygotsky के प्रयोग (बाधा आने पर बढ़ना और शोर/बधिर साथियों में घटना) सिद्ध करते हैं कि यह खत्म नहीं होती बल्कि भीतर जाकर आत्म-नियमन का माध्यम बनती है।',
         },
         {
           id: 'u2_a2',
@@ -374,6 +388,8 @@ const suite: CourseStudySuite = {
             'Davidsonians (`Unit 3`) contend that without propositional syntax and linguistic triangulation, images or types lack truth-evaluable content and the *concept of belief*, reducing merely to complex behavioral conditioning.',
           counterReply:
             'Lohmar replies that identifying “thinking” exclusively with linguistic *propositional assertion* begs the question against embodied phenomenological experience (`e.g., spatial engineering, musical planning, animal tool-making`) that clearly exhibits structured modal deliberation.',
+          simpleSummaryHi:
+            'Lohmar (2012) का phenomenological तर्क है कि सच्ची सोच की पहचान पूर्वानुमान, अनुभव से सामान्यीकरण, गलती पहचानने और विकल्पों की जाँच करने से होती है। Husserlian विश्लेषण दिखाता है कि बिना भाषा वाले शिशु, जानवर और वयस्क इंसान सभी **empirical types (`Typen`)** और **scenic phantasy** के ज़रिए मानसिक दृश्य चलाकर संभावित परिणामों की जाँच कर सकते हैं। जब Davidsonian विचारक कहते हैं कि बिना propositional syntax और triangulation के इनमें सच-झूठ की कसौटी नहीं होती, तो Lohmar जवाब देते हैं कि सोच को केवल भाषायी वाक्य तक सीमित कर देना ही बहस में पहले से अपना निष्कर्ष मान लेना (begging the question) है।',
         },
       ],
       technicalLexicon: [
@@ -383,6 +399,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-verbal practical intelligence vs. non-conceptual vocal signaling',
           technicalMeaning:
             'Vygotsky’s two distinct phylogenetic and ontogenetic streams (`tool-use intelligence in apes/infants` vs. `babbling/emotional cries`) prior to their ~age-2 intersection that creates verbal conceptual thinking.',
+          simpleMeaningHi:
+            'Vygotsky के अनुसार विकास की दो अलग शुरुआती धाराएँ — बिना भाषा वाली व्यावहारिक बुद्धि (शिशुओं/बंदरों में औज़ार इस्तेमाल) और बिना विचार वाली भावनात्मक ध्वनियाँ (बड़बड़ाना) — जो लगभग दो साल की उम्र में मिलकर शाब्दिक सोच बनाती हैं।',
           contrastTerm: 'Behaviorist Identity (`Thought = Subvocal Muscle Twitch`)',
           sourceAnchor: 'Vygotsky (1986/1934), Thought and Language, Ch. 7',
         },
@@ -392,6 +410,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Speech for oneself (`as opposed to external communicative speech`)',
           technicalMeaning:
             'Internalized descendant of childhood egocentric speech marked by extreme syntactic condensation—dropping shared subjects and retaining pure **predicates** (`pure predication`)—functioning as the active interface where thought completes itself into words.',
+          simpleMeaningHi:
+            'बचपन की egocentric speech का भीतर चला जाना, जिसमें बोलने और सुनने वाला एक ही व्यक्ति होने से जाने-पहचाने subject हट जाते हैं और केवल संक्षिप्त **predicates** बचते हैं — यही सोच और भाषा के बीच का सक्रिय पुल है।',
           contrastTerm: 'Piagetian Autistic / Egocentric Monologue',
           sourceAnchor: 'Vygotsky (1986/1934), Thought and Language, Ch. 7',
         },
@@ -401,6 +421,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fluid contextual significance (`смысл`) vs. stable lexical core (`значение`)',
           technicalMeaning:
             '*Znachenie* is the stable, socially fixed dictionary component of a word; *Smysl* is the dynamic, holistic cloud of psychological associations a word gains in concrete context—which completely dominates inner speech.',
+          simpleMeaningHi:
+            '**Znachenie** शब्द का स्थिर, सामाजिक dictionary अर्थ है, जबकि **smysl** किसी खास संदर्भ में शब्द से जुड़ा गतिशील और समृद्ध मनोवैज्ञानिक भाव है — inner speech में *smysl* पूरी तरह हावी रहता है।',
           contrastTerm: 'Fixed Lexical Reference',
           sourceAnchor: 'Vygotsky (1986/1934), Thought and Language, Ch. 7',
         },
@@ -410,6 +432,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Quasi-perceptual imagistic scenario (`Phantasie`) + experiential pattern (`Typus`)',
           technicalMeaning:
             '*Empirical types* are pre-linguistic habitual generalizations formed via passive synthesis; *scenic phantasy* is dynamic, temporally structured non-verbal imagination enabling animals, infants, and adults to rehearse counterfactual possibilities without words.',
+          simpleMeaningHi:
+            '**Empirical types (`Typen`)** अनुभव से अपने आप बनने वाले गैर-भाषायी सामान्यीकरण हैं, और **scenic phantasy** वह जीवंत कल्पनात्मक दृश्य है जिससे जानवर, शिशु और वयस्क बिना शब्दों के संभावित घटनाओं को मन में परखते हैं।',
           contrastTerm: 'Propositional / Sentential Predication',
           sourceAnchor: 'Lohmar (2012), Oxford Handbook of Contemporary Phenomenology',
         },
@@ -547,6 +571,8 @@ const suite: CourseStudySuite = {
             'Profoundly aphasic patients who lose linguistic production sometimes preserve non-verbal reasoning; moreover, composing `LF` sentences seems to presuppose central thoughts deciding what to say.',
           counterReply:
             'Carruthers notes central motor/output aphasia can leave internal `LF`-comprehension loops intact, and argues modular outputs trigger `LF` generation automatically (`no pre-linguistic central thinker needed`).',
+          simpleSummaryHi:
+            'Carruthers (2002) का तर्क है कि Hermer–Spelke के दिशा-खोज (reorientation) प्रयोग दिखाते हैं कि चूहे, छोटे बच्चे और verbal shadowing में उलझे वयस्क ज्यामिति और रंगीन दीवार की जानकारी को आपस में नहीं जोड़ पाते, क्योंकि domain-specific modules एक-दूसरे से बंद (encapsulated) हैं। मानव भाषा प्रणाली ऐसे compositional **Logical-Form (`LF`)** रूप बनाती है जो इन अलग modules के नतीजों को जोड़कर लचीली cross-modular सोच संभव बनाते हैं। जब कोई आपत्ति करता है कि aphasic मरीज़ भी कई बार बिना बोले तर्क कर लेते हैं, तो Carruthers जवाब देते हैं कि बोलने वाली motor aphasia में अंदरूनी `LF`-comprehension लूप फिर भी सुरक्षित रह सकता है।',
         },
         {
           id: 'u3_a2',
@@ -566,6 +592,8 @@ const suite: CourseStudySuite = {
             'Equating *having a belief* with possessing the *meta-concept of belief* over-intellectualizes cognition, implausibly denying beliefs to pre-school toddlers (`before passing false-belief tasks`) and intelligent primates.',
           counterReply:
             'Davidson insists that without *some* grasp of objective error—grounded in communicative correction—an organism’s behavior tracks environmental stimuli causally without genuinely believing propositions.',
+          simpleSummaryHi:
+            'Davidson (1982) का **triangulation** तर्क कहता है कि किसी propositional belief के लिए ज़रूरी है कि जीव को सच और भ्रम के अंतर की समझ (*concept of belief*, जो आश्चर्य यानी surprise में दिखती है) हो। यह वस्तुनिष्ठ कसौटी किसी अकेले जीव में नहीं बन सकती; इसके लिए दो जीवों और एक साझा वस्तु के बीच भाषायी संवाद यानी **triangulation** ज़रूरी है — इसलिए बिना भाषा वाले जानवरों में सच्चे propositional beliefs नहीं होते। जब आलोचक इसे ज़रूरत से ज़्यादा बौद्धिक मानकर कहते हैं कि यह छोटे बच्चों और जानवरों की समझ को नकारता है, तो Davidson जवाब देते हैं कि बिना संवाद से बनी गलती की कसौटी के जीव का व्यवहार केवल पर्यावरणीय उद्दीपक पर प्रतिक्रिया है, सच्चा belief नहीं।',
         },
       ],
       technicalLexicon: [
@@ -575,6 +603,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Uniting encapsulated brain modules through linguistic Logical Form (`LF`)',
           technicalMeaning:
             'Carruthers’s thesis that specialized modules (`geometry, folk physics, theory of mind`) combine outputs into flexible, non-domain-specific human thought ONLY by being encoded into compositional natural-language `LF` sentences in inner speech.',
+          simpleMeaningHi:
+            'Carruthers का सिद्धांत कि दिमाग़ के बंद modules (ज्यामिति, folk physics, theory of mind) अपने नतीजों को जोड़कर लचीली cross-domain सोच *केवल* प्राकृतिक भाषा के **Logical Form (`LF`)** के ज़रिए बना पाते हैं।',
           contrastTerm: 'Language-Independent Mentalese (`Fodor’s LOT`)',
           sourceAnchor: 'Carruthers (2002), Behavioral & Brain Sciences, 25, 657–726',
         },
@@ -584,6 +614,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dualism of organizing conceptual framework vs. raw uninterpreted experience',
           technicalMeaning:
             'The assumption—following Quine’s demolition of the first two empiricist dogmas—that distinct conceptual schemes organize or fit a neutral, unconceptualized sensory “content”; Davidson argues this dualism underlies incoherent claims of radical untranslatability.',
+          simpleMeaningHi:
+            'Quine के दो dogmas के बाद Davidson द्वारा पहचाना गया तीसरा भ्रम — यह मानना कि अलग-अलग "conceptual schemes" किसी कच्चे, बिना अर्थ वाले अनुभव (content) को ढालती हैं — जिसे छोड़ते ही पूर्ण अनुवादहीनता का विचार ढह जाता है।',
           contrastTerm: 'Direct World-Belief Contact without Epistemic Intermediaries',
           sourceAnchor: 'Davidson (1994/1974), PAPA, Vol. 47, pp. 5–20',
         },
@@ -593,6 +625,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Interpreting speakers by maximizing truth and rational coherence',
           technicalMeaning:
             'Methodological and constitutive requirement of interpretation: to assign meanings to an unfamiliar speaker’s utterances at all, an interpreter must assume most of the speaker’s basic beliefs are consistent and true by the interpreter’s own standards.',
+          simpleMeaningHi:
+            'भाषा समझने की अनिवार्य शर्त: किसी अनजान वक्ता के शब्दों का अर्थ निकालने के लिए हमें पहले यह मानकर चलना होता है कि उसके ज़्यादातर बुनियादी विश्वास सुसंगत और सच हैं।',
           contrastTerm: 'Radical Incommensurability / Massive Irrationality',
           sourceAnchor: 'Davidson (1994/1974), PAPA, Vol. 47, pp. 5–20',
         },
@@ -602,6 +636,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Three-cornered communicative link between Self, Other, and Shared Object',
           technicalMeaning:
             'Intersubjective interaction where two creatures correlate each other’s linguistic reactions with a shared distal cause, fixing objective truth-conditions and generating the *concept of belief* (`surprise/error`) required for rational thought.',
+          simpleMeaningHi:
+            'दो जीवों और एक साझा बाहरी वस्तु के बीच त्रिकोणीय भाषायी संपर्क, जिससे वस्तुनिष्ठ सच-झूठ की कसौटी और **concept of belief** (आश्चर्य या गलती का बोध) पैदा होता है।',
           contrastTerm: 'Solitary Conditioned Stimulus–Response',
           sourceAnchor: 'Davidson (1982), Dialectica, 36(4)',
         },
@@ -728,6 +764,8 @@ const suite: CourseStudySuite = {
             'Internalists (`Fodor, Adams & Aizawa`) object that external symbols are merely causal tools (`like calculators or eyeglasses`) distinct from true internal brain-bound cognition.',
           counterReply:
             'Clark replies that whether cognition is labeled “extended” or “embedded,” the computational leap into second-order critique (`thinking about thinking`) is mechanistically unexplainable without the brain-plus-word loop.',
+          simpleSummaryHi:
+            'Andy Clark (1998) का तर्क है कि इंसान का जैविक दिमाग़ मूलतः pattern-matching करने वाले **connectionist neural network** जैसा है, जिसे लंबे अमूर्त चरणों को याद रखने में कठिनाई होती है। सार्वजनिक शब्द, नोट्स और लिखित वाक्य (जैसे Boysen के token-trained चिंपांज़ी या कागज़-पेन पर गुणा) अस्थायी विचारों को स्थिर बाहरी वस्तुओं में बदल देते हैं, जिससे दिमाग़ अपने ही विचारों को जाँचने और सुधारने (**second-order cognitive dynamics**) में सक्षम हो जाता है। जब internalists (Fodor, Adams & Aizawa) इन्हें सिर्फ़ बाहरी औज़ार कहते हैं, तो Clark जवाब देते हैं कि चाहे इसे "extended" कहें या "embedded", आत्म-आलोचनात्मक सोच की यह छलाँग बाहरी भाषायी सहारे से ही संभव होती है।',
         },
         {
           id: 'u4_a2',
@@ -747,6 +785,8 @@ const suite: CourseStudySuite = {
             'Gricean pragmatists argue human linguistic understanding fundamentally requires inferring speakers’ communicative intentions (`non-natural meaning`), rejecting Millikan’s direct perception analogy.',
           counterReply:
             'Millikan contends intentional/ironic Gricean inference operates *parasitically* on a primary biosemantic baseline of conventional, trust-governed direct uptake—without which language learning and evolutionary stability could never get off the ground.',
+          simpleSummaryHi:
+            'Ruth Millikan (2001) का **biosemantic** तर्क कहता है कि अंदरूनी मानसिक concepts और सार्वजनिक वाक्य दोनों का प्रतिनिधित्व उनके विकासवादी **proper functions** से तय होता है। सामान्य भरोसेमंद बातचीत में कोई सच्चा वाक्य सुनना सीधे दुनिया की जानकारी पहुँचाता है — बिल्कुल एक अतिरिक्त इंद्रिय (**direct perception**) की तरह — और सार्वजनिक शब्द विकसित होते मन को अलग-अलग रूपों के बीच स्थायी **substances** को पहचानने में मदद करते हैं। जब Gricean pragmatists कहते हैं कि भाषा समझने के लिए हमेशा वक्ता के इरादे का जटिल अनुमान लगाना पड़ता है, तो Millikan जवाब देती हैं कि व्यंग्य या जटिल Gricean अनुमान उसी बुनियादी, सीधे और भरोसेमंद biosemantic आधार पर टिके होते हैं।',
         },
       ],
       technicalLexicon: [
@@ -756,6 +796,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Language as computational support beyond mere inter-brain message passing',
           technicalMeaning:
             'Clark’s thesis that words do far more than translate pre-formed inner thoughts for communication: as stable physical/auditory tokens, words restructure the brain’s computational workspace, turning abstract problems into perceptual tasks.',
+          simpleMeaningHi:
+            'Clark का विचार कि शब्द सिर्फ़ एक दिमाग़ से दूसरे दिमाग़ तक संदेश पहुँचाने का तार नहीं हैं, बल्कि वे बाहरी **cognitive scaffolding** बनकर दिमाग़ की गणना-शक्ति को बदल देते हैं।',
           contrastTerm: 'Pure Communicative / Input–Output Modem View',
           sourceAnchor: 'Clark (1998), CUP, pp. 162–183',
         },
@@ -765,6 +807,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Thinking about, auditing, and steering our own thoughts',
           technicalMeaning:
             'The uniquely enhanced human capacity to treat our own propositions as stable, public linguistic objects (`spoken or written`) in order to test consistency, expose hidden assumptions, and consciously redirect our own cognitive habits.',
+          simpleMeaningHi:
+            'अपने ही विचारों को बोले या लिखे शब्दों के रूप में स्थिर बाहरी वस्तु बनाकर उनकी जाँच करना, संगति परखना और अपनी सोच को सचेत रूप से दिशा देना।',
           contrastTerm: 'First-Order Pattern Completion',
           sourceAnchor: 'Clark (1998), CUP, pp. 162–183',
         },
@@ -774,6 +818,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Historically selected cooperative role linking sign-producers and sign-consumers',
           technicalMeaning:
             'Millikan’s account grounding representational content of both inner concepts and public sentences in evolutionary/cultural *proper functions*, treating straightforward linguistic comprehension as direct world-perception and words as partners in tracking *substance concepts*.',
+          simpleMeaningHi:
+            'Millikan का मॉडल जो अंदरूनी concepts और सार्वजनिक वाक्यों दोनों को विकासवादी **proper functions** से जोड़ता है, जिससे सामान्य भाषा-समझ सीधे दुनिया की perception जैसी बन जाती है और दोनों साझेदारी में काम करते हैं।',
           contrastTerm: 'Cartesian Language-vs.-Mind Dualism / Pure Gricean Mentalism',
           sourceAnchor: 'Millikan (2001), Language & Communication, pp. 157–166',
         },
@@ -783,6 +829,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Two-faced signals (`simultaneously fact + directive`) vs. enduring-kind trackers',
           technicalMeaning:
             '*Pushmi-pullyu representations* fuse descriptive information and behavioral command in simple animal signals (`unlike human decoupled beliefs/desires`); *substance concepts* allow minds to re-identify enduring stuffs, individuals, and kinds (`gold, dog, Mama`) across shifting appearances—sharpened via shared words.',
+          simpleMeaningHi:
+            '**Pushmi-pullyu representations** सरल जानवरों के ऐसे संकेत हैं जिनमें तथ्य और आदेश एक साथ चिपके होते हैं, जबकि **substance concepts** मन को बदलते रूपों के बीच स्थायी चीज़ों को पहचानने में मदद करते हैं।',
           contrastTerm: 'Decoupled Indicative Belief vs. Imperative Desire',
           sourceAnchor: 'Millikan (2001), Language & Communication, pp. 157–166',
         },
@@ -801,17 +849,26 @@ const suite: CourseStudySuite = {
         topic: 'Lakoff (1987, Ch. 18): Whorfian Relativity vs. Determinism & Cryptotypes',
         sourceAnchor: 'George Lakoff (1987), “Whorf and Relativism,” Ch. 18 in Women, Fire and Dangerous Things',
         stem: 'In **George Lakoff’s (`1987, Ch. 18`)** rehabilitation of **Benjamin Lee Whorf**, what separates genuine **linguistic relativity** from the straw-man caricature of **linguistic determinism**?',
+        stemHi: '**George Lakoff (`1987, Ch. 18`)** द्वारा **Benjamin Lee Whorf** के बचाव में, वास्तविक **linguistic relativity** को **linguistic determinism** की अतिरंजित तस्वीर (straw-man) से क्या चीज़ अलग करती है?',
         options: [
           'Linguistic relativity holds that systemic **overt (`phenotypes`) and covert (`cryptotypes`) grammatical patterns** habitually steer attention and categorization within shared embodied constraints, without claiming speakers are imprisoned or blind to unlabeled phenomena.',
           'Linguistic relativity claims speakers strictly cannot perceive any color or object unless their native dictionary has an isolated one-word noun for it.',
           'Linguistic relativity asserts grammar is entirely arbitrary noise with zero connection to human conceptualization or embodied experience.',
           'Linguistic relativity teaches that every natural language on Earth shares identical grammatical tense and noun-classifier systems.',
         ],
+        optionsHi: [
+          'Linguistic relativity मानती है कि व्यवस्थित **overt (`phenotypes`) और covert (`cryptotypes`) व्याकरणिक ढाँचे** साझा शारीरिक सीमाओं के भीतर हमारे ध्यान और वर्गीकरण की आदतों को दिशा देते हैं, न कि वक्ता बिना शब्द वाली चीज़ देखने में अंधे हो जाते हैं।',
+          'Linguistic relativity दावा करती है कि जब तक किसी भाषा के शब्दकोश में अलग एक-शब्द संज्ञा न हो, तब तक वक्ता कोई रंग या वस्तु देख ही नहीं सकता।',
+          'Linguistic relativity कहती है कि व्याकरण केवल बेमतलब शोर है जिसका मानवीय अवधारणा या शारीरिक अनुभव से कोई संबंध नहीं है।',
+          'Linguistic relativity सिखाती है कि धरती की हर प्राकृतिक भाषा में काल (tense) और संज्ञा-वर्गीकरण की बिल्कुल एक जैसी प्रणाली होती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Lakoff (`1987, Ch. 18`)** rescues Whorf from crude lexical determinism by highlighting **systemic grammatical patterning—especially hidden *cryptotypes***—showing language organizes *habitual* conceptualization within embodied **experiential realism**.',
         teachingTakeaway:
           '**Whorf ≠ Vocabulary Prison (`Lakoff 1987`):** Focus on **habitual grammatical categories (`cryptotypes`)**, not absolute cognitive blindness!',
+        explanationHi:
+          '**Lakoff (`1987, Ch. 18`)** Whorf को कच्चे lexical determinism से बचाते हुए दिखाते हैं कि असली सापेक्षता भाषा की गहरी व्याकरणिक संरचना — खासकर छिपे हुए **cryptotypes** — के ज़रिए हमारी आदतन सोच को प्रभावित करती है, जबकि बुनियादी शारीरिक अनुभव साझा रहता है। इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Determinist Straw Man',
@@ -844,17 +901,26 @@ const suite: CourseStudySuite = {
         topic: 'Lakoff (1987, Ch. 18): Translation vs. Understanding',
         sourceAnchor: 'George Lakoff (1987), “Whorf and Relativism,” Ch. 18',
         stem: 'Why does **George Lakoff (`1987, Ch. 18`)** draw a sharp boundary between **translation** and **understanding** in evaluating relativism?',
+        stemHi: 'सापेक्षतावाद का मूल्यांकन करते समय **George Lakoff (`1987, Ch. 18`)** **translation** और **understanding** के बीच साफ रेखा क्यों खींचते हैं?',
         options: [
           'Because Lakoff claims translating any sentence between two languages is mathematically impossible.',
           'Because two languages can allow **rough sentence-by-sentence translation** (`preserving coarse external reference`) while still encoding **non-identical conceptual systems** (`different cognitive models and internal *understanding*`).',
           'Because “understanding” means memorizing dictionary synonyms without ever grasping how metaphors or categories work.',
           'Because only English possesses genuine concepts while other languages merely translate English meanings.',
         ],
+        optionsHi: [
+          'क्योंकि Lakoff का दावा है कि दो भाषाओं के बीच किसी भी वाक्य का अनुवाद करना गणितीय रूप से असंभव है।',
+          'क्योंकि दो भाषाएँ **कामचलाऊ वाक्य-दर-वाक्य अनुवाद** (मोटा बाहरी संदर्भ बचाते हुए) की अनुमति दे सकती हैं, फिर भी उनके अंदर **अलग-अलग conceptual systems** (भिन्न cognitive models और आंतरिक *understanding*) काम कर रहे हो सकते हैं।',
+          'क्योंकि "understanding" का मतलब बिना रूपकों या श्रेणियों को समझे सिर्फ़ शब्दकोश के पर्यायवाची रटना है।',
+          'क्योंकि केवल अंग्रेज़ी में ही असली concepts होते हैं जबकि बाकी भाषाएँ सिर्फ़ अंग्रेज़ी अर्थों का अनुवाद करती हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Directly from **Lakoff (`1987, Ch. 18`)**: anti-relativists infer from practical *translatability* that two cultures share identical conceptual schemes; Lakoff shows **approximate translation (`external reference`) ≠ identical understanding (`internal idealized cognitive models`)**.',
         teachingTakeaway:
           '**Lakoff’s Anti-Equivocation Key:** Rough **Translation** succeeds without proving identical **Conceptual Understanding**!',
+        explanationHi:
+          'Anti-relativists तर्क देते हैं कि अगर अनुवाद संभव है तो दोनों संस्कृतियों के conceptual schemes भी एक जैसे होंगे। Lakoff (`1987, Ch. 18`) इस भ्रम को तोड़ते हैं कि मोटा बाहरी **translation** सफल हो जाने से अंदरूनी **understanding** एक जैसी साबित नहीं होती। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Radical Untranslatability Trap',
@@ -887,17 +953,26 @@ const suite: CourseStudySuite = {
         topic: 'Proudfoot (2009): Wittgenstein’s Anti-Mentalism & The Relativity Debate',
         sourceAnchor: 'Diane Proudfoot (2009), New Ideas in Psychology, 27, 163–183',
         stem: 'Evaluate the following Assertion–Reason pair regarding **Diane Proudfoot (`2009`)**:\n**Assertion [A]:** Wittgenstein’s *Philosophical Investigations* dissolves the standard framing of *“Does language shape thought?”* whenever that question treats thought as a private inner mental stream independent of public language.\n**Reason [R]:** For Wittgenstein, linguistic meaning and complex conceptual content are constitutively rooted in **public, norm-governed *language-games*** rather than ghostly inner mental accompaniments (`anti-mentalism`).',
+        stemHi: '**Diane Proudfoot (`2009`)** के बारे में नीचे दिए गए Assertion–Reason जोड़े का मूल्यांकन कीजिए:\n**Assertion [A]:** जब भी "क्या भाषा विचार को आकार देती है?" प्रश्न विचार को सार्वजनिक भाषा से स्वतंत्र एक निजी अंदरूनी धारा मानकर पूछा जाता है, तो Wittgenstein का *Philosophical Investigations* उस पूरे ढाँचे को ही भंग कर देता है।\n**Reason [R]:** Wittgenstein के लिए भाषायी अर्थ और जटिल वैचारिक सामग्री किसी गुप्त अंदरूनी मानसिक छाया (`anti-mentalism`) में नहीं, बल्कि **सार्वजनिक और नियम-बद्ध *language-games*** में निहित होती है।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is NOT the correct explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false because Wittgenstein embraced Fodorian Mentalese.',
           'Both `[A]` and `[R]` are true, and `[R]` IS the exact explanation of `[A]`.',
           '`[A]` is false because Wittgenstein held words causally imprint shapes onto a Lockean blank mental slate.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है क्योंकि Wittgenstein ने Fodorian Mentalese को अपनाया था।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की बिल्कुल सही व्याख्या है।',
+          '`[A]` गलत है क्योंकि Wittgenstein मानते थे कि शब्द Lockean खाली स्लेट पर यांत्रिक रूप से छाप छोड़ते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In **Proudfoot (`2009`)**, `[A]` and `[R]` capture Wittgenstein’s exact contribution: standard cognitive-science debates assume Cartesian **mentalism** (`private mental representations causally nudged by words`), whereas Wittgenstein’s **anti-mentalist use-conception (`language-games`)** shows concepts are *constituted* in shared public rules.',
         teachingTakeaway:
           '**Proudfoot (`2009`):** Wittgenstein undermines **mental-process theories of meaning**—turning “language shapes inner symbols” into **normative grammar & language-games**.',
+        explanationHi:
+          'Proudfoot (`2009`) के अनुसार `[A]` और `[R]` दोनों पूरी तरह सही हैं और `[R]` सीधे `[A]` की वजह बताता है: Wittgenstein निजी मानसिक प्रक्रियाओं वाले mentalism को खारिज करके बहस को दो Cartesian दुनियाओं के टकराव के बजाय सार्वजनिक language-games की ओर मोड़ देते हैं। इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal-Explanatory Link',
@@ -930,17 +1005,26 @@ const suite: CourseStudySuite = {
         topic: 'Proudfoot (2009): Anti-Mentalism vs. Behaviorism & Empirical Psycholinguistics',
         sourceAnchor: 'Diane Proudfoot (2009), pp. 163–183',
         stem: 'Which of the following statements accurately reflect **Diane Proudfoot’s (`2009`)** defense of **Wittgenstein** in the language–thought debate?\nI. Rejecting meaning as an inner mental process commits Wittgenstein to crude behaviorism denying silent inner reflection.\nII. An isolated private mental token cannot distinguish *“seems right to me”* from *“is right”* without public criteria.\nIII. Wittgenstein’s constitutive emphasis on language-games does not forbid empirical psychology from testing how linguistic practice influences task performance.',
+        stemHi: 'भाषा–विचार बहस में **Diane Proudfoot (`2009`)** द्वारा **Wittgenstein** के बचाव को इनमें से कौन-से कथन ठीक से दर्शाते हैं?\nI. अर्थ को अंदरूनी मानसिक प्रक्रिया मानने से इनकार करने का मतलब यह है कि Wittgenstein कच्चे behaviorism में फँसकर मौन चिंतन को नकार देते हैं।\nII. कोई अकेला निजी मानसिक संकेत सार्वजनिक कसौटी के बिना "मुझे सही लगता है" और "सचमुच सही है" के बीच फर्क नहीं कर सकता।\nIII. Language-games की संरचनात्मक भूमिका पर Wittgenstein का जोर अनुभवात्मक मनोविज्ञान को यह जाँचने से नहीं रोकता कि भाषायी अभ्यास कार्य-प्रदर्शन को कैसे प्रभावित करता है।',
         options: [
           'Only I and II',
           'Only I and III',
           'Only I',
           'Only II and III',
         ],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I और III',
+          'केवल I',
+          'केवल II और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Statement I is FALSE:** Proudfoot explicitly refutes the widespread **“Wittgenstein = behaviorist”** misreading (`silent thinking exists, yet meaning isn’t a hidden inner object!`). **Statements II and III are TRUE**, accurately capturing rule-following normativity and compatibility with empirical investigation.',
         teachingTakeaway:
           '**Anti-Behaviorism Shield (`Proudfoot 2009`):** Wittgenstein rejects **private-object mentalism**, NOT **silent human thinking** or **empirical psycholinguistics**!',
+        explanationHi:
+          'कथन **I गलत** है क्योंकि Proudfoot साफ तौर पर "Wittgenstein = behaviorist" की गलतफहमी का खंडन करती हैं — मौन सोच होती है, बस अर्थ कोई निजी वस्तु नहीं है। कथन **II और III सही** हैं, इसलिए चौथा विकल्प सही उत्तर है।',
         distractorAnalysis: {
           0: {
             trapName: 'Behaviorist Myth',
@@ -973,17 +1057,26 @@ const suite: CourseStudySuite = {
         topic: 'Lakoff (1987) vs. Davidson (1974): Exposing the Untranslatability Conditional',
         sourceAnchor: 'Lakoff (1987), Ch. 18 (critiquing Davidson 1974)',
         stem: 'Consider the classic anti-relativist deduction that **George Lakoff (`1987, Ch. 18`)** attributes to **Donald Davidson**:\n`(1) ConceptualRelativity → RadicalUntranslatability`\n`(2) ¬RadicalUntranslatability`\n`(3) ∴ ¬ConceptualRelativity`\nHow does **Lakoff (`1987`)** formally block this *Modus Tollens*?',
+        stemHi: 'उस प्रसिद्ध anti-relativist तर्क पर विचार कीजिए जिसे **George Lakoff (`1987, Ch. 18`)** **Donald Davidson** से जोड़ते हैं:\n`(1) ConceptualRelativity → RadicalUntranslatability`\n`(2) ¬RadicalUntranslatability`\n`(3) ∴ ¬ConceptualRelativity`\n**Lakoff (`1987`)** इस *Modus Tollens* को तार्किक रूप से कैसे रोकते हैं?',
         options: [
           'By **rejecting Premise `(1)`**: two conceptual systems (`C₁ ≠ C₂`) can differ meaningfully in cognitive models, prototypes, and covert categories while remaining *partially translatable* (`¬RadicalUntranslatability`), leaving `(2)` harmless to moderate relativity.',
           'By **accepting `(1)` and denying `(2)`**: claiming zero translation has ever succeeded between any two human languages.',
           'By claiming `Modus Tollens` is an invalid rule of propositional deduction.',
           'By conceding `(3)` and agreeing all languages share identical idealized cognitive models.',
         ],
+        optionsHi: [
+          '**Premise `(1)` को खारिज करके**: दो conceptual systems (`C₁ ≠ C₂`) अपने cognitive models, prototypes और छिपी श्रेणियों में सचमुच भिन्न हो सकते हैं और फिर भी *आंशिक रूप से अनुवाद योग्य* (`¬RadicalUntranslatability`) रह सकते हैं, जिससे `(2)` मध्यम relativity को नुकसान नहीं पहुँचाता।',
+          '`(1)` को मानकर और `(2)` को नकारकर: यह दावा करते हुए कि आज तक किन्हीं दो मानवीय भाषाओं के बीच कोई अनुवाद सफल नहीं हुआ।',
+          'यह दावा करके कि `Modus Tollens` propositional तर्क का एक अमान्य नियम है।',
+          '`(3)` को स्वीकार करके और मानकर कि सभी भाषाओं में बिल्कुल एक जैसे idealized cognitive models होते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'This captures **Lakoff’s (`1987, Ch. 18`)** exact surgical move against Davidson: Premise `(1)` rigs a **false dilemma** equating *any* real conceptual difference with *total mutual untranslatability*. Rejecting `(1)` lets moderate relativity thrive alongside partial translation and cross-cultural learning!',
         teachingTakeaway:
           '**Logical Diagnosis (`Lakoff 1987`):** **`C₁ ≠ C₂` does NOT imply `Untranslatable(L₁, L₂)`**—so refuting radical untranslatability never refutes Whorfian relativity!',
+        explanationHi:
+          'Lakoff (`1987, Ch. 18`) सीधे Premise `(1)` के झूठे विकल्प पर वार करते हैं: वैचारिक अंतर (`C₁ ≠ C₂`) होने के लिए पूर्ण अनुवादहीनता ज़रूरी नहीं है। `(1)` के टूटते ही अनुवाद की सफलता मध्यम Whorfian सापेक्षता को गलत साबित नहीं कर पाती, इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Extreme Relativist Bite-the-Bullet',
@@ -1018,17 +1111,26 @@ const suite: CourseStudySuite = {
         topic: 'Vygotsky (1986/1934, Ch. 7): Two Developmental Roots & Unit Analysis',
         sourceAnchor: 'Lev Vygotsky (1986/1934), Thought and Language, Ch. 7',
         stem: 'According to **Lev Vygotsky (`1986/1934, Ch. 7`)**, how are **thought** and **speech** related across early development?',
+        stemHi: '**Lev Vygotsky (`1986/1934, Ch. 7`)** के अनुसार, शुरुआती विकास में **विचार (thought)** और **वाणी (speech)** का आपस में क्या संबंध होता है?',
         options: [
           'They are strictly identical from birth, because thinking is nothing other than silent larynx muscle twitches.',
           'They originate from **two distinct roots**—**pre-linguistic practical thought** (`e.g., tool use in infants/apes`) and **pre-intellectual emotional/social speech** (`babbling`)—intersecting around **age two** via **word meaning**.',
           'Thought develops completely independently of language throughout life, using words strictly like interchangeable external overcoats.',
           'Speech develops *first* as abstract logical propositions at birth, while practical problem-solving appears only in adolescence.',
         ],
+        optionsHi: [
+          'वे जन्म से ही बिल्कुल एक हैं, क्योंकि सोचना गले की मांसपेशियों के मौन कंपन के सिवा कुछ नहीं है।',
+          'वे **दो अलग जड़ों** — **pre-linguistic व्यावहारिक सोच** (जैसे शिशुओं/बंदरों में औज़ार इस्तेमाल) और **pre-intellectual भावनात्मक/सामाजिक वाणी** (बड़बड़ाना) — से शुरू होते हैं और लगभग **दो वर्ष की आयु** में **word meaning** के ज़रिए आपस में मिलते हैं।',
+          'विचार जीवन भर भाषा से पूरी तरह स्वतंत्र बढ़ता है और शब्दों को केवल बाहर से बदले जा सकने वाले कोट की तरह पहनता है।',
+          'जन्म के समय ही वाणी अमूर्त तार्किक वाक्यों के रूप में शुरू होती है, जबकि व्यावहारिक समस्या-समाधान केवल किशोरावस्था में आता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Verbatim **Vygotsky (`Ch. 7`)**: rejecting both Watsonian identity and total separation, Vygotsky posits **two independent developmental curves** that **cross around age two**, forming verbal thought anchored in the irreducible unit **word meaning**.',
         teachingTakeaway:
           '**Vygotsky’s Twin Curves (`Ch. 7`):** `Pre-linguistic thought` + `Pre-intellectual speech` **merge ~age 2** into verbal conceptual thought!',
+        explanationHi:
+          'Vygotsky (`Ch. 7`) Watson की व्यवहारवादी एकरूपता और पूर्ण अलगाव दोनों को नकारते हैं: वे दिखाते हैं कि दो अलग विकास-धाराएँ लगभग दो साल की उम्र में एक-दूसरे को काटती हैं और **word meaning** के ज़रिए शाब्दिक वैचारिक चिंतन बनता है। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Behaviorist Identity (Watson)',
@@ -1061,17 +1163,26 @@ const suite: CourseStudySuite = {
         topic: 'Vygotsky (1986/1934, Ch. 7): Egocentric Speech → Inner Speech (`Predication`)',
         sourceAnchor: 'Lev Vygotsky (1986/1934), Thought and Language, Ch. 7',
         stem: 'How does **Vygotsky (`1986/1934, Ch. 7`)** overturn **Jean Piaget’s** explanation of childhood **egocentric speech**?',
+        stemHi: '**Vygotsky (`1986/1934, Ch. 7`)** बचपन की **egocentric speech** पर **Jean Piaget** की व्याख्या को कैसे उलट देते हैं?',
         options: [
           'By agreeing with Piaget that egocentric speech is meaningless autistic babble that evaporates cleanly by age seven.',
           'By claiming children only speak egocentrically when adults punish them for speaking socially.',
           'By proving experimentally that egocentric speech **increases during cognitive difficulty**, presupposes social comprehensibility, and **goes underground into syntactically abbreviated, predicative *inner speech*** rather than dying out.',
           'By showing inner speech contains twice as many full grammatical subjects and polite clauses as public speech.',
         ],
+        optionsHi: [
+          'Piaget से सहमत होकर कि egocentric speech अर्थहीन बड़बड़ाहट है जो सात साल की उम्र तक पूरी तरह गायब हो जाती है।',
+          'यह दावा करके कि बच्चे egocentric ढंग से तभी बोलते हैं जब बड़े उन्हें सामाजिक बातचीत के लिए सज़ा देते हैं।',
+          'प्रयोगों से यह सिद्ध करके कि egocentric speech **कठिन समस्या आने पर बढ़ जाती है**, सामाजिक समझ की अपेक्षा रखती है, और खत्म होने के बजाय **संक्षिप्त, विधेय-प्रधान (predicative) *inner speech* में बदलकर भीतर चली जाती है**।',
+          'यह दिखाकर कि inner speech में सार्वजनिक बोली की तुलना में दोगुने पूरे grammatical subjects और विनम्र वाक्य होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Vygotsky (`Ch. 7`)** reverses Piaget’s trajectory: **social speech → egocentric speech (`self-regulation under task difficulty`) → internalized *inner speech*** characterized by **pure predication** (`omitting known subjects`), not autistic disappearance!',
         teachingTakeaway:
           '**Piaget vs. Vygotsky (`Ch. 7`):** Egocentric speech does **NOT** die—it **internalizes into compressed predicative inner speech**!',
+        explanationHi:
+          'Vygotsky (`Ch. 7`) Piaget के क्रम को उलट देते हैं: सामाजिक बोली → आत्म-नियमन के लिए egocentric speech → भीतर गई हुई संक्षिप्त **inner speech** जिसमें **pure predication** (जाने हुए subject को छोड़ना) होता है। इसलिए तीसरा विकल्प बिल्कुल सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Piagetian View',
@@ -1104,17 +1215,26 @@ const suite: CourseStudySuite = {
         topic: 'Vygotsky (1986/1934, Ch. 7): *Smysl* vs. *Znachenie* & Thought-Word Dynamics',
         sourceAnchor: 'Lev Vygotsky (1986/1934), Thought and Language, Ch. 7',
         stem: 'Identify which statements faithfully express **Vygotsky’s (`1986/1934, Ch. 7`)** semantic theory of **inner speech**:\nI. In inner speech, dynamic contextual **sense (`smysl`)** dominates fixed dictionary **meaning (`znachenie`)**.\nII. Unlike linear external speech, pure thought presents its contents **simultaneously** and must unfold successively into words.\nIII. Thought is fully finished inside the mind beforehand and is merely *expressed* unaltered by speech.',
+        stemHi: '**Vygotsky (`1986/1934, Ch. 7`)** के **inner speech** के अर्थ-सिद्धांत को इनमें से कौन-से कथन ठीक से व्यक्त करते हैं?\nI. Inner speech में गतिशील संदर्भगत **sense (`smysl`)** स्थिर शब्दकोश **meaning (`znachenie`)** पर हावी रहता है।\nII. रैखिक बाहरी बोली के उलट, शुद्ध विचार अपनी सामग्री को **एक साथ (simultaneously)** रखता है और शब्दों में क्रमशः खुलता है।\nIII. विचार मन के अंदर पहले से पूरी तरह तैयार रहता है और भाषा उसे बस ज्यों-का-त्यों बाहर *व्यक्त* कर देती है।',
         options: [
           'Only II and III',
           'Only I and III',
           'Only III',
           'Only I and II',
         ],
+        optionsHi: [
+          'केवल II और III',
+          'केवल I और III',
+          'केवल III',
+          'केवल I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Statements I and II are TRUE**, quoting Vygotsky’s exact laws of *smysl* dominance and simultaneous-to-sequential unfolding. **Statement III is FALSE**: Vygotsky famously writes that *“thought is not merely expressed in words; it comes into existence (`completes itself`) through them.”*',
         teachingTakeaway:
           '**Vygotsky’s Law (`Ch. 7`):** **Simultaneous thought** unfolds into **sequential speech** via **sense-dominated (`smysl`) inner speech**—**completing** thought rather than copying it!',
+        explanationHi:
+          'कथन **I और II सही** हैं क्योंकि Vygotsky के अनुसार inner speech में *smysl* हावी रहता है और एक साथ मौजूद विचार शब्दों में क्रमशः खुलता है। कथन **III गलत** है क्योंकि Vygotsky का प्रसिद्ध वाक्य है कि विचार शब्दों में केवल व्यक्त नहीं होता बल्कि शब्दों के ज़रिए अस्तित्व में आकर पूरा होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Expression-Only Fallacy',
@@ -1147,17 +1267,26 @@ const suite: CourseStudySuite = {
         topic: 'Dieter Lohmar (2012): Scenic Phantasy & Empirical Types',
         sourceAnchor: 'Dieter Lohmar (2012), “Language and non-linguistic thinking,” OUP',
         stem: 'How does phenomenologist **Dieter Lohmar (`2012`)** account for genuine **non-linguistic thinking** in non-human animals, pre-verbal infants, and adult human consciousness?',
+        stemHi: 'Phenomenologist **Dieter Lohmar (`2012`)** गैर-मानव जानवरों, बोलने से पहले के शिशुओं और वयस्क मानव चेतना में वास्तविक **non-linguistic thinking** को कैसे समझाते हैं?',
         options: [
           'Through **empirical types (`Typen`)** formed via passive associative synthesis and **dynamic *scenic phantasy***—allowing agents to run quasi-perceptual mental simulations and evaluate counterfactual possibilities without linguistic sentences.',
           'By attributing unconscious English and German syntactic trees inside the minds of newborn infants and chimpanzees.',
           'By denying that thinking involves any planning or counterfactual anticipation, reducing it strictly to knee-jerk reflex arcs.',
           'By claiming non-linguistic creatures only ever live in the exact present millisecond without experiential memory or anticipation.',
         ],
+        optionsHi: [
+          'निष्क्रिय साहचर्य (passive associative synthesis) से बने **empirical types (`Typen`)** और **गतिशील *scenic phantasy*** के ज़रिए — जिनसे जीव बिना भाषायी वाक्यों के मानसिक दृश्य चलाकर संभावित विकल्पों की जाँच करते हैं।',
+          'नवजात शिशुओं और चिंपांज़ियों के दिमाग़ के अंदर अचेत अंग्रेज़ी और जर्मन व्याकरण के वृक्ष मानकर।',
+          'यह मानकर कि सोच में कोई योजना या पूर्वानुमान नहीं होता, बल्कि यह केवल घुटने के झटके जैसे reflex arcs तक सीमित है।',
+          'यह दावा करके कि गैर-भाषायी जीव बिना किसी अनुभव-स्मृति या अपेक्षा के केवल वर्तमान क्षण में जीते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Lohmar (`2012`)** draws on Husserlian phenomenology to show that pre-linguistic **empirical types** (`habitual perceptual generalizations`) and **scenic phantasy** (`vivid, temporally ordered quasi-perceptual scenarios`) fulfill functional criteria of genuine counterfactual thinking without words.',
         teachingTakeaway:
           '**Lohmar (`2012`):** Non-linguistic cognition runs via **empirical types + dynamic scenic phantasy**, not silent grammar or blind reflex!',
+        explanationHi:
+          'Lohmar (`2012`) Husserlian phenomenology के आधार पर दिखाते हैं कि गैर-भाषायी **empirical types** और **scenic phantasy** (जीवंत मानसिक परिदृश्य) बिना शब्दों के भी सामान्यीकरण और counterfactual परीक्षण कर सकते हैं। इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Hidden-Language Projection',
@@ -1190,17 +1319,26 @@ const suite: CourseStudySuite = {
         topic: 'Lohmar (2012) vs. Linguistic Monopolism',
         sourceAnchor: 'Dieter Lohmar (2012), Oxford Handbook of Contemporary Phenomenology',
         stem: 'Examine the Assertion–Reason pair on **Dieter Lohmar (`2012`)**:\n**Assertion [A]:** Lohmar contends that adult humans—not merely animals and infants—continue to rely extensively on non-linguistic thinking in daily life.\n**Reason [R]:** Practical spatial problem-solving, daydreaming, and pre-verbal insight routinely operate through **non-propositional *scenic phantasy*** rather than silent subject–predicate sentences, even though language remains indispensable for abstract scientific critique.',
+        stemHi: '**Dieter Lohmar (`2012`)** पर दिए गए Assertion–Reason जोड़े की जाँच कीजिए:\n**Assertion [A]:** Lohmar का तर्क है कि केवल जानवर और शिशु ही नहीं, बल्कि वयस्क इंसान भी रोज़मर्रा के जीवन में बड़े पैमाने पर non-linguistic thinking पर निर्भर रहते हैं।\n**Reason [R]:** व्यावहारिक स्थानिक समस्या-समाधान, दिवास्वप्न और शब्द-पूर्व अंतर्दृष्टि नियमित रूप से मौन subject–predicate वाक्यों के बजाय **गैर-वाक्यात्मक *scenic phantasy*** के ज़रिए चलते हैं, भले ही अमूर्त वैज्ञानिक आलोचना के लिए भाषा अनिवार्य बनी रहे।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is NOT the explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, and `[R]` IS the direct phenomenological explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false because Lohmar holds adult humans lose scenic phantasy entirely once they learn grammar.',
           '`[A]` is false because Lohmar claims only chimpanzees—never language-using humans—employ scenic phantasy.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की व्याख्या नहीं है।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सीधी phenomenological व्याख्या है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है क्योंकि Lohmar मानते हैं कि व्याकरण सीखते ही वयस्क scenic phantasy पूरी तरह खो देते हैं।',
+          '`[A]` गलत है क्योंकि Lohmar दावा करते हैं कि केवल चिंपांज़ी — कभी भाषा बोलने वाले इंसान नहीं — scenic phantasy का उपयोग करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both `[A]` and `[R]` capture **Lohmar’s (`2012`)** nuanced phenomenology cleanly: he neither dismisses language’s power (`abstract theory`) nor restricts non-linguistic scenic thinking solely to animals/infants—showing fluent adults continuously think in **scenic phantasy** alongside speech.',
         teachingTakeaway:
           '**Lohmar’s Balance (`2012`):** Non-linguistic **scenic phantasy** persists in **adult humans** right alongside linguistic abstract thought!',
+        explanationHi:
+          '`[A]` और `[R]` दोनों Lohmar (`2012`) के संतुलित दृष्टिकोण को ठीक से रखते हैं: वे अमूर्त सिद्धांत में भाषा के महत्व को मानते हुए भी दिखाते हैं कि वयस्क इंसान रोज़मर्रा के व्यवहार में *scenic phantasy* का लगातार इस्तेमाल करते हैं। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Explanation',
@@ -1235,17 +1373,26 @@ const suite: CourseStudySuite = {
         topic: 'Carruthers (2002): Cross-Modular Integration & Hermer–Spelke Reorientation',
         sourceAnchor: 'Peter Carruthers (2002), Behavioral & Brain Sciences, 25, 657–726',
         stem: 'What crucial cognitive lesson does **Peter Carruthers (`2002`)** draw from **Hermer & Spelke’s spatial-reorientation experiments** (`where rats, pre-verbal toddlers, and verbally shadowed adults fail to combine geometric shape with a colored wall landmark`)?',
+        stemHi: '**Peter Carruthers (`2002`)** **Hermer और Spelke के spatial-reorientation प्रयोगों** (जहाँ चूहे, छोटे बच्चे और verbal shadowing में लगे वयस्क ज्यामितीय आकार को रंगीन दीवार के निशान के साथ जोड़ने में विफल रहते हैं) से क्या मुख्य संज्ञानात्मक सबक निकालते हैं?',
         options: [
           'That rats and human adults have completely identical linguistic competence in geometry.',
           'That color perception does not exist until a child learns twelve color adjectives.',
           'That **informationally encapsulated domain-specific modules** (`geometry` vs. `color/object`) require **natural-language Logical-Form (`LF`) representations in inner speech** to integrate their outputs into flexible **non-domain-specific thought**.',
           'That language functions purely as an external airwave modem with zero internal role in central human cognition.',
         ],
+        optionsHi: [
+          'कि चूहों और वयस्क इंसानों में ज्यामिति की भाषायी दक्षता बिल्कुल एक जैसी होती है।',
+          'कि जब तक बच्चा बारह रंगों के विशेषण नहीं सीख लेता तब तक रंग-बोध मौजूद ही नहीं होता।',
+          'कि **informationally encapsulated domain-specific modules** (`ज्यामिति` बनाम `रंग/वस्तु`) को अपने नतीजे मिलाकर लचीली **non-domain-specific सोच** बनाने के लिए **inner speech में प्राकृतिक भाषा के Logical-Form (`LF`) representations** की ज़रूरत होती है।',
+          'कि भाषा केवल एक बाहरी संदेश-मॉडेम है जिसकी केंद्रीय मानवीय सोच में कोई अंदरूनी भूमिका नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Carruthers (`2002`)** uses Hermer–Spelke (`plus verbal-shadowing interference in adults!`) as flagship evidence that **natural-language `LF` syntax serves as the internal *lingua franca* uniting encapsulated modules** into cross-modular central thought.',
         teachingTakeaway:
           '**Carruthers (`2002`):** **Modular encapsulation** + **verbal shadowing failure** → **Natural-Language `LF`** constitutes **cross-modular thought**!',
+        explanationHi:
+          'Carruthers (`2002`) के लिए Hermer–Spelke प्रयोग और वयस्कों में verbal shadowing की बाधा सबसे बड़ा प्रमाण है कि **प्राकृतिक भाषा का `LF` syntax** ही बंद modules को जोड़ने वाला अंदरूनी पुल (*lingua franca*) है। इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Species Leveling',
@@ -1278,17 +1425,26 @@ const suite: CourseStudySuite = {
         topic: 'Carruthers (2002): Moderate Constitution vs. Radical Whorfianism & Fodorian Mentalese',
         sourceAnchor: 'Peter Carruthers (2002), BBS, 25, 657–726',
         stem: 'Consider the Assertion–Reason pair regarding **Peter Carruthers (`2002`)**:\n**Assertion [A]:** Carruthers defends a *constitutive* cognitive role for natural language without collapsing into extreme Whorfian linguistic determinism.\n**Reason [R]:** He affirms that rich **domain-specific, modular thinking** (`folk physics, spatial geometry, sensory categorization`) operates non-linguistically in animals and infants, restricting **linguistic constitution (`LF`)** specifically to **non-domain-specific, cross-modular central thought**.',
+        stemHi: '**Peter Carruthers (`2002`)** के बारे में Assertion–Reason जोड़े पर विचार कीजिए:\n**Assertion [A]:** Carruthers कठोर Whorfian linguistic determinism में गिरे बिना प्राकृतिक भाषा की *संरचनात्मक (constitutive)* संज्ञानात्मक भूमिका का बचाव करते हैं।\n**Reason [R]:** वे मानते हैं कि जानवरों और शिशुओं में समृद्ध **domain-specific, modular सोच** (`folk physics, ज्यामिति, संवेदी वर्गीकरण`) बिना भाषा के चलती है, और **भाषायी संविधान (`LF`)** को वे विशेष रूप से **non-domain-specific, cross-modular central सोच** तक सीमित रखते हैं।',
         options: [
           'Both `[A]` and `[R]` are true, yet `[R]` contradicts `[A]`.',
           '`[A]` is false because Carruthers insists rats and human infants have zero mental representations.',
           '`[A]` is true, but `[R]` is false because Carruthers locates cross-modular integration in non-linguistic Mentalese rather than natural-language `LF`.',
           'Both `[A]` and `[R]` are true, and `[R]` IS the exact architectural explanation of `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, पर `[R]`, `[A]` का खंडन करता है।',
+          '`[A]` गलत है क्योंकि Carruthers जोर देते हैं कि चूहों और मानव शिशुओं में कोई मानसिक representations नहीं होते।',
+          '`[A]` सही है, लेकिन `[R]` गलत है क्योंकि Carruthers cross-modular जुड़ाव को प्राकृतिक भाषा `LF` के बजाय गैर-भाषायी Mentalese में रखते हैं।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सटीक संरचनात्मक व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Precise architectural reading of **Carruthers (`2002`)**: he threads the needle between **Fodorian pure Mentalese** and **radical Whorfianism** by assigning **modular thought** to non-linguistic systems and **cross-modular central thought** to natural-language `LF`!',
         teachingTakeaway:
           '**Carruthers’s Middle Path:** **Modular thought = non-linguistic**; **Cross-modular central thought = constitutively `LF`-linguistic**!',
+        explanationHi:
+          'Carruthers (`2002`) Fodor के शुद्ध Mentalese और कठोर Whorfianism के बीच का रास्ता चुनते हैं: modular सोच गैर-भाषायी है, पर cross-modular central सोच के लिए प्राकृतिक भाषा का `LF` अनिवार्य है। इसलिए `[A]` और `[R]` दोनों सही हैं और `[R]` सटीक व्याख्या है (चौथा विकल्प)।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Architectural Fit',
@@ -1321,17 +1477,26 @@ const suite: CourseStudySuite = {
         topic: 'Davidson (1982): Deductive Structure of “Rational Animals”',
         sourceAnchor: 'Donald Davidson (1982), “Rational Animals,” Dialectica, 36(4)',
         stem: 'Reconstruct the logical spine of **Donald Davidson’s (`1982`)** argument in *“Rational Animals”*:\n`(1) HavingBelief → ConceptOfBelief` (`evidenced by surprise`)\n`(2) ConceptOfBelief → Triangulation` (`objective truth–error norm`)\n`(3) Triangulation → Language`\nBy hypothetical syllogism + *Modus Tollens*, what follows for a non-linguistic animal (`¬Language`)?',
+        stemHi: '*"Rational Animals"* में **Donald Davidson (`1982`)** के तर्क की इस तार्किक रीढ़ को देखिए:\n`(1) HavingBelief → ConceptOfBelief` (`surprise` से प्रमाणित)\n`(2) ConceptOfBelief → Triangulation` (वस्तुनिष्ठ सच–गलती का मानक)\n`(3) Triangulation → Language`\nHypothetical syllogism और *Modus Tollens* से एक गैर-भाषायी जानवर (`¬Language`) के बारे में क्या निष्कर्ष निकलता है?',
         options: [
           '`⊢ ¬HavingBelief`: without language, a creature lacks triangulation, lacks the objective truth–error contrast (`concept of belief`), and therefore **lacks genuine propositional beliefs and rational thought** (`despite complex behavioral conditioning`).',
           '`⊢ HavingBelief ∧ ¬Language`: animals hold fully truth-evaluable propositional beliefs without needing any concept of error.',
           '`⊢ Language → ¬Triangulation`: linguistic speakers cannot enter triangular communication with shared objects.',
           '`⊢ ¬Perception`: non-linguistic animals cannot feel pain or discriminate physical shapes.',
         ],
+        optionsHi: [
+          '`⊢ ¬HavingBelief`: बिना भाषा के जीव में triangulation नहीं होता, वस्तुनिष्ठ सच–गलती का अंतर (`concept of belief`) नहीं होता, और इसलिए जटिल व्यवहार के बावजूद उसमें **सच्चे propositional beliefs और तार्किक सोच नहीं होती**।',
+          '`⊢ HavingBelief ∧ ¬Language`: जानवर बिना किसी गलती की अवधारणा के पूरी तरह सच-झूठ वाले propositional beliefs रखते हैं।',
+          '`⊢ Language → ¬Triangulation`: भाषा बोलने वाले वक्ता साझा वस्तुओं के साथ त्रिकोणीय संवाद में नहीं जुड़ सकते।',
+          '`⊢ ¬Perception`: गैर-भाषायी जानवर दर्द महसूस नहीं कर सकते या भौतिक आकारों में फर्क नहीं कर सकते।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Chaining `(1) → (2) → (3)` yields `HavingBelief → Language`; applying *Modus Tollens* with `¬Language` strictly entails **`¬HavingBelief`**! Davidson grants animals sensation and discriminative behavior, while denying genuine **propositional attitudes**.',
         teachingTakeaway:
           '**Davidson (`1982`) Chain:** `Belief` → `Concept of Belief (Surprise)` → `Triangulation` → `Language` ⇒ **`¬Language ⊢ ¬Belief`**!',
+        explanationHi:
+          '`(1) → (2) → (3)` को जोड़ने पर `HavingBelief → Language` मिलता है; अब `¬Language` पर *Modus Tollens* लगाने से सीधे `¬HavingBelief` निकलता है। Davidson जानवरों में संवेदन और भेदभाव की क्षमता तो मानते हैं, पर सच्चे propositional beliefs से इनकार करते हैं — इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Premise Denial (Non-Deductive)',
@@ -1364,17 +1529,26 @@ const suite: CourseStudySuite = {
         topic: 'Davidson (1994/1974): The “Third Dogma of Empiricism” (Scheme–Content Dualism)',
         sourceAnchor: 'Donald Davidson (1994/1974), “On the Very Idea of a Conceptual Scheme,” PAPA, Vol. 47, pp. 5–20',
         stem: 'What precisely is the **“Third Dogma of Empiricism”** dismantled by **Donald Davidson (`1994/1974`)** in *“On the Very Idea of a Conceptual Scheme”*?',
+        stemHi: '*"On the Very Idea of a Conceptual Scheme"* में **Donald Davidson (`1994/1974`)** ने किस **"Third Dogma of Empiricism"** को ध्वस्त किया?',
         options: [
           'The belief that logic relies on the principle of non-contradiction.',
           'The dualism splitting an organizing/fitting **conceptual scheme** (`language/mind`) from an unconceptualized, neutral **empirical content** (`raw experience/world`)—which Davidson argues renders talk of *radically untranslatable schemes* incoherent.',
           'The claim that external physical tables exist independently of human language.',
           'The theory that empirical science makes inductive generalizations from observation.',
         ],
+        optionsHi: [
+          'यह विश्वास कि तर्कशास्त्र principle of non-contradiction पर टिका होता है।',
+          'वह द्वैत (dualism) जो किसी व्यवस्थित करने वाली **conceptual scheme** (`भाषा/मन`) को बिना अवधारणा वाली कच्ची **empirical content** (`कच्चा अनुभव/दुनिया`) से अलग करता है — जिसके कारण पूर्णतः अनुवादहीन योजनाओं की बात असंगत हो जाती है।',
+          'यह दावा कि बाहरी भौतिक मेज़ें मानवीय भाषा से स्वतंत्र अस्तित्व रखती हैं।',
+          'यह सिद्धांत कि अनुभवात्मक विज्ञान अवलोकन से आगमनात्मक (inductive) सामान्यीकरण करता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Following Quine’s two dogmas (`analytic/synthetic` & `reductionism`), **Davidson (`1994`)** identifies **Scheme–Content Dualism** as the **Third (and last) Dogma of Empiricism**: dropping neutral uninterpreted content removes the very coherence of radically incommensurable conceptual schemes.',
         teachingTakeaway:
           '**Third Dogma (`Davidson 1994`):** Abandoning **Scheme vs. Unconceptualized Content** collapses **radical untranslatability**!',
+        explanationHi:
+          'Quine के दो dogmas के बाद **Davidson (`1994/1974`)** **Scheme–Content Dualism** को empiricism का तीसरा और अंतिम dogma बताते हैं। जैसे ही बिना व्याख्या वाले कच्चे content की कल्पना हटती है, परस्पर अनुवादहीन conceptual schemes का विचार ही ढह जाता है — इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Logical Axiom Confusion',
@@ -1407,17 +1581,26 @@ const suite: CourseStudySuite = {
         topic: 'Davidson (1994 + 1982): Principle of Charity & Consistency Across Texts',
         sourceAnchor: 'Davidson (1994/1974), pp. 5–20; Davidson (1982), Dialectica, 36(4)',
         stem: 'Which statements accurately synthesize **Donald Davidson’s (`1994/1974` & `1982`)** positions?\nI. Under the **Principle of Charity**, interpreting any unfamiliar speaker presupposes maximizing rational coherence and shared truth—making *even partial* disagreement intelligible only against massive background agreement.\nII. Davidson’s rejection of untranslatable *conceptual schemes* (`1994`) is consistent with denying *beliefs* to non-linguistic animals (`1982`), because only linguistic creatures enter the truth-governed space of interpretable belief.\nIII. Davidson (`1994`) concludes that Whorf and Kuhn proved human languages carve reality into mutually incomprehensible worlds.',
+        stemHi: '**Donald Davidson (`1994/1974` और `1982`)** के विचारों का सही संश्लेषण कौन-से कथन करते हैं?\nI. **Principle of Charity** के तहत किसी भी अनजान वक्ता की भाषा समझने के लिए उसकी तार्किक संगति और साझा सत्य को अधिकतम मानना पड़ता है — जिससे थोड़ा-सा मतभेद भी भारी पृष्ठभूमि सहमति के बिना समझ नहीं आ सकता।\nII. अनुवादहीन *conceptual schemes* को खारिज करना (`1994`) गैर-भाषायी जानवरों में *beliefs* से इनकार करने (`1982`) के साथ पूरी तरह सुसंगत है, क्योंकि केवल भाषायी जीव ही व्याख्या-योग्य सत्य-आधारित विश्वास के क्षेत्र में आते हैं।\nIII. Davidson (`1994`) निष्कर्ष निकालते हैं कि Whorf और Kuhn ने साबित कर दिया है कि मानवीय भाषाएँ वास्तविकता को परस्पर न समझे जा सकने वाले संसारों में बाँट देती हैं।',
         options: [
           'Only I',
           'Only II and III',
           'Only I and II',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Statements I and II are TRUE**, capturing both **Principle of Charity** mechanics and the internal unity between `1994` (`no alien untranslatable linguistic schemes`) and `1982` (`non-linguistic creatures lie outside propositional belief`). **Statement III is FALSE**—Whorf and Kuhn are Davidson’s central critical targets!',
         teachingTakeaway:
           '**Davidson Synthesis:** **Charity** unifies all interpretable *linguistic* thinkers (`1994`), while **Triangulation** bars *non-linguistic* animals from propositional belief (`1982`).',
+        explanationHi:
+          'कथन **I और II सही** हैं क्योंकि वे Principle of Charity और Davidson के `1982` व `1994` के लेखों की आंतरिक एकता दिखाते हैं। कथन **III गलत** है क्योंकि Davidson ठीक Whorf और Kuhn की इसी अनुवादहीनता वाली व्याख्या का खंडन करते हैं, इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Synthesis',
@@ -1452,17 +1635,26 @@ const suite: CourseStudySuite = {
         topic: 'Andy Clark (1998): Supra-Communicative View & Cognitive Scaffolding',
         sourceAnchor: 'Andy Clark (1998), “Magic Words: How Language Augments Human Computation,” CUP, 162–183',
         stem: 'Why does **Andy Clark (`1998`)** title his model the **Supra-Communicative View** of language in *“Magic Words: How Language Augments Human Computation”*?',
+        stemHi: '*"Magic Words: How Language Augments Human Computation"* में **Andy Clark (`1998`)** अपने मॉडल को भाषा का **Supra-Communicative View** नाम क्यों देते हैं?',
         options: [
           'Because Clark argues human telepathy communicates directly without spoken or written signs.',
           'Because Clark believes public language creates biological brain neurons from scratch inside the womb.',
           'Because Clark holds spoken words are useless for human communication and exist solely for aesthetic poetry.',
           'Because beyond transmitting messages between people, **public spoken and written words function as external *cognitive scaffolding***—allowing associative, connectionist brains (`like pen-and-paper arithmetic`) to offload memory and reshape computational problems.',
         ],
+        optionsHi: [
+          'क्योंकि Clark का तर्क है कि मानवीय telepathy बिना बोले या लिखे संकेतों के सीधे संवाद करती है।',
+          'क्योंकि Clark मानते हैं कि सार्वजनिक भाषा गर्भ के भीतर शुरू से जैविक brain neurons बनाती है।',
+          'क्योंकि Clark कहते हैं कि बोले गए शब्द संवाद के लिए बेकार हैं और केवल सौंदर्यात्मक कविता के लिए होते हैं।',
+          'क्योंकि लोगों के बीच संदेश भेजने से आगे बढ़कर **सार्वजनिक बोले और लिखे शब्द बाहरी *cognitive scaffolding* का काम करते हैं** — जिससे pattern-matching करने वाले connectionist दिमाग़ (कागज़-पेन के गणित की तरह) स्मृति का बोझ हल्का करके गणनात्मक समस्याएँ आसान बना लेते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Verbatim **Clark (`1998`)**: *Supra-communicative* means language goes **above and beyond mere message-transfer (`communicative-only view`)**, operating as **external computational scaffolding** for pattern-completing neural networks.',
         teachingTakeaway:
           '**Clark (`1998`):** Words = **pen-and-paper computational scaffolding** turning sloppy neural pattern-matchers into hybrid symbolic reasoners!',
+        explanationHi:
+          '**Clark (`1998`)** के अनुसार *supra-communicative* का अर्थ है केवल संदेश पहुँचाने से ऊपर उठकर काम करना: सार्वजनिक शब्द connectionist neural networks के लिए बाहरी computational सहारा बनते हैं। इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Parapsychology Distortion',
@@ -1495,17 +1687,26 @@ const suite: CourseStudySuite = {
         topic: 'Andy Clark (1998): Token-Trained Chimps & Second-Order Cognitive Dynamics',
         sourceAnchor: 'Andy Clark (1998), CUP, pp. 162–183',
         stem: 'In **Andy Clark’s (`1998`)** discussion of **Thompson, Oden & Boysen’s token-trained chimpanzees** and human **second-order cognitive dynamics**, *how* do external tokens/words unlock higher-order relational thinking?',
+        stemHi: '**Andy Clark (`1998`)** द्वारा **Thompson, Oden & Boysen के token-trained चिंपांज़ियों** और मानव **second-order cognitive dynamics** के विश्लेषण में, बाहरी tokens/शब्द उच्च-स्तरीय संबंधात्मक सोच (relational thinking) का दरवाज़ा *कैसे* खोलते हैं?',
         options: [
           'By providing **concrete, stable perceptual tags** (`e.g., heart = same, circle = different`) that compress abstract relations into **manipulable “objects”**, enabling brains to think *about* relations and audit/critique **their own thoughts**.',
           'By surgically implanting an innate Chomskyan grammar module inside the chimpanzees’ prefrontal cortex.',
           'By forcing chimpanzees to memorize Davidson’s Principle of Charity before solving matching tasks.',
           'By replacing all visual perception with purely auditory sound waves.',
         ],
+        optionsHi: [
+          '**ठोस, स्थिर प्रत्यक्ष टैग** (`जैसे दिल = समान, गोला = भिन्न`) देकर जो अमूर्त संबंधों को **सँभाली जा सकने वाली "वस्तुओं"** में बदल देते हैं, जिससे दिमाग़ संबंधों के *बारे में* सोच सकता है और **अपने ही विचारों की जाँच-आलोचना** कर सकता है।',
+          'चिंपांज़ियों के prefrontal cortex में ऑपरेशन करके जन्मजात Chomskyan व्याकरण module लगाकर।',
+          'मिलान वाले कार्य हल करने से पहले चिंपांज़ियों को Davidson का Principle of Charity रटवाकर।',
+          'पूरी दृश्य धारणा को केवल श्रव्य ध्वनि तरंगों से बदलकर।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exactly as **Clark (`1998`)** analyzes Boysen’s chimps and human reflection: external labels turn fleeting abstract relations (`“sameness-of-sameness”`) and inner thoughts into **stable, inspectable perceptual objects**, unlocking **second-order cognitive dynamics**!',
         teachingTakeaway:
           '**Clark’s Mechanism (`1998`):** Label an abstract relation → **turn a relation into a stable object of thought** → **Second-Order Self-Critique**!',
+        explanationHi:
+          'Clark (`1998`) दिखाते हैं कि जब किसी अमूर्त संबंध (जैसे "समानता की समानता") या विचार को एक ठोस बाहरी लेबल दे दिया जाता है, तो दिमाग़ उसे एक स्थिर प्रत्यक्ष वस्तु की तरह देख और परख सकता है — यही **second-order self-critique** की चाबी है। इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Surgical Nativism',
@@ -1538,17 +1739,26 @@ const suite: CourseStudySuite = {
         topic: 'Ruth Garrett Millikan (2001): Biosemantics & Linguistic Understanding as Perception',
         sourceAnchor: 'Ruth Garrett Millikan (2001), “The language-thought partnership: a bird’s eye view,” Language & Communication, 157–166',
         stem: 'Why does **Ruth Garrett Millikan (`2001`)** compare **comprehending straightforward linguistic utterances** directly to **biological sensory perception**?',
+        stemHi: '**Ruth Garrett Millikan (`2001`)** सीधे-सादे भाषायी वाक्यों को समझने की तुलना सीधे **जैविक इंद्रिय-बोध (biological sensory perception)** से क्यों करती हैं?',
         options: [
           'Because Millikan believes spoken words literally bounce off objects like photons before hitting the retina.',
           'Because under **biosemantics**, public sentences and inner concepts share evolved **proper functions** uniting producers and consumers—making normal literal comprehension a **direct, non-inferential world-tracking conduit** rather than laborious mind-reading.',
           'Because Millikan denies speakers ever possess internal thoughts or mental representations at all.',
           'Because human language evolved exclusively in the 20th century without any biological continuity.',
         ],
+        optionsHi: [
+          'क्योंकि Millikan मानती हैं कि बोले गए शब्द सचमुच फोटॉन की तरह वस्तुओं से टकराकर आँख की रेटिना पर गिरते हैं।',
+          'क्योंकि **biosemantics** के तहत सार्वजनिक वाक्यों और अंदरूनी concepts के साझा विकसित **proper functions** उत्पादकों और उपभोक्ताओं को जोड़ते हैं — जिससे सामान्य शाब्दिक समझ जटिल मन-पढ़ने के बजाय **सीधे, गैर-अनुमानित दुनिया-पहचानने के माध्यम** की तरह काम करती है।',
+          'क्योंकि Millikan इस बात से इनकार करती हैं कि वक्ताओं में कोई अंदरूनी विचार या मानसिक representations होते हैं।',
+          'क्योंकि मानव भाषा किसी जैविक निरंतरता के बिना केवल 20वीं सदी में विकसित हुई।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In **Millikan (`2001`)**, teleosemantic **proper functions** tie sign-producers and sign-consumers together so that under normal trust conditions, hearing *“It’s raining”* delivers world-information **directly—like perceiving rain through a social sensory extension**!',
         teachingTakeaway:
           '**Millikan (`2001`):** Understanding sincere speech = **direct social perception**, grounded in evolved **producer–consumer proper functions**!',
+        explanationHi:
+          'Millikan (`2001`) के अनुसार teleosemantic **proper functions** वक्ता और श्रोता को इस तरह जोड़ते हैं कि सामान्य भरोसे में "बारिश हो रही है" सुनना सीधे बाहर बारिश देखने जैसा world-tracking अनुभव देता है, बिना भारी Gricean अनुमान के। इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Physics Confusion',
@@ -1581,17 +1791,26 @@ const suite: CourseStudySuite = {
         topic: 'Millikan (2001): Pushmi-Pullyu Representations & Substance Concepts',
         sourceAnchor: 'Ruth Garrett Millikan (2001), Language & Communication, pp. 157–166',
         stem: 'Which statements accurately reflect **Ruth Millikan’s (`2001`)** account of the **language–thought partnership**?\nI. **Pushmi-pullyu representations** in simpler animals fuse descriptive fact (`“food here”`) and action directive (`“eat now”`) simultaneously, whereas human thought and language decouple facts from goals.\nII. Public linguistic words actively partner with developing minds to isolate and track stable real-world **substance concepts** (`kinds, stuffs, individuals`) across changing appearances.\nIII. Language dominates thought like a unilateral dictator, forcing minds to invent nonexistent objects.',
+        stemHi: '**Ruth Millikan (`2001`)** के **language–thought partnership** विवरण को इनमें से कौन-से कथन ठीक से दर्शाते हैं?\nI. सरल जानवरों में **pushmi-pullyu representations** तथ्यात्मक जानकारी ("यहाँ भोजन है") और क्रिया-आदेश ("अभी खाओ") को एक साथ जोड़े रखते हैं, जबकि मानवीय सोच और भाषा तथ्य को लक्ष्य से अलग कर देते हैं।\nII. सार्वजनिक शब्द विकसित होते मन के साथ मिलकर बदलते रूपों के बीच स्थायी **substance concepts** (`प्रजातियाँ, पदार्थ, व्यक्ति`) को पहचानने और ट्रैक करने में मदद करते हैं।\nIII. भाषा विचार पर तानाशाह की तरह हावी होकर मन से अस्तित्वहीन चीज़ें गढ़वाती है।',
         options: [
           'Only I',
           'Only II and III',
           'Only I and II',
           'I, II, and III',
         ],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'I, II, और III सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Statements I and II are TRUE**, summarizing Millikan’s evolutionary progression from *pushmi-pullyu* signals to decoupled beliefs/desires and the cooperative co-development of words and **substance concepts**. **Statement III is FALSE**—Millikan explicitly rejects unilateral mastery in favor of a **cooperative partnership** anchored in real-world tracking.',
         teachingTakeaway:
           '**Millikan (`2001`):** From **pushmi-pullyu signals** to **decoupled fact/directive**, words and **substance concepts** form a **mutual partnership**!',
+        explanationHi:
+          'कथन **I और II सही** हैं क्योंकि Millikan (`2001`) pushmi-pullyu संकेतों से अलग हुए तथ्यों-इच्छाओं तक के विकास और शब्दों व substance concepts की सह-साझेदारी को समझाती हैं। कथन **III गलत** है क्योंकि वे मालिक–गुलाम का नहीं बल्कि परस्पर **partnership** का मॉडल देती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Selection',
@@ -1624,17 +1843,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparative Unit 3–4 Synthesis: Clark (1998) vs. Carruthers (2002) & Millikan (2001)',
         sourceAnchor: 'Clark (1998), pp. 162–183; Carruthers (2002), pp. 657–726; Millikan (2001), pp. 157–166',
         stem: 'Assess the Assertion–Reason pair synthesizing **Units 3 and 4**:\n**Assertion [A]:** Although both **Peter Carruthers (`2002`)** and **Andy Clark (`1998`)** reject the pure communicative view of language, their underlying cognitive architectures differ fundamentally.\n**Reason [R]:** Carruthers argues an internal Chomskyan **Logical-Form (`LF`) language module** is constitutively needed to unite encapsulated domain-specific modules, whereas Clark treats **public words as external computational scaffolding** that augments **connectionist pattern-matching brains** from the outside in.',
+        stemHi: '**Unit 3 और Unit 4** का समन्वय करने वाले इस Assertion–Reason जोड़े का मूल्यांकन कीजिए:\n**Assertion [A]:** हालाँकि **Peter Carruthers (`2002`)** और **Andy Clark (`1998`)** दोनों भाषा के केवल communicative दृष्टिकोण को खारिज करते हैं, फिर भी उनके बुनियादी संज्ञानात्मक ढाँचे (cognitive architectures) मूल रूप से अलग हैं।\n**Reason [R]:** Carruthers का तर्क है कि बंद domain-specific modules को जोड़ने के लिए एक आंतरिक Chomskyan **Logical-Form (`LF`) भाषा module** संरचनात्मक रूप से ज़रूरी है, जबकि Clark **सार्वजनिक शब्दों को बाहरी computational scaffolding** मानते हैं जो **connectionist pattern-matching दिमाग़** को बाहर से सशक्त बनाते हैं।',
         options: [
           'Both `[A]` and `[R]` are true, yet `[R]` is unrelated to `[A]`.',
           '`[A]` is false because Carruthers (`2002`) and Clark (`1998`) defend the exact same pure Mentalese architecture.',
           '`[A]` is true, but `[R]` is false because Clark (`1998`) denies connectionist networks can ever use external words.',
           'Both `[A]` and `[R]` are true, and `[R]` IS the exact architectural contrast explaining `[A]`.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, पर `[R]` का `[A]` से कोई संबंध नहीं है।',
+          '`[A]` गलत है क्योंकि Carruthers (`2002`) और Clark (`1998`) बिल्कुल एक ही शुद्ध Mentalese ढाँचे का बचाव करते हैं।',
+          '`[A]` सही है, लेकिन `[R]` गलत है क्योंकि Clark (`1998`) मानते हैं कि connectionist networks कभी बाहरी शब्दों का इस्तेमाल नहीं कर सकते।',
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` को समझाने वाला सटीक संरचनात्मक अंतर है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Master-level synthesis! Both **Carruthers (`2002`)** and **Clark (`1998`)** reject reducing language to a mere communication wire—yet **Carruthers** posits **internal modular `LF` constitution**, while **Clark** grounds augmentation in **connectionist brains + external public word-artifacts** (`complemented by Millikan’s 2001 biosemantic partnership`)!',
         teachingTakeaway:
           '**Architectural Map:** **Carruthers (`2002`)** = `Internal LF bridging modules`; **Clark (`1998`)** = `Connectionist brain + external word-scaffolding`; **Millikan (`2001`)** = `Biosemantic partnership`.',
+        explanationHi:
+          '`[A]` और `[R]` दोनों एकदम सही हैं और `[R]` सीधे उस वास्तुशिल्प अंतर को बताता है जो Carruthers (आंतरिक modular `LF` पुल) और Clark (connectionist दिमाग़ + बाहरी word-scaffolding) को अलग करता है। इसलिए चौथा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Comparison',
@@ -1668,6 +1896,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Whorf, Lakoff (1987) & Wittgenstein/Proudfoot (2009)',
         instruction: 'Match each Unit 1 concept cleanly with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 1 के हर concept को उसके सटीक दार्शनिक विवरण से सही-सही मिलाइए।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Analytical Characterization',
         pairs: [
@@ -1676,30 +1906,40 @@ const suite: CourseStudySuite = {
             left: 'Cryptotype (Whorf / Lakoff 1987)',
             right: 'Submerged covert grammatical category steering implicit classification without overt surface affixes',
             rationale: 'Shows Whorfian relativity targets deep grammar rather than naive isolated vocabulary trivia.',
+            rationaleHi:
+              'Whorf और Lakoff (`1987`) का **cryptotype** दिखाता है कि linguistic relativity केवल ऊपर दिखने वाले शब्दों पर नहीं बल्कि गहरे छिपे व्याकरणिक वर्गीकरण पर टिकती है।',
           },
           {
             id: 'p2',
             left: 'Translation vs. Understanding (Lakoff)',
             right: 'Distinguishes preserving coarse external reference from grasping internal embodied cognitive models',
             rationale: 'Defuses Davidsonian anti-relativism by decoupling rough translatability from conceptual identity.',
+            rationaleHi:
+              'Lakoff **translation बनाम understanding** का अंतर करके दिखाते हैं कि कामचलाऊ अनुवाद हो जाने का मतलब एक जैसे embodied cognitive models होना नहीं है, जिससे Davidsonian विरोध कमज़ोर पड़ता है।',
           },
           {
             id: 'p3',
             left: 'Experiential Realism (Lakoff 1987)',
             right: 'Grounds shared bodily constraints beneath genuine cross-linguistic divergence in cognitive models',
             rationale: 'Avoids both objectivist universalism and incoherent anything-goes relativism.',
+            rationaleHi:
+              '**Experiential realism** (Lakoff `1987`) साझा शारीरिक अनुभव की ज़मीन रखते हुए भी अलग-अलग भाषाओं के cognitive models में वास्तविक अंतर स्वीकार करता है।',
           },
           {
             id: 'p4',
             left: 'Wittgensteinian Anti-Mentalism (Proudfoot)',
             right: 'Rejects treating meaning as a private inner mental accompaniment behind public words',
             rationale: 'Reframes “Does language shape thought?” away from two-realm Cartesian causality.',
+            rationaleHi:
+              'Proudfoot (`2009`) का **Wittgensteinian anti-mentalism** अर्थ को शब्दों के पीछे छिपी निजी मानसिक वस्तु मानने से इनकार करके पुरानी Cartesian बहस को बदल देता है।',
           },
           {
             id: 'p5',
             left: 'Public Language-Games (Proudfoot 2009)',
             right: 'Provides normative rule-following criteria constituting concepts without collapsing into behaviorism',
             rationale: 'Explains why silent thinking exists while conceptual correctness remains publicly anchored.',
+            rationaleHi:
+              '**Public language-games** अवधारणाओं के सही-गलत प्रयोग के लिए सार्वजनिक कसौटी देते हैं, बिना मौन चिंतन को नकारे या behaviorism में गिरे।',
           },
         ],
       },
@@ -1709,6 +1949,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Vygotsky (1986/1934, Ch. 7) & Dieter Lohmar (2012)',
         instruction: 'Match each developmental or phenomenological concept cleanly with its exact role.',
+        instructionHi:
+          'हर developmental या phenomenological concept को उसकी सटीक भूमिका से मिलाइए।',
         columnAHeader: 'Term / Mechanism',
         columnBHeader: 'Theoretical Function',
         pairs: [
@@ -1717,30 +1959,40 @@ const suite: CourseStudySuite = {
             left: 'Pre-Linguistic Thought & Pre-Intellectual Speech',
             right: 'Separate ape/infant practical intelligence and emotional babbling curves merging around age two',
             rationale: 'Vygotsky’s decisive rebuttal to both behaviorist identity and total independence.',
+            rationaleHi:
+              'Vygotsky की **pre-linguistic thought** और **pre-intellectual speech** की दो अलग धाराएँ लगभग दो साल की उम्र में मिलकर behaviorist एकरूपता और पूर्ण अलगाव दोनों को खारिज करती हैं।',
           },
           {
             id: 'p2',
             left: 'Word Meaning (Unit Analysis, Vygotsky)',
             right: 'Smallest living unit of verbal thought uniting communicative speech and conceptual generalization',
             rationale: 'Preserves functional unity unlike atomistic sound-vs.-thought decomposition.',
+            rationaleHi:
+              '**Word meaning** (Vygotsky का unit analysis) शाब्दिक सोच की सबसे छोटी जीवंत इकाई है जो ध्वनि और विचार को अलग करने के बजाय उनकी कार्यात्मक एकता बचाती है।',
           },
           {
             id: 'p3',
             left: 'Pure Predication in Inner Speech',
             right: 'Syntactic abbreviation dropping shared subjects because speaker and addressee are identical',
             rationale: 'Shows childhood egocentric speech goes underground rather than fading as Piaget claimed.',
+            rationaleHi:
+              'Inner speech में **pure predication** (साझा subject को छोड़ना) साबित करता है कि बचपन की egocentric speech Piaget के दावे की तरह खत्म नहीं होती बल्कि भीतर चली जाती है।',
           },
           {
             id: 'p4',
             left: 'Smysl (Sense) vs. Znachenie (Meaning)',
             right: 'Fluid contextual psychological significance dominating stable shared dictionary cores in inner speech',
             rationale: 'Explains how single internal words condense dense cascades of thought.',
+            rationaleHi:
+              '**Smysl (sense) बनाम znachenie (meaning)** दिखाता है कि inner speech में संदर्भ का समृद्ध भाव स्थिर dictionary अर्थ पर हावी रहता है और एक ही शब्द में ढेर सारे विचार सिमट जाते हैं।',
           },
           {
             id: 'p5',
             left: 'Scenic Phantasy & Empirical Types (Lohmar)',
             right: 'Husserlian quasi-perceptual mental simulations and passive associative generalizations operating without words',
             rationale: 'Demonstrates non-linguistic counterfactual reasoning in animals, infants, and adults.',
+            rationaleHi:
+              'Lohmar (`2012`) की **scenic phantasy** और **empirical types** दिखाते हैं कि जानवर, शिशु और वयस्क बिना शब्दों के भी मानसिक दृश्य चलाकर counterfactual सोच कर सकते हैं।',
           },
         ],
       },
@@ -1750,6 +2002,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Carruthers (2002) & Donald Davidson (1982, 1994)',
         instruction: 'Match each constitutive thesis or argument cleanly with its exact philosophical significance.',
+        instructionHi:
+          'हर constitutive सिद्धांत या तर्क को उसके सही दार्शनिक महत्व से मिलाइए।',
         columnAHeader: 'Theory / Argument',
         columnBHeader: 'Core Claim',
         pairs: [
@@ -1758,30 +2012,40 @@ const suite: CourseStudySuite = {
             left: 'Cross-Modular Integration via LF (Carruthers)',
             right: 'Natural-language logical form unites encapsulated brain modules into non-domain-specific central thought',
             rationale: 'Explains Hermer–Spelke reorientation results and verbal-shadowing disruption.',
+            rationaleHi:
+              'Carruthers (`2002`) का **cross-modular integration via LF** बताता है कि Hermer–Spelke के प्रयोगों में ज्यामिति और रंग जोड़ने के लिए प्राकृतिक भाषा का logical form अनिवार्य है।',
           },
           {
             id: 'p2',
             left: 'Modular Non-Linguistic Thought (Carruthers)',
             right: 'Grants animals and infants domain-specific spatial, physical, and social representations without language',
             rationale: 'Separates Carruthers’s moderate constitution cleanly from Davidson’s total animal-belief denial.',
+            rationaleHi:
+              'Carruthers द्वारा **modular non-linguistic thought** को स्वीकार करना उनके मध्यम दृष्टिकोण को Davidson द्वारा जानवरों के विश्वासों के पूर्ण खंडन से साफ अलग करता है।',
           },
           {
             id: 'p3',
             left: 'Triangulation & Surprise (Davidson 1982)',
             right: 'Ties propositional belief to grasping objective truth vs. error through shared linguistic communication',
             rationale: 'Grounds Davidson’s controversial denial of genuine beliefs to non-linguistic animals.',
+            rationaleHi:
+              'Davidson (`1982`) का **triangulation और surprise** तर्क propositional belief को साझा भाषायी संवाद से बनी वस्तुनिष्ठ सच–गलती की कसौटी से जोड़ता है।',
           },
           {
             id: 'p4',
             left: 'Third Dogma: Scheme–Content Dualism',
             right: 'Splits an organizing conceptual framework from raw uninterpreted experience, breeding illusory untranslatability',
             rationale: 'Demolished in Davidson (1994/1974) as incoherent alongside Quine’s first two dogmas.',
+            rationaleHi:
+              '**Third Dogma (Scheme–Content Dualism)** को Davidson (`1994/1974`) ने Quine के दो dogmas के आगे बढ़ाकर असंगत साबित किया, जिससे पूर्ण अनुवादहीनता का भ्रम टूटता है।',
           },
           {
             id: 'p5',
             left: 'Principle of Charity (Davidson 1994)',
             right: 'Requires maximizing truth and coherence in radical interpretation, blocking radical incommensurability',
             rationale: 'Shows local conceptual contrast presupposes massive shared world-agreement.',
+            rationaleHi:
+              '**Principle of Charity** (Davidson `1994`) दिखाता है कि किसी वक्ता को समझने के लिए व्यापक साझा सत्य मानना ज़रूरी है, इसलिए स्थानीय अंतर भी बड़ी सहमति पर टिकते हैं।',
           },
         ],
       },
@@ -1791,6 +2055,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Andy Clark (1998) & Ruth Garrett Millikan (2001)',
         instruction: 'Match each Unit 4 augmentation or biosemantic concept cleanly with its precise mechanism.',
+        instructionHi:
+          'Unit 4 के हर augmentation या biosemantic concept को उसके सटीक तंत्र से मिलाइए।',
         columnAHeader: 'Mechanism / Concept',
         columnBHeader: 'Philosophical Role',
         pairs: [
@@ -1799,30 +2065,40 @@ const suite: CourseStudySuite = {
             left: 'Supra-Communicative View (Clark 1998)',
             right: 'Public words act as external computational artifacts transforming connectionist brain workspaces',
             rationale: 'Pen-and-paper analogy extending cognition beyond inner brain boundaries.',
+            rationaleHi:
+              'Clark (`1998`) का **Supra-Communicative View** कागज़-पेन के उदाहरण से दिखाता है कि सार्वजनिक शब्द बाहरी गणनात्मक औज़ार बनकर connectionist दिमाग़ की सीमाएँ बढ़ाते हैं।',
           },
           {
             id: 'p2',
             left: 'Second-Order Cognitive Dynamics (Clark)',
             right: 'Using externalized linguistic statements as stable objects to inspect, critique, and debug own reasoning',
             rationale: 'Explains human self-critical reflection and relational abstraction in token-trained chimps.',
+            rationaleHi:
+              '**Second-order cognitive dynamics** (Clark) बताता है कि बाहरी लिखे-बोले वाक्य हमें अपने विचारों को वस्तु की तरह जाँचने और सुधारने की क्षमता देते हैं।',
           },
           {
             id: 'p3',
             left: 'Language Understanding as Perception (Millikan)',
             right: 'Normal literal comprehension picks up external world facts directly via evolved proper functions',
             rationale: 'Replaces cumbersome Gricean mind-reading with direct social sensory extension.',
+            rationaleHi:
+              'Millikan (`2001`) का **language understanding as perception** मॉडल जटिल Gricean मन-पढ़ने के बजाय विकसित proper functions के ज़रिए सीधे दुनिया की जानकारी ग्रहण करने की बात करता है।',
           },
           {
             id: 'p4',
             left: 'Pushmi-Pullyu Representations (Millikan)',
             right: 'Early undifferentiated signals fusing factual description and behavioral command simultaneously',
             rationale: 'Highlights humanity’s evolutionary leap to decoupled beliefs and directives.',
+            rationaleHi:
+              '**Pushmi-pullyu representations** सरल जानवरों के वे एकीकृत संकेत हैं जिनसे आगे बढ़कर इंसान तथ्य और आदेश को अलग-अलग रख पाता है।',
           },
           {
             id: 'p5',
             left: 'Substance Concepts Partnership (Millikan)',
             right: 'Public words and mental trackers co-evolve to re-identify enduring kinds across shifting appearances',
             rationale: 'Dissolves master-vs.-slave hierarchies between language and thought.',
+            rationaleHi:
+              '**Substance concepts partnership** दिखाती है कि सार्वजनिक शब्द और मानसिक पहचान-तंत्र मिलकर स्थायी चीज़ों को ट्रैक करते हैं, जिससे भाषा–विचार में मालिक–गुलाम का भेद मिटता है।',
           },
         ],
       },
@@ -1837,6 +2113,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **George Lakoff’s (`1987, Ch. 18`)** distinction between **translation** and **understanding**, and show how it defends Whorfian linguistic relativity against universalist critiques.',
+        questionHi:
+          '**George Lakoff (`1987, Ch. 18`)** के **translation** और **understanding** के अंतर को समझाइए, और दिखाइए कि यह universalist आलोचनाओं के खिलाफ Whorfian linguistic relativity का बचाव कैसे करता है।',
         keyTermsToInclude: [
           'Linguistic Relativity vs. Determinism',
           'Cryptotypes vs. Phenotypes',
@@ -1850,6 +2128,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 18 (*“Whorf and Relativism”*) of *Women, Fire and Dangerous Things* (`1987`), **George Lakoff** rescues Benjamin Lee Whorf from the straw-man caricature of **linguistic determinism** (`the absurd claim that speakers cannot perceive anything lacking an English-style word`). Genuine **linguistic relativity** focuses instead on how **overt grammatical categories (`phenotypes`) and hidden grammatical reactances (`cryptotypes`)** habitually organize attention, memory, and categorization.\n\nLakoff’s sharpest conceptual weapon against universalist critics is his distinction between **translation** and **understanding**. Critics routinely infer from practical bilingual translation (`e.g., rendering Hopi or Dyirbal sentences into rough English`) that all humans share an identical underlying conceptual system. Lakoff exposes this equivocation: **translation** merely preserves coarse external reference or truth-conditions across languages, whereas **understanding** requires inhabiting a language’s internal **idealized cognitive models (`ICMs`)** and metaphorical structures. One can learn to *understand* an unfamiliar conceptual framing (`showing languages are not sealed prisons`), yet translating it mechanically often flattens its conceptual architecture. Grounded in **experiential realism**—acknowledging shared biological perception alongside culturally variable grammatical models—Lakoff demonstrates that meaningful cross-linguistic relativity thrives without requiring radical mutual untranslatability.',
+        simpleAnswerHi:
+          'पहले वास्तविक **Whorfian linguistic relativity** को **linguistic determinism** के गलत चित्रण से अलग कीजिए: Lakoff (`1987, Ch. 18`) दिखाते हैं कि Whorf यह नहीं कहते कि बिना शब्द के इंसान देख नहीं सकता, बल्कि यह कि overt (`phenotypes`) और covert (`cryptotypes`) व्याकरणिक ढाँचे हमारी आदतन सोच को दिशा देते हैं। फिर **translation** (मोटे तौर पर बाहरी संदर्भ मिलाना) और **understanding** (अंदरूनी cognitive models और रूपकों को जीना-समझना) का स्पष्ट अंतर रखिए। इसके बाद दिखाइए कि Davidson जैसे universalists यह मानकर भूल करते हैं कि अगर अनुवाद हो सकता है तो वैचारिक प्रणालियाँ भी एक हैं — जबकि मोटा अनुवाद अलग-अलग cognitive models के रहते हुए भी संभव है। अंत में **experiential realism** जोड़िए कि साझा शारीरिक अनुभव के ऊपर यह मध्यम सापेक्षता पूरी तरह सुसंगत है।',
         examinerNote:
           'Credit clear separation of **Relativity vs. Determinism**, **Cryptotypes**, **Translation ≠ Understanding**, and **Experiential Realism**.',
         sourceAnchor: 'George Lakoff (1987), “Whorf and Relativism,” Ch. 18 in Women, Fire and Dangerous Things',
@@ -1862,6 +2142,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate **Diane Proudfoot’s (`2009`)** claim that **Wittgenstein’s (*Philosophical Investigations*)** anti-mentalism transforms the *“Does language shape thought?”* debate, comparing her Wittgensteinian constitutive view with **George Lakoff’s (`1987`)** defense of Whorfian linguistic relativity.',
+        questionHi:
+          '**Diane Proudfoot (`2009`)** के इस दावे का आलोचनात्मक मूल्यांकन कीजिए कि **Wittgenstein (*Philosophical Investigations*)** का anti-mentalism "क्या भाषा विचार को आकार देती है?" बहस को बदल देता है, और उनके Wittgensteinian constitutive दृष्टिकोण की तुलना **George Lakoff (`1987`)** के Whorfian linguistic relativity बचाव से कीजिए।',
         keyTermsToInclude: [
           'Cartesian Mentalism / Inner Mental Representations',
           'Language-Games & Forms of Life',
@@ -1878,6 +2160,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Two Challenges to Orthodoxy:** Standard cognitive science frequently reduces the language–thought question to a causal competition between two independent realms: innate non-linguistic *Mentalese* versus external public words. Unit 1 disrupts this binary from two complementary yet distinct angles: **George Lakoff (`1987, Ch. 18`)** rehabilitates Whorfian **linguistic relativity** within embodied cognitive linguistics, whereas **Diane Proudfoot (`2009`)** mobilizes **Ludwig Wittgenstein’s *Philosophical Investigations*** to challenge the mentalist picture underlying the question *“Does language shape thought?”* itself.\n\n**2. Proudfoot (2009): Exposing the Mentalist Presupposition:** In *“Meaning and mind: Wittgenstein’s relevance for the ‘Does Language Shape Thought?’ debate”*, **Proudfoot (`2009`)** observes that psychologists and neo-Whorfians alike often interpret *thought* as a private stream of inner mental pictures or Mentalese propositions running behind spoken words. On that Cartesian picture, asking whether language shapes thought means asking whether public vocabulary causally nudges private inner tokens. Wittgenstein’s **anti-mentalism** strikes at this foundation:\n- **Meaning Is Not a Mental Process:** An inner image or unspoken flash cannot confer meaning by itself; meaning lives in public, rule-governed **language-games** woven into shared **forms of life**.\n- **Normative Criteria (`Rule-Following`):** An isolated private mental item lacks any objective boundary between *“it seems right to me”* and *“it is right.”* Shared linguistic practices supply the normative criteria making conceptual correctness possible.\n- **Constitution Over Mere Causation:** Complex propositional attitudes (*“hoping Tuesday’s train arrives on time”*) are not wordless inner movies wearing verbal captions; mastery of public linguistic grammar **constitutes** what it is to hold such thoughts.\n\nCrucially, **Proudfoot (`2009`)** refutes the chronic misreading of Wittgenstein as a **crude behaviorist**: denying that *meaning* consists in hidden inner mental objects neither denies that humans think silently to themselves nor forbids empirical psychologists from studying cross-linguistic reaction times or perceptual effects.\n\n**3. Lakoff (1987, Ch. 18): Rehabilitating Whorfian Relativity:** While Proudfoot questions mental-representation presuppositions, **Lakoff (`1987`)** rescues **Benjamin Lee Whorf** from the caricature of **linguistic determinism**. Real Whorfian relativity tracks how systematic differences in **overt (`phenotypes`) and covert (`cryptotypes`) grammatical categories**, idealized cognitive models (`ICMs`), and entrenched metaphors shape habitual reasoning. Through his pivotal distinction between **translation** (`preserving coarse external reference`) and **understanding** (`sharing internal conceptual models`), Lakoff blocks universalist dismissals—showing languages can be roughly translatable while still encoding genuinely divergent conceptualizations grounded in **experiential realism**.\n\n**4. Critical Dialogue & Verdict:** Placing **Proudfoot (`2009`)** beside **Lakoff (`1987`)** reveals both constructive alliance and deep philosophical friction. On one hand, both thinkers dismantle **objectivist universalism** (`the myth that concepts are language-neutral mirrors of pre-cut reality`) and anchor meaning in **embodied, socio-practical human activity**. On the other hand, Lakoff’s cognitive-linguistic appeal to internal **idealized cognitive models** risks re-entering the very **mental-representation** paradigm Wittgenstein’s anti-mentalism warns against—unless cognitive models are read, compatibly with Proudfoot, not as self-interpreting private mental objects, but as sub-personal neural patterns enabling participation in public **language-games**. Together, Lakoff and Proudfoot elevate Unit 1 beyond crude *determinism vs. universalism* binaries toward a sophisticated synthesis of **embodied grammar and constitutive linguistic practice**.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध की शुरुआत Unit 1 के दो बड़े विकल्पों से कीजिए: एक तरफ़ **Lakoff/Whorf** की अनुभवात्मक-संज्ञानात्मक सापेक्षता और दूसरी तरफ़ **Proudfoot/Wittgenstein** का constitutive anti-mentalism। पहले भाग में Proudfoot (`2009`) के हवाले से दिखाइए कि आम बहस एक छिपे **mentalism** (निजी Mentalese बनाम बाहरी शब्द) पर टिकी है, जिसे Wittgenstein यह कहकर तोड़ते हैं कि अर्थ किसी निजी मानसिक वस्तु में नहीं बल्कि सार्वजनिक **language-games** में है। दूसरे भाग में behaviorism के आरोप से Wittgenstein का बचाव कीजिए (मौन सोच होती है, पर सही-गलत के पैमाने सार्वजनिक हैं)। तीसरे भाग में Lakoff (`1987`) का **cryptotypes**, **translation ≠ understanding** और **experiential realism** समझाइए। अंत में दोनों की तुलना कीजिए: जहाँ Lakoff संज्ञानात्मक प्रतिनिधित्वों की बात करते हैं जिनसे Wittgenstein सतर्क रहेंगे, वहीं दोनों भाषा को विचारों का मात्र निष्क्रिय बाहरी खोल मानने से इनकार करते हैं।',
         examinerNote:
           'Top-band 20-mark essays nail **Proudfoot’s mentalism-vs.-behaviorism distinction**, **Wittgensteinian constitutive grammar**, **Lakoff’s `translation ≠ understanding` + `cryptotypes`**, and the **explicit friction over internal cognitive models**.',
         sourceAnchor: 'Diane Proudfoot (2009), pp. 163–183; George Lakoff (1987), Ch. 18',
@@ -1890,6 +2174,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Lev Vygotsky’s (`1986/1934, Ch. 7`)** account of how **egocentric speech** transforms into **inner speech**, noting the syntactic rule of **predication** and the contrast between **sense (`smysl`)** and **meaning (`znachenie`)**.',
+        questionHi:
+          '**Lev Vygotsky (`1986/1934, Ch. 7`)** के इस विवरण का सार लिखिए कि **egocentric speech** कैसे **inner speech** में बदलती है, और **predication** के व्याकरणिक नियम तथा **sense (`smysl`)** व **meaning (`znachenie`)** के अंतर को स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Piaget vs. Vygotsky on Egocentric Speech',
           'Internalization (Vnutrennyaya Rech / Inner Speech)',
@@ -1903,6 +2189,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 7 (*“Thought and Word”*) of *Thought and Language* (`1986/1934`), **Lev Vygotsky** overturns **Jean Piaget’s** claim that childhood **egocentric speech** reflects autistic immaturity and simply disappears upon socialization. Through experiments manipulating communicative difficulty and task obstacles (`showing self-talk doubles under hard puzzles yet plunges when social peers cannot hear`), Vygotsky demonstrates that egocentric speech is **socially originated cognitive self-guidance** that transitions inward to become **inner speech (`vnutrennyaya rech`)**.\n\nUnlike external dialogue, **inner speech** undergoes dramatic structural transformation along two laws:\n1. **Syntactic Abbreviation (`Pure Predication`):** Just as two people watching a bus already share the subject and utter only the predicate (*“Arriving!”*), inner speech omits known subjects—since self-talk always presupposes what the thinker already has in mind—leaving **pure predication**.\n2. **Semantic Dominance of *Smysl* over *Znachenie*:** Whereas **znachenie** (`meaning`) is the stable, socially fixed dictionary core of a word, **smysl** (`sense`) is the dynamic sum of psychological and contextual associations a word absorbs in lived thought. In inner speech, *smysl* overwhelms *znachenie*, words fuse (*agglutination*), and simultaneous holistic thought **completes itself** sequentially in words.',
+        simpleAnswerHi:
+          'शुरुआत **Piaget बनाम Vygotsky** के सीधे अंतर से कीजिए: Piaget मानते थे कि बच्चों की egocentric speech अपरिपक्व आत्मकेंद्रित बड़बड़ाहट है जो उम्र के साथ खत्म हो जाती है, जबकि Vygotsky (`Ch. 7`) ने प्रयोगों से दिखाया कि मुश्किल काम आने पर यह बढ़ जाती है और आत्म-नियमन का काम करते हुए भीतर जाकर **inner speech** बन जाती है। फिर **pure predication** समझाइए: inner speech में बोलने और सुनने वाला एक ही व्यक्ति होने के कारण जाने-पहचाने subject गायब हो जाते हैं और केवल संक्षिप्त predicates बचते हैं। इसके बाद **smysl** (संदर्भ से जुड़ा समृद्ध, गतिशील भाव) और **znachenie** (स्थिर dictionary अर्थ) का फर्क लिखिए और बताइए कि inner speech में *smysl* हावी रहता है। अंत में Vygotsky का मूल निष्कर्ष रखिए कि विचार शब्दों में केवल व्यक्त नहीं होता, बल्कि उनके माध्यम से पूरा होता है।',
         examinerNote:
           'Reward clean contrast against **Piaget**, accurate syntax (**predication / subject omission**), and **smysl vs. znachenie**.',
         sourceAnchor: 'Lev Vygotsky (1986/1934), Thought and Language, Ch. 7',
@@ -1915,6 +2203,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain **Dieter Lohmar’s (`2012`)** phenomenological case for **non-linguistic thinking** (`empirical types` and `scenic phantasy`), and evaluate how far it refutes **Donald Davidson’s (`1982`)** denial of animal thought.',
+        questionHi:
+          '**Non-linguistic thinking** (`empirical types` और `scenic phantasy`) के पक्ष में **Dieter Lohmar (`2012`)** के phenomenological तर्क को समझाइए, और मूल्यांकन कीजिए कि यह **Donald Davidson (`1982`)** द्वारा जानवरों की सोच के खंडन को किस हद तक काटता है।',
         keyTermsToInclude: [
           'Empirical Types (Typen) & Passive Synthesis',
           'Scenic Phantasy (Quasi-Perceptual Modal Simulation)',
@@ -1929,6 +2219,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Lohmar’s Phenomenological Intervention:** In *“Language and non-linguistic thinking”* (`2012`), **Dieter Lohmar** draws on Husserlian phenomenology to contest the analytic dogma that *all* genuine thinking requires propositional sentences. While conceding that abstract scientific theorizing and explicit intersubjective argumentation depend heavily on linguistic signs, Lohmar argues that **animals, pre-verbal infants, and adult humans** routinely perform structured, goal-directed, counterfactual thinking without words.\n\n**2. Two Core Mechanisms (`Empirical Types` & `Scenic Phantasy`):** Lohmar identifies two concrete phenomenological foundations of non-linguistic thought:\n- **Empirical Types (`Typen`):** Long before acquiring lexical concepts, conscious creatures synthesize **habitual perceptual types** through passive associative experience (`e.g., recognizing fragile branch-like affordances or aggressive predator postures`). Encountering a new instance triggers **protentional anticipation** (`expecting what happens next`), functioning as genuine pre-linguistic categorization.\n- **Scenic Phantasy (`Szenische Phantasie`):** Building on Husserl’s account of phantasy as *quasi-perception*, Lohmar shows minds detach from immediate sensation to run **temporally ordered, kinesthetic visual-scenic scenarios** (`comparable to silently rearranging furniture in imagination before lifting a chair`). Because scenic phantasy tests alternative courses of action (`“if I step there, the ledge breaks”`) and guides selective choice, it satisfies core functional criteria of deliberate thinking.\n\n**3. Evaluation Against Davidson (`1982`):** In Unit 3’s *“Rational Animals”*, **Donald Davidson (`1982`)** replies with an uncompromising threshold: genuine **belief** requires possessing the **concept of belief** (`recognizing objective truth vs. subjective error in surprise`), which requires communicative **triangulation**—unavailable to non-linguistic animals. A Davidsonian argues that Lohmar’s *scenic phantasy* merely simulates perceptual trajectories without grasping **propositional truth-conditions** or asserting negation (*“¬p”*).\n\n**4. Critical Verdict:** Lohmar’s phenomenological analysis exposes **Davidson’s hidden stipulation**: equating *“thinking”* exhaustively with *“meta-linguistically monitored propositional assertion”* arbitrarily disenfranchises pre-verbal problem-solving, spatial engineering, and animal tool-use (`echoing Vygotsky’s pre-linguistic practical intelligence`). Even if Davidson identifies a stricter threshold for *reflective second-order belief-attribution*, **Lohmar (`2012`)** convincingly proves **non-linguistic intentionality and modal reasoning** are phenomenologically undeniable realities.',
+        simpleAnswerHi:
+          'पहले Lohmar (`2012`) के Husserlian दृष्टिकोण को रखिए जो इस analytic मान्यता को चुनौती देता है कि हर सच्ची सोच के लिए भाषायी वाक्य ज़रूरी हैं। फिर उनके दो मुख्य तंत्र समझाइए: **empirical types (`Typen`)** जो निष्क्रिय साहचर्य से आदतन सामान्यीकरण और पूर्वानुमान बनाते हैं, और **scenic phantasy** जो जानवरों, शिशुओं और वयस्क इंसानों को बिना शब्दों के मानसिक दृश्य चलाकर संभावित परिणाम परखने की ताकत देती है। इसके बाद सीधे **Davidson (`1982`)** से टकराव दिखाइए: Davidson कहते हैं कि बिना भाषा और triangulation के जीव में सच-झूठ की कसौटी (*concept of belief*) नहीं होती, जबकि Lohmar जवाब देते हैं कि सोच को केवल propositional वाक्य मान लेना अनुचित सीमा है। निष्कर्ष में संतुलित राय दीजिए कि व्यावहारिक व counterfactual सोच के लिए Lohmar का तर्क मजबूत है, जबकि अमूर्त वैज्ञानिक बहस के लिए भाषा की खास जगह बनी रहती है।',
         examinerNote:
           'Strong 10-mark answers integrate **Typen + Scenic Phantasy (`Lohmar 2012`)** cleanly against **Davidson’s (`1982`) Concept-of-Belief/Triangulation hurdle**.',
         sourceAnchor: 'Dieter Lohmar (2012), OUP; Donald Davidson (1982), Dialectica',
@@ -1941,6 +2233,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze **Peter Carruthers’s (`2002`)** claim that **natural language constitutes non-domain-specific human thought**, explaining the evidence from **Hermer & Spelke’s reorientation studies** and why his view avoids extreme Whorfian determinism.',
+        questionHi:
+          '**Peter Carruthers (`2002`)** के इस दावे का विश्लेषण कीजिए कि **प्राकृतिक भाषा non-domain-specific मानवीय सोच का निर्माण करती है**, **Hermer & Spelke के reorientation अध्ययनों** के प्रमाण समझाइए और बताइए कि उनका विचार कठोर Whorfian determinism से कैसे बचता है।',
         keyTermsToInclude: [
           'Domain-Specific Encapsulated Modules',
           'Hermer–Spelke Spatial Reorientation & Verbal Shadowing',
@@ -1954,6 +2248,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The cognitive functions of language”* (`Behavioral & Brain Sciences, 2002`), **Peter Carruthers** rejects the standard view that natural language merely translates pre-existing Fodorian Mentalese into public speech. Drawing on evolutionary psychology, Carruthers models the mind as a collection of **informationally encapsulated, domain-specific modules** (`geometry, folk physics, folk biology, theory of mind`). Because each module operates only within its narrow proprietary code, human cognition requires an internal *lingua franca* to combine information across domains—a role filled constitutively by **Logical-Form (`LF`) representations of natural-language sentences** broadcast in inner speech.\n\n**Hermer & Spelke’s spatial-reorientation experiments** supply striking empirical support: inside a rectangular room with one colored wall, rats, pre-verbal toddlers, and **adults whose inner speech is jammed via verbal shadowing** rely on geometry or landmarks separately yet fail systematically to integrate *“left of the blue wall.”* Only language-fluent children and un-shadowed adults unify both modular outputs. Crucially, this avoids **extreme Whorfian determinism**: Carruthers explicitly affirms rich **non-linguistic modular thought** in animals and infants, limiting **linguistic constitution** strictly to flexible, **cross-modular central cognition**.',
+        simpleAnswerHi:
+          'सबसे पहले **Carruthers (`2002`)** का मूल सिद्धांत रखिए कि दिमाग़ बंद (encapsulated) domain-specific modules से बना है, इसलिए अलग-अलग क्षेत्रों की जानकारी जोड़कर **non-domain-specific सोच** बनाने के लिए inner speech में प्राकृतिक भाषा का **Logical Form (`LF`)** अनिवार्य माध्यम है। इसके प्रमाण में **Hermer–Spelke प्रयोग** दीजिए: चूहे, बोलने से पहले के बच्चे और **verbal shadowing** में व्यस्त वयस्क ज्यामितीय आकार को रंगीन दीवार के संकेत से नहीं जोड़ पाते, जबकि सामान्य वयस्क भाषा के सहारे यह कर लेते हैं। अंत में उनकी महत्वपूर्ण सीमा ज़रूर लिखिए: चूँकि वे जानवरों और शिशुओं में समृद्ध **गैर-भाषायी modular सोच** (ज्यामिति, folk physics) को स्वीकार करते हैं और भाषा को केवल cross-modular एकीकरण तक सीमित रखते हैं, इसलिए वे कठोर Whorfian determinism से पूरी तरह बच जाते हैं।',
         examinerNote:
           'Look for **modular encapsulation**, **Hermer–Spelke + verbal shadowing**, **LF integration**, and the **anti-determinism boundary**.',
         sourceAnchor: 'Peter Carruthers (2002), Behavioral & Brain Sciences, 25, 657–726',
@@ -1966,6 +2262,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine **Donald Davidson’s** twin interventions on language and thought: **(a)** his argument in **“Rational Animals” (`1982`)** denying propositional beliefs to non-linguistic creatures, and **(b)** his critique of **Scheme–Content Dualism** in **“On the Very Idea of a Conceptual Scheme” (`1994/1974`)**. Assess their internal consistency and major objections (`from Lohmar 2012 and Lakoff 1987`).',
+        questionHi:
+          'भाषा और विचार पर **Donald Davidson** के दो प्रमुख हस्तक्षेपों का परीक्षण कीजिए: **(a)** **"Rational Animals" (`1982`)** में गैर-भाषायी जीवों में propositional beliefs का खंडन, और **(b)** **"On the Very Idea of a Conceptual Scheme" (`1994/1974`)** में **Scheme–Content Dualism** की आलोचना। उनकी आंतरिक संगति और प्रमुख आपत्तियों (**Lohmar 2012** और **Lakoff 1987** से) का मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Intensionality & Holism of Propositional Attitudes',
           'Concept of Belief, Surprise & Linguistic Triangulation (1982)',
@@ -1982,6 +2280,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Davidson’s Unified Constitutive Vision:** Across **“Rational Animals” (`1982`)** and **“On the Very Idea of a Conceptual Scheme” (`1994/1974`)**, **Donald Davidson** constructs one of analytic philosophy’s most rigorous defenses of the interdependence of **language, objectivity, and rational thought**. Together, the two papers establish twin boundaries: below public language, there are no genuine propositional beliefs (`1982`); within public language, there are no radically incommensurable “conceptual schemes” (`1994`).\n\n**2. “Rational Animals” (`1982`): Why Non-Linguistic Creatures Lack Beliefs:** Davidson freely grants animals sensory awareness, pain, and complex behavioral discrimination, yet denies they possess **beliefs, desires, or intentions**. His argument proceeds along two interlocking tracks:\n- **Holism & Intensionality:** Attributing *“the dog believes the cat is in the oak tree”* presupposes a rich web of background concepts (`tree, mammal, living thing`) and fine-grained *intensional* distinctions (`“oak” vs. “tall brown obstacle”`) that mute behavior alone leaves indeterminate.\n- **Surprise, Concept of Belief & Triangulation:** More fundamentally, holding a **belief** means occupying a state liable to objective truth or falsity—revealed distinctively in **surprise** (*“I believed P, and now recognize P is false”*). To be capable of surprise, a creature must possess the **concept of belief** (`grasping the contrast between subjective appearance and objective truth`). Because an isolated creature has no internal standard separating *“seems right”* from *“is right,”* objective truth-norms require **triangulation**: two creatures correlating each other’s linguistic reactions with a shared distal object. Consequently, **no language → no triangulation → no concept of belief → no propositional thought**.\n\n**3. “On the Very Idea of a Conceptual Scheme” (`1994/1974`): Dismantling the Third Dogma:** Turning toward Whorfian and Kuhnian relativism, Davidson targets the **“Third Dogma of Empiricism”**: the dualism between an organizing **conceptual scheme** and neutral, unconceptualized **empirical content**. First, Davidson dissolves its metaphors: one can *organize* only already-individuated pluralities (`closets or books`), never raw sensory mush; meanwhile, *fitting* total experience reduces simply to *being largely true*. Second, Davidson refutes **radical untranslatability**: total translation failure destroys our sole criterion for recognizing speech as a language at all, while partial untranslatability is only intelligible against massive shared agreement. Under **Radical Interpretation** and the **Principle of Charity**, attributing language to any alien speaker requires interpreting most of their basic beliefs as true and coherent—erasing the very idea of separate incommensurable worlds.\n\n**4. Internal Consistency Across `1982` and `1994`:** Critics sometimes ask how Davidson can reject distinct “conceptual schemes” (`1994`) while excluding animals from belief (`1982`). The answer is structurally seamless: `1994` proves that *every interpretable linguistic believer* inhabits one shared objective world governed by Charity; `1982` insists non-linguistic animals never cross the communicative triangulation threshold into that interpretable propositional domain.\n\n**5. Critical Objections (`Lohmar`, `Carruthers`, `Lakoff`):** Both flanks attract powerful counter-attacks:\n- **Against `1982` (`Over-Intellectualization`):** **Dieter Lohmar (`2012`)** demonstrates through *empirical types* and *scenic phantasy* that pre-verbal infants and animals solve counterfactual tasks systematically without syntactic sentences, while **Peter Carruthers (`2002`)** defends rich *domain-specific modular representations*. Equating *first-order belief* with second-order mastery of the *concept of belief* implausibly disqualifies pre-school toddlers (`before false-belief tests`) from holding ordinary beliefs.\n- **Against `1994` (`False Dilemma`):** **George Lakoff (`1987, Ch. 18`)** exposes Davidson’s hidden binary (`either total untranslatability or identical concepts`). Separating *coarse translation* from *embodied conceptual understanding* reveals genuine Whorfian relativity operating cleanly inside partially translatable languages.\n\n**Conclusion:** Even where Davidson’s all-or-nothing thresholds appear overly austere against developmental phenomenology (`Lohmar`) and cognitive linguistics (`Lakoff`), his insight that **objective truth-norms and rational criticism flourish constitutively in intersubjective linguistic triangulation** remains an indispensable pillar of DSE 58.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध के परिचय में Davidson के मूल विचार को रखिए कि propositional सोच, वस्तुनिष्ठता और सार्वजनिक भाषा आपस में गहराई से बँधे हैं। पहले भाग में **"Rational Animals" (`1982`)** की पूरी तार्किक कड़ी लिखिए: कुत्ते और पेड़ का उदाहरण (intensionality/holism), फिर `Belief → Concept of Belief (Surprise) → Triangulation → Language` से गैर-भाषायी जानवरों में propositional beliefs का खंडन। दूसरे भाग में **1994/1974** के लेख से **Third Dogma (Scheme–Content Dualism)** का खंडन और **Principle of Charity** द्वारा पूर्ण अनुवादहीनता की असंभवता समझाइए। तीसरे भाग में दोनों लेखों की आंतरिक संगति दिखाइए: सभी भाषायी जीव एक ही व्याख्या-योग्य सत्य की दुनिया साझा करते हैं, जबकि गैर-भाषायी जीव उसके बाहर रह जाते हैं। चौथे भाग में **Lohmar (2012)** की over-intellectualization आलोचना, **Carruthers (2002)** की modular सोच और **Lakoff (1987)** के `translation ≠ understanding` जवाब से संतुलित आलोचनात्मक मूल्यांकन कीजिए।',
         examinerNote:
           '20-mark excellence requires tracking **Surprise + Triangulation (`1982`)**, **Third Dogma + Charity (`1994`)**, **consistency between both papers**, and **textual counter-critiques from `Lohmar (2012)` & `Lakoff (1987)`**.',
         sourceAnchor: 'Donald Davidson (1982), Dialectica, 36(4); Davidson (1994/1974), PAPA, 47, 5–20',
@@ -1994,6 +2294,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Andy Clark’s (`1998`)** **Supra-Communicative View** of language, highlighting **pen-and-paper multiplication** and **Second-Order Cognitive Dynamics** (`including Boysen’s token-trained chimpanzees`).',
+        questionHi:
+          '**Andy Clark (`1998`)** के भाषा के **Supra-Communicative View** को समझाइए, और **कागज़-पेन के गुणा** तथा **Second-Order Cognitive Dynamics** (जिसमें **Boysen के token-trained चिंपांज़ी** शामिल हैं) की भूमिका स्पष्ट कीजिए।',
         keyTermsToInclude: [
           'Supra-Communicative View / Cognitive Scaffolding',
           'Connectionist Pattern-Matching Brains',
@@ -2007,6 +2309,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Magic Words: How Language Augments Human Computation”* (`1998`), **Andy Clark** opposes treating public language merely as a neutral modem shipping inner thoughts between minds. Because biological brains operate largely as associative, **connectionist pattern-matchers**, they excel at perceptual recognition yet struggle with long-horizon symbolic tracking and self-inspection. On Clark’s **Supra-Communicative View**, spoken and written words serve as **external *cognitive scaffolding***—just as **pen and paper** transform impossible mental multiplication (`7,483 × 926`) into simple iterative visual steps.\n\nCrucially, **Clark (`1998`)** cites **Thompson, Oden & Boysen’s chimpanzee studies** to illuminate how words upgrade abstraction: chimps given arbitrary physical tags (`heart = same, circle = different`) suddenly solve higher-order *relational* matching because the external label converts an elusive relation into a **concrete, perceptible object**. In humans, written and spoken sentences scale this mechanism into **Second-Order Cognitive Dynamics**: turning our own fleeting ideas into durable external linguistic objects so we can inspect assumptions, test logical consistency, and consciously debug our own thinking.',
+        simpleAnswerHi:
+          'पहले भाषा के केवल संदेश पहुँचाने वाले (communicative) मॉडल से **Clark (`1998`)** के **Supra-Communicative View** का अंतर बताइए: हमारा जैविक दिमाग़ एक associative **connectionist pattern-matcher** है जिसे लंबे अमूर्त चरण याद रखने में दिक्कत होती है, इसलिए सार्वजनिक शब्द बाहरी **cognitive scaffolding** का काम करते हैं। फिर **कागज़-पेन से बड़े गुणा** का उदाहरण दीजिए कि कैसे बाहरी चिह्न स्मृति का बोझ हटाकर कठिन समस्या को सरल चरणों में बाँट देते हैं। इसके बाद **Boysen के चिंपांज़ियों** को जोड़िए जहाँ ठोस टोकन मिलने पर वे "समानता की समानता" जैसे उच्च संबंध समझने लगे, और यही तंत्र इंसानों में **Second-Order Cognitive Dynamics** — यानी अपने विचारों को स्थिर बाहरी वस्तु बनाकर जाँचने और सुधारने — को जन्म देता है।',
         examinerNote:
           'Reward crisp linkage between **connectionist constraint**, **pen-and-paper scaffolding**, **Boysen’s chimps**, and **Second-Order Dynamics**.',
         sourceAnchor: 'Andy Clark (1998), “Magic Words,” CUP, pp. 162–183',
@@ -2019,6 +2323,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Expound **Ruth Garrett Millikan’s (`2001`)** biosemantic model in *“The language-thought partnership: a bird’s eye view,”* and compare her **evolutionary partnership** framework with **Andy Clark’s (`1998`)** computational scaffolding account.',
+        questionHi:
+          '*"The language-thought partnership: a bird’s eye view"* में **Ruth Garrett Millikan (`2001`)** के biosemantic मॉडल की व्याख्या कीजिए, और उनके **evolutionary partnership** ढाँचे की तुलना **Andy Clark (`1998`)** के computational scaffolding मॉडल से कीजिए।',
         keyTermsToInclude: [
           'Biosemantics / Proper Function (Producer–Consumer)',
           'Language Understanding as Direct Perception',
@@ -2033,6 +2339,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Millikan’s Biosemantic Partnership (`2001`):** In *“The language-thought partnership: a bird’s eye view”* (`2001`), **Ruth Garrett Millikan** steps outside traditional “language vs. mind” turf wars by adopting **biosemantics (`teleosemantics`)**. Rather than treating public sentences as arbitrary conventions decoded via laborious Gricean inferences about inner mental intentions, Millikan places **inner mental representations** and **public linguistic forms** on a single evolutionary continuum: both gain representational content from the **biological/cultural *proper functions*** of co-adapted sign-producers and sign-consumers.\n\n**2. Perception Through Language, Pushmi-Pullyu Roots & Substance Concepts:** Three pillars define Millikan’s partnership model:\n- **Understanding as Direct Perception:** Just as an animal perceives a predator’s presence through a conspecific’s alarm call, human listeners normally acquire world-information from sincere indicative testimony **directly and non-inferentially**, turning language into an interpersonal sensory extension.\n- **Beyond *Pushmi-Pullyu* Signals:** Unlike primitive animal calls that fuse fact and command (`“food here + come eat!”`), human language and thought decouple descriptive representations (`beliefs`) from action directives (`imperatives`).\n- **Co-Evolving *Substance Concepts*:** Public words do not invent reality arbitrarily (`contra extreme Whorfianism`), nor simply echo pre-packaged Mentalese; acquiring shared names actively stabilizes children’s **substance concepts**—helping minds track enduring individuals, stuffs, and natural kinds (`milk, dog, gold`) across shifting perceptual appearances.\n\n**3. Comparative Synthesis (`Millikan 2001` vs. `Clark 1998`):** Unit 4’s two readings complement one another powerfully while emphasizing distinct explanatory levels. Both **Millikan (`2001`)** and **Andy Clark (`1998`)** reject the sterile dualism of “wordless inner Mentalese vs. passive communication wire,” showing how **external public language genuinely augments human cognition**. Yet **Clark (`1998`)** adopts a **computational-connectionist lens**: external words scaffold associative brains by offloading memory, tagging relations (`Boysen’s chimps`), and enabling **second-order cognitive critique** (`thinking about one’s own thoughts`). **Millikan (`2001`)**, by contrast, adopts an **evolutionary-epistemic lens**: words function as **direct perceptual conduits** across social space and co-evolve alongside internal **substance-tracking concepts**. Together, Clark’s computational augmentation and Millikan’s biosemantic partnership provide DSE 58’s richest naturalized synthesis of how language and thought work in concert.',
+        simpleAnswerHi:
+          'पहले **Millikan (`2001`)** के **biosemantics (teleosemantics)** को स्पष्ट कीजिए कि सार्वजनिक वाक्य और अंदरूनी concepts दोनों का अर्थ उनके विकसित **proper functions** से बनता है जो उत्पादक और उपभोक्ता को जोड़ते हैं। फिर उनके तीन प्रमुख तंत्र समझाइए: (1) सामान्य सच्ची बातचीत को समझना जटिल Gricean अनुमान के बजाय **सीधे सामाजिक perception** जैसा है; (2) सरल जानवरों के **pushmi-pullyu representations** (तथ्य+आदेश एक साथ) के मुकाबले मानवीय भाषा तथ्य और इच्छा को अलग करती है; और (3) सार्वजनिक शब्द और मानसिक **substance concepts** साझेदारी में स्थायी चीज़ों को पहचानते हैं। अंत में **Andy Clark (`1998`)** से तुलना कीजिए: दोनों ही "भाषा बनाम मन" के पुराने मालिक–गुलाम द्वैत को तोड़ते हैं, लेकिन Clark का ज़ोर connectionist दिमाग़ के लिए बाहरी computational scaffolding पर है, जबकि Millikan का ज़ोर विकासवादी proper functions और जैविक साझेदारी पर है।',
         examinerNote:
           '10-mark answers excel by explaining **proper function**, **direct social perception**, **pushmi-pullyu**, **substance concepts**, and the **Clark vs. Millikan lens contrast**.',
         sourceAnchor: 'Ruth Garrett Millikan (2001), Language & Communication, pp. 157–166; Andy Clark (1998), CUP, pp. 162–183',

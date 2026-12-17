@@ -195,6 +195,8 @@ const suite: CourseStudySuite = {
             'Clean-tech optimists argue tumbling solar/wind costs dissolve both spatial and temporal Prisoner’s Dilemmas automatically without deeper institutional moral reform.',
           counterReply:
             'Gardiner notes vast legacy fossil systems, non-electricity emissions, and irreversible locked adaptation harms mean ethical burden-sharing and intergenerational justice remain urgent even alongside cheap renewables.',
+          simpleSummaryHi:
+            'Stephen Gardiner कहते हैं कि जलवायु संकट पर काम न हो पाने की वजह तीन बड़ी मुश्किलों का एक साथ टकराना (`Perfect Moral Storm`) है: (1) **Global Storm** यानी दुनिया के देशों का `Prisoner’s Dilemma` में फँसना, (2) **Intergenerational Storm** जहाँ आज की पीढ़ी फायदा उठाकर सदियों का नुकसान बेबस आने वाली पीढ़ियों पर डाल देती है, और (3) **Theoretical Storm** जहाँ discounting और `Parfit’s Non-Identity Puzzle` जैसे पेच `Moral Corruption` पैदा करते हैं। सोलर/विंड के सस्ते होने से उम्मीद रखने वालों को Gardiner जवाब देते हैं कि पुराने सिस्टम, गैर-बिजली उत्सर्जन और पहले से तय नुकसान बताते हैं कि मजबूत संस्थागत नियमों और नैतिक जवाबदेही के बिना काम नहीं चलेगा।',
         },
         {
           id: 'u1_a2',
@@ -214,6 +216,8 @@ const suite: CourseStudySuite = {
             'Critics argue early historical emitters acted under excusable pre-1990 scientific ignorance and cannot face retroactive guilt.',
           counterReply:
             'Hayward highlights both post-1990 *knowing excess* and the **Beneficiary/Ability-to-Pay** principles (`living rich populations retain enormous compound industrial wealth forged via uncompensated emissions`).',
+          simpleSummaryHi:
+            'Tim Hayward का कहना है कि ग्लोबल वार्मिंग जीवन, सेहत और बुनियादी गुज़ारे के मानवाधिकारों को खतरे में डालती है और हमारे पास कार्बन का सीमित बजट बचा है। इसलिए हर देश पर बराबर प्रतिशत की कटौती थोपने के बजाय **Subsistence Emissions** (`खाना पकाने, ग्रामीण क्लीनिक, बुनियादी विकास`) की रक्षा करनी होगी और अमीर देशों के **Luxury Emissions** में तेज़ कटौती के साथ `Polluter/Beneficiary-Pays` लागू करना होगा। जो लोग 1880 के दौर की अनजान स्थिति (`excusable ignorance`) का बहाना बनाते हैं, उन्हें Hayward याद दिलाते हैं कि आधे से ज़्यादा उत्सर्जन `1990` के बाद सब कुछ जानते हुए हुआ है और आज के अमीर देशों को उसी पुरानी दौलत का फायदा मिल रहा है (`Beneficiary / Ability-to-Pay`)।',
         },
       ],
       technicalLexicon: [
@@ -222,6 +226,8 @@ const suite: CourseStudySuite = {
           tradition: 'Climate Equity & Human Rights (Tim Hayward 2012; Henry Shue)',
           literalMeaning: 'Carbon needed for basic survival dignity versus discretionary affluent excess.',
           technicalMeaning: 'Distinguishes protected survival/poverty-alleviation emissions (`cooking, rural clinics`) from expendable high-footprint luxury consumption inside scarce global carbon budgets.',
+          simpleMeaningHi:
+            'बुनियादी जीवन और गरीबी से निकलने के लिए ज़रूरी कार्बन (`Subsistence Emissions`: जैसे खाना बनाना, ग्रामीण क्लीनिक) को अमीरों के शौकिया और भारी उपभोग (`Luxury Emissions`) से अलग रखना ज़रूरी है—यह सब पर बराबर प्रतिशत कटौती लगाने के खिलाफ है।',
           contrastTerm: 'Flat Uniform Percentage Emissions Cuts',
           sourceAnchor: 'Tim Hayward (2012), Nature Climate Change 2: 843–848',
         },
@@ -230,6 +236,8 @@ const suite: CourseStudySuite = {
           tradition: 'Intergenerational Climate Ethics (Stephen M. Gardiner 2004)',
           literalMeaning: 'Absolute structural powerlessness of unborn future generations.',
           technicalMeaning: 'Each living generation enjoys full power to reap immediate energy gains while passing centuries of irreversible climate chaos onto defenseless unborn generations who hold zero vote, voice, or retaliation.',
+          simpleMeaningHi:
+            'आज की पीढ़ी तुरंत ऊर्जा का मज़ा लेकर जलवायु तबाही का बोझ आने वाली अजन्मी पीढ़ियों पर डाल देती है, जिनके पास आज न कोई वोट है और न विरोध करने की ताकत—इसे Gardiner `Tyranny of the Contemporary` कहते हैं।',
           contrastTerm: 'Reciprocal Spatial Trade Bargaining',
           sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 555–600',
         },
@@ -238,6 +246,8 @@ const suite: CourseStudySuite = {
           tradition: 'Climate Moral Psychology (Gardiner 2004/2006)',
           literalMeaning: 'Corrupting ethical discourse itself into deceptive excuses for evasion.',
           technicalMeaning: 'Subtle tendency across the Perfect Moral Storm to disguise selfish buck-passing (`complacency, fake doubt, sham concern for poor solely to halt decarbonization`) as principled moral reasoning.',
+          simpleMeaningHi:
+            '`Perfect Moral Storm` में जब लोग स्वार्थ छिपाने के लिए नैतिक भाषा का ही दुरुपयोग करें (जैसे गरीबों की झूठी चिंता दिखाकर कार्बन कटौती टालना), तो उसे Gardiner `Moral Corruption` कहते हैं।',
           contrastTerm: 'Candid Moral Accountability',
           sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 570–596',
         },
@@ -246,6 +256,8 @@ const suite: CourseStudySuite = {
           tradition: 'Population & Future-Generations Ethics (Gardiner 2004)',
           literalMeaning: 'Policies reshape *which* unique individuals exist in the future.',
           technicalMeaning: 'Because major policy shifts alter timing of births (`conceiving wholly different genetic persons`), high-carbon choices break naive individual `"worse off than non-existence"` harm tests—requiring **Threshold Rights / Impersonal ethics**.',
+          simpleMeaningHi:
+            'Derek Parfit की `Non-Identity Problem` दिखाती है कि बड़ी नीतियां बदलने से भविष्य में *अलग* लोग जन्म लेते हैं, इसलिए ’तुम्हें पहले से बदतर कर दिया’ वाली व्यक्ति-विशेष तुलना टूट जाती है—और हमें `Threshold Human Rights` का सहारा लेना पड़ता है।',
           contrastTerm: 'Counterfactual Same-Person Harm Test',
           sourceAnchor: 'Gardiner (2004), pp. 580–595',
         },
@@ -580,6 +592,8 @@ const suite: CourseStudySuite = {
             'Global South justice theorists worry downplaying historical blame lets rich polluters escape binding loss-and-damage financial restitution.',
           counterReply:
             'Jamieson clarifies **Two Cheers** strongly backs binding wealthy finance (`via progressive ability-to-pay + forward mitigation treaties`), warning solely against *naive expectation* that shaming alone unlocks treaties.',
+          simpleSummaryHi:
+            'Dale Jamieson `Climate Justice` आंदोलन को ’तीन’ के बजाय **’दो सलाम’ (`Two Cheers`)** देते हैं: वे इस बात का पूरा समर्थन करते हैं कि जलवायु आपदा का सबसे बड़ा बोझ गरीब और कम उत्सर्जन वाले क्षेत्रों पर पड़ रहा है, लेकिन चेतावनी देते हैं कि पारंपरिक व्यक्तिगत दोष (`"Jack ने जानबूझकर Jill की साइकिल चुराई"`) वाला मॉडल इस फैली हुई समस्या पर ठीक से लागू नहीं होता और अमीर देशों में राजनीतिक विरोध भड़का सकता है। जब कुछ न्याय-विचारक चिंता जताते हैं कि इससे अमीर देश मुआवज़े (`loss-and-damage`) से बच निकलेंगे, तो Jamieson साफ करते हैं कि वे अमीर देशों के `ability-to-pay` वित्तपोषण के पक्ष में हैं, बस पुराने आपराधिक दोष के साथ-साथ व्यावहारिक नीतियों और `green virtues` को भी आगे बढ़ाना ज़रूरी है।',
         },
         {
           id: 'u2_a2',
@@ -599,6 +613,8 @@ const suite: CourseStudySuite = {
             'Emergency triage defenders argue that if runaway tipping points hit vulnerable tropics fatally, temporary cooling shields might save millions of lives while mitigation catches up (`"Lesser Evil"`).',
           counterReply:
             'Both Jamieson and Jain concede emergency crisis humility (`non-dogmatic scrutiny`), yet insist *moral hazard guarantees*—demanding aggressive fossil phase-outs and global democratic veto treaties **before** engineering skies.',
+          simpleSummaryHi:
+            '`Jamieson (1996)` और `Pankaj Jain (2019)` अलग-अलग परंपराओं से आकर भी आसमान में रिफ्लेक्टिव कण छिड़कने (`Stratospheric Geoengineering / SRM`) का विरोध करते हैं: वैज्ञानिक और नैतिक स्तर पर यह मानसून बिगाड़ सकती है, समुद्र का तेज़ाबीकरण (`Ocean Acidification`) नहीं रोकती और जीवाश्म ईंधन छोड़ने की इच्छा खत्म कर देती है (`Moral Hazard`)। धार्मिक-दार्शनिक स्तर पर `Pankaj Jain` हिंदू-जैन सिद्धांतों—`Aparigraha` (लालच न करना), `Ahiṃsā` (अहिंसा) और `Bhūmi` के प्रति विनम्रता—के ज़रिए कहते हैं कि भोगवादी जीवनशैली बदले बिना आसमान से छेड़छाड़ करना गलत है। आपातकालीन स्थितियों में इसके समर्थकों को दोनों यही जवाब देते हैं कि ऐसी किसी भी बहस से पहले कड़े सुरक्षा नियम और तेज़ `decarbonization` (`SDG 13`) की शर्त अनिवार्य होनी चाहिए।',
         },
       ],
       technicalLexicon: [
@@ -607,6 +623,8 @@ const suite: CourseStudySuite = {
           tradition: 'Climate Philosophy & Blame Ethics (Dale Jamieson 2015)',
           literalMeaning: 'Clear intentional personal theft versus diffuse collective systemic harm.',
           technicalMeaning: 'Shows why standard individual blame (`one actor breaking one bike intentionally`) struggles on climate change (`billions of dispersed small emissions harming distant unborn populations`), prompting **Two Cheers** pragmatism.',
+          simpleMeaningHi:
+            '’Jack ने जानबूझकर Jill की साइकिल तोड़ी’ जैसे साफ व्यक्तिगत नुकसान (`Paradigm Moral Harm`) के मुकाबले जलवायु परिवर्तन अरबों छोटे उत्सर्जनों से दूर के लोगों को नुकसान पहुँचाता है—यही वजह है कि Jamieson सिर्फ पुराने कानूनी दोष पर अटकने से रोकते हैं।',
           contrastTerm: 'Backward-Looking Criminal Liability Only',
           sourceAnchor: 'Dale Jamieson (2015), Social Research 82(3): 791–809',
         },
@@ -615,6 +633,8 @@ const suite: CourseStudySuite = {
           tradition: 'Global Climate Politics (Marquardt & Schreurs 2024)',
           literalMeaning: 'Ambition gap, socio-economic trade-offs, and polycentric coordination.',
           technicalMeaning: 'Diagnostic summary of SDG 13 hurdles: *(1)* weak voluntary NDC enforcement, *(2)* friction between fossil cuts and poverty/energy access (`Just Transition`), and *(3)* multi-level coordination beyond state summits.',
+          simpleMeaningHi:
+            'संयुक्त राष्ट्र के `SDG 13` (Climate Action) के सामने तीन बड़ी शासन चुनौतियां हैं: कमज़ोर स्वैच्छिक वादे (`NDC gap`), गरीबी व ऊर्जा पहुँच के साथ टकराव (`Just Transition`), और कई स्तरों पर समन्वय की कमी।',
           contrastTerm: 'Frictionless UN Resolution Compliance',
           sourceAnchor: 'Marquardt & Schreurs (2024), pp. 21–46',
         },
@@ -623,6 +643,8 @@ const suite: CourseStudySuite = {
           tradition: 'Ethics of Climate Engineering (Dale Jamieson 1996 / Gardiner 2010)',
           literalMeaning: 'Technological Band-Aid discouraging emission cuts + abrupt warming rebound risk.',
           technicalMeaning: 'Belief in cheap aerosol masking (`SRM`) tempts politicians to delay cutting fossil CO₂ (**Moral Hazard**); halting spraying abruptly releases decades of masked CO₂ heat violently (**Termination Shock**).',
+          simpleMeaningHi:
+            'सस्ते आसमानी शीशे (`SRM`) के भरोसे जीवाश्म ईंधन की कटौती टाल देना `Moral Hazard` है, और फिर कभी छिड़काव अचानक रुकने पर रुकी हुई गर्मी का विस्फोटक ढंग से वापस लौटना `Termination Shock` कहलाता है।',
           contrastTerm: 'Genuine Carbon Decarbonization (`Mitigation`)',
           sourceAnchor: 'Dale Jamieson (1996), Climatic Change 33: 323–336',
         },
@@ -631,6 +653,8 @@ const suite: CourseStudySuite = {
           tradition: 'Cross-Cultural Comparative Climate Ethics (Pankaj Jain 2019)',
           literalMeaning: 'Non-hoarding restraint and non-violence applied to planetary manipulation.',
           technicalMeaning: 'Evaluates atmospheric tinkering via `Aparigraha` (`curbing luxury greed`), `Ahiṃsā` (`avoiding reckless disruption of monsoons/elemental life`), and `Bhūmi` sacred reverence over imperial hubris.',
+          simpleMeaningHi:
+            'Pankaj Jain हिंदू-जैन परंपरा के `Aparigraha` (लालच संयम), `Ahiṃsā` (मानसून और सूक्ष्म जीवन को नुकसान न पहुँचाना) और पवित्र `Bhūmi` भाव से अहंकारी `Geoengineering` का विरोध करते हैं।',
           contrastTerm: 'Techno-Dominionist Sky Manipulation',
           sourceAnchor: 'Pankaj Jain (2019), Zygon 54(4): 826–836',
         },
@@ -649,17 +673,26 @@ const suite: CourseStudySuite = {
         topic: 'Tim Hayward (2012): Subsistence vs. Luxury Emissions',
         sourceAnchor: 'Tim Hayward (2012), Nature Climate Change 2: 843–848',
         stem: 'Why does **Tim Hayward (2012)** insist climate equity must sharply separate **Subsistence Emissions** from **Luxury Emissions** inside shared global **carbon budgets**?',
+        stemHi: '**Tim Hayward (`2012`)** क्यों जोर देते हैं कि साझा वैश्विक **carbon budget** में **Subsistence Emissions** को **Luxury Emissions** से बिल्कुल अलग रखा जाए?',
         options: [
           'Because emissions sustaining basic **human rights (`cooking, healthcare, poverty relief`)** deserve ethical protection ahead of discretionary affluent **luxury consumption** (`rejecting unfair flat percentage cuts`).',
           'Because luxury carbon molecules warm Earth strictly faster physically than identical village cooking CO₂ molecules.',
           'Because poor villages are forbidden from burning any energy ever under environmental ethics.',
           'Because affluent wealthy countries contribute zero per-capita carbon globally.',
         ],
+        optionsHi: [
+          'क्योंकि बुनियादी **मानवाधिकारों (`भोजन पकाना, स्वास्थ्य सेवा, गरीबी उन्मूलन`)** को बचाए रखने वाले उत्सर्जन को अमीरों के **luxury उपभोग** से पहले नैतिक सुरक्षा मिलनी चाहिए (इसलिए सब पर एक जैसी प्रतिशत कटौती अन्याय है)।',
+          'क्योंकि लग्ज़री कारों का CO₂ अणु गांव के चूल्हे के CO₂ अणु से भौतिक रूप से ज़्यादा तेज़ गर्मी फैलाता है।',
+          'क्योंकि पर्यावरण नैतिकता के हिसाब से गरीब गांवों को कभी भी कोई ऊर्जा जलाने की अनुमति नहीं है।',
+          'क्योंकि अमीर देशों का प्रति-व्यक्ति कार्बन उत्सर्जन दुनिया में बिल्कुल शून्य है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Text-book **Tim Hayward (2012)** & **Henry Shue**: atmospheric chemistry treats every CO₂ molecule identically (`disproving option 1!`), yet **morality** differentiates sharply between emissions protecting **basic human-rights survival (`Subsistence`)** vs. unnecessary **discretionary consumption (`Luxury`)**—shielding Global South developmental dignity!',
         teachingTakeaway:
           '**Hayward (2012):** CO₂ physics is blind; **Climate Ethics** prioritizes protected **Subsistence Rights** ahead of cuts on **Luxury Excess**!',
+        explanationHi:
+          'भौतिक विज्ञान के लिए हर CO₂ का अणु एक जैसा है, लेकिन **Climate Ethics** में `Hayward (2012)` और `Henry Shue` साफ फर्क करते हैं कि जान बचाने वाले उत्सर्जन (`Subsistence`) और शौकिया आराम (`Luxury`) को एक तराजू पर नहीं तौला जा सकता।',
         distractorAnalysis: {
           1: {
             trapName: 'Physics–Ethics Mix-Up',
@@ -692,17 +725,26 @@ const suite: CourseStudySuite = {
         topic: 'Stephen M. Gardiner (2004): Three Elements of the Perfect Moral Storm',
         sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 555–600',
         stem: 'Which **three converging asymmetries** define **Stephen M. Gardiner’s (2004) "Perfect Moral Storm"** paralyzing global climate action?',
+        stemHi: '**Stephen M. Gardiner (`2004`)** का **"Perfect Moral Storm"** किन **तीन मिलती हुई असमानताओं** से बनता है जो जलवायु कार्रवाई को रोक देती हैं?',
         options: [
           'Purely low solar radiation, cold Arctic winds, and volcanic ash clouds.',
           '**(1) The Global Storm** (`spatial dispersion & fragmented nation Prisoner’s Dilemma`), **(2) The Intergenerational Storm** (`temporal buck-passing / Tyranny of the Contemporary`), and **(3) The Theoretical Storm** (`weak discounting, Non-Identity, and institutional uncertainty`)—breeding **Moral Corruption**.',
           'Lack of atmospheric thermometers, absence of wind sensors, and non-existence of oceans.',
           'Excess global generosity, identical international currencies, and unanimous climate compliance.',
         ],
+        optionsHi: [
+          'केवल कम धूप, ठंडी आर्कटिक हवाएं और ज्वालामुखी की राख के बादल।',
+          '**(1) Global Storm** (`देशों का आपसी Prisoner’s Dilemma`), **(2) Intergenerational Storm** (`आज का फायदा और अजन्मे भविष्य पर बोझ / Tyranny of the Contemporary`), और **(3) Theoretical Storm** (`discounting, Non-Identity और अनिश्चितता`)—जो मिलकर **Moral Corruption** को जन्म देते हैं।',
+          'थर्मामीटर की कमी, हवा नापने के यंत्र न होना और समुद्रों का गायब होना।',
+          'दुनिया में ज़रूरत से ज़्यादा उदारता, एक ही अंतरराष्ट्रीय मुद्रा और सबका पूरा सहयोग।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Verbatim mastery of **Gardiner (2004)**! Notice why calling climate a `"Perfect Moral Storm"` hits so forcefully: *each* storm alone (`spatial collective action`, *or* `unborn intergenerational asymmetry`, *or* `theoretical paradoxes`) hampers policy; **colliding simultaneously**, they amplify temptation into **Moral Corruption**!',
         teachingTakeaway:
           '**Perfect Moral Storm:** `Global (Spatial)` + `Intergenerational (Temporal)` + `Theoretical (Conceptual)` ⇒ **Moral Corruption** risk!',
+        explanationHi:
+          '`Gardiner (2004)` बताते हैं कि इनमें से हर एक समस्या अकेले भी काफी भारी है, लेकिन जब वैश्विक राजनीति, पीढ़ियों के बीच का अन्याय और सैद्धांतिक कमियां एक साथ मिलती हैं, तो वह **Perfect Moral Storm** बनता है और हम नैतिक बहाने (`Moral Corruption`) बनाने लगते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Meteorological Literalism',
@@ -735,17 +777,26 @@ const suite: CourseStudySuite = {
         topic: 'Gardiner (2004): Why Intergenerational Asymmetry Beats Even the Global Storm',
         sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 562–575',
         stem: 'Why does **Stephen M. Gardiner (2004)** judge the **Intergenerational Storm (`Tyranny of the Contemporary`)** structurally *even harder* to break than the **Global Spatial Storm**?',
+        stemHi: '**Stephen M. Gardiner (`2004`)** के हिसाब से **Intergenerational Storm (`Tyranny of the Contemporary`)** को तोड़ना **Global Spatial Storm** से भी *ज़्यादा मुश्किल* क्यों है?',
         options: [
           'Because fossil fuel factories physically vanish automatically after 10 years.',
           'Because distant nations live on separate planets completely disconnected from world trade.',
           'Because contemporaneous states (`Global Storm`) inhabit shared time capable of trade sanctions, mutual fear, and reciprocal treaties, whereas **unborn future generations (`Intergenerational Storm`) possess zero voting power, economic leverage, or retaliation against the living!**',
           'Because future children automatically prefer burning toxic coal deserts over stable harvests.',
         ],
+        optionsHi: [
+          'क्योंकि जीवाश्म ईंधन के कारखाने 10 साल बाद अपने आप हवा में गायब हो जाते हैं।',
+          'क्योंकि दूर के देश अलग ग्रहों पर रहते हैं जिनका विश्व व्यापार से कोई नाता नहीं है।',
+          'क्योंकि आज मौजूद देश (`Global Storm`) व्यापार प्रतिबंधों, संधियों और डर से एक-दूसरे पर दबाव डाल सकते हैं, जबकि **अजन्मी भावी पीढ़ियों (`Intergenerational Storm`) के पास आज की पीढ़ी के खिलाफ कोई वोट, आर्थिक ताकत या जवाबी कार्रवाई का ज़रिया ही नहीं है!**',
+          'क्योंकि आने वाले बच्चे खुद स्थिर फसलों के बजाय ज़हरीले कोयले के रेगिस्तान पसंद करेंगे।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Signature insight in **Gardiner (2004)**! In spatial politics, injured neighbors (`or trade blocs`) can push back cleanly via tariffs, alliances, and sanctions. In **iterated intergenerational time**, **Generation `G1` passes carbon onto powerless `G2, G3, G4...` with zero reciprocal threat**—generating an acute asymmetric **Tyranny of the Contemporary**!',
         teachingTakeaway:
           '**Temporal Asymmetry:** Living nations bargain bilaterally; **Unborn posterity can NEVER sanction or bribe us (`100% asymmetric dominance`)**!',
+        explanationHi:
+          'यह `Gardiner` की बहुत गहरी पहचान है: आज के देश कम से कम आपस में व्यापार और दबाव का खेल खेल सकते हैं, लेकिन भविष्य में पैदा होने वाले लोग आज की पीढ़ी को न कोई धमकी दे सकते हैं और न कोई समझौता—यही पूरी तरह एकतरफा (`100% asymmetric`) दबदबा है।',
         distractorAnalysis: {
           0: {
             trapName: 'Short-Residence Error',
@@ -778,17 +829,26 @@ const suite: CourseStudySuite = {
         topic: 'Gardiner (2004): Defining "Moral Corruption"',
         sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 570–596',
         stem: 'In **Stephen M. Gardiner’s (2004)** usage, what specifically constitutes **Moral Corruption** inside climate debates?',
+        stemHi: '**Stephen M. Gardiner (`2004`)** की शब्दावली में, जलवायु बहसों के भीतर **Moral Corruption** का ठीक क्या मतलब है?',
         options: [
           'Physical erosion of coral reefs caused exclusively by rising ocean pH levels.',
           'Future generations sending angry protest letters backward across history.',
           'Simply openly admitting *"Yes, I love my SUV more than grandchildren drowning!"*',
           'The subtle distortion of our **own ethical language and judgment** (`selective attention, fake doubt, sham slogans claiming to protect poor elderly citizens solely to dodge decarbonization without actually aiding the poor`) **disguising intergenerational selfishness behind righteous-sounding excuses**.',
         ],
+        optionsHi: [
+          'समुद्र के बढ़ते तेज़ाब से मूंगे की चट्टानों का भौतिक रूप से गल जाना।',
+          'भविष्य की पीढ़ियों द्वारा इतिहास में पीछे की तरफ गुस्से भरे विरोध पत्र भेजना।',
+          'सीधे मुंह यह मान लेना कि *"हाँ, मुझे अपने पोते-पोतियों के डूबने से ज़्यादा अपनी बड़ी SUV प्यारी है!"*',
+          '**अपनी ही नैतिक भाषा और फैसले को चालाकी से मोड़ देना** (`चुनिंदा चिंता, नकली संदेह, या गरीबों व बुजुर्गों के नाम पर कार्बन कानून रोकना जबकि असल में उनकी मदद न करना`) ताकि पीढ़ियों के स्वार्थ को **नेक दिखने वाले बहानों** के पीछे छिपाया जा सके।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Razor-sharp reading (`Gardiner 2004/2006`)! Openly bragging *"Let grandkids drown"* is brutal bluntness, NOT corruption of moral logic. **Moral Corruption** hijacks **ethics itself**—turning selective worry (`"carbon laws might hurt working families!"` from politicians who refuse welfare support anyway) into sophisticated smokescreens enabling guilt-free procrastination!',
         teachingTakeaway:
           '**Gardiner’s Moral Corruption:** Disguising **generational selfishness** behind polished, fake-righteous **moral excuses** (`corrupting ethics itself`).',
+        explanationHi:
+          'बेशर्मी से सच बोल देना भ्रष्टाचार नहीं है—**Moral Corruption** तब होता है जब हम अपने स्वार्थ को सही ठहराने के लिए खुद नैतिकता के शब्दों को ही तोड़-मरोड़कर नकली नेक बहाने गढ़ लेते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Chemistry Confusion',
@@ -821,17 +881,26 @@ const suite: CourseStudySuite = {
         topic: 'Critique of High Pure Time Discount Rates (`Gardiner 2004`)',
         sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 570–585',
         stem: 'Why do climate ethicists (`Gardiner 2004; Hayward 2012`) challenge applying steep **pure time preference discount rates (`e.g. 5–6% annually`)** cleanly onto multi-century catastrophic climate damages?',
+        stemHi: 'जलवायु नीतिशास्त्री (`Gardiner 2004; Hayward 2012`) सदियों बाद होने वाली जलवायु तबाहियों पर **तेज़ pure time preference discount rates (`जैसे सालाना 5–6%`)** लगाने का विरोध क्यों करते हैं?',
         options: [
           'Because compound exponential discounting shrinks **trillion-dollar catastrophes 200 years away down near trivial pocket change today**—arbitrarily downgrading future human rights solely by birth-date while assuming endless future wealth growth despite climate collapse.',
           'Because compound percentage math only works properly on bank car loans below 5 years.',
           'Because future humans automatically evolve immunity against 50°C wet-bulb heatwaves.',
           'Because economic models never factor monetary numbers anywhere inside climate treaties.',
         ],
+        optionsHi: [
+          'क्योंकि चक्रवृद्धि (`exponential`) कटौती **200 साल बाद के खरबों डॉलर के नुकसान को आज के लिए चिल्लर बराबर बना देती है**—जिससे बिना किसी नैतिक आधार के केवल जन्म की तारीख के हिसाब से भविष्य के मानवाधिकारों की कीमत गिरा दी जाती है।',
+          'क्योंकि चक्रवृद्धि प्रतिशत का गणित केवल 5 साल से कम के कार लोन पर ही काम करता है।',
+          'क्योंकि भविष्य के इंसान 50°C की जानलेवा गर्मी झेलने की शक्ति अपने आप विकसित कर लेंगे।',
+          'क्योंकि आर्थिक मॉडल जलवायु संधियों में कभी किसी संख्या का उपयोग नहीं करते।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exponential discounting (`1 / (1+r)^t`) fits short-term capital allocation nicely, **yet crashes ethically across centuries**: valuing a child born in 2180 at tiny fractions (`<0.01%`) of a living commuter’s life simply via temporal distance (`pure time-bias`) violates basic human-rights impartiality (`especially when climate shocks shrink rather than expand future GDP!`).',
         teachingTakeaway:
           '**Discounting Trap:** Exponential `5%` discounting wipes out **22nd-century survival** mechanically—ignoring non-substitutable **Future Rights**!',
+        explanationHi:
+          '`1 / (1+r)^t` जैसा फार्मूला छोटे व्यापारिक निवेश के लिए ठीक है, लेकिन सदियों के पार लगाने पर 2180 में पैदा होने वाले बच्चे की जान की कीमत आज के मुकाबले नगण्य कर देता है—जो भविष्य के मानवाधिकारों के साथ खुला अन्याय है।',
         distractorAnalysis: {
           1: {
             trapName: 'Math Limit Error',
@@ -864,17 +933,26 @@ const suite: CourseStudySuite = {
         topic: 'Derek Parfit’s Non-Identity Puzzle inside Gardiner (2004)',
         sourceAnchor: 'Stephen M. Gardiner (2004), pp. 580–595',
         stem: 'How does **Derek Parfit’s Non-Identity Problem (`discussed in Gardiner 2004`)** challenge simplistic **"harming specific future individuals"** complaints against high-carbon energy policies?',
+        stemHi: '**Derek Parfit की Non-Identity Problem (`Gardiner 2004 में वर्णित`)** उच्च-कार्बन नीतियों के खिलाफ सरल **"भविष्य के किसी खास व्यक्ति को नुकसान पहुँचाने"** वाले तर्क को कैसे चुनौती देती है?',
         options: [
           'It argues burning fossil fuels immediately freezes human birth rates down to zero worldwide.',
           'Because switching drastically between coal vs. solar **alters work schedules, migrations, and the exact timing of human conceptions**, leaving *entirely different future people born in 2150* (`so individuals born in a hot polluted world wouldn’t exist at all under the clean path!`)—forcing ethics beyond single-person counterfactual harm onto **Threshold Rights / Impersonal Principles**.',
           'It proves unborn generations have zero physical organs and feel zero physical pain.',
           'It proves current citizens cannot possibly imagine alternative renewable technologies.',
         ],
+        optionsHi: [
+          'यह कहती है कि जीवाश्म ईंधन जलाने से पूरी दुनिया में बच्चों का जन्म तुरंत शून्य हो जाएगा।',
+          'क्योंकि कोयले बनाम सोलर का बड़ा बदलाव **लोगों के काम, यात्रा और गर्भधारण के ठीक समय को बदल देता है**, जिससे 2150 में *बिल्कुल अलग इंसान* पैदा होंगे (यानी प्रदूषित दुनिया में जन्मे लोग साफ नीति होने पर पैदा ही न हुए होते!)—इसलिए नैतिकता को **Threshold Rights / Impersonal Principles** अपनाने पड़ते हैं।',
+          'यह साबित करती है कि अजन्मे लोगों के पास कोई शरीर नहीं होता और उन्हें दर्द महसूस नहीं होता।',
+          'यह साबित करती है कि आज के नागरिक नई अक्षय ऊर्जा तकनीकों की कल्पना नहीं कर सकते।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Exact **Parfit Non-Identity insight (`Gardiner 2004`)**: if Person-X wouldn’t have been conceived *except* in the dirty-coal timeline (`still holding a marginally livable life`), narrow person-affecting comparison (`"Am I worse off than had you passed the clean law?"`) turns paradoxical! **Human Rights baselines (`Hayward/Caney`)** & **Impersonal Principles** resolve it smoothly: **bringing future people into avoidable ecological misery remains wrong regardless of identity shifts!**',
         teachingTakeaway:
           '**Non-Identity Metaphysics:** Policy flips **WHO** gets born; solve via **Human Rights Thresholds** (`every person deserves safe biosphere`) rather than narrow identity counterfactuals!',
+        explanationHi:
+          'अगर कोई व्यक्ति `X` केवल कोयले वाले रास्ते की वजह से ही दुनिया में आया और उसकी जिंदगी कम से कम जीने लायक है, तो वह यह नहीं कह सकता कि ’तुमने मुझे उस दूसरे रास्ते से बदतर बना दिया जहाँ मैं पैदा ही न होता’। इसका हल **Threshold Human Rights** है: जो भी पैदा हो, उसे सुरक्षित धरती का हक मिलना चाहिए।',
         distractorAnalysis: {
           0: {
             trapName: 'Demographic Invention',
@@ -907,17 +985,26 @@ const suite: CourseStudySuite = {
         topic: 'Polluter-Pays vs. Excusable Ignorance (`Hayward / Caney`)',
         sourceAnchor: 'Tim Hayward (2012); Simon Caney (2005, Suggested)',
         stem: 'When rich industrial nations reject historical climate responsibility by claiming *"Our 1880s coal-factory ancestors didn’t know greenhouse physics (`Excusable Ignorance`),"* how do climate ethicists (`Hayward 2012; Caney 2005`) answer effectively?',
+        stemHi: 'जब अमीर औद्योगिक देश ऐतिहासिक जिम्मेदारी से यह कहकर बचते हैं कि *"1880 के दशक के हमारे कोयला कारखानों के पूर्वजों को ग्रीनहाउस विज्ञान नहीं पता था (`Excusable Ignorance`)"*, तो नीतिशास्त्री (`Hayward 2012; Caney 2005`) इसका क्या सटीक जवाब देते हैं?',
         options: [
           'By asserting 1880s factory owners possessed modern NASA satellites secretly.',
           'By completely banning poor developing countries from installing hospital solar panels.',
           'By pointing to **(a) post-1990 *knowing* massive emissions** (`long after clear IPCC warning!`), alongside **(b) the *Beneficiary Pays* & *Ability-to-Pay* principles** (`affluent citizens inherit vast industrial wealth generated via uncompensated atmospheric dumping`).',
           'By excusing all carbon polluters permanently from any adaptation funding whatsoever.',
         ],
+        optionsHi: [
+          'यह कहकर कि 1880 के कारखाने वालों के पास गुप्त रूप से आधुनिक NASA सैटेलाइट थे।',
+          'गरीब विकासशील देशों को अस्पतालों में सोलर पैनल लगाने से पूरी तरह रोककर।',
+          '**(a) 1990 के बाद के *जानबूझकर* किए गए भारी उत्सर्जन** (`IPCC की साफ चेतावनियों के बाद!`) और **(b) *Beneficiary Pays* व *Ability-to-Pay* सिद्धांतों** का हवाला देकर (कि आज के अमीर नागरिक उसी पुराने प्रदूषण से बनी भारी दौलत का लाभ उठा रहे हैं)।',
+          'सभी कार्बन प्रदूषकों को हमेशा के लिए हर मदद से मुक्त करके।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Ironclad **Hayward/Caney** synthesis! Even if strict pre-1990 ignorance softens personal Victorian blame, **over half of all industrial greenhouse gases were emitted *since* 1990 (`zero ignorance excuse!`)**, AND **Beneficiary/Ability-to-Pay** principles prevent wealthy heirs from pocketing uncompensated fossil infrastructure profits while passing flood bills onto destitute deltas!',
         teachingTakeaway:
           '**Beyond 1880s Ignorance:** `>50% CO₂ emitted post-1990` + **`Beneficiary-Pays` + `Ability-to-Pay`** anchors wealthy climate finance obligations!',
+        explanationHi:
+          '`Hayward` और `Caney` का जवाब दो तरफा मजबूत है: पहला, आधे से ज़्यादा औद्योगिक CO₂ **1990 के बाद** निकला है जब सब जानते थे; दूसरा, पुराने अनजान प्रदूषण से बनी संपदा का फायदा आज अमीर देश उठा रहे हैं (`Beneficiary-Pays + Ability-to-Pay`)।',
         distractorAnalysis: {
           0: {
             trapName: 'Anachronistic Absurdity',
@@ -950,17 +1037,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Complete Synthesis: Hayward (2012) & Gardiner (2004)',
         sourceAnchor: 'Tim Hayward (2012); Stephen M. Gardiner (2004)',
         stem: 'Evaluate three authoritative propositions from **Unit 1 (*Introduction to Theory*)**:\n(I) **Tim Hayward (2012)** shows global climate policy inherently raises **distributive equity and human-rights obligations** (`separating subsistence from luxury emissions`), never merely neutral atmospheric engineering.\n(II) In **Gardiner’s (2004)** Perfect Moral Storm, *all* nations face identical stakes symmetrically (`small submerged islands hold exact same carbon leverage and emissions share as fossil superpowers`).\n(III) **Moral Corruption (`Gardiner`)** operates subtly by reshaping seemingly reasonable ethical arguments into self-serving delaying excuses.\nWhich statements are valid?',
+        stemHi: '**Unit 1 (*Introduction to Theory*)** के इन तीन प्रामाणिक कथनों की जांच करें:\n(I) **Tim Hayward (`2012`)** दिखाते हैं कि वैश्विक जलवायु नीति में स्वाभाविक रूप से **वितरण न्याय और मानवाधिकार के दायित्व** (`subsistence बनाम luxury`) शामिल हैं, यह केवल तटस्थ तकनीकी इंजीनियरिंग नहीं है।\n(II) **Gardiner (`2004`)** के Perfect Moral Storm में *सभी* देशों की स्थिति और दांव बिल्कुल बराबर हैं (छोटे डूबते द्वीपों के पास भी उत्सर्जन और ताकत में जीवाश्म महाशक्तियों जितनी ही हिस्सेदारी है)।\n(III) **Moral Corruption (`Gardiner`)** बड़ी चालाकी से ऊपर से सही दिखने वाले नैतिक तर्कों को स्वार्थी देरी के बहानों में बदल देती है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I), (II), and (III)',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          '(I), (II), और (III)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) and (III) accurately capture **Hayward (2012)** and **Gardiner (2004)**! Notice Statement (II)’s huge error: **power and vulnerability are wildly *asymmetrical*** across the Global Storm (`rich high emitters hold massive leverage while impoverished island/delta states absorb first lethal floods with almost zero cumulative carbon footprint!`).',
         teachingTakeaway:
           '**Storm Asymmetry Guard:** Nations do **NOT** share equal emissions or equal climate harm—extreme **Power vs. Vulnerability Asymmetry** defines climate injustice!',
+        explanationHi:
+          '(I) और (III) बिल्कुल सही हैं (`Hayward` और `Gardiner`)। कथन (II) पूरी तरह गलत है क्योंकि **Global Storm** में ताकत और कमज़ोरी बहुत ही असमान (`asymmetrical`) हैं—अमीर देश ज़्यादा उत्सर्जन और ताकत रखते हैं जबकि गरीब द्वीप सबसे पहले डूबते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Corruption Concept',
@@ -995,17 +1091,26 @@ const suite: CourseStudySuite = {
         topic: 'Dale Jamieson (2015): "Two Cheers for Climate Justice"',
         sourceAnchor: 'Dale Jamieson (2015), Social Research 82(3): 791–809',
         stem: 'Why does **Dale Jamieson (2015)** award **"Two Cheers" (`rather than Three`)** to the dominant **Climate Justice** movement?',
+        stemHi: '**Dale Jamieson (`2015`)** मुख्यधारा के **Climate Justice** आंदोलन को **’तीन’ के बजाय "Two Cheers"** ही क्यों देते हैं?',
         options: [
           'Because Jamieson asserts impoverished Global South floods hold zero unfair moral significance.',
           'Because while Climate Justice rightly spotlights **structural global inequality and vulnerability (`earning Two Cheers`)**, its heavy reliance on **"Jack-steals-Jill’s-bicycle" intentional personal blame** breaks down conceptually across diffuse multi-century emissions (`requiring pragmatic action & green virtues`).',
           'Because Jamieson argues only criminal prison lawsuits against individual commuters will stabilize global warming.',
           'Because solar geoengineering already completely solved global climate instability cleanly.',
         ],
+        optionsHi: [
+          'क्योंकि Jamieson का दावा है कि गरीब Global South की बाढ़ का कोई अनैतिक महत्व नहीं है।',
+          'क्योंकि Climate Justice सही ढंग से **वैश्विक असमानता और कमज़ोरी को उजागर करता है (`दो सलाम`)**, लेकिन इसका **"Jack ने Jill की साइकिल चुराई" वाले व्यक्तिगत दोष** पर ज़्यादा टिकना सदियों फैले उत्सर्जन पर कमज़ोर पड़ जाता है (`इसलिए व्यावहारिक नीति और green virtues चाहिए`)।',
+          'क्योंकि Jamieson कहते हैं कि सिर्फ आम यात्रियों पर जेल के मुकदमे चलाने से ही ग्लोबल वार्मिंग रुक जाएगी।',
+          'क्योंकि solar geoengineering ने पहले ही धरती के तापमान को पूरी तरह स्थिर कर दिया है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Text-book precision on **Jamieson (2015, pp. 791–809)**: **Two Cheers ✅** honors its crucial anti-imperial equity focus (`protecting vulnerable Global South victims`); halting at **Two Cheers** reflects **Jamieson’s pragmatic warning**: trying to stretch `"Jack intentionally breaks Jill’s lock"` courtroom blame across unconscious billions of diffuse historical actions triggers defensive political stalls instead of mobilizing bold forward-looking mitigation and **green virtue habits**!',
         teachingTakeaway:
           '**Two Cheers Split:** Affirm **Climate Equity** ✅, yet look **beyond backward legalistic Jack-and-Jill blame** toward pragmatic green transition + virtues!',
+        explanationHi:
+          '`Jamieson (2015, pp. 791–809)` में **Two Cheers** का मतलब है कि वे उत्तर-दक्षिण के न्याय और गरीब देशों की सुरक्षा का पूरा समर्थन करते हैं, लेकिन साथ ही चेतावनी देते हैं कि केवल कानूनी दोष मढ़ने के बजाय व्यावहारिक बदलाव और नए हरित सद्गुणों (`green virtues`) पर भी ध्यान देना होगा।',
         distractorAnalysis: {
           0: {
             trapName: 'Equity Denial Misreading',
@@ -1038,17 +1143,26 @@ const suite: CourseStudySuite = {
         topic: 'Marquardt & Schreurs (2024): Three Challenges Facing UN SDG 13',
         sourceAnchor: 'Jens Marquardt & Miranda Schreurs (2024), pp. 21–46',
         stem: 'According to **Marquardt & Schreurs (2024)**, which **three structural governance challenges** directly undermine effective implementation of **UN Sustainable Development Goal 13 (`Climate Action`)**?',
+        stemHi: '**Marquardt & Schreurs (`2024`)** के मुताबिक, कौन सी **तीन संरचनात्मक शासन चुनौतियां** **UN Sustainable Development Goal 13 (`Climate Action`)** को प्रभावी ढंग से लागू होने से रोकती हैं?',
         options: [
           'Complete lack of international climate diplomats, zero clean energy inventions globally, and no municipal cities.',
           'Excessive coercive UN world police enforcing 100% fossil elimination globally overnight.',
           '**(1) Sovereign Ambition–Compliance Gap (`weak voluntary Paris NDCs`)**, **(2) Equity friction trading off climate cuts against poverty/energy SDGs (`demanding a Just Transition`)**, and **(3) Multi-level Polycentric Coordination & political contestation**.',
           'Over-funding of rural Southern adaptation clinics exhausting Northern fossil budgets.',
         ],
+        optionsHi: [
+          'अंतरराष्ट्रीय जलवायु राजनयिकों का बिल्कुल न होना, स्वच्छ ऊर्जा का कोई आविष्कार न होना और शहरों का न होना।',
+          'दुनिया भर में रातोंरात 100% कोयला-तेल खत्म करने वाली संयुक्त राष्ट्र की अति-सख्त पुलिस का होना।',
+          '**(1) संप्रभु लक्ष्य–पालन अंतर (`कमज़ोर स्वैच्छिक Paris NDCs`)**, **(2) गरीबी/ऊर्जा लक्ष्यों बनाम कार्बन कटौती का न्याय टकराव (`Just Transition की मांग`)**, और **(3) बहु-स्तरीय समन्वय (`Polycentric Coordination`) व राजनीतिक टकराव**।',
+          'दक्षिण के ग्रामीण क्लीनिकों को ज़रूरत से ज़्यादा मदद मिलने से अमीर देशों का बजट खत्म हो जाना।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Verbatim synthesis of **Marquardt & Schreurs (`2024, pp. 21–46`)**: **SDG 13** suffers not from diplomatic silence, **but** from *(1)* non-binding voluntary sovereign NDC gaps, *(2)* unresolved equity tensions linking climate urgency (`SDG 13`) with poverty/electricity access (`SDGs 1 & 7` — needing fair Northern finance), and *(3)* coordination across national states, cities, courts, and social movements!',
         teachingTakeaway:
           '**SDG 13 Triad (`Marquardt & Schreurs`):** `Voluntary NDC Deficit` + `Just-Transition SDG Trade-Offs` + `Polycentric Contestation`.',
+        explanationHi:
+          '`Marquardt & Schreurs (2024, pp. 21–46)` की ये तीन चुनौतियां साफ याद रखें: स्वैच्छिक `Paris NDCs` में सख्ती की कमी, विकासशील देशों में ऊर्जा बनाम जलवायु के बीच `Just Transition` का तनाव, और कई स्तरों की सरकारों के बीच समन्वय की दिक्कत।',
         distractorAnalysis: {
           0: {
             trapName: 'Total Vacuum Myth',
@@ -1081,17 +1195,26 @@ const suite: CourseStudySuite = {
         topic: 'Dale Jamieson (1996): Geoengineering Ethical Perils & Ocean Acidification',
         sourceAnchor: 'Dale Jamieson (1996), Climatic Change 33: 323–336',
         stem: 'What **physical and ethical failures** explain why **Dale Jamieson (1996)** warns against treating **Stratospheric Aerosol Geoengineering (`SRM` reflecting sunlight)** as an adequate substitute for cutting CO₂ emissions (`SDG 13` mitigation)?',
+        stemHi: 'वे कौन सी **भौतिक और नैतिक कमियां** हैं जिनकी वजह से **Dale Jamieson (`1996`)** **Stratospheric Aerosol Geoengineering (`SRM` यानी सूरज की रोशनी लौटाना)** को CO₂ घटाने (`SDG 13`) का विकल्प मानने से मना करते हैं?',
         options: [
           'It immediately turns planetary night skies bright green indefinitely.',
           'It stops agricultural photosynthesis permanently within twenty-four hours globally.',
           'It instantly eliminates all dissolved carbon dioxide cleanly inside deep oceans.',
           'It threatens **unequal regional disasters (`monsoon collapse`)**, empowers **unilateral rogue actors**, creates **Moral Hazard (`weakening drive to cut fossils`)**, risks catastrophic **Termination Shock** if paused, and leaves **Ocean Acidification** raging untouched!',
         ],
+        optionsHi: [
+          'इससे रात का आसमान तुरंत हमेशा के लिए चमकदार हरा हो जाता है।',
+          'इससे 24 घंटे के अंदर दुनिया भर के पौधों में प्रकाश संश्लेषण हमेशा के लिए बंद हो जाता है।',
+          'यह गहरे समुद्रों में घुले सारे कार्बन डाइऑक्साइड को तुरंत खत्म कर देता है।',
+          'इससे **क्षेत्रीय आपदाएं (`मानसून फेल होना`)** आ सकती हैं, **एकतरफा मनमानी** का खतरा बढ़ता है, **Moral Hazard (`ईंधन कटौती की इच्छा घटती है`)** पैदा होता है, रोकने पर भयानक **Termination Shock** आता है, और **Ocean Acidification** बिल्कुल ठीक नहीं होता!',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Complete mastery of **Geoengineering Ethics (`Jamieson 1996`; `Gardiner 2010`)**: bouncing away sunlight (`SRM`) merely paints over heat symptoms! It fails to remove a single molecule of CO₂ (**Ocean Acidification keeps dissolving coral reefs**), disrupts monsoons unevenly (`creating intense geopolitical blame`), risks sudden heat-rebound catastrophe if funding/war halts spraying (**Termination Shock**), and feeds **Moral Hazard**!',
         teachingTakeaway:
           '**Geoengineering Check (`SRM`):** `Masks heat` ≠ `Removes CO₂`! Risks **Monsoon failure**, **Rogue action**, **Moral Hazard**, **Termination Shock**, and **Acid Oceans**.',
+        explanationHi:
+          'आसमान में कण छिड़कना (`SRM`) बुखार में सिर्फ माथे पर ठंडी पट्टी रखने जैसा है—यह वातावरण से CO₂ का एक भी अणु नहीं हटाता! इसलिए समुद्र का तेज़ाबीकरण (`Ocean Acidification`) जारी रहता है, मानसून पर खतरा आता है, और `Moral Hazard` व `Termination Shock` के जोखिम जुड़े रहते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Sci-Fi Color Fantasy',
@@ -1124,17 +1247,26 @@ const suite: CourseStudySuite = {
         topic: 'Pankaj Jain (2019): Climate Engineering From Hindu–Jain Perspectives',
         sourceAnchor: 'Pankaj Jain (2019), Zygon 54(4): 826–836',
         stem: 'How does **Pankaj Jain (2019)** deploy traditional **Hindu and Jain ethical principles (`Aparigraha`, `Ahiṃsā`, `Bhūmi sanctity`)** to evaluate modern planetary **Climate Engineering (`Geoengineering`)**?',
+        stemHi: '**Pankaj Jain (`2019`)** आधुनिक **Climate Engineering (`Geoengineering`)** को परखने के लिए **हिंदू और जैन नैतिक सिद्धांतों (`Aparigraha`, `Ahiṃsā`, `Bhūmi` की पवित्रता)** का उपयोग कैसे करते हैं?',
         options: [
           'He argues sky manipulation preserving unchecked **consumer greed (*parigraha*)** violates ***Aparigraha* (`voluntary restraint`), *Ahiṃsā* (`risking monsoons & subtle life forms`), and Vedic humility toward sacred *Bhūmi***—calling first for ethical self-restraint before reckless planetary tampering (`while carefully weighing emergency Lokasaṃgraha/karuṇā duties`).',
           'He writes that Jain non-violence mandates pumping toxic sulfuric acids urgently to protect billionaire luxury yachts.',
           'He declares *Atharvaveda’s Bhūmi-Sūkta* commands humanity to treat Earth purely as dead inert clockwork.',
           'He rejects solar conservation completely as incompatible with ancient Indian dharma.',
         ],
+        optionsHi: [
+          'वे तर्क देते हैं कि अनियंत्रित **उपभोक्ता लालच (`parigraha`)** को बचाए रखने के लिए आसमान से छेड़छाड़ करना **`Aparigraha` (`संयम`), `Ahiṃsā` (`मानसून व सूक्ष्म जीवों को नुकसान से बचाना`) और पवित्र `Bhūmi` के प्रति विनम्रता** के खिलाफ है—इसलिए तकनीकी दबदबे से पहले नैतिक आत्म-संयम ज़रूरी है (`हालांकि Lokasaṃgraha/karuṇā पर गंभीरता से विचार करते हुए`)।',
+          'वे लिखते हैं कि जैन अहिंसा का नियम कहता है कि अमीरों की बोट बचाने के लिए तुरंत सल्फ्यूरिक एसिड छिड़का जाए।',
+          'वे घोषित करते हैं कि *अथर्ववेद का भूमि-सूक्त* धरती को केवल एक बेजान मशीन मानने का आदेश देता है।',
+          'वे सौर ऊर्जा के संरक्षण को प्राचीन भारतीय धर्म के विरुद्ध मानकर पूरी तरह खारिज करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Accurate nuanced synthesis of **Pankaj Jain (2019, pp. 826–836)**: uniting **Jain *Ahiṃsā / Aparigraha*** with **Hindu *Bhūmi / Lokasaṃgraha***, Jain diagnoses high-tech planetary climate-hacking as a **karmic extension of unchecked *Parigraha* (`hoarding greed`)** risking grave **Hiṃsā** against Asian rainfall & living worlds—though recognizing **compassionate emergency triage (*karuṇā*)** must never devolve into luxury cover-ups!',
         teachingTakeaway:
           '**Pankaj Jain (2019):** **Aparigraha** (`curb greed`) + **Ahiṃsā** (`non-injury to monsoons/elemental life`) + **Bhūmi reverence** reject reckless **Geoengineering cover-ups**.',
+        explanationHi:
+          'Pankaj Jain (`2019, pp. 826–836`) बताते हैं कि बिना अपनी भोगवादी आदत (`Parigraha`) बदले आसमान को कंट्रोल करने की कोशिश पुराने अहंकार का ही विस्तार है। इसलिए *Aparigraha*, *Ahiṃsā* और *Bhūmi* के सम्मान के हिसाब से पहले जीवनशैली में संयम लाना ज़रूरी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Parigraha Inversion',
@@ -1167,17 +1299,26 @@ const suite: CourseStudySuite = {
         topic: 'Moral Hazard in Climate Policy (`Jamieson 1996` / `Gardiner 2010`)',
         sourceAnchor: 'Dale Jamieson (1996), Climatic Change 33: 323–336; Gardiner (2010)',
         stem: 'Why do climate ethicists label promising easy future **Solar Geoengineering (`SRM`)** a dangerous **"Moral Hazard"** inside current political negotiations?',
+        stemHi: 'जलवायु नीतिशास्त्री भविष्य की आसान **Solar Geoengineering (`SRM`)** का वादा करने को आज की राजनीतिक बातचीत में एक खतरनाक **"Moral Hazard"** क्यों कहते हैं?',
         options: [
           'Because atmospheric technicians require multi-million-dollar liability insurance.',
           'Because clean solar mirrors automatically generate toxic fossil petroleum inside oceans.',
           'Because believing an illusory cheap `"Plan B sky-mirror"` exists tempts reluctant politicians and fossil corporations to **slacken urgent real-world decarbonization (`mitigation`) today—locking Earth deeper into dangerous atmospheric carbon!**',
           'Because Moral Hazard ensures 100% of governments eliminate all oil production immediately.',
         ],
+        optionsHi: [
+          'क्योंकि वायुमंडल के तकनीशियनों को करोड़ों डॉलर के बीमा की ज़रूरत होती है।',
+          'क्योंकि साफ सौर दर्पण समुद्र के भीतर अपने आप ज़हरीला पेट्रोल बनाने लगते हैं।',
+          'क्योंकि सस्ते `’Plan B sky-mirror’` का भरोसा होने से आलसी राजनेताओं और तेल कंपनियों को **आज जीवाश्म ईंधन घटाने की कष्टकारी मेहनत टालने का लालच** आ जाता है—जिससे धरती पर कार्बन का खतरा और गहरा हो जाता है!',
+          'क्योंकि Moral Hazard से 100% सरकारें तुरंत सारा तेल उत्पादन बंद कर देती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Exact economic–ethical term (`Jamieson 1996; Gardiner 2010`): just as reckless drivers drive faster knowing invincible airbags exist, believing an easy **"Geoengineering rescue button"** awaits makes fossil-dependent voters delay painful coal/oil phase-outs—making catastrophic dependence vastly worse later (**Moral Hazard**)!',
         teachingTakeaway:
           '**Geoengineering Moral Hazard:** `"Don’t worry—we’ll spray mirrors later!"` kills immediate urgency to quit fossil carbon today!',
+        explanationHi:
+          'जैसे मज़बूत एयरबैग देखकर कुछ ड्राइवर ज़्यादा तेज़ गाड़ी चलाने लगते हैं, वैसे ही ’बाद में आसमान में कण छिड़ककर ठंडा कर लेंगे’ वाली सोच आज के कठिन पर ज़रूरी कार्बन कटौती के फैसलों को मार देती है—यही `Moral Hazard` है।',
         distractorAnalysis: {
           0: {
             trapName: 'Insurance Literalism',
@@ -1210,17 +1351,26 @@ const suite: CourseStudySuite = {
         topic: 'Climate Action (SDG 13) vs. Poverty Eradication (SDG 1/7) (`Marquardt & Schreurs 2024`)',
         sourceAnchor: 'Marquardt & Schreurs (2024), pp. 21–46',
         stem: '**Assertion (A):** In **Marquardt & Schreurs’s (2024)** governance analysis, achieving **UN SDG 13 (`Climate Action`)** requires addressing equity trade-offs seamlessly with poverty and energy goals (`SDG 1 & 7`) through a funded **Just Transition**.\n**Reason (R):** Forcing low-income populations or developing regions to abandon affordable power without massive **Northern climate finance (`adaptation, green tech transfer, loss & damage`)** produces justified resistance and undermines **Tim Hayward’s** distinction between *subsistence* and *luxury* emissions.',
+        stemHi: '**Assertion (A):** **Marquardt & Schreurs (`2024`)** के शासन विश्लेषण में, **UN SDG 13 (`Climate Action`)** को पाने के लिए गरीबी और ऊर्जा लक्ष्यों (`SDG 1 & 7`) के साथ तालमेल बिठाते हुए एक वित्तपोषित **Just Transition** ज़रूरी है।\n**Reason (R):** अमीर देशों की भारी **जलवायु मदद (`adaptation, green tech transfer, loss & damage`)** के बिना गरीब आबादी को सस्ती बिजली छोड़ने के लिए मजबूर करने से विरोध भड़कता है और **Tim Hayward** का *subsistence* बनाम *luxury* उत्सर्जन का नियम टूटता है।',
         options: [
           'Both (A) and (R) are true, yet (R) undermines international equity completely.',
           '(A) is false because SDG 13 orders canceling all poverty reduction programs permanently.',
           'Both (A) and (R) are false.',
           'Both (A) and (R) are true, and (R) unites **SDG 13 governance** seamlessly with **Hayward’s (2012) Subsistence Rights**!',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सच हैं, लेकिन (R) अंतरराष्ट्रीय न्याय को पूरी तरह कमज़ोर करता है।',
+          '(A) झूठा है क्योंकि SDG 13 सभी गरीबी उन्मूलन कार्यक्रमों को हमेशा के लिए बंद करने का आदेश देता है।',
+          '(A) और (R) दोनों झूठे हैं।',
+          '(A) और (R) दोनों सच हैं, और (R) **SDG 13 शासन** को सीधे **Hayward (`2012`) के Subsistence Rights** से जोड़ता है!',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Cleanest cross-unit integration uniting **Unit 1 (`Hayward 2012`)** directly onto **Unit 2 (`Marquardt & Schreurs 2024`)**: decarbonizing humanity cannot succeed via cruel **"green austerity"** hitting poor energy access! Only financed **Just Transitions** marrying Northern technology/finance with Southern human-rights uplift harmonize SDG 13 with SDG 1 and SDG 7!',
         teachingTakeaway:
           '**Just Transition Equation (`SDG 13 + Hayward`):** Cut **Luxury Carbon** rapidly + Fund **Clean Subsistence Access** ⇒ Fair durable global decarbonization!',
+        explanationHi:
+          'यह सवाल `Unit 1` (`Hayward 2012`) और `Unit 2` (`Marquardt & Schreurs 2024`) का बेहतरीन मेल दिखाता है: गरीबों की ऊर्जा छीनकर ’हरित कटौती’ नहीं की जा सकती—टिकाऊ रास्ता केवल `Luxury Carbon` घटाकर और `Clean Subsistence` को फंड करके ही निकलता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Conclusion Polarity Flip',
@@ -1253,17 +1403,26 @@ const suite: CourseStudySuite = {
         topic: 'Dale Jamieson (2015): Alternative Beyond Pure Punitive Blame',
         sourceAnchor: 'Dale Jamieson (2015), Social Research 82(3): 791–809',
         stem: 'Once **Dale Jamieson (2015)** critiques relying purely on backward-looking **Jack-and-Jill criminal blame**, which constructive orientations does he highlight (`alongside global fairness`) to drive real climate breakthroughs?',
+        stemHi: 'जब **Dale Jamieson (`2015`)** केवल पुराने **Jack-and-Jill जैसे व्यक्तिगत दोष** पर निर्भर रहने की आलोचना करते हैं, तो असली बदलाव के लिए वे (`वैश्विक न्याय के साथ`) किन रचनात्मक रास्तों पर जोर देते हैं?',
         options: [
           'Embracing **forward-looking pragmatic solutions (`carbon pricing, energy R&D, democratic resilience`) paired with non-manipulative "Green Virtues" (`humility, mindfulness, restraint, cooperative respect for nature`)**.',
           'Doing literally zero mitigation while waiting passively for asteroids.',
           'Installing compulsory billionaire private geoengineering domes exclusively for elites.',
           'Abolishing every environmental treaty worldwide immediately.',
         ],
+        optionsHi: [
+          '**आगे देखने वाले व्यावहारिक समाधान (`carbon pricing, energy R&D, democratic resilience`) के साथ बिना हेरफेर वाले "Green Virtues" (`विनम्रता, सजगता, संयम, प्रकृति के प्रति सम्मान`)** को अपनाना।',
+          'कुछ भी न करते हुए निष्क्रिय होकर क्षुद्रग्रहों (`asteroids`) का इंतज़ार करना।',
+          'केवल अमीर लोगों के लिए अनिवार्य निजी geoengineering गुंबद बनवाना।',
+          'दुनिया भर की हर पर्यावरण संधि को तुरंत खत्म कर देना।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Jamieson (`2015`, building on *Reason in a Dark Time*): since complex diffuse global heating defeats tidy individual legal blame trials, progress multiplies by pairing **practical policy reforms (`clean infrastructure, adaptation aid`)** with cultivating **green character virtues (`humility, temperance, mindfulness — echoing Pankaj Jain’s Aparigraha!`)**!',
         teachingTakeaway:
           '**Jamieson’s Constructive Move:** Combine **Global South Equity (`Two Cheers`)** + **Forward Pragmatic Policy** + **Green Virtues (`Humility, Restraint`)**!',
+        explanationHi:
+          '`Jamieson (2015)` समझाते हैं कि चूंकि जटिल जलवायु संकट केवल अदालत की तरह व्यक्तिगत दोष तय करने से हल नहीं होता, इसलिए हमें वैश्विक दक्षिण के साथ न्याय (`Two Cheers`), ठोस स्वच्छ ऊर्जा नीतियों और नए हरित सद्गुणों (`Green Virtues`) को साथ लेकर चलना होगा।',
         distractorAnalysis: {
           1: {
             trapName: 'Fatalist Quit Caricature',
@@ -1296,17 +1455,26 @@ const suite: CourseStudySuite = {
         topic: 'Full SBC 4 Synthesis: Moral Storm, Justice, SDG 13 & Geoengineering',
         sourceAnchor: 'Full SBC 4 (Hayward, Gardiner, Jamieson 1996/2015, Marquardt & Schreurs 2024, Pankaj Jain 2019)',
         stem: 'Audit three cross-unit principles integrating **SBC 4 (*Applying Ethics to Climate Change*)**:\n(I) **Stephen Gardiner’s (2004)** **Intergenerational Storm** (`where present actions trigger centuries-long consequences`) reappears sharply in **Geoengineering (`Jamieson 1996` / `Gardiner 2010`)** as **Termination Shock** (`forcing future children into endless aerosol dependency or sudden fatal rebound heat`).\n(II) **Pankaj Jain’s (2019)** **Hindu–Jain *Aparigraha* (`non-hoarding`)** directly reinforces **Tim Hayward’s (2012)** critique of affluent **Luxury Emissions** (`both demanding lifestyle restraint at the top while honoring basic earthly subsistence`).\n(III) **Stratospheric Aerosol `SRM`** removes oceanic carbonic acid instantaneously, curing **Ocean Acidification** faster than cutting CO₂.\nWhich statements are accurate?',
+        stemHi: '**SBC 4 (*Applying Ethics to Climate Change*)** के दोनों यूनिट्स को जोड़ने वाले इन तीन सिद्धांतों को परखें:\n(I) **Stephen Gardiner (`2004`)** का **Intergenerational Storm** **Geoengineering (`Jamieson 1996` / `Gardiner 2010`)** में **Termination Shock** के रूप में फिर लौटता है (जहाँ भविष्य की पीढ़ियाँ अंतहीन छिड़काव या अचानक जानलेवा गर्मी के बीच फँस जाती हैं)।\n(II) **Pankaj Jain (`2019`)** का **हिंदू–जैन *Aparigraha* (`संयम`)** सीधे **Tim Hayward (`2012`)** के अमीर **Luxury Emissions** की आलोचना को मज़बूत करता है।\n(III) **Stratospheric Aerosol `SRM`** समुद्रों के कार्बोनिक एसिड को तुरंत हटाकर CO₂ घटाने से भी तेज़ी से **Ocean Acidification** ठीक कर देता है।\nइनमें से कौन से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) and (II) present razor-sharp synthesis connecting **Units 1 & 2** seamlessly (`Termination Shock = generational lock-in`; `Aparigraha ↔ cutting Luxury Emissions`). Statement (III) fails basic climate chemistry: **`SRM` only bounces solar sunlight away from space—it removes ZERO dissolved CO₂ from oceans, leaving Ocean Acidification raging untouched**!',
         teachingTakeaway:
           '**SBC 4 Master Guard:** `Termination Shock` traps unborn children (`Gardiner–Jamieson`); `Aparigraha` cuts affluent `Luxury` greed (`Jain–Hayward`); **`SRM` NEVER fixes Ocean Acidification**!',
+        explanationHi:
+          '(I) और (II) `Units 1 & 2` को गहराई से जोड़ते हैं (`Termination Shock = पीढ़ियों का बंधन` और `Aparigraha = Luxury कटौती`)। कथन (III) विज्ञान के खिलाफ है क्योंकि `SRM` सिर्फ धूप लौटाता है, वह हवा या समुद्र से CO₂ कम नहीं करता इसलिए **Ocean Acidification** चलता रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Dharma–Hayward Link',
@@ -1340,6 +1508,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Theoretical Foundations — Hayward (2012) & Gardiner (2004)',
         instruction: 'Match each theoretical climate-ethics concept precisely with its diagnostic meaning.',
+        instructionHi:
+          'Unit 1 की हर जलवायु-नैतिक अवधारणा को उसके सटीक अर्थ से मिलाएं।',
         columnAHeader: 'Concept / Diagnosis',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1348,30 +1518,40 @@ const suite: CourseStudySuite = {
             left: 'Subsistence vs. Luxury Emissions (Hayward 2012)',
             right: 'Shields carbon budgets needed for basic survival rights while aggressively cutting excess consumer luxuries',
             rationale: 'Rejects unfair uniform percentage cuts across radically unequal global footprints.',
+            rationaleHi:
+              '`Subsistence vs. Luxury Emissions` (`Hayward 2012`) जीवन के बुनियादी अधिकारों वाले कार्बन की रक्षा करता है और अमीरों की फिजूलखर्ची काटता है—सब पर बराबर कटौती के उलट।',
           },
           {
             id: 'p2',
             left: 'Global Storm (Gardiner 2004)',
             right: 'Sovereign states caught in spatial Prisoner’s Dilemma over dispersed warming harms and weak compliance',
             rationale: 'Incentivizes national freeloading while poorer vulnerable deltas absorb disasters.',
+            rationaleHi:
+              '`Global Storm` (`Gardiner 2004`) दिखाता है कि संप्रभु देश आपसी `Prisoner’s Dilemma` में फँसकर मुफ्तखोरी करते हैं जबकि गरीब इलाके तबाही झेलते हैं।',
           },
           {
             id: 'p3',
             left: 'Tyranny of the Contemporary (Intergenerational Storm)',
             right: 'Living generations seize immediate fossil perks while passing centuries of damage onto powerless unborn future',
             rationale: 'Harder than spatial politics because future people cannot sanction or bargain today.',
+            rationaleHi:
+              '`Tyranny of the Contemporary` (`Intergenerational Storm`) में आज की पीढ़ी फायदा उठाकर बोझ बेबस भावी पीढ़ियों पर डालती है जो आज दबाव नहीं डाल सकतीं।',
           },
           {
             id: 'p4',
             left: 'Moral Corruption (Gardiner)',
             right: 'Distorting moral language into noble-sounding fake excuses to disguise selfish emission delay',
             rationale: 'Turns selective worry or manufactured doubt into self-deceptive procrastination.',
+            rationaleHi:
+              '`Moral Corruption` (`Gardiner`) तब होती है जब स्वार्थी देरी को छिपाने के लिए नैतिक भाषा को ही नकली नेक बहानों में बदल दिया जाए।',
           },
           {
             id: 'p5',
             left: 'Non-Identity Problem (Parfit via Gardiner)',
             right: 'Policy shifts alter which genetic individuals exist, pushing harm accountability onto threshold human rights',
             rationale: 'Solves paradoxical individual counterfactual complaints without weakening ecological duties.',
+            rationaleHi:
+              '`Non-Identity Problem` (`Parfit`) में नीति बदलने से भविष्य के व्यक्ति ही बदल जाते हैं, इसलिए व्यक्तिगत शिकायतों के बजाय `threshold human rights` से जवाबदेही तय होती है।',
           },
         ],
       },
@@ -1381,6 +1561,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Climate Justice, SDG 13 & Geoengineering Debates',
         instruction: 'Match each Unit 2 debate term cleanly to Jamieson (1996/2015), Marquardt & Schreurs (2024), or Pankaj Jain (2019).',
+        instructionHi:
+          'Unit 2 के हर बहस वाले शब्द को `Jamieson`, `Marquardt & Schreurs`, या `Pankaj Jain` से जोड़ें।',
         columnAHeader: 'Term / Debate Position',
         columnBHeader: 'Analytical Position',
         pairs: [
@@ -1389,30 +1571,40 @@ const suite: CourseStudySuite = {
             left: 'Two Cheers for Climate Justice (Jamieson 2015)',
             right: 'Affirms Global South fairness while cautioning against stretching personal Jack-and-Jill blame endlessly',
             rationale: 'Pairs distributive equity with forward-looking policy pragmatism and green virtues.',
+            rationaleHi:
+              '`Two Cheers for Climate Justice` (`Jamieson 2015`) वैश्विक दक्षिण के न्याय को मानता है पर व्यक्तिगत दोष मढ़ने के बजाय व्यावहारिक नीति और `green virtues` जोड़ता है।',
           },
           {
             id: 'p2',
             left: 'SDG 13 Governance Gap (Marquardt & Schreurs 2024)',
             right: 'Voluntary NDC pledges, Just-Transition tension with poverty goals, and multi-level coordination hurdles',
             rationale: 'Highlights why diplomatic UN consensus still stalls in binding delivery.',
+            rationaleHi:
+              '`SDG 13 Governance Gap` (`Marquardt & Schreurs 2024`) स्वैच्छिक `NDC` वादों, गरीबी बनाम कटौती (`Just Transition`) और समन्वय की कमी को दिखाता है।',
           },
           {
             id: 'p3',
             left: 'Geoengineering Moral Hazard (Jamieson 1996)',
             right: 'Illusion of cheap reflective sky-mirrors weakens urgency to retire fossil fuels cleanly today',
             rationale: 'Leaves ocean acidification and long-term carbon buildup steadily worsening.',
+            rationaleHi:
+              '`Geoengineering Moral Hazard` (`Jamieson 1996`) का मतलब है कि सस्ते आसमानी शीशे का भ्रम आज ईंधन घटाने की इच्छा को कमज़ोर करता है।',
           },
           {
             id: 'p4',
             left: 'Termination Shock & Monsoon Hazard',
             right: 'Risk of sudden catastrophic heat jump if spraying halts alongside uneven regional precipitation failures',
             rationale: 'Turns intentional climate engineering into unilateral geopolitical redistribution.',
+            rationaleHi:
+              '`Termination Shock & Monsoon Hazard` में छिड़काव रुकने पर अचानक भारी गर्मी लौटने और मानसून बिगड़ने का खतरा रहता है।',
           },
           {
             id: 'p5',
             left: 'Hindu–Jain Geoengineering Critique (Pankaj Jain 2019)',
             right: 'Applies Aparigraha non-greed, Ahiṃsā non-harm, and Bhūmi humility against hubristic sky-hacking',
             rationale: 'Insists curbing luxury hoarding at the root rather than masking emissions violently.',
+            rationaleHi:
+              '`Hindu–Jain Geoengineering Critique` (`Pankaj Jain 2019`) अहंकारी आसमानी प्रयोगों के मुकाबले `Aparigraha`, `Ahiṃsā` और `Bhūmi` विनम्रता से लालच रोकने की मांग करता है।',
           },
         ],
       },
@@ -1427,6 +1619,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Stephen M. Gardiner’s (2004)** diagnosis of climate change as a **"Perfect Moral Storm,"** clarifying why the **Intergenerational Storm (`Tyranny of the Contemporary`)** creates **Moral Corruption**.',
+        questionHi:
+          '**Stephen M. Gardiner (`2004`)** द्वारा जलवायु परिवर्तन को **"Perfect Moral Storm"** कहे जाने की व्याख्या करें, और साफ करें कि क्यों **Intergenerational Storm (`Tyranny of the Contemporary`)** से **Moral Corruption** पैदा होती है।',
         keyTermsToInclude: [
           'Global Storm (spatial Prisoner’s Dilemma)',
           'Intergenerational Storm (Tyranny of the Contemporary)',
@@ -1441,6 +1635,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Ethics and Global Climate Change"* (*Ethics* 114(3), 2004), **Stephen M. Gardiner** argues humanity stalls on carbon mitigation because three independent ethical obstacles collide simultaneously into a **"Perfect Moral Storm"**:\n\n1. **The Global Storm (`Spatial`):** Emissions disperse globally across fragmented sovereign nations—entangling countries inside a **Prisoner’s Dilemma** while affluent polluters dump floods onto vulnerable Southern deltas.\n2. **The Intergenerational Storm (`Temporal`):** Carbon persists across centuries, letting living populations pocket immediate fossil convenience while dumping terrible heating onto defenseless unborn generations (**Tyranny of the Contemporary**). Even worse than spatial diplomacy, **future children hold zero voting leverage, economic trade, or military sanction** to stop present buck-passing!\n3. **The Theoretical Storm (`Conceptual`):** Steep pure-time discounting shrinks future tragedies falsely toward zero, while **Parfit’s Non-Identity Puzzle** strains narrow individual-harm law.\n\nCrucially, Gardiner warns this overwhelming temptation breeds **Moral Corruption**: instead of cynically admitting indifference toward grandkids, societies unconsciously **warp moral vocabulary itself**—hiding self-indulgence behind pseudo-noble excuses (`manufactured scientific doubt` or sudden hollow concern for poor energy bills without funding fair alternatives).',
+        simpleAnswerHi:
+          'Gardiner (`2004`) समझाते हैं कि जलवायु कार्रवाई तीन अलग-अलग तूफानों के टकराव से अटकती है: (1) **Global Storm** (देशों के बीच आपसी `Prisoner’s Dilemma` और मुफ्तखोरी), (2) **Intergenerational Storm** (आज की पीढ़ी का फायदा और सदियों का नुकसान भविष्य पर टालना), और (3) **Theoretical Storm** (`discounting` और `Non-Identity` जैसी सैद्धांतिक उलझनें)। इनमें से **Tyranny of the Contemporary** सबसे कठिन है क्योंकि मौजूदा देश तो व्यापार से दबाव बना सकते हैं, पर अजन्मी पीढ़ियों के पास आज न वोट है और न बदला लेने की कोई ताकत। इसी असमानता से **Moral Corruption** पैदा होती है: हम खुद को क्रूर मानने के बजाय नैतिक भाषा को ही तोड़-मरोड़कर नकली बहाने (जैसे गरीबों की झूठी फिक्र या बनावटी संदेह) गढ़ लेते हैं; परीक्षा में तीनों तूफान और यह एकतरफा ताकत वाली बात साफ लिखें।',
         examinerNote:
           'Ensure **all 3 Storms** appear clearly and highlight **why future generations hold zero retaliatory leverage (`unlike spatial states`)** + exact definition of **Moral Corruption**.',
         sourceAnchor: 'Stephen M. Gardiner (2004), Ethics 114(3): 555–600',
@@ -1453,6 +1649,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze **Tim Hayward’s (2012)** case for embedding climate policy within **Human Rights** and **Carbon Budget Equity**, explaining how separating **Subsistence vs. Luxury Emissions** answers objections around **Excusable Historical Ignorance**.',
+        questionHi:
+          '**Tim Hayward (`2012`)** के उस तर्क का विश्लेषण करें जो जलवायु नीति को **Human Rights** और **Carbon Budget Equity** में रखता है—और समझाएं कि **Subsistence बनाम Luxury Emissions** का अंतर **Excusable Historical Ignorance** वाले बहाने का जवाब कैसे देता है।',
         keyTermsToInclude: [
           'Human Rights baseline (life, health, subsistence)',
           'Ecological Space / Global Carbon Budget',
@@ -1467,6 +1665,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Climate Change and Ethics"* (*Nature Climate Change* 2, 2012, pp. 843–848), **Tim Hayward** proves fair planetary stewardship demands human-rights prioritization over flat technocratic formulas.\n\n**1. Human Rights Floor & Finite Ecological Space:** Left unchecked, global warming directly undermines basic rights to life, bodily health (`heat stress, vector epidemics`), and subsistence (`crop failure, sea-level loss`). Because limiting catastrophic warming locks humanity inside a strict global **Carbon Budget**, distributing scarce remaining **Ecological Space** symmetrically (`"all nations cut 20% equally today!"`) inflicts grave injustice upon energy-poor populations.\n\n**2. Protecting Subsistence Over Luxury Emissions:** Drawing cleanly on Henry Shue’s celebrated split, Hayward prioritizes **Subsistence Emissions** (`essential clean cooking, rural clinics, basic developmental heating`) inside non-negotiable human rights, demanding steep accelerated compression upon affluent **Luxury Emissions** (`oversized SUVs, private aviation, disposable consumption`) alongside massive wealthy-state adaptation transfers.\n\n**3. Defeating "Excusable Ignorance":** When wealthy nations protest paying historical climate debt claiming 19th-century coal pioneers lacked greenhouse awareness, Hayward and cosmopolitan ethicists (`Caney 2005`) dismantle that dodge three ways: *(i)* over half of historic cumulative emissions occurred **post-1990 under blatant IPCC warnings** (`zero ignorance!`); *(ii)* living rich citizens reap **inherited industrial infrastructure** forged through uncompensated pollution (**Beneficiary Pays**); and *(iii)* superior economic capacity mandates bearing cleanup investment (**Ability to Pay**).',
+        simpleAnswerHi:
+          'Hayward (`2012`) जलवायु मुद्दे को सिर्फ आर्थिक लागत-फायदे की गणना से निकालकर बुनियादी **मानवाधिकारों** (जीवन, सेहत, गुज़ारा) से जोड़ते हैं क्योंकि सुरक्षित कार्बन बजट सीमित है। इसलिए सब पर एक बराबर प्रतिशत कटौती लगाने के बजाय खाना पकाने और स्वास्थ्य जैसे **Subsistence Emissions** को बचाकर अमीरों के **Luxury Emissions** में तेज़ कटौती करनी होगी। जब अमीर देश कहते हैं कि ’1880 में हमारे पूर्वज ग्रीनहाउस प्रभाव नहीं जानते थे (`Excusable Ignorance`)’, तो Hayward दो पुख्ता जवाब देते हैं: पहला, आधे से ज़्यादा उत्सर्जन **1990 के बाद** पूरी जानकारी होने पर (`IPCC` के बाद) हुआ है, और दूसरा, `Beneficiary-Pays` व `Ability-to-Pay` के तहत आज के अमीर उस पुरानी औद्योगिक दौलत का फायदा उठा रहे हैं। उत्तर में दोनों तर्क साथ-साथ लिखने से पूरे अंक पक्के होते हैं।',
         examinerNote:
           'Anchor *both* **post-1990 factual knowing emissions** and **Beneficiary / Ability-to-Pay** principles clearly alongside **Subsistence vs. Luxury** contrast.',
         sourceAnchor: 'Tim Hayward (2012), Nature Climate Change 2: 843–848; Caney (2005)',
@@ -1479,6 +1679,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Summarize **Marquardt & Schreurs’s (2024)** three governance challenges confronting **UN SDG 13 (`Climate Action`)**, and explain **Dale Jamieson’s (2015)** rationale behind awarding only **"Two Cheers"** to **Climate Justice**.',
+        questionHi:
+          '**Marquardt & Schreurs (`2024`)** द्वारा बताई गई **UN SDG 13 (`Climate Action`)** की तीन शासन चुनौतियों का सार लिखें, और **Dale Jamieson (`2015`)** द्वारा **Climate Justice** को केवल **"Two Cheers"** देने का कारण समझाएं।',
         keyTermsToInclude: [
           'UN SDG 13 (Climate Action)',
           'Voluntary NDC Ambition–Compliance Gap',
@@ -1492,6 +1694,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Governing the Climate Crisis: Three Challenges for SDG 13"* (`2024, pp. 21–46`), **Jens Marquardt and Miranda Schreurs** pinpoint **three critical governance obstacles** frustrating **UN Sustainable Development Goal 13**:\n1. **Ambition & Sovereignty Gap:** Bottom-up Paris pledges (**NDCs**) secured wide diplomatic signatures purely at the cost of remaining voluntary and non-punitive—falling drastically short of safe 1.5°C pathways.\n2. **SDG Equity Trade-Offs:** Tightening coal/carbon limits without Northern finance threatens energy access and poverty alleviation (`SDG 1 & 7`), making equitable **Just Transitions** non-negotiable.\n3. **Multi-Level Contestation:** Harmonizing fragmented nation-states alongside ambitious cities, courts, business lobbies, and civic activists demands resilient polycentric governance.\n\nComplementing this institutional realism, **Dale Jamieson (2015)** awards **"Two Cheers for Climate Justice"**: he champions global equity and Southern protection (`first two cheers`), yet holds back a third cheer because climate disruption violates standard **intentional single-agent harm (`"Jack breaks Jill’s bike lock"`)**. Pairing structural justice calmly with **pragmatic forward decarbonization policies and green virtues (`restraint, humility`)** achieves real protection where rigid punitive blame deadlocks.',
+        simpleAnswerHi:
+          'Marquardt और Schreurs (`2024`) **SDG 13** की तीन मुख्य बाधाएं गिनाते हैं: (1) संप्रभु राज्यों के स्वैच्छिक `Paris NDC` वादों और असली ज़रूरत के बीच बड़ा अंतर, (2) गरीबी हटाने (`SDG 1`) और सस्ती ऊर्जा (`SDG 7`) के साथ कार्बन कटौती का टकराव जिसे केवल **Just Transition** से सुलझाया जा सकता है, और (3) कई सरकारी स्तरों पर `polycentric` समन्वय की कमज़ोरी। दूसरी ओर, **Dale Jamieson (`2015`)** `Climate Justice` को **Two Cheers** इसलिए देते हैं क्योंकि यह वैश्विक असमानता को तो सही पकड़ता है (दो सलाम), पर इसे हमेशा `’Jack ने Jill की साइकिल चुराई’` जैसे व्यक्तिगत दोष के ढांचे में ढालना बिखरे हुए जलवायु संकट पर कमज़ोर पड़ता है और राजनीतिक विरोध बढ़ाता है। इसलिए न्याय के साथ आगे देखने वाली व्यावहारिक नीतियां और `Green Virtues` जोड़ना ज़रूरी है।',
         examinerNote:
           'Make sure both **all 3 Marquardt–Schreurs SDG 13 hurdles** and **Jamieson’s Two Cheers exact nuance** appear concisely.',
         sourceAnchor: 'Marquardt & Schreurs (2024), pp. 21–46; Dale Jamieson (2015), pp. 791–809',
@@ -1504,6 +1708,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Conduct an overarching evaluation of **Climate Geoengineering (`Solar Radiation Management / SRM`)** and **Integrated Climate Ethics (`SBC 4 Units 1 & 2`)**—combining **Dale Jamieson’s (1996)** *Intentional Climate Change* warning and **Pankaj Jain’s (2019)** *Hindu–Jain Perspectives (`Ahiṃsā, Aparigraha, Bhūmi`)* directly with **Gardiner’s Perfect Moral Storm**, **Hayward’s Subsistence Equity**, and **UN SDG 13 (`Marquardt & Schreurs 2024`)**.',
+        questionHi:
+          '**Climate Geoengineering (`Solar Radiation Management / SRM`)** और **Integrated Climate Ethics (`SBC 4 Units 1 & 2`)** का एक समग्र मूल्यांकन प्रस्तुत करें—जिसमें **Dale Jamieson (`1996`)**, **Pankaj Jain (`2019`: `Ahiṃsā, Aparigraha, Bhūmi`)**, **Gardiner का Perfect Moral Storm**, **Hayward की Subsistence Equity**, और **UN SDG 13 (`Marquardt & Schreurs 2024`)** सभी जुड़ें।',
         keyTermsToInclude: [
           'Intentional SRM Geoengineering vs. Carbon Mitigation',
           'Moral Hazard, Termination Shock, Unilateral Control & Ocean Acidification',
@@ -1521,6 +1727,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Technological Temptation Inside the Storm:** When **Stephen Gardiner’s (2004)** **Perfect Moral Storm**—fragmented national Prisoner’s Dilemmas, **Tyranny of the Contemporary** against powerless unborn generations, and self-deceptive **Moral Corruption**—stalls genuine decarbonization decade after decade, policy elites turn anxiously toward a seductive shortcut: **Stratospheric Aerosol Geoengineering (`SRM`)**. Injecting reflective sulfate droplets high into Earth’s upper atmosphere to bounce back incoming solar radiation promises cheap temporary global cooling without retiring profitable oil wells immediately. Examining this technological gamble through **Dale Jamieson (1996, 2015)**, **Pankaj Jain (2019)**, **Tim Hayward (2012)**, and **Marquardt & Schreurs (2024)** reveals why geoengineering threatens catastrophic failure across physical, political, and civilizational ethics alike—unless chained strictly beneath root ethical transformation.\n\n**2. Secular, Governance & Intergenerational Perils (`Jamieson 1996` & `Gardiner`):** In his pioneering ethical blueprint (*Climatic Change* 1996), **Dale Jamieson** exposes why moving from accidental pollution to **intentional planetary climate engineering** multiplies ethical hazards:\n- **Atmospheric Physics Trap (`Ocean Acidification`):** Unlike genuine emission cuts (`mitigation`), bouncing solar photons off stratospheric sulfates **leaves every ton of CO₂ inside the sky and seawater**—meaning **Ocean Acidification keeps dissolving coral reefs and marine food webs unchecked**!\n- **Regional Weaponization (`Whose Thermostat?`):** Global averages hide violent regional swings: aerosols stabilizing European summers risk severely weakening the **South Asian Monsoon**, inflicting famine across billions (`turning weather into non-consensual interstate assault`).\n- **Unilateral Rogue Risk:** Unlike **UN SDG 13** cooperation, spraying sulfates sits cheap enough for a single billionaire or desperate state to execute unilaterally (`shattering global democracy`).\n- **Moral Hazard & Intergenerational Termination Shock:** Worst of all, promising an easy sky-mirror feeds **Moral Corruption (`Gardiner 2004/2010`)**, draining political pressure to cut carbon (`Moral Hazard`)—and locking future generations inside **Termination Shock**: if war or budget failure ever pauses aerosol upkeep for just two years, decades of hidden pent-up heat explode onto Earth almost overnight!\n\n**3. Dharmic Root-Cause Audit (`Pankaj Jain 2019` ↔ `Tim Hayward 2012`):** Putting **Jamieson (1996)** beside **Pankaj Jain’s (2019)** *Hindu–Jain Perspectives* unmasks the spiritual illusion driving geoengineering. From Jain and Hindu metaphysics:\n- **Aparigraha vs. Luxury Emissions (`Hayward 2012`):** Treating planetary atmospheric engineering solely as cover so wealthy societies retain wasteful **Luxury Emissions** (`SUVs, excess energy hoarding`) directly offends **Aparigraha** (*non-possessiveness*). As Hayward insists, scarce global **Carbon Budgets** must protect poor humanity’s **Subsistence Emissions** (`cooking, rural clinics`), compressing overconsumption at the top (`aided by Post-1990 Polluter & Beneficiary-Pays obligations`)—never hiring tech Band-Aids to preserve greed!\n- **Ahiṃsā & Sacred *Bhūmi* Humility:** Remembering Jain concern across elemental air/water life-forms (*ekendriya*) and the Vedic *Bhūmi-Sūkta* plea (*"pierce not Thy vital spots"*), hijacking global rainfall patterns without total ecological foresight inflicts systemic violence (**hiṃsā**) and arrogant karmic rebound (**karma**). Notably, Jain treats compassionate protection (**Karuṇā / Lokasaṃgraha**) carefully rather than dogmatically: even if emergency scientific study keeps guardrails open strictly against non-survivable crises, engineering can **never** mask unchecked greed.\n\n**4. Constructive Path Through SDG 13 & Jamieson’s Pragmatism (`2015`, `2024`):** How do societies escape *both* stalled voluntary pledges and dangerous sky-tinkering? **Marquardt & Schreurs (2024)** pinpoint the concrete battlegrounds inside **UN SDG 13**: closing the **voluntary Paris NDC compliance deficit**, financing equitable **Just Transitions (`eliminating false trade-offs between SDG 13 climate action and SDG 1/7 poverty–electricity relief`)**, and empowering **polycentric cities, courts, and civic coalitions** against fossil stagnation. Simultaneously, **Dale Jamieson’s (2015)** **"Two Cheers for Climate Justice"** shows why balancing **Global South distributive equity** cleanly alongside **forward-looking clean transitions and Green Virtues (`humility, mindfulness, restraint`)** bypasses fruitless Jack-and-Jill courtroom blame stalemates.\n\n**5. Ethical Verdict:** True planetary safety lies **not** in blind aerosol mirrors hiding carbon beneath fragile clouds, but in uniting **Hayward’s subsistence-first equity**, **Marquardt & Schreurs’s polycentric Just-Transition SDG 13 governance**, **Jamieson’s anti-hubris pragmatism**, and **Pankaj Jain’s *Aparigraha* humility**—curing the crisis by transforming both fossil infrastructure and unchecked human appetite together.',
+        simpleAnswerHi:
+          'यह `20-mark` का बड़ा निबंध दिखाता है कि जब `Gardiner` के **Perfect Moral Storm** की वजह से असली बदलाव धीमा पड़ता है, तो नीति-निर्माता `SRM` (`आसमान में कण छिड़कने`) जैसे शॉर्टकट की ओर मुड़ते हैं। पहले **Jamieson (`1996`)** और विज्ञान से दिखाएं कि `SRM` मानसून बिगाड़ सकती है, एकतरफा मनमानी को बढ़ावा देती है, कटौती टालने का **Moral Hazard** पैदा करती है, रुकने पर **Termination Shock** से तबाही लाती है और **Ocean Acidification** को छूती भी नहीं। फिर **Pankaj Jain (`2019`)** के हिंदू-जैन दृष्टिकोण से बताएं कि `Aparigraha` (लालच संयम), `Ahiṃsā` और `Bhūmi` की पवित्रता पहले **Hayward** के `Luxury Emissions` कम करने की मांग करते हैं न कि आसमानी छेड़छाड़ की। अंत में **SDG 13 (`Marquardt & Schreurs 2024`)** और **Jamieson (`2015`)** को जोड़कर एक साफ प्राथमिकता तय करें: सबसे पहले न्यायपूर्ण कटौती (`Just Transition + Subsistence Equity`) और संयम (`Green Virtues`), और आपातकालीन शोध पर कड़ा वैश्विक नियंत्रण।',
         examinerNote:
           'Top 20-mark essays integrate **all prescribed thinkers smoothly**: `SRM physics limit (Ocean Acidification + Termination Shock + Monsoon harm)` + `Jamieson 1996/2015` + `Pankaj Jain 2019 (Aparigraha/Ahiṃsā/Karuṇā)` + `Gardiner Storm/Corruption` + `Hayward Subsistence` + `Marquardt & Schreurs SDG 13 Just Transition`.',
         sourceAnchor: 'Full SBC 4 Synthesis: Hayward (2012), Gardiner (2004), Jamieson (1996 & 2015), Marquardt & Schreurs (2024), Pankaj Jain (2019)',

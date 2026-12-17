@@ -163,6 +163,8 @@ const suite: CourseStudySuite = {
             'A Nyāya-Vaiśeṣika opponent argues that waking reports (“I knew nothing”) are merely *inferences* from refreshed bodily energy and lapsed time, not direct memories of a `tamas`-filled `vṛtti`.',
           counterReply:
             'Vyāsa and Vācaspatimiśra rejoin that one directly feels the qualitative tone of sleep (“I slept serenely” vs. “I slept heavily/restlessly”) immediately upon waking without inferential calculation, proving `nidrā` is a `tāmasika vṛtti` distinct from `nirbīja samādhi`.',
+          simpleSummaryHi:
+            'Vyāsa का सीधा तर्क यह है कि अगर जागने के बाद हम साफ याद कर सकते हैं (“मैं चैन से सोया और मुझे कुछ नहीं पता चला”), तो गहरी नींद (`nidrā`) में भी कोई न कोई मानसिक अनुभव (`vṛtti`) ज़रूर चल रहा था, क्योंकि बिना पहले अनुभव के याददाश्त (`smṛti`) नहीं बनती। गहरी नींद में tamas, sattva और rajas को ढक लेता है, जिससे मन का विषय “जागने की चीज़ों का न होना (`abhāva`)” बन जाता है—इसलिए nidrā भी पाँचवीं सकारात्मक citta-vṛtti (`YS 1.10`) है जिसे nirodha में शांत करना पड़ता है। Nyāya-Vaiśeṣika वाले कहते हैं कि जागने पर ताज़गी देखकर हम सिर्फ अंदाज़ा (`inference`) लगाते हैं, पर Vyāsa और Vācaspatimiśra जवाब देते हैं कि नींद हल्की थी या भारी, इसका सीधा स्वाद हमें तुरंत महसूस होता है, अंदाज़े से नहीं।',
         },
         {
           id: 'u1_a2',
@@ -182,6 +184,8 @@ const suite: CourseStudySuite = {
             'Both *Nirīśvara Sāṅkhya* and Buddhist logicians (*Dharmakīrti*) object that graded properties (like heat or height) need not terminate in an actual infinite entity, and an eternally motionless `Puruṣa` cannot possess active `jñāna` without joining `Prakṛti`.',
           counterReply:
             'Vyāsa clarifies that `Īśvara`’s omniscience operates through eternal assumption of pure `Prakṛti`-`sattva` (*utkarṣa-sattva*) solely out of compassion (`bhūtānugraha`) to instruct seekers—never from `avidyā` or selfish `karma`.',
+          simpleSummaryHi:
+            'Patañjali (YS 1.24–1.25) Īśvara के अस्तित्व के लिए मात्राओं की सीमा वाला तर्क देते हैं: जिस भी गुण में कम-ज़्यादा स्तर होते हैं (जैसे ज्ञान या शक्ति), उसकी एक सबसे ऊँची चरम सीमा (`kāṣṭhā-prāpti`) ज़रूर होनी चाहिए। चूँकि साधारण मनुष्यों में ज्ञान कम-ज़्यादा दिखता है, इसलिए संपूर्ण ज्ञान का बीज (`sarvajñatva-bīja`) एक ऐसे खास Puruṣa (`puruṣa-viśeṣa`) में होना चाहिए जो kleśa, karma, vipāka और āśaya से हमेशा अछूता है—वही Īśvara है। Nirīśvara Sāṅkhya और बौद्ध Dharmakīrti कहते हैं कि ऊँचाई या गर्मी की तरह हर गुण की कोई असल अनंत सीमा होना ज़रूरी नहीं, पर Vyāsa जवाब देते हैं कि Īśvara का सर्वज्ञ ज्ञान केवल करुणा के लिए शुद्ध Prakṛti-sattva (`utkarṣa-sattva`) अपनाने से काम करता है।',
         },
       ],
       technicalLexicon: [
@@ -192,6 +196,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cessation/restraint of the turnings/whirlpools of the mind-field',
           technicalMeaning:
             'Complete suspension of all five conscious modifications (`pramāṇa`, `viparyaya`, `vikalpa`, `nidrā`, `smṛti`) in `ekāgra` and `niruddha` states so `Puruṣa` abides in its native purity (`YS 1.2–1.3`).',
+          simpleMeaningHi:
+            'मन की पाँचों तरंगों (`pramāṇa, viparyaya, vikalpa, nidrā, smṛti`) का पूरी तरह शांत हो जाना ताकि Puruṣa अपने असली शुद्ध रूप में टिक सके (YS 1.2–1.3), न कि लहरों से खुद को मिला दे (`vṛtti-sārūpya`)।',
           contrastTerm: 'Vṛtti-sārūpya (`YS 1.4`, mistaken identification with mental waves)',
           sourceAnchor: 'YS 1.2–1.4; Hariharānanda Āraṇya (1983)',
         },
@@ -202,6 +208,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'With-seed absorption vs. seedless absorption',
           technicalMeaning:
             '`Sabīja` (`samprajñāta`) retains an object-support and subtle subliminal `saṃskāra` capable of regenerating outward cognition; `nirbīja` (`asamprajñāta`) extinguishes even `ṛtambharā prajñā`’s `saṃskāra`, leaving no seed for rebirth (`YS 1.46, 1.51`).',
+          simpleMeaningHi:
+            'Sabīja (`samprajñāta`) समाधि में कोई सहारा और सूक्ष्म संस्कार (`saṃskāra`) बचा रहता है, जबकि Nirbīja (`asamprajñāta`) में ṛtambharā prajñā का संस्कार भी मिटकर बीज-रहित शांति मिलती है।',
           contrastTerm: 'Vyutthāna (emergent, distracted cognitive state)',
           sourceAnchor: 'YS 1.17–1.18, 1.46–1.51; Hariharānanda Āraṇya (1983)',
         },
@@ -212,6 +220,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conceptual construction / bifurcation',
           technicalMeaning:
             'The third `vṛtti` (`YS 1.9`): cognition produced purely by verbal expressions without a corresponding real referent (`śabda-jñānānupātī vastu-śūnyaḥ`), distinct from both `pramāṇa` and `viparyaya`.',
+          simpleMeaningHi:
+            'तीसरी citta-vṛtti (YS 1.9): सिर्फ शब्दों से बनने वाली मानसिक कल्पना जिसके पीछे कोई असली बाहरी चीज़ नहीं होती (`vastu-śūnya`), जो pramāṇa और viparyaya दोनों से अलग है।',
           contrastTerm: 'Pramāṇa (object-grounded valid cognition, YS 1.7)',
           sourceAnchor: 'YS 1.6, 1.9; Vyāsa Bhāṣya',
         },
@@ -222,6 +232,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Lord / Sovereign One',
           technicalMeaning:
             'A distinct, eternally unbound `Puruṣa` (`puruṣa-viśeṣa`) untouched by `kleśa, karma, vipāka, āśaya` (`YS 1.24`), symbolizing the perfection of liberation and aiding the yogin via `Oṃ` (`praṇava`) meditation.',
+          simpleMeaningHi:
+            'एक खास, हमेशा से मुक्त Puruṣa (`puruṣa-viśeṣa`, YS 1.24) जो kleśa, karma, vipāka और āśaya से अछूता है और Oṃ (`praṇava`) ध्यान के ज़रिए योगी की मदद करता है।',
           contrastTerm: 'Baddha-puruṣa (bound/entangled empirical experiencer)',
           sourceAnchor: 'YS 1.23–1.29; Hariharānanda Āraṇya (1983)',
         },
@@ -337,6 +349,8 @@ const suite: CourseStudySuite = {
             'A *Cārvāka* materialist objects that rejecting present tangible pleasures (“fish with bones”) because future pain might accompany them is irrational—we eat fish while discarding bones rather than starving.',
           counterReply:
             'Vyāsa and Hariharānanda Āraṇya reply that `saṃskāra-duḥkha` is not an external "bone" one can spit out while keeping pure pleasure; every indulgence structurally deepens the psychological craving-habit (`tṛṣṇā`) that ensures future bondage and dissatisfaction.',
+          simpleSummaryHi:
+            'YS 2.15 में Patañjali समझाते हैं कि विवेकी इंसान (`vivekin`) के लिए दुनिया का हर सुख भी असल में duḥkha ही है, क्योंकि उसके पीछे तीन छिपी खामियाँ लगी रहती हैं: बदलाव का दर्द (`pariṇāma-duḥkha`), बेचैनी (`tāpa-duḥkha`), और आदतों के संस्कार (`saṃskāra-duḥkha`)—साथ ही तीनों guṇas (`sattva, rajas, tamas`) आपस में टकराते रहते हैं। जैसे आँख की पुतली को एक पतला मकड़ी का रेशा भी चुभता है जो सख्त चमड़ी को पता भी नहीं चलता, वैसे ही संवेदनशील योगी को हर सुख में दुख दिख जाता है। Cārvāka भौतिकवादी कहते हैं कि काँटों के डर से मछली खाना छोड़ना बेवकूफी है, पर Vyāsa और Hariharānanda Āraṇya जवाब देते हैं कि saṃskāra-duḥkha कोई अलग काँटा नहीं जिसे थूक दिया जाए—हर भोग भीतर की प्यास को और बढ़ाता है।',
         },
         {
           id: 'u2_a2',
@@ -356,6 +370,8 @@ const suite: CourseStudySuite = {
             'An Advaitin or intellectualist might argue that pure metaphysical reflection (`śravaṇa–manana–nididhyāsana`) or sudden grace bypasses somatic regulation like `āsana` and `prāṇāyāma`.',
           counterReply:
             'Yoga grants that exceptionally pure minds (`mṛdu/adhimātra` types, or past-life practitioners) progress faster (`YS 1.21–1.22`), yet maintains that for embodied minds dominated by `rajas` and `tamas`, embodied discipline prevents subtle delusion and sustains stable `viveka-khyāti` (`YS 2.26`).',
+          simpleSummaryHi:
+            'Aṣṭāṅga Yoga कोई मनमानी सूची नहीं, बल्कि एक-दूसरे पर टिका हुआ कारण-कार्य का सिलसिला है: अगर हिंसा, झूठ या लालच (`vitarkas`) चलते रहेंगे तो मन में rajas और tamas की उथल-पुथल बनी रहेगी, और अस्थिर शरीर व तेज़ साँस मन को भटकाते रहेंगे। इसलिए मन को dhāraṇā (एक जगह टिकने, YS 2.53) के लायक बनाने के लिए पहले yama-niyama से नैतिक शांति, āsana से स्थिरता, prāṇāyāma से साँस का संतुलन और pratyāhāra से इंद्रियों का सिमटना ज़रूरी है। Advaitin कह सकते हैं कि शुद्ध विचार या कृपा से शरीर के नियम छोड़े जा सकते हैं, पर Yoga कहता है कि जन्मों के शुद्ध साधक तेज़ी से आगे बढ़ सकते हैं (YS 1.21–22), लेकिन आम साधक के लिए बाहर से भीतर की यह सीढ़ी ज़रूरी है।',
         },
       ],
       technicalLexicon: [
@@ -366,6 +382,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Yoga of action / practical preparatory discipline',
           technicalMeaning:
             'The triad of `tapas` (disciplined austerity), `svādhyāya` (self-study/mantra), and `Īśvara-praṇidhāna` (devotional surrender) prescribed in `YS 2.1` to cultivate `samādhi` and attenuate the `kleśas` (`YS 2.2`).',
+          simpleMeaningHi:
+            'तप (`tapas`), स्वाध्याय (`svādhyāya`) और ईश्वर-प्रणिधान (`Īśvara-praṇidhāna`) की तिकड़ी (YS 2.1), जो samādhi की तैयारी करती है और kleśas को कमज़ोर बनाती है (YS 2.2)।',
           contrastTerm: 'Jñāna-based immediate `abhyāsa–vairāgya` of `Samādhi Pāda`',
           sourceAnchor: 'YS 2.1–2.2; Hariharānanda Āraṇya (1983, pp. 113–120)',
         },
@@ -376,6 +394,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-knowledge / spiritual misapprehension',
           technicalMeaning:
             'Not mere lack of information, but active cognitive confusion (`YS 2.5`): mistaking the impermanent, impure, painful, and non-Self for eternal, pure, blissful, and Self; the generative root (`kṣetra`) of the remaining four `kleśas` (`YS 2.4`).',
+          simpleMeaningHi:
+            'सिर्फ जानकारी की कमी नहीं, बल्कि उल्टी समझ (`YS 2.5`): अनित्य, अशुद्ध, दुख और अन-आत्म को नित्य, शुद्ध, सुख और आत्म समझ लेना—यही बाकी चारों kleśas की ज़मीन (`kṣetra`) है।',
           contrastTerm: 'Viveka-khyāti (unwavering discriminative knowledge, YS 2.26)',
           sourceAnchor: 'YS 2.3–2.5, 2.26; Vyāsa Bhāṣya',
         },
@@ -386,6 +406,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cultivation of the opposite mental state',
           technicalMeaning:
             'The ethical-cognitive counter-conditioning technique (`YS 2.33–2.34`) whereby intrusive unethical impulses (`vitarkas`) are neutralized by contemplating their endless painful and ignorant consequences and actively cultivating their virtuous opposites.',
+          simpleMeaningHi:
+            'जब मन में हिंसा या झूठ जैसे बुरे विचार (`vitarkas`) आएँ, तो उनके दुखद नतीजों को सोचकर उल्टे अच्छे विचारों को जगाने का तरीका (YS 2.33–2.34)।',
           contrastTerm: 'Vitarka (harmful/unethical mental rationalization)',
           sourceAnchor: 'YS 2.33–2.34; Hariharānanda Āraṇya (1983)',
         },
@@ -396,6 +418,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Drawing back / inward gathering',
           technicalMeaning:
             'The fifth limb of `Aṣṭāṅga Yoga` (`YS 2.54`), in which the senses cease engaging external sense-objects and instead conform to the restrained nature of `citta`, yielding supreme mastery over the senses (`YS 2.55`).',
+          simpleMeaningHi:
+            'Aṣṭāṅga Yoga का पाँचवाँ अंग (YS 2.54), जहाँ इंद्रियाँ बाहरी चीज़ों से खिंचकर शांत हुए citta के स्वभाव में ढल जाती हैं और इंद्रियों पर पूरा काबू आ जाता है।',
           contrastTerm: 'Indriya-saṃyoga (outward sensory entanglement)',
           sourceAnchor: 'YS 2.54–2.55; Vyāsa Bhāṣya',
         },
@@ -511,6 +535,8 @@ const suite: CourseStudySuite = {
             'A Buddhist *Sautrāntika* objects that positing an unchanging invisible `dharmin` alongside changing `dharmas` invites a contradiction: how can one entity simultaneously be constant and shifting?',
           counterReply:
             'Vyāsa replies (`YS 3.14`) that the `dharmin` (`Prakṛti`’s three `guṇas`) is *permanence-in-change* (`pariṇāmi-nitya`), unlike the absolutely immutable `Puruṣa` (`kūṭastha-nitya`); past and future `dharmas` exist in subtle potentiality rather than vanishing into void.',
+          simpleSummaryHi:
+            'YS 3.13–3.14 में Vyāsa बौद्ध क्षणभंगवाद (`kṣaṇikavāda`) को खारिज करते हैं: मिट्टी का घड़ा बनना या चंचल मन का एकाग्र होना तीन तरह के बदलाव दिखाता है—गुण बदलना (`dharma-pariṇāma`), समय का भविष्य-वर्तमान-भूत में जाना (`lakṣaṇa-pariṇāma`), और अवस्था की तीव्रता (`avasthā-pariṇāma`)। Satkāryavāda के अनुसार कुछ भी शून्य से पैदा नहीं होता और न शून्य में मिटता है, इसलिए इन बदलते गुणों को थामने वाला एक स्थायी आधार (`dharmin` = Prakṛti के guṇas) ज़रूर होना चाहिए। Sautrāntika बौद्ध पूछते हैं कि एक ही चीज़ स्थायी और बदलने वाली कैसे हो सकती है, तो Vyāsa जवाब देते हैं कि Prakṛti बदलते हुए भी बनी रहने वाली (`pariṇāmi-nitya`) है, जबकि Puruṣa बिल्कुल न बदलने वाला (`kūṭastha-nitya`) है।',
         },
         {
           id: 'u3_a2',
@@ -530,6 +556,8 @@ const suite: CourseStudySuite = {
             'Why then does Patañjali spend over thirty sūtras cataloging `siddhis` if the serious yogin must immediately renounce them?',
           counterReply:
             'Commentators (`Vyāsa`, `Taimni`, `Āraṇya`) give three reasons: (i) to build rational confidence in the causal power of `saṃyama` over `Prakṛti`, (ii) to map natural phenomenological signposts so meditators do not mistake them for `kaivalya`, and (iii) to demonstrate *where* dispassion (`YS 3.50`) must be applied.',
+          simpleSummaryHi:
+            'Vibhūti Pāda का बड़ा विरोधाभास यह है कि saṃyama से मिलने वाली siddhis (जैसे सूक्ष्म ज्ञान या तत्वों पर काबू) बाहर मुड़े मन (`vyutthāna`) की नज़र में तो बड़ी उपलब्धियाँ हैं, लेकिन samādhi के रास्ते में वे सीधी रुकावट (`upasargas`, YS 3.37) बन जाती हैं। असल बात यह है कि kaivalya के लिए पूरी तरह वैराग्य (`para-vairāgya`) और vṛtti-nirodha चाहिए, जबकि siddhis का इस्तेमाल करने से “मैं समर्थ हूँ” का अहंकार (`asmitā`) और लगाव (`rāga`) फिर जाग उठता है। अगर इन्हें छोड़ना ही है तो Patañjali ने 30 से ज़्यादा सूत्र क्यों लिखे? कमेंटेटर्स (`Vyāsa, Taimni, Āraṇya`) बताते हैं कि यह saṃyama की ताकत पर भरोसा जगाने, भटकने से सावधान करने और Prakṛti के नियमों को समझाने के लिए है।',
         },
       ],
       technicalLexicon: [
@@ -540,6 +568,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Holding together / integrated restraint',
           technicalMeaning:
             'The combined, simultaneous operation of `dhāraṇā` (fixation), `dhyāna` (unbroken flow), and `samādhi` (object-absorption) upon a single locus (`YS 3.4`), generating `prajñāloka` (`YS 3.5`) and `vibhūtis`.',
+          simpleMeaningHi:
+            'एक ही विषय पर dhāraṇā (टिकाना), dhyāna (लगातार बहाव) और samādhi (पूरी तल्लीनता) का एक साथ चलना (YS 3.4), जिससे prajñāloka और vibhūtis मिलती हैं, पर यह nirbīja से नीचे है।',
           contrastTerm: 'Nirbīja samādhi (which transcends all object-focused `saṃyama`, YS 3.8)',
           sourceAnchor: 'YS 3.1–3.8; Hariharānanda Āraṇya (1983, pp. 249–256)',
         },
@@ -550,6 +580,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The triad of transformations',
           technicalMeaning:
             'Two related triads in *Vibhūti Pāda*: the three inward mental transformations (`nirodha`, `samādhi`, `ekāgratā`, `YS 3.9–3.12`) and the three universal ontological transformations of matter/mind (`dharma, lakṣaṇa, avasthā`, `YS 3.13`).',
+          simpleMeaningHi:
+            'Vibhūti Pāda में बदलावों की दो तिकड़ियाँ: मन के तीन भीतरी बदलाव (`nirodha, samādhi, ekāgratā`, YS 3.9–12) और पदार्थ/मन के तीन सार्वभौमिक बदलाव (`dharma, lakṣaṇa, avasthā`, YS 3.13)।',
           contrastTerm: 'Kūṭastha-nityatā (absolute immutability of Puruṣa)',
           sourceAnchor: 'YS 3.9–3.16; Vyāsa Bhāṣya',
         },
@@ -560,6 +592,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Impediment / supervening obstacle',
           technicalMeaning:
             'Patañjali’s diagnostic verdict (`YS 3.37`) on `siddhis` (`prātibha`, super-hearing, etc.): while impressive powers in `vyutthāna`, they tempt egoic `asmitā` and obstruct `samādhi`.',
+          simpleMeaningHi:
+            'YS 3.37 में Patañjali का फैसला कि siddhis बाहरी मन (`vyutthāna`) के लिए तो सिद्धि हैं, लेकिन samādhi में अहंकार जगाने वाली रुकावट (`upasarga`) बन जाती हैं।',
           contrastTerm: 'Siddhi (accomplishment/power viewed from the `vyutthāna` standpoint)',
           sourceAnchor: 'YS 3.36–3.37, 3.50; Hariharānanda Āraṇya (1983)',
         },
@@ -570,6 +604,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Knowledge born of discrimination',
           technicalMeaning:
             'Supreme, non-sequential (`akrama`), all-comprehending (`sarva-viṣaya`) salvific insight (`tāraka`) produced by `saṃyama` on moments and their sequence (`YS 3.52–3.54`), immediately preceding `kaivalya` (`YS 3.55`).',
+          simpleMeaningHi:
+            'क्षणों और उनके क्रम पर saṃyama करने से मिलने वाला परम विवेक-ज्ञान (YS 3.52–54), जो बिना क्रम के (`akrama`), सब कुछ जानने वाला और पार लगाने वाला (`tāraka`) होता है।',
           contrastTerm: 'Kramika / inferential worldly knowledge (`anumāna`)',
           sourceAnchor: 'YS 3.52–3.55; Vyāsa Bhāṣya',
         },
@@ -685,6 +721,8 @@ const suite: CourseStudySuite = {
             'A *Vijñānavāda* Buddhist (*Vasubandhu*) argues that shared intersubjective appearances come from collective karmic maturation (`vijñapti-mātra`), and consciousness illuminates itself (`svasaṃvedana`) like a lamp without infinite regress.',
           counterReply:
             'Vyāsa and Hariharānanda Āraṇya reply (`YS 4.19–4.20`) that a lamp is illuminated *for an observer’s eye*, not for itself (`it is jaḍa`), and a mind cannot both undergo change (`pariṇāma`) and act as its own changeless witness (`YS 4.18`).',
+          simpleSummaryHi:
+            'YS 4.15–4.21 में Patañjali बौद्ध Vijñānavāda (`citta-mātra`) पर दोतरफा वार करते हैं: पहला, एक ही वस्तु (`vastu`) को देखकर अलग-अलग मनों में अलग भावनाएँ जगती हैं (`vastu-sāmye citta-bhedāt`), जिससे साबित होता है कि बाहरी वस्तु मन से अलग सच में मौजूद है। दूसरा, citta खुद को देखने वाला प्रकाश (`svābhāsa`) नहीं हो सकता क्योंकि वह खुद देखी जाने वाली चीज़ (`dṛśya`) है, और अगर एक citta को देखने के लिए दूसरा citta माना जाए तो अनंत कड़ी (`anavasthā`) और यादों का गड़बड़झाला (`smṛti-saṅkara`) हो जाएगा—इसलिए एक न बदलने वाला साक्षी Puruṣa होना ही चाहिए। Vasubandhu कह सकते हैं कि दीया खुद को भी चमकाता है, पर Vyāsa और Āraṇya जवाब देते हैं कि दीया खुद के लिए नहीं बल्कि देखने वाली आँख के लिए चमकता है, वह खुद जड़ है।',
         },
         {
           id: 'u4_a2',
@@ -704,6 +742,8 @@ const suite: CourseStudySuite = {
             'Advaita argues that `māyā` (`anirvacanīya` indeterminacy) accounts for individual bondage empirically without making `Prakṛti` an ultimately real second absolute.',
           counterReply:
             'Sāṅkhya-Yoga replies that calling `māyā` "neither real nor unreal" evades the problem of where ignorance originates in pure non-dual `Brahman`, whereas Yoga openly locates transformation (`pariṇāma`) in real `Prakṛti` while keeping `Puruṣa` stainless (`YS 4.34`).',
+          simpleSummaryHi:
+            'Advaita Vedānta Yoga के द्वैत पर दो बड़े सवाल उठाता है: एकदम उल्टे स्वभाव वाले Puruṣa (शुद्ध चेतना) और Prakṛti (अचेतन पदार्थ) आपस में जुड़ कैसे सकते हैं, और जब चेतना में कोई हिस्से या गुण नहीं हैं तो अनंत Puruṣas (`puruṣa-bahutva`) कैसे हो सकते हैं—इसलिए सब एक ही Brahman होना चाहिए। इसके उलट Classical Yoga (YS 2.22) कहता है कि अनुभव में एक व्यक्ति मुक्त होता है और दूसरे बंधे रहते हैं, जो बिना अनेक Puruṣas और असली Prakṛti के समझाया नहीं जा सकता। जब Advaita कहता है कि अनिर्वचनीय `māyā` व्यावहारिक फर्क संभाल लेती है, तो Sāṅkhya-Yoga पूछता है कि शुद्ध अद्वैत Brahman में अज्ञान आखिर आया कहाँ से और किसको लगा?',
         },
       ],
       technicalLexicon: [
@@ -714,6 +754,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Action that is neither white nor black',
           technicalMeaning:
             'The fourth category of action (`YS 4.7`) belonging exclusively to liberated/renunciate yogins—free from selfish desire and `kleśas`—producing no karmic residue (`karmāśaya`), unlike dark (`kṛṣṇa`), white (`śukla`), or mixed (`śukla-kṛṣṇa`) actions of ordinary beings.',
+          simpleMeaningHi:
+            'कर्म का चौथा प्रकार (YS 4.7) जो केवल मुक्त योगियों का होता है—न सफेद (पुण्य) और न काला (पाप)—क्योंकि यह स्वार्थ व kleśas से मुक्त होकर नया karmāśaya नहीं बनाता।',
           contrastTerm: 'Trividha karma (threefold karmic action of non-yogins)',
           sourceAnchor: 'YS 4.7; Hariharānanda Āraṇya (1983, pp. 354–356)',
         },
@@ -724,6 +766,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Subtle perfuming / subliminal residue',
           technicalMeaning:
             'Beginningless latent habit-tendencies rooted in the desire for self-preservation (`YS 4.10`) that link karmic memory across intervening births, places, and times (`YS 4.9`), ceasing only when their four supports (`hetu, phala, āśraya, ālambana`) are cut (`YS 4.11`).',
+          simpleMeaningHi:
+            'अनादि सूक्ष्म आदतें और संस्कार (YS 4.9–10) जो जन्मों, जगहों और समय के अंतर के बावजूद कर्म की याद को जोड़कर रखते हैं और कारण मिटने पर ही खत्म होते हैं।',
           contrastTerm: 'Anāśaya (seedless/deposit-free state of the meditation-born mind, YS 4.6)',
           sourceAnchor: 'YS 4.8–4.11; Vyāsa Bhāṣya',
         },
@@ -734,6 +778,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Absorption of the cloud of virtue/dharmas',
           technicalMeaning:
             'The culminating `samādhi` (`YS 4.29`) attained when a yogin remains completely ungreedy (`akusīda`) even toward `prasaṅkhyāna` (discriminative omniscience), showering complete cessation of `kleśas` and `karmas` (`YS 4.30`).',
+          simpleMeaningHi:
+            'सबसे ऊँची समाधि (YS 4.29) जो तब मिलती है जब योगी परम विवेक-ज्ञान (`prasaṅkhyāna`) से भी कोई लालच (`akusīda`) नहीं रखता—इससे सारे kleśas और karmas की बारिश की तरह धुलाई हो जाती है।',
           contrastTerm: 'Vyutthāna-pratyaya (intermittent residual egoic thoughts, YS 4.27)',
           sourceAnchor: 'YS 4.29–4.31; Hariharānanda Āraṇya (1983, pp. 398–404)',
         },
@@ -744,6 +790,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Aloneness / isolation & counter-evolution / involution',
           technicalMeaning:
             'Ultimate liberation (`YS 4.34`): the involution (`pratiprasava`) of the three `guṇas` back into `Prakṛti` once `bhoga` and `apavarga` are fulfilled, or consciousness-power (`citi-śakti`) resting solely in its own intrinsic purity (`svarūpa-pratiṣṭhā`).',
+          simpleMeaningHi:
+            'अंतिम मुक्ति (YS 4.34): Puruṣa के उद्देश्य पूरे होने पर तीनों guṇas का वापस Prakṛti में लौट जाना (`pratiprasava`), या चेतना-शक्ति (`citi-śakti`) का अपने असली रूप में अकेले टिक जाना (`kaivalya`)।',
           contrastTerm: 'Saṃyoga (conjunction of Puruṣa and Prakṛti generating experience/bondage, YS 2.17)',
           sourceAnchor: 'YS 4.32–4.34; Hariharānanda Āraṇya (1983, pp. 404–410)',
         },
@@ -764,17 +812,26 @@ const suite: CourseStudySuite = {
         topic: 'Definition of Yoga & Seer’s Nature (YS 1.2–1.4)',
         sourceAnchor: 'YS 1.2–1.4; Hariharānanda Āraṇya (1983)',
         stem: 'According to Patañjali’s *Yoga Sūtra* (`YS 1.2–1.3`), when `citta-vṛtti-nirodha` is achieved, what happens to the Seer (`draṣṭṛ` / `Puruṣa`)?',
+        stemHi: 'Patañjali के Yoga Sūtra (YS 1.2–1.3) के अनुसार जब `citta-vṛtti-nirodha` पूरा हो जाता है, तो देखने वाले (`draṣṭṛ / Puruṣa`) के साथ क्या होता है?',
         options: [
           'It abides in its own intrinsic nature (`svarūpe ’vasthānam`), free from conformity to mental fluctuations.',
           'It dissolves into unconscious primordial `Prakṛti`, ending all awareness permanently.',
           'It merges ontologically into `Īśvara` so that plural `Puruṣas` become one.',
           'It begins generating `akliṣṭa-vṛttis` perpetually as its highest liberated activity.',
         ],
+        optionsHi: [
+          'वह मानसिक तरंगों से जुड़ाव छोड़कर अपने असली स्वभाव (`svarūpe ’vasthānam`) में टिक जाता है।',
+          'वह अचेतन मूल Prakṛti में घुल जाता है और सारी जागरूकता हमेशा के लिए खत्म हो जाती है।',
+          'वह अस्तित्व के स्तर पर Īśvara में विलीन हो जाता है जिससे सारे Puruṣas एक हो जाते हैं।',
+          'वह अपनी सबसे ऊँची मुक्त क्रिया के रूप में लगातार akliṣṭa-vṛttis पैदा करने लगता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '`YS 1.3` explicitly states *tadā draṣṭuḥ svarūpe ’vasthānam* (“then the Seer abides in its own form”), contrasting with `YS 1.4` (*vṛtti-sārūpyam itaratra*), where it appears identified with mental modifications.',
         teachingTakeaway:
           'Yoga stills `citta` (`Prakṛti`) without extinguishing `Puruṣa`’s witnessing nature.',
+        explanationHi:
+          'YS 1.3 साफ कहता है *tadā draṣṭuḥ svarūpe ’vasthānam*—यानी चित्त की लहरें रुकने पर देखने वाला (Puruṣa) अपने असली रूप में ठहर जाता है, जबकि बाकी समय (YS 1.4) वह लहरों जैसा दिखने लगता है (`vṛtti-sārūpya`)। Yoga मन को शांत करता है, Puruṣa की चेतना को मिटाता नहीं।',
         distractorAnalysis: {
           1: {
             trapName: 'Cārvāka / Annihilationist Confusion',
@@ -801,17 +858,26 @@ const suite: CourseStudySuite = {
         topic: 'Vikalpa vs. Viparyaya (YS 1.8–1.9)',
         sourceAnchor: 'YS 1.6–1.9 & Vyāsa Bhāṣya',
         stem: 'In Patañjali’s fivefold classification of `vṛttis`, how does **vikalpa** (`YS 1.9`) differ essentially from **viparyaya** (`YS 1.8`)?',
+        stemHi: 'Patañjali के पाँच vṛttis के वर्गीकरण में **vikalpa** (YS 1.9) मूल रूप से **viparyaya** (YS 1.8) से कैसे अलग है?',
         options: [
           '`Vikalpa` occurs only during dreamless sleep, whereas `viparyaya` occurs only in waking perception.',
           '`Vikalpa` is cognition following verbal usage without a real corresponding object (`vastu-śūnya`), whereas `viparyaya` is false cognition mistaking one real thing for another.',
           '`Vikalpa` is always `akliṣṭa`, whereas `viparyaya` is always `kliṣṭa`.',
           '`Vikalpa` includes valid testimony (`āgama`), whereas `viparyaya` is strictly memory distortion.',
         ],
+        optionsHi: [
+          'Vikalpa केवल गहरी नींद में होता है, जबकि viparyaya केवल जागने के प्रत्यक्ष में होता है।',
+          'Vikalpa शब्दों के इस्तेमाल से बनने वाली ऐसी समझ है जिसके पीछे कोई असली चीज़ नहीं (`vastu-śūnya`), जबकि viparyaya एक असली चीज़ को दूसरी गलत चीज़ समझ लेने का भ्रम है।',
+          'Vikalpa हमेशा akliṣṭa होता है, जबकि viparyaya हमेशा kliṣṭa होता है।',
+          'Vikalpa में सही शब्द-प्रमाण (`āgama`) शामिल है, जबकि viparyaya सिर्फ याददाश्त की गड़बड़ी है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '`YS 1.8` defines `viparyaya` as false knowledge not grounded in the object’s true form (e.g., rope mistaken for snake), whereas `YS 1.9` defines `vikalpa` (*śabda-jñānānupātī vastu-śūnyaḥ*) as conceptual/linguistic predication lacking an objective referent (e.g., “consciousness *of* Puruṣa”).',
         teachingTakeaway:
           'Even philosophers use `vikalpa` heuristically without falling into perceptual illusion (`viparyaya`).',
+        explanationHi:
+          'YS 1.8 के अनुसार viparyaya झूठा ज्ञान है जैसे रस्सी को साँप समझ लेना, जबकि YS 1.9 में vikalpa (`śabda-jñānānupātī vastu-śūnyaḥ`) भाषा से बनने वाली कल्पना है जिसका बाहर कोई ठोस अस्तित्व नहीं (जैसे “Puruṣa की चेतना”, जबकि Puruṣa खुद चेतना है)।',
         distractorAnalysis: {
           0: {
             trapName: 'Nidrā Swap Trap',
@@ -838,17 +904,26 @@ const suite: CourseStudySuite = {
         topic: 'Abhyāsa, Vairāgya & Stages of Samādhi (YS 1.12–1.18)',
         sourceAnchor: 'YS 1.15–1.18 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: '**Assertion [A]:** `Para-vairāgya` (supreme dispassion, `YS 1.16`) is indispensable for attaining `asamprajñāta` (`nirbīja`) `samādhi`, whereas `apara-vairāgya` (`YS 1.15`) suffices only up to `samprajñāta samādhi`.\n**Reason [R]:** In `asamprajñāta samādhi`, all `vṛttis` cease through `virāma-pratyaya`, leaving only latent `saṃskāras` (`saṃskāra-śeṣa`, `YS 1.18`), which requires detachment even from `guṇa`-derived cognitive bliss and omniscience.',
+        stemHi: '**Assertion [A]:** `Asamprajñāta` (`nirbīja`) samādhi पाने के लिए `para-vairāgya` (YS 1.16) अनिवार्य है, जबकि `apara-vairāgya` (YS 1.15) केवल `samprajñāta samādhi` तक ही काम करता है।\n**Reason [R]:** `Asamprajñāta samādhi` में `virāma-pratyaya` से सारी vṛttis रुक जाती हैं और सिर्फ सूक्ष्म saṃskāras (`saṃskāra-śeṣa`, YS 1.18) बचते हैं, जिसके लिए guṇas से मिलने वाले आनंद और ज्ञान से भी वैराग्य चाहिए।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both claims accurately state Patañjali’s progression (`YS 1.15–1.18`). `Apara-vairāgya` detaches from sensory and scriptural objects, enabling `samprajñāta samādhi` (`vitarka, vicāra, ānanda, asmitā`); only `para-vairāgya` (*guṇa-vaitṛṣṇya*, `YS 1.16`) releases even the highest `sāttvika` cognitions (`virāma-pratyaya`), yielding `saṃskāra-śeṣa asamprajñāta samādhi`.',
         teachingTakeaway:
           'Distinguish `apara-vairāgya` (`vaśīkāra` over external/heavenly desires) from `para-vairāgya` (indifference to `guṇas` themselves via `Puruṣa`-knowledge).',
+        explanationHi:
+          'दोनों [A] और [R] YS 1.15–1.18 के बिल्कुल अनुरूप हैं। Apara-vairāgya बाहरी और स्वर्ग के सुखों से मन हटाकर samprajñāta तक ले जाता है, लेकिन जब तक Puruṣa के ज्ञान से खुद guṇas के प्रति भी वैराग्य (`para-vairāgya`) न आए, तब तक बीज-रहित asamprajñāta समाधि संभव नहीं होती।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Severance Trap',
@@ -875,17 +950,26 @@ const suite: CourseStudySuite = {
         topic: 'Textual History, Commentaries & Seśvara Sāṅkhya',
         sourceAnchor: 'Hariharānanda Āraṇya (1983, pp. xv–xxi); Maas (2006/2013); Woods (1914)',
         stem: 'Evaluate the following statements regarding the textual history and commentarial tradition of the *Yoga Sūtra*:\n**I.** Classical commentators on the *Yoga Sūtra* include Vyāsa (*Yoga Bhāṣya*), Vācaspatimiśra (*Tattva-vaiśāradī*), and Bhoja (*Rājamārtaṇḍa*).\n**II.** Philipp Maas (2006/2013) argues that the *sūtras* and Vyāsa’s *Bhāṣya* originally formed a single unified work (*Pātañjalayogaśāstra*) rather than two texts separated by centuries.\n**III.** Swami Hariharānanda Āraṇya (1983) translates the *Yoga Sūtra* without Vyāsa’s *Bhāṣya*, rejecting Sāṅkhya metaphysics in favor of pure Advaita.\n**IV.** Yoga is termed *Seśvara Sāṅkhya* because it adds `Īśvara` (`puruṣa-viśeṣa`, `YS 1.24`) as a non-creator exemplar alongside `Puruṣa–Prakṛti` dualism.\nWhich combination is **correct**?',
+        stemHi: 'Yoga Sūtra के ग्रंथ-इतिहास और भाष्य परंपरा के बारे में इन कथनों को जांचें:\n**I.** Yoga Sūtra के शास्त्रीय भाष्यकारों में Vyāsa (Yoga Bhāṣya), Vācaspatimiśra (Tattva-vaiśāradī) और Bhoja (Rājamārtaṇḍa) शामिल हैं।\n**II.** Philipp Maas (2006/2013) का तर्क है कि sūtras और Vyāsa का Bhāṣya शुरू में एक ही ग्रंथ (Pātañjalayogaśāstra) थे, सदियों के अंतर से लिखे दो अलग ग्रंथ नहीं।\n**III.** Swami Hariharānanda Āraṇya (1983) ने Vyāsa के Bhāṣya के बिना अनुवाद किया है और Sāṅkhya दर्शन को छोड़कर शुद्ध Advaita अपनाया है।\n**IV.** Yoga को Seśvara Sāṅkhya कहा जाता है क्योंकि यह Puruṣa–Prakṛti द्वैत के साथ एक गैर-रचनाकार आदर्श के रूप में Īśvara (`puruṣa-viśeṣa`, YS 1.24) को जोड़ता है।\nकौन-सा मेल सही है?',
         options: [
           'I and III only',
           'II and III only',
           'I, II, and III only',
           'I, II, and IV only',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I, II और III',
+          'केवल I, II और IV',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I, II, and IV are historically and textually accurate. Statement III is false: Hariharānanda Āraṇya (1983) explicitly presents Patañjali’s aphorisms *with* Vyāsa’s commentary in Sanskrit and champions classical Sāṅkhya-Yoga dualism, not Advaita monism.',
         teachingTakeaway:
           'Keep both classical commentary lineage (`Vyāsa → Vācaspatimiśra`, plus `Bhoja`) and modern philology (`Maas 2013`) clearly separated from Advaitic misattributions.',
+        explanationHi:
+          'कथन I, II और IV ऐतिहासिक और ग्रंथ के हिसाब से एकदम सही हैं। कथन III गलत है क्योंकि Hariharānanda Āraṇya (1983) ने Vyāsa के Bhāṣya के साथ ही अनुवाद किया है और वे शास्त्रीय Sāṅkhya-Yoga द्वैत के मजबूत समर्थक हैं, Advaita के नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Advaita Attribution Error',
@@ -912,17 +996,26 @@ const suite: CourseStudySuite = {
         topic: 'Nature of Īśvara & Ontology of Citta (YS 1.24–1.25; 1.10)',
         sourceAnchor: 'YS 1.24–1.25; Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: 'Let `P(x)` mean “`x` is a `Puruṣa`,” `K(x)` mean “`x` is touched by `kleśa, karma, vipāka, āśaya`,” and `C(x)` mean “`x` is an evolute of `Prakṛti` (`citta`).” Which formal specification captures Patañjali’s ontological boundary between **Īśvara**, an **ordinary bound experiencer**, and **citta** (`YS 1.24`, `Samādhi Pāda`)?',
+        stemHi: 'मान लीजिए `P(x)` का मतलब है “x एक Puruṣa है”, `K(x)` का मतलब है “x kleśa, karma, vipāka, āśaya से जुड़ा है”, और `C(x)` का मतलब है “x Prakṛti का विकार (citta) है”। कौन-सा सूत्र **Īśvara**, सामान्य बंधे जीव और **citta** के बीच Patañjali की सीमा (YS 1.24) को सही दिखाता है?',
         options: [
           '`P(Īśvara) ∧ ¬K(Īśvara) ∧ ¬C(Īśvara)`, whereas for `citta`: `C(citta) ∧ ¬P(citta)`',
           '`C(Īśvara) ∧ ¬K(Īśvara)`, whereas for `citta`: `P(citta) ∧ K(citta)`',
           '`P(Īśvara) ∧ K(Īśvara) ∧ C(Īśvara)`, whereas `Puruṣa` equals `citta` in `sabīja samādhi`',
           '`¬P(Īśvara) ∧ ¬C(Īśvara)`, because `Īśvara` transcends both `Puruṣa` and `Prakṛti` like Advaita `Nirguṇa Brahman`',
         ],
+        optionsHi: [
+          '`P(Īśvara) ∧ ¬K(Īśvara) ∧ ¬C(Īśvara)`, जबकि citta के लिए: `C(citta) ∧ ¬P(citta)`',
+          '`C(Īśvara) ∧ ¬K(Īśvara)`, जबकि citta के लिए: `P(citta) ∧ K(citta)`',
+          '`P(Īśvara) ∧ K(Īśvara) ∧ C(Īśvara)`, जबकि sabīja samādhi में Puruṣa, citta के बराबर हो जाता है',
+          '`¬P(Īśvara) ∧ ¬C(Īśvara)`, क्योंकि Īśvara Advaita के Nirguṇa Brahman की तरह Puruṣa और Prakṛti दोनों के पार है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In `YS 1.24`, `Īśvara` is a *special Puruṣa* (`P(Īśvara)`) eternally untouched by affliction, action, fruition, or latent deposits (`¬K(Īśvara)`), and is *not* a `Prakṛti`-evolute (`¬C(Īśvara)`). Meanwhile, `citta` is an unconscious `Prakṛti`-product (`C(citta)`) and never identical to `Puruṣa` (`¬P(citta)`).',
         teachingTakeaway:
           'Never place `Īśvara` outside the `Puruṣa` category (`YS 1.24` literally calls `Īśvara` a `puruṣa-viśeṣa`), and never place `citta` inside `Puruṣa`.',
+        explanationHi:
+          'YS 1.24 के मुताबिक Īśvara एक खास Puruṣa (`P(Īśvara)`) है जो kleśa-karma से अछूता (`¬K(Īśvara)`) है और Prakṛti का हिस्सा नहीं (`¬C(Īśvara)`)। दूसरी तरफ citta पूरी तरह Prakṛti से बना जड़ यंत्र (`C(citta) ∧ ¬P(citta)`) है—इसलिए Option A एकदम सटीक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Category Reversal (`Citta` vs. `Puruṣa`)',
@@ -953,17 +1046,26 @@ const suite: CourseStudySuite = {
         topic: 'Kriyā Yoga & Purpose in Sādhana Pāda (YS 2.1–2.2)',
         sourceAnchor: 'YS 2.1–2.2; Hariharānanda Āraṇya (1983, pp. 113–120)',
         stem: 'Which triad constitutes **Kriyā Yoga** (`YS 2.1`), and what are its two stated functions (`YS 2.2`)?',
+        stemHi: '**Kriyā Yoga** (YS 2.1) किन तीन चीज़ों से बनता है, और इसके दो बताए गए काम (YS 2.2) क्या हैं?',
         options: [
           '`Yama, Niyama, Āsana`; to attain `siddhis` and control breath.',
           '`Tapas, Svādhyāya, Īśvara-praṇidhāna`; to cultivate `samādhi` (`samādhi-bhāvanārtha`) and attenuate `kleśas` (`kleśa-tanūkaraṇārtha`).',
           '`Pratyāhāra, Dhāraṇā, Dhyāna`; to attain `nirbīja samādhi` immediately without `yama`.',
           '`Abhyāsa, Vairāgya, Maitrī`; to suppress `nidrā` and produce `vikalpa`.',
         ],
+        optionsHi: [
+          'Yama, Niyama, Āsana; siddhis पाने और साँस रोकने के लिए।',
+          'Tapas, Svādhyāya, Īśvara-praṇidhāna; samādhi की भावना बढ़ाने (`samādhi-bhāvanārtha`) और kleśas को हल्का करने (`kleśa-tanūkaraṇārtha`) के लिए।',
+          'Pratyāhāra, Dhāraṇā, Dhyāna; बिना yama के तुरंत nirbīja samādhi पाने के लिए।',
+          'Abhyāsa, Vairāgya, Maitrī; nidrā को दबाने और vikalpa बनाने के लिए।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '`YS 2.1` defines *tapaḥ-svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ*, and `YS 2.2` states its dual goal: cultivating meditative absorption (`samādhi-bhāvana`) and weakening the five afflictions (`kleśa-tanūkaraṇa`).',
         teachingTakeaway:
           'Notice how `Kriyā Yoga` (`YS 2.1`) duplicates the last three `Niyamas` (`YS 2.32`) as a practical entry bridge for active minds.',
+        explanationHi:
+          'YS 2.1 साफ कहता है *tapaḥ-svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ*, और YS 2.2 इसके दो लक्ष्य बताता है: samādhi का अभ्यास तैयार करना और पाँचों kleśas को कमज़ोर करना। खास बात यह है कि यही तीनों आखिरी तीन Niyamas (YS 2.32) भी हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Bahiraṅga Substitution Trap',
@@ -990,17 +1092,26 @@ const suite: CourseStudySuite = {
         topic: 'Kleśas & Avidyā as Root Field (YS 2.3–2.9)',
         sourceAnchor: 'YS 2.3–2.9 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: 'In `YS 2.4–2.6`, what is the relationship between **avidyā** and **asmitā**, and how does `YS 2.5` define `avidyā`?',
+        stemHi: 'YS 2.4–2.6 में **avidyā** और **asmitā** के बीच क्या संबंध है, और YS 2.5 avidyā को कैसे परिभाषित करता है?',
         options: [
           '`Asmitā` is the root of `avidyā`; `avidyā` is mere absence of scriptural scholarship.',
           '`Avidyā` and `asmitā` are unrelated; `avidyā` is specifically the fear of death.',
           '`Avidyā` is the breeding ground (`kṣetra`) of `asmitā` and the rest, defined positively as mistaking the impermanent, impure, painful, and non-Self for eternal, pure, blissful, and Self (`YS 2.5`).',
           '`Avidyā` is identical with `tamas` in deep sleep, whereas `asmitā` is purely `viveka-khyāti`.',
         ],
+        optionsHi: [
+          'Asmitā, avidyā की जड़ है; avidyā का मतलब सिर्फ शास्त्र न पढ़ना है।',
+          'Avidyā और asmitā का कोई संबंध नहीं; avidyā का मतलब केवल मौत का डर है।',
+          'Avidyā, asmitā और बाकी kleśas की उपज की ज़मीन (`kṣetra`) है, जिसे अनित्य, अशुद्ध, दुख और अन-आत्म को नित्य, शुद्ध, सुख और आत्म समझने की उल्टी समझ कहा गया है (YS 2.5)।',
+          'Avidyā गहरी नींद के tamas जैसी है, जबकि asmitā शुद्ध viveka-khyāti है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`YS 2.4` calls `avidyā` the *kṣetra* (field/matrix) of `asmitā, rāga, dveṣa, abhiniveśa` in their dormant, attenuated, interrupted, or manifest states; `YS 2.5` defines `avidyā` as active misapprehension (*anityāśuci-duḥkhānātmasu nitya-śuci-sukhātmakhyātir avidyā*).',
         teachingTakeaway:
           'In Yoga, `avidyā` is *not* empty ignorance (non-cognition)—it is an active cognitive inversion (`viparyaya`-like misidentification).',
+        explanationHi:
+          'YS 2.4 avidyā को बाकी चारों kleśas का खेत (`kṣetra`) बताता है, और YS 2.5 साफ करता है कि avidyā खाली अज्ञान नहीं बल्कि एक सक्रिय उल्टी समझ है जिसमें इंसान नश्वर और अन-आत्म चीज़ों को स्थायी और अपना Self मान बैठता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Order Inversion',
@@ -1027,17 +1138,26 @@ const suite: CourseStudySuite = {
         topic: 'Fourfold Medical Schema & Future Suffering (YS 2.15–2.26)',
         sourceAnchor: 'YS 2.15–2.26 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: '**Assertion [A]:** Patañjali declares in `YS 2.16` that only *future* suffering (`anāgata duḥkha`) is to be avoided (`heya`).\n**Reason [R]:** Past suffering has already been exhausted through experience, present suffering is currently undergoing fruition, whereas preventable future suffering originates in the `avidyā`-driven conjunction (`saṃyoga`) of Seer (`Puruṣa`) and Seen (`Prakṛti`) that `viveka-khyāti` can sever.',
+        stemHi: '**Assertion [A]:** Patañjali YS 2.16 में कहते हैं कि केवल आने वाले भविष्य का दुख (`anāgata duḥkha`) ही टालने योग्य (`heya`) है।\n**Reason [R]:** बीता हुआ दुख भोगा जा चुका है और वर्तमान दुख अभी चल रहा है, जबकि भविष्य का दुख Seer (`Puruṣa`) और Seen (`Prakṛti`) के avidyā वाले जुड़ाव (`saṃyoga`) से पैदा होता है जिसे viveka-khyāti काट सकती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Vyāsa’s commentary on `YS 2.16` explains why `heyaṃ duḥkham anāgatam` targets strictly future suffering: past pain is over, present pain is already unfolding, while future pain can be prevented by cutting its root cause (`heyahetu` = `saṃyoga` driven by `avidyā`, `YS 2.17, 2.24`) through unbroken `viveka-khyāti` (`YS 2.26`).',
         teachingTakeaway:
           'Remember Vyāsa’s fourfold medical parallel (`caturvyūha`): `Heya` (future `duḥkha`), `Heyahetu` (`saṃyoga`/`avidyā`), `Hāna` (`kaivalya`), `Hānopāya` (`viveka-khyāti`).',
+        explanationHi:
+          'Vyāsa का YS 2.16 पर भाष्य ठीक यही चिकित्सा-जैसा तर्क (`caturvyūha`) देता है: जो बीत गया या अभी सामने है उसे बदला नहीं जा सकता, लेकिन भविष्य के दुख (`heya`) को उसकी जड़ (`saṃyoga / avidyā`) काटकर viveka-khyāti से रोका जा सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanatory Disconnect',
@@ -1064,17 +1184,26 @@ const suite: CourseStudySuite = {
         topic: 'Aṣṭāṅga Yoga: Yama, Niyama, Āsana, Prāṇāyāma & Pratyāhāra',
         sourceAnchor: 'YS 2.29–2.55 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 176–248)',
         stem: 'Consider the following statements about `Aṣṭāṅga Yoga` in *Sādhana Pāda*:\n**I.** `Yama` consists of five universal vows (*mahāvrata*)—*ahiṃsā, satya, asteya, brahmacarya, aparigraha*—unconditioned by birth, place, time, or circumstance (`YS 2.30–2.31`).\n**II.** `Pratipakṣa-bhāvanā` (`YS 2.33`) prescribes neutralizing unethical impulses (`vitarkas`) by cultivating opposite thoughts and reflecting on their painful fruits.\n**III.** Patañjali defines `āsana` (`YS 2.46`) through thirty-two physical postures required prior to ethical vows.\n**IV.** `Prāṇāyāma` (`YS 2.52–2.53`) dissolves the veil covering inner light (`prakāśa-āvaraṇa`) and makes `manas` fit for `dhāraṇā`.\nWhich statements are **accurate**?',
+        stemHi: 'Sādhana Pāda में Aṣṭāṅga Yoga के बारे में इन कथनों को देखिए:\n**I.** Yama पाँच सार्वभौमिक महाव्रत (`mahāvrata`) हैं—ahiṃsā, satya, asteya, brahmacarya, aparigraha—जो जाति, जगह, समय या परिस्थिति की छूट से परे हैं (YS 2.30–2.31)।\n**II.** Pratipakṣa-bhāvanā (YS 2.33) अनैतिक विचारों (`vitarkas`) के उल्टे अच्छे विचार सोचकर और उनके दुखद फल याद करके उन्हें शांत करने का तरीका है।\n**III.** Patañjali YS 2.46 में āsana को 32 शारीरिक आसनों के ज़रिए परिभाषित करते हैं जो नैतिक नियमों से पहले करने ज़रूरी हैं।\n**IV.** Prāṇāyāma (YS 2.52–2.53) भीतरी प्रकाश पर पड़ा पर्दा (`prakāśa-āvaraṇa`) हटाता है और मन को dhāraṇā के काबिल बनाता है।\nकौन-से कथन सही हैं?',
         options: [
           'I, II, and IV only',
           'I and III only',
           'II, III, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I, II और IV',
+          'केवल I और III',
+          'केवल II, III और IV',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statements I, II, and IV faithfully match `YS 2.30–2.34` and `2.49–2.53`. Statement III is false: Patañjali never lists thirty-two postures, defines `āsana` concisely as *sthira-sukham āsanam* (`YS 2.46`), and places `āsana` *after* `yama` and `niyama` (`YS 2.29`).',
         teachingTakeaway:
           'Patañjali’s `āsana` is a three-sūtra meditation seat (*sthira-sukha*, `YS 2.46–2.48`), not later *Haṭha* gymnastics, and follows `yama–niyama`.',
+        explanationHi:
+          'कथन I, II और IV सूत्रों (YS 2.30–34, 2.49–53) से पूरी तरह मेल खाते हैं। कथन III गलत है क्योंकि Patañjali कहीं भी 32 आसन नहीं गिनाते—वे सिर्फ *sthira-sukham āsanam* (स्थिर और सुखद बैठना, YS 2.46) कहते हैं और यह yama–niyama के बाद आता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Haṭha Yoga Anachronism',
@@ -1101,17 +1230,26 @@ const suite: CourseStudySuite = {
         topic: 'Pratyāhāra & Structural Role of Bahiraṅga vs. Antaraṅga (YS 2.54–2.55, 3.7–3.8)',
         sourceAnchor: 'YS 2.54–2.55, 3.7–3.8; Hariharānanda Āraṇya (1983, pp. 240–256)',
         stem: 'Why does Vyāsa compare `pratyāhāra` (`YS 2.54`) to a queen bee followed by her swarm, and how does `pratyāhāra` stand relative to the remaining limbs of `Aṣṭāṅga Yoga`?',
+        stemHi: 'Vyāsa pratyāhāra (YS 2.54) की तुलना रानी मधुमक्खी और उसके झुंड से क्यों करते हैं, और Aṣṭāṅga Yoga के बाकी अंगों के मुकाबले pratyāhāra कहाँ खड़ा है?',
         options: [
           'Just as the queen bee suppresses the hive by force, `pratyāhāra` permanently destroys sensory organs so no sense data can ever enter.',
           'When `citta` withdraws inward, the senses naturally imitate its restrained state without separate suppression; `pratyāhāra` completes the five *bahiraṅga* limbs, preparing for the *antaraṅga* triad (`dhāraṇā, dhyāna, samādhi`).',
           '`Pratyāhāra` is already an *antaraṅga* limb of `nirbīja samādhi`, standing higher than `dhāraṇā` and `dhyāna`.',
           '`Pratyāhāra` operates solely by intellectual reasoning (`anumāna`), bypassing `āsana` and `prāṇāyāma`.',
         ],
+        optionsHi: [
+          'जैसे रानी मधुमक्खी ज़बरदस्ती छत्ते को दबाती है, वैसे ही pratyāhāra इंद्रियों को हमेशा के लिए नष्ट कर देता है।',
+          'जब citta भीतर लौटता है तो इंद्रियाँ बिना अलग ज़ोर-ज़बरदस्ती के अपने आप शांत citta के पीछे चली आती हैं; pratyāhāra पाँच बाहरी (*bahiraṅga*) अंगों को पूरा करके अंदरूनी (*antaraṅga*) तिकड़ी (`dhāraṇā, dhyāna, samādhi`) की तैयारी करता है।',
+          'Pratyāhāra पहले से ही nirbīja samādhi का antaraṅga अंग है और dhāraṇā व dhyāna से ऊपर है।',
+          'Pratyāhāra सिर्फ बौद्धिक तर्क (`anumāna`) से चलता है और āsana व prāṇāyāma को छोड़ देता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '`YS 2.54` defines `pratyāhāra` as the senses imitating the restrained form of `citta` (*cittasya svarūpānukāra iva*) when disengaged from sense-objects—illustrated by Vyāsa’s queen-bee analogy—completing the five external (*bahiraṅga*) limbs and enabling `dhāraṇā–dhyāna–samādhi` (*antaraṅga* to `samprajñāta`, `YS 3.7`).',
         teachingTakeaway:
           'Notice the exact structural hinge: `yama`–`pratyāhāra` = *bahiraṅga* (`Sādhana Pāda`); `dhāraṇā–dhyāna–samādhi` = *antaraṅga* (`Vibhūti Pāda`), yet still *bahiraṅga* to `nirbīja` (`YS 3.8`).',
+        explanationHi:
+          'जैसे रानी मधुमक्खी के उड़ने या बैठने पर सारा झुंड खुद उसके पीछे चलता है, वैसे ही YS 2.54 में citta के भीतर मुड़ते ही इंद्रियाँ खुद उसका अनुकरण करने लगती हैं। यही पाँच bahiraṅga अंगों का आखिरी कदम है जो साधक को dhāraṇā–dhyāna–samādhi के दरवाज़े पर लाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sensory-Destruction Misreading',
@@ -1142,17 +1280,26 @@ const suite: CourseStudySuite = {
         topic: 'Dhāraṇā, Dhyāna, Samādhi & Saṃyama (YS 3.1–3.4)',
         sourceAnchor: 'YS 3.1–3.4; Hariharānanda Āraṇya (1983, pp. 249–256)',
         stem: 'How does `YS 3.3` distinguish **samādhi** from **dhyāna** (`YS 3.2`), and what term denotes their unified practice with **dhāraṇā** on one object (`YS 3.4`)?',
+        stemHi: 'YS 3.3 **samādhi** को **dhyāna** (YS 3.2) से कैसे अलग करता है, और **dhāraṇā** के साथ एक ही विषय पर इन तीनों के संयुक्त अभ्यास को क्या कहा जाता है (YS 3.4)?',
         options: [
           '`Samādhi` is binding mind to a place (`deśa-bandha`); their union is `pratyāhāra`.',
           '`Samādhi` is discontinuous effortful focus; their union is `kriyā-yoga`.',
           'In `samādhi`, `dhyāna` shines forth solely as the object (`artha-mātra-nirbhāsa`) as if emptied of its own subjective form (`svarūpa-śūnyam iva`); their triad on one locus is `saṃyama`.',
           '`Samādhi` means sleep-suppression (`nidrā-pariṇāma`); their triad is `dharma-megha`.',
         ],
+        optionsHi: [
+          'Samādhi का मतलब मन को एक जगह बाँधना (`deśa-bandha`) है; इन तीनों का मेल pratyāhāra है।',
+          'Samādhi टूट-टूट कर की जाने वाली कोशिश है; इन तीनों का मेल kriyā-yoga है।',
+          'Samādhi में dhyāna केवल विषय के रूप में ही चमकता है (`artha-mātra-nirbhāsa`) मानो अपना निजी रूप खाली हो गया हो (`svarūpa-śūnyam iva`); एक जगह इन तीनों की एकता saṃyama कहलाती है।',
+          'Samādhi का अर्थ नींद रोकना (`nidrā-pariṇāma`) है; इन तीनों की तिकड़ी dharma-megha कहलाती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`YS 3.1` defines `dhāraṇā` (*deśa-bandha*); `YS 3.2` defines `dhyāna` (*pratyayaikatānatā*); `YS 3.3` defines `samādhi` (*tad evārtha-mātra-nirbhāsaṃ svarūpa-śūnyam iva samādhiḥ*); and `YS 3.4` defines their combined application as *saṃyama* (*trayam ekatra saṃyamaḥ*).',
         teachingTakeaway:
           'In `dhyāna` subject–act–object distinction subtly persists; in `samādhi` only the object shines forth (`artha-mātra-nirbhāsa`).',
+        explanationHi:
+          'YS 3.1 dhāraṇā (जगह बाँधना), YS 3.2 dhyāna (एक जैसा लगातार बहाव) और YS 3.3 samādhi (जहाँ सिर्फ ध्येय विषय ही दिखे और अपना अलग अहसास मानो मिट जाए) को परिभाषित करता है। YS 3.4 के अनुसार एक ही विषय पर इन तीनों का संयुक्त प्रयोग **saṃyama** है।',
         distractorAnalysis: {
           0: {
             trapName: 'Dhāraṇā Definition Swap',
@@ -1179,17 +1326,26 @@ const suite: CourseStudySuite = {
         topic: 'Hermeneutics & Soteriological Status of Siddhis (YS 3.37, 3.50)',
         sourceAnchor: 'YS 3.37, 3.50; Hariharānanda Āraṇya (1983, pp. 310–340); Eliade (1958); Bryant (2009)',
         stem: 'Which statement best captures Patañjali’s own doctrinal verdict on **siddhis** (`YS 3.37`) across literal, symbolic, and psychological interpretations?',
+        stemHi: 'शाब्दिक, प्रतीकात्मक और मनोवैज्ञानिक व्याख्याओं के बीच **siddhis** (YS 3.37) पर Patañjali का अपना मुख्य फैसला कौन-सा कथन सबसे सही बताता है?',
         options: [
           'Siddhis are pure poetic fictions (`vikalpa`) with zero phenomenological or causal basis.',
           'Acquiring `siddhis` is the ultimate goal (`kaivalya`) of *Vibhūti Pāda*.',
           'Siddhis can only be attained through herbs (`auṣadhi`), never through `saṃyama`.',
           'Siddhis are real attainments for the outward-turned mind (`vyutthāna`), yet function as obstacles (`upasargas`) to `samādhi` unless met with dispassion (`YS 3.50`).',
         ],
+        optionsHi: [
+          'Siddhis कोरी काव्यात्मक कल्पना (`vikalpa`) हैं जिनका कोई अनुभव या कारण नहीं होता।',
+          'Siddhis हासिल करना ही Vibhūti Pāda का अंतिम लक्ष्य (`kaivalya`) है।',
+          'Siddhis केवल जड़ी-बूटियों (`auṣadhi`) से मिल सकती हैं, saṃyama से कभी नहीं।',
+          'Siddhis बाहर मुड़े मन (`vyutthāna`) के लिए असली उपलब्धियाँ हैं, लेकिन जब तक उनसे वैराग्य न हो (YS 3.50), वे samādhi में रुकावट (`upasargas`) बन जाती हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '`YS 3.37` (*te samādhāv upasargā vyutthāne siddhayaḥ*) states that `prātibha` and allied powers are accomplishments from the worldly `vyutthāna` perspective, yet impediments in `samādhi`; `YS 3.50` adds that dispassion even toward supreme mastery destroys the seeds of bondage.',
         teachingTakeaway:
           'Patañjali neither dismisses `siddhis` as fake nor celebrates them as liberation—they are real milestones that become ego-traps if indulged.',
+        explanationHi:
+          'YS 3.37 (*te samādhāv upasargā vyutthāne siddhayaḥ*) बिल्कुल संतुलित फैसला देता है: Patañjali siddhis को झूठ नहीं कहते, पर उन्हें मुक्ति भी नहीं मानते। वे रास्ते के असली पड़ाव हैं, पर उनमें उलझने पर अहंकार जागता है और samādhi रुक जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Over-Demythologizing Reduction',
@@ -1216,17 +1372,26 @@ const suite: CourseStudySuite = {
         topic: 'Dharma–Lakṣaṇa–Avasthā Pariṇāma & Anti-Momentariness (YS 3.13–3.14)',
         sourceAnchor: 'YS 3.13–3.14 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 262–278)',
         stem: '**Assertion [A]:** In `YS 3.13–3.14`, Patañjali and Vyāsa reject Buddhist strict momentariness (*kṣaṇikavāda*) by analyzing empirical change into `dharma`, `lakṣaṇa`, and `avasthā pariṇāmas`.\n**Reason [R]:** Every transformation requires an abiding substrate (`dharmin` = `Prakṛti`/`guṇas`) in which latent, manifest, and past properties (`śānta, udita, avyapadeśya`) inhere continuously.',
+        stemHi: '**Assertion [A]:** YS 3.13–3.14 में Patañjali और Vyāsa बदलाव को `dharma`, `lakṣaṇa` और `avasthā pariṇāmas` में बाँटकर बौद्ध क्षणभंगवाद (`kṣaṇikavāda`) का खंडन करते हैं।\n**Reason [R]:** हर बदलाव के पीछे एक स्थायी आधार (`dharmin` = Prakṛti/guṇas) ज़रूरी है जिसमें बीते, वर्तमान और छिपे हुए गुण (`śānta, udita, avyapadeśya`) लगातार टिके रहते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Vyāsa on `YS 3.13–3.14` explicitly frames the three `pariṇāmas` (property, temporal phase, intensity) around a persisting `dharmin` (*śāntoditāvyapadeśya-dharmānupātī dharmī*, `YS 3.14`), directly countering substrate-less Buddhist momentariness via *Sāṅkhya* `satkāryavāda`.',
         teachingTakeaway:
           'Unlike `Puruṣa` (`kūṭastha-nitya`, immutable eternity), `Prakṛti` is `pariṇāmi-nitya` (eternal yet continuously transforming).',
+        explanationHi:
+          'दोनों [A] और [R] पूरी तरह सही हैं। Vyāsa YS 3.13–3.14 में साफ दिखाते हैं कि गुणों, समय और अवस्था के बदलाव के लिए एक टिकने वाला आधार (`dharmin`) चाहिए—इसी से Prakṛti को `pariṇāmi-nitya` सिद्ध करके बिना आधार वाले बौद्ध क्षणभंगवाद को काटा जाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Sūtra-Isolation Trap',
@@ -1253,17 +1418,26 @@ const suite: CourseStudySuite = {
         topic: 'Epistemology of Extraordinary Knowledge (Prātibha, Vivekaja-Jñāna & YS 3.55)',
         sourceAnchor: 'YS 3.33–3.35, 3.52–3.55 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: 'Assess the following claims about extraordinary cognition in *Vibhūti Pāda*:\n**I.** `Prātibha` (`YS 3.33`) denotes intuitive direct illumination yielding comprehension of all subtle/hidden matters even before full methodological mastery.\n**II.** `Saṃyama` on `Puruṣa`’s own purpose (`svārtha`) distinct from `sattva`’s extrinsic purpose (`parārtha`) yields `puruṣa-jñāna` (`YS 3.35`).\n**III.** `Vivekaja-jñāna` (`YS 3.54`) is strictly sequential (`kramika`) and limited to present gross physical objects.\n**IV.** `YS 3.55` (*sattva-puruṣayoḥ śuddhi-sāmye kaivalyam*) means `buddhi-sattva` attains equal purity with `Puruṣa` by ceasing `rajas–tamas` agitation, without turning into `Puruṣa`.\nWhich combination is **correct**?',
+        stemHi: 'Vibhūti Pāda में असाधारण ज्ञान के बारे में इन कथनों की जांच कीजिए:\n**I.** Prātibha (YS 3.33) वह सीधी अंतर्ज्ञान की रोशनी है जिससे पूरी विधि से पहले ही सूक्ष्म और छिपी बातों का ज्ञान हो जाता है।\n**II.** Sattva के पराए उद्देश्य (`parārtha`) से अलग Puruṣa के अपने उद्देश्य (`svārtha`) पर saṃyama करने से `puruṣa-jñāna` मिलता है (YS 3.35)।\n**III.** Vivekaja-jñāna (YS 3.54) सख्ती से क्रमवार (`kramika`) है और केवल वर्तमान की स्थूल भौतिक चीज़ों तक सीमित है।\n**IV.** YS 3.55 (*sattva-puruṣayoḥ śuddhi-sāmye kaivalyam*) का मतलब है कि buddhi-sattva rajas–tamas से मुक्त होकर Puruṣa जैसी शुद्धता पा लेता है, बिना Puruṣa में बदले।\nकौन-सा मेल सही है?',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II और IV',
+          'केवल II और III',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I, II, and IV accurately reflect `YS 3.33`, `3.35`, and `3.55` as glossed by Vyāsa and Hariharānanda Āraṇya. Statement III is directly false: `YS 3.54` explicitly characterizes `vivekaja-jñāna` as *sarva-viṣayam, sarvathā-viṣayam, akramam* (all-object, all-mode, **non-sequential**).',
         teachingTakeaway:
           'Memorize the four adjectives of `vivekaja-jñāna` in `YS 3.54`: `tāraka` (saving), `sarva-viṣaya`, `sarvathā-viṣaya`, `akrama` (simultaneous/non-sequential).',
+        explanationHi:
+          'कथन I, II और IV YS 3.33, 3.35 और 3.55 के एकदम सही अर्थ हैं। कथन III सीधा गलत है क्योंकि YS 3.54 में vivekaja-jñāna को `tāraka` (तारने वाला), `sarva-viṣaya`, `sarvathā-viṣaya` और **akrama** (बिना क्रम के, एक साथ) बताया गया है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ordinary Pratyakṣa Projection',
@@ -1290,17 +1464,26 @@ const suite: CourseStudySuite = {
         topic: 'Mental Pariṇāma Sequence & Structural Boundary of Saṃyama (YS 3.8–3.12)',
         sourceAnchor: 'YS 3.7–3.12 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: 'Let `S(x)` = “`x` is `antaraṅga` to `samprajñāta samādhi`,” `N(x)` = “`x` is `antaraṅga` to `nirbīja samādhi`,” and let `→` denote developmental transition across mental `pariṇāmas` (`YS 3.9–3.12`). Which formula accurately represents Patañjali’s structural architecture in `YS 3.7–3.12`?',
+        stemHi: 'मान लीजिए `S(x)` = “x samprajñāta samādhi के लिए antaraṅga है”, `N(x)` = “x nirbīja samādhi के लिए antaraṅga है”, और `→` मानसिक pariṇāmas (YS 3.9–3.12) के विकास को दिखाता है। कौन-सा सूत्र YS 3.7–3.12 की संरचना को सही दिखाता है?',
         options: [
           '`N(saṃyama) ∧ ¬S(saṃyama)`, and `ekāgratā-pariṇāma → samādhi-pariṇāma → nirodha-pariṇāma`',
           '`S(yama) ∧ N(saṃyama)`, because all eight limbs are directly internal to `nirbīja samādhi`',
           '`S(saṃyama) ∧ ¬N(saṃyama)`, and `nirodha-pariṇāma` (`YS 3.9`) involves `vyutthāna` suppression, while `samādhi-pariṇāma` (`YS 3.11`: `sarvārthatā → ekāgratā`) matures into `ekāgratā-pariṇāma` (`YS 3.12`)',
           '`¬S(saṃyama) ∧ ¬N(saṃyama)`, because `saṃyama` is strictly a physical `bahiraṅga` technique',
         ],
+        optionsHi: [
+          '`N(saṃyama) ∧ ¬S(saṃyama)`, और `ekāgratā-pariṇāma → samādhi-pariṇāma → nirodha-pariṇāma`',
+          '`S(yama) ∧ N(saṃyama)`, क्योंकि सभी आठों अंग सीधे nirbīja samādhi के भीतरी अंग हैं',
+          '`S(saṃyama) ∧ ¬N(saṃyama)`, और `nirodha-pariṇāma` (YS 3.9) vyutthāna के दबने से जुड़ा है, जबकि `samādhi-pariṇāma` (YS 3.11: sarvārthatā → ekāgratā) पककर `ekāgratā-pariṇāma` (YS 3.12) बनता है',
+          '`¬S(saṃyama) ∧ ¬N(saṃyama)`, क्योंकि saṃyama पूरी तरह शारीरिक bahiraṅga तरीका है',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`YS 3.7` affirms `saṃyama` (`dhāraṇā–dhyāna–samādhi`) is internal (*antaraṅga*) to `samprajñāta` (`S(saṃyama)`), while `YS 3.8` denies it is internal to `nirbīja` (`¬N(saṃyama)`). Meanwhile, `YS 3.9` analyzes `nirodha-pariṇāma` (subjugation of `vyutthāna-saṃskāras`), `YS 3.11` defines `samādhi-pariṇāma` as dwindling `sarvārthatā` and rising `ekāgratā`, and `YS 3.12` defines `ekāgratā-pariṇāma` as uniform subsiding and arising cognitions.',
         teachingTakeaway:
           'Even the pinnacle of `saṃyama` (`samprajñāta`) remains *bahiraṅga* to `nirbīja` (`YS 3.8`)!',
+        explanationHi:
+          'YS 3.7 कहता है कि saṃyama (dhāraṇā–dhyāna–samādhi) पहले पाँच अंगों के मुकाबले samprajñāta के लिए भीतरी (`antaraṅga`) है, लेकिन YS 3.8 साफ जोड़ता है कि यह भी nirbīja समाधि के लिए बाहरी (`bahiraṅga`) ही है (`¬N(saṃyama)`)। साथ ही YS 3.9–3.12 में nirodha, samādhi और ekāgratā pariṇāma का यही सटीक क्रम है।',
         distractorAnalysis: {
           0: {
             trapName: 'Antaraṅga Inversion',
@@ -1331,17 +1514,26 @@ const suite: CourseStudySuite = {
         topic: 'Fourfold Karma & Yogic Action (YS 4.7)',
         sourceAnchor: 'YS 4.7 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 354–356)',
         stem: 'How does `YS 4.7` classify the `karma` of an accomplished yogin compared to that of ordinary beings?',
+        stemHi: 'YS 4.7 सामान्य लोगों के मुकाबले एक सिद्ध योगी के `karma` को किस श्रेणी में रखता है?',
         options: [
           'Purely white (`śukla`) karma, generating heavenly rebirth.',
           'Purely black (`kṛṣṇa`) karma, because renunciation destroys social duties.',
           'Mixed white-and-black (`śukla-kṛṣṇa`) karma, balancing merit and demerit.',
           'Neither white nor black (`aśuklākṛṣṇa`), producing no new karmic fruition (`karmāśaya`), unlike the threefold karma of others.',
         ],
+        optionsHi: [
+          'पूरी तरह सफेद (`śukla`) कर्म, जो स्वर्ग में पुनर्जन्म देता है।',
+          'पूरी तरह काला (`kṛṣṇa`) कर्म, क्योंकि संन्यास सामाजिक कर्तव्य तोड़ देता है।',
+          'मिला-जुला सफेद-काला (`śukla-kṛṣṇa`) कर्म, जो पुण्य और पाप को बराबर करता है।',
+          'न सफेद न काला (`aśuklākṛṣṇa`), जो नया karmāśaya (कर्म-फल का भंडार) नहीं बनाता, जबकि दूसरों का कर्म तीन तरह का होता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '`YS 4.7` explicitly states *karmāśuklākṛṣṇaṃ yoginas trividham itareṣām*: the yogin’s action is neither white (meritorious rebirth-producing) nor black (demeritorious) because it is detached from ego and `kleśas`, whereas non-yogins perform threefold (`kṛṣṇa, śukla, śukla-kṛṣṇa`) actions.',
         teachingTakeaway:
           '`Aśuklākṛṣṇa` karma is action freed from `kleśas` and selfish fruit-seeking—ending the `karmāśaya` cycle.',
+        explanationHi:
+          'YS 4.7 (*karmāśuklākṛṣṇaṃ yoginas trividham itareṣām*) बताता है कि बाकी लोगों के कर्म सफेद, काले या मिले-जुले होते हैं, लेकिन योगी का कर्म अहंकार और kleśas से खाली होने के कारण न सफेद है न काला (`aśuklākṛṣṇa`)—इससे पुनर्जन्म का नया बीज नहीं बनता।',
         distractorAnalysis: {
           0: {
             trapName: 'Pious Merit Confusion',
@@ -1368,17 +1560,26 @@ const suite: CourseStudySuite = {
         topic: 'Refutation of Mind-Only Idealism & Non-Self-Luminosity of Citta (YS 4.15–4.19)',
         sourceAnchor: 'YS 4.15–4.19 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 368–384)',
         stem: 'In `YS 4.15` and `4.19`, what dual thesis does Patañjali advance against Buddhist `Vijñānavāda` (`citta-mātra`)?',
+        stemHi: 'YS 4.15 और 4.19 में Patañjali बौद्ध `Vijñānavāda` (`citta-mātra`) के खिलाफ कौन-सा दोहरा सिद्धांत रखते हैं?',
         options: [
           'Different minds react differently to the same object (`vastu-sāmye citta-bhedāt`), proving the object exists apart from mind; and `citta` is not self-luminous (`na svābhāsa`) because it is an object of perception (`dṛśyatvāt`).',
           'Every mind creates its own private object (`eka-citta-tantra`), and `citta` illuminates itself without needing `Puruṣa`.',
           'External objects exist only while perceived, and `Puruṣa` constantly transforms (`pariṇāmin`) to match `citta`.',
           'All objects are illusory (`māyā`), and only `manas` is eternal and self-luminous (`svayaṃ-jyoti`).',
         ],
+        optionsHi: [
+          'एक ही वस्तु पर अलग-अलग मन अलग प्रतिक्रिया देते हैं (`vastu-sāmye citta-bhedāt`), जिससे वस्तु मन से स्वतंत्र सिद्ध होती है; और citta खुद चमकने वाला (`na svābhāsa`) नहीं है क्योंकि वह खुद देखा जाता है (`dṛśyatvāt`)।',
+          'हर मन अपनी निजी वस्तु बनाता है (`eka-citta-tantra`), और citta बिना Puruṣa के खुद को प्रकाशित करता है।',
+          'बाहरी चीज़ें तभी तक होती हैं जब तक देखी जाएँ, और Puruṣa citta से मेल खाने के लिए लगातार बदलता (`pariṇāmin`) रहता है।',
+          'सारी वस्तुएँ भ्रम (`māyā`) हैं, और केवल manas ही शाश्वत व खुद चमकने वाला (`svayaṃ-jyoti`) है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '`YS 4.15` argues that since one identical object evokes varied cognitions across different minds, object (`vastu`) and mind (`citta`) occupy distinct ontological paths (*vibhaktaḥ panthāḥ*), refuting `citta-mātra`. `YS 4.19` adds that `citta` is not self-illuminating (*na tat svābhāsaṃ dṛśyatvāt*), establishing `Puruṣa` as the unchanging witness (`YS 4.18`).',
         teachingTakeaway:
           'Yoga defends **dualistic realism** on two fronts: mind-independent `Prakṛti` objects (`YS 4.14–4.17`) AND an un-witnessed conscious `Puruṣa` (`YS 4.18–4.22`).',
+        explanationHi:
+          'Patañjali दो मोर्चों पर द्वैत यथार्थवाद (`dualistic realism`) बचाते हैं: YS 4.15 में एक ही वस्तु पर अलग मनों की अलग प्रतिक्रिया से बाहरी वस्तु की स्वतंत्र सत्ता सिद्ध होती है, और YS 4.19 में citta के देखे जाने (`dṛśya`) से सिद्ध होता है कि उसे देखने वाला एक अलग, न बदलने वाला Puruṣa ज़रूरी है।',
         distractorAnalysis: {
           1: {
             trapName: 'Pūrvapakṣa Endorsement',
@@ -1405,17 +1606,26 @@ const suite: CourseStudySuite = {
         topic: 'Dharma-Megha-Samādhi & Kaivalya (YS 4.29–4.34)',
         sourceAnchor: 'YS 4.29–4.34 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 398–410)',
         stem: '**Assertion [A]:** `Dharma-megha-samādhi` (`YS 4.29`) arises only when the yogin remains completely ungreedy (`akusīda`) even toward `prasaṅkhyāna` (discriminative omniscience).\n**Reason [R]:** Subtle attachment even to supreme `sāttvika` discernment preserves `asmitā` and `rāga`, whereas total disinterest toward it dissolves all remaining `kleśas` and `karmas` (`YS 4.30`), ushering in the `pratiprasava` of the `guṇas` (`YS 4.34`).',
+        stemHi: '**Assertion [A]:** `Dharma-megha-samādhi` (YS 4.29) तभी मिलती है जब योगी परम विवेक-ज्ञान (`prasaṅkhyāna`) से भी पूरी तरह निर्लोभ (`akusīda`) हो जाए।\n**Reason [R]:** सबसे ऊँचे sāttvika ज्ञान से भी हल्का-सा लगाव asmitā और rāga को ज़िंदा रखता है, जबकि उससे भी विरक्ति होने पर बाकी सारे kleśas और karmas मिट जाते हैं (YS 4.30) और guṇas की वापसी (`pratiprasava`, YS 4.34) शुरू हो जाती है।',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '`YS 4.29` states *prasaṅkhyāne ’py akusīdasya sarvathā viveka-khyāter dharma-meghaḥ samādhiḥ*, and `YS 4.30` connects it directly to *tataḥ kleśa-karma-nivṛttiḥ*, leading via termination of `guṇa`-sequence (`YS 4.32–4.33`) to `pratiprasava` / `kaivalya` (`YS 4.34`).',
         teachingTakeaway:
           'Even the highest `buddhi`-insight (`prasaṅkhyāna`) is still `Prakṛti`; releasing attachment to it (`akusīda`) opens `dharma-megha-samādhi`.',
+        explanationHi:
+          'दोनों [A] और [R] एकदम सटीक हैं। असल बात यह है कि सबसे ऊँचा बुद्धि का विवेक (`prasaṅkhyāna`) भी आखिरकार Prakṛti का ही हिस्सा है—जब योगी उससे भी लालच छोड़ देता है (`akusīda`), तभी dharma-megha-samādhi खुलती है और सारे kleśa-karma जड़ से खत्म हो जाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Severance Trap',
@@ -1442,17 +1652,26 @@ const suite: CourseStudySuite = {
         topic: 'Yoga Metaphysics vs. Buddhist & Advaita Critiques of Dualism',
         sourceAnchor: 'YS 2.22, 4.14–4.34; Hariharānanda Āraṇya (1983); Larson & Bhattacharya (1987); Bryant (2009)',
         stem: 'Consider the following comparative philosophical assessments of Pātañjala Yoga’s metaphysics:\n**I.** Classical Yoga combines **Puruṣa–Prakṛti dualism** (`dvaita`), **plurality of Puruṣas** (`puruṣa-bahutva`), and **satkāryavāda / pariṇāmavāda**.\n**II.** Buddhist critiques reject Yoga’s permanent `Puruṣa` (`anātman`) and, in `Vijñānavāda`, reject mind-independent `Prakṛti`.\n**III.** Advaita Vedānta critiques Yoga’s `Prakṛti`-autonomy and `Puruṣa`-plurality, holding that liberation (`mokṣa`) is non-dual realization of `Brahman` rather than `viyoga` of plural `Puruṣas`.\n**IV.** In classical commentary (`Vyāsa`, `Āraṇya 1983`), the word `yoga` literally means ontological fusion of `Puruṣa` and `Prakṛti` into a single non-dual substance.\nWhich statements are **correct**?',
+        stemHi: 'Pātañjala Yoga के दर्शन के तुलनात्मक मूल्यांकन के बारे में इन कथनों को जांचें:\n**I.** शास्त्रीय Yoga में Puruṣa–Prakṛti द्वैत (`dvaita`), अनेक Puruṣas (`puruṣa-bahutva`), और satkāryavāda / pariṇāmavāda शामिल हैं।\n**II.** बौद्ध आलोचना Yoga के स्थायी Puruṣa (`anātman`) को खारिज करती है और Vijñānavāda मन से स्वतंत्र Prakṛti को भी नहीं मानता।\n**III.** Advaita Vedānta Yoga की स्वतंत्र Prakṛti और अनेक Puruṣas की आलोचना करता है, और मानता है कि मुक्ति (`mokṣa`) अनेक Puruṣas के अलगाव (`viyoga`) के बजाय अद्वैत Brahman का अनुभव है।\n**IV.** शास्त्रीय भाष्यों (Vyāsa, Āraṇya 1983) में `yoga` शब्द का शाब्दिक अर्थ Puruṣa और Prakṛti का मिलकर एक अद्वैत पदार्थ बन जाना है।\nकौन-से कथन सही हैं?',
         options: [
           'I and IV only',
           'II, III, and IV only',
           'I, II, and III only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल II, III और IV',
+          'केवल I, II और III',
+          'I, II, III और IV सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements I, II, and III accurately synthesize Yoga’s metaphysical commitments and Buddhist/Advaita critiques. Statement IV is false: Vyāsa defines `yoga` as `samādhi` (`YS 1.1`), and liberation (`YS 2.25, 4.34`) is **disjunction (`viyoga` / `saṃyogābhāva`)** of `Puruṣa` from `Prakṛti`, never their ontological fusion.',
         teachingTakeaway:
           'Never conflate popular “union” etymologies of Yoga with Patañjali and Vyāsa’s dualist soteriology of `kaivalya` (`viyoga`).',
+        explanationHi:
+          'कथन I, II और III Yoga की दार्शनिक नींव और बौद्ध व Advaita की आलोचनाओं को बिल्कुल सही दिखाते हैं। कथन IV गलत है क्योंकि Vyāsa YS 1.1 में yoga का अर्थ `samādhi` बताते हैं, और Yoga में मुक्ति मिलन नहीं बल्कि Puruṣa का Prakṛti से अलगाव (`viyoga / kaivalya`) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Popular Etymology Trap',
@@ -1479,17 +1698,26 @@ const suite: CourseStudySuite = {
         topic: 'Dual Standpoint of Kaivalya (YS 4.34) & Non-Regress of Witnessing (YS 4.21–4.22)',
         sourceAnchor: 'YS 4.18–4.22, 4.34 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
         stem: 'In `YS 4.34` (*puruṣārtha-śūnyānāṃ guṇānāṃ pratiprasavaḥ kaivalyaṃ svarūpa-pratiṣṭhā vā citi-śaktir iti*), let `Pr` = `guṇānāṃ pratiprasavaḥ` (involution of `guṇas` empty of `Puruṣa`-purpose) and `Cp` = `citi-śakteḥ svarūpa-pratiṣṭhā` (`Puruṣa` established in its own form), and let `W(x, y)` = “`x` witnesses `y`.” Which structural claim holds for **both** `YS 4.21` and `YS 4.34`?',
+        stemHi: 'YS 4.34 में मान लीजिए `Pr` = `guṇānāṃ pratiprasavaḥ` (Puruṣa के उद्देश्य से खाली guṇas का वापस लौटना), `Cp` = `citi-śakteḥ svarūpa-pratiṣṭhā` (Puruṣa का अपने रूप में टिकना), और `W(x, y)` = “x, y को देखता है”। कौन-सा दावा YS 4.21 और YS 4.34 दोनों के लिए सही बैठता है?',
         options: [
           'In `YS 4.34`, `Pr` and `Cp` are mutually exclusive paths to two different heavens; in `YS 4.21`, `W(citta₂, citta₁)` terminates safely without regress.',
           'In `YS 4.34`, `Pr` occurs without `Cp`, proving `Puruṣa` perishes upon `pratiprasava`; in `YS 4.21`, `W(citta, citta)` is affirmed.',
           'In `YS 4.34`, `Pr` destroys `Prakṛti` for *all* bound souls simultaneously; in `YS 4.21`, `Puruṣa` undergoes `pariṇāma` to know `citta`.',
           'In `YS 4.34`, `Pr ↔ Cp` express the same event (`kaivalya`) from `Prakṛti`’s and `Puruṣa`’s standpoints respectively (for that individual `Puruṣa`, `YS 2.22`); and in `YS 4.21`, `∀x(Citta(x) ∧ W(y, x) ∧ Citta(y) → Regress ∧ Smṛti-saṅkara)` necessitates unchanging `Puruṣa`.',
         ],
+        optionsHi: [
+          'YS 4.34 में Pr और Cp दो अलग स्वर्गों के परस्पर विरोधी रास्ते हैं; YS 4.21 में W(citta₂, citta₁) बिना अनंत कड़ी के सुरक्षित रुक जाता है।',
+          'YS 4.34 में Cp के बिना Pr होता है जिससे Puruṣa का नाश सिद्ध होता है; YS 4.21 में W(citta, citta) को सही माना गया है।',
+          'YS 4.34 में Pr एक साथ सभी बंधे जीवों के लिए Prakṛti को मिटा देता है; YS 4.21 में Puruṣa citta को जानने के लिए pariṇāma करता है।',
+          'YS 4.34 में Pr ↔ Cp एक ही घटना (`kaivalya`) को क्रमशः Prakṛti और Puruṣa के नज़रिए से दिखाते हैं (उस एक Puruṣa के लिए, YS 2.22); और YS 4.21 में `∀x(Citta(x) ∧ W(y, x) ∧ Citta(y) → Regress ∧ Smṛti-saṅkara)` एक न बदलने वाले Puruṣa की ज़रूरत साबित करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In `YS 4.34`, the *vā* (“or”) presents two complementary descriptions of the single reality of `kaivalya`: negatively, `guṇa`-involution (`Pr`) relative to that liberated `Puruṣa` (`YS 2.22`), and positively, `citi-śakti` resting in its own essence (`Cp`). In `YS 4.21`, positing one `citta` cognizing another (`buddhi-buddher atiprasaṅgaḥ`) triggers infinite regress and memory confusion (`smṛti-saṅkara`), confirming unchanging `Puruṣa` (`YS 4.18, 4.22`).',
         teachingTakeaway:
           '`YS 4.21` blocks higher-order materialist `citta`-regresses, and `YS 4.34` unites `Prakṛti`-involution and `Puruṣa`-autonomy as two faces of `kaivalya`.',
+        explanationHi:
+          'YS 4.34 में *vā* (“या”) kaivalya के दो अलग विकल्प नहीं बल्कि एक ही घटना के दो पहलू दिखाता है: Prakṛti की ओर से guṇas का सिमट जाना (`Pr`) और Puruṣa की ओर से अपने शुद्ध रूप में टिकना (`Cp`)। वहीं YS 4.21 दिखाता है कि अगर एक citta को दूसरा citta देखे तो अनंत कड़ी और यादों का घालमेल होगा—इसलिए Puruṣa अनिवार्य है।',
         distractorAnalysis: {
           0: {
             trapName: 'Exclusive Disjunction Misreading of Vā',
@@ -1520,6 +1748,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Samādhi Pāda Categories, Vṛttis & Commentators',
         instruction: 'Match each primary term or figure from Unit 1 with its exact doctrinal specification in the *Yoga Sūtra* and syllabus readings.',
+        instructionHi:
+          'Unit 1 के हर मुख्य शब्द या विचारक को Yoga Sūtra और पाठ्यक्रम के उसके सटीक अर्थ से मिलाइए।',
         columnAHeader: 'Term / Commentator',
         columnBHeader: 'Doctrinal Specification',
         pairs: [
@@ -1528,30 +1758,40 @@ const suite: CourseStudySuite = {
             left: 'Vṛtti-sārūpya (`YS 1.4`)',
             right: 'Apparent identification of the Seer with fluctuating mental states outside `nirodha`',
             rationale: 'Contrasts directly with `svarūpe ’vasthānam` (`YS 1.3`) when `citta` is stilled.',
+            rationaleHi:
+              'Vṛtti-sārūpya (YS 1.4) वह हालत है जब nirodha न होने पर देखने वाला Puruṣa खुद को मन की लहरों से जुड़ा हुआ मान लेता है।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Nidrā (`YS 1.10`)',
             right: '`Tamas`-supported `vṛtti` grasping the cognition of absence of waking content',
             rationale: 'Because waking recall occurs (“I slept peacefully”), Vyāsa proves `nidrā` is a `vṛtti`, not sheer nullity.',
+            rationaleHi:
+              'Nidrā (YS 1.10) tamas के सहारे चलने वाली पाँचवीं vṛtti है जो जागने की चीज़ों के अभाव को पकड़ती है—इसीलिए जागने पर नींद याद आती है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Asamprajñāta / Nirbīja (`YS 1.18, 1.51`)',
             right: 'Cessation state leaving only latent impressions (`saṃskāra-śeṣa`) via `para-vairāgya`, culminating in seedlessness',
             rationale: 'Surpasses all four stages of `samprajñāta` (`sabīja`) by releasing even `ṛtambharā prajñā`.',
+            rationaleHi:
+              'Asamprajñāta / Nirbīja (YS 1.18, 1.51) para-vairāgya से आने वाली वह समाधि है जहाँ सारी vṛttis रुककर अंत में बीज भी खत्म हो जाते हैं।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Īśvara (`YS 1.24`)',
             right: '`Puruṣa-viśeṣa` eternally untouched by `kleśa, karma, vipāka, āśaya`',
             rationale: 'Distinguishes Yoga’s non-creator *Seśvara Sāṅkhya* from Advaita/Nyāya creator theology.',
+            rationaleHi:
+              'Īśvara (YS 1.24) वह विशेष Puruṣa (`puruṣa-viśeṣa`) है जो kleśa, karma, vipāka और āśaya से हमेशा अछूता है।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Vācaspatimiśra (`Tattva-vaiśāradī`)',
             right: '9th-century sub-commentator clarifying Vyāsa’s *Yoga Bhāṣya*',
             rationale: 'Prescribed in Suggested Readings alongside Vyāsa (5th c.) and Bhoja’s *Rājamārtaṇḍa* (11th c.).',
+            rationaleHi:
+              'Vācaspatimiśra (9वीं सदी) ने Vyāsa के Yoga Bhāṣya को स्पष्ट करने के लिए प्रसिद्ध उप-भाष्य *Tattva-vaiśāradī* लिखा।',
           },
         ],
       },
@@ -1561,6 +1801,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Kleśas, Medical Schema & Aṣṭāṅga Limbs',
         instruction: 'Match each *Sādhana Pāda* concept with its precise role in Patañjali’s diagnostic and ethical architecture.',
+        instructionHi:
+          'Sādhana Pāda के हर सिद्धांत को Patañjali के नैतिक और निदान ढाँचे में उसकी सटीक भूमिका से मिलाइए।',
         columnAHeader: 'Sādhana Pāda Concept',
         columnBHeader: 'Philosophical Role / Definition',
         pairs: [
@@ -1569,30 +1811,40 @@ const suite: CourseStudySuite = {
             left: 'Asmitā (`YS 2.6`)',
             right: 'Identifying the power of the Seer (`dṛk-śakti`) with the cognitive instrument (`darśana-śakti`)',
             rationale: 'Second `kleśa` sprouting directly from the root field `avidyā` (`YS 2.4–2.5`).',
+            rationaleHi:
+              'Asmitā (YS 2.6) देखने की शक्ति (`Puruṣa`) और देखने के औज़ार (`buddhi`) को एक ही समझ लेने का दूसरा kleśa है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Abhiniveśa (`YS 2.9`)',
             right: 'Instinctual clinging to bodily life and fear of death persisting even in the learned',
             rationale: 'Rooted in subliminal death-`saṃskāras` from previous embodiments, per Vyāsa.',
+            rationaleHi:
+              'Abhiniveśa (YS 2.9) जीवन से चिपके रहने और मौत का वह स्वाभाविक डर है जो बड़े विद्वानों में भी पिछले जन्मों के संस्कार से बना रहता है।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Heya (`YS 2.16`)',
             right: 'Future suffering (`anāgata duḥkha`) that has not yet arisen and can still be prevented',
             rationale: 'First pillar of the fourfold medical schema (`heya, heyahetu, hāna, hānopāya`).',
+            rationaleHi:
+              'Heya (YS 2.16) वह भविष्य का दुख (`anāgata duḥkha`) है जो अभी आया नहीं और जिसे समय रहते टाला जा सकता है।',
           },
           {
             id: 'u2_m1_p4',
             left: 'Pratipakṣa-bhāvanā (`YS 2.33`)',
             right: 'Neutralizing destructive impulses (`vitarkas`) by cultivating opposite virtuous thoughts',
             rationale: 'Psychological counter-conditioning safeguarding `yama` and `niyama`.',
+            rationaleHi:
+              'Pratipakṣa-bhāvanā (YS 2.33) हिंसा या झूठ जैसे बुरे विचारों (`vitarkas`) के उल्टे अच्छे विचार लाकर उन्हें शांत करने की मनोवैज्ञानिक विधि है।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Pratyāhāra (`YS 2.54`)',
             right: 'Senses disengaging from external objects and conforming to restrained `citta`',
             rationale: 'Fifth *bahiraṅga* limb bridging breath mastery (`prāṇāyāma`) to `dhāraṇā`.',
+            rationaleHi:
+              'Pratyāhāra (YS 2.54) पाँचवाँ बाहरी अंग है जिसमें इंद्रियाँ बाहरी चीज़ों से हटकर शांत citta के रूप में ढल जाती हैं।',
           },
         ],
       },
@@ -1602,6 +1854,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Saṃyama, Pariṇāmas & Extraordinary Knowledge',
         instruction: 'Match each *Vibhūti Pāda* concept with its exact textual definition and epistemic status.',
+        instructionHi:
+          'Vibhūti Pāda के हर सिद्धांत को उसकी सटीक परिभाषा और ज्ञान-स्तर से मिलाइए।',
         columnAHeader: 'Vibhūti Pāda Term',
         columnBHeader: 'Textual Specification',
         pairs: [
@@ -1610,30 +1864,40 @@ const suite: CourseStudySuite = {
             left: 'Saṃyama (`YS 3.4`)',
             right: 'Integrated practice of `dhāraṇā, dhyāna, samādhi` on a single object',
             rationale: 'Forms the *antaraṅga* engine of `samprajñāta`, yet remains *bahiraṅga* to `nirbīja` (`YS 3.8`).',
+            rationaleHi:
+              'Saṃyama (YS 3.4) एक ही विषय पर dhāraṇā, dhyāna और samādhi का संयुक्त अभ्यास है, जो samprajñāta के भीतर आता है पर nirbīja से बाहर।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Samādhi-pariṇāma (`YS 3.11`)',
             right: 'Dwindling of scattered many-pointedness (`sarvārthatā`) and rise of one-pointedness (`ekāgratā`)',
             rationale: 'Sits between `nirodha-pariṇāma` (`YS 3.9`) and `ekāgratā-pariṇāma` (`YS 3.12`).',
+            rationaleHi:
+              'Samādhi-pariṇāma (YS 3.11) मन के बिखराव (`sarvārthatā`) के घटने और एकाग्रता (`ekāgratā`) के बढ़ने का बदलाव है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Dharma–Lakṣaṇa–Avasthā (`YS 3.13`)',
             right: 'Threefold ontological transformation of qualities, temporal phases, and intensity in an abiding `dharmin`',
             rationale: 'Refutes Buddhist substrate-less momentariness via *Sāṅkhya* `satkāryavāda`.',
+            rationaleHi:
+              'Dharma–Lakṣaṇa–Avasthā (YS 3.13) एक स्थायी आधार (`dharmin`) में गुण, समय और तीव्रता के तीन बदलाव दिखाकर बौद्ध क्षणभंगवाद को काटते हैं।',
           },
           {
             id: 'u3_m1_p4',
             left: 'Upasarga (`YS 3.37`)',
             right: 'Status of `siddhis` relative to `samādhi`, even though they count as attainments in `vyutthāna`',
             rationale: 'Highlights Patañjali’s soteriological warning against egoic fixation on powers.',
+            rationaleHi:
+              'Upasarga (YS 3.37) samādhi की नज़र में siddhis का दर्जा है—बाहरी मन में वे सिद्धि हैं, पर समाधि में रुकावट।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Vivekaja-jñāna (`YS 3.54`)',
             right: 'Delivering (`tāraka`), non-sequential (`akrama`), all-comprehending discriminative insight',
             rationale: 'Born from `saṃyama` on moments and their sequence (`YS 3.52`), directly preceding `YS 3.55`.',
+            rationaleHi:
+              'Vivekaja-jñāna (YS 3.54) क्षणों के क्रम पर saṃyama से मिलने वाला पार लगाने वाला (`tāraka`), बिना क्रम का (`akrama`) और सर्वव्यापी ज्ञान है।',
           },
         ],
       },
@@ -1643,6 +1907,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Kaivalya Ontology & Inter-School Debates',
         instruction: 'Match each *Kaivalya Pāda* doctrine or critique with its exact philosophical significance.',
+        instructionHi:
+          'Kaivalya Pāda के हर सिद्धांत या आलोचना को उसके सही दार्शनिक महत्व से मिलाइए।',
         columnAHeader: 'Kaivalya Pāda Concept',
         columnBHeader: 'Ontological / Polemical Meaning',
         pairs: [
@@ -1651,30 +1917,40 @@ const suite: CourseStudySuite = {
             left: 'Nirmāṇa-citta (`YS 4.4`)',
             right: 'Created minds projected by an accomplished yogin solely from `asmitā-mātra`',
             rationale: 'Among them, only the meditation-born mind (`dhyānaja`) is free from karmic store (`anāśaya`, `YS 4.6`).',
+            rationaleHi:
+              'Nirmāṇa-citta (YS 4.4) सिद्ध योगी द्वारा केवल asmitā-mātra से बनाए गए मन हैं, जिनमें सिर्फ ध्यान से बना मन (`dhyānaja`) कर्म-भंडार से मुक्त होता है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Vastu-sāmye citta-bhedāt (`YS 4.15`)',
             right: 'Intersubjective argument refuting Buddhist `Vijñānavāda` (`citta-mātra`) idealism',
             rationale: 'Divergent reactions by different minds to one identical object establish mind-independent `vastu`.',
+            rationaleHi:
+              'Vastu-sāmye citta-bhedāt (YS 4.15) बौद्ध Vijñānavāda (`citta-mātra`) के खिलाफ वह तर्क है जो एक ही वस्तु पर अलग मनों के अनुभव से बाहरी सत्ता साबित करता है।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Na svābhāsam (`YS 4.19`)',
             right: 'Proof that `citta` is an object of perception (`dṛśya`) requiring unchanging `Puruṣa`',
             rationale: 'Avoids infinite regress of higher-order minds (`YS 4.21`) and establishes witness consciousness.',
+            rationaleHi:
+              'Na svābhāsam (YS 4.19) साबित करता है कि citta देखी जाने वाली चीज़ (`dṛśya`) है, खुद चमकने वाला नहीं—इसलिए न बदलने वाला Puruṣa ज़रूरी है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Dharma-megha-samādhi (`YS 4.29`)',
             right: 'Culminating absorption reached via total indifference (`akusīda`) even to `prasaṅkhyāna`',
             rationale: 'Immediately uproots all `kleśas` and `karmas` (`YS 4.30`), preparing final `kaivalya`.',
+            rationaleHi:
+              'Dharma-megha-samādhi (YS 4.29) prasaṅkhyāna से भी निर्लोभ (`akusīda`) हो जाने पर मिलने वाली चरम समाधि है जो सारे kleśa-karma मिटा देती है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Pratiprasava (`YS 4.34`)',
             right: 'Involution of `guṇas` emptied of `Puruṣa`’s aims back into primordial `Prakṛti`',
             rationale: 'Represents the *Prakṛti*-side description of `kaivalya` paired with `citi-śakti svarūpa-pratiṣṭhā`.',
+            rationaleHi:
+              'Pratiprasava (YS 4.34) Puruṣa के उद्देश्य पूरे होने के बाद guṇas का वापस मूल Prakṛti में लौट जाना है—यही Prakṛti की ओर से kaivalya है।',
           },
         ],
       },
@@ -1693,6 +1969,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Patañjali’s definition of Yoga (`YS 1.2–1.4`) and clarify why `citta` is classified under `Prakṛti` rather than `Puruṣa`.',
+        questionHi:
+          'Patañjali की Yoga की परिभाषा (YS 1.2–1.4) समझाइए और स्पष्ट कीजिए कि `citta` को `Puruṣa` के बजाय `Prakṛti` में क्यों रखा गया है।',
         keyTermsToInclude: ['citta-vṛtti-nirodha', 'draṣṭṛ', 'vṛtti-sārūpya', 'Prakṛti / jaḍa', 'svarūpe ’vasthānam'],
         answerOutline: [
           'Quote and translate `YS 1.2` (`yogaś citta-vṛtti-nirodhaḥ`) alongside `YS 1.3–1.4`.',
@@ -1701,6 +1979,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **YS 1.2**, Patañjali defines Yoga as **citta-vṛtti-nirodhaḥ**—the complete cessation of the fluctuations of the mind-field (`citta`). **YS 1.3** states the immediate result: *tadā draṣṭuḥ svarūpe ’vasthānam* (“then the Seer abides in its own true nature”). By contrast, in ordinary distracted life (**YS 1.4**, *vṛtti-sārūpyam itaratra*), the Seer appears to conform itself to whatever cognitive, affective, or sleep-related wave (`vṛtti`: `pramāṇa, viparyaya, vikalpa, nidrā, smṛti`, `YS 1.6`) currently ripples across `citta`.\n\nCrucially, as **Vyāsa** and **Swami Hariharānanda Āraṇya (1983)** emphasize, `citta` is **not** identical with conscious `Puruṣa` or a non-material soul. Within *Sāṅkhya-Yoga* dualism, `citta` (comprising `buddhi`, `ahaṅkāra`, and `manas`) is an evolute of primordial material nature (**Prakṛti**), constituted by dynamic `sattva, rajas, tamas`, and therefore intrinsically unconscious (*jaḍa*) and changeable (`pariṇāmin`). Because `buddhi-sattva` is supremely translucent, it catches the reflection of `Puruṣa`’s unchanging consciousness-light, creating the illusion that the mind itself knows and suffers. `Citta-vṛtti-nirodha` stills the turbulent mirror so `Puruṣa` ceases misidentifying with mental waves.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत **YS 1.2** (`yogaś citta-vṛtti-nirodhaḥ`) से करें—यानी मन की लहरों (`citta-vṛttis`) का पूरी तरह रुक जाना ही Yoga है। तुरंत **YS 1.3** और **YS 1.4** का फर्क दिखाएँ: लहरें रुकने पर देखने वाला Puruṣa अपने असली रूप में टिकता है (`svarūpe ’vasthānam`), जबकि बाकी समय वह लहरों के साथ जुड़ा हुआ प्रतीत होता है (`vṛtti-sārūpya`)। फिर साफ करें कि **Puruṣa** बिना बदलाव वाला शुद्ध साक्षी (`draṣṭṛ`) है, जबकि **citta** (buddhi, ahaṅkāra, manas) तीन guṇas से बना बदलने वाला यंत्र (`dṛśya`) है—इसलिए यह जड़ Prakṛti का हिस्सा है। आखिर में बताएँ कि sattva की सफाई के कारण citta आईने की तरह Puruṣa की चेतना को झलकाता भर है, खुद कभी चेतन नहीं बनता।',
         examinerNote:
           'Reward explicit contrast between `Puruṣa` (`draṣṭṛ`, unchanging) and `citta` (`dṛśya`, `Prakṛti`-evolute), plus accurate distinction between `YS 1.3` and `1.4`.',
         sourceAnchor: 'YS 1.2–1.6 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. xv–xxi)',
@@ -1713,6 +1993,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine the roles of `abhyāsa`, `vairāgya`, and `Īśvara-praṇidhāna` in `Samādhi Pāda`, tracing how they lead from `sabīja` (`samprajñāta`) to `nirbīja` (`asamprajñāta`) `samādhi`.',
+        questionHi:
+          'Samādhi Pāda में `abhyāsa`, `vairāgya`, और `Īśvara-praṇidhāna` की भूमिका की जाँच कीजिए, और दिखाइए कि वे `sabīja` (`samprajñāta`) से `nirbīja` (`asamprajñāta`) समाधि तक कैसे ले जाते हैं।',
         keyTermsToInclude: ['abhyāsa', 'apara-vairāgya', 'para-vairāgya', 'samprajñāta / sabīja', 'asamprajñāta / nirbīja', 'puruṣa-viśeṣa'],
         answerOutline: [
           'Frame Vyāsa’s two-stream metaphor of `citta-nadī` for `abhyāsa` (`YS 1.13–1.14`) and `vairāgya` (`YS 1.15–1.16`).',
@@ -1722,6 +2004,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Samādhi Pāda*, Patañjali addresses the practical problem of how an unsteady mind achieves `citta-vṛtti-nirodha`. **YS 1.12** establishes a twofold foundation: **abhyāsa** (sustained practice) and **vairāgya** (dispassion). Vyāsa likens the mind-stream (`citta-nadī`) to a river flowing either toward worldly entanglement (`saṃsāra`) or liberation (`kaivalya`): `vairāgya` dams the channel of craving, while `abhyāsa` carves the channel of contemplative steadiness.\n\n**Abhyāsa** (**YS 1.13–1.14**) is repeated effort to abide in mental stillness (`tatra sthitau yatnaḥ`), becoming firmly rooted (*dṛḍha-bhūmi*) when practiced long, uninterruptedly, and with reverence (*dīrgha-kāla-nairantarya-satkārāsevitaḥ*). **Vairāgya** unfolds in two critical tiers. **Apara-vairāgya** (**YS 1.15**, *vaśīkāra-saṃjñā*) is mastery-consciousness free of thirst for seen sensory objects or unseen scriptural heavens. Together with `abhyāsa`, it stabilizes **samprajñāta samādhi** (**YS 1.17**), wherein the one-pointed mind remains anchored to an object-support across four progressively subtler tiers: *vitarka* (gross object), *vicāra* (subtle `tanmātra`), *ānanda* (sāttvika bliss), and *asmitā* (pure “I-am-ness”). Even at its zenith—where `nirvicāra samāpatti` yields truth-bearing insight (**ṛtambharā prajñā**, **YS 1.48**)—a subtle cognitive impression persists; hence Patañjali calls all such states **sabīja samādhi** (“with seed,” **YS 1.46**).\n\nCrossing into **asamprajñāta** and ultimately **nirbīja samādhi** requires **para-vairāgya** (**YS 1.16**): supreme dispassion even toward the `guṇas` themselves, awakened through direct discernment of `Puruṣa`. Supported by the practice of cessation-awareness (*virāma-pratyaya*, **YS 1.18**), cognitive `vṛttis` cease completely, leaving only latent `nirodha-saṃskāras` (*saṃskāra-śeṣa*). When those final `nirodha-saṃskāras` supersede and burn out the `prajñā-saṃskāra` (**YS 1.50–1.51**), **nirbīja samādhi** (“seedless absorption”) dawns.\n\nAlongside this strenuous path, **YS 1.23–1.29** introduce an accelerated route: **Īśvara-praṇidhāna** (devotional surrender to `Īśvara`). Crucially, Yoga’s `Īśvara` is not an Advaitic creator-God, but a **puruṣa-viśeṣa** (**YS 1.24**)—a singular `Puruṣa` eternally untouched by `kleśa, karma, vipāka, āśaya`, holding the unsurpassed seed of omniscience (**YS 1.25**) and symbolized by `praṇava` (`Oṃ`, **YS 1.27**). Contemplating `Oṃ` and surrendering ego removes mental obstacles (`antarāyas`, **YS 1.29–1.30**), swiftly ripening the exact same `samādhi` culmination.',
+        simpleAnswerHi:
+          'शुरुआत YS 1.12 और Vyāsa की नदी वाली उपमा (`citta-nadī`) से करें: मन की धारा संसार और मुक्ति दोनों ओर बहती है—**vairāgya** (वैराग्य) संसार की ओर का रास्ता बंद करता है और **abhyāsa** (लगातार स्थिर अभ्यास, YS 1.13–14) मुक्ति की धारा खोलता है। फिर **apara-vairāgya** (देखे-सुने सुखों से दूरी) और **para-vairāgya** (Puruṣa-ज्ञान से खुद guṇas से विरक्ति) का फर्क साफ करें। इसके बाद दिखाएँ कि कैसे **samprajñāta / sabīja samādhi** चार स्तरों (`vitarka, vicāra, ānanda, asmitā`) से होते हुए `ṛtambharā prajñā` (YS 1.48) तक जाती है, और जब para-vairāgya से उसका संस्कार भी छूटता है तो **nirbīja / asamprajñāta** मिलती है। अंत में **Īśvara-praṇidhāna** (YS 1.23–29) को एक तेज़ और सरल विकल्प के रूप में समझाएँ, जहाँ Īśvara कोई सृष्टिकर्ता नहीं बल्कि eternally मुक्त `puruṣa-viśeṣa` है जिसका प्रतीक Oṃ (`praṇava`) है।',
         examinerNote:
           'Marks depend on sharp differentiation between `apara-vairāgya` vs. `para-vairāgya`, `sabīja` vs. `nirbīja`, and `Īśvara` as non-creator `puruṣa-viśeṣa`.',
         sourceAnchor: 'YS 1.12–1.51 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983)',
@@ -1736,6 +2020,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze `avidyā` as the root of the five `kleśas` (`YS 2.3–2.9`) and outline Vyāsa’s four states of an affliction (`YS 2.4`).',
+        questionHi:
+          'पाँचों `kleśas` (YS 2.3–2.9) की जड़ के रूप में `avidyā` का विश्लेषण कीजिए और Vyāsa द्वारा बताई गई kleśas की चार अवस्थाओं (YS 2.4) का परिचय दीजिए।',
         keyTermsToInclude: ['avidyā', 'kṣetra', 'asmitā–rāga–dveṣa–abhiniveśa', 'prasupta–tanu–vicchinna–udāra', 'Kriyā Yoga'],
         answerOutline: [
           'Name the five `kleśas` (`YS 2.3`) and define `avidyā` positively via `YS 2.5`.',
@@ -1744,6 +2030,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **YS 2.3**, Patañjali enumerates five **kleśas** (afflictions driving suffering and rebirth): **avidyā** (misapprehension), **asmitā** (egoism), **rāga** (attachment to pleasure), **dveṣa** (aversion to pain), and **abhiniveśa** (instinctual clinging to life). Far from being mere ignorance or missing data, **YS 2.5** defines `avidyā` as an active cognitive inversion: mistaking the impermanent for eternal, the impure for pure, the painful for blissful, and the non-Self (`Prakṛti`/body/`citta`) for the Self (`Puruṣa`).\n\n**YS 2.4** establishes `avidyā` as the **kṣetra** (generative field) of the remaining four: confusing `Puruṣa` with `buddhi` breeds **asmitā** (`YS 2.6`), which pursues pleasant stimuli (**rāga**, `YS 2.7`), recoils from painful ones (**dveṣa**, `YS 2.8`), and clings compulsively to bodily survival (**abhiniveśa**, `YS 2.9`). Vyāsa specifies four states in which any `kleśa` exists: **prasupta** (dormant seed-state), **tanu** (attenuated by `Kriyā Yoga`, `YS 2.2`), **vicchinna** (temporarily overpowered by an opposing drive), and **udāra** (manifestly active). Only `dhyāna` and `viveka-khyāti` (`YS 2.11, 2.26`) burn their seeds beyond re-sprouting.',
+        simpleAnswerHi:
+          'सबसे पहले YS 2.3 से पाँचों kleśas के नाम लिखें: **avidyā**, **asmitā**, **rāga**, **dveṣa**, और **abhiniveśa**। फिर YS 2.5 के हवाले से बताएँ कि **avidyā** सिर्फ जानकारी की कमी नहीं, बल्कि एक सक्रिय उल्टी समझ है—अनित्य, अशुद्ध, दुख और अन-आत्म को नित्य, शुद्ध, सुख और आत्म मान लेना। यही avidyā बाकी चारों की ज़मीन (`kṣetra`, YS 2.4) है: इसी से Puruṣa और buddhi को एक मानने का अहंकार (`asmitā`), सुख से चिपकाव (`rāga`), दुख से नफरत (`dveṣa`), और मौत का डर (`abhiniveśa`) पैदा होता है। अंत में Vyāsa की चारों अवस्थाएँ—**prasupta** (सोई हुई), **tanu** (Kriyā Yoga से हल्की पड़ी हुई), **vicchinna** (दूसरी वृत्ति से दबी हुई), और **udāra** (पूरी तरह जागी हुई)—गिनाएँ और बताएँ कि पूरी जड़ केवल dhyāna और viveka-khyāti से कटती है।',
         examinerNote:
           'Strong answers cite `YS 2.5`’s fourfold cognitive inversion accurately and distinguish `tanu` (`Kriyā Yoga`) from total eradication (`dhyāna`/`viveka-khyāti`).',
         sourceAnchor: 'YS 2.1–2.11 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 113–145)',
@@ -1756,6 +2044,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically reconstruct Patañjali’s `Aṣṭāṅga Yoga` (`YS 2.29–2.55` & `3.1–3.8`) as an integrated ethical, psychophysical, and contemplative discipline. How does it respond to the existential diagnosis of `duḥkha` in `YS 2.15–2.26`?',
+        questionHi:
+          'Patañjali के `Aṣṭāṅga Yoga` (YS 2.29–2.55 और 3.1–3.8) का नैतिक, शारीरिक-मानसिक और ध्यान-आधारित एकीकृत अनुशासन के रूप में आलोचनात्मक विश्लेषण कीजिए। यह YS 2.15–2.26 में दिए गए `duḥkha` के निदान का जवाब कैसे देता है?',
         keyTermsToInclude: ['duḥkham eva sarvam', 'caturvyūha', 'yama–niyama', 'pratipakṣa-bhāvanā', 'sthira-sukham āsanam', 'prāṇāyāma', 'pratyāhāra', 'bahiraṅga vs. antaraṅga'],
         answerOutline: [
           'Introduction: Connect `YS 2.15` (triadic `duḥkha`) and the fourfold medical schema (`YS 2.16–2.26`) directly to `Aṣṭāṅga Yoga` (`YS 2.29`) as `hānopāya` (`viveka-khyāti` cultivation).',
@@ -1766,6 +2056,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. The Existential Diagnosis Driving Aṣṭāṅga Yoga (`YS 2.15–2.26`)\nIn the *Sādhana Pāda*, **Aṣṭāṅga Yoga** (`YS 2.29`) is not introduced as an arbitrary checklist of wellness habits, but as the systematic therapy answering Patañjali’s radical diagnosis of conditioned existence. In **YS 2.15**, Patañjali declares that to the discerning mind (*vivekinaḥ*), all conditioned experience—even pleasure—is **duḥkha** because of three inescapable flaws (*pariṇāma-duḥkha*, impermanence; *tāpa-duḥkha*, anxiety of loss; *saṃskāra-duḥkha*, compulsive craving-traces) compounded by mutual conflict among the three `guṇas` (*guṇa-vṛtti-virodha*). Using the classical Indian medical *caturvyūha* (fourfold structure) glossed by **Vyāsa**, **Hariharānanda Āraṇya (1983, pp. 145–175)** shows how `YS 2.16–2.26` diagnose the disease (`heya` = preventable future suffering), its cause (`heyahetu` = `avidyā`-rooted `saṃyoga` of Seer and Seen), its cure (`hāna` = `kaivalya`), and the therapy (`hānopāya` = unwavering discriminative insight, **viveka-khyāti**, `YS 2.26`). Because impure minds dominated by `rajas` and `tamas` cannot sustain `viveka-khyāti` through mere intellectual argument, **YS 2.28–2.29** prescribe **Aṣṭāṅga Yoga** to purify the mind-body complex limb by limb.\n\n### 2. Ethical Architecture: Yama, Niyama & Pratipakṣa-Bhāvanā (`YS 2.30–2.45`)\nThe path begins with interpersonal and personal ethics, confirming that deep contemplation cannot survive moral chaos. The five **yamas** (**YS 2.30**)—*ahiṃsā* (non-harming), *satya* (truthfulness), *asteya* (non-stealing), *brahmacarya* (continence), and *aparigraha* (non-possessiveness)—are declared a universal great vow (*mahāvrata*, **YS 2.31**) admitting no exceptions of birth, place, time, or circumstance. Vyāsa insists *ahiṃsā* is the root of all virtues, governing even *satya* (truth must serve beings’ welfare, never harm). Next, the five **niyamas** (**YS 2.32**)—*śauca* (purity), *santoṣa* (contentment), *tapas* (austerity), *svādhyāya* (study), and *Īśvara-praṇidhāna* (surrender)—cultivate inward steadiness.\n\nCrucially, Patañjali supplies a concrete psychological method for overcoming ethical failure: **pratipakṣa-bhāvanā** (**YS 2.33–2.34**). When harmful thoughts (*vitarkas*, such as anger or deceit—whether acted out, instigated, or endorsed) assail the mind from greed, anger, or delusion, the practitioner intentionally meditates on their opposite virtues and reflects on their bitter fruit of endless suffering and ignorance. **YS 2.35–2.45** then sketch ethical fruits (*phala-siddhis*): grounded *ahiṃsā* dissolves hostility in one’s presence; *santoṣa* yields unsurpassed joy; *Īśvara-praṇidhāna* perfects `samādhi`.\n\n### 3. Somatic & Autonomic Discipline: Āsana and Prāṇāyāma (`YS 2.46–2.53`)\nOnly after ethical grounding does Patañjali address posture and breath. Contrary to modern physicalist reductions of Yoga to fitness gymnastics, Patañjali devotes just three sūtras (**YS 2.46–2.48**) to **āsana**, defining it succinctly as **sthira-sukham āsanam** (“steady and comfortable posture”), perfected by relaxing restless effort (*prayatna-śaithilya*) and merging attention with the infinite (*ananta-samāpatti*), neutralizing bodily vulnerability to pairs of opposites (*dvandvas*). Once steady posture is achieved (*tasmin sati*, **YS 2.49**), **prāṇāyāma** regulates the inhalation–exhalation flow across external, internal, and suspended retention—calibrated by space, duration, and number, culminating in a subtle fourth mode (*caturtha*, **YS 2.51**). **YS 2.52–2.53** state its epistemological payoff: `prāṇāyāma` dissolves the `tamas/rajas` veil covering inner `sāttvika` light (*prakāśa-āvaraṇa*) and renders `manas` fit for concentration (*dhāraṇāsu ca yogyatā manasaḥ*).\n\n### 4. Pratyāhāra as Pivot to the Inner Triad (`YS 2.54–2.55` & `3.1–3.8`)\nClosing *Sādhana Pāda*, **pratyāhāra** (**YS 2.54**) accomplishes sensory withdrawal: when senses disengage from external stimuli, they imitate the restrained form of `citta` itself (*cittasya svarūpānukāra*). Vyāsa illustrates this with the queen bee and swarm—controlling `citta` settles the senses effortlessly, yielding supreme sensory mastery (**YS 2.55**). These first five limbs constitute **bahiraṅga** (external) discipline, clearing away ethical turmoil, bodily restlessness, and sensory scattering so the three **antaraṅga** (internal) limbs—**dhāraṇā** (locus-binding), **dhyāna** (unbroken flow), and **samādhi** (object-absorption, **YS 3.1–3.3**)—can unfold cleanly.\n\n### 5. Critical Evaluation & Philosophical Synthesis\nTwo common objections confront `Aṣṭāṅga Yoga`. First, *Cārvāka* or modern critics charge **YS 2.15** with life-denying pessimism. **Hariharānanda Āraṇya (1983)** rejoins that `YS 2.15` does not deny ordinary pleasure; it exposes the hidden psychological instability (`saṃskāra-duḥkha`) built into craving, offering durable freedom rather than despair. Second, an intellectualist critic might ask why philosophical insight (`viveka`) needs bodily posture and breath. Patañjali’s answer anticipates embodied cognitive science: `citta`, `prāṇa`, and `indriyas` form one interacting `Prakṛti`-system; ethical restraint, bodily stillness, and breath poise dismantle the somatic-affective feedback loops that keep `avidyā` active, enabling `viveka-khyāti` to become lived transformation rather than fragile theory.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध की शुरुआत अस्तित्वगत निदान से करें: **YS 2.15** बताता है कि विवेकी के लिए हर सुख में तीन तरह का दुख (`pariṇāma, tāpa, saṃskāra`) और guṇa-टकराव छिपा है, और **YS 2.16–2.26** चार-स्तरीय चिकित्सा ढाँचा (`caturvyūha`: Heya, Heyahetu, Hāna, Hānopāya) रखता है जिसका इलाज अविचल `viveka-khyāti` है। फिर क्रम से आठों अंगों को एक कारण-कार्य श्रृंखला की तरह समझाएँ: (1) **Yama** (पाँच सार्वभौमिक `mahāvrata` जिनकी नींव ahiṃsā है) और **Niyama** साथ में `pratipakṣa-bhāvanā` (YS 2.33); (2) **Āsana** (`sthira-sukha`, YS 2.46) और **Prāṇāyāma** (जो प्रकाश का पर्दा हटाता है, YS 2.52); (3) **Pratyāhāra** (YS 2.54) जो पाँच बाहरी (`bahiraṅga`) अंगों को पूरा करके तीन भीतरी (`antaraṅga`) अंगों—**Dhāraṇā, Dhyāna, Samādhi**—का रास्ता खोलता है। निष्कर्ष में आधुनिक आलोचनाओं (जैसे निराशावाद का आरोप और आज के केवल जिम्नास्टिक वाले āsana-दृष्टिकोण) का संतुलित जवाब दें।',
         examinerNote:
           'An outstanding 20-mark essay integrates `YS 2.15–2.26` (`caturvyūha`) with all eight limbs, cites `YS 2.31, 2.33, 2.46, 2.52–2.54`, distinguishes *bahiraṅga* vs. *antaraṅga*, and defends Yoga against pessimism/intellectualism objections.',
         sourceAnchor: 'YS 2.15–2.55, 3.1–3.8 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 145–248)',
@@ -1780,6 +2072,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Define `saṃyama` (`YS 3.1–3.4`) and explain why `YS 3.8` treats `saṃyama` as external (*bahiraṅga*) to `nirbīja samādhi`.',
+        questionHi:
+          '`Saṃyama` (YS 3.1–3.4) को परिभाषित कीजिए और समझाइए कि YS 3.8 `saṃyama` को `nirbīja samādhi` के लिए बाहरी (`bahiraṅga`) क्यों मानता है।',
         keyTermsToInclude: ['dhāraṇā', 'dhyāna', 'samādhi', 'saṃyama', 'antaraṅga vs. bahiraṅga', 'nirbīja samādhi'],
         answerOutline: [
           'Define `dhāraṇā` (`YS 3.1`), `dhyāna` (`YS 3.2`), and `samādhi` (`YS 3.3`), showing how their unified execution on one object equals `saṃyama` (`YS 3.4`).',
@@ -1788,6 +2082,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Opening *Vibhūti Pāda*, Patañjali defines the three inner contemplative limbs sequentially: **dhāraṇā** (**YS 3.1**) is binding `citta` to a chosen locus (*deśa-bandha*); **dhyāna** (**YS 3.2**) is the uninterrupted flow of uniform cognitions toward that locus (*pratyayaikatānatā*); and **samādhi** (**YS 3.3**) is deep absorption in which cognition shines forth purely as the object’s essence (*artha-mātra-nirbhāsa*), seemingly emptied of self-conscious form (*svarūpa-śūnyam iva*). When all three are practiced together upon one single support, Patañjali terms the integrated operation **saṃyama** (*trayam ekatra saṃyamaḥ*, **YS 3.4**), generating radiant intuitive wisdom (*prajñāloka*, **YS 3.5**).\n\nIn **YS 3.7**, Patañjali notes that this triad is **antaraṅga** (internal/direct) to `samprajñāta samādhi`, unlike the five preceding *bahiraṅga* limbs (`yama`–`pratyāhāra`). Yet **YS 3.8** introduces a decisive qualification: *tad api bahiraṅgaṃ nirbījasya* (“even that `saṃyama` is external to seedless `nirbīja samādhi`”). As **Hariharānanda Āraṇya (1983, pp. 249–256)** explains, `saṃyama` still depends on an intentional object (`sabīja`) and generates extraordinary phenomenal powers (`vibhūtis`); `nirbīja samādhi` cannot be engineered by object-focus—it dawns solely through supreme dispassion (`para-vairāgya`) relinquishing all `guṇa`-objects.',
+        simpleAnswerHi:
+          'पहले Vibhūti Pāda के शुरुआती तीन सूत्रों से तीनों भीतरी अंगों को साफ परिभाषित करें: **dhāraṇā** (YS 3.1, मन को एक जगह टिकाना), **dhyāna** (YS 3.2, उसी जगह विचार की अखंड धारा), और **samādhi** (YS 3.3, जहाँ सिर्फ विषय ही दिखे और अपना अलग रूप मानो मिट जाए)। फिर **YS 3.4** के अनुसार बताएँ कि एक ही विषय पर इन तीनों का संयुक्त प्रयोग **saṃyama** है। अब दोनों स्तरों का फर्क स्पष्ट करें: **YS 3.7** में saṃyama पहले पाँच अंगों (yama से pratyāhāra) की तुलना में samprajñāta समाधि के लिए भीतरी (`antaraṅga`) है; लेकिन **YS 3.8** कहता है कि यह भी **nirbīja samādhi** के लिए बाहरी (`bahiraṅga`) ही है, क्योंकि saṃyama में अभी भी कोई न कोई आलंबन (विषय) और मानसिक प्रयास जुड़ा रहता है, जबकि nirbīja बिना किसी सहारे के सीधे `para-vairāgya` से आती है।',
         examinerNote:
           'Must explicitly distinguish the two levels of `antaraṅga/bahiraṅga` across `YS 3.7` and `YS 3.8`.',
         sourceAnchor: 'YS 3.1–3.8 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 249–256)',
@@ -1800,6 +2096,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare literal, symbolic, and psychological hermeneutic approaches to the `siddhis` of *Vibhūti Pāda*, and evaluate the epistemological concerns surrounding yogic extraordinary knowledge (`prātibha`, `vivekaja-jñāna`).',
+        questionHi:
+          'Vibhūti Pāda की `siddhis` की शाब्दिक, प्रतीकात्मक और मनोवैज्ञानिक व्याख्याओं की तुलना कीजिए, और योगिक असाधारण ज्ञान (`prātibha`, `vivekaja-jñāna`) से जुड़े ज्ञानमीमांसीय (epistemological) सवालों का मूल्यांकन कीजिए।',
         keyTermsToInclude: ['siddhi / vibhūti', 'literal / satkāryavāda', 'symbolic', 'psychological / phenomenological', 'YS 3.37 upasarga', 'prātibha / vivekaja-jñāna'],
         answerOutline: [
           'Introduce *Vibhūti Pāda*’s dual focus: `siddhis` (`YS 3.16–3.52`) and `yogi-pratyakṣa` epistemology.',
@@ -1808,6 +2106,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'More than half of *Vibhūti Pāda* (`YS 3.16–3.52`) details extraordinary capacities (**siddhis** or **vibhūtis**) unlocked by applying `saṃyama` to mental states, bodily regions, cosmic principles, and the elements—from reading others’ minds (`YS 3.19`) and invisibility (`YS 3.21`) to elemental mastery (`bhūta-jaya`, `YS 3.44–3.45`) and all-comprehending knowledge (`YS 3.54`). Interpreting these passages has sparked three distinct hermeneutic traditions.\n\nFirst, the **literal / realist approach**—upheld by **Vyāsa**, **Vācaspatimiśra**, and modern commentators like **Bryant (2009)**—reads `siddhis` as genuine causal possibilities grounded in *Sāṅkhya-Yoga*’s `satkāryavāda` and `pariṇāmavāda`. Because mind (`citta`) and physical elements (`bhūtas`) share the same `guṇa` substrate (`Prakṛti`), `saṃyama` reaching subtle `tanmātras` literally unlocks non-ordinary causal agency (`YS 4.1` likewise confirms real `siddhis` from birth, herbs, mantra, austerity, and `samādhi`). Second, the **symbolic / structural approach** (**Eliade 1958**) treats `siddhis` as cosmological emblems signifying the yogin’s systematic reversal of temporal, spatial, and biological conditioning on the threshold of unconditioned freedom. Third, the **psychological / phenomenological approach**—emphasized by **Hariharānanda Āraṇya (1983, pp. 279–345)** and contemporary cognitive interpreters—highlights the verifiable introspective shifts described in many sūtras: e.g., `saṃyama` on friendliness (`maitrī`, `YS 3.23`) builds moral-emotional strength; `saṃyama` on the heart (`YS 3.34`) yields clear knowledge of mental states; `bhūta-jaya` represents total mastery over sensory reactivity.\n\nEpistemologically, extraordinary knowledge—culminating in spontaneous intuition (**prātibha**, **YS 3.33**) and non-sequential, all-mode **vivekaja-jñāna** (**YS 3.54**)—raises acute philosophical concerns. Classical *Pūrva Mīmāṃsā* critics object that perception is strictly bound to present sense-organ contact; claims of non-sensory supersensible intuition (`yogi-pratyakṣa`) risk collapsing into unverifiable private fantasy (`vikalpa`). Yoga responds that sensory opacity stems from `rajas` and `tamas` clouding ordinary `buddhi`; purifying `citta` into luminous `sattva` removes perceptual distortion, while ethical purity (`yama–niyama`) and soteriological detachment guard against self-deception. Above all, **YS 3.37** (*te samādhāv upasargā vyutthāne siddhayaḥ*) and **YS 3.50** preserve philosophical sobriety: `siddhis` are valid diagnostic milestones in `vyutthāna`, yet deadly egoic traps (`upasargas`) in `samādhi` unless met with complete `vairāgya`.',
+        simpleAnswerHi:
+          'परिचय में बताएँ कि Vibhūti Pāda का आधा हिस्सा siddhis (YS 3.16–3.52) और योगिक प्रत्यक्ष (`yogi-pratyakṣa`) पर केंद्रित है। फिर तीन व्याख्या-दृष्टियों की तुलना करें: (1) **शाब्दिक/यथार्थवादी** (`Vyāsa, Bryant`) जो Prakṛti के सूक्ष्म नियमों पर काबू से इन शक्तियों को वास्तविक मानती है; (2) **प्रतीकात्मक/मुक्ति-उन्मुख** (`Eliade`) जो इन्हें दुनिया के पार जाने का संकेत मानती है; और (3) **मनोवैज्ञानिक** जो इन्हें गहरी एकाग्रता के भीतरी अनुभवों की तरह पढ़ती है। इसके बाद ज्ञानमीमांसीय बहस उठाएँ: Mīmāṃsā वाले पूछते हैं कि बिना इंद्रियों के ज्ञान को कोई और कैसे परखेगा, जिसका Yoga जवाब देता है कि rajas–tamas हटने पर शुद्ध `sattva` आईने की तरह सूक्ष्म सत्य (`prātibha`, `vivekaja-jñāna`) को सीधे झलकाता है। अंत में Patañjali की सख्त चेतावनी (**YS 3.37, 3.50**) जोड़ें कि siddhis समाधि में रुकावट हैं और उनसे भी वैराग्य ज़रूरी है।',
         examinerNote:
           'Reward balanced engagement with all three hermeneutics plus explicit epistemological defense (`Mīmāṃsā` challenge vs. `sattva` purity) and `YS 3.37 / 3.50`.',
         sourceAnchor: 'YS 3.16–3.55; Hariharānanda Āraṇya (1983, pp. 279–345); Bryant (2009); Eliade (1958)',
@@ -1822,6 +2122,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct Patañjali’s `YS 4.15–4.19` arguments refuting Buddhist `Vijñānavāda` (`citta-mātra`) and proving the need for `Puruṣa`.',
+        questionHi:
+          'बौद्ध `Vijñānavāda` (`citta-mātra`) का खंडन करने और `Puruṣa` की ज़रूरत साबित करने वाले Patañjali के YS 4.15–4.19 के तर्कों को क्रम से रखिए।',
         keyTermsToInclude: ['citta-mātra / Vijñānavāda', 'vastu-sāmye citta-bhedāt', 'eka-citta-tantra', 'na svābhāsam / dṛśyatvāt', 'Puruṣa'],
         answerOutline: [
           'State the `YS 4.15` intersubjectivity argument (`vastu-sāmye citta-bhedāt`) and `YS 4.16` independence argument.',
@@ -1830,6 +2132,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **YS 4.14–4.21**, Patañjali mounts a two-pronged refutation of Buddhist mind-only idealism (*Vijñānavāda* / `citta-mātra`) to defend *Sāṅkhya-Yoga*’s dualistic realism. First, to establish an external, mind-independent world (**YS 4.15**), Patañjali argues: *vastu-sāmye citta-bhedāt tayor vibhaktaḥ panthāḥ*—because one identical object produces divergent cognitions and affective responses in different minds (e.g., attraction in one person, revulsion in another), the object (`vastu`) and the apprehending mind (`citta`) must belong to distinct ontological tracks. **YS 4.16** reinforces this: an object cannot depend on a single mind (*na caika-citta-tantram*), for otherwise it would vanish whenever that mind turns elsewhere or attains cessation.\n\nSecond, against the idealist claim that consciousness or `citta` illuminates itself without an unchanging witnessing Self, **YS 4.19** declares: *na tat svābhāsaṃ dṛśyatvāt*—“that (`citta`) is not self-luminous, because it is an object of perception.” Since all mental fluctuations are constantly known (**YS 4.18**, *sadā jñātāḥ*) and `citta` cannot simultaneously act as both subject and object (**YS 4.20**), positing a second `citta` to witness the first triggers infinite regress (*atiprasaṅga*, **YS 4.21**). Hence both real external `Prakṛti` and an unchanging conscious witness (`Puruṣa`) are indispensable.',
+        simpleAnswerHi:
+          'उत्तर को दो साफ तर्कों में बाँटें जो Sāṅkhya-Yoga के द्वैत यथार्थवाद को बचाते हैं। पहला तर्क बाहरी दुनिया के असली होने का है (**YS 4.15–4.16**): *vastu-sāmye citta-bhedāt*—एक ही वस्तु को देखकर अलग-अलग मनों में अलग विचार और भावनाएँ उठती हैं, और वस्तु किसी एक मन के न देखने पर गायब नहीं होती, जिससे साबित होता है कि वस्तु (`vastu`) और मन (`citta`) दो अलग रास्ते हैं (`citta-mātra` गलत है)। दूसरा तर्क साक्षी Puruṣa की ज़रूरत का है (**YS 4.18–4.21**): citta खुद प्रकाशमान (`na svābhāsa`) नहीं है क्योंकि उसके सारे उतार-चढ़ाव खुद देखे जाते हैं (`dṛśyatvāt`)। अगर एक citta को देखने के लिए दूसरा citta माना जाए, तो अनंत कड़ी (`buddhi-buddher atiprasaṅgaḥ`, YS 4.21) और यादों का गड़बड़झाला होगा—इसलिए एक न बदलने वाला साक्षी Puruṣa होना ही चाहिए।',
         examinerNote:
           'Ensure both arguments—(1) realism of external `vastu` (`YS 4.15–4.16`) and (2) non-self-luminosity of `citta` (`YS 4.18–4.21`)—are clearly presented.',
         sourceAnchor: 'YS 4.14–4.22 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 368–385)',
@@ -1842,6 +2146,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Discuss the nature of `kaivalya` (`YS 4.29–4.34`) through `guṇa` dis-identification (`pratiprasava`), and critically evaluate Yoga’s metaphysical commitments against Buddhist and Advaita Vedānta critiques of dualism.',
+        questionHi:
+          '`Guṇa`-अलगाव (`pratiprasava`) के ज़रिए `kaivalya` (YS 4.29–4.34) के स्वरूप पर चर्चा कीजिए, और बौद्ध तथा Advaita Vedānta की द्वैत-आलोचनाओं के सामने Yoga के दार्शनिक आधारों का आलोचनात्मक मूल्यांकन कीजिए।',
         keyTermsToInclude: ['dharma-megha-samādhi', 'akusīda', 'pratiprasava', 'citi-śakti svarūpa-pratiṣṭhā', 'puruṣa-bahutva', 'Vijñānavāda / anātman', 'Advaita Vedānta / Brahman', 'viyoga vs. union'],
         answerOutline: [
           'Introduction: Trace the climax of *Kaivalya Pāda* from `karma–vāsanā` exhaustion to `kaivalya` (`YS 4.34`).',
@@ -1852,6 +2158,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '### 1. From Dharma-Megha-Samādhi to Kaivalya (`YS 4.29–4.34`)\nThe *Kaivalya Pāda* brings Pātañjala Yoga’s psychological discipline to its ontological culmination. Having severed `kleśa`-fuelled actions through desireless yogic action (*aśuklākṛṣṇa karma*, **YS 4.7**) and purified `buddhi-sattva`, the yogin recognizes the absolute difference between `sattva` and `Puruṣa` (**YS 4.24–4.25**). Yet even at the summit of **prasaṅkhyāna** (omniscient discriminative knowledge), subtle egoic pride or craving for spiritual glory could bind `citta`. Therefore, **YS 4.29** demands remaining **akusīda** (wholly ungreedy, seeking zero return even from omniscience), which unlocks **dharma-megha-samādhi** (“cloud of virtue absorption”). This absorption pours down total cessation of afflictions and karmas (**YS 4.30**, *kleśa-karma-nivṛtti*), exposing all finite objects of knowledge as trivial (**YS 4.31**).\n\nWith both purposes of `Prakṛti`—worldly experience (*bhoga*) and final discernment (*apavarga*)—fulfilled for that yogin, the temporal sequence (*krama*) of `guṇa`-mutations halts (**YS 4.32–4.33**). **YS 4.34** then defines **kaivalya** from two complementary standpoints joined by *vā* (“or”): negatively, from `Prakṛti`’s side, the **pratiprasava** (involution) of the three `guṇas` now empty of `Puruṣa`’s aims (*puruṣārtha-śūnyānāṃ guṇānāṃ pratiprasavaḥ*); positively, from `Puruṣa`’s side, consciousness-power resting solely in its own intrinsic purity (*svarūpa-pratiṣṭhā citi-śaktir iti*). As **Hariharānanda Āraṇya (1983, pp. 404–410)** clarifies, `kaivalya` is neither blank unconsciousness nor fusion with another being; it is permanent emancipation from `saṃyoga`-bondage (**YS 2.25**).\n\n### 2. Yoga’s Explicit Metaphysical Commitments\nPātañjala Yoga rests on four interlocking pillars (`Larson & Bhattacharya 1987`; `Āraṇya 1983`): **(1) Ontological Dualism** separating eternally inactive, conscious `Puruṣa` from dynamic, unconscious `Prakṛti`; **(2) Plurality of Puruṣas** (*puruṣa-bahutva*), ensuring one yogin’s liberation does not dissolve `Prakṛti` for other bound beings (**YS 2.22**); **(3) Satkāryavāda / Pariṇāmavāda**, holding real causal transformation of `sattva, rajas, tamas` within an abiding `dharmin` (**YS 3.14**); and **(4) Seśvara Sāṅkhya**, affirming `Īśvara` as a non-creator `puruṣa-viśeṣa` (**YS 1.24**).\n\n### 3. Buddhist Critiques of Yoga Dualism\nClassical Buddhism challenges Yoga’s metaphysics from two angles. First, **anātman** and *kṣaṇikavāda* thinkers deny any permanent, unchanging `Puruṣa`: if `Puruṣa` cannot undergo change (*apariṇāmitvāt*, **YS 4.18**), how does it witness changing cognitions without causal interaction? Moreover, `asamprajñāta` / `nirbīja samādhi` structurally mirrors Buddhist *nirodha-samāpatti* without needing an eternal Self. Yoga replies (**YS 3.14, 4.18–4.22**) that substrate-less flashes cannot explain karmic continuity or recognition, nor can unconscious (`jaḍa`) mental states cognize themselves (`na svābhāsam`, **YS 4.19**) without infinite regress (**YS 4.21**); `Puruṣa` illuminates `citta` non-causally by mere proximity (*sānnidhya*).\n\nSecond, Buddhist **Vijñānavāda** (`Vasubandhu`) rejects mind-independent `Prakṛti` as redundant, reducing objects to mental representations (`citta-mātra`). Patañjali counters directly in **YS 4.15–4.16**: divergent reactions by multiple minds to one stable object (*vastu-sāmye citta-bhedāt*) and objects’ persistence when unattended (*na caika-citta-tantram*) refute subjective idealism.\n\n### 4. Advaita Vedānta Critiques & Comparative Evaluation\n**Advaita Vedānta** (**Śaṅkara** in *Brahmasūtra Bhāṣya 2.1.3*) honors Yoga’s contemplative psychology yet attacks its dualism on three metaphysical fronts: *(i)* insentient `Prakṛti` cannot teleologically coordinate cosmic order or liberation without an intelligent supreme `Brahman`; *(ii)* `Puruṣa` and `Prakṛti` are so radically heterogeneous that their original conjunction (`saṃyoga`) lacks any intelligible ground; and *(iii)* positing infinitely many infinite `Puruṣas` lacks an intrinsic individuating principle once `buddhi`-adjuncts dissolve. Consequently, Advaita treats *mokṣa* as non-dual realization (*ekatva*) where world-appearance (`māyā`) sublates into `Brahman`.\n\nClassical Yoga (**Vyāsa**, **Hariharānanda Āraṇya 1983**, **Bryant 2009**) pushes back decisively: Advaita’s `māyā` struggles to explain how ignorance can arise inside non-dual, omniscient `Brahman`, whereas Yoga keeps `Puruṣa` wholly stainless by locating transformation and `avidyā` inside real `Prakṛti`–`buddhi`. Furthermore, `puruṣa-bahutva` cleanly preserves individual moral responsibility and cosmic continuity after individual liberation (**YS 2.22**). Crucially, unlike neo-Vedāntic readings that translate `yoga` as “union” with `Brahman`, classical Pātañjala Yoga defines liberation strictly as **viyoga** (`saṃyogābhāva`, **YS 2.25**)—complete dis-identification of pure `citi-śakti` from `Prakṛti`’s dance (**YS 4.34**).',
+        simpleAnswerHi:
+          'इस 20-mark निबंध की शुरुआत Kaivalya Pāda के चरम बिंदु से करें: निष्काम कर्म (`aśuklākṛṣṇa karma`, YS 4.7) और शुद्ध बुद्धि के बाद जब योगी परम विवेक (`prasaṅkhyāna`) से भी निर्लोभ (`akusīda`) होता है, तो **dharma-megha-samādhi** (YS 4.29) आती है, सारे kleśa-karma मिटते हैं (YS 4.30), और **YS 4.34** में **kaivalya** घटता है—जहाँ guṇas वापस Prakṛti में लौट जाते हैं (`pratiprasava`) और चेतना-शक्ति (`citi-śakti`) अपने रूप में टिक जाती है। इसके बाद Yoga के चार मुख्य आधार लिखें: Puruṣa–Prakṛti द्वैत, अनेक Puruṣas (`puruṣa-bahutva`), satkāryavāda, और गैर-रचनाकार Īśvara। फिर दोनों विरोधी मोर्चों से भिड़ें: (1) बौद्ध `anātman`, क्षणभंगवाद और `citta-mātra` के सामने YS 3.13–14 और 4.15–21 के जवाब रखें; (2) Śaṅkara के Advaita के सवालों (जड़ Prakṛti में उद्देश्य कैसे, द्वैत का मेल कैसे, अनेक Puruṣas कैसे) को रखकर दिखाएँ कि Yoga `māyā` में अज्ञान के स्रोत पर सवाल उठाकर अपनी व्यावहारिक यथार्थवादी ज़मीन कैसे बचाता है।',
         examinerNote:
           'Top marks require precise exposition of `YS 4.29–4.34`, clear articulation of all four metaphysical commitments, and rigorous two-front engagement with *both* Buddhism and Advaita Vedānta (highlighting `viyoga` vs. `ekatva`).',
         sourceAnchor: 'YS 2.22, 2.25, 4.14–4.34 & Vyāsa Bhāṣya; Hariharānanda Āraṇya (1983, pp. 346–410); Larson & Bhattacharya (1987); Bryant (2009)',

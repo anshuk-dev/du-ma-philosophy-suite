@@ -1,16 +1,19 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, Eye, EyeOff } from 'lucide-react';
 import type { CourseStudySuite, WrittenLength } from '../../types/duSuite';
+import type { StudyLanguage } from '../../utils/storage';
 import { RichText } from '../RichText';
 
 interface WrittenQAsViewProps {
   suite: CourseStudySuite;
+  language: StudyLanguage;
   completedIds: string[];
   onToggleCompleted: (qaId: string) => void;
 }
 
 export function WrittenQAsView({
   suite,
+  language,
   completedIds,
   onToggleCompleted,
 }: WrittenQAsViewProps) {
@@ -128,8 +131,16 @@ export function WrittenQAsView({
             </div>
 
             <h3 className="qa-question">
-              <RichText text={qa.question} />
+              <RichText text={language === 'hi' && qa.questionHi ? qa.questionHi : qa.question} />
             </h3>
+            {language === 'hi' && qa.questionHi && (
+              <details className="bilingual-peek" style={{ marginBottom: 10 }}>
+                <summary>English Question भी देखें (Compare English)</summary>
+                <p className="prose-body" style={{ marginTop: 4 }}>
+                  <RichText text={qa.question} />
+                </p>
+              </details>
+            )}
             <div className="concept-source">{qa.sourceAnchor}</div>
 
             <div className="keywords-row">
@@ -165,6 +176,20 @@ export function WrittenQAsView({
 
             {showAnswer && (
               <div className="qa-answer-wrap">
+                {language === 'hi' && qa.simpleAnswerHi && (
+                  <div className="simple-primer-box" style={{ marginBottom: 16 }}>
+                    <div className="field-label" style={{ color: 'var(--accent-primary)' }}>
+                      सरल हिंदी में पूरा उत्तर समझें (Simple Hindi Answer Guide · English Terms Included)
+                    </div>
+                    <div className="qa-model-prose" style={{ marginTop: 6 }}>
+                      {qa.simpleAnswerHi.split('\n\n').map((para, i) => (
+                        <p key={i} className="prose-body">
+                          <RichText text={para} />
+                        </p>
+                      ))}
+                    </div>
+                  </div>
+                )}
                 <div className="field-label">Model Examination Answer</div>
                 <div className="qa-model-prose">
                   {qa.modelAnswer.split('\n\n').map((para, i) => (

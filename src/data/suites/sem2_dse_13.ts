@@ -207,6 +207,8 @@ const suite: CourseStudySuite = {
             'Wait (`Lollaṭa/Realist counter`): Can *every* tragic pain turn magically sweet—what about witnessing utterly grotesque humiliation on stage?',
           counterReply:
             'Abhinavagupta agrees carefully: if stage representation becomes too **crude, personally urgent, or unbelievable (`Rasa-Vighnas`: obstacles!)**, **Sādhāraṇīkaraṇa collapses** and the spectator drops straight back into painful real distress (*no Rasa emerges!*).',
+          simpleSummaryHi:
+            'असल ज़िंदगी में दुख या डर देखकर हमें तकलीफ होती है, लेकिन नाटक में वही करुण (**Karuṇa**) या भयानक (**Bhayānaka**) दृश्य आनंद देते हैं। Bhaṭṭanāyaka और Abhinavagupta कहते हैं कि यह जादू **Sādhāraṇīkaraṇa** (Universalization) से होता है, जो कहानी से ’मेरा’ या ’दुश्मन का’ वाला निजी ego हटा देता है। अगर कोई दृश्य बहुत भद्दा या अवास्तविक लगे तो **Rasa-Vighnas** (रुकावटें) आ जाती हैं, लेकिन सही **Abhinaya** और संगीत से मन शांत होकर शुद्ध आनंद (**Sattva/Cit**) महसूस करता है।',
         },
         {
           id: 'u1_a2',
@@ -226,6 +228,8 @@ const suite: CourseStudySuite = {
             'Śaṅkuka argues painted horses (*Citraturaga*) evoke neither truth-claims nor falsehoods—explaining theatrical suspension cleanly without mystical manifestation!',
           counterReply:
             'While acknowledging **Citraturaga** brilliantly explains non-realist stage fiction, Abhinavagupta proves cognitive suspension alone explains *illusion-belief*, **NOT blissful aesthetic identification (`Tanmayībhāvana`)**!',
+          simpleSummaryHi:
+            'Śrī Śaṅkuka मानते थे कि जैसे हम पेंटिंग में घोड़ा देखकर (**Citraturaga-nyāya**) उसे न सच मानते हैं न झूठ, वैसे ही दर्शक actor के भावों से Rāma के दुख का **Anumāna** (inference) लगाते हैं। Abhinavagupta इसे गलत बताते हैं क्योंकि ठंडा तार्किक अनुमान लगाने से दिल में **Rasa** का सीधा स्वाद (**Rasāsvāda**) नहीं आता। Stage का खेल झूठा जानते हुए भी हमें रुला देता है, जो सिर्फ **Vyañjanā** और **Sādhāraṇīkaraṇa** से अंदर छिपी भावनाओं के **Abhivyakti** (manifestation) होने पर ही संभव है।',
         },
       ],
       technicalLexicon: [
@@ -235,6 +239,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Formula explaining how aesthetic juice/flavor arises',
           technicalMeaning:
             '**`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`** — permanent latent emotions (**Sthāyibhāvas**) ripen into universal blissful **Rasa** through converging causes (`Vibhāva`), expressions (`Anubhāva`), and fleeting feelings (`Vyabhicāribhāva`).',
+          simpleMeaningHi:
+            '**Rasa-Sūtra** (`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`) बताता है कि जब कारण (**Vibhāva**), हाव-भाव (**Anubhāva**) और अस्थायी भाव (**Vyabhicāribhāva**) मिलते हैं, तो हमारे भीतर सोया हुआ **Sthāyibhāva** जागकर आनंदमय **Rasa** बन जाता है।',
           contrastTerm: 'Raw Empirical Bhāva',
           sourceAnchor: 'Ghosh (1950); Pushpendra Kumar (2006)',
         },
@@ -244,6 +250,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Making common / de-individualizing aesthetic experience',
           technicalMeaning:
             'The aesthetic process stripping narrow selfish ego-ownership (`"mine" vs. "enemy’s"`) from depicted scenes so painful personal emotions like grief transform into universally savored, blissful **Rasa**.',
+          simpleMeaningHi:
+            '**Sādhāraṇīkaraṇa** (Universalization) वह कलात्मक प्रक्रिया है जो नाटक या कविता से ’यह मेरा है या दुश्मन का’ वाला स्वार्थ हटा देती है। इसी वजह से असली ज़िंदगी का दुख भी स्टेज पर सभी दर्शकों के लिए साझा और आनंद देने वाला **Rasa** बन जाता है।',
           contrastTerm: 'Laukika Ego-Bound Attachment',
           sourceAnchor: 'Seturaman (1992), Sec. I; Pushpendra Kumar (2006)',
         },
@@ -253,6 +261,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'One possessing a kindred, attuned heart',
           technicalMeaning:
             'A culturally receptive listener/spectator whose polished mind mirrors artistic expression via *hṛdaya-saṃvāda* (`heart-resonance`), capable of overcoming Bharata’s **Rasa-Vighnas** (`obstacles`).',
+          simpleMeaningHi:
+            '**Sahṛdaya** वह संवेदनशील दर्शक या पाठक है जिसका मन कला के भावों से तुरंत जुड़ जाता है (**hṛdaya-saṃvāda**)। ऐसा व्यक्ति ही **Rasa-Vighnas** (मानसिक रुकावटों) को पार करके कला का पूरा आनंद ले पाता है।',
           contrastTerm: 'A-rasika / Uncultivated Listener',
           sourceAnchor: 'Choudhary (2020); Saxena (2009)',
         },
@@ -262,6 +272,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The maxim of the painted horse',
           technicalMeaning:
             'Śaṅkuka’s famous analogy comparing theatrical awareness to seeing a painted horse (`judged neither "real horse" nor "delusive false horse"`), supporting his **Inference (`Anumitivāda`)** model of Rasa.',
+          simpleMeaningHi:
+            '**Citraturaga-nyāya** (’पेंटिंग में बने घोड़े का उदाहरण’) Śrī Śaṅkuka ने दिया था, जिसमें हम नकली घोड़े को न सच मानते हैं और न झूठ। इसके सहारे वे समझाते हैं कि दर्शक तार्किक अनुमान (**Anumitivāda**) से actor में **Rasa** का बोध करते हैं।',
           contrastTerm: 'Abhivyaktivāda (Abhinavagupta)',
           sourceAnchor: 'Pushpendra Kumar (2006); Choudhary (2020)',
         },
@@ -410,6 +422,8 @@ const suite: CourseStudySuite = {
             '**Mahimabhaṭṭa (*Vyaktiviveka*):** *"Everything your ‘Vyañjanā’ achieves reduces neatly to rapid unconscious syllogistic **Inference** from Vibhāvas as Middle Term (`hetu`)!"*',
           counterReply:
             'Even when **Vibhāvas** trigger psychological understanding, there exists *zero universal invariant vyāpti (`concomitance`)* turning tearful words magically into blissful **Śṛṅgāra/Karuṇa-Rasa** (`Rasa is *Alaukika* delight born through resonant imagination, never deductive proof!`).',
+          simpleSummaryHi:
+            'Ānandavardhana साबित करते हैं कि कविता की असली जान **Vyañjanā (Dhvani)** न तो सीधे शब्दकोश वाले अर्थ (**Abhidhā**) में सिमटती है, और न ही मजबूरी में निकलने वाले लक्ष्यार्थ (**Lakṣaṇā**) में। उदाहरण के लिए, ’गंगा में गाँव’ में सीधा अर्थ अटकता है तब **Lakṣaṇā** चलती है, पर **Dhvani** में सीधा अर्थ सही रहते हुए भी एक गहरा भाव गूंजता है। Mahimabhaṭṭa ने इसे **Anumāna** (inference) कहा, लेकिन आँसुओं या शब्दों से किसी तय नियम (**vyāpti**) से पक्का निष्कर्ष नहीं निकलता—केवल **Rasa-Dhvani** ही दिल को छूता है।',
         },
         {
           id: 'u2_a2',
@@ -429,6 +443,8 @@ const suite: CourseStudySuite = {
             '**Dhanañjaya (*Daśarūpaka*):** Conceded *Śānta* inside read **Kāvya (`poetry`)**, while doubting whether active commercial theater audiences can sustain passive contemplation without dramatic action (*Nāṭya*)!',
           counterReply:
             '**Raghavan (`1975`)** notes *Nāgānanda* and Buddhist/Sanskrit plays prove courageous compassionate renunciation (*dayā-vīra / dharma-vīra* merged with *Śānta*) moves packed theaters deeply!',
+          simpleSummaryHi:
+            'कुछ पुराने विद्वान मानते थे कि **Śānta** (शांत भाव) में कोई सांसारिक इच्छा नहीं होती, इसलिए इसे नाटक में नहीं दिखाया जा सकता। Abhinavagupta और V. Raghavan जवाब देते हैं कि **Śama / Tattvajñāna** कोई जड़ शून्यता नहीं, बल्कि आत्म-ज्ञान की जागृत शांति है जो हर इंसान में **Vāsanā** के रूप में रहती है। *Nāgānanda* जैसे नाटक दिखाते हैं कि करुणा और त्याग के ज़रिए **Śānta-Rasa** स्टेज पर बखूबी जीया जा सकता है और यही नौवाँ तथा बाकी सभी **Rasas** का मूल आधार है।',
         },
       ],
       technicalLexicon: [
@@ -438,6 +454,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Reverberating tone / suggestive manifestation',
           technicalMeaning:
             'The third irreducible verbal potency (**Vyañjanā**) surpassing literal **Abhidhā** and blocked **Lakṣaṇā** so suggested meanings—supremely **Rasa-Dhvani**—resonate like lingering temple chimes.',
+          simpleMeaningHi:
+            '**Dhvani & Vyañjanā** शब्द की वह तीसरी और सबसे गहरी शक्ति है जो सीधे अर्थ (**Abhidhā**) और मजबूरी वाले लक्ष्यार्थ (**Lakṣaṇā**) से आगे जाकर अनकहे भाव—खासकर **Rasa-Dhvani**—को मंदिर की घंटी की गूंज की तरह मन में जगाती है।',
           contrastTerm: 'Abhidhā / Lakṣaṇā / Citra-kāvya',
           sourceAnchor: 'Seturaman (1992), Sec. II',
         },
@@ -447,6 +465,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'That from which meaning bursts forth holistically',
           technicalMeaning:
             'The indivisible, partless mental meaning-unit revealed in a single flash past sequential acoustic sounds (`dhvani`), serving as the philosophical inspiration for **Ānandavardhana’s poetic *Dhvani*** theory.',
+          simpleMeaningHi:
+            '**Sphoṭa** (Bhartṛhari का सिद्धांत) वह अखंड मानसिक अर्थ है जो अलग-अलग अक्षरों या आवाज़ों (**dhvani**) के बाद एक पल में पूरे रूप में चमक उठता है। इसी से प्रेरणा लेकर Ānandavardhana ने कविता में **Dhvani** का सिद्धांत बनाया।',
           contrastTerm: 'Varṇavāda (Atomistic Letters)',
           sourceAnchor: 'Seturaman (1992), Sec. II; Choudhary (2020)',
         },
@@ -456,6 +476,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The aesthetic flavor of lucid Peace / Tranquility',
           technicalMeaning:
             'The **Ninth Rasa** rooted in **Śama / Tattvajñāna** (`lucid detachment`), championed by Ānandavardhana and Abhinavagupta as the peaceful oceanic ground of all aesthetic bliss.',
+          simpleMeaningHi:
+            '**Śānta-Rasa** नौवाँ **Rasa** है जिसकी जड़ **Śama / Tattvajñāna** (शांत विवेक और वैराग्य) में है। Ānandavardhana और Abhinavagupta इसे सिर्फ आठ रसों की सीमा तोड़कर सभी **Rasas** का शांत और मूल आधार मानते हैं।',
           contrastTerm: 'Orthodox 8-Rasa Restriction',
           sourceAnchor: 'V. Raghavan (1975), Intro',
         },
@@ -465,6 +487,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Virtues, flaws, ornaments, and propriety',
           technicalMeaning:
             '**Guṇas** (`Mādhurya, Ojas, Prasāda`) are soul-virtues inseparable from *Rasa*; **Alaṃkāras** are detachable embellishments; **Doṣas** are Rasa-impeding defects; **Aucitya** (`Kṣemendra`) is propriety binding every part harmoniously.',
+          simpleMeaningHi:
+            'कविता के शरीर में **Guṇas** (`Mādhurya, Ojas, Prasāda`) आत्मा (**Rasa**) के स्थायी गुण हैं, जबकि **Alaṃkāras** बाहर के गहनों जैसे हैं। **Doṣas** वे कमियाँ हैं जो **Rasa** को बिगाड़ती हैं, और **Aucitya** (Kṣemendra) सबके बीच सही संतुलन बनाए रखता है।',
           contrastTerm: 'Akāvya (Dry Ornamentless Prose)',
           sourceAnchor: 'Seturaman (1992), Sec. II; Honeywell (1969)',
         },
@@ -613,6 +637,8 @@ const suite: CourseStudySuite = {
             'Post-Renaissance empirical realists ask whether abandoning natural physical proportion cuts visual art off from everyday tangible human grace and historical reality.',
           counterReply:
             '**Coomaraswamy** (refined cleanly by **Kapila Vatsyayan 2006**) answers that Indian canons preserve subtle human breathing vitality (`prāṇa` flowing smoothly through idealized *tribhaṅga* curves), elevating flesh cleanly rather than mutilating it!',
+          simpleSummaryHi:
+            'यूरोपीय आलोचक भारतीय मूर्तियों को देखकर कहते थे कि इनमें कैमरे जैसी शारीरिक बनावट नहीं है, लेकिन Ananda Coomaraswamy इसे गलत नजरिया बताते हैं। भारतीय कला बाहरी फोटो कॉपी (**retinal mimesis**) नहीं करती, बल्कि **Dhyāna** में देखे गए आध्यात्मिक रूप (**Pramāṇa**) और प्रतीकात्मक मेल (**Sādṛśya**) के ज़रिए प्रकृति के रचनात्मक नियम (**Natura Naturans**) दिखाती है। Kapila Vatsyayan भी जोड़ती हैं कि कई भुजाओं या मुद्राओं वाली ये मूर्तियाँ जड़ नहीं, बल्कि जीवंत **Prāṇa** और लय को व्यक्त करती हैं।',
         },
         {
           id: 'u3_a2',
@@ -632,6 +658,8 @@ const suite: CourseStudySuite = {
             'Marxist social-realists object that calling art *"excess surplus"* romanticizes leisured bourgeois freedom while downplaying hunger, oppression, and economic urgency.',
           counterReply:
             'Tagore counters that even impoverished villagers weave folk songs, *alpona* floor designs, and *Baul* mysticism—proving spiritual **Surplus (`hunger for relational beauty & dignity`)** isn’t rich privilege, but humanity’s deepest birthright!',
+          simpleSummaryHi:
+            'Rabindranath Tagore के अनुसार जानवर केवल पेट भरने और बचने की ज़रूरत (**biological utility**) तक सीमित रहते हैं, पर इंसान के भीतर एक अतिरिक्त रचनात्मक ऊर्जा (**Surplus in Man**) होती है। जब हमारा गहरा ’मैं’ (**Personality**) दुनिया के साथ अपनापन (**Ātmīyatā**) महसूस करता है, तो वह ठंडे तथ्यों (**Tathya**) से ऊपर उठकर जीवंत सत्य (**Satya**) के रूप में कला रचता है। यह **Surplus** केवल अमीरों की फुरसत नहीं है—गरीब गाँव वाले भी लोकगीत और अल्पना बनाकर दिखाते हैं कि सौंदर्य की भूख रोटी जितनी ही बुनियादी है।',
         },
       ],
       technicalLexicon: [
@@ -641,6 +669,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Co-aspectuality / sympathetic correspondence',
           technicalMeaning:
             'In **Coomaraswamy (1994)**, genuine aesthetic likeness equals **spiritual adequacy between visual symbol and mental yogic archetype (`Pramāṇa`)**, rejecting photographic optical illusionism.',
+          simpleMeaningHi:
+            '**Sādṛśya** का मतलब Ananda Coomaraswamy (1994) के अनुसार बाहर की कैमरे जैसी नकल नहीं, बल्कि **Dhyāna** में देखे गए आध्यात्मिक आदर्श (**Pramāṇa**) और कला के प्रतीक के बीच का गहरा तालमेल है।',
           contrastTerm: 'Retinal Trompe-l’œil Naturalism',
           sourceAnchor: 'Ananda Coomaraswamy (1994), pp. 1–34',
         },
@@ -650,6 +680,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Creative emotional overflow beyond biological survival',
           technicalMeaning:
             'Tagore’s core concept grounding art in emotional and spiritual abundance overflowing utility (`Satya` living relational truth over flat factual `Tathya`), rooted in *Raso vai saḥ*.',
+          simpleMeaningHi:
+            '**The Surplus in Man** Tagore का वह विचार है कि कला इंसान की रोटी-कपड़े की ज़रूरत (**Tathya**) से आगे बढ़कर उसके भीतर की अतिरिक्त भावनात्मक और आध्यात्मिक ऊर्जा से पैदा होती है। इसका आधार उपनिषद का सूत्र *Raso vai saḥ* और जीवंत सत्य (**Satya**) है।',
           contrastTerm: 'Utilitarian Instrumentalism / Dry Tathya',
           sourceAnchor: 'Seturaman (1992), Sec. III & Appendix',
         },
@@ -659,6 +691,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Overhead rhythmic poetic utterance radiating Spirit',
           technicalMeaning:
             'The summit of poetic inspiration where rhythm (`chandas`), inevitable word, and spiritual vision fuse directly into luminous *Overmind* truth (`*Satya-Śiva-Sundara*`) beyond intellectual wit.',
+          simpleMeaningHi:
+            '**The Mantra & Overmind** (Sri Aurobindo) कविता का वह सबसे ऊँचा स्तर है जहाँ लय (**chandas**), सटीक शब्द और आध्यात्मिक दृष्टि मिलकर सामान्य बुद्धि से परे **Overmind** के सत्य (*Satya-Śiva-Sundara*) को सीधे प्रकट करते हैं।',
           contrastTerm: 'Dry Intellectual / Didactic Verse',
           sourceAnchor: 'Seturaman (1992), Sec. III',
         },
@@ -668,6 +702,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Art’s delight echoing Absolute bliss & bodily cosmos',
           technicalMeaning:
             'While **Coomaraswamy** stresses transcendent yogic contemplation, **Kapila Vatsyayan (2006)** demonstrates *Nāṭyaśāstra* anchors cosmic geometry (*Brahmāṇḍa–Piṇḍāṇḍa*, *Maṇḍala*) right inside moving *Abhinaya* bodies.',
+          simpleMeaningHi:
+            '**Cosmic Geometry** (Kapila Vatsyayan 2006) दिखाती है कि *Nāṭyaśāstra* ब्रह्मांड की व्यवस्था (**Brahmāṇḍa–Piṇḍāṇḍa** और **Maṇḍala**) को सीधे नृत्य की मुद्राओं (**Abhinaya**) और शरीर की गति में उतारता है, जिससे मन और शरीर के बीच कोई दरार नहीं रहती।',
           contrastTerm: 'Cartesian Mind–Body Split',
           sourceAnchor: 'Coomaraswamy (1994); Vatsyayan (2006)',
         },
@@ -827,6 +863,8 @@ const suite: CourseStudySuite = {
             '**Herder (`Rachel Zuckert 2003`) & Hegel/Indian Aesthetics (`Pandey 1950`):** Purging cognitive depth, religious meaning, and passionate bodily emotion reduces *"pure beauty"* (`like floral wallpaper!`) to pale ornament while turning Kant’s *Sublime* into rational egoism!',
           counterReply:
             'Kant accommodates meaningful ideas (`Aesthetic Ideas` & **Adherent Beauty**) later inside the *Critique*, insisting **Free Play** simply guards aesthetic delight against reducing art to dry preaching or physical hunger!',
+          simpleSummaryHi:
+            'Immanuel Kant कहते हैं कि किसी चीज़ को ’सुंदर’ (**Beautiful**) कहने के लिए हमारा सुख **Disinterested** होना चाहिए—यानी उसमें न खाने-पाने की लालसा (**The Agreeable**) हो और न ही किसी नैतिक या व्यावहारिक फायदे (**The Good**) की चाह। सुंदरता का फैसला किसी गणित के नियम से नहीं होता, बल्कि हमारी **Imagination** और **Understanding** के बिना-नियम **Free Play** से निकलता है। बाद में Herder और Hegel ने इस पर भावनात्मक गहराई की कमी का आरोप लगाया, पर Kant **Aesthetic Ideas** और **Adherent Beauty** के ज़रिए गहरे अर्थों को भी जगह देते हैं।',
         },
         {
           id: 'u4_a2',
@@ -846,6 +884,8 @@ const suite: CourseStudySuite = {
             '**Materialist / Secular Critics (`Graham 2005` framework):** Treating dramatic joy as mystical *Mokṣa-glimpse* blurs secular tragic pleasure (`Shakespeare, music`) with Kashmiri theology!',
           counterReply:
             '**Gnoli (`1968`) & Pandey (`1950`)** clarify **Abhinavagupta** never coerces theater into sectarian ritual: **ego-transcending wonder (`Camatkāra`)** empirically captures *every* reader’s uncanny self-forgetfulness when great art halts selfish anxiety!',
+          simpleSummaryHi:
+            'आम ज़िंदगी में हमारा मन ’लाभ-हानि’ के स्वार्थ (**Rajas/Tamas**) में उलझा रहता है, लेकिन **Sādhāraṇīkaraṇa** के ज़रिए कला हमें इस संकीर्ण ego से ऊपर उठाकर शुद्ध आनंद (**Camatkāra**) देती है। फिर भी Abhinavagupta कला के स्वाद (**Rasāsvāda**) को योगियों के स्थायी मोक्ष (**Brahmāsvāda**) के बराबर नहीं मानते, क्योंकि नाटक में हमारी सूक्ष्म भावनाएँ (**Vāsanās**) थोड़ी देर के लिए ही सही, बनी रहती हैं। इसीलिए यह धर्म का कर्मकांड नहीं, बल्कि स्थायी आध्यात्मिक आनंद का सगा भाई—**Brahmāsvāda-sahodara**—कहलाता है।',
         },
       ],
       technicalLexicon: [
@@ -855,6 +895,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Delight independent of owning or desiring physical existence',
           technicalMeaning:
             'Contemplative satisfaction in an object’s formal presentation (`Free Play of Imagination & Understanding`) completely divorced from bodily appetite (`Agreeable`) or practical moral/instrumental utility (`Good`).',
+          simpleMeaningHi:
+            '**Disinterested Pleasure** (Kant 2008) वह कलात्मक सुख है जो किसी चीज़ को खाने, खरीदने या इस्तेमाल करने की चाह से बिल्कुल आज़ाद होता है। इसमें **Imagination** और **Understanding** का **Free Play** चलता है, जो इसे स्वाद (**Agreeable**) और नैतिक उपयोग (**Good**) से अलग करता है।',
           contrastTerm: 'Interested Appetite / Utilitarian Value',
           sourceAnchor: 'Immanuel Kant (2008), pp. 14–27',
         },
@@ -864,6 +906,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Relational cosmic awe vs. rational supremacy over nature',
           technicalMeaning:
             '**Rachel Zuckert (`2003`)** contrasts **Kant’s Sublime** (`crushed imagination triggering proud moral supremacy over nature — `"Envy"` `) against **Herder’s** sympathetic **Awe (`embodied communion within nature’s creative greatness`)**.',
+          simpleMeaningHi:
+            'Rachel Zuckert (2003) बताती हैं कि Kant के **Sublime** में इंसान की बुद्धि कुचली हुई प्रकृति पर अपनी श्रेष्ठता जताती है (’Envy’), जबकि Herder इसके उलट प्रकृति के विशाल रूप के साथ जुड़ाव और विनम्र विस्मय (**Awe**) को महत्व देते हैं।',
           contrastTerm: 'Kantian Dualistic Self-Elevation',
           sourceAnchor: 'Rachel Zuckert (2003), pp. 217–232',
         },
@@ -873,6 +917,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Luminous rapturous wonder & resting inside Consciousness',
           technicalMeaning:
             'The unobstructed (`nirvighna`) self-luminous flash of aesthetic bliss where universalized *Rasa* quiets ego agitation, letting Consciousness savor its own creative resonance.',
+          simpleMeaningHi:
+            '**Camatkāra & Saṃvid-viśrānti** (Gnoli 1968) वह बिना-रुकावट (**nirvighna**) आत्म-प्रकाशित आनंद है जहाँ **Sādhāraṇīkaraṇa** मन की सारी स्वार्थी हलचल शांत कर देता है और चेतना खुद में आराम पाती है।',
           contrastTerm: 'Laukika Ego-Fragmentation',
           sourceAnchor: 'Raniero Gnoli (1968), pp. 1–78',
         },
@@ -882,6 +928,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Twin brother (`sibling`) of relishing the Absolute Brahman',
           technicalMeaning:
             'Formulates exact similarity and boundary between Art (`temporary ego-free bliss mediated by latent Vāsanās`) and Mystical Liberation (`permanent non-dual Nirvikalpa transcendence`).',
+          simpleMeaningHi:
+            '**Brahmāsvāda-sahodara** का मतलब है कि कला का आनंद (**Rasāsvāda**) ब्रह्म-साक्षात्कार (**Brahmāsvāda**) का सगा भाई है। दोनों में अहंकार मिटता है, बस फर्क इतना है कि कला में हमारी सूक्ष्म भावनाएँ (**Vāsanās**) अस्थायी रूप से बनी रहती हैं जबकि **Mokṣa** स्थायी होता है।',
           contrastTerm: 'Literal Permanent Mokṣa (Brahmāsvāda)',
           sourceAnchor: 'Pandey (1950), Ch. X; Gnoli (1968)',
         },
@@ -900,16 +948,25 @@ const suite: CourseStudySuite = {
         topic: 'Bharata Muni’s Rasa-Sūtra Formula (`NS VI.31`)',
         sourceAnchor: 'Ghosh (1950); Pushpendra Kumar (2006)',
         stem: 'In **Bharata Muni’s *Nāṭyaśāstra*** (`"Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ"`), which exact triad combines to awaken a dormant **Sthāyibhāva** (`permanent instinct`) into aesthetic **Rasa**?',
+        stemHi: 'Bharata Muni के *Nāṭyaśāstra* (`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`) में कौन से तीन तत्व मिलकर सोए हुए **Sthāyibhāva** को **Rasa** में बदलते हैं?',
         options: [
           '**Vibhāva** (`determinants/triggers`), **Anubhāva** (`bodily expressions/consequents`), and **Vyabhicāribhāva** (`transitory companion feelings`).',
           '**Abhidhā** (`literal power`), **Lakṣaṇā** (`metaphor`), and **Alaṃkāra** (`poetic simile`).',
           '**Tathya** (`statistical fact`), **Mimesis** (`optical copy`), and **Rīti** (`stylistic dialect`).',
           '**Guṇa** (`poetic virtue`), **Doṣa** (`grammatical fault`), and **Sphoṭa** (`semantic burst`).',
         ],
+        optionsHi: [
+          '**Vibhāva** (कारण), **Anubhāva** (शारीरिक हाव-भाव), और **Vyabhicāribhāva** (अस्थायी सहयोगी भाव)।',
+          '**Abhidhā** (सीधा अर्थ), **Lakṣaṇā** (लक्षणा), और **Alaṃkāra** (अलंकार)।',
+          '**Tathya** (तथ्य), **Mimesis** (नकल), और **Rīti** (शैली)।',
+          '**Guṇa** (गुण), **Doṣa** (दोष), और **Sphoṭa** (स्फोट)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Bharata’s *Rasa-sūtra* (`NS VI.31`, Ghosh 1950)** literally names **`Vibhāva` + `Anubhāva` + `Vyabhicāribhāva`** uniting harmoniously to transform a dormant **Sthāyibhāva** (`love, grief, courage...`) into aesthetic **Rasa**!',
         teachingTakeaway: '`Vibhāva + Anubhāva + Vyabhicāribhāva` ⇒ `Sthāyibhāva` ripens into **`Rasa`**!',
+        explanationHi:
+          'Bharata के *Rasa-sūtra* (`NS VI.31`) में साफ कहा गया है कि **Vibhāva**, **Anubhāva** और **Vyabhicāribhāva** के मेल से ही **Sthāyibhāva** पककर **Rasa** बनता है। यही भारतीय रस-सिद्धांत का बुनियादी सूत्र है।',
         distractorAnalysis: {
           1: {
             trapName: 'Unit 2 Semantics Mix',
@@ -936,16 +993,25 @@ const suite: CourseStudySuite = {
         topic: 'Four Rasa Commentators (`Lollaṭa, Śaṅkuka, Bhaṭṭanāyaka, Abhinavagupta`)',
         sourceAnchor: 'Pushpendra Kumar (2006); Choudhary (2020)',
         stem: 'How did **Bhaṭṭanāyaka (*Bhuktivāda*)** revolutionize classical **Rasa** interpretation against earlier theorists **Bhaṭṭa Lollaṭa** and **Śrī Śaṅkuka**?',
+        stemHi: 'Bhaṭṭanāyaka (*Bhuktivāda*) ने पुराने विचारकों Bhaṭṭa Lollaṭa और Śrī Śaṅkuka के मुकाबले **Rasa** की व्याख्या में क्या बड़ा बदलाव किया?',
         options: [
           'By asserting spectators coldly infer Rāma’s grief inside actors via **Citraturaga (`painted horse`)** logic.',
           'By introducing **Bhāvakatva (`Sādhāraṇīkaraṇa` / Universalization)** to strip ego-bounds (`"neither mine nor an enemy’s"`) and **Bhojakatva** so even tragic **Karuṇa** brings serene **Sattva** delight inside spectators!',
           'By reducing *Rasa* strictly to musical scales (*tāla*) completely independent of characters.',
           'By rejecting *Rasa* altogether in favor of **Kuntaka’s *Vakrokti*** (`oblique speech`).',
         ],
+        optionsHi: [
+          'उन्होंने कहा कि दर्शक **Citraturaga** (पेंट किए घोड़े) के तर्क से actor में Rāma के दुख का ठंडा अनुमान लगाते हैं।',
+          'उन्होंने **Bhāvakatva (Sādhāraṇīkaraṇa)** और **Bhojakatva** का विचार दिया, जिससे निजी अहंकार हटकर दुखद **Karuṇa** दृश्य भी दर्शक के भीतर शांत **Sattva** आनंद जगाते हैं।',
+          'उन्होंने **Rasa** को सिर्फ संगीत के **tāla** तक सीमित कर दिया और किरदारों की भूमिका नकार दी।',
+          'उन्होंने **Rasa** को पूरी तरह खारिज करके Kuntaka की **Vakrokti** को सब कुछ मान लिया।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Bhaṭṭanāyaka (`Pushpendra Kumar 2006; Seturaman Sec. I`)** coined **Sādhāraṇīkaraṇa (`Bhāvakatva` + `Bhojakatva`)** precisely to solve how **spectators** (`not just actors/Rāma`) savor painful scenes blissfully—refined afterward by **Abhinavagupta** via *Vyañjanā*!',
         teachingTakeaway: '**Lollaṭa (`Production`) → Śaṅkuka (`Inference`) → Bhaṭṭanāyaka (`Sādhāraṇīkaraṇa`!) → Abhinavagupta (`Abhivyakti`)**.',
+        explanationHi:
+          'Lollaṭa ने रस को Rāma में और Śaṅkuka ने अनुमान में माना, जिससे दर्शक बाहर रह जाते थे। Bhaṭṭanāyaka ने **Sādhāraṇīkaraṇa** (`Bhāvakatva` + `Bhojakatva`) लाकर समझाया कि दर्शक खुद निजी बंधन से मुक्त होकर करुण रस का भी आनंद लेते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Commentator Swap',
@@ -972,16 +1038,25 @@ const suite: CourseStudySuite = {
         topic: 'Abhinavagupta’s `Abhivyaktivāda` & Seven `Rasa-Vighnas`',
         sourceAnchor: 'Pushpendra Kumar (2006); Seturaman (1992 Sec. I)',
         stem: 'Why did **Abhinavagupta** reject **Bhaṭṭanāyaka’s two custom poetic faculties (`Bhāvakatva & Bhojakatva`)** even while enthusiastically adopting **Sādhāraṇīkaraṇa (`Universalization`)**?',
+        stemHi: 'Abhinavagupta ने Bhaṭṭanāyaka के **Sādhāraṇīkaraṇa** को तो अपनाया, लेकिन उनकी बनाई दो अलग शक्तियों (**Bhāvakatva & Bhojakatva**) को क्यों खारिज कर दिया?',
         options: [
           'Because Abhinavagupta denied that spectators possess any unconscious emotional impressions (*Vāsanās*).',
           'Because Abhinavagupta argued *Rasa* works exclusively through **Nyāya literal syllogistic inference**.',
           'Because **Ānandavardhana’s *Vyañjanā (`Dhvani` / Suggestion)*** already accomplishes universalization cleanly—awakening latent **Vāsanās** inside a **Sahṛdaya** into self-luminous **Abhivyakti (`Manifestation`)** without inventing redundant word-powers!',
           'Because Abhinavagupta held tragic plays should always make spectators run weeping from theaters in raw terror.',
         ],
+        optionsHi: [
+          'क्योंकि Abhinavagupta मानते थे कि दर्शकों के मन में पहले से कोई **Vāsanās** (संस्कार) नहीं होतीं।',
+          'क्योंकि उनके अनुसार **Rasa** केवल *Nyāya* के सीधे तार्किक अनुमान से पैदा होता है।',
+          'क्योंकि Ānandavardhana की **Vyañjanā (Dhvani)** शक्ति ही बिना कोई फालतू नई शब्द-शक्ति बनाए **Sahṛdaya** की सोई **Vāsanās** को जगाकर **Abhivyakti** और **Sādhāraṇīkaraṇa** कर देती है।',
+          'क्योंकि उनके अनुसार दुखद नाटक देखकर दर्शकों को सच में रोते हुए थिएटर से भाग जाना चाहिए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Abhinavagupta (`Pushpendra Kumar 2006`)** streamlined Bhaṭṭanāyaka brilliantly via Occam’s razor: keep **Sādhāraṇīkaraṇa**, discard invented extra faculties (`Bhāvakatva/Bhojakatva`), and anchor manifestation inside **Vyañjanā (`Suggestion`)** waking universal *Vāsanās*!',
         teachingTakeaway: '**Abhinavagupta** keeps **Sādhāraṇīkaraṇa**, trims redundant faculties, crowns **`Vyañjanā → Abhivyakti`**.',
+        explanationHi:
+          'Abhinavagupta ने सरल नियम अपनाया: जब पहले से मौजूद **Vyañjanā** (Suggestion) ही **Sādhāraṇīkaraṇa** करके मन में **Rasa** की **Abhivyakti** कर देती है, तो **Bhāvakatva** और **Bhojakatva** जैसी दो अलग शक्तियाँ मानने की ज़रूरत नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Vāsanā Inversion Error',
@@ -1008,16 +1083,25 @@ const suite: CourseStudySuite = {
         topic: 'Saxena (2009) Musical Aesthetics & Choudhary (2020) Synthesis',
         sourceAnchor: 'S. K. Saxena (2009), pp. 1–30; Choudhary (2020), pp. 1–87',
         stem: 'Consider three core Unit 1 claims across **Saxena (`2009`)**, **Choudhary (`2020`)**, and **Seturaman (`1992`)**:\n1. Unlike raw painful real-world grief (*Sthāyibhāva* *Śoka*), **Karuṇa-Rasa** is fundamentally an ***Alaukika* (`supra-mundane`)** aesthetic savoring realized within responsive **Sahṛdayas**.\n2. **Sushil Kumar Saxena (2009)** demonstrates how abstract **Hindustani Classical Music (`Rāga` & `Tāla`)** embodies luminous aesthetic unity cleanly even without narrative drama scripts.\n3. Both **Bharata** and **Abhinavagupta** agree a spectator lacking tuned aesthetic sensibility (`an *a-rasika*`) savors full *Rasa* automatically regardless of distractions.\n\nWhich are **CORRECT**?',
+        stemHi: 'Saxena (2009), Choudhary (2020), और Seturaman (1992) के अनुसार इन तीनों कथनों पर विचार करें:\n1. असली ज़िंदगी के दुख (*Śoka*) के उलट, **Karuṇa-Rasa** एक **Alaukika** (अलौकिक) कलात्मक स्वाद है जो **Sahṛdayas** के भीतर जागता है।\n2. Sushil Kumar Saxena (2009) दिखाते हैं कि बिना किसी नाटक की कहानी के भी शुद्ध हिंदुस्तानी शास्त्रीय संगीत (**Rāga** और **Tāla**) में पूरा सौंदर्य-बोध होता है।\n3. Bharata और Abhinavagupta दोनों मानते हैं कि बिना संवेदनशीलता वाला दर्शक (*a-rasika*) भी हर हाल में पूरा **Rasa** अपने आप पा लेता है।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           'Only 2 and 3',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 2 और 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`Alaukika Rasa ≠ raw personal Bhāva`) and **2** (`Saxena 2009 non-verbal Rāga/Tāla aesthetics`) hold soundly! Statement **3** fails cleanly: **Abhinavagupta** details **7 *Rasa-Vighnas*** (`obstacles`) proving unattuned, distracted, or closed *a-rasikas* miss Rasa completely!',
         teachingTakeaway: '**Alaukika Rasa + Musical Rāga (`1, 2`)** vs. **Sahṛdaya sensitivity requirement (`NOT 3`)**.',
+        explanationHi:
+          'कथन 1 (**Alaukika Rasa** बनाम निजी **Bhāva**) और 2 (Saxena का **Rāga** और **Tāla** पर विश्लेषण) बिल्कुल सही हैं। कथन 3 गलत है क्योंकि Abhinavagupta ने 7 **Rasa-Vighnas** बताए हैं—यानी बिना सही संवेदनशीलता (*Sahṛdaya*) और ध्यान के रस नहीं मिल सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Musical Aesthetics',
@@ -1044,16 +1128,25 @@ const suite: CourseStudySuite = {
         topic: 'Why Bharata’s Art Requires Stylization (`Nāṭyadharmī`) & Sādhāraṇīkaraṇa',
         sourceAnchor: 'Ghosh (1950); Pushpendra Kumar (2006)',
         stem: '**Assertion (`A`):** In classical Indian dramaturgy (**Nāṭyaśāstra**), conventional stage stylization (**Nāṭyadharmī** — verse, rāga music, stylized *abhinaya*) positively helps unlock **Rasa** rather than blocking realism.\n**Reason (`R`):** Stylization gently reminds spectators *"this is artistic creation (`Sādhāraṇīkaraṇa`), not literal street crisis"*, overcoming Abhinavagupta’s **ego-proximity obstacles (`Rasa-Vighnas`)** so universal empathy flowers calmly.',
+        stemHi: '**Assertion (`A`):** भारतीय नाट्यशास्त्र (**Nāṭyaśāstra**) में मंच की कलात्मक शैली (**Nāṭyadharmī** — छंद, राग, और शैलीबद्ध *abhinaya*) यथार्थ को बिगाड़ने के बजाय **Rasa** को जगाने में मदद करती है।\n**Reason (`R`):** यह शैली दर्शकों को धीरे से याद दिलाती है कि ’यह कला है (**Sādhāraṇīkaraṇa**), सड़क पर होने वाला असली हादसा नहीं’, जिससे **Rasa-Vighnas** दूर होते हैं और सार्वभौमिक सहानुभूति जागती है।',
         options: [
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Both `A` and `R` capture Bharata + Abhinavagupta’s deep psychology**: artistic stylization (*Nāṭyadharmī*, music, meter) creates liberating aesthetic distance, shattering egoistic panic (`Vighnas`) so **Sādhāraṇīkaraṇa** operates smoothly!',
         teachingTakeaway: '**Nāṭyadharmī stylization (`R`)** fuels **Sādhāraṇīkaraṇa** rather than hurting artistic immersion (`A`).',
+        explanationHi:
+          'दोनों `A` और `R` Bharata और Abhinavagupta के गहरे मनोविज्ञान को सटीक दिखाते हैं। **Nāṭyadharmī** की कलात्मक दूरी हमें निजी डर या घबराहट (**Vighnas**) से बचाती है, जिससे **Sādhāraṇīkaraṇa** आसानी से काम करता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Aesthetic Mechanics',
@@ -1082,16 +1175,25 @@ const suite: CourseStudySuite = {
         topic: 'Ānandavardhana’s Dhvani (`Vyañjanā`) vs. `Lakṣaṇā`',
         sourceAnchor: 'Seturaman (1992), Sec. II',
         stem: 'How does **Ānandavardhana’s** suggestive function **`Vyañjanā / Dhvani`** (`e.g. "Walk safely along the river; that fierce lion killed the barking dog!"`) differ fundamentally from secondary metaphor **`Lakṣaṇā`** (`e.g. "A village ON the Ganges"`)?',
+        stemHi: 'Ānandavardhana की **Vyañjanā / Dhvani** (जैसे ’नदी किनारे आराम से घूमो, उस खूंखार शेर ने भौंकने वाले कुत्ते को मार डाला!’) और **Lakṣaṇā** (जैसे ’गंगा पर गाँव’) में बुनियादी फर्क क्या है?',
         options: [
           'Both require the literal meaning to become grammatically false or physically absurd first.',
           '**Lakṣaṇā** activates strictly when literal sense faces incompatibility (**Mukhyārtha-bādha**), whereas **Vyañjanā (`Dhvani`)** resonates **even while literal meaning remains completely valid** (`echoing into Vastu, Alaṃkāra, or Rasa`).',
           '**Vyañjanā** works solely in prose economics, whereas **Lakṣaṇā** creates **Śānta-Rasa**.',
           '**Vyañjanā** equals mechanical syllogistic inference from *Nyāya* smoke-fire signs.',
         ],
+        optionsHi: [
+          'दोनों के लिए पहले वाक्य के सीधे अर्थ का व्याकरण के हिसाब से गलत या असंभव होना ज़रूरी है।',
+          '**Lakṣaṇā** तभी चलती है जब सीधा अर्थ अटक जाए (**Mukhyārtha-bādha**), जबकि **Vyañjanā (Dhvani)** में सीधा अर्थ पूरी तरह सही रहते हुए भी अनकहा भाव (**Vastu, Alaṃkāra, या Rasa**) गूंजता है।',
+          '**Vyañjanā** केवल गद्य के अर्थशास्त्र में चलती है, जबकि **Lakṣaṇā** से **Śānta-Rasa** बनता है।',
+          '**Vyañjanā** *Nyāya* के धुएं और आग वाले तार्किक अनुमान के बराबर है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Ānandavardhana (*Dhvanyāloka*, Seturaman Sec. II)** draws a crystal line: **Lakṣaṇā** needs broken literal truth (`people can’t live underwater ON the Ganges → riverbank!`); **Vyañjanā** leaves literal sense true (`"lion killed dog"`) while resonating **unspoken caution/emotion (`Dhvani`)**!',
         teachingTakeaway: '**Lakṣaṇā** needs **Mukhyārtha-bādha** (`literal blockage`); **Vyañjanā (`Dhvani`)** transcends intact words!',
+        explanationHi:
+          'Ānandavardhana साफ फर्क बताते हैं: ’गंगा पर गाँव’ में पानी के ऊपर घर नहीं हो सकता, इसलिए **Mukhyārtha-bādha** होने पर **Lakṣaṇā** से ’किनारा’ अर्थ निकलता है। पर **Vyañjanā** में सीधा अर्थ (’शेर ने कुत्ते को मारा’) बिल्कुल सच रहता है और साथ ही डर का संदेश भी गूंजता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Collapsed Semantics Error',
@@ -1118,16 +1220,25 @@ const suite: CourseStudySuite = {
         topic: 'Classical Body Analogy: Guṇas, Alaṃkāras & Aucitya',
         sourceAnchor: 'Seturaman (1992), Sec. II; Choudhary (2020)',
         stem: 'Within the classic *Alaṃkāra-śāstra* body-soul metaphor (`Ānandavardhana / Kṣemendra / Viśvanātha`), which structural distinction cleanly separates **Guṇas** (`Mādhurya, Ojas, Prasāda`), **Alaṃkāras**, and **Aucitya**?',
+        stemHi: 'भारतीय काव्यशास्त्र (*Alaṃkāra-śāstra*) के शरीर-आत्मा रूपक में **Guṇas** (`Mādhurya, Ojas, Prasāda`), **Alaṃkāras**, और **Aucitya** के बीच क्या सही संबंध है?',
         options: [
           '**Alaṃkāras** are permanent soul virtues inseparable from *Rasa*, whereas **Guṇas** are superficial optional rhymes.',
           '**Doṣas** never vary (`harsh consonants are unconditionally forbidden even in war poems!`).',
           '**Rasa-Dhvani** is the **Soul**; **Guṇas** are **inherent soul-virtues (`sweetness, vigor, lucidity`) inseparable from Rasa**; **Alaṃkāras** are **external jewels** (`simile/metaphor`); and **Aucitya (`propriety`)** regulates harmonious proportion across all!',
           '**Rājaśekhara’s *Kāvyamīmāṃsā*** rejects **Sāhitya (`Word + Meaning harmony`)** as unsuitable for poetry.',
         ],
+        optionsHi: [
+          '**Alaṃkāras** आत्मा के स्थायी गुण हैं जो *Rasa* से अलग नहीं हो सकते, जबकि **Guṇas** सिर्फ बाहरी तुकबंदी हैं।',
+          '**Doṣas** कभी बदलते नहीं—युद्ध की कविता में भी कठोर अक्षर हमेशा वर्जित होते हैं।',
+          '**Rasa-Dhvani** आत्मा है; **Guṇas** आत्मा के वे स्थायी गुण (माधुर्य, ओज, प्रसाद) हैं जो **Rasa** से जुड़े रहते हैं; **Alaṃkāras** बाहरी गहनों जैसे हैं; और **Aucitya** (औचित्य) सबके सही तालमेल को संभालता है।',
+          'Rājaśekhara की *Kāvyamīmāṃsā* शब्द और अर्थ के मेल (**Sāhitya**) को कविता के अयोग्य मानती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Standard Indian poetics (`Seturaman Sec. II; Honeywell 1969`) uses this exact structural analogy: **Rasa = Soul**, **Guṇas = Character traits (`courage/tenderness`)**, **Alaṃkāras = External ornaments**, and **Aucitya (`Kṣemendra`) = Propriety matching ornament/style to mood**!',
         teachingTakeaway: '**Soul = Rasa; Virtues = Guṇas (`3`); Jewels = Alaṃkāras; Harness = Aucitya**.',
+        explanationHi:
+          'काव्यशास्त्र में **Rasa** को कविता की आत्मा, **Guṇas** को आत्मा के स्थायी स्वभाव (जैसे वीरता या कोमलता), **Alaṃkāras** को बाहरी आभूषण, और Kṣemendra के **Aucitya** को पूरे तंत्र के सही अनुपात व मर्यादा के रूप में देखा जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Guṇa–Alaṃkāra Reversal',
@@ -1154,16 +1265,25 @@ const suite: CourseStudySuite = {
         topic: 'V. Raghavan (1975): The Case for Śānta-Rasa (`9th Rasa`)',
         sourceAnchor: 'V. Raghavan (1975), The Number of Rasas, Intro',
         stem: 'According to **V. Raghavan (`1975`)**, how did **Abhinavagupta** silence classical dramaturgical objections denying **`Śānta` (`Peace/Tranquility`)** a place among the **Rasas**?',
+        stemHi: 'V. Raghavan (1975) के अनुसार Abhinavagupta ने उन आलोचकों को कैसे चुप कराया जो **Śānta** (शांति) को **Rasas** में गिनने से मना करते थे?',
         options: [
           'By asserting ascetic tranquility contains zero positive mental basis (`pure blank sleep`).',
           'By conceding Śānta works exclusively in dry philosophical prose, banning it from drama forever.',
           'By proving *Śānta* is identical to playful comedy (**Hāsya-Rasa**).',
           'By grounding *Śānta* in a positive universal **Sthāyibhāva (`Śama / Tattvajñāna` — lucid insight into Self/impermanence)** vividly staged via calm renunciation (`e.g. *Mahābhārata*` & *Nāgānanda*), serving as the serene bedrock of all Rasas!',
         ],
+        optionsHi: [
+          'यह मानकर कि वैराग्य या शांति में कोई सकारात्मक मानसिक आधार नहीं होता, वह सिर्फ गहरी नींद जैसी शून्यता है।',
+          'यह स्वीकार करके कि *Śānta* केवल सूखे दर्शन में चलता है और नाटकों में हमेशा के लिए वर्जित है।',
+          'यह साबित करके कि *Śānta* असल में हंसी-मजाक वाले **Hāsya-Rasa** के ही बराबर है।',
+          '*Śānta* का आधार एक सकारात्मक सार्वभौमिक **Sthāyibhāva** (**Śama / Tattvajñāna** — आत्म-ज्ञान और विवेक) मानकर, जिसे *Mahābhārata* और *Nāgānanda* जैसे नाटकों में शांत त्याग के ज़रिए बखूबी दिखाया जा सकता है और जो सभी रसों का मूल आधार है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**V. Raghavan (`1975, Intro`)** traces how **Abhinavagupta** established **Śānta (`9th Rasa`)** atop **Śama / Tattvajñāna** (`not dead stupor, but lucid luminous calm`), naming it the primal root (*mūla*) from which all 8 passions ripple and settle!',
         teachingTakeaway: '**Śānta (`9th Rasa`)** = rooted in **Śama / Tattvajñāna** (`not negative blankness` — **V. Raghavan 1975**).',
+        explanationHi:
+          'V. Raghavan (1975) बताते हैं कि Abhinavagupta ने **Śānta-Rasa** को नकारे जाने के खिलाफ साबित किया कि **Śama / Tattvajñāna** कोई जड़ शून्य नहीं बल्कि जागृत शांति है, और यही बाकी आठ रसों की मूल जमीन है।',
         distractorAnalysis: {
           0: {
             trapName: 'Blank Stupor Objection',
@@ -1190,16 +1310,25 @@ const suite: CourseStudySuite = {
         topic: 'J. A. Honeywell (1969): Viśvanātha’s `Vākyaṃ Rasātmakaṃ Kāvyam`',
         sourceAnchor: 'J. A. Honeywell (1969), JAAC 28(2): 120–168',
         stem: 'In **J. A. Honeywell’s (`1969`)** analysis of **Viśvanātha Kavirāja (*Sāhityadarpaṇa*)**, what philosophical claim anchors **`"Vākyaṃ rasātmakaṃ kāvyam"`** (`"Poetry IS speech whose essence/soul is Rasa"`) against Mammaṭa, Daṇḍin, and Vāmana?',
+        stemHi: 'J. A. Honeywell (1969) के विश्लेषण में Viśvanātha Kavirāja का प्रसिद्ध सूत्र **`Vākyaṃ rasātmakaṃ kāvyam`** (जिस वाक्य की आत्मा **Rasa** हो, वही काव्य है) Mammaṭa, Daṇḍin, और Vāmana के मुकाबले क्या मुख्य बात रखता है?',
         options: [
           'Only unified emotional **Rasa** (`creating structural artistic wholeness rather than clever figures, faultless grammar, or bare diction alone`) divides true **Kāvya** cleanly from decorative prose (**Akāvya**).',
           'Clever riddles lacking emotion (`Citra-kāvya`) rank highest as supreme poetry.',
           'Grammatical *Doṣas* matter infinitely more than whether a play evokes any emotional resonance.',
           'Bhartṛhari’s **Sphoṭa** rejects unified meaning entirely in favor of isolated random letters.',
         ],
+        optionsHi: [
+          'केवल एकीकृत भावनात्मक **Rasa** ही—न कि सिर्फ चतुर अलंकार, व्याकरण की शुद्धता या कोरी भाषा—सच्चे **Kāvya** को सजावटी गद्य (**Akāvya**) से साफ अलग करता है।',
+          'बिना भावना वाली चतुर पहेलियाँ (**Citra-kāvya**) सबसे ऊँचे दर्जे की कविता होती हैं।',
+          'नाटक में कोई भाव जगे या न जगे, व्याकरण की गलतियाँ (*Doṣas*) न होना ही सबसे ज़्यादा जरूरी है।',
+          'Bhartṛhari का **Sphoṭa** एकीकृत अर्थ को नकारकर अलग-अलग अक्षरों को ही सब कुछ मानता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Honeywell (`1969, pp. 120–168`)** unpacks **Viśvanātha’s** sweeping purge: Mammaṭa’s `"sometimes without prominent Rasa"` loophole destroys unity! For Viśvanātha, **Rasa** serves strictly as the unifying constitutive principle (*soul*) elevating words from flat *Akāvya* into *Kāvya*!',
         teachingTakeaway: '**Viśvanātha (`Honeywell 1969`):** **`Vākyaṃ rasātmakaṃ kāvyam`** makes **Rasa** strictly indispensable for **Kāvya**.',
+        explanationHi:
+          'Honeywell (1969) समझाते हैं कि Viśvanātha ने Mammaṭa जैसी ’कभी-कभी बिना रस के भी काव्य’ वाली ढील खत्म कर दी। उनके लिए **Rasa** ही वह केंद्रीय सूत्र है जो पूरी रचना को जोड़कर सच्चा **Kāvya** बनाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Citra-Kāvya Inversion',
@@ -1226,16 +1355,25 @@ const suite: CourseStudySuite = {
         topic: 'Synthesizing Unit 2 Poetic Concepts (`Sphoṭa, Vakrokti, Kāvyamīmāṃsā`)',
         sourceAnchor: 'Seturaman (1992 Sec. II); Tripathi (1916); Honeywell (1969)',
         stem: 'Assess three precise statements covering **Unit 2 (*Elements of Indian Aesthetics*)**:\n1. **Kuntaka (*Vakrokti*)** locates poetic artistry in **imaginative oblique expression** (`distinct from literal mundane reporting *svabhāvokti*`).\n2. **Bhartṛhari’s *Sphoṭa*** inspired **Ānandavardhana** directly by demonstrating how holistic linguistic intuition flashes past discrete phonetic syllables.\n3. **Jagannātha Paṇḍitarāja** critiqued **Viśvanātha** purely because Jagannātha believed poetry should never please spectators.\n\nWhich are **CORRECT**?',
+        stemHi: '**Unit 2** (*Elements of Indian Aesthetics*) के इन तीन कथनों को परखें:\n1. Kuntaka (**Vakrokti**) कविता की कला को आम सीधी बात (*svabhāvokti*) से अलग कल्पनाशील और वक्र/अनोखे कहने के ढंग में देखते हैं।\n2. Bhartṛhari के **Sphoṭa** सिद्धांत ने Ānandavardhana को सीधे प्रेरित किया, क्योंकि यह दिखाता है कि अलग-अलग ध्वनियों के पार पूरा अर्थ एक साथ चमकता है।\n3. Jagannātha Paṇḍitarāja ने Viśvanātha की आलोचना इसलिए की क्योंकि वे मानते थे कि कविता को कभी आनंद नहीं देना चाहिए।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           '1 and 2 only',
           'Only 2 and 3',
           '1, 2, and 3',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 1 और 2',
+          'केवल 2 और 3',
+          '1, 2, और 3',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements **1** (`Kuntaka’s creative oblique Vakrokti`) and **2** (`Bhartṛhari’s Sphoṭa → Ānandavardhana’s Dhvani`) are exact! Statement **3** fails dramatically: **Jagannātha (`Ramaṇīyārtha-pratipādakaḥ śabdaḥ kāvyam`)** pushed for even **broader enchanting aesthetic delight (`Ramaṇīyatā`)** than Viśvanātha’s strict *Rasa-only* fence!',
         teachingTakeaway: '**Vakrokti + Sphoṭa → Dhvani (`1, 2`)**; Jagannātha *broadened* beauty (`Ramaṇīyatā`), NEVER opposed pleasure!',
+        explanationHi:
+          'कथन 1 (Kuntaka की **Vakrokti**) और 2 (Bhartṛhari का **Sphoṭa** → Ānandavardhana का **Dhvani**) बिल्कुल सही हैं। कथन 3 गलत है क्योंकि Jagannātha ने तो सौंदर्य और आनंद (**Ramaṇīyatā**) को काव्य की परिभाषा के केंद्र में रखा था।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Sphoṭa Connection',
@@ -1264,16 +1402,25 @@ const suite: CourseStudySuite = {
         topic: 'Ananda Coomaraswamy (1994): `Sādṛśya` & Yogic Archetypes',
         sourceAnchor: 'Ananda K. Coomaraswamy (1994), pp. 1–34',
         stem: 'How does **Ananda K. Coomaraswamy (`1994`)** in *The Transformation of Nature in Art* refute Victorian charges that multi-armed Indian temple sculptures lack Western anatomical realism?',
+        stemHi: 'Ananda K. Coomaraswamy (1994) अपनी किताब *The Transformation of Nature in Art* में इस विक्टोरियन आरोप का खंडन कैसे करते हैं कि कई भुजाओं वाली भारतीय मंदिर मूर्तियों में पश्चिमी शारीरिक यथार्थवाद नहीं है?',
         options: [
           'By admitting medieval Indian carvers lacked optical geometry tools until European colonizers taught perspective.',
           'By arguing sculptures represent accidental chaotic dreams containing zero symbolic discipline.',
           'By showing Indian art follows **yogic visualization (`Dhyāna-Pramāṇa`)** and **`Sādṛśya` (`spiritual correspondence of symbol to ideal archetype`)**—imitating **Nature’s creative laws (`Natura Naturans`)** rather than surface retinal photography!',
           'By claiming Indian art excludes temples and sacred ritual entirely to champion `"Art for Art’s Sake"`.',
         ],
+        optionsHi: [
+          'यह मानकर कि मध्यकालीन भारतीय मूर्तिकारों को यूरोपीय लोगों के आने तक ज्यामिति का ज्ञान ही नहीं था।',
+          'यह कहकर कि ये मूर्तियाँ बिना किसी नियम के देखे गए अजीब सपनों की नकल हैं।',
+          'यह दिखाकर कि भारतीय कला **Dhyāna-Pramāṇa** (योगिक ध्यान) और **Sādṛśya** (प्रतीक और आदर्श रूप के आध्यात्मिक मेल) का पालन करती है—जो बाहरी कैमरे जैसी नकल के बजाय प्रकृति की रचनात्मक शक्ति (**Natura Naturans**) को दर्शाती है।',
+          'यह दावा करके कि भारतीय कला मंदिरों और पवित्र अनुष्ठानों को छोड़कर सिर्फ ’Art for Art’s Sake’ पर चलती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Coomaraswamy (`1994, pp. 1–34`)** transforms colonial misunderstanding inside out: quoting *Śukrācārya* (`visualize via meditation, not outdoor corpses!`), four-armed deities embody **conceptual simultaneous power (`Sādṛśya` to archetype)** rather than failing two-armed biology!',
         teachingTakeaway: '**Coomaraswamy:** **`Sādṛśya` + `Dhyāna-Pramāṇa`** = imitating Nature’s **mode of operation**, not camera surfaces!',
+        explanationHi:
+          'Coomaraswamy (1994) औपनिवेशिक गलतफहमी को उलट देते हैं: *Śukrācārya* के हवाले से वे बताते हैं कि कलाकार ध्यान में देखे गए आदर्श रूप को गढ़ता है। चार भुजाएँ गलती नहीं, बल्कि **Sādṛśya** के ज़रिए एक साथ कई शक्तियों को दिखाने का सटीक प्रतीक हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Colonial Inferiority Myth',
@@ -1300,16 +1447,25 @@ const suite: CourseStudySuite = {
         topic: 'Rabindranath Tagore: "The Surplus in Man" & `Satya vs. Tathya`',
         sourceAnchor: 'Seturaman (1992), Section III & Appendix',
         stem: 'In **Rabindranath Tagore’s** aesthetic philosophy (`Seturaman 1992 Sec. III & Appendix`), what triggers human artistic creation out of **The Surplus in Man**?',
+        stemHi: 'Rabindranath Tagore के सौंदर्य-दर्शन (`Seturaman 1992`) में **The Surplus in Man** से कलात्मक रचना कब जन्म लेती है?',
         options: [
           'Purely cold mathematical measurement of botanical and astronomical **Facts (`Tathya`)**.',
           'Strict fear-driven adaptation purely for biological calories, clothing, and survival shelter (`"World of Must"`).',
           'Commercial competition inside industrial art museums seeking financial profit.',
           'When creative human personality (`"I Am"`) overflows survival utility (`"World of Must"`), recognizing loving kinship (*Ātmīyatā*) across creation grounded in Upaniṣadic **`Raso vai saḥ`** (`living relational *Satya* above dry *Tathya*`)!',
         ],
+        optionsHi: [
+          'जब इंसान केवल वनस्पति और खगोल विज्ञान के ठंडे गणितीय तथ्यों (**Tathya**) को नापता है।',
+          'जब इंसान केवल कैलोरी, कपड़े और जीवित रहने की मजबूरी (’World of Must’) के लिए डर से काम करता है।',
+          'जब औद्योगिक कला संग्रहालयों में आर्थिक मुनाफे के लिए व्यावसायिक होड़ चलती है।',
+          'जब इंसान का रचनात्मक व्यक्तित्व (’I Am’) जीवित रहने की ज़रूरतों से बाहर निकलकर सृष्टि के साथ आत्मीयता (*Ātmīyatā*) महसूस करता है, जिसकी जड़ उपनिषद के **Raso vai saḥ** (ठंडे *Tathya* से ऊपर जीवंत *Satya*) में है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'For **Tagore (`Seturaman Sec. III`)**, animal life stops inside biological need (`Tathya`/utility), whereas human personality spills abundant creative joy (**Surplus**) when sensing deep spiritual kinship (*Satya*: `"Raso vai saḥ"` — *"The Infinite is Joy/Rasa!"*).',
         teachingTakeaway: '**Tagore:** **`Surplus in Man`** bursts past survival utility into **Satya (`relational truth`)** > dry **`Tathya`**.',
+        explanationHi:
+          'Tagore के अनुसार जानवरों का जीवन सिर्फ ज़रूरत (**Tathya**/utility) तक सीमित रहता है, लेकिन इंसान में अतिरिक्त आनंद (**Surplus**) होता है। जब वह दुनिया से अपनापन (**Satya**) महसूस करता है, तब कला पैदा होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Tathya vs. Satya Inversion',
@@ -1336,16 +1492,25 @@ const suite: CourseStudySuite = {
         topic: 'Sri Aurobindo: Overhead Planes & `The Mantra`',
         sourceAnchor: 'Seturaman (1992), Section III',
         stem: 'In **Sri Aurobindo’s** aesthetic hierarchy (`*The Future Poetry* / Seturaman 1992 Sec. III`), what characterizes **Overhead / Overmind Poetry (`"The Mantra"`)** compared to dynamic **Vital (`Shakespeare`)** or **Intellectual (`Pope/Dryden`)** verse?',
+        stemHi: 'Sri Aurobindo (*The Future Poetry*) के अनुसार गतिशील **Vital** (जैसे Shakespeare) या **Intellectual** (जैसे Pope/Dryden) कविता के मुकाबले **Overhead / Overmind Poetry (’The Mantra’)** की क्या खास पहचान है?',
         options: [
           'Words, inspired meter (*chandas*), and luminous spiritual vision fuse effortlessly from planes **above ordinary discursive intellect**—radiating **Satyam (`Truth`), Śivam (`Harmony`), and Ānanda** directly inside inevitable sound-rhythm!',
           'It intentionally avoids musical rhythm completely to emulate academic footnotes.',
           'It argues Indian sculptures look inferior unless painted in Parisian Impressionist lighting.',
           'It rejects the Vedas and Upaniṣads as primitive un-poetic superstitions.',
         ],
+        optionsHi: [
+          'इसमें शब्द, छंद (*chandas*), और दिव्य आध्यात्मिक दृष्टि सामान्य तर्क-बुद्धि से ऊपर के स्तरों से सहज एक हो जाते हैं—और ध्वनि-लय के भीतर **Satyam**, **Śivam**, और **Ānanda** सीधे चमक उठते हैं।',
+          'यह अकादमिक फुटनोट्स की तरह जानबूझकर किसी भी संगीत या लय से पूरी तरह बचती है।',
+          'यह मानती है कि पेरिस की इम्प्रेशनिस्ट रोशनी में रंगे बिना भारतीय मूर्तियाँ घटिया दिखती हैं।',
+          'यह वेदों और उपनिषदों को पुराना अंधविश्वास मानकर खारिज करती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Sri Aurobindo (`Seturaman Sec. III`)** maps ascending consciousness levels (`Vital → Intellectual → Psychic → Higher/Illumined/Intuitive/Overmind`), crowning **The Mantra** where word-music and direct cosmic truth radiate undivided luminous **Ananda**!',
         teachingTakeaway: '**Aurobindo:** Ascent past Vital & Intellectual wit reaches **Overmind `Mantra`** (`word = rhythm = vision`).',
+        explanationHi:
+          'Sri Aurobindo चेतना की ऊँची सीढ़ियाँ (`Vital → Intellectual → Psychic → Higher/Illumined/Intuitive/Overmind`) बताते हैं, जिनके शिखर पर **The Mantra** आता है जहाँ शब्द, लय और आध्यात्मिक सत्य एक हो जाते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Rhythm Slip',
@@ -1372,16 +1537,25 @@ const suite: CourseStudySuite = {
         topic: 'Kapila Vatsyayan (2006) & K. C. Pandey (1950): Embodiment & Comparative Scope',
         sourceAnchor: 'Kapila Vatsyayan (2006), Intro; K. C. Pandey (1950), Ch. III',
         stem: 'What transformative insight does **Kapila Vatsyayan (`2006`)** contribute in her Introduction to *Bharata: The Nāṭyaśāstra*, complementing **K. C. Pandey’s (`1950`)** philosophical exposition?',
+        stemHi: 'Kapila Vatsyayan (2006) *Bharata: The Nāṭyaśāstra* की अपनी भूमिका में K. C. Pandey (1950) के दार्शनिक विश्लेषण को आगे बढ़ाते हुए क्या अहम बात जोड़ती हैं?',
         options: [
           'Arguing *Nāṭyaśāstra* strictly bans musical rhythm and human posture geometry from theater.',
           'Showing *Nāṭyaśāstra* translates Vedic cosmic symmetry (**Brahmāṇḍa–Piṇḍāṇḍa**, **Maṇḍala**, breath **Prāṇa**, spinal axes) directly into **embodied dance geometry (*Abhinaya*), architecture, and music**—healing any **mind–body split**!',
           'Claiming Bharata copied Aristotle’s *Poetics* line-by-line during Alexander’s campaign.',
           'Asserting *Abhinavagupta* opposed Abhinaya movement because spirit despises physical bodies.',
         ],
+        optionsHi: [
+          'यह तर्क कि *Nāṭyaśāstra* रंगमंच से संगीत की लय और शरीर की मुद्राओं की ज्यामिति को पूरी तरह प्रतिबंधित करता है।',
+          'यह दिखाना कि *Nāṭyaśāstra* वैदिक ब्रह्मांडीय संतुलन (**Brahmāṇḍa–Piṇḍāṇḍa**, **Maṇḍala**, **Prāṇa**, और रीढ़ की धुरी) को सीधे **Abhinaya**, वास्तुकला और संगीत की शारीरिक ज्यामिति में उतारकर **mind–body split** को मिटाता है।',
+          'यह दावा कि Bharata ने सिकंदर के हमले के समय Aristotle के *Poetics* की लाइन-दर-लाइन नकल की थी।',
+          'यह कहना कि Abhinavagupta ने *Abhinaya* का विरोध किया क्योंकि आत्मा शरीर से नफरत करती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Kapila Vatsyayan (`2006`)** demonstrates magnificently how *Nāṭyaśāstra* anchors **cosmic proportions inside organic human movement, space geometry (`Maṇḍala / Bhaṅgas`), and breath**, unifying architecture, sculpture, music, and poetry against disembodied mind-body dualism!',
         teachingTakeaway: '**Vatsyayan (`2006`):** `Brahmāṇḍa–Piṇḍāṇḍa` **Embodied Geometry** (`mind-body unity across all Indian arts`).',
+        explanationHi:
+          'Kapila Vatsyayan (2006) साबित करती हैं कि भारतीय कला सिर्फ दिमाग की अमूर्त कल्पना नहीं है, बल्कि *Nāṭyaśāstra* ब्रह्मांड की व्यवस्था को सीधे सांस, मुद्राओं (**Maṇḍala / Bhaṅgas**) और शरीर की गति में पिरोकर मन-शरीर का भेद खत्म करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Somatic Reversal',
@@ -1408,16 +1582,25 @@ const suite: CourseStudySuite = {
         topic: 'Comparing Modern Defenders Against Colonial Illusionism',
         sourceAnchor: 'Coomaraswamy (1994); Seturaman (1992 Sec. III); Vatsyayan (2006)',
         stem: '**Assertion (`A`):** Despite differing accents (**Coomaraswamy’s yogic `Pramāṇa`**, **Tagore’s `Surplus`**, **Aurobindo’s `Mantra`**, **Vatsyayan’s `Embodied Cosmos`**), Unit 3’s modern thinkers converge decisively against **reductive retinal/material naturalism**.\n**Reason (`R`):** All four uphold Indian art as an **integral cognitive–spiritual revelation of inner rhythm and universal consciousness (`Rasa / Ānanda / Satya`)** rather than passive camera-copying of outer physical surfaces.',
+        stemHi: '**Assertion (`A`):** अलग-अलग शैलियों (**Coomaraswamy का `Pramāṇa`**, **Tagore का `Surplus`**, **Aurobindo का `Mantra`**, **Vatsyayan का `Embodied Cosmos`**) के बावजूद **Unit 3** के चारों आधुनिक विचारक एकमत होकर **सतही भौतिक/कैमरा नकल (retinal naturalism)** का विरोध करते हैं।\n**Reason (`R`):** ये चारों भारतीय कला को बाहरी सतह की फोटो-कॉपी के बजाय आंतरिक लय और सार्वभौमिक चेतना (**Rasa / Ānanda / Satya**) के **संज्ञानात्मक-आध्यात्मिक प्रकटीकरण** के रूप में देखते हैं।',
         options: [
           'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
           '`A` is true, yet `R` is false.',
           'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
           '`A` is false, yet `R` is true.',
         ],
+        optionsHi: [
+          '`A` और `R` दोनों सही हैं, पर `R`, `A` की सही व्याख्या नहीं है।',
+          '`A` सही है, पर `R` गलत है।',
+          '`A` और `R` दोनों सही हैं, और `R`, `A` की सही व्याख्या है।',
+          '`A` गलत है, पर `R` सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Both `A` and `R` cleanly unify Unit 3**: whether framed via yogic archetypes (`Coomaraswamy`), creative Personality (`Tagore`), Overmind rhythm (`Aurobindo`), or *Piṇḍa–Brahmāṇḍa* somatic harmony (`Vatsyayan`), all resist flat photographic mimicry (`A`) precisely through art’s **cognitive–spiritual disclosure (`R`)**!',
         teachingTakeaway: '**Unit 3 Unity:** Diverse idioms (`Sādṛśya / Surplus / Mantra / Maṇḍala`) united against surface photographic mimicry!',
+        explanationHi:
+          'दोनों `A` और `R` पूरे **Unit 3** को एक सूत्र में जोड़ते हैं। चाहे योगिक प्रतीक हों, मानवीय **Surplus**, **Overmind Mantra**, या **Piṇḍa–Brahmāṇḍa** का शारीरिक संतुलन—सब सतही नकल के खिलाफ आंतरिक सत्य के पक्ष में खड़े हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Synthesis Slip',
@@ -1446,16 +1629,25 @@ const suite: CourseStudySuite = {
         topic: 'Immanuel Kant (2008): Disinterested Pleasure & Free Play',
         sourceAnchor: 'Immanuel Kant (2008), Critique of Judgment, pp. 14–27',
         stem: 'In **Immanuel Kant’s *Critique of Judgment* (`2008, pp. 14–27`)**, what does calling aesthetic delight in Beauty **"Disinterested"** strictly entail?',
+        stemHi: 'Immanuel Kant की *Critique of Judgment* (2008) में सुंदरता के आनंद को **Disinterested** कहने का सटीक मतलब क्या है?',
         options: [
           'The observer feels bored, sleepy, and emotionally numb while glancing at great art.',
           'The viewer judges beauty strictly by counting how much retail money a painting fetches at auction.',
           'Beauty automatically coincides with consuming sweet fruits (`The Agreeable`) or fulfilling utilitarian moral rules (`The Good`).',
           'Aesthetic satisfaction arises purely from contemplative **Free Play of Imagination and Understanding** toward form—**free from selfish desire to possess, eat, or clinically use the object** (`enabling Subjective Universality`).',
         ],
+        optionsHi: [
+          'दर्शक महान कला को देखते समय ऊब, नींद और भावनात्मक सुन्नता महसूस करता है।',
+          'दर्शक किसी पेंटिंग की सुंदरता इस बात से नापता है कि नीलामी में वह कितने रुपये में बिकेगी।',
+          'सुंदरता अपने आप मीठे फल खाने (**The Agreeable**) या नैतिक नियम निभाने (**The Good**) के बराबर होती है।',
+          'सौंदर्य का सुख किसी चीज़ के रूप के प्रति **Imagination** और **Understanding** के **Free Play** से आता है—जहाँ उसे पाने, खाने या इस्तेमाल करने का कोई निजी स्वार्थ नहीं होता (जिससे **Subjective Universality** संभव होती है)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Kant (`2008, pp. 14–27`)** contrasts **The Beautiful** (`Disinterested delight in free contemplative form`) directly against **The Agreeable** (`bodily craving interest`) and **The Good** (`moral/practical interest`)—allowing subjective taste to claim universal assent!',
         teachingTakeaway: '**Kant’s Disinterestedness** = free from possessive/utilitarian stakes (`NOT cold apathy!`) via **Free Play**.',
+        explanationHi:
+          'Kant सुंदर (**The Beautiful**) को शारीरिक लालसा (**The Agreeable**) और नैतिक/व्यावहारिक उपयोग (**The Good**) से अलग करते हैं। **Disinterested** होने का मतलब ठंडापन नहीं, बल्कि बिना किसी स्वार्थी मालिकाना हक के रूप का स्वतंत्र आनंद लेना है।',
         distractorAnalysis: {
           0: {
             trapName: 'Everyday Word Trap ("Uninterested = Bored")',
@@ -1482,16 +1674,25 @@ const suite: CourseStudySuite = {
         topic: 'Rachel Zuckert (2003): Herder Contra Kant on the Sublime',
         sourceAnchor: 'Rachel Zuckert (2003), JAAC 61(3): 217–232',
         stem: 'What central criticism does **Johann Gottfried Herder** (`examined in Rachel Zuckert 2003`) level against **Kant’s theory of the Sublime** (`"Awe or Envy"`)?',
+        stemHi: 'Johann Gottfried Herder (जिसे Rachel Zuckert 2003 ने जाँचा है) Kant के **Sublime** सिद्धांत (’Awe or Envy’) पर क्या मुख्य आलोचना करते हैं?',
         options: [
           'By making terrifying Alps serve purely as a foil so human Reason celebrates its own moral superiority *over* crushed nature, **Kant turns humble cosmic `Awe` into disguised rational self-worship / `"Envy"`** (`whereas **Herder** restores embodied sympathetic communion **within** nature’s creative splendor`).',
           'Herder insists ocean storms and volcanoes are ugly mistakes incapable of evoking aesthetic elevation.',
           'Herder defends raw selfish biological hunger as the essence of mathematical Sublimity.',
           'Herder agrees entirely with Kant and attacks Bharata’s *Nāṭyaśāstra* instead.',
         ],
+        optionsHi: [
+          'भयानक आल्प्स पहाड़ों को सिर्फ एक बहाना बनाकर जिससे इंसान की **Reason** कुचली हुई प्रकृति पर अपनी नैतिक श्रेष्ठता का जश्न मनाए, Kant विनम्र विस्मय (**Awe**) को छुपे हुए बौद्धिक अहंकार / **’Envy’** में बदल देते हैं (जबकि Herder प्रकृति के भीतर रहकर उससे सहानुभूतिपूर्ण जुड़ाव को वापस लाते हैं)।',
+          'Herder जोर देते हैं कि समुद्री तूफान और ज्वालामुखी बदसूरत गलतियाँ हैं जो कोई ऊँचा भाव नहीं जगा सकते।',
+          'Herder कच्ची स्वार्थी जैविक भूख को ही गणितीय **Sublimity** का सार मानते हैं।',
+          'Herder पूरी तरह Kant से सहमत होकर उल्टा Bharata के *Nāṭyaśāstra* पर हमला करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Zuckert (`2003, pp. 217–232`)** illuminates Herder’s piercing insight: Kant treats wild nature solely as an defeated enemy spotlighting internal human supersensible Reason (**"Envy/Egoism"**), whereas **Herder** grounds the Sublime in **sympathetic, relational reverence (`Awe`) connecting embodied humanity cleanly to grand creative Nature**!',
         teachingTakeaway: '**Zuckert (`2003`):** **Herder (`relational Awe *within* nature`)** vs. **Kant (`moral Reason triumphing *over* crushed nature`)**.',
+        explanationHi:
+          'Zuckert (2003) बताती हैं कि Kant के **Sublime** में इंसान पहले प्रकृति के सामने छोटा पड़ता है पर फिर अपनी **Reason** को प्रकृति से ऊपर मानकर खुश होता है—जिसे Herder ’Envy’ या अहंकार कहते हैं और इसकी जगह प्रकृति के साथ विनम्र **Awe** रखते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Sublime Inversion',
@@ -1518,16 +1719,25 @@ const suite: CourseStudySuite = {
         topic: 'Gordon Graham (2005): Critique of Simple Western Art Theories',
         sourceAnchor: 'Gordon Graham (2005), pp. 3–73',
         stem: 'In **Gordon Graham’s (`2005, pp. 3–73`)** *Philosophy of the Arts*, why do simple **Hedonism (`Art = Amusement`)** and naive **Imitation (`Mimesis`)** fail as general accounts of artistic value?',
+        stemHi: 'Gordon Graham (2005) की *Philosophy of the Arts* में साधारण **Hedonism** (`Art = Amusement`) और सीधी **Imitation (`Mimesis`)** कला के मूल्य की सामान्य व्याख्या के रूप में क्यों नाकाम होते हैं?',
         options: [
           'Because no Western philosopher ever wrote about tragic plays or classical symphony music.',
           'Because **Hedonism** cannot explain why harrowing tragedy illuminates human truth rather than entertaining like candy, while strict **Imitation** collapses on **non-representational arts (`pure instrumental music, architecture`)**—pointing toward **normative expressive & cognitive enlightenment**.',
           'Because architecture counts strictly as heavy plumbing rather than artistic spatial form.',
           'Because every painting replicates identical geometric molecules regardless of viewer culture.',
         ],
+        optionsHi: [
+          'क्योंकि किसी भी पश्चिमी दार्शनिक ने कभी दुखद नाटकों या सिम्फनी संगीत पर कुछ नहीं लिखा।',
+          'क्योंकि **Hedonism** यह नहीं समझा सकता कि दर्दनाक त्रासदी मनोरंजन की मिठाई न होकर भी जीवन का सच कैसे दिखाती है, और **Imitation** बिना किसी नकल वाली कलाओं (जैसे शुद्ध वाद्य संगीत और वास्तुकला) पर फेल हो जाती है—जो हमें **expressive & cognitive enlightenment** की ओर ले जाता है।',
+          'क्योंकि वास्तुकला कला नहीं बल्कि सिर्फ भारी प्लंबिंग का काम मानी जाती है।',
+          'क्योंकि संस्कृति चाहे कोई भी हो, हर पेंटिंग एक जैसे ज्यामितीय अणुओं की नकल करती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**Gordon Graham (`2005, pp. 3–73`)** dismantles **Pleasure/Amusement (`tragedy ≠ pleasant candy`)**, **Optical Mimesis (`music & cathedrals don’t copy portraits`)**, and crude **Emotional Venting (`Expressivism` missing craft)**—building toward **cognitive-imaginative illumination**!',
         teachingTakeaway: '**Graham (`2005`):** Tragedy defeats naive **Hedonism**; Music/Architecture defeats naive **Mimesis**!',
+        explanationHi:
+          'Gordon Graham दिखाते हैं कि अगर कला सिर्फ मज़ा होती तो लोग दुखद नाटक क्यों देखते, और अगर कला सिर्फ नकल होती तो संगीत या ताजमहल किसकी नकल हैं? इसलिए कला का असली मूल्य हमारे बोध और भावनाओं को गहरा करने में है।',
         distractorAnalysis: {
           0: {
             trapName: 'Historical Absurdity',
@@ -1554,16 +1764,25 @@ const suite: CourseStudySuite = {
         topic: 'Raniero Gnoli (1968) & K. C. Pandey (1950): `Brahmāsvāda-sahodara`',
         sourceAnchor: 'Raniero Gnoli (1968), pp. 1–78; K. C. Pandey (1950), Ch. X',
         stem: 'Why does **Abhinavagupta** (**Raniero Gnoli 1968; K. C. Pandey 1950**) precisely designate **Aesthetic Relish (`Rasāsvāda`)** as **`Brahmāsvāda-sahodara` (`twin brother of Brahman-realization`)** rather than equating Art outright with **permanent mystical Mokṣa (`Brahmāsvāda`)**?',
+        stemHi: 'Abhinavagupta (Gnoli 1968; Pandey 1950) कला के आनंद (**Rasāsvāda**) को सीधे स्थायी मोक्ष (**Brahmāsvāda**) के बराबर मानने के बजाय **Brahmāsvāda-sahodara** (ब्रह्मानंद का सगा भाई) क्यों कहते हैं?',
         options: [
           'Because Abhinavagupta claimed theater spectators remain trapped in greedy everyday selfish desires (*Rajas/Tamas*).',
           'Because Abhinavagupta valued artistic pleasure strictly below reading dry Sanskrit dictionaries.',
           'Because while Art removes ego-obstacles to awaken self-luminous **`Camatkāra` (consciousness resting blissfully in itself — *Viśrānti*)**, subtle universalized emotional seeds (**Vāsanās**) remain tenderly luminous inside temporal theater—unlike permanent non-dual yogic *Brahmāsvāda* where *Vāsanās* cease altogether!',
           'Because **K. C. Pandey (`1950`)** argued Indian aesthetics lacks any relationship whatsoever with spiritual philosophy.',
         ],
+        optionsHi: [
+          'क्योंकि उनके अनुसार नाटक के दर्शक हमेशा लालच और स्वार्थी इच्छाओं (*Rajas/Tamas*) में ही फंसे रहते हैं।',
+          'क्योंकि वे कला के आनंद को सूखे संस्कृत शब्दकोश पढ़ने से भी कमतर आंकते थे।',
+          'क्योंकि कला अहंकार की रुकावटें हटाकर आत्म-प्रकाशित **Camatkāra** (चेतना का खुद में विश्राम — **Viśrānti**) तो जगाती है, पर नाटक के दौरान सूक्ष्म भावनात्मक संस्कार (**Vāsanās**) कोमल रूप से बने रहते हैं—जबकि स्थायी योगिक **Brahmāsvāda** में *Vāsanās* पूरी तरह मिट जाती हैं।',
+          'क्योंकि K. C. Pandey (1950) ने कहा कि भारतीय सौंदर्यशास्त्र का आध्यात्मिक दर्शन से कोई लेना-देना नहीं है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**Gnoli (`1968, pp. 1–78`)** & **Pandey (`1950, Ch. X`)** highlight this exact surgical line: Art (*Rasāsvāda*) breaks selfish *Rajas/Tamas* like *Brahmāsvāda*, yet preserves purified **Vāsanās** inside temporal contemplation—making it *Sahodara* (**twin sibling**, NOT literal eternal *Mokṣa*)!',
         teachingTakeaway: '**`Brahmāsvāda-sahodara` (`Twin!`)** = Non-egoic *Camatkāra* + preserved gentle **Vāsanās** (`temporary contemplation ≠ permanent Mokṣa`).',
+        explanationHi:
+          'Gnoli और Pandey इस बारीक सीमा को साफ करते हैं: **Rasāsvāda** और **Brahmāsvāda** दोनों में स्वार्थ मिटकर चेतना शांत होती है (**Camatkāra**), लेकिन कला में **Vāsanās** बनी रहने से यह अनुभव अस्थायी होता है—इसलिए यह मोक्ष का सगा भाई है, खुद मोक्ष नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Egoism Misread',
@@ -1590,16 +1809,25 @@ const suite: CourseStudySuite = {
         topic: 'Kant vs. Abhinavagupta Cross-Cultural Capstone (`Unit 4`)',
         sourceAnchor: 'Kant (2008); Zuckert (2003); Pandey (1950); Gnoli (1968)',
         stem: 'Evaluate three authoritative comparative claims closing **Unit 4 (*Metaphysics of Indian & Western Aesthetics*)**:\n1. **Kant’s Disinterested Pleasure** (`suspension of possessive/appetitive desire`) shares striking structural kinship with **Abhinavagupta’s *Alaukika Sādhāraṇīkaraṇa***.\n2. Unlike **Kant’s formalistic suspicion of deeply stirred personal emotion**, **Abhinavagupta (`Gnoli 1968`)** treats universalized human emotions (**Sthāyibhāvas**: *Rati, Śoka, Vīra*) as active fuel ascending into blissful ***Camatkāra***.\n3. Both **Kant (`Critique of Judgment`)** and **Herder (`Zuckert 2003`)** insist natural Alps prove human moral Reason dominates physical nature through "envy."\n\nWhich are **CORRECT**?',
+        stemHi: '**Unit 4** (*Metaphysics of Indian & Western Aesthetics*) के इन तीन तुलनात्मक कथनों पर विचार करें:\n1. Kant का **Disinterested Pleasure** (पाने या भोगने की इच्छा का निलंबन) Abhinavagupta के **Alaukika Sādhāraṇīkaraṇa** से गहरी संरचनात्मक समानता रखता है।\n2. गहरी निजी भावनाओं को लेकर Kant के संदेह के उलट, Abhinavagupta (Gnoli 1968) सार्वभौमिक हुई मानवीय भावनाओं (**Sthāyibhāvas**: *Rati, Śoka, Vīra*) को ही **Camatkāra** तक पहुँचने का सक्रिय ईंधन मानते हैं।\n3. Kant और Herder (Zuckert 2003) दोनों जोर देते हैं कि आल्प्स पर्वत ’envy’ के ज़रिए प्रकृति पर इंसान के नैतिक प्रभुत्व को साबित करते हैं।\n\nइनमें से कौन से कथन **सही** हैं?',
         options: [
           'Only 1',
           'Only 2',
           'Only 2 and 3',
           '1 and 2 only',
         ],
+        optionsHi: [
+          'केवल 1',
+          'केवल 2',
+          'केवल 2 और 3',
+          'केवल 1 और 2',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements **1** (`Disinterestedness ↔ Alaukika ego-suspension`) and **2** (`Kant’s formal rule-free coolness vs. Abhinavagupta’s emotion-transformed Camatkāra`) capture **Pandey (`1950`) & Gnoli (`1968`)** seamlessly! Statement **3** wrongly lumps **Herder** inside Kant’s camp when **Herder (`Zuckert 2003`)** explicitly attacked Kant’s `"Envy"` view!',
         teachingTakeaway: '**Kinship in Ego-Suspension (`1`) + Indian Emotion Ascent (`2`)** vs. **Herder opposing Kantian Envy (`NOT 3`)**.',
+        explanationHi:
+          'कथन 1 (दोनों में निजी स्वार्थ का हटना) और 2 (Kant का रूपवाद बनाम Abhinavagupta का भावनाओं को **Camatkāra** में बदलना) बिल्कुल सटीक हैं। कथन 3 गलत है क्योंकि Herder ही Kant के ’envy’ या प्रकृति पर प्रभुत्व वाले भाव का विरोध करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed East–West Divergence',
@@ -1627,6 +1855,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Bharata’s Rasa-Sūtra & Classical Commentators',
         instruction: 'Match each **Unit 1 theorist or technical factor** (`Column A`) to its exact **doctrine or dramatic role** (`Column B`).',
+        instructionHi:
+          '**Unit 1** के प्रत्येक विचारक या तकनीकी तत्व (`Column A`) को उसके सही सिद्धांत या नाटकीय भूमिका (`Column B`) से मिलाएँ।',
         columnAHeader: 'Unit 1 Term / Thinker',
         columnBHeader: 'Exact Doctrine / Dramatic Role',
         pairs: [
@@ -1635,30 +1865,40 @@ const suite: CourseStudySuite = {
             left: 'Vibhāva & Anubhāva',
             right: 'Objective scene triggers and visible bodily expressions that awaken a spectator’s latent Sthāyibhāva',
             rationale: 'Combined with **Vyabhicāribhāvas** in **Bharata’s *Rasa-sūtra* (`Ghosh 1950`)**.',
+            rationaleHi:
+              '**Vibhāva & Anubhāva** वे बाहरी कारण और शारीरिक हाव-भाव हैं जो मिलकर दर्शक के भीतर सोए **Sthāyibhāva** को जगाते हैं (Bharata के *Rasa-sūtra* के अनुसार)।',
           },
           {
             id: 'u1_m1_p2',
             left: 'Bhaṭṭa Lollaṭa (Utpattivāda)',
             right: 'Early Mīmāṃsā-style theory locating real generated Rasa inside historical Rāma and superimposed on the actor',
             rationale: 'Criticized by Śaṅkuka and Abhinavagupta for leaving spectators passively outside.',
+            rationaleHi:
+              '**Bhaṭṭa Lollaṭa (Utpattivāda)** का प्रारंभिक सिद्धांत मानता है कि असली **Rasa** ऐतिहासिक Rāma में पैदा होता है और actor पर आरोपित किया जाता है।',
           },
           {
             id: 'u1_m1_p3',
             left: 'Śrī Śaṅkuka (Anumitivāda)',
             right: 'Nyāya-based theory invoking the painted horse maxim to argue spectators logically infer Rāma’s feeling',
             rationale: '**Citraturaga-nyāya** (`Choudhary 2020; Pushpendra Kumar 2006`).',
+            rationaleHi:
+              '**Śrī Śaṅkuka (Anumitivāda)** पेंटिंग के घोड़े (**Citraturaga-nyāya**) के उदाहरण से तर्क देते हैं कि दर्शक *Nyāya* अनुमान से Rāma के भाव को समझते हैं।',
           },
           {
             id: 'u1_m1_p4',
             left: 'Bhaṭṭanāyaka (Bhuktivāda)',
             right: 'Introduced Bhāvakatva universalization (Sādhāraṇīkaraṇa) and Sattva enjoyment to transform tragic grief into bliss',
             rationale: 'Coined **Sādhāraṇīkaraṇa** (`Seturaman 1992 Sec. I`) breaking personal ego barriers.',
+            rationaleHi:
+              '**Bhaṭṭanāyaka (Bhuktivāda)** ने **Bhāvakatva (Sādhāraṇīkaraṇa)** और **Sattva** आनंद की बात करके समझाया कि दुखद दृश्य भी दर्शक को सुख कैसे देते हैं।',
           },
           {
             id: 'u1_m1_p5',
             left: 'Abhinavagupta (Abhivyaktivāda)',
             right: 'Replaced redundant Bhāvakatva with Ānandavardhana’s Vyañjanā to awaken universal Vāsanās inside Sahṛdayas',
             rationale: 'Crowned Indian aesthetics by fusing **Sādhāraṇīkaraṇa** cleanly with **Dhvani**.',
+            rationaleHi:
+              '**Abhinavagupta (Abhivyaktivāda)** ने फालतू **Bhāvakatva** को हटाकर Ānandavardhana की **Vyañjanā** से **Sahṛdayas** के भीतर **Vāsanās** को जगाने का सिद्धांत दिया।',
           },
         ],
       },
@@ -1668,6 +1908,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Elements & Schools of Indian Poetics',
         instruction: 'Match each **Unit 2 poetic element or scholar** (`Column A`) to its exact **theoretical thesis** (`Column B`).',
+        instructionHi:
+          '**Unit 2** के प्रत्येक काव्य तत्व या विद्वान (`Column A`) को उसके सटीक सिद्धांत (`Column B`) से मिलाएँ।',
         columnAHeader: 'Poetic Element / Scholar',
         columnBHeader: 'Theoretical Thesis',
         pairs: [
@@ -1676,30 +1918,40 @@ const suite: CourseStudySuite = {
             left: 'Vyañjanā / Dhvani (Ānandavardhana)',
             right: 'Irreducible suggestive resonance illuminating unspoken emotional Rasa even while literal words remain entirely valid',
             rationale: '**Seturaman Sec. II** — distinct from blocked-literal *Lakṣaṇā* and dry *Anumāna*.',
+            rationaleHi:
+              '**Vyañjanā / Dhvani** (Ānandavardhana) वह अनूठी व्यंजना शक्ति है जो सीधे अर्थ के सही रहते हुए भी अनकहे **Rasa** को चमकाती है।',
           },
           {
             id: 'u2_m1_p2',
             left: 'Bhartṛhari’s Sphoṭa',
             right: 'Partless holistic meaning flashing instantaneously past successive phonetic syllables, inspiring Dhvani poetics',
             rationale: '**Ānandavardhana** explicitly models poetic suggestion after *Vaiyākaraṇa* **Sphoṭa**.',
+            rationaleHi:
+              '**Bhartṛhari’s Sphoṭa** एक के बाद एक आने वाली ध्वनियों के पार एक झटके में चमकने वाला अखंड अर्थ है, जिससे **Dhvani** सिद्धांत को प्रेरणा मिली।',
           },
           {
             id: 'u2_m1_p3',
             left: 'Kṣemendra’s Aucitya',
             right: 'Harmonic propriety ensuring diction, meter, and ornaments fit emotional mood like fitting jewels rather than clashing',
             rationale: '`Aucitya` functions as the life-breath maintaining *Rasa* coherence (`Choudhary 2020`).',
+            rationaleHi:
+              '**Kṣemendra’s Aucitya** वह तालमेल और औचित्य है जो तय करता है कि भाषा, छंद और अलंकार भाव के हिसाब से जंचें, आपस में टकराएँ नहीं।',
           },
           {
             id: 'u2_m1_p4',
             left: 'V. Raghavan (Number of Rasas)',
             right: 'Defended Śānta as the Ninth supreme Rasa anchored positively in lucid equanimity Śama and Tattvajñāna',
             rationale: '**V. Raghavan (`1975 Intro`)** surveys Bharata’s 8 Rasas up through *Śānta* and *Bhakti*.',
+            rationaleHi:
+              '**V. Raghavan** (*Number of Rasas*) ने **Śama** और **Tattvajñāna** के सकारात्मक आधार पर **Śānta** को नौवें सर्वोच्च **Rasa** के रूप में स्थापित किया।',
           },
           {
             id: 'u2_m1_p5',
             left: 'Viśvanātha (Honeywell 1969)',
             right: 'Formulated Vākyaṃ rasātmakaṃ kāvyam making unified Rasa the sole constitutive line distinguishing true poetry',
             rationale: '**J. A. Honeywell (`1969`)** expounds Viśvanātha’s uncompromising Rasa-unity criterion.',
+            rationaleHi:
+              '**Viśvanātha** (Honeywell 1969) ने `Vākyaṃ rasātmakaṃ kāvyam` का सूत्र देकर एकीकृत **Rasa** को ही सच्ची कविता की कसौटी बनाया।',
           },
         ],
       },
@@ -1709,6 +1961,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Modern Reconstructors & Critics of Indian Aesthetics',
         instruction: 'Match each **Unit 3 thinker** (`Column A`) to their exact **core aesthetic thesis** (`Column B`).',
+        instructionHi:
+          '**Unit 3** के प्रत्येक आधुनिक विचारक (`Column A`) को उनके मूल सौंदर्य-सिद्धांत (`Column B`) से मिलाएँ।',
         columnAHeader: 'Modern Thinker',
         columnBHeader: 'Core Aesthetic Contribution',
         pairs: [
@@ -1717,30 +1971,40 @@ const suite: CourseStudySuite = {
             left: 'Ananda K. Coomaraswamy',
             right: 'Grounds multi-armed iconography in yogic visualization Pramāṇa and Sādṛśya against optical camera realism',
             rationale: '*Transformation of Nature in Art* (`1994, pp. 1–34`): art imitates *Natura Naturans*.',
+            rationaleHi:
+              '**Ananda K. Coomaraswamy** बाहरी कैमरे जैसी नकल के खिलाफ कई भुजाओं वाली मूर्तियों को योगिक **Pramāṇa** और **Sādṛśya** पर आधारित बताते हैं।',
           },
           {
             id: 'u3_m1_p2',
             left: 'Rabindranath Tagore',
             right: 'Defines art as Creative Surplus overflowing biological survival when personality senses kinship (Satya over Tathya)',
             rationale: '**Seturaman Sec. III & Appendix** grounded in Upaniṣadic *Raso vai saḥ*.',
+            rationaleHi:
+              '**Rabindranath Tagore** कला को जीवित रहने की ज़रूरत से ऊपर मानवीय **Surplus** मानते हैं, जो आत्मीयता और **Satya** (तथ्य **Tathya** से ऊपर) से उपजता है।',
           },
           {
             id: 'u3_m1_p3',
             left: 'Sri Aurobindo',
             right: 'Maps ascending inspiration planes culminating in Overmind Mantra uniting rhythmic word directly with spiritual Truth-Light',
             rationale: '*The Future Poetry* (`Seturaman Sec. III`) above vital or purely intellectual wit.',
+            rationaleHi:
+              '**Sri Aurobindo** प्रेरणा की ऊँची सीढ़ियाँ बताते हैं जो **Overmind Mantra** तक जाती हैं, जहाँ शब्द, लय और आध्यात्मिक सत्य एक हो जाते हैं।',
           },
           {
             id: 'u3_m1_p4',
             left: 'K. C. Pandey',
             right: 'Systematically articulates Abhinavagupta’s Pratyabhijñā aesthetic categories in structured comparative dialogue with Western Idealism',
             rationale: '*Comparative Aesthetics Vol. II* (`1950 Ch. III`) bridging Kashmir Śaivism and modern philosophy.',
+            rationaleHi:
+              '**K. C. Pandey** ने Abhinavagupta के कश्मीरी शैव (**Pratyabhijñā**) सौंदर्यशास्त्र को पश्चिमी आदर्शवाद के साथ व्यवस्थित संवाद में रखा।',
           },
           {
             id: 'u3_m1_p5',
             left: 'Kapila Vatsyayan',
             right: 'Uncovers Brahmāṇḍa–Piṇḍāṇḍa cosmic geometry uniting dance posture, architecture, rhythm, and somatic Abhinaya',
             rationale: '*Bharata: The Nāṭyaśāstra* (`2006 Intro`) overcoming Cartesian mind–body separation.',
+            rationaleHi:
+              '**Kapila Vatsyayan** ने *Nāṭyaśāstra* में **Brahmāṇḍa–Piṇḍāṇḍa** की ज्यामिति खोजी, जो नृत्य, शरीर के **Abhinaya** और वास्तुकला को जोड़कर मन-शरीर का भेद मिटाती है।',
           },
         ],
       },
@@ -1750,6 +2014,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Kant, Herder/Zuckert, Graham & Abhinavagupta (`Gnoli`)',
         instruction: 'Match each **Unit 4 comparative concept or text** (`Column A`) to its exact **metaphysical thesis** (`Column B`).',
+        instructionHi:
+          '**Unit 4** की प्रत्येक तुलनात्मक अवधारणा या ग्रंथ (`Column A`) को उसके सही दार्शनिक निष्कर्ष (`Column B`) से मिलाएँ।',
         columnAHeader: 'Comparative Concept / Text',
         columnBHeader: 'Exact Metaphysical Meaning',
         pairs: [
@@ -1758,30 +2024,40 @@ const suite: CourseStudySuite = {
             left: 'Kant’s Free Play & Disinterestedness',
             right: 'Non-possessive contemplative harmony between Imagination and Understanding claiming subjective universality without rules',
             rationale: '**Immanuel Kant (`2008, pp. 14–27`)** separating Beauty from Agreeable appetite and Moral Good.',
+            rationaleHi:
+              '**Kant’s Free Play & Disinterestedness** स्वार्थ-रहित मन में **Imagination** और **Understanding** का ऐसा तालमेल है जो बिना तय नियमों के सार्वभौमिक सहमति मांगता है।',
           },
           {
             id: 'u4_m1_p2',
             left: 'Herder contra Kant (Zuckert 2003)',
             right: 'Critiques Kantian Sublime as rational self-worship over nature in favor of embodied sympathetic cosmic Awe',
             rationale: '**Rachel Zuckert (`2003, pp. 217–232`)** *"Awe or Envy"* comparison.',
+            rationaleHi:
+              '**Herder contra Kant** (Zuckert 2003) Kant के **Sublime** को प्रकृति पर बुद्धि के अहंकारी प्रभुत्व के रूप में आलोचित कर विनम्र **Awe** का समर्थन करते हैं।',
           },
           {
             id: 'u4_m1_p3',
             left: 'Gordon Graham’s Anti-Mimesis Critique',
             right: 'Demonstrates pure music and architecture refute optical copying while tragedy refutes simplistic entertainment Hedonism',
             rationale: '**Gordon Graham (`2005, pp. 3–73`)** clearing space for normative artistic illumination.',
+            rationaleHi:
+              '**Gordon Graham’s Anti-Mimesis Critique** दिखाता है कि शुद्ध संगीत व वास्तुकला नकल सिद्धांत को और त्रासदी मनोरंजन-सुखवाद (**Hedonism**) को गलत साबित करती है।',
           },
           {
             id: 'u4_m1_p4',
             left: 'Camatkāra & Viśrānti (Gnoli 1968)',
             right: 'Wondrous unobstructed self-luminous rest inside purified consciousness attained when universalized Rasa quiets selfish ego',
             rationale: '**Raniero Gnoli (`1968, pp. 1–78`)** & **K. C. Pandey (`1950 Ch. X`)**.',
+            rationaleHi:
+              '**Camatkāra & Viśrānti** (Gnoli 1968) वह बिना-रुकावट आत्म-प्रकाशित विश्राम है जो स्वार्थ मिटने पर **Rasa** के स्वाद में चेतना को मिलता है।',
           },
           {
             id: 'u4_m1_p5',
             left: 'Brahmāsvāda-sahodara',
             right: 'Designating art’s ego-free bliss as twin brother to Absolute realization while subtly retaining temporal emotional Vāsanās',
             rationale: 'Maintains vital border between **Rasāsvāda** (`temporal aesthetic grace`) and permanent yogic **Mokṣa**.',
+            rationaleHi:
+              '**Brahmāsvāda-sahodara** कला के अहंकार-मुक्त आनंद को ब्रह्म-साक्षात्कार का सगा भाई बताता है, बस इसमें सूक्ष्म **Vāsanās** अस्थायी रूप से बनी रहती हैं।',
           },
         ],
       },
@@ -1796,6 +2072,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'State **Bharata Muni’s *Rasa-sūtra* (`NS VI.31`)**, distinguish **Sthāyibhāva** from **Rasa**, and explain **Bhaṭṭanāyaka & Abhinavagupta’s Theory of Generalisation (`Sādhāraṇīkaraṇa`)**.',
+        questionHi:
+          'Bharata Muni के **Rasa-sūtra (`NS VI.31`)** को लिखें, **Sthāyibhāva** और **Rasa** के बीच फर्क समझाएँ, और Bhaṭṭanāyaka व Abhinavagupta के **Sādhāraṇīkaraṇa** (Universalization) के सिद्धांत की व्याख्या करें।',
         keyTermsToInclude: [
           'Vibhāva, Anubhāva, Vyabhicāribhāva → Sthāyibhāva',
           'Laukika Bhāva vs. Alaukika Rasa',
@@ -1810,6 +2088,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'At the core of Bharata’s *Nāṭyaśāstra* (`VI.31`, *Ghosh 1950*; *Pushpendra Kumar 2006*) lies the *Rasa-sūtra*: **`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`**—meaning **Rasa** (`aesthetic essence`) arises when **Triggers** (`Vibhāvas`: hero, heroine, moonlight), **Bodily Expressions** (`Anubhāvas`: glances, tremor), and **33 Fleetings** (`Vyabhicāribhāvas`: anxiety, shyness) coalesce to awaken a cultivated spectator’s (**Sahṛdaya’s**) latent **Sthāyibhāva** (`love, courage, sorrow...`).\n\nCrucially, raw personal **`Bhāva` (`e.g. Laukika *Śoka*/grief hurting one’s heart`) is NOT `Rasa`**! How then does watching Sītā’s banishment (**Karuṇa-Rasa**) delight rather than torture theater audiences? Pioneered by **Bhaṭṭanāyaka (`Bhāvakatva`)** and refined by **Abhinavagupta (`Vyañjanā / Abhivyakti`)**, **The Theory of Generalisation (`Sādhāraṇīkaraṇa`)** explains that verse, music, and dramatic stylization detach depicted events from private spatio-temporal ego bonds (*"neither threatening strictly ME nor alienating an enemy"*). Freed from greedy *Rajas/Tamas* self-concern, latent universal traces (*Vāsanās*) blossom effortlessly inside luminous empathetic awareness (**Alaukika Ānanda**).',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत Bharata के प्रसिद्ध सूत्र `Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ` से करें, जिसका मतलब है कि कारण (**Vibhāva**), हाव-भाव (**Anubhāva**) और अस्थायी भाव (**Vyabhicāribhāva**) के मेल से **Rasa** पैदा होता है। फिर **Laukika Bhāva / Sthāyibhāva** (जैसे असली जीवन का दुख *Śoka*, जो पीड़ा देता है) और **Alaukika Rasa** (जैसे *Karuṇa-Rasa*, जो कला में आनंद देता है) का साफ फर्क बताएँ। इसके बाद समझाएँ कि Bhaṭṭanāyaka का **Sādhāraṇīkaraṇa** ’यह मेरा है या दुश्मन का’ वाली व्यक्तिगत सीमा को कैसे हटाता है, और कैसे Abhinavagupta ने इसे **Vyañjanā** से जोड़कर **Sahṛdaya** के भीतर सार्वभौमिक आनंद की व्याख्या की।',
         examinerNote:
           'Verify exact components of the **Rasa-sūtra** and crisp distinction separating painful **`Bhāva`** from blissful **`Alaukika Rasa`** via **Sādhāraṇīkaraṇa**.',
         sourceAnchor: 'Ghosh (1950); Pushpendra Kumar (2006); Seturaman (1992 Sec. I)',
@@ -1822,6 +2102,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Contrast the **four classical interpretations of Bharata’s *Rasa-sūtra*** (`Lollaṭa, Śaṅkuka, Bhaṭṭanāyaka, Abhinavagupta` — *Abhinavabhāratī*), noting also how **S. K. Saxena (`2009`)** extends aesthetic responsiveness to pure instrumental **Hindustani music**.',
+        questionHi:
+          '*Abhinavabhāratī* के आधार पर Bharata के **Rasa-sūtra** की चार शास्त्रीय व्याख्याओं (**Lollaṭa, Śaṅkuka, Bhaṭṭanāyaka, Abhinavagupta**) की तुलना करें, और बताएँ कि S. K. Saxena (2009) इस सौंदर्य-बोध को शुद्ध हिंदुस्तानी वाद्य संगीत तक कैसे बढ़ाते हैं।',
         keyTermsToInclude: [
           'Bhaṭṭa Lollaṭa (Utpattivāda / Production)',
           'Śrī Śaṅkuka (Anumitivāda / Citraturaga-nyāya)',
@@ -1836,6 +2118,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Bharata’s cryptic *Saṃyogād* ("union") and *Niṣpattiḥ* ("arising") sparked a thrilling four-stage hermeneutic debate documented inside **Abhinavagupta’s *Abhinavabhāratī*** (`Pushpendra Kumar 2006; Choudhary 2020`).\n\n1. **Bhaṭṭa Lollaṭa (*Utpattivāda* — Causal Production):** Reading `NS VI.31` along Mīmāṃsā causal lines, Lollaṭa claims *Rasa* literally produces inside historical Rāma and gets **superimposed** imaginatively onto the skilled actor. *Critical Flaw:* If *Rasa* sits inside dead Rāma or acting tricks, why does the *spectator’s* heart melt?\n2. **Śrī Śaṅkuka (*Anumitivāda* — Nyāya Inference):** Like judging a painted stallion (**Citraturaga-nyāya**: neither living horse nor delusive lie), spectators **infer** Rāma’s sorrow cleanly from an actor’s practiced gestures (*Anubhāvas*). *Critical Flaw (`Abhinavagupta`):* Third-person logical inference yields cool propositional recognition, NEVER direct intoxicating savoring (*āsvāda*)!\n3. **Bhaṭṭanāyaka (*Bhuktivāda* — Enjoyment):** Bhaṭṭanāyaka switches location straight inside the **spectator** via *Sādhāraṇīkaraṇa* (**Bhāvakatva** strips private ego attachment; **Bhojakatva** activates serene *Sattva* bliss). Yet inventing two novel mysterious poetic powers breached linguistic parsimony!\n4. **Abhinavagupta (*Abhivyaktivāda* — Manifestation):** Preserving **Sādhāraṇīkaraṇa**, Abhinavagupta deploys **Ānandavardhana’s *Vyañjanā* (`Suggestion`)**: once stage craft dissolves the **7 *Rasa-Vighnas*** (`disbelief, ego-proximity, obscurity...`), dormant universal *Vāsanās* inside responsive **Sahṛdayas** manifest directly as self-luminous **Camatkāra**.\n\n**Extension to Music (`Saxena 2009, pp. 1–30`):** Proving aesthetic openness transcends narrative words cleanly, **S. K. Saxena** demonstrates how *Hindustani Classical Rāga and Tāla* embody living contemplative symmetry directly in sonic time—confirming **Sahṛdaya** attunement applies across pure non-representational sound too!',
+        simpleAnswerHi:
+          'इस 10-अंक के उत्तर में चारों आचार्यों का क्रम साफ रखें: (1) Bhaṭṭa Lollaṭa (**Utpattivāda** — Rāma में उत्पन्न और actor पर आरोपित), (2) Śrī Śaṅkuka (**Anumitivāda** — **Citraturaga-nyāya** के ज़रिए दर्शक द्वारा अनुमान), (3) Bhaṭṭanāyaka (**Bhuktivāda** — **Sādhāraṇīkaraṇa** और **Sattva** आनंद की खोज, पर दो अतिरिक्त शक्तियाँ), और (4) Abhinavagupta (**Abhivyaktivāda** — अतिरिक्त शक्तियाँ हटाकर **Vyañjanā** से **Sahṛdaya** की **Vāsanās** का प्रकटीकरण)। हर सिद्धांत की खूबी और दूसरे की आलोचना सटीक लिखें। अंत में Sushil Kumar Saxena (2009) को जोड़ें, जो दिखाते हैं कि बिना शब्दों या कहानी के भी हिंदुस्तानी संगीत में **Rāga** (*mīṇḍ*) और **Tāla** जीवंत गति से वैसा ही सौंदर्य-रस जगाते हैं।',
         examinerNote:
           'Check accurate attribution of **all 4 Sanskrit technical labels** (`Utpatti, Anumiti/Citraturaga, Bhukti, Abhivyakti`), crisp rebuttals, and **Saxena (`2009`)** musical tie-in.',
         sourceAnchor: 'Pushpendra Kumar (2006); Choudhary (2020); S. K. Saxena (2009)',
@@ -1848,6 +2132,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **Abhidhā**, **Lakṣaṇā**, and **Ānandavardhana’s *Vyañjanā (`Dhvani`)***, briefly noting **Bhartṛhari’s *Sphoṭa*** influence and **Mahimabhaṭṭa’s** inference challenge.',
+        questionHi:
+          '**Abhidhā**, **Lakṣaṇā**, और Ānandavardhana की **Vyañjanā (Dhvani)** के बीच फर्क समझाएँ, और इसमें Bhartṛhari के **Sphoṭa** के प्रभाव तथा Mahimabhaṭṭa की **Anumāna** वाली चुनौती का संक्षिप्त उत्तर भी दें।',
         keyTermsToInclude: [
           'Abhidhā (conventional literal meaning)',
           'Lakṣaṇā (Mukhyārtha-bādha / secondary metaphor)',
@@ -1862,6 +2148,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Classical *Alaṃkāra-śāstra* (`Seturaman 1992 Sec. II; Choudhary 2020`) analyzes poetic expression across **three semantic powers (*Śabda-Śaktis*)**: **Abhidhā** (`conventional literal denotation`), **Lakṣaṇā** (secondary metaphor activated strictly when literal truth breaks down — *Mukhyārtha-bādha*, e.g. “village ON the Ganges” meaning “riverbank”), and **Vyañjanā (`Dhvani`)** (irresistible suggestive resonance operating **even while literal sense stands intact**!). Telling a cautious monk `"That fierce guarding dog got killed today by a proud river-thicket lion!"` holds 100% literal truth yet unmistakably warns via *Dhvani*: *"Stay out of that forest!"*\n\nBorrowing term and paradigm directly from grammarian **Bhartṛhari’s *Sphoṭa*** (`where one holistic timeless meaning bursts cleanly beyond transient phonetic sounds`), **Ānandavardhana** crowns **Rasa-dhvani** (`evoking emotion indirectly`) as `"the Soul of Poetry"`. When Nyāya-aligned critic **Mahimabhaṭṭa** claims *"Dhvani reduces merely to rapid logical **Inference (`Anumāna`)**"*, Dhvani defenders reply decisively: syllogistic inference delivers cool intellectual propositions (`"danger exists"`), whereas **Vyañjanā** unfolds immediate luminous empathy inseparable from aesthetic consciousness.',
+        simpleAnswerHi:
+          'सबसे पहले तीनों शब्द-शक्तियों को उदाहरण से अलग करें: **Abhidhā** सीधा शब्दकोश वाला अर्थ देती है; **Lakṣaṇā** तभी काम करती है जब सीधा अर्थ अटक जाए (**Mukhyārtha-bādha**, जैसे ’गंगा पर गाँव’ का मतलब ’किनारा’); जबकि **Vyañjanā (Dhvani)** में सीधा अर्थ सही रहते हुए भी अनकहा भाव गूंजता है। फिर बताएँ कि Ānandavardhana ने एक साथ अखंड अर्थ चमकने की प्रेरणा Bhartṛhari के **Sphoṭa** से ली। अंत में Mahimabhaṭṭa के इस तर्क का जवाब दें कि यह सिर्फ **Anumāna** (inference) है—तार्किक अनुमान से सिर्फ जानकारी मिलती है, दिल को छूने वाला **Rasa-Dhvani** केवल **Vyañjanā** से ही संभव है।',
         examinerNote:
           'Check exact **Lakṣaṇā (`blocked literal sense`) vs. Vyañjanā (`intact literal sense`)** boundary + **Sphoṭa** & **Mahimabhaṭṭa** reply.',
         sourceAnchor: 'Seturaman (1992), Sec. II; Choudhary (2020)',
@@ -1874,6 +2162,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Provide a critical overview of the **Classical Schools & Structural Elements of Indian Poetics** (**Rasa, Dhvani, Alaṃkāra, Rīti, Vakrokti, Aucitya, Guṇa–Doṣa, Rājaśekhara’s `Sāhitya`**), evaluating **V. Raghavan’s (`1975`) case for *Śānta-Rasa*** alongside **J. A. Honeywell’s (`1969`) defense of Viśvanātha’s `"Vākyaṃ rasātmakaṃ kāvyam"`**.',
+        questionHi:
+          'भारतीय काव्यशास्त्र के मुख्य तत्वों और संप्रदायों (**Rasa, Dhvani, Alaṃkāra, Rīti, Vakrokti, Aucitya, Guṇa–Doṣa, Rājaśekhara’s Sāhitya**) का आलोचनात्मक विवरण दें, और V. Raghavan (1975) के **Śānta-Rasa** के पक्ष तथा J. A. Honeywell (1969) द्वारा Viśvanātha के `Vākyaṃ rasātmakaṃ kāvyam` के बचाव का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Alaṃkāra (Bhāmaha/Daṇḍin), Rīti (Vāmana), Vakrokti (Kuntaka)',
           'Guṇas (Mādhurya, Ojas, Prasāda) vs. Anitya-Doṣas & Aucitya (Kṣemendra)',
@@ -1890,6 +2180,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Central Problem of *Kāvyaśāstra* (`Kāvya vs. Akāvya`):** Daily speech communicates prices, commands, and weather accurately (`Akāvya`), yet vanishes forgotten. What transforms ordinary phonemes (`śabda`) and meanings (`artha`) into luminous enduring art (**Kāvya**)? Unit 2 reconstructs centuries of fierce yet remarkably complementary Indian inquiry (`Seturaman 1992 Sec. II`; `Tripathi 1916`; `Raghavan 1975`; `Honeywell 1969`).\n\n**2. Five Structural Dimensions Leading Toward Holistic Synthesis:**\n- **Alaṃkāra (`Bhāmaha, Daṇḍin`):** Pioneered poetic beauty via expressive embellishments (`upamā` simile, `rūpaka` metaphor, sound symmetry)—yet exaggerating ornaments risked crowning soulless clever wordplay (*Citra-kāvya*).\n- **Rīti (`Vāmana`):** Elevated stylistic harmony (`Vaidarbhī, Gauḍī` diction anchored in **Guṇas** — aesthetic qualities of **Mādhurya** tenderness, **Ojas** fiery vigor, and **Prasāda** effortless transparency), insisting *"Style IS the soul"* (`too narrow once disconnected from emotion!`).\n- **Vakrokti (`Kuntaka`):** Reclaimed poetic creativity itself against flat photographic prose (*svabhāvokti*), crowning the poet’s striking **oblique turn of artistic imagination** (*vaidagdhya-bhaṅgī-bhaṇiti*).\n- **Aucitya & Guṇa-Doṣa (`Kṣemendra`, `Mammaṭa`):** Delivered crucial structural wisdom: **Guṇas** function like spiritual traits (`courage/compassion`) belonging intimately to *Rasa*, whereas **Alaṃkāras** serve strictly as **external gold ornaments**! Even grammatical roughness (`śrutikaṭu Doṣa`) morphs dynamically into blazing **Ojas** during fierce battle descriptions (**Anitya-doṣa**), governed unconditionally by **Aucitya (`Harmonic Propriety` matching form cleanly to feeling)**!\n- **Rājaśekhara (`Kāvyamīmāṃsā`, Chs. 1–3, `Tripathi 1916`):** Harmonized literary sciences by depicting *Kāvya-puruṣa* united indissolubly with *Sāhityavadhū* (`balanced marriage of Word and Meaning`), nourishing poetic creation (*Kārayitrī Pratibhā*) and refined criticism (*Bhāvayitrī Pratibhā*).\n\n**3. Viśvanātha’s Decisive Verdict (`J. A. Honeywell 1969, pp. 120–168`):** Yet how do **Rīti, Alaṃkāra, Guṇa, and Vakrokti** cohere? Surveying **Viśvanātha Kavirāja’s *Sāhityadarpaṇa***, **Honeywell** illuminates why Viśvanātha rejects Mammaṭa’s cautious compromises (`admitting "minor/subordinate Rasa"` or figure-puzzle poems) alongside Formalists. Declaring unconditionally **`"Vākyaṃ rasātmakaṃ kāvyam"`** (*"Utterance whose very soul is Rasa IS Poetry"*), Viśvanātha cements **Rasa (`via Ānandavardhana’s Dhvani` + `Bhartṛhari’s Sphoṭa`)** as the sole organic life-force unifying style and imagery (`without which clever rhymes remain merely a "jeweled corpse"`!). Only **Jagannātha Paṇḍitarāja** later broadened Viśvanātha gently (`Ramaṇīyārtha-pratipādakaḥ śabdaḥ`), ensuring nature poetry without overt human love/grief retained poetic citizenship via contemplative enchantment.\n\n**4. The Number of Rasas & Supreme Calm of `Śānta` (`V. Raghavan 1975`):** Finally, **V. Raghavan** traces Unit 2’s crowning psychological debate: **Are there strictly 8 dramatic Rasas (`Bharata’s NS list`), or 9+ (`adding Śānta, Vātsalya, Bhakti`)?** Dramaturgical purists (`like Dhanañjaya in *Daśarūpaka*`) argued total stillness (*Śama*) destroys stage conflict. Countering sharply via the *Mahābhārata* and plays like *Nāgānanda*, **Abhinavagupta** established **Śānta (`9th Rasa`)** atop a deeply positive **Sthāyibhāva (`Śama / Tattvajñāna` — lucid insight into impermanence & Self)**: showing *Śānta* acts not as vacant sleep, **but as the quiet spiritual ground-ocean into which all active passions settle**.\n\n**5. Unified Verdict:** Indian poetics avoids pitting **"Content (`Rasa`)"** crudely against **"Form (`Alaṃkāra / Rīti / Vakrokti`)"**: guided strictly by **Aucitya** (`propriety`), vibrant **Guṇas** and restrained **Alaṃkāras** converge cleanly to manifest **Rasa-Dhvani (`crowned by Śānta`)**, forging one of world philosophy’s richest organic systems of literature.',
+        simpleAnswerHi:
+          'यह 20-अंक का पूरा ढाँचा है: शुरुआत इस सवाल से करें कि आम बातचीत (**Akāvya**) कविता (**Kāvya**) कैसे बनती है। पहले हिस्से में **Alaṃkāra** (Bhāmaha), **Rīti** (Vāmana), **Vakrokti** (Kuntaka), और Rājaśekhara के **Sāhitya** (शब्द-अर्थ की बराबरी) की चर्चा करें और बताएँ कि केवल बाहरी सजावट से कविता की आत्मा नहीं बनती। दूसरे हिस्से में Viśvanātha (Honeywell 1969) के `Vākyaṃ rasātmakaṃ kāvyam` से शरीर-आत्मा रूपक समझाएँ—जहाँ **Rasa-Dhvani** आत्मा है, **Guṇas** स्थायी गुण हैं, **Alaṃkāras** गहने, **Doṣas** बाधा और Kṣemendra का **Aucitya** संतुलन है। तीसरे हिस्से में V. Raghavan (1975) के हवाले से **Śānta-Rasa** को **Śama / Tattvajñāna** के आधार पर नौवाँ और मूल रस साबित करें। अंत में सभी तत्वों को **Aucitya**-युक्त **Rasa-Dhvani** में एकीकृत दिखाएँ।',
         examinerNote:
           'Comprehensive 20-mark scripts systematically tie **all named poetic elements (`Rasa, Bhāva, Dhvani, Sphoṭa, Alaṃkāra, Vakrokti, Rīti–Aucitya, Guṇa–Doṣa, Kāvya/Akāvya`)** to exact scholars (`Rājaśekhara, Raghavan 1975, Viśvanātha via Honeywell 1969, Jagannātha`).',
         sourceAnchor: 'Seturaman (1992 Sec. II); V. Raghavan (1975); Tripathi (1916); J. A. Honeywell (1969)',
@@ -1902,6 +2194,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Rabindranath Tagore’s "Surplus in Man"** (`Satya vs. Tathya`) cleanly with **Sri Aurobindo’s "Overhead Mantra"** (`Seturaman 1992 Sec. III & Appendix`).',
+        questionHi:
+          'Rabindranath Tagore के **’Surplus in Man’** (`Satya` बनाम `Tathya`) और Sri Aurobindo के **’Overhead Mantra’** के बीच सटीक अंतर स्पष्ट करें।',
         keyTermsToInclude: [
           'Tagore’s World of Must vs. Surplus in Man',
           'Satya (living relational truth) vs. Tathya (cold facts)',
@@ -1916,6 +2210,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Inside **Seturaman (`1992, Section III & Appendix`)**, **Rabindranath Tagore** and **Sri Aurobindo** both refute utilitarian naturalism through Upaniṣadic roots yet articulate strikingly distinct visions of modern poetry.\n\nFor **Tagore**, bare survival (`"The World of Must"`) uses nature purely as tool and fuel, cataloging dead statistics (**Tathya** — facts). Art begins strictly out of **"The Surplus in Man"**: when expanded human personality (`"I Am"`) perceives living kinship (**Ātmīyatā**) across trees, rivers, and human sorrow—grounded in the Upaniṣadic **`Raso vai saḥ`** (`"The Infinite truly IS Rasa/Joy"`)—abundant emotion overflows practical necessity to create beauty (**Satya**, relational Truth).\n\nBy contrast, **Sri Aurobindo** charts a **vertical ascent across planes of consciousness**: rising beyond physical/vital energy (*Shakespeare*) and bright intellectual wit (*Pope*), sublime poetry catches reverberations from **Overhead Planes** (`Higher, Illumined, Intuitive`) culminating in **The Mantra (`Overmind Inspiration`)**, where inevitable sound-rhythm (*chandas*) vibrates directly as luminous spiritual Truth-Vision (*Satyam–Śivam–Sundaram*). Where **Tagore** celebrates *affective relational warmth (`Finite meeting Infinite horizontally`)*, **Aurobindo** pursues *transpersonal Mantric ascent*.',
+        simpleAnswerHi:
+          'दोनों विचारक उपनिषद की जड़ों से जुड़े हैं और यांत्रिक उपयोगितावाद को खारिज करते हैं, पर दोनों के रास्ते अलग हैं। Tagore बताते हैं कि जीवित रहने की मजबूरी (’World of Must’) केवल सूखे तथ्यों (**Tathya**) को इस्तेमाल करती है, जबकि इंसान के भीतर की अतिरिक्त भावनात्मक ऊर्जा (**Surplus**) दुनिया से अपनापन (*Ātmīyatā*) जोड़कर जीवंत सत्य (**Satya**, *Raso vai saḥ*) के रूप में कला रचती है। इसके विपरीत Sri Aurobindo चेतना के ऊँचे आध्यात्मिक स्तरों (*Higher, Illumined, Intuitive, Overmind*) की बात करते हैं, जहाँ **Overhead Mantra** में शब्द और लय सीधे बुद्धि से ऊपर के सत्य को उतारते हैं। संक्षेप में, Tagore का ज़ोर हृदय के आत्मीय संबंध पर है, जबकि Aurobindo का ज़ोर चेतना के ऊर्ध्व आध्यात्मिक आरोहण पर।',
         examinerNote:
           'Reward sharp **Tagore (`Surplus + Satya > Tathya`) vs. Aurobindo (`Overhead Planes + Mantra`)** structural contrast.',
         sourceAnchor: 'Seturaman (1992), Section III & Appendix',
@@ -1928,6 +2224,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine how **Ananda Coomaraswamy (`1994`)**, **K. C. Pandey (`1950`)**, and **Kapila Vatsyayan (`2006`)** jointly answer Western naturalism and dualism by revealing the **contemplative and embodied-cosmic grammar** of classical Indian art.',
+        questionHi:
+          'जाँचें कि Ananda Coomaraswamy (1994), K. C. Pandey (1950), और Kapila Vatsyayan (2006) किस तरह पश्चिमी नकल-सिद्धांत और द्वैतवाद का जवाब देकर भारतीय कला के चिंतनशील और **embodied-cosmic** व्याकरण को सामने लाते हैं।',
         keyTermsToInclude: [
           'Coomaraswamy’s Yogic Pramāṇa & Sādṛśya (Natura Naturans)',
           'Anti-Trompe-l’œil & Unity of Art and Utility',
@@ -1942,6 +2240,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Nineteenth-century colonial observers judged Indian temple carvings and miniature paintings harshly through Western Renaissance illusionism—scoffing at multi-armed icons and non-perspectival spatial depth. Across **Unit 3**, **Ananda Coomaraswamy (`1994`)**, **K. C. Pandey (`1950`)**, and **Kapila Vatsyayan (`2006`)** dismantle that misunderstanding structurally.\n\n**1. Coomaraswamy’s Intellectual & Yogic Refutation (`1994, pp. 1–34`):** In *The Transformation of Nature in Art*, **Coomaraswamy** shows classical Indian craftsmen (*Śilpins*) never chased photographic copying (`Natura Naturata`); instead they imitated **Nature’s creative manner (`Natura Naturans`)**. Following strict meditative canons (**Dhyāna-mantra** / **Pramāṇa**), the sculptor realizes an inner mental archetype before carving—so **Sādṛśya** measures *symbolic adequacy between carved form and cosmic meaning*, explaining why four arms communicate simultaneous omnipotence cleanly while refusing modern `"museum art vs. useful tool"` splits.\n\n**2. K. C. Pandey’s Systematic Philosophical Rigor (`1950, Ch. III`):** Complementing Coomaraswamy’s art-history breadth, **K. C. Pandey** translates *Abhinavabhāratī* and Kashmiri *Pratyabhijñā* categories into comparative metaphysics—proving Sanskrit *Rasa* stands as rigorous philosophy matching Kant and Hegel without mystical vagueness.\n\n**3. Kapila Vatsyayan’s Embodied Cosmic Geometry (`2006, Intro`):** Crucially, **Kapila Vatsyayan** prevents Coomaraswamy’s yogic reading from drifting toward disembodied contempt for physical flesh! Proving *Nāṭyaśāstra* weaves Vedic **Brahmāṇḍa (`macro-cosmos`)** seamlessly onto **Piṇḍāṇḍa (`micro-body`)**, Vatsyayan demonstrates how *Tribhaṅga* dance stances, temple *Maṇḍala* grids, breath (*Prāṇa*), and *Tāla* cycles unify **physical anatomy, mathematical proportion, and Rasa spirit**—leaving zero Cartesian mind–body split.',
+        simpleAnswerHi:
+          'इस 10-अंक के उत्तर में तीनों विद्वानों की पूरक भूमिका दिखाएँ: सबसे पहले Coomaraswamy (1994) औपनिवेशिक आरोप का जवाब देते हैं कि भारतीय मूर्तियाँ शारीरिक नकल (**optical realism**) नहीं, बल्कि योगिक ध्यान (**Dhyāna-Pramāṇa**) और **Sādṛśya** के ज़रिए प्रकृति के रचनात्मक नियम (**Natura Naturans**) को दर्शाती हैं। दूसरे, K. C. Pandey (1950) कश्मीरी शैव दर्शन (**Pratyabhijñā**) की मदद से इस कला-चिंतन को सटीक दार्शनिक तर्क देकर पश्चिमी आदर्शवाद से संवाद के लायक बनाते हैं। तीसरे, Kapila Vatsyayan (2006) इसे केवल हवा-हवाई अमूर्त विचार बनने से बचाती हैं—वे दिखाती हैं कि *Nāṭyaśāstra* कैसे **Brahmāṇḍa–Piṇḍāṇḍa** और **Maṇḍala** की ज्यामिति को सीधे नर्तक के शरीर, सांस (**Prāṇa**) और **Abhinaya** में उतारता है।',
         examinerNote:
           'Value tight synergy balancing **Coomaraswamy (`yogic Sādṛśya`)**, **Pandey (`conceptual rigor`)**, and **Vatsyayan (`somatic cosmic geometry`)**.',
         sourceAnchor: 'Coomaraswamy (1994), pp. 1–34; K. C. Pandey (1950), Ch. III; Kapila Vatsyayan (2006)',
@@ -1954,6 +2254,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **Immanuel Kant’s (`2008`)** theory of **The Sublime** against **Johann Gottfried Herder’s** critique as reconstructed by **Rachel Zuckert (`2003`: `"Awe or Envy"`)**.',
+        questionHi:
+          'Rachel Zuckert (2003: `’Awe or Envy’`) के विश्लेषण के आधार पर Immanuel Kant (2008) के **Sublime** सिद्धांत और Johann Gottfried Herder की आलोचना की तुलना करें।',
         keyTermsToInclude: [
           'Kant’s Sublime (Crushed Imagination → Moral Reason Victory)',
           'Subjectivist / Anthropocentric Dualism',
@@ -1968,6 +2270,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *"Awe or Envy: Herder contra Kant on the Sublime"* (`JAAC 2003, pp. 217–232`), **Rachel Zuckert** recovers **Herder’s** brilliant critique exposing a deep egoistic tension inside **Kant’s** celebrated third-Critique account of **The Sublime**.\n\nFor **Kant (`Critique of Judgment`)**, witnessing violent Alpine oceans or infinite starry galaxies initiates a sharp internal drama: first, our finite sensory Imagination collapses painfully trying to comprehend overwhelming force; next, that very physical humiliation awakens pride in our **supersensible Moral Reason**, which we exultantly judge *infinitely superior to blind physical nature*!\n\n**Herder (*Kalligone*)** attacks Kant’s triumphant pivot sharply: *"Does gazing upward at Milky Way constellations make us boast ‘Hurrah, MY moral ego beats those dumb stars!’?!"* Treating magnificent cosmos merely as a defeated rival displays **disguised rational `"Envy"` (`anthropocentric self-worship`), NOT authentic Sublime `Awe`**! Replacing dualistic superiority with **embodied sympathetic communion (*Einfühlung*)**, Herder argues genuine Sublimity quietly uplifts human beings **precisely by humbling ego boundaries inside nature’s living creative majesty**—echoing strikingly Indian **Adbhuta (`wonder`) and *Sādhāraṇīkaraṇa* ego-dissolution**.',
+        simpleAnswerHi:
+          'पहले Kant का दो-चरणीय **Sublime** समझाएँ: जब हम विशाल आल्प्स या तूफान देखते हैं तो हमारी कल्पना (**Imagination**) हार मान लेती है, लेकिन उसी पल हमारे भीतर की नैतिक बुद्धि (**Reason**) खुद को प्रकृति से भी बड़ा महसूस करके गर्व व आनंद पाती है। इसके बाद Rachel Zuckert (2003) के आधार पर Herder की तीखी आलोचना रखें: Kant के इस मॉडल में प्रकृति केवल एक हारी हुई सीढ़ी बनकर रह जाती है जिस पर इंसान अपनी **Reason** की श्रेष्ठता मनाता है—जिसे वे ’Envy’ या अहंकार कहती हैं। इसके उलट, Herder प्रकृति से अलग होकर जीत मानने के बजाय उसके विशाल सृजन के भीतर ही विनम्र जुड़ाव और सहानुभूतिपूर्ण **Awe** (विस्मय) को असली सौंदर्य अनुभव मानते हैं।',
         examinerNote:
           'Ensure crystal account of **why Zuckert labels Kant’s model `"Envy"`** vs. **Herder’s sympathetic cosmic `"Awe"`**.',
         sourceAnchor: 'Rachel Zuckert (2003), pp. 217–232; Immanuel Kant (2008)',
@@ -1980,6 +2284,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically synthesize **Western and Indian Metaphysics of Aesthetics (`Unit 4`)**, comparing **Gordon Graham (`2005`)**, **Immanuel Kant (`2008`)**, and **Herder/Zuckert (`2003`)** with **K. C. Pandey (`1950`)** and **Raniero Gnoli (`1968`)** on **Abhinavagupta’s metamorphosis of *Rasa* into Mystical Experience (`Camatkāra` & `Brahmāsvāda-sahodara`)**.',
+        questionHi:
+          'पश्चिमी और भारतीय सौंदर्यशास्त्र की तत्वमीमांसा (**Unit 4**) का समग्र मूल्यांकन करें—जिसमें Gordon Graham (2005), Immanuel Kant (2008), और Herder/Zuckert (2003) की तुलना K. C. Pandey (1950) व Raniero Gnoli (1968) द्वारा वर्णित Abhinavagupta के **Camatkāra** और **Brahmāsvāda-sahodara** से की जाए।',
         keyTermsToInclude: [
           'Graham’s Refutation of Hedonism/Mimesis/Crude Expressivism',
           'Kant’s Four Moments (Disinterested Free Play, Subjective Universality)',
@@ -1997,6 +2303,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Ultimate Question of DSE 13:** Across *Units 1–3*, **DU DSE 13** builds from theatrical mechanics (**Bharata’s *Rasa-sūtra*** and *Sādhāraṇīkaraṇa*) through linguistic poetics (**Dhvani, Sphoṭa, Aucitya, Śānta**) and modern Indian defenses (**Coomaraswamy, Tagore, Aurobindo, Vatsyayan**). **Unit 4** raises the deepest metaphysical question uniting East and West: ***When great art suspends everyday self-interest, what ultimate truth about consciousness does it unveil—mere intellectual play, humanistic cognitive insight, or a luminous threshold into Mystical Absolute Reality?***\n\n**2. Clearing Ground in Western Aesthetics (`Gordon Graham 2005` & `Immanuel Kant 2008`):** Before entering metaphysics directly, **Gordon Graham (`2005, pp. 3–73`)** disqualifies three flawed Western shortcuts: **Art-as-Entertainment (`Hedonism`)** fails tragically on *King Lear* and *Śakuntalā* (`we don’t relish tragedy like sweet pastries`); **Optical Imitation (`Mimesis` — Plato’s target)** fails completely on wordless **music (`Echoing Saxena 2009!`)** and temple **architecture**; and naive **Emotional Venting (`Expressivism`)** confuses raw crying with structured artistic craft. \n\nClimbing onto higher transcendental ground, **Immanuel Kant (*Critique of Judgment*, `2008, pp. 14–27`)** secures artistic autonomy via four celebrated moments: Beauty delivers **(1) Disinterested Satisfaction** (`severed cleanly from greedy consumption or moral utility`), **(2) Concept-Free Subjective Universality**, **(3) Purposiveness Without Purpose**, and **(4) Free Play of Imagination and Understanding**! As **K. C. Pandey (`1950`)** notes admiringly, **Kant’s *Disinterestedness* (`interesselos`)** forms Western philosophy’s clearest bridge straight toward **Abhinavagupta’s *Alaukika Sādhāraṇīkaraṇa***—both insisting **possessive personal utility destroys genuine aesthetic contemplation!** Yet watch **Kant’s sharp limit**: terrified that hot human feelings bias taste into mere physical appetite, Kant fences pure aesthetics rigidly inside cool *formal shapes* (`treating strong emotion suspiciously`)!\n\n**3. Reopening the Sublime Beyond Dualism (`Rachel Zuckert 2003` on Herder):** Look at **Zuckert’s (`2003, pp. 217–232`)** sparkling contrast between **Kant** and **Herder** over **The Sublime**: Kant sees Alpine hurricanes crushing our sensory Imagination *only so* inner moral Reason celebrates its own proud victory over dead matter—leading **Herder** to diagnose covert **"Envy / Rational Ego-Triumph"** (`erasing genuine reverence for nature itself!`). By grounding sublimity in **embodied sympathetic cosmic `Awe`**, Herder cracks Western mind–nature dualism wide open—converging remarkably with **Kapila Vatsyayan’s (`2006`) embodied cosmic geometry**, **Tagore’s `Raso vai saḥ`**, and **Abhinavagupta**!\n\n**4. Abhinavagupta’s Luminous Synthesis (`Raniero Gnoli 1968` & `K. C. Pandey 1950`):** Turning straight to **Gnoli (`1968, pp. 1–78`)** and **Pandey (`1950, Ch. I & X`)**, **Abhinavagupta** achieves what Kant dared not risk: uniting **ego-free contemplative purity** WITH **passionate, bodily human emotion (`Rati, Śoka, Vīra, Vismaya`)**! How? Via *Dhvani* (`Vyañjanā`, Unit 2) and *Sādhāraṇīkaraṇa* (`Unit 1`), stage beauty breaks down Abhinavagupta’s **7 *Rasa-Vighnas*** (`personal greed, doubt, proximity pain`), allowing consciousness (`Cit`) to rest peacefully within its own unobstructed radiance (**Saṃvid-viśrānti / Camatkāra**)! \n\nCrucially, however, Abhinavagupta & Viśvanātha (`Honeywell 1969`) maintain razor-sharp philosophical precision regarding mysticism: **Aesthetic Relish (`Rasāsvāda`) is named strictly `Brahmāsvāda-sahodara` (*twin sibling* of realizing Brahman), NEVER permanent *Mokṣa* (`Brahmāsvāda` itself)!** Why? In full yogic realization, all dualistic mental imprints (*Vāsanās*) dissolve permanently; in Theater, Music, and *Kāvya*, **universalized *Vāsanās* remain gently illuminated as radiant colors inside consciousness**, returning spectators smoothly back into worldly time when curtains close—anchored philosophically in **Śānta-Rasa (`V. Raghavan 1975`)**.\n\n**5. Final Comparative Verdict:** Even if contemporary secular philosophers (**Graham 2005**) resist tying artistic significance explicitly to Kashmiri Śaiva *Pratyabhijñā* salvation, comparing **Kant (`formal cool Free Play`)**, **Herder (`relational Awe`)**, and **Abhinavagupta (`Camatkāra` = `Brahmāsvāda-sahodara`)** shows Indian aesthetics solved Kant’s dilemma effortlessly: by **universalizing emotion instead of sterilizing it (`Sādhāraṇīkaraṇa + Dhvani`)**, Art delivers simultaneously **Kant’s pure freedom, Graham’s cognitive richness, Herder’s cosmic reverence, and a secular-accessible window onto serene bliss**.',
+        simpleAnswerHi:
+          'यह 20-अंक का अंतिम तुलनात्मक निबंध पूरे कोर्स को जोड़ता है। पहले भाग में Gordon Graham (2005) के ज़रिए दिखाएँ कि क्यों कला केवल मनोरंजन (**Hedonism**) या कोरी नकल (**Mimesis**) नहीं है, बल्कि ज्ञान व बोध देती है; और फिर Kant (2008) का **Disinterested Pleasure** और **Free Play** समझाएँ। दूसरे भाग में Herder/Zuckert (2003) के ज़रिए Kant के द्वैतवादी **Sublime** की सीमा (’Envy’ बनाम प्रकृति में **Awe**) उजागर करें। तीसरे भाग में Gnoli (1968) और Pandey (1950) के सहारे Abhinavagupta का सिद्धांत रखें: कैसे **Sādhāraṇīkaraṇa** हमारे स्वार्थ (*Rajas/Tamas*) को हटाकर चेतना में **Camatkāra** और **Saṃvid-viśrānti** लाता है। अंत में निष्पक्ष तुलना करें कि जहाँ Kant भावनाओं से दूरी रखकर रूप पर टिकते हैं, वहीं Abhinavagupta भावनाओं को ही शुद्ध करके **Brahmāsvāda-sahodara** (मोक्ष का सगा भाई, पर स्थायी मोक्ष से अलग क्योंकि **Vāsanās** बनी रहती हैं) तक ले जाते हैं।',
         examinerNote:
           'Distinction-level 20-mark scripts explicitly balance **Graham/Kant/Herder** fairness (`Disinterestedness + Sublime `"Envy"` critique`) alongside exact **Gnoli (`1968`) / Pandey (`1950`)** mastery (**`Camatkāra`**, **`Viśrānti`**, and **`Brahmāsvāda-sahodara ≠ permanent Vāsanā-free Mokṣa`**).',
         sourceAnchor: 'Full DSE 13 Synthesis: Bharata, Abhinavagupta, Raghavan, Rājaśekhara, Honeywell, Coomaraswamy, Tagore, Aurobindo, Pandey, Vatsyayan, Graham, Kant, Zuckert, Gnoli',

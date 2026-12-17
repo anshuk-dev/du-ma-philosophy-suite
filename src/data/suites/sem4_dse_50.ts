@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'A political realist (`Kautilya`-style *daṇḍanīti* critic) objects that without swift coercive punishment, opportunistic criminals will exploit royal generosity.',
           counterReply:
             'The Buddha does not abolish lawful order (`DN 27` institutes *Mahāsammata* precisely to censure wrongdoers fairly); rather, *DN 26* insists coercion *without* distributive justice treats symptoms while manufacturing deeper violence.',
+          simpleSummaryHi:
+            'Kūṭadanta Sutta (DN 5) और Cakkavatti-Sīhanāda Sutta (DN 26) का कारण-कार्य वाला सीधा तर्क है कि राज्य में चोरी और हिंसा लोगों के बुरे स्वभाव से नहीं, बल्कि राजा द्वारा गरीबी (`daliddiya`) न मिटाने से फैलती है। सिर्फ फाँसी और सज़ा बढ़ाने से बदले की हिंसा और बढ़ती है, जैसे पशु-बलि से राज्य में शांति नहीं आती—बल्कि किसानों को बीज, व्यापारियों को पूँजी और कर्मचारियों को सही वेतन देकर तथा नैतिक आचरण (`sīla`) से ही असली शांति आती है। कौटिल्य-शैली का राजनीतिक यथार्थवादी कह सकता है कि बिना कड़े दंड के अपराधी बेलगाम हो जाएँगे, पर बुद्ध कानून-व्यवस्था खत्म नहीं करते (DN 27 में Mahāsammata न्याय के लिए ही चुना गया)—वे बस यह दिखाते हैं कि आर्थिक न्याय के बिना अकेली सज़ा आग में घी डालती है।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'Why distinguish praising death to a suffering patient from ordinary compassion (`karuṇā`), if both aim to end agony?',
           counterReply:
             'In Buddhist psychology, praising death aims directly at extinguishing human life (`a form of hatred/aversion toward existence, dosa/vibhavataṇhā`), corrupting the agent’s volition (`Unit 4, Keown 1999`).',
+          simpleSummaryHi:
+            'Vinaya के Pārājika III का कानून दिखाता है कि बौद्ध नैतिकता न तो सिर्फ बाहरी नतीजे देखती है और न ही अंधा नियम है, बल्कि यह इरादे (`cetanā`) पर टिकी है। किसी भिक्षु को सबसे बड़ी सज़ा (`pārājika`) तभी मिलती है जब दो बातें एक साथ हों: जानबूझकर मारने का इरादा (`sañcicca / vadhaka-cetanā`) और उस इंसान की मौत सच में हो जाना—अगर मौत अनजाने में, पागलपन में या सच्चे इलाज के दौरान हो, तो दोष नहीं लगता, और अगर इरादा था पर व्यक्ति बच गया तो हल्का अपराध बनता है। कोई पूछ सकता है कि तड़पते रोगी को मौत की तारीफ सुनाना करुणा क्यों नहीं है—जवाब यह है कि मौत की तारीफ सीधे जीवन खत्म करने की चाह (`dosa / vibhavataṇhā`) से निकलती है, सच्ची karuṇā से नहीं।',
         },
       ],
       technicalLexicon: [
@@ -203,6 +207,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Habit, disposition, moral character, disciplined conduct.',
           technicalMeaning:
             'The foundational triad of Right Speech, Right Action, and Right Livelihood (`DN 22`) codified in the *Cūḷa/Majjhima/Mahā-sīla* (`DN 1–2`), purifying body and speech as the prerequisite for concentration and wisdom.',
+          simpleMeaningHi:
+            'नैतिक चरित्र और अनुशासन, जिसमें सम्यक वाणी, सम्यक कर्म और सम्यक आजीविका (DN 22) आते हैं—यह शरीर और वाणी को शुद्ध करके समाधि व प्रज्ञा की नींव रखता है (dussīlya के उलट)।',
           contrastTerm: 'Dussīlya (immorality / unrestrained conduct)',
           sourceAnchor: 'Walshe (1987), DN 1, 2, 8, 22',
         },
@@ -213,6 +219,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Defeat (expulsion from communion) / Expiation-offense.',
           technicalMeaning:
             'The four gravest monastic offenses (`Pārājika` I–IV, with III covering intentional human killing/inciting suicide) causing permanent loss of full status, contrasted with *Pācittiya* offenses (`I, II, X, XI, XXIII, XXXIV`) resolved via formal confession.',
+          simpleMeaningHi:
+            'भिक्षु संघ के चार सबसे बड़े अपराध (`Pārājika` I–IV, जिनमें III जानबूझकर मानव हत्या या आत्महत्या उकसाने पर स्थायी निष्कासन है), जो छोटे प्रायश्चित वाले `Pācittiya` अपराधों और `anāpatti` (कोई दोष नहीं) से अलग हैं।',
           contrastTerm: 'Anāpatti (no-offense exemption)',
           sourceAnchor: 'Horner (1969), Parts 1 & 2',
         },
@@ -223,6 +231,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The Six Directions / Discipline of the Householder.',
           technicalMeaning:
             'The Buddha’s ethical reinterpretation of directional worship in *Siṅgālovāda Sutta*, mapping reciprocal obligations across parents, teachers, spouses, friends, workers, and renunciates.',
+          simpleMeaningHi:
+            'Siṅgālovāda Sutta (DN 31) में छह दिशाओं की पूजा की नई नैतिक व्याख्या, जो गृहस्थ के लिए माता-पिता, गुरु, जीवनसाथी, मित्र, कर्मचारियों और संन्यासियों के साथ आपसी कर्तव्यों का नक्शा (`gihi-vinaya`) बनाती है।',
           contrastTerm: 'Pabbajita-vinaya (monastic discipline)',
           sourceAnchor: 'Walshe (1987), DN 31 (Siṅgālovāda Sutta)',
         },
@@ -233,6 +243,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sublime or divine abidings.',
           technicalMeaning:
             'The four boundless moral-meditative attitudes: loving-kindness (*mettā*), compassion (*karuṇā*), appreciative joy (*muditā*), and equanimity (*upekkhā*), radiating non-harming goodwill toward all beings.',
+          simpleMeaningHi:
+            'चार असीम नैतिक-ध्यान भावनाएँ—मैत्री (`mettā`), करुणा (`karuṇā`), मुदिता (`muditā`) और उपेक्षा (`upekkhā`)—जो सभी प्राणियों के प्रति बिना नुकसान वाली सद्भावना फैलाती हैं।',
           contrastTerm: 'Byāpāda / Vihiṃsā (ill-will / cruelty)',
           sourceAnchor: 'Walshe (1987), DN 8 & DN 17',
         },
@@ -370,6 +382,8 @@ const suite: CourseStudySuite = {
             'If past *kamma* deterministically shapes present birth and tendencies, doesn’t present moral choice collapse back into subtle determinism?',
           counterReply:
             'Present *cetanā* is shaped—not coerced—by past habits; mindful awareness on the Noble Eightfold Path breaks reactive craving (`taṇhā`), converting deterministic karma into liberative agency.',
+          simpleSummaryHi:
+            'V. P. Verma (1963) दिखाते हैं कि शुरुआती बौद्ध kamma-सिद्धांत दो गलत रास्तों को एक साथ खारिज करता है: बाहरी वैदिक यज्ञ भीतरी नैतिकता को अनदेखा करते हैं, जबकि आजीविकों का भाग्यवादी `niyativāda` इंसान की ज़िम्मेदारी ही खत्म कर देता है। इसके बजाय बुद्ध kamma को सीधे इंसान की जानबूझकर की गई इच्छा (`cetanā`) से जोड़ते हैं, जहाँ हर अच्छा (`kusala`) या बुरा (`akusala`) इरादा पक्के नियम से अपने जैसा मानसिक और पुनर्जन्म का फल (`vipāka`) लाता है। अगर कोई पूछे कि पिछले कर्म अगर आज का जन्म तय करते हैं तो क्या आज की आज़ादी खत्म नहीं हो गई—जवाब है कि पुराने संस्कार आज के मन को झुकाते भर हैं, मजबूर नहीं करते; Noble Eightfold Path की जागरूकता पुरानी आदतों को तोड़ सकती है।',
         },
         {
           id: 'u2_a2',
@@ -389,6 +403,8 @@ const suite: CourseStudySuite = {
             'Philosophers like Charles Goodman insist *character/rule consequentialism* explains both precepts and virtue cultivation under one unified principle: minimizing sentient *dukkha*.',
           counterReply:
             'Gowans notes that early Pāli texts treat *akusala* intentions (`like euthanasia in Keown 1999`) as intrinsically disqualifying even if pain might cease, resisting pure consequentialist trade-offs.',
+          simpleSummaryHi:
+            'Christopher Gowans (2015, Ch. 6) का तर्क है कि बौद्ध नैतिकता को किसी एक पश्चिमी ढाँचे में जबरदस्ती फिट नहीं किया जा सकता। इसमें **virtue ethics** जैसा केंद्र है (lobha, dosa, moha मिटाकर sīla, mettā, paññā बढ़ाना), पर साथ ही Five Precepts और Vinaya में बिना छूट वाले नियम (deontology जैसा) और दुख घटाने का लक्ष्य (consequentialism जैसा) भी है—और अरस्तू के विपरीत यह किसी स्थायी आत्मा (`anattā`) या नगर-राज्य पर नहीं बल्कि nibbāna पर टिका है। जब Charles Goodman जैसे दार्शनिक इसे rule-consequentialism में समेटना चाहते हैं, तो Gowans दिखाते हैं कि शुरुआती पाली ग्रंथ akusala इरादों (जैसे euthanasia) को तब भी अस्वीकार करते हैं जब उनसे दर्द कम होता दिख रहा हो।',
         },
       ],
       technicalLexicon: [
@@ -399,6 +415,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Action, deed / ripening, fruition.',
           technicalMeaning:
             'Ethicized law of moral causation wherein intentional deeds (`cetanā`) inevitably yield proportionate psychological and rebirth results (`vipāka`), independent of ritual priesthood or creator deities.',
+          simpleMeaningHi:
+            'नैतिक कारण-कार्य का वह नियम जिसमें इंसान के जानबूझकर किए गए इरादों (`cetanā`) से पक्के तौर पर वैसे ही मानसिक और पुनर्जन्म के फल (`vipāka`) पकते हैं, बिना किसी पुजारी या सृष्टिकर्ता ईश्वर के।',
           contrastTerm: 'Kriyā / Akamma (inoperative act of an arahant without clinging)',
           sourceAnchor: 'Verma (1963), PEW XIII (1), pp. 25–47',
         },
@@ -409,6 +427,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Volition, deliberate intention, mental impulse.',
           technicalMeaning:
             'The decisive moral factor defining *kamma* and *Vinaya* culpability; bare physical motion devoid of *cetanā* generates neither karmic stain nor full monastic defeat.',
+          simpleMeaningHi:
+            'जानबूझकर किया गया इरादा या मानसिक संकल्प, जो kamma और Vinaya के अपराध को तय करने वाला सबसे बड़ा तत्व है; बिना cetanā के अनजाने में हुई शारीरिक क्रिया से कर्म-दोष नहीं लगता।',
           contrastTerm: 'Acetanā / Avitakka (unintentional or accidental motion)',
           sourceAnchor: 'Verma (1963); Horner (1969), Pārājika III',
         },
@@ -419,6 +439,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Skillful, wholesome, karmically healthy / unskillful, unwholesome.',
           technicalMeaning:
             'Buddhism’s core evaluative pair replacing purely legalistic “sin/obedience”: *kusala* acts stem from non-greed, non-hatred, non-delusion and lead toward *nibbāna*, bridging virtue and consequence.',
+          simpleMeaningHi:
+            'बौद्ध नैतिकता का मुख्य पैमाना जो “पाप-पुण्य” की कानूनी सोच से आगे जाता है: `kusala` कर्म अलोभ, अद्वेष और अमोह से निकलकर nibbāna की ओर ले जाते हैं, जबकि `akusala` दुख बढ़ाते हैं।',
           contrastTerm: 'Puñña / Pāpa (meritorious vs. demeritorious in popular kamma usage)',
           sourceAnchor: 'Gowans (2015), Ch. 6',
         },
@@ -429,6 +451,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doctrine of strict cosmic destiny or fatalism.',
           technicalMeaning:
             'The Ājīvika thesis (`Makkhali Gosāla`) holding that purification and suffering occur purely by rigid fate without human effort—sharply contrasted by Verma against Buddhist moral determinism.',
+          simpleMeaningHi:
+            'आजीविक गुरु Makkhali Gosāla का कट्टर भाग्यवादी सिद्धांत कि शुद्धि और दुख बिना मानवीय प्रयास के सिर्फ नियति से होते हैं—जिसे Verma बौद्ध `kiriya-vāda` के सीधे उलट रखते हैं।',
           contrastTerm: 'Kiriya-vāda / Viriyavāda (doctrine of moral agency and effort)',
           sourceAnchor: 'Verma (1963), PEW XIII (1); Walshe (1987), DN 2',
         },
@@ -555,6 +579,8 @@ const suite: CourseStudySuite = {
             'Historical-critical scholars object that the *samodhāna* links are late commentarial overlays onto pre-Buddhist folk verses (*gāthā*).',
           counterReply:
             'Appleton grants the text’s layered redaction while proving that the *received Theravāda tradition* interprets and teaches these texts precisely through their *Bodhisatta* narrative frame.',
+          simpleSummaryHi:
+            'Naomi Appleton (2010, Ch. 2) बताती हैं कि थेरवाद के Jātakas को सिर्फ जानवरों की मज़ेदार लोककथाएँ या साधारण कर्म-फल की कहानियाँ समझना उनकी असली संरचना को अनदेखा करना है। असल में Jātakaṭṭhavaṇṇanā हर कहानी को वर्तमान की घटना (`paccuppannavatthu`) और अंत की पहचान (`samodhāna`—जहाँ बुद्ध बताते हैं कि उस जन्म का नायक मैं खुद था) के बीच बाँधकर एक लगातार चलने वाली **Bodhisatta जीवनी** बनाता है, जिसमें बुद्ध जन्मों-जन्मों तक dāna, khanti, sacca जैसी pāramīs निखारते हैं। ऐतिहासिक आलोचक कहते हैं कि samodhāna बाद में जोड़ा गया, पर Appleton जवाब देती हैं कि जीवंत थेरवाद परंपरा ने इन कथाओं को ठीक इसी Bodhisatta-पथ के रूप में पढ़ा और सिखाया है।',
         },
         {
           id: 'u3_a2',
@@ -574,6 +600,8 @@ const suite: CourseStudySuite = {
             'In *Mahisa* (`278`), the buffalo predicts a fierce bull will eventually kill the arrogant monkey—doesn’t that outsource punishment rather than fully reject violence?',
           counterReply:
             'The Bodhisatta neither desires nor executes vengeance; noting that reckless insolence eventually meets trouble in a dangerous world (`kammic` realism) preserves the Bodhisatta’s own spotless *khanti*.',
+          simpleSummaryHi:
+            'Jātakas 18, 50 और 278 कहानियों के ज़रिए पशु-बलि और बदले की आग दोनों पर सीधा वार करते हैं: Matakabhatta (18) में एक बकरे की बलि का फल 500 बार कटना दिखाया गया है, Dummedha (50) में राजा सिर्फ पंचशील तोड़ने वालों की बलि की धमकी देकर बिना खून बहाए पशु-बलि रुकवा देता है, और Mahisa (278) में भैंसा-बोधिसत्त बंदर के अपमान को सहकर (`khanti`) भीतर की शांति बचाए रखता है। कोई आपत्ति कर सकता है कि Mahisa (278) में भैंसा यह कहता है कि कोई गुस्सैल साँड़ बंदर को मार देगा—क्या यह बदला दूसरों से करवाना नहीं है? जवाब है कि बोधिसत्त न तो बदला चाहता है और न करवाता है, वह बस कर्म और दुनिया की हकीकत बताता है कि घमंड का अंजाम बुरा होता है।',
         },
       ],
       technicalLexicon: [
@@ -584,6 +612,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Being bound for / intent upon awakening (`bodhi`).',
           technicalMeaning:
             'In Pāli *Jātakas*, the future Gotama Buddha progressing across countless human, divine, and animal rebirths while perfecting moral virtues (`pāramīs`) toward *sammāsambuddhahood*.',
+          simpleMeaningHi:
+            'पाली Jātakas में भावी गौतम बुद्ध जो अनगिनत मनुष्य, देव और पशु जन्मों से गुज़रते हुए बुद्धत्व पाने के लिए नैतिक पूर्णताओं (`pāramīs`) को निखारते हैं।',
           contrastTerm: 'Sāvaka / Paccekabuddha (disciple-awakened or solitary Buddha)',
           sourceAnchor: 'Appleton (2010), Ch. 2',
         },
@@ -594,6 +624,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Perfection, mastery, crossing to the far shore.',
           technicalMeaning:
             'The ten supreme moral-spiritual virtues (`dāna, sīla, nekkhamma, paññā, viriya, khanti, sacca, adhiṭṭhāna, mettā, upekkhā`) exemplified across *Jātaka* narratives (`e.g., Sasa 316, Mahisa 278`).',
+          simpleMeaningHi:
+            'दस सर्वोच्च नैतिक-आध्यात्मिक गुण (`dāna, sīla, nekkhamma, paññā, viriya, khanti, sacca, adhiṭṭhāna, mettā, upekkhā`) जिनकी मिसाल Jātaka कथाओं (जैसे Sasa 316, Mahisa 278) में मिलती है।',
           contrastTerm: 'Ordinary lokiya-kusala (mundane good deeds without Bodhisatta vow)',
           sourceAnchor: 'Appleton (2010), Ch. 2; Cowell (1990), Jātaka 316',
         },
@@ -604,6 +636,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Act or solemn asseveration of truth.',
           technicalMeaning:
             'A moral-ritual speech act (`exemplified by the fish king in Maccha Jātaka 75`) invoking one’s spotless ethical integrity (`never having harmed a creature`) to call forth cosmic healing or rain.',
+          simpleMeaningHi:
+            'सच्चाई की गंभीर शपथ या वचन (जैसे Maccha Jātaka 75 में मछली-राजा का) जिसमें कोई अपने बेदाग नैतिक आचरण (“मैंने कभी किसी जीव को नहीं सताया”) की शक्ति से बारिश या इलाज बुलाता है।',
           contrastTerm: 'Musāvāda (falsehood)',
           sourceAnchor: 'Cowell (1990), Jātaka 75 (Maccha Jātaka)',
         },
@@ -614,6 +648,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Connection, bringing together, identification.',
           technicalMeaning:
             'The concluding prose section of each *Jātaka* in which the Buddha identifies past-life characters (`Atītavatthu`) with contemporaries and identifies the noble protagonist as himself (`Bodhisatta`).',
+          simpleMeaningHi:
+            'हर Jātaka का आखिरी गद्य हिस्सा जिसमें बुद्ध बीते जन्म (`Atītavatthu`) के पात्रों को आज के लोगों से जोड़ते हैं और बताते हैं कि उस कहानी का श्रेष्ठ नायक वे खुद (`Bodhisatta`) थे।',
           contrastTerm: 'Paccuppannavatthu (framing Story of the Present)',
           sourceAnchor: 'Appleton (2010), Ch. 2',
         },
@@ -740,6 +776,8 @@ const suite: CourseStudySuite = {
             'Doesn’t the Buddha’s approval of *arhat* suicides (`like Channa and Vakkali`) prove Buddhism allows ending terminal suffering?',
           counterReply:
             'Keown (1999) notes that *arhat* cases involve fully liberated sages beyond rebirth and *taṇhā* (`and even there, Channa’s act was initially questioned`), offering no license for ordinary euthanasia.',
+          simpleSummaryHi:
+            'Damien Keown (1999) Vinaya के Pārājika III और Buddhaghosa के Samantapāsādikā भाष्य के आधार पर दिखाते हैं कि शुरुआती बौद्ध धर्म सक्रिय इच्छा-मृत्यु (`active euthanasia`) और assisted suicide की इजाज़त नहीं देता। चाहे सामने वाले का दर्द देखकर मन में दया (`motive`) ही क्यों न उठे, लेकिन जब कोई मौत को इलाज के रूप में चुनता है या मौत की तारीफ करता है (`maraṇavaṇṇa`), तो उसमें मारने का इरादा (`vadhaka-cetanā`) आ जाता है—हाँ, दर्द कम करने के लिए palliative care और बेकार मशीनें हटाना (जहाँ मौत इरादा नहीं बल्कि स्वाभाविक है) जायज़ है। जब कोई पूछता है कि Channa या Vakkali जैसे अर्हतों की आत्महत्या को बुद्ध ने क्यों स्वीकार किया, तो Keown साफ करते हैं कि वे पूरी तरह मुक्त संत थे जिनमें taṇhā नहीं बची थी—यह आम रोगियों के लिए नियम नहीं बनता।',
         },
         {
           id: 'u4_a2',
@@ -759,6 +797,8 @@ const suite: CourseStudySuite = {
             'If *cetanā* defines karma and the consumer’s intention is merely “buying dinner” (`not killing`), isn’t meat-buying still karmically neutral?',
           counterReply:
             'Knowing full well that commercial demand triggers routine slaughter (`factory farming`) erodes innocent ignorance (`aparisaṅkita`), making voluntary abstention the clearer expression of *mettā* and *karuṇā*.',
+          simpleSummaryHi:
+            'James J. Stewart (2010) पाली ग्रंथों के इतिहास को तोड़े बिना आधुनिक शाकाहार के लिए मजबूत बौद्ध आधार रखते हैं: यह सच है कि पाली Vinaya में भिक्षुओं को *tikoti-parisuddha* (न देखा, न सुना, न शक हुआ कि मेरे लिए मारा गया) भिक्षा का मांस खाने की छूट है और बुद्ध ने Devadatta की ज़बरदस्ती वाली शर्त ठुकराई थी। लेकिन साथ ही पहला शील (`ahiṃsā`), सम्यक आजीविका (मांस-व्यापार पर रोक) और mettā बौद्ध नैतिकता की रीढ़ हैं, और आज के सुपरमार्केट में मांस खरीदना प्राचीन गाँव की बची हुई भिक्षा जैसा नहीं—यह सीधे फैक्ट्री-फार्मिंग में कत्ल को पैसा देता है। जब कोई कहता है कि खरीदार का इरादा सिर्फ खाना खरीदना है, मारना नहीं, तो Stewart जवाब देते हैं कि जब हमें साफ पता है कि हमारी माँग से रोज़ जानवर कटते हैं, तो मासूम अनजानपन (`aparisaṅkita`) खत्म हो जाता है।',
         },
       ],
       technicalLexicon: [
@@ -769,6 +809,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Praising or extolling the beauty/benefits of death.',
           technicalMeaning:
             'Specifically prohibited in *Pārājika* III: encouraging a sick or suffering person to welcome death (`e.g., praising heavenly rebirth`) with the intention that they stop living or commit suicide.',
+          simpleMeaningHi:
+            'Pārājika III में सख्ती से मना किया गया काम: किसी बीमार या दुखी व्यक्ति के सामने मौत या स्वर्ग की तारीफ इस इरादे से करना कि वह जीना छोड़ दे या आत्महत्या कर ले।',
           contrastTerm: 'Dhammadesanā for comfort without lethal intent',
           sourceAnchor: 'Horner (1969), Pārājika III; Keown (1999)',
         },
@@ -779,6 +821,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Lethal or killing volition.',
           technicalMeaning:
             'The intentional mental impulse directed at terminating a living being’s life (`required for Pārājika III culpability`); crucially distinct from foreseen unintended death during genuine pain relief.',
+          simpleMeaningHi:
+            'किसी जीव की जान लेने का सीधा मानसिक इरादा, जो Pārājika III का अपराध बनने के लिए ज़रूरी है—यह दर्द कम करने के दौरान अनचाहे में होने वाली मौत से बिल्कुल अलग है।',
           contrastTerm: 'Karuṇā-cetanā (compassionate care without aiming at death)',
           sourceAnchor: 'Keown (1999), JBE 6, pp. 260–270',
         },
@@ -789,6 +833,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Pure at three ends / threefold purity.',
           technicalMeaning:
             'The canonical condition permitting monastics to eat meat: it must not have been *seen* (`adiṭṭha`), *heard* (`asuta`), or *suspected* (`aparisaṅkita`) to have been killed specifically for that monk.',
+          simpleMeaningHi:
+            'पाली विनय की वह तीन-तरफा शुद्धता की शर्त जिसके तहत भिक्षु भिक्षा का मांस तभी खा सकते हैं जब उन्होंने उसे अपने लिए कटते न देखा (`adiṭṭha`), न सुना (`asuta`) और न शक किया (`aparisaṅkita`) हो।',
           contrastTerm: 'Uddissakaṭa-maṃsa (meat deliberately slaughtered for the recipient)',
           sourceAnchor: 'Stewart (2010), JBE 17, pp. 101–140',
         },
@@ -799,6 +845,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Morsel dropping into the alms-bowl.',
           technicalMeaning:
             'The daily begging round making monks depend entirely on lay food leftovers—a key historical reason the Buddha rejected Devadatta’s mandatory vegetarianism so monastics would not burden donors.',
+          simpleMeaningHi:
+            'भिक्षुओं की रोज़ाना भिक्षा के लिए जाने की परंपरा जिसमें वे गृहस्थों के बचे खाने पर निर्भर रहते हैं—यही बड़ा ऐतिहासिक कारण था कि बुद्ध ने Devadatta की अनिवार्य शाकाहार शर्त नहीं मानी।',
           contrastTerm: 'Āmagandha (lit. “stench of raw flesh”, metaphorized in Sn 2.2 as moral evil)',
           sourceAnchor: 'Stewart (2010), JBE 17, pp. 101–140',
         },
@@ -818,17 +866,26 @@ const suite: CourseStudySuite = {
         topic: 'Kūṭadanta Sutta (DN 5) & Mahāsīhanāda Sutta (DN 8): Sacrifice & Asceticism',
         sourceAnchor: 'Walshe (1987), Dīgha Nikāya: DN 5 & DN 8',
         stem: 'In **Kūṭadanta Sutta (`DN 5`)** and **Mahāsīhanāda Sutta (`DN 8`)** of the *Dīgha Nikāya* (`Walshe 1987`), how does the Buddha ethically reorient religious sacrifice and asceticism?',
+        stemHi: 'Dīgha Nikāya (Walshe 1987) के Kūṭadanta Sutta (DN 5) और Mahāsīhanāda Sutta (DN 8) में बुद्ध धार्मिक यज्ञ और तपस्या को नैतिक दिशा कैसे देते हैं?',
         options: [
           'He replaces animal slaughter with bloodless socio-economic welfare, almsgiving, and the five precepts (`DN 5`), while subordinating bodily austerity to inner cultivation of *sīla*, *citta*, and *paññā* (`DN 8`).',
           'He endorses Vedic horse and cattle sacrifices for lay kings (`DN 5`) while teaching naked self-mortification as essential for monks (`DN 8`).',
           'He abolishes lay generosity (`dāna`) completely (`DN 5`) and declares *sīla* unnecessary once physical fasting is mastered (`DN 8`).',
           'He restricts ethical restraint strictly to brahmins (`DN 5`) and reduces mindfulness to avoiding social contact (`DN 8`).',
         ],
+        optionsHi: [
+          'वे पशु-बलि की जगह रक्तहीन आर्थिक-सामाजिक कल्याण, दान और पंचशील रखते हैं (DN 5), जबकि शरीर को कष्ट देने वाले तप को भीतरी sīla, citta और paññā के नीचे रखते हैं (DN 8)।',
+          'वे गृहस्थ राजाओं के लिए वैदिक अश्व और गो-बलि का समर्थन करते हैं (DN 5) और भिक्षुओं के लिए नग्न आत्म-पीड़ा को ज़रूरी बताते हैं (DN 8)।',
+          'वे गृहस्थ दान (`dāna`) को पूरी तरह बंद कर देते हैं (DN 5) और कहते हैं कि उपवास साध लेने के बाद sīla की ज़रूरत नहीं (DN 8)।',
+          'वे नैतिक संयम को केवल ब्राह्मणों तक सीमित रखते हैं (DN 5) और स्मृति को सामाजिक संपर्क से बचने तक घटा देते हैं (DN 8)।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In **DN 5 (`Kūṭadanta`)**, the Buddha steers the royal chaplain away from slaughtering cattle toward poverty relief (`supplying seed, capital, and wages`), regular almsgiving, the Three Refuges, Five Precepts, and destroying mental defilements (*āsavas*). In **DN 8 (`Mahāsīhanāda`)**, he tells the naked ascetic Kassapa that harsh bodily austerity without *sīla*, mental cultivation (*citta*), *brahmavihāras*, and wisdom (*paññā*) is spiritually barren.',
         teachingTakeaway:
           '**DN 5 & DN 8 (`Walshe 1987`):** Buddhism ethicizes both sacrifice (`non-violent welfare + precepts`) and asceticism (`inner virtue + wisdom over flesh-torture`).',
+        explanationHi:
+          'DN 5 में बुद्ध राजपुरोहित को पशु-बलि से हटाकर गरीबी मिटाने (बीज, पूँजी, वेतन), दान, त्रिरत्न, पंचशील और क्लेश-नाश की ऊँची सीढ़ी दिखाते हैं। वहीं DN 8 में वे साफ करते हैं कि बाहर से शरीर सुखाना असली तप नहीं, बल्कि भीतर sīla, समाधि और प्रज्ञा का विकास ही सच्चा श्रमण धर्म है।',
         distractorAnalysis: {
           1: {
             trapName: 'Ritual-Ascetic Reversal',
@@ -861,17 +918,26 @@ const suite: CourseStudySuite = {
         topic: 'Political & Anti-Caste Ethics (DN 26 & DN 27)',
         sourceAnchor: 'Walshe (1987), Dīgha Nikāya: DN 26 & DN 27',
         stem: 'Which socio-political diagnosis accurately captures **Cakkavatti-Sīhanāda Sutta (`DN 26`)** and **Aggañña Sutta (`DN 27`)**?',
+        stemHi: 'कौन-सा सामाजिक-राजनीतिक निदान Cakkavatti-Sīhanāda Sutta (DN 26) और Aggañña Sutta (DN 27) को सही दिखाता है?',
         options: [
           'Crime erupts solely from hereditary caste mixing (`DN 26`), and kingship rests on divine Brahmanical anointing (`DN 27`).',
           'Royal failure to distribute wealth to the impoverished (*daliddiya*) triggers theft, punitive execution, and civic decay (`DN 26`), whereas governance originates in an elected **Mahāsammata** and moral rank follows *kamma*, not birth (`DN 27`).',
           'Absolute monarchs must abolish all property (`DN 26`) and enforce strict endogamous *vaṇṇa* duties (`DN 27`).',
           'Violent warfare is commended as the fastest way to establish *dhamma* (`DN 26`), while *khattiyas* possess innate spiritual superiority (`DN 27`).',
         ],
+        optionsHi: [
+          'अपराध केवल वंशानुगत वर्णसंकर से फैलता है (DN 26), और राजपद दैवीय ब्राह्मण अभिषेक पर टिका है (DN 27)।',
+          'राजा द्वारा गरीबों (`daliddiya`) को धन न देने से चोरी, फाँसी और सामाजिक पतन शुरू होता है (DN 26), जबकि शासन चुने हुए Mahāsammata से शुरू होता है और श्रेष्ठता जन्म से नहीं बल्कि kamma से तय होती है (DN 27)।',
+          'निरंकुश राजाओं को सारी संपत्ति खत्म करनी चाहिए (DN 26) और जन्मजात vaṇṇa नियम सख्ती से लागू करने चाहिए (DN 27)।',
+          'धम्म फैलाने के लिए हिंसक युद्ध को सबसे तेज़ रास्ता बताया गया है (DN 26), और khattiyas जन्म से आध्यात्मिक रूप से श्रेष्ठ हैं (DN 27)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           '**DN 26** traces social breakdown causally from royal neglect of poverty (*daliddiya*) → theft → lethal state coercion → escalating violence and lies (`reversed only by cultivating the ten kusala courses of action`). **DN 27** satirizes brahmin birth-pride via a social evolution narrative selecting the **Mahāsammata** (“Great Elect”) for justice and declaring moral purity across all four *vaṇṇas* depends on *kusala/akusala* conduct.',
         teachingTakeaway:
           '**DN 26 & DN 27:** Poverty alleviation prevents crime (`DN 26`), and civic legitimacy + spiritual nobility rest on ethical *kamma*, not birth (`DN 27`).',
+        explanationHi:
+          'DN 26 साफ कारण-श्रृंखला दिखाता है कि गरीबी की अनदेखी (`daliddiya`) से चोरी, और अकेले हिंसक दंड से समाज का पतन होता है। वहीं DN 27 ब्राह्मणों के जन्मगत अहंकार पर व्यंग्य करके दिखाता है कि राजा लोगों के समझौते (`Mahāsammata`) से बना और इंसान की कीमत उसके अच्छे-बुरे kamma से होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Brahmanical Inversion',
@@ -904,17 +970,26 @@ const suite: CourseStudySuite = {
         topic: 'Lay Reciprocity & Sīla Integration (DN 1, 22, 31)',
         sourceAnchor: 'Walshe (1987), Dīgha Nikāya: DN 1, DN 22, DN 31',
         stem: 'Audit three statements regarding early Buddhist ethics in the prescribed *Dīgha Nikāya* discourses (`Walshe 1987`):\n(I) In **Siṅgālovāda Sutta (`DN 31`)**, the Buddha reinterprets worshipping the Six Directions (*cha disā*) as reciprocal household and civic duties, obligating employers to provide fair wages, food, medical care, bonuses, and rest.\n(II) In **Mahāsatipaṭṭhāna Sutta (`DN 22`)**, ethical conduct (*sīla*) is integrated inside the Noble Eightfold Path as Right Speech, Right Action, and Right Livelihood.\n(III) In **Brahmajāla Sutta (`DN 1`)**, rejecting the 62 speculative views (*diṭṭhi*) means an awakened teacher discards the *Cūḷa-, Majjhima-, and Mahā-sīla* as useless conventions.\nWhich statements are accurate?',
+        stemHi: 'Dīgha Nikāya (Walshe 1987) के इन तीन कथनों की जाँच कीजिए:\n(I) Siṅgālovāda Sutta (DN 31) में बुद्ध छह दिशाओं (`cha disā`) की पूजा को गृहस्थ और नागरिक कर्तव्यों में बदल देते हैं, जहाँ मालिक को कर्मचारियों को सही वेतन, भोजन, इलाज, बोनस और छुट्टी देनी चाहिए।\n(II) Mahāsatipaṭṭhāna Sutta (DN 22) में नैतिक आचरण (`sīla`) को अष्टांगिक मार्ग के भीतर सम्यक वाणी, सम्यक कर्म और सम्यक आजीविका के रूप में शामिल किया गया है।\n(III) Brahmajāla Sutta (DN 1) में 62 दार्शनिक मतों (`diṭṭhi`) को छोड़ने का मतलब है कि जागा हुआ गुरु Cūḷa-, Majjhima- और Mahā-sīla को भी बेकार मानकर फेंक देता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          'केवल (I) और (II)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **(I)** and **(II)** accurately report `DN 31` (*gihi-vinaya* reciprocal duties across parents/children, teachers/pupils, spouses, friends, employers/workers, and lay/renunciates) and `DN 22` (*sīla* embedded within the Noble Eightfold Path). Statement **(III)** is false: in `DN 1`, the Buddha calls *sīla* “trifling” solely *relative* to profound liberating insight—never licensing immorality or discarding ethical restraint.',
         teachingTakeaway:
           '**DN 1, 22, 31:** Household reciprocity (`DN 31`) and Eightfold Path *sīla* (`DN 22`) are foundational—transcending dogmatic *diṭṭhi* (`DN 1`) never means abandoning *sīla*!',
+        explanationHi:
+          'कथन (I) और (II) DN 31 (`gihi-vinaya` के आपसी कर्तव्य) और DN 22 (अष्टांगिक मार्ग में sīla) को बिल्कुल सही दिखाते हैं। कथन (III) गलत है क्योंकि DN 1 में बुद्ध खुद सबसे पहले Cūḷa-, Majjhima- और Mahā-sīla की विस्तार से प्रशंसा करते हैं—जड़ मतों (`diṭṭhi`) के पार जाने का मतलब नैतिकता छोड़ना कभी नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Path Integration',
@@ -947,17 +1022,26 @@ const suite: CourseStudySuite = {
         topic: 'Vinaya Jurisprudence: Conditions of Pārājika III',
         sourceAnchor: 'Horner (1969), The Book of Discipline, Part 1 (Pārājika III)',
         stem: 'In **Vinaya Pārājika III** (`Horner 1969`, Part 1), let **V** represent intentional lethal volition (*sañcicca* / *vadhaka-cetanā*) directed at a human being, **D** represent the completed death of that human being, and **E** represent an *anāpatti* exemption (`accident, insanity, or non-lethal medical care`). Which formal implication accurately captures full **pārājika** culpability?',
+        stemHi: 'Vinaya Pārājika III (Horner 1969, Part 1) में मान लीजिए **V** किसी इंसान के प्रति जानबूझकर मारने का इरादा (`vadhaka-cetanā`) है, **D** उस इंसान की हुई मौत है, और **E** कोई `anāpatti` छूट (दुर्घटना, पागलपन या गैर-घातक इलाज) है। कौन-सा सूत्र पूर्ण **pārājika** दोष को सही दिखाता है?',
         options: [
           '(D ∧ ¬E) → Pārājika (`outcome alone suffices without lethal intention`)',
           '(V ∧ ¬D) → Pārājika (`lethal intention suffices even if the victim survives`)',
           '(V ∨ D) → Pārājika (`either lethal intention or accidental death triggers expulsion`)',
           '(V ∧ D ∧ ¬E) → Pārājika (`both lethal intention and actual human death without exemption are jointly required`)',
         ],
+        optionsHi: [
+          '(D ∧ ¬E) → Pārājika (बिना मारने के इरादे के अकेला नतीजा काफी है)',
+          '(V ∧ ¬D) → Pārājika (चाहे व्यक्ति बच जाए, अकेला मारने का इरादा काफी है)',
+          '(V ∨ D) → Pārājika (मारने का इरादा या अनचाही मौत—कोई एक भी हो तो निष्कासन होगा)',
+          '(V ∧ D ∧ ¬E) → Pārājika (बिना किसी छूट के जानबूझकर मारने का इरादा और इंसान की असली मौत दोनों एक साथ होने ज़रूरी हैं)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Under **Pārājika III** (`Horner 1969`, Part 1), full *pārājika* defeat requires **both** deliberate lethal volition (`V`: whether by weapon, procuring lethal means, or praising death) **and** completed human death (`D`), absent *anāpatti* exemptions (`¬E`). If intention is present without death (`V ∧ ¬D`), the offense drops to a lesser grade (*thullaccaya*); if death occurs accidentally without lethal intent (`¬V ∧ D`), *anāpatti* applies.',
         teachingTakeaway:
           '**Vinaya Pārājika III Formula:** `V (lethal cetanā) ∧ D (human death) ∧ ¬E (no exemption) → Pārājika` — neither bare outcome nor unfulfilled intent yields defeat.',
+        explanationHi:
+          'Pārājika III के तहत पूर्ण निष्कासन तभी होता है जब जानबूझकर मारने का इरादा (`V`) और इंसान की वास्तविक मौत (`D`) दोनों एक साथ घटें और कोई anāpatti छूट (`¬E`) न हो। अगर इरादा था पर मौत न हुई, या मौत हुई पर इरादा न था, तो pārājika नहीं लगता।',
         distractorAnalysis: {
           0: {
             trapName: 'Strict-Liability Consequentialism',
@@ -990,17 +1074,26 @@ const suite: CourseStudySuite = {
         topic: 'Pācittiya Rules (I, II, X, XI, XXIII, XXXIV) & Ecological/Communal Rationales',
         sourceAnchor: 'Horner (1969), The Book of Discipline, Part 2 (Pācittiya I, II, X, XI, XXIII, XXXIV)',
         stem: 'Consider Assertion `[A]` and Reason `[R]` concerning the prescribed **Pācittiya** rules (`Horner 1969`, Part 2):\n`[A]` *Pācittiya* X (digging the earth) and *Pācittiya* XI (destroying living vegetation, *bhūtagāma*) penalize monastics even though mainstream Theravāda orthodoxy denies that plants possess full sentient consciousness (*viññāṇa*) like animals.\n`[R]` These expiation (*pācittiya*) rules cultivate gentle environmental mindfulness and safeguard the *Saṅgha*’s public credibility before laypeople (`including those influenced by ekindriya jīva beliefs`), while staying strictly distinct from irreversible *pārājika* defeat.',
+        stemHi: 'Pācittiya नियमों (Horner 1969, Part 2) पर इन Assertion `[A]` और Reason `[R]` को जांचें:\n`[A]` Pācittiya X (ज़मीन खोदना) और Pācittiya XI (जीवित पौधे काटना, `bhūtagāma`) भिक्षुओं को दंडित करते हैं, भले ही मुख्यधारा थेरवाद मानता है कि पौधों में पशुओं जैसा पूर्ण चेतन `viññāṇa` नहीं होता।\n`[R]` ये प्रायश्चित (`pācittiya`) नियम कोमल पर्यावरणीय जागरूकता बढ़ाते हैं और गृहस्थों (जिनमें पौधों को `ekindriya jīva` मानने वाले भी थे) के बीच संघ की साख बचाते हैं, जबकि इन्हें स्थायी pārājika अपराध से अलग रखा गया है।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Both `[A]` and `[R]` are true, and `[R]` directly explains `[A]`. In the *Suttavibhaṅga* (`Horner 1969`, Part 2), *Pācittiya* X and XI arose because critics accused monks of harming “one-faculty life” (*ekindriya jīva*); alongside *Pācittiya* I–II (`no lying/insult`) and XXIII/XXXIV (`propriety in exhorting nuns and restraint with sweetmeats`), they instill gentleness and *appasannānaṃ pasādāya* (inspiring public trust) as confessional offenses rather than *pārājika* expulsion.',
         teachingTakeaway:
           '**Pācittiya X–XI (`Horner 1969`):** Not Jain pan-sentience metaphysics, but mindful ecological restraint and public *Saṅgha* credibility!',
+        explanationHi:
+          'दोनों `[A]` और `[R]` सही हैं और `[R]` एकदम ठीक समझाता है कि ये नियम क्यों बने। Suttavibhaṅga में जब लोगों ने भिक्षुओं पर एक-इंद्रिय जीवन (`ekindriya jīva`) को नुकसान पहुँचाने की शिकायत की, तो बुद्ध ने सौम्य सजगता और संघ की प्रतिष्ठा के लिए ये हल्के pācittiya नियम बनाए।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Causal Link',
@@ -1037,17 +1130,26 @@ const suite: CourseStudySuite = {
         topic: 'V. P. Verma (1963): Moral Determinism vs. Fatalism',
         sourceAnchor: 'Verma (1963), PEW XIII (1), pp. 25–47',
         stem: 'Why does **V. P. Verma (1963)** characterize early Buddhist *kamma* as **moral determinism** yet sharply contrast it with **fatalism (`niyativāda`)**?',
+        stemHi: 'V. P. Verma (1963) शुरुआती बौद्ध kamma को **moral determinism** क्यों कहते हैं और फिर भी इसे **fatalism (`niyativāda`)** से बिल्कुल अलग क्यों रखते हैं?',
         options: [
           'Because Buddhist *kamma* claims cosmic gods arbitrarily forgive or punish souls without reference to human deeds.',
           'Because Buddhist *kamma* binds moral consequences (*vipāka*) inexorably to voluntary human intention (`cetanā`) and upholds present moral effort (`kiriya-vāda`), rejecting Makkhali Gosāla’s denial of agency.',
           'Because Buddhist *kamma* means physical rituals automatically compel rebirth in heaven regardless of ethics.',
           'Because *kamma* operates only within a single lifetime and stops immediately at death.',
         ],
+        optionsHi: [
+          'क्योंकि बौद्ध kamma कहता है कि देवता बिना मानवीय कर्म देखे मनमर्ज़ी से माफ या दंडित करते हैं।',
+          'क्योंकि बौद्ध kamma नैतिक फल (`vipāka`) को अटल नियम से मानवीय इरादे (`cetanā`) से जोड़ता है और आज के नैतिक प्रयास (`kiriya-vāda`) को मानता है, जबकि Makkhali Gosāla के कर्तृत्व-नकार को खारिज करता है।',
+          'क्योंकि बौद्ध kamma का मतलब है कि शारीरिक कर्मकांड बिना नैतिकता के ही स्वर्ग दिला देते हैं।',
+          'क्योंकि kamma केवल एक ही जन्म में काम करता है और मरते ही रुक जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Verma (`1963, pp. 25–47`) uses “moral determinism” specifically to mean an **impersonal law of moral causation** (`cetanā → vipāka`) replacing external Vedic ritualism (`yajña`) and creator-god predestination—yet remaining **kiriya-vāda** (affirming human agency and effort), diametrically opposed to Ājīvika *niyativāda* (fatalism).',
         teachingTakeaway:
           '**Verma (1963):** `Moral Determinism` (`inevitable moral law of cetanā`) ≠ `Fatalism` (`niyativāda` denying effort)!',
+        explanationHi:
+          'Verma (1963) “moral determinism” का अर्थ एक ऐसे निष्पक्ष नैतिक नियम से लेते हैं जहाँ हर जानबूझकर किए गए इरादे (`cetanā`) का फल पक्का मिलता है—इसमें पुजारी या ईश्वर की मध्यस्थता नहीं है। फिर भी यह आजीविक भाग्यवादी `niyativāda` नहीं है क्योंकि इसमें इंसान का वर्तमान प्रयास (`kiriya-vāda`) पूरी तरह आज़ाद और प्रभावी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Theistic Grace Error',
@@ -1080,17 +1182,26 @@ const suite: CourseStudySuite = {
         topic: 'V. P. Verma (1963): Sociology of Early Buddhist Kamma',
         sourceAnchor: 'Verma (1963), PEW XIII (1), pp. 25–47',
         stem: 'Assess Assertion `[A]` and Reason `[R]` regarding **V. P. Verma’s (1963)** sociological evaluation of early Buddhist *kamma*:\n`[A]` Early Buddhist *kamma* functioned both as an egalitarian anti-caste doctrine and as an ideology carrying conservative social potential.\n`[R]` While *kamma* challenged hereditary *varṇa* privilege by prioritizing personal character, Verma argues that early Buddhism never used past-life *kamma* to explain disparities in health, wealth, or social station.',
+        stemHi: 'V. P. Verma (1963) द्वारा शुरुआती बौद्ध kamma के सामाजिक मूल्यांकन के बारे में Assertion `[A]` और Reason `[R]` को परखें:\n`[A]` शुरुआती बौद्ध kamma ने एक ओर जाति-विरोधी समतावादी सिद्धांत की तरह काम किया, तो दूसरी ओर इसमें रूढ़िवादी सामाजिक असर की संभावना भी थी।\n`[R]` जहाँ kamma ने व्यक्तिगत चरित्र को ऊपर रखकर जन्मजात वर्ण-विशेषाधिकार को चुनौती दी, वहीं Verma का तर्क है कि शुरुआती बौद्ध धर्म ने कभी भी स्वास्थ्य, धन या सामाजिक स्थिति के फर्क को पिछले जन्म के kamma से नहीं जोड़ा।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`[A]` is true, while `[R]` is false. **Verma (1963)** highlights *both* sides of the sociological coin: *kamma* empowered individual moral agency against birth-caste and priestly ritualism (`democratizing soteriology`), **yet** attributing present inequalities of wealth, beauty, or health to past-life *kamma* (`e.g., Cūḷakammavibhaṅga Sutta`) also risked pacifying structural critique unless balanced by active compassion (`karuṇā`) and royal welfare (`DN 26`).',
         teachingTakeaway:
           '**Verma’s Sociological Dialectic:** Anti-caste egalitarianism **paired with** the risk of past-life desert rationalizations!',
+        explanationHi:
+          '`[A]` सही है, लेकिन `[R]` गलत है। Verma (1963) सिक्के के दोनों पहलू दिखाते हैं: kamma ने जन्म-जाति को तोड़कर सबको नैतिक बराबरी दी, लेकिन दूसरी तरफ वर्तमान की गरीबी या बीमारी को पिछले जन्मों के कर्म का फल बताने से सामाजिक असमानता को चुपचाप स्वीकार करने का खतरा भी पैदा हुआ।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Conservative Tension',
@@ -1123,17 +1234,26 @@ const suite: CourseStudySuite = {
         topic: 'Gowans (2015, Ch. 6): Classifying Buddhist Ethics',
         sourceAnchor: 'Gowans (2015), Buddhist Moral Philosophy: An Introduction, Chapter 6',
         stem: 'Evaluate three analytical claims from **Christopher W. Gowans’s (2015, Ch. 6)** comparative classification of Buddhist ethics:\n(I) **Virtue ethics** (`e.g., Damien Keown`) illuminates early Buddhism’s cultivation of *kusala* character states (`mettā, karuṇā, paññā`) as constitutive of *nibbāna*, yet differs from Aristotle on *anattā* (no-self) and *saṃsāric* liberation.\n(II) **Consequentialism** (`e.g., Charles Goodman`) captures Buddhism’s universal aim of minimizing *dukkha*, yet struggles to accommodate strict early Pāli bans on intentional killing or lying regardless of predicted net benefit.\n(III) **Deontology** captures exceptionless precept limits (`pañcasīla`), yet diverges from Kantianism because Buddhist precepts aim at mental purification and liberation from suffering rather than pure rational duty alone.\nWhich statements hold accurately?',
+        stemHi: 'Christopher W. Gowans (2015, Ch. 6) के बौद्ध नैतिकता के तुलनात्मक वर्गीकरण के इन तीन दावों की जाँच कीजिए:\n(I) **Virtue ethics** (जैसे Damien Keown) दिखाता है कि kusala गुण (`mettā, karuṇā, paññā`) nibbāna के अभिन्न अंग हैं, फिर भी यह anattā और सांसारिक मुक्ति के कारण अरस्तू से अलग है।\n(II) **Consequentialism** (जैसे Charles Goodman) दुख (`dukkha`) घटाने के व्यापक लक्ष्य को पकड़ता है, पर जानबूझकर हत्या या झूठ पर पाली धर्म की सख्त रोक को समझाने में अटकता है।\n(III) **Deontology** बिना छूट वाले पंचशील नियमों को पकड़ती है, पर कांटवाद से अलग है क्योंकि बौद्ध नियमों का लक्ष्य केवल तार्किक कर्तव्य नहीं बल्कि मन की शुद्धि और दुख से मुक्ति है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three statements **(I), (II), and (III)** faithfully summarize **Gowans (2015, Ch. 6)**. Gowans shows why **virtue ethics** offers the strongest heuristic fit for early Pāli character transformation while cautioning that Buddhist *anattā*, *kamma*, strict precept boundaries (`deontological aspect`), and universal *dukkha*-reduction (`consequentialist aspect`) make any rigid one-to-one Western reduction misleading.',
         teachingTakeaway:
           '**Gowans (2015, Ch. 6):** Use Western categories (`Virtue, Consequentialism, Deontology`) as illuminating lenses—never reductive straightjackets!',
+        explanationHi:
+          'तीनों कथन (I), (II) और (III) Gowans (2015, Ch. 6) का एकदम सटीक सार हैं। Gowans दिखाते हैं कि पश्चिमी ढाँचे (Virtue Ethics, Consequentialism, Deontology) बौद्ध नैतिकता को समझने के लिए अच्छे चश्मे तो हैं—और Virtue Ethics सबसे करीब बैठता है—लेकिन इनमें से कोई भी उसे पूरी तरह जकड़ नहीं सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Oversimplified Virtue Reduction',
@@ -1166,17 +1286,26 @@ const suite: CourseStudySuite = {
         topic: 'Pubbekatahetuvāda vs. Buddhist Kamma (Verma 1963)',
         sourceAnchor: 'Verma (1963), PEW XIII (1), pp. 25–47',
         stem: 'In **V. P. Verma’s (1963)** account of early Buddhist polemics against rival doctrines of causality, why does the Buddha reject **pubbekatahetuvāda** alongside **issaranimmānahetuvāda** and **ahetu-appaccayavāda**?',
+        stemHi: 'V. P. Verma (1963) के विवरण में बुद्ध `issaranimmānahetuvāda` और `ahetu-appaccayavāda` के साथ **pubbekatahetuvāda** को भी क्यों खारिज करते हैं?',
         options: [
           'Because *pubbekatahetuvāda* claims *every* present pleasure, pain, or experience is wholly determined by past karma—destroying present moral responsibility (`purisakāra`), just as divine predestination and pure chance do.',
           'Because *pubbekatahetuvāda* denies that past actions ever produce future karmic consequences.',
           'Because *pubbekatahetuvāda* represents the Buddha’s own *Eightfold Path* doctrine later corrupted by commentators.',
           'Because *pubbekatahetuvāda* teaches that only plants and rocks possess karmic agency.',
         ],
+        optionsHi: [
+          'क्योंकि pubbekatahetuvāda मानता है कि वर्तमान का हर सुख, दुख और अनुभव पूरी तरह पिछले कर्म से तय है—जिससे आज की नैतिक ज़िम्मेदारी (`purisakāra`) खत्म हो जाती है, ठीक ईश्वर-नियति और शुद्ध संयोग की तरह।',
+          'क्योंकि pubbekatahetuvāda इस बात से इनकार करता है कि पिछले कर्म कभी भविष्य में फल देते हैं।',
+          'क्योंकि pubbekatahetuvāda बुद्ध का अपना अष्टांगिक मार्ग था जिसे बाद में भाष्यकारों ने बिगाड़ दिया।',
+          'क्योंकि pubbekatahetuvāda सिखाता है कि सिर्फ पौधों और पत्थरों में ही कर्म की शक्ति होती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'As **Verma (1963)** documents (`referencing canonical polemics such as the Titthāyatana Sutta`), the Buddha rejects **pubbekatahetuvāda** (pan-karmic past determinism), **issaranimmānahetuvāda** (divine predestination), and **ahetu-appaccayavāda** (causeless chance/fatalism) because *all three* make present moral effort (*viriya/purisakāra*) futile! In Buddhism, *kamma* is one natural causal order (*niyāma*) alongside physical/biological conditions (`Sīvaka Sutta`), leaving present *cetanā* free to reshape the future.',
         teachingTakeaway:
           '**Anti-Pan-Karmic Trap:** Buddhism rejects *pubbekatahetuvāda* (“everything is past karma”)—not all headaches are karma, and present *cetanā* remains decisive!',
+        explanationHi:
+          'बौद्ध धर्म कभी यह नहीं कहता कि जीवन में होने वाली हर घटना या हर सिरदर्द पिछले जन्म का कर्म है। *Pubbekatahetuvāda* (सब कुछ पिछले कर्म से तय है) मानने पर वर्तमान का प्रयास (`purisakāra`) बेकार हो जाता है, इसलिए बुद्ध इसे ईश्वर की नियति और आकस्मिकता की तरह ही खारिज करते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Reversed Definition',
@@ -1209,17 +1338,26 @@ const suite: CourseStudySuite = {
         topic: 'Constitutive Sīla vs. Instrumental Act-Utilitarianism (Gowans 2015 / Keown)',
         sourceAnchor: 'Gowans (2015), Ch. 6; Keown (1996, 2001)',
         stem: 'Which formal distinction best explains why **Gowans (2015, Ch. 6)** and **Keown (1996/2001)** reject reducing early Pāli Buddhism to **pure act-utilitarianism** (`even though Buddhism seeks to end dukkha`)?',
+        stemHi: 'कौन-सा औपचारिक अंतर सबसे अच्छी तरह समझाता है कि दुख मिटाने के लक्ष्य के बावजूद Gowans (2015, Ch. 6) और Keown (1996/2001) शुरुआती पाली बौद्ध धर्म को **शुद्ध act-utilitarianism** मानने से इनकार क्यों करते हैं?',
         options: [
           'Buddhism is anti-teleological and holds that liberation (`Nibbāna`) has zero relation to reducing suffering (`Dukkha`).',
           'In early Buddhism, *sīla* is **constitutive** of awakening (`Nibbāna ⊨ Sīla`), blocking any rule-breaking shortcut (`¬Permissible(Akusala-Act → Net-Utility)`), whereas act-utilitarianism treats moral rules as purely **instrumental** (`disposable whenever breaking them maximizes outcome`).',
           'Early Buddhism holds that `Akusala-cetanā` becomes `Kusala` whenever the agent feels sincere regret afterward.',
           'Early Buddhism commands monks to maximize worldly sensory pleasure (`Kāma`) across society.',
         ],
+        optionsHi: [
+          'बौद्ध धर्म लक्ष्य-विरोधी है और मानता है कि nibbāna का dukkha घटाने से कोई रिश्ता नहीं है।',
+          'शुरुआती बौद्ध धर्म में sīla जागृति का **अभिन्न हिस्सा (`constitutive`)** है (`Nibbāna ⊨ Sīla`), इसलिए अच्छे नतीजे के नाम पर akusala काम की छूट नहीं मिलती (`¬Permissible(Akusala-Act → Net-Utility)`), जबकि act-utilitarianism नियमों को सिर्फ कामचलाऊ औज़ार (`instrumental`) मानता है।',
+          'शुरुआती बौद्ध धर्म मानता है कि बाद में सच्चा पछतावा होने पर akusala-cetanā खुद kusala बन जाती है।',
+          'शुरुआती बौद्ध धर्म भिक्षुओं को समाज में सांसारिक सुख (`kāma`) बढ़ाने का आदेश देता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **Keown (1996, 2001)** and **Gowans (2015, Ch. 6)** emphasize the **constitutive**—not merely instrumental—role of *sīla* in *nibbāna*: an awakened mind *just is* free from greed, hatred, and delusion (*alobha, adosa, amoha*), so committing an *akusala* act like intentional killing (`¬Sīla`) contradicts awakening itself rather than serving as a permissible utilitarian shortcut.',
         teachingTakeaway:
           '**Teleological ≠ Act-Utilitarian:** *Sīla* is built *into* the goal of *nibbāna* (`constitutive`), not discarded like scaffolding!',
+        explanationHi:
+          'Keown और Gowans की मुख्य बात यह है कि बौद्ध धर्म में **sīla** कोई सीढ़ी नहीं जिसे ऊपर पहुँचकर फेंक दिया जाए—बल्कि वह nibbāna के स्वरूप में ही घुला हुआ (`constitutive`) है। जागा हुआ मन लोभ, द्वेष और मोह से मुक्त होता है, इसलिए बेहतर नतीजे के लालच में भी akusala कर्म करके nibbāna की ओर नहीं बढ़ा जा सकता।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Soteriological Distortion',
@@ -1256,17 +1394,26 @@ const suite: CourseStudySuite = {
         topic: 'Prescribed Jātakas: 18, 50, 75, 316 (Cowell 1990)',
         sourceAnchor: 'Cowell (ed.) (1990), Jātakas 18, 50, 75, 316',
         stem: 'Which mapping accurately pairs four prescribed **Cowell (1990) Jātakas** with their exact ethical episodes?',
+        stemHi: 'कौन-सा मिलान Cowell (1990) के चार निर्धारित Jātakas को उनकी सटीक नैतिक घटनाओं से सही जोड़ता है?',
         options: [
           '*18* = hare leaping into fire; *50* = poisoned dice; *75* = abusive monkey; *316* = weeping goat.',
           '*18* = flying rescue horse; *50* = fish summoning rain; *75* = crocodile outwitted; *316* = prince abolishing tree-sacrifice.',
           '*18 Matakabhatta* = sacrificial goat recalling 500 violent deaths; *50 Dummedha* = prince halting tree-deity slaughter via precept-threat; *75 Maccha* = fish-king summoning rain via *saccakiriyā*; *316 Sasa* = hare leaping into coals in *dāna-pāramī*.',
           '*18 Matakabhatta* = monkey outwitting crocodile; *50 Dummedha* = goat endorsing funeral feasts; *75 Maccha* = crooked gambler; *316 Sasa* = Bodhisatta defending blood sacrifice.',
         ],
+        optionsHi: [
+          '18 = आग में कूदता खरगोश; 50 = ज़हरीले पासे; 75 = शरारती बंदर; 316 = रोता बकरा।',
+          '18 = उड़ने वाला घोड़ा; 50 = बारिश बुलाती मछली; 75 = मगरमच्छ को चकमा; 316 = वृक्ष-बलि रोकता राजकुमार।',
+          '18 Matakabhatta = 500 हिंसक मौतों को याद करता बलि का बकरा; 50 Dummedha = पंचशील के नियम से वृक्ष-देव की बलि रुकवाता राजकुमार; 75 Maccha = saccakiriyā से बारिश बुलाता मछली-राजा; 316 Sasa = dāna-pāramī में अंगारों पर कूदता खरगोश।',
+          '18 Matakabhatta = मगरमच्छ को हराता बंदर; 50 Dummedha = श्राद्ध-बलि का समर्थक बकरा; 75 Maccha = बेईमान जुआरी; 316 Sasa = पशु-बलि बचाता बोधिसत्त।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Option (C) accurately identifies all four classic stories: *Matakabhatta* (`18`) exposes karmic blowback from a single past goat-sacrifice; *Dummedha* (`50`) peacefully halts blood offerings by threatening execution strictly for precept-breakers; *Maccha* (`75`) depicts the fish-king’s *saccakiriyā* (Act of Truth) bringing rain; and *Sasa* (`316`) celebrates the hare’s *dāna-pāramī* rewarded on the moon.',
         teachingTakeaway:
           '**Jātaka Plot Anchors:** `18` = goat’s 500 deaths; `50` = prince’s bloodless precept decree; `75` = fish’s *saccakiriyā*; `316` = hare’s *dāna-pāramī*.',
+        explanationHi:
+          'Option C चारों प्रसिद्ध Jātakas को बिल्कुल सटीक जोड़ता है: 18 (Matakabhatta) बकरे की 500 मौतें, 50 (Dummedha) राजकुमार की बिना खून वाली युक्ति, 75 (Maccha) मछली का सत्य-वचन (`saccakiriyā`), और 316 (Sasa) खरगोश की परम दान-पारमी।',
         distractorAnalysis: {
           0: {
             trapName: 'Story-Number Cross-Swap',
@@ -1299,17 +1446,26 @@ const suite: CourseStudySuite = {
         topic: 'Naomi Appleton (2010, Ch. 2): Jātakas as Bodhisatta Biography',
         sourceAnchor: 'Appleton (2010), Jātaka Stories in Theravāda Buddhism, Chapter 2',
         stem: 'What is **Naomi Appleton’s (2010, Ch. 2)** central thesis regarding the Theravāda *Jātaka* collection (*Jātakaṭṭhavaṇṇanā*)?',
+        stemHi: 'थेरवाद के Jātaka संग्रह (Jātakaṭṭhavaṇṇanā) के बारे में Naomi Appleton (2010, Ch. 2) का केंद्रीय सिद्धांत क्या है?',
         options: [
           'Theravāda *Jātakas* are purely secular Indian folktales whose Buddhist moral verses were added solely for entertainment.',
           'Theravāda Buddhism lacks any meaningful concept of the *Bodhisatta*, confining that ideal exclusively to Mahāyāna sūtras.',
           'Every *Jātaka* functions solely as a deterministic warning that bad deeds never allow spiritual growth.',
           'Bound together by the five-part commentarial frame—especially the **samodhāna** identifying past heroes as the historical Buddha—the *Jātakas* narrate the unified **Bodhisatta path** of perfecting *pāramīs* toward Buddhahood.',
         ],
+        optionsHi: [
+          'थेरवाद के Jātakas पूरी तरह लौकिक भारतीय लोककथाएँ हैं जिनमें बौद्ध गाथाएँ सिर्फ मनोरंजन के लिए जोड़ी गईं।',
+          'थेरवाद बौद्ध धर्म में Bodhisatta की कोई सार्थक अवधारणा नहीं है, यह आदर्श सिर्फ महायान सूत्रों तक सीमित है।',
+          'हर Jātaka केवल यह भाग्यवादी चेतावनी देता है कि बुरे कर्मों के बाद आध्यात्मिक प्रगति असंभव है।',
+          'पाँच-भागीय भाष्य ढाँचे—विशेषकर **samodhāna** जो पुराने नायकों की पहचान ऐतिहासिक बुद्ध से करता है—से बंधे हुए Jātakas बुद्धत्व की ओर pāramīs निखारने के एकीकृत **Bodhisatta पथ** की कथा सुनाते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In Chapter 2, **Appleton (2010)** refutes both folklorist reductionism (`treating Jātakas merely as generic fables`) and the caricature that Theravāda ignores the *Bodhisatta*. Through the *paccuppannavatthu–atītavatthu–gāthā–samodhāna* structure, the *Jātakaṭṭhavaṇṇanā* presents the historical Buddha’s multi-life ethical apprenticeship perfecting *dāna, khanti, sacca, paññā*, and the rest of the ten *pāramīs*.',
         teachingTakeaway:
           '**Appleton (2010, Ch. 2):** `Samodhāna` transforms isolated past-life fables into one cohesive **Theravāda Bodhisatta biography**!',
+        explanationHi:
+          'Appleton (2010, Ch. 2) दोनों गलतफहमियों को दूर करती हैं: Jātakas सिर्फ लोककथाएँ नहीं हैं और न ही थेरवाद Bodhisatta आदर्श से खाली है। बल्कि `paccuppannavatthu–atītavatthu–gāthā–samodhāna` का ढाँचा अलग-अलग कहानियों को एक जीवंत थेरवाद Bodhisatta जीवनी में पिरो देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Secular-Folklore Reduction',
@@ -1342,17 +1498,26 @@ const suite: CourseStudySuite = {
         topic: 'Prescribed Jātakas: 62, 91, 196, 278, 342 (Cowell 1990)',
         sourceAnchor: 'Cowell (ed.) (1990), Jātakas 62, 91, 196, 278, 342',
         stem: 'Across *Aṇḍabhūta* (`62`), *Litta* (`91`), *Valāhassa* (`196`), *Mahisa* (`278`), and *Vānara* (`342`), which ethical pairings accurately match **Valāhassa (`196`)** and **Mahisa (`278`)**?',
+        stemHi: 'Aṇḍabhūta (62), Litta (91), Valāhassa (196), Mahisa (278), और Vānara (342) में से कौन-सा नैतिक जोड़ा **Valāhassa (196)** और **Mahisa (278)** को सटीक मिलाता है?',
         options: [
           '*Valāhassa* (`196`) contrasts mindful merchants rescued by the flying horse against careless merchants lured to ruin by *yakkhinī*s; *Mahisa* (`278`) celebrates the buffalo Bodhisatta’s patient forbearance (*khanti*) under an abusive monkey.',
           '*Valāhassa* (`196`) depicts a crooked gambler swallowing poisoned dice; *Mahisa* (`278`) depicts a monkey outwitting a crocodile.',
           '*Valāhassa* (`196`) endorses trading in living beings; *Mahisa* (`278`) advises immediate violent retaliation against insults.',
           '*Valāhassa* (`196`) portrays a hare offering his flesh; *Mahisa* (`278`) depicts a fish performing an Act of Truth.',
         ],
+        optionsHi: [
+          'Valāhassa (196) में उड़ने वाले घोड़े से बच निकलने वाले सजग व्यापारियों की तुलना यक्षिणियों के जाल में फँसने वाले लापरवाह व्यापारियों से है; Mahisa (278) में एक बदतमीज़ बंदर के सामने भैंसा-बोधिसत्त की सहनशीलता (`khanti`) दिखाई गई है।',
+          'Valāhassa (196) ज़हरीले पासे निगलने वाले बेईमान जुआरी की कथा है; Mahisa (278) मगरमच्छ को चकमा देने वाले बंदर की।',
+          'Valāhassa (196) जीवित प्राणियों के व्यापार का समर्थन करता है; Mahisa (278) अपमान का तुरंत हिंसक बदला लेने की सलाह देता है।',
+          'Valāhassa (196) अपना मांस देने वाले खरगोश की कथा है; Mahisa (278) सत्य-वचन करने वाली मछली की।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In **Valāhassa Jātaka (`196`)**, alert merchants heed warnings about seductive *yakkhinī*s and escape astride the flying horse Bodhisatta (`symbolizing appamāda / vigilance`), while careless companions perish. In **Mahisa Jātaka (`278`)**, the Bodhisatta buffalo refuses to crush a rude monkey, explaining that retaliatory anger ruins one’s own peace (`khanti-pāramī`).',
         teachingTakeaway:
           '**Jātakas 196 & 278:** `Valāhassa (196)` = vigilance over sensual ruin; `Mahisa (278)` = patient forbearance (*khanti*) over anger.',
+        explanationHi:
+          'Valāhassa Jātaka (196) इंद्रियों के जाल के मुकाबले सजगता (`appamāda`) सिखाता है—सावधान व्यापारी उड़ने वाले घोड़े पर बच निकलते हैं। वहीं Mahisa Jātaka (278) क्रोध और बदले के ऊपर धैर्यपूर्ण सहनशीलता (`khanti`) की महिमा दिखाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Litta/Vānara Swap',
@@ -1385,17 +1550,26 @@ const suite: CourseStudySuite = {
         topic: 'Appleton (2010, Ch. 2) & Jātaka Ethics: Structure vs. Specific Plot',
         sourceAnchor: 'Appleton (2010), Ch. 2; Cowell (1990), Jātaka 18',
         stem: 'Consider Assertion `[A]` and Reason `[R]` regarding Unit 3:\n`[A]` According to **Naomi Appleton (2010, Ch. 2)**, the Theravāda *Jātaka* tradition places the **Bodhisatta** ideal at the center of ethical imagination even though Theravāda does not impose a universal Mahāyāna-style bodhisattva vow on every practitioner.\n`[R]` In *Matakabhatta Jātaka* (`18`), a sacrificial goat laughs and weeps because it remembers enduring 499 past decapitations as karmic consequence for once sacrificing a single goat.',
+        stemHi: 'Unit 3 के बारे में इन Assertion `[A]` और Reason `[R]` को जांचें:\n`[A]` Naomi Appleton (2010, Ch. 2) के अनुसार थेरवाद Jātaka परंपरा नैतिक कल्पना के केंद्र में Bodhisatta आदर्श को रखती है, भले ही थेरवाद हर साधक पर महायान जैसा अनिवार्य बोधिसत्व व्रत लागू न करे।\n`[R]` Matakabhatta Jātaka (18) में बलि का बकरा हँसता और रोता है क्योंकि उसे याद आता है कि एक बार एक बकरे की बलि देने के कर्म-फल में वह पहले ही 499 बार कट चुका है।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both `[A]` and `[R]` are canonically and scholarly accurate, **yet `[R]` does not explain `[A]`**. `[A]` states **Appleton’s (2010, Ch. 2)** macro-claim about the Theravāda *Bodhisatta* ideal (`sustained by the paccuppannavatthu–samodhāna frame and pāramī career`), whereas `[R]` simply recounts the karmic anti-sacrifice plot of *Matakabhatta Jātaka* (`18`).',
         teachingTakeaway:
           '**Assertion–Reason Discipline:** Two completely true statements still require checking whether `[R]` actually *explains* `[A]`!',
+        explanationHi:
+          'दोनों `[A]` और `[R]` अलग-अलग बिल्कुल सही हैं, लेकिन `[R]`, `[A]` का कारण या व्याख्या नहीं है। `[A]` Appleton के समग्र Bodhisatta-जीवनी सिद्धांत की बात करता है (जो samodhāna और pāramīs से बनता है), जबकि `[R]` सिर्फ Matakabhatta (18) के पशु-बलि वाले कर्म-फल की कहानी बताता है।',
         distractorAnalysis: {
           0: {
             trapName: 'True-Means-Causal Fallacy',
@@ -1428,17 +1602,26 @@ const suite: CourseStudySuite = {
         topic: 'Supererogatory Pāramī, Saccakiriyā & Commentarial Framing',
         sourceAnchor: 'Cowell (1990), Jātakas 75 & 316; Appleton (2010), Ch. 2',
         stem: 'Audit three critical claims synthesizing **Cowell (1990)** and **Appleton (2010, Ch. 2)**:\n(I) *Sasa Jātaka* (`316`) exemplifies supererogatory **dāna-pāramī** that inspires selfless generosity without validating despair-driven suicide (`and Sakka’s miracle keeps the coals cool so no death occurs`).\n(II) In *Maccha Jātaka* (`75`), the fish-king’s rain miracle operates through an **Act of Truth (`saccakiriyā`)** grounded in non-harming (*ahiṃsā*) rather than priestly ritual coercion.\n(III) Because prose *samodhāna* identifications appear later than canonical *gāthā* verses, **Appleton (2010, Ch. 2)** concludes that *Bodhisatta* identity is irrelevant to Theravāda *Jātaka* ethics.\nWhich statements are correct?',
+        stemHi: 'Cowell (1990) और Appleton (2010, Ch. 2) को जोड़ने वाले इन तीन आलोचनात्मक दावों की जाँच कीजिए:\n(I) Sasa Jātaka (316) असाधारण **dāna-pāramī** की मिसाल है जो निस्वार्थ दान की प्रेरणा देती है बिना निराशा भरी आत्महत्या को जायज़ ठहराए (और Sakka के चमत्कार से अंगारे ठंडे हो जाते हैं ताकि मृत्यु न हो)।\n(II) Maccha Jātaka (75) में मछली-राजा का बारिश का चमत्कार किसी पुरोहित के कर्मकांड से नहीं बल्कि अहिंसा (`ahiṃsā`) पर टिके सत्य-वचन (`saccakiriyā`) से होता है।\n(III) चूँकि गद्य वाले `samodhāna` हिस्से पुरानी गाथाओं (`gāthā`) से बाद में आए, इसलिए Appleton (2010, Ch. 2) निष्कर्ष निकालती हैं कि थेरवाद Jātaka नैतिकता के लिए Bodhisatta पहचान बेमतलब है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements **(I)** and **(II)** accurately distinguish supererogatory *dāna-pāramī* (`316 Sasa`) from ordinary precept violations and identify *saccakiriyā* (`75 Maccha`). Statement **(III)** reverses **Appleton (2010, Ch. 2)**, who acknowledges historical redaction layers *yet* insists the received **samodhāna Bodhisatta frame** is essential to Theravāda moral and devotional reading.',
         teachingTakeaway:
           '**Supererogatory vs. Baseline:** `316 Sasa` (`dāna-pāramī` without death) + `75 Maccha` (`saccakiriyā`) + `Appleton` (`Bodhisatta frame is essential, not irrelevant`).',
+        explanationHi:
+          'कथन (I) और (II) एकदम सही हैं—Sasa (316) असाधारण दान-पारमी (बिना मौत के) दिखाता है और Maccha (75) अहिंसा पर आधारित saccakiriyā। कथन (III) Appleton के असली तर्क का बिल्कुल उल्टा है, क्योंकि वे साबित करती हैं कि Bodhisatta ढाँचा ही थेरवाद Jātaka नैतिकता की जान है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Saccakiriyā',
@@ -1475,17 +1658,26 @@ const suite: CourseStudySuite = {
         topic: 'Damien Keown (1999): Euthanasia, Pārājika III & Samantapāsādikā',
         sourceAnchor: 'Keown (1999), JBE 6, pp. 260–270',
         stem: 'In **Damien Keown’s (1999)** study of *Pārājika* III and the *Samantapāsādikā* commentary, why does praising death (`maraṇavaṇṇaṃ saṃvaṇṇeyya`) to a suffering terminal monk who subsequently stops eating and dies constitute a **pārājika** offense?',
+        stemHi: 'Damien Keown (1999) के Pārājika III और Samantapāsādikā भाष्य के अध्ययन में, किसी तड़पते बीमार भिक्षु के सामने मौत की तारीफ (`maraṇavaṇṇaṃ saṃvaṇṇeyya`) करना जिससे वह खाना छोड़कर मर जाए, **pārājika** अपराध क्यों बनता है?',
         options: [
           'Because monastic law forbids speaking about rebirth or heaven to any sick person under all circumstances.',
           'Because suffering is considered a necessary punishment that physicians and fellow monks are forbidden to soothe with medicine.',
           'Because *Pārājika* III punishes any unintended patient death regardless of what the caregiver intended.',
           'Because whenever the speaker acts with **vadhaka-cetanā** (intending the patient’s death), even a compassionate *motive* (`pity for agony`) cannot justify choosing human death as an end or means.',
         ],
+        optionsHi: [
+          'क्योंकि मठ का कानून हर हालत में किसी भी बीमार व्यक्ति से पुनर्जन्म या स्वर्ग की बात करने पर रोक लगाता है।',
+          'क्योंकि पीड़ा को ज़रूरी सज़ा माना जाता है जिसे डॉक्टरों और साथी भिक्षुओं को दवा से कम करने की मनाही है।',
+          'क्योंकि Pārājika III देखभाल करने वाले का इरादा देखे बिना रोगी की किसी भी अनचाही मौत पर दंड देता है।',
+          'क्योंकि जब भी बोलने वाला **vadhaka-cetanā** (रोगी की मौत के इरादे) से काम करता है, तो दया वाला *motive* (पीड़ा पर तरस) भी इंसान की मौत को लक्ष्य या साधन बनाने को जायज़ नहीं ठहरा सकता।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Keown (1999, pp. 260–270)** proves that *Pārājika* III and Buddhaghosa’s *Samantapāsādikā* distinguish sharply between **motive** (sympathy for a dying monk’s pain) and **volitional intention (`cetanā`)**. Spiritual comfort (`dhammadesanā`) without aiming at death is blameless, whereas praising death *so that* the monk will give up life introduces **vadhaka-cetanā**, which is inherently unwholesome (*akusala*) and incurs *pārājika*.',
         teachingTakeaway:
           '**Keown (1999):** `Compassionate Motive ≠ Non-Lethal Cetanā` — *Pārājika* III bans intentional euthanasia even out of pity.',
+        explanationHi:
+          'Keown (1999) दिखाते हैं कि Pārājika III और Samantapāsādikā में पृष्ठभूमि की भावना (`motive` = दया) और काम के सीधे इरादे (`cetanā` = मारने या मरवाने की चाह) के बीच सख्त लकीर खींची गई है। दया का भाव रहते हुए भी अगर इरादा मौत लाने का है (`vadhaka-cetanā`), तो वह pārājika अपराध है।',
         distractorAnalysis: {
           0: {
             trapName: 'Blanket Gag Misreading',
@@ -1518,17 +1710,26 @@ const suite: CourseStudySuite = {
         topic: 'Keown (1999): Active Euthanasia vs. Withdrawing Futile Treatment',
         sourceAnchor: 'Keown (1999), JBE 6, pp. 260–270',
         stem: 'Within **Keown’s (1999)** analysis, let **K** represent administering a lethal dose or advising a patient to die in order to end suffering, and let **W** represent withdrawing futile life-prolonging machinery or giving palliative pain medication while foreseeing—yet never intending—natural death. Which formal contrast represents Keown’s conclusion?',
+        stemHi: 'Keown (1999) के विश्लेषण में मान लीजिए **K** का अर्थ है दर्द खत्म करने के लिए जानलेवा दवा देना या मरने की सलाह देना, और **W** का अर्थ है बेकार जीवन-रक्षक मशीन हटाना या दर्द की palliative दवा देना जहाँ स्वाभाविक मौत का अनुमान तो है पर मौत का इरादा नहीं। कौन-सा अंतर Keown का निष्कर्ष दिखाता है?',
         options: [
           '`K` instantiates **vadhaka-cetanā** (`impermissible under Pārājika III`), whereas `W` aims at comfort and accepts natural impermanence without lethal intent (`permissible non-vitalist letting die`).',
           '`K` and `W` are morally identical because both foresee earlier death (`consequentialist equivalence`).',
           '`W` is prohibited as passive murder, while `K` is commended whenever pain exceeds pleasure.',
           'Both `K` and `W` are strictly prohibited because Buddhism mandates keeping biological organs running indefinitely (`strict vitalism`).',
         ],
+        optionsHi: [
+          '`K` में **vadhaka-cetanā** है (Pārājika III के तहत वर्जित), जबकि `W` का लक्ष्य आराम देना और बिना मारने के इरादे के स्वाभाविक अनित्यता स्वीकार करना है (गैर-vitalist रूप से जायज़)।',
+          '`K` और `W` नैतिक रूप से एक जैसे हैं क्योंकि दोनों में जल्दी मौत होने का अनुमान है।',
+          '`W` पर निष्क्रिय हत्या के रूप में रोक है, जबकि जब दर्द सुख से ज़्यादा हो तो `K` की तारीफ की जाती है।',
+          '`K` और `W` दोनों पर सख्त रोक है क्योंकि बौद्ध धर्म किसी भी कीमत पर अंगों को हमेशा चलाए रखने (`strict vitalism`) का आदेश देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**Keown (1999)** threads a clear middle path between **pro-euthanasia consequentialism** (`option 1`) and **medical vitalism** (`option 3`). Because Buddhist ethics is grounded in volitional **cetanā**, intending death (`K`) is impermissible (*vadhaka-cetanā*), whereas withdrawing burdensome futile treatment or administering analgesics to relieve pain (`W`, foreseeing natural death without intending it) is blameless.',
         teachingTakeaway:
           '**Keown’s Bioethical Middle Path:** Rejects **both** active euthanasia (`K`) **and** vitalist clinging (`forcing futile machines`), permitting **palliative letting die (`W`)**.',
+        explanationHi:
+          'Keown (1999) एक स्पष्ट मध्यम मार्ग दिखाते हैं: बौद्ध धर्म न तो सक्रिय euthanasia (`K`) को मानता है और न ही कट्टर vitalism (बेकार मशीनों से शरीर को जबरदस्ती खींचना) को। जहाँ इरादा मौत का नहीं बल्कि दर्द घटाने और स्वाभाविक मृत्यु स्वीकारने का है (`W`), वह पूरी तरह जायज़ है।',
         distractorAnalysis: {
           1: {
             trapName: 'Pure Consequentialist Collapse',
@@ -1561,17 +1762,26 @@ const suite: CourseStudySuite = {
         topic: 'Stewart (2010): Tikoti-Parisuddha Meat in Pāli Buddhism',
         sourceAnchor: 'Stewart (2010), JBE 17, pp. 101–140',
         stem: 'According to **James J. Stewart (2010)**, under the canonical **tikoti-parisuddha** (“threefold pure”) rule in *Jīvaka Sutta* (`MN 55`) and the *Vinaya*, when may a Pāli monk consume meat offered on alms-rounds (`piṇḍapāta`)?',
+        stemHi: 'James J. Stewart (2010) के अनुसार, Jīvaka Sutta (MN 55) और Vinaya के **tikoti-parisuddha** (“तीन छोरों से शुद्ध”) नियम के तहत एक पाली भिक्षु भिक्षा (`piṇḍapāta`) में मिला मांस कब खा सकता है?',
         options: [
           'Only after performing a *saccakiriyā* purification chant over any slaughtered animal.',
           'Only when the flesh is not among the ten banned species and has **not been seen (`adiṭṭha`), not been heard (`asuta`), and not been suspected (`aparisaṅkita`)** to have been killed specifically for that monk.',
           'Never under any circumstances, because the Pāli Canon imposes Devadatta’s lifelong vegetarian rule.',
           'Whenever the meat is bought directly by the monk in a marketplace using monastic funds.',
         ],
+        optionsHi: [
+          'केवल किसी भी काटे गए पशु के ऊपर saccakiriyā शुद्धि मंत्र पढ़ने के बाद।',
+          'केवल तब जब वह दस वर्जित पशुओं में से न हो और यह **न देखा (`adiṭṭha`), न सुना (`asuta`), और न शक किया गया (`aparisaṅkita`)** हो कि उसे खास उस भिक्षु के लिए मारा गया है।',
+          'किसी भी हालत में कभी नहीं, क्योंकि पाली त्रिपिटक Devadatta का आजीवन शाकाहार नियम लागू करता है।',
+          'जब भी भिक्षु मठ के पैसों से सीधे बाज़ार में जाकर मांस खरीदे।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In **MN 55 (`Jīvaka Sutta`)** and the *Vinaya* (`Stewart 2010, pp. 101–140`), meat is **tikoti-parisuddha** when it is *adiṭṭha* (not seen), *asuta* (not heard), and *aparisaṅkita* (not suspected) to have been killed specifically for the recipient (`uddissakaṭa-maṃsa`), and excludes ten forbidden kinds (`human, elephant, horse, dog, snake, lion, tiger, leopard, bear, hyena`).',
         teachingTakeaway:
           '**Tikoti-Parisuddha (`Stewart 2010`):** Pure in three ends = **not seen, not heard, not suspected** killed specifically for the monk (`plus ≠ 10 banned meats`).',
+        explanationHi:
+          'MN 55 (Jīvaka Sutta) और Vinaya के अनुसार भिक्षा का मांस तभी *tikoti-parisuddha* माना जाता है जब वह दस वर्जित जातियों का न हो और खास उस भिक्षु के लिए कटते हुए न देखा गया हो (`adiṭṭha`), न सुना गया हो (`asuta`), और न ही इसका शक (`aparisaṅkita`) हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Ritual-Chant Fabrication',
@@ -1604,17 +1814,26 @@ const suite: CourseStudySuite = {
         topic: 'Stewart (2010): Devadatta’s Ban vs. Modern Ethical Vegetarianism',
         sourceAnchor: 'Stewart (2010), JBE 17, pp. 101–140',
         stem: 'Assess Assertion `[A]` and Reason `[R]` concerning **James J. Stewart’s (2010)** reconciliation of Pāli textual history with contemporary vegetarianism:\n`[A]` Although the Buddha rejected Devadatta’s schismatic demand for mandatory monastic vegetarianism, contemporary Buddhists in modern economies have strong ethical reasons grounded in Pāli Buddhism to choose vegetarianism.\n`[R]` In modern industrialized meat markets, *tikoti-parisuddha* remains fully satisfied because supermarket purchases exert zero causal influence on commercial animal slaughter.',
+        stemHi: 'James J. Stewart (2010) द्वारा पाली ग्रंथ-इतिहास और आधुनिक शाकाहार के मेल के बारे में Assertion `[A]` और Reason `[R]` को परखें:\n`[A]` भले ही बुद्ध ने Devadatta की अनिवार्य मठ-शाकाहार वाली फूट डालने वाली माँग ठुकराई, फिर भी आधुनिक अर्थव्यवस्थाओं में आज के बौद्धों के पास पाली बौद्ध धर्म पर टिके हुए शाकाहार चुनने के मजबूत नैतिक कारण हैं।\n`[R]` आधुनिक औद्योगिक मांस बाज़ारों में भी *tikoti-parisuddha* पूरी तरह कायम रहता है क्योंकि सुपरमार्केट से खरीद का व्यावसायिक पशु-वध पर कोई कारण-असर नहीं पड़ता।',
         options: [
           'Both `[A]` and `[R]` are true, and `[R]` is the correct explanation of `[A]`.',
           'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
           '`[A]` is true, but `[R]` is false.',
           '`[A]` is false, but `[R]` is true.',
         ],
+        optionsHi: [
+          '`[A]` और `[R]` दोनों सही हैं, और `[R]`, `[A]` की सही व्याख्या है।',
+          '`[A]` और `[R]` दोनों सही हैं, लेकिन `[R]`, `[A]` की सही व्याख्या नहीं है।',
+          '`[A]` सही है, लेकिन `[R]` गलत है।',
+          '`[A]` गलत है, लेकिन `[R]` सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '`[A]` is true, while `[R]` is false. **Stewart (2010)** shows that rejecting Devadatta’s ascetic coercion preserved *piṇḍapāta* practicality in ancient village India, *yet* in modern commercial markets buying meat knowingly fuels ongoing slaughter (`undermining the spirit of aparisaṅkita / “not killed for me”`). Thus *ahiṃsā*, *mettā*, and *karuṇā* give contemporary Buddhists strong ethical motivation toward vegetarianism.',
         teachingTakeaway:
           '**Stewart (2010):** Ancient village leftovers (`piṇḍapāta`) ≠ Modern supermarket demand (`factory farming erodes tikoti-parisuddha`).',
+        explanationHi:
+          '`[A]` सही है, जबकि `[R]` गलत है। Stewart (2010) साफ बताते हैं कि प्राचीन गाँव की बची भिक्षा (`piṇḍapāta`) और आज के सुपरमार्केट में बड़ा फर्क है—आधुनिक फैक्ट्री-फार्मिंग बाज़ार में मांस खरीदना सीधे कत्ल की माँग बढ़ाता है, जिससे `tikoti-parisuddha` की मासूम अनभिज्ञता टिक नहीं पाती।',
         distractorAnalysis: {
           0: {
             trapName: 'Economic-Immunity Myth',
@@ -1647,17 +1866,26 @@ const suite: CourseStudySuite = {
         topic: 'Full DSE 50 Cross-Unit Synthesis',
         sourceAnchor: 'Full DSE 50 (Walshe 1987, Horner 1969, Verma 1963, Gowans 2015, Cowell 1990, Appleton 2010, Keown 1999, Stewart 2010)',
         stem: 'Audit three integrative theses connecting **all four Units of DSE 50**:\n(I) The centrality of **volition (`cetanā`)** unifies *Vinaya Pārājika* III (`Unit 1`), **Verma’s (1963)** ethicized *kamma* (`Unit 2`), and **Keown’s (1999)** separation of compassionate motive from lethal intention in euthanasia (`Unit 4`).\n(II) The rejection of violent animal sacrifice in *Kūṭadanta Sutta* (`DN 5`, `Unit 1`) and *Matakabhatta / Dummedha Jātakas* (`18, 50`, `Unit 3`) expresses the *ahiṃsā* ethos that **Stewart (2010)** extends toward contemporary vegetarianism (`Unit 4`).\n(III) Because **Keown (1999)** and **Gowans (2015, Ch. 6)** show early Pāli ethics treats *akusala* intentions (`like vadhaka-cetanā`) as disqualifying even when an outcome reduces pain, early Buddhist ethics resists pure act-consequentialism.\nWhich statements hold accurately?',
+        stemHi: 'DSE 50 की चारों इकाइयों (Units 1–4) को जोड़ने वाले इन तीन समग्र सिद्धांतों की जाँच कीजिए:\n(I) इरादे (**cetanā**) की केंद्रीय भूमिका Vinaya Pārājika III (Unit 1), Verma (1963) के नैतिक kamma (Unit 2), और Keown (1999) के दया-भाव बनाम घातक इरादे के अंतर (Unit 4) को एक सूत्र में बाँधती है।\n(II) Kūṭadanta Sutta (DN 5, Unit 1) और Matakabhatta / Dummedha Jātakas (18, 50, Unit 3) में हिंसक पशु-बलि का विरोध उसी `ahiṃsā` भावना को दिखाता है जिसे Stewart (2010) आधुनिक शाकाहार तक बढ़ाते हैं (Unit 4)।\n(III) चूँकि Keown (1999) और Gowans (2015, Ch. 6) दिखाते हैं कि शुरुआती पाली नैतिकता akusala इरादों (जैसे vadhaka-cetanā) को दर्द घटने पर भी अमान्य मानती है, इसलिए शुरुआती बौद्ध नैतिकता शुद्ध act-consequentialism में नहीं सिमटती।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II)',
+          'केवल (I) और (II)',
+          '(I), (II) और (III) सभी',
+        ],
         correctIndex: 3,
         correctExplanation:
           'All three statements **(I), (II), and (III)** synthesize DSE 50 cleanly: **cetanā** bridges canonical *Vinaya* law, *kamma* determinism (`Verma`), and euthanasia bioethics (`Keown`); **ahiṃsā** bridges *DN 5* and *Jātakas 18/50* to contemporary diet (`Stewart`); and **Keown’s** intention-anchored euthanasia prohibition supplies concrete textual evidence for **Gowans’s (2015, Ch. 6)** resistance to reducing early Buddhism to pure act-consequentialism.',
         teachingTakeaway:
           '**DSE 50 Master Thread:** `Cetanā` (`Vinaya → Verma → Keown`) + `Ahiṃsā` (`DN 5 → Jātakas → Stewart`) + `Non-Reductionist Classification` (`Gowans`)!',
+        explanationHi:
+          'तीनों कथन (I), (II) और (III) पूरे DSE 50 पाठ्यक्रम का मास्टर सूत्र पकड़ते हैं: `cetanā` Vinaya, Verma और Keown को जोड़ती है; `ahiṃsā` DN 5, Jātakas और Stewart को जोड़ती है; और Gowans व Keown दिखाते हैं कि यह परंपरा शुद्ध act-utilitarianism से अलग खड़ी होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Ahiṃsā & Metaethics Bridges',
@@ -1691,6 +1919,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Dīgha Nikāya & Vinaya Piṭaka Foundations',
         instruction: 'Match each canonical Unit 1 text or rule with its precise ethical contribution.',
+        instructionHi:
+          'Unit 1 के हर पाली ग्रंथ या विनय नियम को उसके सटीक नैतिक योगदान से मिलाइए।',
         columnAHeader: 'Canonical Text / Rule',
         columnBHeader: 'Core Ethical Contribution',
         pairs: [
@@ -1699,30 +1929,40 @@ const suite: CourseStudySuite = {
             left: 'Kūṭadanta Sutta (`DN 5`)',
             right: 'Replaces animal sacrifice with poverty-preventing economic support, almsgiving, and Five Precepts',
             rationale: 'Reorients Brahmanical *yañña* into non-violent socio-ethical practice (`Walshe 1987`).',
+            rationaleHi:
+              'Kūṭadanta Sutta (DN 5) पशु-बलि की जगह गरीबी मिटाने वाले आर्थिक सहयोग, दान और पंचशील को सच्चा यज्ञ बताता है।',
           },
           {
             id: 'p2',
             left: 'Cakkavatti-Sīhanāda Sutta (`DN 26`)',
             right: 'Traces theft and social violence causally to royal failure to relieve poverty (*daliddiya*)',
             rationale: 'Demonstrates early Buddhism’s structural socio-economic diagnosis of civic decay.',
+            rationaleHi:
+              'Cakkavatti-Sīhanāda Sutta (DN 26) चोरी और सामाजिक हिंसा की जड़ सीधे राजा द्वारा गरीबी (`daliddiya`) न मिटाने में दिखाता है।',
           },
           {
             id: 'p3',
             left: 'Aggañña Sutta (`DN 27`)',
             right: 'Satirizes birth-caste pride via the *Mahāsammata* contract and *kamma*-based moral rank',
             rationale: 'Affirms that ethical conduct (*kusala/akusala*), not hereditary *vaṇṇa*, defines human worth.',
+            rationaleHi:
+              'Aggañña Sutta (DN 27) चुने हुए Mahāsammata और kamma-आधारित नैतिक स्तर से जन्मजात जाति के घमंड पर व्यंग्य करता है।',
           },
           {
             id: 'p4',
             left: 'Siṅgālovāda Sutta (`DN 31`)',
             right: 'Maps lay reciprocity (*gihi-vinaya*) across the Six Directions (*cha disā*)',
             rationale: 'Codifies mutual duties for parents, teachers, spouses, friends, employers, and renunciates.',
+            rationaleHi:
+              'Siṅgālovāda Sutta (DN 31) छह दिशाओं (`cha disā`) के ज़रिए गृहस्थों के आपसी सामाजिक कर्तव्यों (`gihi-vinaya`) का नक्शा खींचता है।',
           },
           {
             id: 'p5',
             left: 'Vinaya Pārājika III & Pācittiya X–XI',
             right: 'Expels intentional human killing or praising death; penalizes digging earth and harming plants',
             rationale: 'Anchors monastic law in *cetanā* culpability and mindful gentleness (`Horner 1969`).',
+            rationaleHi:
+              'Vinaya Pārājika III और Pācittiya X–XI जानबूझकर हत्या/मौत की तारीफ पर निष्कासन और मिट्टी-पौधों के प्रति सौम्य सजगता तय करते हैं।',
           },
         ],
       },
@@ -1732,6 +1972,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Kamma Determinism (`Verma 1963`) & Metaethics (`Gowans 2015`)',
         instruction: 'Match each Unit 2 concept or scholar thesis cleanly with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 2 के हर सिद्धांत या विद्वान के तर्क को उसकी सटीक दार्शनिक पहचान से मिलाइए।',
         columnAHeader: 'Concept / Theoretical Position',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1740,30 +1982,40 @@ const suite: CourseStudySuite = {
             left: 'Ethicized Kamma (`Verma 1963`)',
             right: 'Impersonal moral determinism anchoring *vipāka* strictly in voluntary mental *cetanā*',
             rationale: 'Displaces external priestly ritualism and creator-god predestination (`Verma 1963`).',
+            rationaleHi:
+              'Ethicized Kamma (Verma 1963) वह निष्पक्ष moral determinism है जो फल (`vipāka`) को बाहरी यज्ञ के बजाय सीधे मानवीय इरादे (`cetanā`) से जोड़ता है।',
           },
           {
             id: 'p2',
             left: 'Niyativāda (`Ājīvika Rival`)',
             right: 'Rigid cosmic fatalism denying human moral effort (*purisakāra*), rejected by the Buddha',
             rationale: 'Contrasts sharply with Buddhism’s *kiriya-vāda* emphasis on agency and transformation.',
+            rationaleHi:
+              'Niyativāda (आजीविक मत) कट्टर भाग्यवादी सोच है जो मानवीय प्रयास (`purisakāra`) को नकारती है और जिसका बुद्ध ने खंडन किया।',
           },
           {
             id: 'p3',
             left: 'Sociological Duality of Kamma',
             right: 'Equalizes spiritual status against birth-caste yet risks explaining present disparity via past desert',
             rationale: 'Captures both the emancipatory and conservative tensions diagnosed by Verma (`1963`).',
+            rationaleHi:
+              'Kamma का सामाजिक द्वंद्व एक तरफ जन्म-जाति तोड़कर बराबरी देता है, तो दूसरी तरफ आज की असमानता को पिछले जन्म से जोड़ने का खतरा रखता है।',
           },
           {
             id: 'p4',
             left: 'Virtue-Ethical Reading (`Gowans / Keown`)',
             right: 'Treats *kusala* dispositions (*mettā, karuṇā, paññā*) as constitutive of *nibbāna*, unlike act-utilitarianism',
             rationale: 'Illuminates early Pāli character ethics while differing from Aristotle on *anattā*.',
+            rationaleHi:
+              'Virtue-Ethical Reading (Gowans / Keown) kusala गुणों को nibbāna का अभिन्न हिस्सा मानती है, न कि act-utilitarianism जैसा कामचलाऊ साधन।',
           },
           {
             id: 'p5',
             left: 'Consequentialist–Deontological Tension',
             right: 'Weighs universal reduction of *dukkha* against exceptionless precept bans on intentional harm',
             rationale: 'Explains why Gowans (`2015, Ch. 6`) resists collapsing Buddhism into one Western school.',
+            rationaleHi:
+              'Consequentialist–Deontological तनाव दुख घटाने के व्यापक लक्ष्य और हत्या-झूठ पर सख्त रोक के बीच की खींचतान दिखाता है।',
           },
         ],
       },
@@ -1773,6 +2025,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Prescribed Jātakas (`Cowell 1990`) & Bodhisatta Path (`Appleton 2010`)',
         instruction: 'Match each Unit 3 story or analytical concept with its exact ethical significance.',
+        instructionHi:
+          'Unit 3 की हर Jātaka कथा या विश्लेषणात्मक शब्द को उसके सही नैतिक अर्थ से मिलाइए।',
         columnAHeader: 'Jātaka / Analytical Term',
         columnBHeader: 'Narrative & Ethical Significance',
         pairs: [
@@ -1781,30 +2035,40 @@ const suite: CourseStudySuite = {
             left: 'Matakabhatta (`18`) & Dummedha (`50`)',
             right: 'Subvert animal sacrifice via 500-fold karmic blowback and a bloodless precept decree',
             rationale: 'Reinforce *ahiṃsā* and *pañcasīla* through unforgettable narrative pedagogy (`Cowell 1990`).',
+            rationaleHi:
+              'Matakabhatta (18) और Dummedha (50) 500-जन्म के कर्म-फल और बिना खून वाली पंचशील-युक्ति से पशु-बलि को खारिज करते हैं।',
           },
           {
             id: 'p2',
             left: 'Maccha (`75`) & Mahisa (`278`)',
             right: 'Exemplify rain-summoning *saccakiriyā* from non-harming and patient forbearance (*khanti*)',
             rationale: 'Demonstrate inner moral power triumphing over drought and provocation.',
+            rationaleHi:
+              'Maccha (75) और Mahisa (278) अहिंसा से बारिश बुलाने वाले `saccakiriyā` और उकसावे के सामने धैर्य (`khanti`) की मिसाल देते हैं।',
           },
           {
             id: 'p3',
             left: 'Litta (`91`) & Valāhassa (`196`)',
             right: 'Expose self-defeating greed via poisoned dice and contrast *appamāda* against *yakkhinī* ruin',
             rationale: 'Teach everyday karmic prudence and vigilance against craving.',
+            rationaleHi:
+              'Litta (91) और Valāhassa (196) ज़हरीले पासों से लालच की बर्बादी और यक्षिणियों के सामने सजगता (`appamāda`) की कीमत सिखाते हैं।',
           },
           {
             id: 'p4',
             left: 'Sasa Jātaka (`316`)',
             right: 'Portrays supererogatory Bodhisatta *dāna-pāramī* without mandating self-harm for ordinary laypeople',
             rationale: 'Sakka’s cooling miracle preserves non-harming while inspiring boundless generosity.',
+            rationaleHi:
+              'Sasa Jātaka (316) आम लोगों पर आत्म-हानि थोपे बिना बोधिसत्त की असाधारण `dāna-pāramī` (और Sakka के ठंडे अंगारों का चमत्कार) दिखाता है।',
           },
           {
             id: 'p5',
             left: 'Samodhāna (`Appleton 2010, Ch. 2`)',
             right: 'Identifies past protagonists with the historical Buddha, unifying stories as Bodhisatta biography',
             rationale: 'Anchors the Theravāda *Jātakaṭṭhavaṇṇanā* in progressive *pāramī* mastery.',
+            rationaleHi:
+              'Samodhāna (Appleton 2010, Ch. 2) पुराने नायकों को ऐतिहासिक बुद्ध से जोड़कर बिखरी कहानियों को एक Bodhisatta जीवनी में पिरोता है।',
           },
         ],
       },
@@ -1814,6 +2078,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Euthanasia (`Keown 1999`) & Vegetarianism (`Stewart 2010`)',
         instruction: 'Match each Unit 4 bioethical or dietary concept with its exact canonical and contemporary role.',
+        instructionHi:
+          'Unit 4 के हर जैव-नैतिक या आहार संबंधी सिद्धांत को उसकी सही शास्त्रीय और आधुनिक भूमिका से मिलाइए।',
         columnAHeader: 'Concept / Debate',
         columnBHeader: 'Buddhist Ethical Analysis',
         pairs: [
@@ -1822,30 +2088,40 @@ const suite: CourseStudySuite = {
             left: 'Vadhaka-cetanā (`Keown 1999`)',
             right: 'Intentional killing volition prohibited under *Pārājika* III even when accompanied by pity',
             rationale: 'Separates sympathetic *motive* from death-aiming *intention* (`cetanā`).',
+            rationaleHi:
+              'Vadhaka-cetanā (Keown 1999) जानबूझकर मारने का वह इरादा है जो दया होने पर भी Pārājika III के तहत वर्जित रहता है।',
           },
           {
             id: 'p2',
             left: 'Maraṇavaṇṇa (`Pārājika III`)',
             right: 'Praising death to a suffering patient with the intent that they end or abandon life',
             rationale: 'Explicitly condemned as monastic defeat, barring assisted suicide (`Keown 1999`).',
+            rationaleHi:
+              'Maraṇavaṇṇa (Pārājika III) किसी दुखी रोगी को मरने के लिए प्रेरित करने के इरादे से मौत की तारीफ करना है, जो assisted suicide पर रोक लगाता है।',
           },
           {
             id: 'p3',
             left: 'Palliative Care & Letting Die',
             right: 'Permissible pain relief and withdrawal of futile machines where death is foreseen, not intended',
             rationale: 'Avoids rigid vitalism while preserving absolute respect against intentional killing.',
+            rationaleHi:
+              'Palliative Care और Letting Die दर्द घटाने और बेकार मशीनें हटाने की छूट देते हैं जहाँ मौत अनुमानित तो है पर इरादा नहीं।',
           },
           {
             id: 'p4',
             left: 'Tikoti-parisuddha (`MN 55, Stewart 2010`)',
             right: 'Alms-meat permitted only when not seen, heard, or suspected killed specifically for the monk',
             rationale: 'Balances ancient monastic *piṇḍapāta* dependence with avoidance of direct complicity.',
+            rationaleHi:
+              'Tikoti-parisuddha (MN 55, Stewart 2010) भिक्षा के मांस को तभी जायज़ मानता है जब वह भिक्षु के लिए कटते हुए न देखा, न सुना और न शक किया गया हो।',
           },
           {
             id: 'p5',
             left: 'Devadatta vs. Market Vegetarianism',
             right: 'Rejects schismatic monastic compulsion yet supports voluntary lay abstention under factory farming',
             rationale: 'Captures Stewart’s (`2010`) bridge between Pāli textual history and modern animal ethics.',
+            rationaleHi:
+              'Devadatta बनाम बाज़ार शाकाहार मठ में अनिवार्य ज़बरदस्ती को तो नकारता है पर फैक्ट्री-फार्मिंग के दौर में स्वैच्छिक शाकाहार का मजबूत समर्थन करता है।',
           },
         ],
       },
@@ -1860,6 +2136,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain how the **Siṅgālovāda Sutta (`DN 31`)** and **Kūṭadanta Sutta (`DN 5`)** in the *Dīgha Nikāya* (`Walshe 1987`) articulate a distinctively Buddhist **social and lay ethic** beyond Vedic blood ritual.',
+        questionHi:
+          'समझाइए कि Dīgha Nikāya (Walshe 1987) के **Siṅgālovāda Sutta (DN 31)** और **Kūṭadanta Sutta (DN 5)** वैदिक रक्त-यज्ञ के पार एक विशिष्ट बौद्ध सामाजिक और गृहस्थ नैतिकता कैसे गढ़ते हैं।',
         keyTermsToInclude: [
           'Kūṭadanta Sutta (DN 5) & bloodless sacrifice',
           'Socio-economic welfare (seed, capital, wages)',
@@ -1874,6 +2152,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Rather than restricting morality to forest renunciates or external priestly rituals, the *Dīgha Nikāya* (`Walshe 1987`) constructs an ethical social order grounded in non-violence (`ahiṃsā`) and mutual responsibility.\n\nIn the **Kūṭadanta Sutta (`DN 5`)**, the Buddha advises a royal brahmin chaplain against slaughtering hundreds of animals to secure royal prosperity. Instead, he traces banditry to economic distress and teaches a progressive scale of **bloodless “sacrifices”**: first, the king provides seed, fodder, capital for traders, and fair wages to eliminate poverty; next follow regular almsgiving (*dāna*), taking the Three Refuges and Five Precepts, monastic renunciation, and finally the eradication of mental defilements (*āsavas*).\n\nComplementing this political ethic, the **Siṅgālovāda Sutta (`DN 31`)**—traditionally termed the **lay Vinaya (`gihi-vinaya`)**—redirects young Sigāla from mechanically bowing toward the physical compass points to honoring the ethical **Six Directions (`cha disā`)**: reciprocal obligations between parents and children, teachers and pupils, spouses, friends, employers and workers (`fair workload, wages, medical care, bonuses, rest`), and householders and renunciates. Paired with avoiding the four defilements of action (`killing, stealing, sexual misconduct, lying`), four evil motives (`greed, anger, delusion, fear`), and six drains of wealth, `DN 5` and `DN 31` anchor lay Buddhism in humane civic reciprocity.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत इस बात से करें कि शुरुआती बौद्ध नैतिकता केवल जंगल के संन्यासियों तक सीमित नहीं, बल्कि समाज और गृहस्थ जीवन को अहिंसा व आपसी सहयोग पर खड़ा करती है। पहले **Kūṭadanta Sutta (DN 5)** समझाएँ: बुद्ध राजपुरोहित को सैकड़ों पशुओं की बलि देने से रोककर असली “यज्ञ” की ऊँची सीढ़ी बताते हैं—पहले गरीबी मिटाने के लिए किसानों को बीज, व्यापारियों को पूँजी और कर्मचारियों को वेतन देना, फिर दान, त्रिरत्न और पंचशील। फिर **Siṅgālovāda Sutta (DN 31)** (`gihi-vinaya`) समझाएँ जहाँ बुद्ध Sigāla की छह दिशाओं की बाहरी पूजा को छह आपसी रिश्तों (माता-पिता, गुरु, जीवनसाथी, मित्र, कर्मचारी और संन्यासी) के ठोस कर्तव्यों में बदल देते हैं। अंत में जोड़ें कि दोनों सूत्र `ahiṃsā` और पारस्परिक देखभाल को रोज़मर्रा के नागरिक जीवन की नींव बनाते हैं।',
         examinerNote:
           'Reward accurate linkage between *DN 5*’s economic root-cause remedy and *DN 31*’s reciprocal *cha disā* household code.',
         sourceAnchor: 'Walshe (1987), Dīgha Nikāya: DN 5 & DN 31',
@@ -1886,6 +2166,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine the relationship between **sīla (morality), political justice, and intentional jurisprudence (`cetanā`)** across the prescribed *Dīgha Nikāya* discourses (`Walshe 1987`: *Suttas* 1, 2, 5, 8, 17, 22, 26, 27, 31) and the *Vinaya Piṭaka* (`Horner 1969`, Parts 1 & 2: *Pārājika* III and *Pācittiya* I, II, X, XI, XXIII, XXXIV).',
+        questionHi:
+          'Dīgha Nikāya के निर्धारित सूत्रों (Walshe 1987: Suttas 1, 2, 5, 8, 17, 22, 26, 27, 31) और Vinaya Piṭaka (Horner 1969, Parts 1 & 2: Pārājika III और Pācittiya I, II, X, XI, XXIII, XXXIV) में **sīla, राजनीतिक न्याय और इरादे-आधारित न्यायशास्त्र (`cetanā`)** के रिश्ते का आलोचनात्मक परीक्षण कीजिए।',
         keyTermsToInclude: [
           'Cūḷa, Majjhima, Mahā-sīla (DN 1–2) & Noble Eightfold Path (DN 22)',
           'Critique of Vedic sacrifice (DN 5) & extreme asceticism (DN 8)',
@@ -1903,6 +2185,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Unity of Inner Virtue, Civic Justice, and Legal Casuistry**\nEarly Pāli Buddhism constructs morality across three interlocking domains represented by Unit 1’s prescribed texts: **soteriological character discipline (`sīla`)**, **social and political justice**, and **casuistic monastic jurisprudence (`Vinaya`)**. Far from treating ethics as an arbitrary divine decree or a disposable ladder, the *Dīgha Nikāya* (`Walshe 1987`) and *Vinaya Piṭaka* (`Horner 1969`) ground all three domains in **volition (`cetanā`), non-harming (`ahiṃsā`), and causal insight into suffering (`dukkha`)**.\n\n**2. Sīla as Soteriological Foundation (`DN 1, 2, 5, 8, 22`)**\nIn *Brahmajāla* (`DN 1`) and *Sāmaññaphala* (`DN 2`), moral training opens with the graduated **Cūḷa-, Majjhima-, and Mahā-sīla**—prohibiting violence, theft, unchastity, deceitful/divisive speech, harming seeds, economic fraud, and occult charlatanism. In `DN 2`, this moral restraint calms remorse and prepares the mind for sense-restraint, *jhāna*s, and liberating insight. While `DN 1` cautions admirers that *sīla* is “trifling” compared to transcending the 62 speculative views (*diṭṭhi*), the Buddha never licenses immorality for the awakened; rather, `DN 22` (*Mahāsatipaṭṭhāna*) embeds Right Speech, Right Action, and Right Livelihood inside the Noble Eightfold Path itself. Simultaneously, `DN 5` (*Kūṭadanta*) and `DN 8` (*Mahāsīhanāda*) reject two dominant religious alternatives: violent Vedic animal sacrifice (*yañña*) is replaced by poverty-relieving royal welfare and the Five Precepts, while naked self-mortification is subordinated to cultivating *sīla*, *citta*, *brahmavihāras*, and *paññā*.\n\n**3. Political Justice, Anti-Caste Critique, and Lay Reciprocity (`DN 17, 26, 27, 31`)**\nThe *Dīgha Nikāya* extends non-violent causality directly to statecraft and household life. *Mahāsudassana Sutta* (`DN 17`) portrays the ideal *cakkavatti* ruler governing **without rod or weapon (`adaṇḍena asatthena`)** while cultivating the four *brahmavihāras*. *Cakkavatti-Sīhanāda Sutta* (`DN 26`) offers a strikingly structural etiology of crime: when kings withhold wealth from the destitute (*daliddiya*), poverty triggers theft, which provokes lethal punishment, escalating into armed murder, falsehood, and shortened lifespan—reversed only by voluntary adoption of the ten wholesome courses of action (*kusala-kammapatha*). *Aggañña Sutta* (`DN 27`) dismantles Brahmanical birth-arrogance through a satirical social-evolution myth in which greedy citizens appoint a **Mahāsammata** (“Great Elect”) paid a share of rice to administer justice; across all four *vaṇṇas*, spiritual nobility flows strictly from *kamma*, not lineage. Finally, *Siṅgālovāda Sutta* (`DN 31`) furnishes the **gihi-vinaya** (lay discipline), replacing superstitious directional bowing with reciprocal duties across the **Six Directions (`cha disā`)**—binding employers, spouses, parents, teachers, friends, and renunciates in mutual obligation.\n\n**4. Vinaya Jurisprudence and Cetanā (`Horner 1969`, Parts 1 & 2)**\nWhere suttas articulate principles, the *Vinaya Piṭaka* translates ethics into rigorous **case-law jurisprudence**. Under **Pārājika III** (`Horner 1969`, Part 1), a fully ordained monk suffers permanent expulsion (*pārājika*) only if he **intentionally (`sañcicca`)** deprives a human being of life—including procuring weapons, assisting suicide, or **praising death (`maraṇavaṇṇaṃ saṃvaṇṇeyya`)**—*and* human death actually ensues. The *Suttavibhaṅga*’s *anāpatti* (no-offense) clauses carefully exonerate accidental deaths, insanity, or unintended outcomes during genuine medical care, while reducing failed attempts to lesser offenses (*thullaccaya*). Similarly, the prescribed **Pācittiya** rules (`Horner 1969`, Part 2)—confessional offenses preserving harmony rather than causing expulsion—address concrete moral-communal vulnerabilities: *Pācittiya* I and II forbid deliberate lying and insulting speech; *Pācittiya* X (`digging earth`) and XI (`destroying living vegetation, bhūtagāma`) instill ecological gentleness while respecting lay sensitivities around *ekindriya jīva*; and *Pācittiya* XXIII and XXXIV guard institutional propriety in exhorting nuns and curb greed by limiting acceptance of sweetmeats.\n\n**5. Critical Evaluation & Synthesis**\nTwo interpretive tensions illuminate Unit 1’s philosophical depth. First, although sociological critics note that `DN 31` retains ancient hierarchical roles (`master–servant, husband–wife`), its insistence on **reciprocal obligations** and `DN 27`’s rejection of hereditary caste status mark a major ethical shift toward moral individualism. Second, while early Buddhism denies full sentient *viññāṇa* to plants, `Pācittiya` X–XI demonstrate pragmatic ethical sensitivity to non-harming and public trust (`appasannānaṃ pasādāya`). Across sutta and *Vinaya* alike, **intention (`cetanā`)** and **reduction of suffering (`dukkha`)** bind personal awakening, just politics, and monastic law into one coherent moral architecture.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध को तीन आपस में जुड़े क्षेत्रों में बाँटें। पहले हिस्से (**Sīla और मुक्ति-मार्ग**, DN 1, 2, 5, 8, 22) में दिखाएँ कि Cūḷa/Majjhima/Mahā-sīla और अष्टांगिक मार्ग का sīla कैसे यज्ञ-हिंसा व कठोर आत्म-पीड़ा को हटाकर समाधि और प्रज्ञा की ज़मीन बनाते हैं। दूसरे हिस्से (**राजनीतिक न्याय, जाति-विरोध और गृहस्थ नीति**, DN 17, 26, 27, 31) में *adaṇḍena asatthena* (बिना डंडे-शस्त्र का न्याय), DN 26 में गरीबी से अपराध की कड़ी, DN 27 में Mahāsammata व kamma-आधारित सम्मान, और DN 31 की छह दिशाओं के कर्तव्य समझाएँ। तीसरे हिस्से (**Vinaya न्यायशास्त्र**, Horner 1969) में **Pārājika III** की दोहरी शर्त (जानबूझकर मारने का इरादा + वास्तविक मृत्यु, साथ में `anāpatti` छूट) और **Pācittiya I, II, X, XI, XXIII, XXXIV** (झूठ, अपमान, मिट्टी खोदना, पौधे काटना, और अनुशासन की सूक्ष्म सीमाएँ) को विस्तार से रखें। अंत में आलोचनात्मक मूल्यांकन जोड़ें कि कैसे `cetanā` और `ahiṃsā` इन तीनों क्षेत्रों को एक मजबूत नैतिक ढाँचे में पिरोते हैं।',
         examinerNote:
           'Top-band 20-mark essays integrate specific suttas (`DN 1, 2, 5, 8, 17, 22, 26, 27, 31`) with exact *Vinaya* rules (`Pārājika III` & `Pācittiya I, II, X, XI, XXIII, XXXIV`) under the unifying lens of *sīla*, social causation, and *cetanā*.',
         sourceAnchor: 'Walshe (1987), DN 1, 2, 5, 8, 17, 22, 26, 27, 31; Horner (1969), Parts 1 & 2',
@@ -1915,6 +2199,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze **V. P. Verma’s (1963)** distinction between early Buddhist **moral determinism (`kamma`)** and Ājīvika **fatalism (`niyativāda`)**, briefly noting his sociological assessment of *kamma*.',
+        questionHi:
+          'शुरुआती बौद्ध **moral determinism (`kamma`)** और आजीविक **fatalism (`niyativāda`)** के बीच V. P. Verma (1963) के अंतर का विश्लेषण कीजिए, और kamma के उनके सामाजिक मूल्यांकन पर संक्षिप्त टिप्पणी लिखिए।',
         keyTermsToInclude: [
           'Moral determinism (cetanā → vipāka)',
           'Ethicization over Vedic ritualism',
@@ -1929,6 +2215,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Origins and Sociology of the Early Buddhist Philosophy of Moral Determinism”* (`1963`), **V. P. Verma** argues that early Buddhism forged an impersonal law of moral causation (**kamma-vāda**) that ethicized older Vedic ritualism. Where Brāhmaṇa priests linked *karma* to external sacrificial accuracy, the Buddha equated *kamma* directly with **volition (`cetanā`)**: wholesome intentions (*alobha, adosa, amoha*) inevitably ripen into wholesome results (*kusala-vipāka*), and unwholesome roots (*lobha, dosa, moha*) into suffering.\n\nCrucially, Verma warns against confusing **moral determinism** with **fatalism (`niyativāda`)**. The Buddha explicitly rejects Makkhali Gosāla’s Ājīvika fatalism (`claiming purification occurs automatically without human effort`), divine predestination (`issaranimmānahetuvāda`), and rigid pan-karmic determinism (`pubbekatahetuvāda`, which reduces every present experience to past karma). Instead, Buddhism defends **kiriya-vāda**—personal moral efficacy capable of intervening in present craving (`taṇhā`) and attaining *nibbāna*.\n\nSociologically, Verma identifies a profound **two-sided legacy**: *kamma* acted as a radical **anti-caste equalizer** anchoring worth in personal character rather than *varṇa* birth, yet explaining present disparities of wealth or health via past-life merit also carried conservative potential unless paired with active social compassion (*karuṇā*).',
+        simpleAnswerHi:
+          'शुरुआत **Verma (1963)** की परिभाषा से करें: शुरुआती बौद्ध धर्म ने वैदिक कर्मकांड को नैतिक बनाकर एक निष्पक्ष कारण-कार्य नियम (`moral determinism`) गढ़ा, जहाँ हर जानबूझकर किए गए इरादे (`cetanā`) से पक्के तौर पर वैसा ही फल (`vipāka`) मिलता है। फिर इसका साफ अंतर आजीविकों के **fatalism (`niyativāda`)** और पूर्ण पूर्व-कर्मवाद (`pubbekatahetuvāda`) से दिखाएँ—जहाँ नियतिवाद मानवीय प्रयास को खत्म करता है, वहीं बौद्ध `kiriya-vāda` आज के विवेक और कोशिश को पूरी जगह देता है। आखिर में Verma के सामाजिक मूल्यांकन के दोनों पहलू ज़रूर लिखें: एक तरफ kamma ने जन्मजात वर्ण-व्यवस्था को चुनौती देकर नैतिक बराबरी (`egalitarianism`) लाई, तो दूसरी तरफ वर्तमान की गरीबी या दुख को पिछले जन्म का फल मानने से रूढ़िवादी सामाजिक स्वीकार्यता का खतरा भी पैदा हुआ।',
         examinerNote:
           'Verify sharp separation of **moral determinism** (`agent-centered law of cetanā`) from **fatalism (`niyativāda`)**, plus both halves of Verma’s sociological thesis.',
         sourceAnchor: 'V. P. Verma (1963), PEW XIII (1), pp. 25–47',
@@ -1941,6 +2229,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically evaluate **Christopher W. Gowans’s (2015, Ch. 6)** comparative examination of **virtue ethics, consequentialism, and deontology** as interpretive models for Buddhist ethics.',
+        questionHi:
+          'बौद्ध नैतिकता को समझने के मॉडल के रूप में **virtue ethics, consequentialism, और deontology** की Christopher W. Gowans (2015, Ch. 6) की तुलनात्मक जाँच का आलोचनात्मक मूल्यांकन कीजिए।',
         keyTermsToInclude: [
           'Virtue Ethics (Keown vs. Aristotle)',
           'Constitutive relation of Sīla to Nibbāna',
@@ -1955,6 +2245,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 6 of *Buddhist Moral Philosophy: An Introduction* (`2015`), **Christopher W. Gowans** evaluates a central debate in contemporary comparative philosophy: can Buddhist ethics be classified cleanly as **consequentialism, deontology, or virtue ethics**?\n\n**1. Consequentialism (`e.g., Charles Goodman`)**\nBuddhism undeniably exhibits a powerful **teleological concern with consequences**: the Four Noble Truths aim universally at overcoming suffering (*dukkha*), and *mettā* and *karuṇā* seek the welfare of all sentient beings. Later Mahāyāna texts (`like Śāntideva`) even invoke “skillful means” allowing compassionate rule-breaking to prevent greater harm. However, **Gowans (2015, Ch. 6)** points out that **early Pāli Buddhism** (`exemplified in the Vinaya and Keown 1999`) refuses act-consequentialist trade-offs: intentional killing or lying remains *akusala* and prohibited even if someone predicts lower net pain.\n\n**2. Deontology**\nStrict prohibitions such as the Five Precepts (`pañcasīla`) and *Pārājika* boundaries (`never intentionally kill a human`) give early Buddhism a strongly **deontological appearance**, reinforced by its focus on internal volition (*cetanā*) rather than external outcomes alone. Yet Gowans notes a decisive divergence from Kantian deontology: Buddhist precepts are not derived from pure rational universalizability or divine duty for duty’s sake, but are justified soteriologically as dismantling greed, hatred, and delusion (*lobha, dosa, moha*) toward *nibbāna*.\n\n**3. Virtue Ethics (`e.g., Damien Keown`)**\n**Keown’s** influential comparison with Aristotelian virtue ethics captures early Buddhism remarkably well: cultivating wholesome character dispositions (*kusala* states such as generosity, patience, compassion, and wisdom) is **constitutive** of human perfection (*nibbāna* ≈ *eudaimonia*), not an expendable means. Still, **Gowans** highlights deep metaphysical contrasts: Aristotle grounds virtue in the flourishing of an enduring self (*psychē*) within a Greek *polis*, whereas Buddhism grounds virtue in **anattā** (no-self), rebirth/*kamma*, universal compassion across species, and liberation from *saṃsāra*.\n\n**4. Conclusion**\nGowans therefore counsels **non-reductionist caution**: while **virtue ethics** offers the closest heuristic parallel for early Pāli morality (`tempered by deontological precept boundaries and consequentialist compassion`), Buddhist ethics remains a distinctive soteriological tradition that resists flattening into any single Western framework.',
+        simpleAnswerHi:
+          'परिचय में Gowans (2015, Ch. 6) का मुख्य सवाल रखें: क्या आधुनिक पश्चिमी नैतिक श्रेणियाँ बौद्ध नैतिकता को सही से पकड़ पाती हैं? फिर तीनों मॉडलों को बारी-बारी परखें: (1) **Consequentialism** (`Charles Goodman`) दुख घटाने के व्यापक लक्ष्य को तो दिखाता है, लेकिन यह नहीं समझा पाता कि शुरुआती पाली ग्रंथ जानबूझकर हत्या या झूठ पर तब भी रोक क्यों लगाते हैं जब उससे कुल दुख घटता लगे; (2) **Deontology** पंचशील और Vinaya की सख्त सीमाओं को तो पकड़ती है, पर कांट के शुद्ध कर्तव्य के बजाय बौद्ध नियम मन की शुद्धि और nibbāna से जुड़े हैं; (3) **Virtue Ethics** (`Damien Keown`) सबसे करीब बैठता है क्योंकि `mettā, karuṇā, paññā` जैसे kusala गुण nibbāna के अभिन्न अंग (`constitutive`) हैं, पर अरस्तू के उलट यहाँ `anattā` (निरात्म) और सांसारिक मुक्ति का ढाँचा है। निष्कर्ष में Gowans का संतुलित फैसला लिखें कि पश्चिमी श्रेणियाँ समझने के काम तो आती हैं, पर बौद्ध नैतिकता को किसी एक खाने में बंद नहीं किया जा सकता।',
         examinerNote:
           'Strong 10-mark answers address all three models (`Consequentialism, Deontology, Virtue Ethics`), cite **Gowans (2015, Ch. 6)** accurately alongside **Keown** and **Goodman**, and articulate exact metaphysical divergences (`anattā, nibbāna`).',
         sourceAnchor: 'Christopher W. Gowans (2015), Buddhist Moral Philosophy: An Introduction, Chapter 6',
@@ -1967,6 +2259,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Show how *Matakabhatta* (`18`), *Dummedha* (`50`), *Maccha* (`75`), and *Mahisa* (`278`) in **Cowell’s (1990)** *Jātaka* collection narrate *ahiṃsā*, truthfulness (*saccakiriyā*), and forbearance (*khanti*).',
+        questionHi:
+          'दिखाइए कि Cowell (1990) के Jātaka संग्रह में *Matakabhatta* (18), *Dummedha* (50), *Maccha* (75), और *Mahisa* (278) किस तरह `ahiṃsā`, सत्यनिष्ठा (`saccakiriyā`), और सहनशीलता (`khanti`) को कहानियों के ज़रिए सिखाते हैं।',
         keyTermsToInclude: [
           'Matakabhatta (18) — goat’s 500th death & anti-sacrifice',
           'Dummedha (50) — bloodless precept decree',
@@ -1981,6 +2275,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **E. B. Cowell’s (1990)** edition of the *Jātakas*, past-life stories transform abstract moral precepts into vivid ethical drama:\n\n1. **Anti-Sacrifice & *Ahiṃsā* (`Jātakas 18 & 50`):** In *Matakabhatta Jātaka* (`18`), a sacrificial goat laughs and weeps before the altar, revealing that for once offering a single goat in a funeral feast it had already suffered **499 violent beheadings**—shocking the brahmin priest into abandoning ritual slaughter. In *Dummedha Jātaka* (`50`), the Bodhisatta prince abolishes bloody tree-deity sacrifices peacefully by decreeing that he will execute *only* those who break the Five Precepts, causing immediate moral compliance with zero bloodshed.\n2. **Truthfulness (`Jātaka 75 Maccha`):** During a devastating drought, the fish-king Bodhisatta performs a solemn **Act of Truth (`saccakiriyā`)**—declaring truthfully that he has never intentionally killed or harmed any living creature—summoning torrential rain to save his kin.\n3. **Forbearance (`Jātaka 278 Mahisa`):** Enduring repeated insults and defilement from an arrogant monkey, the Bodhisatta buffalo refuses to retaliate, teaching that crushing a weaker tormenter out of anger (*dosa*) destroys one’s own spiritual tranquility (*khanti*). Together, these stories render *ahiṃsā*, *sacca*, and *khanti* tangible across human and animal lives.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत यह कहकर करें कि Cowell (1990) की Jātaka कथाएँ सूखे नैतिक नियमों को यादगार नाटकीय कहानियों में बदल देती हैं। पहले **18 (Matakabhatta)** और **50 (Dummedha)** को अहिंसा और बलि-विरोध के साथ जोड़ें: 18 में बलि का बकरा एक पुराने बलि-कर्म के बदले 499 बार कटने की याद दिलाकर पुरोहित की आँख खोलता है, जबकि 50 में राजकुमार केवल पंचशील तोड़ने वालों की बलि देने की घोषणा करके बिना खून बहाए पशु-बलि बंद करवा देता है। फिर **75 (Maccha)** समझाएँ जहाँ सूखे में फँसा मछली-राजा किसी जीव को कभी न सताने के अपने बेदाग आचरण के बल पर सत्य-वचन (`saccakiriyā`) करके बारिश बुलाता है। अंत में **278 (Mahisa)** में भैंसा-बोधिसत्त द्वारा एक बदतमीज़ बंदर के अपमान को बिना गुस्से के सहने (`khanti`) से दिखाएँ कि ये कथाएँ `sīla` को आम लोगों के लिए सजीव बनाती हैं।',
         examinerNote:
           'Reward accurate story numbers (`18, 50, 75, 278`) paired with exact ethical motifs (`karmic blowback, precept decree, saccakiriyā, khanti`).',
         sourceAnchor: 'Cowell (ed.) (1990), Jātakas 18, 50, 75, and 278',
@@ -1993,6 +2289,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain **Naomi Appleton’s (2010, Ch. 2)** thesis that the Theravāda *Jātakas* narrate the **Bodhisatta path**, and show how this framework illuminates the tension between ordinary *kamma* tales and supererogatory perfection in *Sasa Jātaka* (`316`).',
+        questionHi:
+          'Naomi Appleton (2010, Ch. 2) का यह सिद्धांत समझाइए कि थेरवाद के Jātakas **Bodhisatta पथ** की कथा सुनाते हैं, और दिखाइए कि यह ढाँचा साधारण कर्म-कथाओं और *Sasa Jātaka* (316) के असाधारण त्याग के बीच के तनाव को कैसे सुलझाता है।',
         keyTermsToInclude: [
           'Jātakaṭṭhavaṇṇanā five-part frame & samodhāna',
           'Bodhisatta path & ten pāramīs',
@@ -2007,6 +2305,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 2 of *Jātaka Stories in Theravāda Buddhism* (`2010`), **Naomi Appleton** challenges two reductive readings of the *Jātakas*: treating them either as mere pre-Buddhist folk fables (`like Pañcatantra`) or as simplistic “karma reward-and-punishment” lessons. Instead, Appleton demonstrates that the Theravāda commentary (*Jātakaṭṭhavaṇṇanā*) organizes these narratives into a single **multi-life biography of the Bodhisatta path** toward *sammāsambuddhahood*.\n\n**1. The Structural Frame (`Samodhāna` & `Pāramī`)**\nEvery prose *Jātaka* weaves past and present together through five parts: the *Story of the Present* (`paccuppannavatthu`), *Story of the Past* (`atītavatthu`), canonical *Verse* (`gāthā`), *Word-Gloss* (`veyyākaraṇa`), and the crucial **Identification (`samodhāna`)**, where the Buddha declares, *“I was that fish / buffalo / hare / wise monkey.”* Even if some verses originated in wider Indian folklore, the *samodhāna* transforms the entire corpus into a unified moral apprenticeship cultivating the **ten perfections (`pāramīs`)**—truthfulness (*Maccha 75*), patience (*Mahisa 278*), wisdom (*Vānara 342*), and supreme generosity (*Sasa 316*).\n\n**2. Ordinary Kamma Ethics vs. Supererogatory Bodhisatta Perfection**\nThis biographical lens resolves a deep ethical puzzle across **Cowell’s (1990)** prescribed stories. Tales like *Matakabhatta* (`18`), *Dummedha* (`50`), *Litta* (`91`), and *Valāhassa* (`196`) teach **universal baseline morality**: avoid sacrificial killing, cheating at dice, and sensual heedlessness. By contrast, **Sasa Jātaka (`316`)**—where a hare leaps into burning coals to feed a visiting brahmin (Sakka in disguise)—raises an obvious question: does *Sasa* contradict Buddhism’s strict prohibition against self-destruction (*Pārājika III*)?\n\n**Appleton’s (2010, Ch. 2)** framework answers cleanly: extreme body-giving (*paramattha dāna-pāramī*) belongs to the **supererogatory Bodhisatta career**—intended to inspire detachment, generosity, and devotion (*pasāda*) rather than establish a literal mandate of self-immolation for ordinary practitioners. Crucially, the hare acts out of pure *dāna* and *mettā* (not despair or aversion toward life, *vibhavataṇhā*), and Sakka’s miracle turns the fire cool so no actual death occurs—preserving *ahiṃsā* alongside transcendent generosity.',
+        simpleAnswerHi:
+          'शुरुआत **Appleton (2010, Ch. 2)** के मुख्य तर्क से करें: वे Jātakas को केवल पंचतंत्र जैसी लोककथाएँ या साधारण “अच्छा करो तो अच्छा मिलेगा” वाली कहानियाँ मानने से इनकार करती हैं। इसके बजाय वे दिखाती हैं कि Jātakaṭṭhavaṇṇanā का पाँच-भागीय ढाँचा—विशेषकर वर्तमान की घटना (`paccuppannavatthu`) और अंत की पहचान (`samodhāna`)—इन सभी कथाओं को एक लगातार चलने वाली **Bodhisatta जीवनी** में बाँध देता है, जहाँ बुद्ध जन्मों तक pāramīs निखारते हैं। फिर साधारण आधारभूत नैतिक कथाओं (जैसे 18, 50, 62, 91, 196, 342) की तुलना **Sasa Jātaka (316)** की असाधारण (`supererogatory`) **dāna-pāramī** से करें। आखिर में तनाव सुलझाएँ: खरगोश का आग में कूदना आम गृहस्थों को आत्म-हानि का आदेश नहीं देता (Sakka का चमत्कार अंगारे ठंडे करके मृत्यु रोक देता है), बल्कि यह बुद्ध की अतुलनीय दान-पारमी दिखाकर हमें रोज़मर्रा के जीवन में उदार बनने की प्रेरणा देता है।',
         examinerNote:
           'Look for precise explanation of the **five-part frame (`samodhāna`)**, **Appleton’s (2010, Ch. 2)** correction of folklore-only views, and the **baseline vs. supererogatory** resolution of *Sasa 316*.',
         sourceAnchor: 'Appleton (2010), Ch. 2; Cowell (1990), Jātakas 18, 50, 75, 91, 196, 278, 316, 342',
@@ -2019,6 +2319,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Damien Keown’s (1999)** distinction between **compassionate motive** and **lethal intention (`vadhaka-cetanā`)** in the *Vinaya* and *Samantapāsādikā* on euthanasia.',
+        questionHi:
+          'इच्छा-मृत्यु (euthanasia) पर Vinaya और Samantapāsādikā में **compassionate motive** (दया की भावना) और **lethal intention (`vadhaka-cetanā`)** के बीच Damien Keown (1999) के अंतर को समझाइए।',
         keyTermsToInclude: [
           'Pārājika III & Maraṇavaṇṇa (praising death)',
           'Samantapāsādikā commentary (Buddhaghosa)',
@@ -2033,6 +2335,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Attitudes to Euthanasia in the Vinaya and Commentary”* (`1999`), **Damien Keown** demonstrates that early Buddhist monastic law strictly forbids **active euthanasia and assisted suicide**, even when prompted by seemingly compassionate distress at a patient’s agony.\n\nExamining *Pārājika* III alongside Buddhaghosa’s *Samantapāsādikā* commentary, Keown highlights cases in which monks praise the bliss of heavenly rebirth (`maraṇavaṇṇaṃ saṃvaṇṇeyya`) to a virtuous dying colleague so he will stop eating or taking medicine and die sooner. The Buddha rules this a **pārājika** (permanent defeat).\n\nKeown’s decisive philosophical explanation separates **motive** (why the agent cares: pity for suffering) from **volitional intention (`cetanā`)** (what the agent chooses to do: terminating human life). In Buddhist moral psychology, genuine compassion (*karuṇā*) cannot co-exist with **lethal intention (`vadhaka-cetanā`)**, because choosing death as a remedy injects aversion (*dosa*) toward suffering/existence into the will. Conversely, *Samantapāsādikā* exculpates comforting spiritual counsel (`dhammadesanā`), generous pain relief, and withdrawing futile life-prolongation where death is **foreseen as natural impermanence rather than intended**. Thus Buddhism rejects *both* intentional killing and vitalist prolongation.',
+        simpleAnswerHi:
+          'उत्तर की शुरुआत Pārājika III और Buddhaghosa के Samantapāsādikā भाष्य के उन मामलों से करें जहाँ भिक्षु किसी तड़पते बीमार साथी को पीड़ा से राहत दिलाने के लिए मौत की तारीफ (`maraṇavaṇṇaṃ saṃvaṇṇeyya`) कर देते हैं और उसे फिर भी pārājika अपराध माना जाता है। फिर **Keown (1999)** का केंद्रीय अंतर साफ रखें: **motive** वह पृष्ठभूमि की भावना है (जैसे रोगी के दर्द पर तरस आना), जबकि **intention (`cetanā`)** वह ठोस लक्ष्य है जिसे काम सीधे चुनता है—अगर काम जानबूझकर मौत को चुनता है (`vadhaka-cetanā`), तो दया की भावना उसे शुद्ध नहीं कर सकती। अंत में यह ज़रूरी सीमा रेखा खींचें कि बौद्ध धर्म सक्रिय इच्छा-मृत्यु और assisted suicide पर रोक लगाते हुए भी **palliative care** (दर्द की दवा) और बेकार मशीनें हटाकर स्वाभाविक मृत्यु होने देने (`letting die`, बिना मारने के इरादे के) की पूरी इजाज़त देता है।',
         examinerNote:
           'Ensure crisp analytical separation of **motive** vs. **intention (`vadhaka-cetanā`)** plus the permissible palliative/letting-die boundary.',
         sourceAnchor: 'Damien Keown (1999), JBE 6, pp. 260–270',
@@ -2045,6 +2349,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate how early Pāli canonical and commentarial ethics (`cetanā`, *Pārājika* III, *ahiṃsā*, *mettā*) engage contemporary **euthanasia (`Keown 1999`)** and **vegetarianism (`Stewart 2010`)**, assessing whether traditional monastic permissions (`letting die` and `tikoti-parisuddha` meat) remain coherent under modern conditions.',
+        questionHi:
+          'आलोचनात्मक मूल्यांकन कीजिए कि शुरुआती पाली ग्रंथों और भाष्यों की नैतिकता (`cetanā`, Pārājika III, `ahiṃsā`, `mettā`) आधुनिक **euthanasia (Keown 1999)** और **vegetarianism (Stewart 2010)** से कैसे जुड़ती है, और क्या पारंपरिक छूट (`letting die` तथा `tikoti-parisuddha` मांस) आज के हालात में सुसंगत रहती हैं।',
         keyTermsToInclude: [
           'Keown (1999): Pārājika III, Samantapāsādikā & Maraṇavaṇṇa',
           'Motive vs. Vadhaka-cetanā & Arhat cases (Channa, Vakkali)',
@@ -2062,6 +2368,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Ancient Principles in Modern Ethical Arenas**\nApplying early Pāli Buddhism to contemporary controversies demands double fidelity: honoring exact canonical jurisprudence while recognizing radically altered modern social institutions. Unit 4’s two prescribed studies—**Damien Keown (1999)** on **euthanasia** and **James J. Stewart (2010)** on **vegetarianism**—demonstrate how **cetanā** (intention), **ahiṃsā** (non-harming), and **mettā** (loving-kindness) generate subtle, non-trivial answers that confound simplistic “progressive” or “literalist” assumptions.\n\n**2. Euthanasia, Pārājika III, and Lethal Intention (`Keown 1999`)**\nAt first glance, Buddhism’s supreme emphasis on compassion (*karuṇā*) might appear supportive of voluntary active euthanasia to relieve agonizing terminal illness. **Keown (1999, pp. 260–270)** dismantles this assumption through close reading of **Pārājika III** and Buddhaghosa’s **Samantapāsādikā**. In canonical *Vinaya* cases, monks who praise the beauty of death (`maraṇavaṇṇaṃ saṃvaṇṇeyya`)—even telling a virtuous dying colleague that heaven awaits him so he stops eating and dies—incur **pārājika** (irreversible defeat).\n\nKeown diagnoses the underlying moral psychology by separating **motive** (`sympathetic distress at pain`) from **intention (`cetanā`)**. In Buddhist ethics, an act’s karmic identity hinges on its constitutive volition: choosing death as the remedy introduces **vadhaka-cetanā** (killing volition), which carries aversion (*dosa*) toward suffering/existence and cannot co-exist with pure *karuṇā*. Addressing counter-appeals to canonical *arhat* suicides (`such as Channa and Vakkali`), Keown shows these fully awakened sages stand beyond *taṇhā* and rebirth, providing zero precedent for ordinary patients or physicians. Crucially, however, Buddhism is **not medical vitalism**: drawing on *Samantapāsādikā*’s careful *anāpatti* boundaries, Keown affirms that **palliative pain relief** and **withdrawing futile, burdensome treatment**—where death is foreseen as natural impermanence (*anicca*) rather than intended—are wholly permissible.\n\n**3. Vegetarianism, Tikoti-Parisuddha, and the Devadatta Paradox (`Stewart 2010`)**\nA symmetrical surprise awaits in **James J. Stewart’s (2010, pp. 101–140)** investigation of Pāli dietary ethics. Despite the First Precept (*pāṇātipātā veramaṇī*), Right Livelihood’s ban on trading flesh/living beings, and pervasive *mettā*, the Pāli Canon **never mandates vegetarianism**. Under the **tikoti-parisuddha** (“threefold pure”) rule in *Jīvaka Sutta* (`MN 55`) and the *Vinaya*, monastics may eat meat (`excluding ten banned species such as human, elephant, horse, dog, snake, and wild predators`) so long as it is **not seen (`adiṭṭha`), not heard (`asuta`), and not suspected (`aparisaṅkita`)** to have been killed specifically for them. Furthermore, when **Devadatta** demanded lifelong monastic vegetarianism, the Buddha refused—protecting humble **piṇḍapāta** alms-dependence (so monks would not burden lay donors with special dietary demands), curbing ascetic pride, and reminding practitioners (*Āmagandha Sutta*, Sn 2.2) that mental defilements, not food substances, spiritually pollute.\n\n**4. Critical Coherence Under Modern Conditions**\nDo these canonical positions hold coherently today? Both readings expose sharp dialectical pressures:\n- **On Euthanasia (`Keown 1999`):** Secular consequentialists object that when high-dose palliative sedation or ventilator removal predictably hastens death, distinguishing active injection from passive withdrawal relies on an artificial “Double Effect” boundary. Keown’s reply remains deeply coherent *inside* Buddhist *cetanā* ethics (`echoed by Gowans 2015, Ch. 6`): aiming directly at death (`vadhaka-cetanā`) restructures the agent’s moral character around *dosa*, whereas aiming at pain relief while accepting mortality cultivates *karuṇā* and *upekkhā*. Still, critics rightly press Buddhism to develop nuanced hospice care so refusing active euthanasia never abandons patients to untreated agony.\n- **On Vegetarianism (`Stewart 2010`):** Here, modern socio-economic transformation alters the moral equation decisively. In ancient village India, a begging monk accepting household leftovers exercised no causal demand on slaughter. In contemporary **industrial factory farming**, however, purchasing supermarket meat financially sustains mass slaughter—eroding the **aparisaṅkita** (“not killed for me”) condition in spirit if not strict *Vinaya* letter. Evaluating debates across Ruegg, Alsdorf, Harvey, Kapleau, and Phelps, **Stewart (2010)** shows cleanly that while Pāli texts never endorse Devadatta’s coercive schism, modern Buddhists with dietary choice honor *ahiṃsā*, *mettā*, and *karuṇā* most faithfully through **voluntary ethical vegetarianism**.\n\n**5. Conclusion**\nTogether, **Keown (1999)** and **Stewart (2010)** illustrate the maturity of Buddhist applied ethics: refusing both moral laxity and dogmatic asceticism, Pāli tradition judges bioethical choices by **purity of cetanā** and judges modern consumption by **compassionate awareness of causal complicity (`paṭiccasamuppāda`)**.',
+        simpleAnswerHi:
+          'इस 20-mark निबंध में प्राचीन ग्रंथों के प्रति ईमानदारी और आधुनिक परिस्थितियों की समझ—दोनों को संतुलित रखें। पहले हिस्से (**Euthanasia — Keown 1999**) में Pārājika III (`maraṇavaṇṇa`), Samantapāsādikā, दया-भाव बनाम `vadhaka-cetanā` का अंतर, अर्हत आत्महत्या (Channa/Vakkali) का अपवाद, और सक्रिय इच्छा-मृत्यु बनाम जायज़ palliative care व `letting die` का मध्यम मार्ग समझाएँ। दूसरे हिस्से (**Vegetarianism — Stewart 2010**) में MN 55 के *tikoti-parisuddha* नियम, दस वर्जित मांस, Sn 2.2 (`Āmagandha`), और Devadatta के प्रस्ताव को ठुकराने के ऐतिहासिक `piṇḍapāta` कारण बताएँ—और फिर दिखाएँ कि कैसे आज की फैक्ट्री-फार्मिंग में सुपरमार्केट की खरीद अनजान भिक्षा नहीं रहती, इसलिए `ahiṃsā` और `mettā` स्वैच्छिक शाकाहार का मजबूत समर्थन करते हैं। तीसरे हिस्से में तीखी बहसें परखें (जैसे क्या consequentialist `killing vs. letting die` का फर्क तोड़ पाते हैं, और क्या पारंपरिक पाली-समर्थक आधुनिक बाज़ार में भी `tikoti-parisuddha` बचा सकते हैं) और `cetanā` की शुद्धता व संरचनात्मक `ahiṃsā` के मेल पर निष्कर्ष दें।',
         examinerNote:
           '20-mark excellence requires rigorous primary-text detail (`Pārājika III, Samantapāsādikā, MN 55, Sn 2.2`), balanced evaluation of consequentialist/traditionalist objections, and clear structural contrast between **ancient village alms** and **modern industrial markets**.',
         sourceAnchor: 'Keown (1999), JBE 6, pp. 260–270; Stewart (2010), JBE 17, pp. 101–140',

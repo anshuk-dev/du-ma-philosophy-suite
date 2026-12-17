@@ -172,7 +172,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Scientific realists argue that collapsing the subject–object distinction into praxis confuses ontology (what exists independently of humans) with epistemology or politics.',
           counterReply:
-            'Feenberg replies that philosophy of praxis does not deny the physical independence of nature; it denies that social institutions, technological forms, and historical categories are fixed natural essences beyond human reconstruction.'
+            'Feenberg replies that philosophy of praxis does not deny the physical independence of nature; it denies that social institutions, technological forms, and historical categories are fixed natural essences beyond human reconstruction.',
+          simpleSummaryHi:
+            'Feenberg का तर्क है कि पारंपरिक contemplative दर्शन subject और object, fact और value, या theory और practice को हमेशा के लिए अलग मान लेता है। असल बात यह है कि ये उलझनें (antinomies) इसलिए पैदा होती हैं क्योंकि reified समाज में इंसानी मेहनत से बनी चीज़ें हमें अटल प्राकृतिक कानून जैसी लगने लगती हैं; इन्हें सिर्फ कुर्सी पर बैठकर सोचने से नहीं, बल्कि दुनिया बदलने वाले praxis से ही सुलझाया जा सकता है। अगर scientific realists कहें कि इससे बाहरी प्रकृति का स्वतंत्र अस्तित्व मिट जाता है, तो Feenberg जवाब देते हैं कि philosophy of praxis प्रकृति के अस्तित्व से इनकार नहीं करती, बल्कि यह दिखाती है कि सामाजिक संस्थाएँ और तकनीक कोई अटल प्राकृतिक नियम नहीं हैं।',
         },
         {
           id: 'dse53-u1-a2',
@@ -191,7 +193,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Mechanical materialists object that mass political transformation is driven by economic crisis and objective productive forces, making philosophical critique of common sense secondary.',
           counterReply:
-            'Gramsci counters that fatalistic faith in automatic economic laws itself functions as a religious opiate for the subaltern; ideas and critical consciousness become material forces only when organized into collective will.'
+            'Gramsci counters that fatalistic faith in automatic economic laws itself functions as a religious opiate for the subaltern; ideas and critical consciousness become material forces only when organized into collective will.',
+          simpleSummaryHi:
+            'Gramsci कहते हैं कि हर इंसान भाषा, आम समझ (senso comune) और लोक-धर्म के ज़रिए पहले से ही एक ’spontaneous philosophy’ में जीता है—यानी हर कोई दार्शनिक है। लेकिन बिना जाँचा गया common sense बिखरा हुआ होता है और दबे-कुचले लोगों को पुरानी सत्ता की सोच से बाँधे रखता है, इसलिए ज़रूरी है कि हम अपने भीतर जमा ऐतिहासिक असर की सूची (’inventory’) बनाएँ और आम समझ में छुपे अच्छे व्यावहारिक हिस्से (buon senso) को निखारें। जब यांत्रिक भौतिकवादी (mechanical materialists) कहते हैं कि बदलाव सिर्फ आर्थिक संकट से अपने आप आएगा, तो Gramsci जवाब देते हैं कि आर्थिक नियमों पर आँख मूँदकर भरोसा करना खुद एक अफीम जैसा है—विचार और चेतना मिलकर ही समाज बदलते हैं।',
         }
       ],
       technicalLexicon: [
@@ -202,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doing, action, deed, practice',
           technicalMeaning:
             'Self-conscious, world-transforming human activity in which theory and practice are dialectically united and both social reality and the acting subject are transformed.',
+          simpleMeaningHi:
+            'Praxis का मतलब है ऐसा सचेत, दुनिया को बदलने वाला मानवीय कर्म जहाँ सिद्धांत (theory) और व्यवहार (practice) एक साथ जुड़ते हैं—इसमें समाज भी बदलता है और काम करने वाला इंसान खुद भी बदलता है। यह अलग-थलग चिंतन (Theōria) और सिर्फ औज़ार बनाने (Poiēsis) से अलग है।',
           contrastTerm: 'Theōria (detached contemplation) & Poiēsis (instrumental fabrication)',
           sourceAnchor: 'Feenberg (2014), pp. 1–20; Gramsci (1992), pp. 321–351'
         },
@@ -212,6 +218,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Common sense / Good sense',
           technicalMeaning:
             'Senso comune is the fragmented, contradictory, conformist folklore of philosophy inherited uncritically; buon senso is the healthy, practical critical core within it capable of elaboration into coherent philosophy.',
+          simpleMeaningHi:
+            'Gramsci के अनुसार Senso comune (common sense) इतिहास से बिना सोचे-समझे मिला हुआ बिखरा और विरोधाभासी लोक-विचार है, जबकि Buon senso (good sense) उसके भीतर छुपा वह स्वस्थ, व्यावहारिक और समझदार हिस्सा है जिसे निखारकर एक सुसंगत philosophy of praxis बनाया जा सकता है।',
           contrastTerm: 'Critical, systematic philosophy of praxis',
           sourceAnchor: 'Gramsci (1992), pp. 323–331'
         },
@@ -222,6 +230,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Leadership, supremacy',
           technicalMeaning:
             'Moral, intellectual, and political leadership exercised across civil society through consent, cultural institutions, and shared worldview, complementing coercive state power.',
+          simpleMeaningHi:
+            'Hegemony का मतलब है सिर्फ डंडे या पुलिस के ज़ोर (dominazione) से नहीं, बल्कि सहमति, संस्कृति, शिक्षा और साझा सोच के ज़रिए समाज पर नैतिक और बौद्धिक नेतृत्व जमाना। यह राज्य की दमनकारी ताकत के साथ मिलकर सत्ता को टिकाऊ बनाता है।',
           contrastTerm: 'Dominazione (pure coercive domination / force)',
           sourceAnchor: 'Gramsci (1992), pp. 333–351'
         },
@@ -232,6 +242,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Historical bloc',
           technicalMeaning:
             'The organic unity between economic structure and ideological-political superstructures, forged when a coherent philosophy binds intellectuals and popular masses into a unified historical force.',
+          simpleMeaningHi:
+            'Historical Bloc आर्थिक ढाँचे और विचारधारा-राजनीति (superstructure) की वह जीवंत एकता है जो तब बनती है जब एक साफ दर्शन बुद्धिजीवियों और आम जनता को एक साझा ऐतिहासिक ताकत में जोड़ देता है। यह यांत्रिक आर्थिक नियतिवाद (economism) से अलग है।',
           contrastTerm: 'Mechanical base–superstructure determinism (economism)',
           sourceAnchor: 'Gramsci (1992), pp. 326–351'
         }
@@ -366,7 +378,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Marxist humanists argue that Marx’s 1844 Manuscripts’ concern with alienation and human flourishing continues directly into Capital (e.g., commodity fetishism), so the “epistemological break” artificially splits one unified thinker.',
           counterReply:
-            'Althusser replies that superficial thematic continuities hide a radical shift in theoretical “problematic”: in Capital, fetishism is explained through the value-form and relations of production, not by an alienated pre-social human essence.'
+            'Althusser replies that superficial thematic continuities hide a radical shift in theoretical “problematic”: in Capital, fetishism is explained through the value-form and relations of production, not by an alienated pre-social human essence.',
+          simpleSummaryHi:
+            'Althusser का कहना है कि 1845 से पहले Marx समाज के अलगाव को Feuerbach वाले humanism (’Man’ या शाश्वत मानव स्वभाव) से समझाते थे, लेकिन 1845 के बाद (epistemological break) उन्होंने ऐतिहासिक भौतिकवाद को ढाँचागत श्रेणियों (modes of production, relations) पर खड़ा किया। फिर भी हर समाज को एक जीती-जागती विचारधारा (ideology) की ज़रूरत होती है जिसके ज़रिए लोग अपने हालात को महसूस करते हैं, इसलिए विज्ञान के स्तर पर मार्क्सवाद theoretical anti-humanism है जबकि व्यवहार में socialist humanism एक सक्रिय ideology है। जब Marxist humanists कहते हैं कि 1844 Manuscripts का अलगाव Capital में भी जारी है, तो Althusser जवाब देते हैं कि ऊपरी समानता के नीचे पूरा सैद्धांतिक ढाँचा (problematic) बदल चुका है।',
         },
         {
           id: 'dse53-u2-a2',
@@ -386,7 +400,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Weberian and positivist defenders contend that keeping science strictly value-free protects objectivity and prevents philosophers from smuggling ideological prejudices into factual inquiry.',
           counterReply:
-            'Habermas answers that separating empirical science from normative critique does not make society value-free; it merely conceals unexamined technocratic interests behind a facade of neutrality while disarming rational ethics.'
+            'Habermas answers that separating empirical science from normative critique does not make society value-free; it merely conceals unexamined technocratic interests behind a facade of neutrality while disarming rational ethics.',
+          simpleSummaryHi:
+            'Habermas दिखाते हैं कि आधुनिक scientistic positivism तर्कबुद्धि (rationality) को सिर्फ प्रयोगों और तकनीकी नियंत्रण (instrumental reason) तक सीमित कर देता है। ऐसे में नैतिक मूल्य और राजनीतिक लक्ष्य तर्क से बाहर छूट जाते हैं और उन्हें या तो आँख मूँदकर मान लिया जाता है (dogmatism) या मनमानी इच्छा पर छोड़ दिया जाता है (decisionism)—यहाँ तक कि Popper भी मानते हैं कि तर्क में भरोसा खुद एक गैर-तार्किक ’faith in reason’ है। जब Weberians कहते हैं कि विज्ञान को value-free रखने से निष्पक्षता बचती है, तो Habermas जवाब देते हैं कि इससे समाज मूल्य-मुक्त नहीं होता, बल्कि अनजाने में technocratic सत्ता के छुपे मूल्य हावी हो जाते हैं।',
         }
       ],
       technicalLexicon: [
@@ -397,6 +413,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Epistemological rupture / cut',
           technicalMeaning:
             'The fundamental 1845 shift in Marx’s work separating his early ideological/humanist problematic (rooted in Feuerbach and Hegel) from the mature scientific problematic of historical materialism.',
+          simpleMeaningHi:
+            'Epistemological Break, Althusser का शब्द है जो 1845 में Marx के विचारों में आए उस बड़े मोड़ को बताता है जहाँ उन्होंने शुरुआती Feuerbach वाले humanism को छोड़कर ऐतिहासिक भौतिकवाद का वैज्ञानिक ढाँचा खड़ा किया। यह Marx के विचारों को एक ही सीधी धारा मानने वाली सोच के उलट है।',
           contrastTerm: 'Continuity / Evolutionary Thesis of Marx’s thought',
           sourceAnchor: 'Althusser (2005), pp. 151–170'
         },
@@ -407,6 +425,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Opposition to “Man” as a theoretical principle',
           technicalMeaning:
             'The methodological thesis that social formations and history are explained by objective relations and structures rather than an invariant human essence or sovereign human subject.',
+          simpleMeaningHi:
+            'Theoretical Anti-Humanism एक वैज्ञानिक तरीका है जो मानता है कि इतिहास और समाज को किसी शाश्वत ’मानव स्वभाव’ या ’Man’ की धारणा से नहीं, बल्कि ठोस सामाजिक रिश्तों और उत्पादन के ढाँचों से समझा जाना चाहिए। इसका मतलब नैतिक क्रूरता नहीं, बल्कि सैद्धांतिक स्पष्टता है।',
           contrastTerm: 'Humanist Ideology / Speculative Anthropology',
           sourceAnchor: 'Althusser (2005), pp. 151–170'
         },
@@ -417,6 +437,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Subjected / disqualified knowledges',
           technicalMeaning:
             'Both buried historical contents disguised inside functionalist systems and local, disqualified knowledges (of patients, delinquents, nurses) marginalized by hierarchical scientific discourse.',
+          simpleMeaningHi:
+            'Foucault के अनुसार Subjugated Knowledges दो चीज़ों को जोड़ती हैं—एक तो वे ऐतिहासिक तथ्य जो बड़े सिद्धांतों के नीचे दबा दिए गए हैं, और दूसरे वे स्थानीय, खारिज किए गए ज्ञान (जैसे मरीज़, नर्स या कैदी का अनुभव) जिन्हें बड़े विज्ञान ने ’अयोग्य’ मान लिया।',
           contrastTerm: 'Unitary, totalizing scientific discourse',
           sourceAnchor: 'Foucault (2003), Lecture 1, pp. 1–22'
         },
@@ -427,6 +449,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doctrine of pure decision',
           technicalMeaning:
             'The view that ultimate moral, legal, and political norms lack rational grounding and rest purely on an arbitrary, non-rational act of will or sovereign decision.',
+          simpleMeaningHi:
+            'Decisionism वह नज़रिया है कि नैतिक, कानूनी या राजनीतिक मूल्यों के पीछे कोई तार्किक आधार नहीं होता, बल्कि वे सिर्फ एक मनमाने फैसले या सत्ता की इच्छा पर टिके होते हैं। Habermas इसके खिलाफ emancipatory और communicative reason की बात करते हैं।',
           contrastTerm: 'Emancipatory / Communicative Reason',
           sourceAnchor: 'Habermas, Theory and Practice, pp. 253–282'
         }
@@ -560,7 +584,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Critics argue that excluding bodily needs and material production from “pure” politics renders Arendt’s political realm blind to economic exploitation and class struggle.',
           counterReply:
-            'Arendt counters that while material deprivation destroys the conditions for freedom, conflating political speech with economic management turns citizens into a uniform household (“the social”) and opens the door to totalitarian administration.'
+            'Arendt counters that while material deprivation destroys the conditions for freedom, conflating political speech with economic management turns citizens into a uniform household (“the social”) and opens the door to totalitarian administration.',
+          simpleSummaryHi:
+            'Arendt कहती हैं कि Labor जैविक ज़रूरतों को पूरा करता है और Work टिकाऊ चीज़ें बनाता है, लेकिन दोनों ही मजबूरी या साधन-लक्ष्य के दायरे में रहते हैं। सिर्फ Action ही सीधे लोगों के बीच बिना किसी औज़ार के होता है और यह दिखाता है कि हर इंसान ’क्या’ नहीं बल्कि ’कौन’ (’who’) है—जो plurality (अनेकता) और नई शुरुआत करने की ताकत (natality) पर टिका है। अगर आलोचक कहें कि शरीर और आर्थिक ज़रूरतों को राजनीति से बाहर रखने से शोषण अनदेखा रह जाता है, तो Arendt जवाब देती हैं कि आर्थिक प्रबंधन को ही राजनीति बना देने से नागरिक आज़ाद वक्ता नहीं बल्कि सिर्फ उपभोक्ता बनकर रह जाते हैं।',
         },
         {
           id: 'dse53-u3-a2',
@@ -579,7 +605,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Deliberative democrats argue that politics requires durable procedures for compromise and mutual justification, without which dissensus remains purely episodic.',
           counterReply:
-            'Rancière replies that procedural consensus presupposes an already-decided boundary of valid speakers and reasonable topics; only dissensus exposes and widens who gets to count inside any procedure.'
+            'Rancière replies that procedural consensus presupposes an already-decided boundary of valid speakers and reasonable topics; only dissensus exposes and widens who gets to count inside any procedure.',
+          simpleSummaryHi:
+            'Rancière का तर्क है कि ’the police’ (la police) वह पूरी व्यवस्था है जो हर व्यक्ति को समाज में एक तय जगह और काम बाँट देती है और दावा करती है कि सबकी गिनती हो चुकी है—जहाँ बाहर रह गए लोगों की बात को तर्क (logos) नहीं बल्कि सिर्फ शोर (phōnē) माना जाता है। असली लोकतांत्रिक राजनीति (la politique) तभी होती है जब जिनका कोई हिस्सा नहीं (’the part of those who have no part’) वे बराबरी का दावा ठोककर इस पूरे बँटवारे को हिला देते हैं—यही dissensus है। जब deliberative democrats कहते हैं कि राजनीति के लिए समझौते और सहमति (consensus) के पक्के नियम ज़रूरी हैं, तो Rancière जवाब देते हैं कि सहमति के नियम पहले से तय करते हैं कि किसकी बात सुनी जाएगी, जबकि सिर्फ dissensus उस दायरे को बड़ा करता है।',
         }
       ],
       technicalLexicon: [
@@ -590,6 +618,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Active life',
           technicalMeaning:
             'Human life insofar as it is actively engaged in doing something, comprising three fundamental activities—labor, work, and action—historically subordinated by philosophy to vita contemplativa.',
+          simpleMeaningHi:
+            'Vita Activa का मतलब है सक्रिय मानवीय जीवन, जिसमें Arendt के अनुसार तीन मुख्य काम आते हैं—labor, work और action। पारंपरिक दर्शन ने हमेशा इसे चिंतनशील जीवन (vita contemplativa) से नीचे रखा था।',
           contrastTerm: 'Vita contemplativa (contemplative life)',
           sourceAnchor: 'Arendt (1958), pp. 7–11'
         },
@@ -600,6 +630,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Manyness and birth-capacity',
           technicalMeaning:
             'Plurality is the paradoxical equality and distinction of unique humans enabling speech and action; natality is the human capacity to begin something radically new, rooted in birth.',
+          simpleMeaningHi:
+            'Arendt के लिए Plurality का मतलब है कि धरती पर कोई एक जैसा ’Man’ नहीं बल्कि अलग-अलग और बराबर इंसान रहते हैं, जिनसे संवाद और Action संभव होता है; और Natality जन्म से जुड़ी वह मानवीय ताकत है जिससे हम कुछ बिल्कुल नया शुरू कर सकते हैं।',
           contrastTerm: 'Singularity / Homogeneity & Mortality-obsessed metaphysics',
           sourceAnchor: 'Arendt (1958), pp. 7–11'
         },
@@ -610,6 +642,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The police vs. politics (partition of the sensible)',
           technicalMeaning:
             'La police is the hierarchical distribution of the sensible assigning places and separating logos from phōnē; la politique is the egalitarian dissensus staged by the uncounted supplement (“part of those who have no part”).',
+          simpleMeaningHi:
+            'Rancière के लिए La Police वह तयशुदा ढाँचा (partition of the sensible) है जो हर किसी की जगह बाँटता है और तय करता है किसकी आवाज़ तर्क (logos) है और किसकी सिर्फ शोर (phōnē); जबकि La Politique वह बराबरी वाला विरोध (dissensus) है जो बाहर छूटे लोगों को मंच पर लाता है।',
           contrastTerm: 'Consensus / Archipolitics',
           sourceAnchor: 'Rancière (2001), Ten Theses on Politics'
         },
@@ -620,6 +654,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Parallel public arenas of subordinated groups',
           technicalMeaning:
             'Discursive arenas where subordinated groups formulate oppositional interpretations of their identities, interests, and needs, functioning both as spaces of withdrawal and bases for wider agitation.',
+          simpleMeaningHi:
+            'Subaltern Counterpublics, Nancy Fraser की अवधारणा है—ये दबे-कुचले वर्गों के अपने समानांतर संवाद-मंच हैं जहाँ वे अपनी पहचान और माँगों की नई भाषा गढ़ते हैं और फिर बड़े समाज में बदलाव के लिए आवाज़ उठाते हैं। यह एक ही ’bourgeois public sphere’ की धारणा को चुनौती देता है।',
           contrastTerm: 'Single, status-bracketing Bourgeois Public Sphere',
           sourceAnchor: 'Fraser (1990), Social Text (25/26), pp. 56–80'
         }
@@ -755,7 +791,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Traditional educators contend that foundational knowledge (literacy, mathematics, historical facts) must first be transmitted asymmetrically by trained teachers before students can engage in critical dialogue.',
           counterReply:
-            'Freire replies that problem-posing pedagogy does not abolish rigorous content or teacher preparation; rather, it teaches literacy and concepts directly through learners’ lived generative themes so mastery and critical agency grow together.'
+            'Freire replies that problem-posing pedagogy does not abolish rigorous content or teacher preparation; rather, it teaches literacy and concepts directly through learners’ lived generative themes so mastery and critical agency grow together.',
+          simpleSummaryHi:
+            'Freire कहते हैं कि इंसान का असली लक्ष्य praxis—यानी गंभीर चिंतन (reflection) और दुनिया बदलने वाले कर्म (action) के मेल—के ज़रिए अधिक मानवीय बनना है। लेकिन ’banking education’ छात्रों को खाली बर्तन मानकर उनमें सिर्फ जमी हुई जानकारी भरती है और उन्हें मौजूदा अन्याय के साथ चुपचाप ढल जाना सिखाती है, जो शोषकों के काम आता है। जब पारंपरिक शिक्षक कहते हैं कि शुरुआत में अक्षरज्ञान और गणित तो शिक्षक को ही एकतरफा पढ़ाना होगा, तो Freire जवाब देते हैं कि problem-posing शिक्षा पढ़ाई की गहराई नहीं खत्म करती, बल्कि अक्षरज्ञान और विचारों को छात्रों के असली जीवन के सवालों से जोड़कर पढ़ाती है।',
         },
         {
           id: 'dse53-u4-a2',
@@ -775,7 +813,9 @@ const suite: CourseStudySuite = {
           classicObjection:
             'Analytical theorists may object that subjective sensory reports are too variable and private to ground generalizable social-scientific claims.',
           counterReply:
-            'Guru and Sarukkai answer that sensory boundaries like untouchability are not idiosyncratic private whims; they are publicly enforced, intersubjective social norms whose structural regularity is visible precisely through phenomenological analysis of everyday practice.'
+            'Guru and Sarukkai answer that sensory boundaries like untouchability are not idiosyncratic private whims; they are publicly enforced, intersubjective social norms whose structural regularity is visible precisely through phenomenological analysis of everyday practice.',
+          simpleSummaryHi:
+            'Guru और Sarukkai दिखाते हैं कि ज़्यादातर सामाजिक दर्शन समाज को सिर्फ अमूर्त समझौतों (contracts), कानूनों या शब्दों के ज़रिए देखता है। लेकिन असल ज़िंदगी—खासकर जाति व्यवस्था—में ऊँच-नीच और छुआछूत (untouchability) बोलने से भी पहले शरीर और इंद्रियों (स्पर्श, दृष्टि, गंध, स्वाद, आवाज़) के कड़े नियमों से चलती और महसूस की जाती है। अगर analytical दार्शनिक कहें कि इंद्रियों के निजी अनुभव बहुत अलग-अलग होते हैं और उन पर समाज-विज्ञान नहीं बन सकता, तो वे जवाब देते हैं कि छुआछूत जैसी इंद्रिय-सीमाएँ कोई निजी सनक नहीं बल्कि सार्वजनिक रूप से लागू किए गए सामूहिक नियम हैं।',
         }
       ],
       technicalLexicon: [
@@ -786,6 +826,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Critical consciousness-raising',
           technicalMeaning:
             'The ongoing dialogical process by which oppressed learners come to perceive social, political, and economic contradictions and undertake transformative praxis against oppressive reality.',
+          simpleMeaningHi:
+            'Conscientization (चेतना-जागरण) Freire की वह संवादात्मक प्रक्रिया है जिसमें दबे हुए छात्र सामाजिक, राजनीतिक और आर्थिक अन्याय को साफ-साफ पहचानना सीखते हैं और उसे बदलने के लिए कदम उठाते हैं। यह Banking Education के बिल्कुल उलट है।',
           contrastTerm: 'Educação bancária (Banking Education) / Naive consciousness',
           sourceAnchor: 'Freire (1970), pp. 43–86 (pp. 374–386)'
         },
@@ -796,6 +838,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Empty words vs. unreflective action',
           technicalMeaning:
             'Two symmetrical distortions of praxis: verbalism sacrifices action (leaving idle, world-less chatter), while activism sacrifices reflection (yielding blind action without critical dialogue).',
+          simpleMeaningHi:
+            'Freire के अनुसार Verbalism और Activism, praxis के दो टूटे हुए रूप हैं: कर्म के बिना सिर्फ बातें करना Verbalism (खोखली बकवास) है, और बिना सोचे-समझे काम करना Activism (अंधा कर्म) है। असली Praxis में चिंतन और कर्म दोनों साथ चलते हैं।',
           contrastTerm: 'Authentic Praxis (Reflection + Action)',
           sourceAnchor: 'Freire (1970), pp. 43–86'
         },
@@ -806,6 +850,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Natural life, qualified political life, bare life',
           technicalMeaning:
             'Zoē is simple biological living; bios is qualified communal life; nuda vita (bare life) is the politicized threshold produced by the sovereign ban—exemplified by homo sacer, who can be killed without homicide yet not sacrificed.',
+          simpleMeaningHi:
+            'Agamben के अनुसार Zoē सीधा जैविक जीवन है और Bios सभ्य राजनीतिक जीवन; लेकिन संप्रभु सत्ता (sovereign ban) इन दोनों के बीच Nuda Vita (bare life) पैदा करती है—जैसे रोमन Homo Sacer, जिसे कोई भी बिना हत्या के अपराध के मार सकता था पर बलि नहीं चढ़ा सकता था।',
           contrastTerm: 'Forma-di-vita (Form-of-life) / Post-Praxis',
           sourceAnchor: 'Agamben & Hiepko (2002), Homo sacer, pp. 71–79'
         },
@@ -816,6 +862,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Perceiving sociality through the senses',
           technicalMeaning:
             'The thesis that the social world—especially caste hierarchy and untouchability—is constituted, experienced, and contested through disciplined sensory regimes (touch, sight, smell, taste, hearing) in everyday life.',
+          simpleMeaningHi:
+            'Sensing the Social, Guru और Sarukkai की वह समझ है कि समाज—खासकर जाति व्यवस्था और छुआछूत—सिर्फ किताबों या कानूनों से नहीं, बल्कि रोज़मर्रा के शरीर और इंद्रियों (स्पर्श, दृष्टि, गंध, स्वाद, ध्वनि) के कड़े अनुशासन के ज़रिए बनता और झेला जाता है।',
           contrastTerm: 'Disembodied, purely contractual/textual accounts of the social',
           sourceAnchor: 'Guru & Sarukkai (2022), pp. 46–85'
         }
@@ -833,17 +881,26 @@ const suite: CourseStudySuite = {
         topic: 'Feenberg (2014): Philosophy of Praxis vs. Contemplative Antinomies',
         sourceAnchor: 'Feenberg, A. (2014). Philosophy of praxis (pp. 1–20). Verso.',
         stem: 'According to **Andrew Feenberg (2014)**, why do classical metaphysical antinomies (such as subject versus object, or fact versus value) resist purely theoretical resolution inside contemplative philosophy?',
+        stemHi: '**Andrew Feenberg (2014)** के अनुसार subject बनाम object या fact बनाम value जैसी पुरानी दार्शनिक उलझनें (antinomies) सिर्फ contemplative दर्शन के भीतर बैठकर क्यों नहीं सुलझ पातीं?',
         options: [
           'Because those conceptual dualisms express real historical separations in alienated, reified social life, so overcoming them requires transforming social practice itself.',
           'Because human beings lack the cognitive grammar to formulate consistent logical propositions about nature.',
           'Because philosophy of praxis rejects empirical observation altogether in favor of poetic intuition.',
           'Because Marx proved that economic structures determine human ideas mechanically without any mediation by human activity.'
         ],
+        optionsHi: [
+          'क्योंकि ये वैचारिक दरारें असल में अलगाव और reified समाज में मौजूद असली ऐतिहासिक बिखराव को दिखाती हैं, इसलिए इन्हें मिटाने के लिए सामाजिक व्यवहार (practice) को बदलना ज़रूरी है।',
+          'क्योंकि इंसानों के पास प्रकृति के बारे में सही तार्किक वाक्य बनाने की भाषाई क्षमता नहीं होती।',
+          'क्योंकि philosophy of praxis काव्यात्मक अनुभूति के लिए हर तरह के अनुभवजन्य निरीक्षण को खारिज कर देती है।',
+          'क्योंकि Marx ने साबित किया था कि आर्थिक ढाँचे बिना किसी मानवीय गतिविधि के विचारों को मशीन की तरह तय करते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In **Feenberg (2014, pp. 1–20)**, philosophy of praxis (inaugurated by Marx and developed by Lukács and the Frankfurt School) diagnoses theoretical antinomies as reflections of reified social fragmentation. Only self-conscious, world-transforming praxis—dereifying social relations and mediating nature through human activity—dissolves these fractures.',
         teachingTakeaway:
           '**Feenberg’s Core Thesis:** Contemplative antinomies (`subject/object`, `fact/value`) are social-historical fractures requiring **dereifying praxis**, not merely better armchair definitions.',
+        explanationHi:
+          'Feenberg (2014) के अनुसार Marx, Lukács और Frankfurt School से निकली philosophy of praxis मानती है कि सिद्धांत की दरारें समाज की असली टूटन का आईना हैं। इसलिए इन उलझनों को सिर्फ दिमागी बहस से नहीं, बल्कि समाज को dereify करने वाले सचेत praxis से ही सुलझाया जा सकता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Linguistic Skepticism Confusion',
@@ -876,17 +933,26 @@ const suite: CourseStudySuite = {
         topic: 'Gramsci (1992): Spontaneous Philosophy, Senso Comune, and Buon Senso',
         sourceAnchor: 'Gramsci, A. (1992). Selections from the prison notebooks (pp. 321–351).',
         stem: 'In **Selections from the Prison Notebooks (pp. 321–351)**, how does **Antonio Gramsci** distinguish **senso comune** (“common sense”) from **buon senso** (“good sense”)?',
+        stemHi: '*Selections from the Prison Notebooks (pp. 321–351)* में **Antonio Gramsci**, **senso comune** (“common sense”) और **buon senso** (“good sense”) के बीच क्या फर्क करते हैं?',
         options: [
           'Senso comune is the systematic philosophy of university professors, whereas buon senso is uncritical popular superstition.',
           'Senso comune is the fragmented, contradictory, conformist worldview uncritically absorbed from history, whereas buon senso is the healthy, practical critical kernel within it that philosophy of praxis must cultivate.',
           'Senso comune refers strictly to biological sensory organs, whereas buon senso refers to moral duty.',
           'Gramsci treats both terms as exact synonyms designating universal, error-free human wisdom.'
         ],
+        optionsHi: [
+          'Senso comune विश्वविद्यालय के प्रोफेसरों का सुव्यवस्थित दर्शन है, जबकि buon senso बिना सोचा-समझा लोक-अंधविश्वास है।',
+          'Senso comune इतिहास से अनजाने में मिली हुई बिखरी, विरोधाभासी और रूढ़िवादी सोच है, जबकि buon senso उसके भीतर मौजूद स्वस्थ, व्यावहारिक और आलोचनात्मक बीज है जिसे philosophy of praxis को निखारना होता है।',
+          'Senso comune का संबंध सिर्फ शरीर की इंद्रियों से है, जबकि buon senso का मतलब नैतिक कर्तव्य है।',
+          'Gramsci दोनों शब्दों को एक ही अर्थ में इस्तेमाल करते हैं जो अचूक मानवीय ज्ञान को बताता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Gramsci treats **senso comune** as “the folklore of philosophy”—disjointed, episodic, and full of contradictory historical residues that keep subordinate groups passive. **Buon senso** is the discerning, practical nucleus inside everyday experience that critical elaboration develops into a coherent philosophy of praxis.',
         teachingTakeaway:
           '**Exam Distinction:** In Gramsci, `senso comune` ≠ Reid/Moore’s infallible common sense; it is ambivalent and fragmented, needing critical elevation via `buon senso`.',
+        explanationHi:
+          'Gramsci के लिए senso comune ’दर्शन का लोकसाहित्य’ (folklore of philosophy) है—बिखरा हुआ और कई बार दबे हुए वर्गों को निष्क्रिय रखने वाला। इसके विपरीत buon senso आम समझ के भीतर छुपा वह पैना और व्यावहारिक हिस्सा है जिसे आगे बढ़ाकर क्रांतिकारी चेतना बनाई जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inverted Social Stratification',
@@ -919,17 +985,26 @@ const suite: CourseStudySuite = {
         topic: 'Gramsci (1992): Critique of Mechanical Materialism & Bukharin',
         sourceAnchor: 'Gramsci, A. (1992). Selections from the prison notebooks (pp. 321–351).',
         stem: 'Consider the following statements regarding **Antonio Gramsci’s** critique of mechanical materialism:\n**Assertion [A]:** Gramsci characterizes the philosophy of praxis as “absolute historicism” and “absolute humanism of history” while rejecting Bukharin’s mechanical sociology.\n**Reason [R]:** For Gramsci, fatalistic belief in automatic economic laws disarms subaltern agency, whereas historical transformation requires organizing collective will, organic intellectuals, and hegemony into a historical bloc.\nEvaluate [A] and [R]:',
+        stemHi: '**Antonio Gramsci** द्वारा यांत्रिक भौतिकवाद (mechanical materialism) की आलोचना पर नीचे दिए कथनों को पढ़ें:\n**Assertion [A]:** Gramsci, Bukharin के यांत्रिक समाजशास्त्र को खारिज करते हुए philosophy of praxis को “absolute historicism” और “absolute humanism of history” कहते हैं।\n**Reason [R]:** Gramsci के अनुसार अपने आप चलने वाले आर्थिक नियमों में भाग्यवादी विश्वास दबे-कुचले लोगों की पहल को खत्म कर देता है, जबकि ऐतिहासिक बदलाव के लिए सामूहिक इच्छा, organic intellectuals और hegemony को जोड़कर historical bloc बनाना ज़रूरी है।\n[A] और [R] का मूल्यांकन करें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is false, but [R] is true.'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Gramsci explicitly defines the philosophy of praxis as “absolute historicism, the absolute secularization and earthliness of thought, an absolute humanism of history” precisely against mechanical economism (Bukharin’s *Popular Manual*). Because mechanical fatalism treats matter or economic laws like a secular Providence, it obscures how ideas become material forces through hegemonic organization.',
         teachingTakeaway:
           '**Gramsci vs. Economism:** Economic crises alone do not build emancipation; a coherent worldview must unite intellectuals and popular masses in a **historical bloc**.',
+        explanationHi:
+          'Gramsci ने Bukharin की *Popular Manual* वाले आर्थिक नियतिवाद (economism) के खिलाफ ही philosophy of praxis को ’absolute historicism’ और ’earthliness of thought’ कहा था। सिर्फ आर्थिक संकट से क्रांति नहीं आती, बल्कि बुद्धिजीवियों और आम जनता को जोड़कर एक नया सांस्कृतिक-राजनीतिक historical bloc बनाना पड़ता है—इसलिए [R], [A] की सटीक वजह है।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Explanation Trap',
@@ -962,17 +1037,26 @@ const suite: CourseStudySuite = {
         topic: 'Gramsci (1992): Hegemony vs. Domination and the “Simple”',
         sourceAnchor: 'Gramsci, A. (1992). Selections from the prison notebooks (pp. 321–351).',
         stem: 'Why does **Gramsci** compare the relationship between traditional speculative philosophy and popular consciousness unfavorably with the Catholic Church’s split between theologians and the faithful?',
+        stemHi: '**Gramsci** पारंपरिक दार्शनिकों और आम जनता के बीच के रिश्ते की तुलना कैथोलिक चर्च (धर्मशास्त्रियों और आम श्रद्धालुओं की दूरी) से नकारात्मक ढंग से क्यों करते हैं?',
         options: [
           'Because Gramsci wants philosophy of praxis to adopt Latin liturgy as a universal philosophical language.',
           'Because Gramsci believes ordinary people (“the simple”) are inherently incapable of critical thought and must simply obey party directives.',
           'Because Gramsci denies that intellectuals play any organizational role in political movements.',
           'Because the philosophy of praxis must NOT maintain an elite separation from the “simple” (i simplici); instead, it remains organically tied to popular life in order to elevate everyday consciousness into a unified intellectual-moral bloc.'
         ],
+        optionsHi: [
+          'क्योंकि Gramsci चाहते हैं कि philosophy of praxis लैटिन भाषा को दुनिया की एकमात्र दार्शनिक भाषा बना ले।',
+          'क्योंकि Gramsci मानते हैं कि आम लोग (“the simple”) गंभीर सोच के काबिल नहीं हैं और उन्हें बस पार्टी के हुक्म मानने चाहिए।',
+          'क्योंकि Gramsci इस बात से इनकार करते हैं कि राजनीतिक आंदोलनों में बुद्धिजीवियों की कोई संगठनात्मक भूमिका होती है।',
+          'क्योंकि philosophy of praxis को आम लोगों (“the simple” / i simplici) से अलग-थलग अभिजात दूरी नहीं बनानी चाहिए; बल्कि उसे जनता के जीवन से जुड़े रहकर उनकी रोज़मर्रा की चेतना को ऊँचा उठाना और एक साझा बौद्धिक-नैतिक bloc बनाना होता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Gramsci contrasts the Catholic Church—which kept doctrinal unity by leaving the “simple” in primitive faith rather than raising them to the intellectual level of theologians—with the philosophy of praxis, which seeks an **organic unity** between intellectuals and the “simple” that elevates popular consciousness critically.',
         teachingTakeaway:
           '**Organic Intellectuals & the “Simple”:** Philosophy of praxis refuses both elitist contempt for the masses and uncritical populism; it stays rooted in popular struggles to raise their coherence.',
+        explanationHi:
+          'Gramsci बताते हैं कि कैथोलिक चर्च ने एकता तो बनाए रखी, लेकिन आम श्रद्धालुओं (’the simple’) को पुरानी सीधी आस्था में ही रहने दिया और उन्हें धर्मशास्त्रियों के स्तर तक नहीं उठाया। इसके उलट philosophy of praxis जनता से जुड़ी रहती है ताकि आम लोगों की सोच को ही ऊँचा उठाकर एक नया ऐतिहासिक bloc बनाया जा सके।',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Analogical Error',
@@ -1005,17 +1089,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Synthesis: Feenberg (2014) & Gramsci (1992)',
         sourceAnchor: 'Feenberg (2014), pp. 1–20; Gramsci (1992), pp. 321–351.',
         stem: 'Examine the following three claims from **Unit 1 (Philosophy of Praxis)**:\n(I) According to **Gramsci**, the starting-point of critical elaboration is compiling an “inventory” of the infinity of historical traces deposited in oneself.\n(II) According to **Feenberg (2014)**, philosophy of praxis is best defined as *technē* (instrumental application of fixed theory to passive raw materials).\n(III) For **Gramsci**, every genuine philosophy is implicitly a politics, and creating a new culture means transforming the relation between intellectuals and the people into a **historical bloc**.\nWhich statements are accurate?',
+        stemHi: '**Unit 1 (Philosophy of Praxis)** से जुड़े इन तीन दावों की जाँच करें:\n(I) **Gramsci** के अनुसार गंभीर आत्म-चिंतन की शुरुआत अपने भीतर जमा असंख्य ऐतिहासिक असर की एक “inventory” (सूची) बनाने से होती है।\n(II) **Feenberg (2014)** के अनुसार philosophy of praxis की सबसे सही परिभाषा *technē* (तय सिद्धांत को बेजान कच्चे माल पर लागू करना) है।\n(III) **Gramsci** के लिए हर सच्चा दर्शन अपने भीतर एक राजनीति है, और नई संस्कृति बनाने का मतलब बुद्धिजीवियों व जनता के रिश्ते को एक **historical bloc** में बदलना है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (III) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)'
         ],
+        optionsHi: [
+          'सिर्फ (I) और (III)',
+          'सिर्फ (I) और (II)',
+          'सिर्फ (II) और (III)',
+          '(I), (II), और (III) तीनों',
+        ],
         correctIndex: 0,
         correctExplanation:
           '(I) accurately cites Gramsci’s famous injunction on self-knowledge as compiling a historical “inventory” (p. 324), and (III) captures the translatability of philosophy/politics and the **historical bloc**. Statement (II) is false because Feenberg explicitly distinguishes transformative **praxis** (which changes subject and object together) from instrumental **technē/poiēsis**.',
         teachingTakeaway:
           '**Praxis ≠ Technē:** Praxis transforms both the world and the acting subject simultaneously; critical elaboration begins with a historical self-inventory.',
+        explanationHi:
+          'कथन (I) (Gramsci की ऐतिहासिक ’inventory’) और कथन (III) (दर्शन-राजनीति का मेल और historical bloc) बिल्कुल सही हैं। कथन (II) गलत है क्योंकि Feenberg साफ बताते हैं कि praxis सिर्फ बाहरी कच्चे माल पर काम करने वाला technē नहीं है, बल्कि यह दुनिया और कर्ता दोनों को एक साथ बदलता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Instrumentalist Trap in (II)',
@@ -1050,17 +1143,26 @@ const suite: CourseStudySuite = {
         topic: 'Althusser (2005): Epistemological Break & Theoretical Anti-Humanism',
         sourceAnchor: 'Althusser, L. (2005). Marxism and humanism. In For Marx (pp. 151–170). Verso.',
         stem: 'What does **Louis Althusser (2005)** mean by calling mature Marxism a **“theoretical anti-humanism”** following the 1845 **epistemological break**?',
+        stemHi: '1845 के **epistemological break** के बाद परिपक्व मार्क्सवाद को **“theoretical anti-humanism”** कहकर **Louis Althusser (2005)** का क्या मतलब है?',
         options: [
           'That Marxism rejects compassion, human rights, and solidarity in practical politics.',
           'That as a scientific theory of history, mature Marxism abandons the Feuerbachian concept of “Man” or universal human essence as an explanatory principle, explaining society instead through structural relations and modes of production.',
           'That Marx never wrote anything philosophical prior to publishing Capital in 1867.',
           'That ideology disappears completely once workers recognize their true species-being.'
         ],
+        optionsHi: [
+          'कि मार्क्सवाद व्यावहारिक राजनीति में करुणा, मानवाधिकार और एकजुटता को खारिज करता है।',
+          'कि इतिहास के वैज्ञानिक सिद्धांत के रूप में परिपक्व मार्क्सवाद व्याख्या के आधार के तौर पर Feuerbach वाले ’Man’ या शाश्वत मानव स्वभाव को छोड़ देता है, और समाज को ढाँचागत संबंधों व उत्पादन के तरीकों से समझाता है।',
+          'कि 1867 में Capital छापने से पहले Marx ने कभी कोई दार्शनिक लेख नहीं लिखा था।',
+          'कि मज़दूरों के अपनी असली मानव प्रकृति पहचानते ही समाज से विचारधारा (ideology) पूरी तरह गायब हो जाती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *“Marxism and Humanism”* (**For Marx, pp. 151–170**), Althusser argues that from 1845 (*Theses on Feuerbach*, *The German Ideology*) onward, Marx breaks with Feuerbachian humanism. Theoretical anti-humanism is a **methodological/scientific** rejection of “human essence” as history’s foundation, while still recognizing humanism’s ongoing role as a practical lived ideology.',
         teachingTakeaway:
           '**Althusser’s Distinction:** `Theoretical anti-humanism` (rejecting “Man” in science) ≠ moral cruelty; `Ideology` persists in every society as a lived medium.',
+        explanationHi:
+          'Althusser साफ करते हैं कि theoretical anti-humanism कोई नैतिक क्रूरता नहीं बल्कि एक वैज्ञानिक विधि है। 1845 के बाद Marx ने समाज को समझने के लिए अमूर्त ’Man’ के बजाय उत्पादन-संबंधों और ढाँचों को आधार बनाया, जबकि ideology हर समाज में एक जीते-जागते माध्यम के रूप में हमेशा बनी रहती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Moral Misanthropy Misreading',
@@ -1093,17 +1195,26 @@ const suite: CourseStudySuite = {
         topic: 'Foucault (2003): Subjugated Knowledges & Genealogy',
         sourceAnchor: 'Foucault, M. (2003). Lecture 1: 7 January 1976. In Society must be defended (pp. 1–22).',
         stem: 'In **Lecture 1 (7 January 1976)** of *Society Must Be Defended*, how does **Michel Foucault** define **“subjugated knowledges”** (*savoirs assujettis*) that **genealogy** reactivates?',
+        stemHi: '*Society Must Be Defended* के **Lecture 1 (7 January 1976)** में **Michel Foucault**, **“subjugated knowledges”** (*savoirs assujettis*) को कैसे परिभाषित करते हैं जिन्हें **genealogy** फिर से ज़िंदा करती है?',
         options: [
           'Exclusively oral folk proverbs passed down outside all academic archives.',
           'Universal laws of historical materialism formulated by central party committees.',
           'Both buried, erudite historical contents masked inside functionalist systematizations AND disqualified, local, “naive” knowledges ranked beneath scientificity (such as those of the patient, nurse, or delinquent).',
           'Purely unconscious psychological instincts revealed by classical psychoanalysis.'
         ],
+        optionsHi: [
+          'सिर्फ वे मौखिक लोक-कहावतें जो अकादमिक अभिलेखों से बाहर चली आ रही हैं।',
+          'केंद्रीय पार्टी समितियों द्वारा बनाए गए ऐतिहासिक भौतिकवाद के सार्वभौमिक नियम।',
+          'दोनों चीज़ें—वे दबे हुए गहरे ऐतिहासिक तथ्य जो बड़े सैद्धांतिक ढाँचों में छिपा दिए गए हैं, और वे स्थानीय, खारिज किए गए ’अयोग्य’ ज्ञान जिन्हें विज्ञान से नीचा माना गया (जैसे मरीज़, नर्स या कैदी का अनुभव)।',
+          'सिर्फ वे अचेतन मनोवैज्ञानिक प्रवृत्तियाँ जो पारंपरिक मनोविश्लेषण से सामने आती हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Foucault explicitly specifies **two** distinct senses of *savoirs assujettis*: (1) historical contents buried and disguised inside formal, functionalist coherence, and (2) whole sets of local, disqualified knowledges judged inadequate or non-conceptual. **Genealogy** is precisely the coupling of erudite scholarly memory with local memories to challenge totalizing unitary discourses.',
         teachingTakeaway:
           '**Genealogy Formula (`Foucault 2003`):** `Erudite buried historical contents` + `Disqualified local knowledges` = Insurrection against unitary scientific power-effects.',
+        explanationHi:
+          'Foucault ने *savoirs assujettis* के साफ-साफ दो अर्थ बताए हैं: पहला, बड़े व्यवस्थित सिद्धांतों के नीचे दबे हुए विद्वत्तापूर्ण ऐतिहासिक तथ्य; और दूसरा, स्थानीय व खारिज किए गए ज्ञान (जैसे मरीज़ या नर्स का ज्ञान)। इन दोनों को जोड़कर ही genealogy एकतरफा वैज्ञानिक सत्ता के खिलाफ विद्रोह करती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Half-Definition Trap',
@@ -1136,17 +1247,26 @@ const suite: CourseStudySuite = {
         topic: 'Foucault (2003): Micro-Power, Subjectivation & Inverting Clausewitz',
         sourceAnchor: 'Foucault, M. (2003). Society must be defended, Lecture 1 (pp. 1–22).',
         stem: 'Which shift in analyzing power defines **Michel Foucault’s** approach in *Society Must Be Defended* (Lecture 1) against both liberal contract theory and economistic Marxism?',
+        stemHi: '*Society Must Be Defended* (Lecture 1) में उदारवादी समझौता सिद्धांत (liberal contract theory) और आर्थिक मार्क्सवाद दोनों के खिलाफ **Michel Foucault** का सत्ता (power) को देखने का नया तरीका क्या है?',
         options: [
           'Power is a static commodity possessed by a sovereign monarch and transferred cleanly through a juridical social contract.',
           'Power is solely a negative, repressive mechanism (“saying no”) subordinate to economic relations of production.',
           'Power can be abolished entirely once scientists design a value-neutral administrative state.',
           'Power is relational, productive, and circulates through micro-networks to constitute subjects (subjectivation), prompting Foucault to test the inversion of Clausewitz: “politics is the continuation of war by other means.”'
         ],
+        optionsHi: [
+          'सत्ता एक स्थिर संपत्ति है जो राजा के पास होती है और कानूनी समझौते से साफ-सुथरे ढंग से बाँटी जाती है।',
+          'सत्ता सिर्फ एक नकारात्मक, रोकने वाली ताकत (’नहीं कहना’) है जो पूरी तरह आर्थिक उत्पादन के अधीन है।',
+          'जैसे ही वैज्ञानिक एक मूल्य-मुक्त प्रशासनिक राज्य बना लेंगे, सत्ता पूरी तरह खत्म हो जाएगी।',
+          'सत्ता संबंधात्मक (relational) और उत्पादक (productive) है, जो सूक्ष्म नेटवर्कों में घूमकर इंसानी विषयों को गढ़ती है (subjectivation)—इसी से Foucault Clausewitz को पलटकर परखते हैं: ’राजनीति दूसरे तरीकों से युद्ध का ही जारी रहना है’।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Foucault critiques both the juridical-sovereign model (power as property ceded by contract) and the economistic model (power as mere handmaiden to economic reproduction). Instead, power circulates, produces subjects and truth-regimes (**subjectivation**), and silently perpetuates asymmetrical force-relations—captured in inverting Clausewitz to view **politics as war by other means**.',
         teachingTakeaway:
           '**Foucault’s Double Break:** Rejects **Contract/Commodity Power** and **Economistic Reduction** → Power produces subjects (**subjectivation**) & encodes ongoing war.',
+        explanationHi:
+          'Foucault सत्ता को न तो किसी समझौते की संपत्ति मानते हैं और न सिर्फ अर्थव्यवस्था का औज़ार। उनके अनुसार सत्ता हर तरफ घूमती है, लोगों की पहचान व सच के नियम गढ़ती है (subjectivation), और संस्थाओं के भीतर चलते लगातार संघर्ष को समझने के लिए वे Clausewitz का सूत्र उलट देते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Juridical Sovereignty Model',
@@ -1179,17 +1299,26 @@ const suite: CourseStudySuite = {
         topic: 'Habermas: Scientism, Dogmatism & Decisionism',
         sourceAnchor: 'Habermas, J. Dogmaticism, reason and decision. In Theory and practice (pp. 253–282).',
         stem: 'Consider **Jürgen Habermas’s** structural reconstruction of modern positivism in *“Dogmaticism, Reason and Decision”*:\n`P1`: Positivist scientism restricts valid rationality exclusively to empirical-analytic means (`Rational(x) → EmpiricalTechnical(x)`).\n`P2`: Practical norms, moral values, and political ends are not empirically verifiable (`∀y [PracticalNorm(y) → ¬EmpiricalTechnical(y)]`).\n`P3`: Whatever lies outside rational justification must be adopted either via unexamined ideology (**dogmatism**) or via an arbitrary act of will (**decisionism**).\nWhat follows validly from `P1–P3`—and what is Habermas’s philosophical diagnosis of **Karl Popper’s critical rationalism** within this schema?',
+        stemHi: '*“Dogmaticism, Reason and Decision”* में **Jürgen Habermas** द्वारा आधुनिक positivism के इस तार्किक ढाँचे को देखें:\n`P1`: Positivist scientism वैध तर्कबुद्धि को सिर्फ अनुभवजन्य-तकनीकी साधनों तक सीमित करता है (`Rational(x) → EmpiricalTechnical(x)`)।\n`P2`: व्यावहारिक नियम, नैतिक मूल्य और राजनीतिक लक्ष्य अनुभव से साबित नहीं हो सकते (`∀y [PracticalNorm(y) → ¬EmpiricalTechnical(y)]`)।\n`P3`: जो चीज़ तार्किक आधार से बाहर हो, उसे या तो बिना जाँची विचारधारा (**dogmatism**) से या मनमानी इच्छा (**decisionism**) से अपनाना पड़ता है।\n`P1–P3` से क्या सही निष्कर्ष निकलता है—और इसमें **Karl Popper** के critical rationalism पर Habermas की क्या टिप्पणी है?',
         options: [
           'From P1–P3, `∀y [PracticalNorm(y) → ¬Rational(y)]`, forcing values into dogmatism or decisionism; Habermas diagnoses Popper as remaining trapped in residual decisionism because Popper admits the very commitment to reason rests on an irrational “faith in reason.”',
           'From P1–P3, `∀y [PracticalNorm(y) → Rational(y)]`, proving empirical science automatically validates democratic justice without reflection.',
           'Habermas endorses P1 completely and concludes that ethical debate should be replaced by Weberian value-neutral administration.',
           'Habermas argues Popper successfully escaped decisionism by grounding moral norms in empirical falsification.'
         ],
+        optionsHi: [
+          'P1–P3 से `∀y [PracticalNorm(y) → ¬Rational(y)]` निकलता है, जिससे मूल्य dogmatism या decisionism में फँस जाते हैं; Habermas दिखाते हैं कि Popper भी बचे हुए decisionism में फँसे हैं क्योंकि वे मानते हैं कि तर्क में भरोसा खुद एक गैर-तार्किक ’faith in reason’ पर टिका है।',
+          'P1–P3 से `∀y [PracticalNorm(y) → Rational(y)]` निकलता है, जो साबित करता है कि विज्ञान बिना चिंतन के अपने आप लोकतांत्रिक न्याय तय कर देता है।',
+          'Habermas P1 को पूरी तरह मान लेते हैं और कहते हैं कि नैतिक बहस की जगह Weber वाला मूल्य-मुक्त प्रशासन आना चाहिए।',
+          'Habermas कहते हैं कि Popper ने नैतिक नियमों को अनुभवजन्य falsification से जोड़कर decisionism से पूरी तरह निजात पा ली।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'By universal instantiation and *modus tollens* on `P1` and `P2`, practical norms fall outside positivist rationality (`¬Rational(y)`), leaving society split between **dogmatism** and **decisionism** (`P3`). Crucially, Habermas shows that even **Popper’s critical rationalism** fails to escape this trap, because Popper’s choice to be rational itself rests on an ungrounded, non-rational “decision” or faith in reason.',
         teachingTakeaway:
           '**Habermas’s Logical Knockout:** Shrinking reason to `EmpiricalTechnical` forces values into **Dogmatism/Decisionism**—and even Popper’s “faith in reason” retains residual decisionism!',
+        explanationHi:
+          'P1 और P2 पर *modus tollens* लगाने से निकलता है कि व्यावहारिक मूल्य positivist तर्कबुद्धि के दायरे से बाहर (`¬Rational(y)`) हो जाते हैं, इसलिए वे dogmatism या decisionism के हवाले हो जाते हैं। Habermas खास तौर पर दिखाते हैं कि Popper का critical rationalism भी इस जाल से पूरी तरह नहीं निकलता क्योंकि वह खुद एक गैर-तार्किक ’faith in reason’ पर निर्भर है।',
         distractorAnalysis: {
           1: {
             trapName: 'Invalid Converse / Polarity Flip',
@@ -1222,17 +1351,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 2 Comparative Polemics: Althusser, Foucault & Habermas',
         sourceAnchor: 'Althusser (2005); Foucault (2003); Habermas, Theory and Practice.',
         stem: 'Evaluate three advanced comparative statements across **Unit 2 (Critical Discourse of Praxis)**:\n(I) **Althusser (2005)** argues that unlike false pre-scientific illusions, ideology is a permanent lived system of representations existing even in a communist society.\n(II) **Foucault (2003)** agrees with **Althusser** that power and truth are fundamentally unified inside a single totalizing science of historical materialism.\n(III) **Habermas** criticizes the split between technical reason and practical choice because it strips normative ends of rational critique, handing praxis over to blind dogmatism or arbitrary decisionism.\nWhich statements are correct?',
+        stemHi: '**Unit 2 (Critical Discourse of Praxis)** से जुड़े इन तीन तुलनात्मक कथनों को परखें:\n(I) **Althusser (2005)** कहते हैं कि विचारधारा (ideology) कोई अस्थायी भ्रम नहीं बल्कि एक स्थायी जीता-जागता माध्यम है जो कम्युनिस्ट समाज में भी मौजूद रहेगा।\n(II) **Foucault (2003)**, **Althusser** से सहमत हैं कि सत्ता और सत्य मूल रूप से ऐतिहासिक भौतिकवाद के एक ही समग्र विज्ञान (totalizing science) में बंधे हैं।\n(III) **Habermas** तकनीकी तर्क और व्यावहारिक चुनाव के अलगाव की आलोचना करते हैं क्योंकि इससे नैतिक लक्ष्य तार्किक समीक्षा से कटकर अंधे dogmatism या मनमाने decisionism के हाथ चले जाते हैं।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(I) and (III) only',
           '(II) and (III) only',
           '(I), (II), and (III)'
         ],
+        optionsHi: [
+          'सिर्फ (I) और (II)',
+          'सिर्फ (I) और (III)',
+          'सिर्फ (II) और (III)',
+          '(I), (II), और (III) तीनों',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(I) accurately states Althusser’s thesis on the historical permanence of ideology, and (III) captures Habermas’s critique of scientism’s twin pathologies (dogmatism and decisionism). Statement (II) is false: in *Society Must Be Defended* (Lecture 1), **Foucault** explicitly breaks with totalizing global theories—specifically including unitary Marxism—in favor of local genealogies.',
         teachingTakeaway:
           '**Unit 2 Map:** **Althusser** (science of structures + permanent lived ideology) ≠ **Foucault** (anti-unitary genealogy + micro-power) ≠ **Habermas** (emancipatory reason against decisionism).',
+        explanationHi:
+          'कथन (I) (Althusser के अनुसार ideology का स्थायी होना) और कथन (III) (Habermas की dogmatism/decisionism की आलोचना) बिल्कुल सही हैं। कथन (II) गलत है क्योंकि Foucault अपने Lecture 1 में किसी भी एक बड़े totalizing या unitary विज्ञान (जिसमें मार्क्सवाद भी शामिल है) के खिलाफ ही genealogy खड़ा करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Forced Structuralist Merger',
@@ -1267,17 +1405,26 @@ const suite: CourseStudySuite = {
         topic: 'Arendt (1958): Vita Activa—Labor, Work, and Action',
         sourceAnchor: 'Arendt, H. (1958). Vita activa and the human condition. In The human condition (pp. 7–11).',
         stem: 'In **Hannah Arendt’s** *The Human Condition* (pp. 7–11), how are **Labor**, **Work**, and **Action** paired with their respective human conditions?',
+        stemHi: '**Hannah Arendt** की *The Human Condition* (pp. 7–11) में **Labor**, **Work** और **Action** को किन मानवीय स्थितियों (human conditions) के साथ जोड़ा गया है?',
         options: [
           'Labor corresponds to plurality, Work to biological survival, and Action to private contemplation.',
           'Labor and Work are identical terms for factory employment, while Action means silent artistic fabrication.',
           'Labor corresponds to life itself (biological necessity), Work corresponds to worldliness (fabricating durable artifacts), and Action corresponds to plurality (“men, not Man, live on the earth”).',
           'Action corresponds to mortality alone, whereas Labor corresponds to political freedom.'
         ],
+        optionsHi: [
+          'Labor का संबंध plurality से, Work का जैविक जीवन से, और Action का निजी चिंतन से है।',
+          'Labor और Work फैक्ट्री की नौकरी के लिए एक जैसे शब्द हैं, जबकि Action का मतलब शांत कलात्मक निर्माण है।',
+          'Labor का संबंध जीवन (जैविक ज़रूरत) से, Work का worldliness (टिकाऊ चीज़ें बनाने) से, और Action का plurality (“धरती पर Man नहीं, अनेक इंसान रहते हैं”) से है।',
+          'Action का संबंध सिर्फ मृत्यु (mortality) से है, जबकि Labor का संबंध राजनीतिक आज़ादी से है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'On pp. 7–11 of *The Human Condition*, **Arendt** maps the three fundamental activities of the **vita activa**: **Labor** (`animal laborans`) sustains biological life and necessity; **Work** (`homo faber`) fabricates an unnatural, durable world of things (`worldliness`); and **Action** occurs directly between humans without things, grounded in **plurality** and **natality**.',
         teachingTakeaway:
           '**Arendt’s Triad:** `Labor → Life`; `Work → Worldliness`; `Action → Plurality & Natality` (genuine political praxis).',
+        explanationHi:
+          'Arendt की *vita activa* की तीनों श्रेणियाँ एकदम साफ हैं: **Labor** शरीर की जैविक ज़रूरतों (life itself) को पूरा करता है, **Work** एक टिकाऊ मानव-निर्मित दुनिया (worldliness) बनाता है, और **Action** अनेक बराबर लोगों के बीच संवाद व पहल (plurality और natality) से असली राजनीति रचता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cross-Swapped Conditions',
@@ -1310,17 +1457,26 @@ const suite: CourseStudySuite = {
         topic: 'Rancière (2001): La Police, Partage du Sensible, and Dissensus',
         sourceAnchor: 'Rancière, J. (2001). Ten theses on politics. Theory and Event, 5(3).',
         stem: 'In **Ten Theses on Politics (2001)**, what does **Jacques Rancière** designate by **“the police”** (*la police*) as opposed to **politics** (*la politique*)?',
+        stemHi: '*Ten Theses on Politics (2001)* में **Jacques Rancière** राजनीति (*la politique*) के विपरीत **“the police”** (*la police*) किसे कहते हैं?',
         options: [
           'Solely uniformed law-enforcement officers patrolling protests with batons.',
           'Spontaneous revolutionary street demonstrations staged by disenfranchised workers.',
           'The ancient Greek philosophy of *archē* restricted exclusively to Spartan military rule.',
           'The hierarchical distribution of the sensible (partage du sensible) that assigns every body a fixed place and function, claiming the community is fully counted with no void or supplement—whereas politics is the dissensus of “the part of those who have no part.”'
         ],
+        optionsHi: [
+          'सिर्फ वर्दीधारी पुलिस अफसरों को जो डंडे लेकर विरोध प्रदर्शनों में गश्त करते हैं।',
+          'वंचित मज़दूरों द्वारा सड़कों पर किए गए स्वतःस्फूर्त क्रांतिकारी प्रदर्शनों को।',
+          'प्राचीन यूनानी *archē* दर्शन को जो सिर्फ स्पार्टा के सैन्य शासन तक सीमित था।',
+          'उस ऊँच-नीच भरे संवेदी बँटवारे (partage du sensible) को जो हर व्यक्ति को तय जगह व भूमिका सौंपता है और मानता है कि समाज में कोई भी छूटा नहीं है—जबकि राजनीति ’जिनका कोई हिस्सा नहीं है’ उनका बराबरी वाला विरोध (dissensus) है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *Ten Theses on Politics*, Rancière expands **the police** far beyond repressive state officers: it is the entire symbolic and sensory order deciding who has a recognized share, whose speech counts as **logos**, and whose sounds are dismissed as **phōnē** (noise). **Politics** happens only through **dissensus**, when the uncounted supplement interrupts that partition to verify equality.',
         teachingTakeaway:
           '**Rancière’s Core Contrast:** `Police` = closed allocation of roles & consensus (`no void, no supplement`); `Politics` = egalitarian **dissensus** disrupting the sensible frame.',
+        explanationHi:
+          'Rancière के लिए ’the police’ सिर्फ वर्दी वाले सिपाही नहीं हैं, बल्कि पूरी सामाजिक-संवेदी व्यवस्था है जो तय करती है कि कौन दिखेगा, किसकी बात तर्क (logos) मानी जाएगी और किसकी सिर्फ शोर (phōnē)। इसके उलट राजनीति (la politique) तब जन्म लेती है जब अनदेखे लोग dissensus के ज़रिए इस फ्रेम को तोड़ते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Narrow Everyday Police Trap',
@@ -1353,17 +1509,26 @@ const suite: CourseStudySuite = {
         topic: 'Fraser (1990): Critique of Habermas’s Bourgeois Public Sphere',
         sourceAnchor: 'Fraser, N. (1990). Rethinking the public sphere. Social Text, (25/26), 56–80.',
         stem: 'Which four assumptions of **Habermas’s** bourgeois public sphere does **Nancy Fraser (1990)** challenge in *“Rethinking the Public Sphere”*?',
+        stemHi: '*“Rethinking the Public Sphere”* में **Nancy Fraser (1990)**, **Habermas** के bourgeois public sphere की किन चार मान्यताओं को चुनौती देती हैं?',
         options: [
           '(1) That interlocutors can bracket status inequalities; (2) that a single overarching public is preferable to multiple publics; (3) that debate should be restricted to a pre-defined “common good” excluding “private” matters; and (4) that civil society (“weak publics”) must remain sharply separated from state decision-making (“strong publics”).',
           '(1) That citizens can read; (2) that newspapers exist; (3) that parliaments vote; and (4) that women worked in factories.',
           '(1) That language communicates meaning; (2) that logic is valid; (3) that states exist; and (4) that art belongs in museums.',
           'That Habermas rejected democracy altogether in favor of feudal monarchy and religious censorship.'
         ],
+        optionsHi: [
+          '(1) कि बातचीत में सामाजिक ऊँच-नीच को ’bracket’ (नज़रअंदाज़) किया जा सकता है; (2) कि कई मंचों से बेहतर एक ही साझा public sphere है; (3) कि बहस सिर्फ पहले से तय ’common good’ पर हो और ’निजी’ मामले बाहर रहें; और (4) कि civil society (’weak publics’) को राज्य के फैसले लेने वाले मंचों (’strong publics’) से सख्ती से अलग रहना चाहिए।',
+          '(1) कि नागरिक पढ़ सकते हैं; (2) कि अखबार छपते हैं; (3) कि संसद में वोटिंग होती है; और (4) कि महिलाएँ फैक्ट्रियों में काम करती थीं।',
+          '(1) कि भाषा अर्थ बताती है; (2) कि तर्क सही होता है; (3) कि राज्य मौजूद हैं; और (4) कि कला संग्रहालय में रहती है।',
+          'कि Habermas ने लोकतंत्र को पूरी तरह खारिज करके सामंती राजशाही और धार्मिक सेंसरशिप का समर्थन किया।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Fraser’s landmark 1990 essay systematically dismantles **four** Habermasian assumptions: status **bracketing** (instead demanding real participatory parity), a **single** public sphere (defending **subaltern counterpublics**), a fixed **public/private** filter shielding domination (like domestic abuse), and the rigid split between **weak** (opinion-only) and **strong** (sovereign/decisional) publics.',
         teachingTakeaway:
           '**Fraser’s 4 Critiques:** `No Bracketing` · `Multiple Counterpublics` · `Contest the Public/Private Line` · `Link Weak & Strong Publics`.',
+        explanationHi:
+          'Fraser ने 1990 के अपने प्रसिद्ध लेख में Habermas की ठीक इन्हीं चार मान्यताओं को तोड़ा: (1) status bracketing की जगह असली participatory parity चाहिए, (2) एक मंच के बजाय कई subaltern counterpublics ज़रूरी हैं, (3) public/private की सीमा पर बहस होनी चाहिए, और (4) weak और strong publics के बीच जुड़ाव होना चाहिए।',
         distractorAnalysis: {
           1: {
             trapName: 'Sociological Trivia Distractor',
@@ -1396,17 +1561,26 @@ const suite: CourseStudySuite = {
         topic: 'Fraser (1990): Role of Subaltern Counterpublics',
         sourceAnchor: 'Fraser, N. (1990). Social Text, (25/26), 56–80.',
         stem: 'Evaluate the following Assertion and Reason regarding **Nancy Fraser’s (1990)** defense of **subaltern counterpublics**:\n**Assertion [A]:** Subaltern counterpublics are NOT inherently anti-democratic separatist enclaves that destroy public solidarity.\n**Reason [R]:** Counterpublics perform a dual dialectic in stratified societies—serving both as spaces of withdrawal and regroupment to invent oppositional vocabularies, and as bases/training grounds for agitational outreach toward wider publics.\nChoose the correct option:',
+        stemHi: '**Nancy Fraser (1990)** द्वारा **subaltern counterpublics** के बचाव पर नीचे दिए Assertion और Reason को परखें:\n**Assertion [A]:** Subaltern counterpublics अपने आप में लोकतंत्र-विरोधी अलगाववादी गुट नहीं होते जो सार्वजनिक एकता को तोड़ दें।\n**Reason [R]:** असमान समाजों में counterpublics दोहरी भूमिका निभाते हैं—एक तरफ वे खुद को संभालने और विरोध की नई भाषा गढ़ने की सुरक्षित जगह देते हैं, और दूसरी तरफ बड़े समाज में बदलाव के लिए आंदोलन और संवाद का आधार बनते हैं।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.'
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सच हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सच हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] सच है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सच है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Fraser directly answers critics who fear fragmentation into insular echo chambers: because counterpublics retain a **“publicist”** orientation—using withdrawal strategically to regroup and formulate terms (e.g., “sexual harassment,” “marital rape”) before contesting wider publics—they expand rather than erode democratic accountability.',
         teachingTakeaway:
           '**Dual Role of Counterpublics:** `Withdrawal & Regroupment` ↔ `Agitational Outreach to Wider Publics` (always retaining a *publicist* horizon).',
+        explanationHi:
+          'Fraser उन आलोचकों को जवाब देती हैं जो डरते हैं कि अलग-अलग counterpublics समाज को बाँट देंगे। असल में ये मंच हमेशा एक ’publicist’ (बड़े समाज से संवाद करने वाले) लक्ष्य से जुड़े होते हैं—पहले भीतर एकजुट होकर नए शब्द (जैसे sexual harassment) गढ़ते हैं और फिर पूरे समाज की बहस को बदलते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Disconnected Logic Trap',
@@ -1439,17 +1613,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 3 Cross-Thinker Synthesis: Arendt vs. Rancière & Fraser',
         sourceAnchor: 'Arendt (1958), pp. 7–11; Rancière (2001); Fraser (1990), pp. 56–80.',
         stem: 'Assess the following three cross-textual claims in **Unit 3 (Praxis and Politics)**:\n(I) **Arendt (1958)** insists that political Action rests on **natality** (the capacity to initiate something new) and **plurality**, rather than instrumental fabrication (**Work**).\n(II) **Rancière (2001)** endorses **Arendt’s** strict separation between the “political” realm of pure speech and the “social” realm of bodily labor and economic struggle.\n(III) **Fraser (1990)** demonstrates that classifying workplace exploitation or domestic violence as “private” rather than topics of the “common good” systematically insulates subordination from democratic contestation.\nWhich statements are accurate?',
+        stemHi: '**Unit 3 (Praxis and Politics)** से जुड़े इन तीन कथनों का मूल्यांकन करें:\n(I) **Arendt (1958)** ज़ोर देती हैं कि राजनीतिक Action का आधार **natality** (कुछ नया शुरू करने की क्षमता) और **plurality** है, न कि औज़ारों जैसा निर्माण (**Work**)।\n(II) **Rancière (2001)**, **Arendt** के उस सख्त अलगाव का समर्थन करते हैं जो शुद्ध भाषण वाले ’राजनीतिक’ क्षेत्र को श्रम और आर्थिक संघर्ष वाले ’सामाजिक’ क्षेत्र से अलग रखता है।\n(III) **Fraser (1990)** दिखाती हैं कि कार्यस्थल के शोषण या घरेलू हिंसा को ’निजी’ मानकर ’common good’ से बाहर रखने से अन्याय लोकतांत्रिक बहस से बच जाता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)'
         ],
+        optionsHi: [
+          'सिर्फ (I) और (II)',
+          'सिर्फ (II) और (III)',
+          'सिर्फ (I) और (III)',
+          '(I), (II), और (III) तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           '(I) faithfully summarizes Arendt’s *Human Condition* (pp. 7–11), and (III) captures Fraser’s third critique of the public/private boundary. Statement (II) is false: in *Ten Theses on Politics*, **Rancière** explicitly critiques Arendt’s separation of political speech from social/economic life, arguing that modern democracy emerges precisely when workers or marginalized groups politicize spaces formerly dismissed as “merely social” or “domestic.”',
         teachingTakeaway:
           '**Arendt vs. Rancière/Fraser:** Arendt guards pure Action from “the social”; **Rancière** and **Fraser** argue that emancipatory praxis erupts precisely by politicizing excluded “social/private” inequalities.',
+        explanationHi:
+          'कथन (I) (Arendt का Action) और कथन (III) (Fraser की public/private आलोचना) बिल्कुल सही हैं। कथन (II) गलत है क्योंकि Rancière, Arendt के ’राजनीतिक बनाम सामाजिक’ के सख्त अलगाव की आलोचना करते हैं—उनके अनुसार असली राजनीति तो ठीक तब फूटती है जब बाहर रखे गए ’सामाजिक’ या आर्थिक मुद्दे राजनीतिक मंच पर दावा ठोकते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'False Consensus Between Arendt & Rancière',
@@ -1484,17 +1667,26 @@ const suite: CourseStudySuite = {
         topic: 'Freire (1970): Banking Education, Verbalism, Activism & Praxis',
         sourceAnchor: 'Freire, P. (1970). Pedagogy of the oppressed (pp. 43–86 / 374–386).',
         stem: 'In **Paulo Freire’s** *Pedagogy of the Oppressed*, what happens when the “true word” loses either its dimension of **action** or its dimension of **reflection**?',
+        stemHi: '**Paulo Freire** की *Pedagogy of the Oppressed* के अनुसार जब ’सच्चे शब्द’ (true word) से या तो **action** या फिर **reflection** का हिस्सा कट जाता है, तो क्या होता है?',
         options: [
           'Sacrificing action produces conscientization, while sacrificing reflection produces banking pedagogy.',
           'Both distortions automatically converge into dialogical problem-posing education.',
           'Sacrificing action produces banking education, while sacrificing reflection produces critical theory.',
           'Sacrificing action reduces the word to empty **verbalism** (“blah”), while sacrificing reflection reduces it to blind **activism** (action for action’s sake); only the unity of reflection and action constitutes authentic **praxis**.'
         ],
+        optionsHi: [
+          'Action छूटने से conscientization पैदा होता है, और reflection छूटने से banking pedagogy बनती है।',
+          'दोनों गड़बड़ियाँ अपने आप मिलकर संवादात्मक problem-posing शिक्षा बन जाती हैं।',
+          'Action छूटने से banking education बनती है, और reflection छूटने से critical theory पैदा होती है।',
+          'Action छूटने से शब्द खोखला **verbalism** (“कोरी बकवास”) बन जाता है, जबकि reflection छूटने से अंधा **activism** (बिना सोचे कर्म) पैदा होता है; सिर्फ चिंतन और कर्म का मेल ही सच्चा **praxis** है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Freire dissects the constitutive elements of the word as **reflection + action**: cut away action and you are left with idle **verbalism**; cut away reflection and you fall into uncritical **activism** that makes dialogue impossible. Authentic **praxis** is the inseparable dialectical unity of both, driving **conscientization**.',
         teachingTakeaway:
           '**Freire’s Praxis Equation:** `Reflection − Action = Verbalism`; `Action − Reflection = Activism`; `Reflection + Action = Praxis`.',
+        explanationHi:
+          'Freire के अनुसार सच्चे शब्द के दो ज़रूरी हिस्से हैं—reflection (चिंतन) और action (कर्म)। अगर action हटा दें तो सिर्फ खाली बातें (verbalism) बचती हैं, और अगर reflection हटा दें तो बिना संवाद का अंधा activism बचता है। असली praxis इन दोनों के जुड़ने से ही बनता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Conscientization Misplaced',
@@ -1527,17 +1719,26 @@ const suite: CourseStudySuite = {
         topic: 'Freire (1970): Problem-Posing Education & Conscientization',
         sourceAnchor: 'Freire, P. (1970). Pedagogy of the oppressed (pp. 374–386). Routledge.',
         stem: 'How does **Freire’s problem-posing education** overcome the fundamental contradiction of **banking education**?',
+        stemHi: '**Freire की problem-posing education**, **banking education** के बुनियादी विरोधाभास को कैसे खत्म करती है?',
         options: [
           'It dissolves the unilateral “teacher deposits / student receives” hierarchy into dialogical co-investigation (“teacher-student with student-teachers”), presenting reality not as static destiny but as an unfinished historical problem open to conscientization.',
           'It abolishes teachers, literacy, and conceptual rigor altogether so students only share personal feelings.',
           'It uses standardized multiple-choice drills to measure how accurately students memorize revolutionary slogans.',
           'It separates pure reflection inside classrooms from political action outside schools.'
         ],
+        optionsHi: [
+          'यह एकतरफा ’शिक्षक जानकारी भरे / छात्र चुपचाप लें’ वाली ऊँच-नीच को तोड़कर संवादात्मक साझा खोज (“teacher-student with student-teachers”) बनाती है, और हकीकत को अटल भाग्य के बजाय बदलने लायक ऐतिहासिक समस्या के रूप में पेश करती है।',
+          'यह शिक्षकों, साक्षरता और वैचारिक गहराई को पूरी तरह खत्म कर देती है ताकि छात्र बस अपनी निजी भावनाएँ बाँटें।',
+          'यह मानकीकृत MCQ अभ्यास से जाँचती है कि छात्रों ने क्रांतिकारी नारे कितने अच्छे से रटे हैं।',
+          'यह कक्षा के भीतर के शुद्ध चिंतन को स्कूल के बाहर के राजनीतिक कर्म से बिल्कुल अलग रखती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Freire insists that authentic liberation begins by resolving the teacher–student contradiction through **dialogue**: the teacher is no longer merely the one-who-teaches, but is taught in dialogue with the students, who in turn teach while being taught. Reality appears as a process in transformation rather than a motionless deposit.',
         teachingTakeaway:
           '**Dialogical Co-Investigation:** `Teacher-student with student-teachers` transforms static reality into generative themes for **conscientization**.',
+        explanationHi:
+          'Freire बताते हैं कि मुक्ति की शुरुआत शिक्षक और छात्र के बीच की ऊँच-नीच को संवाद के ज़रिए तोड़ने से होती है। Problem-posing शिक्षा में शिक्षक भी छात्रों से सीखता है और छात्र भी सिखाते हुए सीखते हैं, जिससे वे दुनिया की असली चुनौतियों को समझकर conscientization की ओर बढ़ते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-Rigor Permissive Myth',
@@ -1570,17 +1771,26 @@ const suite: CourseStudySuite = {
         topic: 'Agamben (2002): Homo Sacer, Double Exclusion & Bare Life',
         sourceAnchor: 'Agamben, G., & Hiepko, A. (2002). Homo sacer (pp. 71–79). Suhrkamp.',
         stem: 'Let `H(x)` denote human penal law (homicide prohibition), `D(x)` denote divine sacrificial law, `Zoē(x)` denote natural biological living, `Bios(x)` denote qualified political life, and `B(x)` denote **bare life (*nuda vita*)**. In **Giorgio Agamben’s** analysis of **homo sacer** (*Homo Sacer*, pp. 71–79), which formal specification captures the **sovereign ban’s double exclusion**?',
+        stemHi: 'मान लें `H(x)` = मानव दंड कानून (हत्या पर रोक), `D(x)` = धार्मिक बलि कानून, `Zoē(x)` = प्राकृतिक जैविक जीवन, `Bios(x)` = राजनीतिक जीवन, और `B(x)` = **bare life (*nuda vita*)**। **Giorgio Agamben** के **homo sacer** विश्लेषण (*Homo Sacer*, pp. 71–79) में कौन-सा सूत्र **sovereign ban के दोहरे बहिष्कार (double exclusion)** को सही दिखाता है?',
         options: [
           '`HomoSacer(x) ↔ [Zoē(x) ∧ ¬Politics(x)]` (pure pre-political biological nature untouched by sovereignty).',
           '`HomoSacer(x) ↔ [¬PunishableHomicide(x) ∧ ¬Sacrificable(x) ∧ InclusiveExclusion(x)]`—standing outside both human homicide law and divine sacrifice, yet captured as **bare life** inside the sovereign ban.',
           '`HomoSacer(x) ↔ [Sacrificable(x) ∧ ProtectedByBios(x)]` (an honored religious victim protected by constitutional citizenship).',
           '`HomoSacer(x) ↔ [¬H(x) ∧ D(x)]` (immune from human courts precisely because reserved exclusively for temple sacrifice).'
         ],
+        optionsHi: [
+          '`HomoSacer(x) ↔ [Zoē(x) ∧ ¬Politics(x)]` (संप्रभुता से बिल्कुल अछूता शुद्ध प्राकृतिक जैविक जीवन)।',
+          '`HomoSacer(x) ↔ [¬PunishableHomicide(x) ∧ ¬Sacrificable(x) ∧ InclusiveExclusion(x)]`—मानव हत्या कानून और धार्मिक बलि दोनों से बाहर, फिर भी **bare life** के रूप में sovereign ban के भीतर कैद।',
+          '`HomoSacer(x) ↔ [Sacrificable(x) ∧ ProtectedByBios(x)]` (संवैधानिक नागरिकता से सुरक्षित सम्मानित धार्मिक बलि-पात्र)।',
+          '`HomoSacer(x) ↔ [¬H(x) ∧ D(x)]` (मानव अदालतों से आज़ाद क्योंकि वह सिर्फ मंदिर की बलि के लिए आरक्षित है)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Agamben defines *homo sacer* through a **double exclusion** from both *ius humanum* (anyone may kill him without committing homicide) and *ius divinum* (he cannot be sacrificed in ritual). Crucially, this does NOT return him to innocent natural *zoē*; rather, his abandonment constitutes **inclusive exclusion**—producing politicized **bare life (*nuda vita*)** inside the sovereign ban.',
         teachingTakeaway:
           '**Agamben’s Double Paradox:** *Homo sacer* = `Killable without homicide` ∧ `Unsacrificable`; **Bare Life** (`nuda vita`) ≠ innocent biological `zoē`!',
+        explanationHi:
+          'Agamben के अनुसार रोमन कानून में homo sacer पर दोहरा बहिष्कार लागू था: कोई भी उसे बिना हत्या के अपराध के मार सकता था (`¬PunishableHomicide`), और उसे धार्मिक बलि भी नहीं चढ़ाया जा सकता था (`¬Sacrificable`)। इसका मतलब यह नहीं कि वह राजनीति से बाहर आज़ाद प्रकृति में है, बल्कि वह ’inclusive exclusion’ के ज़रिए bare life (nuda vita) के रूप में संप्रभु सत्ता के शिकंजे में फँसा होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Zoē = Bare Life Conflation',
@@ -1613,17 +1823,26 @@ const suite: CourseStudySuite = {
         topic: 'Guru & Sarukkai (2022): Sensing the Social & Caste Corporeality',
         sourceAnchor: 'Guru, G., & Sarukkai, S. (2022). Sensing the social. In Experience, caste and everyday social (pp. 46–85). OUP.',
         stem: 'What central philosophical claim do **Gopal Guru and Sundar Sarukkai (2022)** advance in *“Sensing the Social”* (*Experience, Caste and Everyday Social*, pp. 46–85)?',
+        stemHi: '*“Sensing the Social”* (*Experience, Caste and Everyday Social*, pp. 46–85) में **Gopal Guru और Sundar Sarukkai (2022)** कौन-सा मुख्य दार्शनिक दावा पेश करते हैं?',
         options: [
           'That caste exists exclusively in ancient Sanskrit legal texts and disappears in modern sensory life.',
           'That sensory organs (touch, sight, smell) are purely private biological mechanisms unrelated to social power.',
           'That “the social” is not merely an abstract linguistic or contractual relation, but is constituted, disciplined, and contested through everyday sensory regimes—paradigmatically touch (untouchability), sight, smell, taste, and sound.',
           'That lived experience of humiliation is identical to detached third-person sociological observation.'
         ],
+        optionsHi: [
+          'कि जाति सिर्फ प्राचीन संस्कृत कानूनी ग्रंथों में मौजूद है और आधुनिक इंद्रिय-जीवन में गायब हो चुकी है।',
+          'कि इंद्रियाँ (स्पर्श, दृष्टि, गंध) सिर्फ निजी जैविक अंग हैं जिनका सामाजिक सत्ता से कोई रिश्ता नहीं है।',
+          'कि ’सामाजिक’ (the social) सिर्फ अमूर्त भाषा या समझौते का रिश्ता नहीं है, बल्कि यह रोज़मर्रा के इंद्रिय-नियमों (sensory regimes)—खासकर स्पर्श (छुआछूत), दृष्टि, गंध, स्वाद और ध्वनि—के ज़रिए बनता, अनुशासित होता और चुनौती पाता है।',
+          'कि अपमान का खुद झेला हुआ अनुभव और दूर से देखने वाले समाजशास्त्री का निरीक्षण बिल्कुल एक जैसे हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Guru and Sarukkai bridge Indian phenomenology and anti-caste critique by showing that social hierarchies are materialized on the body through regulated sensory boundaries—determining who may touch (*sparśa*/untouchability), look, smell, eat, or speak in everyday spaces. Thus emancipatory praxis must confront sensory politics, not only formal laws.',
         teachingTakeaway:
           '**Sensing the Social:** Caste is reproduced and resisted through **disciplined sensory regimes** (`touch, sight, smell, taste, hearing`) in everyday corporeal life.',
+        explanationHi:
+          'Guru और Sarukkai भारतीय phenomenology और जाति-विरोधी चिंतन को जोड़ते हैं। वे दिखाते हैं कि जातिगत ऊँच-नीच सिर्फ विचारों में नहीं बल्कि शरीर और इंद्रियों पर लागू कड़े नियमों—कौन किसे छू सकता है (स्पर्श/छुआछूत), देख सकता है, सूँघ सकता है या साथ खा सकता है—के ज़रिए रोज़ ज़िंदा रहती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Textualist Erasure',
@@ -1656,17 +1875,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 4 Synthesis: Freire, Agamben (Post-Praxis) & Guru–Sarukkai',
         sourceAnchor: 'Freire (1970); Agamben & Hiepko (2002), pp. 71–79; Guru & Sarukkai (2022), pp. 46–85.',
         stem: 'Verify the following three advanced claims spanning **Unit 4 (Praxis and Lived World)**:\n(I) **Agamben’s** horizon of **form-of-life** (*forma-di-vita*) and **post-praxis** seeks a life inseparable from its form, deactivating the sovereign machine that isolates bare life (*nuda vita*).\n(II) **Guru and Sarukkai (2022)** argue that untouchability creates an asymmetrical sensory regime in which subordinated bodies are barred from polluting touch yet remain indispensable for stigmatized labor.\n(III) **Freire (1970)** holds that conscientization is purely an inner psychological awakening that requires no structural critique or collective action.\nWhich statements hold accurately?',
+        stemHi: '**Unit 4 (Praxis and Lived World)** के इन तीन कथनों की जाँच करें:\n(I) **Agamben** का **form-of-life** (*forma-di-vita*) और **post-praxis** का विचार ऐसा जीवन खोजता है जिसे उसके रूप से अलग न किया जा सके, ताकि bare life (*nuda vita*) पैदा करने वाली संप्रभु मशीनरी निष्क्रिय हो जाए।\n(II) **Guru और Sarukkai (2022)** कहते हैं कि छुआछूत एक असमान इंद्रिय व्यवस्था बनाती है जहाँ वंचित शरीरों को ’अपवित्र’ मानकर छूने से रोका जाता है, लेकिन सबसे कठिन और अपमानजनक श्रम के लिए वही शरीर ज़रूरी माने जाते हैं।\n(III) **Freire (1970)** मानते हैं कि conscientization सिर्फ एक भीतर की मानसिक जागृति है जिसे किसी ढाँचागत आलोचना या सामूहिक कर्म की ज़रूरत नहीं होती।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (II) only'
         ],
+        optionsHi: [
+          'सिर्फ (I)',
+          'सिर्फ (II) और (III)',
+          '(I), (II), और (III) तीनों',
+          'सिर्फ (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '(I) accurately captures Agamben’s move from sovereign capture of *homo sacer* toward **form-of-life / post-praxis**, and (II) faithfully reflects Guru and Sarukkai’s phenomenology of untouchability and sensory asymmetry. Statement (III) is false because Freire insists **conscientization** is strictly bound to structural contradiction-recognition and transformative **praxis** (reflection + action), never mere inner feeling.',
         teachingTakeaway:
           '**Unit 4 Capstone:** `Freire` (dialogical reflection + action) · `Agamben` (deactivating bare life toward form-of-life) · `Guru & Sarukkai` (sensory critique of caste hierarchy).',
+        explanationHi:
+          'कथन (I) (Agamben का form-of-life और post-praxis) और कथन (II) (Guru-Sarukkai की छुआछूत और असमान श्रम-स्पर्श की व्याख्या) बिल्कुल सही हैं। कथन (III) गलत है क्योंकि Freire के लिए conscientization कभी सिर्फ मन के भीतर की चीज़ नहीं होती, बल्कि वह हमेशा दुनिया बदलने वाले सामूहिक praxis से जुड़ी होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Caste Phenomenology',
@@ -1700,6 +1928,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Feenberg & Gramsci on Philosophy of Praxis',
         instruction: 'Match each foundational Unit 1 concept with its exact philosophical meaning.',
+        instructionHi:
+          'Unit 1 की हर बुनियादी अवधारणा को उसके सटीक दार्शनिक अर्थ से मिलाएँ।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1707,31 +1937,41 @@ const suite: CourseStudySuite = {
             id: 'p1',
             left: 'Dereification (Feenberg 2014)',
             right: 'Unmasking apparently eternal, thing-like social laws as products of human practice open to historical change',
-            rationale: 'Central mechanism by which Marx–Lukács praxis resolves contemplative antinomies.'
+            rationale: 'Central mechanism by which Marx–Lukács praxis resolves contemplative antinomies.',
+            rationaleHi:
+              'Feenberg के अनुसार Dereification का मतलब है अटल और प्राकृतिक दिखने वाले सामाजिक नियमों का पर्दाफाश करना ताकि दिखे कि वे इंसानी कर्म से बने हैं और बदले जा सकते हैं।',
           },
           {
             id: 'p2',
             left: 'Senso comune (Gramsci 1992)',
             right: 'Fragmented, contradictory “folklore of philosophy” absorbed uncritically from past epochs',
-            rationale: 'Must not be confused with Reid/Moore’s positive “common sense”; binds subalterns to passivity.'
+            rationale: 'Must not be confused with Reid/Moore’s positive “common sense”; binds subalterns to passivity.',
+            rationaleHi:
+              'Gramsci का Senso comune इतिहास से अनजाने में मिली हुई बिखरी और विरोधाभासी लोक-सोच (’folklore of philosophy’) है जो दबे वर्गों को निष्क्रिय बनाती है।',
           },
           {
             id: 'p3',
             left: 'Buon senso (Gramsci 1992)',
             right: 'The healthy, discerning practical kernel inside everyday thought capable of critical elaboration',
-            rationale: 'Provides the starting point for raising popular consciousness into coherent philosophy.'
+            rationale: 'Provides the starting point for raising popular consciousness into coherent philosophy.',
+            rationaleHi:
+              'Buon senso आम रोज़मर्रा की समझ के भीतर छुपा वह स्वस्थ और व्यावहारिक आलोचनात्मक हिस्सा है जिसे निखारकर सुसंगत दर्शन बनाया जाता है।',
           },
           {
             id: 'p4',
             left: 'Historical Bloc (Blocco storico)',
             right: 'Organic unity of economic structure, ideological superstructure, intellectuals, and popular masses',
-            rationale: 'Replaces mechanical base–superstructure determinism with hegemonic praxis.'
+            rationale: 'Replaces mechanical base–superstructure determinism with hegemonic praxis.',
+            rationaleHi:
+              'Historical Bloc (Blocco storico) आर्थिक ढाँचे, विचारधारा, बुद्धिजीवियों और आम जनता की वह जीवंत एकता है जो यांत्रिक economism की जगह लेती है।',
           },
           {
             id: 'p5',
             left: 'Critique of Bukharin’s Manual',
             right: 'Rejects mechanical materialism that treats matter as a secular First Cause above human history',
-            rationale: 'Anchors Gramsci’s definition of Marxism as absolute historicism and earthly humanism.'
+            rationale: 'Anchors Gramsci’s definition of Marxism as absolute historicism and earthly humanism.',
+            rationaleHi:
+              'Bukharin की Manual की आलोचना करके Gramsci यांत्रिक भौतिकवाद को खारिज करते हैं और मार्क्सवाद को ’absolute historicism’ के रूप में स्थापित करते हैं।',
           }
         ]
       },
@@ -1741,6 +1981,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Anti-Humanism, Genealogy & Emancipatory Reason',
         instruction: 'Match each Unit 2 theoretical intervention with its precise philosophical target or mechanism.',
+        instructionHi:
+          'Unit 2 के हर सैद्धांतिक हस्तक्षेप को उसके सही दार्शनिक लक्ष्य या तरीके से मिलाएँ।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Theoretical Mechanism',
         pairs: [
@@ -1748,31 +1990,41 @@ const suite: CourseStudySuite = {
             id: 'p1',
             left: 'Epistemological Break (Althusser 2005)',
             right: 'The 1845 rupture separating young Marx’s Feuerbachian humanism from mature structural historical materialism',
-            rationale: 'Establishes theoretical anti-humanism as the scientific problematic of mature Marxism.'
+            rationale: 'Establishes theoretical anti-humanism as the scientific problematic of mature Marxism.',
+            rationaleHi:
+              'Althusser का Epistemological Break 1845 का वह मोड़ है जो शुरुआती Marx के Feuerbach वाले humanism को परिपक्व ढाँचागत ऐतिहासिक भौतिकवाद से अलग करता है।',
           },
           {
             id: 'p2',
             left: 'Ideology as Lived Medium (Althusser)',
             right: 'A permanent system of representations indispensable across every society—including communism',
-            rationale: 'Rejects naive Enlightenment views that ideology vanishes completely after revolution.'
+            rationale: 'Rejects naive Enlightenment views that ideology vanishes completely after revolution.',
+            rationaleHi:
+              'Althusser के अनुसार Ideology कोई गायब हो जाने वाला भ्रम नहीं बल्कि एक स्थायी जीता-जागता माध्यम है जो कम्युनिस्ट समाज में भी बना रहता है।',
           },
           {
             id: 'p3',
             left: 'Subjugated Knowledges (Foucault 2003)',
             right: 'Coupling buried erudite historical contents with disqualified local knowledges against unitary science',
-            rationale: 'Forms the operational engine of Foucault’s genealogical method in Lecture 1.'
+            rationale: 'Forms the operational engine of Foucault’s genealogical method in Lecture 1.',
+            rationaleHi:
+              'Foucault के Subjugated Knowledges दबे हुए ऐतिहासिक तथ्यों और खारिज किए गए स्थानीय ज्ञान को जोड़कर एकतरफा वैज्ञानिक सत्ता को चुनौती देते हैं।',
           },
           {
             id: 'p4',
             left: 'Inversion of Clausewitz (Foucault 2003)',
             right: 'Testing the hypothesis that “politics is the continuation of war by other means” inside institutions',
-            rationale: 'Shifts analysis from sovereign contracts to ongoing micro-relations of force and subjectivation.'
+            rationale: 'Shifts analysis from sovereign contracts to ongoing micro-relations of force and subjectivation.',
+            rationaleHi:
+              'Clausewitz के सूत्र को पलटकर (’राजनीति दूसरे तरीकों से युद्ध है’) Foucault सत्ता को कानूनी समझौते के बजाय लगातार चल रहे सूक्ष्म संघर्ष के रूप में परखते हैं।',
           },
           {
             id: 'p5',
             left: 'Critique of Decisionism (Habermas)',
             right: 'Exposing how positivist scientism hands values over to ungrounded will or dogmatic ideology',
-            rationale: 'Shows even Popper’s critical rationalism relies on an ungrounded “faith in reason.”'
+            rationale: 'Shows even Popper’s critical rationalism relies on an ungrounded “faith in reason.”',
+            rationaleHi:
+              'Decisionism की आलोचना में Habermas दिखाते हैं कि positivist scientism मूल्यों को मनमानी इच्छा पर छोड़ देता है—यहाँ तक कि Popper का ’faith in reason’ भी इससे नहीं बचता।',
           }
         ]
       },
@@ -1782,6 +2034,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Vita Activa, Dissensus & Subaltern Counterpublics',
         instruction: 'Match each political-philosophical concept in Unit 3 with its exact conceptual distinction.',
+        instructionHi:
+          'Unit 3 की हर राजनीतिक-दार्शनिक अवधारणा को उसके सटीक फर्क से मिलाएँ।',
         columnAHeader: 'Term / Thinker',
         columnBHeader: 'Political Definition',
         pairs: [
@@ -1789,31 +2043,41 @@ const suite: CourseStudySuite = {
             id: 'p1',
             left: 'Labor vs. Work (Arendt 1958)',
             right: 'Cyclical biological sustenance of life itself versus fabrication of a durable artificial world of artifacts',
-            rationale: 'Both remain distinct from political Action, which requires direct speech among plural equals.'
+            rationale: 'Both remain distinct from political Action, which requires direct speech among plural equals.',
+            rationaleHi:
+              'Arendt के अनुसार Labor जैविक जीवन को चलाने का चक्र है जबकि Work टिकाऊ चीज़ों की दुनिया बनाता है—दोनों ही संवाद वाले राजनीतिक Action से अलग हैं।',
           },
           {
             id: 'p2',
             left: 'Plurality & Natality (Arendt 1958)',
             right: '“Men, not Man, live on the earth” paired with the human capacity to initiate radically new beginnings',
-            rationale: 'Forms the ontological ground of free political Action against deterministic or death-centered metaphysics.'
+            rationale: 'Forms the ontological ground of free political Action against deterministic or death-centered metaphysics.',
+            rationaleHi:
+              'Plurality (अनेक अनोखे और बराबर इंसान) और Natality (कुछ नया शुरू करने की क्षमता) Arendt की आज़ाद राजनीतिक Action की असली नींव हैं।',
           },
           {
             id: 'p3',
             left: 'La Police (Rancière 2001)',
             right: 'Partition of the sensible assigning fixed places and counting every social part with no remainder',
-            rationale: 'Includes consensus management and administrative governance, not merely uniformed police officers.'
+            rationale: 'Includes consensus management and administrative governance, not merely uniformed police officers.',
+            rationaleHi:
+              'Rancière की La Police वह संवेदी बँटवारा (partition of the sensible) है जो सबको तय जगह बाँटकर दावा करता है कि कोई बाकी नहीं बचा—इसमें सहमति की राजनीति भी आती है।',
           },
           {
             id: 'p4',
             left: 'Politics as Dissensus (Rancière 2001)',
             right: 'Disruptive egalitarian verification by “the part of those who have no part,” turning phōnē into logos',
-            rationale: 'Disputes the stage of visibility and speech itself rather than policy preferences inside consensus.'
+            rationale: 'Disputes the stage of visibility and speech itself rather than policy preferences inside consensus.',
+            rationaleHi:
+              'Rancière के लिए Politics as Dissensus तब होती है जब अनगिने लोग (’part of those who have no part’) बराबरी का दावा करके अपने शोर (phōnē) को तर्क (logos) में बदलते हैं।',
           },
           {
             id: 'p5',
             left: 'Weak vs. Strong Publics (Fraser 1990)',
             right: 'Opinion-forming civil arenas versus decision-making parliaments whose rigid split Fraser challenges',
-            rationale: 'Complements Fraser’s critique of status-bracketing and defense of subaltern counterpublics.'
+            rationale: 'Complements Fraser’s critique of status-bracketing and defense of subaltern counterpublics.',
+            rationaleHi:
+              'Fraser राय बनाने वाले नागरिक मंचों (weak publics) और कानून बनाने वाली संसदों (strong publics) के सख्त अलगाव को चुनौती देकर दोनों को जोड़ने की बात करती हैं।',
           }
         ]
       },
@@ -1823,6 +2087,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Pedagogy, Biopolitics & Sensory Phenomenology',
         instruction: 'Match each Unit 4 concept accurately with its primary-text diagnosis.',
+        instructionHi:
+          'Unit 4 की हर अवधारणा को उसके मूल ग्रंथ के सटीक विश्लेषण से मिलाएँ।',
         columnAHeader: 'Concept / Author',
         columnBHeader: 'Lived-World Diagnosis',
         pairs: [
@@ -1830,31 +2096,41 @@ const suite: CourseStudySuite = {
             id: 'p1',
             left: 'Banking Education (Freire 1970)',
             right: 'Anti-dialogical pedagogy depositing static facts into passive minds to enforce adaptation to oppression',
-            rationale: 'Directly opposed to problem-posing dialogue and conscientization.'
+            rationale: 'Directly opposed to problem-posing dialogue and conscientization.',
+            rationaleHi:
+              'Freire की Banking Education एकतरफा पढ़ाई है जहाँ छात्रों को खाली बर्तन मानकर जमी हुई जानकारी भरी जाती है ताकि वे अन्याय के साथ चुपचाप ढल जाएँ।',
           },
           {
             id: 'p2',
             left: 'Verbalism vs. Activism (Freire 1970)',
             right: 'Two broken halves of praxis: reflection severed from action versus blind action severed from reflection',
-            rationale: 'Authentic liberation requires their dialectical unity in the true word.'
+            rationale: 'Authentic liberation requires their dialectical unity in the true word.',
+            rationaleHi:
+              'Verbalism (कर्म के बिना कोरी बातें) और Activism (चिंतन के बिना अंधा काम), praxis के दो टूटे हुए रूप हैं जिनके मेल से ही सच्ची मुक्ति मिलती है।',
           },
           {
             id: 'p3',
             left: 'Homo Sacer & Bare Life (Agamben 2002)',
             right: 'Killable without homicide yet unsacrificable—life captured in the sovereign ban via inclusive exclusion',
-            rationale: 'Demonstrates bare life (nuda vita) is politically produced rather than innocent natural zoē.'
+            rationale: 'Demonstrates bare life (nuda vita) is politically produced rather than innocent natural zoē.',
+            rationaleHi:
+              'Agamben का Homo Sacer और Bare Life वह दोहरा बहिष्कार है जहाँ इंसान को बिना हत्या के अपराध के मारा जा सकता है पर बलि नहीं चढ़ाया जा सकता—यह राजनीतिक रूप से बनाई गई nuda vita है।',
           },
           {
             id: 'p4',
             left: 'Form-of-Life / Post-Praxis (Agamben)',
             right: 'Deactivating sovereign capture so biological living can never be isolated from its ethical-political form',
-            rationale: 'Challenges instrumental or sovereign-founding models of classical revolutionary praxis.'
+            rationale: 'Challenges instrumental or sovereign-founding models of classical revolutionary praxis.',
+            rationaleHi:
+              'Agamben का Form-of-Life (Post-Praxis) संप्रभु सत्ता के शिकंजे को निष्क्रिय करना चाहता है ताकि जैविक जीवन को कभी उसके नैतिक-राजनीतिक रूप से अलग न किया जा सके।',
           },
           {
             id: 'p5',
             left: 'Sensing the Social (Guru & Sarukkai 2022)',
             right: 'Showing caste hierarchy and untouchability operate through disciplined sensory regimes of touch, sight, and smell',
-            rationale: 'Anchors anti-caste praxis in embodied lived experience rather than disembodied theory.'
+            rationale: 'Anchors anti-caste praxis in embodied lived experience rather than disembodied theory.',
+            rationaleHi:
+              'Guru और Sarukkai का Sensing the Social दिखाता है कि जाति और छुआछूत रोज़मर्रा के स्पर्श, दृष्टि और गंध के कड़े इंद्रिय नियमों के ज़रिए शरीर पर चलती और झेली जाती है।',
           }
         ]
       }
@@ -1869,6 +2145,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Antonio Gramsci’s (1992)** claim that “all men are philosophers” and clarify why he distinguishes **spontaneous philosophy**, **senso comune** (common sense), and **buon senso** (good sense).',
+        questionHi:
+          '**Antonio Gramsci (1992)** के इस दावे को समझाएँ कि “सभी इंसान दार्शनिक हैं” (“all men are philosophers”), और साफ करें कि वे **spontaneous philosophy**, **senso comune** (common sense) और **buon senso** (good sense) में फर्क क्यों करते हैं।',
         keyTermsToInclude: [
           'Spontaneous Philosophy (Language, Common Sense, Folklore)',
           'Senso Comune vs. Buon Senso',
@@ -1882,6 +2160,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Selections from the Prison Notebooks* (pp. 321–351), **Antonio Gramsci** rejects the elitist assumption that philosophy belongs exclusively to academic specialists. Every human being is already a philosopher because everyone participates in a **“spontaneous philosophy”** contained in three everyday sources: (1) **language itself**, which carries a determinate totality of notions and concepts; (2) **common sense** (*senso comune*) and **good sense** (*buon senso*); and (3) **popular religion and folklore**, comprising inherited beliefs and ways of acting.\n\nYet recognizing that everyone thinks spontaneously does not mean all worldviews are equally coherent or emancipatory. **Senso comune** is the fragmented, episodic “folklore of philosophy”—full of contradictory residues absorbed uncritically from dominant classes and past epochs, often binding subordinate groups to passive fatalism. Within it, however, lies **buon senso**—a healthy, practical kernel of critical discernment emerging from lived labor and experience.\n\nFor Gramsci, the **philosophy of praxis** must neither venerate *senso comune* uncritically nor detach itself from ordinary people (“the simple”) like clerical elites. Critical elaboration begins by compiling an “inventory” of the historical traces deposited in oneself, elevating *buon senso* into a coherent, counter-hegemonic conception of the world.',
+        simpleAnswerHi:
+          '**Gramsci (1992)** इस अभिजात सोच को तोड़ते हैं कि दर्शन सिर्फ विश्वविद्यालय के प्रोफेसरों की चीज़ है। हर इंसान दार्शनिक है क्योंकि हम सब तीन रोज़मर्रा के स्रोतों से मिली **spontaneous philosophy** में जीते हैं: (1) **भाषा** (जिसमें विचारों का पूरा ढाँचा छुपा होता है), (2) **common sense और good sense**, और (3) **लोक-धर्म व लोक-परंपराएँ**। लेकिन Gramsci यहाँ ज़रूरी फर्क करते हैं: **senso comune** (common sense) इतिहास से बिना जाँचे मिली हुई बिखरी और रूढ़िवादी सोच है जो दबे वर्गों को निष्क्रिय बनाए रखती है, जबकि **buon senso** (good sense) इसके भीतर छुपा वह व्यावहारिक और पैना आलोचनात्मक हिस्सा है जिसे आगे बढ़ाया जा सकता है। Examiner के लिए यह ज़रूर लिखें कि गंभीर चिंतन की शुरुआत अपने भीतर जमा ऐतिहासिक असर की सूची (**inventory**) बनाने से होती है, जिससे आम समझ को एक सुसंगत philosophy of praxis में बदला जा सके।',
         examinerNote:
           'Award full marks for clearly identifying all three sources of spontaneous philosophy, separating *senso comune* from *buon senso*, and citing the “inventory” of historical traces.',
         sourceAnchor: 'Gramsci, A. (1992). Selections from the prison notebooks (pp. 321–351). International Publishers.'
@@ -1894,6 +2174,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine **Andrew Feenberg’s (2014)** account of the **Philosophy of Praxis** as the resolution of contemplative antinomies alongside **Antonio Gramsci’s (1992)** formulation of **absolute historicism**, **hegemony**, and critique of **mechanical materialism**.',
+        questionHi:
+          '**Andrew Feenberg (2014)** के विचार कि **Philosophy of Praxis** contemplative दर्शन की उलझनों (antinomies) को सुलझाती है, और **Antonio Gramsci (1992)** के **absolute historicism**, **hegemony** व **यांत्रिक भौतिकवाद (mechanical materialism)** की आलोचना का समीक्षात्मक विश्लेषण करें।',
         keyTermsToInclude: [
           'Contemplative Antinomies (Subject/Object, Fact/Value)',
           'Reification & Dereification (Feenberg)',
@@ -1911,6 +2193,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Philosophy After the Contemplative Impasse**\nPhilosophy of Praxis begins by challenging the foundational posture of traditional Western metaphysics: the image of a detached spectator contemplating an already-finished cosmos (`theōria`) or applying fixed technical rules to passive matter (`technē/poiēsis`). Across **Andrew Feenberg’s** *Philosophy of Praxis* (`2014, pp. 1–20`) and **Antonio Gramsci’s** *Selections from the Prison Notebooks* (`1992, pp. 321–351`), praxis emerges not as an “applied ethics” footnote to metaphysics, but as a wholesale reconstruction of rationality itself. Truth, objectivity, and freedom are forged inside historical human activity that transforms both the social world and the acting subject simultaneously.\n\n**2. Feenberg (2014): Dereifying Philosophical Antinomies**\nDrawing on Marx, Lukács, and the Frankfurt School, Feenberg demonstrates that modern philosophy’s persistent antinomies—subject versus object, mind versus nature, freedom versus necessity, fact versus value—cannot be dissolved through purely conceptual gymnastics inside the study. Those dualisms mirror real fractures in alienated capitalist life:\n- **Reification:** When human social relations, labor, and technological systems confront individuals as alien, thing-like, eternal laws, philosophy mistakes historical institutions for immutable natural essences. Under such conditions, theoretical reason oscillates helplessly between mechanical determinism (treating society as blind natural law) and impotent idealism (retreating into pure inner conscience).\n- **Historical Mediation:** Following Marx’s *Theses on Feuerbach* and *Economic and Philosophical Manuscripts*, Feenberg argues that the “object” encountered by human cognition is already mediated by collective labor, technology, and social practice; nature and society are encountered through historically evolving forms of human activity rather than as untouched things-in-themselves.\n- **Dereification through Praxis:** Resolving antinomies requires practical dereification—unmasking supposedly fixed social laws as contingent products of human agency that can be reorganized democratically. Crucially, Feenberg distinguishes dialectical **praxis** from instrumental **technē**: *technē* leaves the craftsman’s ends and basic categories unchanged while shaping external matter, whereas praxis alters both social structures and the self-consciousness of the actors involved.\n\n**3. Gramsci (1992): Common Sense, Self-Inventory, and Hegemony**\nWhere Feenberg maps the German-Marxian ontological critique of antinomies, **Antonio Gramsci** develops the political-cultural architecture of praxis. Declaring that “all men are philosophers,” Gramsci locates an implicit **spontaneous philosophy** inside three everyday domains: language (which carries a determinate totality of notions), common sense (*senso comune*) alongside good sense (*buon senso*), and popular religion or folklore. Yet unlike conservative or British empiricist appeals to common sense, Gramsci diagnoses *senso comune* as fragmented, contradictory, and deeply conservative—a stratified sedimentation of past ruling-class ideologies that keeps subordinate groups resigned to subordination.\n\nTo break this passivity, philosophy of praxis performs two connected operations:\n1. **Critical Elaboration via Buon Senso:** Genuine critical self-consciousness begins with compiling a historical “inventory” of the infinity of traces deposited inside oneself by history, extracting the discerning, practical kernel of **good sense** (*buon senso*) and elevating it into a coherent worldview capable of guiding conscious agency.\n2. **Organic Unity with the “Simple”:** Refusing the Catholic Church’s hierarchical separation between learned theologians and the uninstructed faithful, Gramsci demands an organic bond between **organic intellectuals** and the popular masses (“the simple”). Through this pedagogical and political reciprocity, they forge a **historical bloc** (*blocco storico*) in which critical theory grips collective consciousness and becomes a material force.\n\nThis cultural work is decisive because modern power never rules solely by state coercion (**domination**). Ruling classes sustain authority through **hegemony**—moral, intellectual, and political leadership across civil society that wins active consent by articulating a worldview capable of incorporating allied interests. Subordinate groups cannot achieve lasting emancipation merely by seizing state machinery; they must become hegemonic prior to, and alongside, political transformation.\n\n**4. Critique of Mechanical Materialism and Key Objections**\nThroughout pp. 321–351, Gramsci directs sharp polemics against both speculative idealism (Benedetto Croce) and vulgar mechanical materialism (Nikolai Bukharin’s *Popular Manual*). Mechanical economism treats “matter” or economic laws like a metaphysical First Cause replacing God, assuring workers that capitalism will collapse automatically regardless of cultural organization. Gramsci counters that such fatalism acts as an opiate for the subaltern: historical crises never generate liberation automatically—without ideological and organizational leadership, crises can equally produce reaction or resignation. Hence he defines the philosophy of praxis as **“absolute historicism, the absolute secularization and earthliness of thought, an absolute humanism of history,”** insisting on the mutual translatability of philosophy and politics.\n\nTwo major critical objections challenge this Unit 1 synthesis:\n- **The Realist/Positivist Objection:** Critics worry that tying reality and objectivity to historical praxis collapses into subjectivism or pragmatism. Feenberg replies that praxis never denies the material independence or physical constraints of nature; it denies that *social institutions, categories, and technological designs* are eternal natural essences beyond historical reconstruction.\n- **The Structuralist/Anti-Humanist Objection:** Later thinkers—most notably **Louis Althusser** (Unit 2)—accuse Gramsci’s “absolute historicism” and “absolute humanism” of blurring scientific structural analysis into Hegelian collective consciousness. Defenders such as Peter D. Thomas respond that Gramsci’s *historical bloc* never reduces economics to free-floating ideas; rather, it demonstrates that economic contradictions are always lived, fought, and transformed on the terrain of consciousness, culture, and organization.\n\n**5. Conclusion**\nTogether, Feenberg and Gramsci establish the foundational insight of the course: philosophy cannot stand above history as a neutral judge. By dereifying contemplative dualisms (`subject/object`, `fact/value`), critically transforming common sense through good sense via historical self-inventory, and uniting organic intellectuals with the popular masses inside a counter-hegemonic historical bloc, the Philosophy of Praxis turns critical thought into an active instrument of human emancipation. In doing so, Unit 1 supplies the conceptual vocabulary that Unit 2’s anti-humanism, genealogy, and communicative critique, Unit 3’s politics of plurality and dissensus, and Unit 4’s pedagogy, biopolitics, and sensory phenomenology will relentlessly test.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर की शुरुआत पारंपरिक दर्शन की सीमा से करें: **theōria** (दूर बैठकर देखना) और **technē** (तय नियम लागू करना) दोनों ही समाज की दरारों को नहीं मिटा पाते। पहले भाग में **Feenberg (2014)** को रखें—वे Marx और Lukács के आधार पर दिखाते हैं कि subject/object और fact/value की उलझनें reified समाज के असली बिखराव से पैदा होती हैं, जिन्हें सिर्फ **dereifying praxis** (दुनिया बदलने वाले कर्म) से सुलझाया जा सकता है। दूसरे भाग में **Gramsci (1992)** को विस्तार से समझाएँ: spontaneous philosophy से लेकर **senso comune** बनाम **buon senso** का फर्क, ऐतिहासिक **inventory**, **organic intellectuals**, **hegemony** (बल के साथ सहमति का नेतृत्व), और बुद्धिजीवियों व जनता को जोड़ने वाला **historical bloc**। तीसरे भाग में Bukharin के यांत्रिक भौतिकवाद (economism) पर Gramsci का हमला रखें और समझाएँ कि वे मार्क्सवाद को **absolute historicism** और **absolute humanism of history** क्यों कहते हैं। निष्कर्ष में दिखाएँ कि Feenberg और Gramsci मिलकर praxis को सिद्धांत और समाज-परिवर्तन की जीवंत एकता बनाते हैं।',
         examinerNote:
           'High-scoring 20-mark essays integrate **Feenberg’s antinomy/dereification framework** seamlessly with **Gramsci’s senso comune/buon senso, hegemony, historical bloc, and anti-Bukharin historicism**, while anticipating **Unit 2’s Althusserian critique**.',
         sourceAnchor: 'Feenberg (2014), pp. 1–20; Gramsci (1992), pp. 321–351.'
@@ -1923,6 +2207,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Louis Althusser’s (2005)** distinction between **theoretical anti-humanism** and **humanism as ideology**, linking it to the 1845 **epistemological break**.',
+        questionHi:
+          '**Louis Althusser (2005)** के **theoretical anti-humanism** और **humanism as ideology** के बीच के फर्क को समझाएँ, और इसे 1845 के **epistemological break** से जोड़ें।',
         keyTermsToInclude: [
           '1845 Epistemological Break (Coupure Épistémologique)',
           'Feuerbachian Essence of “Man” vs. Structural Categories',
@@ -1936,6 +2222,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Marxism and Humanism”* (*For Marx*, 2005, pp. 151–170), **Louis Althusser** argues that around 1845 (*Theses on Feuerbach* and *The German Ideology*), Karl Marx executed a decisive **epistemological break** (*coupure épistémologique*). Prior to 1845, Marx relied on a Feuerbachian-Hegelian problematic grounded in a universal “human essence” or “Man.” From 1845 onward, Marx discarded that humanist foundation and forged a new science of history built upon non-humanist structural concepts: forces and relations of production, social formations, and ideological superstructures.\n\nConsequently, mature Marxism is a **“theoretical anti-humanism”**: at the level of scientific explanation, it refuses to treat “human nature” or the sovereign individual subject as the origin of history. Crucially, however, Althusser does NOT confuse theoretical anti-humanism with moral indifference or the abolition of humanism in politics. Defining **ideology** as a “system of representations” through which humans inevitably live their relation to real conditions of existence, Althusser insists ideology persists in *every* society—even a communist one. Thus, slogans of “socialist humanism” remain real and politically effective as a practical **ideology**, even though they cannot serve as scientific theory.',
+        simpleAnswerHi:
+          '*For Marx* (2005) के लेख *“Marxism and Humanism”* में **Althusser** कहते हैं कि 1845 (*Theses on Feuerbach* और *The German Ideology*) में Marx के चिंतन में एक बड़ा **epistemological break** (वैचारिक मोड़) आया। 1845 से पहले युवा Marx समाज के अलगाव को Feuerbach वाले शाश्वत ’मानव स्वभाव’ या ’Man’ से समझाते थे, लेकिन 1845 के बाद परिपक्व Marx ने इतिहास को वैज्ञानिक ढंग से समझने के लिए उत्पादन के तरीकों, वर्ग-संबंधों और सामाजिक ढाँचों को आधार बनाया—यही **theoretical anti-humanism** है। लेकिन ध्यान रहे, Althusser इसका मतलब नैतिक क्रूरता नहीं निकालते; वे साफ करते हैं कि **ideology** (जिसमें socialist humanism भी शामिल है) हर समाज—यहाँ तक कि कम्युनिस्ट समाज—में एक स्थायी जीते-जागते माध्यम के रूप में ज़रूरी बनी रहती है। पूरे अंक के लिए वैज्ञानिक anti-humanism और व्यावहारिक ideology का फर्क तथा ideology के स्थायी होने की बात साफ लिखें।',
         examinerNote:
           'Credit clean separation of **scientific/theoretical anti-humanism** from **practical/ideological humanism**, and explicit mention of ideology’s permanence.',
         sourceAnchor: 'Althusser, L. (2005). Marxism and humanism. In For Marx (pp. 151–170). Verso.'
@@ -1948,6 +2236,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Compare **Michel Foucault’s (2003)** genealogical critique of unitary theory and sovereign power (*Society Must Be Defended*, Lecture 1) with **Jürgen Habermas’s** critique of positivism and decisionism (*Theory and Practice*).',
+        questionHi:
+          '**Michel Foucault (2003)** की unitary सिद्धांत व sovereign सत्ता की genealogical आलोचना (*Society Must Be Defended*, Lecture 1) की तुलना **Jürgen Habermas** की positivism व decisionism की आलोचना (*Theory and Practice*) से करें।',
         keyTermsToInclude: [
           'Genealogy & Subjugated Knowledges (Savoirs Assujettis)',
           'Micro-Power, Subjectivation & Politics as War',
@@ -1962,6 +2252,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Both **Michel Foucault** and **Jürgen Habermas** interrogate the crisis of modern reason and emancipatory praxis, yet they diagnose its pathologies from sharply contrasting angles.\n\n**1. Foucault’s Genealogical Turn (2003, Lecture 1, pp. 1–22):** Confronting the exhaustion of overarching theoretical systems like orthodox Marxism and psychoanalysis, Foucault proposes **genealogy**—not a rival super-science, but an “anti-science” insurrection of **subjugated knowledges** (*savoirs assujettis*). Genealogy couples two elements: (a) buried, erudite historical contents masked within functionalist coherence, and (b) local, disqualified, “naive” knowledges of psychiatric patients, ill persons, nurses, or delinquents ranked below scientificity. Crucially, Foucault dismantles both the juridical-contractual model of power (which treats power as a commodity possessed by a sovereign and ceded via contract) and the economistic model (which reduces power to maintaining economic relations of production). Instead, power circulates through micro-networks, produces truth-regimes and subjects (**subjectivation**), and operates as continuous struggle inside ostensibly peaceful institutions—prompting Foucault’s celebrated inversion of Clausewitz: **“politics is the continuation of war by other means.”**\n\n**2. Habermas’s Critique of Scientism and Decisionism (*Theory and Practice*, pp. 253–282):** Habermas warns against the opposite danger—not the tyranny of totalizing theory, but reason *shrunk* exclusively to positivist science and technical control over objectified processes. Whereas ancient *theōria* purified the soul and guided virtuous praxis, modern empirical-analytic rationality severs “is” from “ought,” banishing moral and political ends outside rational justification. Consequently, practical praxis collapses into two twin pathologies: **dogmatism** (unreflective ideological assertion claiming absolute authority) or **decisionism** (treating ultimate moral and political norms as arbitrary, non-rational acts of will, as in Max Weber or Carl Schmitt). Remarkably, Habermas demonstrates that even **Karl Popper’s anti-dogmatic “critical rationalism”** fails to escape this trap, because Popper concedes that adopting a rational attitude itself rests on an ungrounded, non-rational “faith in reason.” Emancipatory praxis therefore requires recovering critical self-reflection capable of rationally evaluating distorted communication, domination, and practical ends.\n\n**3. Dialectical Tension and Mutual Critique:** Placed side by side, Habermas exposes a normative vulnerability in Foucault: if every truth-regime is bound up with force and war, what principled criterion distinguishes emancipatory resistance from reactionary violence? Without a rational standard for evaluating norms, genealogical unmasking risks sliding into strategic relativism. Conversely, Foucault exposes a subtle blind spot in Habermas: appeals to unified communicative rationality risk reinstating a normative filter that dismisses local, non-standard struggles as irrational noise. Thus, reading Foucault’s micro-politics of *subjectivation* alongside Habermas’s critique of scientistic *decisionism* equips praxis theory to resist both technocratic neutrality and totalizing dogma—a tension carried directly into Unit 3 by Rancière’s *dissensus* and Fraser’s *subaltern counterpublics*.',
+        simpleAnswerHi:
+          'दोनों विचारक आधुनिक तर्कबुद्धि और मुक्ति के संकट को बिल्कुल अलग नज़रियों से देखते हैं। पहले भाग में **Foucault (2003, Lecture 1)** को समझाएँ: वे मार्क्सवाद या मनोविश्लेषण जैसे बड़े समग्र सिद्धांतों (totalizing theories) के खिलाफ **genealogy** लाते हैं, जो दो तरह के **subjugated knowledges** (दबे हुए ऐतिहासिक तथ्य + खारिज किए गए स्थानीय ज्ञान) को जोड़ती है; साथ ही सत्ता को कानूनी समझौते के बजाय सूक्ष्म नेटवर्कों और **subjectivation** के रूप में देखते हुए Clausewitz को पलटते हैं (’राजनीति दूसरे तरीकों से युद्ध है’)। दूसरे भाग में **Habermas** को रखें: आधुनिक scientistic positivism तर्क को सिर्फ तकनीकी नियंत्रण तक समेट देता है, जिससे नैतिक मूल्य या तो अंधे **dogmatism** में गिर जाते हैं या मनमाने **decisionism** में—यहाँ तक कि Popper का ’faith in reason’ भी इससे नहीं बचता। आखिर में दोनों के बीच का तनाव दिखाएँ: Habermas को मनमानेपन से लड़ने के लिए सार्वभौमिक emancipatory reason चाहिए, जबकि Foucault हर सार्वभौमिक दावे के भीतर छुपे सत्ता-संबंधों से सावधान करते हैं।',
         examinerNote:
           'Strong 10-mark answers capture *both* internal mechanisms accurately (Foucault’s two senses of *savoirs assujettis* + Clausewitz inversion; Habermas’s scientism→dogmatism/decisionism + Popper critique) and articulate their mutual critique.',
         sourceAnchor: 'Foucault (2003), Lecture 1, pp. 1–22; Habermas, Theory and Practice, pp. 253–282.'
@@ -1974,6 +2266,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Analyze **Jacques Rancière’s (2001)** distinction between **“the police”** (*la police*) and **“politics”** (*la politique*) as **dissensus** in *Ten Theses on Politics*.',
+        questionHi:
+          '*Ten Theses on Politics* में **Jacques Rancière (2001)** के **“the police”** (*la police*) और **dissensus** के रूप में **“politics”** (*la politique*) के बीच के फर्क का विश्लेषण करें।',
         keyTermsToInclude: [
           'La Police & Partage du Sensible',
           'Logos vs. Phōnē',
@@ -1987,6 +2281,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Ten Theses on Politics* (`2001`), **Jacques Rancière** overturns conventional political theory by contrasting **politics** (*la politique*) not with apathy or anarchy, but with **the police** (*la police*). For Rancière, “the police” does not mean uniformed state officers; it denotes the entire sensory and symbolic order—the **partition of the sensible** (*partage du sensible*)—that assigns every body a fixed place, occupation, and voice, claiming the community is completely counted with “no void and no supplement.” Within this order, dominant speech counts as reasoned discourse (**logos**), while the protests of excluded groups are dismissed as mere animal noise (**phōnē**).\n\nTrue **politics** is therefore rare and ruptural. Rejecting classical principles of **archē** (the claim that wealth, birth, or philosophical expertise confers a natural title to rule), democracy embodies the paradoxical rule of those with no qualification. Politics occurs solely through **dissensus**: when “the part of those who have no part” stages an egalitarian verification that disrupts the sensible frame—making visible what was invisible and compelling recognition of their expressions as valid **logos**. Conversely, **consensus** seeks to erase this political supplement, reducing politics back into seamless police administration.',
+        simpleAnswerHi:
+          '**Rancière (2001)** पारंपरिक राजनीति-दर्शन को उलटकर **politics (*la politique*)** का विरोध अराजकता से नहीं बल्कि **the police (*la police*)** से करते हैं। यहाँ ’the police’ का मतलब सिर्फ वर्दी वाले सिपाही नहीं है, बल्कि समाज का वह पूरा संवेदी ढाँचा (**partition of the sensible / partage du sensible**) है जो हर व्यक्ति को एक तय जगह और काम बाँट देता है और मानता है कि समाज में कोई भी छूटा नहीं है—इसमें तय किया जाता है कि किसकी आवाज़ तर्क (**logos**) है और किसकी सिर्फ शोर (**phōnē**)। इसके उलट असली राजनीति (**la politique**) तभी पैदा होती है जब अनदेखे लोग (**the part of those who have no part**) बराबरी का दावा करके इस बँटवारे को तोड़ते हैं—यही **dissensus** है। ज़रूर साफ करें कि Rancière राजनीति को न सिर्फ प्राकृतिक शासन-हक (*archē*) के खिलाफ, बल्कि आधुनिक **consensus** (सहमति) लोकतंत्र के भी खिलाफ रखते हैं क्योंकि सहमति राजनीति के टकराव को मिटा देती है।',
         examinerNote:
           'Ensure crystal precision on *partage du sensible*, *logos* vs. *phōnē*, and why consensus is the opposite of politics in Rancière.',
         sourceAnchor: 'Rancière, J. (2001). Ten theses on politics. Theory and Event, 5(3).'
@@ -1999,6 +2295,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Evaluate **Nancy Fraser’s (1990)** four-part critique of the bourgeois public sphere and her defense of **subaltern counterpublics** as an indispensable corrective to classical democratic praxis.',
+        questionHi:
+          '**Nancy Fraser (1990)** द्वारा bourgeois public sphere की चार-सूत्री आलोचना और पारंपरिक लोकतांत्रिक praxis के ज़रूरी सुधार के रूप में **subaltern counterpublics** के उनके बचाव का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Participatory Parity vs. Bracketing Inequality',
           'Single Public vs. Subaltern Counterpublics',
@@ -2013,6 +2311,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Rethinking the Public Sphere: A Contribution to the Critique of Actually Existing Democracy”* (*Social Text*, 1990, pp. 56–80), **Nancy Fraser** critically reconstructs **Jürgen Habermas’s** historical and normative account of the bourgeois public sphere. While affirming its core emancipatory ideal—a discursive arena distinct from both the administrative state apparatus and the capitalist market where citizens deliberate on common affairs—Fraser exposes **four** flawed assumptions that convert Habermas’s model into an exclusionary ideology within stratified, class- and gender-divided societies.\n\nFirst, Habermas assumed interlocutors could **bracket** social, economic, and gender inequalities and deliberate “as if” social peers. Drawing on feminist and historical scholarship, Fraser demonstrates that informal protocols of speech, masculine/bourgeois style, and differential cultural authority perpetuate subordination inside ostensibly open arenas; genuine **participatory parity** requires eliminating systemic social inequalities rather than pretending they vanish during conversation.\n\nSecond, against the assumption that a **single, comprehensive public sphere** is always preferable to multiple publics, Fraser shows that a unitary public in a stratified society deprives subordinated groups (women, workers, people of color, LGBTQ communities, or caste minorities) of spaces to deliberate outside dominant surveillance. Democratic praxis therefore thrives through multiple **subaltern counterpublics**—parallel discursive arenas where subordinated groups invent and circulate oppositional interpretations of their identities, interests, and needs (such as coining terms like “sexual harassment” or “double shift”).\n\nThird, Fraser dismantles the assumption that public discourse must be restricted to a pre-defined **“common good,”** leaving “private” matters off the agenda. Historically, declaring workplace exploitation or domestic violence “private” or “economic” issues shielded entrenched domination until feminist and labor counterpublics forced them into public contestation. Fourth, she challenges Habermas’s sharp separation between opinion-forming **“weak publics”** in civil society and sovereign, decision-making **“strong publics”** in parliaments, arguing that radical democracy requires hybrid accountability linking discursive opinion directly to binding institutional decisions.\n\nFinally, anticipating the objection that multiplying counterpublics fragments solidarity into tribal enclaves, Fraser emphasizes their dual dialectic: counterpublics are NOT inward-looking separatist enclaves by definition because they retain a **“publicist”** orientation—serving both as protective spaces of **withdrawal and regroupment** and as **bases for agitational outreach** toward wider publics. Although Fraser acknowledges that reactionary or anti-democratic counterpublics can also emerge in stratified societies, she demonstrates that a multiplicity of subaltern counterpublics expands—rather than undermines—participatory democracy by enabling subordinated groups to contest dominant consensus on more equal terms.',
+        simpleAnswerHi:
+          'अपने प्रसिद्ध 1990 के लेख में **Nancy Fraser**, Habermas के सार्वजनिक क्षेत्र (public sphere) के लोकतांत्रिक आदर्श का सम्मान करते हुए भी उसकी **चार** बुनियादी मान्यताओं को खारिज करती हैं: (1) असमान समाज में ऊँच-नीच को बातचीत से बाहर मान लेना (**status bracketing**) बेकार है—बराबरी के लिए असली **participatory parity** चाहिए; (2) एक अकेले बड़े मंच के बजाय कई समानांतर मंच (**subaltern counterpublics**) लोकतंत्र को गहरा करते हैं; (3) पहले से तय ’common good’ के नाम पर घरेलू हिंसा या कार्यस्थल के शोषण को ’निजी’ कहकर बहस से बाहर रखना गलत है; और (4) राय बनाने वाले नागरिक मंचों (**weak publics**) तथा फैसले लेने वाली संसदों (**strong publics**) के बीच सख्त दीवार नहीं होनी चाहिए। अंत में अलगाववाद के आरोप का जवाब दें: counterpublics बंद कमरे नहीं होते, बल्कि दोहरी भूमिका निभाते हैं—पहले सुरक्षित जगह में अपनी भाषा और माँगें गढ़ते हैं, और फिर बड़े समाज को बदलने के लिए बाहर निकलते हैं।',
         examinerNote:
           'Award top marks only when all **four** Habermasian assumptions (bracketing, single public, public/private filter, and weak/strong publics) are explicitly unpacked alongside the dual role of counterpublics.',
         sourceAnchor: 'Fraser, N. (1990). Social Text, (25/26), 56–80.'
@@ -2025,6 +2325,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Giorgio Agamben’s (2002)** analysis of **homo sacer**, **zoē vs. bios**, and **bare life (*nuda vita*)** (*Homo Sacer*, pp. 71–79), and indicate why this points toward **form-of-life** and **post-praxis**.',
+        questionHi:
+          '**Giorgio Agamben (2002)** के **homo sacer**, **zoē बनाम bios** और **bare life (*nuda vita*)** (*Homo Sacer*, pp. 71–79) के विश्लेषण को समझाएँ, और बताएँ कि यह **form-of-life** और **post-praxis** की ओर क्यों इशारा करता है।',
         keyTermsToInclude: [
           'Zoē (Biological Life) vs. Bios (Qualified Political Life)',
           'Homo Sacer (Killable without Homicide, Unsacrificable)',
@@ -2038,6 +2340,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Homo Sacer* (`Suhrkamp, 2002, pp. 71–79`), **Giorgio Agamben** uncovers a biopolitical paradox at the heart of Western sovereignty. Classical Greek thought separated **zoē** (simple biological living shared by animals, humans, and gods) from **bios** (a qualified, politically structured way of life). Tracing the archaic Roman figure of **homo sacer**—someone whom anyone may kill without committing homicide, yet who cannot be offered in religious sacrifice—Agamben reveals a **double exclusion** from both human penal law and divine law.\n\nCrucially, *homo sacer* does not return to innocent, pre-political nature (*zoē*). Instead, the **sovereign ban** captures biological life inside the juridical order precisely through its abandonment (**inclusive exclusion**), producing **bare life (*nuda vita*)**—politicized survival stripped of rights and exposed unconditionally to sovereign violence. Because classical theories of revolutionary or state-founding praxis often reproduce sovereign exception and instrumental mastery over life, Agamben gestures instead toward **form-of-life** (*forma-di-vita*) and **post-praxis**: a mode of living inseparable from its form, deactivating the biopolitical machine so bare life can never again be isolated.',
+        simpleAnswerHi:
+          '**Agamben (2002)** पश्चिमी संप्रभु सत्ता (sovereignty) के भीतर छुपे एक गहरे जैव-राजनीतिक विरोधाभास को सामने लाते हैं। प्राचीन यूनानी सोच में **zoē** (साधारण जैविक जीवन) और **bios** (सभ्य, राजनीतिक जीवन) अलग-अलग थे। लेकिन रोमन कानून के **homo sacer** को देखें—उस पर दोहरा बहिष्कार (double exclusion) लागू था: कोई भी उसे बिना हत्या के अपराध के मार सकता था, और उसे धार्मिक बलि भी नहीं चढ़ाया जा सकता था। Agamben दिखाते हैं कि इससे वह प्राकृतिक *zoē* में नहीं लौटता, बल्कि संप्रभु प्रतिबंध (**sovereign ban**) के भीतर ’inclusive exclusion’ द्वारा **bare life (*nuda vita*)** बन जाता है—ध्यान रखें, examiner साफ देखते हैं कि आप *nuda vita* को सीधे *zoē* से अलग बताएँ। इसी संप्रभु मशीनरी को निष्क्रिय करने के लिए Agamben **form-of-life (*forma-di-vita*)** और **post-praxis** की बात करते हैं, जहाँ जीवन को उसके रूप से कभी अलग न किया जा सके।',
         examinerNote:
           'Strictly verify that **bare life (*nuda vita*)** is distinguished from natural **zoē**, and that both legs of the Roman double exclusion (non-homicide, non-sacrificable) are stated.',
         sourceAnchor: 'Agamben, G., & Hiepko, A. (2002). Homo sacer (pp. 71–79). Suhrkamp.'
@@ -2050,6 +2354,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Synthesize **Unit 4 (Praxis and Lived World)** across **Paulo Freire (1970)**, **Giorgio Agamben (2002)**, and **Gopal Guru & Sundar Sarukkai (2022)**, assessing how pedagogy, biopolitics, and sensory caste phenomenology reshape the **Philosophy of Praxis** across the whole course.',
+        questionHi:
+          '**Paulo Freire (1970)**, **Giorgio Agamben (2002)** और **Gopal Guru & Sundar Sarukkai (2022)** के ज़रिए **Unit 4 (Praxis and Lived World)** का सार प्रस्तुत करें, और आकलन करें कि शिक्षाशास्त्र (pedagogy), जैव-राजनीति (biopolitics) और इंद्रिय जाति-विश्लेषण पूरे पाठ्यक्रम में **Philosophy of Praxis** को कैसे नया रूप देते हैं।',
         keyTermsToInclude: [
           'Banking vs. Problem-Posing Pedagogy & Conscientization (Freire)',
           'Verbalism, Activism & Authentic Praxis',
@@ -2066,6 +2372,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Historical Macro-Theory to the Lived World**\nAcross Units 1–3, the **Philosophy of Praxis** evolved from dissolving metaphysical antinomies and building counter-hegemony (`Feenberg, Gramsci`), through interrogating anti-humanism, micro-power, and scientism (`Althusser, Foucault, Habermas`), onto the stage of plural political action, dissensus, and subaltern counterpublics (`Arendt, Rancière, Fraser`). **Unit 4** confronts an urgent question: how does praxis operate inside the intimate spaces of the **lived world**—inside classrooms, biopolitical zones of abandonment, and everyday sensory hierarchies? By uniting **Paulo Freire (1970)**, **Giorgio Agamben (2002)**, and **Gopal Guru & Sundar Sarukkai (2022)**, Unit 4 reveals that genuine emancipation requires transforming pedagogy, deactivating sovereign capture, and confronting bodily perception itself.\n\n**2. Paulo Freire (1970): Pedagogy as Dialogical Praxis**\nIn *Pedagogy of the Oppressed* (`pp. 43–86 / 374–386`), **Paulo Freire** exposes how conventional schooling reproduces domination under the guise of neutral instruction. **Banking education** treats students as empty vessels receiving static knowledge deposits from an omniscient teacher, training them to adapt passively to an unjust social order. Against this anti-dialogical model, Freire proposes **problem-posing education**, which dissolves the teacher–student contradiction into mutual co-investigation (“teacher-student with student-teachers”) and presents reality not as fixed destiny, but as an unfinished historical problem open to transformation.\n\nCrucially, Freire anchors pedagogy in a rigorous anatomy of the **true word**:\n- **Reflection without Action = Verbalism** (empty, worldless chatter).\n- **Action without Reflection = Activism** (blind voluntarism incapable of dialogue).\n- **Reflection + Action = Authentic Praxis**, driving **conscientization** (*conscientização*)—the collective perception of social, political, and economic contradictions paired with transformative action. Echoing Gramsci’s organic bond between intellectuals and the “simple,” Freire insists liberation cannot be deposited from above through revolutionary slogans; the oppressed must co-author their own emancipation through dialogue rooted in love for the world, humility, faith in human creativity, mutual trust, and critical hope.\n\n**3. Giorgio Agamben (2002): Bare Life and the Challenge of Post-Praxis**\nWhere Freire trusts collective human praxis to humanize history, **Giorgio Agamben** (*Homo Sacer*, `pp. 71–79`) excavates a darker threshold where sovereign power captures human life before political speech even begins. Distinguishing natural biological life (**zoē**) from qualified communal life (**bios**), Agamben examines the archaic Roman legal figure of **homo sacer**—an outcast who may be killed by anyone with impunity (outside human homicide law) yet cannot be sacrificed in religious ritual (outside divine law). This double exclusion reveals the paradoxical structure of the **sovereign ban**: sovereign power operates through **inclusive exclusion**, holding biological life inside legal force precisely by stripping it of legal protection and reducing it to **bare life (*nuda vita*)**.\n\nThis diagnosis poses a profound challenge to classical praxis. Traditional theories—whether Arendt’s political Action or revolutionary state-seizure—often presuppose a protected citizen-subject or aim to found a new sovereign law, risking reproduction of the very sovereign ban that produces bare life. Agamben therefore points beyond instrumental or sovereign-founding action toward **form-of-life** (*forma-di-vita*) and **post-praxis** (inoperativity): a mode of living in which human existence can never be separated from its form as raw material for biopolitical violence and administration.\n\n**4. Gopal Guru & Sundar Sarukkai (2022): Sensing the Social and Caste Corporeality**\nIn *“Sensing the Social”* (*Experience, Caste and Everyday Social*, `pp. 46–85`), **Gopal Guru and Sundar Sarukkai** bring a vital Indian phenomenological corrective to both disembodied Western theory and abstract egalitarianism. They argue that “the social” is not constituted primarily by linguistic contracts, parliamentary debates, or abstract texts; it is constituted, felt, and policed through the **human senses**. Examining caste in India, they show how **touch** (*sparśa* and untouchability), **sight** (policed shadows and gaze), **smell**, **taste** (purity/pollution of food), and **sound** construct the “everyday social.” Untouchability enforces a cruel asymmetry: subordinated bodies are stigmatized as sensory threats yet remain indispensable for coerced bodily labor.\n\nEqually vital is their distinction between **lived experience** (the non-transferable, embodied authorship of living through humiliation and resistance) and **detached observational theory** practiced by privileged outsiders. Just as Fraser critiqued Habermas for pretending status inequalities can be bracketed in debate, Guru and Sarukkai demonstrate that formal constitutional equality cannot dismantle caste unless praxis confronts the disciplined **sensory regimes** organizing everyday bodily space.\n\n**5. Dialectical Evaluation Across the Course**\nSynthesizing these three thinkers uncovers productive tensions that define contemporary Philosophy of Praxis:\n- **Agency vs. Biopolitical Despair:** Critics (including Rancière and political activists) rightly warn that Agamben’s totalizing focus on bare life and post-praxis can paralyze organized resistance if every legal, educational, or constitutional struggle is dismissed as sovereign capture. Bringing **Freire** and **Guru & Sarukkai** to bear answers that worry: even under severe marginalization, oppressed learners and Dalit anti-caste movements forge **subaltern counterpublics** (Fraser) and **dissensus** (Rancière) precisely by reclaiming their bodies, senses, and dialogical voice against dehumanization.\n- **The Embodied Horizon of Praxis:** Conversely, Agamben sharpens Freire and Gramsci against building new authoritarian vanguard bureaucracies that reduce citizens to managed biological populations, while Guru & Sarukkai deepen Foucault’s *subjectivation* by showing how power inscribes hierarchy directly onto skin, gaze, smell, and taste in South Asian everyday life.\n\n**6. Conclusion**\nUnit 4 completes the dialectical arc of DSE 53 by demonstrating that Philosophy of Praxis cannot remain solely at the level of ideology critique, party organization, or constitutional debate. Emancipation lives or fails in the textures of everyday life—in how students and teachers name reality together, in how political communities resist reducing vulnerable bodies to bare life under the sovereign ban, and in how anti-caste struggles contest the sensory boundaries of touch, sight, smell, and taste. Authentic liberation therefore unites **Freirean dialogical conscientization**, **vigilance against sovereign capture of bare life**, and **anti-caste transformation of everyday sensory experience**—reclaiming both critical theory and the embodied lived world together.',
+        simpleAnswerHi:
+          'इस 20 अंकों के उत्तर में दिखाएँ कि Units 1–3 में इतिहास, संरचना और राजनीतिक मंच की बड़ी बहस के बाद Unit 4, praxis को सीधे हमारे जीते-जागते रोज़मर्रा के शरीर और अनुभव (lived world) में उतारता है। पहले भाग में **Freire (1970)** को रखें: कैसे **banking education** अन्याय को टिकाती है, कैसे **verbalism** और **activism** praxis को तोड़ते हैं, और कैसे संवादात्मक **problem-posing शिक्षा** व **conscientization** मुक्ति का रास्ता खोलते हैं। दूसरे भाग में **Agamben (2002)** को समझाएँ: *zoē/bios*, *homo sacer* का दोहरा बहिष्कार, *nuda vita* (bare life), और संप्रभुता से परे **form-of-life / post-praxis** की चुनौती। तीसरे भाग में **Guru और Sarukkai (2022)** की **Sensing the Social** व्याख्या जोड़ें कि जाति और छुआछूत स्पर्श, दृष्टि, गंध और श्रम की असमान इंद्रिय व्यवस्था के ज़रिए शरीर पर चलती हैं। आखिर में तीनों को Gramsci, Foucault और Fraser से जोड़ते हुए Agamben के *post-praxis* और Freire/Guru-Sarukkai के सक्रिय मुक्ति-संघर्ष के बीच के रचनात्मक तनाव का मूल्यांकन करें।',
         examinerNote:
           'Top-band 20-mark scripts weave **Freire**, **Agamben**, and **Guru & Sarukkai** into a cohesive synthesis—explicitly addressing the tension between **Agamben’s post-praxis** and **Freirean/anti-caste transformative agency**, and linking back to Units 1–3.',
         sourceAnchor:

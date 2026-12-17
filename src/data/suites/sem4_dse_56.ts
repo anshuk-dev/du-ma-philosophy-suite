@@ -205,6 +205,8 @@ const suite: CourseStudySuite = {
             'A mental-imagery theorist objects: “Even if my pencil copy on paper looks identical, inside my consciousness the duck-ears *feel* foregrounded while the beak *feels* backgrounded—so isn’t my subjective visual field itself structured like an inner picture?”',
           counterReply:
             'Wittgenstein grants that you genuinely experience a visual shift—*“I see it differently”*—but insists that describing this shift as *looking at a private inner picture* misuses the grammar of “picture.” A real picture is something you can compare against an original and copy differently; here, your **different way of treating, tracing, and responding to the public drawing** *is* what defines the aspectual shift without any ghostly inner duplicate.',
+          simpleSummaryHi:
+            'Wittgenstein का तर्क है कि अगर aspect-dawning (जैसे duck-rabbit का अचानक duck से rabbit दिखना) का मतलब मन के अंदर एक नई "inner mental picture" देखना होता, तो उस देखी हुई चीज़ की सटीक copy अलग दिखती — जबकि कागज़ पर बनी copy बिल्कुल एक जैसी रहती है। इसके अलावा, "inner picture" मानने से उलझन और बढ़ जाती है क्योंकि उस अंदरूनी तस्वीर को भी फिर से duck या rabbit *के रूप में* देखना पड़ेगा। जब mental-imagery theorist कहता है कि अंदर से कान अलग तरह से *महसूस* होते हैं, तो Wittgenstein विज़ुअल बदलाव को तो मानते हैं, पर कहते हैं कि इसका असली पैमाना (criterion) किसी private अंदरूनी तस्वीर में नहीं बल्कि हमारी expressive प्रतिक्रियाओं और conceptual mastery में है।',
         },
         {
           id: 'u1_a2',
@@ -222,6 +224,8 @@ const suite: CourseStudySuite = {
             'Critics (e.g., Avner Baz and Severin Schroeder) object that Mulhall stretches “continuous seeing-as” too far: Wittgenstein explicitly denies on *PI* II §xi (p. 195) that we normally “see a knife and fork as a knife and fork,” restricting *seeing-as* to contexts of ambiguity or aspectual contrast.',
           counterReply:
             'Mulhall acknowledges that we do not *report* “I see this fork as a fork” in normal speech (because that implies an alternative is in play); yet our effortless, non-inferential uptake of pictorial and human significance displays the very **continuum of aspect-responsiveness** whose absence would look like **aspect-blindness** (Unit 4).',
+          simpleSummaryHi:
+            'Mulhall का मुख्य तर्क यह है कि रोज़मर्रा के जीवन में हम किसी तस्वीर, मुस्कुराते चेहरे या छपे शब्द को सीधे-सीधे बिना रुके *उसी रूप में* देखते हैं, और अचानक होने वाला aspect-dawning हमें चौंकाता ही इसलिए है क्योंकि हमारा सामान्य देखना पहले से ही अर्थपूर्ण होता है। किसी चीज़ को सिर्फ़ सपाट लकीरों के रूप में देखने के लिए तो उल्टा खास मेहनत करनी पड़ती है, इसलिए **continuous aspect perception (*stetiges Sehen*)** ही हमारा प्राथमिक अनुभव है। जब Baz और Schroeder जैसे आलोचक कहते हैं कि हम सामान्य बोलचाल में "मैं इस काँटे को काँटे के रूप में देखता हूँ" नहीं कहते, तो Mulhall जवाब देते हैं कि हम ऐसा बोलते भले न हों, पर हमारा पूरा व्यवहार और प्रतिक्रिया इसी निरंतर जुड़ाव को दिखाती है।',
         },
       ],
       technicalLexicon: [
@@ -232,6 +236,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The lighting-up or flashing-forth of an aspect',
           technicalMeaning:
             'The sudden, paradoxical perceptual experience in which an unchanging figure (like the duck-rabbit) flips in how it strikes us visually (*“I see that it has not changed; and yet I see it differently”*), experienced as *half visual experience, half thought*.',
+          simpleMeaningHi:
+            'यह वह अचानक होने वाला अनुभव है जब कोई न बदलने वाली आकृति (जैसे duck-rabbit) हमारी आँखों के सामने नए रूप में चमक उठती है — "आकृति बदली नहीं है, फिर भी मैं इसे अलग देख रहा हूँ"। इसका सीधा फर्क **continuous seeing (*stetiges Sehen*)** से है।',
           contrastTerm: 'Continuous seeing (*stetiges Sehen*) / Seeing an object',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 193–197)',
         },
@@ -242,6 +248,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Steady, uninterrupted seeing of an aspect',
           technicalMeaning:
             'Our default, unhesitating perceptual engagement with pictures, faces, and meaningful signs—immediately taking a picture-rabbit to be a rabbit without experiencing a flash of transition or first decoding neutral geometry.',
+          simpleMeaningHi:
+            'यह हमारी रोज़ की स्वाभाविक देखने की आदत है जिसमें हम तस्वीर, चेहरे या शब्द को बिना किसी चौंकने या पहले सादे आकार जोड़ने के सीधे अर्थपूर्ण रूप में ग्रहण करते हैं। इसका विपरीत **aspect-dawning** और **aspect-blindness** है।',
           contrastTerm: 'Aspect-dawning (*Aufleuchten*) / Aspect-blindness',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 194); Mulhall (2001, pp. 246–268)',
         },
@@ -252,6 +260,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Seeing X as Y',
           technicalMeaning:
             'A concept-dependent, imaginatively inflected perceptual mode situated between passive sensation and active hypothesis—grammatically appropriate when a figure admits contrasting aspects or likenesses, *not* for ordinary unambiguous objects like cutlery.',
+          simpleMeaningHi:
+            'यह concept और कल्पना से जुड़ा देखने का एक खास तरीका है जो निष्क्रिय sensation और सक्रिय hypothesis के बीच रहता है — इसका इस्तेमाल तब होता है जब आकृति में एक से ज़्यादा पहलू दिख सकें, हर आम चीज़ देखने के लिए नहीं।',
           contrastTerm: 'Interpreting (*Deuten*) / Bare sensory reception',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 195, 197–200); Dinishak (2013)',
         },
@@ -262,6 +272,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Perceiving a complex as seeing its constituent relations',
           technicalMeaning:
             'In *TLP* 5.5423, seeing the Necker cube in two ways is analyzed as perceiving two distinct **facts** (*a* in front of *b* vs. *b* in front of *a*); later Wittgenstein and Laugier (2012) critique this remaining tie to the **reference-reference model** and pre-semantic data.',
+          simpleMeaningHi:
+            '*TLP* 5.5423 में Necker cube को दो तरह से देखना दो अलग-अलग **facts** देखने के रूप में समझाया गया था (*a* आगे या *b* आगे); बाद के Wittgenstein और Laugier (2012) ने इस पुराने pictorial मॉडल की सीमाएँ दिखाईं।',
           contrastTerm: 'Post-semantic aspectual expression (*PI* II §xi)',
           sourceAnchor: 'Wittgenstein, TLP 5.541–5.5423; Laugier (2012)',
         },
@@ -419,6 +431,8 @@ const suite: CourseStudySuite = {
             'An empiricist objects: “You admit we can *choose* to shift from duck to rabbit—doesn’t voluntary control prove seeing-as is an active interpretation rather than passive seeing?”',
           counterReply:
             'Wittgenstein points out on *PI* II §xi (p. 212–213) that while *trying* to see an aspect is an action of attention or imagination, *the resulting aspect itself* is a perceptual state (“It’s a rabbit!”)—just as choosing where to look is an action while *seeing red* remains a state. Voluntary shiftability shows aspect-seeing involves *imagination and will*, not *hypothesis-making*.',
+          simpleSummaryHi:
+            'Wittgenstein यहाँ Helmholtz के empiricist मॉडल को grammatical अंतर के ज़रिए खारिज करते हैं: interpreting (*Deuten*) एक सक्रिय दिमागी काम है जिसमें हम कोई hypothesis बनाते हैं जो सही या गलत साबित हो सकती है, जबकि aspect देखना (*Sehen*) एक state (*Zustand*) है जिसे hypothesis की तरह जाँचा नहीं जाता। साथ ही, interpretation सिद्धांत एक कच्चे, बिना अर्थ वाले neutral visual datum की कल्पना करता है जो असल में मिलता ही नहीं। जब empiricist पूछता है कि हम अपनी मर्ज़ी से duck से rabbit बदल सकते हैं तो क्या यह interpretation नहीं है, तो Wittgenstein जवाब देते हैं कि देखने की *कोशिश करना* इच्छा से जुड़ा काम हो सकता है, लेकिन जो aspect दिखता है वह फिर भी एक perceptual state ही है।',
         },
         {
           id: 'u2_a2',
@@ -436,6 +450,8 @@ const suite: CourseStudySuite = {
             'A Gestalt psychologist objects: “Without cortical isomorphism, how could any figure organize itself into foreground and background instantaneously before conscious thought?”',
           counterReply:
             'Wittgenstein and Ayob reply that brain mechanisms are legitimate empirical *causal conditions* for vision, yet they can never explain *conceptual identity*—why *this* neural pattern counts as seeing *a rabbit* rather than *a duck* only makes sense inside human language, pictorial conventions, and expressive practices.',
+          simpleSummaryHi:
+            'Wittgenstein और Ayob का तर्क है कि Köhler का Gestalt सिद्धांत "visual organization" को रंग और आकार जैसा एक अंदरूनी गुण मानता है जो दिमाग़ के cortical electrical fields से मेल खाता है (isomorphism), लेकिन कोई व्यक्ति figure को glass cube या wire frame *के रूप में* देख रहा है इसका फैसला brain fields से नहीं बल्कि उसकी conceptual क्षमता और सार्वजनिक व्यवहार से होता है। "Organization" को अंदरूनी भौतिक गुण मानने से neurophysiology और grammatical criteria आपस में उलझ जाते हैं। जब Gestalt psychologist पूछता है कि बिना cortical isomorphism के आकृति तुरंत कैसे संगठित होगी, तो वे जवाब देते हैं कि brain की प्रक्रियाएँ देखने की empirical *causal conditions* हो सकती हैं, पर वे conceptual identity की व्याख्या नहीं कर सकतीं।',
         },
       ],
       technicalLexicon: [
@@ -446,6 +462,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sub-conscious deductive or inductive conclusion',
           technicalMeaning:
             'Helmholtz’s empiricist hypothesis that raw, meaningless retinal impressions are rapidly combined with past associative memories via automatic, unconscious mental inferences to generate perceived objects and aspectual shifts.',
+          simpleMeaningHi:
+            'Helmholtz की यह empiricist धारणा कि आँखों पर पड़ने वाले कच्चे, बिना अर्थ वाले impressions को हमारा मन पुरानी यादों के साथ अनजाने में तुरंत inference करके अर्थपूर्ण चीज़ों और aspects में बदलता है।',
           contrastTerm: 'Grammatical / conceptual mastery (*PI* II §xi)',
           sourceAnchor: 'Stromberg (1980); Patton (2009); PI II §xi (pp. 202–213)',
         },
@@ -456,6 +474,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Construing, reading into, or hypothesizing',
           technicalMeaning:
             'An active cognitive doing (*Handlung*) in which we form a testable hypothesis about ambiguous evidence; Wittgenstein sharply separates *Deutung* from *seeing an aspect*, which is a perceptual state (*Zustand*) rather than a falsifiable conjecture.',
+          simpleMeaningHi:
+            'Interpretation (*Deutung*) एक सक्रिय दिमागी काम (*Handlung*) है जिसमें हम अस्पष्ट चीज़ के बारे में कोई जाँची जा सकने वाली hypothesis बनाते हैं; Wittgenstein इसे aspect देखने (*Sehen*) से अलग करते हैं जो एक perceptual state (*Zustand*) है।',
           contrastTerm: 'Seeing an aspect (*Sehen*)',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 212)',
         },
@@ -466,6 +486,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Identity of structural form between mind and brain',
           technicalMeaning:
             'Köhler’s principle that holistic structural organization in experienced visual space corresponds topologically to functional/electrical field structures in the cerebral cortex; critiqued by Wittgenstein and Ayob for reifying a private inner visual object.',
+          simpleMeaningHi:
+            'Köhler का यह सिद्धांत कि हमारे विज़ुअल अनुभव की समग्र संरचना दिमाग़ के cortex में मौजूद electrical field structures से हूबहू मेल खाती है; Wittgenstein और Ayob इसे public criteria की अनदेखी के लिए आलोचित करते हैं।',
           contrastTerm: 'Public criteria of aspect-recognition',
           sourceAnchor: 'Köhler (1975); Ayob (2009); PI II §xi (pp. 205–209)',
         },
@@ -476,6 +498,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Holistic grouping into figure, ground, and whole',
           technicalMeaning:
             'For Köhler, a direct perceptual property on par with color and shape; Wittgenstein argues that calling aspect-shifts changes in “organization” misleads us into picturing an invisible inner reconfiguration rather than a shift in how we regard and apply the figure.',
+          simpleMeaningHi:
+            'Köhler के लिए figure-ground जैसी समग्र व्यवस्था रंग और आकार जैसा सीधा गुण है; Wittgenstein चेतावनी देते हैं कि इसे "organization" का बदलाव कहना हमें गलती से किसी अदृश्य अंदरूनी ढाँचे के हिलने-डुलने की कल्पना करवाता है।',
           contrastTerm: 'Color and shape (pictorial properties)',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 196, 208); Stromberg (1980)',
         },
@@ -666,6 +690,8 @@ const suite: CourseStudySuite = {
             'A Platonist objects: “If necessity only enters when humans adopt a proof as a rule, then mathematical truth seems invented rather than discovered—how can a rule feel forced upon us?”',
           counterReply:
             'Floyd answers that **aspect-dawning itself exhibits passive necessity within freedom**: you cannot arbitrarily see *any* mathematical configuration however you wish! Given our existing definitions and symbolic techniques, the internal relation *strikes* us as inescapable once seen, even though its authority is grammatical rather than supernatural.',
+          simpleSummaryHi:
+            'Floyd बताती हैं कि गणित का proof न तो कोई नया empirical तथ्य खोजता है और न ही किसी अलग Platonic दुनिया की चीज़ें दिखाता है, फिर भी वह हमें सचमुच चौंकाता है क्योंकि वह पहले से मौजूद प्रतीकों को नए ढंग से व्यवस्थित करके एक नया **internal relation (aspect)** उजागर करता है। एक बार यह नया रूप दिख जाए, तो वही proof-aspect आगे के लिए एक ज़रूरी नियम या paradigm बन जाता है। जब Platonist आपत्ति करता है कि नियम इंसान बनाते हैं तो गणितीय सत्य सिर्फ़ मनमाना आविष्कार लगेगा, तो Floyd जवाब देती हैं कि aspect-dawning में आज़ादी के भीतर भी एक बाध्यता होती है — आप किसी भी mathematical आकृति को अपनी मर्ज़ी से चाहे जिस तरह नहीं देख सकते।',
         },
         {
           id: 'u3_a2',
@@ -683,6 +709,8 @@ const suite: CourseStudySuite = {
             'An objector asks: “Does seeing an aspect guarantee that I *won’t* make an error in following `+2` later on—doesn’t Wittgenstein say in *PI* I §151 that a sudden flash is not enough?”',
           counterReply:
             'Connelly emphasizes that neither *grasping a rule* nor *seeing an aspect* is an infallible inner talisman; both are **criteria-governed within ongoing practice**. The parallel holds precisely because *both* reject inner-mental guarantees in favor of trained, normatively accountable uptake.',
+          simpleSummaryHi:
+            'Connelly का bridge argument *PI* I §201 की rule-following समस्या को *PI* II §xi के aspect-seeing से जोड़ता है: अगर हर नियम को लागू करने के लिए एक mental interpretation (*Deutung*) चाहिए, तो अनंत regress खड़ा हो जाता है। Wittgenstein इसका हल यह बताकर करते हैं कि नियम को पकड़ने का एक ऐसा तरीका है जो interpretation नहीं है बल्कि सीखे हुए अभ्यास में सीधे दिखता है — ठीक वैसे ही जैसे aspect-seeing बिना किसी hypothesis के सीधे अर्थपूर्ण दिखता है। अगर कोई पूछे कि क्या aspect देख लेने से भविष्य में `+2` जोड़ने में गलती नहीं होगी, तो Connelly कहते हैं कि दोनों में से कोई भी अचूक अंदरूनी ताबीज़ नहीं है, बल्कि दोनों सार्वजनिक अभ्यास के criteria से नियंत्रित होते हैं।',
         },
       ],
       technicalLexicon: [
@@ -693,6 +721,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Relation intrinsic to the identity of its terms',
           technicalMeaning:
             'A structural, conceptual connection perceived in aspect-dawning and mathematical proof (e.g., seeing a likeness or seeing a proof-configuration as necessary)—opposed to a contingent external causal relation discovered empirically.',
+          simpleMeaningHi:
+            'वह ढाँचागत और वैचारिक संबंध जो aspect-dawning और गणितीय proof में सीधे दिखता है (जैसे दो चेहरों की समानता या proof की अनिवार्यता) — यह बाहर से प्रयोग द्वारा खोजे जाने वाले causal relation से बिल्कुल अलग है।',
           contrastTerm: 'External / causal empirical relation',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 212); Floyd (2012)',
         },
@@ -703,6 +733,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Surveyable or synoptic arrangement',
           technicalMeaning:
             'A clarifying arrangement of grammatical cases, proofs, or examples that produces the understanding consisting in “seeing connections”—exemplified by **aspect-recognition** in both mathematics and philosophical therapy.',
+          simpleMeaningHi:
+            'व्याकरणिक उदाहरणों, proofs या मामलों की ऐसी साफ-सुथरी सजावट जिससे हम चीज़ों के आपसी संबंध सीधे देख सकें ("seeing connections") — यही काम गणित और दर्शन दोनों में **aspect-recognition** करता है।',
           contrastTerm: 'Metaphysical hypothesis / hidden-essence theory',
           sourceAnchor: 'Wittgenstein, PI I §122; Hymers (2021, pp. 71–98)',
         },
@@ -713,6 +745,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Infinite regress of rule-interpretations',
           technicalMeaning:
             'The skeptical collapse generated by assuming every rule requires a conscious interpretation before it can be applied; resolved by recognizing non-interpretive rule-uptake parallel to **continuous aspect perception**.',
+          simpleMeaningHi:
+            'यह उलझन तब पैदा होती है जब हम मान लें कि हर नियम को लागू करने से पहले उसकी एक और व्याख्या (interpretation) ज़रूरी है; इसका हल **continuous aspect perception** जैसे गैर-व्याख्यात्मक अभ्यास में मिलता है।',
           contrastTerm: 'Non-interpretive rule-grasp / seeing-as',
           sourceAnchor: 'Wittgenstein, PI I §201, §219; Connelly (2025)',
         },
@@ -723,6 +757,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Astonishment at a deductive proof',
           technicalMeaning:
             'The genuine conceptual shock experienced when a deductive proof reorganizes familiar signs so a new aspect dawns—reconciling mathematical **novelty** with **logical necessity** without Platonism.',
+          simpleMeaningHi:
+            'वह सच्चा वैचारिक आश्चर्य जो तब होता है जब कोई deductive proof परिचित चिह्नों को नए ढंग से दिखाकर एक नया aspect उजागर करता है — इससे बिना Platonism के गणित में नवीनता और अनिवार्यता दोनों समझ आती हैं।',
           contrastTerm: 'Empirical discovery / Platonic intuition',
           sourceAnchor: 'Floyd (2012), “On being surprised”',
         },
@@ -858,6 +894,8 @@ const suite: CourseStudySuite = {
             'A mentalist replies: “Doesn’t admitting that a meaning-blind person misses something crucial prove that *private inner feelings* ARE part of real linguistic meaning after all?”',
           counterReply:
             'Minar replies that the missing dimension is **not** a private Cartesian feeling-object hidden behind speech (like the “if-feeling” Wittgenstein mocks); it shows up **publicly** in how we choose words, respond to poetry, grasp secondary sense, and inhabit shared linguistic practices.',
+          simpleSummaryHi:
+            'Minar का तर्क है कि *PI* I §43 में Wittgenstein ने भाषा के अर्थ को सार्वजनिक **use** से जोड़ा था, लेकिन *PI* II §xi में **meaning-blindness** का उदाहरण लाकर वे अपने पुराने विचार से पीछे नहीं हटते बल्कि उसे और गहरा करते हैं। अगर "use" का मतलब केवल मशीनी ढंग से संकेत चलाना होता, तो meaning-blind व्यक्ति में कोई कमी न दिखती; लेकिन वह शब्दों के भाव, कविता और secondary sense से जुड़ाव महसूस नहीं कर पाता। जब mentalist कहता है कि इसका मतलब निजी अंदरूनी भावनाएँ ही असली अर्थ हैं, तो Minar जवाब देते हैं कि यहाँ किसी गुप्त Cartesian feeling (जैसे "if-feeling") की बात नहीं हो रही, बल्कि सार्वजनिक भाषा में हमारे जीवंत और भावपूर्ण जुड़ाव की बात हो रही है।',
         },
         {
           id: 'u4_a2',
@@ -875,6 +913,8 @@ const suite: CourseStudySuite = {
             'An analytic philosopher objects: “Groping for the ‘right’ stylistic word belongs to rhetoric or pragmatics, not to fundamental semantics or philosophy of mind.”',
           counterReply:
             'Day answers that separating “pure literal meaning” from expressive responsiveness presupposes the very **reference-reference / calculus picture** of language that Wittgenstein spent *Philosophical Investigations* dismantling: human meaning is rooted in **what we care to say and acknowledge** in shared life.',
+          simpleSummaryHi:
+            'Day का तर्क है कि साधारण बातचीत में *wanting to say something* का मतलब है सही शब्द ढूँढ़ना और मिलते-जुलते synonyms को भी यह कहकर नकार देना कि वे हमारी बात ठीक से नहीं कह रहे। यह चुनाव केवल formal dictionary rules से नहीं हो सकता क्योंकि नकारे गए synonyms का शाब्दिक अर्थ लगभग एक जैसा हो सकता है; असल में यह शब्दों की **physiognomy** और उनके aspects की संवेदनशीलता पर निर्भर करता है, जो **aspect-blind** व्यक्ति में नहीं होती। जब analytic philosopher इसे सिर्फ़ rhetoric या style कहकर किनारे करता है, तो Day जवाब देते हैं कि "शुद्ध शाब्दिक अर्थ" को भावपूर्ण प्रतिक्रिया से अलग करना उसी पुराने mechanical calculus मॉडल की भूल को दोहराना है।',
         },
       ],
       technicalLexicon: [
@@ -885,6 +925,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Blindness to aspects',
           technicalMeaning:
             'Wittgenstein’s conceptual thought-experiment of a person who sees objects and uses signs instrumentally yet cannot experience aspect-dawning (the duck-rabbit never flips) or hear/see expressive shifts—likened to **lacking a musical ear** (*PI* II §xi, p. 214).',
+          simpleMeaningHi:
+            'Wittgenstein का वह वैचारिक प्रयोग जिसमें एक व्यक्ति चीज़ें सामान्य रूप से देखता है और चिह्न भी चलाता है, पर उसे न duck-rabbit बदलता दिखता है और न शब्दों का भावपूर्ण पहलू महसूस होता है — इसकी तुलना "musical ear" न होने से की गई है।',
           contrastTerm: 'Aspect-responsiveness / Continuous aspect perception',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 213–214)',
         },
@@ -895,6 +937,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Blindness to the experienced meaning of words',
           technicalMeaning:
             'The linguistic counterpart of aspect-blindness: inability to experience a word’s familiar physiognomy, to feel a word shift sense in isolation (*“Bank”*, *“March!”*), or to inhabit non-instrumental expressive attachment to language.',
+          simpleMeaningHi:
+            'यह aspect-blindness का भाषायी रूप है, जिसमें व्यक्ति किसी शब्द के परिचित भाव (physiognomy) को महसूस नहीं कर पाता और न अकेले शब्द (*"Bank"*, *"March!"*) का अर्थ बदलते अनुभव कर सकता है।',
           contrastTerm: 'Experiencing the meaning of a word (*Bedeutungserlebnis*)',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 214–217); Minar (2012)',
         },
@@ -905,6 +949,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Secondary or derived meaning',
           technicalMeaning:
             'An irreducible, non-metaphorical expressive use of a word that depends on having already mastered its primary meaning—exemplified by calling **“Wednesday fat and Tuesday lean”** or feeling the vowel *e* as yellow—which cannot be paraphrased without loss.',
+          simpleMeaningHi:
+            'शब्द का ऐसा भावपूर्ण इस्तेमाल जिसे सामान्य रूपक (metaphor) की तरह दूसरे शब्दों में बदलकर नहीं समझाया जा सकता और जो शब्द के प्राथमिक अर्थ की समझ पर टिका होता है — जैसे **"Wednesday fat और Tuesday lean"** कहना।',
           contrastTerm: 'Primary literal sense / Paraphrasable metaphor',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 216)',
         },
@@ -915,6 +961,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Familiar facial character of a word / striving to voice something',
           technicalMeaning:
             'The sense that a familiar word carries a recognizable “face” or expressive character rather than functioning as a dead arbitrary counter—undergirding **Day’s (2012)** analysis of searching for the *mot juste* (*wanting to say something*).',
+          simpleMeaningHi:
+            'यह एहसास कि हर परिचित शब्द का अपना एक खास "चेहरा" या भाव होता है, न कि वह केवल एक बेजान टोकन है — **Day (2012)** इसी के ज़रिए सही शब्द (*mot juste*) ढूँढ़ने की कोशिश को समझाते हैं।',
           contrastTerm: 'Arbitrary symbolic counter / mechanical token',
           sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 214–218); Day (2012)',
         },
@@ -932,17 +980,26 @@ const suite: CourseStudySuite = {
         topic: 'Two Uses of “See” (*PI* II §xi, p. 193)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 193–195)',
         stem: 'At the opening of *Philosophical Investigations* Part II, section xi (p. 193), how does Wittgenstein characterize the “two uses of the word ‘see’”?',
+        stemHi: '*Philosophical Investigations* Part II, section xi (p. 193) की शुरुआत में Wittgenstein शब्द "see" के "दो उपयोगों" (two uses) को किस तरह अलग करते हैं?',
         options: [
           'Distinguishing the report of a perceived physical object or property (“I see this [face]”) from noticing a likeness or aspect (“I see a likeness between these two faces”), where the object itself has not changed yet is seen differently.',
           'Contrasting veridical optical perception of physical things with purely hallucinatory mental projections caused by expectation.',
           'Separating innate biological sight shared with animals from deductive propositional inference taught only in formal logic.',
           'Claiming that every ordinary visual act—even looking at a knife and fork—must always be described as “seeing X as Y.”',
         ],
+        optionsHi: [
+          'किसी भौतिक चीज़ या गुण की रिपोर्ट देना ("I see this [face]") बनाम किसी समानता या aspect को नोटिस करना ("I see a likeness between these two faces"), जहाँ वस्तु नहीं बदलती फिर भी अलग दिखती है।',
+          'भौतिक चीज़ों के सच्चे optical perception की तुलना केवल उम्मीद से पैदा हुए मानसिक भ्रम (hallucination) से करना।',
+          'जानवरों के साथ साझा जन्मजात दृष्टि को केवल formal logic में सिखाए जाने वाले deductive inference से अलग करना।',
+          'यह दावा करना कि हर साधारण देखने की क्रिया — यहाँ तक कि छुरी-काँटे को देखना भी — हमेशा "seeing X as Y" ही कहलाती है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'On p. 193 of *PI* II §xi, Wittgenstein opens with two uses of “see”: (1) pointing to/describing an object (*“I see this”*) vs. (2) noticing a likeness or aspect (*“I see a likeness between these two faces”*), exemplified by the duck-rabbit where *“I see that it has not changed; and yet I see it differently.”*',
         teachingTakeaway:
           'Aspect-seeing (*noticing an aspect*) is a distinct grammatical use of “see,” neither reducible to physical alteration nor equated with every ordinary object-report.',
+        explanationHi:
+          '*PI* II §xi (p. 193) में Wittgenstein "see" के दो grammatical उपयोग दिखाते हैं: पहला किसी वस्तु की ओर इशारा या वर्णन करना (*"I see this"*), और दूसरा किसी likeness या aspect को नोटिस करना (जैसे duck-rabbit में)। इसलिए सही विकल्प पहला है क्योंकि aspect-seeing देखने का एक अलग grammatical उपयोग है, न कि भौतिक बदलाव या हर आम दृश्य अनुभव का नाम।',
         distractorAnalysis: {
           1: {
             trapName: 'Hallucination Confusion',
@@ -969,17 +1026,26 @@ const suite: CourseStudySuite = {
         topic: 'Outgrowing *TLP* 5.5423 & Reference-Reference Model (*Laugier 2012*)',
         sourceAnchor: 'Wittgenstein, TLP 5.541–5.5423; Sandra Laugier (2012)',
         stem: 'According to Sandra Laugier (2012) and the textual arc from *Tractatus* 5.5423 to *PI* II §xi, what crucial limitation of the early *Tractatus* account of the Necker cube does later Wittgenstein outgrow?',
+        stemHi: 'Sandra Laugier (2012) और *Tractatus* 5.5423 से *PI* II §xi तक के बदलाव के अनुसार, बाद के Wittgenstein शुरुआती *Tractatus* के Necker cube विश्लेषण की किस बड़ी सीमा से आगे निकल जाते हैं?',
         options: [
           'The *Tractatus* claimed the Necker cube can only be seen in one geometric orientation at a time because of retinal fatigue.',
           'While *TLP* 5.5423 treated the two ways of seeing the Necker cube as perceiving two distinct logical *facts*, it remained tied to a reference-reference / pictorial correspondence model that later Wittgenstein dismantles by showing aspect and sense live in expressive practices rather than pre-semantic data.',
           'Later Wittgenstein abandoned the Necker cube entirely and concluded that only two-dimensional drawings like the duck-rabbit exhibit aspect shifts.',
           'In *PI* II §xi, Wittgenstein returned to Bertrand Russell’s judgment theory in order to re-introduce a unitary Cartesian subject behind propositions.',
         ],
+        optionsHi: [
+          '*Tractatus* का दावा था कि आँख की थकान के कारण Necker cube को एक समय में केवल एक ही ज्यामितीय दिशा में देखा जा सकता है।',
+          'भले ही *TLP* 5.5423 ने Necker cube को दो तरह से देखने को दो अलग तार्किक *facts* देखने के रूप में समझाया, फिर भी वह reference-reference / pictorial correspondence मॉडल से बँधा रहा, जिसे बाद के Wittgenstein तोड़कर दिखाते हैं कि aspect और sense हमारे expressive व्यवहार में रहते हैं।',
+          'बाद के Wittgenstein ने Necker cube को पूरी तरह छोड़ दिया और माना कि केवल duck-rabbit जैसे 2D चित्रों में ही aspect बदलता है।',
+          '*PI* II §xi में Wittgenstein ने Bertrand Russell के judgment सिद्धांत को वापस अपनाकर एक Cartesian subject को फिर से केंद्र में रख दिया।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *TLP* 5.5423, early Wittgenstein already resists Russell’s simple-subject model by saying we see two distinct *facts* in the Necker cube; yet as Laugier (2012) shows, later Wittgenstein outgrows the *Tractatus* reference-reference / bare-datum picture by locating sense (*Sinn*) and aspect in ordinary expression and forms of life.',
         teachingTakeaway:
           'Moving from *TLP* 5.5423 to *PI* II §xi replaces logical fact-atomism and reference-reference semantics with expressive, concept-laden perceptual practice.',
+        explanationHi:
+          '*TLP* 5.5423 में शुरुआती Wittgenstein ने Russell के सरल subject मॉडल का विरोध करते हुए कहा था कि Necker cube में हम दो अलग *facts* देखते हैं। लेकिन Laugier (2012) के अनुसार, बाद के Wittgenstein इस पुराने pictorial और reference-reference ढाँचे को छोड़कर दिखाते हैं कि अर्थ और aspect जीवंत expressive अभ्यासों में बसते हैं, इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Physiological Reduction of *TLP*',
@@ -1006,17 +1072,26 @@ const suite: CourseStudySuite = {
         topic: 'Continuous Aspect Perception (*Mulhall 2001*)',
         sourceAnchor: 'Stephen Mulhall (2001), “Seeing aspects,” pp. 246–268; PI II §xi (pp. 194–197)',
         stem: 'Consider the following Assertion and Reason regarding Stephen Mulhall’s (2001) reading of *PI* II §xi:\n**Assertion [A]:** For Mulhall, *continuous aspect perception* (*stetiges Sehen*)—not momentary puzzle-flips—reveals our fundamental, taken-for-granted relationship to pictures, faces, and words.\n**Reason [R]:** In everyday life we first perceive flat geometric strokes as a neutral pre-semantic datum and then perform an explicit conscious inference to recognize a human face or picture-rabbit.',
+        stemHi: '*PI* II §xi पर Stephen Mulhall (2001) के विश्लेषण के बारे में नीचे दिए गए Assertion और Reason पर विचार कीजिए:\n**Assertion [A]:** Mulhall के अनुसार, क्षणिक पहेली वाले बदलाव नहीं बल्कि *continuous aspect perception* (*stetiges Sehen*) तस्वीरों, चेहरों और शब्दों के साथ हमारे बुनियादी और स्वाभाविक संबंध को दिखाता है।\n**Reason [R]:** रोज़मर्रा के जीवन में हम पहले सपाट ज्यामितीय लकीरों को एक तटस्थ pre-semantic datum के रूप में देखते हैं और फिर सचेत inference लगाकर किसी इंसान के चेहरे या picture-rabbit को पहचानते हैं।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[A] is true: Mulhall (2001) emphasizes *continuous aspect perception* as our primary, effortless uptake of meaningful figures and faces. [R] is false: Mulhall argues the exact opposite—we immediately take a picture-rabbit to be a rabbit without first decoding neutral strokes or performing an inference.',
         teachingTakeaway:
           'Continuous aspect perception means immediacy of uptake without a two-stage “raw geometry first, inference second” assembly.',
+        explanationHi:
+          '[A] बिल्कुल सही है क्योंकि Mulhall (2001) *continuous aspect perception* को हमारे सहज और बुनियादी देखने के तरीके के रूप में रखते हैं। लेकिन [R] गलत है क्योंकि Mulhall ठीक इसके उलट कहते हैं — हम पहले कच्ची लकीरें देखकर बाद में inference नहीं लगाते, बल्कि picture-rabbit को सीधे rabbit के रूप में ही ग्रहण करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Two-Stage Empiricist Smuggle',
@@ -1043,17 +1118,26 @@ const suite: CourseStudySuite = {
         topic: 'Grammatical Place of “Noticing an Aspect” (*Dinishak 2013*)',
         sourceAnchor: 'J. Dinishak (2013), “Wittgenstein on the place of the concept: ‘Noticing an aspect’”; PI II §xi (pp. 197–202)',
         stem: 'Which of the following statements accurately capture J. Dinishak’s (2013) analysis of the grammatical place of “noticing an aspect” in *PI* II §xi?\n**I.** It sits solely within passive sensory reception, identical in grammar to seeing bright red.\n**II.** It occupies a hybrid conceptual space between seeing and thinking (“half visual experience, half thought”), displaying affinities with imagination and voluntary control.\n**III.** Its conceptual mastery is presupposed in its application: one can only see a figure *as* X if one possesses the relevant concepts and abilities.\n**IV.** Its primary criterion is an uncheckable “inner picture” inspected silently inside private consciousness.',
+        stemHi: '*PI* II §xi में "noticing an aspect" की grammatical स्थिति पर J. Dinishak (2013) के विश्लेषण को इनमें से कौन-से कथन सही ढंग से व्यक्त करते हैं?\n**I.** यह पूरी तरह निष्क्रिय sensory reception है, जिसका grammar चमकीला लाल रंग देखने जैसा ही है।\n**II.** यह देखने और सोचने के बीच एक मिला-जुला स्थान रखता है ("half visual experience, half thought"), और इसका संबंध कल्पना तथा इच्छा (voluntary control) से भी है।\n**III.** इसके प्रयोग के लिए conceptual mastery पहले से ज़रूरी है: कोई किसी आकृति को X *के रूप में* तभी देख सकता है जब उसके पास संबंधित concepts और कौशल हों।\n**IV.** इसका मुख्य पैमाना मन के अंदर चुपचाप देखी जाने वाली एक अनजाँची "inner picture" है।',
         options: [
           'I and IV only',
           'I, II, and III only',
           'II and IV only',
           'II and III only',
         ],
+        optionsHi: [
+          'केवल I और IV',
+          'केवल I, II, और III',
+          'केवल II और IV',
+          'केवल II और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Dinishak (2013) shows that noticing an aspect sits between seeing and thinking (**II**) and presupposes conceptual mastery/application (**III**). Statement **I** fails because seeing-as is partly subject to the will and concept-dependent unlike bare color sensations; **IV** fails because Wittgenstein dismantles the “inner picture” myth.',
         teachingTakeaway:
           '“Noticing an aspect” illuminates the grammar of psychological concepts precisely by refusing reduction to passive sensation (I) or private inner pictures (IV).',
+        explanationHi:
+          'Dinishak (2013) दिखाते हैं कि noticing an aspect देखने और सोचने के बीच की जगह लेता है (**II**) और इसके लिए पहले से conceptual mastery ज़रूरी होती है (**III**)। कथन **I** गलत है क्योंकि यह केवल निष्क्रिय sensation नहीं है, और **IV** गलत है क्योंकि Wittgenstein private inner picture को सिरे से खारिज करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Sensory-Private Hybrid Error',
@@ -1080,17 +1164,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Contrast: Inner-Picture Hypothesis vs. Grammatical Criterion',
         sourceAnchor: 'Wittgenstein, PI II §xi (pp. 196–201); TLP 5.5423; Laugier (2012)',
         stem: 'Consider the following formal diagnostic schema contrasting the **Inner-Picture Hypothesis (`IPH`)** of aspect-dawning with **Wittgenstein’s Grammatical Criterion (`WGC`)**:\nLet `ΔCopy` = “exact pencil copy of the seen figure changes,” `ΔAspect` = “subject undergoes aspect-dawning from duck to rabbit,” and `ΔExpr` = “subject’s conceptual application, tracing, and spontaneous expression change.”\nWhich logical diagnosis accurately captures Wittgenstein’s refutation of `IPH` in *PI* II §xi?',
+        stemHi: 'aspect-dawning के **Inner-Picture Hypothesis (`IPH`)** और **Wittgenstein के Grammatical Criterion (`WGC`)** की तुलना करने वाले इस तार्किक ढाँचे पर विचार कीजिए:\nमान लीजिए `ΔCopy` = "देखी गई आकृति की सटीक पेंसिल copy बदलती है", `ΔAspect` = "व्यक्ति में duck से rabbit का aspect-dawning होता है", और `ΔExpr` = "व्यक्ति के conceptual प्रयोग, रेखा खींचने के ढंग और सहज अभिव्यक्ति में बदलाव आता है"।\n*PI* II §xi में Wittgenstein द्वारा `IPH` के खंडन को कौन-सा विकल्प सही रूप में दर्शाता है?',
         options: [
           '(`IPH` → `ΔCopy`) ∧ `ΔAspect` ∧ `¬ΔCopy` ⊢ `¬IPH`; whereas `WGC` models `ΔAspect` ↔ (`ΔExpr` within conceptual mastery) without positing an inner picture.',
           '(`IPH` ↔ `ΔExpr`) ∧ `ΔCopy` ⊢ `IPH`, proving an inner mental picture alters physical geometry.',
           '`ΔAspect` → (`¬ΔExpr` ∧ `ΔCopy`), showing aspect shifts leave linguistic behavior identical while altering retinal outlines.',
           '`TLP 5.5423` entails `IPH` because seeing two facts in the Necker cube requires copying two geometrically distinct triangles.',
         ],
+        optionsHi: [
+          '(`IPH` → `ΔCopy`) ∧ `ΔAspect` ∧ `¬ΔCopy` ⊢ `¬IPH`; जबकि `WGC` बिना किसी inner picture को माने `ΔAspect` ↔ (conceptual mastery के भीतर `ΔExpr`) को दर्शाता है।',
+          '(`IPH` ↔ `ΔExpr`) ∧ `ΔCopy` ⊢ `IPH`, जो साबित करता है कि अंदरूनी मानसिक तस्वीर भौतिक ज्यामिति बदल देती है।',
+          '`ΔAspect` → (`¬ΔExpr` ∧ `ΔCopy`), जो दिखाता है कि aspect बदलने पर भाषायी व्यवहार वही रहता है पर आँख की बाहरी रेखा बदल जाती है।',
+          '`TLP 5.5423` से `IPH` सिद्ध होता है क्योंकि Necker cube में दो facts देखने के लिए दो अलग ज्यामितीय त्रिभुज बनाने पड़ते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Wittgenstein uses Modus Tollens against `IPH`: if seeing a new aspect meant seeing a new inner picture-object (`IPH`), an exact copy of what is seen would differ (`ΔCopy`). Since `ΔAspect` occurs while `¬ΔCopy` holds, `IPH` collapses, and `WGC` anchors `ΔAspect` in public expressive/conceptual criteria (`ΔExpr`).',
         teachingTakeaway:
           'An identical drawing proves the shift is not a change in a depicted object—whether outer ink or ghostly inner picture.',
+        explanationHi:
+          'Wittgenstein यहाँ Modus Tollens इस्तेमाल करते हैं: अगर नया aspect देखने का मतलब मन में नई तस्वीर देखना (`IPH`) होता, तो उसकी सटीक copy भी बदलनी चाहिए थी (`ΔCopy`)। चूँकि `ΔAspect` होता है लेकिन `¬ΔCopy` बना रहता है, इसलिए `IPH` खारिज हो जाता है और असली पैमाना `ΔExpr` तथा conceptual mastery में तय होता है।',
         distractorAnalysis: {
           1: {
             trapName: 'False Affirmation of `ΔCopy`',
@@ -1119,17 +1212,26 @@ const suite: CourseStudySuite = {
         topic: 'Helmholtz’s Unconscious Inference vs. Seeing (*PI* II §xi, p. 212)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 202–213, esp. p. 212)',
         stem: 'Why does Wittgenstein reject Hermann von Helmholtz’s empiricist model that treats aspect-seeing as an unconscious inference or interpretation (*Deutung*) added to neutral sensory data?',
+        stemHi: 'Wittgenstein Hermann von Helmholtz के उस empiricist मॉडल को क्यों खारिज करते हैं जो aspect-seeing को तटस्थ sensory data पर जोड़ा गया unconscious inference या interpretation (*Deutung*) मानता है?',
         options: [
           'Because interpreting (*Deuten*) is an active doing—forming falsifiable hypotheses—whereas seeing an aspect is a perceptual state (*Zustand*) not verified like a hypothesis.',
           'Because Helmholtz denied that past experience plays any role in human vision.',
           'Because Wittgenstein proved empirically that the human retina directly detects “duck” and “rabbit” molecules without brain processing.',
           'Because interpretations are always conscious, whereas Wittgenstein believed aspect-seeing is strictly unconscious.',
         ],
+        optionsHi: [
+          'क्योंकि interpreting (*Deuten*) एक सक्रिय काम है — जाँची जा सकने वाली hypotheses बनाना — जबकि aspect देखना एक perceptual state (*Zustand*) है जिसे hypothesis की तरह सत्यापित नहीं किया जाता।',
+          'क्योंकि Helmholtz ने इस बात से इनकार किया था कि पिछले अनुभव की मानव दृष्टि में कोई भूमिका होती है।',
+          'क्योंकि Wittgenstein ने प्रयोग से साबित किया कि आँख की रेटिना बिना दिमाग़ के ही सीधे "duck" और "rabbit" के अणु पहचान लेती है।',
+          'क्योंकि interpretations हमेशा सचेत होते हैं, जबकि Wittgenstein मानते थे कि aspect-seeing पूरी तरह अचेत होता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'On *PI* II §xi (p. 212), Wittgenstein draws a crisp grammatical divide: *“To interpret is to think, to do something; seeing is a state.”* When we interpret, we form hypotheses that can prove false; seeing the rabbit-aspect is not making a conjecture about neutral ink.',
         teachingTakeaway:
           'Seeing is a *state* (*Zustand*); interpreting (*Deuten*) is a falsifiable *action/hypothesis*.',
+        explanationHi:
+          '*PI* II §xi (p. 212) में Wittgenstein साफ फर्क करते हैं: *"To interpret is to think, to do something; seeing is a state."* Interpretation में हम ऐसे अनुमान लगाते हैं जो गलत साबित हो सकते हैं, जबकि rabbit-aspect देखना कोई अनुमान लगाना नहीं बल्कि एक perceptual state (*Zustand*) है। इसलिए पहला विकल्प सटीक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Helmholtz Summary',
@@ -1156,17 +1258,26 @@ const suite: CourseStudySuite = {
         topic: 'Critique of Gestalt “Visual Organization” (*PI* II §xi, p. 196 / pp. 205–208)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 196, 205–208)',
         stem: 'In *PI* II §xi, what mistake does Wittgenstein diagnose when Gestalt psychology treats “visual organization” (*Organisation*) as a feature on the same footing as color and shape?',
+        stemHi: '*PI* II §xi में जब Gestalt psychology "visual organization" (*Organisation*) को रंग और आकार के बराबर का गुण मानती है, तो Wittgenstein इसमें क्या गलती पकड़ते हैं?',
         options: [
           'It wrongly assumes color and shape are learned culturally while organization is strictly linguistic.',
           'It misleads us into treating the inner visual impression as a quasi-material private object whose hidden structural parts rearrange during an aspect shift.',
           'It underestimates the importance of figure-ground reversals like the cross and convex-concave steps.',
           'It reduces all visual perception to deliberate verbal interpretation (*Deutung*).',
         ],
+        optionsHi: [
+          'यह गलती से मान लेती है कि रंग और आकार संस्कृति से सीखे जाते हैं जबकि organization पूरी तरह भाषायी है।',
+          'यह हमें भ्रमित करती है कि हमारा अंदरूनी visual impression किसी भौतिक निजी वस्तु जैसा है जिसके छिपे हिस्से aspect बदलते समय अंदर ही अंदर फिर से जम जाते हैं।',
+          'यह cross और convex-concave सीढ़ियों जैसे figure-ground reversals के महत्व को कम आँकती है।',
+          'यह पूरे दृश्य अनुभव को जानबूझकर की गई मौखिक व्याख्या (*Deutung*) में बदल देती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Wittgenstein warns (*PI* II §xi, p. 196, pp. 205–208) against putting “organization” on par with color and shape: doing so models the visual impression as an **inner object** that literally rearranges itself internally, reviving the “inner picture” illusion.',
         teachingTakeaway:
           'Wittgenstein embraces Gestalt phenomena (figure-ground, convex-concave) while rejecting the reification of *organization* as an inner object-property.',
+        explanationHi:
+          'Wittgenstein (*PI* II §xi, p. 196, pp. 205–208) सावधान करते हैं कि "organization" को रंग और आकार के स्तर पर रखने से हम visual impression को एक **inner object** समझने लगते हैं जो भीतर से बदलता है। इससे वही पुरानी "inner picture" की भूल लौट आती है, इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Inversion of Gestalt Claims',
@@ -1193,17 +1304,26 @@ const suite: CourseStudySuite = {
         topic: 'Köhler’s Isomorphism Principle (*Ayob 2009*)',
         sourceAnchor: 'Gloria Ayob (2009), “The aspect-perception passages: A critical investigation of Köhler’s isomorphism principle”',
         stem: 'Evaluate the following Assertion and Reason based on Gloria Ayob (2009):\n**Assertion [A]:** Wittgenstein’s remarks in *PI* II §xi undermine Wolfgang Köhler’s **isomorphism principle** as an adequate philosophical account of aspect-perception.\n**Reason [R]:** Psychophysical isomorphism assumes that structural order in an inner “phenomenal field” mirrors cortical electrical field topology, thereby conflating empirical neuro-physiology with the conceptual and public criteria that determine what aspect a person sees.',
+        stemHi: 'Gloria Ayob (2009) के आधार पर नीचे दिए गए Assertion और Reason का मूल्यांकन कीजिए:\n**Assertion [A]:** *PI* II §xi में Wittgenstein की टिप्पणियाँ Wolfgang Köhler के **isomorphism principle** को aspect-perception के दार्शनिक विवरण के रूप में अपर्याप्त साबित करती हैं।\n**Reason [R]:** Psychophysical isomorphism यह मानता है कि अंदरूनी "phenomenal field" का ढाँचा cortical electrical field topology की नकल करता है, जिससे empirical neuro-physiology और aspect तय करने वाले conceptual व सार्वजनिक criteria आपस में उलझ जाते हैं।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is true, but [R] is false.',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is false, and [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] गलत है, और [R] भी गलत है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Both [A] and [R] are true, and [R] accurately explains [A]: Ayob (2009) shows that Köhler’s isomorphism treats phenomenal organization as an inner spatial object mapped to brain fields, ignoring that seeing an aspect *as* a rabbit or triangle-fallen-over depends on conceptual mastery and public criteria rather than cortical geometry.',
         teachingTakeaway:
           'Cortical field topology may be a causal correlate of vision, but it cannot supply the *grammatical criteria* of aspect-seeing.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] सीधे [A] को समझाता है। Ayob (2009) दिखाती हैं कि Köhler का isomorphism सिद्धांत phenomenal organization को दिमाग़ी fields से जुड़ा एक अंदरूनी spatial object मान लेता है और यह भूल जाता है कि किसी आकृति को rabbit या triangle *के रूप में* देखने के पैमाने conceptual और सार्वजनिक होते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Explanation Disconnect Trap',
@@ -1230,17 +1350,26 @@ const suite: CourseStudySuite = {
         topic: 'Dissolving Nativism vs. Empiricism (*Stromberg 1980*)',
         sourceAnchor: 'W. H. Stromberg (1980), “Wittgenstein and the nativism–empiricism controversy”; PI II §xi (pp. 208–213)',
         stem: 'According to W. H. Stromberg (1980), how does Wittgenstein’s discussion of aspect-seeing outgrow the classical **nativism–empiricism controversy**?\n**I.** Both empiricism (Helmholtz) and nativism (Köhler) wrongly search for hidden *internal causal mechanisms*—learned unconscious inferences vs. innate brain fields—to explain perceptual meaning.\n**II.** Wittgenstein shifts focus from internal mechanisms to *grammatical criteria*: what a perceiver can apply, point out, and express given conceptual mastery.\n**III.** Wittgenstein ultimately endorses Helmholtz’s raw sense-datum atomism because aspect-seeing requires cultural learning.\n**IV.** In *PI* II §xi (e.g., the triangle seen as a mountain, wedge, or arrow), conceptual repertoire and technique are shown to be internal to seeing-as.',
+        stemHi: 'W. H. Stromberg (1980) के अनुसार, Wittgenstein की aspect-seeing चर्चा पारंपरिक **nativism–empiricism विवाद** से किस तरह आगे निकलती है?\n**I.** Empiricism (Helmholtz) और nativism (Köhler) दोनों ही गलत ढंग से अर्थ समझाने के लिए छिपे हुए *internal causal mechanisms* — सीखे हुए unconscious inferences बनाम जन्मजात brain fields — की तलाश करते हैं।\n**II.** Wittgenstein ध्यान को अंदरूनी तंत्र से हटाकर *grammatical criteria* पर लाते हैं: conceptual mastery होने पर व्यक्ति क्या लागू कर सकता है, क्या दिखा सकता है और क्या व्यक्त कर सकता है।\n**III.** Wittgenstein अंततः Helmholtz के कच्चे sense-datum atomism का समर्थन करते हैं क्योंकि aspect-seeing के लिए सांस्कृतिक सीखना ज़रूरी है।\n**IV.** *PI* II §xi में (जैसे त्रिभुज को पहाड़, पच्चर या तीर के रूप में देखना) conceptual repertoire और तकनीक को seeing-as का आंतरिक हिस्सा दिखाया गया है।',
         options: [
           'I and III only',
           'II and III only',
           'I, III, and IV only',
           'I, II, and IV only',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I, III, और IV',
+          'केवल I, II, और IV',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Stromberg (1980) proves statements **I**, **II**, and **IV**: Wittgenstein rejects the shared internalist premise of both nativism and empiricism (**I**), replacing it with grammatical criteria and conceptual application (**II**, **IV**). Statement **III** is false because requiring conceptual mastery does NOT endorse raw pre-semantic sense-datum atomism.',
         teachingTakeaway:
           'Conceptual learning is *not* Helmholtzian atomism: Wittgenstein rejects bare sense-data and innate inner-pictures alike.',
+        explanationHi:
+          'Stromberg (1980) दिखाते हैं कि कथन **I**, **II**, और **IV** सही हैं: Wittgenstein nativism और empiricism दोनों की साझा internalist धारणा को छोड़कर grammatical criteria और conceptual प्रयोग पर जोर देते हैं। कथन **III** गलत है क्योंकि conceptual सीखने का मतलब Helmholtz का कच्चा sense-datum atomism स्वीकार करना नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Empiricist Collapse Trap',
@@ -1267,17 +1396,26 @@ const suite: CourseStudySuite = {
         topic: 'Triadic Diagnostic Map: Empiricism, Gestalt & Wittgenstein',
         sourceAnchor: 'PI II §xi (pp. 202–213); Stromberg (1980); Ayob (2009)',
         stem: 'Let `Raw` = “pre-semantic neutral sensory datum exists,” `Deut` = “aspect-seeing is an inferential hypothesis,” `Iso` = “aspect-seeing is inner phenomenal organization mirrored by cortical topology,” and `Crit` = “criteria of aspect-seeing lie in conceptual mastery, voluntary uptake, and public expression.”\nWhich formal conjunction accurately maps **(1) Helmholtz, (2) Köhler, and (3) Later Wittgenstein**?',
+        stemHi: 'मान लीजिए `Raw` = "pre-semantic तटस्थ sensory datum मौजूद है", `Deut` = "aspect-seeing एक inferential hypothesis है", `Iso` = "aspect-seeing अंदरूनी phenomenal organization है जो cortical topology से मेल खाती है", और `Crit` = "aspect-seeing के पैमाने conceptual mastery, ऐच्छिक ग्रहण और सार्वजनिक अभिव्यक्ति में हैं"।\nइनमें से कौन-सा तार्किक संयोजन **(1) Helmholtz, (2) Köhler, और (3) बाद के Wittgenstein** को ठीक से दर्शाता है?',
         options: [
           '(1) `¬Raw ∧ Iso`, (2) `Raw ∧ Deut`, (3) `Crit ∧ Iso`',
           '(1) `Raw ∧ Deut`, (2) `¬Raw ∧ Iso`, (3) `¬Raw ∧ ¬Deut ∧ ¬Iso ∧ Crit`',
           '(1) `Raw ∧ Crit`, (2) `Deut ∧ Iso`, (3) `Raw ∧ ¬Deut ∧ Crit`',
           '(1) `¬Deut ∧ Iso`, (2) `¬Raw ∧ Deut`, (3) `Deut ∧ Crit`',
         ],
+        optionsHi: [
+          '(1) `¬Raw ∧ Iso`, (2) `Raw ∧ Deut`, (3) `Crit ∧ Iso` (गलत क्रम)',
+          '(1) `Raw ∧ Deut`, (2) `¬Raw ∧ Iso`, (3) `¬Raw ∧ ¬Deut ∧ ¬Iso ∧ Crit` (सटीक मेल)',
+          '(1) `Raw ∧ Crit`, (2) `Deut ∧ Iso`, (3) `Raw ∧ ¬Deut ∧ Crit` (अधूरा मेल)',
+          '(1) `¬Deut ∧ Iso`, (2) `¬Raw ∧ Deut`, (3) `Deut ∧ Crit` (विपरीत मेल)',
+        ],
         correctIndex: 1,
         correctExplanation:
           '(1) Helmholtz affirms pre-semantic sensory atoms (`Raw`) plus unconscious inferential interpretation (`Deut`). (2) Köhler rejects atomistic `Raw` (`¬Raw`) in favor of holistic Gestalt fields mirrored cortically (`Iso`). (3) Later Wittgenstein outgrows both by rejecting `Raw`, `Deut`, and `Iso` (`¬Raw ∧ ¬Deut ∧ ¬Iso`), grounding aspect-seeing in grammatical criteria (`Crit`).',
         teachingTakeaway:
           'Wittgenstein’s third way negates *all three* psychological posits—raw data (`Raw`), interpretation (`Deut`), and cortical-picture isomorphism (`Iso`)—in favor of `Crit`.',
+        explanationHi:
+          'Helmholtz कच्चे sensory atoms (`Raw`) और unconscious inference (`Deut`) को मानते हैं। Köhler atomism को नकारते हैं (`¬Raw`) और cortical isomorphism (`Iso`) को अपनाते हैं। बाद के Wittgenstein इन तीनों मनोवैज्ञानिक कल्पनाओं (`Raw`, `Deut`, `Iso`) को नकारकर केवल सार्वजनिक grammatical criteria (`Crit`) को अपनाते हैं, इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Swapped Schools + Syncretism',
@@ -1306,17 +1444,26 @@ const suite: CourseStudySuite = {
         topic: 'Novelty and Surprise in Mathematics (*Floyd 2012*)',
         sourceAnchor: 'Juliet Floyd (2012), “On being surprised: Wittgenstein on aspect perception, logic, and mathematics”',
         stem: 'How does Juliet Floyd (2012) explain genuine **surprise and novelty** in mathematics using Wittgenstein’s account of aspect perception?',
+        stemHi: 'Juliet Floyd (2012) Wittgenstein के aspect perception के ज़रिए गणित में सच्चे **आश्चर्य और नवीनता (surprise and novelty)** को कैसे समझाती हैं?',
         options: [
           'A mathematical proof reorganizes familiar symbolic configurations so that a new aspect (internal relation) dawns on us—producing genuine conceptual surprise while fixing a new normative rule without Platonic objects.',
           'Mathematicians use empirical telescopes to discover pre-existing Platonic numbers hidden in abstract space.',
           'Mathematical theorems are arbitrary empirical generalizations that surprise us whenever physical experiments fail.',
           'Every mathematical proof is literally an optical illusion like the Müller-Lyer lines that deceives the eye.',
         ],
+        optionsHi: [
+          'गणितीय proof पहले से परिचित प्रतीकों को नए ढंग से व्यवस्थित करता है जिससे एक नया aspect (internal relation) उभरता है — यह बिना Platonic वस्तुओं के सच्चा वैचारिक आश्चर्य देता है और एक नया normative नियम तय करता है।',
+          'गणितज्ञ abstract space में छिपी पहले से मौजूद Platonic संख्याओं को देखने के लिए empirical दूरबीन का उपयोग करते हैं।',
+          'गणितीय theorems मनमाने empirical अनुमान हैं जो तब हमें चौंकाते हैं जब भौतिक प्रयोग असफल हो जाते हैं।',
+          'हर गणितीय proof सचमुच Müller-Lyer लकीरों जैसा एक optical illusion है जो आँखों को धोखा देता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Floyd (2012) shows Wittgenstein reconciles mathematical *novelty* and *necessity* via aspect-dawning: proofs rearrange our signs to reveal unforeseen internal relations (*aspects*), yielding real conceptual surprise that then sets a binding grammatical norm.',
         teachingTakeaway:
           'In mathematics, *aspect-dawning* gives us **conceptual discovery without Platonism** and **necessity without mechanical tautology**.',
+        explanationHi:
+          'Floyd (2012) दिखाती हैं कि aspect-dawning के ज़रिए गणित में *नवीनता* और *अनिवार्यता* दोनों एक साथ समझ आ जाती हैं: proof हमारे संकेतों को नए रूप में रखकर अनदेखे internal relations (*aspects*) दिखाता है, जिससे सच्चा आश्चर्य होता है और वही आगे के लिए बाध्यकारी नियम बन जाता है। इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Platonist Realism Trap',
@@ -1343,17 +1490,26 @@ const suite: CourseStudySuite = {
         topic: 'Internal Relations & Aspect-Dawning (*PI* II §xi, p. 212)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 212); Floyd (2012)',
         stem: 'On *PI* II §xi (p. 212), Wittgenstein writes that what we perceive in the dawning of an aspect is not a property of the object, but what?',
+        stemHi: '*PI* II §xi (p. 212) में Wittgenstein लिखते हैं कि किसी aspect के उभरने (dawning) पर हम वस्तु का कोई गुण नहीं देखते, बल्कि क्या देखते हैं?',
         options: [
           'A private unconscious inference constructed from past retinal memories.',
           'An **internal relation** (*interne Relation*) between the figure and other objects.',
           'A contingent external causal correlation between cortical neurons and vocal chords.',
           'An arbitrary metaphorical comparison that can be paraphrased without remainder.',
         ],
+        optionsHi: [
+          'पुरानी retinal यादों से बना एक निजी unconscious inference।',
+          'उस आकृति और अन्य वस्तुओं के बीच एक **internal relation** (*interne Relation*)।',
+          'Cortical neurons और स्वर-तंतुओं के बीच एक आकस्मिक बाहरी causal correlation।',
+          'एक मनमानी रूपक तुलना जिसे बिना कुछ खोए साधारण शब्दों में बदला जा सकता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'On *PI* II §xi (p. 212), Wittgenstein explicitly writes: *“What I perceive in the dawning of an aspect is not a property of the object, but an internal relation between it and other objects”*—a remark central to Floyd’s (2012) link to logic and mathematics.',
         teachingTakeaway:
           'Noticing an aspect reveals an **internal (structural/conceptual) relation**, explaining its direct link to logical and mathematical proof.',
+        explanationHi:
+          '*PI* II §xi (p. 212) में Wittgenstein साफ लिखते हैं कि aspect-dawning में हम वस्तु का कोई गुण नहीं बल्कि *"an internal relation between it and other objects"* देखते हैं। यही remark Floyd (2012) के लिए दृश्य aspect और गणितीय-तार्किक proof के बीच सीधा पुल बनाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Helmholtzian Intrusion',
@@ -1380,17 +1536,26 @@ const suite: CourseStudySuite = {
         topic: 'Aspect-Recognition in Philosophy & Mathematics (*Hymers 2021*)',
         sourceAnchor: 'Michael Hymers (2021), “Wittgenstein on aspect-recognition in philosophy and mathematics”',
         stem: 'Which of the following accurately reflect Michael Hymers’s (2021) account of **aspect-recognition** in philosophy and mathematics?\n**I.** Aspect-recognition illuminates Wittgenstein’s philosophical method of **perspicuous representation (*übersichtliche Darstellung*)**—seeing connections among familiar uses to break captivating metaphysical pictures.\n**II.** In mathematics, recognizing an aspect in a proof-diagram or construction enables understanding without appealing to supernatural Platonic intuition.\n**III.** Because aspect-recognition involves seeing differently, Hymers concludes Wittgenstein abandons rational argument for purely arbitrary subjective preferences.\n**IV.** Both philosophical clarification and mathematical proof rearrange elements already open to view rather than excavating hidden empirical facts.',
+        stemHi: 'दर्शन और गणित में **aspect-recognition** पर Michael Hymers (2021) के विचार को इनमें से कौन-से कथन ठीक से दर्शाते हैं?\n**I.** Aspect-recognition Wittgenstein की दार्शनिक विधि **perspicuous representation (*übersichtliche Darstellung*)** को स्पष्ट करता है — परिचित प्रयोगों के बीच संबंध देखकर भ्रामक metaphysical तस्वीरों को तोड़ना।\n**II.** गणित में किसी proof-diagram या रचना के aspect को पहचानना बिना किसी अलौकिक Platonic intuition के समझ पैदा करता है।\n**III.** चूँकि aspect-recognition में अलग ढंग से देखना शामिल है, इसलिए Hymers मानते हैं कि Wittgenstein तार्किक बहस छोड़कर पूरी तरह मनमानी निजी पसंद अपना लेते हैं।\n**IV.** दार्शनिक स्पष्टीकरण और गणितीय proof दोनों छिपे हुए empirical तथ्य खोदने के बजाय पहले से सामने मौजूद तत्वों को नए ढंग से व्यवस्थित करते हैं।',
         options: [
           'I and III only',
           'II and III only',
           'I, II, and IV only',
           'I, II, III, and IV',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल II और III',
+          'केवल I, II, और IV',
+          'I, II, III, और IV सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Hymers (2021) links aspect-recognition to *übersichtliche Darstellung* (**I**), non-Platonic mathematical proof-understanding (**II**), and rearranging what lies open to view (**IV**). Statement **III** is false because aspect-recognition is anchored in publicly shareable structural comparisons and rigorous grammatical work, not arbitrary whim.',
         teachingTakeaway:
           'Hymers (2021) shows *aspect-recognition* bridges mathematical proof and therapeutic philosophical clarification.',
+        explanationHi:
+          'Hymers (2021) aspect-recognition को *übersichtliche Darstellung* (**I**), गैर-Platonic गणितीय समझ (**II**) और सामने मौजूद चीज़ों के पुनर्व्यवस्थापन (**IV**) से जोड़ते हैं। कथन **III** गलत है क्योंकि aspect-recognition मनमानी निजी पसंद नहीं बल्कि नियमों और साझा अभ्यास से जुड़ा तार्किक तरीका है।',
         distractorAnalysis: {
           0: {
             trapName: 'Relativist Caricature Trap',
@@ -1417,17 +1582,26 @@ const suite: CourseStudySuite = {
         topic: 'Aspect Perception & Rule-Following (*Connelly 2025*)',
         sourceAnchor: 'James Connelly (2025), “Aspect perception and rule-following in Wittgenstein’s Philosophical Investigations”; PI I §201, §219 & II §xi',
         stem: 'Assess the following Assertion and Reason regarding James Connelly (2025):\n**Assertion [A]:** Connelly argues that *PI* II §xi’s account of aspect perception directly illuminates *PI* I’s rule-following remarks (*§§138–242*), showing how a mathematician or speaker grasps a rule without falling into an infinite regress of interpretations (*PI* I §201).\n**Reason [R]:** Just as seeing an aspect is an immediate, trained, concept-dependent perceptual uptake rather than a hypothesis (*Deutung*), obeying a rule in practice (*PI* I §219) involves directly seeing the sign’s normative direction within a shared technique rather than interposing an interpretive formula.',
+        stemHi: 'James Connelly (2025) के संबंध में नीचे दिए गए Assertion और Reason का मूल्यांकन कीजिए:\n**Assertion [A]:** Connelly का तर्क है कि *PI* II §xi का aspect perception विश्लेषण सीधे *PI* I के rule-following प्रसंगों (*§§138–242*) को स्पष्ट करता है, और दिखाता है कि गणितज्ञ या वक्ता बिना अनंत interpretations के regress (*PI* I §201) में फँसे नियम को कैसे पकड़ता है।\n**Reason [R]:** जिस तरह aspect देखना कोई hypothesis (*Deutung*) नहीं बल्कि एक तुरंत, प्रशिक्षित और concept-आधारित ग्रहण है, उसी तरह अभ्यास में नियम का पालन करना (*PI* I §219) बीच में कोई interpretive formula रखे बिना साझा तकनीक में संकेत की normative दिशा को सीधे देखना है।',
         options: [
           '[A] is true, but [R] is false.',
           '[A] is false, but [R] is true.',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Both [A] and [R] are true, and [R] provides the exact conceptual bridge argued by Connelly (2025): non-interpretive rule-following (*PI* I §201, §219) and non-interpretive aspect-perception (*PI* II §xi) share the same grammatical refusal of mentalistic *Deutung* in favor of trained normative practice.',
         teachingTakeaway:
           '*PI* I §201 (“grasping a rule which is not an interpretation”) and *PI* II §xi (“seeing an aspect is not interpreting”) are twin halves of one anti-interpretationalist insight.',
+        explanationHi:
+          '[A] और [R] दोनों सही हैं और [R] ठीक उसी वैचारिक पुल को बताता है जिसे Connelly (2025) पेश करते हैं। *PI* I §201 (नियम को बिना interpretation के पकड़ना) और *PI* II §xi (aspect देखना interpretation नहीं है) एक ही anti-interpretationalist अंतर्दृष्टि के दो हिस्से हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Rule-Skeptic Bias',
@@ -1454,17 +1628,26 @@ const suite: CourseStudySuite = {
         topic: 'Formal Structure of the Rule-Interpretation Regress vs. Aspect-Grasp',
         sourceAnchor: 'Wittgenstein, PI I §201; Connelly (2025); Floyd (2012)',
         stem: 'Consider the following formalization of the **Interpretationalist Rule Thesis (`IRT`)**:\n`∀R (Applies(S, R) → ∃I (Interprets(S, R, I) ∧ Applies(S, I)))`\nwhere every interpretation `I` is itself a rule/sign requiring a further interpretation `I′` (`∀I → ∃I′`).\nAccording to Connelly (2025) and *PI* I §201 + II §xi, what does this formal schema demonstrate?',
+        stemHi: '**Interpretationalist Rule Thesis (`IRT`)** के इस तार्किक रूप पर विचार कीजिए:\n`∀R (Applies(S, R) → ∃I (Interprets(S, R, I) ∧ Applies(S, I)))`\nजहाँ हर interpretation `I` स्वयं एक नियम या संकेत है जिसे एक और interpretation `I′` चाहिए (`∀I → ∃I′`)।\nConnelly (2025) और *PI* I §201 + II §xi के अनुसार यह ढाँचा क्या सिद्ध करता है?',
         options: [
           'It proves that mathematical necessity is impossible, so mathematicians must rely on empirical trial and error.',
           'It validates Helmholtz’s unconscious inference by showing that `I₁, I₂, …` terminate in an unconscious cortical formula.',
           'Because `IRT` forces a non-terminating regress (`I₁ → I₂ → I₃ → …`), there must be a non-interpretive uptake of rules—modeled on **continuous aspect-perception and trained practice**—where `Applies(S, R)` holds without `Interprets(S, R, I)`.',
           'It shows that grasping a rule in a flash (`PI` I §151) is an infallible inner mental state that logically guarantees every future calculation.',
         ],
+        optionsHi: [
+          'यह साबित करता है कि गणितीय अनिवार्यता असंभव है, इसलिए गणितज्ञों को केवल empirical trial and error पर निर्भर रहना चाहिए।',
+          'यह दिखाकर Helmholtz के unconscious inference को सही ठहराता है कि `I₁, I₂, …` एक अचेत cortical formula पर जाकर रुकते हैं।',
+          'चूँकि `IRT` एक न रुकने वाला regress (`I₁ → I₂ → I₃ → …`) पैदा करता है, इसलिए नियमों का गैर-व्याख्यात्मक ग्रहण होना ही चाहिए — जो **continuous aspect-perception और प्रशिक्षित अभ्यास** जैसा है — जहाँ बिना `Interprets(S, R, I)` के `Applies(S, R)` लागू होता है।',
+          'यह दिखाता है कि एक झलक में नियम समझ लेना (`PI` I §151) एक अचूक अंदरूनी मानसिक अवस्था है जो हर भावी गणना की गारंटी देती है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Under `IRT`, applying any rule `R` requires applying an interpretation `I`, which by the same universal quantifier requires `I′`, ad infinitum—rendering application impossible! Wittgenstein (*PI* I §201) and Connelly (2025) halt the regress by negating `IRT`: there is a non-interpretive grasp of rules grounded in trained practice and aspectual uptake.',
         teachingTakeaway:
           'Rejecting `IRT` does not reject rules—it exposes that **meaningful rule-following, like aspect-seeing, operates without intermediary interpretations**.',
+        explanationHi:
+          '`IRT` के तहत किसी भी नियम `R` को लागू करने के लिए पहले `I` लागू करना होगा, फिर `I′`, और यह सिलसिला कभी खत्म नहीं होगा। Wittgenstein (*PI* I §201) और Connelly (2025) इस regress को यह दिखाकर रोकते हैं कि नियमों का पालन aspect-seeing की तरह बिना बीच के interpretation के सीधे प्रशिक्षित अभ्यास में होता है, इसलिए तीसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Nihilistic Skepticism Error',
@@ -1493,17 +1676,26 @@ const suite: CourseStudySuite = {
         topic: 'Aspect Blindness & Lacking a Musical Ear (*PI* II §xi, pp. 213–214)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 213–214)',
         stem: 'On *PI* II §xi (pp. 213–214), to what everyday human variation does Wittgenstein explicitly compare **aspect blindness (*Aspektblindheit*)**?',
+        stemHi: '*PI* II §xi (pp. 213–214) में Wittgenstein **aspect blindness (*Aspektblindheit*)** की सीधी तुलना रोज़मर्रा के किस मानवीय अंतर से करते हैं?',
         options: [
           'Lacking a musical ear (being tone-deaf to musical phrasing and expression).',
           'Total physiological blindness caused by damage to the optic nerve.',
           'Complete inability to learn grammatical syntax or count objects.',
           'Suffering from paranoid delusions about everyday furniture.',
         ],
+        optionsHi: [
+          'Musical ear न होना (संगीत के उतार-चढ़ाव और भाव के प्रति tone-deaf होना)।',
+          'Optic nerve को नुकसान होने के कारण पूरी तरह शारीरिक अंधापन।',
+          'व्याकरण के नियम सीखने या चीज़ें गिनने में पूरी तरह असमर्थता।',
+          'रोज़मर्रा के फर्नीचर के बारे में शक और भ्रम (paranoid delusions) होना।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'On *PI* II §xi (p. 214), Wittgenstein writes that aspect-blindness will be *“akin to the lack of a ‘musical ear’”*—an inability to experience aesthetic/expressive aspects despite intact physical vision and instrumental rule-use.',
         teachingTakeaway:
           'Aspect blindness is *not* physical blindness or grammatical incompetence; it is a deficit in expressive, aesthetic, and physiognomic responsiveness.',
+        explanationHi:
+          '*PI* II §xi (p. 214) में Wittgenstein साफ लिखते हैं कि aspect-blindness *"lack of a ’musical ear’"* जैसा होगा। यानी आँखें ठीक होने और साधारण नियम चलाने के बावजूद ऐसा व्यक्ति भावपूर्ण और सौंदर्यात्मक पहलू अनुभव नहीं कर पाता, इसलिए पहला विकल्प सही है।',
         distractorAnalysis: {
           1: {
             trapName: 'Literal Optical Blindness Trap',
@@ -1530,17 +1722,26 @@ const suite: CourseStudySuite = {
         topic: 'Secondary Sense (*Sekundäre Bedeutung*, *PI* II §xi, p. 216)',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (p. 216)',
         stem: 'When Wittgenstein remarks on *PI* II §xi (p. 216) that he inclines decisively toward saying **“Wednesday is fat and Tuesday is lean”**, what distinguishes this **secondary sense (*sekundäre Bedeutung*)** from an ordinary metaphor?',
+        stemHi: 'जब Wittgenstein *PI* II §xi (p. 216) में कहते हैं कि उनका मन पक्के तौर पर यह कहने को करता है कि **"Wednesday is fat and Tuesday is lean"**, तो इस **secondary sense (*sekundäre Bedeutung*)** को साधारण रूपक (metaphor) से क्या अलग करता है?',
         options: [
           'Secondary sense is completely unrelated to the primary literal meaning of “fat” and “lean,” whereas metaphor always preserves literal identity.',
           'Unlike an ordinary metaphor, secondary sense cannot be unpacked or paraphrased into neutral literal comparisons; you can *only* express this feeling using those very words, even though the word brings its familiar primary sense along.',
           'Secondary sense is a grammatical mistake made by children who have not yet learned calendar names.',
           'Secondary sense proves that every English adjective possesses a hidden Fregean Platonic referent.',
         ],
+        optionsHi: [
+          'Secondary sense का "fat" और "lean" के प्राथमिक शाब्दिक अर्थ से कोई लेना-देना नहीं होता, जबकि metaphor हमेशा शाब्दिक समानता बनाए रखता है।',
+          'साधारण metaphor के विपरीत, secondary sense को खोलकर तटस्थ शाब्दिक तुलना में नहीं बदला (paraphrase नहीं किया) जा सकता; इस भाव को केवल उन्हीं शब्दों से कहा जा सकता है, भले ही वे अपने प्राथमिक अर्थ का असर साथ लाते हों।',
+          'Secondary sense बच्चों द्वारा की जाने वाली व्याकरण की गलती है जब वे कैलेंडर के नाम ठीक से नहीं सीख पाते।',
+          'Secondary sense साबित करता है कि अंग्रेज़ी के हर विशेषण का एक छिपा हुआ Fregean Platonic referent होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'On *PI* II §xi (p. 216), Wittgenstein explicitly warns: *“Here one might speak of a ‘primary’ and ‘secondary’ sense of a word… The secondary sense is not a ‘metaphorical’ sense.”* You cannot paraphrase *“Wednesday is fat”* into literal equivalents, yet someone who has not learned the primary use of “fat” cannot grasp its secondary sense either.',
         teachingTakeaway:
           'Secondary sense is **non-paraphrasable expressive use** built atop prior mastery of primary meaning—revealing how words acquire lived physiognomy.',
+        explanationHi:
+          '*PI* II §xi (p. 216) में Wittgenstein स्पष्ट कहते हैं कि secondary sense कोई metaphorical sense नहीं है। आप *"Wednesday is fat"* को किसी शाब्दिक व्याख्या में बदलकर वही भाव नहीं बचा सकते, पर इस प्रयोग के लिए "fat" का प्राथमिक अर्थ पहले से जानना ज़रूरी होता है — इसलिए दूसरा विकल्प सही है।',
         distractorAnalysis: {
           0: {
             trapName: 'Severed Primary-Sense Error',
@@ -1567,17 +1768,26 @@ const suite: CourseStudySuite = {
         topic: 'Meaning-Blindness and Meaning as Use (*Minar 2012*)',
         sourceAnchor: 'Edward Minar (2012), “The philosophical significance of meaning-blindness”; PI I §43 & II §xi (pp. 213–217)',
         stem: 'Which of the following statements accurately express Edward Minar’s (2012) resolution of the tension between **meaning as use (*PI* I §43)** and **meaning-blindness (*PI* II §xi)**?\n**I.** In *PI* II §xi, Wittgenstein abandons “meaning is use” and concludes that private inner experiences *are* the real meanings of words.\n**II.** Wittgenstein continues rejecting the fallacy that an inner experience (like the “if-feeling”) constitutes meaning, yet uses meaning-blindness to show that “use” is not cold mechanical signal-pushing.\n**III.** A meaning-blind speaker would relate to words as mere interchangeable instruments, exposing how ordinary fluency involves expressive intimacy and *feeling at home* in language.\n**IV.** Minar links meaning-blindness to the qualifier in *PI* I §43 (“for a large class of cases—though not for all”), demonstrating continuity between Parts I and II.',
+        stemHi: '**Meaning as use (*PI* I §43)** और **meaning-blindness (*PI* II §xi)** के बीच के तनाव को सुलझाने वाले Edward Minar (2012) के विचार को इनमें से कौन-से कथन सही ढंग से बताते हैं?\n**I.** *PI* II §xi में Wittgenstein "meaning is use" छोड़ देते हैं और मान लेते हैं कि निजी अंदरूनी अनुभव ही शब्दों के असली अर्थ हैं।\n**II.** Wittgenstein इस भ्रम को तो खारिज करते रहते हैं कि कोई अंदरूनी अनुभव (जैसे "if-feeling") अर्थ बनाता है, लेकिन meaning-blindness के ज़रिए दिखाते हैं कि "use" कोई ठंडा मशीनी संकेत चलाना नहीं है।\n**III.** Meaning-blind वक्ता शब्दों को केवल बदली जा सकने वाली मशीनों की तरह बरतेगा, जिससे पता चलता है कि सामान्य भाषायी प्रवाह में शब्दों के प्रति भावपूर्ण जुड़ाव और सहजता शामिल होती है।\n**IV.** Minar meaning-blindness को *PI* I §43 की शर्त ("for a large class of cases—though not for all") से जोड़कर Part I और Part II की निरंतरता दिखाते हैं।',
         options: [
           'I and III only',
           'I, II, and IV only',
           'II, III, and IV only',
           'I and IV only',
         ],
+        optionsHi: [
+          'केवल I और III',
+          'केवल I, II, और IV',
+          'केवल II, III, और IV',
+          'केवल I और IV',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Minar (2012) establishes **II**, **III**, and **IV**: Wittgenstein does *not* regress to private mentalism (**I is false**); instead, he deepens *meaning-as-use* against robotic behaviorism by highlighting expressive attunement (**II**, **III**) in continuity with *PI* I §43’s careful wording (**IV**).',
         teachingTakeaway:
           'Meaning-blindness critiques **mechanical behaviorism** just as Part I critiqued **private mentalism**—two sides of Wittgenstein’s unified vision of human language.',
+        explanationHi:
+          'Minar (2012) कथन **II**, **III**, और **IV** को सही ठहराते हैं: Wittgenstein निजी mentalism की तरफ़ नहीं लौटते (**I गलत है**), बल्कि meaning-blindness का इस्तेमाल करके "meaning as use" को मशीनी behaviorism से बचाते हैं और भाषा में हमारे जीवंत भावपूर्ण जुड़ाव को उजागर करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Mentalist Recantation Myth',
@@ -1604,17 +1814,26 @@ const suite: CourseStudySuite = {
         topic: '“Wanting to Say Something” & Aspect Blindness (*Day 2012*)',
         sourceAnchor: 'William Day (2012), “Wanting to say something: Aspect blindness and language”; PI II §xi (pp. 214–217)',
         stem: 'Evaluate the following Assertion and Reason drawing on William Day (2012):\n**Assertion [A]:** William Day argues that **aspect blindness** cripples a speaker’s capacity for *wanting to say something* (*das Sagen-wollen*)—the human struggle to find the exact right word and reject near-synonyms.\n**Reason [R]:** Searching for the right word relies on pre-verbal private dictionary definitions stored inside the brain before speech, which an aspect-blind person can still retrieve effortlessly.',
+        stemHi: 'William Day (2012) के आधार पर नीचे दिए गए Assertion और Reason का मूल्यांकन कीजिए:\n**Assertion [A]:** William Day का तर्क है कि **aspect blindness** वक्ता की *wanting to say something* (*das Sagen-wollen*) की क्षमता — यानी बिल्कुल सटीक शब्द ढूँढ़ने और मिलते-जुलते synonyms को नकारने के प्रयास — को पंगु बना देती है।\n**Reason [R]:** सही शब्द ढूँढ़ना बोलने से पहले दिमाग़ में जमा एक निजी dictionary की परिभाषाओं पर निर्भर करता है, जिन्हें aspect-blind व्यक्ति भी आसानी से निकाल सकता है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           '[A] is false, but [R] is true.',
           '[A] is true, but [R] is false.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] की सही व्याख्या नहीं है।',
+          '[A] गलत है, लेकिन [R] सही है।',
+          '[A] सही है, लेकिन [R] गलत है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] is true: Day (2012) shows that searching for the right word (*wanting to say something*) presupposes responsiveness to the expressive aspects and physiognomy of words. [R] is false: Wittgenstein and Day reject the myth of an already-formed inner private script or dictionary lookup; groping for a word relies on aspectual attunement, which the aspect-blind speaker lacks.',
         teachingTakeaway:
           'Finding the *mot juste* is an exercise in **aspect-responsiveness** toward words, not decoding an internal mental text.',
+        explanationHi:
+          '[A] सही है क्योंकि Day (2012) दिखाते हैं कि सही शब्द (*mot juste*) ढूँढ़ने के लिए शब्दों के aspects और physiognomy के प्रति संवेदनशीलता ज़रूरी है। [R] गलत है क्योंकि Wittgenstein और Day दोनों दिमाग़ में पहले से तैयार किसी निजी अंदरूनी text या dictionary की कल्पना को खारिज करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Inner-Script Translation Fallacy',
@@ -1641,17 +1860,26 @@ const suite: CourseStudySuite = {
         topic: 'Diagnostic Deduction: Meaning-Blindness Refutes Mechanical Reduction of “Use”',
         sourceAnchor: 'Minar (2012); Day (2012); Wenzel (2010); PI I §43 & II §xi (pp. 213–217)',
         stem: 'Consider the following structural argument synthesizing Unit 4:\nLet `Use≡Mech` = “Meaning-as-Use reduces wholly to mechanical instrumental rule-following,” `ExpLoss` = “A meaning-blind person who retains basic instrumental utility nonetheless suffers a genuine impoverishment in understanding human language (poetry, secondary sense, *mot juste*),” and `Use⊃Attune` = “Full human linguistic use inherently involves expressive attunement to word-aspects.”\nWhich logical inference accurately captures **Minar (2012)** and **Day (2012)**?',
+        stemHi: 'Unit 4 का सार निकालने वाले इस तार्किक ढाँचे पर विचार कीजिए:\nमान लीजिए `Use≡Mech` = "Meaning-as-Use पूरी तरह मशीनी, उपयोगितावादी नियम-पालन तक सीमित है", `ExpLoss` = "बुनियादी उपयोगिता बचाए रखने वाला meaning-blind व्यक्ति भी मानवीय भाषा (कविता, secondary sense, *mot juste*) को समझने में वास्तविक कमी झेलता है", और `Use⊃Attune` = "पूर्ण मानवीय भाषायी प्रयोग में शब्दों के aspects के प्रति भावपूर्ण जुड़ाव स्वाभाविक रूप से शामिल है"।\nइनमें से कौन-सा निष्कर्ष **Minar (2012)** और **Day (2012)** को सटीक रूप से व्यक्त करता है?',
         options: [
           '`ExpLoss` → `¬Use⊃Attune`, proving poetry and secondary sense lie wholly outside linguistic use.',
           '(`Use≡Mech` ↔ `ExpLoss`) ⊢ `Use≡Mech`, confirming that meaning-blindness validates behaviorism.',
           '`ExpLoss` → `Use≡MentalFeel`, proving that Wittgenstein returned to private mentalism in *PI* II §xi.',
           '(`Use≡Mech` → `¬ExpLoss`) ∧ `ExpLoss` ⊢ `¬Use≡Mech`; combined with the critique of private “if-feelings,” this establishes `Use⊃Attune`.',
         ],
+        optionsHi: [
+          '`ExpLoss` → `¬Use⊃Attune`, जो साबित करता है कि कविता और secondary sense भाषायी प्रयोग से पूरी तरह बाहर हैं।',
+          '(`Use≡Mech` ↔ `ExpLoss`) ⊢ `Use≡Mech`, जो पुष्टि करता है कि meaning-blindness behaviorism को सही ठहराती है।',
+          '`ExpLoss` → `Use≡MentalFeel`, जो साबित करता है कि *PI* II §xi में Wittgenstein निजी mentalism पर लौट आए।',
+          '(`Use≡Mech` → `¬ExpLoss`) ∧ `ExpLoss` ⊢ `¬Use≡Mech`; और निजी "if-feelings" के खंडन के साथ मिलकर यह `Use⊃Attune` को स्थापित करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'By Modus Tollens: if meaning-as-use were purely mechanical (`Use≡Mech`), then someone with intact mechanical utility could lose nothing linguistic (`¬ExpLoss`). Since `ExpLoss` genuinely holds (in poetry, secondary sense, and *wanting to say something*), `¬Use≡Mech` follows—and without falling back into private feelings, this yields `Use⊃Attune` (**Minar 2012; Day 2012**).',
         teachingTakeaway:
           '**Modus Tollens against Behaviorism:** `ExpLoss` refutes `Use≡Mech` while Part I’s anti-mentalism blocks private feelings—leaving **expressive attunement in public life (`Use⊃Attune`)**.',
+        explanationHi:
+          'यहाँ Modus Tollens लागू होता है: अगर meaning-as-use केवल मशीनी होता (`Use≡Mech`), तो मशीनी काम कर लेने वाले व्यक्ति को कोई भाषायी नुकसान नहीं होता (`¬ExpLoss`)। पर चूँकि `ExpLoss` सचमुच होता है, इसलिए `Use≡Mech` गलत साबित होता है; और निजी "if-feelings" के खंडन के साथ मिलकर यह सार्वजनिक जीवन में भावपूर्ण जुड़ाव (`Use⊃Attune`) को सिद्ध करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Positivist Exclusion Trap',
@@ -1679,6 +1907,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1 Foundations: Texts, Thinkers & Aspectual Distinctions',
         instruction: 'Match each primary concept or scholar in Column A with its exact philosophical thesis in Column B.',
+        instructionHi:
+          'Column A के हर मुख्य विचार या विद्वान को Column B में उसके सही दार्शनिक सिद्धांत से मिलाइए।',
         columnAHeader: 'Concept / Thinker (Unit 1)',
         columnBHeader: 'Core Philosophical Position',
         pairs: [
@@ -1687,30 +1917,40 @@ const suite: CourseStudySuite = {
             left: 'Wittgenstein, *PI* II §xi (pp. 193–197)',
             right: 'Distinguishes two uses of “see” (object vs. aspect-dawning: “half visual experience, half thought”) and rejects the inner-picture myth.',
             rationale: 'Opening framework of *PI* II §xi using Jastrow’s duck-rabbit and identical pencil-copy test.',
+            rationaleHi:
+              '*PI* II §xi की शुरुआत में ही Wittgenstein Jastrow के duck-rabbit और एक जैसी पेंसिल-copy के परीक्षण से "see" के दो उपयोग अलग करते हैं और inner-picture मॉडल को खारिज करते हैं।',
           },
           {
             id: 'u1_p2',
             left: 'Wittgenstein, *TLP* 5.541–5.5423',
             right: 'Analyzes the Necker cube as perceiving two distinct logical facts (*a* in front of *b* vs. *b* in front of *a*) to dissolve Russell’s simple-subject model.',
             rationale: 'Early logical precursor of aspect-perception before later critique of pictorial correspondence.',
+            rationaleHi:
+              '*TLP* 5.541–5.5423 शुरुआती aspect-perception का तार्किक रूप है जहाँ Wittgenstein Necker cube को दो अलग facts के रूप में दिखाकर Russell के सरल-subject सिद्धांत को तोड़ते हैं।',
           },
           {
             id: 'u1_p3',
             left: 'Stephen Mulhall (2001)',
             right: 'Prioritizes *continuous aspect perception* (*stetiges Sehen*)—our unhesitating, immediate uptake of faces, pictures, and words—over fleeting flips.',
             rationale: 'Central thesis of Mulhall’s “Seeing aspects” (*Wittgenstein: A Critical Reader*, pp. 246–268).',
+            rationaleHi:
+              'Stephen Mulhall (2001) अपने प्रसिद्ध लेख "Seeing aspects" में अचानक आने वाले flips के बजाय हमारे सहज *continuous aspect perception* (*stetiges Sehen*) को सबसे बुनियादी मानते हैं।',
           },
           {
             id: 'u1_p4',
             left: 'J. Dinishak (2013)',
             right: 'Maps the grammatical place of “noticing an aspect” between passive sensory reception and active conceptual hypothesis/thinking.',
             rationale: 'Core thesis of “Wittgenstein on the place of the concept: ‘Noticing an aspect’.”',
+            rationaleHi:
+              'J. Dinishak (2013) का मुख्य काम "noticing an aspect" की उस बीच वाली grammatical जगह को दिखाना है जो निष्क्रिय sensation और सक्रिय सोच के मध्य पड़ती है।',
           },
           {
             id: 'u1_p5',
             left: 'Sandra Laugier (2012)',
             right: 'Shows how aspect-seeing dismantles the reference-reference model and pre-semantic data by locating sense (*Sinn*) in expressive forms of life.',
             rationale: 'Core bridge in “Aspects, sense and perception” linking *TLP* critique to ordinary language.',
+            rationaleHi:
+              'Sandra Laugier (2012) दिखाती हैं कि aspect-seeing किस तरह *TLP* के पुराने reference-reference ढाँचे को तोड़कर अर्थ (*Sinn*) को हमारे expressive जीवन-रूपों से जोड़ता है।',
           },
         ],
       },
@@ -1720,6 +1960,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2 Dialectic: Empiricism (Helmholtz) vs. Gestalt (Köhler) vs. Wittgenstein',
         instruction: 'Match each position or commentator in Column A with its precise explanatory claim or critique in Column B.',
+        instructionHi:
+          'Column A के हर दृष्टिकोण या टिप्पणीकार को Column B में उसकी सटीक व्याख्या या आलोचना से मिलाइए।',
         columnAHeader: 'Approach / Commentator (Unit 2)',
         columnBHeader: 'Explanatory Thesis / Critique',
         pairs: [
@@ -1728,24 +1970,32 @@ const suite: CourseStudySuite = {
             left: 'Helmholtz’s Empiricist Approach',
             right: 'Explains perceptual organization as *unconscious inference* (*unbewusster Schluss*) / interpretation added to raw pre-semantic retinal impressions.',
             rationale: 'Critiqued on *PI* II §xi (p. 212) because interpreting is an action/hypothesis, whereas seeing is a state.',
+            rationaleHi:
+              'Helmholtz का empiricist मॉडल मानता है कि कच्चे retinal impressions पर *unconscious inference* या interpretation जोड़ा जाता है, जिसे Wittgenstein *PI* II §xi (p. 212) में state बनाम action के अंतर से खारिज करते हैं।',
           },
           {
             id: 'u2_p2',
             left: 'Köhler’s Gestalt Approach',
             right: 'Rejects atomistic sensations for holistic figure-ground *Gestalten* backed by *psychophysical isomorphism* with cortical electrical fields.',
             rationale: 'Rightly defeats empiricist atomism yet reifies “organization” as a property alongside color and shape.',
+            rationaleHi:
+              'Köhler का Gestalt दृष्टिकोण atomism को तो सही ढंग से हराता है, पर cortical fields के साथ *psychophysical isomorphism* मानकर "organization" को रंग-आकार जैसा अंदरूनी गुण बना देता है।',
           },
           {
             id: 'u2_p3',
             left: 'Gloria Ayob (2009)',
             right: 'Critiques Köhler’s isomorphism principle for conflating empirical cortical topology with grammatical criteria and reviving an inner visual object.',
             rationale: 'Central argument of “The aspect-perception passages: A critical investigation of Köhler’s isomorphism principle.”',
+            rationaleHi:
+              'Gloria Ayob (2009) सीधे Köhler के isomorphism principle की आलोचना करती हैं कि वह empirical दिमाग़ी topology को grammatical criteria के साथ मिलाकर फिर से एक अंदरूनी दृश्य वस्तु खड़ा कर देता है।',
           },
           {
             id: 'u2_p4',
             left: 'W. H. Stromberg (1980)',
             right: 'Demonstrates how Wittgenstein outgrows both nativism and empiricism by shifting from hidden internal causes to public conceptual mastery and criteria.',
             rationale: 'Core thesis of “Wittgenstein and the nativism–empiricism controversy.”',
+            rationaleHi:
+              'W. H. Stromberg (1980) बताते हैं कि Wittgenstein छिपे अंदरूनी कारणों की बहस छोड़कर सार्वजनिक conceptual mastery और criteria को केंद्र में लाकर nativism और empiricism दोनों से आगे निकल जाते हैं।',
           },
         ],
       },
@@ -1755,6 +2005,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3 Synthesis: Aspect-Seeing in Logic, Proof, and Rule-Following',
         instruction: 'Match each thinker or primary concept in Column A with its role in Wittgenstein’s philosophy of mathematics in Column B.',
+        instructionHi:
+          'Column A के हर विचारक या मुख्य concept को Column B में Wittgenstein के गणित-दर्शन में उसकी भूमिका से मिलाइए।',
         columnAHeader: 'Thinker / Term (Unit 3)',
         columnBHeader: 'Role in Mathematics & Philosophy',
         pairs: [
@@ -1763,24 +2015,32 @@ const suite: CourseStudySuite = {
             left: 'Juliet Floyd (2012)',
             right: 'Explains mathematical surprise and novelty via aspect-dawning—reorganizing signs to reveal internal relations that become binding norms without Platonism.',
             rationale: 'Core thesis of “On being surprised: Wittgenstein on aspect perception, logic, and mathematics.”',
+            rationaleHi:
+              'Juliet Floyd (2012) दिखाती हैं कि गणित में आश्चर्य और नवीनता aspect-dawning से आती है, जहाँ signs की नई व्यवस्था बिना Platonism के internal relations और बाध्यकारी नियम बनाती है।',
           },
           {
             id: 'u3_p2',
             left: 'Michael Hymers (2021)',
             right: 'Connects mathematical aspect-recognition directly to Wittgensteinian philosophical therapy and *übersichtliche Darstellung* (seeing connections).',
             rationale: 'Central claim of “Wittgenstein on aspect-recognition in philosophy and mathematics.”',
+            rationaleHi:
+              'Michael Hymers (2021) गणितीय aspect-recognition को सीधे Wittgenstein की दार्शनिक विधि *übersichtliche Darstellung* (संबंधों को स्पष्ट देखना) से जोड़ते हैं।',
           },
           {
             id: 'u3_p3',
             left: 'James Connelly (2025)',
             right: 'Bridges *PI* I §201 rule-following with *PI* II §xi aspect-seeing: grasping a rule without infinite interpretations mirrors non-interpretive aspect uptake.',
             rationale: 'Core argument of “Aspect perception and rule-following in Wittgenstein’s Philosophical Investigations.”',
+            rationaleHi:
+              'James Connelly (2025) *PI* I §201 की rule-following समस्या को *PI* II §xi से जोड़कर दिखाते हैं कि बिना अनंत interpretations के नियम पकड़ना ठीक गैर-व्याख्यात्मक aspect ग्रहण जैसा है।',
           },
           {
             id: 'u3_p4',
             left: 'Internal Relation (*PI* II §xi, p. 212)',
             right: 'What is perceived when an aspect dawns—not a contingent empirical property of the object, but a structural connection linking it to other figures/concepts.',
             rationale: 'Wittgenstein’s explicit wording on p. 212 linking visual aspect-dawning to mathematical necessity.',
+            rationaleHi:
+              '*PI* II §xi (p. 212) में Wittgenstein साफ कहते हैं कि aspect उभरने पर हम कोई बाहरी empirical गुण नहीं बल्कि एक **internal relation** देखते हैं, जो इसे गणितीय अनिवार्यता से जोड़ता है।',
           },
         ],
       },
@@ -1790,6 +2050,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4 Climax: Aspect Blindness, Meaning Blindness & Word-Physiognomy',
         instruction: 'Match each Unit 4 concept or scholar in Column A with its exact philosophical significance in Column B.',
+        instructionHi:
+          'Column A के हर Unit 4 concept या विद्वान को Column B में उसके सही दार्शनिक महत्व से मिलाइए।',
         columnAHeader: 'Concept / Scholar (Unit 4)',
         columnBHeader: 'Philosophical Significance',
         pairs: [
@@ -1798,30 +2060,40 @@ const suite: CourseStudySuite = {
             left: 'Aspect Blindness (*Aspektblindheit*, p. 214)',
             right: 'Inability to experience aspect-dawning or word-physiognomy despite intact optics; explicitly likened by Wittgenstein to lacking a musical ear.',
             rationale: 'Introduced in *PI* II §xi (pp. 213–214) to probe expressive responsiveness.',
+            rationaleHi:
+              '*PI* II §xi (pp. 213–214) में Wittgenstein **aspect blindness** का विचार रखते हैं और इसकी तुलना "musical ear" न होने से करते हैं ताकि भावपूर्ण संवेदनशीलता की भूमिका समझी जा सके।',
           },
           {
             id: 'u4_p2',
             left: 'Secondary Sense (*PI* II §xi, p. 216)',
             right: 'Non-metaphorical, unparaphrasable expressive use (e.g., “Wednesday is fat, Tuesday is lean”) presupposing mastery of the word’s primary sense.',
             rationale: 'Explicitly distinguished from paraphrasable metaphor on p. 216.',
+            rationaleHi:
+              'पृष्ठ 216 पर Wittgenstein **secondary sense** (जैसे "Wednesday is fat, Tuesday is lean") को साधारण, बदले जा सकने वाले metaphor से साफ अलग करते हैं।',
           },
           {
             id: 'u4_p3',
             left: 'Edward Minar (2012)',
             right: 'Shows meaning-blindness neither retracts *PI* I §43 nor validates private mentalism; it rescues “meaning as use” from robotic behaviorism.',
             rationale: 'Core argument of “The philosophical significance of meaning-blindness.”',
+            rationaleHi:
+              'Edward Minar (2012) दिखाते हैं कि meaning-blindness न तो *PI* I §43 को खारिज करती है और न निजी mentalism लौटाती है, बल्कि यह "meaning as use" को मशीनी behaviorism से बचाती है।',
           },
           {
             id: 'u4_p4',
             left: 'William Day (2012)',
             right: 'Links aspect blindness to losing *das Sagen-wollen* (“wanting to say something”)—the capacity to search for the *mot juste* and feel attached to one’s words.',
             rationale: 'Core thesis of “Wanting to say something: Aspect blindness and language.”',
+            rationaleHi:
+              'William Day (2012) aspect blindness को *das Sagen-wollen* ("wanting to say something") यानी सही शब्द (*mot juste*) ढूँढ़ने की क्षमता के नुकसान से जोड़ते हैं।',
           },
           {
             id: 'u4_p5',
             left: 'C. H. Wenzel (2010) / Avner Baz (2012)',
             right: 'Analyze the subjective, objective, and aesthetic dimensions of meaning-blindness and how learning aspect-grammar requires shared perceptual attunement.',
             rationale: 'Key Suggested Readings reinforcing Unit 4’s aesthetic and communal dimensions.',
+            rationaleHi:
+              'C. H. Wenzel (2010) और Avner Baz (2012) meaning-blindness के सौंदर्यात्मक, व्यक्तिपरक-वस्तुपरक और साझा सामुदायिक पहलुओं का विश्लेषण करते हैं।',
           },
         ],
       },
@@ -1836,6 +2108,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast Wittgenstein’s **“two uses of the word ‘see’”** (*PI* II §xi, p. 193) and explain **Stephen Mulhall’s (2001)** distinction between *aspect-dawning* and *continuous aspect perception*.',
+        questionHi:
+          'Wittgenstein के **"word ’see’ के दो उपयोगों"** (*PI* II §xi, p. 193) की तुलना कीजिए और *aspect-dawning* तथा *continuous aspect perception* के बीच **Stephen Mulhall (2001)** के अंतर को समझाइए।',
         keyTermsToInclude: [
           'Two uses of “see” (object vs. likeness/aspect)',
           'Duck-rabbit (“not changed, yet seen differently”)',
@@ -1850,6 +2124,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'At the opening of *Philosophical Investigations* Part II, section xi (p. 193), Wittgenstein distinguishes **two grammatical uses of the verb “see.”** The first reports an ordinary physical object or sensory feature (*“I see this [face]”*); the second expresses **noticing an aspect** (*Aufleuchten eines Aspekts*), as when one suddenly notices a likeness between two faces or watches Jastrow’s **duck-rabbit** flip from duck to rabbit. Its paradoxical expression is: *“I see that it has not changed; and yet I see it differently”*—an experience Wittgenstein calls *“half visual experience, half thought”* (p. 197), since an exact copy of the drawing remains identical before and after the flip.\n\nIn *“Seeing aspects”* (2001, pp. 246–268), **Stephen Mulhall** sharpens this into a foundational contrast between momentary **aspect-dawning** (the surprising flip) and **continuous aspect perception** (*stetiges Sehen*). Normally, we do not see a portrait or picture-rabbit as neutral black marks and then infer a face or rabbit; we relate to them *immediately and continuously* as meaningful figures. Aspect-dawning merely interrupts and illuminates this pervasive background responsiveness. Crucially, however, Wittgenstein warns on p. 195 that “seeing-as” is *not* universal: it makes no grammatical sense to say *“Now I am seeing this knife and fork as a knife and fork,”* since “seeing-as” applies where alternative aspects or conceptual contrasts are genuinely in play.',
+        simpleAnswerHi:
+          'इस 5-अंक के उत्तर की शुरुआत *PI* II §xi (p. 193) में "see" के दो उपयोगों से कीजिए: पहला किसी भौतिक वस्तु या गुण की रिपोर्ट देना (*"I see this [face]"*), और दूसरा किसी समानता या aspect को नोटिस करना (*"I see a likeness"*), जहाँ वस्तु नहीं बदलती पर हमारा देखना बदल जाता है। इसके बाद Jastrow के duck-rabbit से *aspect-dawning* समझाइए, जिसे Wittgenstein "half visual experience, half thought" (p. 197) कहते हैं। फिर **Mulhall (2001)** का मुख्य अंतर रखिए कि *continuous aspect perception* (*stetiges Sehen*) हमारा रोज़ का स्वाभाविक, तुरंत अर्थपूर्ण देखना है (जैसे तस्वीर-खरगोश को सीधे खरगोश मानना), न कि अचानक होने वाला flip। अंत में p. 195 की सीमा ज़रूर लिखिए कि आम बोलचाल में हम छुरी-काँटे को देखकर "मैं इसे काँटे के रूप में देखता हूँ" नहीं कहते, क्योंकि वहाँ कोई वैकल्पिक aspect मौजूद नहीं होता।',
         examinerNote:
           'Award full credit for clearly separating the two uses on p. 193, defining Mulhall’s *continuous aspect perception*, and noting the p. 195 boundary.',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 193–197); Stephen Mulhall (2001), pp. 246–268',
@@ -1862,6 +2138,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Trace Wittgenstein’s shift from ***Tractatus Logico-Philosophicus* (5.541–5.5423)** to ***Philosophical Investigations* Part II §xi (pp. 193–202)**, integrating **Sandra Laugier (2012)** and **J. Dinishak (2013)** on how aspect-seeing dismantles the reference-reference model and occupies a unique grammatical place.',
+        questionHi:
+          '***Tractatus Logico-Philosophicus* (5.541–5.5423)** से ***Philosophical Investigations* Part II §xi (pp. 193–202)** तक Wittgenstein के बदलाव को स्पष्ट कीजिए, और **Sandra Laugier (2012)** तथा **J. Dinishak (2013)** को शामिल करते हुए दिखाइए कि aspect-seeing किस तरह reference-reference मॉडल को तोड़ता है और एक अनोखा grammatical स्थान बनाता है।',
         keyTermsToInclude: [
           '*TLP* 5.541–5.5423 & Necker cube (seeing two facts)',
           'Reference-reference model & critique of pre-semantic datum (*Laugier 2012*)',
@@ -1876,6 +2154,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In ***Tractatus Logico-Philosophicus* (5.541–5.5423)**, early Wittgenstein already confronts ambiguous perception through the **Necker cube**. Challenging Bertrand Russell’s judgment theory—which treated belief as a relation between a unitary Cartesian subject and a proposition—Wittgenstein argues in *TLP* 5.542 that *“A believes that p”* has the form *“‘p’ says p,”* coordinating facts rather than a soul-thing and an object. Applying this to the Necker cube in *TLP* 5.5423, he observes that seeing the cube in two ways means **we really see two different facts** (*a* in front of *b* vs. *b* in front of *a*), even though the ink lines remain identical.\n\nYet as **Sandra Laugier (2012)** demonstrates in *“Aspects, sense and perception,”* the *Tractatus* remained bound to a **reference-reference and pictorial correspondence model**, assuming determinate world-facts correspond to atomic pictorial configurations. In ***PI* II §xi (pp. 193–202)**, later Wittgenstein outgrows that static semantic framework on two decisive fronts:\n\n**1. Dismantling the “Inner Picture” and Pre-Semantic Datum:** When the duck-rabbit flips, philosophers feel tempted to posit a private **“inner picture”** inside the mind whose configuration shifts. Wittgenstein refutes this on pp. 196–198: an exact pencil copy of what one sees as a duck is geometrically identical to a copy of the rabbit, and positing an internal picture merely restarts the puzzle of how *that* picture is seen. As Laugier emphasizes, there is **no raw pre-semantic sensory datum** waiting to be tagged by a reference-arrow; perceptual sense (*Sinn*) is already woven into ordinary language, forms of life, and expressive uptake.\n\n**2. Mapping the Grammatical Place of “Noticing an Aspect” (Dinishak 2013):** Why does Wittgenstein examine aspect-dawning so obsessively? **J. Dinishak (2013)** shows that Wittgenstein’s purpose is **conceptual-grammatical mapping** rather than empirical psychology. “Noticing an aspect” breaks the rigid philosophical dichotomy between *passive sensory reception* and *active conceptual thought*: unlike seeing bright red, noticing an aspect is **concept-dependent** (only someone who knows ducks and rabbits can see the figure as either) and partly **subject to the will** (*“Try to see it as a rabbit!”*); yet unlike forming a scientific hypothesis, it **strikes us visually** and expresses itself directly in spontaneous cries (*“Now it’s a rabbit!”*), altered tracings, and changed responsiveness. Together, Laugier and Dinishak reveal that aspect-perception replaces the early reference-reference model with a richer grammar of human perceptual engagement.',
+        simpleAnswerHi:
+          'पहले *TLP* 5.541–5.5423 समझाइए: शुरुआती Wittgenstein Russell के judgment सिद्धांत (जहाँ एक सरल Cartesian subject proposition से जुड़ता है) को तोड़ने के लिए Necker cube को दो अलग तार्किक *facts* देखने के रूप में विश्लेषित करते हैं। फिर **Sandra Laugier (2012)** के हवाले से दिखाइए कि बाद के Wittgenstein इस पुराने *Tractatus* reference-reference और pictorial correspondence ढाँचे से आगे निकल जाते हैं, क्योंकि अर्थ (*Sinn*) और aspect किसी pre-semantic datum में नहीं बल्कि हमारे expressive जीवन-अभ्यासों में बसते हैं। इसके बाद *PI* II §xi (pp. 196–200) में "inner picture" के खंडन (एक जैसी पेंसिल-copy का तर्क) को प्रस्तुत कीजिए। अंत में **J. Dinishak (2013)** का विश्लेषण जोड़िए कि "noticing an aspect" निष्क्रिय sensation और सक्रिय सोच के बीच एक खास hybrid grammatical स्थान रखता है, जिसके लिए conceptual mastery पहले से ज़रूरी है।',
         examinerNote:
           'Strong answers balance accurate exposition of *TLP* 5.5423 (two facts, anti-Russell) with Laugier’s critique of reference-reference semantics and Dinishak’s grammatical mapping.',
         sourceAnchor: 'Wittgenstein, TLP 5.541–5.5423; PI II §xi (pp. 193–202); Laugier (2012); Dinishak (2013)',
@@ -1888,6 +2168,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Why does Wittgenstein insist in *PI* II §xi (p. 212) that seeing an aspect is **not an interpretation (*Deutung*)**? Contrast his grammatical argument with **Helmholtz’s empiricist approach**.',
+        questionHi:
+          'Wittgenstein *PI* II §xi (p. 212) में इस बात पर क्यों जोर देते हैं कि aspect देखना कोई **interpretation (*Deutung*)** नहीं है? उनके grammatical तर्क की तुलना **Helmholtz के empiricist दृष्टिकोण** से कीजिए।',
         keyTermsToInclude: [
           'Helmholtz’s unconscious inference (*unbewusster Schluss*)',
           'Interpretation (*Deutung*) as action/hypothesis',
@@ -1902,6 +2184,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'On the empiricist approach of **Hermann von Helmholtz**, ambiguous figures like the duck-rabbit or convex-concave stairs begin as **neutral, atomistic sensory impressions** that the mind rapidly organizes through **unconscious inference (*unbewusster Schluss*)**—a learned habit of *interpreting* raw retinal cues based on past experience.\n\nIn ***PI* II §xi (pp. 202–213, esp. p. 212)**, Wittgenstein delivers a decisive grammatical refutation of treating aspect-seeing as an **interpretation (*Deutung*)**. First, **“To interpret is to think, to do something; seeing is a state (*Zustand*)”** (p. 212). Interpreting means forming a **conjecture or hypothesis** (*“I interpret that distant blur as a crouching bear”*) that can be tested and shown false. By contrast, exclaiming *“Now I see it as a rabbit!”* is not advancing a falsifiable hypothesis about neutral black lines; as Wittgenstein remarks, *“I am seeing this figure as a [rabbit]”* can be verified as little—or in the same sense—as *“I am seeing bright red.”* Second, Helmholtz’s model presupposes a bare uninterpreted visual datum beneath the aspect, whereas we normally see the rabbit directly and cannot capture any separate “raw datum” in a drawing. Thus, calling unconscious neural mechanisms “inferences” or “interpretations” confuses sub-personal causal physiology with personal-level perceptual grammar.',
+        simpleAnswerHi:
+          'सबसे पहले **Helmholtz के empiricist मॉडल** को संक्षेप में रखिए: उनके अनुसार आँखों को पहले कच्चे, बिना अर्थ वाले atomistic sensory impressions मिलते हैं, जिन्हें मन पुराने अनुभव के आधार पर **unconscious inference (*unbewusster Schluss*)** यानी एक तरह के interpretation से संगठित करता है। इसके विरोध में *PI* II §xi (p. 212) की सीधी बात लिखिए: *"To interpret is to think, to do something; seeing is a state."* समझाइए कि interpretation एक सक्रिय काम और जाँची जा सकने वाली hypothesis है जो सही या गलत साबित हो सकती है, जबकि rabbit-aspect देखना एक perceptual state (*Zustand*) है जिसमें कोई hypothesis नहीं बनाई जाती। साथ ही यह भी स्पष्ट कीजिए कि देखने की कोशिश करना इच्छा से जुड़ा हो सकता है, पर उभरा हुआ aspect फिर भी hypothesis नहीं बनता।',
         examinerNote:
           'Ensure explicit quotation/paraphrase of the p. 212 contrast (*action/hypothesis vs. state*) and accurate characterization of Helmholtz’s unconscious inference.',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 202–213, esp. p. 212); Stromberg (1980)',
@@ -1914,6 +2198,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate how later Wittgenstein (*PI* II §xi, pp. 202–213) outgrows both **Helmholtz’s empiricist approach** and **Köhler’s Gestalt theory**. Integrate **Gloria Ayob (2009)** on Köhler’s isomorphism principle and **W. H. Stromberg (1980)** on the nativism–empiricism controversy.',
+        questionHi:
+          'आलोचनात्मक मूल्यांकन कीजिए कि बाद के Wittgenstein (*PI* II §xi, pp. 202–213) किस तरह **Helmholtz के empiricist दृष्टिकोण** और **Köhler के Gestalt सिद्धांत** दोनों से आगे निकल जाते हैं। Köhler के isomorphism principle पर **Gloria Ayob (2009)** और nativism–empiricism विवाद पर **W. H. Stromberg (1980)** के विचारों को शामिल कीजिए।',
         keyTermsToInclude: [
           'Helmholtz: atomism + unconscious inference (*unbewusster Schluss*)',
           'Anti-Interpretationism (*Deutung* vs. *Zustand*, p. 212)',
@@ -1931,6 +2217,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Beyond the Empiricist–Gestalt Binary**\nIn ***Philosophical Investigations* Part II, section xi (pp. 202–213)**, Wittgenstein confronts two monumental rivals in the philosophy and psychology of perception: **Hermann von Helmholtz’s empiricist approach** and **Wolfgang Köhler’s Gestalt psychology**. Far from choosing one side inside the classical **nativism–empiricism controversy**, Wittgenstein diagnoses a shared philosophical confusion beneath both theories and **outgrows** their dichotomy through a grammatical investigation of perceptual concepts.\n\n**2. The Empiricist Approach of Helmholtz and the “Interpretation” Fallacy**\nHelmholtz’s empiricism rested on two pillars: first, the **constancy/atomism assumption** that raw retinal inputs consist of discrete, meaningless patches of color and light; second, **unconscious inference (*unbewusster Schluss*)**, by which past associative habits rapidly *interpret* those raw impressions into three-dimensional objects and shifting puzzle-pictures. On this view, seeing the duck-rabbit flip from duck to rabbit means retaining an identical neutral sensory image while swapping two unconscious mental interpretations (*Deutungen*).\n\nWittgenstein dismantles this model across *PI* II §xi (pp. 202–213) through three decisive moves:\n- *Grammatical Asymmetry (p. 212):* **“To interpret is to think, to do something; seeing is a state (*Zustand*).”** When we interpret, we form a testable hypothesis (*“I conjecture those dark marks represent a rabbit”*) that evidence can prove false. When an aspect dawns, however, we experience a direct perceptual shift; *“I am seeing it as a rabbit”* functions grammatically like *“I am seeing bright red,”* not like a falsifiable conjecture.\n- *No Neutral Datum Underneath:* Trying to strip away the aspect to draw the “pure uninterpreted sensation” yields the exact same ink lines; there is no accessible raw visual foundation beneath the continuous seeing of ordinary faces and pictures.\n- *The Myth of “Unconscious Inference”:* An inference that no speaker can cite as a reason or verify is merely a sub-personal causal hypothesis dressed up in logical clothing—confusing brain causation with conceptual seeing-as.\n\n**3. Köhler’s Gestalt Approach and Ayob’s (2009) Critique of Isomorphism**\n**Wolfgang Köhler’s Gestalt psychology** rightly rebelled against Helmholtz’s atomistic bundle of sensations. Using figure-ground reversals, convex-concave steps, and the double cross, Köhler demonstrated that perception is **holistically organized** from the outset rather than stitched together from bare retinal dots. Wittgenstein openly adopts many of Köhler’s examples and applauds Gestalt holism’s defeat of sensory atomism.\n\nYet Wittgenstein stops sharply where Köhler turns holistic organization into an explanatory metaphysics. First (*PI* II §xi, p. 196, pp. 205–208), Köhler speaks of **“visual organization” (*Organisation*)** as if it were a direct, quasi-material property of the visual field on par with **color and shape**. Wittgenstein warns that this picture tricks us into treating the inner visual impression as a **private inner object** whose structural parts literally rearrange themselves during an aspect shift—returning us to the exact “inner picture” illusion refuted in Unit 1.\n\nSecond, as **Gloria Ayob (2009)** establishes in *“The aspect-perception passages: A critical investigation of Köhler’s isomorphism principle,”* Köhler tried to ground phenomenal organization through **psychophysical isomorphism (*Isomorphie*)**: the thesis that holistic structures in experienced visual space directly mirror **topological electrical field structures in the cerebral cortex**. Ayob shows why Wittgenstein’s remarks devastate isomorphism as a philosophical explanation of aspect-perception: *(a)* isomorphism reifies the “phenomenal field” as a spatially structured inner canvas observed by the mind; and *(b)* it **conflates empirical neurophysiology with conceptual/grammatical criteria**. Even if cortical electrical fields rearrange during a Necker-cube flip, **no brain topology can by itself constitute “seeing a figure as a fallen-over triangle” or “seeing a rabbit.”** What fixes the identity of the aspect is the perceiver’s conceptual repertoire and public capacity to apply the figure—not cortical geometry.\n\n**4. Outgrowing the Nativism–Empiricism Controversy (Stromberg 1980)**\nIn *“Wittgenstein and the nativism–empiricism controversy”* (1980), **W. H. Stromberg** synthesizes why Wittgenstein refuses both Helmholtz’s empiricism and Köhler’s Gestalt nativism. Beneath their famous quarrel over *learned experience* vs. *innate organization*, both camps share a **mentalistic/causal premise**: both assume that explaining *what happens inside the mind or brain* settles *what it means to see an aspect*. Wittgenstein steps outside that shared premise on *PI* II §xi (pp. 208–213).\n\nConsider Wittgenstein’s **triangle example** (*p. 200*): a bare drawn triangle can be seen as a triangular hole, a solid standing on its base, a mountain, a wedge, an arrow, or a figure that has fallen over. Someone who has never encountered arrows or geometric conventions cannot see it *as* an arrow or *as* fallen over—demonstrating that **conceptual mastery and cultural technique (*Technik*)** are internal conditions of aspect-seeing (*“Only of someone who can do this, can make this application of the figure, do we say he sees it in this way,”* cf. p. 208). Yet admitting this cultural/conceptual condition does **not** collapse Wittgenstein back into Helmholtzian empiricism: conceptual mastery is *not* an unconscious inference added onto bare sensory atoms; rather, once mastered, our concepts shape our **immediate perceptual uptake** (*“an echo of a thought in sight”*).\n\n**5. Conclusion**\nLater Wittgenstein outgrows both **Helmholtz** and **Köhler** by relocating aspect-perception from hidden internal theaters—whether associative inferences or cortical field maps—to **grammatical criteria in shared human practice**. Against empiricism, he preserves the **immediacy and non-inferential visuality** of aspect-seeing; against Gestalt nativism, he exposes its **concept-dependence, imaginative agency, and public expressive criteria**, establishing an original philosophy of perception free from causal reductionism.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध को पाँच स्पष्ट भागों में लिखिए। पहले परिचय में *PI* II §xi (pp. 202–213) को उन्नीसवीं-बीसवीं सदी के nativism बनाम empiricism विवाद से ऊपर उठने वाले तीसरे grammatical रास्ते के रूप में रखिए। दूसरे भाग में **Helmholtz** के दो-स्तरीय मॉडल (कच्चे sensory atoms + unconscious inference) पर Wittgenstein की p. 212 वाली आलोचना (*action/hypothesis बनाम state*) विस्तार से समझाइए। तीसरे भाग में **Köhler** के Gestalt holism को atomism हराने का श्रेय देते हुए **Gloria Ayob (2009)** के साथ दिखाइए कि "visual organization" को रंग-आकार जैसा गुण मानना और cortical electrical fields से **isomorphism** जोड़ना एक category error है जो फिर से अंदरूनी तस्वीर का भ्रम पैदा करता है। चौथे भाग में **W. H. Stromberg (1980)** के ज़रिए दिखाइए कि दोनों खेमे छिपे हुए अंदरूनी कारण खोजते हैं, जबकि Wittgenstein ध्यान को सार्वजनिक grammatical criteria और conceptual mastery पर ले जाते हैं; और निष्कर्ष में इस तीसरे रास्ते की ताकत समेटिए।',
         examinerNote:
           'A distinction-level 20-mark essay must explicitly cite *PI* II §xi (pp. 202–213, esp. p. 212), accurately distinguish Helmholtz’s *Deutung* from Köhler’s *Organisation/Isomorphie*, and integrate both **Ayob (2009)** and **Stromberg (1980)** without reducing Wittgenstein to either camp.',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 202–213); W. H. Stromberg (1980); Gloria Ayob (2009)',
@@ -1943,6 +2231,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How does **Juliet Floyd (2012)** use Wittgenstein’s account of aspect-perception to explain **surprise and novelty** in mathematics without appealing to mathematical Platonism?',
+        questionHi:
+          '**Juliet Floyd (2012)** बिना mathematical Platonism का सहारा लिए गणित में **आश्चर्य और नवीनता (surprise and novelty)** को समझाने के लिए Wittgenstein के aspect-perception का उपयोग कैसे करती हैं?',
         keyTermsToInclude: [
           'Mathematical surprise vs. necessity paradox',
           'Rejection of Platonic discovery & crude empiricism',
@@ -1957,6 +2247,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Mathematics presents a classic dilemma: if mathematical truths are necessary and non-empirical, how can a deductive proof deliver genuine **novelty and surprise**? Platonism answers by picturing mathematicians discovering pre-existing abstract objects in an ethereal realm, whereas crude empiricism sacrifices necessity by turning proofs into contingent predictions.\n\nIn *“On being surprised: Wittgenstein on aspect perception, logic, and mathematics”* (2012), **Juliet Floyd** shows how Wittgenstein resolves this dilemma through **aspect-dawning (*Aufleuchten eines Aspekts*)**. Drawing on Wittgenstein’s remark (*PI* II §xi, p. 212) that an aspect reveals an **internal relation (*interne Relation*)** rather than a contingent external property, Floyd argues that a mathematical proof (such as a geometric dissection or Cantor’s diagonal argument) does not uncover hidden empirical facts or Platonic entities. Instead, it **rearranges familiar signs and techniques so that an unforeseen conceptual connection flashes out under a new aspect**.\n\nThis produces **genuine intellectual surprise**: we suddenly see what was already in front of us in a transformed light. Crucially, however, mathematical aspect-dawning does not remain subjective: once recognized, the proof-configuration is adopted as a **normative paradigm** that fixes **logical necessity**—reshaping our concepts and rules of calculation without supernatural metaphysics.',
+        simpleAnswerHi:
+          'शुरुआत उस मूल पहेली से कीजिए कि अगर गणितीय सत्य आवश्यक और गैर-अनुभवात्मक (non-empirical) हैं, तो किसी deductive proof से हमें सच्चा आश्चर्य और नई खोज का एहसास क्यों होता है? संक्षेप में बताइए कि Platonism इसे किसी अमूर्त दुनिया की चीज़ें खोजने से जोड़ता है, जबकि कच्चा empiricism गणित की अनिवार्यता ही खो देता है। फिर **Juliet Floyd (2012)** का समाधान रखिए: एक गणितीय proof पहले से मौजूद संकेतों को नए ढंग से व्यवस्थित करके एक अनदेखा **aspect (internal relation)** उजागर करता है, जिससे सच्चा वैचारिक आश्चर्य पैदा होता है। एक बार यह aspect दिख जाए, तो वही proof आगे के लिए एक बाध्यकारी नियम या paradigm बन जाता है — इस तरह बिना Platonism के नवीनता और अनिवार्यता दोनों एक साथ सिद्ध हो जाती हैं।',
         examinerNote:
           'Check for clear integration of **novelty/surprise** (aspect-reorganization) with **necessity** (normative paradigm/internal relation) and explicit rejection of Platonism.',
         sourceAnchor: 'Juliet Floyd (2012), “On being surprised: Wittgenstein on aspect perception, logic, and mathematics”; PI II §xi (p. 212)',
@@ -1969,6 +2261,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine how **James Connelly (2025)** and **Michael Hymers (2021)** deploy aspect-perception to illuminate **rule-following in mathematics** and **Wittgenstein’s philosophical method**.',
+        questionHi:
+          'परीक्षण कीजिए कि **James Connelly (2025)** और **Michael Hymers (2021)** गणित में **rule-following** और **Wittgenstein की दार्शनिक विधि** को स्पष्ट करने के लिए aspect-perception का प्रयोग कैसे करते हैं।',
         keyTermsToInclude: [
           'Rule-following paradox & infinite regress (*PI* I §201)',
           'Non-interpretive rule-grasp (*PI* I §219) ↔ Aspect-seeing without *Deutung*',
@@ -1983,6 +2277,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'While Unit 3 begins with mathematical surprise (**Floyd 2012**), **James Connelly (2025)** and **Michael Hymers (2021)** extend aspect-perception directly into **rule-following** and **philosophical methodology**, demonstrating that *PI* Part I and Part II §xi form a unified anti-interpretationalist project.\n\n**1. Connelly (2025): Aspect Perception and the Rule-Following Regress (*PI* I §§138–242)**\nIn *PI* I §201, Wittgenstein states the rule-following paradox: *“no course of action could be determined by a rule, because every course of action can be made out to accord with the rule [under some interpretation].”* Requiring a mental interpretation (*Deutung*) before applying a rule (`+ 2`, or a signpost arrow) generates an infinite regress, because every interpretation is itself another sign needing interpretation. Wittgenstein’s famous exit—*“there is a way of grasping a rule which is **not** an interpretation”* (*PI* I §201), exhibited in actual practice when we *“follow the rule blindly”* (*PI* I §219)—has often puzzled commentators.\n\n**Connelly (2025)** illuminates this exit via *PI* II §xi’s analysis of **aspect perception**: just as seeing an aspect (or immediately seeing an arrow as pointing forward) is **not an interpretation (*Deutung*)** yet remains concept-dependent and normatively responsive, **grasping a rule** is an immediate, trained perceptual-practical uptake of a sign’s normative direction! Moreover, when a student struggling with a series cries *“Now I can go on!”* (*PI* I §151), the sudden breakthrough parallels **aspect-dawning**—not as an infallible “inner mental machine” guaranteeing every future step, but as a moment of reorganization anchored in public **technique and custom**.\n\n**2. Hymers (2021): Aspect-Recognition in Philosophy and Mathematics**\nComplementing Connelly, **Michael Hymers (2021)** connects **aspect-recognition** across **mathematical proof** and **Wittgenstein’s own philosophical method**. In mathematics, understanding a proof-diagram or series means recognizing a structural aspect that convinces us *how* concepts fit together without invoking Platonic intuition. In philosophy, Wittgenstein characterizes clarity through **perspicuous representation (*übersichtliche Darstellung*, *PI* I §122)**—*“the understanding that consists in ‘seeing connections.’”* By assembling intermediate cases and grammatical reminders, philosophy induces **aspect-recognition** that breaks the hypnotic grip of a single dogmatic picture (*PI* I §115), resolving conceptual confusion without adding speculative metaphysical theories.\n\nTogether, **Connelly (2025)** and **Hymers (2021)** prove that aspect-perception is not a minor appendix on puzzle-pictures: it models how human beings **see normative direction in signs, understand mathematical proofs, and liberate philosophical thought from interpretationalist regresses**.',
+        simpleAnswerHi:
+          'पहले *PI* I §201 की rule-following समस्या रखिए कि अगर हर नियम को लागू करने के लिए एक mental interpretation (*Deutung*) चाहिए, तो अनंत regress बन जाता है। फिर **James Connelly (2025)** का तर्क समझाइए कि *PI* I §201 का गैर-व्याख्यात्मक नियम-ग्रहण (और §219 में "blindly" नियम मानना) ठीक *PI* II §xi के aspect-seeing जैसा है, जहाँ प्रशिक्षित अभ्यास के भीतर हम बिना बीच के formula के संकेत की दिशा सीधे देखते हैं। इसके बाद **Michael Hymers (2021)** को जोड़िए, जो दिखाते हैं कि **aspect-recognition** गणितीय proof समझने और Wittgenstein की दार्शनिक विधि **perspicuous representation (*übersichtliche Darstellung*)** — यानी सामने मौजूद प्रयोगों के बीच संबंध देखकर भ्रामक दार्शनिक तस्वीरों को तोड़ने — दोनों को एक साथ जोड़ती है। अंत में बताइए कि इस तरह *PI* Part I और Part II §xi एक ही anti-interpretationalist परियोजना के हिस्से साबित होते हैं।',
         examinerNote:
           'Verify accurate linkage of *PI* I §201 / §219 to *PI* II §xi (*Connelly 2025*) and explicit mention of *übersichtliche Darstellung* (*Hymers 2021*).',
         sourceAnchor: 'James Connelly (2025); Michael Hymers (2021), pp. 71–98; Wittgenstein, PI I §122, §201, §219 & II §xi',
@@ -1995,6 +2291,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'What does Wittgenstein mean by **“secondary sense” (*sekundäre Bedeutung*, *PI* II §xi, p. 216)**, and how does his analogy of **“lacking a musical ear” (p. 214)** clarify **aspect blindness**?',
+        questionHi:
+          '**"Secondary sense" (*sekundäre Bedeutung*, *PI* II §xi, p. 216)** से Wittgenstein का क्या आशय है, और **"musical ear न होने" (p. 214)** की उनकी उपमा **aspect blindness** को कैसे स्पष्ट करती है?',
         keyTermsToInclude: [
           'Aspect blindness (*Aspektblindheit*, pp. 213–214)',
           'Musical-ear analogy (p. 214)',
@@ -2009,6 +2307,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In ***PI* II §xi (pp. 213–214)**, Wittgenstein introduces **aspect blindness (*Aspektblindheit*)**: the conceptual possibility of human beings with normal physical eyesight who can classify objects, copy drawings, and follow utilitarian rules, yet **cannot experience an aspect dawning** (the duck-rabbit never flips for them) or **experience the meaning of a word**. Wittgenstein compares aspect blindness to **“lacking a ‘musical ear’”** (p. 214): just as a tone-deaf listener hears pitches yet misses musical phrasing, tension, and expression, an aspect-blind speaker misses the expressive, **physiognomic** life of pictures and words.\n\nThis deficit comes into sharp focus with **secondary sense (*sekundäre Bedeutung*, p. 216)**, illustrated by Wittgenstein’s remark: *“Given the two ideas ‘fat’ and ‘lean’, would you be rather inclined to say that Wednesday was fat and Tuesday lean, or the other way round? (I incline decisively towards the former.)”* Crucially, Wittgenstein insists **secondary sense is *not* metaphorical**! A metaphor can ordinarily be unpacked into literal comparisons (*“Juliet is the sun”* → radiant, central), whereas with secondary sense *“I could only express myself using these words”*—the expression is unparaphrasable. Yet it still depends on having learned the **primary sense** of “fat” and “lean” first. Someone aspect-blind and meaning-blind would find secondary sense utterly opaque.',
+        simpleAnswerHi:
+          'पहले *PI* II §xi (pp. 213–214) के अनुसार **aspect blindness (*Aspektblindheit*)** को परिभाषित कीजिए — ऐसा व्यक्ति जिसकी आँखें बिल्कुल ठीक हैं और जो सामान्य नियम व उपयोगिता वाले काम कर लेता है, पर जिसे duck-rabbit बदलता नहीं दिखता और न शब्दों का भाव महसूस होता है। फिर p. 214 की **musical ear** वाली तुलना समझाइए: जैसे tone-deaf व्यक्ति ध्वनि सुनता है पर संगीत का भाव नहीं पकड़ पाता, वैसे ही aspect-blind व्यक्ति भौतिक चीज़ें देखता है पर उनकी भावपूर्ण अभिव्यक्ति से चूक जाता है। इसके बाद p. 216 का **secondary sense** उदाहरण (*"Wednesday is fat, Tuesday is lean"*) दीजिए और साफ बताइए कि यह साधारण metaphor नहीं है क्योंकि इसे दूसरे शाब्दिक शब्दों में paraphrase नहीं किया जा सकता, फिर भी इसके लिए शब्द के प्राथमिक अर्थ की पहले से समझ ज़रूरी है।',
         examinerNote:
           'Full marks require distinguishing *secondary sense* from *metaphor* (p. 216) and explaining *both* parts of the *musical ear* analogy (intact optics/utility vs. expressive loss).',
         sourceAnchor: 'Wittgenstein, PI Part II §xi (pp. 213–216)',
@@ -2021,6 +2321,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Examine the philosophical tension between **meaning as use (*PI* I §43)** and **aspect blindness / meaning blindness (*PI* II §xi, pp. 213–217)**. Synthesize **Edward Minar (2012)** and **William Day (2012)** (with supporting insights from **Wenzel 2010** and **Baz 2012**) on learning to see aspects of words and *wanting to say something*.',
+        questionHi:
+          '**Meaning as use (*PI* I §43)** और **aspect blindness / meaning blindness (*PI* II §xi, pp. 213–217)** के बीच के दार्शनिक तनाव का परीक्षण कीजिए। शब्दों के aspects सीखने और *wanting to say something* पर **Edward Minar (2012)** और **William Day (2012)** (तथा **Wenzel 2010** और **Baz 2012** की सहायक अंतर्दृष्टियों) का समन्वय कीजिए।',
         keyTermsToInclude: [
           'Meaning as use (*PI* I §43, “for a large class of cases”)',
           'Aspect blindness (*Aspektblindheit*) & musical-ear analogy (p. 214)',
@@ -2039,6 +2341,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Apparent Paradox of *PI* Part I vs. Part II §xi**\nIn ***Philosophical Investigations* I §43**, Wittgenstein famously states: *“For a large class of cases—though not for all—in which we employ the word ‘meaning’ it can be defined thus: the meaning of a word is its use in the language.”* Throughout Part I, he dismantles the mentalist picture that linguistic meaning consists in private inner images or feelings accompanying speech. Yet in the closing pages of ***PI* II §xi (pp. 213–217)**, Wittgenstein suddenly turns to **“experiencing the meaning of a word”**, **aspect blindness (*Aspektblindheit*)**, and **meaning blindness (*Bedeutungsblindheit*)**. Does Part II recant Part I’s public-use account of meaning? Through **Edward Minar (2012)** and **William Day (2012)**—complemented by **C. H. Wenzel (2010)** and **Avner Baz (2012)**—we discover that meaning-blindness instead **deepens** *meaning-as-use*, rescuing it from both private mentalism and sterile mechanical behaviorism.\n\n**2. The Primary Text: Aspect Blindness, Word-Physiognomy, and Secondary Sense (*PI* II §xi, pp. 213–217)**\nWittgenstein opens p. 213 by asking whether human beings could lack the capacity to see aspects—seeing objects accurately, obeying orders, and drawing copies, yet never experiencing the duck-rabbit flipping. Crucially, he likens **aspect blindness** to **“lacking a ‘musical ear’”** (p. 214) and immediately extends the inquiry to language: what would it mean to lack the experience of a word’s meaning? Ordinary speakers feel that a familiar word carries a **physiognomy (*Gesicht*)**—we repeat *“March!”* first as an imperative, then as a month, until it drains into dead noise; we hear *“Bank”* shift its felt character; and we grasp **secondary sense (*sekundäre Bedeutung*, p. 216)**, such as calling *“Wednesday fat and Tuesday lean”*—an unparaphrasable expressive use distinct from metaphor yet grounded in primary mastery. A **meaning-blind** speaker would use words accurately as arbitrary instrumental counters (*like railway signals*), yet remain dead to poetry, tone, nuance, and aesthetic resonance.\n\n**3. Edward Minar (2012): Meaning-Blindness Deepens Meaning-as-Use**\nIn *“The philosophical significance of meaning-blindness”* (2012), **Edward Minar** resolves the apparent clash with *PI* I §43 cleanly. First, Wittgenstein **never retreats to mentalism**: he continues rejecting the fallacy (explored earlier via the “if-feeling”) that a passing inner sensation *constitutes* a word’s meaning or explains its grammar. If meaning-experiences were private mental objects, their absence wouldn’t illuminate public language.\n\nWhy, then, does meaning-blindness matter philosophically? Minar shows it attacks the opposite distortion: **a utilitarian, calculus-like behaviorism**. If “linguistic use” meant nothing more than mechanically matching symbols to truth-conditions or behavioral outputs, then a meaning-blind person who passes every functional test would lack *nothing* linguistic. Yet when we actually imagine such a person, their relationship to words appears eerily alienated—they treat words as **external, replaceable tools** rather than a medium in which they are **at home**. Remembering *PI* I §43’s careful qualifier (*“for a large class of cases—though not for all”*), Minar proves that real human *use* already encompasses expressive sensitivity, poetry, irony, and word-physiognomy—precisely what a meaning-blind speaker misses.\n\n**4. William Day (2012): *Wanting to Say Something* and Attachment to Words**\nIn *“Wanting to say something: Aspect blindness and language”* (2012), **William Day** deepens Minar’s insight by examining an everyday linguistic experience: **groping for the right word** (*das Sagen-wollen*, wanting to say something). When a word is “on the tip of our tongue,” or when we reject five near-synonyms (*“No, not ‘angry’—more like ‘wounded’…”*), what guides our rejection? Not an already-composed private dictionary sentence hidden in the skull! Rather, we are attuned to the **subtle expressive aspects of words**, caring whether a word truthfully matches our stance toward another person or situation.\n\nDay demonstrates that **aspect blindness** would destroy *wanting to say something* in this deeper sense: an aspect-blind speaker would feel no **attachment to their words**—every rough functional synonym would seem interchangeable. For Day, learning to see aspects of words exposes the **moral and existential stakes of human speech**: speaking authentically requires **responsiveness and acknowledgment**, not mechanical symbol-manipulation. Furthermore, philosophical skepticism itself often stems from a self-inflicted **aspect blindness toward ordinary words**, insisting on rigid essentialist definitions instead of attending to how words move across contexts.\n\n**5. Aesthetic & Communal Dimensions (*Wenzel 2010*; *Baz 2012*) and Course Synthesis**\nSupporting readings clarify how this responsiveness is learned and shared. **C. H. Wenzel (2010)** shows that meaning-blindness bridges **objective public rules**, **subjective felt uptake**, and **aesthetic judgment** (where reasons function like invitations to *hear* or *see* rightly rather than deductive proofs). Similarly, **Avner Baz (2012)** stresses that learning the grammar of seeing aspects requires entering a **shared community of perceptual attunement**, not memorizing semantic rules.\n\n**6. Conclusion**\nClosing DSE 56, **aspect blindness and meaning blindness** complete the dialectical arc begun in Unit 1: against the **reference-reference model** (Unit 1), words are not passive labels pinned to bare objects; against the **Helmholtz–Köhler binary** (Unit 2), linguistic perception is neither unconscious hypothesis nor cortical geometry; and alongside **mathematical aspect-recognition** (Unit 3), inhabiting language means **seeing connections, feeling word-physiognomy, and learning to see aspects of words** within a shared human form of life.',
+        simpleAnswerHi:
+          'इस 20-अंक के निबंध की शुरुआत उस ऊपरी विरोधाभास से कीजिए कि *PI* I §43 में Wittgenstein अर्थ को सार्वजनिक **use** बताते हैं (और निजी अनुभवों का खंडन करते हैं), जबकि *PI* II §xi (pp. 213–217) में **aspect blindness**, **meaning blindness**, *musical ear* उपमा और **secondary sense** की बात करते हैं। पहले भाग में मूल पाठ के इन उदाहरणों को स्पष्ट रखिए। दूसरे भाग में **Edward Minar (2012)** के माध्यम से दिखाइए कि Wittgenstein यहाँ निजी mentalism (जैसे "if-feeling") पर नहीं लौट रहे, बल्कि "use" को ठंडे मशीनी behaviorism से बचाकर यह बता रहे हैं कि मानवीय भाषा में शब्दों के साथ जीवंत भावपूर्ण जुड़ाव शामिल है (और §43 की शर्त "for a large class of cases" भी यही संकेत देती है)। तीसरे भाग में **William Day (2012)** का *wanting to say something* (*das Sagen-wollen*) और सही शब्द (*mot juste*) ढूँढ़ने में शब्दों की **physiognomy** की भूमिका जोड़िए। चौथे भाग में **Wenzel (2010)** और **Baz (2012)** से सौंदर्यात्मक व साझा सामुदायिक grammar जोड़ते हुए दिखाइए कि aspect perception पूरी मानवीय भाषा और सोच का केंद्र है।',
         examinerNote:
           'Look for: (1) explicit resolution of the *PI* I §43 vs. *PI* II §xi tension without attributing mentalism or behaviorism to Wittgenstein; (2) accurate textual citations (*musical ear* p. 214, *secondary sense* p. 216); (3) thorough integration of **Minar (2012)** and **Day (2012)** (*das Sagen-wollen*) plus supporting nods to **Wenzel (2010)** / **Baz (2012)**.',
         sourceAnchor: 'Wittgenstein, PI I §43 & II §xi (pp. 213–217); Edward Minar (2012); William Day (2012); C. H. Wenzel (2010); Avner Baz (2012)',

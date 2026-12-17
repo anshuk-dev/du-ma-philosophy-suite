@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'A skeptic (or Advaitin/Mādhyamika) objects: even an illusory cognition can yield accidental success (*saṃvādi-bhrama*)—for instance, mistaking the shine of a hidden gem for the gem itself and nevertheless finding the gem upon walking over. Hence practical success does not guarantee *yathārtha* correspondence.',
           counterReply:
             'Chatterjee (1950) and Nyāya reply that *saṃvādi-bhrama* only succeeds accidentally because a real gem happened to sit near the light; repeated, controlled examination of the very properties cognized (*tadvati tat-prakārakatva*) breaks accidental luck apart from genuine *pramāṇa*-based *pravṛtti-sāmarthya*, which requires the object to possess the exact *prakāra* (qualifier) attributed by the cognition.',
+          simpleSummaryHi:
+            'Vātsyāyana और S. C. Chatterjee (1950) कहते हैं कि कोई भी व्यक्ति बिना वस्तु का ज्ञान हुए न तो उसे पाने की कोशिश करता है और न उससे बचता है। चार *pramāṇas* से मिलने वाला ज्ञान लगातार सफल व्यवहार (**pravṛtti-sāmarthya**) पैदा करता है, इसलिए सब कुछ भ्रम नहीं हो सकता। संदेहवादियों के *saṃvādi-bhrama* (गलती से सही नतीजा मिलना) वाले आरोप पर न्याय का जवाब है कि संयोग एकाध बार काम करता है, पर बार-बार नियंत्रित व्यवहार में सफलता केवल सत्य ज्ञान (*parataḥ-prāmāṇya*) से ही संभव है।',
         },
         {
           id: 'u1_arg2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'A Fregean formalist replies that pure logic abstracts completely from truth-values of premises, empirical instantiation, and knower psychology—so requiring *udāharaṇa* (actual truth/example) and *pakṣa*-certainty compromises topic-neutrality.',
           counterReply:
             'Matilal & Ganeri (1998) counter that Indian logic deliberately asks a wider, sounder question: not merely *"Does Q follow if P were assumed?"* (which Indian thinkers treat separately under *tarka*), but *"Under what structural and evidential conditions does a sign (hetu) produce warranted knowledge (pramā) of a signified (sādhya)?"*—anticipating modern relevance, non-monotonic, and epistemic logics.',
+          simpleSummaryHi:
+            'B. K. Matilal और Jonardon Ganeri (1998) उस औपनिवेशिक गलतफहमी को तोड़ते हैं कि भारतीय तर्कशास्त्र केवल मनोविज्ञान है। *Pramāṇa* सिद्धांत वैध साक्ष्य, वस्तुनिष्ठ *vyāpti*, और *udāharaṇa* (वास्तविक उदाहरण) की जांच करता है ताकि खाली काल्पनिक नियम न बनें। Fregean औपचारिकतावादियों के जवाब में वे कहते हैं कि भारतीय तर्क जानबूझकर *soundness* और वास्तविक ज्ञानमीमांसा से जुड़ा है, सिर्फ `P → Q` के खोखले रूप से नहीं।',
         },
       ],
       technicalLexicon: [
@@ -203,6 +207,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Investigation following after (*anu* + *īkṣā*) perception and scripture',
           technicalMeaning:
             'The critical science of reasoned inquiry (*nyāya-vidyā*) that examines reality via *pramāṇas* and logical argumentation, distinguishing Nyāya from mere scriptural dogmatism (*adhyātma-vidyā*).',
+          simpleMeaningHi:
+            'प्रत्यक्ष और आगम के बाद *pramāṇas* और तर्क से वास्तविकता की आलोचनात्मक जांच करने वाली न्याय-विद्या, जो अंधविश्वास और सूखे कुतर्क दोनों से अलग है।',
           contrastTerm: 'Āgama-mātra / Śuṣka-tarka (uncritical faith or rootless sophistry)',
           sourceAnchor: 'Nyāya Bhāṣya on NS 1.1.1; Chatterjee (1950, pp. 1–15)',
         },
@@ -213,6 +219,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'True measure / instrument of measuring (*pra-mā* + *-ana*)',
           technicalMeaning:
             '*Pramā* is valid, non-erroneous, presentational cognition (*yathārthānubhava*); *pramāṇa* is its distinctive instrumental cause (*karaṇa*) linking the knower (*pramātṛ*) to the object (*prameya*).',
+          simpleMeaningHi:
+            '**Pramā** का अर्थ है सत्य और भ्रम-रहित तात्कालिक ज्ञान (*yathārthānubhava*), और **pramāṇa** वह विशेष साधन (*karaṇa*) है जो ज्ञाता को ज्ञेय से जोड़ता है।',
           contrastTerm: 'Apramā (smṛti, saṃśaya, viparyaya, tarka)',
           sourceAnchor: 'Nyāya Sūtra 1.1.1–1.1.3; Chatterjee (1950, pp. 16–55)',
         },
@@ -223,6 +231,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Speech / reasoned discourse',
           technicalMeaning:
             'Truth-oriented philosophical debate conducted without animosity, employing *pramāṇas*, *tarka*, and five-membered syllogisms while banning quibbling (*chala*) and futile rejoinders (*jāti*).',
+          simpleMeaningHi:
+            'बिना किसी द्वेष के केवल सत्य की खोज के लिए किया जाने वाला दार्शनिक संवाद, जिसमें *pramāṇa* और *tarka* का प्रयोग होता है तथा *chala* व *jāti* वर्जित हैं।',
           contrastTerm: 'Jalpa (victory-oriented debate)',
           sourceAnchor: 'Nyāya Sūtra 1.2.1; Matilal & Ganeri (1998, pp. 1–55)',
         },
@@ -233,6 +243,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Tearing apart / purely destructive critique',
           technicalMeaning:
             'A form of adversarial debate (*jalpa*) in which the critic systematically refutes the opponent’s thesis while refusing to establish any counter-thesis (*pratipakṣa-sthāpanā-hīna*).',
+          simpleMeaningHi:
+            'ऐसा विवाद (*jalpa*) जिसमें आलोचक केवल विरोधी के मत का खंडन करता है और अपना कोई प्रतिपक्ष (*pratipakṣa*) स्थापित करने से इनकार करता है।',
           contrastTerm: 'Jalpa / Vāda (both advance and defend a positive thesis)',
           sourceAnchor: 'Nyāya Sūtra 1.2.3; Matilal & Ganeri (1998, pp. 1–55)',
         },
@@ -348,6 +360,8 @@ const suite: CourseStudySuite = {
             'Advaita Vedānta objects that *anyathākhyāti* fails to explain the *immediacy* (*aparokṣatva*) of error: memory (*smṛti*) is mediate/past, so how can remembered silverness appear directly *here and now* before the eyes unless a temporary *prātibhāsika* silver is actually generated by *avidyā*?',
           counterReply:
             'Nyāya replies that **jñānalakṣaṇa-pratyāsatti** (extraordinary sense-link via prior knowledge, already active in normal perceptions like *"seeing ice as cold"*) accounts cleanly for immediacy without multiplying bizarre ontologies of temporary *anirvacanīya* objects that appear out of nowhere and vanish upon correction.',
+          simpleSummaryHi:
+            'न्याय कहता है कि जब कोई व्यक्ति सीप (*śukti*) को चांदी समझकर उठाने झपटता है, तो वह किसी शून्य (*asatkhyāti*) या केवल स्मृति-भेद न होने (*akhyāti*) से नहीं झपटता। भ्रम के सभी हिस्से कहीं न कहीं सच हैं: सामने सीप है और चांदीपन दूसरी जगह सच है, बस गलत संबंध जुड़ गया है (**anyathākhyāti**)। अद्वैत वेदांत के तत्काल अनुभव वाले सवाल पर न्याय **jñānalakṣaṇa-pratyāsatti** (पूर्व-ज्ञान से असाधारण इंद्रिय-संपर्क) का जवाब देता है।',
         },
         {
           id: 'u2_arg2',
@@ -367,6 +381,8 @@ const suite: CourseStudySuite = {
             'Dignāga and Dharmakīrti object that *pratijñā* and *nigamana* repeat the exact same sentence (*"The hill is fiery"*), while *upanaya* is implied automatically once *"All smoke has fire"* and *"This hill has smoke"* are stated.',
           counterReply:
             'Nyāya responds that knowing *"All smoke has fire"* and *"This hill has smoke"* separately does not yet produce inference until the mind unites them into a single complex cognition (*parāmarśa*: *"This hill has smoke-pervaded-by-fire"*), explicitly articulated by *upanaya*—and *nigamana* differs epistemically from *pratijñā* as proven knowledge (*siddha*) differs from a proposed hypothesis (*sādhya*).',
+          simpleSummaryHi:
+            'न्याय के अनुसार दूसरों को समझाने वाले अनुमान (**parārthānumāna**) का लक्ष्य श्रोता के मन में **parāmarśa** (व्याप्ति-विशिष्ट पक्षधर्मता ज्ञान) पैदा करना है। बौद्धों के 2-अवयव या मीमांसा के 3-अवयव रूप से श्रोता के लिए पूरा मानसिक क्रम साफ नहीं होता। Dignāga और Dharmakīrti के दोहराव वाले आरोप पर न्याय कहता है कि *pratijñā* केवल प्रस्तावित दावा है जबकि *nigamana* सिद्ध निष्कर्ष है, और *upanaya* दोनों वाक्यों को *parāmarśa* में जोड़ता है।',
         },
       ],
       technicalLexicon: [
@@ -377,6 +393,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Apprehension as otherwise (*anyathā* + *khyāti*)',
           technicalMeaning:
             'The realist theory of illusion holding that error consists in attributing a real property (*rajatatva*) belonging elsewhere (brought via *jñānalakṣaṇa-sannikarṣa*) to a presently perceived substratum (*śukti*).',
+          simpleMeaningHi:
+            'भ्रम का यथार्थवादी सिद्धांत जिसके अनुसार error में कोई असत् चीज नहीं दिखती, बल्कि एक वास्तविक वस्तु (*śukti*) पर दूसरी जगह की वास्तविक चीज (*rajatatva*) गलत आरोपित हो जाती है।',
           contrastTerm: 'Akhyāti (Prabhākara) / Anirvacanīyakhyāti (Advaita)',
           sourceAnchor: 'Matilal (1986, pp. 133–168); Chatterjee (1950, pp. 114–214)',
         },
@@ -387,6 +405,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Five-limbed / five-membered (*pañca* + *avayava*)',
           technicalMeaning:
             'The canonical five-step demonstrative syllogism for *parārthānumāna*: *pratijñā* (thesis), *hetu* (reason), *udāharaṇa* (universal rule + example), *upanaya* (application), and *nigamana* (conclusion).',
+          simpleMeaningHi:
+            'दूसरों को समझाने के लिए (*parārthānumāna*) प्रयोग किया जाने वाला पांच अंगों वाला न्याय वाक्य: *pratijñā, hetu, udāharaṇa, upanaya,* और *nigamana*।',
           contrastTerm: 'Svārthānumāna (unverbalized inference for oneself)',
           sourceAnchor: 'Chatterjee (1950, pp. 114–214 context); Nyāya Sūtra 1.1.32–39',
         },
@@ -397,6 +417,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Reflective synthesis / subsumptive consideration',
           technicalMeaning:
             'The immediate causal trigger (*karaṇa* / proximate cause) of *anumiti*, defined as *vyāpti-viśiṣṭa-pakṣadharmatā-jñāna*: cognizing the *pakṣa* as qualified by a *hetu* pervaded by *sādhya*.',
+          simpleMeaningHi:
+            '*Anumiti* का ठीक पहले वाला कारण, जिसमें यह समझा जाता है कि *pakṣa* में ऐसा *hetu* मौजूद है जो *sādhya* से व्याप्त है।',
           contrastTerm: 'Bare Vyāpti-jñāna (general concomitance unapplied to pakṣa)',
           sourceAnchor: 'Chatterjee (1950); Matilal (1986)',
         },
@@ -407,6 +429,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Semblance/appearance of a valid reason (*hetu* + *ābhāsa*)',
           technicalMeaning:
             'A defective inferential mark that mimics a valid *hetu* while violating *vyāpti*, *pakṣadharmatā*, or *abādha*; classified into five types: *savyabhicāra, viruddha, satpratipakṣa, asiddha,* and *bādhita*.',
+          simpleMeaningHi:
+            'एक दोषपूर्ण हेतु जो दिखने में सही लगता है पर *vyāpti* या *pakṣadharmatā* की शर्तें तोड़ता है; इसके पांच प्रकार हैं (*savyabhicāra, viruddha, satpratipakṣa, asiddha, bādhita*)।',
           contrastTerm: 'Sad-hetu (sound inferential mark satisfying all criteria)',
           sourceAnchor: 'Nyāya Sūtra 1.2.4–1.2.9; Chatterjee (1950)',
         },
@@ -522,6 +546,8 @@ const suite: CourseStudySuite = {
             'Nyāya objects that a permanent entity (like a seed in a granary) produces its effect (sprout) successively not because the seed changes internally, but because it awaits **auxiliary conditions (*sahakāri-kāraṇa*)** like water and soil!',
           counterReply:
             'Dharmakīrti counters with a lethal dilemma: do the auxiliary conditions (*water/soil*) **do something** to the seed (producing a new capacity *atiśaya*) or **do nothing**? If they do nothing, the seed remains as unlinked to sprouting as before; if they produce a new *atiśaya* in the seed, then the seed-with-*atiśaya* is a *new momentary entity* different from the prior dry seed!',
+          simpleSummaryHi:
+            'Dharmakīrti (*Sattvānumāna*) कहते हैं कि जो सच में मौजूद (*sat*) है उसमें कार्य करने की क्षमता (**arthakriyākāritva**) होनी ही चाहिए। अगर कोई स्थायी चीज *E* हो, तो वह या तो अपने सारे काम एक साथ (*yugapat*) करेगी या क्रम से (*krameṇa*)—पर दोनों ही असंभव हैं। न्याय के सहायक कारण (पानी-मिट्टी से बीज) वाले जवाब पर वे पलटवार करते हैं कि अगर सहायक कारण बीज में बदलाव लाते हैं तो बीज स्थायी नहीं रहा, और अगर बदलाव नहीं लाते तो वे बेकार हैं—इसलिए सब कुछ **क्षणिक (kṣaṇika)** है।',
         },
         {
           id: 'u3_arg2',
@@ -541,6 +567,8 @@ const suite: CourseStudySuite = {
             'Advaita presses further: *"Even if ‘is’ and ‘is not’ are reconciled successively, the fourth predication—‘inexpressible’ (avaktavya)—admits logical failure, and making Syādvāda itself ‘conditional’ strips it of universal truth!"*',
           counterReply:
             'Mookerjee (1987) replies that *avaktavya* does not declare reality irrational; it records the *linguistic* fact that no single elementary word can utter simultaneous *asti* and *nāsti* in one breath (*sahārpaṇa*). Furthermore, *syāt* qualifies **categorical objects**, while the *method* of *Syādvāda* itself is validated as *pramāṇa* (*sakalādeśa*) precisely by capturing all partial *nayas* systematically.',
+          simpleSummaryHi:
+            'Satkari Mookerjee (1987) न्याय और अद्वैत वेदांत के इस आरोप का जवाब देते हैं कि जैन **Syādvāda** *"है"* और *"नहीं है"* दोनों कहकर विरोधाभास पैदा करता है। Mookerjee दिखाते हैं कि विरोधाभास तभी होता है जब एक ही समय और एक ही दृष्टि से दोनों बातें कही जाएं; यहाँ **syāt** का अर्थ *kathañcit* (एक खास दृष्टि—*sva-dravya* बनाम *para-dravya*—से) है। चौथे पद *avaktavya* पर वे कहते हैं कि यह तर्कहीनता नहीं बल्कि भाषा की सीमा है कि एक शब्द एक साथ दोनों पहलू नहीं बोल सकता।',
         },
       ],
       technicalLexicon: [
@@ -551,6 +579,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Threefoldness / three marks (*tri* + *rūpa*)',
           technicalMeaning:
             'The three necessary and sufficient conditions of a valid *hetu*: (1) *pakṣadharmatva* (presence in *pakṣa*), (2) *sapakṣe sattvaṃ eva* (presence in at least some *sapakṣa*), and (3) *vipakṣe asattvam eva* (total absence from *vipakṣa*).',
+          simpleMeaningHi:
+            'एक वैध *hetu* की तीन जरूरी शर्तें: *pakṣa* में मौजूद होना, कुछ *sapakṣa* में *अवश्य* होना, और *vipakṣa* में *बिल्कुल न* होना।',
           contrastTerm: 'Hetvābhāsa / Anaikāntika (violating R2 or R3 in Hetucakra)',
           sourceAnchor: 'Dignāga’s Pramāṇasamuccaya (Hattori trans., pp. 90–147)',
         },
@@ -561,6 +591,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Exclusion / differentiation from others (*anya* + *apoha*)',
           technicalMeaning:
             'The Buddhist theory that general words and concepts operate negatively by excluding non-referents (*atad-vyāvṛtti*, e.g., *"cow"* = excluding all non-cows) without positing real Platonic universals (*jāti*).',
+          simpleMeaningHi:
+            'बौद्ध सिद्धांत कि "गाय" जैसे सामान्य शब्द बिना किसी स्थायी जाति (*jāti*) को माने, केवल गैर-गायों को अलग करके (*atad-vyāvṛtti*) नकारात्मक ढंग से अर्थ देते हैं।',
           contrastTerm: 'Jāti-śaktivāda / Realist Sāmānya (Nyāya & Mīmāṃsā)',
           sourceAnchor: 'Dignāga’s Pramāṇasamuccaya (Hattori trans., pp. 29–56)',
         },
@@ -571,6 +603,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Capacity to perform purposive/causal action (*artha-kriyā*)',
           technicalMeaning:
             'The Buddhist criterion of real existence (*sattva*) and truth: only unique momentary particulars (*svalakṣaṇas*) exercise causal efficacy, proving universal momentariness (*kṣaṇikatva*).',
+          simpleMeaningHi:
+            'बौद्ध दर्शन में वास्तविक अस्तित्व (*sattva*) की कसौटी: केवल क्षणिक विशेष (*svalakṣaṇas*) ही कार्य करने की क्षमता रखते हैं, जो *kṣaṇikatva* को सिद्ध करता है।',
           contrastTerm: 'Nitya-dravya / Sāmānyalakṣaṇa (causally inert concepts/eternal substances)',
           sourceAnchor: 'H. S. Prasad (2007, Ch. 10, pp. 397–429); Hattori (pp. 116–147)',
         },
@@ -581,6 +615,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Doctrine of conditional “in a certain respect” (*syāt*) / sevenfold predication',
           technicalMeaning:
             'The logical corollary of *Anekāntavāda* qualifying every statement with *syāt* (“relatively / from a determinate standpoint”) across seven exhaustive truth-combinations (*asti, nāsti, avaktavya* and their combinations).',
+          simpleMeaningHi:
+            '*Anekāntavāda* का तार्किक रूप, जो हर कथन को *syāt* ("एक खास दृष्टि से") से जोड़कर सात संभावित सत्य-स्थितियों (*saptabhaṅgī*) में रखता है।',
           contrastTerm: 'Nayavāda (partial standpoints) / Ekāntavāda (dogmatic absolutism)',
           sourceAnchor: 'Umāsvāti’s Tattvārthasūtra (Tatia 1985); Mookerjee (1987, pp. 1–155)',
         },
@@ -696,6 +732,8 @@ const suite: CourseStudySuite = {
             'A traditionalist asks: *"How can ‘sādhya is not the pratiyogī of an absence in the hetu’s locus’ handle partial-occurrence (avyāpyavṛtti) properties like ‘contact with a monkey’ (kapisaṃyoga), where monkey-contact and absence-of-monkey-contact coexist in different parts of the same tree?"*',
           counterReply:
             'Gaṅgeśa and Raghunātha refine the *Siddhāntalakṣaṇa* by specifying that the absence residing in the *hetu*’s locus cannot share the *same* limiting relation/property (*pratiyogitāvacchedaka*) that defines the *sādhya*, OR by distinguishing *svarūpa-saṃbandha* loci—preserving exact precision without sacrificing *kevalānvayi* validity.',
+          simpleSummaryHi:
+            'Gaṅgeśa पुराने *vyāpti-pañcaka* (पांच नकारात्मक परिभाषाओं) को खारिज करते हैं क्योंकि वे सब *sādhyābhāva* (साध्य के अभाव) पर टिकी हैं। लेकिन **kevalānvayi** अनुमानों (जैसे *"घड़ा नाम लेने योग्य है क्योंकि वह जानने योग्य है"*) में साध्य का अभाव कहीं मिलता ही नहीं (*aprasiddha*), जिससे *avyāpti* दोष आ जाता है। इसलिए वे **Siddhāntalakṣaṇa** बनाते हैं और आंशिक गुणों (*avyāpyavṛtti*) की आपत्ति को *samānādhikaraṇya* के सटीक *avacchedaka* संबंध से सुलझाते हैं।',
         },
         {
           id: 'u4_arg2',
@@ -715,6 +753,8 @@ const suite: CourseStudySuite = {
             'Vaiśeṣikas object that even if a listener does not consciously formulate a syllogism, the *validity* of verbal testimony still depends on knowing the speaker is *āpta* (not lying or mistaken)—which itself requires inferring speaker reliability!',
           counterReply:
             'Gaṅgeśa distinguishes the **cause of verbal comprehension (*śābdabodha*)** from the **cause of certifying its validity (*prāmāṇya-graha*)**: *yogyatā* and *ākāṅkṣā* together with *pada-jñāna* produce *śābdabodha* directly without *anumāna*; inferring *āpta*-reliability only enters later (or as an enabling condition of trust, *prāmāṇya* via *parataḥ-prāmāṇya*) rather than turning linguistic understanding itself into inference.',
+          simpleSummaryHi:
+            'वैशेषिक और बौद्ध *śabda* (शब्द प्रमाण) को अनुमान (*anumāna*) के भीतर समेटना चाहते हैं, पर Gaṅgeśa दिखाते हैं कि *ākāṅkṣā, yogyatā, āsatti,* और *tātparya* पूरा होते ही श्रोता को सीधे **śābdabodha** होता है और *anuvyavasāya* भी *"मैं शब्दों से समझता हूं"* कहता है, न कि *"मैं अनुमान लगाता हूं"*। वैशेषिकों की प्रामाण्य-जांच वाली आपत्ति पर वे ज्ञान के कारण (*śābdabodha*) और उसकी सच्चाई परखने (*prāmāṇya-graha*) को अलग कर देते हैं।',
         },
       ],
       technicalLexicon: [
@@ -725,6 +765,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Cutter-off / limitor (*avacchedaka*) and what is delimited (*avacchedya*)',
           technicalMeaning:
             'The precision device specifying the exact property (*dharma*) or relation (*saṃbandha*) under which an entity plays a logical role (e.g., *potness* limits *pot* as *pratiyogī* in *"absence of pot"*).',
+          simpleMeaningHi:
+            'वह सटीक गुण (*dharma*) या संबंध (*saṃbandha*) जो किसी पद की भूमिका की सीमा तय करता है (जैसे "घड़े के अभाव" में *घटत्व* *pratiyogī* को सीमित करता है)।',
           contrastTerm: 'Avacchedya (the role-bearing entity/relation being delimited)',
           sourceAnchor: 'Tattvacintāmaṇi Vols. 1–2 (Kaviraj & Mishra 1982; Umesh Mishra 1984)',
         },
@@ -735,6 +777,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Counterpositive / opposite term (*pratiyogī*) and substratum/anchor (*anuyogī*)',
           technicalMeaning:
             'In any absence or relation, *pratiyogī* is what is absent or related-to (e.g., *pot* in *"absence of pot on the floor"*), while *anuyogī* is the locus/anchor bearing the absence or relation (*floor*).',
+          simpleMeaningHi:
+            'किसी अभाव या संबंध में जो अनुपस्थित है वह **pratiyogī** (*घड़ा*), और जहाँ वह अभाव टिका है वह **anuyogī** (*जमीन*) कहलाता है।',
           contrastTerm: 'Anuyogī (locus/referent) vs. Pratiyogī (counterpositive)',
           sourceAnchor: 'Tattvacintāmaṇi Vol. 2 (Umesh Mishra 1984, pp. 220–365)',
         },
@@ -745,6 +789,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Conclusive / established definition (*siddhānta* + *lakṣaṇa*)',
           technicalMeaning:
             'Gaṅgeśa’s definitive formulation of *vyāpti* (*hetumanniṣṭha-virahāpratiyogī-sādhyasāmānādhikaraṇya*), replacing the five flawed *vyāpti-pañcaka* definitions so valid *kevalānvayi* inferences are accommodated.',
+          simpleMeaningHi:
+            'Gaṅgeśa द्वारा दी गई *vyāpti* की अंतिम परिभाषा, जो पांच पुराने दोषपूर्ण लक्षणों की जगह लेकर *kevalānvayi* अनुमानों को भी सही साबित करती है।',
           contrastTerm: 'Vyāpti-pañcaka / Pūrvapakṣa-lakṣaṇas (the 5 refuted definitions)',
           sourceAnchor: 'Tattvacintāmaṇi Vol. 2 (Umesh Mishra 1984, pp. 220–365)',
         },
@@ -755,6 +801,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Utterance of a trustworthy authority / syntactic expectancy',
           technicalMeaning:
             '*Āptavākya* is the sentence of a reliable speaker possessing true knowledge and non-deceptive intent (*āpta*); *ākāṅkṣā* is the syntactic interdependence among words required alongside *yogyatā, āsatti,* and *tātparya* for *śābdabodha*.',
+          simpleMeaningHi:
+            'भरोसेमंद वक्ता (*āpta*) का वाक्य **āptavākya** है, और सार्थक वाक्य-बोध के लिए शब्दों की आपसी व्याकरणिक अपेक्षा **ākāṅkṣā** कहलाती है।',
           contrastTerm: 'Apauruṣeyatva (Mīmāṃsā/Advaita authorlessness)',
           sourceAnchor: 'Tattvacintāmaṇi Vol. 3 (Kalipada Tarkacharya 1959, pp. 94–312)',
         },
@@ -773,17 +821,26 @@ const suite: CourseStudySuite = {
         topic: 'Nyāya Sūtra 1.1.1–1.1.2: 16 Padārthas and Liberation',
         sourceAnchor: 'Nyāya Sūtra 1.1.1–1.1.2; S. C. Chatterjee (1950, pp. 1–35)',
         stem: 'According to Gautama’s *Nyāya Sūtra* 1.1.1–1.1.2, how does true knowledge (*tattvajñāna*) of the sixteen *padārthas* produce the highest good (*niḥśreyasa / apavarga*)?',
+        stemHi: 'गौतम के *Nyāya Sūtra* 1.1.1–1.1.2 के अनुसार, सोलह *padārthas* का तत्वज्ञान (*tattvajñāna*) सर्वोच्च कल्याण (*niḥśreyasa / apavarga*) कैसे दिलाता है?',
         options: [
           'By dismantling the causal chain of bondage in reverse order: removing false cognition (*mithyājñāna*) eliminates mental defects (*doṣa*), halting binding action (*pravṛtti*), rebirth (*janma*), and suffering (*duḥkha*).',
           'By memorizing the seven Vaiśeṣika ontological categories (*dravya, guṇa, karma...*) as an act of Vedic ritual.',
           'By proving that sensory perception (*pratyakṣa*) alone is valid while inference and testimony are purely illusory.',
           'By cultivating eternal sensory pleasure (*nitya-sukha*) inside an embodied physical existence.',
         ],
+        optionsHi: [
+          'बंधन की कारण-श्रृंखला को उल्टे क्रम में तोड़कर: मिथ्याज्ञान (*mithyājñāna*) मिटने से दोष (*doṣa*), फिर कर्म (*pravṛtti*), जन्म (*janma*), और दुःख (*duḥkha*) क्रमशः नष्ट हो जाते हैं।',
+          'वैदिक कर्मकांड के रूप में वैशेषिक के सात पदार्थों को रटकर।',
+          'यह साबित करके कि केवल प्रत्यक्ष (*pratyakṣa*) ही वैध है और अनुमान व शब्द पूरी तरह भ्रम हैं।',
+          'भौतिक शरीर में रहकर शाश्वत इंद्रिय सुख (*nitya-sukha*) का अभ्यास करके।',
+        ],
         correctIndex: 0,
         correctExplanation:
           '*Nyāya Sūtra* 1.1.2 explicitly maps the reverse causal collapse (*uttarottarāpāye tadanantarāpāyād apavargaḥ*): once *tattvajñāna* destroys *mithyājñāna*, *doṣa*, *pravṛtti*, *janma*, and *duḥkha* collapse sequentially, resulting in absolute freedom from suffering (*apavarga*).',
         teachingTakeaway:
           '**NS 1.1.2 Causal Chain:** *Mithyājñāna → Doṣa → Pravṛtti → Janma → Duḥkha*; destroying *mithyājñāna* unravels bondage backward to *apavarga*.',
+        explanationHi:
+          '*Nyāya Sūtra* 1.1.2 साफ तौर पर पांच कड़ियों की उल्टी समाप्ति बताता है: `Mithyājñāna → Doṣa → Pravṛtti → Janma → Duḥkha`। तत्वज्ञान से मिथ्याज्ञान नष्ट होते ही पूरी श्रृंखला टूट जाती है और *apavarga* मिलता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Vaiśeṣika Category Confusion',
@@ -816,17 +873,26 @@ const suite: CourseStudySuite = {
         topic: 'Classification of Indian Logical Schools by Pramāṇas',
         sourceAnchor: 'J. N. Mohanty (1998, pp. 113–125); S. C. Chatterjee (1950)',
         stem: 'Which pair of classical Indian philosophical traditions accepts **exactly two *pramāṇas*** (*pratyakṣa* and *anumāna*), while disagreeing fundamentally over the ontology of universals (*sāmānya*) and enduring substances?',
+        stemHi: 'शास्त्रीय भारतीय दर्शन की कौन-सी जोड़ी **ठीक दो *pramāṇas*** (*pratyakṣa* और *anumāna*) मानती है, लेकिन सामान्य (*sāmānya*) और स्थायी द्रव्यों के अस्तित्व पर एक-दूसरे से बिल्कुल असहमत है?',
         options: [
           'Cārvāka and Nyāya',
           'Vaiśeṣika and Dignāga–Dharmakīrti Buddhism',
           'Sāṃkhya and Prabhākara Mīmāṃsā',
           'Bhāṭṭa Mīmāṃsā and Advaita Vedānta',
         ],
+        optionsHi: [
+          'चार्वाक और न्याय',
+          'वैशेषिक और दिङ्नाग–धर्मकीर्ति बौद्ध दर्शन',
+          'सांख्य और प्रभाकर मीमांसा',
+          'भाट्ट मीमांसा और अद्वैत वेदांत',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **Vaiśeṣika** (realist pluralist, folding *śabda* and *upamāna* into *anumāna*) and **Dignāga–Dharmakīrti Buddhism** (nominalist, restricting *pratyakṣa* to *svalakṣaṇas* and *anumāna* to *sāmānyalakṣaṇas*) admit strictly two *pramāṇas*.',
         teachingTakeaway:
           '**Pramāṇa Count Ladder:** Cārvāka (1) · Vaiśeṣika & Buddhism (2) · Sāṃkhya–Yoga (3) · Nyāya (4) · Prabhākara (5) · Bhāṭṭa & Advaita (6).',
+        explanationHi:
+          'दोनों **वैशेषिक** (यथार्थवादी) और **दिङ्नाग–धर्मकीर्ति बौद्ध दर्शन** (नाममात्रवादी) केवल दो प्रमाण (प्रत्यक्ष और अनुमान) मानते हैं, भले ही उनकी तत्वमीमांसा बिल्कुल विपरीत हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Count Mismatch (1 vs. 4)',
@@ -859,17 +925,26 @@ const suite: CourseStudySuite = {
         topic: 'Debate Categories: Vāda, Jalpa, and Vitaṇḍā',
         sourceAnchor: 'Nyāya Sūtra 1.1.1, 1.2.1–1.2.3; Matilal & Ganeri (1998, pp. 1–55)',
         stem: 'How does Gautama’s *Nyāya Sūtra* differentiate **vāda**, **jalpa**, and **vitaṇḍā** as structured forms of philosophical debate (*kathā*)?',
+        stemHi: 'गौतम का *Nyāya Sūtra* दार्शनिक वाद-विवाद (*kathā*) के रूपों के रूप में **vāda**, **jalpa**, और **vitaṇḍā** में क्या अंतर करता है?',
         options: [
           '*Vāda* allows verbal quibbling (*chala*) if truth is hidden, whereas *jalpa* prohibits all defeat-situations (*nigrahasthāna*).',
           '*Vitaṇḍā* is cooperative dialogue between teacher and student, while *vāda* is purely destructive refutation.',
           '*Vāda* seeks truth via *pramāṇas* and *tarka* without *chala* or *jāti*; *jalpa* seeks victory using *chala*, *jāti*, and *nigrahasthānas*; and *vitaṇḍā* is *jalpa* devoid of establishing any counter-thesis (*pratipakṣa-sthāpanā-hīna*).',
           'All three debate types strictly forbid using the five-membered *pañcāvayava* syllogism.',
         ],
+        optionsHi: [
+          '*Vāda* में सत्य छिपा होने पर वाक्छल (*chala*) की अनुमति है, जबकि *jalpa* सभी निग्रहस्थानों (*nigrahasthāna*) को रोकता है।',
+          '*Vitaṇḍā* गुरु और शिष्य के बीच सहयोगपूर्ण संवाद है, जबकि *vāda* पूरी तरह विध्वंसक खंडन है।',
+          '*Vāda* बिना *chala* या *jāti* के प्रमाण व तर्क से सत्य खोजता है; *jalpa* जीत के लिए *chala*, *jāti*, और *nigrahasthānas* का उपयोग करता है; और *vitaṇḍā* बिना कोई प्रतिपक्ष (*pratipakṣa-sthāpanā-hīna*) रखे केवल खंडन वाला *jalpa* है।',
+          'तीनों प्रकार के संवादों में पांच अंगों वाले *pañcāvayava* न्याय वाक्य पर सख्त रोक है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Directly matching *NS* 1.2.1–1.2.3 and Matilal & Ganeri (1998): *vāda* pursues truth impartially without sophistic traps (*chala, jāti*); *jalpa* aims at victory (*vijigīṣā*) permitting *chala, jāti,* and all *nigrahasthānas*; and *vitaṇḍā* destroys the opponent’s position without advancing a counter-thesis.',
         teachingTakeaway:
           '**Vāda** = Truth + Fair Rules · **Jalpa** = Victory + *Chala/Jāti* · **Vitaṇḍā** = Refutation Only (No *Pratipakṣa*).',
+        explanationHi:
+          '*NS* 1.2.1–1.2.3 के अनुसार **Vāda** सत्य की खोज है (कोई *chala/jāti* नहीं), **Jalpa** जीत की लड़ाई है (*chala/jāti* की अनुमति), और **Vitaṇḍā** बिना अपना पक्ष रखे सिर्फ दूसरे को तोड़ने वाला *jalpa* है।',
         distractorAnalysis: {
           0: {
             trapName: 'Rule Inversion',
@@ -902,17 +977,26 @@ const suite: CourseStudySuite = {
         topic: 'Matilal & Ganeri (1998): Non-Psychologistic Character of Indian Logic',
         sourceAnchor: 'B. K. Matilal & J. Ganeri (1998, pp. 1–55)',
         stem: '**Assertion (A):** B. K. Matilal and J. Ganeri (1998) reject the nineteenth-century claim that classical Indian logic (*ānvīkṣikī / nyāya*) is merely a psychologistic description of human thought.\n**Reason (R):** Although Indian logic integrates epistemology (*pramāṇa*) and public debate (*vāda*), its core validity rules rest on objective property-relations (*vyāpti*), non-empty domain instantiation (*dṛṣṭānta*), and normative defeat conditions (*hetvābhāsa, nigrahasthāna*).',
+        stemHi: '**Assertion (A):** B. K. Matilal और J. Ganeri (1998) उन्नीसवीं सदी के इस दावे को खारिज करते हैं कि शास्त्रीय भारतीय तर्कशास्त्र (*ānvīkṣikī / nyāya*) केवल मानवीय सोच का एक मनोवैज्ञानिक वर्णन है।\n**Reason (R):** यद्यपि भारतीय तर्कशास्त्र ज्ञानमीमांसा (*pramāṇa*) और सार्वजनिक बहस (*vāda*) को जोड़ता है, इसके मुख्य नियम वस्तुनिष्ठ गुण-संबंधों (*vyāpti*), वास्तविक उदाहरणों (*dṛṣṭānta*), और तर्कदोष की कसौटियों (*hetvābhāsa, nigrahasthāna*) पर टिके हैं।',
         options: [
           'Both (A) and (R) are true, yet (R) proves Indian logic is strictly identical to Aristotelian formal logic.',
           '(A) is false because *ānvīkṣikī* excludes formal inference rules altogether.',
           '(A) is true, but (R) is false because Indian logic completely forbids empirical examples (*dṛṣṭānta*).',
           'Both (A) and (R) are true, and (R) provides the exact philosophical justification for (A).',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सच हैं, पर (R) साबित करता है कि भारतीय तर्कशास्त्र अरस्तू के औपचारिक तर्क के बिल्कुल समान है।',
+          '(A) झूठ है क्योंकि *ānvīkṣikī* औपचारिक अनुमान के नियमों को पूरी तरह बाहर रखता है।',
+          '(A) सच है, लेकिन (R) झूठ है क्योंकि भारतीय तर्कशास्त्र अनुभवजन्य उदाहरणों (*dṛṣṭānta*) पर पूरी रोक लगाता है।',
+          '(A) और (R) दोनों सच हैं, और (R), (A) का सटीक दार्शनिक आधार प्रदान करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Matilal & Ganeri (1998, pp. 1–55) demonstrate that Indian logic is a rigorous **epistemic and dialectical logic** rather than psychologism: objective *vyāpti*, factual *dṛṣṭānta* grounding, and explicit *hetvābhāsa* / *nigrahasthāna* norms distinguish valid warrant from subjective belief.',
         teachingTakeaway:
           '**Matilal’s Thesis:** Indian logic = **Epistemic Logic** (objective *vyāpti* + *dṛṣṭānta* + *hetvābhāsa*), NOT subjective psychology.',
+        explanationHi:
+          'Matilal & Ganeri (1998) साबित करते हैं कि भारतीय तर्कशास्त्र मनोवैज्ञानिक नहीं बल्कि एक कठोर **epistemic and dialectical logic** है जो वस्तुनिष्ठ *vyāpti*, *dṛṣṭānta*, और *hetvābhāsa* के नियमों से चलता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Over-Assimilation Trap',
@@ -945,17 +1029,26 @@ const suite: CourseStudySuite = {
         topic: 'Nyāya Sūtra 1.1.3–1.1.25: Pramāṇa-Samplava, Pratyakṣa, and Saṃśaya',
         sourceAnchor: 'Nyāya Sūtra 1.1.3–1.1.25; Chatterjee (1950, pp. 1–113)',
         stem: 'Consider the following statements regarding *Nyāya Sūtra* 1.1.1–1.1.25 and early Nyāya epistemology:\n(I) *Nyāya Sūtra* 1.1.4 defines *pratyakṣa* as cognition arising from sense–object contact (*indriyārtha-sannikarṣa*) that is non-verbal (*avyapadeśya*), non-erroneous (*avyabhicāri*), and determinate (*vyavasāyātmaka*).\n(II) Nyāya’s doctrine of *pramāṇa-samplava* permits multiple *pramāṇas* (such as testimony, inference, and perception) to converge upon the same object (e.g., fire or *ātman*).\n(III) In *Nyāya Sūtra* 1.1.23, *saṃśaya* (doubt) is elevated as an independent fifth *pramāṇa* alongside *śabda*.\nWhich of the above statements are accurate?',
+        stemHi: '*Nyāya Sūtra* 1.1.1–1.1.25 और प्रारंभिक न्याय ज्ञानमीमांसा के बारे में इन कथनों को जांचें:\n(I) *Nyāya Sūtra* 1.1.4 *pratyakṣa* को इंद्रिय–अर्थ सन्निकर्ष से उत्पन्न, अशाब्दिक (*avyapadeśya*), भ्रम-रहित (*avyabhicāri*), और निश्चयात्मक (*vyavasāyātmaka*) ज्ञान बताता है।\n(II) न्याय का *pramāṇa-samplava* सिद्धांत एक ही विषय (जैसे आग या *ātman*) पर कई *pramāṇas* (शब्द, अनुमान, प्रत्यक्ष) के एक साथ लागू होने की अनुमति देता है।\n(III) *Nyāya Sūtra* 1.1.23 में *saṃśaya* (संदेह) को *śabda* के साथ पांचवें स्वतंत्र *pramāṇa* का दर्जा दिया गया है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Statement (I) gives the exact four qualifiers of *NS* 1.1.4, and (II) states Vātsyāyana’s *pramāṇa-samplava* doctrine (*NSBh* 1.1.3). Statement (III) is false: *saṃśaya* (*NS* 1.1.23) is a form of non-valid cognition (*apramā*) and a methodological starting point for inquiry, NEVER a fifth *pramāṇa*.',
         teachingTakeaway:
           '**NS 1.1.1–25 Check:** *NS* 1.1.4 = 4-part *pratyakṣa*; *NS* 1.1.3 = *pramāṇa-samplava*; *saṃśaya* (*NS* 1.1.23) = *apramā*, NOT a *pramāṇa*.',
+        explanationHi:
+          'कथन (I) और (II) बिल्कुल सही हैं (*NS* 1.1.4 और *NSBh* 1.1.3)। कथन (III) गलत है क्योंकि *saṃśaya* (संदेह) कोई *pramāṇa* नहीं बल्कि *apramā* (अवैध ज्ञान) और न्याय-प्रक्रिया का एक अंग है।',
         distractorAnalysis: {
           1: {
             trapName: 'Missed Pramāṇa Limit',
@@ -990,17 +1083,26 @@ const suite: CourseStudySuite = {
         topic: 'Khyātivāda: Nyāya Anyathākhyāti vs. Rival Illusion Theories',
         sourceAnchor: 'B. K. Matilal (1986, pp. 133–168); S. C. Chatterjee (1950, pp. 114–214)',
         stem: 'When a person mistakes shiny mother-of-pearl (*śukti*) for silver (*rajata*), how does **Nyāya’s theory of *anyathākhyāti*** explain the illusion?',
+        stemHi: 'जब कोई व्यक्ति चमकती हुई सीप (*śukti*) को गलती से चांदी (*rajata*) समझ लेता है, तो **न्याय का *anyathākhyāti* सिद्धांत** इस भ्रम को कैसे समझाता है?',
         options: [
           'The illusory silver is an utterly non-existent (*asat*) void appearing out of nowhere (*asatkhyāti*).',
           'Both the perceived substratum (*śukti*) and the silverness (*rajatatva*) are real elsewhere, and error consists in misattributing real silverness (recalled via *jñānalakṣaṇa-sannikarṣa*) to the present shell.',
           'There is no false cognition at all; error is merely non-discrimination (*vivekāgraha*) between perceiving *"this"* and remembering *"silver"* (*akhyāti*).',
           'Ignorance (*avidyā*) generates a temporary, ontologically indefinable (*anirvacanīya*) silver right in front of the eyes.',
         ],
+        optionsHi: [
+          'भ्रम वाली चांदी कहीं से अचानक प्रकट हुआ एक पूरी तरह असत् (*asat*) शून्य है (*asatkhyāti*)।',
+          'सामने देखा गया आधार (*śukti*) और चांदीपन (*rajatatva*) दोनों अन्यत्र वास्तविक हैं, और भ्रम वर्तमान सीप पर (*jñānalakṣaṇa-sannikarṣa* से याद आए) वास्तविक चांदीपन के गलत आरोपण में है।',
+          'कोई झूठा ज्ञान होता ही नहीं; भ्रम केवल "यह" को देखने और "चांदी" को याद करने के बीच भेद न कर पाना (*vivekāgraha*) है (*akhyāti*)।',
+          'अविद्या (*avidyā*) आंखों के ठीक सामने एक अस्थायी और अनिर्वचनीय (*anirvacanīya*) चांदी पैदा कर देती है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Nyāya’s **anyathākhyāti** (Matilal 1986, pp. 133–168) preserves strict realism: nothing unreal appears in error; rather, real *rajatatva* (experienced earlier in a silver shop and presented via *jñānalakṣaṇa-sannikarṣa*) is falsely predicated of real *śukti*.',
         teachingTakeaway:
           '**Anyathākhyāti (Nyāya):** Real *śukti* + real *rajatatva* (elsewhere) = **misrelation** (*anyathā*), NOT unreal objects (*asatkhyāti*) or mere non-discrimination (*akhyāti*).',
+        explanationHi:
+          'न्याय का **anyathākhyāti** (Matilal 1986) यथार्थवाद को बचाता है: भ्रम में कोई काल्पनिक वस्तु नहीं दिखती, बल्कि *jñānalakṣaṇa-sannikarṣa* से याद आया वास्तविक चांदीपन वर्तमान सीप पर गलत जुड़ जाता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mādhyamika Swap',
@@ -1033,17 +1135,26 @@ const suite: CourseStudySuite = {
         topic: 'Pañcāvayava: Exact Role of Udāharaṇa and Upanaya',
         sourceAnchor: 'S. C. Chatterjee (1950); Nyāya Sūtra 1.1.32–39',
         stem: 'In Nyāya’s five-membered syllogism (*pañcāvayava*): *(1) The hill is fiery (pratijñā); (2) Because it is smoky (hetu); (3) Whatever is smoky is fiery, like a kitchen hearth (udāharaṇa); (4) So is this hill (upanaya); (5) Therefore the hill is fiery (nigamana)* — what distinct logical function is performed by **(3) *udāharaṇa*** and **(4) *upanaya***?',
+        stemHi: 'न्याय के पांच-अवयवी न्याय वाक्य (*pañcāvayava*) में—*(1) पर्वत आग वाला है (pratijñā); (2) क्योंकि वह धुएं वाला है (hetu); (3) जो-जो धुएं वाला है वह आग वाला है, जैसे रसोईघर (udāharaṇa); (4) वैसा ही यह पर्वत है (upanaya); (5) इसलिए यह पर्वत आग वाला है (nigamana)*—**(3) *udāharaṇa*** और **(4) *upanaya*** कौन-सा अलग तार्किक कार्य करते हैं?',
         options: [
           '*Udāharaṇa* states the unproven hypothesis, while *upanaya* replaces *pratijñā* with a poetic metaphor.',
           '*Udāharaṇa* states *pakṣadharmatā* alone, while *upanaya* states *vyāpti* without citing any subject.',
           '*Udāharaṇa* states the universal concomitance (*vyāpti*) grounded in a real shared instance (*dṛṣṭānta*), while *upanaya* applies that *vyāpti* to the specific *pakṣa*, articulating *parāmarśa*.',
           'Both *udāharaṇa* and *upanaya* are pure repetitions deleted by Nyāya in *parārthānumāna*.',
         ],
+        optionsHi: [
+          '*Udāharaṇa* अप्रमाणित परिकल्पना बताता है, जबकि *upanaya* *pratijñā* को एक काव्यात्मक रूपक से बदल देता है।',
+          '*Udāharaṇa* केवल *pakṣadharmatā* बताता है, जबकि *upanaya* बिना किसी विषय का नाम लिए *vyāpti* बताता है।',
+          '*Udāharaṇa* एक वास्तविक साझा उदाहरण (*dṛṣṭānta*) के आधार पर सार्वभौमिक सह-अस्तित्व (*vyāpti*) बताता है, जबकि *upanaya* उस *vyāpti* को विशेष *pakṣa* पर लागू करके *parāmarśa* व्यक्त करता है।',
+          '*Udāharaṇa* और *upanaya* दोनों केवल दोहराव हैं जिन्हें न्याय *parārthānumāna* से हटा देता है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           '*Udāharaṇa* fuses the universal *vyāpti* rule with an actual corroborating instance (*kitchen hearth*), preventing vacuous formalism; *upanaya* then applies that rule directly to the *pakṣa* (*"This hill possesses smoke-pervaded-by-fire"*), inducing *parāmarśa* in the listener.',
         teachingTakeaway:
           '**Udāharaṇa** = *Vyāpti* + real *dṛṣṭānta* · **Upanaya** = Application (*parāmarśa*) to *pakṣa*.',
+        explanationHi:
+          '**Udāharaṇa** सार्वभौमिक *vyāpti* को एक ठोस उदाहरण (रसोईघर) से जोड़ता है, और **upanaya** उसी नियम को वर्तमान पर्वत (*pakṣa*) पर लागू करके *parāmarśa* पैदा करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Hypothesis Confusion',
@@ -1076,17 +1187,26 @@ const suite: CourseStudySuite = {
         topic: 'Hetvābhāsa Classification: Viruddha vs. Savyabhicāra vs. Bādhita',
         sourceAnchor: 'S. C. Chatterjee (1950); Nyāya Sūtra 1.2.4–9',
         stem: 'Diagnose the exact *hetvābhāsa* committed by the following Nyāya textbook argument: **“Fire is cold, because it is a substance (*dravyatvāt*).”**',
+        stemHi: 'न्याय के इस पाठ्यपुस्तक तर्क में कौन-सा सटीक *hetvābhāsa* है: **“आग ठंडी है, क्योंकि वह एक द्रव्य है (*dravyatvāt*)।”**',
         options: [
           '*Viruddha* (Contradictory reason: being a substance universally entails not-cold)',
           '*Asādhāraṇa savyabhicāra* (Too-narrow reason residing only in fire)',
           '*Āśrayāsiddha* (Unestablished subject: fire does not exist)',
           '*Bādhita* (Sublated reason: the absence of coldness in fire is already decisively established by direct tactile perception)',
         ],
+        optionsHi: [
+          '*Viruddha* (विरुद्ध हेतु: द्रव्य होना सार्वभौमिक रूप से ’ठंडा न होना’ सिद्ध करता है)',
+          '*Asādhāraṇa savyabhicāra* (अत्यंत संकीर्ण हेतु जो केवल आग में रहता है)',
+          '*Āśrayāsiddha* (असिद्ध आश्रय: आग का अस्तित्व ही नहीं है)',
+          '*Bādhita* (बाधित हेतु: आग में ठंडक का अभाव पहले से ही प्रत्यक्ष स्पर्श ज्ञान द्वारा पक्के तौर पर सिद्ध है)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'This is the classic textbook example of **Bādhita** (*kālātīta*): the *hetu* (*dravyatva*, being a substance) is NOT pervaded by *"not-cold"* (ice and water are cold substances!), so it is NOT *viruddha*; rather, the *sādhya* (*"coldness"*) in *pakṣa* (*fire*) is directly refuted beforehand by a stronger *pramāṇa* (tactile perception).',
         teachingTakeaway:
           '**Viruddha vs. Bādhita:** In *Viruddha*, the *hetu* itself proves *¬sādhya*; in *Bādhita*, a stronger *pramāṇa* directly establishes *¬sādhya* in *pakṣa*.',
+        explanationHi:
+          'यह **Bādhita** (*kālātīta*) का प्रसिद्ध उदाहरण है: *द्रव्यत्व* ठंडे न होने से व्याप्त नहीं है (बर्फ भी द्रव्य है), इसलिए यह *viruddha* नहीं है; बल्कि प्रत्यक्ष स्पर्श प्रमाण पहले ही आग में ठंडक को काट देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Viruddha–Bādhita Trap',
@@ -1119,17 +1239,26 @@ const suite: CourseStudySuite = {
         topic: 'Asiddha Sub-Types and Vyāpyatvāsiddha via Upādhi',
         sourceAnchor: 'S. C. Chatterjee (1950); Matilal (1986 / 1998)',
         stem: 'Why does the inference **“The hill has smoke, because it has fire”** commit the fallacy of ***vyāpyatvāsiddha*** (conditional *hetu*) rather than valid *anumāna*?',
+        stemHi: 'यह अनुमान—**“पर्वत पर धुआं है, क्योंकि वहाँ आग है”**—वैध *anumāna* होने के बजाय ***vyāpyatvāsiddha*** (सशर्त *hetu*) का दोष क्यों करता है?',
         options: [
           'Because fire’s concomitance with smoke is conditional upon an **upādhi** (adventitious condition: *wet fuel*, *ārdrêndhana-saṃyoga*), which pervades the *sādhya* (smoke) without pervading the *hetu* (fire—e.g., red-hot iron burns smokelessly).',
           'Because fire does not physically exist on mountains (*āśrayāsiddha*).',
           'Because smoke is a quality that inheres solely in auditory ether (*śrotra-samavāya*).',
           'Because *svārthānumāna* forbids inferring effects from causes (*pūrvavat*).',
         ],
+        optionsHi: [
+          'क्योंकि आग के साथ धुएं की व्याप्ति एक **upādhi** (बाहरी शर्त: *गीला ईंधन*, *ārdrêndhana-saṃyoga*) पर निर्भर है, जो *sādhya* (धुएं) को तो व्याप्त करती है पर *hetu* (आग—जैसे लाल-तप्त लोहा बिना धुएं के जलता है) को व्याप्त नहीं करती।',
+          'क्योंकि पहाड़ों पर भौतिक रूप से आग नहीं होती (*āśrayāsiddha*)।',
+          'क्योंकि धुआं केवल आकाश (*śrotra-samavāya*) में रहने वाला गुण है।',
+          'क्योंकि *svārthānumāna* कारण से कार्य का अनुमान (*pūrvavat*) करने से मना करता है।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Classic *upādhi* test: *"All smoke comes from wet fuel"* (*sādhya-vyāpaka* holds), yet *"All fire has wet fuel"* fails (*sādhanā-vyāpaka* fails—e.g., a glowing iron ball has fire without wet fuel or smoke). Therefore *"fire → smoke"* lacks unconditional *vyāpti*, committing **vyāpyatvāsiddha**!',
         teachingTakeaway:
           '**Upādhi Formula:** *Sādhya-vyāpaka* (pervades *sādhya*) + *Sādhanā-vyāpaka* (fails to pervade *hetu*) → vitiates *vyāpti* (**vyāpyatvāsiddha**).',
+        explanationHi:
+          'यहाँ **upādhi** (गीला ईंधन) की दोहरी शर्त पूरी होती है: जहाँ धुआं है वहाँ गीला ईंधन है (*sādhya-vyāpaka*), पर जहाँ आग है वहाँ गीला ईंधन हमेशा नहीं होता (*sādhanā-vyāpaka*), जिससे *vyāpti* टूट जाती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Āśrayāsiddha Swap',
@@ -1162,17 +1291,26 @@ const suite: CourseStudySuite = {
         topic: 'Nyāya Inference Types, Satpratipakṣa, and Sannikarṣa Subtleties',
         sourceAnchor: 'S. C. Chatterjee (1950, pp. 114–214); B. K. Matilal (1986, pp. 133–168)',
         stem: 'Evaluate the following three advanced claims in Nyāya epistemology and logic:\n(I) Under Gautama’s *NS* 1.1.5, Vātsyāyana interprets *śeṣavat* both as inferring cause from effect (e.g., past rain from a swollen river) and as *parīśeṣa* (inference by elimination of alternatives).\n(II) In *savikalpaka* perception, seeing *abhāva* (absence of a pot on the ground) occurs through *viśeṣaṇatā* (qualifier–qualificand contact), whereas seeing the universal *ghaṭatva* in a pot occurs through *saṃyukta-samavāya*.\n(III) *Satpratipakṣa* (*prakaraṇasama*) occurs whenever a single *hetu* resides in both *sapakṣa* and *vipakṣa* simultaneously.\nWhich statements are correct?',
+        stemHi: 'न्याय ज्ञानमीमांसा और तर्कशास्त्र के इन तीन उन्नत दावों का मूल्यांकन करें:\n(I) गौतम के *NS* 1.1.5 के तहत, वात्स्यायन *śeṣavat* का अर्थ कार्य से कारण का अनुमान (जैसे उफनती नदी से पिछली बारिश) और *parīśeṣa* (विकल्पों को हटाकर अनुमान) दोनों करते हैं।\n(II) *Savikalpaka* प्रत्यक्ष में जमीन पर घड़े के अभाव (*abhāva*) को देखना *viśeṣaṇatā* सन्निकर्ष से होता है, जबकि घड़े में *ghaṭatva* जाति को देखना *saṃyukta-samavāya* से होता है।\n(III) *Satpratipakṣa* (*prakaraṇasama*) तब होता है जब एक ही *hetu* एक साथ *sapakṣa* और *vipakṣa* दोनों में रहता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(I) and (II) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements (I) and (II) are exact primary-text truths (*NSBh* 1.1.5 and the 6 *laukika sannikarṣas*). Statement (III) is false: a single *hetu* appearing in both *sapakṣa* and *vipakṣa* is **sādhāraṇa savyabhicāra**, whereas **satpratipakṣa** is a dialectical standoff between *two independent, equally strong inferences* proving *sādhya* and *¬sādhya* respectively.',
         teachingTakeaway:
           '**Distinguish:** *Sādhāraṇa* = 1 straying *hetu* · *Satpratipakṣa* = 2 counterbalanced *hetus* · *Viśeṣaṇatā* = *abhāva* contact · *Saṃyukta-samavāya* = *ghaṭatva* contact.',
+        explanationHi:
+          'कथन (I) और (II) मूल ग्रंथों के अनुसार बिल्कुल सही हैं। कथन (III) गलत है क्योंकि एक ही हेतु का *sapakṣa* और *vipakṣa* दोनों में जाना **sādhāraṇa savyabhicāra** है, **satpratipakṣa** नहीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Sannikarṣa Uncertainty',
@@ -1207,17 +1345,26 @@ const suite: CourseStudySuite = {
         topic: 'Dignāga’s Hetucakra (Wheel of Nine Reasons)',
         sourceAnchor: 'Dignāga’s Pramāṇasamuccaya (Hattori trans., pp. 90–115)',
         stem: 'In Dignāga’s 3×3 *Hetucakra* matrix (assuming *hetu* is present in *pakṣa*), which **two** combinations of occurrence in *sapakṣa* (similar instances) and *vipakṣa* (dissimilar instances) produce **valid inference**?',
+        stemHi: 'दिङ्नाग की 3×3 *Hetucakra* तालिका में (यह मानते हुए कि *hetu* *pakṣa* में मौजूद है), *sapakṣa* (समान उदाहरण) और *vipakṣa* (असमान उदाहरण) में उपस्थिति के कौन-से **दो** संयोजन **वैध अनुमान** देते हैं?',
         options: [
           '(All *sapakṣa*, No *vipakṣa*) AND (No *sapakṣa*, No *vipakṣa*)',
           '(All *sapakṣa*, All *vipakṣa*) AND (Some *sapakṣa*, Some *vipakṣa*)',
           '(All *sapakṣa*, No *vipakṣa*) AND (Some *sapakṣa*, No *vipakṣa*)',
           '(No *sapakṣa*, All *vipakṣa*) AND (No *sapakṣa*, Some *vipakṣa*)',
         ],
+        optionsHi: [
+          '(सभी *sapakṣa*, कोई *vipakṣa* नहीं) और (कोई *sapakṣa* नहीं, कोई *vipakṣa* नहीं)',
+          '(सभी *sapakṣa*, सभी *vipakṣa*) और (कुछ *sapakṣa*, कुछ *vipakṣa*)',
+          '(सभी *sapakṣa*, कोई *vipakṣa* नहीं) और (कुछ *sapakṣa*, कोई *vipakṣa* नहीं)',
+          '(कोई *sapakṣa* नहीं, सभी *vipakṣa*) और (कोई *sapakṣa* नहीं, कुछ *vipakṣa*)',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Hetucakra* (Hattori pp. 90–115), **Row 1 Col 2** (All *sapakṣa*, No *vipakṣa* — e.g., *"produced → impermanent"*) and **Row 3 Col 2** (Some *sapakṣa*, No *vipakṣa* — e.g., *"produced by effort → impermanent"*) are the **only two valid reasons**, because *trairūpya* requires presence in at least some *sapakṣa* and total absence from *vipakṣa*.',
         teachingTakeaway:
           '**Hetucakra Valid Pair:** Column 2 (*No vipakṣa*) paired with Row 1 (*All sapakṣa*) or Row 3 (*Some sapakṣa*) — NEVER Row 2 (*No sapakṣa*)!',
+        explanationHi:
+          '*Hetucakra* में केवल Column 2 (*No vipakṣa*) के भीतर Row 1 (सभी *sapakṣa*) और Row 3 (कुछ *sapakṣa*) ही वैध हैं; Row 2 (*No sapakṣa*) हमेशा *asādhāraṇa* दोष होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Cell (2,2) Asādhāraṇa Trap',
@@ -1250,17 +1397,26 @@ const suite: CourseStudySuite = {
         topic: 'Dignāga’s Apoha Theory and Dharmakīrti’s Trairūpya',
         sourceAnchor: 'Dignāga’s Pramāṇasamuccaya (Hattori pp. 29–56, 116–147); Prasad (2007, pp. 397–429)',
         stem: 'How does Dignāga’s **apoha (*anyāpoha*)** theory explain how general words like *“cow”* operate meaningfully without committing Buddhism to Nyāya’s eternal universals (*jāti / sāmānya*)?',
+        stemHi: 'दिङ्नाग का **apoha (*anyāpoha*)** सिद्धांत यह कैसे समझाता है कि न्याय की शाश्वत जातियों (*jāti / sāmānya*) को माने बिना भी *“गाय”* जैसे सामान्य शब्द सार्थक रूप से कैसे काम करते हैं?',
         options: [
           'By claiming that the word *“cow”* directly contacts an eternal, indivisible universal *gotva* inhering in every cow.',
           'By asserting that verbal cognition is a direct form of non-conceptual sense perception (*kalpanāpoḍha pratyakṣa*).',
           'By holding that general words have zero cognitive meaning and communicate nothing beyond raw vocal noise.',
           'By treating general words as conceptual–inferential signs (*anumāna*) that signify **negatively** via the **exclusion of everything other than X (*atad-vyāvṛtti*)**, grouping distinct particulars (*svalakṣaṇas*) functionally without an ontological universal.',
         ],
+        optionsHi: [
+          'यह दावा करके कि *“गाय”* शब्द सीधे हर गाय में रहने वाली शाश्वत *gotva* जाति से जुड़ता है।',
+          'यह कहकर कि शाब्दिक ज्ञान बिना कल्पना वाले प्रत्यक्ष (*kalpanāpoḍha pratyakṣa*) का ही एक रूप है।',
+          'यह मानकर कि सामान्य शब्दों का कोई संज्ञानात्मक अर्थ नहीं होता और वे केवल आवाज हैं।',
+          'सामान्य शब्दों को वैचारिक–अनुमानिक संकेत (*anumāna*) मानकर जो **X से भिन्न सब चीजों के निषेध (*atad-vyāvṛtti*)** से नकारात्मक अर्थ देते हैं और बिना किसी जाति के *svalakṣaṇas* को व्यवहार में जोड़ते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'In *Pramāṇasamuccaya* Ch. 5 (Hattori pp. 29–56), Dignāga collapses *śabda* into *anumāna* (*sāmānyalakṣaṇa* domain): words operate via **anyāpoha** (excluding non-X), guiding practical action toward causally efficacious *svalakṣaṇas* without reifying timeless Platonic universals.',
         teachingTakeaway:
           '**Apoha Semantics:** Word meaning = *atad-vyāvṛtti* (exclusion of non-X) → subsumes *śabda* under *anumāna* → protects nominalist ontology.',
+        explanationHi:
+          '*Pramāṇasamuccaya* Ch. 5 में दिङ्नाग *śabda* को *anumāna* में मिलाते हैं: शब्द किसी सामान्य जाति को नहीं दिखाते, बल्कि गैर-X को बाहर करके (**anyāpoha**) सार्थक व्यवहार कराते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Nyāya Realist View',
@@ -1293,17 +1449,26 @@ const suite: CourseStudySuite = {
         topic: 'Momentariness (Kṣaṇikatva) and Causal Efficacy (Arthakriyākāritva)',
         sourceAnchor: 'H. S. Prasad (2007, Ch. 10, pp. 397–429); Hattori (pp. 116–147)',
         stem: '**Assertion (A):** Dharmakīrti proves that whatever is real must be strictly momentary (*yat sat tat kṣaṇikam*) on the basis of causal efficacy (*arthakriyākāritva*).\n**Reason (R):** A hypothetical permanent, unchanging entity can neither produce all its effects simultaneously (contradicting observed temporal succession) nor produce them successively (which would require changing causal capacity, contradicting permanence).',
+        stemHi: '**Assertion (A):** धर्मकीर्ति अर्थक्रियाकारित्व (*arthakriyākāritva*) के आधार पर सिद्ध करते हैं कि जो कुछ भी वास्तविक है वह अनिवार्य रूप से क्षणिक है (*yat sat tat kṣaṇikam*)।\n**Reason (R):** एक काल्पनिक स्थायी, अपरिवर्तनीय वस्तु न तो अपने सारे प्रभाव एक साथ पैदा कर सकती है (जो देखे गए क्रमिक बदलाव के खिलाफ है) और न ही क्रम से (जिसके लिए उसकी क्षमता में बदलाव जरूरी होगा, जो स्थायित्व के खिलाफ है)।',
         options: [
           'Both (A) and (R) are true, and (R) states Dharmakīrti’s exact causal dilemma (*sattvānumāna*) proving (A).',
           'Both (A) and (R) are true, but (R) proves eternal *ātman* rather than momentariness.',
           '(A) is false because Dharmakīrti’s *svabhāva-hetu* defends eternal substances.',
           'Both (A) and (R) are false.',
         ],
+        optionsHi: [
+          '(A) और (R) दोनों सच हैं, और (R) धर्मकीर्ति के सटीक कारण-द्वंद्व (*sattvānumāna*) को बताता है जो (A) को सिद्ध करता है।',
+          '(A) और (R) दोनों सच हैं, लेकिन (R) क्षणिकता के बजाय शाश्वत *ātman* को सिद्ध करता है।',
+          '(A) झूठ है क्योंकि धर्मकीर्ति का *svabhāva-hetu* स्थायी द्रव्यों का बचाव करता है।',
+          '(A) और (R) दोनों झूठ हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Exact reconstruction of Dharmakīrti’s **sattvānumāna**: existence (*sattva*) = causal efficacy (*arthakriyākāritva*). Neither simultaneous (*yugapat*) nor successive (*krameṇa*) causation is coherent for an unchanging entity—proving universal momentariness (*kṣaṇikatva*) and grounding Buddhist impermanence and ethics (Prasad 2007, Ch. 10).',
         teachingTakeaway:
           '**Sattvānumāna:** *Sat* = *arthakriyākārī*; permanent causation fails both *yugapat* and *krameṇa* horns → **kṣaṇikatva**.',
+        explanationHi:
+          'यह धर्मकीर्ति के **sattvānumāna** का सटीक रूप है: अस्तित्व = कार्यक्षमता। स्थायी वस्तु न तो एक साथ (*yugapat*) कार्य कर सकती है न क्रम से (*krameṇa*), इसलिए हर सत् वस्तु क्षणिक है।',
         distractorAnalysis: {
           1: {
             trapName: 'Opposite Conclusion',
@@ -1336,17 +1501,26 @@ const suite: CourseStudySuite = {
         topic: 'Umāsvāti’s Tattvārthasūtra Ch. 1: Pramāṇa Classification & Nayavāda',
         sourceAnchor: 'Nathmal Tatia (trans. 1985, Tattvārthasūtra Ch. 1 pp. 1–49, Nayavāda pp. 90–112)',
         stem: 'In Umāsvāti’s *Tattvārthasūtra* Chapter 1 (trans. Nathmal Tatia 1985), how are the five kinds of valid knowledge (*pramāṇas*) classified into **parokṣa** (indirect) and **pratyakṣa** (direct)?',
+        stemHi: 'उमास्वाति के *Tattvārthasūtra* Chapter 1 (अनुवाद: नथमल टाटिया 1985) में, पांच प्रकार के वैध ज्ञान (*pramāṇas*) को **parokṣa** (परोक्ष) और **pratyakṣa** (प्रत्यक्ष) में कैसे बांटा गया है?',
         options: [
           '*Mati* (sense/mind cognition) and *śruta* are *pratyakṣa*, while *avadhi* and *kevala* are *parokṣa*.',
           '*Mati* (sensory/mental cognition) and *śruta* (verbal/scriptural knowledge) are **parokṣa** (mediated by senses/mind), whereas *avadhi*, *manaḥparyāya*, and *kevala* are **pratyakṣa** (direct soul-apprehension).',
           'Only *kevala* is valid knowledge; the other four are classified as *mithyājñāna*.',
           'Umāsvāti admits only *pratyakṣa* and *anumāna*, rejecting *kevala* and *avadhi*.',
         ],
+        optionsHi: [
+          '*Mati* (इंद्रिय/मन ज्ञान) और *śruta* *pratyakṣa* हैं, जबकि *avadhi* और *kevala* *parokṣa* हैं।',
+          '*Mati* (इंद्रिय/मानसिक ज्ञान) और *śruta* (शाब्दिक/आगम ज्ञान) **parokṣa** (इंद्रियों/मन के माध्यम से) हैं, जबकि *avadhi*, *manaḥparyāya*, और *kevala* **pratyakṣa** (आत्मा का सीधा ज्ञान) हैं।',
+          'केवल *kevala* ही वैध ज्ञान है; बाकी चार *mithyājñāna* में आते हैं।',
+          'उमास्वाति केवल *pratyakṣa* और *anumāna* को मानते हैं तथा *kevala* और *avadhi* को खारिज करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'A classic Jain primary-text hallmark (*Tattvārthasūtra* 1.9–1.12, Tatia 1985 pp. 1–49): *pratyakṣa* means **direct to the soul (*akṣa* = soul)** without sense mediation—so **avadhi, manaḥparyāya, kevala** are *pratyakṣa*, while sense-mediated **mati** and scriptural **śruta** are **parokṣa**!',
         teachingTakeaway:
           '**Umāsvāti’s Twist:** Early Jainism puts **mati (sense perception) = *parokṣa*** (sense-mediated!) and **avadhi/manaḥparyāya/kevala = *pratyakṣa*** (soul-direct)!',
+        explanationHi:
+          'प्रारंभिक जैन दर्शन (*Tattvārthasūtra* 1.9–1.12) की यह खास बात है कि यहाँ इंद्रिय-ज्ञान (*mati*) को **parokṣa** माना गया है, और केवल आत्मा के सीधे ज्ञान (*avadhi, manaḥparyāya, kevala*) को **pratyakṣa** कहा गया है।',
         distractorAnalysis: {
           0: {
             trapName: 'Nyāya Projection Trap',
@@ -1379,17 +1553,26 @@ const suite: CourseStudySuite = {
         topic: 'Satkari Mookerjee (1987): Syādvāda Defended Against Contradiction',
         sourceAnchor: 'Satkari Mookerjee (1987, The Jaina Philosophy of Non-Absolutism, pp. 1–155)',
         stem: 'How does **Satkari Mookerjee (1987, pp. 57–119)** refute the Nyāya and Advaita Vedānta objection that Jain **Syādvāda (*saptabhaṅgī*)** violates the Law of Non-Contradiction and reduces truth to doubtful skepticism (*saṃśaya*)?',
+        stemHi: '**Satkari Mookerjee (1987, pp. 57–119)** न्याय और अद्वैत वेदांत की इस आपत्ति का खंडन कैसे करते हैं कि जैन **Syādvāda (*saptabhaṅgī*)** विरोध-नियम (Law of Non-Contradiction) को तोड़ता है और सत्य को संदेह (*saṃśaya*) में बदल देता है?',
         options: [
           'By conceding that *syāt* means *"maybe / perhaps"*, celebrating irrational mysticism over logic.',
           'By abandoning *syān nāsti* and *syād avaktavya*, reducing *saptabhaṅgī* to a single absolutist (*ekānta*) assertion.',
           'By showing that *syāt* means **“in a certain determinate respect (*kathañcit*)”** indexed to distinct substance/place/time/mode determinants (*sva-* vs. *para-*), so affirming *asti* and *nāsti* in *different respects* involves zero contradiction and yields determinate knowledge rather than doubt.',
           'By claiming that reality is strictly static and unchanging (*kūṭastha-nitya*), identical to Advaita *Brahman*.',
         ],
+        optionsHi: [
+          'यह मानकर कि *syāt* का अर्थ *"शायद / हो सकता है"* है, और तर्क के ऊपर अतार्किक रहस्यवाद का जश्न मनाकर।',
+          '*Syān nāsti* और *syād avaktavya* को छोड़कर *saptabhaṅgī* को एक एकांत (*ekānta*) कथन में घटाकर।',
+          'यह दिखाकर कि *syāt* का अर्थ **“एक निश्चित दृष्टि से (*kathañcit*)”** है जो अलग-अलग द्रव्य/क्षेत्र/काल/भाव (*sva-* बनाम *para-*) से जुड़ा होता है, इसलिए *अलग दृष्टियों* से *asti* और *nāsti* कहने में कोई विरोधाभास नहीं है।',
+          'यह दावा करके कि वास्तविकता पूरी तरह स्थिर (*kūṭastha-nitya*) और अद्वैत *Brahman* के समान है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Mookerjee (1987, pp. 57–119) shows that contradiction occurs only when *P* and *¬P* are asserted of the same subject *in the identical respect simultaneously*; because *syāt* means *kathañcit* (aspectually determined by *sva-dravya/kṣetra/kāla/bhāva* vs. *para-*), *saptabhaṅgī* is strictly non-contradictory and anti-skeptical.',
         teachingTakeaway:
           '**Mookerjee’s Key:** *Syāt* ≠ “maybe” (*saṃśaya*); *Syāt* = *kathañcit* (“under determinate aspect *sva-* vs. *para-*”), dissolving contradiction!',
+        explanationHi:
+          'Mookerjee (1987) स्पष्ट करते हैं कि *syāt* का मतलब "शायद" (संदेह) नहीं बल्कि **kathañcit** (एक तय पहलू से) है। अलग-अलग पहलुओं से अस्तित्व और अनस्तित्व दोनों कहने में कोई तार्किक विरोध नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: '“Maybe” Mistranslation Trap',
@@ -1424,17 +1607,26 @@ const suite: CourseStudySuite = {
         topic: 'Navya-Nyāya Analytical Apparatus: Pratiyogī, Anuyogī, Avacchedaka',
         sourceAnchor: 'Gopinath Kaviraj & Umesh Mishra (1982); Umesh Mishra (1984)',
         stem: 'In the standard Navya-Nyāya relational analysis of the statement **“There is absence of a pot on the ground” (*bhūtale ghaṭābhāvaḥ*)**, which mapping of technical terms is exact?',
+        stemHi: '**“जमीन पर घड़े का अभाव है” (*bhūtale ghaṭābhāvaḥ*)** इस कथन के मानक नव्य-न्याय संबंधपरक विश्लेषण में कौन-सा मिलान बिल्कुल सटीक है?',
         options: [
           'Ground = *pratiyogī*; Pot = *anuyogī*; Absence = *viśeṣya*.',
           'Potness (*ghaṭatva*) = *anuyogī*; Ground = *pratiyogitāvacchedaka*; Pot = *saṃsarga*.',
           'Contact (*saṃyoga*) = *anuyogī*; Ground = *avacchedaka*; Pot = *vyāpti*.',
           'Pot (*ghaṭa*) = **pratiyogī** (counterpositive); Potness (*ghaṭatva*) = **pratiyogitāvacchedaka-dharma** (limiting property); Contact (*saṃyoga*) = **pratiyogitāvacchedaka-saṃbandha** (limiting relation); Ground (*bhūtala*) = **anuyogī** (substratum).',
         ],
+        optionsHi: [
+          'जमीन = *pratiyogī*; घड़ा = *anuyogī*; अभाव = *viśeṣya*।',
+          'घटत्व (*ghaṭatva*) = *anuyogī*; जमीन = *pratiyogitāvacchedaka*; घड़ा = *saṃsarga*।',
+          'संयोग (*saṃyoga*) = *anuyogī*; जमीन = *avacchedaka*; घड़ा = *vyāpti*।',
+          'घड़ा (*ghaṭa*) = **pratiyogī** (प्रतियोगी); घटत्व (*ghaṭatva*) = **pratiyogitāvacchedaka-dharma**; संयोग (*saṃyoga*) = **pratiyogitāvacchedaka-saṃbandha**; जमीन (*bhūtala*) = **anuyogī** (अनुयोगी)।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Exact Navya-Nyāya notation: whatever is negated/absent is the **pratiyogī** (*pot*), the property specifying *as what* it is absent is the **pratiyogitāvacchedaka-dharma** (*potness*), the relation by which it would have resided is the **pratiyogitāvacchedaka-saṃbandha** (*saṃyoga*), and the locus holding the absence is the **anuyogī** (*ground*).',
         teachingTakeaway:
           '**Navya-Nyāya Formula (*bhūtale ghaṭābhāvaḥ*):** Pot = *pratiyogī*, Potness = *avacchedaka-dharma*, *Saṃyoga* = *avacchedaka-saṃbandha*, Ground = *anuyogī*.',
+        explanationHi:
+          'नव्य-न्याय के सटीक विश्लेषण में: जो अनुपस्थित है वह **pratiyogī** (*घड़ा*), जिस रूप में अनुपस्थित है वह **avacchedaka-dharma** (*घटत्व*), जिस संबंध से होता वह **avacchedaka-saṃbandha** (*संयोग*), और जहाँ अभाव है वह **anuyogī** (*जमीन*) है।',
         distractorAnalysis: {
           0: {
             trapName: 'Pratiyogī–Anuyogī Flip',
@@ -1467,17 +1659,26 @@ const suite: CourseStudySuite = {
         topic: 'Gaṅgeśa’s Definition of Pratyakṣa (Vol. 1: Pratyakṣa-khaṇḍa)',
         sourceAnchor: 'M. K. Gangopadhyaya (trans. 1999, pp. 1–212); Kaviraj & Mishra (1982, pp. 79–315)',
         stem: 'Why does Gaṅgeśa Upādhyāya in *Tattvacintāmaṇi* Vol. 1 (*Gangopadhyaya 1999*) replace Gautama’s *indriyārtha-sannikarṣotpannam* with **jñānākaraṇakaṃ jñānam** (“cognition whose instrumental cause is not another cognition”) as the general definition of *pratyakṣa*?',
+        stemHi: '*Tattvacintāmaṇi* Vol. 1 (*Gangopadhyaya 1999*) में गंगेश उपाध्याय *pratyakṣa* की सामान्य परिभाषा के रूप में गौतम के *indriyārtha-sannikarṣotpannam* की जगह **jñānākaraṇakaṃ jñānam** (“वह ज्ञान जिसका करण कोई दूसरा ज्ञान न हो”) क्यों रखते हैं?',
         options: [
           'Because Gautama’s sense–object contact (*indriyārtha-sannikarṣa*) suffers from under-extension (*avyāpti*) by excluding **Īśvara’s eternal, non-sensory perception**, whereas *jñānākaraṇakatva* covers both human and divine perception while still excluding *anumiti, upamiti,* and *śābdabodha*.',
           'Because Gaṅgeśa adopts Dignāga’s view that perception grasps solely momentary *svalakṣaṇas* without *savikalpaka* judgment.',
           'Because Gaṅgeśa rejects all six *laukika sannikarṣas* as illusory mental fabrications.',
           'Because Gaṅgeśa collapses perception into *śabda-pramāṇa*.',
         ],
+        optionsHi: [
+          'क्योंकि गौतम के इंद्रिय–अर्थ सन्निकर्ष में **ईश्वर के शाश्वत, इंद्रिय-रहित प्रत्यक्ष** को शामिल न कर पाने का अव्याप्ति (*avyāpti*) दोष आता है, जबकि *jñānākaraṇakatva* मानव और ईश्वर दोनों के प्रत्यक्ष को समेटकर *anumiti, upamiti,* और *śābdabodha* को अलग रखता है।',
+          'क्योंकि गंगेश दिङ्नाग का मत अपनाते हैं कि प्रत्यक्ष बिना किसी *savikalpaka* निर्णय के केवल क्षणिक *svalakṣaṇas* को पकड़ता है।',
+          'क्योंकि गंगेश सभी छह *laukika sannikarṣas* को भ्रामक मानसिक कल्पना मानकर खारिज करते हैं।',
+          'क्योंकि गंगेश प्रत्यक्ष को *śabda-pramāṇa* में मिला देते हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In *Pratyakṣa-khaṇḍa* (Gangopadhyaya 1999, pp. 1–212), Gaṅgeśa critiques Gautama’s *indriyārtha-sannikarṣa* definition specifically because *Īśvara* (God) has eternal direct perception without physical sense organs (*avyāpti*); defining *pratyakṣa* as **jñānākaraṇakaṃ jñānam** cleanly excludes *anumiti* (triggered by *parāmarśa-jñāna*), *upamiti* (*sādṛśya-jñāna*), and *śābdabodha* (*pada-jñāna*) while encompassing *Īśvara*!',
         teachingTakeaway:
           '**Gaṅgeśa’s Pratyakṣa:** *Jñānākaraṇakaṃ jñānam* fixes *avyāpti* on *Īśvara-pratyakṣa* while cleanly separating perception from *anumāna/upamāna/śabda*.',
+        explanationHi:
+          '*Pratyakṣa-khaṇḍa* में गंगेश गौतम की परिभाषा में *avyāpti* (ईश्वर के नित्य प्रत्यक्ष का छूट जाना) दिखाते हैं, और **jñānākaraṇakaṃ jñānam** से ऐसा लक्षण बनाते हैं जो अनुमान, उपमान और शब्द से भी अलग रहे।',
         distractorAnalysis: {
           1: {
             trapName: 'Buddhist Attribution Trap',
@@ -1510,17 +1711,26 @@ const suite: CourseStudySuite = {
         topic: 'Gaṅgeśa’s Vyāpti-Pañcaka vs. Siddhāntalakṣaṇa (Vol. 2: Anumāna)',
         sourceAnchor: 'Umesh Mishra (ed. 1984, Tattvacintāmaṇi Vol. 2: Anumāna, pp. 220–365)',
         stem: 'Why does Gaṅgeśa reject all five provisional definitions of *vyāpti* (**Vyāpti-pañcaka**, e.g., *sādhyābhāvavad-avṛttitva*) before formulating his **Siddhāntalakṣaṇa**?',
+        stemHi: 'गंगेश अपने **Siddhāntalakṣaṇa** को बनाने से पहले *vyāpti* की पांचों अस्थायी परिभाषाओं (**Vyāpti-pañcaka**, जैसे *sādhyābhāvavad-avṛttitva*) को क्यों खारिज करते हैं?',
         options: [
           'Because the *vyāpti-pañcaka* permits *hetvābhāsas* like *viruddha* to pass as valid inferences.',
           'Because every definition in the *vyāpti-pañcaka* relies on **sādhyābhāva** (absence of the *sādhya*), which is **uninstantiated (*aprasiddha*)** in valid **kevalānvayi** inferences (e.g., *“A pot is nameable because it is knowable”*), causing under-extension (*avyāpti*).',
           'Because Gaṅgeśa replaces *vyāpti* with Dharmakīrti’s *apoha* exclusion semantics.',
           'Because *kevalānvayi* properties cannot serve as *sādhya* in Navya-Nyāya logic.',
         ],
+        optionsHi: [
+          'क्योंकि *vyāpti-pañcaka* *viruddha* जैसे *hetvābhāsas* को वैध अनुमान मान लेता है।',
+          'क्योंकि *vyāpti-pañcaka* की हर परिभाषा **sādhyābhāva** (साध्य के अभाव) पर निर्भर है, जो वैध **kevalānvayi** अनुमानों (जैसे *“घड़ा नाम लेने योग्य है क्योंकि वह जानने योग्य है”*) में कहीं मिलता ही नहीं (*aprasiddha*), जिससे अव्याप्ति (*avyāpti*) होती है।',
+          'क्योंकि गंगेश *vyāpti* की जगह धर्मकीर्ति के *apoha* निषेध सिद्धांत को रखते हैं।',
+          'क्योंकि नव्य-न्याय तर्कशास्त्र में *kevalānvayi* गुण *sādhya* नहीं बन सकते।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *Tattvacintāmaṇi* Vol. 2 (Umesh Mishra 1984, pp. 220–365), Gaṅgeśa refutes the *vyāpti-pañcaka* in one decisive move: valid *kevalānvayi* inferences feature universally present *sādhyas* like *abhidheyatva* ("nameability") whose absence (*sādhyābhāva*) does not exist anywhere (*aprasiddha*). Hence any definition referencing *sādhyābhāva* fails (*avyāpti*), necessitating the **Siddhāntalakṣaṇa** (*hetumanniṣṭha-virahāpratiyogī-sādhyasāmānādhikaraṇya*).',
         teachingTakeaway:
           '**Vyāpti-Pañcaka Killer:** *Kevalānvayi* (*abhidheyatva*) makes *sādhyābhāva* *aprasiddha* → forces **Siddhāntalakṣaṇa** anchored in *hetumanniṣṭha-virahāpratiyogitva*.',
+        explanationHi:
+          '*Kevalānvayi* अनुमानों में *abhidheyatva* (नाम लेने योग्य होना) हर जगह मौजूद है, इसलिए उसका अभाव (*sādhyābhāva*) असंभव (*aprasiddha*) है और पांचों परिभाषाएं **avyāpti** के कारण गिर जाती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Ativyāpti vs. Avyāpti Swap',
@@ -1553,17 +1763,26 @@ const suite: CourseStudySuite = {
         topic: 'Tattvacintāmaṇi Vol. 3: Upamāna, Āpta, and Śābdabodha',
         sourceAnchor: 'Kalipada Tarkacharya (ed. 1959, Tattvacintāmaṇi Vol. 3, pp. 1–312)',
         stem: 'According to Gaṅgeśa’s *Tattvacintāmaṇi* Vol. 3 (*Upamāna* & *Śabdakhaṇḍa*, ed. Kalipada Tarkacharya 1959), what is the specific epistemic result (**upamiti**) of *upamāna*, and how does Gaṅgeśa ground the validity of *śabda*?',
+        stemHi: 'गंगेश के *Tattvacintāmaṇi* Vol. 3 (*Upamāna* & *Śabdakhaṇḍa*, सं. कालीपद तर्काचार्य 1959) के अनुसार, *upamāna* का विशिष्ट ज्ञानमीमांसीय फल (**upamiti**) क्या है, और गंगेश *śabda* की वैधता को कैसे स्थापित करते हैं?',
         options: [
           '*Upamiti* is inferring past rainfall from a swollen river, while *śabda* is validated solely through Vedic authorlessness (*apauruṣeyatva*).',
           '*Upamiti* is perceiving a cow’s similarity inside a remembered village cow (Mīmāṃsā view), while *śabda* collapses into *anumāna*.',
           '*Upamiti* is **grasping the denotative relation (*śaktigraha*)** linking an unfamiliar word (*“gavaya”*) to its referent class via observed similarity (*sādṛśya*), while *śabda* is an autonomous *pramāṇa* grounded in **āptavākya** (trustworthy speaker competence + *ākāṅkṣā, yogyatā, āsatti, tātparya*).',
           '*Upamiti* is direct yogic intuition, while *śabda* requires zero syntactic expectancy (*ākāṅkṣā*).',
         ],
+        optionsHi: [
+          '*Upamiti* उफनती नदी से पिछली बारिश का अनुमान है, जबकि *śabda* केवल वेद के अपौरुषेयत्व (*apauruṣeyatva*) से सिद्ध होता है।',
+          '*Upamiti* याद की गई गांव की गाय के भीतर समानता देखना है (मीमांसा मत), जबकि *śabda* *anumāna* में सिमट जाता है।',
+          '*Upamiti* देखी गई समानता (*sādṛśya*) के जरिए किसी नए शब्द (*“gavaya”*) और उसके वाच्य वर्ग के **वाच्य-वाचक संबंध (*śaktigraha*) को जानना** है, जबकि *śabda* **āptavākya** (विश्वसनीय वक्ता + *ākāṅkṣā, yogyatā, āsatti, tātparya*) पर टिका एक स्वतंत्र *pramāṇa* है।',
+          '*Upamiti* सीधा योगिक अंतर्ज्ञान है, जबकि *śabda* को किसी वाक्याकांक्षा (*ākāṅkṣā*) की जरूरत नहीं होती।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In Vol. 3 (Tarkacharya 1959, pp. 1–312), Gaṅgeśa defines *upamāna* as generating **śaktigraha** (*"The word ‘gavaya’ denotes creatures possessing gavayatva"*) via *sādṛśya-jñāna* + *atideśavākya*, and defends **śabda** as an independent *pramāṇa* grounded in **āpta** competence (*yathārthajñāna* + truthful intent) alongside *ākāṅkṣā, yogyatā, āsatti,* and *tātparya*.',
         teachingTakeaway:
           '**TC Vol. 3:** *Upamāna* → *śaktigraha* of *“gavaya”* · *Śabda* → autonomous *pramāṇa* via *āptavākya* + 4 *śābdabodha* conditions.',
+        explanationHi:
+          'Vol. 3 में गंगेश दिखाते हैं कि *upamāna* का फल किसी नए शब्द का **śaktigraha** (*"गवय" शब्द गवयत्व वाले जीव का नाम है*) जानना है, और *śabda* एक स्वतंत्र *pramāṇa* है जो *āptavākya* और चार शर्तों पर टिका है।',
         distractorAnalysis: {
           0: {
             trapName: 'Śeṣavat + Mīmāṃsā Mix',
@@ -1596,17 +1815,26 @@ const suite: CourseStudySuite = {
         topic: 'Raghunātha Śiromaṇi, Śābdabodha, and Navya-Nyāya’s Pan-Indian Influence',
         sourceAnchor: 'Unit 4 Syllabus & Essential Readings (Tattvacintāmaṇi Vols. 1–3)',
         stem: 'Assess the accuracy of these three statements regarding Navya-Nyāya’s evolution and influence:\n(I) **Raghunātha Śiromaṇi** (*Tattvacintāmaṇi-dīdhiti*, *Padārthatattvanirūpaṇa*) shifted Navya-Nyāya’s center from Mithilā to Navadvīpa and boldly revised both Gaṅgeśa’s formulations and traditional Vaiśeṣika categories.\n(II) In Navya-Nyāya *Śabdakhaṇḍa*, **tātparya** is defined subjectively as **vaktṛ-icchā** (speaker’s communicative desire), contrasting with Advaita Vedānta’s objective *tat-pratīti-janana-yogyatva*.\n(III) Navya-Nyāya’s *avacchedaka–pratiyogī* analytical metalanguage remained strictly confined to Nyāya circles and was never adopted by Advaita Vedānta, Vyākaraṇa, or Alaṅkāraśāstra.\nWhich statements are true?',
+        stemHi: 'नव्य-न्याय के विकास और प्रभाव से जुड़े इन तीन कथनों की सटीकता परखें:\n(I) **रघुनाथ शिरोमणि** (*Tattvacintāmaṇi-dīdhiti*, *Padārthatattvanirūpaṇa*) ने नव्य-न्याय का केंद्र मिथिला से नवद्वीप पहुंचाया और गंगेश व पारंपरिक वैशेषिक पदार्थों में साहसिक संशोधन किए।\n(II) नव्य-न्याय के *Śabdakhaṇḍa* में **tātparya** को व्यक्तिपरक रूप से **vaktṛ-icchā** (वक्ता की कहने की इच्छा) कहा गया है, जो अद्वैत वेदांत के वस्तुनिष्ठ *tat-pratīti-janana-yogyatva* से अलग है।\n(III) नव्य-न्याय की *avacchedaka–pratiyogī* विश्लेषणात्मक धातु-भाषा केवल न्याय मंडलों तक सीमित रही और इसे कभी अद्वैत वेदांत, व्याकरण या अलंकारशास्त्र ने नहीं अपनाया।\nकौन-से कथन सच हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements (I) and (II) are both exact: Raghunātha led the Navadvīpa phase and innovated boldly in *Dīdhiti* and *Padārthatattvanirūpaṇa*; and Gaṅgeśa’s *Śabdakhaṇḍa* defines *tātparya* via *vaktṛ-icchā* (since even Vedas have *Īśvara* as *āpta* speaker). Statement (III) is completely false: Navya-Nyāya became the pan-Indian analytical lingua franca, notably wielded by **Madhusūdana Sarasvatī (*Advaitasiddhi*)**, Nāgeśa Bhaṭṭa (*Vyākaraṇa*), and Jagannātha Paṇḍitarāja (*Alaṅkāraśāstra*)!',
         teachingTakeaway:
           '**Navya-Nyāya Legacy:** Gaṅgeśa (Mithilā) → Raghunātha (Navadvīpa) · *Tātparya* = *vaktṛ-icchā* · Metalanguage adopted pan-traditionally (*Advaitasiddhi*, *Vyākaraṇa*, *Alaṅkāra*).',
+        explanationHi:
+          'कथन (I) और (II) बिल्कुल सही हैं। कथन (III) गलत है क्योंकि नव्य-न्याय की तकनीकी भाषा को *Advaitasiddhi*, व्याकरण, मीमांसा और अलंकारशास्त्र जैसी सभी भारतीय परंपराओं ने अपनाया था।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Tātparya Contrast',
@@ -1640,6 +1868,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Schools, Debate Genres, and NS 1.1.1–25 Foundations',
         instruction: 'Match each classical term or school in Column A with its exact characterization in Column B.',
+        instructionHi:
+          'Column A में दिए गए शास्त्रीय पद या संप्रदाय को Column B में उसके सटीक विवरण से मिलाएं।',
         columnAHeader: 'Term / Tradition',
         columnBHeader: 'Exact Philosophical Specification',
         pairs: [
@@ -1649,6 +1879,8 @@ const suite: CourseStudySuite = {
             right: 'Critical inquiry via *pramāṇas* and 16 *padārthas* following observation/scripture',
             rationale:
               'Vātsyāyana distinguishes Nyāya as *ānvīkṣikī* from bare *adhyātmavidyā* precisely via its logical-dialectical *padārthas*.',
+            rationaleHi:
+              'वात्स्यायन *padārthas* की तार्किक-संवादात्मक पद्धति के जरिए ही न्याय को केवल *adhyātmavidyā* से अलग *ānvīkṣikī* बताते हैं।',
           },
           {
             id: 'u1_m2',
@@ -1656,6 +1888,8 @@ const suite: CourseStudySuite = {
             right: 'Truth-seeking dialogue using *pramāṇas*, *tarka*, and *pañcāvayava* without *chala* or *jāti*',
             rationale:
               'Unlike *jalpa*, *vāda* is cooperative *tattva-bubhutsā* (desire for truth).',
+            rationaleHi:
+              '*Jalpa* के विपरीत, *vāda* बिना किसी द्वेष के *tattva-bubhutsā* (सत्य जानने की इच्छा) से किया गया संवाद है।',
           },
           {
             id: 'u1_m3',
@@ -1663,6 +1897,8 @@ const suite: CourseStudySuite = {
             right: 'Adversarial refutation without establishing a counter-thesis (*pratipakṣa-hīna*)',
             rationale:
               'Initially classified as *jalpa* minus *pratipakṣa-sthāpanā*, later reclaimed by Nāgārjuna and Śrīharṣa.',
+            rationaleHi:
+              'शुरू में इसे बिना प्रतिपक्ष वाला *jalpa* कहा गया, जिसे बाद में नागार्जुन और श्रीहर्ष ने सकारात्मक रूप से अपनाया।',
           },
           {
             id: 'u1_m4',
@@ -1670,6 +1906,8 @@ const suite: CourseStudySuite = {
             right: 'Practical success of volitional action validating *pramāṇas* extrinsically',
             rationale:
               'Vātsyāyana and Chatterjee (1950) anchor *pramāṇa* usefulness in successful real-world engagement.',
+            rationaleHi:
+              'वात्स्यायन और चटर्जी (1950) व्यावहारिक जीवन में लगातार मिलने वाली सफलता से *pramāṇas* की वैधता सिद्ध करते हैं।',
           },
           {
             id: 'u1_m5',
@@ -1677,6 +1915,8 @@ const suite: CourseStudySuite = {
             right: 'Six *pramāṇas* (adding *arthāpatti* and *anupalabdhi* to Nyāya’s four)',
             rationale:
               'Prabhākara stops at five (omitting *anupalabdhi*), while Bhāṭṭas and Advaita accept all six.',
+            rationaleHi:
+              'प्रभाकर पांच प्रमाण मानते हैं (*anupalabdhi* छोड़कर), जबकि भाट्ट मीमांसक और अद्वैत वेदांती पूरे छह प्रमाण मानते हैं।',
           },
         ],
       },
@@ -1686,6 +1926,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Khyātivāda Error Theories and Classical Hetvābhāsas',
         instruction: 'Match each theory of error or fallacy in Column A with its precise diagnostic principle in Column B.',
+        instructionHi:
+          'Column A में दिए गए भ्रम के सिद्धांत या तर्कदोष को Column B में उसके सटीक निदान सिद्धांत से मिलाएं।',
         columnAHeader: 'Error Theory / Hetvābhāsa',
         columnBHeader: 'Diagnostic Principle / Example',
         pairs: [
@@ -1695,6 +1937,8 @@ const suite: CourseStudySuite = {
             right: 'Real *śukti* misattributed real *rajatatva* recalled via *jñānalakṣaṇa*',
             rationale:
               'Preserves realism: every component of error is real elsewhere, only their present relation is false.',
+            rationaleHi:
+              'यथार्थवाद की रक्षा करता है: भ्रम का हर हिस्सा कहीं न कहीं वास्तविक है, केवल वर्तमान संबंध झूठा है।',
           },
           {
             id: 'u2_m2',
@@ -1702,6 +1946,8 @@ const suite: CourseStudySuite = {
             right: 'No positive error; mere non-discrimination (*vivekāgraha*) of perception and memory',
             rationale:
               'Two valid cognitive acts occur together without noting their distinction.',
+            rationaleHi:
+              'दो अलग-अलग वैध ज्ञान (प्रत्यक्ष और स्मृति) एक साथ होते हैं पर उनके बीच का अंतर नहीं पकड़ा जाता।',
           },
           {
             id: 'u2_m3',
@@ -1709,6 +1955,8 @@ const suite: CourseStudySuite = {
             right: 'Temporary *prātibhāsika* silver projected by *avidyā*, neither *sat* nor *asat*',
             rationale:
               'Sublated upon correction (so not *sat*), yet directly experienced (so not *asat*).',
+            rationaleHi:
+              'बाद में सत्य ज्ञान से कट जाने के कारण यह *sat* नहीं है, और सीधे दिखने के कारण *asat* भी नहीं है।',
           },
           {
             id: 'u2_m4',
@@ -1716,6 +1964,8 @@ const suite: CourseStudySuite = {
             right: 'Conditional *vyāpti* vitiated by an *upādhi* (e.g., *wet fuel* for *fire → smoke*)',
             rationale:
               'Wet fuel pervades smoke (*sādhya*) without pervading fire (*hetu*).',
+            rationaleHi:
+              'गीला ईंधन *sādhya* (धुएं) को व्याप्त करता है, लेकिन *hetu* (आग) को पूरी तरह व्याप्त नहीं करता।',
           },
           {
             id: 'u2_m5',
@@ -1723,6 +1973,8 @@ const suite: CourseStudySuite = {
             right: '*Sādhya*’s absence in *pakṣa* already proven by a stronger *pramāṇa* (*“Fire is cold”*)',
             rationale:
               'Tactile perception directly sublates *coldness* in fire before inference can stand.',
+            rationaleHi:
+              'अनुमान खड़ा होने से पहले ही प्रत्यक्ष स्पर्श ज्ञान आग में ठंडक के अभाव को पक्का कर देता है।',
           },
         ],
       },
@@ -1732,6 +1984,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 3: Buddhist & Jain Logical Innovations',
         instruction: 'Match each Buddhist or Jain concept in Column A with its primary-text doctrine in Column B.',
+        instructionHi:
+          'Column A में दिए गए बौद्ध या जैन सिद्धांत को Column B में उसके मूल ग्रंथ के सिद्धांत से मिलाएं।',
         columnAHeader: 'Concept / Textual Rule',
         columnBHeader: 'Exact Logical Doctrine',
         pairs: [
@@ -1741,6 +1995,8 @@ const suite: CourseStudySuite = {
             right: 'Valid reason: occurs in *some* *sapakṣa* and *zero* *vipakṣa* (*“produced by effort → impermanent”*)',
             rationale:
               'Alongside Cell (1,2), this is one of the exact two valid cells in Dignāga’s 3×3 matrix.',
+            rationaleHi:
+              'Cell (1,2) के साथ, यह दिङ्नाग की 3×3 *Hetucakra* तालिका में केवल दो वैध कोशिकाओं में से एक है।',
           },
           {
             id: 'u3_m2',
@@ -1748,6 +2004,8 @@ const suite: CourseStudySuite = {
             right: '*Svabhāva* (*tādātmya*), *Kārya* (*tadutpatti*), and *Anupalabdhi*',
             rationale:
               'Grounds necessary *vyāpti* in identity, causality, or perceptible non-apprehension.',
+            rationaleHi:
+              'अनिवार्य *vyāpti* को तादात्म्य, कार्य-कारण भाव, या प्रत्यक्ष अनुपलब्धि पर आधारित करता है।',
           },
           {
             id: 'u3_m3',
@@ -1755,6 +2013,8 @@ const suite: CourseStudySuite = {
             right: 'Words signify negatively by excluding non-referents (*atad-vyāvṛtti*) without real *jāti*',
             rationale:
               'Dignāga’s nominalist semantics folding *śabda* inside *anumāna* (*PS* Ch. 5).',
+            rationaleHi:
+              'दिङ्नाग का नाममात्रवादी अर्थ-सिद्धांत जो *śabda* को *anumāna* के भीतर ले आता है (*PS* Ch. 5)।',
           },
           {
             id: 'u3_m4',
@@ -1762,6 +2022,8 @@ const suite: CourseStudySuite = {
             right: 'Causal efficacy criterion proving universal momentariness (*yat sat tat kṣaṇikam*)',
             rationale:
               'An unchanging entity fails both simultaneous and successive causation horns.',
+            rationaleHi:
+              'एक अपरिवर्तनीय वस्तु एक साथ और क्रम से कार्य करने वाले दोनों विकल्पों में विफल हो जाती है।',
           },
           {
             id: 'u3_m5',
@@ -1769,6 +2031,8 @@ const suite: CourseStudySuite = {
             right: 'Sevenfold aspectual predication (*syāt = kathañcit*) defending *Anekāntavāda*',
             rationale:
               'Mookerjee (1987) shows aspectual indexing dissolves Nyāya/Advaita charges of contradiction.',
+            rationaleHi:
+              'Mookerjee (1987) दिखाते हैं कि दृष्टि-निर्धारण से न्याय/अद्वैत द्वारा लगाया गया विरोध का आरोप समाप्त हो जाता है।',
           },
         ],
       },
@@ -1778,6 +2042,8 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         title: 'Unit 4: Navya-Nyāya Apparatus & Tattvacintāmaṇi Vols. 1–3',
         instruction: 'Match each Navya-Nyāya work, thinker, or term in Column A with its accurate specification in Column B.',
+        instructionHi:
+          'Column A में दिए गए नव्य-न्याय ग्रंथ, चिंतक या पद को Column B में उसके सटीक विवरण से मिलाएं।',
         columnAHeader: 'Navya-Nyāya Concept / Thinker',
         columnBHeader: 'Technical Role / Contribution',
         pairs: [
@@ -1787,6 +2053,8 @@ const suite: CourseStudySuite = {
             right: 'Gaṅgeśa’s revised definition of *pratyakṣa* encompassing *Īśvara*’s eternal perception',
             rationale:
               'Overcomes *avyāpti* of Gautama’s sensory contact clause (*Gangopadhyaya 1999*).',
+            rationaleHi:
+              'गौतम की इंद्रिय-सन्निकर्ष वाली शर्त में ईश्वर के प्रत्यक्ष के छूट जाने (*avyāpti*) के दोष को दूर करता है।',
           },
           {
             id: 'u4_m2',
@@ -1794,6 +2062,8 @@ const suite: CourseStudySuite = {
             right: 'Refutation of five negative *vyāpti* formulas via *kevalānvayi* (*abhidheyatva*)',
             rationale:
               'Since *abhidheyatvābhāva* is uninstantiated (*aprasiddha*), all five fail (*Umesh Mishra 1984*).',
+            rationaleHi:
+              'चूंकि *abhidheyatvābhāva* कहीं नहीं मिलता (*aprasiddha*), इसलिए *vyāpti-pañcaka* के पांचों लक्षण गिर जाते हैं।',
           },
           {
             id: 'u4_m3',
@@ -1801,6 +2071,8 @@ const suite: CourseStudySuite = {
             right: '*Hetumanniṣṭha-virahāpratiyogī-sādhyasāmānādhikaraṇya*',
             rationale:
               'Gaṅgeśa’s conclusive definition of *vyāpti* anchored in the *hetu*’s locus.',
+            rationaleHi:
+              '*Hetu* के आश्रय में *sādhya* की स्थिति को पक्का करने वाला गंगेश का अंतिम *vyāpti* लक्षण।',
           },
           {
             id: 'u4_m4',
@@ -1808,6 +2080,8 @@ const suite: CourseStudySuite = {
             right: 'Ascertainment of word-denotation (*śaktigraha* of *“gavaya”*) via *sādṛśya*',
             rationale:
               'Separates Nyāya *upamāna* both from *anumāna* and from Mīmāṃsā’s similarity-of-cow view.',
+            rationaleHi:
+              'यह न्याय के *upamāna* को अनुमान और मीमांसा के समानता-ज्ञान दोनों से साफ अलग करता है।',
           },
           {
             id: 'u4_m5',
@@ -1815,6 +2089,8 @@ const suite: CourseStudySuite = {
             right: 'Navadvīpa master of *Dīdhiti* and *Padārthatattvanirūpaṇa* revising Vaiśeṣika ontology',
             rationale:
               'Marks the apex of Navya-Nyāya refinement after Gaṅgeśa’s Mithilā founding.',
+            rationaleHi:
+              'गंगेश की मिथिला स्थापना के बाद नवद्वीप में नव्य-न्याय की सूक्ष्मता का शिखर।',
           },
         ],
       },
@@ -1830,6 +2106,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Distinguish **vāda**, **jalpa**, and **vitaṇḍā** in *Nyāya Sūtra* 1.1.1 and 1.2.1–1.2.3, noting how later Indian dialecticians re-evaluated *vitaṇḍā*.',
+        questionHi:
+          '*Nyāya Sūtra* 1.1.1 और 1.2.1–1.2.3 में **vāda**, **jalpa**, और **vitaṇḍā** में अंतर स्पष्ट करें, तथा बताएं कि बाद के भारतीय तार्किकों ने *vitaṇḍā* का पुनर्मूल्यांकन कैसे किया।',
         keyTermsToInclude: [
           'Vāda (Tattva-bubhutsā)',
           'Jalpa (Vijigīṣu)',
@@ -1844,6 +2122,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Nyāya Sūtra* 1.1.1 (listed among the sixteen *padārthas*) and 1.2.1–1.2.3, Gautama classifies structured philosophical debate (*kathā*) into three normative types based on epistemic intention and permitted rules (*Matilal & Ganeri 1998, pp. 1–55*): **(1) *Vāda*** (truth-seeking dialogue, *tattva-bubhutsā*) occurs between cooperative interlocutors (such as teacher and disciple) using *pramāṇas*, hypothetical reasoning (*tarka*), and five-membered syllogisms (*pañcāvayava*) without contradicting established tenets (*siddhānta*); unfair verbal traps (*chala* [quibbling] and *jāti* [futile rejoinders]) are strictly banned. **(2) *Jalpa*** (victory-seeking disputation, *vijigīṣu-kathā*) preserves *pramāṇa–tarka* and thesis/counter-thesis defense before judges, yet permits *chala*, *jāti*, and all twenty-two technical grounds of defeat (*nigrahasthāna*) to protect truth against hostile sophists (*NS* 4.2.50). **(3) *Vitaṇḍā*** is defined concisely (*NS* 1.2.3) as *jalpa* devoid of establishing any counter-thesis (*pratipakṣa-sthāpanā-hīna*): the critic restricts himself purely to exposing contradictions in the opponent’s claims. While early Nyāya treats *vitaṇḍā* cautiously as mere cavil, later dialecticians such as **Nāgārjuna** and **Śrīharṣa** elevate *vitaṇḍā* (*prasaṅga* refutation) into a profound philosophical method for dismantling dogmatic metaphysical definitions without asserting competing dogmas.',
+        simpleAnswerHi:
+          'गौतम उद्देश्य और नियमों के आधार पर दार्शनिक संवाद (*kathā*) को तीन भागों में बांटते हैं: (1) **Vāda** (*NS* 1.2.1) सत्य की खोज के लिए होता है, जिसमें *pramāṇa, tarka,* और *pañcāvayava* का प्रयोग होता है तथा *chala* व *jāti* वर्जित हैं। (2) **Jalpa** (*NS* 1.2.2) जीत के लिए लड़ा जाता है, जिसमें *chala, jāti,* और *nigrahasthāna* की अनुमति है। (3) **Vitaṇḍā** (*NS* 1.2.3) बिना अपना कोई प्रतिपक्ष रखे केवल विरोधी का खंडन करता है—जिसे बाद में नागार्जुन और श्रीहर्ष ने नकारात्मक द्वंद्व के रूप में सम्मानजनक स्थान दिया।',
         examinerNote:
           'Reward precise citing of *NS* 1.2.1–1.2.3, explicit inclusion of *chala/jāti* boundaries, and Matilal’s insight on Nāgārjuna/Śrīharṣa.',
         sourceAnchor: 'Nyāya Sūtra 1.1.1, 1.2.1–1.2.3; Matilal & Ganeri (1998, pp. 1–55)',
@@ -1856,6 +2136,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Explain the meaning and scope of Indian logic as **ānvīkṣikī** in *Nyāya Sūtra* 1.1.1–1.1.25, tracing its Vedic–Upaniṣadic roots and classifying Indian logical schools by their *pramāṇas* (citing Chatterjee 1950, Matilal & Ganeri 1998, and Mohanty 1998).',
+        questionHi:
+          '*Nyāya Sūtra* 1.1.1–1.1.25 में **ānvīkṣikī** के रूप में भारतीय तर्कशास्त्र के अर्थ और दायरे को समझाएं, इसकी वैदिक–उपनिषद जड़ों को टटोलें, तथा भारतीय तार्किक संप्रदायों को उनके *pramāṇas* के अनुसार वर्गीकृत करें (Chatterjee 1950, Matilal & Ganeri 1998, और Mohanty 1998 का हवाला देते हुए)।',
         keyTermsToInclude: [
           'Ānvīkṣikī',
           '16 Padārthas',
@@ -1872,6 +2154,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Meaning and Scope of *Ānvīkṣikī* (*NS* 1.1.1–1.1.25):** Classical Indian logic (*ānvīkṣikī* / *nyāya-vidyā*) signifies critical rational investigation (*anu-īkṣā*) operating upon data first supplied by observation and testimony (*Chatterjee 1950, pp. 1–113*). Unlike Western formal logic’s strict separation of syntactic validity from epistemology, *Nyāya Sūtra* 1.1.1 integrates knowing, proving, and debating within **sixteen *padārthas***—moving from *pramāṇa* (4 instruments, *NS* 1.1.3–8) and *prameya* (12 objects, *NS* 1.1.9–22) through inquiry tools (*saṃśaya* 1.1.23, *prayojana* 1.1.24, *dṛṣṭānta* 1.1.25, *avayava*, *tarka*, *nirṇaya*) to debate norms (*vāda, jalpa, vitaṇḍā, hetvābhāsa, chala, jāti, nigrahasthāna*). Guided by *pravṛtti-sāmarthya* (practical confirmation) and aiming at liberation (*apavarga*, *NS* 1.1.2), Indian logic studies *warranted cognition* rather than bare manipulation of uninterpreted symbols.\n\n**2. Historical Development:** As **J. N. Mohanty (1998, pp. 113–125)** and **Matilal & Ganeri (1998, pp. 1–55)** trace, *ānvīkṣikī* emerged out of Vedic *brahmodya* riddles, Upaniṣadic *pariṣad* debates (such as Yājñavalkya’s exchanges with Gārgī in *Bṛhadāraṇyaka Upaniṣad* condemning infinite regress), early medical debating handbooks (*Caraka-saṃhitā*’s *vādamārga*), and Buddhist/Jain council disputations. Gautama’s *Nyāya Sūtra* transformed these practical debate rules into a universal science of *pramāṇa* and *anumāna*.\n\n**3. Classification of Schools by *Pramāṇas*:** Indian logical systems divide cleanly by their accepted *pramāṇas*: **(a) Cārvāka (1):** *pratyakṣa* alone, rejecting *anumāna* as unprovable without circularity; **(b) Vaiśeṣika & Dignāga–Dharmakīrti Buddhism (2):** *pratyakṣa* and *anumāna* (from opposite realist vs. nominalist ontologies); **(c) Sāṃkhya–Yoga (3):** adding *śabda*; **(d) Nyāya (4):** adding *upamāna* (*NS* 1.1.3); **(e) Prabhākara Mīmāṃsā (5):** adding *arthāpatti* (postulation); **(f) Bhāṭṭa Mīmāṃsā & Advaita Vedānta (6):** adding *anupalabdhi* (non-cognition of *abhāva*). They likewise diverge over *svataḥ-prāmāṇya* (intrinsic validity: Mīmāṃsā, Advaita) versus *parataḥ-prāmāṇya* (extrinsic validation: Nyāya).\n\n**4. Non-Psychologistic Logic (Matilal & Ganeri 1998):** Answering critics who dismiss Indian *parāmarśa* and *dṛṣṭānta* as “psychologism,” Matilal and Ganeri show that Indian logic tracks *objective epistemic relations* (*vyāpti*), *non-empty domain instantiation* (*dṛṣṭānta*), and *normative fallacy rules* (*hetvābhāsa*)—making it a sophisticated, non-psychologistic epistemic and dialectical logic.',
+        simpleAnswerHi:
+          '**Ānvīkṣikī** (*anu-īkṣā*) का अर्थ है प्रत्यक्ष और शास्त्र से मिले ज्ञान की *pramāṇas* व तर्क द्वारा आलोचनात्मक जांच, जो वैदिक *brahmodya* और उपनिषद संवादों (याज्ञवल्क्य–गार्गी) से विकसित होकर *Nyāya Sūtra* 1.1.1 के 16 *padārthas* में व्यवस्थित हुई। भारतीय संप्रदाय **प्रमाणा संख्या** (चार्वाक 1 से लेकर भाट्ट/अद्वैत 6 तक) और *svataḥ* बनाम *parataḥ prāmāṇya* पर बंटे हैं। Matilal & Ganeri (1998) और Mohanty (1998) साबित करते हैं कि यह कोई मनोविज्ञान नहीं बल्कि एक कठोर **epistemic logic** है।',
         examinerNote:
           'Strong 10-mark answers integrate all three prescribed Unit 1 readings (*NS* 1.1.1–25, Chatterjee, Matilal & Ganeri, Mohanty) with accurate *pramāṇa* counts across all six school tiers.',
         sourceAnchor: 'Nyāya Sūtra 1.1.1–1.1.25; Chatterjee (1950); Matilal & Ganeri (1998); Mohanty (1998)',
@@ -1886,6 +2170,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Contrast **svārthānumāna** and **parārthānumāna** in Nyāya logic, explaining why Nyāya retains all five members (*pañcāvayava*) against Buddhist and Mīmāṃsā reductions.',
+        questionHi:
+          'न्याय तर्कशास्त्र में **svārthānumāna** और **parārthānumāna** में अंतर बताएं, तथा समझाएं कि बौद्ध और मीमांसा कटौतियों के बावजूद न्याय सभी पांच अंगों (*pañcāvayava*) को क्यों बनाए रखता है।',
         keyTermsToInclude: [
           'Svārthānumāna',
           'Parārthānumāna',
@@ -1900,6 +2186,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In classical Nyāya (*Chatterjee 1950*), inference (*anumāna*) has two distinct modes: **svārthānumāna** (inference for oneself) and **parārthānumāna** (inference for convincing another). In *svārthānumāna*, an observer repeatedly sees smoke accompanied by fire in kitchens (*vyāpti*), later spots smoke on a hill (*pakṣadharmatā*), synthesizes them in reflective awareness (**parāmarśa**: *"This hill has smoke pervaded by fire"*), and immediately attains *anumiti* (*"The hill is fiery"*) silently without verbalized limbs. In *parārthānumāna*, however, to induce that identical *parāmarśa* in a skeptical listener, the speaker articulates the **pañcāvayava** syllogism: (1) **Pratijñā** (*"The hill is fiery"*), (2) **Hetu** (*"Because it is smoky"*), (3) **Udāharaṇa** (*"Whatever is smoky is fiery, like a kitchen"*), (4) **Upanaya** (*"So is this hill"*), and (5) **Nigamana** (*"Therefore the hill is fiery"*). Against Buddhists (who retain only 2 limbs) and Mīmāṃsakas/Advaitins (who retain 3), Nyāya insists all five are indispensable: *udāharaṇa* prevents empty formalism by uniting universal *vyāpti* with a real *dṛṣṭānta*; *upanaya* triggers *parāmarśa* by linking rule to *pakṣa*; and *nigamana* is no mere repetition of *pratijñā*, transforming a tentative thesis (*sādhya*) into an unsublated, proved certainty (*siddha*).',
+        simpleAnswerHi:
+          '**Svārthānumāna** अपने लिए किया गया मानसिक अनुमान है (धुआं देखना → *vyāpti* याद आना → *parāmarśa* → *anumiti*), जबकि **parārthānumāna** दूसरों को समझाने के लिए पांच अंगों (*pratijñā, hetu, udāharaṇa, upanaya, nigamana*) में बोला जाता है। बौद्ध 2 और मीमांसा/अद्वैत 3 अंगों को काफी मानते हैं, पर न्याय पांचों को इसलिए जरूरी मानता है क्योंकि *pratijñā* (प्रस्ताव) और *nigamana* (सिद्ध निष्कर्ष) अलग हैं और *upanaya* श्रोता के मन में *parāmarśa* जगाने के लिए अनिवार्य है।',
         examinerNote:
           'Must explicitly distinguish *pratijñā* (proposed thesis) from *nigamana* (proved conclusion) and explain *parāmarśa* as the psychological–epistemic bridge.',
         sourceAnchor: 'S. C. Chatterjee (1950, pp. 114–214 context); Nyāya Sūtra 1.1.32–39',
@@ -1912,6 +2200,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine the classical Indian **Khyātivāda** debate on perceptual illusion (*bhrama*) alongside Nyāya’s realist theory of perception (*sannikarṣa* and *nirvikalpaka/savikalpaka*), evaluating why Nyāya defends **anyathākhyāti** against *akhyāti*, *ātmakhyāti*, *asatkhyāti*, and *anirvacanīyakhyāti* (citing Chatterjee 1950 and Matilal 1986).',
+        questionHi:
+          'न्याय के प्रत्यक्ष सिद्धांत (*sannikarṣa* और *nirvikalpaka/savikalpaka*) के साथ-साथ शास्त्रीय भारतीय **Khyātivāda** (प्रत्यक्ष भ्रम, *bhrama*) बहस का आलोचनात्मक परीक्षण करें, और मूल्यांकन करें कि न्याय *akhyāti*, *ātmakhyāti*, *asatkhyāti*, तथा *anirvacanīyakhyāti* के खिलाफ **anyathākhyāti** का बचाव क्यों करता है (Chatterjee 1950 और Matilal 1986 का हवाला देते हुए)।',
         keyTermsToInclude: [
           'Indriyārtha-sannikarṣa (6 Laukika + Jñānalakṣaṇa)',
           'Nirvikalpaka / Savikalpaka',
@@ -1930,6 +2220,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Why Illusion Tests Perceptual Realism:** In classical Indian philosophy, every theory of perception stands or falls by how it explains **perceptual error (*bhrama / viparyaya*)**—canonically illustrated by mistaking gleaming nacre (*śukti*) for silver (*rajata*), or a coil of rope for a snake. As **S. C. Chatterjee (1950, pp. 114–214)** and **B. K. Matilal (1986, pp. 133–168)** highlight, illusion poses an acute paradox for realists: if perception directly connects mind and external object, how can anyone vividly see *"silver"* where zero silver exists?\n\n**2. Nyāya’s Realist Perceptual Architecture:** Grounded in *NS* 1.1.4, Nyāya treats valid perception as non-erroneous, determinate cognition arising from **indriyārtha-sannikarṣa**. Ordinary (*laukika*) perception operates through six contacts (*saṃyoga* for substances like pots; *saṃyukta-samavāya* for color or *ghaṭatva*; *saṃyukta-samaveta-samavāya* for colorness; *samavāya* for sound; *samaveta-samavāya* for soundness; *viśeṣaṇatā* for inherence and *abhāva*), complemented by three extraordinary (*alaukika*) contacts—*sāmānyalakṣaṇa* (grasping universals of a class), **jñānalakṣaṇa** (prior cognition acting as sensory link, e.g., seeing ice as cold), and *yogaja*. Perceptual processing progresses from **nirvikalpaka** (bare, unverbalized grasp of particulars and universals prior to relation) to **savikalpaka** (determinate *viśiṣṭa-jñāna*: *"This is a pot"*). Crucially, *nirvikalpaka* can never be erroneous because error requires false *predication* (*saṃsarga*) inside *savikalpaka* judgment!\n\n**3. Rival *Khyātivādas* and Nyāya’s Critique:**\n- **(a) *Asatkhyāti* (Mādhyamika Buddhism):** Claims illusion apprehends a completely non-existent (*asat*) silver. Nyāya refutes this on intentionality and causal grounds: the strictly non-existent (like a sky-flower) lacks all causal power (*asat* cannot contact senses) and cannot explain why the victim specifically sees *silver* (never a donkey) or bends down to grasp it.\n- **(b) *Ātmakhyāti* (Yogācāra Vijñānavāda):** Argues that consciousness (*vijñāna*) projects an internal mental image (*ākāra*) outward as if external. Nyāya objects that phenomenology refutes *ātmakhyāti*: the mistaken perceiver judges **“This (external object) is silver,”** NOT *“I am silver”*—and sublation (*bādha*) cancels only the *silverness* of *"this"*, leaving the external *"this"* (*śukti*) intact!\n- **(c) *Akhyāti* (Prabhākara Mīmāṃsā):** Radically denies positive error altogether! Prabhākara maintains that all cognitions are valid (*yathārtha*): during the shell illusion, two valid acts occur simultaneously—perception of *"this"* (shiny white datum) and memory (*smṛti*) of *"silver"*—whose difference is merely *unnoticed* (*vivekāgraha*). Nyāya strikes back with a decisive behavioral–introspective refutation (Matilal 1986): mere *absence* of discrimination (*non-apprehension*) is inert and cannot trigger purposeful reaching (*pravṛtti*)! Only a *positive* unitary misjudgment (*"This is silver"*) accounts for both action and subsequent verbal correction (*"This is NOT silver"*).\n- **(d) *Anirvacanīyakhyāti* (Advaita Vedānta):** Contends that *avidyā* temporarily generates an empirical (*prātibhāsika*) silver right in front of the eyes—indefinable (*anirvacanīya*) as *sat* (since sublated later) or *asat* (since vividly experienced). Nyāya rejects this as ontologically extravagant (*gaurava*): why invent miraculous temporary objects conjured out of ignorance when ordinary reality already contains real shell and real silver elsewhere?\n\n**4. Nyāya’s *Anyathākhyāti* and Counter-Debate:** Nyāya’s **anyathākhyāti** (“apprehending something as otherwise than it is”) keeps every element 100% real while locating error strictly in **misrelation**: the eye genuinely contacts real *śukti* (*"this"* via *saṃyoga*), while prior memory of real silver (*rajatatva* seen earlier in a market) serves via **jñānalakṣaṇa-sannikarṣa** to present *rajatatva* as an alien qualifier of the shell (*śuktau rajatatva-prakāraka-jñānam*). When closer inspection reveals nacre’s true nature, sublation (*bādha*) cancels only the false relation—not the shell or silver elsewhere. Advaitins object that remembered *rajatatva* lacks visual immediacy (*aparokṣatva*), yet Nyāya counters that *jñānalakṣaṇa* explains sensory-feeling immediacy in everyday cases like *"fragrant sandalwood seen from afar"* without multiplying *anirvacanīya* entities.\n\n**5. Critical Evaluation:** As Matilal (1986) concludes, *anyathākhyāti* stands as classical India’s most parsimonious realist solution to perceptual error: avoiding *asatkhyāti*’s nihilism, *ātmakhyāti*’s subjectivism, *akhyāti*’s paralysis on action, and Advaita’s *prātibhāsika* inflation, while anchoring error cleanly within relational *savikalpaka* judgment.',
+        simpleAnswerHi:
+          'प्रत्यक्ष भ्रम (*śukti–rajata*) यथार्थवाद की सबसे बड़ी परीक्षा है। न्याय पहले 6 *laukika* और 3 *alaukika sannikarṣas* तथा *nirvikalpaka/savikalpaka* प्रत्यक्ष बताता है, फिर चारों विरोधी सिद्धांतों (*asatkhyāti, ātmakhyāti, akhyāti, anirvacanīyakhyāti*) का खंडन करता है। न्याय का **anyathākhyāti** दिखाता है कि भ्रम में सीप और चांदीपन दोनों वास्तविक हैं, बस *jñānalakṣaṇa-sannikarṣa* से याद आया चांदीपन वर्तमान सीप पर गलत जुड़ जाता है। अंत में प्रभाकर और अद्वैत की आपत्तियों के संदर्भ में न्याय के यथार्थवाद का मूल्यांकन करें।',
         examinerNote:
           'Top-band 20-mark essays cover all 5 *khyātivādas* accurately, link *nirvikalpaka/savikalpaka* and *jñānalakṣaṇa-sannikarṣa* to error mechanics, and explicitly evaluate Prabhākara’s *vivekāgraha* and Advaita’s *aparokṣatva* objections.',
         sourceAnchor: 'S. C. Chatterjee (1950, pp. 114–214); B. K. Matilal (1986, pp. 133–168)',
@@ -1944,6 +2236,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Dharmakīrti’s **trairūpya** (three conditions of a valid *hetu*) and his threefold classification of valid inferential marks (*svabhāva, kārya, anupalabdhi*).',
+        questionHi:
+          'धर्मकीर्ति के **trairūpya** (वैध *hetu* की तीन शर्तें) और वैध अनुमान-चिह्नों (*svabhāva, kārya, anupalabdhi*) के उनके तीन प्रकारों को समझाएं।',
         keyTermsToInclude: [
           'Pakṣadharmatva',
           'Sapakṣe sattvaṃ eva',
@@ -1959,6 +2253,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Building on Dignāga’s *Hetucakra* (*Pramāṇasamuccaya*, Hattori pp. 90–147), Dharmakīrti formalizes the three necessary and sufficient conditions (**trairūpya**) of a valid inferential mark (*hetu*): **(1) *Pakṣadharmatva*** — the *hetu* must genuinely exist in the subject (*pakṣa*); **(2) *Sapakṣe sattvaṃ eva*** — the *hetu* must occur in similar instances (*sapakṣa*, loci of *sādhya*), excluding *asādhāraṇa* reasons (*Cell 2,2*); and **(3) *Vipakṣe asattvam eva*** — the *hetu* must be completely absent from all dissimilar instances (*vipakṣa*), eliminating *savyabhicāra* and *viruddha*. To show why *vyāpti* holds *necessarily* rather than by mere finite induction, Dharmakīrti classifies all valid *hetus* into three exhaustive kinds: **(a) *Svabhāva-hetu*** grounded in essential identity (*tādātmya* — e.g., *"This is a tree because it is an aśoka"*); **(b) *Kārya-hetu*** grounded in causal production (*tadutpatti* — e.g., *"There is fire because there is smoke"*); and **(c) *Anupalabdhi-hetu*** (non-apprehension of an entity meeting all conditions of perceptibility — e.g., *"There is no pot here because none is perceived"*).',
+        simpleAnswerHi:
+          'दिङ्नाग के *Hetucakra* को आगे बढ़ाते हुए धर्मकीर्ति वैध *hetu* के लिए तीन शर्तें (**trairūpya**) तय करते हैं: (1) *pakṣadharmatva* (*pakṣa* में होना), (2) *sapakṣe sattvaṃ eva* (केवल *sapakṣa* में होना), और (3) *vipakṣe asattvam eva* (*vipakṣa* में बिल्कुल न होना)—जो *asiddha, viruddha,* और *anaikāntika* दोषों को रोकती हैं। साथ ही वे *vyāpti* के आधार पर तीन वैध *hetu* बताते हैं: **svabhāva** (तादात्म्य, जैसे शीशम → वृक्ष), **kārya** (कार्य-कारण, जैसे धुआं → आग), और **anupalabdhi** (अनुपलब्धि, जैसे घड़ा न दिखना → घड़ा नहीं है)।',
         examinerNote:
           'Ensure accurate placement of *eva* (“only/exclusively”) in rules 2 and 3 and precise examples of all three *hetu* types.',
         sourceAnchor: 'Dignāga’s Pramāṇasamuccaya (Hattori trans., pp. 90–147)',
@@ -1971,6 +2267,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Expound the Jain doctrine of **Anekāntavāda**, **Nayavāda**, and **Syādvāda (*saptabhaṅgī*)** based on Umāsvāti’s *Tattvārthasūtra* (trans. Tatia 1985) and Satkari Mookerjee (1987), explaining how Mookerjee defends *Syādvāda* against Nyāya and Vedānta criticisms.',
+        questionHi:
+          'उमास्वाति के *Tattvārthasūtra* (अनुवाद: टाटिया 1985) और सतकरी मुखर्जी (1987) के आधार पर जैन दर्शन के **Anekāntavāda**, **Nayavāda**, और **Syādvāda (*saptabhaṅgī*)** की व्याख्या करें, तथा समझाएं कि मुखर्जी न्याय और वेदांत की आलोचनाओं के खिलाफ *Syādvāda* का बचाव कैसे करते हैं।',
         keyTermsToInclude: [
           'Anekāntavāda (Utpāda-vyaya-dhrauvya)',
           'Nayavāda (7 Nayas)',
@@ -1987,6 +2285,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. *Anekāntavāda* as Ontological Foundation:** In Jain logic (*Tattvārthasūtra* Ch. 1, Tatia 1985; *Mookerjee 1987, pp. 1–56*), **Anekāntavāda** maintains that every real entity (*sat*) possesses infinite facets (*ananta-dharmātmaka*), synthesizing **origination (*utpāda*), cessation (*vyaya*), and persistence (*dhrauvya*)** (*TS* 5.30). Absolute monism (Advaita/Parmenidean being-only) and radical flux (Buddhist momentariness-only) both commit **ekāntavāda**—the fallacy of mistaking one facet for the whole of reality.\n\n**2. *Nayavāda* (Epistemology of Standpoints):** Because finite minds grasp only one facet at a time, *Tattvārthasūtra* 1.33 (Tatia pp. 90–112) codifies **Nayavāda**: seven legitimate partial standpoints (*nayas*)—four substantive (*naigama* [teleological], *saṃgraha* [universal/collective], *vyavahāra* [empirical], *ṛjusūtra* [momentary present]) and three verbal (*śabda*, *samabhirūḍha*, *evambhūta*). A *naya* is valid when recognized as partial (*vikalādeśa*); when asserted dogmatically as exclusive truth (*"this alone"*), it degenerates into *nayābhāsa*.\n\n**3. *Syādvāda* and *Saptabhaṅgī*:** The logical counterpart of *Anekāntavāda* is **Syādvāda**, expressed as the sevenfold conditional predication (**saptabhaṅgī**). Indexing truth-claims to four determinants—own substance, place, time, and mode (*sva-dravya/kṣetra/kāla/bhāva*) versus alien ones (*para-*)—three base operators (*asti, nāsti, avaktavya*) yield `2³ − 1 = 7` exhaustive modes: (1) *Syād asti* (in a certain respect, it is); (2) *Syān nāsti* (in another respect, it is not); (3) *Syād asti nāsti* (successively both); (4) *Syād avaktavya* (simultaneously inexpressible by one single word); (5) *Syād asti avaktavya*; (6) *Syān nāsti avaktavya*; and (7) *Syād asti nāsti avaktavya*.\n\n**4. Satkari Mookerjee’s (1987, pp. 57–155) Defense:** Critics from Nyāya and Advaita charge that *Syādvāda* violates the Law of Non-Contradiction (*virodha*), promotes indecisive doubt (*saṃśaya* via *"maybe"*), and refutes itself. Mookerjee refutes all three: **(a)** Contradiction occurs *only* when *P* and *¬P* are asserted of the same subject in the *identical respect at once*; *syāt* explicitly separates *sva-* and *para-* respects! **(b)** Technically, *syāt* NEVER means *"maybe / perhaps"*—it means **kathañcit** (“in a specific determinate respect”), yielding objective precision rather than skepticism. **(c)** *Avaktavya* expresses the *linguistic* impossibility of uttering *is* and *is-not* simultaneously in one breath, not logical irrationality—making *Syādvāda* the most consistent logic of non-absolutism.',
+        simpleAnswerHi:
+          '**Anekāntavāda** कहता है कि हर वास्तविक वस्तु अनंत धर्मों वाली है जिसमें उत्पत्ति, नाश और स्थायित्व (*utpāda–vyaya–dhrauvya*) एक साथ रहते हैं; *TS* Ch. 1 इसी आधार पर 5 प्रमाण (*mati, śruta* = *parokṣa*; *avadhi, manaḥparyāya, kevala* = *pratyakṣa*) बताता है। **Nayavāda** सात आंशिक दृष्टिकोण देता है और **Syādvāda (*saptabhaṅgī*)** हर कथन में *syāt* जोड़कर सात भंग बनाता है। Mookerjee (1987) स्पष्ट करते हैं कि *syāt* का अर्थ "शायद" नहीं बल्कि *kathañcit* (*sva-* बनाम *para-* दृष्टि) है, जिससे विरोध और संदेहवाद दोनों के आरोप खत्म हो जाते हैं।',
         examinerNote:
           'Ensure accurate Sanskrit listing of the 7 *nayas* and 7 *bhaṅgas*, explicit rejection of translating *syāt* as “maybe,” and clear exposition of Mookerjee’s *sva/para* non-contradiction reply.',
         sourceAnchor: 'Tattvārthasūtra (Tatia 1985, pp. 1–49, 90–112); Mookerjee (1987, pp. 1–155)',
@@ -2001,6 +2301,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the core technical terms of **Navya-Nyāya** (**avacchedaka–avacchedya**, **pratiyogī–anuyogī**, **viśeṣaṇa–viśeṣya**, and **saṃsarga**) using a concrete Sanskrit logical illustration.',
+        questionHi:
+          'एक ठोस संस्कृत तार्किक उदाहरण का उपयोग करते हुए **नव्य-न्याय** के मुख्य तकनीकी पदों (**avacchedaka–avacchedya**, **pratiyogī–anuyogī**, **viśeṣaṇa–viśeṣya**, और **saṃsarga**) को समझाएं।',
         keyTermsToInclude: [
           'Avacchedaka / Avacchedya',
           'Pratiyogī / Anuyogī',
@@ -2015,6 +2317,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'To eliminate ordinary-language ambiguities exposed by skeptics like Śrīharṣa, Navya-Nyāya from Gaṅgeśa to Raghunātha Śiromaṇi constructs a formal relational calculus using four interlocking pairs: **(1) *Viśeṣya – Viśeṣaṇa – Saṃsarga*** (Qualificand – Qualifier – Relation): in *"blue pot"*, *pot* is the *viśeṣya*, *blue* is the *viśeṣaṇa* (*prakāra*), and *samavāya* (inherence) is the *saṃsarga* linking them. **(2) *Pratiyogī – Anuyogī*** (Counterpositive – Substratum): in any relation or absence, what is absent or referred-to is the *pratiyogī*, while the locus bearing the relation or absence is the *anuyogī*. **(3) *Avacchedaka – Avacchedya*** (Limitor – Delimited): specifies the exact property (*dharma*) or relation (*saṃbandha*) delimiting how a term plays its role. Illustrated on **“bhūtale ghaṭābhāvaḥ”** (*“There is absence of a pot on the ground”*): the **pot (*ghaṭa*)** is the **pratiyogī** (avacchedya); **potness (*ghaṭatva*)** is the **pratiyogitāvacchedaka-dharma** (limiting property—so broken shards don’t count as a pot); **contact (*saṃyoga*)** is the **pratiyogitāvacchedaka-saṃbandha** (specifying the pot is absent *by contact*, not by inherence); and the **ground (*bhūtala*)** is the **anuyogī** (substratum of the absence).',
+        simpleAnswerHi:
+          'आम भाषा की अस्पष्टता मिटाने के लिए नव्य-न्याय चार सटीक जोड़ियां बनाता है: **viśeṣya–viśeṣaṇa–saṃsarga** (जैसे "नीला घड़ा" में घड़ा विशेष्य, नीला विशेषण, समवाय संसर्ग), **pratiyogī–anuyogī**, और **avacchedaka–avacchedya**। इन्हें *bhūtale ghaṭābhāvaḥ* ("जमीन पर घड़े का अभाव") पर लागू करने पर: घड़ा = *pratiyogī*, घटत्व = *pratiyogitāvacchedaka-dharma*, संयोग = *pratiyogitāvacchedaka-saṃbandha*, और जमीन = *anuyogī* बनता है।',
         examinerNote:
           'Clear, error-free mapping of *pratiyogī* (*ghaṭa*), *avacchedaka-dharma* (*ghaṭatva*), *avacchedaka-saṃbandha* (*saṃyoga*), and *anuyogī* (*bhūtala*) earns full marks.',
         sourceAnchor: 'Tattvacintāmaṇi Vols. 1–2 (Kaviraj & Mishra 1982; Umesh Mishra 1984)',
@@ -2027,6 +2331,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Trace the historical and doctrinal evolution of **Navya-Nyāya** from **Gaṅgeśa Upādhyāya** to **Raghunātha Śiromaṇi**, examining Gaṅgeśa’s reconstructions of **pratyakṣa**, **vyāpti (*vyāpti-pañcaka* to *siddhāntalakṣaṇa*)**, **upamāna**, and **śabda** in *Tattvacintāmaṇi* Vols. 1–3, and assessing Navya-Nyāya’s wider influence on Indian intellectual traditions.',
+        questionHi:
+          '**गंगेश उपाध्याय** से लेकर **रघुनाथ शिरोमणि** तक **नव्य-न्याय** के ऐतिहासिक और सैद्धांतिक विकास को रेखांकित करें—*Tattvacintāmaṇi* Vols. 1–3 में **pratyakṣa**, **vyāpti (*vyāpti-pañcaka* से *siddhāntalakṣaṇa*)**, **upamāna**, और **śabda** पर गंगेश के पुनर्निर्माण का परीक्षण करें, तथा भारतीय बौद्धिक परंपराओं पर नव्य-न्याय के व्यापक प्रभाव का मूल्यांकन करें।',
         keyTermsToInclude: [
           'Gaṅgeśa Upādhyāya (Tattvacintāmaṇi)',
           'Raghunātha Śiromaṇi (Dīdhiti / Padārthatattvanirūpaṇa)',
@@ -2046,6 +2352,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Historical Evolution: From Gaṅgeśa’s Mithilā to Raghunātha’s Navadvīpa:** Navya-Nyāya (“New Logic”) marks a decisive methodological break in classical Indian thought. Whereas Gautama’s *Nyāya Sūtra* structured inquiry around sixteen dialectical and metaphysical *padārthas*, **Gaṅgeśa Upādhyāya** (14th-century Mithilā) reorganized philosophy strictly around **epistemology (*pramāṇa-śāstra*)** in his monumental *Tattvacintāmaṇi*—divided into four *khaṇḍas*: *Pratyakṣa, Anumāna, Upamāna,* and *Śabda*. Responding to Advaitin Śrīharṣa’s skeptical demolition of classical definitions, Gaṅgeśa forged a razor-sharp analytical Sanskrit metalanguage (*avacchedaka–avacchedya*, *pratiyogī–anuyogī*, *viśeṣaṇa–viśeṣya*, *saṃsarga*) to render philosophical definitions immune to under-extension (*avyāpti*), over-extension (*ativyāpti*), and impossibility (*asambhava*). Through Vardhamāna and Pakṣadhara Miśra, the tradition migrated to **Navadvīpa** in Bengal, where **Raghunātha Śiromaṇi** (c. 1475–1550) authored the brilliant *Tattvacintāmaṇi-dīdhiti* and radically streamlined Vaiśeṣika ontology in *Padārthatattvanirūpaṇa* (eliminating redundant *dik/kāla* substances and elevating relational abstractions), inaugurating the late classical golden age of Mathurānātha, Jagadīśa, and Gadādhara.\n\n**2. *Pratyakṣa-khaṇḍa* (Vol. 1: Kaviraj & Mishra 1982; Gangopadhyaya 1999):** Gaṅgeśa opens by exposing a fatal *avyāpti* in Gautama’s classical *NS* 1.1.4 definition (*indriyārtha-sannikarṣotpannaṃ jñānam*): since *Īśvara* (God) possesses eternal, unproduced direct perception without physical sense organs, sensory contact cannot define *pratyakṣa* universally! Gaṅgeśa therefore defines perception cleanly as **jñānākaraṇakaṃ jñānam** (“cognition that does not have another cognition as its instrumental cause *karaṇa*”)—accommodating *Īśvara-pratyakṣa* while separating perception from *anumiti* (mediated by *parāmarśa-jñāna*), *upamiti* (*sādṛśya-jñāna*), and *śābdabodha* (*pada-jñāna*). For produced (*janya*) human perception, he preserves the sixfold *laukika* and three *alaukika sannikarṣas*, analyzing *nirvikalpaka* as non-relational awareness (*niṣprakāraka*) inferred as the presupposition of relational *savikalpaka* judgment (*viśiṣṭa-jñāna*).\n\n**3. *Anumāna-khaṇḍa* (Vol. 2: Umesh Mishra 1984):** Vol. 2 showcases Navya-Nyāya’s formal genius across *svārthānumāna, parārthānumāna, vyāpti,* and *hetvābhāsa*. Its centerpiece is Gaṅgeśa’s **refutation of the *Vyāpti-pañcaka*** (five traditional negative definitions of invariable concomitance, beginning with *sādhyābhāvavad-avṛttitva* — non-occurrence of *hetu* in loci possessing the absence of *sādhya*). Gaṅgeśa demolishes all five with a single counterexample: valid **kevalānvayi** inferences such as *“A pot is nameable (abhidheya) because it is knowable (prameya)”*. Because *nameability* belongs to everything existent, *sādhyābhāva* (absence of nameability) is **aprasiddha** (non-instantiated), making every *vyāpti-pañcaka* formula fail (*avyāpti*)! Gaṅgeśa solves this by shifting the quantifier anchor into the **locus of the hetu** via his **Siddhāntalakṣaṇa**: *hetumanniṣṭha-virahāpratiyogī-sādhyasāmānādhikaraṇya*—co-location of *hetu* with a *sādhya* that is *not* the counterpositive (*apratiyogī*) of any absence residing in the *hetu*’s locus (properly delimited by *pratiyogitāvacchedaka-dharma* and *saṃbandha*). He likewise unifies the five **hetvābhāsas** (*savyabhicāra, viruddha, satpratipakṣa, asiddha, bādhita*) as cognitive defects whose accurate cognition obstructs *anumiti* or its *karaṇa*.\n\n**4. *Upamāna* & *Śabdakhaṇḍa* (Vol. 3: Kalipada Tarkacharya 1959):** Against Vaiśeṣika and Buddhist reductionism, Vol. 3 defends **upamāna** as an irreducible *pramāṇa* producing **śaktigraha** (learning that the word *"gavaya"* denotes creatures sharing *gavayatva* through *sādṛśya-jñāna* + *atideśavākya*)—distinct from Mīmāṃsā’s view that *upamiti* merely cognizes similarity in the remembered cow. In *Śabdakhaṇḍa*, Gaṅgeśa defends **śabda** as an independent *pramāṇa* grounded in **āptavākya** (utterance of a trustworthy speaker possessing *yathārthajñāna* and truthful communicative intent), attributing Vedic authority to omniscient *Īśvara* rather than Mīmāṃsā *apauruṣeyatva*. He analyzes sentence comprehension (*śābdabodha*) through syntactic **ākāṅkṣā**, semantic **yogyatā**, contiguity **āsatti**, and speaker-intended **tātparya** (*vaktṛ-icchā*), defending *abhihitānvayavāda*.\n\n**5. Transformative Influence Across Indian Intellectual Traditions:** Far beyond Nyāya classrooms, Navya-Nyāya’s *avacchedaka–pratiyogī* idiom became the universal precision language of early modern South Asia. **Advaita Vedānta** adopted it wholesale—most brilliantly in **Madhusūdana Sarasvatī’s *Advaitasiddhi***, which uses Navya-Nyāya definitions of *mithyātva* to defeat Dvaita Vedānta; **Vyākaraṇa** (Nāgeśa Bhaṭṭa), **Pūrva Mīmāṃsā** (Khaṇḍadeva), **Alaṅkāraśāstra** (Jagannātha Paṇḍitarāja’s *Rasagaṅgādhara*), and **Dharmaśāstra** (Raghunandana’s legal jurisprudence) all deployed Navya-Nyāya’s relational precision to formalize grammar, poetics, and law.',
+        simpleAnswerHi:
+          'नव्य-न्याय की यात्रा 14वीं सदी के मिथिला (गंगेश) से नवद्वीप (रघुनाथ शिरोमणि की *Dīdhiti* व *Padārthatattvanirūpaṇa*) तक जाती है, जिसने दर्शन को 16 पदार्थों से हटाकर पूरी तरह चार *pramāṇas* पर केंद्रित किया। *TC* Vol. 1 में गंगेश ईश्वर के प्रत्यक्ष को समेटने के लिए **jñānākaraṇakaṃ jñānam** लाते हैं; Vol. 2 में *kevalānvayi* (*abhidheyatva*) से *vyāpti-pañcaka* को तोड़कर **Siddhāntalakṣaṇa** बनाते हैं; और Vol. 3 में *upamāna* (*śaktigraha*) व *śabda* (*āptavākya* + *tātparya*) की स्वायत्तता सिद्ध करते हैं। इस विश्लेषण शैली को बाद में अद्वैत वेदांत (*Advaitasiddhi*), व्याकरण और अलंकारशास्त्र ने भी अपनाया।',
         examinerNote:
           'Top-band 20-mark essays cover the historical Mithilā→Navadvīpa arc, quote *jñānākaraṇakaṃ jñānam* and *Siddhāntalakṣaṇa* accurately, explain *vyāpti-pañcaka* refutation via *kevalānvayi*, cover Vol. 3 (*upamāna* as *śaktigraha*, *āpta*, *śābdabodha*), and document cross-disciplinary influence (*Advaitasiddhi*, *Vyākaraṇa*, *Alaṅkāra*, *Dharmaśāstra*).',
         sourceAnchor: 'Tattvacintāmaṇi Vols. 1–3 (Kaviraj & Mishra 1982; Gangopadhyaya 1999; Umesh Mishra 1984; Tarkacharya 1959)',

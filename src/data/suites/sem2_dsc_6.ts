@@ -196,6 +196,8 @@ const suite: CourseStudySuite = {
             'Critics argue (a) species-level natural functions do not entail normative moral ends without an unargued teleology, and (b) humans also do unique *bad* things (like inventing cruelty or nuclear weapons), so uniqueness does not automatically equal goodness.',
           counterReply:
             'Aristotle replies within *NE* I.7 and I.13 that *ergon* refers not to mere statistical uniqueness, but to the **flourishing execution** of our rational nature (*kat’ aretēn*). Vicious cleverness (*deinotēs*) is a corruption of rational activity, whereas practical wisdom (*phronēsis*) and character excellence actualize human capacities coherently across a whole social life.',
+          simpleSummaryHi:
+            'Aristotle *NE* I.7 में हर शिल्पकार या अंग के खास काम (*ergon*) से तुलना करते हैं: सिर्फ जीवित रहना पौधों में भी है और इंद्रिय-अनुभव जानवरों में भी, इसलिए इंसान का अनोखा *ergon* तर्कशील तत्व का सक्रिय जीवन है, और उसे *excellence* (*aretē*) के साथ जीना ही *eudaimonia* है। आलोचक कहते हैं कि जैविक काम से नैतिक लक्ष्य नहीं निकलता और इंसान अनोखे बुरे काम भी कर सकता है, लेकिन Aristotle का जवाब है कि यहाँ *ergon* का मतलब केवल सांख्यिकीय अनोखापन नहीं बल्कि हमारी तर्क-शक्ति का सबसे बेहतरीन और विकसित उपयोग है।',
         },
         {
           id: 'u1_arg2',
@@ -216,6 +218,8 @@ const suite: CourseStudySuite = {
             'Critics contend this reintroduces theological heteronomy (bribing moral obedience with divine happiness) and violates the First Critique’s ban on proving God’s existence.',
           counterReply:
             'Kant insists (`Ak. 5:125–134`) that duty is grounded solely in the autonomous Moral Law, never in fear of punishment or hope of divine reward; moreover, a postulate is a **practical presupposition** giving practical objective reality to an Idea of reason—it is **not** a theoretical dogma expanding speculative cognition.',
+          simpleSummaryHi:
+            'Kant तर्क देते हैं कि नैतिक नियम हमें *Highest Good* (सद्गुण और उसके अनुपात में सुख) को बढ़ावा देने का कर्तव्य देता है, और चूँकि *’ought implies possibility’*, इसलिए यह संभव होना चाहिए। पर सीमित इंसान प्रकृति को नैतिकता के हिसाब से नहीं चला सकता, इसलिए नैतिकता और सुख का न्यायपूर्ण मेल कराने के लिए एक सर्वज्ञ और सर्वशक्तिमान ईश्वर को मानना व्यावहारिक रूप से ज़रूरी (*postulate*) है। आलोचक इसे सुख के लालच वाली *heteronomy* और *First Critique* के नियमों का उल्लंघन बताते हैं, पर Kant स्पष्ट करते हैं कि कर्तव्य की नींव केवल स्वायत्त नैतिक नियम ही है, और यह विश्वास वैज्ञानिक ज्ञान नहीं बल्कि व्यावहारिक तर्क की प्राथमिकता पर टिका है।',
         },
       ],
       technicalLexicon: [
@@ -226,6 +230,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Having a good guardian spirit (*eu* + *daimōn*); living/doing well',
           technicalMeaning:
             'The highest, most complete (*teleiotaton*), and self-sufficient (*autarkes*) human good defined in *NE* I.7 (`1098a16–20`) as activity of soul in accordance with virtue (*psychēs energeia kat’ aretēn*) across a complete life.',
+          simpleMeaningHi:
+            '*NE* I.7 (`1098a16–20`) में बताया गया सबसे ऊँचा, पूर्ण और आत्मनिर्भर मानवीय कल्याण—यानी पूरे जीवन भर सद्गुणों के अनुसार आत्मा की सक्रिय गतिविधि (*psychēs energeia kat’ aretēn*)। यह केवल क्षणिक सुख (*hēdonē*) या सोई हुई क्षमता (*hexis*) से अलग है।',
           contrastTerm: 'Hēdonē (mere pleasure) / Dormant Hexis (unexercised state)',
           sourceAnchor: 'Aristotle, Nicomachean Ethics I.4–7 (1095a–1098a20)',
         },
@@ -236,6 +242,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Midpoint or mean relative to us',
           technicalMeaning:
             'The situational sweet spot of feeling and action calibrated by *logos* and the *phronimos*, avoiding excess (*hyperbolē*) and deficiency (*elleipsis*); an intermediate in essence (*kat’ ousian*) yet an extreme (*akrotēs*) in excellence (`1107a6–8`).',
+          simpleMeaningHi:
+            'बुद्धि (*logos*) और विवेकी व्यक्ति (*phronimos*) द्वारा तय किया गया स्थिति के अनुसार भावना व काम का सही संतुलन, जो अति (*excess*) और कमी (*deficiency*) से बचता है—यह स्वरूप में बीच का होने पर भी उत्कृष्टता में शिखर (*akrotēs*) है। यह वस्तु के बीच वाले गणितीय औसत (*arithmetic mean*) से अलग है।',
           contrastTerm: 'To meson tou pragmatos (arithmetic mean in the object)',
           sourceAnchor: 'Aristotle, Nicomachean Ethics II.6 (1106a26–1107a27)',
         },
@@ -246,6 +254,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Active disposition / state of character concerned with choice',
           technicalMeaning:
             'The genus of moral virtue (*NE* II.5–6), acquired through repeated habituation (*ethos*) rather than nature (*physis*), disposing us well or ill toward passions and deliberate choice (*prohairesis*).',
+          simpleMeaningHi:
+            'नैतिक सद्गुण का असली रूप (*NE* II.5–6)—बार-बार की आदत (*ethos*) से बना हुआ वह पक्का चरित्र-स्वभाव जो हमें सही भावनाओं और जानबूझकर किए गए चुनाव (*prohairesis*) के लिए तैयार करता है। यह क्षणिक भावना (*pathos*) या जन्मजात क्षमता (*dynamis*) से अलग है।',
           contrastTerm: 'Pathos (passing passion) / Dynamis (raw natural capacity)',
           sourceAnchor: 'Aristotle, Nicomachean Ethics II.5–6 (1105b19–1107a2)',
         },
@@ -256,6 +266,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Paradox of method / Type of pure practical judgment',
           technicalMeaning:
             'Kant’s rule (`Ak. 5:62–65`) that moral good/evil must be derived *after* the moral law (not before it, which causes heteronomy), paired with the *Typik* (`5:67–71`), which uses the universal form of a **law of nature** as the *Typus* for testing concrete maxims.',
+          simpleMeaningHi:
+            'Kant का नियम (`Ak. 5:62–65`) कि ’अच्छे-बुरे’ का निर्णय नैतिक नियम के *बाद* होना चाहिए, न कि *पहले* (वरना *heteronomy* होगी); साथ ही *Typik* (`5:67–71`) में व्यावहारिक निर्णय के लिए *imagination schema* के बजाय प्रकृति के सार्वभौमिक नियम के रूप का उपयोग किया जाता है।',
           contrastTerm: 'Material Practical Principles / Schema of Imagination',
           sourceAnchor: 'Kant, Critique of Practical Reason, Analytic Ch. 2 (Ak. 5:62–71)',
         },
@@ -266,6 +278,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The Highest Good (supreme vs. complete/consummate)',
           technicalMeaning:
             'Distinction in *KpV* Dialectic Ch. 2 (`Ak. 5:110–113`) between **virtue alone** as the unconditioned supreme condition (*supremum*) and **virtue combined with proportionate happiness** as the complete/whole good (*consummatum*), grounding the postulates of Immortality and God.',
+          simpleMeaningHi:
+            '*KpV* Dialectic Ch. 2 (`Ak. 5:110–113`) का अंतर: केवल सद्गुण सर्वोच्च शर्त (*supremum*) है, जबकि सद्गुण और उसके अनुपात में सुख का मेल पूरा और पूर्ण लक्ष्य (*consummatum*) है। यह Epicurean या Stoic के एक-पक्षीय समीकरण से अलग है।',
           contrastTerm: 'Analytic Identity (Epicurean prudence / Stoic self-sufficiency)',
           sourceAnchor: 'Kant, Critique of Practical Reason, Dialectic Ch. 2 §§I–VI (Ak. 5:110–134)',
         },
@@ -413,6 +427,8 @@ const suite: CourseStudySuite = {
             'Critics (like G. E. Moore and Bernard Williams) object that preferring P_H *even when accompanied by greater discontent* proves competent judges are valuing something *other than pleasure* (dignity, self-realization), destroying pure hedonism.',
           counterReply:
             'Mill replies in Ch. 2 that human **dignity** is experienced *as an integral constituent of happiness* by creatures with higher faculties—not as an alien non-hedonic good—and that when people choose lower pleasures, it reflects *infirmity of character* or *atrophied higher capacity*, not equal competence.',
+          simpleSummaryHi:
+            'J. S. Mill कहते हैं कि कौन-सा सुख बेहतर है, यह तार्किक सबूत से नहीं बल्कि अनुभव से तय होता है: जिन **competent judges** ने ऊँचे (बौद्धिक/नैतिक) और निचले (शारीरिक) दोनों सुखों का अनुभव किया हो, वे लगभग हमेशा बिना किसी नैतिक दबाव के भी ऊँचे सुख को ही चुनते हैं (’संतुष्ट मूर्ख से असंतुष्ट सुकरात बनना बेहतर’)। Moore और Williams आपत्ति करते हैं कि असंतोष के बावजूद ऊँचा सुख चुनने का मतलब है कि सुख से अलग कोई मूल्य काम कर रहा है, पर Mill Ch. 2 में जवाब देते हैं कि ऊँची क्षमताओं वाले इंसानों में आत्म-गरिमा (*dignity*) सुख का ही एक अभिन्न हिस्सा बनकर अनुभव होती है।',
         },
         {
           id: 'u2_arg2',
@@ -432,6 +448,8 @@ const suite: CourseStudySuite = {
             'Consequentialists object that prioritizing "personal integrity" over preventing massive harm to others is moral squeamishness or selfish obsession with keeping one’s own hands clean.',
           counterReply:
             'Williams replies that integrity is not an extra egoistic project ("preserving my purity"); it simply describes *having* genuine non-utilitarian commitments (including care, justice, or truth) in the first place—without which there would be no authentic moral agents left to value anything at all.',
+          simpleSummaryHi:
+            'Bernard Williams दिखाते हैं कि परिणामवाद केवल कुल नतीजे को देखता है, जिससे **negative responsibility** पैदा होती है—यानी दूसरों के बुरे काम को न रोक पाने पर भी सारा दोष आप पर आता है, और आपको अपने सबसे गहरे जीवन-प्रोजेक्ट्स (*ground projects*) को भी केवल एक बदलाव लायक चर मानकर छोड़ना पड़ता है। इससे इंसान अपने ही कामों और पहचान से कट जाता है और उसकी *personal integrity* टूटती है। परिणामवादी इसे अपने हाथ साफ रखने का स्वार्थ कहते हैं, पर Williams का जवाब है कि *integrity* कोई अलग स्वार्थी प्रोजेक्ट नहीं, बल्कि किसी इंसान के पास अपने असल गैर-उपयोगितावादी लगाव होने का ही नाम है।',
         },
       ],
       technicalLexicon: [
@@ -442,6 +460,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Pleasure theory distinguishing *kind* alongside *amount*',
           technicalMeaning:
             'J. S. Mill’s revision of Benthamite utilitarianism (*Utilitarianism* Ch. 2) holding that intellectual, imaginative, and moral pleasures are intrinsically more valuable in *quality* than bodily sensations, verified by the consensus of **competent judges** acquainted with both.',
+          simpleMeaningHi:
+            'Bentham के मात्रा-वादी सुखवाद में J. S. Mill का बड़ा सुधार (*Utilitarianism* Ch. 2): बौद्धिक, कल्पनाशील और नैतिक सुख शारीरिक सुखों से *गुणवत्ता (quality)* में भी ऊँचे होते हैं, जिसे अनुभवी *competent judges* की पसंद साबित करती है।',
           contrastTerm: 'Quantitative Hedonism (Bentham’s felicific calculus)',
           sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 2',
         },
@@ -452,6 +472,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Subordinate rules derived from the first principle of utility',
           technicalMeaning:
             'Everyday moral prohibitions and duties (truthfulness, keeping promises, non-injury) accumulated through human experience as corollaries of the Greatest Happiness Principle, guiding routine conduct without real-time consequence calculation except when principles conflict.',
+          simpleMeaningHi:
+            'पहली उपयोगिता के सिद्धांत से अनुभव के आधार पर निकले रोज़मर्रा के नैतिक नियम (सच बोलना, वादा निभाना, नुकसान न पहुँचाना), जो ’Nautical Almanac’ की तरह हर पल हिसाब लगाने से बचाते हैं और केवल आपसी टकराव होने पर मूल सिद्धांत से जोड़े जाते हैं।',
           contrastTerm: 'First Principle of Utility (direct act-by-act calculation)',
           sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 2',
         },
@@ -462,6 +484,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Inward psychological binding force of duty',
           technicalMeaning:
             'In *Utilitarianism* Ch. 3, the subjective pain attendant on violating duty—conscience—whose ultimate durability rests not on innate intuition, but on humanity’s natural **social feeling** ("desire to be in unity with our fellow creatures").',
+          simpleMeaningHi:
+            '*Utilitarianism* Ch. 3 में कर्तव्य तोड़ने पर मन में होने वाली आंतरिक पीड़ा (अंतरात्मा), जिसकी असली ताकत जन्मजात डर में नहीं बल्कि इंसान की स्वाभाविक सामाजिक एकता की भावना (*social feeling*) में टिकी है। यह बाहरी सजा या इनाम (*external sanctions*) से अलग है।',
           contrastTerm: 'External Sanctions (hope of favor / fear of human or divine displeasure)',
           sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 3',
         },
@@ -472,6 +496,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Accountability for preventable omissions equal to direct acts',
           technicalMeaning:
             'The consequentialist thesis attacked by Bernard Williams (*Morality* Ch. 11) that an agent is just as responsible for outcomes produced by others that the agent fails to prevent as for what the agent directly performs, eroding personal agency.',
+          simpleMeaningHi:
+            'Bernard Williams द्वारा आलोचना किया गया परिणामवाद का वह सिद्धांत (*Morality* Ch. 11) कि जिन परिणामों को दूसरों ने पैदा किया पर आप रोक सकते थे, उनके लिए भी आप उतने ही जिम्मेदार हैं जितना अपने सीधे कामों के लिए। यह *agent-relative responsibility* के खिलाफ है।',
           contrastTerm: 'Agent-Relative Responsibility / Integrity Constraint',
           sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11',
         },
@@ -482,6 +508,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Wholeness of character anchored in one’s commitments',
           technicalMeaning:
             'Williams’s concept (*Morality* Ch. 11) denoting an agent’s authentic alignment with the deep projects and values that make their life meaningful—violated when impersonal utilitarianism demands abandoning those projects as disposable causal variables.',
+          simpleMeaningHi:
+            'Williams की अवधारणा (*Morality* Ch. 11) कि किसी व्यक्ति के जीवन को अर्थ देने वाले गहरे प्रोजेक्ट्स और मूल्यों से उसका सच्चा जुड़ाव, जो टूट जाता है जब निष्पक्ष उपयोगितावाद उन्हें किसी भी वक्त त्याग देने को कहता है।',
           contrastTerm: 'Impersonal Utility Maximization / Alienated Agency',
           sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11',
         },
@@ -629,6 +657,8 @@ const suite: CourseStudySuite = {
             'Standard moral philosophy raises the **Genetic Fallacy** objection: tracing the psychological origin of equality or empathy to herd-fear does not refute their objective rational validity; moreover, glorifying suffering risks apologetics for social oppression.',
           counterReply:
             'Nietzsche counters (`§§186–188, 225–229`) that values are human creations rooted in health vs. decadence rather than timeless Platonic facts; what condemns herd-morality is not merely its past origin, but its **present anti-creative effect** of shrinking human spirit—whereas Nietzschean suffering refers foremost to disciplined *self-overcoming* (`§229`).',
+          simpleSummaryHi:
+            'Nietzsche कहते हैं कि नैतिकताएँ कोई शाश्वत सच नहीं बल्कि भावनाओं की संकेत-भाषा (*sign-language of the affects*, `§187`) हैं; आधुनिक यूरोपीय नैतिकता (ईसाई दया, Kant की समानता, उपयोगितावाद) ताकतवर व्यक्तियों के डर और झुंड-प्रवृत्ति (*herd-instinct*) से उपजी है, और सुख-दुख के पैमाने से दुख को मिटाने के चक्कर में इंसान को ऊँचा उठाने वाले बड़े संघर्ष को खत्म करती है। इस पर *Genetic Fallacy* की आपत्ति उठाई जाती है कि किसी मूल्य की उत्पत्ति बताने से उसका सच गलत नहीं होता, तो Nietzsche का जवाब है कि मूल्य कोई Platonic तथ्य नहीं हैं बल्कि स्वास्थ्य और पतन (*decadence*) से बनते हैं—और झुंड-मूल्य ऊँची मानवीय रचनात्मकता का रास्ता रोकते हैं।',
         },
         {
           id: 'u3_arg2',
@@ -648,6 +678,8 @@ const suite: CourseStudySuite = {
             'Justice theorists reply that family care belongs to supererogatory personal virtue or private affection, whereas moral theory’s *foundational* public job is solely to define enforceable rules of impartial justice.',
           counterReply:
             'Baier replies that treating relational care as merely optional private sentiment misrepresents human personhood itself (which is formed relationally as "second persons") and conceals the political injustice of leaving essential social reproduction unpaid and morally marginalized.',
+          simpleSummaryHi:
+            'Annette Baier कहती हैं कि हर इंसान जन्म से लंबे समय तक दूसरों पर निर्भर रहता है, जिसे Kant और Rawls जैसे *justice-only* सिद्धांत (जो बराबर और आज़ाद वयस्कों के समझौते पर टिके हैं) अनदेखा कर देते हैं; वहीं बिना *justice* के केवल *care* में भी पक्षपात और देखभाल करने वालों के शोषण का खतरा रहता है। इसलिए वे **’more than justice’** की माँग करती हैं जो अधिकारों और संवेदनशील देखभाल को **appropriate, non-exploitative trust** से जोड़े। न्यायवादी इसे निजी पारिवारिक गुण बताकर अलग रखना चाहते हैं, पर Baier का जवाब है कि इंसान खुद इन्हीं देखभाल वाले रिश्तों में पनपता है, इसलिए यह नैतिकता के केंद्र में है।',
         },
       ],
       technicalLexicon: [
@@ -658,6 +690,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Morality of the herd animal',
           technicalMeaning:
             'Nietzsche’s diagnosis in *Beyond Good and Evil* Part 5 (`§§199–202`) of modern European morality—spanning Christianity, Kantian universalism, democracy, and utilitarianism—which masks collective fear of exceptional strength behind ideals of equality, pity, and harmlessness.',
+          simpleMeaningHi:
+            '*Beyond Good and Evil* Part 5 (`§§199–202`) में Nietzsche का आधुनिक यूरोपीय नैतिकता (ईसाई, Kant, लोकतंत्र, उपयोगितावाद) पर आरोप कि यह ताकतवर व्यक्तियों के डर से पैदा हुई ’झुंड-प्राणी नैतिकता’ है जो दया और बराबरी को आदर्श बनाती है। यह *Rangordnung* के विपरीत है।',
           contrastTerm: 'Rangordnung (Order of Rank) / New Philosophers (§203)',
           sourceAnchor: 'Nietzsche, Beyond Good and Evil, Part 5 (§§199–202)',
         },
@@ -668,6 +702,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Hierarchy or rank-order of values and human types',
           technicalMeaning:
             'Nietzsche’s anti-universalist thesis (`BGE §221`) that moral demands cannot validly equalize all human beings ("what is right for one cannot be right for another") and that higher, creative self-overcoming stands above comfort-seeking mediocrity.',
+          simpleMeaningHi:
+            'Nietzsche का समानता-विरोधी सिद्धांत (`BGE §221`) कि हर इंसान के लिए एक ही नैतिक नियम सही नहीं हो सकता (’जो एक के लिए सही है वह दूसरे के लिए नहीं हो सकता’), और ऊँचे रचनात्मक स्तरों को मानवीय श्रेणी-क्रम की ज़रूरत होती है।',
           contrastTerm: 'Egalitarian Universalizability (Kant / Utilitarian leveling)',
           sourceAnchor: 'Nietzsche, Beyond Good and Evil, Parts 5 & 7 (§§203, 221)',
         },
@@ -678,6 +714,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Honesty, uprightness, intellectual probity',
           technicalMeaning:
             'Identified in *BGE* Part 7 (`§227`) as "our virtue"—the uncompromising willingness of free spirits to strip away comforting metaphysical illusions, tempered against turning into solemn self-righteous vanity (`§§227–230`).',
+          simpleMeaningHi:
+            '*BGE* Part 7 (`§227`) में मुक्त आत्माओं का मुख्य सद्गुण—बिना किसी आरामदायक आत्म-छलावे के कठोर बौद्धिक ईमानदारी और खुद की जाँच करना, पर ध्यान रखना कि यह भी खुद को बड़ा मानने का घमंड न बन जाए।',
           contrastTerm: 'Moral Tartuffery / Herd Self-Deception',
           sourceAnchor: 'Nietzsche, Beyond Good and Evil, Part 7 (§§227–230)',
         },
@@ -688,6 +726,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Rule/rights orientation vs. relational responsiveness orientation',
           technicalMeaning:
             'Moral orientation contrast adapted by Annette Baier from Carol Gilligan: the **justice perspective** centers impartial rights, autonomy, and fairness among equals, whereas the **care perspective** centers concrete responsibility, vulnerability, and preventing hurt in asymmetrical ties.',
+          simpleMeaningHi:
+            'Annette Baier द्वारा Carol Gilligan से लिया गया अंतर: *justice perspective* बराबर लोगों के बीच निष्पक्ष अधिकारों और नियमों पर ज़ोर देता है, जबकि *care perspective* रिश्तों, संवेदनशीलता और दूसरों की कमज़ोरी सँभालने पर केंद्रित है।',
           contrastTerm: 'Justice-Only Liberal Contractarianism (Kant / Rawls)',
           sourceAnchor: 'Annette Baier, "The Need for More than Justice" (2000, pp. 89–96)',
         },
@@ -698,6 +738,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Morally decent reliance on another’s goodwill toward vulnerability',
           technicalMeaning:
             'Baier’s unifying bridge concept (*"The Need for More than Justice"*) connecting care’s acceptance of vulnerability with justice’s protection against oppression, characterizing healthy relational moral agency ("second persons").',
+          simpleMeaningHi:
+            'Baier का जोड़ने वाला मुख्य विचार (*’The Need for More than Justice’*): ऐसा नैतिक भरोसा जहाँ कमज़ोर की देखभाल में भी शोषण न हो—इस तरह यह *care* और *justice* दोनों को एक साथ लाता है।',
           contrastTerm: 'Mutually Disinterested Contract / Exploitative Dependence',
           sourceAnchor: 'Annette Baier, "The Need for More than Justice" (2000, pp. 89–96)',
         },
@@ -856,6 +898,8 @@ const suite: CourseStudySuite = {
             'Critics argue that if an enlightened *kevalin* still moves and breathes (*yoga*), they must keep accumulating new karmic bondage, trapping even liberated beings in *saṃsāra*; conversely, critics claim Jainism punishes unintentional biological movement.',
           counterReply:
             'Umāsvāti’s `6.4` and `6.7` neutralize both objections cleanly: the *kevalin*’s *akaṣāya* activity triggers only *īryāpatha* influx (instantly shed without sticky bondage), while ordinary agents’ karmic gravity explicitly depends on *tīvra-manda-bhāva* (passion intensity) and *jñātājñāta* (knowing vs. unknowing, `6.7`).',
+          simpleSummaryHi:
+            'Umāsvāti के अनुसार शरीर, वाणी और मन की हर हलचल (*yoga*) से कर्म-कणों का प्रवाह (*āsrava*) होता है, पर यह दो तरह का है: बिना कषाय (*akaṣāya*) वाला काम सिर्फ पल भर का *īryāpatha āsrava* लाता है जो बंधता नहीं, जबकि क्रोध-मान-माया-लोभ (*kaṣāya*) के साथ वाला काम जन्म-मरण में बाँधने वाला *sāmparāyika āsrava* बनता है। इसलिए जैन अहिंसा और व्रतों का असली निशाना बाहरी हरकत नहीं बल्कि भीतरी *kaṣāya* और *avrata* को मिटाना है। अगर कोई पूछे कि फिर तो *kevalin* भी चलते-बोलते रहने से नया कर्म बाँध लेंगे, तो `6.4` और `6.7` साफ करते हैं कि कषाय न होने से उनके कर्म जुड़ते नहीं बल्कि तुरंत झड़ जाते हैं।',
         },
         {
           id: 'u4_arg2',
@@ -875,6 +919,8 @@ const suite: CourseStudySuite = {
             'Pūrva Mīmāṃsā and activist commentators object that purposeless action without aiming at any *phala* is psychologically impossible (*prayojanam anuddiśya na mando ’pi pravartate*), or else that *karma* itself must co-cause liberation alongside *jñāna* (*samuccaya*).',
           counterReply:
             'Śaṅkara replies that *niṣkāma karma* retains an elevated purpose—**dedication to Īśvara/Brahman (*Īśvarārtha*) for *sattva-śuddhi***—rejecting only *egoistic craving*; yet once *jñāna* reveals the non-agent *Ātman* (`2.20, 5.8–9`), action ceases as a direct instrument of liberation because *mokṣa* is eternal recognition, not a produced effect.',
+          simpleSummaryHi:
+            '*Bhagavad Gītā* और Śaṅkara दिखाते हैं कि असली *Ātman* अजन्मा और अकर्ता है (`2.20`), जबकि फल की इच्छा (*kāmakāra*) से किया गया काम ही बंधन लाता है; इसलिए समभाव (*samatva*, `2.48`) के साथ ईश्वर को समर्पित करके किया गया *niṣkāma karma* मन को शुद्ध (*sattva-śuddhi*) करता है जिससे आगे आत्म-ज्ञान (*jñāna*) होकर परम शांति (*śāntim naiṣṭhikīm*) मिलती है। Mīmāṃsā वाले पूछते हैं कि बिना किसी फल की उम्मीद के इंसान काम कैसे कर सकता है (`prayojanam anuddiśya`), तो Śaṅkara जवाब देते हैं कि यहाँ एक ऊँचा उद्देश्य मौजूद है—स्वार्थपूर्ण बाहरी फल छोड़कर *sattva-śuddhi* के लिए ईश्वर-समर्पण (*Īśvarārtha*)।',
         },
       ],
       technicalLexicon: [
@@ -885,6 +931,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sublime / divine abidings or modes of dwelling',
           technicalMeaning:
             'Four boundless meditative virtues (*appamaññā*)—**mettā** (loving-kindness), **karuṇā** (compassion), **muditā** (sympathetic joy), and **upekkhā** (equanimity)—inaugurated by *mettā* as **"brahmaṃ etaṃ vihāraṃ"** in *Karaṇīya Mettā Sutta* (Sn 1.8 v. 9).',
+          simpleMeaningHi:
+            'चार असीमित ध्यान-गुण (*appamaññā*)—**mettā** (मैत्री), **karuṇā** (करुणा), **muditā** (मुदिता) और **upekkhā** (उपेक्षा/समता)—जिनकी शुरुआत *Mettā Sutta* v. 9 में *’brahmaṃ etaṃ vihāraṃ’* के रूप में होती है। यह द्वेष और क्रोध (*byārosanā*) का ठीक उल्टा है।',
           contrastTerm: 'Byārosanā / Paṭighasaññā (hostility and ill-will)',
           sourceAnchor: 'Karaṇīya Mettā Sutta (Khp 9 = Sn 1.8), Piya Tan (1987)',
         },
@@ -895,6 +943,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Inflow / influx (of subtle karmic matter)',
           technicalMeaning:
             'Channeling of karmic matter into the soul via bodily, vocal, and mental *yoga* (`6.1–2`); **sāmparāyika āsrava** (with passions *kaṣāya*) binds transmigration, whereas **īryāpatha āsrava** (passionless *akaṣāya*) passes momentarily without bondage (`6.4`).',
+          simpleMeaningHi:
+            'शरीर, वाणी और मन की गतिविधि (*yoga*) से आत्मा में कर्म-कणों का आना (*Tattvārtha Sūtra* `6.1–4`): कषाय युक्त काम से जन्म-मरण में बाँधने वाला **sāmparāyika āsrava** होता है, जबकि कषाय-मुक्त काम से बिना बंधन का **īryāpatha āsrava**। इसका उल्टा *saṃvara* और *nirjarā* है।',
           contrastTerm: 'Saṃvara (stoppage of influx) / Nirjarā (shedding of karma)',
           sourceAnchor: 'Umāsvāti, Tattvārtha Sūtra 6.1–4 (Tatia 2007)',
         },
@@ -905,6 +955,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Great vows / small (limited) vows & non-violence',
           technicalMeaning:
             'Fivefold ethical discipline (*ahiṃsā, satya, asteya, brahmacarya, aparigraha*) overcoming the five *avratas* (non-restraints) identified in *Tattvārtha Sūtra* Ch. 6 as drivers of *sāmparāyika āsrava*: absolute for ascetics (*mahāvrata*) and scaled for householders (*aṇuvrata*, Ch. 7), centered on compassion (*anukampā*) and non-harm.',
+          simpleMeaningHi:
+            'पाँच *avratas* को हटाने वाले पाँच अनुशासन (*ahiṃsā, satya, asteya, brahmacarya, aparigraha*): साधुओं के लिए पूर्ण और कठोर *mahāvratas* तथा गृहस्थों के लिए सीमित *aṇuvratas*।',
           contrastTerm: 'Avrata (non-restraint) / Ārambha & Vadha (harmful injury & killing)',
           sourceAnchor: 'Umāsvāti, Tattvārtha Sūtra Ch. 6 (with Ch. 7, Tatia 2007)',
         },
@@ -915,6 +967,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Desireless action & evenness of mind',
           technicalMeaning:
             'Core ethical discipline of *BG* `2.47–50`: exercising one’s competence (*adhikāra*) in action alone without taking the fruit as motive (*mā karmaphalahetur bhūḥ*) or retreating into inaction, rooted in equanimity in success and failure (**samatvaṃ yoga ucyate**, `2.48`).',
+          simpleMeaningHi:
+            '*BG* `2.47–50` का मुख्य नैतिक नियम: कर्म करने का ही अधिकार है, फल की इच्छा (*phalahetu*) या काम से भागने (*akarma*) का नहीं—सफलता-असफलता में एक समान मन (*samatva*) रखना ही योग है। यह स्वार्थपूर्ण *kāmya karma* से अलग है।',
           contrastTerm: 'Kāmya Karma (desire-driven action) / Akarma (shirking duty)',
           sourceAnchor: 'Bhagavad Gītā 2.47–50 & Śaṅkara-bhāṣya (Mahadeva Sastri 1901)',
         },
@@ -925,6 +979,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Purification of the mind/inner instrument (*antaḥkaraṇa*)',
           technicalMeaning:
             'Śaṅkara’s gloss on *ātma-śuddhaye* in *BG* `5.11`: the sole legitimate outcome of selfless *karma-yoga* dedicated to Brahman (`5.10`), purifying the mind so liberating *jñāna* can arise and culminate in *śāntim naiṣṭhikīm* (`5.12`).',
+          simpleMeaningHi:
+            '*BG* `5.11` में *ātma-śuddhaye* पर Śaṅkara की व्याख्या: ब्रह्म को समर्पित निष्काम कर्म का एकमात्र सही फल मन की शुद्धि (*sattva-śuddhi*) है, जो आत्म-ज्ञान (*jñāna*) के लिए रास्ता साफ करके परम शांति (*śānti*) दिलाता है।',
           contrastTerm: 'Phala-saṅga (egoistic clinging to external rewards)',
           sourceAnchor: 'Bhagavad Gītā 5.10–12 & Śaṅkara-bhāṣya (Mahadeva Sastri 1901)',
         },
@@ -946,17 +1002,26 @@ const suite: CourseStudySuite = {
         topic: 'Aristotle’s Function (Ergon) Argument and Eudaimonia',
         sourceAnchor: 'Aristotle, Nicomachean Ethics I.7 (1097a15–1098a20)',
         stem: 'In *Nicomachean Ethics* Book I Chapter 7 (`1097b22–1098a20`), how does Aristotle arrive at his definition of *eudaimonia* via the Function (*ergon*) Argument?',
+        stemHi: '*Nicomachean Ethics* Book I Chapter 7 (`1097b22–1098a20`) में Aristotle Function (*ergon*) Argument के ज़रिए *eudaimonia* की परिभाषा तक कैसे पहुँचते हैं?',
         options: [
           'By eliminating nutrition/growth (shared with plants) and sense-perception (shared with animals) to locate the human *ergon* in an active rational life of soul in accordance with virtue across a complete life',
           'By showing that *eudaimonia* is the maximal accumulation of honor (*timē*) and political office independent of character',
           'By identifying *eudaimonia* as a dormant state (*hexis*) of soul capable of being enjoyed completely even while asleep throughout life',
           'By equating the human *ergon* with solitary contemplation utterly divorced from family, friends, or fellow citizens (*autarkes* as hermit isolation)',
         ],
+        optionsHi: [
+          'पौधों के समान पोषण-विकास और जानवरों के समान इंद्रिय-अनुभव को हटाकर इंसान के खास *ergon* को पूरे जीवन में सद्गुण के अनुसार आत्मा की सक्रिय तर्कशील गतिविधि के रूप में पहचान कर',
+          'यह दिखाकर कि *eudaimonia* चरित्र से अलग केवल सम्मान (*timē*) और राजनीतिक पद इकट्ठा करना है',
+          '*Eudaimonia* को आत्मा की एक सोई हुई स्थिति (*hexis*) मानकर जिसका मज़ा पूरे जीवन सोते हुए भी लिया जा सकता है',
+          'इंसानी *ergon* को परिवार, दोस्तों और नागरिकों से पूरी तरह अलग एकांत चिंतन मानकर',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Aristotle eliminates nutritive life (shared with plants) and sentient life (shared with horses/oxen), isolating the uniquely human *ergon* as active life of the rational element (*praktikē tis tou logon echontos*). Adding excellence (*aretē*) yields *psychēs energeia kat’ aretēn* in a complete life (*en biō teleiō*, `1098a16–20`).',
         teachingTakeaway:
           '*Eudaimonia* is rational activity of soul (*energeia*) with excellence across a complete life—neither plant/animal biology nor passive possession.',
+        explanationHi:
+          'Aristotle पौधों (पोषण) और जानवरों (इंद्रियों) की साझा क्षमताओं को अलग करके इंसान का विशिष्ट *ergon* ’तर्क के अनुसार आत्मा की सक्रियता’ (*praktikē tis tou logon echontos*) तय करते हैं। इसमें सद्गुण (*aretē*) और पूरा जीवन जोड़कर *eudaimonia* की परिभाषा बनती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Honor-Life Reversal',
@@ -989,17 +1054,26 @@ const suite: CourseStudySuite = {
         topic: 'Moral Virtue as Hexis, Craft–Virtue Distinction, and Mean Relative to Us',
         sourceAnchor: 'Aristotle, Nicomachean Ethics II.4–6 (1105a17–1107a27)',
         stem: 'Which combination accurately states Aristotle’s conditions for genuinely virtuous action (`1105a28–33`) and his account of the mean (`1106a26–1107a17`) in *Nicomachean Ethics* Book II?',
+        stemHi: '*Nicomachean Ethics* Book II में सचमुच सद्गुणी कर्म (`1105a28–33`) की शर्तों और ’मध्य मार्ग’ (*mean*, `1106a26–1107a17`) के सिद्धांत को कौन-सा विकल्प सही बताता है?',
         options: [
           'Virtuous actions require only producing an externally fine outcome (just like a craft *technē*), and every passion or action—including spite and murder—admits a proper Golden Mean',
           'Virtuous action requires acting knowingly, choosing the acts for their own sake (*di’ auta*), and acting from a firm unchangeable character; the mean is *relative to us* (*meson pros hēmas*), yet stands as an extreme (*akrotēs*) in excellence, while vices like murder and envy admit no mean',
           'Virtue is one of the soul’s natural capacities (*dynamis*), lying at the exact arithmetic midpoint between two equal quantities regardless of person or circumstance',
           'Moral virtue is produced strictly by classroom lectures (*didaskalia*), whereas passions (*pathē*) themselves are called virtues whenever felt moderately',
         ],
+        optionsHi: [
+          'सद्गुणी कर्म में केवल अच्छा बाहरी नतीजा होना काफी है (जैसे किसी कला *technē* में), और ईर्ष्या व हत्या समेत हर भावना या काम का एक Golden Mean होता है',
+          'सद्गुणी कर्म के लिए जानबूझकर जानना, उन कामों को उनके अपने लिए चुनना (*di’ auta*), और पक्के अटल चरित्र से काम करना ज़रूरी है; *mean* **हमारे अनुसार सापेक्ष (*meson pros hēmas*)** होता है पर उत्कृष्टता में यह शिखर (*akrotēs*) है, जबकि हत्या और ईर्ष्या जैसे बुरे कामों में कोई *mean* नहीं होता',
+          'नैतिक सद्गुण आत्मा की जन्मजात क्षमता (*dynamis*) है और हर इंसान के लिए ठीक बीच का गणितीय औसत होता है',
+          'नैतिक सद्गुण केवल क्लासरूम के भाषणों से पैदा होता है, और संतुलित भावनाओं को ही सद्गुण कहते हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In II.4 (`1105a28–33`), Aristotle specifies three internal conditions beyond craft (*technē*): knowing, choosing *di’ auta*, and firm unchangeable *hexis*. In II.6 (`1106a36–1107a17`), he distinguishes the arithmetic mean from *meson pros hēmas* (Milo the wrestler), notes that virtue is a mean *kat’ ousian* yet an **extreme (*akrotēs*)** *kata to ariston*, and excludes intrinsically bad acts/passions (*moicheia, klopē, androphonia, phthonos*) from any mean.',
         teachingTakeaway:
           'Aristotle’s mean is *relative to us* and *extreme in excellence*, requires internal choice *di’ auta*, and refuses moderation in intrinsically vicious acts.',
+        explanationHi:
+          'II.4 में Aristotle कला (*technē*) और सद्गुण का फर्क बताते हुए तीन आंतरिक शर्तें रखते हैं: जानकारी, अपने लिए चुनाव (*di’ auta*), और पक्का स्वभाव (*hexis*)। II.6 में वे *meson pros hēmas* को गुणों के लिहाज़ से *akrotēs* बताते हैं और साफ करते हैं कि हत्या-चोरी-ईर्ष्या में कोई मध्य मार्ग नहीं होता।',
         distractorAnalysis: {
           0: {
             trapName: 'Universal Moderation & Craft Reduction',
@@ -1032,12 +1106,21 @@ const suite: CourseStudySuite = {
         topic: 'Kant’s Methodenparadox and Typik of Pure Practical Judgment',
         sourceAnchor: 'Kant, Critique of Practical Reason, Analytic Ch. 2 (Ak. 5:57–71)',
         stem: 'Consider the following statements regarding Chapter 2 of the Analytic of Pure Practical Reason in Kant’s *Critique of Practical Reason* (`Ak. 5:57–71`):\nI. Kant’s *Paradox of Method* (*Methodenparadox*) states that the concept of good and evil must be determined **prior to** the moral law so the will has an objective end to aim at.\nII. Kant distinguishes empirical *das Wohl / das Übel* (well-being / ill-being tied to feeling) from moral *das Gute / das Böse* (necessarily referred to the will determined by reason’s law).\nIII. Because the moral law has no sensible schema of imagination, practical judgment uses the **universal lawfulness of a law of nature** as the **Type (*Typus*)** of the moral law, avoiding both practical empiricism and practical mysticism.\nWhich of the above statements are correct?',
+        stemHi: 'Kant की *Critique of Practical Reason* के Analytic Ch. 2 (`Ak. 5:57–71`) के बारे में इन कथनों को देखें: I. Kant का *Methodenparadox* कहता है कि अच्छे और बुरे का विचार नैतिक नियम से **पहले** तय होना चाहिए ताकि इच्छा के पास कोई लक्ष्य हो। II. Kant भावना से जुड़े *das Wohl / das Übel* और तर्क-आधारित नैतिक *das Gute / das Böse* में फर्क करते हैं। III. नैतिक नियम का कोई इंद्रिय-चित्र न होने से व्यावहारिक निर्णय **प्रकृति के नियम की सार्वभौमिकता** को **Type (*Typus*)** के रूप में इस्तेमाल करता है। इनमें कौन-से कथन सही हैं?',
         options: ['I and II only', 'I and III only', 'II and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I और III',
+          'केवल II और III',
+          'I, II और III तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Statements II and III accurately capture Analytic Ch. 2 (`Ak. 5:57–71`). Statement I directly **inverts** Kant’s *Methodenparadox* (`Ak. 5:62–65`): Kant insists the concept of good and evil must **NOT** be determined before the moral law, but *only after it and by means of it*—otherwise any prior concept of good forces the will into empirical heteronomy.',
         teachingTakeaway:
           'Moral law precedes "the good" (*Methodenparadox*), *das Gute* concerns the will (not *das Wohl*), and natural lawfulness serves as the *Typus* (not *schema*) of moral judgment.',
+        explanationHi:
+          'कथन II और III बिल्कुल सही हैं। कथन I *Methodenparadox* (`Ak. 5:62–65`) को ठीक उलटा कर देता है—Kant का नियम है कि अच्छा और बुरा नैतिक नियम से *पहले* नहीं बल्कि हमेशा नैतिक नियम के *बाद* और उसी से तय होना चाहिए, वरना *heteronomy* आ जाएगी।',
         distractorAnalysis: {
           0: {
             trapName: 'Methodenparadox Inversion',
@@ -1070,17 +1153,26 @@ const suite: CourseStudySuite = {
         topic: 'Freedom and Moral Law: Ratio Essendi vs. Ratio Cognoscendi',
         sourceAnchor: 'Kant, Critique of Practical Reason, Preface (Ak. 5:4n)',
         stem: '**Assertion [A]:** In the Preface to the *Critique of Practical Reason* (`Ak. 5:4n`), Kant avoids circularity between freedom and the moral law by declaring that **freedom is the *ratio essendi* of the moral law, whereas the moral law is the *ratio cognoscendi* of freedom**.\n**Reason [R]:** According to Kant, we first establish freedom through speculative theoretical intuition in the phenomenal world, and only subsequently infer that the moral law must exist inside us.',
+        stemHi: '**Assertion [A]:** *Critique of Practical Reason* की भूमिका (`Ak. 5:4n`) में Kant स्वतंत्रता और नैतिक नियम के बीच गोल चक्कर से बचने के लिए कहते हैं कि **स्वतंत्रता नैतिक नियम का *ratio essendi* है, जबकि नैतिक नियम स्वतंत्रता का *ratio cognoscendi* है**। **Reason [R]:** Kant के अनुसार हम पहले भौतिक दुनिया में वैज्ञानिक अनुभव से स्वतंत्रता को सिद्ध करते हैं, और उसके बाद अनुमान लगाते हैं कि हमारे अंदर नैतिक नियम होना चाहिए।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
           '[A] is true, but [R] is false',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की सही व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] सही है, लेकिन [R] गलत है',
+        ],
         correctIndex: 3,
         correctExplanation:
           '[A] accurately states Kant’s famous footnote (`Ak. 5:4n`). [R] is completely false: Kant explicitly holds that speculative reason *cannot* intuit or prove freedom in the phenomenal world (where determinism reigns); rather, we first become immediately conscious of the **moral law** (as *Faktum der Vernunft*), and *from the moral law* (*ratio cognoscendi*) we deduce the practical reality of **freedom**—which was its ontological condition (*ratio essendi*).',
         teachingTakeaway:
           'Ontological order = Freedom → Moral Law (*ratio essendi*); Epistemic order = Moral Law → Freedom (*ratio cognoscendi*).',
+        explanationHi:
+          '[A] Kant की प्रसिद्ध पाद-टिप्पणी (`Ak. 5:4n`) का सटीक रूप है। [R] पूरी तरह गलत है क्योंकि Kant साफ मानते हैं कि भौतिक दुनिया में तो कारण-कार्य का नियम चलता है जहाँ स्वतंत्रता दिख ही नहीं सकती—हमें स्वतंत्रता का पता पहले नैतिक कर्तव्य के एहसास से चलता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Speculative Freedom Illusion',
@@ -1113,17 +1205,26 @@ const suite: CourseStudySuite = {
         topic: 'Modal Architecture of Kant’s Dialectic and the Postulates',
         sourceAnchor: 'Kant, Critique of Practical Reason, Dialectic Ch. 2 §§I–VI (Ak. 5:110–134)',
         stem: 'Let HG denote the **Highest Good** (*consummatum*: Virtue ∧ Proportionate Happiness), M the **Moral Law**, I **Immortality of the Soul**, and G **Existence of God**. Which logical schema faithfully models Kant’s argument in Dialectic Chapter 2 §§I–VI (`Ak. 5:110–134`) without sliding into theological heteronomy?',
+        stemHi: 'यदि HG = **Highest Good** (*consummatum*: Virtue ∧ अनुपातिक सुख), M = **Moral Law**, I = **Immortality**, और G = **God** हो, तो Dialectic Ch. 2 §§I–VI (`Ak. 5:110–134`) में बिना *heteronomy* के Kant के तर्क को कौन-सा तार्किक ढाँचा सही दिखाता है?',
         options: [
           'M ⊢ Ought(Promote HG); Ought(HG) → ◇ HG; ◇ HG → (I ∧ G) [practical presuppositions] ⊣ M (yet ¬ [G or Reward ⊢ Basis of M])',
           '(G ∧ Fear of Punishment) ⊢ M; and Virtue ≡ₐnalytic Happiness',
           '◇ₜheoretical (I ∧ G) ⊢ Speculative Knowledge of God’s Nature; and Virtue = Consummatum without Happiness',
           'Thesis 1 (Desire for Happiness → Virtue) is conditionally false in phenomena, while Thesis 2 (Virtue → Happiness) is absolutely false in all worlds',
         ],
+        optionsHi: [
+          'M ⊢ Ought(Promote HG); Ought(HG) → ◇ HG; ◇ HG → (I ∧ G) [व्यावहारिक शर्तें] ⊣ M (लेकिन ¬ [G या इनाम ⊢ M का आधार])',
+          '(G ∧ सज़ा का डर) ⊢ M; और Virtue ≡ सुख',
+          'सैद्धांतिक संभावना (I ∧ G) ⊢ ईश्वर का वैज्ञानिक ज्ञान; और केवल Virtue = Consummatum',
+          'पहला पक्ष (सुख की इच्छा → सद्गुण) आंशिक गलत है, जबकि दूसरा पक्ष (सद्गुण → सुख) हर दुनिया में पूरी तरह गलत है',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Option A captures Kant’s exact practical derivation: the Moral Law (M) commands promoting HG (Ought(HG)), which practically implies its possibility (◇ HG), requiring the postulates I (endless progress toward holiness, §IV) and G (moral cause harmonizing nature with morality, §V)—**without** ever grounding moral duty (M) on God’s reward or punishment (`Ak. 5:125–129`).',
         teachingTakeaway:
           'Moral obligation precedes and requires the postulates (I, G) practically; God never precedes duty as a heteronomous enforcer.',
+        explanationHi:
+          'विकल्प A Kant के क्रम को सटीक दिखाता है: नैतिक नियम (M) हमें HG को बढ़ावा देने का आदेश देता है, इसलिए HG व्यावहारिक रूप से संभव होना चाहिए, जिसकी शर्त के रूप में अमरता (I) और ईश्वर (G) *postulate* किए जाते हैं—लेकिन ईश्वर या सुख कभी कर्तव्य (M) का आधार नहीं बनते।',
         distractorAnalysis: {
           1: {
             trapName: 'Theological Heteronomy & Stoic/Epicurean Reduction',
@@ -1156,12 +1257,21 @@ const suite: CourseStudySuite = {
         topic: 'Aristotle’s Vice Asymmetry & Kant’s Primacy of Pure Practical Reason',
         sourceAnchor: 'Aristotle NE II.8 (1108b11–1109a19); Kant KpV Dialectic Ch. 2 §§II–VI (Ak. 5:115–134)',
         stem: 'Evaluate the following technical claims across Unit 1’s primary readings:\nI. In *Nicomachean Ethics* II.8 (`1108b11–1109a19`), Aristotle notes that one extreme vice can be more opposed to the mean than the other—for instance, cowardice is more opposed to courage than rashness, and self-indulgence more opposed to temperance than insensibility.\nII. In *KpV* Dialectic Ch. 2 §II (`Ak. 5:117–118`), Kant regards *Selbstzufriedenheit* (self-contentment—a negative satisfaction of independence from inclination) as identical to positive happiness (*Glückseligkeit*).\nIII. In *KpV* Dialectic Ch. 2 §III (`Ak. 5:119–121`), **pure practical reason holds primacy over speculative reason** when united in one interest, obliging speculative reason to accept practical postulates that do not contradict theoretical possibility.\nWhich claims are correct?',
+        stemHi: 'Unit 1 के मूल पाठों पर इन तीन तकनीकी दावों की जाँच करें: I. *NE* II.8 में Aristotle कहते हैं कि दोनों अतियों में से एक मध्य मार्ग के ज़्यादा उल्टा हो सकता है—जैसे साहस के लिए उतावलेपन की तुलना में कायरता ज़्यादा विरोधी है, और संयम के लिए संवेदनहीनता की तुलना में असंयम। II. *KpV* `Ak. 5:117–118` में Kant *Selbstzufriedenheit* (आत्म-संतोष) को सकारात्मक सुख (*Glückseligkeit*) के बराबर मानते हैं। III. *KpV* `Ak. 5:119–121` में जब दोनों का हित एक हो, तो **pure practical reason** को **speculative reason** पर प्राथमिकता (*primacy*) मिलती है। कौन-से दावे सही हैं?',
         options: ['I only', 'II and III only', 'I and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और III',
+          'I, II और III तीनों',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Claims I and III are completely accurate: *NE* II.8 (`1108b35–1109a16`) proves cowardice (from the object’s nature) and self-indulgence (from our human inclination toward pleasure) stand farther from the mean than rashness and insensibility; *KpV* §III (`Ak. 5:119–121`) establishes the primacy (*Primat*) of pure practical reason. Claim II is false: at `Ak. 5:117–118`, Kant carefully notes *Selbstzufriedenheit* is **merely a negative analogue** of happiness—freedom from needing inclination—distinct from positive *Glückseligkeit*.',
         teachingTakeaway:
           'Vice asymmetry favors one extreme in *NE* II.8, practical reason holds primacy in *KpV* §III, and negative *Selbstzufriedenheit* is NOT positive *Glückseligkeit*.',
+        explanationHi:
+          'दावा I (*NE* II.8) और III (*KpV* §III) बिल्कुल सही हैं। दावा II गलत है क्योंकि Kant साफ कहते हैं कि *Selbstzufriedenheit* सिर्फ इच्छाओं से आज़ाद होने का एक *नकारात्मक* संतोष है, जो सकारात्मक सुख (*Glückseligkeit*) नहीं है।',
         distractorAnalysis: {
           0: {
             trapName: 'Speculative Primacy Assumption',
@@ -1196,17 +1306,26 @@ const suite: CourseStudySuite = {
         topic: 'Mill’s Qualitative Hedonism and the Competent Judges Test',
         sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 2',
         stem: 'How does John Stuart Mill determine whether one kind of pleasure is intrinsically superior in **quality** to another in Chapter 2 of *Utilitarianism*?',
+        stemHi: '*Utilitarianism* Chapter 2 में John Stuart Mill यह कैसे तय करते हैं कि एक तरह का सुख दूसरे सुख से **गुणवत्ता (*quality*)** में स्वाभाविक रूप से श्रेष्ठ है?',
         options: [
           'By measuring which pleasure scores higher on Bentham’s purely quantitative dimensions of intensity and duration',
           'By the marked preference of all or almost all **competent judges** who have experience of both pleasures, irrespective of any feeling of moral obligation',
           'By appealing to an *a priori* Platonic hierarchy of Forms independent of actual human experience',
           'By verifying which pleasure produces greater financial productivity and social status for the agent',
         ],
+        optionsHi: [
+          'यह नापकर कि Bentham के पैमाने पर किस सुख में ज़्यादा तीव्रता और अवधि है',
+          'उन सभी या लगभग सभी **competent judges** की साफ पसंद से जिन्होंने दोनों सुखों का अनुभव किया हो, और वह भी किसी नैतिक कर्तव्य की भावना से मुक्त होकर',
+          'वास्तविक अनुभव से अलग प्लेटो के आदर्शों की *a priori* श्रेणी का सहारा लेकर',
+          'यह देखकर कि किस सुख से व्यक्ति की कमाई और सामाजिक प्रतिष्ठा ज़्यादा बढ़ती है',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In Ch. 2, Mill defines a pleasure as higher in quality if, of two pleasures, one is placed decidedly above the other by all or almost all who are **equally acquainted with and capable of appreciating both**, **irrespective of any feeling of moral obligation** to prefer it—even if accompanied by greater discontent ("better to be Socrates dissatisfied than a fool satisfied").',
         teachingTakeaway:
           'Quality in Mill is tested empirically by the obligation-free verdict of experienced competent judges.',
+        explanationHi:
+          'Ch. 2 में Mill गुणवत्ता का पैमाना पूरी तरह अनुभव पर रखते हैं: जो लोग दोनों तरह के सुखों से समान रूप से परिचित हैं और दोनों का आनंद ले सकते हैं, अगर वे बिना किसी नैतिक दबाव के एक को साफ तौर पर ऊपर रखते हैं, तो वही सुख गुणवत्ता में श्रेष्ठ है।',
         distractorAnalysis: {
           0: {
             trapName: 'Benthamite Quantitative Reduction',
@@ -1239,12 +1358,21 @@ const suite: CourseStudySuite = {
         topic: 'Rule vs. Motive, Secondary Principles, and Utilitarian Sanctions',
         sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 2 & Ch. 3',
         stem: 'Consider the following claims regarding J. S. Mill’s *Utilitarianism* (Chapters 2 & 3):\nI. Mill distinguishes the **rule of action** from the **motive of action**, holding that saving a drowning person is morally right even if motivated by hope of reward rather than universal philanthropy.\nII. Against the objection that there is no time to calculate consequences before every deed, Mill introduces **secondary principles** (analogous to the pre-computed **Nautical Almanac**), appealing to the first principle of utility primarily when secondary rules conflict.\nIII. In Chapter 3, Mill contends that moral obligation cannot rely on an *internal sanction* of feeling if moral consciousness is acquired rather than innate.\nWhich of the above statements are correct?',
+        stemHi: 'J. S. Mill के *Utilitarianism* (Ch. 2 और 3) से जुड़े इन कथनों पर गौर करें: I. Mill **rule of action** और **motive of action** को अलग करते हैं—डूबते हुए को बचाना नैतिक रूप से सही है चाहे बचाने वाले का इरादा इनाम पाना ही क्यों न हो। II. ’हर बार नतीजे गिनने का समय नहीं होता’ की आपत्ति के जवाब में वे **secondary principles** (जैसे पहले से छपा **Nautical Almanac**) देते हैं, और मूल सिद्धांत तब काम आता है जब ये नियम आपस में टकराएँ। III. Ch. 3 में Mill मानते हैं कि अगर नैतिक भावना जन्मजात न होकर सीखी हुई हो, तो उसका *internal sanction* काम नहीं कर सकता। कौन-से कथन सही हैं?',
         options: ['I only', 'II and III only', 'I and III only', 'I and II only'],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और III',
+          'केवल I और II',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I and II accurately report Mill’s famous drowning-man / motive-vs.-rule distinction and Nautical Almanac analogy in Ch. 2. Statement III is false: in Ch. 3, Mill argues that **even if** the moral faculty is acquired/implanted rather than innate, an internal sanction (conscience) works powerfully because it rests on a deep natural basis—humanity’s social feelings!',
         teachingTakeaway:
           'Mill separates rightness-criterion from motive, deploys secondary principles for daily navigation, and insists acquired moral feeling remains robustly binding via social sympathy.',
+        explanationHi:
+          'कथन I और II Mill के Ch. 2 के प्रसिद्ध तर्क (डूबने वाले का उदाहरण और Nautical Almanac) हैं। कथन III गलत है क्योंकि Ch. 3 में Mill साफ कहते हैं कि नैतिक भावना अगर जन्मजात न होकर विकसित की गई हो, तब भी उसका आंतरिक दबाव उतना ही वास्तविक और मज़बूत रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Act-Calculation Overgeneralization',
@@ -1277,17 +1405,26 @@ const suite: CourseStudySuite = {
         topic: 'Mill on the Natural Foundation of the Internal Sanction',
         sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 3',
         stem: 'In Chapter 3 of *Utilitarianism*, what does Mill identify as the powerful **natural foundation** that prevents the internal sanction of utilitarian morality from dissolving under analytical scrutiny—even if moral feeling itself is cultivated rather than innate?',
+        stemHi: '*Utilitarianism* Chapter 3 में Mill वह कौन-सी मज़बूत **प्राकृतिक नींव** बताते हैं जो बौद्धिक विश्लेषण के सामने भी उपयोगितावाद के *internal sanction* को बिखरने नहीं देती—चाहे नैतिक भावना सीखी हुई ही क्यों न हो?',
         options: [
           'The social feelings of mankind—the desire to be in unity with our fellow creatures, strengthened by advancing civilization and equality',
           'Inborn fear of eternal physical torment administered by an omnipotent cosmic sovereign',
           'Purely egoistic pride in demonstrating superior logical consistency over intuitionists',
           'Biological instinct for tribal hostility against rival nations and out-groups',
         ],
+        optionsHi: [
+          'इंसानों की सामाजिक भावनाएँ—यानी अपने साथी मनुष्यों के साथ एकता में रहने की स्वाभाविक इच्छा, जो सभ्यता और बराबरी बढ़ने के साथ और मज़बूत होती है',
+          'सर्वशक्तिमान ईश्वर द्वारा अनंत शारीरिक सज़ा दिए जाने का जन्मजात डर',
+          'दूसरों से बेहतर तर्क देने का स्वार्थी बौद्धिक घमंड',
+          'प्रतिद्वंद्वी समूहों के खिलाफ कबीलाई दुश्मनी की जैविक प्रवृत्ति',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In Ch. 3, Mill locates the firm natural foundation of utilitarian morality in **"the social feelings of mankind; the desire to be in unity with our fellow creatures."** Unlike arbitrary associations dissolved by intellectual analysis, social feelings intensify as society moves away from master–slave hierarchies toward cooperation among equals.',
         teachingTakeaway:
           'Social unity—not external fear or abstract logic—is the durable engine of Mill’s internal sanction in Ch. 3.',
+        explanationHi:
+          'Ch. 3 में Mill कहते हैं कि बनावटी जुड़ाव तो तर्क से टूट जाते हैं, पर ’मनुष्यों की सामाजिक भावना—अपने साथियों से जुड़े रहने की इच्छा’ प्रकृति में इतनी गहरी जमी है कि यह नैतिक अंतरात्मा को टिकाऊ ताकत देती है।',
         distractorAnalysis: {
           1: {
             trapName: 'External Sanction Misplacement',
@@ -1320,17 +1457,26 @@ const suite: CourseStudySuite = {
         topic: 'Williams on Value Commensurability and Mill’s Qualitative Revision',
         sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11 ("Utilitarianism")',
         stem: '**Assertion [A]:** In *Morality* Chapter 11, Bernard Williams argues that one apparent attraction of utilitarianism is its promise of a decisive, quasi-scientific calculus for resolving conflicts between competing duties.\n**Reason [R]:** According to Williams, J. S. Mill’s distinction between higher and lower qualities of pleasure successfully secures this commensurable balance-sheet without violating strict hedonism.',
+        stemHi: '**Assertion [A]:** *Morality* Ch. 11 में Bernard Williams मानते हैं कि उपयोगितावाद का एक बड़ा आकर्षण टकराते कर्तव्यों को सुलझाने के लिए एक निर्णायक, लगभग वैज्ञानिक हिसाब-किताब देने का वादा है। **Reason [R]:** Williams के अनुसार, J. S. Mill का ऊँचे और निचले सुखों का बंटवारा बिना *hedonism* तोड़े इस एक-समान तराजू (commensurability) को कामयाबी से बचा लेता है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is true, but [R] is false',
           '[A] is false, but [R] is true',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की सही व्याख्या नहीं है',
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] गलत है, लेकिन [R] सही है',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[A] is true: Williams highlights utilitarianism’s "scientific" promise of rational conflict resolution as one of its four core attractions in *Morality* Ch. 11. [R] is false: Williams argues the exact opposite—that Mill’s qualitative distinction introduces non-hedonic values that **break** pure commensurable happiness-calculation!',
         teachingTakeaway:
           'Williams credits utilitarianism’s calculative allure while arguing that Mill’s qualitative turn ruptures its single-currency commensurability.',
+        explanationHi:
+          '[A] सही है क्योंकि Williams *Morality* Ch. 11 में उपयोगितावाद के चार आकर्षणों में इस गणना-सुविधा को गिनते हैं। पर [R] बिल्कुल उल्टा है—Williams तर्क देते हैं कि Mill का गुणवत्ता वाला मोड़ सुख के एक ही पैमाने पर सबको नापने की पूरी योजना को तोड़ देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Mill-Saves-Calculus Misreading',
@@ -1363,17 +1509,26 @@ const suite: CourseStudySuite = {
         topic: 'Negative Responsibility vs. Personal Integrity',
         sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11 ("Utilitarianism")',
         stem: 'Consider two competing structural principles regarding an agent A and an outcome O directly brought about by another agent B unless A violates a core commitment C to prevent O:\n- **Principle Φ:** ∀ O\ [PreventableBy(A, O) → MorallyResponsible(A, O) ≡ DirectlyCausedBy(A, O)]\n- **Principle Ψ:** A’s own deep commitments C possess agent-relative authority constitutive of A’s practical identity, blocking treating A merely as a passive causal conduit for B’s threats.\nHow does Bernard Williams situate Φ and Ψ in *Morality* Chapter 11?',
+        stemHi: 'एजेंट A और किसी दूसरे एजेंट B द्वारा किए जाने वाले परिणाम O पर दो सिद्धांत देखें: **Φ:** हर वह परिणाम O जिसे A रोक सकता है, उसके लिए A की नैतिक ज़िम्मेदारी वैसी ही है जैसे A ने खुद किया हो; **Ψ:** A के अपने गहरे जीवन-मूल्य C उसकी पहचान बनाते हैं, इसलिए A को महज़ B की धमकियों का जरिया नहीं बनाया जा सकता। *Morality* Ch. 11 में Bernard Williams Φ और Ψ को कैसे रखते हैं?',
         options: [
           'Utilitarianism endorses Ψ, whereas Williams defends Φ to keep agents strictly impartial',
           'Impersonal consequentialism entails Φ (**negative responsibility**), which Williams critiques because it undermines Ψ (**personal integrity**) and alienates the agent from their own actions and ground projects',
           'Williams proves Φ and Ψ are logically equivalent once secondary principles are adopted',
           'Williams rejects both Φ and Ψ in favor of theological voluntarism',
         ],
+        optionsHi: [
+          'उपयोगितावाद Ψ का समर्थन करता है, जबकि Williams निष्पक्ष रहने के लिए Φ का बचाव करते हैं',
+          'निष्पक्ष परिणामवाद Φ (**negative responsibility**) को लाता है, जिसकी Williams इसलिए आलोचना करते हैं क्योंकि यह Ψ (**personal integrity**) को तोड़कर एजेंट को उसके अपने कामों और जीवन-प्रोजेक्ट्स से काट देता है',
+          'Williams साबित करते हैं कि *secondary principles* अपनाते ही Φ और Ψ एक हो जाते हैं',
+          'Williams ईश्वरीय इच्छा के पक्ष में Φ और Ψ दोनों को नकारते हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Principle Φ formalizes **negative responsibility**—impersonal consequentialism’s obliteration of the boundary between what *I do* and what *someone else does* if I could prevent it. Williams (*Morality* Ch. 11) argues that Φ attacks Ψ (**personal integrity**), forcing an agent to abandon identity-defining projects and become an alienated clearinghouse for external outcomes.',
         teachingTakeaway:
           'Negative responsibility (Φ) collapses doing/allowing distinctions and erodes integrity (Ψ) rooted in an agent’s own projects.',
+        explanationHi:
+          'सिद्धांत Φ *negative responsibility* को दिखाता है जो ’मैंने किया’ बनाम ’किसी और के करने को न रोका’ का फर्क मिटा देता है। Williams दिखाते हैं कि यही दबाव एजेंट के गहरे *ground projects* (Ψ) और *personal integrity* पर सीधा हमला करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Proponent Polarity Swap',
@@ -1406,12 +1561,21 @@ const suite: CourseStudySuite = {
         topic: 'Moral Remainder, Alienation, and Esoteric Utilitarianism in Williams',
         sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11 ("Utilitarianism")',
         stem: 'Which of the following accurately express Bernard Williams’s deeper arguments in *Morality* Chapter 11?\nI. Utilitarianism leaves no genuine conceptual space for **tragic moral conflict and moral remainder** (justifiable remorse even after choosing the lesser evil), treating conflicts like balance-sheet calculations.\nII. Williams’s "integrity objection" reduces integrity to a selfish egoistic preference ("wanting to keep my own hands clean") comparable to wanting personal wealth.\nIII. Utilitarianism displays a troubling tendency toward **esoteric or manipulative morality** ("Government House" elitism), suggesting it might maximize overall utility if ordinary citizens remain non-utilitarians while elites apply utilitarian calculus.\nWhich statements are correct?',
+        stemHi: '*Morality* Ch. 11 में Bernard Williams के गहरे तर्कों को कौन-से कथन सही व्यक्त करते हैं? I. उपयोगितावाद में दुखद नैतिक टकराव और **moral remainder** (सही फैसला लेने के बाद भी जायज़ पछतावे) के लिए कोई जगह नहीं बचती। II. Williams की *integrity* आपत्ति एक स्वार्थी इच्छा (’मेरे अपने हाथ साफ रहें’) जैसी है। III. उपयोगितावाद में एक **गुप्त/चालाक नैतिकता** (’Government House’ अभिजात्यवाद) की ओर झुकाव दिखता है कि आम जनता तो पुराने नियमों को मानती रहे और चुनिंदा अभिजात वर्ग उपयोगितावादी हिसाब लगाए।',
         options: ['I only', 'II and III only', 'I and II only', 'I and III only'],
+        optionsHi: [
+          'केवल I',
+          'केवल II और III',
+          'केवल I और II',
+          'केवल I और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements I and III accurately reflect *Morality* Ch. 11: Williams exposes consequentialism’s inability to honor moral remainder/regret and diagnoses its tendency to recommend esoteric/manipulative illusions for the public when non-utilitarian habits maximize aggregate happiness. Statement II is the exact **misreading** Williams warns against: integrity is NOT a selfish extra desire for "clean hands," but simply the structure of having genuine first-order commitments!',
         teachingTakeaway:
           'Williams critiques balance-sheet erasure of moral remainder and esoteric elitism, while denying that integrity is selfish "clean-hands" egoism.',
+        explanationHi:
+          'कथन I और III Williams के Ch. 11 के सटीक तर्क हैं। कथन II गलत है क्योंकि Williams खुद स्पष्ट करते हैं कि *integrity* अपने हाथ साफ रखने का कोई अलग स्वार्थी प्रोजेक्ट नहीं है, बल्कि अपनी वास्तविक प्रतिबद्धताओं पर टिके रहने का नाम है।',
         distractorAnalysis: {
           0: {
             trapName: 'Esotericism Oversight',
@@ -1446,17 +1610,26 @@ const suite: CourseStudySuite = {
         topic: 'Nietzsche’s Natural History of Morals and Herd-Animal Morality',
         sourceAnchor: 'Nietzsche, Beyond Good and Evil, Part 5 (§§186–203)',
         stem: 'In Part 5 ("The Natural History of Morals," `§§186–203`) of *Beyond Good and Evil*, what fundamental error does Nietzsche diagnose in traditional European moral philosophers like Kant and the utilitarians?',
+        stemHi: '*Beyond Good and Evil* Part 5 (`§§186–203`) में Nietzsche Kant और उपयोगितावादियों जैसे परंपरागत यूरोपीय नैतिक दार्शनिकों में कौन-सी बुनियादी भूल पकड़ते हैं?',
         options: [
           'They embraced excessive aristocratic cruelty and neglected the need for egalitarian democratic rights',
           'They promoted pure instinctual lawlessness (*laissez-aller*) instead of social discipline and compulsion',
           'They uncritically accepted their local **herd-animal morality (*Heerdenthier-Moral*)** as the only possible morality, trying to supply a "rational foundation" instead of first conducting a comparative typology of morals',
           'They grounded ethics in the Hindu concept of *mokṣa* rather than empirical British psychology',
         ],
+        optionsHi: [
+          'उन्होंने बहुत ज़्यादा कुलीन क्रूरता का समर्थन किया और लोकतांत्रिक अधिकारों को अनदेखा किया',
+          'उन्होंने सामाजिक अनुशासन के बजाय पूरी मनमानी (*laissez-aller*) को बढ़ावा दिया',
+          'उन्होंने पहले नैतिकताओं की तुलनात्मक जाँच (*typology of morals*) करने के बजाय अपनी स्थानीय **झुंड-प्राणी नैतिकता (*Heerdenthier-Moral*)** को ही एकमात्र संभव नैतिकता मानकर उसके लिए ’तार्किक आधार’ ढूँढने की कोशिश की',
+          'उन्होंने ब्रिटिश मनोविज्ञान के बजाय भारतीय *mokṣa* की अवधारणा पर नीतिशास्त्र खड़ा किया',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In `§§186–202`, Nietzsche charges philosophers with naively assuming their local Christian/European morality—actually **herd-animal morality (*Heerdenthier-Moral*)** rooted in fear of exceptional strength—is "morality itself," rushing to justify (*begründen*) it rather than building a comparative **typology of morals** (`§186`).',
         teachingTakeaway:
           'Nietzsche demands a comparative typology of morals (`§186`) to unmask universalist ethics as regional herd-animal morality (`§§199–202`).',
+        explanationHi:
+          '`§§186–202` में Nietzsche कहते हैं कि दार्शनिकों ने बिना जांच किए ईसाई/लोकतांत्रिक यूरोपीय नैतिकता को ही ’स्वयं नैतिकता’ मान लिया, जबकि वह असल में ताकतवर लोगों के डर से बनी *Heerdenthier-Moral* है।',
         distractorAnalysis: {
           0: {
             trapName: 'Ideological Polarity Flip',
@@ -1489,17 +1662,26 @@ const suite: CourseStudySuite = {
         topic: 'Discipline of Suffering and Redlichkeit in BGE Part 7',
         sourceAnchor: 'Nietzsche, Beyond Good and Evil, Part 7 (§§225–230)',
         stem: 'Why does Nietzsche dismiss hedonism, pessimism, utilitarianism, and eudaimonism alike as "foreground philosophies and naiveties" in *Beyond Good and Evil* `§225`?',
+        stemHi: '*Beyond Good and Evil* `§225` में Nietzsche सुखवाद, निराशावाद, उपयोगितावाद और *eudaimonism* चारों को ’सतही और बचकाने दर्शन’ कहकर क्यों खारिज करते हैं?',
         options: [
           'Because all four measure the value of human life strictly by pleasure and pain and seek the **abolition of suffering**, ignoring that **the discipline of *great* suffering** alone has created all human enhancements',
           'Because none of them uses Bentham’s mathematical calculus accurately enough to maximize physical pleasure',
           'Because they demand too much painful self-sacrifice and ascetic discipline from artists and thinkers',
           'Because they elevate intellectual honesty (*Redlichkeit*) over biological comfort and social equality',
         ],
+        optionsHi: [
+          'क्योंकि ये चारों जीवन का मूल्य केवल सुख-दुख से नापते हैं और **दुख को मिटाने** का लक्ष्य रखते हैं, यह अनदेखा करते हुए कि केवल **बड़े दुख के अनुशासन** ने ही इंसान की हर ऊँचाई को गढ़ा है',
+          'क्योंकि उनमें से कोई भी Bentham के गणित का सही इस्तेमाल करके शारीरिक सुख नहीं बढ़ा पाता',
+          'क्योंकि वे कलाकारों और विचारकों से बहुत ज़्यादा दर्दनाक त्याग की माँग करते हैं',
+          'क्योंकि वे शारीरिक आराम से ऊपर बौद्धिक ईमानदारी (*Redlichkeit*) को रखते हैं',
+        ],
         correctIndex: 0,
         correctExplanation:
           'In `§225`, Nietzsche explicitly lumps together hedonism, pessimism, utilitarianism, and eudaimonism for evaluating existence by pleasure and pain and aiming at *the abolition of suffering* (*Abschaffung des Leidens*). Against them, he asserts that **"the discipline of suffering, of *great* suffering—do you not know that only *this* discipline has created all enhancements of man so far?"**',
         teachingTakeaway:
           'Nietzsche’s anti-utilitarianism in `§225` rejects pain-elimination because great suffering—not comfort—forges human elevation.',
+        explanationHi:
+          '`§225` में Nietzsche इन चारों धाराओं को एक साथ रखकर खारिज करते हैं क्योंकि ये सब *Abschaffung des Leidens* (दुख का अंत) चाहती हैं, जबकि उनके अनुसार महान कष्ट और संघर्ष के अनुशासन से ही मानवीय महानता पैदा होती है।',
         distractorAnalysis: {
           1: {
             trapName: 'Internal Technical Quibble Trap',
@@ -1532,12 +1714,21 @@ const suite: CourseStudySuite = {
         topic: 'Textual Nuances of BGE Parts 5 & 7 and §260 (Master vs. Slave Morality)',
         sourceAnchor: 'Nietzsche, Beyond Good and Evil, Parts 5 & 7 (§§188, 203, 221, 227) & §260',
         stem: 'Assess the following precise scholarly statements about Nietzsche’s *Beyond Good and Evil*:\nI. In `§188`, Nietzsche argues that all lasting human elevation, subtlety, and spiritual freedom arise from *laissez-aller* rejection of every constraint.\nII. In `§221`, Nietzsche affirms an **order of rank (*Rangordnung*)**, insisting that moralities must abandon universal equivalence ("what is right for one cannot be right for another").\nIII. While Parts 5 and 7 establish the herd-instinct diagnosis (`§§199–202`), the call for new philosophers (`§203`), and the critique of utilitarian pain-avoidance (`§225`), the explicit typology of **Master vs. Slave Morality (*Herren-Moral* vs. *Sklaven-Moral*)** occurs in **Part 9 (`§260`)**.\nWhich statements are correct?',
+        stemHi: 'Nietzsche के *Beyond Good and Evil* के बारे में इन तीन शोधपरक कथनों को परखें: I. `§188` में Nietzsche कहते हैं कि सारी मानवीय ऊँचाई और आध्यात्मिक आज़ादी हर नियम को तोड़ने वाली ढील (*laissez-aller*) से आती है। II. `§221` में वे **श्रेणी-क्रम (*Rangordnung*)** का समर्थन करते हैं (’जो एक के लिए सही है वह दूसरे के लिए नहीं हो सकता’)। III. जहाँ Parts 5 और 7 झुंड-प्रवृत्ति (`§§199–202`), नए दार्शनिकों (`§203`) और दुख-निवारण की आलोचना (`§225`) रखते हैं, वहीं **Master बनाम Slave Morality** का स्पष्ट वर्णन **Part 9 (`§260`)** में आता है। कौन-से कथन सही हैं?',
         options: ['I and II only', 'I and III only', 'I, II, and III', 'II and III only'],
+        optionsHi: [
+          'केवल I और II',
+          'केवल I और III',
+          'I, II और III तीनों',
+          'केवल II और III',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements II and III are completely accurate: `§221` defends *Rangordnung* against universalizable morality, and *Herren-Moral* vs. *Sklaven-Moral* is explicitly presented in `§260` (Part 9, "What is Noble?"), extending Parts 5 and 7. Statement I is false: `§188` explicitly attacks *laissez-aller* and insists *long compulsion* (*lange Unfreiheit*) creates everything worth having.',
         teachingTakeaway:
           'Remember: `§188` praises *long discipline* (not *laissez-aller*), `§221` establishes *Rangordnung*, and *Herren-/Sklaven-Moral* lives explicitly in `§260` (Part 9).',
+        explanationHi:
+          'कथन II और III बिल्कुल सटीक हैं (`§221` में *Rangordnung* और `§260` Part 9 में *Herren-Moral/Sklaven-Moral*)। कथन I ठीक उल्टा है क्योंकि `§188` ढील (*laissez-aller*) का खंडन करके लंबे कठोर अनुशासन और मजबूरी को रचनात्मकता की जड़ बताता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Romantic Nietzsche Caricature & Textual Misplacement',
@@ -1570,17 +1761,26 @@ const suite: CourseStudySuite = {
         topic: 'Annette Baier’s Critique of Kantian and Rawlsian Justice-Only Frameworks',
         sourceAnchor: 'Annette Baier, "The Need for More than Justice" (2000, pp. 89–96)',
         stem: 'According to Annette Baier in *"The Need for More than Justice"*, what is the central blind spot shared by traditional Kantian and Rawlsian liberal justice theories?',
+        stemHi: '*’The Need for More than Justice’* में Annette Baier के अनुसार Kant और Rawls जैसे पारंपरिक उदारवादी न्याय सिद्धांतों का सबसे बड़ा अंधा कोना (*blind spot*) क्या है?',
         options: [
           'They prohibit individual citizens from making contracts or exercising autonomous legal rights',
           'They model moral agency on independent, rough equals entering voluntary agreements—ignoring prolonged human dependency, asymmetrical unchosen care ties, emotional responsiveness, and the domestic nurturing work that makes justice itself possible',
           'They place too much weight on David Hume’s philosophy of sympathy and parental affection',
           'They unconditionally adopt Carol Gilligan’s "care voice" as superior to impartial fairness',
         ],
+        optionsHi: [
+          'वे नागरिकों को कानूनी समझौते करने या अपने अधिकार इस्तेमाल करने से रोकते हैं',
+          'वे नैतिक व्यक्ति को स्वतंत्र और लगभग बराबर वयस्कों के बीच स्वैच्छिक समझौते के मॉडल पर गढ़ते हैं—जिससे बचपन/बीमारी की लंबी निर्भरता, बिना चुने हुए असमान रिश्ते, भावनात्मक देखभाल और वह घरेलू पोषण काम गायब हो जाता है जो खुद न्याय को संभव बनाता है',
+          'वे David Hume की सहानुभूति और माता-पिता के स्नेह को बहुत ज़्यादा महत्व दे देते हैं',
+          'वे बिना शर्त Carol Gilligan की *care voice* को निष्पक्षता से ऊपर मान लेते हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Baier demonstrates that justice-only models (Plato, Locke, Kant, Rawls) presuppose independent, roughly equal, mutually disinterested contractors—rendering invisible infancy, illness, unchosen unequal ties, emotional attunement, and the care labor (acknowledged only quietly by Rawls in Part III!) needed to cultivate a sense of justice.',
         teachingTakeaway:
           'Liberal justice theories presuppose care-formed autonomous equals while omitting dependency, inequality, and emotion from their core architecture.',
+        explanationHi:
+          'Baier दिखाती हैं कि न्याय-केंद्रित सिद्धांत मान लेते हैं कि इंसान मानो मशरूम की तरह अचानक आज़ाद वयस्क पैदा होता है—वे उस पूरी देखभाल और निर्भरता के ढाँचे को नजरअंदाज करते हैं जो वयस्क नागरिक को तैयार करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Contract Prohibition Inversion',
@@ -1613,17 +1813,26 @@ const suite: CourseStudySuite = {
         topic: 'Why We Need "More than Justice": Appropriate Trust as Synthesis',
         sourceAnchor: 'Annette Baier, "The Need for More than Justice" (2000, pp. 89–96)',
         stem: '**Assertion [A]:** Annette Baier argues that feminist ethics must completely abolish concepts of justice, equality, and rights in favor of a pure ethic of emotional care.\n**Reason [R]:** In Baier’s view, care without justice risks parochial favoritism and exploitation of caregivers, while justice without care ignores vulnerability—requiring both perspectives to be integrated through **appropriate, non-exploitative trust**.',
+        stemHi: '**Assertion [A]:** Annette Baier तर्क देती हैं कि नारीवादी नीतिशास्त्र को न्याय, समानता और अधिकारों की अवधारणा को पूरी तरह मिटाकर केवल भावनात्मक देखभाल (*care*) की नैतिकता रखनी चाहिए। **Reason [R]:** Baier की नज़र में बिना न्याय की देखभाल से पक्षपात और देखभाल करने वालों के शोषण का खतरा रहता है, जबकि बिना देखभाल का न्याय कमज़ोरी को अनदेखा करता है—इसलिए दोनों को **उचित, शोषण-रहित विश्वास (*appropriate trust*)** से जोड़ना ज़रूरी है।',
         options: [
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
           '[A] is true, but [R] is false',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की सही व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+          '[A] सही है, लेकिन [R] गलत है',
+        ],
         correctIndex: 2,
         correctExplanation:
           '[A] is false: Baier’s title is deliberately *"The Need for **More than** Justice"*—she insists justice remains indispensable to guard against oppression and caregiver exploitation. [R] accurately captures Baier’s exact integrative thesis: care and justice correct each other’s pathologies and unite via **appropriate, non-exploitative trust**.',
         teachingTakeaway:
           'Baier calls for *integrating* care and justice through appropriate trust—never abolishing justice.',
+        explanationHi:
+          '[A] गलत है क्योंकि Baier के लेख का शीर्षक ही *’More than Justice’* है—वे न्याय को हटाने के नहीं, उसे *पूरा करने* के पक्ष में हैं। [R] उनके दोनों पहलुओं के संतुलित मेल को ठीक-ठीक व्यक्त करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Justice Extremism Trap',
@@ -1656,17 +1865,26 @@ const suite: CourseStudySuite = {
         topic: 'Structural Mapping: Kant vs. Nietzsche vs. Baier',
         sourceAnchor: 'Kant KpV; Nietzsche BGE Parts 5 & 7; Baier "Need for More than Justice"',
         stem: 'Consider three normative architectures:\n- **Model T₁:** Moral normativity requires universalizable rational laws authored by autonomous, mutually independent wills, abstracting from empirical feelings and particular attachments.\n- **Model T₂:** Universalizable equality and anti-suffering norms are symptoms of herd-fear diminishing human rank; higher values demand creative inequality (*Rangordnung*) and the discipline of suffering.\n- **Model T₃:** Impartial rights and equality are necessary moral minimums, yet human vulnerability and relational "second-person" agency require augmenting justice with responsive care and non-exploitative trust.\nWhich attribution is strictly correct?',
+        stemHi: 'तीन नैतिक ढाँचे देखें: **T₁:** नैतिकता के लिए स्वायत्त, एक-दूसरे से स्वतंत्र इच्छाओं द्वारा बनाए गए सार्वभौमिक तार्किक नियम चाहिए जो भावनाओं और निजी लगाव से अलग हों। **T₂:** सार्वभौमिक समानता और दुख मिटाने वाले नियम झुंड-डर के लक्षण हैं; ऊँचे मूल्य रचनात्मक असमानता (*Rangordnung*) और दुख के अनुशासन से बनते हैं। **T₃:** निष्पक्ष अधिकार न्यूनतम ज़रूरत हैं, पर मानवीय कमज़ोरी और रिश्तों की वास्तविकता के लिए न्याय को संवेदनशील देखभाल और शोषण-रहित विश्वास से जोड़ना होगा। इनका सही मिलान कौन-सा है?',
         options: [
           'T₁ = Kantian Deontology; T₂ = Nietzsche (*Beyond Good and Evil* Parts 5 & 7); T₃ = Annette Baier (*The Need for More than Justice*)',
           'T₁ = Nietzsche; T₂ = Annette Baier; T₃ = Kantian Deontology',
           'T₁ = Annette Baier; T₂ = Kantian Deontology; T₃ = J. S. Mill',
           'T₁ = J. S. Mill; T₂ = Nietzsche; T₃ = Strict Kohlbergian Justice',
         ],
+        optionsHi: [
+          'T₁ = Kantian Deontology; T₂ = Nietzsche (*Beyond Good and Evil* Parts 5 & 7); और T₃ = Annette Baier (*The Need for More than Justice*)',
+          'T₁ = Nietzsche; T₂ = Annette Baier; और T₃ = Kantian Deontology',
+          'T₁ = Annette Baier; T₂ = Kantian Deontology; और T₃ = J. S. Mill',
+          'T₁ = J. S. Mill; T₂ = Nietzsche; और T₃ = सख्त Kohlbergian Justice',
+        ],
         correctIndex: 0,
         correctExplanation:
           'T₁ captures Kant’s formal autonomous law; T₂ captures Nietzsche’s critique in *BGE* Parts 5 & 7 (`§§199–203, 221, 225`); and T₃ captures Baier’s relational synthesis of justice, care, and appropriate trust.',
         teachingTakeaway:
           'Nietzsche and Baier both dismantle T₁’s detached universalism, yet diverge sharply—rank and hardness (T₂) vs. shared vulnerability and trust (T₃).',
+        explanationHi:
+          'T₁ Kant के स्वायत्त सार्वभौमिक नियम को, T₂ Nietzsche के *Rangordnung* और दुख-अनुशासन को, तथा T₃ Baier के न्याय + देखभाल + विश्वास के समन्वय को ठीक-ठीक दिखाता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Three-Way Attribution Scramble',
@@ -1701,17 +1919,26 @@ const suite: CourseStudySuite = {
         topic: 'Karaṇīya Mettā Sutta: Moral Prerequisites and Mother–Child Simile',
         sourceAnchor: 'Karaṇīya Mettā Sutta (Khp 9 = Sn 1.8), Piya Tan (1987)',
         stem: 'Which set of statements faithfully reflects the *Karaṇīya Mettā Sutta* (Khp 9 / Sn 1.8)?',
+        stemHi: '*Karaṇīya Mettā Sutta* (Khp 9 / Sn 1.8) की शिक्षा को इनमें से कौन-सा विकल्प सही तरह व्यक्त करता है?',
         options: [
           'Loving-kindness (*mettā*) is restricted exclusively to human beings who have already attained *arahantship*, excluding animals and unseen spirits',
           'The mother–only-child simile teaches partial preference for one’s biological family over strangers and enemies',
           'Because *mettā* is a purely mental wish, everyday moral conduct (*sīla*) and abstaining from minor wrongs are irrelevant to cultivating it',
           'Before radiating boundless *mettā* (like a mother protecting her only child with her life) toward all weak/strong, visible/invisible beings, one cultivates uprightness, gentleness, contentment, and abstains from even the slightest censurable wrong',
         ],
+        optionsHi: [
+          'मैत्री (*mettā*) केवल उन मनुष्यों तक सीमित है जो *arahantship* पा चुके हैं, इसमें जानवर या अदृश्य प्राणी नहीं आते',
+          'इकलौते बच्चे की रक्षा करती माँ का उदाहरण बताता है कि अनजान लोगों के बजाय अपने परिवार से पक्षपात करना चाहिए',
+          'चूँकि *mettā* केवल मानसिक इच्छा है, इसलिए रोज़मर्रा के आचरण (*sīla*) और छोटे दोषों से बचने का कोई महत्व नहीं',
+          'सभी कमज़ोर/ताकतवर, दिखने/न दिखने वाले प्राणियों पर (माँ द्वारा जान की बाज़ी लगाकर इकलौते बच्चे की रक्षा की तरह) असीमित *mettā* फैलाने से पहले, व्यक्ति को सीधापन, कोमलता, संतोष अपनाना और छोटी से छोटी निंदनीय गलती से भी बचना होता है',
+        ],
         correctIndex: 3,
         correctExplanation:
           'The *Karaṇīya Mettā Sutta* opens (vv. 1–3) with 15 moral prerequisites (*sakko, ujū, mudu, santussako*, avoiding even the slightest wrong censured by the wise), extends goodwill to all beings (*tasā vā thāvarā vā*, seen/unseen, near/far), forbids deception/ill-will (*byārosanā paṭighasaññā*), and invokes the mother–only-child simile (v. 7) to express boundless universal protection.',
         teachingTakeaway:
           'In the *Mettā Sutta*, boundless universal loving-kindness grows directly out of rigorous daily *sīla* and non-deception.',
+        explanationHi:
+          '*Mettā Sutta* की शुरुआत (vv. 1–3) ही 15 नैतिक सद्गुणों (*sīla*—सक्षम, सीधा, कोमल, संतुष्ट, बुद्धिमानों द्वारा निंदित छोटे दोष से भी दूर) से होती है, और फिर माँ के उदाहरण के साथ बिना किसी अपवाद के सभी प्राणियों तक मैत्री फैलाने की शिक्षा दी जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Anthropocentric Restriction Trap',
@@ -1744,12 +1971,21 @@ const suite: CourseStudySuite = {
         topic: 'The Four Brahmavihāras and Liberation in the Mettā Sutta',
         sourceAnchor: 'Karaṇīya Mettā Sutta (Sn 1.8), Piya Tan (1987); Miller (1979); Aronson (1980)',
         stem: 'Consider the following statements regarding *mettā* and the *Brahmavihāras* in the *Karaṇīya Mettā Sutta* and Theravāda commentary:\nI. In the complete fourfold *Brahmavihāra* matrix, *mettā* (loving-kindness), *karuṇā* (compassion), *muditā* (sympathetic joy), and *upekkhā* (equanimity) counteract ill-will, cruelty, envy, and partiality/aversion respectively.\nII. Verse 9 of the *Mettā Sutta* designates cultivating this mindfulness of loving-kindness across all four postures as **"this sublime abiding here" (*brahmam etaṃ vihāraṃ*)**.\nIII. The *Mettā Sutta* teaches that cultivating *mettā* aims solely at pleasant social harmony and rebirth in heaven, never at transcending rebirth (*na hi jātu gabbhaseyyaṃ punar eti*).\nWhich statements are correct?',
+        stemHi: '*Karaṇīya Mettā Sutta* और थेरवाद परंपरा में *mettā* व *Brahmavihāras* पर इन कथनों की जाँच करें: I. चारों *Brahmavihāras* में *mettā* (मैत्री), *karuṇā* (करुणा), *muditā* (मुदिता) और *upekkhā* (समता) क्रमशः द्वेष, क्रूरता, ईर्ष्या और राग-द्वेष के पक्षपात को काटते हैं। II. सूत्त का नौवाँ श्लोक चारों मुद्राओं में मैत्री-स्मृति को **’यहाँ का यह श्रेष्ठ निवास’ (*brahmam etaṃ vihāraṃ*)** कहता है। III. *Mettā Sutta* केवल स्वर्ग और सामाजिक शांति के लिए है, इसका पुनर्जन्म से मुक्ति से कोई लेना-देना नहीं। कौन-से कथन सही हैं?',
         options: ['I only', 'I and II only', 'II and III only', 'I, II, and III'],
+        optionsHi: [
+          'केवल I',
+          'केवल I और II',
+          'केवल II और III',
+          'I, II और III तीनों',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements I and II are accurate: Theravāda ethics maps the four *Brahmavihāras* (*mettā, karuṇā, muditā, upekkhā*) against their exact opposite mental defilements, and Sn 1.8 v. 9 explicitly calls *mettā*-mindfulness *brahmaṃ etaṃ vihāraṃ*. Statement III is false: v. 10 declares that combined with *sīla*, insight (*dassana*), and abandoning sensual greed, one **"never comes again to lie in a womb"** (*non-returner* / *nibbāna* trajectory)!',
         teachingTakeaway:
           'In the *Mettā Sutta*, *brahmaṃ vihāraṃ* is not merely worldly harmony—linked with insight (*dassana*) and non-greed, it culminates in transcendence of rebirth.',
+        explanationHi:
+          'कथन I और II बिल्कुल सही हैं। कथन III गलत है क्योंकि श्लोक 10 साफ कहता है कि मिथ्या-दृष्टि छोड़कर, शीलवान और अंतर्दृष्टि (*dassana*) से युक्त होकर कामनाओं से मुक्त होने वाला साधक फिर कभी गर्भ में नहीं लौटता (*na hi jātu gabbhaseyyaṃ punar eti*)।',
         distractorAnalysis: {
           0: {
             trapName: 'Posture & Brahmam-Vihāram Oversight',
@@ -1782,17 +2018,26 @@ const suite: CourseStudySuite = {
         topic: 'Yoga, Kaṣāya, and Sāmparāyika vs. Īryāpatha Āsrava',
         sourceAnchor: 'Umāsvāti, Tattvārtha Sūtra 6.1–4 (Tatia trans. 2007)',
         stem: 'According to Umāsvāti’s *Tattvārtha Sūtra* (`6.1–4`), what distinguishes **sāmparāyika āsrava** (transmigration-binding karmic influx) from **īryāpatha āsrava** (momentary, non-binding influx)?',
+        stemHi: 'Umāsvāti के *Tattvārtha Sūtra* (`6.1–4`) के अनुसार जन्म-मरण में बाँधने वाले **sāmparāyika āsrava** और बिना बंधन वाले क्षणिक **īryāpatha āsrava** में क्या अंतर है?',
         options: [
           'Whether the physical action is performed with the body versus spoken or merely thought in the mind',
           'Whether the external object harmed is a five-sensed mobile animal rather than an immobile plant',
           'Whether the *yoga* (activity of body, speech, or mind) is accompanied by **passions (*kaṣāya*: anger, pride, deceit, greed)** or is **devoid of passions (*akaṣāya*)**',
           'Whether the agent offers Vedic fire-sacrifices in accordance with *śruti* injunctions',
         ],
+        optionsHi: [
+          'कर्म शरीर से किया गया है या केवल वाणी और मन से सोचा गया है',
+          'बाहरी नुकसान पाँच-इंद्रिय वाले चलते जीव को पहुँचा है या स्थिर पौधे को',
+          'क्रिया (*yoga*) **कषाय (*kaṣāya*: क्रोध, मान, माया, लोभ)** के साथ हुई है या **कषाय से पूरी तरह मुक्त (*akaṣāya*)** होकर हुई है',
+          'कर्ता *śruti* के नियमों के अनुसार वैदिक यज्ञ कर रहा है या नहीं',
+        ],
         correctIndex: 2,
         correctExplanation:
           '*Tattvārtha Sūtra* `6.4` (*sakaṣāyākaṣāyayoḥ sāmparāyikeryāpathayoḥ*) explicitly distinguishes them by **kaṣāya** (passions): activity driven by anger, pride, deceit, or greed causes *sāmparāyika* (binding) influx, whereas passionless (*akaṣāya*) activity (such as a *kevalin*’s movement) causes merely *īryāpatha* influx without enduring bondage.',
         teachingTakeaway:
           'Passionate intent (*kaṣāya*)—not bare physical movement (*yoga*)—turns karmic contact into transmigration-binding bondage (`6.4`).',
+        explanationHi:
+          '*Tattvārtha Sūtra* `6.4` (*sakaṣāyākaṣāyayoḥ sāmparāyikeryāpathayoḥ*) साफ करता है कि बाहरी हिलना-डुलना नहीं, बल्कि भीतर का कषाय (*kaṣāya*) ही कर्म को आत्मा में चिपकाकर *sāmparāyika* बंधन बनाता है; बिना कषाय वाली गतिविधि केवल *īryāpatha* होती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Threefold Yoga Confusion',
@@ -1825,17 +2070,26 @@ const suite: CourseStudySuite = {
         topic: 'Tattvārtha Sūtra Ch. 6: Intensity Factors, Avratas, and Compassion',
         sourceAnchor: 'Umāsvāti, Tattvārtha Sūtra Ch. 6 (6.3, 6.7–13; Tatia trans. 2007)',
         stem: '**Assertion [A]:** In *Tattvārtha Sūtra* Chapter 6, Jaina ethics rejects crude physicalism by grading karmic influx according to mental passion intensity (*tīvra-manda-bhāva*), knowing vs. unknowing action (*jñātājñāta*), substratum (*adhikaraṇa*), and effort (*vīrya*), while linking *sātā-vedanīya* (pleasure-bearing) influx to compassion (*anukampā*) for all beings and vow-observers.\n**Reason [R]:** Furthermore, because *śubha* (wholesome) activity produces meritorious *puṇya āsrava* (`6.3`), Jaina ethics regards accumulating *puṇya* through the five *avratas* (non-restraints) as identical to final liberation (*mokṣa*).',
+        stemHi: '**Assertion [A]:** *Tattvārtha Sūtra* Ch. 6 में जैन नीतिशास्त्र स्थूल भौतिकवाद को नकारते हुए कर्म-प्रवाह को कषाय की तीव्रता (*tīvra-manda-bhāva*), जानबूझकर/अनजाने होने (*jñātājñāta*), आधार और प्रयास (*vīrya*) से नापता है, और सभी जीवों व व्रतियों के प्रति करुणा (*anukampā*) को सुखद *sātā-vedanīya* कर्म से जोड़ता है। **Reason [R]:** इसके अलावा, चूँकि *śubha* गतिविधि से पुण्य (*puṇya āsrava*, `6.3`) मिलता है, इसलिए जैन नीतिशास्त्र पाँच *avratas* (असंयम) से पुण्य इकट्ठा करने को ही अंतिम *mokṣa* मानता है।',
         options: [
           '[A] is true, but [R] is false',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
           '[A] is false, but [R] is true',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या है',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की सही व्याख्या नहीं है',
+          '[A] गलत है, लेकिन [R] सही है',
+        ],
         correctIndex: 0,
         correctExplanation:
           '[A] accurately states `6.7` (the four intensity factors) and `6.12/13` (*anukampā* and restraint yielding *sātā-vedanīya*). [R] is doubly false: first, *avratas* (non-restraints: violence, falsehood, stealing, unchastity, possessiveness) cause **demerit/bondage**, NOT *puṇya* (it is the **vratas**—*mahāvrata* and *aṇuvrata*—that eliminate *avratas*); second, even *puṇya* binds the soul in *saṃsāra* and is distinct from *mokṣa* (which requires stoppage *saṃvara* and shedding *nirjarā*).',
         teachingTakeaway:
           'Chapter 6 grades karma by intent/awareness (`6.7`), rewards *anukampā* (`6.12`), condemns the 5 *avratas*, and distinguishes *puṇya* from passionless *mokṣa*.',
+        explanationHi:
+          '[A] सूत्र `6.7` और `6.12/13` का बिल्कुल सही सारांश है। [R] दोहरी गलती करता है: पाँच *avratas* पुण्य नहीं बल्कि *pāpa* लाते हैं, और जैन दर्शन में *puṇya* भी एक बंधन ही है जिसे पार करके कषाय-रहित *mokṣa* मिलता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Puṇya = Mokṣa & Avrata Flip',
@@ -1868,17 +2122,26 @@ const suite: CourseStudySuite = {
         topic: 'Bhagavad Gītā 2.20 and 2.47–50: Ātman, Samatva, and Karmasu Kauśalam',
         sourceAnchor: 'Bhagavad Gītā 2.20, 2.47–50 with Śaṅkara-bhāṣya (Mahadeva Sastri 1901)',
         stem: 'Which synthesis accurately reflects the exact textual teaching of *Bhagavad Gītā* `2.20` and `2.47–50`?',
+        stemHi: '*Bhagavad Gītā* `2.20` और `2.47–50` की मूल शिक्षा को इनमें से कौन-सा विकल्प सही रूप में रखता है?',
         options: [
           'The *Ātman* undergoes subtle birth and decay along with the body (`2.20`), so Arjuna should abandon all action (*akarma*) immediately to avoid karma (`2.47`)',
           'Because one’s *adhikāra* includes control over results (*phala*), *buddhi-yoga* directs the agent to maximize *sukṛta* (merit) while avoiding *duṣkṛta* (`2.50`)',
           'Action driven by fruit-desire (*phalahetavaḥ*) is superior to *buddhi-yoga* because desire energizes *svadharma* (`2.49`)',
           'The *Ātman* is unborn and eternal (`2.20`), one’s *adhikāra* extends to action alone—never to fruits nor inaction (`2.47`)—*samatva* (evenness in success and failure) is Yoga (`2.48`), and *buddhi-yoga* casts off **both** merit (*sukṛta*) and demerit (*duṣkṛta*) (`2.50`)',
         ],
+        optionsHi: [
+          '*Ātman* शरीर के साथ सूक्ष्म जन्म और नाश से गुज़रता है (`2.20`), इसलिए अर्जुन को कर्म छोड़कर *akarma* अपना लेना चाहिए (`2.47`)',
+          'चूँकि व्यक्ति का अधिकार फल पर भी होता है, *buddhi-yoga* पुण्य बढ़ाने और पाप से बचने की सलाह देता है (`2.50`)',
+          'फल की इच्छा से किया गया काम (*phalahetavaḥ*) *buddhi-yoga* से बेहतर है क्योंकि इच्छा *svadharma* को ऊर्जा देती है (`2.49`)',
+          '*Ātman* अजन्मा और शाश्वत है (`2.20`), व्यक्ति का अधिकार केवल कर्म करने तक है—न फल पर, न अकर्मण्यता में (`2.47`); सफलता-विफलता में समभाव (*samatva*) ही योग है (`2.48`), और *buddhi-yoga* पुण्य (*sukṛta*) व पाप (*duṣkṛta*) **दोनों** को छोड़ देता है (`2.50`)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Option D reproduces `2.20` and `2.47–50` faithfully: `2.20` declares *Ātman* unborn (*aja*) and unslain; `2.47` restricts *adhikāra* to *karma* alone while barring both fruit-motive and attachment to *akarma*; `2.48` defines Yoga as *samatva*; and `2.50` declares the *buddhiyukta* casts off **both** *sukṛta* (merit) and *duṣkṛta* (demerit), defining Yoga as *karmasu kauśalam*.',
         teachingTakeaway:
           '*Niṣkāma karma* forbids both fruit-craving and shirking action (*akarma*), grounding equanimity (*samatva*) that transcends both *puṇya* and *pāpa*.',
+        explanationHi:
+          'विकल्प D चारों श्लोकों (`2.20` और `2.47–50`) की सटीक बात रखता है: `2.47` फल की लालसा और काम से भागने (*akarma*) दोनों को रोकता है, `2.48` *samatva* को योग बताता है, और `2.50` समबुद्धि वाले को पुण्य-पाप दोनों से ऊपर उठा देता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Quietistic Akarma & Mortal Ātman Error',
@@ -1911,17 +2174,26 @@ const suite: CourseStudySuite = {
         topic: 'Śaṅkara’s Bhāṣya on Bhagavad Gītā 5.7–12: Tattvavit vs. Karma-Yogin',
         sourceAnchor: 'Bhagavad Gītā 5.7–12 & Śaṅkara-bhāṣya (Mahadeva Sastri 1901)',
         stem: 'How does Śaṅkarācārya’s *Bhāṣya* structurally resolve the relationship between `5.8–9` (*"naiva kiñcit karomīti..."*), `5.10–11` (*"brahmaṇy ādhāya karmāṇi... ātma-śuddhaye"*), and `5.12` (*"śāntim āpnoti naiṣṭhikīm"*) in *Bhagavad Gītā* Chapter 5?',
+        stemHi: 'Śaṅkarācārya का *Bhāṣya* *Bhagavad Gītā* Ch. 5 में `5.8–9` (*’naiva kiñcit karomīti...’*), `5.10–11` (*’brahmaṇy ādhāya karmāṇi... ātma-śuddhaye’*), और `5.12` (*’śāntim āpnoti naiṣṭhikīm’*) के संबंध को किस तरह सुलझाता है?',
         options: [
           'Śaṅkara treats `5.7–12` as proving *jñāna–karma–samuccaya*, arguing that physical *karma* continues forever as a direct co-cause of *mokṣa* alongside *jñāna*',
           'Śaṅkara distinguishes `5.8–9` (the realized *tattvavit / paramārtha-darśin* who knows the Self never acts) from `5.10–12` (the *karma-yogin* dedicating ego-free [*kevalaiḥ*] deeds to Brahman solely for *sattva-śuddhi*, attaining *mokṣa* sequentially via *sattva-śuddhi → jñāna → karma-sannyāsa → śāntim naiṣṭhikīm*)',
           'Śaṅkara interprets *kevalair indriyair* (`5.11`) as proving that liberated sages act solely through physical sense organs detached from any mental awareness',
           'Śaṅkara rejects the lotus-leaf simile (`5.10`) as interpolated by Mīmāṃsā ritualists',
         ],
+        optionsHi: [
+          'Śaṅkara `5.7–12` को *jñāna–karma–samuccaya* का प्रमाण मानते हैं कि कर्म हमेशा ज्ञान के साथ *mokṣa* का सीधा कारण बना रहता है',
+          'Śaṅkara `5.8–9` (तत्त्व को जानने वाले *tattvavit* की दृष्टि कि ’मैं कुछ नहीं करता’) को `5.10–12` (*karma-yogin* जो अहंकार छोड़कर केवल *sattva-śuddhi* के लिए ब्रह्म को कर्म समर्पित करता है) से अलग करते हैं—जिससे क्रमशः *sattva-śuddhi → jñāna → karma-sannyāsa → śāntim naiṣṭhikīm* मिलता है',
+          'Śaṅkara `5.11` के *kevalair indriyair* का अर्थ लगाते हैं कि मुक्त संत बिना किसी मानसिक चेतना के सिर्फ इंद्रियों से काम करते हैं',
+          'Śaṅkara `5.10` के कमल-पत्ते वाले उदाहरण को बाद का जोड़ा हुआ मानते हैं',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In Mahadeva Sastri’s *Śaṅkara-bhāṣya*, Śaṅkara makes a surgical distinction: **`5.8–9`** articulates the vision of the **tattvavit** (*paramārtha-darśin*, one established in Self-knowledge) seeing non-agency (*naiva kiñcit karomi*); **`5.10–12`** guides the **karma-yogin**, where *kevalaiḥ* means *"free from egoistic ’mine’-appropriation"* (across body, mind, intellect, and senses) and *ātma-śuddhaye* means **sattva-śuddhi** (mental purity), leading sequentially through *jñāna* and *sannyāsa* to *śāntim naiṣṭhikīm* (`5.12`).',
         teachingTakeaway:
           'Śaṅkara guards Advaita against *samuccaya* by separating *tattvavit* (`5.8–9`) from *karma-yogin* (`5.10–12`), using *sattva-śuddhi* as the bridge to *jñāna*.',
+        explanationHi:
+          'Advaita में ज्ञान और कर्म का सीधा मेल (*samuccaya*) न होने देने के लिए Śaṅkara `5.8–9` को *tattvavit* (ज्ञानी) का अनुभव बताते हैं और `5.10–12` को साधक *karma-yogin* की अवस्था, जहाँ कर्म *sattva-śuddhi* करके *jñāna* का रास्ता तैयार करता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Samuccayavāda Misattribution',
@@ -1959,6 +2231,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 1 Match: Aristotle & Kant — Core Ethical Architecture',
         instruction:
           'Match each Aristotelian or Kantian concept in List I with its exact canonical specification in List II.',
+        instructionHi:
+          'List I के हर Aristotelian या Kantian सिद्धांत को List II में उसकी सटीक परिभाषा से मिलाइए।',
         columnAHeader: 'Concept / Principle',
         columnBHeader: 'Canonical Philosophical Specification',
         pairs: [
@@ -1968,6 +2242,8 @@ const suite: CourseStudySuite = {
             right: 'Activity of soul in accordance with virtue across a complete life',
             rationale:
               'Aristotle defines the human good via the *ergon* argument not as dormant possession (*hexis*) or pleasure, but *psychēs energeia kat’ aretēn* in a complete life (*en biō teleiō*).',
+            rationaleHi:
+              'Aristotle *eudaimonia* को कोई निष्क्रिय स्थिति या सुख नहीं, बल्कि पूरे जीवन भर सद्गुण के अनुसार आत्मा की सक्रिय गतिविधि मानते हैं (*NE* I.7)।',
           },
           {
             id: 'u1_m1_p2',
@@ -1975,6 +2251,8 @@ const suite: CourseStudySuite = {
             right: 'Situational mean calibrated by phronimos; extreme (akrotēs) in excellence',
             rationale:
               'Unlike an arithmetic midpoint (6 between 2 and 10), moral virtue hits the mean relative to us (*Milo* vs. beginner), standing as an extreme with respect to what is best (`1107a6–8`).',
+            rationaleHi:
+              '*Mesotēs pros hēmas* (*NE* II.6) कोई गणितीय बीच का अंक नहीं, बल्कि *phronimos* द्वारा तय स्थिति-सापेक्ष संतुलन और गुण में शिखर (*akrotēs*) है।',
           },
           {
             id: 'u1_m1_p3',
@@ -1982,6 +2260,8 @@ const suite: CourseStudySuite = {
             right: 'Deriving good/evil strictly after and through the Moral Law',
             rationale:
               'Determining "the good" prior to the moral law forces the will to seek empirical pleasure in that object (heteronomy); Kant reverses this order in Analytic Ch. 2.',
+            rationaleHi:
+              'Kant का *Methodenparadox* (`Ak. 5:62–65`) *heteronomy* रोकने के लिए कहता है कि ’अच्छा-बुरा’ नैतिक नियम के बाद तय होता है, पहले नहीं।',
           },
           {
             id: 'u1_m1_p4',
@@ -1989,6 +2269,8 @@ const suite: CourseStudySuite = {
             right: 'Law of nature serving as formal Typus for testing concrete maxims',
             rationale:
               'Because no sensible imagination-schema exists for a supersensible moral law, understanding supplies universal natural lawfulness as the *Typus*, avoiding empiricism and mysticism.',
+            rationaleHi:
+              'नैतिक नियम के लिए इंद्रियों का कोई *schema* न होने से Kant *Typik* में प्रकृति के नियम के रूप को *Typus* बनाकर उदाहरण जाँचते हैं (`5:67–71`)।',
           },
           {
             id: 'u1_m1_p5',
@@ -1996,6 +2278,8 @@ const suite: CourseStudySuite = {
             right: 'Endless progress (progressus in infinitum) toward complete holiness',
             rationale:
               'No sensible rational being achieves complete conformity of will with the moral law (*Heiligkeit*) at any instant, requiring infinite personal duration to realize the supreme condition of the Highest Good.',
+            rationaleHi:
+              'सीमित जीवन में पूर्ण पवित्रता (*Heiligkeit*) तक न पहुँच पाने के कारण Kant *Highest Good* की शर्त के रूप में आत्मा की अनंत प्रगति (अमरता) *postulate* करते हैं।',
           },
         ],
       },
@@ -2006,6 +2290,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 2 Match: Mill & Williams — Utilitarian Theory & Critique',
         instruction:
           'Match each concept from Mill (*Utilitarianism* Ch. 2–3) or Williams (*Morality* Ch. 11) in List I with its exact function in List II.',
+        instructionHi:
+          'List I के Mill (*Utilitarianism* Ch. 2–3) और Williams (*Morality* Ch. 11) के सिद्धांतों को List II में उनके काम से मिलाइए।',
         columnAHeader: 'Utilitarian / Critical Concept',
         columnBHeader: 'Precise Philosophical Role',
         pairs: [
@@ -2015,6 +2301,8 @@ const suite: CourseStudySuite = {
             right: 'Experienced preference for higher pleasures irrespective of moral duty',
             rationale:
               'Only those equally acquainted with both higher and lower pleasures adjudicate qualitative superiority—preferring Socratic dissatisfaction over foolish satisfaction without moral coercion.',
+            rationaleHi:
+              'दोनों सुखों को जानने वाले *competent judges* की बिना कर्तव्य-दबाव वाली पसंद से Mill Ch. 2 में ऊँचे सुखों की गुणवत्ता साबित करते हैं।',
           },
           {
             id: 'u2_m1_p2',
@@ -2022,6 +2310,8 @@ const suite: CourseStudySuite = {
             right: 'Pre-computed historical rules ("Nautical Almanac") guiding routine conduct',
             rationale:
               'Mill answers the "no time to calculate" objection by pointing to rules accumulated over human history, invoking the first principle of utility primarily when secondary rules clash.',
+            rationaleHi:
+              '*Secondary principles* (’Nautical Almanac’) इतिहास से बने नियम हैं जो रोज़मर्रा में हर कदम पर गणना करने से बचाते हैं, जब तक नियमों में टकराव न हो।',
           },
           {
             id: 'u2_m1_p3',
@@ -2029,6 +2319,8 @@ const suite: CourseStudySuite = {
             right: 'Conscience anchored in the natural desire for unity with fellow creatures',
             rationale:
               'Unlike external rewards or divine fear, the internal sanction is an inward pain upon violating duty rooted in humanity’s expanding social sympathy.',
+            rationaleHi:
+              'Mill Ch. 3 का *internal sanction* बाहरी डर के बजाय साथी मनुष्यों के साथ एकता की प्राकृतिक सामाजिक भावना से जुड़ी अंतरात्मा है।',
           },
           {
             id: 'u2_m1_p4',
@@ -2036,6 +2328,8 @@ const suite: CourseStudySuite = {
             right: 'Equating what I do with what I allow others to do via preventable omission',
             rationale:
               'Impersonal consequentialism erases moral asymmetry between my own agency and outcomes brought about by others that I could have prevented.',
+            rationaleHi:
+              'Williams की *negative responsibility* बताती है कि परिणामवाद मेरे खुद किए काम और दूसरों के न रोके गए काम के बीच का फर्क मिटा देता है।',
           },
           {
             id: 'u2_m1_p5',
@@ -2043,6 +2337,8 @@ const suite: CourseStudySuite = {
             right: 'Coherence of agency rooted in identity-defining ground projects',
             rationale:
               'Williams argues consequentialism alienates agents by demanding they treat their deepest personal commitments merely as disposable variables in aggregate optimization.',
+            rationaleHi:
+              '*Personal integrity* व्यक्ति के उन गहरे *ground projects* के साथ जुड़ाव का नाम है जिन्हें उपयोगितावादी हिसाब तोड़ देता है।',
           },
         ],
       },
@@ -2053,6 +2349,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 3 Match: Nietzsche & Baier — Critiques of Normative Ethics',
         instruction:
           'Match each concept in Nietzsche (*Beyond Good and Evil* Parts 5 & 7) or Baier (*The Need for More than Justice*) in List I with its precise meaning in List II.',
+        instructionHi:
+          'List I के Nietzsche और Baier के विचारों को List II में उनके सही अर्थ से मिलाइए।',
         columnAHeader: 'Critical Term / Idea',
         columnBHeader: 'Philosophical Diagnosis or Proposal',
         pairs: [
@@ -2062,6 +2360,8 @@ const suite: CourseStudySuite = {
             right: 'European universalist ethics born of herd-fear elevating pity and equality',
             rationale:
               'Nietzsche diagnoses Christian, Kantian, democratic, and utilitarian universalism as variants of herd-animal morality condemning dangerous individual excellence.',
+            rationaleHi:
+              '*Heerdenthier-Moral* (`BGE §§199–202`) दया और बराबरी वाली उस यूरोपीय नैतिकता पर हमला है जो ताकतवर व्यक्तियों के डर से पैदा हुई।',
           },
           {
             id: 'u3_m1_p2',
@@ -2069,6 +2369,8 @@ const suite: CourseStudySuite = {
             right: 'Nietzschean counter-ideal against utilitarian/hedonistic pain elimination',
             rationale:
               'Dismissing hedonism, pessimism, and utilitarianism as shallow foreground philosophies, §225 argues great suffering alone forged all human elevation.',
+            rationaleHi:
+              '*BGE §225* में दुख मिटाने वाले सुखवाद और उपयोगितावाद के उलट Nietzsche कहते हैं कि बड़े दुख के अनुशासन से ही मानवीय उत्थान हुआ है।',
           },
           {
             id: 'u3_m1_p3',
@@ -2076,6 +2378,8 @@ const suite: CourseStudySuite = {
             right: 'Free spirits’ uncompromising intellectual honesty and inward self-scrutiny',
             rationale:
               'Nietzsche names probity (*Redlichkeit*) "our virtue," turning psychological rigor inward to strip away comforting metaphysical self-deceptions.',
+            rationaleHi:
+              '*Redlichkeit* (`BGE §§227–230`) मुक्त आत्माओं की वह कठोर बौद्धिक ईमानदारी है जो हर आरामदायक भ्रम को चीरकर खुद की जाँच करती है।',
           },
           {
             id: 'u3_m1_p4',
@@ -2083,6 +2387,8 @@ const suite: CourseStudySuite = {
             right: 'Responsiveness to concrete vulnerability within unequal, unchosen relations',
             rationale:
               'Contrasted with Kohlbergian/Rawlsian contract-equality, care centers nurturing ties like parenting, illness, and dependency neglected by justice-only theory.',
+            rationaleHi:
+              '*Care perspective* बराबर अनुबंध के बजाय बचपन, बीमारी और बिना चुने असमान रिश्तों में कमज़ोरी सँभालने पर केंद्रित होता है।',
           },
           {
             id: 'u3_m1_p5',
@@ -2090,6 +2396,8 @@ const suite: CourseStudySuite = {
             right: 'Non-exploitative moral bridge uniting fair boundaries with responsive care',
             rationale:
               'Baier avoids replacing justice with exploitative care by proposing morally decent trust among "second persons," needing both rights-limits and caring attentiveness.',
+            rationaleHi:
+              'Baier का *appropriate trust* ऐसा नैतिक पुल है जो *justice* की सीमाओं और *care* की संवेदनशीलता को बिना शोषण के जोड़ता है।',
           },
         ],
       },
@@ -2100,6 +2408,8 @@ const suite: CourseStudySuite = {
         title: 'Unit 4 Match: Buddhist, Jaina & Bhagavad Gītā Ethical Categories',
         instruction:
           'Match each Indian ethical concept in List I with its exact canonical definition in List II.',
+        instructionHi:
+          'List I के हर भारतीय नैतिक विचार को List II में उसकी सटीक शास्त्रीय परिभाषा से मिलाइए।',
         columnAHeader: 'Indian Ethical Term',
         columnBHeader: 'Textual Definition & Role',
         pairs: [
@@ -2109,6 +2419,8 @@ const suite: CourseStudySuite = {
             right: 'Boundless protective goodwill like a mother shielding her only child',
             rationale:
               'Inaugurating *brahmaṃ etaṃ vihāraṃ*, *mettā* radiates non-hostile goodwill toward all beings (*tasā/thāvarā*, near/far, seen/unseen) built on pure *sīla*.',
+            rationaleHi:
+              'शुद्ध *sīla* पर टिकी *mettā* माँ द्वारा इकलौते बच्चे की रक्षा करने की तरह दिखने-न दिखने वाले सभी प्राणियों तक असीमित मैत्री फैलाती है।',
           },
           {
             id: 'u4_m1_p2',
@@ -2116,6 +2428,8 @@ const suite: CourseStudySuite = {
             right: 'Impartial equanimity countering clinging (rāga) and aversion (paṭigha)',
             rationale:
               'Completing *mettā, karuṇā,* and *muditā*, *upekkhā* stabilizes boundless goodwill without partial attachment or emotional bias.',
+            rationaleHi:
+              'चौथा *Brahmavihāra* यानी *upekkhā* राग और द्वेष से ऊपर उठकर मैत्री, करुणा और मुदिता को बिना किसी पक्षपात के संतुलित रखता है।',
           },
           {
             id: 'u4_m1_p3',
@@ -2123,6 +2437,8 @@ const suite: CourseStudySuite = {
             right: 'Instantaneous, non-binding karmic contact from passionless (akaṣāya) activity',
             rationale:
               'When activity (*yoga*) is completely free of anger, pride, deceit, and greed (*akaṣāya*), karma touches and drops off immediately without binding transmigration.',
+            rationaleHi:
+              'बिना कषाय (*akaṣāya*) के होने वाली गतिविधि से केवल क्षणिक *īryāpatha āsrava* होता है जो तुरंत झड़ जाता है और बंधन नहीं बनाता (*TS* `6.4`)।',
           },
           {
             id: 'u4_m1_p4',
@@ -2130,6 +2446,8 @@ const suite: CourseStudySuite = {
             right: 'Transmigration-binding karmic influx propelled by passions (kaṣāya)',
             rationale:
               'Activity accompanied by *kaṣāya* and the 5 *avratas* sticks to the soul into enduring bondage, scaled by intensity (*tīvra-manda-bhāva*) and awareness.',
+            rationaleHi:
+              'कषाय और *avratas* से जुड़ा काम *sāmparāyika āsrava* लाता है जो तीव्रता और जानकारी के अनुसार आत्मा को जन्म-मरण में बाँधता है (`6.4–7`)।',
           },
           {
             id: 'u4_m1_p5',
@@ -2137,6 +2455,8 @@ const suite: CourseStudySuite = {
             right: 'Purification of mind through Brahman-dedicated, ego-free karma-yoga',
             rationale:
               'Śaṅkara glosses *ātma-śuddhaye* (`5.11`) as *sattva-śuddhi*—the purifying result of selfless action (*kevalair indriyair*) preparing the aspirant for liberating *jñāna* (`5.12`).',
+            rationaleHi:
+              'Śaṅkara *BG* `5.11` के *ātma-śuddhaye* को *sattva-śuddhi* कहते हैं—यानी ब्रह्म-समर्पित कर्म-योग से मन साफ होकर *jñāna* और शांति (`5.12`) लाता है।',
           },
         ],
       },
@@ -2155,6 +2475,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Aristotle’s distinction between an *arithmetic mean* and the *mean relative to us* (*meson pros hēmas*) in *Nicomachean Ethics* Book II.6, and clarify why certain actions and passions admit of no mean.',
+        questionHi:
+          '*Nicomachean Ethics* Book II.6 में Aristotle के *arithmetic mean* और *mean relative to us* (*meson pros hēmas*) का फर्क समझाइए, तथा स्पष्ट कीजिए कि कुछ कर्मों और भावनाओं में कोई *mean* क्यों नहीं होता।',
         keyTermsToInclude: ['Meson pros hēmas', 'Arithmetic mean', 'Milo the wrestler', 'Akrotēs', 'Phronimos'],
         answerOutline: [
           'Define the arithmetic mean in the object (equidistant between extremes, e.g., 6 between 2 and 10) vs. *meson pros hēmas*.',
@@ -2163,6 +2485,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *Nicomachean Ethics* II.6 (`1106a26–1107a27`), Aristotle rejects equating moral virtue with mechanical moderation by separating the **mean in the object** (arithmetic mean) from the **mean relative to us (*meson pros hēmas*)**. An arithmetic mean sits identically equidistant from two extremes regardless of context: six pounds is halfway between ten and two. However, if ten pounds of food is too much for anyone and two is too little, a trainer does not prescribe six pounds blindly—she gives far more to **Milo the wrestler** than to a beginner (`1106b1–7`).\n\nMoral virtue therefore hits *to meson pros hēmas*: feeling and acting at the right times, about the right things, toward the right people, for the right motive, and in the right way—determined by reason (*logos*) as the **person of practical wisdom (*phronimos*)** determines it (`1106b21–23, 1106b36–1107a2`). Crucially, Aristotle notes that while virtue is a mean in essence (*kat’ ousian*), with respect to what is best and right (*kata to ariston*) it is an **extreme (*akrotēs*, `1107a6–8`)**—never tepid mediocrity.\n\nFinally, Aristotle explicitly blocks relativism by denying any mean to intrinsically bad passions (**spite, shamelessness, envy**) and actions (**adultery, theft, murder**, `1107a8–17`). Their very names imply vice; asking how to commit adultery or murder "moderately" is logically absurd.',
+        simpleAnswerHi:
+          'इस 5-नंबर के उत्तर की शुरुआत *arithmetic mean* (जो हर परिस्थिति में ठीक बीच की संख्या होती है, जैसे 2 और 10 के बीच 6) और *meson pros hēmas* (जो व्यक्ति व स्थिति के अनुसार बुद्धि व *phronimos* द्वारा तय होता है) के अंतर से करें। पहलवान Milo और शुरुआती खिलाड़ी के खाने का उदाहरण देकर समझाएँ कि 6 पाउंड खाना सबके लिए एक जैसा ठीक नहीं हो सकता। अंत में यह ज़रूरी मोड़ जोड़ें कि स्वरूप से बीच का (*mesotēs kat’ ousian*) होने पर भी सद्गुण श्रेष्ठता में शिखर (*akrotēs*) है, और *moicheia* (व्यभिचार), *klopē* (चोरी), *androphonia* (हत्या) या ईर्ष्या जैसे काम खुद में बुरे होने से उनमें कोई मध्य मार्ग नहीं होता।',
         examinerNote:
           'Reward exact distinction between arithmetic mean and *meson pros hēmas*, the Milo illustration, the *akrotēs* twist, and citing un-meanable acts (*moicheia, klopē, androphonia*).',
         sourceAnchor: 'Aristotle, Nicomachean Ethics II.6 (1106a26–1107a27)',
@@ -2175,6 +2499,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Kant’s *Paradox of Method* (*Methodenparadox*) and the role of the *Typic of Pure Practical Judgment* in Chapter 2 of the Analytic of the *Critique of Practical Reason* (`Ak. 5:57–71`).',
+        questionHi:
+          'Kant की *Critique of Practical Reason* (`Ak. 5:57–71`) के Analytic Chapter 2 में **Paradox of Method (*Methodenparadox*)** और **Typic of Pure Practical Judgment** की भूमिका का विश्लेषण कीजिए।',
         keyTermsToInclude: [
           'Methodenparadox',
           'Das Wohl vs. das Gute',
@@ -2190,6 +2516,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Clarifying Moral Objects (*Wohl* vs. *Gute*, `Ak. 5:57–62`):** In Analytic Chapter 2 of the *Critique of Practical Reason* ("On the Concept of an Object of Pure Practical Reason"), Kant first dismantles an ambiguity in ordinary moral vocabulary. While English blurs "good," German strictly separates **das Wohl / das Übel** (well-being / ill-being—empirical sensations of pleasure or pain tied to inclination) from **das Gute / das Böse** (moral good / evil—necessarily referred to the **will** insofar as it is determined by the law of reason to adopt an object). An object of pure practical reason is thus an effect possible through freedom.\n\n**2. The *Methodenparadox* (`Ak. 5:62–65`):** Against critics of his *Groundwork* who complained he began with the moral law instead of first defining "the good," Kant articulates the **Paradox of Method**: *"The concept of good and evil must **not** be determined before the moral law (for which, as it would seem, this concept would have to be made the basis), but only (as was done here) **after** it and **by means of** it."* Kant’s diagnosis of all prior moral philosophy (Epicurean pleasure, Wolffian perfection, Hutcheson’s moral feeling, Crusius’s divine will) turns on this reversal. If an ethicist first posits some material object as "the good" and defines duty as pursuing that object, the will’s determining ground can only be anticipated pleasure or satisfaction in that object’s existence. Because pleasure is empirical and contingent, every such system collapses into **heteronomy**—capable at best of hypothetical counsels, never universal, categorical moral necessity (`Ak. 5:63–65`). Only by starting from the formal lawfulness of pure practical reason (**autonomy**, grounded in the *Faktum der Vernunft*) can *das Gute* emerge as an unconditional *a priori* object, ordered under the **Categories of Freedom** (`Ak. 5:66`).\n\n**3. The *Typik* of Pure Practical Judgment (`Ak. 5:67–71`):** Once the moral law precedes the good, a delicate problem of application arises: how can a supersensible idea of reason (morally good maxim) be applied to a concrete empirical action occurring in space and time? In the first *Critique*, pure understanding bridges concepts to sensory appearances via a transcendental **schema** of the imagination (time-determinations). Yet the moral law corresponds to **no sensible intuition** and therefore possesses **no schema** (`Ak. 5:69`). Kant resolves this gap via the **Typic of Pure Practical Judgment**: pure understanding supplies a **type (*Typus*)** of the moral law—namely, the bare **form of lawfulness in general** borrowed from a **law of nature**. The agent asks: *"If the action you propose were to take place by a law of the nature of which you were yourself a part, could you regard it as possible through your will?"* (`Ak. 5:69`).\n\n**4. Guarding Against Twin Errors:** This **rationalism of judgment** avoids two deadly extremes (`Ak. 5:70–71`): **empiricism of practical reason** (which reduces moral goodness to natural consequences, utility, or inclination) and **mysticism of practical reason** (which treats the moral symbol as an actual schema, hallucinating direct supersensible intuition of an invisible kingdom of God). Using physical nature strictly as a formal *type* preserves moral purity while enabling concrete judgment.',
+        simpleAnswerHi:
+          'इस 10-नंबर के उत्तर को तीन स्पष्ट भागों में लिखें। पहले Kant का भाषायी अंतर समझाएँ कि कैसे इंद्रियों का सुख-दुख (*das Wohl / das Übel*) नैतिक अच्छे-बुरे (*das Gute / das Böse*, जो तर्क से तय इच्छा से जुड़ा है) से अलग है (`5:57–62`)। दूसरे भाग में *Methodenparadox* (`5:62–65`) रखें कि अगर नैतिक नियम से *पहले* ’अच्छा’ तय कर लिया जाए तो इच्छा उस वस्तु के सुख की गुलाम होकर *heteronomy* में फँस जाएगी, इसलिए नियम हमेशा पहले आता है। तीसरे भाग में बताएँ कि इंद्रिय-जगत के बाहर कोई *schema* न होने से *Typik* (`5:67–71`) प्रकृति के नियम की सार्वभौमिकता को *Typus* बनाकर हमें अनुभववाद और रहस्यवाद दोनों से बचाता है।',
         examinerNote:
           'Top scripts trace the exact causal link between pre-law "good" and heteronomy (`5:63–64`), distinguish *Schema* (imagination/time) from *Typus* (understanding/form of natural law), and name both errors blocked by the *Typik* (empiricism and mysticism).',
         sourceAnchor: 'Kant, Critique of Practical Reason, Analytic Ch. 2 (Ak. 5:57–71)',
@@ -2202,6 +2530,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically compare Aristotle’s teleological grounding of *eudaimonia* (*Nicomachean Ethics* I.1–5, I.7, II.1–6) with Kant’s resolution of the Antinomy of Practical Reason and Postulates of Pure Practical Reason (*Critique of Practical Reason*, Dialectic Ch. 2 §§I–VI). How do both thinkers confront the tension between virtue and happiness?',
+        questionHi:
+          'Aristotle द्वारा *eudaimonia* की उद्देश्यपरक नींव (*NE* I.1–5, I.7, II.1–6) और Kant द्वारा व्यावहारिक तर्क की अंतर्विरोध-समस्या व *Postulates* (*KpV*, Dialectic Ch. 2 §§I–VI) के समाधान की आलोचनात्मक तुलना कीजिए। दोनों सद्गुण और सुख के तनाव को कैसे सुलझाते हैं?',
         keyTermsToInclude: [
           'Eudaimonia / Ergon',
           'Hexis prohairetikē',
@@ -2220,6 +2550,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Shared Philosophical Problem:** At first glance, Aristotle and Kant occupy opposite poles of Western moral philosophy: Aristotle grounds ethics teleologically in human flourishing (*eudaimonia*) shaped by habituated character (*ethos*), whereas Kant grounds ethics deontologically in an *a priori* moral law independent of all empirical inclination (*Methodenparadox*). Yet when the dust settles, both thinkers confront the identical existential crisis: **virtue alone does not automatically guarantee happiness in a world governed by physical contingency**. Examining how Aristotle integrates fortune inside mortal *eudaimonia* while Kant projects the union of virtue and proportionate happiness into the noumenal **Highest Good (*das höchste Gut*)** illuminates the deepest dividing line between ancient virtue ethics and modern critical deontology.\n\n**2. Aristotle’s Immanent Teleology (*NE* I.1–5, I.7, II.1–6):** Aristotle begins from human purposiveness: every craft, inquiry, action, and choice aims at some good (`1094a1–2`), organized beneath the architectonic science of *politikē* (`1094a26–b11`). Eliminating the slavish life of enjoyment (*apolaustikos*), superficial honor (*timē*—dependent on conferrers rather than the possessor), mere unexercised virtue (*hexis* while asleep), and instrumental wealth (*chrēmatistēs*, `1095b14–1096a10`), Aristotle anchors the most complete (*teleiotaton*) and self-sufficient (*autarkes*) good in his **Function (*ergon*) Argument** (`1097b22–1098a20`). Setting aside plant nutrition and animal perception, the uniquely human *ergon* is an active life of the rational soul (*praktikē tis tou logon echontos*). *Eudaimonia* is thus **activity of soul in accordance with virtue (*psychēs energeia kat’ aretēn*)** across a complete life (*en biō teleiō*). Book II unpacks this virtue as a **hexis prohairetikē** acquired through habituation (*ethos*, distinct from intellectual teaching *didaskalia*) and calibrated by *phronēsis* to hit the **mean relative to us (*meson pros hēmas*)**—an intermediate in essence yet an extreme (*akrotēs*) in excellence (`1106b36–1107a8`). Crucially, because *eudaimonia* is *energeia* in the empirical polis (`1099a31–b8`), virtuous activity inherently delights the lover of the noble (*philokalos*), yet still requires external goods (*ektos agatha*—friends, resources, security) as instruments (*organa*) and remains vulnerable to catastrophic misfortune—precisely the anxiety raised by Solon’s warning at `1100a10`.\n\n**3. Kant’s Rupture and the Synthetic *Highest Good* (`Ak. 5:110–113`):** Kant’s *Critique of Practical Reason* begins by forbidding Aristotle’s starting point. In the Preface (`Ak. 5:3–14`) and Analytic Ch. 2 (`Ak. 5:57–71`), Kant insists that freedom is the *ratio essendi* of the moral law while the moral law is the *ratio cognoscendi* of freedom (`5:4n`). By his **Methodenparadox** (`5:62–65`), defining an ultimate good *before* the moral law reduces ethics to empirical heteronomy; only the pure universal form of law (tested via the natural-law *Typik*, `5:67–71`) determines *das Gute*. Yet in **Dialectic Ch. 2 (`Ak. 5:110–134`)**, Kant acknowledges that pure practical reason still seeks an unconditioned totality for its object: **das höchste Gut** (the Highest Good). Here Kant criticizes Greek schools—Epicureans (who collapsed virtue into prudence for happiness) and Stoics (who collapsed happiness into self-consciousness of virtue)—for forcing an *analytic* identity between two heterogeneous concepts (`5:111–113`). Virtue (*Tugend*) is the **supreme good (*supremum*)**, the unconditioned condition of worthiness to be happy; yet the **complete good (*consummatum*)** requires **virtue united with happiness in exact proportion to morality** (`5:110–111`).\n\n**4. Antinomy, Critical Resolution, and the Postulates (`Ak. 5:113–134`):** Because virtue and happiness are linked **synthetically** as cause and effect, pure practical reason confronts an **Antinomy (§I, `5:113–114`)**: either (1) desire for happiness causes maxims of virtue, or (2) maxims of virtue efficiently cause happiness. Thesis (1) destroys morality outright, while Thesis (2) fails within mechanical nature, threatening to render the Moral Law *"fantastic and directed to empty imaginary ends."* In **§II (`5:114–119`)**, Kant resolves the Antinomy via transcendental idealism: Thesis (1) is **absolutely false**, whereas Thesis (2) is **only conditionally false**—false *if* we confine human existence to sensible appearances (*phenomena*), yet genuinely possible *if* we recognize our noumenal membership in an intelligible world mediated by a moral author of nature! Invoking **the Primacy of Pure Practical Reason (§III, `5:119–121`)**—whereby speculative reason must accept practical presuppositions uncontradicted by theoretical reason—Kant derives two further postulates alongside Freedom (`5:132`): **(a) Immortality of the Soul (§IV, `5:122–124`):** complete conformity of will with the moral law (**holiness**, *Heiligkeit*) is unattainable in finite sensible existence, requiring an **endless progress (*progressus in infinitum*)** possible only through enduring personal existence; **(b) Existence of God (§V, `5:124–132`):** because moral agents are not the physical cause of nature, proportionality between morality and happiness presupposes an omniscient, omnipotent, just, and benevolent moral author of nature. Crucially, **§V–VI (`5:125–134`)** guard against heteronomy: duty never rests on God’s reward or punishment (morality leads *to* religion, not religion *to* morality), and the postulates are **practical presuppositions**, never theoretical dogmas expanding speculative science.\n\n**5. Comparative Critical Evaluation:** Aristotle and Kant thus reveal complementary strengths and vulnerabilities. **Aristotle’s strength** is psychological realism and immanent integration: *eudaimonia* unites reason, habituated emotion, friendship, and civic life without splitting human nature into warring noumenal duty and phenomenal inclination; yet Aristotle must concede that severe bad luck can mar even a virtuous citizen’s flourishing (`1100a10`), and his *ergon* teleology faces modern anti-essentialist doubts. **Kant’s strength** is inviolable moral dignity: no stroke of bad luck or tyrant can strip a dutiful will of *supremum* moral worth, and his *Methodenparadox* insulates justice against self-serving expediency. Yet critics note that Kant purchases harmony between virtue and happiness only at a high metaphysical cost—postulating immortality and God to heal a rift created by separating *das Gute* from *das Wohl* in the first place. Ultimately, reading Unit 1’s two masters together exposes the enduring polarity of ethics: whether moral goodness flourishes naturally inside perfected human nature (*aretē*), or stands sovereign above empirical nature by legislative freedom (*Autonomie*).',
+        simpleAnswerHi:
+          'इस 20-नंबर के निबंध में पहले दोनों की साझा समस्या रखें कि नैतिक चरित्र और जीवन की खुशी का रिश्ता क्या है? Aristotle वाले हिस्से में लक्ष्यों के पदानुक्रम, *ergon* तर्क, *eudaimonia* (सद्गुणी सक्रियता + बाहरी साधन `organa` और `1100a10`), *hexis* और *mesotēs* को लिखें। Kant वाले हिस्से में *Methodenparadox* से शुरू करके *Highest Good* के दो रूप (*supremum* = केवल सद्गुण बनाम *consummatum* = सद्गुण + अनुपातिक सुख), *Antinomy* (§I), *noumenal* समाधान (§II), व्यावहारिक तर्क की प्राथमिकता (§III), और अमरता व ईश्वर के *Postulates* (§§IV–V) स्पष्ट करें। अंत में तुलना करें कि Aristotle इसी जीवन में *polis* के भीतर स्वाभाविक सामंजस्य खोजते हैं जबकि Kant कर्तव्य की स्वायत्तता बचाकर अनुपातिक मेल को परलोक के व्यावहारिक विश्वास पर रखते हैं।',
         examinerNote:
           '20-mark excellence requires equal textual mastery of Aristotle (`ergon`, `hexis`, `mesotēs`, `organa`, `1100a10`) AND Kant (`Methodenparadox`, `supremum` vs. `consummatum`, §I–II Antinomy distinction between absolutely vs. conditionally false, §III–VI postulates without heteronomy), culminating in genuine comparative critique.',
         sourceAnchor: 'Aristotle NE I.1–5, I.7, II.1–6; Kant KpV Preface, Intro, Analytic Ch. 2, Dialectic Ch. 2 §§I–VI',
@@ -2234,6 +2566,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain J. S. Mill’s *Competent Judges* test for qualitative superiority among pleasures and show how it answers the charge that utilitarianism is "a doctrine worthy only of swine" (*Utilitarianism*, Ch. 2).',
+        questionHi:
+          'J. S. Mill के **Competent Judges** परीक्षण को समझाइए और दिखाइए कि कैसे यह इस आरोप का जवाब देता है कि उपयोगितावाद ’सूअरों के लायक सिद्धांत’ (*a doctrine worthy only of swine*) है (*Utilitarianism*, Ch. 2)।',
         keyTermsToInclude: ['Qualitative hedonism', 'Competent judges', 'Irrespective of moral obligation', 'Socrates dissatisfied', 'Infirmity of character'],
         answerOutline: [
           'State the "doctrine worthy only of swine" objection aimed at Benthamite quantitative hedonism.',
@@ -2242,6 +2576,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Early critics attacked utilitarianism as **"a doctrine worthy only of swine"** because treating pleasure as the sole intrinsic good seemed to reduce human life to animal sensations. While Jeremy Bentham evaluated pleasures purely by **quantity** (intensity, duration, etc.), J. S. Mill rescues utilitarianism in *Utilitarianism* Chapter 2 by introducing **qualitative hedonism**: *"some kinds of pleasure are more desirable and more valuable than others."* Intellectual, imaginative, and moral pleasures enjoy intrinsic superiority in *quality* over bodily sensations.\n\nTo avoid arbitrary elitism, Mill tests quality empirically through **competent judges**: of two pleasures, whichever is markedly preferred by **all or almost all who have experience of both**—**irrespective of any feeling of moral obligation**—is qualitatively superior. When those acquainted with both give such decisive preference to higher faculties that they would never resign them even at the price of greater discontent, quality outweighs quantity: *"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied."* If the fool or pig disagrees, they know only their own side, whereas Socrates knows both.\n\nMill explains why some educated people lapse toward lower pleasures not by disputing the verdict, but through **infirmity of character** (choosing the nearer lesser pleasure out of weak will) and gradual **loss of higher capacity** through neglect.',
+        simpleAnswerHi:
+          'इस 5-नंबर के उत्तर में पहले वह आरोप रखें कि Bentham के सिर्फ मात्रा गिनने वाले सुखवाद पर लोगों ने हमला किया कि यह इंसान को जानवरों के शारीरिक सुख तक गिरा देता है। फिर समझाएँ कि Mill Ch. 2 में *qualitative hedonism* लाकर दिखाते हैं कि सुख मात्रा के साथ-साथ **गुणवत्ता (*kind*)** में भी अलग होते हैं, और बौद्धिक व नैतिक सुख शरीर के सुखों से ऊँचे हैं। इसके लिए *Competent Judges* की दो पक्की शर्तें लिखें: (1) दोनों सुखों का समान अनुभव, और (2) **बिना किसी नैतिक कर्तव्य के दबाव के** (’irrespective of any feeling of moral obligation’) दी गई साफ पसंद (’संतुष्ट मूर्ख से असंतुष्ट सुकरात बेहतर’), और अंत में कमज़ोर इच्छाशक्ति (*backsliding*) पर Mill की सफाई जोड़ें।',
         examinerNote:
           'Ensure the crucial phrase *"irrespective of any feeling of moral obligation"* and Mill’s explanation of backsliding (weakness of will / atrophy of capacity) are explicitly stated.',
         sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 2',
@@ -2254,6 +2590,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine J. S. Mill’s account of the *ultimate sanction* of the Principle of Utility in *Utilitarianism* Chapter 3, explaining the distinction between external and internal sanctions and how humanity’s natural social feelings answer the threat of intellectual dissolution.',
+        questionHi:
+          '*Utilitarianism* Chapter 3 में J. S. Mill के *ultimate sanction* के सिद्धांत की जाँच कीजिए—बाहरी और भीतरी *sanctions* का फर्क और बौद्धिक विश्लेषण के सामने इंसान की प्राकृतिक सामाजिक भावनाओं का बचाव समझाइए।',
         keyTermsToInclude: ['External sanctions', 'Internal sanction', 'Conscience', 'Acquired vs. natural', 'Desire to be in unity with fellow creatures'],
         answerOutline: [
           'State the core question of Ch. 3: what is the binding motivating force (*sanction*) behind promoting general happiness?',
@@ -2263,6 +2601,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Problem of Moral Motivation (Ch. 3):** Even after establishing what makes actions right in Chapter 2, J. S. Mill confronts a decisive practical question in Chapter 3 (*"Of the Ultimate Sanction of the Principle of Utility"*): **Why am I bound to obey the utilitarian standard—especially when promoting general happiness conflicts with my narrow self-interest?** Mill emphasizes that *every* moral theory faces this motivational puzzle, not utilitarianism alone: customary morals feel obligatory purely through education and habit, whereas a newly refined principle must show where its binding force (*sanction*) originates.\n\n**2. External vs. Internal Sanctions:** Mill classifies utilitarian sanctions into two families. First, **external sanctions** consist of *"the hope of favour and the fear of displeasure, from our fellow creatures or from the Ruler of the Universe,"* reinforced by natural sympathy toward other persons and religious reverence toward a benevolent God (assuming God desires creaturely happiness). Second, the **internal sanction** of *every* moral standard is **conscience**: *"a feeling in our own mind; a pain, more or less intense, attendant on violation of duty,"* embedded in a disinterested **"mass of feeling"** that a person of cultivated moral character must violently break through before acting against duty. Crucially, Mill argues that intuitionist ethics enjoys no motivational superiority over utilitarianism here, because even belief in an *a priori* moral law moves action only via subjective moral feeling.\n\n**3. The "Acquired vs. Innate" Objection:** Intuitionists raise a sharp challenge: if conscience is **not innate**, but an implanted/acquired association created by education and social conditioning, won’t the **"analyzing force of intellect"** expose it as artificial prejudice and dissolve its authority? Mill replies on two levels. First, *if* there were an innate moral sense, nothing prevents it from favoring general happiness (since people universally approve beneficence). Second, *even if* moral feeling is acquired rather than innate, that does **not** make it unnatural or fragile: **speaking, reasoning, building cities, and cultivating the soil** are equally acquired capacities, yet entirely natural to human development and capable of intense durability.\n\n**4. The Natural Basis — Desire for Social Unity:** What prevents the acquired utilitarian conscience from crumbling under critical scrutiny? Mill identifies its **"powerful natural basis of sentiment"**: **the social feelings of mankind—the desire to be in unity with our fellow creatures**. Already an active principle in human nature, social life makes it progressively impossible for individuals to conceive a state of total disregard for others’ interests. As civilization advances and master–slave hierarchies yield to **society among equals**, individuals naturally come to identify their own good with cooperative equal flourishing—so reflective scrutiny *deepens* rather than dissolves the internal sanction of utility.',
+        simpleAnswerHi:
+          'इस 10-नंबर के उत्तर में Ch. 3 का मुख्य प्रश्न रखें कि ’अगर किसी काम से मेरी अपनी भलाई टकराए, तो मैं सबके सुख के लिए क्यों काम करूँ?’ इसके बाद *external sanctions* (इंसानी या ईश्वरीय नाराजगी का डर और सहानुभूति) तथा *internal sanction* (कर्तव्य तोड़ने पर अंतरात्मा की पीड़ा) का फर्क बताएँ, और जोड़ें कि अंतरात्मा के दबाव के मामले में उपयोगितावाद और *intuitionism* बराबर जमीन पर खड़े हैं। फिर उस बड़ी आपत्ति को लें कि अगर नैतिक भावना सीखी हुई है तो दिमाग़ का विश्लेषण इसे खत्म कर देगा—और Mill का मज़बूत जवाब लिखें कि इसकी जड़ इंसान की प्राकृतिक सामाजिक एकता (*social feelings of mankind*) में है, जो भाषा या शहर बसाने की तरह स्वाभाविक और सभ्यता बढ़ने के साथ और गहरी होती है।',
         examinerNote:
           'Reward highlighting that Mill puts intuitionism and utilitarianism on equal footing regarding subjective conscience, citing the exact analogy of speech/reasoning/city-building as acquired-yet-natural.',
         sourceAnchor: 'J. S. Mill, Utilitarianism (Warnock 1962), Ch. 3',
@@ -2275,6 +2615,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically evaluate Bernard Williams’s assault on utilitarianism in *Morality: An Introduction to Ethics* (Chapter 11), examining value commensurability, moral remainder, negative responsibility, and personal integrity. Can J. S. Mill’s qualitative hedonism and secondary principles withstand Williams’s critique?',
+        questionHi:
+          '*Morality: An Introduction to Ethics* (Ch. 11) में Bernard Williams द्वारा उपयोगितावाद पर किए गए हमले का आलोचनात्मक मूल्यांकन कीजिए—मूल्य तुलनीयता, *moral remainder*, *negative responsibility* और *personal integrity* की जाँच करते हुए बताइए कि क्या Mill का सिद्धांत इससे बच पाता है।',
         keyTermsToInclude: [
           'Four attractions',
           'Value commensurability',
@@ -2293,6 +2635,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Respecting the Target Before Dismantling It:** Bernard Williams’s Chapter 11 ("Utilitarianism") of *Morality: An Introduction to Ethics* (1972) offers one of twentieth-century philosophy’s sharpest structural critiques of consequentialism. Rather than attacking strawmen, Williams begins by crediting utilitarianism with four real theoretical attractions: it is **(i) non-transcendental** (requiring no supernatural authority), **(ii) minimal in moral assumption** (appealing only to happiness, which virtually everyone cares about), **(iii) empirically sensitive** to real-world suffering, and **(iv) decision-theoretically decisive** (promising a rational calculus to arbitrate conflicting moral claims). Yet Williams demonstrates that precisely this ambition to convert all moral life into a single impartial optimization calculus corrodes both value theory and human agency.\n\n**2. Failure of Commensurability and Mill’s Unstable Revision:** Utilitarianism’s promise of scientific calculation presupposes **universal value commensurability**: all goods and harms across all lives must reduce to comparable quantities of one currency ("happiness" or "utility"). Classical Benthamism attempts this by measuring quantitative pleasure, leaving it open to the "swine" caricature. When J. S. Mill (*Utilitarianism* Ch. 2) repairs Bentham via **qualitative hedonism**—invoking competent judges who rank intellectual and moral dignity above quantitative pleasure even amid greater discontent (*"Socrates dissatisfied"*)—Williams spots a fatal structural fracture: once pleasures are ranked by non-hedonic standards such as dignity, truth, or nobility, **there is no longer a single commensurable medium left to add and subtract!** Utilitarianism can preserve clean calculability only by flattening human values, or preserve human depth only by abandoning simple aggregative calculus.\n\n**3. Erasure of Moral Remainder and Esoteric Manipulation:** Turning from value to practical conflict, Williams argues that utilitarianism falsifies tragic moral dilemmas. When an agent faces two agonizingly incompatible obligations—say, protecting an innocent confidant vs. averting wider harm—choosing the lesser evil leaves **genuine moral remainder**: justified remorse, regret, and an unresolved stain on the action. Because utilitarianism equates "maximizing aggregate expected utility" with "doing the uniquely right thing leaving zero rational residue," it treats deep moral regret as irrational squeamishness. Worse still, recognizing that spontaneous personal loyalties, promise-keeping, and non-utilitarian scruples often produce better long-term consequences than constant calculation, utilitarianism quietly gravitates toward **esoteric or manipulative morality**—suggesting society might fare best if ordinary people sincerely hold non-utilitarian beliefs while an enlightened elite coordinates policy on utilitarian terms.\n\n**4. Negative Responsibility and the Integrity Objection:** The heart of Williams’s indictment targets how impersonal consequentialism models moral agency. Because consequentialism evaluates outcomes purely impersonally, it entails **negative responsibility**: there is no fundamental moral difference between **what I directly do** and **what I allow another person to bring about** when I could prevent it. Every agent becomes equally accountable for the entire causal network of preventable outcomes in their reach. Yet real human agents are not empty utility-clearinghouses; our practical identities are constituted by **deep projects, attachments, and moral commitments** that give us reasons to care about living at all—what Williams terms **personal integrity**. Negative responsibility forces an agent, at the moment of blackmail or crisis, to step outside their own defining commitments and treat them merely as one disposable variable among millions in the universal utility sum. Utilitarianism thus demands **alienation** from one’s own actions and convictions.\n\nUtilitarians commonly hit back with the **"Clean Hands" / Moral Self-Indulgence Objection**: isn’t privileging "my integrity" over preventing greater harm to others just selfish squeamishness? Williams destroys this caricature: integrity is **not** a narcissistic extra desire ("I want to admire my pure soul"). Rather, integrity simply describes *having* genuine first-order commitments (such as loyalty, justice, or care for one’s family) seriously enough that they are *yours*. Demanding that someone hold deep moral convictions while remaining instantly ready to betray them whenever another’s threat shifts aggregate totals destroys the psychological prerequisite of moral agency itself.\n\n**5. Can Mill’s Defenses Survive Williams’s Critique?** Putting Mill (Unit 2A) directly into dialogue with Williams (Unit 2B) yields a nuanced verdict. Mill’s Ch. 2 distinction between **rule of action and motive of action** (a rescue is right regardless of motive) and his **Nautical Almanac analogy** (*secondary principles* guiding daily life) protect him against crude caricatures that utilitarians must compute global sums before tying their shoes. Moreover, Mill’s Ch. 3 appeal to **social unity** anchors morality in real human sympathy rather than bloodless arithmetic. **Nevertheless, Williams’s deepest structural blows still strike home:** (a) Mill’s *secondary principles* remain purely derivative—whenever an exceptional conflict arises, Mill explicitly returns to the *first principle* of utility, reinstating negative responsibility over personal commitments; (b) Mill’s *rule-vs.-motive* split actually illustrates the very *alienation* Williams diagnoses between an agent’s lived non-utilitarian commitments and the theory’s impersonal justification; and (c) Mill’s qualitative turn *itself* confirms Williams’s point that human values resist single-scale reduction. Together, Mill and Williams illuminate why consequentialism remains indispensable for public policy accountability, yet perilously incomplete as an account of the moral agent’s lived integrity.',
+        simpleAnswerHi:
+          'इस 20-नंबर के निबंध में केवल *Morality* Ch. 11 के सटीक तर्कों पर रहें (यहाँ अलग किताब के *Jim/George* उदाहरण न घुसाएँ)। पहले Williams द्वारा बताए उपयोगितावाद के चारों आकर्षण और फिर उनके चार बड़े वार रखें: (1) अलग-अलग मूल्यों को एक सुख-पैमाने पर न तौल पाना (जहाँ Mill का गुणवत्ता सिद्धांत खुद ही हिसाब तोड़ देता है); (2) दुखद नैतिक टकराव में *moral remainder* (जायज़ पछतावे) को बैलेंस-शीट मानकर मिटाना; (3) आम लोगों को अँधेरे में रखने वाला ’Government House’ अभिजात्यवाद; और (4) सबसे गहरा हमला—**negative responsibility** जो एजेंट के अपने *ground projects* और **personal integrity** को कुचल देती है। अंत में मूल्यांकन करें कि क्या Mill के *secondary principles* या *rule-vs.-motive* का फर्क इस संरचनात्मक अलगाव को पूरी तरह रोक सकता है।',
         examinerNote:
           'This 20-mark essay must NOT import *Jim and the Indians* or *George* falsely into *Morality* Ch. 11; keep the critique anchored cleanly in *Morality* Ch. 11’s exact arguments (4 attractions, commensurability/Mill’s rupture, moral remainder, esotericism, negative responsibility, integrity) while putting Mill’s actual Ch. 2–3 tools (secondary principles, rule/motive, social feelings) on the witness stand.',
         sourceAnchor: 'J. S. Mill, Utilitarianism Ch. 2–3; Bernard Williams, Morality (1972) Ch. 11',
@@ -2307,6 +2651,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain what Nietzsche means by calling morality a "sign-language of the affects" and diagnosing European ethics as *herd-animal morality* (*Heerdenthier-Moral*) in *Beyond Good and Evil* Part 5.',
+        questionHi:
+          '*Beyond Good and Evil* Part 5 में Nietzsche का यह कहने से क्या आशय है कि नैतिकता ’भावनाओं की संकेत-भाषा’ (*sign-language of the affects*) है और यूरोपीय नीतिशास्त्र **झुंड-प्राणी नैतिकता (*Heerdenthier-Moral*)** है?',
         keyTermsToInclude: ['Typology of morals', 'Sign-language of the affects', 'Heerdenthier-Moral', 'Fear as mother of morals', 'New philosophers'],
         answerOutline: [
           'Note Nietzsche’s critique of philosophers trying to "ground" one unexamined morality (`§186`).',
@@ -2315,6 +2661,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Part 5 of *Beyond Good and Evil* ("The Natural History of Morals," `§§186–203`), Nietzsche rejects traditional philosophers’ attempts to supply a "rational foundation" (*Begründung*) for universal morality. Philosophers naively treated their own local European prejudices as "morality itself" instead of first building a comparative **typology of morals** (`§186`).\n\nViewing moralities psychologically, Nietzsche calls every moral doctrine a **"sign-language of the affects"** (`§187`): abstract formulas disguise the philosopher’s dominant instincts. Kant’s Categorical Imperative, for instance, secretly voices the pride of obedience (*"What is estimable in me is that I can obey"*).\n\nAcross `§§199–202`, Nietzsche diagnoses modern European morality—spanning Christianity, Kantianism, democracy, utilitarianism, and socialism—as **herd-animal morality (*Heerdenthier-Moral*)**. Once external dangers subside, **fear** becomes the mother of morals (`§201`): the collective herd fears whatever is dangerous, solitary, and elevated above the average, branding independence "evil" while elevating harmlessness, pity (*Mitleid*), utility, and equal rights into supreme ideals. Against this leveling diminution of humanity, `§203` summons **"new philosophers"** to revalue values and restore human greatness.',
+        simpleAnswerHi:
+          'इस 5-नंबर के उत्तर की शुरुआत `§186` से करें जहाँ Nietzsche दार्शनिकों पर आरोप लगाते हैं कि उन्होंने नैतिकताओं की तुलनात्मक सूची बनाने के बजाय अपनी स्थानीय नैतिकता को ही ’तार्किक रूप से सिद्ध’ करने की कोशिश की। फिर `§187` समझाएँ कि Kant का *Categorical Imperative* जैसी बातें असल में आज्ञा मानने के गर्व जैसी भावनाओं की ’संकेत-भाषा’ (*sign-language of the affects*) हैं। अंत में `§§199–202` का डर (*§201*) और *Heerdenthier-Moral* लिखें कि कैसे कमजोर झुंड ने अपने डर को छिपाने के लिए बराबरी और दया को कानून बना दिया, और `§203` में *new philosophers* के आह्वान पर समाप्त करें (सावधानी रखें कि `§188` ढील का समर्थन नहीं करता)।',
         examinerNote:
           'Reward citing §§186–187, §201 (fear), §202 (herd-animal morality), and §203 (new philosophers), while avoiding the false claim that §188 favors lazy *laissez-aller*.',
         sourceAnchor: 'Friedrich Nietzsche, Beyond Good and Evil, Part 5 (§§186–203)',
@@ -2327,6 +2675,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Annette Baier’s argument in *"The Need for More than Justice"* on why justice-only ethical theories (such as those of Kant and Rawls) remain philosophically incomplete, and explain how *care* and *appropriate trust* address their blind spots.',
+        questionHi:
+          '*’The Need for More than Justice’* में Annette Baier के इस तर्क का विश्लेषण कीजिए कि Kant और Rawls जैसे *justice-only* नैतिक सिद्धांत अधूरे क्यों हैं, और *care* तथा *appropriate trust* इन कमियों को कैसे पूरा करते हैं।',
         keyTermsToInclude: ['Justice vs. care perspective', 'Carol Gilligan', 'Asymmetrical dependency', 'David Hume', 'Appropriate trust'],
         answerOutline: [
           'Introduce Gilligan’s two moral voices and Baier’s target (liberal justice tradition: Plato, Locke, Kant, Rawls).',
@@ -2336,6 +2686,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. The Justice Tradition and Gilligan’s Challenge:** Building on Carol Gilligan’s distinction between the **justice perspective** (prioritizing abstract rights, universal rules, and fair reciprocity among independent equals) and the **care perspective** (prioritizing responsiveness, sustaining relationships, and preventing hurt), Annette Baier interrogates why mainstream Western moral theory—from Plato and Locke through Kant and John Rawls—elevates justice as the whole of moral maturity.\n\n**2. Four Blind Spots of Justice-Only Theories:** Baier exposes four structural distortions built into Kantian and Rawlsian contractarian frameworks: **(a) Presupposing Voluntary Equality:** Contract-justice models moral agents as autonomous, roughly equal, mutually disinterested adults entering voluntary agreements. Yet the foundational human relationships—infant–parent, frail elder–caregiver, sick–healer—are **unchosen and radically unequal** in power and vulnerability. **(b) Invisibility of Care Labor:** Traditional theory confines itself to public courts and markets while rendering invisible the unpaid nurturing work (historically performed largely by women) without which no "autonomous citizen" could survive childhood. Acutely, Baier notes that **Rawls himself** quietly relies on loving family upbringing in *A Theory of Justice* Part III to explain how the "sense of justice" develops—yet leaves this asymmetrical care invisible inside his foundational Original Position! **(c) Moral Minimalism ("Coldness"):** Justice sets only negative non-interference thresholds; an agent can respect every contractual right while remaining emotionally cold, uncaring, and neglectful. **(d) Distrust of Moral Emotion:** Kantian rationalism fears feelings as heteronomous, whereas Baier recruits **David Hume** to demonstrate that sympathy and natural affection sustain real moral agency.\n\n**3. Why Care Without Justice Also Fails:** Crucially, Baier rejects replacing justice with pure sentimental care. Unregulated care risks **parochial favoritism** (neglecting strangers outside one’s circle), **paternalism** over dependents, and **chronic exploitation of caregivers** (trapping women in unreciprocated self-sacrifice without fair rights).\n\n**4. Synthesis via Appropriate Trust:** That is why Baier titles her essay *"The Need for **More than** Justice."* Human beings develop morally as **relational "second persons"** rooted in mutual vulnerability. Uniting justice’s fair boundaries with care’s attentiveness yields **appropriate trust**—morally decent, non-exploitative reliance on others’ goodwill—completing an ethics adequate to the full human life cycle.',
+        simpleAnswerHi:
+          'इस 10-नंबर के उत्तर में पहले Carol Gilligan के *justice* बनाम *care* दृष्टिकोण का परिचय दें और बताएँ कि Baier मुख्यधारा की उदारवादी परंपरा (Plato, Locke, Kant, Rawls) पर सवाल उठाती हैं। फिर उनके चार बड़े अंधे कोने लिखें: (1) बचपन और बुढ़ापे की लंबी असमान निर्भरता; (2) बिना चुने हुए रिश्ते; (3) Rawls के बुनियादी समझौता-मॉडल में घरेलू देखभाल का गायब होना (भले ही वे Part III में परिवार का जिक्र करें); और (4) भावनात्मक जुड़ाव की उपेक्षा। अंत में साफ करें कि अकेला *care* भी बिना *justice* के पक्षपात व देखभाल करने वालों के शोषण का खतरा लाता है, इसलिए Baier **appropriate, non-exploitative trust** से दोनों को जोड़ती हैं।',
         examinerNote:
           'Credit accurate nuance on Rawls Part III (not claiming Rawls never mentions families, rather that care is excluded from his foundational contract model) and explicit rejection of abolishing justice.',
         sourceAnchor: 'Annette Baier, "The Need for More than Justice" (2000, pp. 89–96)',
@@ -2348,6 +2700,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Compare and critically evaluate the radical critiques of standard Enlightenment normative ethics mounted by Friedrich Nietzsche (*Beyond Good and Evil*, Parts 5 & 7) and Annette Baier (*"The Need for More than Justice"*). How can both thinkers reject Kantian universalism and utilitarian abstraction while arriving at diametrically opposite moral visions?',
+        questionHi:
+          'Friedrich Nietzsche (*Beyond Good and Evil*, Parts 5 & 7) और Annette Baier (*’The Need for More than Justice’*) द्वारा मानक ज्ञानोदय (*Enlightenment*) नीतिशास्त्र की कट्टर आलोचना की तुलना और मूल्यांकन कीजिए; दोनों Kant व Mill की अमूर्तता को नकारते हुए भी बिल्कुल उलटे नैतिक नतीजों पर कैसे पहुँचते हैं?',
         keyTermsToInclude: [
           'Heerdenthier-Moral',
           'Rangordnung',
@@ -2366,6 +2720,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Two Revolts Against Enlightenment Abstraction:** Standard modern normative ethics—epitomized by Kant’s autonomous universal law (Unit 1) and Mill’s impartial Greatest Happiness Principle (Unit 2)—shares a characteristic Enlightenment portrait of moral rationality: ethics consists of **impartial, universalizable principles** binding all rational individuals equally, transcending personal attachments, historical power struggles, and bodily vulnerability. Unit 3 stages two formidable yet diametrically opposed revolts against this paradigm. **Friedrich Nietzsche** (*Beyond Good and Evil*, Parts 5 & 7) attacks universalist and utilitarian ethics **from above**, unmasking them as *herd-animal morality* that suffocates human rank and great suffering; **Annette Baier** (*"The Need for More than Justice"*) critiques liberal justice frameworks **from within human relationality**, arguing that abstract contract equality conceals asymmetrical dependency, vulnerability, and care.\n\n**2. Nietzsche’s Natural History and Virtues (*BGE* Parts 5 & 7):** In Part 5 (*Natural History of Morals*, `§§186–203`), Nietzsche mocks philosophers for seeking a rational *Begründung* for their parochial European prejudice instead of conducting a comparative **typology of morals** (`§186`). Morality is a **"sign-language of the affects"** (`§187`): Kant’s Categorical Imperative masks pride in obedience, while modern European ideals—Christian altruism, democratic equality, socialism, and utilitarianism (`§202`)—express **herd-animal morality (*Heerdenthier-Moral*)** born of **fear** (`§201`). Whatever rises dangerously above the herd is branded "evil," while pity (*Mitleid*), comfort, and equal rights are canonized. Crucially, `§188` shows Nietzsche does *not* endorse lazy *laissez-aller* impulse: every creative culture needs **long compulsion and discipline**, yet directed toward elevation rather than herd-leveling. In Part 7 (*Our Virtues*, `§§214–239`), Nietzsche asserts **order of rank (*Rangordnung*, `§221`)** against universalizability ("what is right for one cannot be right for another"), and in `§225` attacks **hedonism, pessimism, utilitarianism, and eudaimonism** as shallow foreground philosophies seeking the *abolition of suffering*—insisting **"only the discipline of *great* suffering has created all enhancements of man so far."** Free spirits cultivate **honesty (*Redlichkeit*, `§227`)** and disciplined inward rigor (`§§229–230`), pointing toward the "new philosophers" (`§203`), the master/slave valuation shift (explicitly formulated later in Part 9 `§260`), and affirmation of spiritual *fatum* (`§231`, resonating with *amor fati*).\n\n**3. Baier’s Feminist Care-and-Trust Critique (*The Need for More than Justice*):** Annette Baier arrives at the same Enlightenment courtroom with the opposite indictment. Drawing on Carol Gilligan’s distinction between the **justice perspective** (rules, rights, non-interference among equals) and the **care perspective** (responsiveness to concrete need and vulnerability), Baier shows that Kantian and Rawlsian liberal theories build a moral world exclusively for **autonomous, roughly equal, mutually disinterested adult contractors**. This produces four blind spots: **(a)** it cannot handle **unchosen, unequal relations** such as infancy, severe illness, and frailty; **(b)** it treats society as self-generating, erasing domestic care labor—even while **Rawls himself** depends silently in *A Theory of Justice* Part III on loving families to nurture the adult "sense of justice"; **(c)** justice permits **moral minimalism and coldness** (respecting formal contracts without care); and **(d)** Kantian rationalism disparages moral emotion, whereas **David Hume** recognized sympathy and familial tenderness as core moral springs. Yet Baier refuses simply to abandon justice: care without justice risks **parochialism, paternalism, and caregiver exploitation**. Hence we need **"more than justice"**: **appropriate, non-exploitative trust** uniting fair legal boundaries with caring responsiveness for relational **"second persons."**\n\n**4. Structural Convergences and Radical Divergences:** Remarkably, Nietzsche and Baier agree on three foundational diagnostic points against standard theories: **(i) Anti-Abstraction:** Both reject the fiction of a timeless, genderless, purely detached rational legislator floating free of psychology and lived history; **(ii) Critique of Cold Impartiality:** Both deny that human excellence or moral depth is captured by equal-weight aggregation or mechanical rule-universalization; **(iii) Developmental Realism:** Both stress how moral dispositions are shaped historically—though Nietzsche traces *herd conditioning* via fear while Baier traces *trusting personhood* via infancy and maternal/communal care. From that shared starting point, they diverge utterly:\n- **Vulnerability & Dependence:** For Baier, prolonged vulnerability is an inescapable, morally generative human truth demanding mutual responsiveness; for Nietzsche, making universal vulnerability and pity (*Mitleid*) the supreme moral norm lowers the ceiling of human greatness.\n- **Equality vs. Rank:** Baier preserves equal human rights as the indispensable safeguard protecting caregivers from exploitation inside care; Nietzsche attacks egalitarianism (`§§202, 221`) as herd envy masking rank-order.\n- **Suffering vs. Care:** Nietzsche honors *great suffering* (`§225`) as the anvil of higher culture; Baier centers preventing needless hurt and nurturing concrete trust without romanticizing unchosen misery.\n\n**5. Critical Evaluation:** Confronting both critiques side by side exposes each thinker’s blind spot. **Nietzsche’s deepest vulnerability** lies in aestheticizing suffering and glorifying *Rangordnung* without institutional safeguards: as Baier’s analysis of asymmetric power proves, celebrating "natural rank" while mocking justice-equality historically masks concrete exploitation of vulnerable groups—women, dependents, and marginalized workers—whose unacknowledged care labor even solitary "higher creators" relied upon from infancy! Conversely, **Nietzsche sharpens a vital warning for care ethics**: uncritical maternalism or sentimental community-care can easily slide into smothering **herd conformity**, stifling dissent, creative originality, and **Redlichkeit** unless balanced by independence and critical truth-telling. In sum, Unit 3 dismantles naive Enlightenment universalism from two flanks—showing that any adequate contemporary ethics must honor both **non-exploitative relational trust** (Baier) and **courageous critical self-overcoming against conformist mediocrity** (Nietzsche).',
+        simpleAnswerHi:
+          'इस 20-नंबर के निबंध में पहले दिखाएँ कि Kant की स्वायत्त सार्वभौमिकता और Mill की निष्पक्ष उपयोगितावाद दोनों नैतिकता को अमूर्त, भावना-मुक्त और एक जैसे स्वतंत्र व्यक्तियों के नियम मानते हैं। फिर पहले भाग में Nietzsche की वंशावली व कुलीन आलोचना (*BGE* Parts 5 & 7, और Part 9 का `§260` संदर्भ अलग से बताते हुए) तथा दूसरे भाग में Baier की नारीवादी *care-and-trust* आलोचना रखें। तुलनात्मक खंड में स्पष्ट करें कि दोनों इस कोरी अमूर्तता और व्यक्तिगत जुड़ाव की उपेक्षा को एक साथ खारिज करते हैं, लेकिन कमज़ोरी के सवाल पर ठीक उलटी दिशा में जाते हैं—Nietzsche *Rangordnung* व दुख के कठोर अनुशासन को चुनते हैं, जबकि Baier साझा मानवीय निर्भरता, देखभाल और शोषण-रहित विश्वास पर समाज खड़ा करती हैं।',
         examinerNote:
           'Distinguish clearly where `§260` (Part 9) sits relative to Parts 5 & 7, capture *both* thinkers’ shared rejection of Kant/Mill abstraction *and* their polar divergence over vulnerability vs. rank/suffering, and deliver a genuinely mutual cross-critique.',
         sourceAnchor: 'Nietzsche BGE Parts 5 & 7 (§§186–203, 214–239; context §260); Baier "The Need for More than Justice" (pp. 89–96)',
@@ -2380,6 +2736,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain the ethical cultivation of *mettā* in the *Karaṇīya Mettā Sutta* (Khp 9 / Sn 1.8) and clarify how it anchors the four *Brahmavihāras*.',
+        questionHi:
+          '*Karaṇīya Mettā Sutta* (Khp 9 / Sn 1.8) में *mettā* के नैतिक अभ्यास को स्पष्ट कीजिए और बताइए कि यह चारों *Brahmavihāras* का आधार कैसे बनता है।',
         keyTermsToInclude: ['Mettā', 'Brahmavihāra', 'Sīla prerequisites', 'Mother–only-child simile', 'Karuṇā / Muditā / Upekkhā'],
         answerOutline: [
           'Outline the 15 preparatory moral virtues (vv. 1–3: uprightness, gentleness, contentment, avoiding even the slightest wrong).',
@@ -2388,6 +2746,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'The *Karaṇīya Mettā Sutta* (Khp 9 = Sn 1.8) presents **mettā** (boundless loving-kindness) not as shallow sentimentality, but as a rigorous discipline leading to ultimate peace (*santaṃ padaṃ* = *nibbāna*). Verses 1–3 establish **fifteen foundational moral virtues** (*sīla*): one must be capable, upright (*ujū*), gentle (*mudu*), humble, contented, calm in senses, modest, and abstain from even the slightest blameworthy wrong (*na ca khuddaṃ samācare kiñci*).\n\nBuilt on this moral purity, verses 4–8 cultivate the universal wish *"May all beings be happy-minded!"*—extending inclusively to weak or strong (*tasā vā thāvarā vā*), seen or unseen, near or far, born or seeking birth. Forbidding deception, contempt, and angry ill-will (*byārosanā paṭighasaññā*), verse 7 offers the celebrated **mother–only-child simile**: just as a mother protects her sole child with her very life, one develops a boundless protective heart impartially toward *all* beings, radiating goodwill above, below, and across without enmity (*averaṃ asapattaṃ*) in every waking posture—called **"the sublime abiding here" (*brahmam etaṃ vihāraṃ*, v. 9)**, culminating in insight and freedom from rebirth (v. 10).\n\nIn Theravāda practice (Piya Tan), *mettā* serves as the root of the four **Brahmavihāras**: **mettā** (goodwill defeating ill-will), **karuṇā** (compassion defeating cruelty), **muditā** (sympathetic joy defeating envy), and **upekkhā** (equanimity defeating partial attachment).',
+        simpleAnswerHi:
+          'इस 5-नंबर के उत्तर में पहले श्लोक 1–3 के उन 15 बुनियादी नैतिक गुणों (*sīla*—सक्षम, सीधा *ujū*, कोमल *mudu*, संतुष्ट और छोटे निंदनीय दोष से भी दूर) को लिखें जो *mettā* की पहली शर्त हैं। फिर बताएँ कि कैसे साधक बिना किसी धोखे या क्रोध के, चल-अचल (*tasā vā thāvarā vā*), दिखने-न दिखने वाले हर प्राणी पर माँ की तरह जान की बाज़ी लगाकर रक्षा करने वाली असीमित मैत्री फैलाता है। अंत में श्लोक 9 (*brahmaṃ etaṃ vihāraṃ*) और श्लोक 10 (*nibbāna* / पुनर्जन्म से मुक्ति) का हवाला देते हुए बताएँ कि *mettā* (मैत्री) ही *karuṇā*, *muditā* और *upekkhā* के चारों *Brahmavihāras* की आधारशिला है।',
         examinerNote:
           'Note accurately that the *Sutta* itself names *brahmaṃ vihāraṃ* directly in v. 9 for *mettā*, while the fourfold set frames *mettā* alongside *karuṇā, muditā,* and *upekkhā*.',
         sourceAnchor: 'Karaṇīya Mettā Sutta (Khp 9 = Sn 1.8), Piya Tan (1987)',
@@ -2400,6 +2760,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Analyze Umāsvāti’s classification of *āsrava* (karmic influx) in *Tattvārtha Sūtra* Chapter 6, demonstrating how inner passions (*kaṣāya*) and non-restraint (*avrata*) ground Jaina ethics of *ahiṃsā* and vows (*mahāvrata* / *aṇuvrata*).',
+        questionHi:
+          'Umāsvāti के *Tattvārtha Sūtra* Chapter 6 में *āsrava* (कर्म-प्रवाह) के वर्गीकरण का विश्लेषण कीजिए और दिखाइए कि कैसे भीतर के कषाय (*kaṣāya*) और असंयम (*avrata*) जैन अहिंसा व व्रतों (*mahāvrata* / *aṇuvrata*) की नींव रखते हैं।',
         keyTermsToInclude: ['Āsrava', 'Yoga (kāya-vāk-manas)', 'Sāmparāyika vs. Īryāpatha', 'Kaṣāya', 'Four intensity factors (6.7)', 'Anukampā & Mahāvrata/Aṇuvrata'],
         answerOutline: [
           'Define *yoga* (body/speech/mind activity) as *āsrava* (`6.1–2`) and wholesome/unwholesome polarity (`6.3`).',
@@ -2409,6 +2771,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. *Āsrava* as the Moral Pivot (`6.1–3`):** Among the seven Jaina *tattvas*, Chapter 6 of Umāsvāti’s *Tattvārtha Sūtra* (Tatia trans. 2007) dissects **āsrava**—the inflow of subtle karmic matter into the soul (*jīva*). Opening directly with **kāya-vāṅ-manaḥ-karma yogaḥ; sa āsravaḥ** (`6.1–2`), Umāsvāti defines **yoga** as any vibration or activity of body, speech, and mind, and identifies that activity as the channel of karmic influx. Wholesome (*śubha*) activity draws merit (*puṇya*), while unwholesome (*aśubha*) activity draws demerit (*pāpa*, `6.3`).\n\n**2. *Sāmparāyika* vs. *Īryāpatha* — Refuting Physicalism (`6.4`):** Crucially, Jaina ethics is not blind physicalism. Sūtra `6.4` (*sakaṣāyākaṣāyayoḥ sāmparāyikeryāpathayoḥ*) draws an essential psychological line: activity accompanied by the four **passions (*kaṣāya*: anger, pride, deceit, greed)** triggers **sāmparāyika āsrava**—enduring transmigration-binding influx—whereas activity **devoid of passions (*akaṣāya*)**, as in an enlightened *kevalin*, produces only **īryāpatha āsrava**, touching and shedding instantly without binding the soul! Passionate attachment—the "wet oil" on the soul’s wall—rather than bare motion determines bondage.\n\n**3. Sources and Four Determinants of Karmic Gravity (`6.5–10`):** Passionate *sāmparāyika* influx pours in through the five senses, four *kaṣāyas*, twenty-five *kriyās*, and five **avratas** (non-restraints: violence *hiṃsā*, falsehood, stealing, unchastity, and possessiveness *parigraha*). In `6.7`, Umāsvāti proves karmic weight scales rigorously by intention and care: **(i) intensity of mental feeling (*tīvra-manda-bhāva*)**, **(ii) knowing vs. unknowing action (*jñātājñāta*)**, **(iii) substratum (*adhikaraṇa*, e.g., injuring living vs. inanimate objects)**, and **(iv) effort (*vīrya*)**. Commentaries (*Pūjyapāda, Siddhasenagaṇi*) analyze *jīva-adhikaraṇa* across mental planning (*saṃrambha*), preparation (*samārambha*), and execution (*ārambha*), whether done oneself (*kṛta*), instigated (*kārita*), or approved (*anumata*).\n\n**4. Grounding *Ahiṃsā*, *Anukampā*, and the *Vratas* (`6.11–27`):** Surveying the eight karmas, Chapter 6 contrasts causes of painful (*asātā-vedanīya*) karma—sorrow, agony, killing (*vadha*), and excessive *parigraha/ārambha* leading to subhuman or hellish rebirth—with causes of pleasant (*sātā-vedanīya*) karma: **compassion (*anukampā*) toward all living beings and vow-observers**, charity, and equanimity. By exposing how the five *avratas* and violent *kaṣāyas* drive karmic bondage, Chapter 6 directly grounds the five Jaina **Vratas** led by **ahiṃsā** (codified in Ch. 7 as unconditional **mahāvratas** for ascetics and proportioned **aṇuvratas** for householders).',
+        simpleAnswerHi:
+          'इस 10-नंबर के उत्तर की शुरुआत `6.1–3` से करें कि शरीर, वाणी और मन की गतिविधि (*yoga*) ही कर्म का प्रवाह (*āsrava*) है जो शुभ या अशुभ हो सकता है। फिर `6.4` की सबसे बड़ी मनोवैज्ञानिक रेखा स्पष्ट करें: कषाय सहित (*sakaṣāya*) गतिविधि बंधन वाला *sāmparāyika āsrava* लाती है जबकि कषाय-रहित (*akaṣāya*) सिर्फ क्षणिक *īryāpatha*। इसके बाद पांच *avratas*, चार *kaṣāyas* और `6.7` के चार तीव्रता कारकों (*tīvra-manda-bhāva*, *jñātājñāta*, आदि) को लिखकर `6.11–13` से जोड़ें कि *anukampā* से *sātā-vedanīya* मिलता है जबकि हिंसा और परिग्रह से अशुभ बंधन। अंत में सही तरह से जोड़ें कि Ch. 6 इन कारणों से जिन व्रतों को अनिवार्य बनाता है, Ch. 7 उन्हें *mahāvrata* और *aṇuvrata* के रूप में व्यवस्थित करता है।',
         examinerNote:
           'Reward showing accurately that the formal *mahāvrata/aṇuvrata* division sits in Ch. 7 while Ch. 6 lays their causal necessity via *avrata, kaṣāya, vadha, parigraha,* and *anukampā*; and emphasize that even *śubha puṇya* (`6.3`) is still binding *āsrava* rather than *mokṣa*.',
         sourceAnchor: 'Umāsvāti, Tattvārtha Sūtra Ch. 6 (Tatia trans. 2007)',
@@ -2421,6 +2785,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically expound the ethics of *niṣkāma karma* and *karma-yoga* in the *Bhagavad Gītā* (`2.20`, `2.47–50`, `5.7–12`) in light of Śaṅkarācārya’s *Bhāṣya*. How does Śaṅkara reconcile selfless action with Advaita non-agency and mental purification (*sattva-śuddhi*) toward liberation (*naiṣṭhikī śānti*)?',
+        questionHi:
+          'Śaṅkarācārya के *Bhāṣya* के प्रकाश में *Bhagavad Gītā* (`2.20`, `2.47–50`, `5.7–12`) के *niṣkāma karma* और *karma-yoga* की आलोचनात्मक व्याख्या कीजिए; Śaṅkara निष्काम कर्म को अद्वैत अकर्तापन और चित्त-शुद्धि (*sattva-śuddhi*) के ज़रिए परम शांति (*naiṣṭhikī śānti*) से कैसे जोड़ते हैं?',
         keyTermsToInclude: [
           'Ātman (2.20)',
           'Adhikāra (2.47)',
@@ -2439,6 +2805,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: The Dilemma of Engaged Action:** At the heart of Indian moral philosophy lies an apparent contradiction: if karma binds every actor to *saṃsāra*, how can one perform urgent worldly duties without spiritual bondage? Rather than endorsing cowardly desertion (*akarma*) or selfish ambition (*kāmya-karma*), the *Bhagavad Gītā*—as expounded in Śaṅkarācārya’s *Bhāṣya* (trans. A. Mahadeva Sastri 1901)—forges an extraordinary synthesis across `2.20`, `2.47–50`, and `5.7–12`: grounding **niṣkāma karma** (action free from egoistic fruit-desire) in the eternal non-agency of the **Ātman**, transforming action into an instrument of **sattva-śuddhi** (inner purity) leading to **naiṣṭhikī śānti** (steadfast liberation).\n\n**2. Metaphysical Grounding in the Eternal *Ātman* (`2.20`):** Before demanding selfless action, Kṛṣṇa cuts the root of Arjuna’s grief (*moha*) in **`2.20`**: *"It is never born, nor does it ever die; nor having come to be will it cease to be; unborn (*aja*), eternal (*nitya*), changeless (*śāśvata*), ancient (*purāṇa*), it is not slain when the body is slain."* In his *Bhāṣya*, Śaṅkara demonstrates that the *Ātman* is utterly exempt from all six bodily modifications (*ṣaḍ-bhāva-vikāra*: birth, subsistence, growth, transformation, decay, and destruction). Because agency, birth, and destruction belong exclusively to the psychophysical *upādhis* (body–mind), the Self neither slays nor is slain. Crucially, Śaṅkara clarifies (`2.11, 2.21`) that *Ātman*’s immortality does **not** grant moral license for murder; rather, removing ignorant grief frees the qualified actor (*karma-adhikārin*) to discern and perform rightful *svadharma* calmly.\n\n**3. The Fourfold Charter of *Niṣkāma Karma* (`2.47–50`):** Verses `2.47–50` formulate the classical code of *karma-yoga*. First, **`2.47`** issues four surgical injunctions: **(i)** your qualification/competence (*adhikāra*) extends **to action alone** (*karmaṇy evādhikāraḥ*); **(ii)** **never to the fruits** at any time (*mā phaleṣu kadācana*); **(iii)** never make the reward your motive (*mā karma-phala-hetur bhūḥ*); and **(iv)** never succumb to attachment toward **inaction** (*mā te saṅgo ’stv akarmaṇi*). Second, **`2.48`** defines Yoga psychologically: steadfast in Yoga, abandoning clinging (*saṅgaṃ tyaktvā*), one remains even-minded in success and failure—**"evenness of mind is called Yoga" (*samatvaṃ yoga ucyate*)**. Third, **`2.49`** elevates *buddhi-yoga* (discriminative equanimity) far above desire-driven deeds, branding reward-chasers *"wretched" (*kṛpaṇāḥ phalahetavaḥ*)*. Fourth, **`2.50`** reveals the startling outcome: the *buddhiyukta* casts off **both merit (*sukṛta*) and demerit (*duṣkṛta*)** here and now, proving **"Yoga is skill in action" (*yogaḥ karmasu kauśalam*)**—the art of turning normally binding deeds into liberating preparation (which immediately blossoms into the *sthitaprajña* portrait of steady wisdom in `2.54–72`).\n\n**4. Śaṅkara’s Stratification of `5.7–12` and *Sattva-śuddhi*:** In Chapter 5 (`5.7–12`), Śaṅkara executes a celebrated Advaitic distinction preventing readers from collapsing *karma-yoga* and *jñāna-niṣṭhā* into an equal mixture (*jñāna–karma–samuccaya*):\n- **Pure Yoga (`5.7`):** The integrated, pure-minded (*viśuddhātmā*), sense-conquering *yogin* who realizes his Self as the Self of all beings (*sarva-bhūtātma-bhūtātmā*) remains untainted even while acting (*kurvann api na lipyate*).\n- **The *Tattvavit* Pivot (`5.8–9`):** Śaṅkara explicitly notes that `5.8–9` shifts to the **realized knower of truth (*tattvavit / paramārtha-darśin*)**. Seeing, hearing, touching, speaking, walking, or sleeping, the sage knows **"I do nothing at all" (*naiva kiñcit karomi*)**, recognizing that merely **the senses operate among sense-objects (*indriyāṇīndriyārtheṣu vartante*)** while immutable *Ātman* stays utterly non-agent.\n- **Dedicated *Karma-Yoga* & the Lotus Leaf (`5.10–12`):** Returning to the *karma-yogin* still pursuing purification, **`5.10`** teaches that one who dedicates all actions to Brahman (*brahmaṇy ādhāya karmāṇi*—acting like a servant for *Īśvara* without selfish expectation) remains **untainted by sin like a lotus leaf by water (*padmapatram ivāmbhasā*)**. In **`5.11`**, *yogins* act with body, mind, intellect, and *"even mere senses"* (**kevalair indriyair api**) solely **"for self-purification" (*ātma-śuddhaye*)**. Here Śaṅkara delivers two crucial glosses: *kevalaiḥ* qualifies body, mind, intellect, and senses alike as **devoid of *mama-buddhi* (egoistic appropriation)**, and *ātma-śuddhaye* denotes **sattva-śuddhi** (purification of the internal mind). Consequently, **`5.12`** contrasts two destinies: the unintegrated *ayukta*, driven by desire (*kāmakāreṇa*) and attached to fruits, is **bound (*nibadhyate*)**; whereas the *yukta* attains **steadfast peace (*śāntim naiṣṭhikīm*)**—which Śaṅkara traces strictly as a four-step chain: **dedicated karma-yoga → *sattva-śuddhi* → rise of *jñāna* → renunciation of all agency (*sannyāsa*) → *mokṣa***.\n\n**5. Critical Evaluation & Cross-Tradition Bridge:** Two classical objections test this synthesis. First, **Pūrva Mīmāṃsā** objects that action without aiming at any result is psychologically impossible (*prayojanam anuddiśya na mando ’pi pravartate*). Śaṅkara answers cleanly: *niṣkāma karma* is **not** purposeless; its deliberate end is **dedication to Brahman (*Īśvarārtha*) for *sattva-śuddhi***, excluding *only* egoistic reward-craving (*phala-tṛṣṇā*). Second, **Rāmānuja and modern commentators like Tilak** protest Śaṅkara’s relegation of *karma* to a preparatory role (`5.11–12`), arguing the *Gītā* prescribes lifelong *samuccaya* of action and knowledge. Yet Śaṅkara’s textual reading of `5.8–9` (*"naiva kiñcit karomi"*) alongside `5.11` (*ātma-śuddhaye*) powerfully explains why liberation (*mokṣa*) cannot be a manufactured product of finite deeds, while still honoring active duty as indispensable purification. Compared with Kantian duty (Unit 1), *niṣkāma karma* shares the stern rejection of fruit-bribery (*phalahetavaḥ* vs. heteronomy), yet pushes deeper: whereas Kant postulates endless striving across immortality to reach holiness, the *Gītā* and Śaṅkara locate liberation in awakening right here (`2.50, 5.10`) to the ever-free, non-agent *Ātman*.',
+        simpleAnswerHi:
+          'इस 20-नंबर के निबंध में पहले कर्म के बंधन बनाम कर्म-त्याग (*akarma*) की दुविधा रखें। फिर `2.20` से *Ātman* की नित्यता व छह *bhāva-vikāras* से परे होने को दार्शनिक आधार बनाकर `2.47` की चारों बातें (कर्म का अधिकार, फल पर नहीं, फल-हेतु न बनना, अकर्म में आसक्ति न रखना), `2.48` का *samatva*, और `2.50` का पुण्य-पाप (*ubhe sukṛtaduṣkṛte*) दोनों को पार करना समझाएँ। निबंध का मुख्य केंद्र Śaṅkara की दो-स्तरीय व्याख्या होनी चाहिए: `5.8–9` में *tattvavit* (’मैं कुछ नहीं करता’ वाला अकर्तापन) और `5.10–12` में कमल-पत्ते की तरह निष्काम भाव से *sattva-śuddhi* के लिए कर्म करता हुआ *karma-yogin*, जिसे क्रमशः *jñāna*, *karma-sannyāsa* और *naiṣṭhikī śānti* मिलती है। अंत में Mīmāṃsā की *prayojana* आपत्ति और *jñāna-karma-samuccaya* विवाद पर Śaṅkara का पक्ष स्पष्ट करें।',
         examinerNote:
           '20-mark distinction depends on citing `2.20`’s 6 *bhāva-vikāras*, all 4 clauses of `2.47`, *ubhe sukṛtaduṣkṛte* (`2.50`), Śaṅkara’s explicit separation of `5.8–9` (*tattvavit*) from `5.10–12` (*karma-yogin*), *kevalair indriyair* as ego-free (not mindless), and the 4-stage chain to *śāntim naiṣṭhikīm*.',
         sourceAnchor: 'Bhagavad Gītā 2.20, 2.47–50, 5.7–12 with Śaṅkarācārya’s Bhāṣya (Mahadeva Sastri 1901)',

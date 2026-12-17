@@ -61,6 +61,7 @@ export interface ArgumentReconstruction {
   conclusion: string;
   classicObjection: string;
   counterReply: string;
+  simpleSummaryHi?: string;
 }
 
 export interface LexiconEntry {
@@ -69,6 +70,7 @@ export interface LexiconEntry {
   tradition: string;
   literalMeaning: string;
   technicalMeaning: string;
+  simpleMeaningHi?: string;
   contrastTerm?: string;
   sourceAnchor: string;
 }
@@ -114,10 +116,13 @@ export interface MCQItem {
   topic: string;
   sourceAnchor: string;
   stem: string;
+  stemHi?: string;
   options: [string, string, string, string];
+  optionsHi?: [string, string, string, string];
   correctIndex: 0 | 1 | 2 | 3;
   correctExplanation: string;
   teachingTakeaway: string;
+  explanationHi?: string;
   distractorAnalysis: Record<number, DistractorDetail>;
 }
 
@@ -126,6 +131,7 @@ export interface MatchingPair {
   left: string;
   right: string;
   rationale: string;
+  rationaleHi?: string;
 }
 
 export interface MatchingSet {
@@ -134,6 +140,7 @@ export interface MatchingSet {
   tier: DifficultyTier;
   title: string;
   instruction: string;
+  instructionHi?: string;
   columnAHeader: string;
   columnBHeader: string;
   pairs: MatchingPair[];
@@ -148,9 +155,11 @@ export interface WrittenQAItem {
   length: WrittenLength;
   marksLabel: string;
   question: string;
+  questionHi?: string;
   keyTermsToInclude: string[];
   answerOutline: string[];
   modelAnswer: string;
+  simpleAnswerHi?: string;
   examinerNote: string;
   sourceAnchor: string;
 }

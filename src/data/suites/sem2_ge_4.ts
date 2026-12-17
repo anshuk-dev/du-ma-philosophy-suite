@@ -174,6 +174,8 @@ const suite: CourseStudySuite = {
             'Divine Command Theorists and Legal Positivists object that without an authoritative lawgiver (divine or sovereign), moral rules lack binding sanction and collapse into subjective human opinion.',
           counterReply:
             'Pojman and Fieser reply that external threat of punishment produces **prudential compliance** (“fear of catching a penalty”), NOT genuine **moral obligation**; rational autonomy, human flourishing, and impartial empathy supply internal normative authority that holds even where police or theology fall silent.',
+          simpleSummaryHi:
+            'Pojman & Fieser समझाते हैं कि morality न तो civil law के बराबर है (क्योंकि slavery या apartheid जैसे कानून legal होकर भी अनैतिक थे) और न ही यह सिर्फ religious decree पर टिकती है (जैसा Plato का Euthyphro dilemma दिखाता है)। Moral principles में prescriptivity, universalizability, overridingness, publicity और practicability जैसे खास गुण होते हैं। जब Divine Command Theorists और Legal Positivists कहते हैं कि बिना सजा के डर के नैतिकता नहीं चल सकती, तो Pojman & Fieser जवाब देते हैं कि डर से सिर्फ **prudential compliance** आता है, असली **moral obligation** नहीं।',
         },
         {
           id: 'u1_a2',
@@ -193,6 +195,8 @@ const suite: CourseStudySuite = {
             'Could loyalty to one’s own family income or career survival ever count as a moral obligation rather than bare self-interest—turning a seeming “temptation” back into a genuine dilemma?',
           counterReply:
             'Kvalnes grants that **legitimate family welfare duties** can occasionally collide with public impartiality in genuine tragedies (e.g., extreme coercion); however, standard corporate bribery or silence over trivial personal gain fails the **universalizability** and **publicity** tests, exposing false dilemma rhetoric.',
+          simpleSummaryHi:
+            'Kvalnes बताते हैं कि **genuine moral dilemma** तभी होता है जब दो असली और सही moral duties आपस में टकरा जाएं (right-vs.-right), जबकि जब नैतिक कर्तव्य के सामने लालच या निजी फायदा खड़ा हो, तो वह सिर्फ **moral temptation** यानी झूठा dilemma है। लोग अक्सर रिश्वत या बेईमानी को छिपाने के लिए उसे ’dilemma’ बोल देते हैं। इस सवाल पर कि क्या परिवार की रोजी-रोटी की चिंता कभी असली duty बन सकती है, Kvalnes मानते हैं कि बहुत गंभीर हालात में family welfare duty टकरा सकती है, पर आम स्वार्थ को dilemma नहीं कह सकते।',
         },
       ],
       technicalLexicon: [
@@ -202,6 +206,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Standard-setting ethics vs. inquiry “above/about” ethics.',
           technicalMeaning:
             'Normative ethics formulates and defends rational principles determining right/wrong actions and good character; metaethics investigates the meaning of moral terms, moral truth, and whether moral claims are objective or relative.',
+          simpleMeaningHi:
+            '**Normative Ethics** यह तय करने के लिए तार्किक नियम बनाती है कि क्या सही है और क्या गलत, जबकि **Metaethics** नैतिक शब्दों के अर्थ और उनकी सच्चाई की जांच करती है; इसका फर्क **Descriptive Ethics** से है जो सिर्फ समाज के लोगों की राय या आदतें रिपोर्ट करती है।',
           contrastTerm: 'Descriptive Ethics (empirical sociology/anthropology)',
           sourceAnchor: 'Pojman & Fieser (2012), pp. 1–13',
         },
@@ -211,6 +217,8 @@ const suite: CourseStudySuite = {
           literalMeaning: '“Paying out beyond what is asked” (Latin *supererogare*).',
           technicalMeaning:
             'An action lying above and beyond strict moral duty—morally noble and praiseworthy if performed (e.g., heroic self-sacrifice), yet neither obligatory nor blameworthy if omitted.',
+          simpleMeaningHi:
+            '**Supererogatory Act** वह नेक काम है जो सख्त कर्तव्य से ऊपर होता है—जैसे अनजान लोगों को बचाने के लिए जान दे देना; करने पर बहुत तारीफ मिलती है, पर न करने पर कोई नैतिक दोष या सजा नहीं लगती।',
           contrastTerm: 'Obligatory Duty (required; omission is blameworthy)',
           sourceAnchor: 'Pojman & Fieser (2012), Domains of Moral Assessment',
         },
@@ -220,6 +228,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Taking highest authority; applying uniformly to all like cases.',
           technicalMeaning:
             'Two defining formal traits of moral principles: overridingness means moral reasons trump non-moral considerations (etiquette, profit, preference), while universalizability requires identical judgments for relevantly identical situations.',
+          simpleMeaningHi:
+            '**Overridingness** का मतलब है कि नैतिक नियम बाकी सभी चीजों (जैसे शिष्टाचार, मुनाफा या निजी पसंद) से ऊपर रहते हैं, और **Universalizability** का मतलब है कि एक जैसे हालात में हर किसी पर एक ही नैतिक नियम लागू होगा।',
           contrastTerm: 'Prudential Expediency / Arbitrary Partiality',
           sourceAnchor: 'Pojman & Fieser (2012), Five Traits of Moral Principles',
         },
@@ -229,6 +239,8 @@ const suite: CourseStudySuite = {
           literalMeaning: '“Two-pronged horn” (*di-lemma*) of real vs. illusory duty conflict.',
           technicalMeaning:
             'A genuine dilemma confronts an agent with mutually exclusive moral imperatives (right vs. right) where neither can be jointly satisfied without remainder; a false dilemma pits clear duty against selfish convenience or temptation (right vs. wrong).',
+          simpleMeaningHi:
+            '**Genuine Moral Dilemma** तब होता है जब दो असली नैतिक कर्तव्य आपस में टकरा जाएं (right vs. right), जबकि **False Moral Dilemma** सिर्फ नैतिक कर्तव्य और अपने स्वार्थ या आराम के बीच की **moral temptation** होती है।',
           contrastTerm: 'Moral Temptation / Compliance Challenge',
           sourceAnchor: 'Øyvind Kvalnes (2019), pp. 11–19',
         },
@@ -366,6 +378,8 @@ const suite: CourseStudySuite = {
             'Objectors argue that crop agriculture also kills small wild rodents and insects during plowing and harvesting, leaving vegans equally implicated in animal death.',
           counterReply:
             'Deckers replies that livestock agriculture requires far greater crop acreage to feed animals before humans eat them—meaning plant-based diets minimize *both* intentional animal slaughter *and* unintentional field-crop casualties simultaneously.',
+          simpleSummaryHi:
+            'Deckers का तर्क है कि मांस छोड़ना सिर्फ भावुकता नहीं है, बल्कि यह universalizable harm-reduction का मामला है क्योंकि meat production में बेवजह जानवरों की पीड़ा और हत्या होती है। यही नियम commercial dairy और eggs पर भी लागू होता है क्योंकि उनमें भी confinement, बछड़ों/चूजों की culling और अंत में slaughter शामिल है—इसलिए नैतिक शाकाहार को **qualified veganism** तक जाना चाहिए। फसल उगाने में चूहों-कीड़ों की मौत वाले objection पर Deckers जवाब देते हैं कि जानवरों को खिलाने के लिए बहुत ज्यादा फसल और जमीन लगती है, इसलिए plant-based diet कुल मिलाकर सबसे कम नुकसान करती है।',
         },
         {
           id: 'u2_a2',
@@ -385,6 +399,8 @@ const suite: CourseStudySuite = {
             'Critics object that prioritizing *ahiṃsā* over a doctor’s life-saving nutritional prescription violates the basic duty of self-preservation (Pojman’s “practicability” / “ought implies can”).',
           counterReply:
             'Gandhi distinguishes routine vanity or curable preference from extreme survival necessity (acknowledging human finitude, as in his own reluctant turn to goat’s milk), insisting that moral character requires not making minor illness an easy excuse to kill sentient creatures.',
+          simpleSummaryHi:
+            'Gandhi कहते हैं कि अगर कोई सिर्फ अच्छी सेहत या लंबी उम्र के लिए मांस छोड़ता है, तो वह बहुत कमजोर आधार है—क्योंकि डॉक्टर के बीमारी में meat broth या अंडा लेने की सलाह देते ही वह नियम टूट जाएगा। असली moral vegetarianism की नींव **ahiṃsā** (सभी जीवों के प्रति अहिंसा) और **asvāda** (जीभ के स्वाद पर काबू) पर होनी चाहिए। सेहत बचाने के कर्तव्य वाले objection पर Gandhi साधारण स्वाद-सुख को जीवन-मरण की मजबूरी से अलग रखते हैं (जैसे गंभीर बीमारी में उन्होंने खुद लाचारी में बकरी का दूध लिया था)।',
         },
       ],
       technicalLexicon: [
@@ -394,6 +410,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Feeling-driven vs. reason-justified dietary abstention.',
           technicalMeaning:
             'Deckers distinguishes personal, unexamined emotional disgust toward meat (vulnerable to inconsistency over dairy/eggs) from reasoned moral abstention rooted in universal harm reduction across sentient welfare, ecology, and human justice.',
+          simpleMeaningHi:
+            '**Sentimental Vegetarianism** सिर्फ मांस देखकर होने वाली भावनात्मक घिन या आदत पर टिकता है, जबकि **Ethical Vegetarianism** (और **Qualified Veganism**) सभी संवेदनशील जीवों का दुख कम करने के तार्किक नियम पर चलता है।',
           contrastTerm: 'Qualified Ethical Veganism',
           sourceAnchor: 'Jan Deckers (2009), pp. 573–597',
         },
@@ -403,6 +421,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Simultaneously caring for animals while eating slaughtered animals.',
           technicalMeaning:
             'The normative and cognitive dissonance generated when agents who affirm animal welfare continue consuming factory-farmed meat via dissociation, de-mentalization, and institutional normalization.',
+          simpleMeaningHi:
+            '**The Meat Paradox** उस मानसिक और नैतिक विरोधाभास को कहते हैं जब लोग जानवरों की भलाई की बात तो करते हैं और क्रूरता के खिलाफ होते हैं, लेकिन फिर भी फैक्ट्री में मारे गए जानवरों का मांस खाते रहते हैं।',
           contrastTerm: 'Moral Coherence / Abolitionist Practice',
           sourceAnchor: 'Lars Ursin (2016), Environmental Ethics 38(2): 131–144',
         },
@@ -412,6 +432,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Claim that one individual’s purchase causes zero net slaughter.',
           technicalMeaning:
             'The challenge arguing an individual consumer cannot perceptibly alter industrial supply chains; countered by expected-utility threshold probability (`Singer`) and non-consequentialist complicity/integrity arguments (`Shafer-Landau / Ursin`).',
+          simpleMeaningHi:
+            '**Causal Impotence Objection** यह बहाना है कि ’मेरे एक बर्गर न खाने से कत्लखाना बंद नहीं होगा’; इसके जवाब में **Singer** expected threshold utility और **Shafer-Landau** गलत काम में भागीदारी (**complicity**) से बचने की बात रखते हैं।',
           contrastTerm: 'Expected Market Threshold / Moral Complicity',
           sourceAnchor: 'Shafer-Landau (1994); Singer (1980); Ursin (2016)',
         },
@@ -422,6 +444,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Non-tasting (palate control) and non-injury.',
           technicalMeaning:
             'Gandhi’s ethical pairing of external harmlessness toward sentient creatures (*ahiṃsā*) with internal mastery over sensory craving (*asvāda* / *brahmacarya*), elevating diet into spiritual discipline rather than mere physical health.',
+          simpleMeaningHi:
+            'Gandhi के आहार-दर्शन में **Ahiṃsā** का अर्थ जीवों को न सताना है और **Asvāda** का अर्थ जीभ के स्वाद के लालच पर काबू पाना है—जो खाने को सिर्फ सेहत का नुस्खा नहीं बल्कि आध्यात्मिक अनुशासन बनाता है।',
           contrastTerm: 'Rasanendriya (palate indulgence) / Health-Only Prudence',
           sourceAnchor: 'M. K. Gandhi (1999), “Diet and Morality,” pp. 139–144',
         },
@@ -559,6 +583,8 @@ const suite: CourseStudySuite = {
             'Critics (e.g., Arthur / Wenar) object that Singer’s Strong principle destroys personal integrity via infinite demandingness, and that private charity overlooks corrupt regimes or structural institutional causes of poverty.',
           counterReply:
             'Singer maintains that the **Moderate Principle** already demands massive lifestyle revision without collapsing into saintly exhaustion, and agrees (in *Practical Ethics* and later work) that empirical effectiveness requires directing aid to vetted, structurally sound programs rather than using institutional friction as an excuse for luxury spending.',
+          simpleSummaryHi:
+            'Singer का तर्क है कि भूख और बीमारी से होने वाली मौत बहुत बुरी बात है, और अगर हम बिना किसी **morally significant** (Moderate Principle) या **comparable** (Strong Principle) नुकसान के इसे रोक सकते हैं, तो ऐसा करना हमारा सख्त कर्तव्य है। अमीर लोग अपने गैर-जरूरी ऐशो-आराम छोड़कर भरोसेमंद संस्थाओं के जरिए जानें बचा सकते हैं, इसलिए मदद करना optional charity नहीं बल्कि **strict moral duty** है। Strong principle की अति-कठोरता वाले objection पर Singer कहते हैं कि Moderate Principle भी बिना संत बने जीवनशैली बदलने की मांग करता है, और वे निजी दान के साथ structural global reforms से भी सहमत हैं।',
         },
         {
           id: 'u3_a2',
@@ -578,6 +604,8 @@ const suite: CourseStudySuite = {
             'Edward Regis Jr. (1981) objects that killing violates a **negative right** by initiating a lethal causal chain against bodily sovereignty, whereas failing to feed violates no equivalent universal positive right and does not originate the starvation.',
           counterReply:
             'Rachels (alongside global justice theorists like Wenar and Dower) replies that appeals to negative vs. positive rights often beg the moral question by presupposing unencumbered absolute property entitlement over surplus wealth while others perish, and ignore how affluent economic orders causally sustain global poverty.',
+          simpleSummaryHi:
+            'James Rachels controlled thought experiments के जरिए दिखाते हैं कि अगर इरादा, नतीजा और लागत एक जैसी हो, तो किसी को खुद मारने (**killing**) और किसी भूखे को मरने देने (**letting die**) में कोई बुनियादी नैतिक फर्क नहीं बचता। आम जिंदगी में हत्या ज्यादा बुरी इसलिए लगती है क्योंकि वहां बुरा इरादा या बचाने की भारी कीमत जैसे बाहरी फर्क होते हैं। Edward Regis Jr. के negative vs. positive rights वाले objection पर Rachels जवाब देते हैं कि इन अधिकारों का बंटवारा मानकर चलना ही असल सवाल को टाल देता है, जबकि हम पहले से ही गरीबों को बचाने के हक और अमीर देशों की जिम्मेदारी को अनदेखा कर रहे हैं।',
         },
       ],
       technicalLexicon: [
@@ -587,6 +615,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Dual thresholds of obligatory rescue sacrifice.',
           technicalMeaning:
             'Singer’s Strong version demands preventing badness unless sacrificing something of *comparable moral importance*; his Moderate version demands preventing *very bad* outcomes unless sacrificing anything *morally significant*—ensuring non-utilitarians remain bound to help.',
+          simpleMeaningHi:
+            'Singer के **Strong Prevention Principle** के अनुसार हमें बुराई रोकनी चाहिए जब तक कि हम उतने ही बड़े नैतिक महत्व की कोई चीज न खोएं, जबकि **Moderate Principle** कहता है कि बिना किसी **morally significant** नुकसान के हमें बहुत बड़ी बुराई रोकनी ही चाहिए।',
           contrastTerm: 'Supererogatory Optional Charity',
           sourceAnchor: 'Peter Singer (1972), pp. 231, 241',
         },
@@ -596,6 +626,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Active fatal causation vs. passive non-rescue.',
           technicalMeaning:
             'Rachels’s thesis that the bare act/omission distinction adds no intrinsic moral difference when consequences, foreknowledge, motive, and cost match; opposed by Regis’s negative-rights distinction.',
+          simpleMeaningHi:
+            'Rachels की **Equivalence Thesis** कहती है कि जब नतीजा, जानकारी और लागत बराबर हों, तो सक्रिय रूप से मारने (**killing**) और भूख से मरने देने (**letting die**) में कोई बुनियादी नैतिक अंतर नहीं होता।',
           contrastTerm: 'Negative vs. Positive Rights Asymmetry (Regis 1981)',
           sourceAnchor: 'Rachels (1979), pp. 159–171; Regis (1981), pp. 416–418',
         },
@@ -606,6 +638,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Selfless gift vs. ritual honorarium/fee.',
           technicalMeaning:
             '*Dāna* signifies moral/religious giving freely bestowed without expectation of material return (*sāttvika dāna* in *Gītā* 17.20), whereas *dakṣiṇā* denotes a reciprocal honorarium offered to priests or teachers for sacred service.',
+          simpleMeaningHi:
+            '**Dāna** वह निस्वार्थ दान है जो बिना किसी बदले की उम्मीद के दिया जाता है (जैसे *Gītā* 17.20 का *sāttvika dāna*), जबकि **Dakṣiṇā** किसी पूजा या शिक्षा की सेवा के बदले पुजारी या गुरु को दिया जाने वाला सम्मानजनक शुल्क है।',
           contrastTerm: 'Rājasika/Transactional Exchange',
           sourceAnchor: 'Diana L. Eck (2013), pp. 359–379',
         },
@@ -616,6 +650,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fourfold gift; gift of fearlessness/non-harm.',
           technicalMeaning:
             'The classical Jain ethical taxonomy categorizing selfless generosity into gifts of food (*āhāra*), medicine (*auṣadha*), knowledge (*śāstra*), and protection/fearlessness (*abhaya*) protecting living beings from death and terror.',
+          simpleMeaningHi:
+            'जैन परंपरा में **Caturvidha-Dāna** चार तरह के दान को बताता है—भोजन (*āhāra*), दवा (*auṣadha*), ज्ञान (*śāstra*) और **Abhayadāna** यानी जीवों को डर और हिंसा से सुरक्षा देना।',
           contrastTerm: 'Parigraha (acquisitive hoarding)',
           sourceAnchor: 'Diana L. Eck (2013), pp. 359–379',
         },
@@ -753,6 +789,8 @@ const suite: CourseStudySuite = {
             'Michael Tooley (2014) counters that if death is genuinely good for a consenting patient, Charity favors swift active relief over prolonged passive dying—and withholding active help violates the patient’s autonomous right to choose a painless exit.',
           counterReply:
             'Foot argues that public policy cannot evaluate isolated individual wishes in a vacuum: preserving the absolute prohibition against physicians actively killing protects hundreds of frail or dependent patients from silent social coercion to “stop being a burden.”',
+          simpleSummaryHi:
+            'Philippa Foot कहती हैं कि असली **euthanasia** वही है जहां मौत का इरादा सिर्फ और सिर्फ मरने वाले मरीज के अपने भले (*for the patient’s own sake*) के लिए हो, न कि परिवार या अस्पताल का खर्च बचाने के लिए। इसमें **Charity** (दया) कहती है कि असहनीय पीड़ा कम की जाए, जबकि **Justice** (न्याय) मरीज के अधिकारों और कमजोर लोगों की सुरक्षा करता है—इसलिए **voluntary passive euthanasia** दोनों गुणों पर खरी उतरती है। Michael Tooley के तेज राहत वाले objection पर Foot जवाब देती हैं कि कानून बनाते समय डॉक्टरों द्वारा सक्रिय हत्या पर रोक हटाने से समाज के कमजोर और बुजुर्ग लोगों पर गलत दबाव पड़ने का खतरा बढ़ जाता है।',
         },
         {
           id: 'u4_a2',
@@ -772,6 +810,8 @@ const suite: CourseStudySuite = {
             'Critics argue that multi-tier medical boards in Living Wills make passive withdrawal practically inaccessible to ordinary rural families, while leaving patients with conscious incurable pain without swift relief.',
           counterReply:
             'Boopathi acknowledges bureaucratic friction (prompting the Supreme Court’s streamlining efforts) and insists the urgent ethical priority in India is universalizing affordable palliative pain care rather than removing safeguards against active lethal abuse.',
+          simpleSummaryHi:
+            'Boopathi भारत में **passive euthanasia** और **Living Wills** के पक्ष में तीन आधार जोड़ते हैं: संवैधानिक गरिमा (*Common Cause* 2018 में Article 21 के तहत सम्मान से मरने का हक), सांस्कृतिक समझ (भारतीय परंपराएं आवेग भरी *ātmahatyā* की निंदा करती हैं पर शांत *sallekhanā / prāyopaveśa* को अलग देखती हैं), और भारत की सामाजिक-आर्थिक हकीकत (महंगा इलाज, कम palliative care और संपत्ति का लालच)। Medical boards की कागजी मुश्किलों वाले objection पर Boopathi मानते हैं कि प्रक्रिया आसान होनी चाहिए, पर भारत की सबसे बड़ी नैतिक प्राथमिकता सक्रिय हत्या नहीं बल्कि सस्ता और सुलभ palliative care फैलाना है।',
         },
       ],
       technicalLexicon: [
@@ -781,6 +821,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Consent-based vs. incapacitated vs. coerced euthanasia.',
           technicalMeaning:
             'Voluntary occurs at the competent patient’s explicit request; Non-voluntary occurs when the patient cannot form/express consent (e.g., irreversible coma without directive); Involuntary occurs against a competent patient’s explicit desire to live.',
+          simpleMeaningHi:
+            '**Voluntary Euthanasia** मरीज की साफ मर्जी से होती है, **Non-voluntary** तब होती है जब मरीज सहमति देने की हालत में न हो (जैसे गहरा कोमा), और **Involuntary** मरीज की मर्जी के खिलाफ की जाती है।',
           contrastTerm: 'Active vs. Passive Causal Mode',
           sourceAnchor: 'Philippa Foot (1977), pp. 85–112',
         },
@@ -790,6 +832,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Direct lethal action vs. withholding/withdrawing life support.',
           technicalMeaning:
             'Active euthanasia directly initiates death (e.g., lethal dose); passive euthanasia withdraws/withholds extraordinary, disproportionate life-sustaining interventions so underlying disease takes its natural course.',
+          simpleMeaningHi:
+            '**Active Euthanasia** में सीधे जान लेने वाली दवा दी जाती है, जबकि **Passive Euthanasia** में बेकार हो चुके life-support (जैसे ventilator) को हटाकर बीमारी को प्राकृतिक रूप से चलने दिया जाता है।',
           contrastTerm: 'Doctrine of Double Effect (foreseen vs. intended death)',
           sourceAnchor: 'Philippa Foot (1977), pp. 85–112',
         },
@@ -799,6 +843,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Fundamental constitutional right to dignified natural dying.',
           technicalMeaning:
             'Formally affirmed in *Common Cause v. Union of India* (2018) following *Aruna Shanbaug* (2011), establishing that Article 21 protects refusing futile life-prolongation via passive euthanasia and Advance Medical Directives.',
+          simpleMeaningHi:
+            '*Common Cause* (2018) फैसले में सुप्रीम कोर्ट ने माना कि संविधान के **Article 21** में सम्मान के साथ जीने के अधिकार में सम्मान से मरने (**passive euthanasia** और **Living Wills**) का हक भी शामिल है।',
           contrastTerm: 'IPC Suicide / Active Physician-Administered Euthanasia',
           sourceAnchor: 'P. Boopathi (2024), pp. 191–214',
         },
@@ -809,6 +855,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Proper thinning out; fasting until death; violent self-killing.',
           technicalMeaning:
             'Classical Jain (*sallekhanā/santhārā*) and Hindu (*prāyopaveśa*) practices of calm, passionless fasting undertaken peacefully at life’s terminal close without anger or despair—contrasted strictly with karmically condemned impulsive suicide (*ātmahatyā*).',
+          simpleMeaningHi:
+            'जैन धर्म की **Sallekhanā** और हिंदू परंपरा का **Prāyopaveśa** जीवन के अंतिम समय में शांत मन से अन्न-जल त्यागने की आध्यात्मिक प्रक्रिया है, जो गुस्से या निराशा में की गई **Ātmahatyā** (आत्महत्या) से बिल्कुल अलग है।',
           contrastTerm: 'Impulsive/Passionate Suicide (*Ātmahatyā*)',
           sourceAnchor: 'P. Boopathi (2024), pp. 191–214',
         },
@@ -826,17 +874,26 @@ const suite: CourseStudySuite = {
         topic: 'Sub-Fields of Ethics & Moral Traits (Pojman & Fieser 2012)',
         sourceAnchor: 'Pojman & Fieser (2012), pp. 1–13',
         stem: 'A sociologist publishes an empirical survey showing that 72% of respondents in Region X believe lying to protect a family member is acceptable, without arguing whether that belief is justified. Under **Pojman and Fieser’s (2012)** taxonomy, which branch of inquiry is the sociologist practicing, and why does it differ from **normative ethics**?',
+        stemHi: 'एक समाजशास्त्री सर्वे करके बताता है कि क्षेत्र X के 72% लोग परिवार को बचाने के लिए झूठ बोलना सही मानते हैं, बिना यह कहे कि यह नैतिक रूप से सही है या नहीं। **Pojman और Fieser (2012)** के अनुसार यह कौन-सी शाखा है और **normative ethics** से कैसे अलग है?',
         options: [
           '**Descriptive ethics**—it reports factual moral beliefs and practices without prescribing or justifying valid moral standards.',
           '**Metaethics**—it analyzes the linguistic meaning of the word “acceptable” inside moral propositions.',
           '**Applied ethics**—it resolves a real-world dilemma between truth-telling and family loyalty.',
           '**Prudential ethics**—it calculates whether lying protects long-term self-interest.',
         ],
+        optionsHi: [
+          '**Descriptive ethics**—यह सिर्फ लोगों के असल नैतिक विश्वासों की रिपोर्ट देता है, सही-गलत के नियम तय नहीं करता।',
+          '**Metaethics**—यह नैतिक वाक्यों में ’सही’ शब्द के भाषाई अर्थ की जांच करता है।',
+          '**Applied ethics**—यह सच बोलने और परिवार की वफादारी के बीच के असली झगड़े को सुलझाता है।',
+          '**Prudential ethics**—यह हिसाब लगाता है कि झूठ बोलने से लंबे समय में निजी फायदा होगा या नहीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Pojman and Fieser (2012, pp. 1–13) draw a sharp line between **descriptive ethics** (sociological/anthropological reporting of what people actually believe or do) and **normative ethics** (developing and defending prescriptive standards of right and wrong). Mere statistical consensus never settles moral validity.',
         teachingTakeaway:
           '**Descriptive Ethics** observes *what people think*; **Normative Ethics** asks *what actually makes an action right or wrong*.',
+        explanationHi:
+          'Pojman और Fieser (2012) साफ फर्क करते हैं कि **descriptive ethics** समाजशास्त्र की तरह सिर्फ यह बताती है कि लोग क्या मानते हैं। इसके उलट **normative ethics** यह तर्क देती है कि असल में क्या करना सही और उचित है।',
         distractorAnalysis: {
           1: {
             trapName: 'Metaethics Confusion',
@@ -869,17 +926,26 @@ const suite: CourseStudySuite = {
         topic: 'Morality vs. Law, Etiquette, and Religion',
         sourceAnchor: 'Pojman & Fieser (2012), pp. 1–13',
         stem: 'Consider the following two statements based on **Pojman & Fieser (2012)**:\n**[A]** Something can be completely legal under positive state statutes yet profoundly immoral (such as legalized slavery or apartheid), while acts of principled civil disobedience can be illegal yet morally justified.\n**[R]** Moral principles possess **overridingness** and **universalizability** independent of coercive state legislation, making morality the critical yardstick by which civil laws themselves are judged.\nChoose the accurate option:',
+        stemHi: '**Pojman & Fieser (2012)** के आधार पर नीचे दिए गए दो कथनों को देखें:\n**[A]** कोई काम सरकारी कानून में पूरी तरह legal होकर भी बेहद अनैतिक हो सकता है (जैसे कानूनी slavery या apartheid), और कानून तोड़ने वाला civil disobedience नैतिक रूप से सही हो सकता है।\n**[R]** नैतिक सिद्धांतों में सरकारी कानून से अलग **overridingness** और **universalizability** होती है, इसलिए नैतिकता ही कानूनों को परखने का पैमाना बनती है।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
           '[A] is true, but [R] is false because state law always overrides private conscience.',
           '[A] is false, because whatever a legitimate legislature enacts defines moral rightness.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सही व्याख्या नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सही व्याख्या है।',
+          '[A] सही है, पर [R] गलत है क्योंकि राज्य का कानून हमेशा निजी विवेक से ऊपर होता है।',
+          '[A] गलत है, क्योंकि संसद जो भी कानून बनाए वही नैतिक रूप से सही होता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Both **[A]** and **[R]** are accurate, and **[R]** directly explains **[A]**! Pojman and Fieser distinguish morality from positive law precisely because morality carries **overriding** authority across all persons (**universalizability**), enabling moral evaluation to condemn unjust statutes rather than submitting blindly to legality.',
         teachingTakeaway:
           '**Law ≠ Morality:** Legality relies on state sanctions; **morality’s overridingness** stands above statute books to critique unjust laws.',
+        explanationHi:
+          'दोनों कथन सही हैं और **[R]** सीधे **[A]** का कारण बताता है। चूंकि नैतिकता में **overridingness** और **universalizability** जैसे गुण हैं, इसलिए वह राज्य के अन्यायपूर्ण कानूनों की भी आलोचना कर सकती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Causal Link',
@@ -912,17 +978,26 @@ const suite: CourseStudySuite = {
         topic: 'Genuine vs. False Moral Dilemmas (Kvalnes 2019)',
         sourceAnchor: 'Øyvind Kvalnes (2019), pp. 11–19',
         stem: 'According to **Øyvind Kvalnes (2019)** (*Moral Reasoning at Work*, pp. 11–19), which scenario exemplifies a **genuine moral dilemma** rather than a **false moral dilemma (moral temptation)**?',
+        stemHi: '**Øyvind Kvalnes (2019)** के अनुसार इनमें से कौन-सी स्थिति **moral temptation (false dilemma)** के बजाय एक **genuine moral dilemma** का उदाहरण है?',
         options: [
           'A procurement officer hesitates between awarding a public contract fairly on merit or secretly accepting a luxury vacation from a bidder.',
           'A researcher contemplates fabricating data points in a clinical report purely to win an annual promotion bonus.',
           'A hospital ethics officer must allocate one remaining ICU ventilator between two equally critical patients when no backup exists, knowing choosing either leaves an urgent duty of life-preservation unfulfilled for the other.',
           'A driver considers speeding through a quiet red light at midnight merely to get home ten minutes faster.',
         ],
+        optionsHi: [
+          'एक अधिकारी सोच रहा है कि टेंडर मेरिट पर दे या बोली लगाने वाले से चुपके से महंगी छुट्टी का ऑफर ले ले।',
+          'एक रिसर्चर प्रमोशन बोनस पाने के लिए रिपोर्ट के आंकड़ों में हेरफेर करने की सोच रहा है।',
+          'एक अस्पताल के ethics officer को आखिरी बचे ICU ventilator को दो बराबर गंभीर मरीजों में से किसी एक को देना है, यह जानते हुए कि दूसरे की जान बचाने का फर्ज अधूरा रह जाएगा।',
+          'एक ड्राइवर रात को दस मिनट जल्दी घर पहुंचने के लिए लाल बत्ती तोड़ने की सोच रहा है।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Kvalnes (2019, pp. 11–19) reserves **genuine moral dilemmas** strictly for **right-vs.-right** clashes where two legitimate moral obligations or values conflict and cannot both be satisfied simultaneously (the single-ventilator triage crisis). All three alternatives pit clear moral duty against private convenience, greed, or fraud—classic **false moral dilemmas (temptations)**.',
         teachingTakeaway:
           '**Kvalnes (2019):** A **true dilemma** opposes two genuine moral claims; **greed vs. honesty** is a **temptation**, never a true dilemma.',
+        explanationHi:
+          'Kvalnes (2019) **genuine moral dilemma** सिर्फ **right-vs.-right** टकराव को मानते हैं, जहां दो असली नैतिक कर्तव्य एक साथ पूरे नहीं हो सकते (जैसे एक ही ventilator का चुनाव)। बाकी तीनों उदाहरण ईमानदारी बनाम लालच या सुविधा यानी **moral temptation** के हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Bribery Temptation Trap',
@@ -955,17 +1030,26 @@ const suite: CourseStudySuite = {
         topic: 'Domains of Moral Assessment & Supererogation',
         sourceAnchor: 'Pojman & Fieser (2012), pp. 1–13; Kvalnes (2019)',
         stem: 'Evaluate the following three statements regarding moral categories in **Unit 1**:\n(I) A **supererogatory act** (such as sacrificing one’s life to shield strangers from an explosion) is morally praiseworthy if performed, yet not morally wrong or blameworthy if omitted.\n(II) According to **Pojman & Fieser**, **etiquette** and **morality** are identical whenever polite customs are widely practiced by a majority of citizens.\n(III) In a **genuine moral dilemma**, even after an agent selects the better-justified course of action, the unfulfilled competing duty frequently leaves **moral remainder** (legitimate regret or compensatory obligation).\nWhich statements are accurate?',
+        stemHi: '**Unit 1** की नैतिक श्रेणियों से जुड़े इन तीन कथनों को परखें:\n(I) **Supererogatory act** (जैसे अजनबियों को बचाने के लिए जान दे देना) करने पर तारीफ के काबिल है, पर न करने पर कोई नैतिक दोष नहीं लगता।\n(II) **Pojman & Fieser** के अनुसार जब शिष्टाचार के नियम ज्यादातर लोग मानने लगें, तो **etiquette** और **morality** एक हो जाते हैं।\n(III) **Genuine moral dilemma** में बेहतर रास्ता चुनने के बाद भी अधूरा रह गया कर्तव्य **moral remainder** (वाजिब अफसोस) छोड़ जाता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I) and (III) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          'केवल (I) और (III)',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**(I)** and **(III)** are exact cornerstones of Unit 1! **Pojman & Fieser** identify supererogation as meritorious conduct beyond strict requirement, and **Kvalnes / dilemma theorists** recognize moral remainder when genuine duties collide. **(II)** fails flatly because social consensus turns manners into widespread etiquette, *never* into overriding moral law.',
         teachingTakeaway:
           '**Supererogation** sits above duty; **Etiquette** never equals morality via majority vote; **Moral Remainder** endures after hard dilemmas.',
+        explanationHi:
+          'कथन **(I)** और **(III)** बिल्कुल सही हैं क्योंकि supererogation कर्तव्य से ऊपर है और असली dilemma के बाद moral remainder बचता है। कथन **(II)** गलत है क्योंकि बहुमत के मानने भर से **etiquette** कभी **morality** नहीं बन जाता।',
         distractorAnalysis: {
           0: {
             trapName: 'Incomplete Dilemma Recognition',
@@ -998,17 +1082,26 @@ const suite: CourseStudySuite = {
         topic: 'Deontic Logic of Genuine Moral Dilemmas & Agglomeration',
         sourceAnchor: 'Kvalnes (2019); Applied Dilemma Theory (Unit 1 Synthesis)',
         stem: 'Consider the formal dilemma structure: an agent is bound by both duty `A` and duty `B`, formalized as `O(A) ∧ O(B)`, while contingent reality prevents doing both: `¬◇(A ∧ B)` (though `◇A` and `◇B` each hold singly). Which deontic inference rule **must be rejected** if genuine moral dilemmas exist consistently alongside the principle **Ought Implies Can** (`O(X) → ◇X`)?',
+        stemHi: 'मान लें किसी व्यक्ति पर कर्तव्य `A` और कर्तव्य `B` दोनों लागू हैं (`O(A) ∧ O(B)`), पर हालात ऐसे हैं कि दोनों साथ नहीं हो सकते: `¬◇(A ∧ B)` (हालांकि अकेले `◇A` और `◇B` संभव हैं)। अगर असली moral dilemmas और **Ought Implies Can** (`O(X) → ◇X`) दोनों को बचाए रखना हो, तो किस तर्क-नियम को छोड़ना होगा?',
         options: [
           'The **Agglomeration Principle**: `[O(A) ∧ O(B)] → O(A ∧ B)`',
           'The **Identity Axiom**: `A → A`',
           'Single-Act **Possibility**: `O(A) → ◇A`',
           'Conditional **Modus Ponens**: `[(P → Q) ∧ P] → Q`',
         ],
+        optionsHi: [
+          '**Agglomeration Principle** (जोड़ने का नियम): `[O(A) ∧ O(B)] → O(A ∧ B)`',
+          '**Identity Axiom** (पहचान का नियम): `A → A`',
+          'Single-Act **Possibility** (एक काम की संभाव्यता): `O(A) → ◇A`',
+          'Conditional **Modus Ponens** (शर्त वाला नियम): `[(P → Q) ∧ P] → Q`',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Watch the exact deontic proof! If you keep **Ought Implies Can** (`O(X) → ◇X`) AND accept **Agglomeration** (`[O(A) ∧ O(B)] → O(A ∧ B)`), then from `O(A) ∧ O(B)` you derive `O(A ∧ B)`, which via Ought Implies Can yields `◇(A ∧ B)`—directly contradicting `¬◇(A ∧ B)`! Therefore, defenders of genuine moral dilemmas reject unrestricted **Agglomeration**, preserving both `◇A` and `◇B` individually without forcing impossible `O(A ∧ B)`.',
         teachingTakeaway:
           '**Dilemma Logic Shield:** Keeping `Ought → Can` in genuine dilemmas requires rejecting unrestricted **Agglomeration** (`O(A) ∧ O(B) ⊬ O(A ∧ B)`).',
+        explanationHi:
+          'अगर आप `O(X) → ◇X` और **Agglomeration** दोनों को मानेंगे, तो `O(A) ∧ O(B)` से `O(A ∧ B)` निकलेगा और उससे `◇(A ∧ B)` आ जाएगा—जो `¬◇(A ∧ B)` से टकरा जाएगा। इसलिए **Agglomeration Principle** को छोड़ना पड़ता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Classical Logic Wreckage',
@@ -1043,17 +1136,26 @@ const suite: CourseStudySuite = {
         topic: 'Sentimental vs. Ethical Vegetarianism (Deckers 2009)',
         sourceAnchor: 'Jan Deckers (2009), pp. 573–597',
         stem: 'In **Jan Deckers’s (2009)** *“Vegetarianism, Sentimental or Ethical?”*, why does Deckers scrutinize ovo-lacto vegetarianism (`abstaining from meat while consuming commercial dairy and eggs`)?',
+        stemHi: '**Jan Deckers (2009)** ने अपने लेख में ovo-lacto vegetarianism (मांस छोड़ना पर बाजार का दूध और अंडे खाना) की जांच क्यों की है?',
         options: [
           'Because he argues plant diets lack sufficient protein, proving all vegetarianism is irrational sentiment.',
           'Because commercial dairy and egg systems remain causally tied to animal confinement, calf/chick culling, and eventual slaughter—challenging vegetarians to extend their ethical principles consistently toward **qualified veganism**.',
           'Because he insists religious scriptures forbid dairy while permitting occasional poultry.',
           'Because he holds that only personal emotional disgust justifies avoiding meat.',
         ],
+        optionsHi: [
+          'क्योंकि उनका मानना है कि पौधों के खाने में प्रोटीन नहीं होता और सारा शाकाहार भावुकता है।',
+          'क्योंकि commercial dairy और egg उद्योग भी जानवरों की कैद, बछड़ों/चूजों की हत्या और कत्ल से जुड़े हैं—जो शाकाहारियों को **qualified veganism** की तरफ बढ़ने की चुनौती देते हैं।',
+          'क्योंकि वे कहते हैं कि धर्मग्रंथ दूध को मना करते हैं पर कभी-कभी मुर्गी खाने की इजाजत देते हैं।',
+          'क्योंकि उनके हिसाब से सिर्फ व्यक्तिगत घिन ही मांस छोड़ने का इकलौता कारण है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Deckers (2009) mounts a dual-front critique: he defends plant-based abstention against meat-eaters who caricature it as mere sentimentality, **and** presses ovo-lacto vegetarians on **consistency**—showing dairy and egg production rely on suffering and killing, pointing toward **qualified moral veganism** anchored in holistic negative-impact minimization.',
         teachingTakeaway:
           '**Deckers (2009):** Consistent rejection of unnecessary animal harm points beyond selective meat-refusal toward **qualified veganism**.',
+        explanationHi:
+          'Deckers (2009) दिखाते हैं कि अगर कोई जानवरों को बेवजह पीड़ा से बचाने के लिए मांस छोड़ता है, तो वही तर्क दूध और अंडों पर भी लागू होता है। इसलिए नैतिक संगति हमें **qualified veganism** की ओर ले जाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Carnist Dismissal Inversion',
@@ -1086,17 +1188,26 @@ const suite: CourseStudySuite = {
         topic: 'The Meat Paradox (Ursin 2016)',
         sourceAnchor: 'Lars Ursin (2016), Environmental Ethics 38(2): 131–144',
         stem: 'What specifically defines **“the meat paradox”** analyzed by **Lars Ursin (2016)**?',
+        stemHi: '**Lars Ursin (2016)** द्वारा बताए गए **’the meat paradox’** की सही परिभाषा क्या है?',
         options: [
           'The nutritional paradox that high-protein diets reduce athletic endurance.',
           'The economic puzzle that meat prices drop while grain prices rise globally.',
           'The moral and psychological contradiction whereby people simultaneously **value animal welfare and oppose cruelty** yet **routinely purchase and eat meat** produced through intensive slaughter.',
           'The biological paradox that carnivores depend indirectly on plant photosynthesis.',
         ],
+        optionsHi: [
+          'यह पोषण का विरोधाभास है कि ज्यादा प्रोटीन वाले खाने से खिलाड़ियों की ताकत कम होती है।',
+          'यह आर्थिक पहेली है कि अनाज महंगा होने पर भी मांस सस्ता क्यों होता है।',
+          'यह नैतिक और मानसिक विरोधाभास है जहां लोग **जानवरों की भलाई चाहते हैं और क्रूरता का विरोध करते हैं**, फिर भी **कत्लखानों का मांस खरीदकर खाते हैं**।',
+          'यह जीवविज्ञान का नियम है कि मांसाहारी जीव भी अप्रत्यक्ष रूप से पौधों पर निर्भर होते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Ursin (2016, pp. 131–144) examines the **meat paradox**: ordinary consumers sincerely endorse moral concern against animal suffering while continuing to eat factory-farmed animals—managing the cognitive dissonance through **dissociation**, **de-mentalizing animals**, and **institutional normalization**.',
         teachingTakeaway:
           '**Meat Paradox (Ursin 2016):** Caring about animals + Eating slaughtered meat → **Cognitive dissonance** masked by dissociation & normalization.',
+        explanationHi:
+          'Ursin (2016) बताते हैं कि आम लोग दिल से जानवरों पर क्रूरता के खिलाफ होते हैं, पर फिर भी फैक्ट्री में बना मांस खाते हैं। इस **cognitive dissonance** को वे दिमाग में जानवर और प्लेट के मांस को अलग करके (dissociation) दबाते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Nutritional Distractor',
@@ -1129,17 +1240,26 @@ const suite: CourseStudySuite = {
         topic: 'Gandhian Dietetics: Ahiṃsā vs. Health Prudence (Gandhi 1999)',
         sourceAnchor: 'M. K. Gandhi (1999), “Diet and Morality,” pp. 139–144',
         stem: 'Consider the following Assertion and Reason based on **M. K. Gandhi’s** *“Diet and Morality”* (`pp. 139–144`):\n**[A]** Gandhi rejects physical health or medical hygiene as an adequate primary foundation for lifelong vegetarianism.\n**[R]** Whoever avoids meat purely for bodily health will readily abandon vegetarianism the moment a doctor advises meat broths for illness—whereas true moral vegetarianism rests unconditionally on ***ahiṃsā* (non-violence)** and **palate restraint (*asvāda*)**.\nSelect the correct evaluation:',
+        stemHi: '**M. K. Gandhi** के लेख *’Diet and Morality’* पर आधारित कथन और कारण पढ़ें:\n**[A]** गांधीजी आजीवन शाकाहार के लिए सिर्फ शारीरिक सेहत या डॉक्टरी सफाई को काफी आधार नहीं मानते।\n**[R]** जो व्यक्ति केवल सेहत के लिए मांस छोड़ता है, वह बीमारी में डॉक्टर के शोरबा बताने पर तुरंत मांस खा लेगा—जबकि सच्चा नैतिक शाकाहार बिना शर्त ***ahiṃsā*** और **स्वाद-संयम (*asvāda*)** पर टिकता है।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are false, because Gandhi adopted vegetarianism strictly on medical doctors’ advice in London.',
           '[A] is true, but [R] is false because Gandhi forbade palate self-control as ascetic excess.',
           'Both [A] and [R] are true, yet [R] fails to explain [A].',
           'Both [A] and [R] are true, and [R] accurately explains [A].',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों गलत हैं, क्योंकि गांधीजी ने लंदन में डॉक्टरों की सलाह पर ही शाकाहार अपनाया था।',
+          '[A] सही है, पर [R] गलत है क्योंकि गांधीजी ने स्वाद पर काबू रखने को बेकार बताया था।',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की व्याख्या नहीं करता।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सही व्याख्या करता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Spot-on! In *“Diet and Morality”*, Gandhi explicitly warns that **health-only vegetarianism collapses under medical pressure**, explaining his own lifelong insistence that dietary abstention must stand on **moral *ahiṃsā*** and **control of the palate (*asvāda* / *brahmacarya*)**, refusing meat broths even when gravely ill.',
         teachingTakeaway:
           '**Gandhi (1999):** **Health prudence breaks under crisis**; only **ahiṃsā + asvāda (palate mastery)** anchors unshakeable moral vegetarianism.',
+        explanationHi:
+          'गांधीजी साफ चेतावनी देते हैं कि सेहत वाला शाकाहार बीमारी या डॉक्टरी सलाह के दबाव में टूट जाता है। सिर्फ **ahiṃsā** और **asvāda** (इंद्रिय संयम) ही शाकाहार को पक्की नैतिक नींव दे सकते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Biographical Inversion',
@@ -1172,17 +1292,26 @@ const suite: CourseStudySuite = {
         topic: 'Causal Impotence & Vegetarian Ethical Theory',
         sourceAnchor: 'Shafer-Landau (1994); Singer (1980); Ursin (2016)',
         stem: 'Examine three claims concerning the **Causal Impotence Objection** (`“my refusing one burger changes zero factory slaughter outcomes”`):\n(I) **Peter Singer (1980)** responds within consequentialism using **expected threshold utility**: even if one meal rarely lowers supply immediately, consumer abstention has a small probability of crossing a wholesale order threshold, multiplying across thousands of meals into huge expected animal welfare saved.\n(II) **Russ Shafer-Landau (1994)** explores whether non-consequentialist considerations (such as refusing **complicity** in an unjust collective harm or cultivating virtuous character) supplement or outperform pure act-utilitarian threshold math.\n(III) **Lars Ursin (2016)** accepts the causal impotence excuse completely, concluding individual consumers bear zero moral responsibility for factory-farmed meat.\nWhich statements are accurate?',
+        stemHi: '**Causal Impotence Objection** (’मेरे एक बर्गर न खाने से किसी जानवर की जान नहीं बचती’) से जुड़े तीन कथनों को जांचें:\n(I) **Peter Singer (1980)** **expected threshold utility** से जवाब देते हैं कि एक भोजन न खाने से भले तुरंत सप्लाई न रुके, पर हजारों मील के पैमाने पर थोक ऑर्डर का threshold पार होने की संभावना से बड़ा फायदा होता है।\n(II) **Russ Shafer-Landau (1994)** देखते हैं कि क्या किसी अन्यायपूर्ण काम में **complicity** (भागीदारी) से बचना और नेक चरित्र बनाना, कोरे गणितीय हिसाब से बेहतर तर्क है।\n(III) **Lars Ursin (2016)** इस बहाने को पूरी तरह मान लेते हैं और कहते हैं कि उपभोक्ताओं की कोई नैतिक जिम्मेदारी नहीं होती।\nकौन-से कथन सही हैं?',
         options: [
           '(I) and (II) only',
           '(II) and (III) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I) और (II)',
+          'केवल (II) और (III)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 0,
         correctExplanation:
           '**(I)** captures **Singer’s (1980)** celebrated threshold-probability reply in *“Utilitarianism and Vegetarianism,”* and **(II)** captures **Shafer-Landau’s (1994)** inquiry into complicity and ethical theory when single-act causation appears buffered. **(III)** flatly reverses **Ursin (2016)**, who exposes “one buyer makes no difference” as a classic dissonance-shield eroding **moral integrity**!',
         teachingTakeaway:
           '**Beating Causal Impotence:** **Threshold probability (`Singer`)** + **Non-complicity & Virtue (`Shafer-Landau / Ursin`)** dismantle “one person doesn’t matter.”',
+        explanationHi:
+          '**(I)** में Singer का threshold-probability तर्क और **(II)** में Shafer-Landau का complicity व चरित्र वाला तर्क बिल्कुल सही है। **(III)** गलत है क्योंकि Ursin उपभोक्ता की नैतिक जिम्मेदारी को खत्म नहीं करते।',
         distractorAnalysis: {
           1: {
             trapName: 'Ursin Position Reversal',
@@ -1215,17 +1344,26 @@ const suite: CourseStudySuite = {
         topic: 'Crop-Field Deaths & Gandhi’s Milk Dilemma (Unit 2 Frontier)',
         sourceAnchor: 'Deckers (2009), pp. 573–597; Gandhi (1999), pp. 139–144',
         stem: 'How does **Jan Deckers (2009)** answer the objection that *arable crop farming accidentally kills wild mice and insects*, and how does **M. K. Gandhi (1999)** confront the cruelty of *commercial dairy (`phooka`)*?',
+        stemHi: '**Jan Deckers (2009)** इस आपत्ति का क्या जवाब देते हैं कि *खेती से भी चूहे-कीड़े मरते हैं*, और **M. K. Gandhi (1999)** *डेयरी की क्रूरता (`phooka`)* का सामना कैसे करते हैं?',
         options: [
           'Deckers admits vegans kill *more* animals than meat-eaters, while Gandhi declares milk spiritually purer than fruit.',
           'Deckers shows **plant agriculture requires far less land and spares both intentional livestock slaughter and excess feed-crop casualties**, while Gandhi **took a principled vow against cow/buffalo milk upon seeing *phooka* cruelty** (reluctantly accepting goat’s milk only under extreme illness).',
           'Deckers proposes hunting wild rodents manually, while Gandhi demands universal industrial dairy subsidies.',
           'Both conclude that because total zero-harm is physically impossible, humans have no moral duty regarding diet.',
         ],
+        optionsHi: [
+          'Deckers मानते हैं कि शाकाहारी ज्यादा जानवर मारते हैं, और गांधीजी दूध को फलों से ज्यादा शुद्ध बताते हैं।',
+          'Deckers दिखाते हैं कि **पौधों की खेती में कम जमीन लगती है और जानबूझकर होने वाली हत्या व चारे की फसल के नुकसान दोनों बचते हैं**, जबकि गांधीजी ने ***phooka* की क्रूरता देखकर गाय-भैंस का दूध छोड़ने का संकल्प लिया** (सिर्फ गंभीर बीमारी में बकरी का दूध लिया)।',
+          'Deckers खेत के चूहों का शिकार करने को कहते हैं, और गांधीजी सरकारी डेयरी सब्सिडी की मांग करते हैं।',
+          'दोनों मानते हैं कि शून्य हिंसा संभव नहीं, इसलिए खाने-पीने में कोई नैतिक कर्तव्य नहीं बनता।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Mastery-level synthesis! Feeding harvested grain to cattle multiplies field-crop deaths **and** adds deliberate slaughter, so **qualified veganism drastically minimizes aggregate casualties (`Deckers 2009`)**. Meanwhile, **Gandhi (1999)** refused to ignore hidden cruelty inside dairy—renouncing cow/buffalo milk to protest *phooka*, demonstrating restless truthfulness (*satya*) rather than dogmatic dietary pride.',
         teachingTakeaway:
           '**No Nirvana Fallacy:** Impossible perfection never excuses massive harm—**Deckers** proves trophic efficiency while **Gandhi** confronts dairy cruelty head-on.',
+        explanationHi:
+          'जानवरों को खिलाने के लिए बहुत ज्यादा अनाज उगाना पड़ता है जिससे खेत के जीव भी ज्यादा मरते हैं, इसलिए **qualified veganism** कुल नुकसान कम करता है (Deckers)। वहीं गांधीजी ने डेयरी क्रूरता (*phooka*) देखकर दूध छोड़ने का नैतिक कदम उठाया।',
         distractorAnalysis: {
           0: {
             trapName: 'Trophic Arithmetic Inversion',
@@ -1260,17 +1398,26 @@ const suite: CourseStudySuite = {
         topic: 'Singer’s Shallow Pond & Duty vs. Charity (1972)',
         sourceAnchor: 'Peter Singer (1972), pp. 229–243',
         stem: 'In **Peter Singer’s (1972)** *“Famine, Affluence, and Morality”*, what fundamental change in moral classification follows from the **Shallow Pond analogy**?',
+        stemHi: '**Peter Singer (1972)** के प्रसिद्ध **Shallow Pond analogy** से नैतिक श्रेणियों में कौन-सा बड़ा बदलाव आता है?',
         options: [
           'Distant famine relief becomes strictly a voluntary tax duty imposed exclusively on governments rather than individuals.',
           'Helping strangers across borders remains morally optional **charity** because physical distance weakens responsibility.',
           'Giving away affluent surplus to save starving lives shifts from optional **supererogatory charity** into a **strict moral duty**, making luxury spending instead morally wrong.',
           'Affluent individuals must only donate after every neighbor within 10 kilometers is affluent.',
         ],
+        optionsHi: [
+          'दूर देश में अकाल राहत सिर्फ सरकारों का टैक्स कर्तव्य बन जाती है, व्यक्तियों की कोई जिम्मेदारी नहीं रहती।',
+          'दूसरे देशों के अनजान लोगों की मदद करना हमेशा एक वैकल्पिक **charity** ही रहता है क्योंकि दूरी जिम्मेदारी कम कर देती है।',
+          'अमीरों का फालतू पैसा भूखे लोगों की जान बचाने में देना एक वैकल्पिक **supererogatory charity** से बदलकर **strict moral duty** बन जाता है, और विलासिता पर खर्च करना गलत हो जाता है।',
+          'अमीर लोगों को तभी दान देना चाहिए जब 10 किलोमीटर के दायरे में हर पड़ोसी अमीर हो जाए।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Singer (1972) deliberately collapses our comfortable boundary between **supererogatory charity** (praiseworthy if done, blameless if omitted) and **moral duty**. Just as failing to wade into a shallow pond to save a drowning child for fear of ruining expensive shoes is **morally wrong**, spending on unnecessary luxuries while people starve is a breach of **strict duty**, unaltered by distance or other bystanders.',
         teachingTakeaway:
           '**Singer’s Core Shift:** Famine relief moves out of **optional Charity** into **binding Moral Duty**.',
+        explanationHi:
+          'Singer (1972) **charity** और **duty** के बीच की आरामदायक दीवार गिरा देते हैं। जैसे महंगे जूते बचाने के लिए तालाब में डूबते बच्चे को न बचाना गलत है, वैसे ही गैर-जरूरी चीजों पर खर्च करके भूखों को मरने देना अनैतिक है।',
         distractorAnalysis: {
           0: {
             trapName: 'Institutional Buck-Passing',
@@ -1303,17 +1450,26 @@ const suite: CourseStudySuite = {
         topic: 'Killing vs. Starving to Death (Rachels 1979 vs. Regis 1981)',
         sourceAnchor: 'James Rachels (1979), pp. 159–171; Edward Regis Jr. (1981), pp. 416–418',
         stem: 'How does **Edward Regis Jr. (1981)** mount his primary rebuttal against **James Rachels’s (1979)** thesis that *bare killing and letting starve to death carry equal intrinsic moral gravity*?',
+        stemHi: '**Edward Regis Jr. (1981)**, **James Rachels (1979)** के इस विचार का मुख्य विरोध कैसे करते हैं कि *मारने (killing) और भूख से मरने देने (letting die) में कोई बुनियादी नैतिक फर्क नहीं है*?',
         options: [
           'Regis claims starving people do not actually suffer pain compared to shooting victims.',
           'Regis argues that because Rachels is a strict utilitarian, Rachels’s logic fails under utilitarianism itself.',
           'Regis maintains that global famines are physically impossible to prevent through international aid.',
           'Regis invokes **moral rights and causal initiation**: killing violates a universal **negative right** by originating a lethal sequence against bodily sovereignty, whereas failing to rescue does not initiate the famine and corresponds at best to disputed **positive welfare claims**.',
         ],
+        optionsHi: [
+          'Regis का दावा है कि भूख से मरने वालों को गोली लगने वालों जैसी तकलीफ नहीं होती।',
+          'Regis तर्क देते हैं कि Rachels कट्टर utilitarian हैं इसलिए उनका तर्क अपने आप फेल हो जाता है।',
+          'Regis मानते हैं कि अंतरराष्ट्रीय मदद से दुनिया का अकाल रोकना वैज्ञानिक रूप से असंभव है।',
+          'Regis **moral rights और causal initiation** का सहारा लेते हैं: हत्या शरीर के हक यानी **negative right** को तोड़ती है और मौत की शुरुआत करती है, जबकि मदद न करना अकाल शुरू नहीं करता और विवादित **positive welfare claims** से जुड़ा है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Regis Jr. (1981, *Pacific Philosophical Quarterly*) challenges Rachels cleanly from a **rights-based deontological standpoint**: every person possesses a strict **negative right** not to be actively killed (creating a clear correlative negative duty on everyone), whereas **positive claims** to be fed raise distinct issues of causation, entitlement, and special responsibility.',
         teachingTakeaway:
           '**Rachels (1979)** levels *act vs. omission* under equal outcomes; **Regis (1981)** restores asymmetry via **Negative Rights vs. Positive Welfare Claims**.',
+        explanationHi:
+          'Regis Jr. (1981) अधिकारों के नजरिए से Rachels को चुनौती देते हैं। हर इंसान को **negative right** है कि उसे कोई मारे नहीं, जबकि दूर बैठे अमीरों से मदद पाना एक **positive claim** है जो उतना ही बाध्यकारी नहीं माना जाता।',
         distractorAnalysis: {
           0: {
             trapName: 'Empirical Absurdity Trap',
@@ -1346,17 +1502,26 @@ const suite: CourseStudySuite = {
         topic: 'Indic Gifting: Dāna vs. Dakṣiṇā (Eck 2013)',
         sourceAnchor: 'Diana L. Eck (2013), Social Research 80(2): 359–379',
         stem: 'Evaluate the following Assertion and Reason grounded in **Diana L. Eck (2013)**:\n**[A]** Classical Indic traditions treat ***dāna*** as morally distinct from both commercial payment and ***dakṣiṇā***.\n**[R]** Whereas *dakṣiṇā* functions as a reciprocal honorarium offered to a priest or teacher for ritual or instructional service, true ***dāna***—especially ***sāttvika dāna*** in the *Bhagavad Gītā* (`17.20`)—is given freely out of duty without expectation of material return, cultivating non-greed (*alobha*) and compassion (*karuṇā*).\nChoose the accurate option:',
+        stemHi: '**Diana L. Eck (2013)** के आधार पर कथन और कारण का मूल्यांकन करें:\n**[A]** शास्त्रीय भारतीय परंपराएं ***dāna*** को व्यावसायिक भुगतान और ***dakṣiṇā*** दोनों से नैतिक रूप से अलग मानती हैं।\n**[R]** *dakṣiṇā* पूजा या शिक्षा की सेवा के बदले दिया जाने वाला शुल्क है, जबकि सच्चा ***dāna*** (खासकर *Bhagavad Gītā* 17.20 का ***sāttvika dāna***) बिना किसी बदले की उम्मीद के कर्तव्य भाव से दिया जाता है, जिससे *alobha* और *karuṇā* बढ़ते हैं।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, and [R] is the exact explanation of [A].',
           'Both [A] and [R] are true, but [R] is NOT the explanation of [A].',
           '[A] is true, while [R] is false because the *Bhagavad Gītā* forbids giving without expecting merit.',
           '[A] is false because Sanskrit uses *dāna* and *dakṣiṇā* identically as commercial wages.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, और [R], [A] की सटीक व्याख्या है।',
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की व्याख्या नहीं है।',
+          '[A] सही है, पर [R] गलत है क्योंकि गीता बिना पुण्य की उम्मीद के दान मना करती है।',
+          '[A] गलत है क्योंकि संस्कृत में *dāna* और *dakṣiṇā* एक ही मजदूरी के शब्द हैं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Eck (2013) traces this exact lexical and ethical contrast across Hindu, Buddhist, and Jain sources! ***Dakṣiṇā*** compensates sacred/ritual service reciprocally, whereas pure ***dāna*** (*sāttvika dāna*, *annadāna*, *alobha-pāramitā*) gives non-transactionally without expecting return, purifying the giver’s ego.',
         teachingTakeaway:
           '**Eck (2013):** **Dāna** = non-reciprocal, ego-loosening moral gift (*sāttvika / alobha*) ≠ **Dakṣiṇā** (reciprocal ritual fee).',
+        explanationHi:
+          'Diana Eck (2013) हिंदू, बौद्ध और जैन स्रोतों से यही फर्क दिखाती हैं। **Dakṣiṇā** सेवा के बदले का आदर-शुल्क है, जबकि **dāna** बिना किसी सौदेबाजी के अहंकार और लोभ (*alobha*) घटाने वाला निस्वार्थ दान है।',
         distractorAnalysis: {
           1: {
             trapName: 'Disconnected Fact Trap',
@@ -1389,17 +1554,26 @@ const suite: CourseStudySuite = {
         topic: 'Logical Difference Between Singer’s Strong and Moderate Principles',
         sourceAnchor: 'Peter Singer (1972), pp. 231, 241',
         stem: 'Let `B(x)` = “event `x` is very bad (e.g., famine death),” `P(a, x)` = “agent `a` can prevent `x`,” `C(a)` = “cost to `a` is of *comparable moral importance* to `x`,” and `S(a)` = “cost to `a` is *morally significant* (even if far smaller than death).” Notice `C(a) → S(a)` holds universally (`anything comparable to death is already morally significant, though e.g. missing a cherished family college fund may be S(a) without being C(a)`). Compare **Singer’s Strong Principle** (`[B(x) ∧ P(a, x) ∧ ¬C(a)] → O(prevent x)`) with his **Moderate Principle** (`[B(x) ∧ P(a, x) ∧ ¬S(a)] → O(prevent x)`). Which logical relationship holds?',
+        stemHi: 'मान लें `B(x)` = ’x बहुत बुरा है’, `P(a, x)` = ’a इसे रोक सकता है’, `C(a)` = ’a का नुकसान x के **बराबर** नैतिक महत्व का है’, और `S(a)` = ’a का नुकसान **morally significant** है’। चूंकि `C(a) → S(a)` हमेशा सच है, तो Singer के **Strong Principle** (`[B(x) ∧ P(a, x) ∧ ¬C(a)] → O(prevent x)`) और **Moderate Principle** (`[B(x) ∧ P(a, x) ∧ ¬S(a)] → O(prevent x)`) में क्या तार्किक संबंध है?',
         options: [
           'The Moderate Principle is *strictly more demanding* than the Strong Principle.',
           'Whenever the **Moderate Principle obligates action** (`¬S(a)` holds), the **Strong Principle *a fortiori* obligates action** (`¬C(a)` follows from `C(a) → S(a)`), whereas some sacrifices fall inside `S(a) ∧ ¬C(a)` where only the **Strong Principle** demands giving.',
           'The Strong and Moderate Principles are logically equivalent for all sacrifices.',
           'Rejecting the Strong Principle automatically falsifies the Moderate Principle.',
         ],
+        optionsHi: [
+          'Moderate Principle, Strong Principle से *ज्यादा* कठोर है।',
+          'जब भी **Moderate Principle कर्तव्य बताता है** (`¬S(a)`), तब **Strong Principle भी पक्का कर्तव्य बताता है** (`¬C(a)`), जबकि कुछ बड़े त्याग (`S(a) ∧ ¬C(a)`) में सिर्फ **Strong Principle** दान मांगता है।',
+          'Strong और Moderate Principles हर तरह के त्याग के लिए तार्किक रूप से एक जैसे हैं।',
+          'Strong Principle को खारिज करने से Moderate Principle अपने आप गलत साबित हो जाता है।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Clean contraposition logic! Since `C(a) → S(a)`, by contraposition `¬S(a) → ¬C(a)`. Thus any luxury sacrifice that is *not even morally significant* (`¬S(a)`, like skipping extra designer shoes) automatically satisfies `¬C(a)`, triggering **both** principles! Yet sacrifices that *are* morally significant without equaling a human life (`S(a) ∧ ¬C(a)`) are commanded strictly by the **Strong Principle**, leaving the **Moderate Principle** vastly less vulnerable to over-demandingness objections.',
         teachingTakeaway:
           '**Logical Containment:** `¬S(a) → ¬C(a)`. Thus **Strong entails Moderate**, while rejecting Strong’s radical edge leaves Moderate intact against luxuries!',
+        explanationHi:
+          'चूंकि `C(a) → S(a)` सच है, इसलिए contraposition से `¬S(a) → ¬C(a)` निकलता है। इसका मतलब है कि Strong Principle में Moderate Principle अपने आप शामिल है, पर Strong की ज्यादा कठोर शर्त को ठुकराने पर भी Moderate सुरक्षित रहता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Demand Direction Reversal',
@@ -1432,17 +1606,26 @@ const suite: CourseStudySuite = {
         topic: 'Buddhist/Jain Dāna & Structural Global Justice Critique',
         sourceAnchor: 'Eck (2013); Wenar (2003); Dower (2012)',
         stem: 'Assess the accuracy of three cross-tradition propositions in **Unit 3**:\n(I) In **Jain ethics** (`Eck 2013`), **caturvidha-dāna** covers four classic gifts—food (*āhāra*), medicine (*auṣadha*), knowledge (*śāstra*), and **fearlessness/protection of life (*abhaya*)**.\n(II) In **Buddhist ethics** (`Eck 2013`), *dāna* heads the **Pāramitās** (perfections), cultivating ***alobha* (non-greed)** while recognizing recipients (including the *Saṅgha*) as a **“field of merit” (*puññakkhetta*)**.\n(III) **Leif Wenar (2003)** and **Nigel Dower (2012)** demonstrate that individual private donations completely eliminate the need to reform unjust international trade rules or structural political institutions.\nWhich statements hold?',
+        stemHi: '**Unit 3** की इन तीन बातों की सचाई परखें:\n(I) **जैन नीतिशास्त्र** (`Eck 2013`) में **caturvidha-dāna** के चार दान हैं—भोजन (*āhāra*), दवा (*auṣadha*), ज्ञान (*śāstra*) और **अभयदान (*abhaya*)**।\n(II) **बौद्ध नीतिशास्त्र** (`Eck 2013`) में *dāna* **Pāramitās** में सबसे ऊपर है, जो ***alobha*** बढ़ाता है और *Saṅgha* को पुण्य-क्षेत्र (*puññakkhetta*) मानता है।\n(III) **Leif Wenar (2003)** और **Nigel Dower (2012)** साबित करते हैं कि निजी दान करने से अंतरराष्ट्रीय व्यापार के अन्यायपूर्ण नियमों को सुधारने की कोई जरूरत नहीं रहती।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**(I)** and **(II)** capture authentic Jain and Buddhist *dāna* doctrines highlighted by **Diana Eck (2013)**. **(III)** reverses **Wenar (2003)** (*“What We Owe to Distant Others”*) and **Dower (2012)** (*“Global Hunger: Moral Dilemmas”*), who argue private philanthropy alone cannot resolve global poverty without **institutional, political, and structural justice reforms**!',
         teachingTakeaway:
           '**Jain *caturvidha-dāna* + Buddhist *alobha/pāramitā*** transform inner generosity; **Wenar & Dower** insist structural institutions also matter.',
+        explanationHi:
+          '**(I)** और **(II)** जैन व बौद्ध परंपराओं में *dāna* के महत्व को सही दिखाते हैं। **(III)** गलत है क्योंकि Wenar और Dower साफ कहते हैं कि निजी दान के साथ-साथ वैश्विक ढांचे और व्यापार नियमों में सुधार भी बेहद जरूरी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Buddhist Pāramitā',
@@ -1477,17 +1660,26 @@ const suite: CourseStudySuite = {
         topic: 'Strict Meaning & Varieties of Euthanasia (Foot 1977)',
         sourceAnchor: 'Philippa Foot (1977), Philosophy & Public Affairs 6(2): 85–112',
         stem: 'According to **Philippa Foot’s (1977)** conceptual definition in *“Euthanasia”*, why does secretly administering a lethal dose to an irreversibly ill patient *solely so the hospital saves ICU costs and distressed heirs escape financial strain* fail to qualify as true **euthanasia**?',
+        stemHi: '**Philippa Foot (1977)** की परिभाषा के अनुसार, अगर किसी लाइलाज मरीज को चुपके से जानलेवा दवा *सिर्फ इसलिए* दी जाए कि अस्पताल का ICU खर्च बचे और रिश्तेदारों की परेशानी कम हो, तो वह सच्ची **euthanasia** क्यों नहीं है?',
         options: [
           'Because euthanasia is defined exclusively as refusing painful hospital surgery.',
           'Because only state judges can legally authorize medical procedures.',
           'Because Foot claims death can never be a benefit to any living human being.',
           'Because genuine euthanasia requires that death be intended and actually serve **the patient’s own good (for the sake of the one who dies)**, never external social or financial utility.',
         ],
+        optionsHi: [
+          'क्योंकि euthanasia का मतलब सिर्फ दर्दनाक सर्जरी से मना करना होता है।',
+          'क्योंकि सिर्फ राज्य के जज ही किसी मेडिकल प्रक्रिया की इजाजत दे सकते हैं।',
+          'क्योंकि Foot का मानना है कि मौत कभी किसी इंसान के लिए अच्छी नहीं हो सकती।',
+          'क्योंकि असली euthanasia में मौत का इरादा और फायदा सिर्फ **मरीज के अपने भले (*for the sake of the one who dies*)** के लिए होना चाहिए, न कि दूसरों के पैसे या सुविधा के लिए।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Foot (1977, pp. 85–88) guards the very concept of *euthanasia* (“good death”) against Nazi-style social-utility corruption: an act only counts as euthanasia when **death is brought about or allowed *for the sake of the patient themselves***—because continuing life holds net harm rather than ordinary human goods *for that individual*.',
         teachingTakeaway:
           '**Foot’s Definitional Firewall:** True **euthanasia** = death intended strictly **for the patient’s own sake**, never to relieve budgets or burdened onlookers.',
+        explanationHi:
+          'Foot (1977) ’good death’ के विचार को सामाजिक फायदे या बजट बचाने के दुरुपयोग से बचाती हैं। कोई कदम तभी **euthanasia** कहलाता है जब वह पूरी तरह मरने वाले मरीज की अपनी भलाई के लिए हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Passive-Only Definitional Error',
@@ -1520,17 +1712,26 @@ const suite: CourseStudySuite = {
         topic: 'Charity, Justice & Active vs. Passive Asymmetry (Foot 1977)',
         sourceAnchor: 'Philippa Foot (1977), pp. 85–112',
         stem: 'How does **Philippa Foot (1977)** coordinate the virtues of **Charity** and **Justice** across **non-voluntary active** vs. **voluntary passive** euthanasia?',
+        stemHi: '**Philippa Foot (1977)** **non-voluntary active** और **voluntary passive** euthanasia के बीच **Charity** और **Justice** के गुणों का तालमेल कैसे बिठाती हैं?',
         options: [
           '**Charity** bids us relieve severe suffering when death is good for the patient, whereas **Justice** guards rights (especially non-interference/life); hence **voluntary passive euthanasia** fits both virtues cleanly, while **non-voluntary active killing** violates Justice and even **voluntary active legalization** threatens vulnerable dependents.',
           'Justice requires actively killing every patient whose hospital treatment becomes expensive, while Charity forbids withdrawing ventilators.',
           'Charity applies solely to wealthy patients, whereas Justice only protects doctors from malpractice lawsuits.',
           'Foot collapses Justice completely into Charity, concluding there is zero moral distinction between active lethal injection and withdrawing futile treatment.',
         ],
+        optionsHi: [
+          '**Charity** कहती है कि असहनीय दुख में मरीज की भलाई के लिए राहत दी जाए, जबकि **Justice** जीवन के अधिकार की रक्षा करता है; इसलिए **voluntary passive euthanasia** दोनों पर खरी उतरती है, पर **non-voluntary active killing** न्याय तोड़ती है और active legalization से कमजोरों को खतरा होता है।',
+          'Justice कहता है कि महंगे इलाज वाले हर मरीज को मार दिया जाए, और Charity कहती है कि ventilator कभी न हटाया जाए।',
+          'Charity सिर्फ अमीर मरीजों पर लागू होती है, जबकि Justice सिर्फ डॉक्टरों को मुकदमों से बचाता है।',
+          'Foot Justice को पूरी तरह Charity में मिला देती हैं और active व passive में कोई फर्क नहीं मानतीं।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Foot’s dual-virtue framework (`1977`) explains why mercy alone cannot authorize euthanasia! **Charity** moves toward relief when life harms the patient, while **Justice** protects negative rights against fatal interference. **Voluntary passive withdrawal** honors *both* Charity and Justice (consent + stopping extraordinary intervention), whereas **non-voluntary active killing** breaches Justice and institutionalizing **voluntary active euthanasia** risks coercing frail/elderly individuals.',
         teachingTakeaway:
           '**Foot (1977):** **Charity** (mercy) + **Justice** (rights) → **Voluntary Passive** clears both; **Active/Non-Voluntary** collides with rights & abuse hazards.',
+        explanationHi:
+          'Foot दिखाती हैं कि अकेली दया (**Charity**) किसी की जान लेने का हक नहीं दे सकती क्योंकि **Justice** दूसरे के अधिकार और सहमति की रक्षा करता है। **Voluntary passive euthanasia** में दोनों गुणों का सही संतुलन बनता है।',
         distractorAnalysis: {
           1: {
             trapName: 'Economic Utility Inversion',
@@ -1563,17 +1764,26 @@ const suite: CourseStudySuite = {
         topic: 'Tooley (2014) vs. Callahan (2014) on Voluntary Active Euthanasia',
         sourceAnchor: 'Michael Tooley (2014), pp. 161–178; Daniel Callahan (2014), pp. 179–190',
         stem: 'Consider the Assertion and Reason regarding the debate between **Michael Tooley (2014)** and **Daniel Callahan (2014)**:\n**[A]** Daniel Callahan opposes legalizing voluntary active euthanasia even when an individual adult calmly requests it.\n**[R]** Callahan argues that euthanasia is never a purely private act of individual autonomy—requiring physician participation and shifting social norms—and warns that legalization corrodes medicine’s healing ethos while sliding down a slippery slope that pressures vulnerable elderly and disabled citizens.\nSelect the accurate option:',
+        stemHi: '**Michael Tooley (2014)** और **Daniel Callahan (2014)** की बहस पर आधारित कथन और कारण देखें:\n**[A]** Daniel Callahan किसी समझदार वयस्क के शांत मन से मांगने पर भी voluntary active euthanasia को कानूनी बनाने का विरोध करते हैं।\n**[R]** Callahan का तर्क है कि euthanasia कभी सिर्फ निजी मामला नहीं रहती—इसमें डॉक्टर को शामिल होना पड़ता है, जिससे चिकित्सा के इलाज वाले ethos को नुकसान पहुंचता है और बुजुर्गों व दिव्यांगों पर दबाव बढ़ने का slippery slope बनता है।\nसही विकल्प चुनें:',
         options: [
           'Both [A] and [R] are true, yet [R] is NOT the explanation of [A].',
           'Both [A] and [R] are true, and [R] accurately explains [A].',
           '[A] is false because Callahan strongly endorses voluntary active euthanasia for competent adults.',
           '[A] is true, while [R] is false because Callahan rejects euthanasia solely on grounds of economic cost.',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, पर [R], [A] की व्याख्या नहीं करता।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] की बिल्कुल सही व्याख्या करता है।',
+          '[A] गलत है क्योंकि Callahan वयस्कों के लिए voluntary active euthanasia का पूरा समर्थन करते हैं।',
+          '[A] सही है, पर [R] गलत है क्योंकि Callahan सिर्फ आर्थिक खर्च के कारण विरोध करते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *“A Case Against Euthanasia”* (`2014, pp. 179–190`), **Daniel Callahan** mounts exactly this three-pronged secular critique countering **Tooley**: *(1)* active euthanasia ceases to be pure “private autonomy” because a physician executes the killing under public law; *(2)* physicians should heal/comfort, never kill; and *(3)* normalizing active death shifts communal vulnerability into subtle pressure on dependent elders.',
         teachingTakeaway:
           '**Tooley (2014)** champions individual autonomy + swift mercy; **Callahan (2014)** warns of **public power shifts, medical ethos corruption, & slippery slopes**.',
+        explanationHi:
+          'Callahan (2014) Tooley के निजी स्वायत्तता वाले तर्क का जवाब देते हैं कि डॉक्टर के हाथों मौत देना सार्वजनिक शक्ति और सामाजिक नियमों को बदल देता है, जिससे कमजोर लोगों पर ’बोझ न बनने’ का गलत दबाव आ सकता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Argumentative Bridge',
@@ -1606,17 +1816,26 @@ const suite: CourseStudySuite = {
         topic: 'Constitutional Evolution in India (Boopathi 2024)',
         sourceAnchor: 'P. Boopathi (2024), “Dying with Dignity,” pp. 191–214',
         stem: 'Verify the accuracy of three constitutional claims analyzed in **P. Boopathi (2024)** regarding India’s euthanasia jurisprudence:\n(I) In ***Gian Kaur v. State of Punjab* (1996)**, the Supreme Court held that Article 21 does not confer a general “right to die” (distinguishing unnatural suicide), while noting that **dying with dignity** forms part of a dignified end of natural life.\n(II) In ***Aruna Ramchandra Shanbaug v. Union of India* (2011)**, the Court rejected active euthanasia while laying down strict High Court procedures legalizing **passive euthanasia**.\n(III) In ***Common Cause v. Union of India* (2018)**, the Constitution Bench legalized **active lethal-injection euthanasia** nationwide while banning **Living Wills**.\nWhich statements are historically and legally accurate?',
+        stemHi: '**P. Boopathi (2024)** द्वारा बताए गए भारत के euthanasia कानून से जुड़े तीन कथनों को जांचें:\n(I) ***Gian Kaur v. State of Punjab* (1996)** में सुप्रीम कोर्ट ने कहा कि Article 21 में आत्महत्या का सामान्य हक नहीं है, पर प्राकृतिक जीवन के अंत में **सम्मान से मरना** इसका हिस्सा हो सकता है।\n(II) ***Aruna Shanbaug v. Union of India* (2011)** में कोर्ट ने active euthanasia खारिज की और High Court की निगरानी में **passive euthanasia** की प्रक्रिया तय की।\n(III) ***Common Cause v. Union of India* (2018)** में संविधान पीठ ने देश भर में **active lethal-injection** को कानूनी बना दिया और **Living Wills** पर बैन लगा दिया।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I) and (II) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          'केवल (I) और (II)',
+          '(I), (II), और (III) सभी',
+        ],
         correctIndex: 2,
         correctExplanation:
           '**(I)** and **(II)** accurately trace India’s landmark judicial arc! **(III)** commits a fatal double inversion: ***Common Cause* (2018)** explicitly affirmed the **Article 21 right to die with dignity** specifically by legalizing **passive euthanasia AND Advance Medical Directives (Living Wills)**—while **keeping active euthanasia illegal**!',
         teachingTakeaway:
           '**India’s Legal Arc:** *Gian Kaur* (1996: no right to suicide) → *Aruna Shanbaug* (2011: passive w/ HC) → *Common Cause* (2018: Art. 21 **Passive + Living Wills**; Active stays illegal).',
+        explanationHi:
+          '**(I)** और **(II)** भारत के सुप्रीम कोर्ट के फैसलों का सही इतिहास बताते हैं। **(III)** बिल्कुल उल्टा है क्योंकि ***Common Cause* (2018)** ने **passive euthanasia और Living Wills** को कानूनी मान्यता दी थी, जबकि active euthanasia अब भी गैर-कानूनी है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Aruna Shanbaug Milestone',
@@ -1649,17 +1868,26 @@ const suite: CourseStudySuite = {
         topic: 'Indic Religious Contexts & Socio-Ethical Caution (Boopathi 2024)',
         sourceAnchor: 'P. Boopathi (2024), pp. 191–214',
         stem: 'According to **P. Boopathi’s (2024)** synthesis of religious, cultural, and socio-economic dimensions in India’s euthanasia debate, which statement is **MOST accurate**?',
+        stemHi: '**P. Boopathi (2024)** के अनुसार भारत की euthanasia बहस के धार्मिक, सांस्कृतिक और सामाजिक-आर्थिक पहलुओं पर कौन-सा कथन **सबसे सटीक** है?',
         options: [
           'Jain ***sallekhanā*** and Hindu ***prāyopaveśa*** are identical to impulsive suicide (*ātmahatyā*), proving classical Indian traditions universally favor hospital lethal injections.',
           'Because every Indian district possesses free universal hospice care, social coercion poses zero risk if active euthanasia is legalized tomorrow.',
           'Traditional Indian religious pluralism uniformly forbids *all* withdrawal of futile ICU ventilators regardless of patient Living Wills.',
           'Indic traditions carefully separate passionate self-murder (*ātmahatyā*) from calm, spiritually disciplined end-of-life detachment (*sallekhanā / prāyopaveśa*); meanwhile, India’s **healthcare inequities, limited palliative coverage, and family economic pressures** justify permitting **passive euthanasia/Living Wills** while remaining deeply cautious against **active euthanasia**.',
         ],
+        optionsHi: [
+          'जैन ***sallekhanā*** और हिंदू ***prāyopaveśa*** आवेग भरी आत्महत्या (*ātmahatyā*) जैसे ही हैं और अस्पताल के जानलेवा इंजेक्शन का समर्थन करते हैं।',
+          'भारत के हर जिले में मुफ्त hospice care उपलब्ध है, इसलिए active euthanasia से किसी दबाव का कोई खतरा नहीं है।',
+          'भारतीय धार्मिक परंपराएं मरीज के Living Will होने पर भी बेकार ICU ventilator हटाने से पूरी तरह मना करती हैं।',
+          'भारतीय परंपराएं आवेग भरी ***ātmahatyā*** को शांत आध्यात्मिक त्याग (***sallekhanā / prāyopaveśa***) से अलग रखती हैं; वहीं भारत में **इलाज का भारी खर्च, कम palliative care और पारिवारिक दबाव** **passive euthanasia/Living Wills** को सही ठहराते हैं पर **active euthanasia** पर सतर्क रोक की मांग करते हैं।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Boopathi (2024) weaves religious-philosophical nuance together with grounded Indian bioethics! Traditional concepts like **Jain *sallekhanā*** and **Hindu *prāyopaveśa*** reflect calm, non-violent spiritual closure at natural life’s end (*distinct from both violent ātmahatyā and clinical active killing*), while acute disparities in **palliative access, out-of-pocket medical debt, and elder vulnerability** warn against legalizing active euthanasia in India.',
         teachingTakeaway:
           '**Boopathi (2024):** **Ātmahatyā ≠ Sallekhanā / Prāyopaveśa**; socio-economic inequity + weak palliative care dictate **Passive + Hospice over Active Killing**.',
+        explanationHi:
+          'Boopathi (2024) सांस्कृतिक बारीकियों को भारत की जमीनी हकीकत से जोड़ते हैं। कमजोर palliative care और गरीबी के माहौल में active euthanasia से दुरुपयोग का खतरा है, इसलिए **passive euthanasia और बेहतर hospice care** ही सुरक्षित रास्ता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Sallekhanā–Ātmahatyā Conflation',
@@ -1693,6 +1921,8 @@ const suite: CourseStudySuite = {
         tier: 'Basic',
         title: 'Unit 1: Nature of Ethics & Moral Dilemmas (Pojman & Fieser 2012; Kvalnes 2019)',
         instruction: 'Match each foundational ethics concept or category with its exact philosophical characterization.',
+        instructionHi:
+          'Unit 1 की प्रत्येक नैतिक अवधारणा को उसके सही दार्शनिक विवरण से मिलाएं।',
         columnAHeader: 'Concept / Distinction',
         columnBHeader: 'Philosophical Characterization',
         pairs: [
@@ -1701,30 +1931,40 @@ const suite: CourseStudySuite = {
             left: 'Descriptive vs. Normative Ethics',
             right: 'Reporting empirical social beliefs vs. defending rational standards of right and wrong',
             rationale: 'Prevents collapsing ethics into mere opinion polling (Pojman & Fieser pp. 1–13).',
+            rationaleHi:
+              'Descriptive ethics सिर्फ समाज में लोगों के विश्वासों की रिपोर्ट देती है, जबकि Normative ethics सही-गलत के तार्किक नियम तय करती है (Pojman & Fieser)।',
           },
           {
             id: 'p2',
             left: 'Supererogatory Act',
             right: 'Heroic or generous conduct praiseworthy if performed, yet not blameworthy if omitted',
             rationale: 'Separates sainthood beyond duty from ordinary moral obligation (Pojman & Fieser).',
+            rationaleHi:
+              'Supererogatory act कर्तव्य से ऊपर का नेक काम है—करने पर तारीफ मिलती है, पर न करने पर कोई दोष नहीं लगता।',
           },
           {
             id: 'p3',
             left: 'Overridingness of Moral Principles',
             right: 'Moral reasons take priority over etiquette, personal convenience, or unjust statutes',
             rationale: 'Explains why civil disobedience against unjust law can be morally required.',
+            rationaleHi:
+              'Overridingness का मतलब है कि नैतिक कारण शिष्टाचार, निजी फायदे या अन्यायपूर्ण कानूनों से भी ऊपर रहते हैं।',
           },
           {
             id: 'p4',
             left: 'Genuine Moral Dilemma (Kvalnes 2019)',
             right: 'Right-vs.-right collision of valid moral duties that cannot both be fulfilled together',
             rationale: 'Leaves ethical remainder even after selecting the best-justified alternative.',
+            rationaleHi:
+              'Kvalnes के अनुसार Genuine moral dilemma दो असली नैतिक कर्तव्यों (right vs. right) का टकराव है, जो चुनाव के बाद भी moral remainder छोड़ता है।',
           },
           {
             id: 'p5',
             left: 'False Moral Dilemma (Moral Temptation)',
             right: 'Conflict pitting a clear ethical duty against self-interest, profit, or cowardice',
             rationale: 'Kvalnes exposes mislabeling corruption/temptation as a “dilemma” to excuse wrongdoing.',
+            rationaleHi:
+              'False moral dilemma असल में नैतिक कर्तव्य और लालच या डर के बीच की moral temptation है, जिसे लोग गलती से dilemma बोल देते हैं।',
           },
         ],
       },
@@ -1734,6 +1974,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 2: Vegetarianism Debates & Gandhian Diet (Deckers, Ursin, Gandhi, Shafer-Landau)',
         instruction: 'Match each theorist or concept cleanly with its precise contribution to dietary ethics.',
+        instructionHi:
+          'आहार नीतिशास्त्र (Unit 2) के प्रत्येक विचारक या अवधारणा को उसके सटीक योगदान से मिलाएं।',
         columnAHeader: 'Thinker / Concept',
         columnBHeader: 'Core Ethical Thesis',
         pairs: [
@@ -1742,30 +1984,40 @@ const suite: CourseStudySuite = {
             left: 'Jan Deckers (2009)',
             right: 'Moves vegetarianism past private sentiment toward **qualified veganism** via holistic harm-reduction consistency',
             rationale: 'Shows commercial dairy and eggs remain implicated in slaughter and confinement.',
+            rationaleHi:
+              'Jan Deckers दिखाते हैं कि दूध और अंडों में भी क्रूरता शामिल है, इसलिए नैतिक शाकाहार को भावुकता से आगे बढ़कर **qualified veganism** तक जाना चाहिए।',
           },
           {
             id: 'p2',
             left: 'The Meat Paradox (Lars Ursin 2016)',
             right: 'Dissonance between loving/protecting animals and eating meat masked by dissociation and normalization',
             rationale: 'Connects moral psychology directly to individual complicity and agency.',
+            rationaleHi:
+              'Lars Ursin का Meat Paradox बताता है कि लोग जानवरों से प्यार और मांस खाने के विरोधाभास को dissociation से छिपाते हैं।',
           },
           {
             id: 'p3',
             left: 'Gandhian Asvāda & Ahiṃsā (1999)',
             right: 'Unites non-injury toward fellow creatures with palate self-mastery (*brahmacarya*) beyond health fads',
             rationale: 'Health-only diets collapse under doctor orders; moral vows endure.',
+            rationaleHi:
+              'Gandhi का Asvāda और Ahiṃsā आहार को कोरे सेहत-नुस्खे के बजाय अहिंसा और स्वाद-संयम के आध्यात्मिक नियम से जोड़ता है।',
           },
           {
             id: 'p4',
             left: 'Expected Market Threshold (Singer 1980)',
             right: 'Individual abstention has small probabilities of tipping wholesale supply orders, yielding large expected utility',
             rationale: 'Utilitarian answer to the causal impotence objection.',
+            rationaleHi:
+              'Peter Singer का Expected Market Threshold बताता है कि एक व्यक्ति के मांस न खाने की छोटी संभावना भी बड़े पैमाने पर थोक ऑर्डर पलट सकती है।',
           },
           {
             id: 'p5',
             left: 'Non-Consequentialist Complicity (Shafer-Landau 1994)',
             right: 'Evaluates avoiding moral participation in unjust practices even when single-act thresholds appear insensitive',
             rationale: 'Bridges causal impotence worries through character and non-complicity reasons.',
+            rationaleHi:
+              'Shafer-Landau का तर्क है कि चाहे एक काम से बाजार न बदले, फिर भी हमें अन्याय में **complicity** (भागीदारी) से बचना चाहिए।',
           },
         ],
       },
@@ -1775,6 +2027,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 3: Global Hunger & Indic Dāna (Singer, Rachels, Regis, Eck)',
         instruction: 'Match each Unit 3 thinker or Sanskrit category to its accurate philosophical role.',
+        instructionHi:
+          'Unit 3 के प्रत्येक विचारक या संस्कृत अवधारणा को उसकी सही दार्शनिक भूमिका से मिलाएं।',
         columnAHeader: 'Thinker / Term',
         columnBHeader: 'Philosophical Position / Distinction',
         pairs: [
@@ -1783,30 +2037,40 @@ const suite: CourseStudySuite = {
             left: 'Shallow Pond Analogy (Singer 1972)',
             right: 'Demonstrates that saving lives at trivial personal cost is **strict moral duty**, not optional charity',
             rationale: 'Refutes geographical distance and bystander dilution excuses.',
+            rationaleHi:
+              'Singer का Shallow Pond उदाहरण साबित करता है कि मामूली कीमत पर जान बचाना optional charity नहीं बल्कि **strict moral duty** है।',
           },
           {
             id: 'p2',
             left: 'Moderate Prevention Principle (Singer 1972)',
             right: 'Requires preventing very bad outcomes unless sacrificing something *morally significant*',
             rationale: 'Allows non-utilitarians to reject radical self-impoverishment while condemning luxury waste.',
+            rationaleHi:
+              'Moderate Prevention Principle कहता है कि बिना किसी **morally significant** नुकसान के हमें बड़ी बुराई रोकनी चाहिए।',
           },
           {
             id: 'p3',
             left: 'Equivalence Thesis (Rachels 1979)',
             right: 'Denies any intrinsic moral gap between active killing and letting starve when motive, certainty, and cost match',
             rationale: 'Challenges comforting self-acquittal over distant famine omissions.',
+            rationaleHi:
+              'Rachels की Equivalence Thesis कहती है कि बराबर हालात में खुद मारने और भूख से मरने देने में कोई बुनियादी नैतिक अंतर नहीं है।',
           },
           {
             id: 'p4',
             left: 'Negative vs. Positive Rights Critique (Regis 1981)',
             right: 'Restores moral asymmetry because killing initiates fatal harm violating negative rights against interference',
             rationale: 'Directly challenges Rachels’s equivalence thesis on rights/causation grounds.',
+            rationaleHi:
+              'Edward Regis Jr. हत्या को **negative right** का उल्लंघन बताकर killing और letting die के बीच नैतिक फर्क वापस लाते हैं।',
           },
           {
             id: 'p5',
             left: 'Dāna vs. Dakṣiṇā (Diana L. Eck 2013)',
             right: 'Separates selfless, unreciprocated generosity (*sāttvika / alobha / abhaya*) from reciprocal ritual honoraria',
             rationale: 'Maps Hindu, Buddhist (*pāramitā*), and Jain (*caturvidha-dāna*) gifting ethics.',
+            rationaleHi:
+              'Diana Eck निस्वार्थ **Dāna** (सत्त्विक, अलोभ, अभय) को सेवा-शुल्क वाले **Dakṣiṇā** से अलग करती हैं।',
           },
         ],
       },
@@ -1816,6 +2080,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 4: Euthanasia Philosophy & The Indian Debate (Foot, Boopathi, Tooley, Callahan)',
         instruction: 'Match each theorist, legal milestone, or cultural term to its exact bioethical meaning.',
+        instructionHi:
+          'Unit 4 के प्रत्येक विचारक, कानूनी फैसले या सांस्कृतिक शब्द को उसके सही अर्थ से मिलाएं।',
         columnAHeader: 'Concept / Case / Thinker',
         columnBHeader: 'Exact Philosophical / Legal Significance',
         pairs: [
@@ -1824,30 +2090,40 @@ const suite: CourseStudySuite = {
             left: 'Patient-Benefit Clause (Philippa Foot 1977)',
             right: 'Restricts true euthanasia strictly to death intended *for the dying patient’s own sake*, rejecting cost/social utility',
             rationale: 'Coordinates Charity (mercy) with Justice (rights and non-interference).',
+            rationaleHi:
+              'Philippa Foot का Patient-Benefit Clause कहता है कि असली euthanasia सिर्फ मरीज के अपने भले के लिए होनी चाहिए, खर्च बचाने के लिए नहीं।',
           },
           {
             id: 'p2',
             left: 'Common Cause v. Union of India (2018)',
             right: 'Recognized Article 21 “right to die with dignity,” legalizing passive euthanasia and Advance Living Wills',
             rationale: 'Landmark Constitution Bench judgment following *Aruna Shanbaug* (2011) (*Boopathi 2024*).',
+            rationaleHi:
+              '*Common Cause v. Union of India* (2018) ने Article 21 के तहत सम्मान से मरने का हक, passive euthanasia और Living Wills को मान्यता दी।',
           },
           {
             id: 'p3',
             left: 'Sallekhanā & Prāyopaveśa (Boopathi 2024)',
             right: 'Calm, passionless, spiritually disciplined end-of-life fasting distinct from violent *ātmahatyā* and lethal injection',
             rationale: 'Illuminates cultural distinctions often blurred in Western debates.',
+            rationaleHi:
+              'जैन *Sallekhanā* और हिंदू *Prāyopaveśa* शांत मन से जीवन का अंतिम त्याग हैं, जो आवेग भरी *ātmahatyā* से बिल्कुल अलग हैं।',
           },
           {
             id: 'p4',
             left: 'Autonomy & Active Parity (Michael Tooley 2014)',
             right: 'Defends voluntary active euthanasia because swift painless relief respects self-determination more humanely than slow withdrawal',
             rationale: 'Pushes active-passive parity against Foot and Callahan.',
+            rationaleHi:
+              'Michael Tooley स्वायत्तता और तेज दया के आधार पर voluntary active euthanasia का समर्थन करते हैं।',
           },
           {
             id: 'p5',
             left: 'Medical Ethos & Slippery Slope (Daniel Callahan 2014)',
             right: 'Opposes active euthanasia because physician killing shifts public norms and pressures vulnerable elderly/disabled lives',
             rationale: 'Parallels Boopathi’s socio-economic warning against active euthanasia in India.',
+            rationaleHi:
+              'Daniel Callahan active euthanasia का विरोध करते हैं क्योंकि इससे चिकित्सा का ethos बिगड़ता है और कमजोरों पर दबाव बढ़ता है।',
           },
         ],
       },
@@ -1863,6 +2139,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'How do **Louis P. Pojman and James Fieser (2012)** distinguish **morality** from **law, religion, etiquette, and prudence**, and what **five core traits** characterize moral principles?',
+        questionHi:
+          '**Louis P. Pojman और James Fieser (2012)** **morality** को **law, religion, etiquette और prudence** से कैसे अलग करते हैं, और नैतिक सिद्धांतों के **पांच मुख्य गुण** कौन-से हैं?',
         keyTermsToInclude: [
           'Descriptive vs. Normative ethics',
           'Law (external coercion/unjust statutes) vs. Morality',
@@ -1876,6 +2154,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In Chapter 1 of *Ethics: Discovering Right and Wrong* (`2012, pp. 1–13`), **Louis P. Pojman and James Fieser** clarify the autonomy of moral philosophy by contrasting normative morality with four neighboring domains:\n\n1. **Law:** Civil law governs enforceable public order via external sanctions, whereas morality evaluates private conscience, unlegislated duties (such as gratitude), and unjust laws themselves—explaining why legalized slavery or apartheid remained immoral and principled civil disobedience can be moral.\n2. **Religion:** As Plato’s *Euthyphro* reveals, morality cannot rest solely on arbitrary divine decrees without emptying “God is good” of meaning; non-religious agents grasp moral obligations independently.\n3. **Etiquette:** Social manners govern polite form rather than justice or harm; breaching etiquette is rude, never morally evil.\n4. **Prudence:** Self-interest maximizes personal advantage, whereas morality demands impartial consideration even at personal cost.\n\nTo identify genuine moral standards, Pojman and Fieser cite **five defining traits**: *(i) Prescriptivity* (action-guiding force), *(ii) Universalizability* (applying alike to relevantly identical cases), *(iii) Overridingness* (taking precedence over non-moral preferences), *(iv) Publicity* (shareable publicly rather than hidden rules), and *(v) Practicability* (achievable by finite human agents, respecting “ought implies can”).',
+        simpleAnswerHi:
+          'इस जवाब में सबसे पहले normative ethics (जो सही-गलत तय करती है) और descriptive ethics (जो सिर्फ राय बताती है) का फर्क लिखें। फिर दिखाएं कि morality इन चार क्षेत्रों से कैसे अलग है: (1) **Law** बाहरी सजा पर चलता है पर अनैतिक भी हो सकता है (जैसे slavery); (2) **Religion** का आधार आस्था है, पर Euthyphro dilemma दिखाता है कि सही सिर्फ भगवान के हुक्म से तय नहीं होता; (3) **Etiquette** सिर्फ सामाजिक अदब-कायदा है; और (4) **Prudence** सिर्फ निजी फायदे से जुड़ा है। अंत में नैतिक सिद्धांतों के पांच गुण—**Prescriptivity, Universalizability, Overridingness, Publicity और Practicability**—को एक-एक लाइन में साफ समझाएं।',
         examinerNote:
           'Ensure all **four domains** (`law, religion, etiquette, prudence`) AND all **five traits** (`prescriptivity, universalizability, overridingness, publicity, practicability`) appear explicitly.',
         sourceAnchor: 'Pojman & Fieser (2012), Ethics: Discovering Right and Wrong, pp. 1–13',
@@ -1888,6 +2168,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Critically explain **Øyvind Kvalnes’s (2019)** distinction between **genuine moral dilemmas** and **false moral dilemmas**, analyzing why genuine dilemmas leave **moral remainder (“dirty hands”)** and how applied ethics reasons through them.',
+        questionHi:
+          '**Øyvind Kvalnes (2019)** के **genuine moral dilemmas** और **false moral dilemmas** के फर्क की समीक्षा करें, और बताएं कि असली दुविधाएं **moral remainder (’dirty hands’)** क्यों छोड़ जाती हैं।',
         keyTermsToInclude: [
           'Right-vs.-right vs. Right-vs.-wrong',
           'Moral temptation / self-serving alibi',
@@ -1902,6 +2184,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Moral Dilemmas”* (`Moral Reasoning at Work, 2019, pp. 11–19`), **Øyvind Kvalnes** guards moral reasoning against a common conceptual confusion: calling every uncomfortable decision a “moral dilemma.”\n\n**1. Genuine vs. False Moral Dilemmas:**\n- A **genuine moral dilemma** is a **right-vs.-right** collision: an agent faces two (or more) authentic moral duties or values, can fulfill either one independently, yet circumstantial constraints prevent fulfilling both simultaneously (`¬◇(A ∧ B)`). Examples include allocating a single ICU ventilator between two equally critical patients, or weighing loyalty/confidentiality to a colleague against warning the public about dangerous safety fraud. Whichever option one selects, a real moral duty remains breached (*“wrong if you do, wrong if you don’t”*).\n- By contrast, a **false moral dilemma** (or **moral temptation**) pits **doing what is morally right against self-interest, profit, convenience, or fear** (`right vs. wrong`)—for instance, accepting a discreet bribe or staying silent on hazardous errors to protect one’s promotion. Kvalnes warns that labeling moral temptation a “dilemma” acts psychologically as a self-serving alibi disguising weakness of will.\n\n**2. Moral Remainder and “Dirty Hands”:**\nUnlike rigid calculators who claim the winning rule erases the loser completely, Kvalnes and pluralist ethicists emphasize **moral remainder**: in genuine tragedies, even the best-justified choice breaches a real claim, calling for **honest moral regret, transparency, apology, or restitution** rather than complacency (`echoing why applied ethics across GE 4—diet, famine, euthanasia—refuses easy comfort`).\n\n**3. Disciplined Navigation:** Kvalnes advocates clarifying empirical facts first (eliminating artificial false dilemmas), mapping affected stakeholders, applying complementary tests (**consequences, universal duties, character integrity, and publicity**—asking how the choice stands under daylight scrutiny), and taking accountable responsibility for whichever duty must sadly give way.',
+        simpleAnswerHi:
+          'शुरुआत Kvalnes की इस चेतावनी से करें कि हर मुश्किल फैसले को ’moral dilemma’ कहना गलत है। **Genuine moral dilemma** में दो असली नैतिक कर्तव्य आपस में टकराते हैं (**right-vs.-right**, जैसे एक ही ventilator को दो गंभीर मरीजों में से किसे दें), जबकि **false dilemma** या **moral temptation** में सही कर्तव्य के सामने स्वार्थ, लालच या रिश्वत खड़ी होती है (**right-vs.-wrong**)। आगे समझाएं कि असली dilemma में बेहतर विकल्प चुनने के बाद भी जो कर्तव्य पूरा नहीं हो पाया, उसका नैतिक वजन खत्म नहीं होता—यही **moral remainder** या **’dirty hands’** (वाजिब अफसोस या भरपाई की जिम्मेदारी) कहलाता है। अंत में इसे आहार, गरीबी और euthanasia के व्यवहारिक मामलों से जोड़ दें।',
         examinerNote:
           'Rewarded answers contrast **right-vs.-right vs. right-vs.-wrong**, illustrate with concrete cases, and link **moral remainder** cleanly to Units 2–4.',
         sourceAnchor: 'Øyvind Kvalnes (2019), Moral Reasoning at Work, pp. 11–19; LaFollette (2020)',
@@ -1916,6 +2200,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Lars Ursin’s (2016)** analysis of the **“meat paradox,”** identifying the psychological rationalization strategies consumers deploy and why Ursin treats the paradox as an **ethical failure** rather than mere harmless habit.',
+        questionHi:
+          '**Lars Ursin (2016)** के **’meat paradox’** के विश्लेषण को समझाएं: उपभोक्ता कौन-से मानसिक बहाने बनाते हैं और Ursin इसे सिर्फ एक आदत के बजाय **नैतिक विफलता** क्यों मानते हैं?',
         keyTermsToInclude: [
           'Meat paradox (caring vs. eating)',
           'Cognitive dissonance',
@@ -1930,6 +2216,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“The Ethics of the Meat Paradox”* (`Environmental Ethics, 2016, pp. 131–144`), **Lars Ursin** examines a striking contradiction in contemporary life: most consumers sincerely believe animals feel pain and oppose cruelty, yet habitually buy meat produced via confinement and slaughter.\n\nTo suppress this uncomfortable **cognitive dissonance**, consumers rely on recurring defense mechanisms: **(1) Dissociation** (treating supermarket fillets as abstract food items divorced from living cows or pigs); **(2) De-mentalization** (denying cognitive richness or emotional suffering to farmed species while praising identical capacities in companion dogs); and **(3) Institutional Normalization** (invoking widespread cultural habit and pleading *“one consumer makes no difference”*).\n\nCrucially, **Ursin elevates the meat paradox from descriptive psychology into normative ethics**: the very existence of psychological denial proves buyers *already accept* moral duties against gratuitous animal suffering. Retreating behind institutional inertia corrodes **moral agency and integrity**, making honest dietary alignment—rather than comforting self-deception—ethically imperative.',
+        simpleAnswerHi:
+          'सबसे पहले **meat paradox** की परिभाषा दें: ज्यादातर लोग दिल से मानते हैं कि जानवरों को दर्द होता है और क्रूरता गलत है, फिर भी वे फैक्ट्री-फार्मिंग वाला मांस खरीदकर खाते हैं। इस **cognitive dissonance** से बचने के लिए लोग तीन रास्ते अपनाते हैं—मांस को जिंदा जानवर से अलग मान लेना (**dissociation**), खेत के जानवरों की समझ और दर्द को कम करके आंकना, और मांस खाने को ’स्वाभाविक या जरूरी’ बताकर सामान्य मान लेना। आखिर में Ursin का **normative pivot** जरूर लिखें: यह सिर्फ मनोवैज्ञानिक आदत नहीं है, बल्कि अपनी नैतिक जिम्मेदारी और **moral complicity** से भागने का bad-faith तरीका है।',
         examinerNote:
           'Do not stop at describing psychology—make sure to state Ursin’s **normative pivot** linking cognitive dissonance directly to **moral complicity and agency**.',
         sourceAnchor: 'Lars Ursin (2016), Environmental Ethics 38(2): 131–144',
@@ -1942,6 +2230,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically examine **Jan Deckers’s (2009)** case for moving vegetarianism from **sentiment** to **qualified ethical veganism**, placing it in dialogue with **M. K. Gandhi’s (1999)** ***ahiṃsā*-and-*asvāda* dietetics** and the **causal impotence objection** (`Shafer-Landau 1994; Singer 1980`).',
+        questionHi:
+          '**Jan Deckers (2009)** के **sentiment** से **qualified ethical veganism** की ओर जाने वाले तर्क की समीक्षा करें, और इसे **M. K. Gandhi (1999)** के ***ahiṃsā*-और-*asvāda* आहार-दर्शन** तथा **causal impotence objection** (`Shafer-Landau 1994; Singer 1980`) के साथ जोड़कर परखें।',
         keyTermsToInclude: [
           'Sentimental vs. Ethical Vegetarianism (Deckers 2009)',
           'Dairy/egg consistency & qualified veganism',
@@ -1959,6 +2249,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Beyond Taste and Taboo: Framing Ethical Vegetarianism**\nIs refraining from meat merely a matter of sensitive taste, religious heritage, or medical dieting—or does it rest on universally binding moral obligations? Pairing **Jan Deckers (2009)** and **Mohandas K. Gandhi (1999)**, reinforced by **Peter Singer (1980)**, **Russ Shafer-Landau (1994)**, and **Lars Ursin (2016)**, exposes why superficial dietary rationales fracture under pressure while ethical and spiritual foundations hold firm.\n\n**2. Jan Deckers (2009): Beyond Sentiment Toward Qualified Veganism**\nIn *“Vegetarianism, Sentimental or Ethical?”* (`pp. 573–597`), **Deckers** rejects two opposite errors: meat-eaters who dismiss vegetarians as “merely sentimental” and ovo-lacto vegetarians who stop halfway out of partial sympathy. Purely visceral disgust at blood fails Pojman’s *universalizability* test. Instead, Deckers anchors abstention in **objective cumulative negative impacts**: intensive animal suffering and premature killing, severe climate and ecological degradation, diversion of grain from hungry humans, and avoidable public-health harms.\n\nCrucially, Deckers turns the consistency spotlight directly onto **dairy and eggs**: because commercial milk and egg industries systematically inflict maternal separation, confinement, male chick/calf culling, and eventual slaughter, halting purely at flesh leaves vegetarianism exposed to the charge of **inconsistent sentimentality**. Deckers therefore defends **qualified moral veganism**—flexible enough to recognize extreme genuine survival necessities while demanding abstention wherever plant nourishment suffices. Against the popular carnist counterobjection (*“harvesting grain accidentally kills field mice and insects too!”*), Deckers demonstrates trophic math: feeding crops to livestock consumes far more harvested acreage, meaning vegan diets minimize **both** deliberate slaughter **and** collateral field deaths.\n\n**3. M. K. Gandhi (1999): From Medical Expediency to Ahiṃsā and Asvāda**\nIn *“Diet and Morality”* (`pp. 139–144`), **Gandhi** arrives at a parallel critique of fragile dietary motives from within Indian moral philosophy. Growing up under a maternal vow yet tempted in adolescence to eat meat for imperial British physical strength, Gandhi underwent an intellectual revolution in London after reading **Henry Salt’s *A Plea for Vegetarianism***: he recognized vegetarianism as a **universal moral truth**, not mere sectarian habit.\n\nGandhi sharply attacks **prudential / health-based vegetarianism**: anyone abstaining solely for cholesterol or digestion will abandon the practice immediately when a physician prescribes beef broth during severe illness—as Gandhi witnessed repeatedly and resisted in his own life-threatening illnesses. True dietary ethics rests on two twin pillars:\n- ***Ahiṃsā* (Universal Non-Violence):** Recognizing fellow animals as moral kin whose lives do not exist for human palate gratification.\n- ***Asvāda* (Control of the Palate / *Brahmacarya*):** Diet trains overall sensory and moral self-mastery; eating simply as bodily fuel for service (*yajña*) rather than indulging sensory greed (*rasanendriya*). Remarkably anticipating Deckers’s vegan consistency critique decades earlier, Gandhi grew horrified by cruel *phooka* milking inflicted on cows and buffaloes, taking a strict vow against cow and buffalo milk (later reluctantly accepting goat’s milk only under extreme physical crisis with transparent self-critique under *Satya*).\n\n**4. Answering the Causal Impotence Objection (`Singer 1980; Shafer-Landau 1994; Ursin 2016`)**\nA formidable philosophical challenge confronts both Deckers and Gandhi inside global industrial markets: *“Even if factory slaughter is wrong, my skipping a single chicken meal changes zero market supply orders—so why abstain?”* **Peter Singer (1980)** responds within consequentialism using **expected threshold probability**: supermarkets adjust wholesale orders in discrete batches, so each abstention carries a small probability of tipping an order threshold, yielding massive expected welfare gains over a lifetime. Recognizing that sluggish supply chains sometimes complicate pure act-consequentialism, **Russ Shafer-Landau (1994)** highlights **non-consequentialist complicity and virtue ethics**—refusing to participate financially in an unjust collective slaughter regime regardless of marginal elasticity—precisely echoed by **Ursin’s (2016)** indictment of consumer cognitive dissonance.\n\n**5. Critical Synthesis**\n**Deckers** supplies the rigorous structural consistency needed to prevent vegetarianism from drifting into complacent dairy/egg sentimentality, while **Gandhi** supplies the inner psychological discipline (*asvāda*) breaking consumer addiction to palate pleasure at its root—exposing the meat paradox as an ethical evasion rather than a genuine moral necessity.',
+        simpleAnswerHi:
+          'इस बड़े निबंध को चार साफ हिस्सों में बांटें: (1) **Jan Deckers (2009)** दिखाते हैं कि शाकाहार कोरी भावुकता नहीं बल्कि तार्किक harm-reduction है, और चूंकि डेयरी व अंडा उद्योग में भी कैद व हत्या शामिल है इसलिए संगति हमें **qualified veganism** की ओर ले जाती है (खेत के चूहों वाले तर्क का जवाब यह है कि मांस के चारे से कहीं ज्यादा फसल और जमीन बर्बाद होती है)। (2) **M. K. Gandhi (1999)** लंदन के प्रभाव (Henry Salt) से बताते हैं कि सिर्फ सेहत के लिए शाकाहार डॉक्टरी सलाह पर टूट जाता है, इसलिए सच्चा आधार **ahiṃsā** और जीभ के संयम (**asvāda**) पर होना चाहिए—उन्होंने *phooka* क्रूरता देखकर दूध भी छोड़ा। (3) **Causal Impotence Objection** पर **Singer (1980)** expected threshold utility से और **Shafer-Landau (1994)** complicity से बचने के तर्क से जवाब देते हैं। (4) निष्कर्ष में बताएं कि Deckers का बाहरी ढांचागत तर्क और गांधीजी का भीतरी आत्म-संयम एक दूसरे के पूरक हैं।',
         examinerNote:
           'Look for complete synthesis covering *(1)* Deckers’s sentiment vs. ethics + dairy consistency + crop-field rebuttal, *(2)* Gandhi’s London shift + health-vs.-*ahiṃsā* + *asvāda* + *phooka* vow, and *(3)* Singer/Shafer-Landau/Ursin on causal impotence.',
         sourceAnchor: 'Deckers (2009); Gandhi (1999); Ursin (2016); Shafer-Landau (1994); Singer (1980)',
@@ -1973,6 +2265,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Reconstruct **Peter Singer’s (1972)** Shallow Pond analogy and explain how his **Strong** and **Moderate** principles dismantle the conventional boundary between **charity** and **duty**.',
+        questionHi:
+          '**Peter Singer (1972)** के **Shallow Pond analogy** को समझाएं और बताएं कि उनके **Strong** और **Moderate** सिद्धांत **charity** और **duty** के बीच की पारंपरिक दीवार को कैसे तोड़ते हैं।',
         keyTermsToInclude: [
           'Shallow Pond analogy',
           'Strong vs. Moderate Prevention Principle',
@@ -1986,6 +2280,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Famine, Affluence, and Morality”* (`1972, pp. 229–243`), **Peter Singer** illustrates affluent responsibility toward extreme poverty via the **Shallow Pond analogy**: walking past a pond where a toddler is drowning, you can easily wade in and rescue the child at the cost of ruining your expensive clothes. Everyone agrees failing to rescue the child to protect clean shoes is gravely **wrong**.\n\nSinger formalizes this intuition into two versions of his rescue rule, assuming suffering and starvation deaths are very bad:\n- **Strong Principle:** If we can prevent something bad without sacrificing anything of *comparable moral importance*, we morally ought to do it.\n- **Moderate Principle:** If we can prevent something very bad without sacrificing anything *morally significant*, we morally ought to do it (requiring no strict utilitarianism!).\n\nCrucially, Singer proves neither **geographical distance** (since global aid agencies transmit funds reliably) nor **other indifferent bystanders** (“millions of rich people don’t give”) alters our personal obligation. Consequently, donating surplus income instead of buying trivial luxuries is **no longer optional supererogatory charity** (praiseworthy if done, guiltless if omitted); it is a **binding moral duty** whose omission is morally wrong.',
+        simpleAnswerHi:
+          'सबसे पहले **Shallow Pond** का उदाहरण लिखें: तालाब के पास से गुजरते समय अगर कोई बच्चा डूब रहा हो, तो महंगे कपड़े या जूते खराब होने के डर से उसे न बचाना हर किसी की नजर में गलत है। Singer इसी से दो सिद्धांत बनाते हैं—**Strong Principle** (बुराई रोकें जब तक उतने ही बड़े नैतिक महत्व की चीज न खोएं) और **Moderate Principle** (बहुत बड़ी बुराई रोकें जब तक कोई **morally significant** चीज न खोएं)। चूंकि दूरी होने या और लोगों के खड़े होने से नैतिक जिम्मेदारी कम नहीं होती, इसलिए अमीरों का फालतू खर्च रोककर भूखों की जान बचाना वैकल्पिक **charity** नहीं बल्कि **strict moral duty** बन जाता है।',
         examinerNote:
           'Explicitly distinguish **Strong** (“comparable moral importance”) from **Moderate** (“morally significant”) rather than conflating them into one formula.',
         sourceAnchor: 'Peter Singer (1972), Philosophy & Public Affairs 1(3): 229–243',
@@ -1998,6 +2294,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Evaluate **James Rachels’s (1979)** thesis that there is no intrinsic moral difference between **killing and letting starve to death**, comparing **Edward Regis Jr.’s (1981)** rights-based objection with **Diana L. Eck’s (2013)** Indic philosophy of ***dāna***.',
+        questionHi:
+          '**James Rachels (1979)** के इस विचार का मूल्यांकन करें कि **killing और letting starve to death** में कोई बुनियादी नैतिक अंतर नहीं है, और **Edward Regis Jr. (1981)** के अधिकार-आधारित विरोध की तुलना **Diana L. Eck (2013)** के भारतीय ***dāna*** दर्शन से करें।',
         keyTermsToInclude: [
           'Controlled parity test (Rachels 1979)',
           'Extrinsic differences (malice, cost, uncertainty)',
@@ -2012,6 +2310,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'Conventional Western morality draws an almost unbridgeable chasm between **actively killing someone** (heinous murder) and **letting distant strangers starve** (regrettable lack of charity). In *“Killing and Starving to Death”* (`1979, pp. 159–171`), **James Rachels** systematically dismantles that complacency.\n\n**1. Rachels’s Equivalence Argument:** Using controlled thought experiments equalizing consequence (a preventable death), foreknowledge, low rescue cost, and self-serving motive (retaining luxury wealth), Rachels shows that the **bare physical difference between active causation and passive omission adds zero intrinsic moral mitigation**. Real-world murderers seem worse purely due to *extrinsic* factors (malicious hostility, zero cost of refraining, threat to neighbors), never because knowingly letting someone starve is morally innocent.\n\n**2. Edward Regis Jr.’s (1981) Rights-Based Critique:** In *Pacific Philosophical Quarterly* (`pp. 416–418`), **Regis** resists Rachels via **deontological rights**: every human possesses a clear **negative right** against being killed (requiring everyone not to initiate fatal interference), whereas an alleged **positive right** to be fed raises contested duties of rescue and entitlement. Mailing poison initiates a fatal chain robbing life; failing to donate fails to halt an independent famine the bystander did not originate. Yet global-justice critics (**Leif Wenar 2003; Nigel Dower 2012**) observe that affluent economic rules *do* causally sustain global poverty—weakening pure bystander innocence even under negative-duty ethics!\n\n**3. Diana L. Eck’s (2013) Indic Pivot to *Dāna*:** Where Rachels’s confrontation with Regis traps generosity inside punitive guilt vs. defensive property rights, **Diana L. Eck (2013)** illuminates a liberating third paradigm across Hindu, Buddhist, and Jain ***dāna*** (`pp. 359–379`). Strictly distinguished from reciprocal ***dakṣiṇā*** (ritual fee), pure ***dāna***—such as *Bhagavad Gītā* `17.20`’s **sāttvika dāna** (given without expectation of return), ***annadāna*** (gift of food condemning selfish hoarding in *Ṛgveda* X.117), Buddhist ***alobha-pāramitā*** (non-greed viewing recipients as a **field of merit**), and Jain **caturvidha-dāna** including **abhayadāna** (fearlessness)—transforms giving from grudging obligation into joyful liberation from ego-grasping (*parigraha*), provided it avoids hierarchical “poison in the gift” and complements institutional justice.',
+        simpleAnswerHi:
+          'इस उत्तर को तीन आवाजों में सजाएं: (1) **Rachels (1979)** controlled cases से दिखाते हैं कि जब इरादा, नतीजा और लागत एक जैसे हों, तो सक्रिय रूप से मारने और भूख से मरने देने में कोई अंदरूनी नैतिक फर्क नहीं बचता। (2) **Regis Jr. (1981)** इसका विरोध करते हैं कि हत्या **negative right** (शरीर पर हमले से सुरक्षा) को तोड़ती है और मौत की वजह शुरू करती है, जबकि मदद न करना विवादित **positive welfare claims** का मामला है। (3) **Diana Eck (2013)** इस बहस को भारतीय परंपरा के **dāna** (हिंदू *sāttvika/annadāna*, बौद्ध *alobha/pāramitā*, जैन *caturvidha-dāna*) से जोड़ती हैं, जो बिना सौदेबाजी के अहंकार तोड़कर करुणा जगाता है—जो सिर्फ पश्चिमी अधिकारों की बहस से आगे ले जाता है।',
         examinerNote:
           'Integrate **all three voices cleanly**: Rachels’s controlled act/omission equivalence, Regis’s negative-rights distinction, and Eck’s tripartite Indic *dāna*.',
         sourceAnchor: 'Rachels (1979); Regis (1981); Eck (2013); Wenar (2003); Dower (2012)',
@@ -2026,6 +2326,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain **Philippa Foot’s (1977)** patient-centered definition of **euthanasia**, and trace how she uses the virtues of **Charity** and **Justice** to evaluate **active vs. passive** and **voluntary vs. non-voluntary** cases.',
+        questionHi:
+          '**Philippa Foot (1977)** की मरीज-केंद्रित **euthanasia** की परिभाषा समझाएं, और दिखाएं कि वे **Charity** व **Justice** के जरिए **active vs. passive** और **voluntary vs. non-voluntary** मामलों को कैसे परखती हैं।',
         keyTermsToInclude: [
           'Death for the patient’s own sake',
           'Anti-utility / Nazi distortion firewall',
@@ -2039,6 +2341,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In *“Euthanasia”* (`1977, pp. 85–112`), **Philippa Foot** rescues the concept of a “good death” (*eu-thanatos*) from ideological distortion. True euthanasia occurs **strictly when death is intended and functions *for the sake of the dying person themselves***—namely, when life holds no balance of ordinary human goods due to unrelievable agony or irreversible loss of conscious existence. Ending life merely to relieve exhausted heirs or save hospital budgets—like Nazi “euthanasia” atrocities—is **not euthanasia at all, but murder**.\n\nFoot adjudicates moral permissibility by balancing **two virtues**:\n1. **Charity (*Benevolence*):** Moves us to end acute suffering whenever death genuinely benefits the patient.\n2. **Justice (*Respect for Rights*):** Requires honoring individuals’ rights to life and non-interference.\n\nConsequently, **involuntary euthanasia** is flat injustice, and **non-voluntary active killing** without consent ordinarily breaches Justice gravely. **Voluntary passive euthanasia** (withdrawing burdensome, extraordinary medical life-support at the patient’s request) cleanly honors **both Charity and Justice**. Even though **voluntary active euthanasia** does not violate the consenting patient’s waived right, Foot warns that institutionalizing active killing erodes protective boundaries and pressures vulnerable, sick, or elderly dependents toward feeling a “duty to die.”',
+        simpleAnswerHi:
+          'Foot (1977) के अनुसार असली **euthanasia** तभी होती है जब मौत का इरादा और असर पूरी तरह मरने वाले मरीज के अपने भले (*for the patient’s own sake*) के लिए हो, न कि अस्पताल या परिवार का बोझ घटाने के लिए। वे दो गुणों को जोड़ती हैं: **Charity** (दया, जो असहनीय पीड़ा खत्म करना चाहती है) और **Justice** (न्याय, जो जीवन के अधिकार और सहमति की रक्षा करता है)। इसके आधार पर **voluntary passive euthanasia** दोनों गुणों पर खरी उतरती है, **non-voluntary active** न्याय का उल्लंघन है, और **voluntary active** को कानूनी बनाने से समाज के कमजोर लोगों पर दबाव का खतरा रहता है।',
         examinerNote:
           'Make sure Foot’s **patient-benefit clause** and the **Charity vs. Justice** architecture are sharp and unambiguous.',
         sourceAnchor: 'Philippa Foot (1977), Philosophy & Public Affairs 6(2): 85–112',
@@ -2051,6 +2355,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Critically assess the **euthanasia debate in India (`P. Boopathi 2024`)** across its **constitutional, religious-cultural, and socio-ethical dimensions**, engaging **Philippa Foot (1977)** alongside the Western clash between **Michael Tooley (2014)** and **Daniel Callahan (2014)**.',
+        questionHi:
+          'भारत में **euthanasia बहस (`P. Boopathi 2024`)** के **संवैधानिक, धार्मिक-सांस्कृतिक और सामाजिक-आर्थिक** पहलुओं का मूल्यांकन करें, और इसे **Philippa Foot (1977)** तथा **Michael Tooley (2014)** बनाम **Daniel Callahan (2014)** की पश्चिमी बहस से जोड़ें।',
         keyTermsToInclude: [
           'Gian Kaur (1996), Aruna Shanbaug (2011), Common Cause (2018)',
           'Article 21 Right to Die with Dignity & Living Wills',
@@ -2068,6 +2374,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: Universal End-of-Life Dilemmas in an Indian Context**\nFew ethical debates expose raw tension between **compassionate mercy** and **protective justice** as acutely as euthanasia. While **Philippa Foot (1977)** established the conceptual baseline—requiring genuine euthanasia to aim strictly *at the dying patient’s own good* while balancing **Charity** against **Justice**—**P. Boopathi (2024)** (*“Dying with Dignity: Religious, Legal and Ethical Implications of the Euthanasia Debate in India,” pp. 191–214*) demonstrates that transferring Western end-of-life policies into India demands careful engagement with **Article 21 constitutionalism, plural Indic death traditions, and stark socio-economic realities**.\n\n**2. India’s Constitutional Evolution (`Gian Kaur` to `Common Cause`)**\nBoopathi traces how the Indian Supreme Court moved cautiously across three landmark rulings:\n- ***Gian Kaur v. State of Punjab* (1996):** Reversing *P. Rathinam* (1994), a Constitution Bench ruled that Article 21 (“Right to Life and Personal Liberty”) does **not** encompass a general “right to die” (upholding criminal penalties around suicide). Crucially, however, the Court distinguished unnatural suicide from **dying with dignity** as part of the natural culmination of dignified life.\n- ***Aruna Ramchandra Shanbaug v. Union of India* (2011):** Addressing a nurse lingering nearly four decades in a Persistent Vegetative State after a brutal assault, the Supreme Court refused active euthanasia and declined withdrawal given her hospital caregivers’ dedication—yet **formally legalized passive euthanasia** under rigorous High Court supervision.\n- ***Common Cause (A Regd. Society) v. Union of India* (2018):** A five-judge Constitution Bench elevated the **“right to die with dignity”** into a fundamental right under **Article 21**, legalizing **passive euthanasia** (withholding/withdrawing futile life support) and validating **Advance Medical Directives / Living Wills** subject to multi-tier medical safeguards (subsequently streamlined for practicality), while maintaining India’s ban on **active euthanasia**.\n\n**3. Indic Religious and Cultural Frameworks (`Boopathi 2024`)**\nWestern bioethics often overlooks how classical South Asian traditions conceptualize voluntary death cleanly outside clinic walls:\n- **Hindu Perspectives:** *Dharmaśāstras* strictly condemn ***ātmahatyā*** (impulsive suicide driven by despair, anger, or attachment) as karmically destructive, yet honor calm, spiritually fulfilled departure once earthly duties conclude—such as ***icchā-mṛtyu*** (exemplified by Bhīṣma) and ascetic ***prāyopaveśa*** (fasting peacefully without violence).\n- **Jain *Sallekhanā / Santhārā*:** Undertaken voluntarily by spiritually prepared elders or terminal patients under monastic guidance, *sallekhanā* gradually tapers food and water to extinguish bodily attachment and avoid violent clinging (*kaṣāya*). As Boopathi clarifies, *sallekhanā* is **neither depressed suicide (*ātmahatyā*) nor clinical euthanasia** (which involves an external physician administering death); rather, it embodies **inner *ahiṃsā* and detachment**.\n- **Buddhist, Islamic & Christian Voices:** Across these Indian communities, active physician killing faces strong moral opposition rooted in *ahiṃsā* or divine sovereignty over life, whereas refusing futile, burdensome mechanical prolongation aligns far more widely with compassionate letting-go.\n\n**4. Global Bioethical Cross-Currents: Tooley (2014) vs. Callahan (2014) & Foot (1977)**\nShould India move beyond *Common Cause* and legalize **voluntary active euthanasia**? Here the Suggested Readings stage a fierce clash:\n- **Michael Tooley (2014)** (*“In Defense of Voluntary Active Euthanasia and Assisted Suicide,” pp. 161–178*) invokes **personal autonomy**, **mercy**, and **causal parity**: if a patient suffering terminal agony can lawfully have her ventilator unplugged to die slowly over days (passive), refusing a swift, painless lethal dose (active) imposes cruel unnecessary torment.\n- **Daniel Callahan (2014)** (*“A Case Against Euthanasia,” pp. 179–190*)—echoing **Philippa Foot’s (1977)** institutional Justice warnings—dismantles Tooley on three pillars: *(i)* euthanasia is never purely “private autonomy,” because it recruits physicians into killing under state authority; *(ii)* transforming doctors from healers into agents of lethal termination erodes medical trust; and *(iii)* normalizing voluntary termination creates a **slippery slope** pressuring frail elderly and disabled citizens to feel morally obligated to choose death.\n\n**5. Boopathi’s Verdict: Socio-Economic Reality in India**\n**P. Boopathi (2024)** confirms why Callahan and Foot’s institutional caution applies with **amplified force in India**. Unlike countries enjoying universal hospice coverage and robust social security, India faces acute gaps in **affordable palliative pain management**, devastating **out-of-pocket catastrophic healthcare expenses** driving families into debt, and deep **elderly financial dependency and inheritance pressures**. Under such inequities, legalizing **active euthanasia** risks turning “autonomy” into tragic covert coercion of poor or elderly dependents. Therefore, India’s constitutional synthesis—affirming **dignified natural dying through passive withdrawal and Living Wills under Article 21**, honoring cultural traditions of spiritual peace without conflating *sallekhanā* with medical killing, and prioritizing **universal palliative care**—offers the most humane and ethically defensible path forward.',
+        simpleAnswerHi:
+          'इस 20 अंकों के निबंध को चार मजबूत खंडों में लिखें: (1) **भारत का संवैधानिक सफर (`Boopathi 2024`)**: *Gian Kaur* (1996, आत्महत्या का हक नहीं पर सम्मान से मरने का संकेत) → *Aruna Shanbaug* (2011, High Court की निगरानी में passive euthanasia) → *Common Cause* (2018, Article 21 के तहत सम्मान से मरने का हक, passive euthanasia और Living Wills)। (2) **भारतीय धार्मिक नजरिया**: हिंदू *ātmahatyā* की निंदा करते हैं पर *icchā-mṛtyu / prāyopaveśa* और जैन *sallekhanā* को शांत आध्यात्मिक त्याग के रूप में अलग रखते हैं। (3) **सैद्धांतिक बहस**: **Foot (1977)** की Charity+Justice सीमा के सामने **Tooley (2014)** स्वायत्तता और तेज राहत के लिए active euthanasia का पक्ष लेते हैं, जबकि **Callahan (2014)** चिकित्सा के ethos और कमजोरों पर slippery slope के खतरे गिनाते हैं। (4) **Boopathi का निष्कर्ष**: भारत में इलाज का भारी कर्ज और palliative care की कमी देखते हुए **passive euthanasia + Living Wills** और सस्ते hospice care को बढ़ावा देना चाहिए, पर active euthanasia पर रोक जरूरी है।',
         examinerNote:
           'Top-band essays weave *(1)* all three Indian Supreme Court milestones (`Gian Kaur, Aruna Shanbaug, Common Cause`), *(2)* Hindu/Jain/religious distinctions (`ātmahatyā ≠ prāyopaveśa/sallekhanā`), *(3)* Foot + Tooley vs. Callahan, and *(4)* Boopathi’s Indian socio-economic equity warning into one seamless argument.',
         sourceAnchor: 'Philippa Foot (1977); P. Boopathi (2024); Michael Tooley (2014); Daniel Callahan (2014)',

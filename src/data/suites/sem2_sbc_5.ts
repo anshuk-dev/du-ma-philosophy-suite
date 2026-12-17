@@ -283,6 +283,8 @@ const suite: CourseStudySuite = {
             'Asuras (demons) protested in Ch. 1 that *Nāṭya* merely mocked their defeat by the gods, proving drama is partisan propaganda rather than universal wisdom.',
           counterReply:
             'Brahmā refuted their protest cleanly (`NS I.106–112`): *Nāṭya* depicts neither gods’ partiality nor demons’ malice alone, but **the universal causal mirror (*bhāvānukīrtana*) of all actions—good and flawed—across the triple world**, equally instructive to gods, demons, and humans.',
+          simpleSummaryHi:
+            'Brahmā ने *Nāṭyaveda* को पाँचवाँ वेद इसलिए बनाया क्योंकि *Tretāyuga* में चारों वेद सबके लिए खुले नहीं थे, इसलिए उन्होंने *Ṛg, Sāma, Yajur, Atharva* से *pāṭhya, gīta, abhinaya, rasa* लेकर एक ऐसा दृश्य-श्रव्य शास्त्र रचा जो सबको नैतिक सीख (*hitopadeśa*) और शांति (*viśrānti*) दे। जब *Asuras* ने विरोध किया कि नाटक में सिर्फ उनकी हार का मज़ाक उड़ाया गया है, तो Brahmā ने साफ कहा कि *Nāṭya* किसी एक पक्ष का नहीं बल्कि पूरे संसार के अच्छे-बुरे भावों और उनके परिणामों (*bhāvānukīrtana*) का निष्पक्ष दर्पण है।',
         },
         {
           id: 'u1_a2',
@@ -302,6 +304,8 @@ const suite: CourseStudySuite = {
             'Modern proscenium and street-theatre practitioners argue that open-air unritualized spaces democratize drama further without costly architectural mandates.',
           counterReply:
             'Bharata already accommodates flexible settings via *lokadharmī* and *kakṣyāvibhāga*, yet insists that wherever subtle *sāttvika* and *gāndharva* art are practiced, **controlled acoustics and an opening attentional frame** remain functionally irreplaceable.',
+          simpleSummaryHi:
+            'Bharata ने खुले आसमान के बजाय बंद *Madhya-Vikṛṣṭa Prekṣāgṛha* (`64 × 32 hastas`) और नाटक से पहले *Pūrvaraṅga* अनुष्ठान को इसलिए जरूरी माना क्योंकि बहुत बड़े हॉल में आवाज़ और आँखों/चेहरे के बारीक *sāttvika* भाव दर्शकों तक साफ नहीं पहुँच पाते, और *Pūrvaraṅga* दर्शकों के रोज़मर्रा के भटके हुए मन को शांत कर *rasa* के लायक बनाता है। आधुनिक स्ट्रीट-थिएटर वाले कह सकते हैं कि बिना तामझाम के खुली जगहें ज्यादा लोकतांत्रिक हैं, लेकिन Bharata का जवाब है कि *lokadharmī* और *kakṣyāvibhāga* से लचीलापन तो संभव है, पर सूक्ष्म *sāttvika* और संगीत कला के लिए सही ध्वनि व पवित्र माहौल अनिवार्य है।',
         },
       ],
       technicalLexicon: [
@@ -312,6 +316,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Sacred knowledge of dramatic representation; the Fifth Veda',
           technicalMeaning:
             'Universal audio-visual *śāstra* synthesized by Brahmā from *pāṭhya* (*Ṛg*), *gīta* (*Sāma*), *abhinaya* (*Yajur*), and *rasa* (*Atharva*) for all social orders to yield *hitopadeśa* and *viśrānti*.',
+          simpleMeaningHi:
+            '**Nāṭyaveda (`Pañcama Veda`)**: Brahmā द्वारा चार वेदों से *pāṭhya, gīta, abhinaya, rasa* लेकर सभी वर्गों के लिए रचा गया पाँचवाँ वेद, जो *hitopadeśa* और *viśrānti* देता है—जबकि चार वेद कुछ ही लोगों तक सीमित थे।',
           contrastTerm: 'Caturveda (the Four Restricted Vedas)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Ch. 1; Pushpendra Kumar (2006)',
         },
@@ -322,6 +328,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'House of viewing / seeing',
           technicalMeaning:
             'Viśvakarmā’s enclosed theatre built in three shapes (*vikṛṣṭa*, *caturasra*, *tryasra*) and three sizes (*jyeṣṭha, madhya, avara*), partitioning stepped audience seating (*prekṣaka*) from *nepathya, raṅgaśīrṣa, raṅgapīṭha*, and *mattavāraṇī*.',
+          simpleMeaningHi:
+            '**Prekṣāgṛha**: Viśvakarmā द्वारा बनाया गया बंद नाट्यगृह (तीन आकार और तीन आकृतियाँ—*vikṛṣṭa, caturasra, tryasra*), जिसमें दर्शकों के बैठने की सीढ़ियाँ, *nepathya* और *raṅgaśīrṣa* व्यवस्थित होते हैं, ताकि खुले मंच जैसी गूँज या भटकाव न हो।',
           contrastTerm: 'Open-air Raṅgamaṇḍapa (unwalled stage)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Ch. 2',
         },
@@ -332,6 +340,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'That which precedes the stage play',
           technicalMeaning:
             'Elaborate multi-stage musical, dance, and ritual prelude (*raṅgapūjā, jarjara-pūjā, nāndī, prarocanā*) performed by the *sūtradhāra* and orchestra to appease protective deities and tune audience consciousness for *rasa*.',
+          simpleMeaningHi:
+            '**Pūrvaraṅga**: नाटक शुरू होने से पहले *sūtradhāra* और संगीतकारों द्वारा किया जाने वाला विस्तृत अनुष्ठान (*raṅgapūjā, jarjara-pūjā, nāndī, prarocanā*), जो देवताओं को प्रसन्न कर दर्शकों के मन को *rasa* के लिए तैयार करता है—यह अंत के *Bharatavākya* से उलट है।',
           contrastTerm: 'Bharatavākya (post-play closing benediction)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Chs. 3–4',
         },
@@ -342,6 +352,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Acting accomplished through external/acquired adornments',
           technicalMeaning:
             'Fourfold visual theatre craft comprising *pusta* (assembled, mechanical, and wrapped props/masks), *alaṃkāra* (crowns, costumes, garlands), *aṅgaracanā* (symbolic body-paint/make-up), and *sajjīva* (living stage animals).',
+          simpleMeaningHi:
+            '**Āhāryābhinaya (`Pusta & Aṅgaracanā`)**: वेशभूषा, मुकुट (*alaṃkāra*), चेहरे-शरीर का मेकअप (*aṅgaracanā*), जीवंत पात्र (*sajjīva*) और *pusta* (बांस-कपड़े, यांत्रिक या पहनने वाले मुखौटे) से किया जाने वाला बाहरी अभिनय, जो आंतरिक *Sāttvikābhinaya* से अलग है।',
           contrastTerm: 'Sāttvikābhinaya (internal psychophysical signs)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Chs. 21–23',
         },
@@ -731,6 +743,8 @@ const suite: CourseStudySuite = {
             'Dramatic critics object that *Śama* means the cessation of all mental stirrings (*cittavṛtti-nirodha*), leaving zero dynamic conflict or *anubhāva* for an actor to enact on stage.',
           counterReply:
             'Abhinavagupta replies (**Masson & Patwardhan 1969**) that *Śānta* is **not lifeless numbness**; its *anubhāvas* are radiant self-mastery, freedom from anxiety, universal compassion (*dayāvīra*), and serene stillness—while fleeting temptations (*vyabhicāribhāvas* like *nirveda* or *dhṛti*) create genuine dramatic contrast against steady *tattvajñāna*.',
+          simpleSummaryHi:
+            'Abhinavagupta ने *Śāntarasa* को न केवल नौवाँ *Rasa* सिद्ध किया बल्कि सभी रसों का मूल आधार (*prakṛti*) बताया, क्योंकि जीवन के चौथे लक्ष्य *mokṣa* से जुड़ा *śama* / *tattvajñāna* (सत्य-ज्ञान से उपजी शांति) एक स्थायी भाव है जिसे वैराग्य, समता और करुणा के *vibhāvas* और *anubhāvas* से मंच पर दिखाया जा सकता है। जब विरोधी कहते हैं कि *śama* तो मन की सारी हलचलों के रुक जाने का नाम है फिर उसमें अभिनय कैसे होगा, तो Abhinavagupta (Masson & Patwardhan 1969) जवाब देते हैं कि *Śānta* कोई जड़ शून्यता नहीं बल्कि आत्म-संयम, निडरता और सबके प्रति करुणा की जीवंत और शांत अवस्था है।',
         },
         {
           id: 'u2_a2',
@@ -750,6 +764,8 @@ const suite: CourseStudySuite = {
             'Formalist music philosophers argue that pure instrumental sound (*vīṇā* or *mṛdaṅga* without lyrics) lacks propositional objects and therefore cannot express definite emotions like *Karuṇa* or *Vīra*.',
           counterReply:
             'Bharata (Chs. 29, 32, 34) and **Graham (2005)** counter that *svara* tension (*vādī–saṃvādī*), melodic *jāti*, and *laya* cadence embody the **dynamic morphology** of grief, heroism, or peace (*anubhāva*-like sonic contours), which stage context then specifies into full *Rasa*.',
+          simpleSummaryHi:
+            'Bharata (*Chs. 28–34*) दिखाते हैं कि चार तरह के *Ātodya* वाद्य, *svara–jāti* (*Ma–Pa, Sa–Ri* आदि), *dhruvā* गीत और *tri-puṣkara* तबले-मृदंग की ताल सिर्फ सजावट नहीं हैं, बल्कि ये शरीर के *āṅgika* अभिनय और संवाद (*vācika*) के साथ जुड़कर सीधे *Nava Rasa* पैदा करते हैं। जब औपचारिक संगीत-दार्शनिक सवाल उठाते हैं कि बिना शब्दों के सिर्फ वाद्य-संगीत में भावना कैसे हो सकती है, तो Bharata और Gordon Graham (2005) तर्क देते हैं कि सुरों के उतार-चढ़ाव और लय की गति में खुद भावनाओं जैसा गतिशील रूप और अर्थ मौजूद रहता है।',
         },
       ],
       technicalLexicon: [
@@ -760,6 +776,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'The aesthetic relish of tranquil peace',
           technicalMeaning:
             'The ninth *Rasa* whose *sthāyibhāva* is **śama** / **tattvajñāna** (equanimity born of truth-knowledge), aligned with *mokṣa* and defended by **Abhinavagupta** as the pure ground of all other *rasas*.',
+          simpleMeaningHi:
+            '**Śāntarasa (`Śama / Tattvajñāna`)**: नौवाँ *Rasa* जिसका स्थायी भाव *śama* / *tattvajñāna* है और जो *mokṣa* से जुड़ा है; Abhinavagupta इसे बाकी सभी रसों की शांत मूल भूमि मानते हैं, जो शोक पर टिके *Karuṇa-Rasa* से अलग है।',
           contrastTerm: 'Karuṇa-Rasa (rooted in active grief *śoka*)',
           sourceAnchor: 'Masson & Patwardhan (1969); Gnoli (1968); Raghavan (1975)',
         },
@@ -770,6 +788,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Coordinated gait-movement and circular kinetic figure',
           technicalMeaning:
             '*Cārī* denotes simultaneous movement of foot, shank, thigh, and hip (16 *Bhaumī* earthly + 16 *Ākāśikī* aerial); sequences of *cārīs* compose **Maṇḍalas** (10 earthly + 10 aerial) structuring stage combat and dance.',
+          simpleMeaningHi:
+            '**Cārī & Maṇḍala**: *Cārī* का अर्थ पैर, जांघ और कमर की एक साथ लयबद्ध चाल है (16 *Bhaumī* + 16 *Ākāśikī*), और इन्हीं *cārīs* के मिलने से युद्ध व नृत्य के गोलाकार **Maṇḍalas** (10+10) बनते हैं; यह स्थिर *Sthāna* मुद्रा से अलग है।',
           contrastTerm: 'Sthāna (static standing posture)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Ch. 10; Vatsyayan (2006)',
         },
@@ -780,6 +800,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Musical instruments struck/played in ensemble',
           technicalMeaning:
             'Bharata’s fourfold classification of instruments: **Tata** (stringed *vīṇā*), **Avanaddha** (covered drums *mṛdaṅga/puṣkara*), **Ghana** (solid brass cymbals), and **Suṣira** (wind flutes *vaṃśa*).',
+          simpleMeaningHi:
+            '**Ātodya (`Caturvidha Vādya`)**: Bharata का चार तरह के वाद्यों का वर्गीकरण: **Tata** (तार वाले *vīṇā*), **Avanaddha** (चमड़े से मढ़े *mṛdaṅga/puṣkara*), **Ghana** (ठोस मंजीरे) और **Suṣira** (हवा वाली बांसुरी)—जो गायन (*Gīta*) से अलग हैं।',
           contrastTerm: 'Gīta / Gāndharva (vocal melody)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Chs. 28, 33–34',
         },
@@ -790,6 +812,8 @@ const suite: CourseStudySuite = {
           literalMeaning: 'Modal musical genus and fixed dramatic stage-song',
           technicalMeaning:
             '**18 Jātis** (built from *22 śrutis, 7 svaras, 2 grāmas*) serve as modal emotional matrices precursor to *rāgas*; **5 Dhruvās** (*prāveśikī, ākṣepikī, prāsādikī, āntarā, naiṣkrāmikī*) anchor stage entrances, exits, and mood shifts.',
+          simpleMeaningHi:
+            '**Jāti & Dhruvā**: **18 Jātis** वे प्राचीन सुर-ढांचे हैं जिनसे आगे *rāgas* बने, और **5 Dhruvās** नाटक में पात्रों के प्रवेश, विदाई और भाव बदलने के तय गीत हैं—जो बिना ताल वाले स्वतंत्र *Anibaddha Ālāpa* से अलग हैं।',
           contrastTerm: 'Anibaddha Ālāpa (unmetered free prelude)',
           sourceAnchor: 'Ghosh (1950), Nāṭyaśāstra Chs. 28–32',
         },
@@ -808,17 +832,26 @@ const suite: CourseStudySuite = {
         topic: 'Nāṭya-Utpatti: Four Vedic Sources of the Fifth Veda (`Nāṭyaśāstra` Ch. 1)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 1 (Ghosh 1950); Pushpendra Kumar (2006)',
         stem: 'In **Nāṭyaśāstra Chapter 1**, when Brahmā synthesized the **Nāṭyaveda** (Fifth Veda) from the four canonical Vedas, which exact matching of Vedic source to dramatic element is authentically stated by Bharata?',
+        stemHi: '**Nāṭyaśāstra Chapter 1** में जब Brahmā ने चार वेदों से **Nāṭyaveda** (पाँचवाँ वेद) रचा, तो किस वेद से कौन-सा नाट्य तत्व लिया गया—Bharata का सही मिलान क्या है?',
         options: [
           '**Pāṭhya** (recitation) from the *Ṛgveda*, **Gīta** (song) from the *Sāmaveda*, **Abhinaya** (acting) from the *Yajurveda*, and **Rasa** (aesthetic sentiment) from the *Atharvaveda*.',
           '**Rasa** from the *Ṛgveda*, **Abhinaya** from the *Sāmaveda*, **Pāṭhya** from the *Yajurveda*, and **Gīta** from the *Atharvaveda*.',
           '**Pāṭhya** from the *Yajurveda*, **Gīta** from the *Ṛgveda*, **Pūrvaraṅga** from the *Sāmaveda*, and **Āhārya** from the *Atharvaveda*.',
           '**Vācika** solely from the *Upaniṣads*, while **Āṅgika** and **Rasa** were borrowed from the *Purāṇas*.',
         ],
+        optionsHi: [
+          '**Pāṭhya** (पाठ) *Ṛgveda* से, **Gīta** (गीत) *Sāmaveda* से, **Abhinaya** *Yajurveda* से, और **Rasa** *Atharvaveda* से।',
+          '**Rasa** *Ṛgveda* से, **Abhinaya** *Sāmaveda* से, **Pāṭhya** *Yajurveda* से, और **Gīta** *Atharvaveda* से।',
+          '**Pāṭhya** *Yajurveda* से, **Gīta** *Ṛgveda* से, **Pūrvaraṅga** *Sāmaveda* से, और **Āhārya** *Atharvaveda* से।',
+          '**Vācika** केवल *Upaniṣads* से, जबकि **Āṅgika** और **Rasa** *Purāṇas* से लिए गए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bharata explicitly records (`NS I.17`) *jagrāha pāṭhyam ṛgvedāt sāmabhyo gītam eva ca / yajurvedād abhinayān rasān ātharvaṇād api*: speech/recitation (*pāṭhya*) came from the *Ṛgveda*, melody (*gīta*) from the *Sāmaveda*, ritualized physical gesture (*abhinaya*) from the *Yajurveda*, and emotional potency (*rasa*) from the *Atharvaveda*.',
         teachingTakeaway:
           '**Vedic Quartet (`NS I.17`):** *Ṛg* → **Pāṭhya**; *Sāma* → **Gīta**; *Yajur* → **Abhinaya**; *Atharva* → **Rasa**.',
+        explanationHi:
+          'Bharata (`NS I.17`) साफ लिखते हैं कि Brahmā ने *Ṛgveda* से *pāṭhya* (वाणी/पाठ), *Sāmaveda* से *gīta* (संगीत), *Yajurveda* से *abhinaya* और *Atharvaveda* से *rasa* लेकर पाँचवाँ वेद बनाया।',
         distractorAnalysis: {
           1: {
             trapName: 'Vedic-Element Cross-Swap',
@@ -851,17 +884,26 @@ const suite: CourseStudySuite = {
         topic: 'Purpose of Nāṭya & Bhāvānukīrtana (`Ch. 1`; `Abhinavabhāratī`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 1 (Ghosh 1950); Pushpendra Kumar (2006); Choudhary (2020)',
         stem: 'What does Bharata’s **Nāṭyaśāstra (Ch. 1)**—as interpreted by **Abhinavagupta**—establish as the defining **purpose and mode of representation** of *Nāṭya*?',
+        stemHi: '**Abhinavagupta** की व्याख्या के अनुसार Bharata का **Nāṭyaśāstra (Ch. 1)** *Nāṭya* का मुख्य उद्देश्य और प्रस्तुति का तरीका क्या तय करता है?',
         options: [
           'Exclusive entertainment for royal courts designed to bypass ethical reflection (*hitopadeśa*) entirely.',
           'Universal moral–cosmic instruction (**hitopadeśa**) united with restful delight (**viśrānti**) for all *varṇas*, operating as **bhāvānukīrtana** (imaginative re-manifestation of emotional states) rather than literal historical copying.',
           'Strict sacerdotal Vedic memorization restricted solely to consecrated priests inside secret shrines.',
           'Photographic imitation (*pratikṛti*) of external physical objects stripped of music, dance, and *rasa*.',
         ],
+        optionsHi: [
+          'केवल राजदरबारों का ऐसा मनोरंजन जो नैतिक सोच (*hitopadeśa*) से पूरी तरह दूर रहे।',
+          'सभी *varṇas* के लिए सुखद विश्राम (**viśrānti**) के साथ उत्तम नैतिक शिक्षा (**hitopadeśa**), जो हूबहू नकल के बजाय **bhāvānukīrtana** (भावों की कलात्मक पुनर्रचना) के रूप में काम करता है।',
+          'केवल दीक्षित पुजारियों के लिए गुप्त मंदिरों में वेदों को रटने की सख्त विधि।',
+          'संगीत, नृत्य और *rasa* से रहित बाहरी वस्तुओं की सिर्फ फोटोग्राफिक नकल (*pratikṛti*)।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'In *NS I.107–115*, Brahmā declares *Nāṭya* to be **trailokyasya bhāvānukīrtanam**—re-narrating/manifesting the emotional states of the triple world—accessible to all *varṇas* to yield **hitopadeśa** (wise counsel) and **viśrānti** (solace for the distressed and weary). **Abhinavagupta** (**Pushpendra Kumar 2006**) stresses this is universalized *bhāva* realization, never flat empirical mimicry.',
         teachingTakeaway:
           '**Purpose of Nāṭya:** **Hitopadeśa + Viśrānti** for *all* listeners via **Bhāvānukīrtana** (`universalized re-manifestation, not photographic copying`).',
+        explanationHi:
+          'Brahmā *Nāṭya* को *trailokyasya bhāvānukīrtanam* कहते हैं—यानी तीनों लोकों के भावों का ऐसा कलात्मक चित्रण जो सभी वर्गों को बिना किसी भेदभाव के सही सीख (*hitopadeśa*) और मन का सुकून (*viśrānti*) दे।',
         distractorAnalysis: {
           0: {
             trapName: 'Pure Hedonism Reduction',
@@ -894,17 +936,26 @@ const suite: CourseStudySuite = {
         topic: 'Types of Prekṣāgṛha Theatre & Acoustic Rationale (`Nāṭyaśāstra` Ch. 2)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 2 (Ghosh 1950); Vatsyayan (2006)',
         stem: 'In **Nāṭyaśāstra Chapter 2**, why does Bharata classify playhouses (**prekṣāgṛha**) into three shapes (*vikṛṣṭa, caturasra, tryasra*) and insist that **Madhya-Vikṛṣṭa (`64 × 32 hastas`)**—rather than the colossal *Jyeṣṭha* (`108 hastas`)—is optimal for human theatre?',
+        stemHi: '**Nāṭyaśāstra Chapter 2** में Bharata नाट्यगृह (**prekṣāgṛha**) को तीन आकारों (*vikṛṣṭa, caturasra, tryasra*) में बाँटते हुए विशाल *Jyeṣṭha* (`108 hastas`) के बजाय **Madhya-Vikṛṣṭa (`64 × 32 hastas`)** को मनुष्यों के लिए सबसे उत्तम क्यों बताते हैं?',
         options: [
           'Because stone carving tools in ancient India could not construct walls wider than 32 *hastas*.',
           'Because *Jyeṣṭha* theatres lacked a *nepathya* (green room) and banned musical instruments.',
           'Because beyond 64 *hastas*, vocal recitation (*pāṭhya*) weakens and subtle *sāttvika* / eye *dṛṣṭi* expressions become indistinct to spectators, making the medium rectangular hall ideal for acoustic resonance and visual clarity.',
           'Because *Tryasra* (triangular) theatres were used exclusively for tragic *Karuṇa-rasa* plays.',
         ],
+        optionsHi: [
+          'क्योंकि प्राचीन भारत में पत्थर तराशने के औज़ार 32 *hastas* से चौड़ी दीवार नहीं बना सकते थे।',
+          'क्योंकि *Jyeṣṭha* हॉल में *nepathya* (ग्रीन रूम) नहीं होता था और वहाँ वाद्य यंत्रों पर रोक थी।',
+          'क्योंकि 64 *hastas* से बड़े हॉल में संवाद (*pāṭhya*) की आवाज़ कमजोर पड़ जाती है और आँखों व चेहरे के सूक्ष्म *sāttvika / dṛṣṭi* भाव साफ नहीं दिखते, इसलिए मध्यम आयताकार हॉल ध्वनि और दृश्य स्पष्टता के लिए आदर्श है।',
+          'क्योंकि *Tryasra* (त्रिकोणीय) नाट्यगृह केवल दुखद *Karuṇa-rasa* के नाटकों के लिए थे।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Bharata (`NS II.17–24`) reserves **Jyeṣṭha** (108 *hastas*) for the gods and prescribes **Madhya** (64 × 32 *hastas*, rectangular *vikṛṣṭa*) for human performance precisely on **phenomenological and acoustic grounds**: in oversized halls, speech becomes indistinct (*aspaṣṭa*) and delicate facial/eye *abhinaya* disappears!',
         teachingTakeaway:
           '**Prekṣāgṛha Rule (`Ch. 2`):** **Madhya-Vikṛṣṭa (`64 × 32 hastas`)** optimizes both acoustic *vācika* carry and subtle visual *dṛṣṭi/sāttvika* perception.',
+        explanationHi:
+          'Bharata `Jyeṣṭha` (108 *hastas*) देवताओं के लिए छोड़कर मनुष्यों के लिए `Madhya-Vikṛṣṭa` (64 × 32 *hastas*) तय करते हैं, क्योंकि इससे बड़े हॉल में गूँज के कारण संवाद और अभिनय की बारीकियाँ दर्शकों तक नहीं पहुँचतीं।',
         distractorAnalysis: {
           0: {
             trapName: 'Material-Limitation Fiction',
@@ -937,17 +988,26 @@ const suite: CourseStudySuite = {
         topic: 'Pūrvaraṅga Rituals, Jarjara-Pūjā & Main Stage Deities (`Chs. 3–4`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 3–4 (Ghosh 1950)',
         stem: 'Which combination accurately reflects the **pre- and post-performance rituals and presiding stage deities** detailed in **Nāṭyaśāstra Chapters 3–4**?',
+        stemHi: '**Nāṭyaśāstra Chapters 3–4** में बताए गए **प्रदर्शन से पहले व बाद के अनुष्ठानों और मंच के अधिष्ठाता देवताओं** का सही विवरण कौन-सा है?',
         options: [
           'The play opens directly with the hero’s monologue without music, and only *Agni* is worshipped at the close.',
           'The *Jarjara* belongs to *Kāmadeva*, *Brahmā* guards the exit door, and *Pūrvaraṅga* is performed only after the final curtain.',
           'Post-play rituals are prohibited by Bharata because *Rasa* dissolves every ritual duty.',
           'Before the play, the *Sūtradhāra* leads **Pūrvaraṅga** (`raṅgapūjā, pratyāhāra, nāndī, prarocanā`) and worships **Indra’s Jarjara** staff while **Brahmā** presides at the central *raṅgapīṭha*, **Śiva** over *tāṇḍava*, and **Sarasvatī** over speech/music—closing after the drama with the auspicious **Bharatavākya**.',
         ],
+        optionsHi: [
+          'नाटक बिना किसी संगीत के सीधे नायक के एकालाप से शुरू होता है, और अंत में सिर्फ *Agni* की पूजा होती है।',
+          '*Jarjara* *Kāmadeva* का है, *Brahmā* बाहर जाने वाले दरवाजे की रक्षा करते हैं, और *Pūrvaraṅga* अंतिम पर्दे के बाद होता है।',
+          'Bharata ने नाटक के बाद के सभी अनुष्ठानों पर रोक लगाई है क्योंकि *Rasa* हर कर्तव्य को मिटा देता है।',
+          'नाटक से पहले *Sūtradhāra* **Pūrvaraṅga** (`raṅgapūjā, pratyāhāra, nāndī, prarocanā`) करता है और **Indra के Jarjara** दंड की पूजा होती है, जबकि **Brahmā** मध्य *raṅgapīṭha*, **Śiva** *tāṇḍava* और **Sarasvatī** वाणी/संगीत की रक्षा करते हैं—और अंत में मंगलमय **Bharatavākya** होता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Chapters 3–4 establish the complete ritual envelope of *Nāṭya*: pre-performance **Pūrvaraṅga** (consecrating the stage via *raṅgapūjā*, **Jarjara-pūjā** honoring Indra’s demon-warding bamboo staff, **Nāndī** benediction, and **Prarocanā**), deity placement (**Brahmā** at center, **Śiva** governing *tāṇḍava/karaṇas*, **Sarasvatī** speech/music, **Viṣṇu/Vighneśvara**), and the post-performance **Bharatavākya** blessing.',
         teachingTakeaway:
           '**Ritual Envelope (`Chs. 3–4`):** **Pūrvaraṅga** (`Raṅgapūjā + Indra’s Jarjara + Nāndī`) before the play; **Bharatavākya** after.',
+        explanationHi:
+          'Chapters 3–4 में पूरा अनुष्ठान चक्र दिया गया है: शुरुआत में *Pūrvaraṅga* (जिसमें मंच पूजा, बाधाओं को रोकने वाले इंद्र के *Jarjara* की पूजा और *Nāndī* शामिल हैं) तथा नाटक के अंत में कल्याणकारी *Bharatavākya*।',
         distractorAnalysis: {
           0: {
             trapName: 'Modern Proscenium Projection',
@@ -980,17 +1040,26 @@ const suite: CourseStudySuite = {
         topic: 'Plot Construction: Arthaprakṛti, Avasthā & Saṃdhi Pairing (`Chs. 19–21`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 19–21 (Ghosh 1950); Choudhary (2020)',
         stem: 'In Bharata’s **structural grammar of plot (`Itivṛtta`, Chs. 19–21)**, each **Saṃdhi** (juncture) arises from the formal pairing of a causal plot-element (**Arthaprakṛti**) with an action-stage (**Avasthā**). Which structural sequence represents the **exact canonical correspondence** from opening to resolution?',
+        stemHi: 'Bharata के कथानक व्याकरण (**Itivṛtta, Chs. 19–21**) में हर **Saṃdhi** एक कारण-तत्व (**Arthaprakṛti**) और एक क्रिया-अवस्था (**Avasthā**) के मेल से बनती है। शुरुआत से अंत तक का **सही क्रम** कौन-सा है?',
         options: [
           '1. **Mukha** (`Bīja + Ārambha`) → 2. **Pratimukha** (`Bindu + Prayatna`) → 3. **Garbha** (`Patākā + Prāptyāśā`) → 4. **Vimarśa** (`Prakarī + Niyatāpti`) → 5. **Nirvahaṇa** (`Kārya + Phalāgama`).',
           '1. **Nirvahaṇa** (`Bīja + Ārambha`) → 2. **Garbha** (`Bindu + Prayatna`) → 3. **Mukha** (`Patākā + Niyatāpti`) → 4. **Pratimukha** (`Prakarī + Prāptyāśā`) → 5. **Vimarśa** (`Kārya + Phalāgama`).',
           '1. **Mukha** (`Kārya + Phalāgama`) → 2. **Garbha** (`Bīja + Ārambha`) → 3. **Vimarśa** (`Bindu + Prayatna`) → 4. **Pratimukha** (`Patākā + Niyatāpti`) → 5. **Nirvahaṇa** (`Prakarī + Prāptyāśā`).',
           '1. **Pratimukha** (`Bindu + Ārambha`) → 2. **Mukha** (`Bīja + Prayatna`) → 3. **Vimarśa** (`Kārya + Prāptyāśā`) → 4. **Garbha** (`Patākā + Phalāgama`) → 5. **Nirvahaṇa** (`Prakarī + Niyatāpti`).',
         ],
+        optionsHi: [
+          'क्रम: 1. **Mukha** (`Bīja + Ārambha`) → 2. **Pratimukha** (`Bindu + Prayatna`) → 3. **Garbha** (`Patākā + Prāptyāśā`) → 4. **Vimarśa** (`Prakarī + Niyatāpti`) → 5. **Nirvahaṇa** (`Kārya + Phalāgama`).',
+          'क्रम: 1. **Nirvahaṇa** (`Bīja + Ārambha`) → 2. **Garbha** (`Bindu + Prayatna`) → 3. **Mukha** (`Patākā + Niyatāpti`) → 4. **Pratimukha** (`Prakarī + Prāptyāśā`) → 5. **Vimarśa** (`Kārya + Phalāgama`).',
+          'क्रम: 1. **Mukha** (`Kārya + Phalāgama`) → 2. **Garbha** (`Bīja + Ārambha`) → 3. **Vimarśa** (`Bindu + Prayatna`) → 4. **Pratimukha** (`Patākā + Niyatāpti`) → 5. **Nirvahaṇa** (`Prakarī + Prāptyāśā`).',
+          'क्रम: 1. **Pratimukha** (`Bindu + Ārambha`) → 2. **Mukha** (`Bīja + Prayatna`) → 3. **Vimarśa** (`Kārya + Prāptyāśā`) → 4. **Garbha** (`Patākā + Phalāgama`) → 5. **Nirvahaṇa** (`Prakarī + Niyatāpti`).',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bharata’s exact 5×5×5 architectural pairing (*NS XIX/XXI*): **Mukha** unites *Bīja* (seed) + *Ārambha* (commencement); **Pratimukha** unites *Bindu* (continuity drop) + *Prayatna* (effort); **Garbha** unites *Patākā* (major subplot) + *Prāptyāśā* (hope of success); **Vimarśa / Avamarśa** unites *Prakarī* (minor episode) + *Niyatāpti* (certainty tested by obstacle); **Nirvahaṇa** unites *Kārya* (goal) + *Phalāgama* (fruition).',
         teachingTakeaway:
           '**Pañcasaṃdhi Logic:** *Mukha* (`Bīja+Ārambha`) → *Pratimukha* (`Bindu+Prayatna`) → *Garbha* (`Patākā+Prāptyāśā`) → *Vimarśa* (`Prakarī+Niyatāpti`) → *Nirvahaṇa* (`Kārya+Phalāgama`).',
+        explanationHi:
+          'Bharata का सटीक 5×5×5 ढांचा यही है: **Mukha** (*Bīja+Ārambha*), **Pratimukha** (*Bindu+Prayatna*), **Garbha** (*Patākā+Prāptyāśā*), **Vimarśa** (*Prakarī+Niyatāpti*), और **Nirvahaṇa** (*Kārya+Phalāgama*)।',
         distractorAnalysis: {
           1: {
             trapName: 'Inverted Plot Arc',
@@ -1023,17 +1092,26 @@ const suite: CourseStudySuite = {
         topic: 'Fourfold Abhinaya: Why Sāttvika Stands Distinct from Āṅgika',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 6–8 & 22/24 (Ghosh 1950); Pushpendra Kumar (2006)',
         stem: '**Assertion [A]:** In Bharata’s fourfold classification of *Abhinaya*, **Sāttvikābhinaya** (`tears, horripilation, pallor, trembling, broken voice`) is treated as a distinct fourth category rather than simply subsumed under **Āṅgikābhinaya** (bodily acting).\n**Reason [R]:** Although *sāttvikabhāvas* manifest through the physical body, their authentic production requires concentrated mental absorption (**sattva**—focused empathetic resonance), distinguishing involuntary psychophysical truth from merely mechanical limb movements.',
+        stemHi: '**Assertion [A]:** Bharata के चार प्रकार के *Abhinaya* में **Sāttvikābhinaya** (`आँसू, रोंगटे खड़े होना, पीला पड़ना, कंपन, गला भर आना`) को **Āṅgikābhinaya** के अंदर रखने के बजाय एक अलग चौथी श्रेणी माना गया है।\n**Reason [R]:** यद्यपि *sāttvikabhāvas* शरीर के जरिए ही दिखते हैं, लेकिन उनका असली जन्म एकाग्र मन की गहरी संवेदना (**sattva**) से होता है—जो इसे यांत्रिक अंग-संचालन से अलग एक स्वाभाविक मनो-शारीरिक सच्चाई बनाता है।',
         options: [
           'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A].',
           'Both [A] and [R] are true, and [R] is the exact philosophical explanation of [A].',
           '[A] is true, but [R] is false because *sāttvika* means wearing white costumes.',
           '[A] is false, because Bharata recognizes only three *abhinayas* (*āṅgika, vācika, āhārya*).',
         ],
+        optionsHi: [
+          '[A] और [R] दोनों सही हैं, लेकिन [R], [A] का सही स्पष्टीकरण नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का बिल्कुल सटीक दार्शनिक स्पष्टीकरण है।',
+          '[A] सही है, लेकिन [R] गलत है क्योंकि *sāttvika* का मतलब सफेद कपड़े पहनना होता है।',
+          '[A] गलत है, क्योंकि Bharata सिर्फ तीन *abhinayas* (*āṅgika, vācika, āhārya*) मानते हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Bharata (`NS VII.93` & *Sāmānyābhinaya*) explicitly defines *sattva* as **manaḥ-prabhava** (originating in a concentrated, deeply empathetic mind). While raising a hand (*āṅgika*) is purely voluntary, **Sāttvikābhinaya** (the 8 signs like *romāñca* horripilation, *aśru* tears, *vaivarṇya* pallor) demands internal psychic *sattva*—hence its separate status as the fourth *abhinaya*.',
         teachingTakeaway:
           '**Sāttvika Criterion:** *Āṅgika* = voluntary physical technique; *Sāttvika* = **manaḥ-prabhava** (`psychophysical resonance flowing from concentrated empathy`).',
+        explanationHi:
+          'Bharata `sattva` को *manaḥ-prabhava* (मन से उत्पन्न) कहते हैं। हाथ हिलाना (*āṅgika*) तो सिर्फ इच्छा से हो सकता है, लेकिन पसीना आना या आवाज काँपना (*sāttvika*) तब तक सच्चा नहीं लगता जब तक अभिनेता मन से उस भाव में डूबा न हो।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal-Link Denial',
@@ -1066,17 +1144,26 @@ const suite: CourseStudySuite = {
         topic: 'Āhāryābhinaya: Costumes, Make-up & Pusta Moulds (`Nāṭyaśāstra` Chs. 21–23)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 21–23 (Ghosh 1950)',
         stem: 'According to Bharata’s treatise on **Āhāryābhinaya** (costume, make-up, and moulds), how are sculpted stage props, crowns/hills, and theatrical **masks (`pratiśīrṣa`)** systematically classified under **Pusta**?',
+        stemHi: 'Bharata के **Āhāryābhinaya** (वेशभूषा, मेकअप और मॉडल) में मंच के मॉडल, पहाड़/मुकुट और नाटकीय **मुखौटों (`pratiśīrṣa`)** को **Pusta** के अंतर्गत किस तरह वर्गीकृत किया गया है?',
         options: [
           '**Nāṭyadharmī**, **Lokadharmī**, and **Vyañjanā**.',
           '**Sāttvika**, **Rājasika**, and **Tāmasika**.',
           '**Sandhima** (joined/assembled bamboo-cloth-mat models), **Vyājima** (mechanical props moved by hidden strings/devices), and **Ceṣṭima** (wrapped/wearable movable objects and masks).',
           '**Tata**, **Avanaddha**, and **Suṣira**.',
         ],
+        optionsHi: [
+          '**Nāṭyadharmī**, **Lokadharmī**, और **Vyañjanā**।',
+          '**Sāttvika**, **Rājasika**, और **Tāmasika**।',
+          '**Sandhima** (बांस-कपड़े-चटाई से जुड़े ढांचे), **Vyājima** (छिपी डोरियों/यंत्रों से हिलने वाले मॉडल), और **Ceṣṭima** (लपेटे गए या पहनने योग्य चल वस्तुएं और मुखौटे)।',
+          '**Tata**, **Avanaddha**, और **Suṣira**।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Under **Āhāryābhinaya** (`Pusta, Alaṃkāra, Aṅgaracanā, Sajjīva`), Bharata subdivides **Pusta** (model-work/moulds) into **Sandhima** (assembled frameworks of bamboo, skin, cloth), **Vyājima** (mechanically articulated props), and **Ceṣṭima** (wrapped/movable props, weapons, and sculpted *pratiśīrṣa* masks).',
         teachingTakeaway:
           '**Pusta Triad:** **Sandhima** (assembled) + **Vyājima** (mechanical) + **Ceṣṭima** (wrapped/wearable masks).',
+        explanationHi:
+          '**Āhāryābhinaya** के तहत **Pusta** (मॉडल-निर्माण) के तीन साफ हिस्से हैं: **Sandhima** (जोड़े गए ढांचे), **Vyājima** (यांत्रिक रूप से चलने वाले) और **Ceṣṭima** (पहनने या हिलाने लायक वस्तुएं व मुखौटे)।',
         distractorAnalysis: {
           0: {
             trapName: 'Dramatic-Mode Cross-Category',
@@ -1109,17 +1196,26 @@ const suite: CourseStudySuite = {
         topic: 'Unit 1 Poetics & Stage Architecture Integration (`Rājaśekhara, Viśvanātha, Raghavan, NS Ch. 13`)',
         sourceAnchor: 'Nāṭyaśāstra Ch. 13 (Ghosh 1950); Seturaman (1992); Raghavan (1975); Rājaśekhara; Honeywell (1969)',
         stem: 'Evaluate three advanced statements from **Unit 1’s syllabus and poetics readings**:\n(I) Under **Kakṣyāvibhāga** (*Nāṭyaśāstra* Ch. 13), an actor’s short circular walk (*parikramaṇa*) across stage zones legitimately signals a shift of imaginary dramatic location (e.g., from palace hall to forest) without heavy realistic set changes.\n(II) **Viśvanātha** (*Sāhityadarpaṇa*, analyzed by **J. A. Honeywell 1969**) defines poetry (*kāvya*) strictly as *vākyaṃ rasātmakam kāvyam*—“speech whose very soul is *Rasa*.”\n(III) **Rājaśekhara’s *Kāvyamīmāṃsā* (Chs. 1–3)** and **V. Raghavan (1975)** agree that drama excludes *Śānta* forever and reduces *Kāvya* merely to exterior verbal figures (*alaṃkāras*).\nWhich statements are accurate?',
+        stemHi: '**Unit 1 के पाठ्यक्रम और काव्यशास्त्र पाठों** से जुड़े इन तीन कथनों को परखें:\n(I) **Kakṣyāvibhāga** (*Nāṭyaśāstra* Ch. 13) के तहत अभिनेता का मंच के क्षेत्रों पर छोटा गोलाकार चक्कर (*parikramaṇa*) बिना भारी सेट बदले एक काल्पनिक स्थान (जैसे महल से जंगल) के बदलने का संकेत दे देता है।\n(II) **Viśvanātha** (*Sāhityadarpaṇa*, जिसे **J. A. Honeywell 1969** ने परखा) काव्य की परिभाषा *vākyaṃ rasātmakam kāvyam*—“ऐसा वाक्य जिसकी आत्मा ही *Rasa* है”—के रूप में देते हैं।\n(III) **Rājaśekhara की *Kāvyamīmāṃsā* (Chs. 1–3)** और **V. Raghavan (1975)** सहमत हैं कि नाटक हमेशा के लिए *Śānta* को बाहर रखता है और *Kāvya* को सिर्फ बाहरी *alaṃkāras* तक सीमित कर देता है।\nकौन-से कथन सही हैं?',
         options: [
           '(I) only',
           '(II) and (III) only',
           '(I), (II), and (III)',
           '(I) and (II) only',
         ],
+        optionsHi: [
+          'केवल (I)',
+          'केवल (II) और (III)',
+          '(I), (II), और (III)',
+          'केवल (I) और (II)',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Statements (I) and (II) are exact primary-text truths: **Ch. 13 *Kakṣyāvibhāga*** enables fluid spatial transitions via *parikramaṇa*, and **Viśvanātha** (**Honeywell 1969**) famously anchors poetry in *vākyaṃ rasātmakam kāvyam*. Statement (III) is false on both counts: **V. Raghavan (1975)** rigorously *defends* **Śāntarasa** in *The Number of Rasas*, and **Rājaśekhara** treats *Kāvyapuruṣa* as integrating inner *rasa/pratibhā* rather than mere outer ornament.',
         teachingTakeaway:
           '**Unit 1 Poetics Check:** **Kakṣyāvibhāga** = symbolic stage zoning; **Viśvanātha (`Honeywell 1969`)** = *Vākyaṃ rasātmakam kāvyam*; **Raghavan (1975)** = *defends* Śānta!',
+        explanationHi:
+          '(I) `Kakṣyāvibhāga` के प्रतीकात्मक मंच-विभाजन को और (II) Viśvanātha के प्रसिद्ध सूत्र *vākyaṃ rasātmakam kāvyam* को सही बताता है। (III) गलत है क्योंकि V. Raghavan (1975) ने तो *Śāntarasa* का जोरदार समर्थन किया है।',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Viśvanātha Formula',
@@ -1154,17 +1250,26 @@ const suite: CourseStudySuite = {
         topic: 'Rasa-Sūtra & Generative Pairs of the Rasas (`Nāṭyaśāstra` Ch. 6)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 6 (Ghosh 1950); Pushpendra Kumar (2006)',
         stem: 'In **Nāṭyaśāstra Chapter 6**, Bharata states the **Rasa-sūtra** (*vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ*) and pairs the eight original *rasas* into **four generative causal pairs**. Which pairing is authentically Bharata’s?',
+        stemHi: '**Nāṭyaśāstra Chapter 6** में Bharata **Rasa-sūtra** देते हैं और आठ मूल *rasas* को **चार जनक-जन्य (generative) जोड़ियों** में रखते हैं। Bharata की असली जोड़ी कौन-सी है?',
         options: [
           '*Śṛṅgāra* generates *Raudra*; *Vīra* generates *Karuṇa*; *Bībhatsa* generates *Hāsya*; *Bhayānaka* generates *Adbhuta*.',
           '*Śṛṅgāra* generates **Hāsya**; *Raudra* generates **Karuṇa**; *Vīra* generates **Adbhuta**; and *Bībhatsa* generates **Bhayānaka**.',
           '*Śānta* generates *Raudra*, and all eight *rasas* are reducible to *Karuṇa* alone (Bhavabhūti’s thesis in Bharata).',
           '*Vibhāvas* are purely inner emotions, while *Sthāyibhāvas* are external stage costumes.',
         ],
+        optionsHi: [
+          '*Śṛṅgāra* से *Raudra*; *Vīra* से *Karuṇa*; *Bībhatsa* से *Hāsya*; *Bhayānaka* से *Adbhuta*।',
+          '*Śṛṅgāra* से **Hāsya**; *Raudra* से **Karuṇa**; *Vīra* से **Adbhuta**; और *Bībhatsa* से **Bhayānaka**।',
+          '*Śānta* से *Raudra* पैदा होता है, और सभी आठ *rasas* अकेले *Karuṇa* में सिमट जाते हैं।',
+          '*Vibhāvas* शुद्ध आंतरिक भावनाएं हैं, जबकि *Sthāyibhāvas* मंच की बाहरी पोशाक हैं।',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Bharata (`NS VI.39–41`) explicitly teaches four generative pairs: mimicry of *Śṛṅgāra* gives rise to **Hāsya**; the violent deeds of *Raudra* result in **Karuṇa**; the feats of *Vīra* provoke **Adbhuta**; and witnessing *Bībhatsa* triggers **Bhayānaka**.',
         teachingTakeaway:
           '**4 Generative Pairs (`NS VI.39–41`):** *Śṛṅgāra → Hāsya*; *Raudra → Karuṇa*; *Vīra → Adbhuta*; *Bībhatsa → Bhayānaka*.',
+        explanationHi:
+          'Bharata (`NS VI.39–41`) चार जोड़ियां बताते हैं: *Śṛṅgāra* की नकल से **Hāsya**, *Raudra* के हिंसक कर्मों से **Karuṇa**, *Vīra* के पराक्रम से **Adbhuta**, और *Bībhatsa* को देखने से **Bhayānaka** उत्पन्न होता है।',
         distractorAnalysis: {
           0: {
             trapName: 'Causal Pair Scramble',
@@ -1197,17 +1302,26 @@ const suite: CourseStudySuite = {
         topic: 'Practice of Abhinaya: Eye Glances, Hand Mudrās, Cārī & Maṇḍala (`Chs. 7–10`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 7–10 (Ghosh 1950); Vatsyayan (2006)',
         stem: 'Which technical inventory accurately reflects the **embodied performance grammar** prescribed in **Nāṭyaśāstra Chapters 8–10**?',
+        stemHi: '**Nāṭyaśāstra Chapters 8–10** में बताए गए **शारीरिक अभिनय के व्याकरण** की सही सूची कौन-सी है?',
         options: [
           '12 *Dṛṣṭis* (glances), 28 *Asaṃyuta* hands (`Abhinaya Darpaṇa`), and 8 *Cārīs* restricted only to comic roles.',
           'Hand gestures (*mudrās*) are improvised freely without taxonomy, while *Maṇḍala* refers strictly to vocal pitch scales.',
           '36 **Dṛṣṭis** (8 *Rasaja*, 8 *Sthāyī*, 20 *Saṃcārī* glances), 67 **Hastas** (24 *Asaṃyuta* + 13 *Saṃyuta* + 30 *Nṛttahastas*), and 32 **Cārīs** (16 *Bhaumī* earthly + 16 *Ākāśikī* aerial) combining into **Maṇḍalas**.',
           'Only *Vācika* dialogue conveys emotion on stage; *Cārī* and *Maṇḍala* belong solely to *Āhārya* costume painting.',
         ],
+        optionsHi: [
+          '12 *Dṛṣṭis* (नज़रें), 28 *Asaṃyuta* हाथ (`Abhinaya Darpaṇa`), और केवल हास्य भूमिकाओं के लिए 8 *Cārīs*।',
+          'हाथ की मुद्राएँ (*mudrās*) बिना किसी नियम के बनाई जाती हैं, जबकि *Maṇḍala* का अर्थ सिर्फ गायन के सुर हैं।',
+          '36 **Dṛṣṭis** (8 *Rasaja*, 8 *Sthāyī*, 20 *Saṃcārī* नज़रें), 67 **Hastas** (24 *Asaṃyuta* + 13 *Saṃyuta* + 30 *Nṛttahastas*), और 32 **Cārīs** (16 *Bhaumī* ज़मीनी + 16 *Ākāśikī* हवाई) जिनसे **Maṇḍalas** बनते हैं।',
+          'मंच पर सिर्फ *Vācika* संवाद ही भाव दिखाता है; *Cārī* और *Maṇḍala* सिर्फ *Āhārya* मेकअप से जुड़े हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'Bharata’s somatic chapters (`Chs. 8–10`) codify **36 Dṛṣṭis** (8 corresponding to *rasas*, 8 to *sthāyibhāvas*, 20 to *saṃcāribhāvas*), **67 Hastas** (24 single-hand *asaṃyuta*, 13 double-hand *saṃyuta*, 30 *nṛttahastas*), and **32 Cārīs** (16 earthly *bhaumī* + 16 aerial *ākāśikī*) whose sequences form 20 **Maṇḍalas**.',
         teachingTakeaway:
           '**NS Chs. 8–10 Counts:** **36 Dṛṣṭis** | **67 Hastas** (`24 + 13 + 30`) | **32 Cārīs** (`16 Bhaumī + 16 Ākāśikī`) → **Maṇḍalas**.',
+        explanationHi:
+          'Bharata के `Chs. 8–10` में यह सटीक गिनती दर्ज है: **36 Dṛṣṭis** (आँखों की नज़रें), **67 Hastas** (24 एक हाथ, 13 दोनों हाथ, 30 नृत्य हस्त), और **32 Cārīs** (16 ज़मीनी + 16 हवाई) जो मिलकर *Maṇḍalas* बनाती हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Abhinaya Darpaṇa Cross-Text Swap',
@@ -1240,17 +1354,26 @@ const suite: CourseStudySuite = {
         topic: 'Abhinavagupta’s Vindication of Śāntarasa (`Masson & Patwardhan 1969`; `Gnoli 1968`)',
         sourceAnchor: 'Masson & Patwardhan (1969), Śāntarasa, p. 73; Gnoli (1968), pp. 1–78; Raghavan (1975)',
         stem: '**Assertion [A]:** According to **Abhinavagupta** (**Masson & Patwardhan 1969; Gnoli 1968**), **Śāntarasa** qualifies legitimately as the ninth and foundational *Rasa*, rather than an unperformable absence of feeling.\n**Reason [R]:** Its *sthāyibhāva*—**śama** or **tattvajñāna** (equanimity grounded in truth-knowledge)—corresponds to the supreme human end of *mokṣa* and manifests visibly through poised serenity, compassion toward all beings, and detachment from transient passions.',
+        stemHi: '**Assertion [A]:** **Abhinavagupta** (**Masson & Patwardhan 1969; Gnoli 1968**) के अनुसार **Śāntarasa** कोई अभिनय न हो सकने वाली भावनाओं की कमी नहीं, बल्कि वैध नौवाँ और आधारभूत *Rasa* है।\n**Reason [R]:** इसका *sthāyibhāva*—**śama** या **tattvajñāna** (सत्य-ज्ञान पर टिका समभाव)—मनुष्य के सर्वोच्च लक्ष्य *mokṣa* से जुड़ता है और शांत चित्त, सभी जीवों के प्रति करुणा व क्षणभंगुर सुखों से अनासक्ति के जरिए दिखता है।',
         options: [
           '[A] is true, but [R] is false because Abhinavagupta assigns *krodha* (anger) as the *sthāyibhāva* of *Śāntarasa*.',
           '[A] is false, because Abhinavagupta rejects *Śāntarasa* to preserve an eight-*rasa* canon.',
           'Both [A] and [R] are true, but [R] has no relation to *puruṣārthas* or *sthāyibhāva* theory.',
           'Both [A] and [R] are true, and [R] provides Abhinavagupta’s exact philosophical defense of [A].',
         ],
+        optionsHi: [
+          '[A] सही है, लेकिन [R] गलत है क्योंकि Abhinavagupta *krodha* (क्रोध) को *Śāntarasa* का *sthāyibhāva* मानते हैं।',
+          '[A] गलत है, क्योंकि Abhinavagupta आठ-*rasa* परंपरा को बचाने के लिए *Śāntarasa* को नकारते हैं।',
+          '[A] और [R] दोनों सही हैं, लेकिन [R] का *puruṣārthas* या *sthāyibhāva* सिद्धांत से कोई संबंध नहीं है।',
+          '[A] और [R] दोनों सही हैं, और [R], [A] का Abhinavagupta द्वारा दिया गया बिल्कुल सटीक दार्शनिक बचाव है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           '**Masson & Patwardhan (1969)** and **Gnoli (1968)** detail how Abhinavagupta defeats opponents who argued *śama* is “no-emotion” (*cittavṛtti-abhāva*). Abhinavagupta anchors **Śāntarasa** in **Tattvajñāna / Śama** (pure self-awareness freed from *rāga-dveṣa*), aligned with *mokṣa* and expressed through luminous stillness, forgiveness, and *dayāvīra* compassion.',
         teachingTakeaway:
           '**Śāntarasa Defense:** *Sthāyibhāva* = **Tattvajñāna / Śama** (`active luminous equanimity, NOT dull blankness`), fulfilling the 4th *puruṣārtha* (**Mokṣa**).',
+        explanationHi:
+          'Masson & Patwardhan (1969) और Gnoli (1968) दिखाते हैं कि Abhinavagupta विरोधियों को यह समझाकर चुप कराते हैं कि *śama* / *tattvajñāna* कोई खालीपन नहीं बल्कि *mokṣa* से जुड़ा सबसे गहरा और शांत स्थायी भाव है।',
         distractorAnalysis: {
           0: {
             trapName: 'Raudra Sthāyibhāva Substitution',
@@ -1283,17 +1406,26 @@ const suite: CourseStudySuite = {
         topic: 'Fourfold Indian Musical Instruments: Ātodya (`Nāṭyaśāstra` Ch. 28)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 28 (Ghosh 1950)',
         stem: 'In **Nāṭyaśāstra Chapter 28**, Bharata classifies all musical instruments (**Ātodya**) into four organological categories. Which option lists all four accurately with authentic examples?',
+        stemHi: '**Nāṭyaśāstra Chapter 28** में Bharata सभी वाद्य यंत्रों (**Ātodya**) को चार श्रेणियों में बाँटते हैं। सही उदाहरणों के साथ चारों का सटीक विकल्प कौन-सा है?',
         options: [
           '**Tata** (stringed, e.g., *citra/vipañcī vīṇā*), **Avanaddha** (covered drums, e.g., *mṛdaṅga/puṣkara*), **Ghana** (solid percussion, e.g., *tāla/kāṃsya* cymbals), and **Suṣira** (hollow wind instruments, e.g., *vaṃśa* flute).',
           '**Tata** (brass cymbals), **Avanaddha** (flutes), **Ghana** (stringed harps), and **Suṣira** (kettle-drums).',
           '**Rāga**, **Tāla**, **Laya**, and **Dhruvā**.',
           '**Sāttvika**, **Vācika**, **Āṅgika**, and **Āhārya**.',
         ],
+        optionsHi: [
+          '**Tata** (तार वाले, जैसे *citra/vipañcī vīṇā*), **Avanaddha** (चमड़े से मढ़े ढोल, जैसे *mṛdaṅga/puṣkara*), **Ghana** (ठोस ताल वाद्य, जैसे *tāla/kāṃsya* मंजीरे), और **Suṣira** (खोखले वायु वाद्य, जैसे *vaṃśa* बांसुरी)।',
+          '**Tata** (पीतल के मंजीरे), **Avanaddha** (बांसुरी), **Ghana** (तार वाले वाद्य), और **Suṣira** (नगाड़े)।',
+          '**Rāga**, **Tāla**, **Laya**, और **Dhruvā**।',
+          '**Sāttvika**, **Vācika**, **Āṅgika**, और **Āhārya**।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Bharata’s Chapter 28 (`NS XXVIII.1–2`) establishes the universal Indian organology (**Caturvidha Ātodya**): **Tata** (stretched strings: *vīṇā*), **Avanaddha** (skin-covered drums: *puṣkara/mṛdaṅga/paṇava/dardura*), **Ghana** (solid resonant idiophones: cymbals), and **Suṣira** (tubular/bored wind: *vaṃśa* flute)—the very foundation of modern Hornbostel–Sachs organology!',
         teachingTakeaway:
           '**Fourfold Ātodya (`Ch. 28`):** **Tata** (strings) | **Avanaddha** (drums) | **Ghana** (solid cymbals) | **Suṣira** (wind flutes).',
+        explanationHi:
+          'Chapter 28 का प्रसिद्ध चार-स्तरीय वर्गीकरण (**Caturvidha Ātodya**) यही है: **Tata** (तार), **Avanaddha** (ढोल/मृदंग), **Ghana** (धातु के मंजीरे) और **Suṣira** (बांसुरी जैसे वायु वाद्य)।',
         distractorAnalysis: {
           1: {
             trapName: 'Organological Scramble',
@@ -1326,17 +1458,26 @@ const suite: CourseStudySuite = {
         topic: 'Use of Melodies: Svara–Jāti–Rasa & Dhruvā Correspondence (`Chs. 28–32`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 28–32 (Ghosh 1950)',
         stem: 'Bharata (**Ch. 29**) prescribes a formal tonal correspondence mapping dominant **Svaras** (and their *Jātis*) to specific **Rasas**. Applying Bharata’s rule, which tonal-affective mapping holds true?',
+        stemHi: 'Bharata (**Ch. 29**) प्रमुख **Svaras** (और उनकी *Jātis*) को खास **Rasas** से जोड़ने का नियम देते हैं। Bharata के नियम के अनुसार कौन-सा मिलान सही है?',
         options: [
           'If *Madhyama* (**Ma**) and *Pañcama* (**Pa**) dominate → **Raudra** and **Bhayānaka**; if *Dhaivata* (**Dha**) dominates → **Śṛṅgāra**.',
           'If *Gāndhāra* (**Ga**) and *Niṣāda* (**Ni**) dominate → **Hāsya**; if *Ṣaḍja* (**Sa**) and *Ṛṣabha* (**Ri**) dominate → **Karuṇa**.',
           'If **Ma** & **Pa** dominate → **Hāsya & Śṛṅgāra**; if **Sa** & **Ri** dominate → **Vīra, Raudra & Adbhuta**; if **Ga** & **Ni** dominate → **Karuṇa**; and if **Dha** dominates → **Bībhatsa & Bhayānaka**.',
           'All seven *svaras* evoke every *rasa* identically without modal or *dhruvā* differentiation.',
         ],
+        optionsHi: [
+          'यदि *Madhyama* (**Ma**) और *Pañcama* (**Pa**) प्रमुख हों → **Raudra** और **Bhayānaka**; यदि *Dhaivata* (**Dha**) प्रमुख हो → **Śṛṅgāra**।',
+          'यदि *Gāndhāra* (**Ga**) और *Niṣāda* (**Ni**) प्रमुख हों → **Hāsya**; यदि *Ṣaḍja* (**Sa**) और *Ṛṣabha* (**Ri**) प्रमुख हों → **Karuṇa**।',
+          'यदि **Ma** व **Pa** प्रमुख हों → **Hāsya & Śṛṅgāra**; यदि **Sa** व **Ri** प्रमुख हों → **Vīra, Raudra & Adbhuta**; यदि **Ga** व **Ni** प्रमुख हों → **Karuṇa**; और यदि **Dha** प्रमुख हो → **Bībhatsa & Bhayānaka**।',
+          'सभी सात *svaras* बिना किसी *jāti* या *dhruvā* अंतर के एक जैसे हर *rasa* को जगाते हैं।',
+        ],
         correctIndex: 2,
         correctExplanation:
           'In *Nāṭyaśāstra* Ch. 29 (`NS XXIX.12–16`), Bharata assigns exact *svara* dominance to *rasas*: **Madhyama & Pañcama** for *Hāsya* and *Śṛṅgāra*; **Ṣaḍja & Ṛṣabha** for *Vīra, Raudra*, and *Adbhuta*; **Gāndhāra & Niṣāda** for *Karuṇa*; and **Dhaivata** for *Bībhatsa* and *Bhayānaka*—deployed practically through **18 Jātis** and **5 Dhruvās** (Ch. 32).',
         teachingTakeaway:
           '**Svara–Rasa Rule (`Ch. 29`):** *Ma/Pa* = **Śṛṅgāra/Hāsya** | *Sa/Ri* = **Vīra/Raudra/Adbhuta** | *Ga/Ni* = **Karuṇa** | *Dha* = **Bībhatsa/Bhayānaka**.',
+        explanationHi:
+          'Bharata (`NS XXIX.12–16`) सुरों का सीधा भावनात्मक नक्शा देते हैं: **Ma/Pa** (*Śṛṅgāra/Hāsya*), **Sa/Ri** (*Vīra/Raudra/Adbhuta*), **Ga/Ni** (*Karuṇa*), और **Dha** (*Bībhatsa/Bhayānaka*)।',
         distractorAnalysis: {
           0: {
             trapName: 'Romantic-Dissonance Flip',
@@ -1369,17 +1510,26 @@ const suite: CourseStudySuite = {
         topic: 'Qualifications of Vocalist/Instrumentalist, Percussion & Roles (`Chs. 33–34`)',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 33–34 (Ghosh 1950)',
         stem: 'According to **Nāṭyaśāstra Chapters 33–34**, how do the **qualifications of vocalists (`gāyaka`) and instrumentalists (`vādaka`)** integrate with **Tri-puṣkara / Mṛdaṅga percussion** and **dramatic roles (`prakṛti`)**?',
+        stemHi: '**Nāṭyaśāstra Chapters 33–34** के अनुसार **गायकों (`gāyaka`) और वादकों (`vādaka`) की योग्यताएं** **Tri-puṣkara / Mṛdaṅga ताल वाद्य** और **नाटकीय पात्रों (`prakṛti`)** के साथ कैसे जुड़ती हैं?',
         options: [
           'Drummers must drown out vocalists completely so actors never need *vācika* articulation.',
           'Vocalists need only loudness without *tāla*, while *mṛdaṅga* tuning (*mārjana*) is irrelevant to stage roles.',
           'Female vocalists are barred from stage singing, and percussion is forbidden during *Śṛṅgāra* scenes.',
           'Performers must master *śruti, tāla, laya, bhāva*, vocal sweetness (*mādhurya*), and defect-free phrasing—while the **Tri-puṣkara** (*āṅkika, āliṅgya, ūrdhvaka*) drums are tuned (*mārjana*) and played in syllabic *karaṇa/jāti* styles calibrated to the *rasa* and noble/middling/low **roles** on stage.',
         ],
+        optionsHi: [
+          'ढोल बजाने वालों को गायकों की आवाज पूरी तरह दबा देनी चाहिए ताकि अभिनेताओं को *vācika* बोलने की जरूरत ही न पड़े।',
+          'गायकों को बिना *tāla* के सिर्फ जोर से गाना चाहिए, जबकि *mṛdaṅga* की ट्यूनिंग (*mārjana*) का पात्रों से कोई लेना-देना नहीं है।',
+          'महिला गायिकाओं का मंच पर गाना मना है, और *Śṛṅgāra* दृश्यों में ताल वाद्य नहीं बज सकते।',
+          'कलाकारों को *śruti, tāla, laya, bhāva*, आवाज की मिठास (*mādhurya*) और दोष-रहित उच्चारण में माहिर होना चाहिए—जबकि **Tri-puṣkara** (*āṅkika, āliṅgya, ūrdhvaka*) ढोलों को सुर (*mārjana*) में मिलाकर मंच के *rasa* और उत्तम/मध्यम/अधम **पात्रों** के अनुसार बजाया जाता है।',
+        ],
         correctIndex: 3,
         correctExplanation:
           'Chapters 33–34 detail strict standards for *gāyakas* and *vādakas* (*mādhurya* sweetness, *śruti-tāla-laya* accuracy, avoidance of *kāku* defects) and explain **Tri-puṣkara** (*mṛdaṅga* ensemble) tuning (**mārjana**: *māyūrī, ardhamāyūrī, kārmāravī*) and rhythmic strokes mirroring character *prakṛti* (*uttama, madhyama, adhama*) and *rasa*!',
         teachingTakeaway:
           '**Chs. 33–34 Integration:** *Gāyaka/Vādaka* discipline + **Tri-puṣkara** *mārjana* tuning synchronize percussion directly with character roles and *rasas*.',
+        explanationHi:
+          'Chapters 33–34 में गायक-वादक के गुणों (मधुरता, सुर-ताल-लय की पकड़) के साथ *Tri-puṣkara* मृदंग की खास ट्यूनिंग (*mārjana*) का वर्णन है, जो सीधे मंच के पात्रों और रसों के साथ तालमेल बिठाती है।',
         distractorAnalysis: {
           0: {
             trapName: 'Percussion Overpowering Error',
@@ -1412,17 +1562,26 @@ const suite: CourseStudySuite = {
         topic: 'Comparative Metaphysics: Kant, Herder (`Zuckert 2003`) & Abhinavagupta (`Gnoli 1968`)',
         sourceAnchor: 'Kant (2008), pp. 14–27; Zuckert (2003), pp. 217–232; Gnoli (1968), pp. 1–78; Pandey (1950)',
         stem: 'When comparing **Immanuel Kant’s (2008)** *Critique of Judgment*, **Herder’s critique of Kant’s Sublime** (**Rachel Zuckert 2003**), and **Abhinavagupta’s *Camatkāra*** (**Raniero Gnoli 1968; K. C. Pandey 1950**), which distinction captures the deepest philosophical contrast accurately?',
+        stemHi: '**Immanuel Kant (2008)** की *Critique of Judgment*, **Kant के Sublime पर Herder की आलोचना** (**Rachel Zuckert 2003**), और **Abhinavagupta के *Camatkāra*** (**Raniero Gnoli 1968; K. C. Pandey 1950**) की तुलना में कौन-सा दार्शनिक अंतर सबसे सटीक है?',
         options: [
           '**Kant** grounds beauty in *disinterested* formal free play and the *Sublime* in rational self-elevation over overwhelming nature—which **Herder** (**Zuckert 2003**) critiques as veiled anthropocentric **envy/egoism** rather than sympathetic **awe**—whereas **Abhinavagupta** (**Gnoli 1968**) dissolves ego-pride altogether in universalized **Brahmāsvāda-sahodara** (*twin of Brahman-bliss, though still temporary and vāsanā-colored*).',
           '**Kant** identifies beauty directly with sensory appetite and practical possession, whereas **Abhinavagupta** reduces *Rasa* to cold logical deduction.',
           '**Herder** praises **Kant’s Sublime** as the purest non-egoic submission to cosmic *Śāntarasa*, while **Gnoli** claims *Rasāsvāda* is identical with permanent *Mokṣa* without difference.',
           '**Abhinavagupta** rejects disinterestedness completely, insisting spectators must desire to own the stage heroine personally.',
         ],
+        optionsHi: [
+          '**Kant** सुंदरता को *निस्वार्थ (disinterested)* मुक्त खेल में और *Sublime* को विशाल प्रकृति पर तर्क की श्रेष्ठता में रखते हैं—जिसे **Herder** (**Zuckert 2003**) विनम्र **awe** के बजाय छिपी मानवीय **ईर्ष्या/अहंकार** बताते हैं—जबकि **Abhinavagupta** (**Gnoli 1968**) अहंकार को पूरी तरह घोलकर **Brahmāsvāda-sahodara** (*ब्रह्मानंद का सगा भाई, हालांकि अस्थायी और vāsanā से जुड़ा*) की बात करते हैं।',
+          '**Kant** सुंदरता को सीधे शारीरिक भूख और कब्ज़े से जोड़ते हैं, जबकि **Abhinavagupta** *Rasa* को ठंडे तार्किक अनुमान तक सीमित कर देते हैं।',
+          '**Herder** **Kant के Sublime** की प्रशंसा ब्रह्मांडीय *Śāntarasa* के सामने शुद्ध अहंकार-रहित समर्पण के रूप में करते हैं, जबकि **Gnoli** *Rasāsvāda* को स्थायी *Mokṣa* के बिल्कुल बराबर बताते हैं।',
+          '**Abhinavagupta** निस्वार्थता को पूरी तरह खारिज कर देते हैं और जोर देते हैं कि दर्शक को मंच की नायिका को निजी रूप से पाने की इच्छा होनी चाहिए।',
+        ],
         correctIndex: 0,
         correctExplanation:
           'Masterful comparative precision! **Kant (2008)** separates beauty from practical desire (*disinterestedness*) and explains the *Sublime* via Reason’s superiority over nature; **Herder** (**Zuckert 2003**, *Awe or Envy*) exposes hidden ego-competition in Kant’s Sublime and champions sympathetic awe; **Abhinavagupta** (**Gnoli 1968; Pandey 1950**) transcends narrow ego via *Sādhāraṇīkaraṇa*, calling aesthetic *Camatkāra* **Brahmāsvāda-sahodara** (*sibling* of Absolute bliss, yet distinct from permanent *mokṣa*!).',
         teachingTakeaway:
           '**Comparative Triangle:** **Kant** = *disinterestedness + rational superiority* | **Herder (`Zuckert`)** = *awe vs. Kantian ego-envy* | **Abhinavagupta (`Gnoli`)** = *Brahmāsvāda-sahodara (non-egoic twin, ≠ permanent mokṣa)*.',
+        explanationHi:
+          'Kant निस्वार्थ सौंदर्य और प्रकृति पर मानव-तर्क की जीत (`Sublime`) की बात करते हैं; Herder (`Zuckert 2003`) इसमें मानव-केंद्रित अहंकार की आलोचना देखते हैं; और Abhinavagupta (`Gnoli 1968`) अहंकार से मुक्त `Brahmāsvāda-sahodara` का अनुभव बताते हैं।',
         distractorAnalysis: {
           1: {
             trapName: 'Double Tradition Inversion',
@@ -1455,17 +1614,26 @@ const suite: CourseStudySuite = {
         topic: 'Modern & Comparative Aesthetics: Coomaraswamy, Vatsyayan, Graham & Pandey',
         sourceAnchor: 'Coomaraswamy (1994), pp. 1–34; Vatsyayan (2006); Graham (2005), pp. 3–73; Pandey (1950)',
         stem: 'Evaluate three statements from **Unit 2’s comparative and modern aesthetic readings**:\n(I) **Ananda Coomaraswamy (1994, pp. 1–34)** interprets Indian *sādṛśya* not as illusionistic naturalistic copying, but as **congruence of formal rhythm and proportion with an inner mental archetype**.\n(II) **Kapila Vatsyayan (2006)** demonstrates that Bharata’s *Nāṭyaśāstra* treats the human body (`cārī, maṇḍala, sthāna`) and theatre geometry as an integrated **cosmic-ritual architecture**.\n(III) **Gordon Graham (2005, pp. 3–73)** defends pure hedonic sensualism—arguing art has value *solely* when it delivers pleasant physical sensations like sweet food.\nWhich statements are accurate?',
+        stemHi: '**Unit 2 के तुलनात्मक और आधुनिक सौंदर्यशास्त्र पाठों** से जुड़े इन तीन कथनों को परखें:\n(I) **Ananda Coomaraswamy (1994, pp. 1–34)** भारतीय *sādṛśya* को बाहरी दुनिया की नकल के बजाय **आंतरिक मानसिक आदर्श के साथ रूप और लय की संगति** मानते हैं।\n(II) **Kapila Vatsyayan (2006)** दिखाती हैं कि Bharata का *Nāṭyaśāstra* मानव शरीर (`cārī, maṇḍala, sthāna`) और नाट्यगृह की ज्यामिति को एक एकीकृत **ब्रह्मांडीय-अनुष्ठानिक वास्तुकला** के रूप में देखता है।\n(III) **Gordon Graham (2005, pp. 3–73)** शुद्ध इंद्रिय-सुखवाद का बचाव करते हुए कहते हैं कि कला का मूल्य *केवल* तब है जब वह मीठे भोजन जैसा सुखद शारीरिक अनुभव दे।\nकौन-से कथन सही हैं?',
         options: [
           '(III) only',
           '(I) and (II) only',
           '(I) and (III) only',
           '(I), (II), and (III)',
         ],
+        optionsHi: [
+          'केवल (III)',
+          'केवल (I) और (II)',
+          'केवल (I) और (III)',
+          '(I), (II), और (III)',
+        ],
         correctIndex: 1,
         correctExplanation:
           'Statements (I) and (II) capture **Coomaraswamy (1994)** (*The Transformation of Nature in Art*, *sādṛśya* as ideal correspondence) and **Vatsyayan (2006)** (*Bharata: The Nāṭyaśāstra*, somatic-cosmic unity) accurately. Statement (III) is completely false: **Gordon Graham (2005, Chs. 1–3)** **refutes** reductive hedonism/aestheticism (*art as mere sensory tickle*) and defends art as cognitive–imaginative illumination!',
         teachingTakeaway:
           '**Unit 2 Scholars:** **Coomaraswamy** = non-mimetic *Sādṛśya*; **Vatsyayan** = somatic–cosmic *Nāṭya*; **Gordon Graham** = *rejects* crude hedonism!',
+        explanationHi:
+          '(I) Coomaraswamy के *sādṛśya* और (II) Vatsyayan की शारीरिक-ब्रह्मांडीय संरचना को बिल्कुल सही बताता है। (III) गलत है क्योंकि Gordon Graham तो कला को केवल इंद्रिय-सुख मानने वाले सिद्धांत का खंडन करते हैं।',
         distractorAnalysis: {
           0: {
             trapName: 'Graham Hedonism Inversion',
@@ -1499,6 +1667,8 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         title: 'Unit 1: Nāṭyaśāstra Foundations — Theatre, Rituals, Plot & Āhārya',
         instruction: 'Match each Unit 1 concept or text element precisely with its canonical specification.',
+        instructionHi:
+          'Unit 1 की प्रत्येक अवधारणा या पाठ-तत्व को उसके सटीक शास्त्रीय विवरण से मिलाएं।',
         columnAHeader: 'Nāṭyaśāstra Element',
         columnBHeader: 'Canonical Function & Reference',
         pairs: [
@@ -1507,30 +1677,40 @@ const suite: CourseStudySuite = {
             left: 'Nāṭyaveda (Ch. 1)',
             right: 'Fifth Veda blending Ṛg (pāṭhya), Sāma (gīta), Yajur (abhinaya), and Atharva (rasa)',
             rationale: 'Created by Brahmā for universal hitopadeśa and viśrānti across all varṇas.',
+            rationaleHi:
+              '*Nāṭyaveda* (Ch. 1) चार वेदों (*Ṛg, Sāma, Yajur, Atharva*) से *pāṭhya, gīta, abhinaya, rasa* लेकर बनाया गया सार्वभौमिक पाँचवाँ वेद है।',
           },
           {
             id: 'p2',
             left: 'Madhya-Vikṛṣṭa Prekṣāgṛha (Ch. 2)',
             right: '64 × 32 hasta rectangular hall recommended for human plays to preserve acoustic and visual clarity',
             rationale: 'Prevents the echo and loss of delicate eye dṛṣṭi expressions seen in huge 108-hasta Jyeṣṭha halls.',
+            rationaleHi:
+              '*Madhya-Vikṛṣṭa Prekṣāgṛha* (Ch. 2) `64 × 32 hastas` का आयताकार हॉल है जो संवाद की गूँज रोकने और आँखों के सूक्ष्म भाव साफ दिखाने के लिए चुना गया।',
           },
           {
             id: 'p3',
             left: 'Pūrvaraṅga & Jarjara-Pūjā (Chs. 3–4)',
             right: 'Consecratory opening ritual honoring Indra’s protective staff, Brahmā, Śiva, and Sarasvatī',
             rationale: 'Shields performance from chaos and shifts audience consciousness from laukika to alaukika.',
+            rationaleHi:
+              '*Pūrvaraṅga & Jarjara-Pūjā* (Chs. 3–4) इंद्र के दंड, ब्रह्मा, शिव और सरस्वती की वंदना वाला प्रारंभिक अनुष्ठान है जो दर्शकों को *alaukika* स्तर पर लाता है।',
           },
           {
             id: 'p4',
             left: 'Pañcasaṃdhi Plot Arc (Chs. 19–21)',
             right: 'Mukha, Pratimukha, Garbha, Vimarśa, and Nirvahaṇa pairing Arthaprakṛtis with Avasthās',
             rationale: 'Structures dramatic action from sprouting Bīja seed to final Phalāgama fruition.',
+            rationaleHi:
+              '*Pañcasaṃdhi Plot Arc* (Chs. 19–21) *Arthaprakṛtis* और *Avasthās* को जोड़कर *Mukha* से *Nirvahaṇa* तक नाटक की कथा को बुनता है।',
           },
           {
             id: 'p5',
             left: 'Pusta & Aṅgaracanā (Chs. 21–23)',
             right: 'Āhārya craft of assembled/mechanical/wrapped props, masks, and symbolic stage make-up',
             rationale: 'Provides immediate visual characterization alongside Alaṃkāra and Sajjīva.',
+            rationaleHi:
+              '*Pusta & Aṅgaracanā* (Chs. 21–23) *Āhārya* कला का हिस्सा हैं जो मंच के मॉडल, मुखौटों और प्रतीकात्मक मेकअप से पात्रों को तुरंत दृश्य पहचान देते हैं।',
           },
         ],
       },
@@ -1540,6 +1720,8 @@ const suite: CourseStudySuite = {
         tier: 'Advanced',
         title: 'Unit 2: Nava Rasa Practice, Somatic Abhinaya, Ātodya Music & Comparative Aesthetics',
         instruction: 'Match each Unit 2 concept or scholar accurately to their exact theoretical or performative role.',
+        instructionHi:
+          'Unit 2 की प्रत्येक अवधारणा या विद्वान को उनकी सटीक सैद्धांतिक या मंचीय भूमिका से मिलाएं।',
         columnAHeader: 'Concept / Thinker',
         columnBHeader: 'Exact Doctrine / Performative Role',
         pairs: [
@@ -1548,30 +1730,40 @@ const suite: CourseStudySuite = {
             left: 'Śāntarasa (Masson & Patwardhan 1969)',
             right: 'Ninth Rasa grounded in śama/tattvajñāna and aligned with mokṣa as the tranquil base of all rasas',
             rationale: 'Defended by Abhinavagupta against claims that peaceful cessation cannot be staged.',
+            rationaleHi:
+              '*Śāntarasa* (Masson & Patwardhan 1969) *śama/tattvajñāna* और *mokṣa* पर टिका नौवाँ रस है जिसे Abhinavagupta सभी रसों का मूल आधार सिद्ध करते हैं।',
           },
           {
             id: 'p2',
             left: 'Dṛṣṭi, Hasta & Cārī (Chs. 8–10)',
             right: '36 eye glances, 67 hand mudrās, and 32 earthly/aerial leg gaits building circular Maṇḍalas',
             rationale: 'Codifies somatic Āṅgika syntax for embodied Nava Rasa expression.',
+            rationaleHi:
+              '*Dṛṣṭi, Hasta & Cārī* (Chs. 8–10) 36 नज़रों, 67 हस्त मुद्राओं और 32 चालों से गोलाकार *Maṇḍalas* बनाकर शारीरिक *Āṅgika* अभिनय का व्याकरण रचते हैं।',
           },
           {
             id: 'p3',
             left: 'Caturvidha Ātodya (Ch. 28 & 34)',
             right: 'Tata (strings), Avanaddha (Tri-puṣkara drums), Ghana (cymbals), and Suṣira (flute)',
             rationale: 'Synchronizes vocal gīta, dhruvā songs, and mṛdaṅga mārjana tuning with dramatic roles.',
+            rationaleHi:
+              '*Caturvidha Ātodya* (Ch. 28 & 34) *Tata, Avanaddha, Ghana, Suṣira* वाद्यों का समूह है जो *dhruvā* गीतों और *mṛdaṅga* ट्यूनिंग के साथ नाटक को गति देता है।',
           },
           {
             id: 'p4',
             left: 'Svara–Rasa Rule (Ch. 29)',
             right: 'Ma–Pa evoke Śṛṅgāra/Hāsya; Sa–Ri evoke Vīra/Raudra/Adbhuta; Ga–Ni evoke Karuṇa',
             rationale: 'Demonstrates Bharata’s pre-verbal tonal-affective architecture across 18 Jātis.',
+            rationaleHi:
+              '*Svara–Rasa Rule* (Ch. 29) दिखाता है कि कैसे *Ma–Pa* से *Śṛṅgāra/Hāsya*, *Sa–Ri* से *Vīra/Raudra/Adbhuta* और *Ga–Ni* से *Karuṇa* प्रकट होते हैं।',
           },
           {
             id: 'p5',
             left: 'Herder vs. Kant & Abhinavagupta',
             right: 'Critiques Kant’s Sublime as rational ego-envy (Zuckert 2003), contrasting non-egoic Brahmāsvāda-sahodara (Gnoli 1968)',
             rationale: 'Bridges Western formal judgment with Kashmir Śaiva universalized aesthetic bliss.',
+            rationaleHi:
+              'Herder vs. Kant & Abhinavagupta में Herder Kant के *Sublime* को अहंकार-भरा बताते हैं, जबकि Abhinavagupta अहंकार-मुक्त *Brahmāsvāda-sahodara* की बात करते हैं।',
           },
         ],
       },
@@ -1586,6 +1778,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Bharata Muni’s account of **Nāṭya-utpatti** (Fifth Veda) and the dual **purpose of Nāṭya** in *Nāṭyaśāstra* Chapter 1.',
+        questionHi:
+          '*Nāṭyaśāstra* Chapter 1 में Bharata Muni द्वारा बताए गए **Nāṭya-utpatti** (पाँचवें वेद) और **Nāṭya के दोहरे उद्देश्य** को समझाएं।',
         keyTermsToInclude: [
           'Nāṭyaveda (Fifth Veda)',
           'Four Vedic sources (Pāṭhya, Gīta, Abhinaya, Rasa)',
@@ -1600,6 +1794,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Nāṭyaśāstra Chapter 1** (**Ghosh 1950; Pushpendra Kumar 2006**), Indra and the gods approached Brahmā during the *Tretāyuga* seeking an uplifting audio-visual creation (*krīḍanīyaka*) open to all social orders, including *śūdras* excluded from hearing the four Vedas. In meditative synthesis, Brahmā forged the **Fifth Veda (*Nāṭyaveda*)** by extracting **Pāṭhya** (recited dialogue) from the *Ṛgveda*, **Gīta** (melodic song) from the *Sāmaveda*, **Abhinaya** (bodily representation) from the *Yajurveda*, and **Rasa** (aesthetic sentiment) from the *Atharvaveda*.\n\nCrucially, Bharata defines *Nāṭya*’s purpose not as frivolous escapism nor dry sermonizing, but as **hitopadeśa** (moral–cosmic instruction) united seamlessly with **viśrānti** (refreshment and solace for the sorrow-stricken, weary, and ascetic alike). When demons protested the first staging, Brahmā clarified (`NS I.107–115`) that *Nāṭya* is **trailokyasya bhāvānukīrtanam**—not partisan mockery or literal photographic copying, but as **Abhinavagupta** (**Choudhary 2020; Seturaman 1992**) stresses, the universalized re-manifestation of human and cosmic emotional states (*bhāvas*) that cultivates wisdom through delight.',
+        simpleAnswerHi:
+          '5 अंकों के इस उत्तर में सबसे पहले बताएं कि *Tretāyuga* में देवताओं की प्रार्थना पर Brahmā ने सभी *varṇas* (शूद्रों सहित) के लिए एक दृश्य-श्रव्य *krīḍanīyaka* के रूप में पाँचवाँ वेद (**Nāṭyaveda**) रचा। इसके बाद चारों वेदों से लिए गए तत्व साफ लिखें: *Ṛgveda* से **Pāṭhya**, *Sāmaveda* से **Gīta**, *Yajurveda* से **Abhinaya**, और *Atharvaveda* से **Rasa**। अंत में *Nāṭya* का दोहरा उद्देश्य—**hitopadeśa** (नैतिक-व्यावहारिक सीख) और **viśrānti** (थके हुए मन को विश्राम)—लिखते हुए इसे *bhāvānukīrtana* (भावों की पुनर्रचना) से जोड़ें।',
         examinerNote:
           'State all four Vedic-to-dramatic correspondences accurately and connect *hitopadeśa + viśrānti* to *bhāvānukīrtana*.',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Ch. 1 (Ghosh 1950); Pushpendra Kumar (2006)',
@@ -1612,6 +1808,8 @@ const suite: CourseStudySuite = {
         marksLabel: '10 Marks · 400–600w',
         question:
           'Examine how **Prekṣāgṛha architecture** (Ch. 2), **Pūrvaraṅga rituals and stage deities** (Chs. 3–4), **plot construction** (Chs. 19–21), and **Āhārya craft** (Chs. 21–23) work together as an integrated practical system in Bharata’s *Nāṭyaśāstra*.',
+        questionHi:
+          'जांच करें कि Bharata के *Nāṭyaśāstra* में **Prekṣāgṛha की वास्तुकला** (Ch. 2), **Pūrvaraṅga अनुष्ठान और मंच के देवता** (Chs. 3–4), **कथानक निर्माण** (Chs. 19–21), और **Āhārya शिल्प** (Chs. 21–23) एक साथ मिलकर एक एकीकृत व्यावहारिक प्रणाली के रूप में कैसे काम करते हैं।',
         keyTermsToInclude: [
           'Vikṛṣṭa, Caturasra, Tryasra & Madhya (64×32 hastas)',
           'Nepathya, Raṅgaśīrṣa, Raṅgapīṭha, Mattavāraṇī, Kakṣyāvibhāga',
@@ -1626,6 +1824,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Unit 1** of *Practice of Nava Rasa*, Bharata Muni treats theatrical space, sacred ritual, narrative design, and visual craft not as disconnected technical appendices, but as interlocking practical conditions for manifesting *Rasa* (**Ghosh 1950; Vatsyayan 2006**).\n\n**1. Theatre Geometry & Stage Divisions (`Chs. 2 & 13`):** After demonic attacks disrupted the first open-air festival, Viśvakarmā engineered the enclosed **Prekṣāgṛha** in three shapes (*vikṛṣṭa* rectangular, *caturasra* square, *tryasra* triangular) and three scales (*jyeṣṭha, madhya, avara*). Bharata explicitly selects **Madhya-Vikṛṣṭa (`64 × 32 hastas`)** as the mortal ideal because oversized 108-*hasta* halls blur vocal cadence and subtle eye *dṛṣṭis*. Divided symmetrically between stepped audience seating (*prekṣaka*) and stage (*nepathya* green room, *raṅgaśīrṣa* with musicians’ *kutapa*, *raṅgapīṭha* acting floor, and two *mattavāraṇī* side-pavilions), the stage becomes spatially elastic through **Kakṣyāvibhāga** (Ch. 13), where short circular walks (*parikramaṇa*) shift dramatic locale instantaneously.\n\n**2. Ritual Frame & Stage Deities (`Chs. 3–4`):** Before drama commences, the *Sūtradhāra* leads the **Pūrvaraṅga**—comprising *raṅgapūjā*, **Jarjara-pūjā** honoring Indra’s protective bamboo staff, musical preliminaries (*pratyāhāra, avataraṇa*), and the opening benediction (**Nāndī**). Presiding deities sanctify every zone: **Brahmā** at center stage, **Śiva** governing *tāṇḍava*, **Sarasvatī** over speech/song, alongside **Viṣṇu** and **Vighneśvara**. Closing with the **Bharatavākya**, this ritual envelope dissolves spectators’ restless *laukika* preoccupations so *alaukika* absorption can arise.\n\n**3. Plot Construction & Āhārya Craft (`Chs. 19–23`):** Inside this consecrated space, the playwright builds **Itivṛtta** by fusing **5 Arthaprakṛtis** (*bīja, bindu, patākā, prakarī, kārya*) with **5 Avasthās** (*ārambha, prayatna, prāptyāśā, niyatāpti, phalāgama*) across **5 Saṃdhis** (*mukha, pratimukha, garbha, vimarśa, nirvahaṇa*). Finally, **Āhāryābhinaya**—**Pusta** (*sandhima, vyājima, ceṣṭima* moulds and masks), **Alaṃkāra** (crowns/costumes), **Aṅgaracanā** (symbolic color make-up), and **Sajjīva**—supplies immediate visual *vibhāvas*, uniting architecture, ritual, plot, and craft into living *Rasa* (**Seturaman 1992; Honeywell 1969**).',
+        simpleAnswerHi:
+          '10 अंकों के इस उत्तर में इन चारों प्रणालियों को अलग-अलग सूची के बजाय आपस में जोड़कर समझाएं। **1. स्थान व ध्वनि (Chs. 2 & 13)**: `Madhya-Vikṛṣṭa Prekṣāgṛha` (`64 × 32 hastas`) और *Kakṣyāvibhāga* सुनिश्चित करते हैं कि संवाद व आँखों के सूक्ष्म भाव साफ दिखें और स्थान बदलना आसान हो। **2. अनुष्ठानिक तैयारी (Chs. 3–4)**: *Pūrvaraṅga*, इंद्र के *Jarjara* की पूजा और Brahmā, Śiva, Sarasvatī की वंदना मंच को सुरक्षित कर दर्शकों को *laukika* से *alaukika* मनःस्थिति में लाती है। **3. कथा संरचना (Chs. 19–21)**: पाँच *Arthaprakṛtis* और पाँच *Avasthās* के मेल से बनी पाँच *Saṃdhis* नाटक को बीज से फल तक बाँधती हैं। **4. दृश्य शिल्प (Chs. 21–23)**: *Āhārya* (*Pusta, Alaṃkāra, Aṅgaracanā, Sajjīva*) पात्रों को तुरंत पहचान दिलाकर *Rasa* की अनुभूति को पूरा करता है।',
         examinerNote:
           'Reward explicit integration across all four Unit 1 systems (`Chs. 2, 3–4, 13/19–21, 21–23`) rather than isolated bullet summaries.',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 2–4, 13, 19–23 (Ghosh 1950); Seturaman (1992)',
@@ -1638,6 +1838,8 @@ const suite: CourseStudySuite = {
         marksLabel: '5 Marks · 150–250w',
         question:
           'Explain Bharata’s fourfold classification of musical instruments (**Ātodya**) and demonstrate how **Svaras**, **Jātis**, **Dhruvās**, and **Tri-puṣkara percussion** co-produce *Nava Rasa* in *Nāṭyaśāstra* Chapters 28–34.',
+        questionHi:
+          'Bharata के वाद्य यंत्रों के चार-स्तरीय वर्गीकरण (**Ātodya**) को समझाएं और दिखाएं कि *Nāṭyaśāstra* Chapters 28–34 में **Svaras**, **Jātis**, **Dhruvās**, और **Tri-puṣkara ताल वाद्य** मिलकर *Nava Rasa* कैसे पैदा करते हैं।',
         keyTermsToInclude: [
           'Tata, Avanaddha, Ghana, Suṣira',
           '22 Śrutis, 7 Svaras, 2 Grāmas, 18 Jātis',
@@ -1652,6 +1854,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           'In **Nāṭyaśāstra Chapters 28–34** (**Ghosh 1950**), Bharata establishes Indian music not as incidental ornament, but as a structural generator of *Nava Rasa*. Chapter 28 codifies all instruments under **Caturvidha Ātodya**: **Tata** (stringed instruments like *citra* and *vipañcī vīṇā*), **Avanaddha** (skin-covered percussion like *mṛdaṅga/puṣkara, paṇava, dardura*), **Ghana** (solid brass cymbals marking *tāla*), and **Suṣira** (wind instruments like *vaṃśa* flute).\n\nBuilding upon **22 śrutis**, **7 svaras**, **2 grāmas** (*ṣaḍja* and *madhyama*), and **18 jātis** (precursors to classical *rāgas*), Chapter 29 pairs tonal centers directly with *rasas*: **Ma & Pa** evoke *Śṛṅgāra* and *Hāsya*; **Sa & Ri** energize *Vīra, Raudra*, and *Adbhuta*; **Ga & Ni** deepen *Karuṇa*; and **Dha** evokes *Bībhatsa* and *Bhayānaka*. Five **Dhruvā** stage songs (Ch. 32) announce entrances, exits, and mood shifts.\n\nFinally, Chapter 33 requires *gāyakas* and *vādakas* to possess *mādhurya* (sweetness), *śruti–tāla–laya* precision, and faultless phrasing, while Chapter 34 specifies three **mārjana** tunings of the **Tri-puṣkara** (*mṛdaṅga*) whose gentle or vigorous *karaṇa* strokes mirror character roles (*prakṛti*) and bodily *cārīs*.',
+        simpleAnswerHi:
+          '5 अंकों के इस उत्तर में पहले Chapter 28 के चार **Ātodya** बताएं: **Tata** (तार वाले *vīṇā*), **Avanaddha** (ढोल *mṛdaṅga/puṣkara*), **Ghana** (ठोस मंजीरे), और **Suṣira** (बांसुरी)। फिर Chapter 29 का **Svara–Rasa** नियम लिखें (*Ma–Pa* से *Śṛṅgāra/Hāsya*, *Sa–Ri* से *Vīra/Raudra/Adbhuta*, *Ga–Ni* से *Karuṇa*, *Dha* से *Bībhatsa/Bhayānaka*) और 18 *Jātis* व Chapter 32 की 5 मंचीय *Dhruvās* का उल्लेख करें। अंत में Chapters 33–34 के अनुसार गायक-वादक के अनुशासन और *Tri-puṣkara* के *mārjana* (सुर मिलाने) को पात्रों व रसों के तालमेल से जोड़ें।',
         examinerNote:
           'Verify accurate *Ātodya* definitions and exact *svara–rasa* pairings from Ch. 29.',
         sourceAnchor: 'Bharata, Nāṭyaśāstra Chs. 28–34 (Ghosh 1950)',
@@ -1664,6 +1868,8 @@ const suite: CourseStudySuite = {
         marksLabel: '20 Marks · 900–1200w',
         question:
           'Present a comprehensive synthesis of **Practice of Nava Rasa (SBC 5)**—tracing how Bharata’s **Rasa-sūtra**, **bodily *Abhinaya*** (Chs. 7–10), **Śāntarasa** (**Masson & Patwardhan 1969**), and **fourfold music** (Chs. 28–34) enter into dialogue with **Coomaraswamy (1994)**, **Kapila Vatsyayan (2006)**, **Gordon Graham (2005)**, **Immanuel Kant (2008)**, **Herder (`Zuckert 2003`)**, and **Abhinavagupta (`Gnoli 1968; Pandey 1950`)**.',
+        questionHi:
+          '**Practice of Nava Rasa (SBC 5)** का एक व्यापक संश्लेषण प्रस्तुत करें—यह दिखाते हुए कि Bharata का **Rasa-sūtra**, **शारीरिक *Abhinaya*** (Chs. 7–10), **Śāntarasa** (**Masson & Patwardhan 1969**), और **चतुर्विध संगीत** (Chs. 28–34) किस तरह **Coomaraswamy (1994)**, **Kapila Vatsyayan (2006)**, **Gordon Graham (2005)**, **Immanuel Kant (2008)**, **Herder (`Zuckert 2003`)**, और **Abhinavagupta (`Gnoli 1968; Pandey 1950`)** के साथ संवाद करते हैं।',
         keyTermsToInclude: [
           'Rasa-Sūtra & Sādhāraṇīkaraṇa',
           'Nava Rasa & Śāntarasa (Śama / Tattvajñāna)',
@@ -1681,6 +1887,8 @@ const suite: CourseStudySuite = {
         ],
         modelAnswer:
           '**1. Introduction: From Theatrical Vessel to Embodied Aesthetic Bliss:** **SBC 5 (*Practice of Nava Rasa*)** rescues Indian aesthetics from purely abstract literary speculation by anchoring *Rasa* directly in stage architecture (*prekṣāgṛha*), consecration (*pūrvaraṅga*), somatic movement (*mudrā, cārī, maṇḍala*), and acoustic form (*ātodya, jāti, tāla*). Where **Unit 1** constructs the physical and ritual crucible of *Nāṭya* (Chs. 1–4, 13, 19–23), **Unit 2** investigates how those embodied techniques awaken the nine emotions (*Nava Rasa*) and illuminate fundamental questions in global comparative aesthetics.\n\n**2. Embodied Rasa-Sūtra, Somatic Syntax & Fourfold Music (`Chs. 6–10, 28–34`):** At the heart of performance stands Bharata’s **Rasa-sūtra**: *vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ*. An actor never displays private, unformed *sthāyibhāva*; instead, *Nāṭya* translates inward emotion into an objective grammar—**36 Dṛṣṭis** (eye glances), **13 Śirobhedas**, **67 Hastamudrās** (*24 asaṃyuta, 13 saṃyuta, 30 nṛttahastas*), **32 Cārīs**, and **20 Maṇḍalas** (Chs. 7–10), reinforced by involuntary psychophysical **Sāttvikabhāvas**. Simultaneously, **Chapters 28–34** mobilize the fourfold **Ātodya** orchestra (*tata, avanaddha, ghana, suṣira*), **22 śrutis**, **18 jātis**, **svara–rasa** correlations (*Ma–Pa* for *Śṛṅgāra/Hāsya*, *Ga–Ni* for *Karuṇa*, *Sa–Ri* for *Vīra/Raudra/Adbhuta*, *Dha* for *Bībhatsa/Bhayānaka*), **5 Dhruvā** stage songs, skilled *gāyakas/vādakas*, and *mārjana*-tuned **Tri-puṣkara** percussion matching dramatic roles.\n\n**3. The Ninth Rasa — Śāntarasa (`Masson & Patwardhan 1969; Raghavan 1975`):** Against early dramaturgists who claimed peaceful cessation (*śama*) leaves no active conflict for the stage, **Abhinavagupta** (**Masson & Patwardhan 1969; Gnoli 1968**) establishes **Śāntarasa** as both a legitimate ninth *Rasa* and the foundational matrix of consciousness. Grounded in **Tattvajñāna / Śama** and aligned with *mokṣa*, *Śānta* is enacted through serene equanimity, compassion (*dayāvīra*), and detachment from fleeting cravings—demonstrating that disciplined stillness is aesthetically potent.\n\n**4. Modern Indian Reconstruction: Coomaraswamy & Vatsyayan:** **Ananda Coomaraswamy (1994, pp. 1–34)** clarifies why classical Indian gesture and iconography reject photographic realism: **Sādṛśya** signifies structural congruence with an inner contemplative archetype (*dhyāna*), not shallow copying of surface accidents. **Kapila Vatsyayan (2006)** deepens this insight by reading *Nāṭyaśāstra* as a unified spatial–somatic cosmology where human anatomy, *cārī–maṇḍala* circles, and *prekṣāgṛha* geometry mirror Vedic *yajña* order.\n\n**5. Comparative Metaphysics: Kant, Herder, Graham & Abhinavagupta:** Putting *Nava Rasa* into dialogue with **Immanuel Kant (2008, pp. 14–27)** reveals striking convergence alongside a decisive divergence. Both **Kant’s disinterested judgment** and **Abhinavagupta’s *Sādhāraṇīkaraṇa*** sever aesthetic delight from selfish desire to possess or consume. Yet on the **Sublime**, **Kant** explains awe before overwhelming power as a triumph of human supersensible Reason over sensory defeat—a move **Herder** (**Rachel Zuckert 2003**) incisively critiques as covert **rational envy/egoism** rather than genuine relational **awe**. Meanwhile, **Gordon Graham (2005, pp. 3–73)** dismantles shallow hedonic theories of art, arguing that music and drama illuminate human experience imaginatively—harmonizing closely with *Nāṭya*’s dual ideal of *hitopadeśa* and *ānanda*.\n\n**6. Conclusion — *Brahmāsvāda-sahodara* (`Gnoli 1968; Pandey 1950`):** **Abhinavagupta** resolves the ego-tension haunting Kant’s Sublime without abandoning sensuous craft: through *vyañjanā* and *sādhāraṇīkaraṇa*, the spectator’s private ego neither panics nor boasts, but tastes **Camatkāra**—designated carefully as **Brahmāsvāda-sahodara**, the “twin brother” of *Brahman*-bliss. Because theatrical *rasa* remains temporarily anchored in *vāsanās*, *mudrās*, and *rāga–tāla*, it is distinct from permanent *mokṣa*, yet stands as humanity’s richest embodied bridge between disciplined art and unselfish awareness.',
+        simpleAnswerHi:
+          '20 अंकों के इस निबंध को चार सुव्यवस्थित भागों में लिखें। **1. मंचीय और शारीरिक-संगीतमय आधार**: Unit 1 के नाट्यगृह व अनुष्ठान से आगे बढ़कर *Rasa-sūtra*, *sāttvika* व *āṅgika* अभिनय (`36 dṛṣṭis, 67 hastas, 32 cārīs`), *Caturvidha Ātodya* और Abhinavagupta द्वारा *śama/tattvajñāna* व *mokṣa* पर टिका **Śāntarasa** समझाएं। **2. भारतीय सौंदर्यशास्त्र का पुनर्गठन**: Coomaraswamy (1994) के गैर-नकल वाले *sādṛśya* और Kapila Vatsyayan (2006) की शारीरिक-ब्रह्मांडीय वास्तुकला को जोड़ें। **3. अंतर-सांस्कृतिक संवाद**: Gordon Graham (2005) के गैर-सुखवादी संगीत-दर्शन को Bharata के *svara–laya* से जोड़ें; फिर Kant (2008) की निस्वार्थता व *Sublime*, Herder (`Zuckert 2003`) द्वारा Kant के *Sublime* की अहंकार-आलोचना, और Abhinavagupta (`Gnoli 1968; Pandey 1950`) के अहंकार-मुक्त *Brahmāsvāda-sahodara* की तुलना करें। **4. निष्कर्ष**: दिखाएं कि *Nava Rasa* अनुशासित शरीर व ध्वनि के माध्यम से आत्म-विस्तार और शांति का मार्ग है।',
         examinerNote:
           'Top marks require integrating *Nāṭyaśāstra* praxis (Chs. 7–10, 28–34), *Śāntarasa* (Masson & Patwardhan), *Coomaraswamy/Vatsyayan*, and the *Kant–Herder–Graham–Abhinavagupta* comparative synthesis.',
         sourceAnchor: 'Full SBC 5 Synthesis: Bharata (Ghosh 1950), Abhinavagupta (Gnoli 1968; Masson & Patwardhan 1969), Coomaraswamy (1994), Vatsyayan (2006), Pandey (1950), Graham (2005), Kant (2008), Zuckert (2003)',

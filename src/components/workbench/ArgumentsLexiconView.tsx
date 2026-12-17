@@ -1,13 +1,15 @@
 import { useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import type { CourseStudySuite } from '../../types/duSuite';
+import type { StudyLanguage } from '../../utils/storage';
 import { RichText } from '../RichText';
 
 interface ArgumentsLexiconViewProps {
   suite: CourseStudySuite;
+  language: StudyLanguage;
 }
 
-export function ArgumentsLexiconView({ suite }: ArgumentsLexiconViewProps) {
+export function ArgumentsLexiconView({ suite, language }: ArgumentsLexiconViewProps) {
   const [unitFilter, setUnitFilter] = useState<'all' | number>('all');
   const [lexQuery, setLexQuery] = useState('');
 
@@ -97,6 +99,17 @@ export function ArgumentsLexiconView({ suite }: ArgumentsLexiconViewProps) {
                 <span className="ledger-pill is-accent tabular">Unit {arg.unitNumber}</span>
               </div>
 
+              {language === 'hi' && arg.simpleSummaryHi && (
+                <div className="simple-primer-box" style={{ marginBottom: 14 }}>
+                  <div className="field-label" style={{ color: 'var(--accent-primary)' }}>
+                    सरल हिंदी में पूरा तर्क (Argument Summary · English Terms Included)
+                  </div>
+                  <p className="prose-body" style={{ marginTop: 4 }}>
+                    <RichText text={arg.simpleSummaryHi} />
+                  </p>
+                </div>
+              )}
+
               <ol className="premises-list">
                 {arg.premises.map((p, idx) => (
                   <li key={idx}>
@@ -106,14 +119,18 @@ export function ArgumentsLexiconView({ suite }: ArgumentsLexiconViewProps) {
               </ol>
 
               <div className="arg-bridge">
-                <span className="field-label">Bridge Inference</span>
+                <span className="field-label">
+                  {language === 'hi' ? 'Bridge Inference (मुख्य अनुमान)' : 'Bridge Inference'}
+                </span>
                 <p className="prose-body">
                   <RichText text={arg.bridgeRule} />
                 </p>
               </div>
 
               <div className="arg-conclusion">
-                <span className="field-label">Therefore (⊢)</span>
+                <span className="field-label">
+                  {language === 'hi' ? 'Therefore (⊢ निष्कर्ष)' : 'Therefore (⊢)'}
+                </span>
                 <p className="prose-body">
                   <RichText text={arg.conclusion} />
                 </p>
@@ -121,13 +138,21 @@ export function ArgumentsLexiconView({ suite }: ArgumentsLexiconViewProps) {
 
               <div className="surface-grid-2">
                 <div className="concept-slot is-nuance">
-                  <div className="field-label">Classic Objection (Pūrvapakṣa)</div>
+                  <div className="field-label">
+                    {language === 'hi'
+                      ? 'Classic Objection · आपत्ति (Pūrvapakṣa)'
+                      : 'Classic Objection (Pūrvapakṣa)'}
+                  </div>
                   <p className="prose-body">
                     <RichText text={arg.classicObjection} />
                   </p>
                 </div>
                 <div className="concept-slot is-mechanism">
-                  <div className="field-label">Counter-Reply (Siddhānta)</div>
+                  <div className="field-label">
+                    {language === 'hi'
+                      ? 'Counter-Reply · जवाब (Siddhānta)'
+                      : 'Counter-Reply (Siddhānta)'}
+                  </div>
                   <p className="prose-body">
                     <RichText text={arg.counterReply} />
                   </p>
@@ -159,6 +184,16 @@ export function ArgumentsLexiconView({ suite }: ArgumentsLexiconViewProps) {
               <p className="lex-literal">
                 <strong>Literal sense:</strong> {term.literalMeaning}
               </p>
+              {language === 'hi' && term.simpleMeaningHi && (
+                <div className="simple-primer-box" style={{ margin: '8px 0 10px' }}>
+                  <div className="field-label" style={{ color: 'var(--accent-primary)' }}>
+                    सरल हिंदी में अर्थ
+                  </div>
+                  <p className="prose-body" style={{ marginTop: 3 }}>
+                    <RichText text={term.simpleMeaningHi} />
+                  </p>
+                </div>
+              )}
               <p className="prose-body">
                 <RichText text={term.technicalMeaning} />
               </p>
