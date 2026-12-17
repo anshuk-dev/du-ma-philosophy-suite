@@ -1,4 +1,4 @@
-import { BookOpen, ChevronDown, Columns3, FileText, GitBranch, Languages, Layers, ListChecks, Scale } from 'lucide-react';
+import { BookOpen, ChevronDown, Columns3, FileText, GitBranch, Languages, Layers, ListChecks, Scale, Users } from 'lucide-react';
 import type { CatalogCourse } from '../types/duSuite';
 import type { StudyLanguage, ThemeId, TypographySettings, WorkspaceTab } from '../utils/storage';
 import { TypographyPopover } from './TypographyPopover';
@@ -64,6 +64,12 @@ export function TopBar({
       short: 'Q&A',
       icon: FileText,
       disabled: !hasStudySuite,
+    },
+    {
+      id: 'philosophers',
+      label: 'Philosophers',
+      short: 'Thinkers',
+      icon: Users,
     },
   ];
 

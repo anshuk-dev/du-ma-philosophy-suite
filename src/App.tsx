@@ -36,6 +36,7 @@ import { ArgumentsLexiconView } from './components/workbench/ArgumentsLexiconVie
 import { McqLabView } from './components/workbench/McqLabView';
 import { MatchingLabView } from './components/workbench/MatchingLabView';
 import { WrittenQAsView } from './components/workbench/WrittenQAsView';
+import { PhilosophersView } from './components/workbench/PhilosophersView';
 
 export function App() {
   const validIds = useMemo(() => SYLLABUS_CATALOG.map((c) => c.id), []);
@@ -214,7 +215,7 @@ export function App() {
   );
 
   const handleSelectTab = (tab: WorkspaceTab) => {
-    if (!hasStudySuite && tab !== 'overview') {
+    if (!hasStudySuite && tab !== 'overview' && tab !== 'philosophers') {
       setActiveTab('overview');
       return;
     }
@@ -243,11 +244,26 @@ export function App() {
       />
 
       <main className="codex-workbench">
-        <CourseHeader
-          course={course}
-          suite={suite}
-          onOpenDrawer={() => setCourseDrawerOpen(true)}
-        />
+        {activeTab !== 'philosophers' && (
+          <CourseHeader
+            course={course}
+            suite={suite}
+            onOpenDrawer={() => setCourseDrawerOpen(true)}
+          />
+        )}
+
+        {activeTab === 'philosophers' && (
+          <PhilosophersView
+            initialSemester={course.semester}
+            language={language}
+            onToggleLanguage={() => setLanguage((prev) => (prev === 'en' ? 'hi' : 'en'))}
+            onJumpToCourse={(targetId) => {
+              setActiveCourseId(targetId);
+              setActiveTab('overview');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
+        )}
 
         {activeTab === 'overview' && (
           <OverviewSyllabusView

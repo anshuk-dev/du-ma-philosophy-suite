@@ -13,6 +13,10 @@ export default defineConfig({
             const match = id.match(/\/src\/data\/suites\/([^/.]+)/);
             if (match) return `suite-${match[1]}`;
           }
+          if (id.includes('/src/data/philosophers/')) {
+            const match = id.match(/\/src\/data\/philosophers\/([^/.]+)/);
+            if (match) return `philosophers-${match[1]}`;
+          }
           if (id.includes('syllabusCatalog.json')) return 'syllabus-catalog';
           if (id.includes('node_modules')) return 'vendor';
         },

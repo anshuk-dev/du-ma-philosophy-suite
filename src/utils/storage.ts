@@ -6,7 +6,8 @@ export type WorkspaceTab =
   | 'arguments'
   | 'mcq'
   | 'matching'
-  | 'written';
+  | 'written'
+  | 'philosophers';
 
 export type ReadingFontId =
   | 'newsreader'
