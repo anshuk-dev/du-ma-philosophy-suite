@@ -14,7 +14,12 @@ import {
 } from 'lucide-react';
 import type { SemesterNumber } from '../../types/duSuite';
 import type { PhilosopherProfile, PhilosopherTradition } from '../../types/philosopher';
-import { loadAllPhilosophers, loadSemesterPhilosophers } from '../../data/philosopherRegistry';
+import {
+  SEMESTER_PHILOSOPHER_COUNTS,
+  TOTAL_PHILOSOPHER_COUNT,
+  loadAllPhilosophers,
+  loadSemesterPhilosophers,
+} from '../../data/philosopherRegistry';
 import type { StudyLanguage } from '../../utils/storage';
 import { RichText } from '../RichText';
 
@@ -149,7 +154,7 @@ export function PhilosophersView({
                 className={`filter-pill tabular${semesterFilter === sem ? ' is-active' : ''}`}
                 onClick={() => setSemesterFilter(sem)}
               >
-                Semester {sem}
+                Semester {sem} ({SEMESTER_PHILOSOPHER_COUNTS[sem]})
               </button>
             ))}
             <button
@@ -159,7 +164,7 @@ export function PhilosophersView({
               className={`filter-pill tabular${semesterFilter === 'all' ? ' is-active' : ''}`}
               onClick={() => setSemesterFilter('all')}
             >
-              All 4 Semesters (48)
+              All 4 Semesters ({TOTAL_PHILOSOPHER_COUNT})
             </button>
           </div>
 
